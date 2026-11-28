@@ -15,7 +15,7 @@ Only publicly available material is collected. For authorized security research 
 
 - [Web / CMS (312)](categories/web.md)
 - [AI / LLM (39)](categories/ai.md)
-- [Network & Security (284)](categories/net.md)
+- [Network & Security (285)](categories/net.md)
 - [Runtime / Framework / Browser (117)](categories/runtime.md)
 - [Database (26)](categories/db.md)
 - [OS / System / DevOps (84)](categories/os.md)
@@ -384,7 +384,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-110616](CVE-2026-110616) | NullHub | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | NullHub through 2026.5.29 | unknown |
 | [CVE-2026-110769](CVE-2026-110769) | holaOS | 4.0 8.3 (VulnCheck); 3.1 8.6 (VulnCheck) | holaOS through 2026.822.1 | unknown |
 
-### Network & Security (284)
+### Network & Security (285)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -672,6 +672,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-110957](CVE-2026-110957) | Wavlink WL-WN530BE2-A | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Wavlink WL-WN530BE2-A up to M30BE2_V250604 | 2026-09-24-841a51c6d5_tclinux.bin |
 | [CVE-2026-114595](CVE-2026-114595) | EPICS Base | 3.1 9.8 (ICS-CERT); 4.0 9.3 (ICS-CERT) | EPICS Base ≤ 7.0.10 | 7.0.11 |
 | [CVE-2026-110536](CVE-2026-110536) | D-Link DIR-868L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | D-Link DIR-868L 2.01b05（/htdocs/cgibin HNAP CGI Handler） | unknown |
+| [CVE-2026-117691](CVE-2026-117691) | Keycloak | 3.1 9.1 (Red Hat) | Keycloak（SAML HTTP-Redirect binding；影響版本範圍未公布） | unknown |
 
 ### Runtime / Framework / Browser (117)
 

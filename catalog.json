@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T19:43:12Z",
+  "generated": "2026-11-28T20:45:18Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 862,
+  "entries": 863,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31255,6 +31255,49 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-v8c5-wjhr-m62q",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-117691",
+      "product": {
+        "en": "Keycloak",
+        "zh-TW": "Keycloak"
+      },
+      "score": "3.1 9.1 (Red Hat)",
+      "affected": "Keycloak（SAML HTTP-Redirect binding；影響版本範圍未公布）",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-347"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-28",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-c85j-3hq2-q6wj",
           "license": "unknown"
         }
       ]
