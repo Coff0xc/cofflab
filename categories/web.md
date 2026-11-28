@@ -1,8 +1,8 @@
-# Web / CMS (307)
+# Web / CMS (308)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (307)
+### Web / CMS (308)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -313,3 +313,4 @@
 | [CVE-2026-106013](../CVE-2026-106013) | Jupiter X Core | 3.1 9.8 (Wordfence) | Jupiter X Core ≤4.61.0 | 4.62.0（WordPress.org changelog 核實，v4.62.0 記「Fixed Security issue」） |
 | [CVE-2026-109220](../CVE-2026-109220) | PDF Invoice for WooCommerce + Drag and Drop Template Builder | 3.1 9.8 (Wordfence) | PDF Invoice for WooCommerce ≤ 7.1.1 | 7.2.0 |
 | [CVE-2026-109516](../CVE-2026-109516) | Bot for Telegram on WooCommerce | 3.1 9.8 (Wordfence) | Bot for Telegram on WooCommerce ≤ 1.3.0 | unknown |
+| [CVE-2026-110863](../CVE-2026-110863) | Better Auth @better-auth/sso | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @better-auth/sso 1.7.0-rc.2 to <1.7.3 | 1.7.3 |

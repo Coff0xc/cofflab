@@ -1,8 +1,8 @@
-# OS / System / DevOps (81)
+# OS / System / DevOps (83)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (81)
+### OS / System / DevOps (83)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -87,3 +87,5 @@
 | [CVE-2026-101537](../CVE-2026-101537) | Solaris | 3.1 9.8 (Oracle) | Oracle Solaris 11.4 | October 2026 Critical Patch Update |
 | [CVE-2026-103780](../CVE-2026-103780) | PowerProtect Data Domain | 3.1 9.8 (Dell) | PowerProtect Data Domain Feature Release 7.7.1.0–8.8、LTS2024 7.13.1.0–7.13.1.80、LTS2025 8.3.1.0–8.3.1.40、LTS2026 8.6.1.0–8.6.1.20 | 見 Dell DSA-2026-416（各版本線修復版本見通告） |
 | [CVE-2026-105769](../CVE-2026-105769) | kaniko | 3.1 9.3 (Chainguard) | kaniko <1.25.20 | 1.25.20 |
+| [CVE-2026-110867](../CVE-2026-110867) | Renovate | 4.0 9.0 (VulnCheck); 3.1 8.5 (VulnCheck) | Renovate before 44.60.1 | 44.60.1 |
+| [CVE-2026-111094](../CVE-2026-111094) | JetBrains TeamCity | 3.1 9.8 (NVD); 3.1 8.1 (JetBrains) | TeamCity before 2026.2 / 2026.1.4 / 2025.11.8 | 2026.2 / 2026.1.4 / 2025.11.8 |
