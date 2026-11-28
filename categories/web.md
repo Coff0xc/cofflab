@@ -1,8 +1,8 @@
-# Web / CMS (312)
+# Web / CMS (317)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (312)
+### Web / CMS (317)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -318,3 +318,8 @@
 | [CVE-2026-114371](../CVE-2026-114371) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager Cloud Service ≤ 2026.10.29023、AEM 6.5 Service Pack 25 及更早版本、AEM 6.5 LTS Service Pack 3 及更早版本 | Cloud Service 2026.10.29251；AEM 6.5 / 6.5 LTS：Cumulative Hotfix for GRANITE-75052 |
 | [CVE-2026-119017](../CVE-2026-119017) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager 6.5 Service Pack 25 及更早版本（Cloud Service 與 6.5 LTS 不受影響） | AEM 6.5：Cumulative Hotfix for GRANITE-75052 |
 | [CVE-2026-116386](../CVE-2026-116386) | SMS Alert Order Notifications | 3.1 9.8 (GHSA) | SMS Alert Order Notifications <= 4.0.2 | 4.0.3 |
+| [CVE-2026-116852](../CVE-2026-116852) | Widget Options | 3.1 9.1 (Patchstack) | Widget Options ≤ 4.2.5 | 4.2.6 |
+| [CVE-2026-118235](../CVE-2026-118235) | SimpleForm | 3.1 9.8 (Wordfence) | SimpleForm ≤ 3.10.2 | unknown |
+| [CVE-2026-118762](../CVE-2026-118762) | Monkeytype | 3.1 9.3 (GHSA) | Monkeytype < 26.43.0 | 26.43.0 |
+| [CVE-2026-119075](../CVE-2026-119075) | Registration Form for WooCommerce | 3.1 9.8 (Wordfence) | Registration Form for WooCommerce ≤ 1.1.4 | 1.1.5 |
+| [CVE-2026-119506](../CVE-2026-119506) | Frontend Admin by DynamiApps | 3.1 9.1 (Patchstack) | Frontend Admin by DynamiApps ≤ 3.30.1 | 3.30.2 |
