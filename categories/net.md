@@ -1,8 +1,8 @@
-# Network & Security (280)
+# Network & Security (282)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (280)
+### Network & Security (282)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -286,3 +286,5 @@
 | [CVE-2026-104611](../CVE-2026-104611) | Tenda AC9 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Tenda AC9 15.03.02.13 | 未公布修復版本 |
 | [CVE-2026-105105](../CVE-2026-105105) | AIT-Core | 3.1 9.8 (TuranSec) | AIT-Core ≤3.1.1（ZeroMQ XSUB/XPUB 綁 0.0.0.0 無認證） | 3.1.2（GitHub releases 核實，2026-09-15） |
 | [CVE-2026-109445](../CVE-2026-109445) | PLANET GS-5220-8P2T2S | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | PLANET GS-5220-8P2T2S（hardware v3.0），firmware < 3.2412b261008 | 3.2412b261008 |
+| [CVE-2026-107441](../CVE-2026-107441) | Zyxel GS1900 series switches | 3.1 8.8 (Zyxel) | Zyxel GS1900 series firmware through 2.90(xxxx.2)C0 | 2.90(xxxx.3)C0 (Patch 3) |
+| [CVE-2026-110957](../CVE-2026-110957) | Wavlink WL-WN530BE2-A | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Wavlink WL-WN530BE2-A up to M30BE2_V250604 | 2026-09-24-841a51c6d5_tclinux.bin |
