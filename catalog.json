@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T20:45:18Z",
+  "generated": "2026-11-28T21:45:47Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 863,
+  "entries": 864,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -37156,6 +37156,50 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-6fg5-w8gh-qg5m",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-118636",
+      "product": {
+        "en": "Apache MINA",
+        "zh-TW": "Apache MINA"
+      },
+      "score": "3.1 9.8 (Apache)",
+      "affected": "Apache MINA 3.0.0 分支（JavaNativeMessageDecoder）",
+      "fixed": "無修復；建議遷移至 MINA 2.2.x",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Apache"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "deserialization"
+      ],
+      "collected": "2026-11-28",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-gcvh-r85p-53mh",
           "license": "unknown"
         }
       ]

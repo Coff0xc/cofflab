@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (117)
+# Runtime / Framework / Browser (118)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (117)
+### Runtime / Framework / Browser (118)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -123,3 +123,4 @@
 | [CVE-2026-110641](../CVE-2026-110641) | @runnerty/executor-decompress | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | @runnerty/executor-decompress through 3.1.1 | unknown |
 | [CVE-2026-110879](../CVE-2026-110879) | jackson-databind | 3.1 9.8 (HeroDevs) | jackson-databind 2.10.0–<2.18.12 / 2.19.0–<2.21.8 / 2.22.0–<2.22.4 / 3.0.0–<3.1.8 / 3.2.0–<3.2.4 | 2.18.12 / 2.21.8 / 2.22.4 / 3.1.8 / 3.2.4 |
 | [CVE-2026-112732](../CVE-2026-112732) | Microsoft Office Visio | 3.1 9.8 (Microsoft) | Microsoft Office Visio | unknown |
+| [CVE-2026-118636](../CVE-2026-118636) | Apache MINA | 3.1 9.8 (Apache) | Apache MINA 3.0.0 分支（JavaNativeMessageDecoder） | 無修復；建議遷移至 MINA 2.2.x |
