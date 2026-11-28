@@ -15,7 +15,7 @@ Only publicly available material is collected. For authorized security research 
 
 - [Web / CMS (317)](categories/web.md)
 - [AI / LLM (41)](categories/ai.md)
-- [Network & Security (287)](categories/net.md)
+- [Network & Security (289)](categories/net.md)
 - [Runtime / Framework / Browser (118)](categories/runtime.md)
 - [Database (27)](categories/db.md)
 - [OS / System / DevOps (84)](categories/os.md)
@@ -391,7 +391,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-116692](CVE-2026-116692) | MLflow | 3.1 9.8 (GHSA) | MLflow 3.12.0rc0–3.17.0 之前版本（第三方評分器反序列化） | 3.17.0 |
 | [CVE-2026-117574](CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
 
-### Network & Security (287)
+### Network & Security (289)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -682,6 +682,8 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-117691](CVE-2026-117691) | Keycloak | 3.1 9.1 (Red Hat) | Keycloak（SAML HTTP-Redirect binding；影響版本範圍未公布） | unknown |
 | [CVE-2026-118579](CVE-2026-118579) | D-Link DIR-505 | 3.1 9.8 (VulDB); 4.0 8.9 (VulDB) | D-Link DIR-505 1.10B02 | unknown |
 | [CVE-2026-138082](CVE-2026-138082) | Tenda AC10U | 3.1 10.0 (GHSA); 4.0 9.3 (GHSA) | Tenda AC10U 15.03.06.48_multi_TDE01 | unknown |
+| [CVE-2026-138090](CVE-2026-138090) | Tenda AC10U | 3.1 10.0 (NVD); 4.0 9.3 (NVD) | Tenda AC10U 15.03.06.48 | unknown |
+| [CVE-2026-138091](CVE-2026-138091) | Tenda AC10U | 3.1 10.0 (NVD); 4.0 9.3 (NVD) | Tenda AC10U 15.03.06.48 | unknown |
 
 ### Runtime / Framework / Browser (118)
 
