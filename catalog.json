@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T18:53:51Z",
+  "generated": "2026-11-28T19:43:12Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 861,
+  "entries": 862,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -15172,6 +15172,49 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-6h8r-4q5x-xv3j",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-116386",
+      "product": {
+        "en": "SMS Alert Order Notifications",
+        "zh-TW": "SMS Alert Order Notifications"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "SMS Alert Order Notifications <= 4.0.2",
+      "fixed": "4.0.3",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-266"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-28",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-33r3-mmgj-jpmc",
           "license": "unknown"
         }
       ]
