@@ -13,7 +13,7 @@ Only publicly available material is collected. For authorized security research 
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (311)](categories/web.md)
+- [Web / CMS (312)](categories/web.md)
 - [AI / LLM (39)](categories/ai.md)
 - [Network & Security (284)](categories/net.md)
 - [Runtime / Framework / Browser (117)](categories/runtime.md)
@@ -23,7 +23,7 @@ Only publicly available material is collected. For authorized security research 
 
 ## Catalog
 
-### Web / CMS (311)
+### Web / CMS (312)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -338,6 +338,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-113580](CVE-2026-113580) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager Cloud Service ≤ 2026.10.29023、AEM 6.5 Service Pack 25 及更早版本、AEM 6.5 LTS Service Pack 3 及更早版本 | Cloud Service 2026.10.29251；AEM 6.5 / 6.5 LTS：Cumulative Hotfix for GRANITE-75052 |
 | [CVE-2026-114371](CVE-2026-114371) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager Cloud Service ≤ 2026.10.29023、AEM 6.5 Service Pack 25 及更早版本、AEM 6.5 LTS Service Pack 3 及更早版本 | Cloud Service 2026.10.29251；AEM 6.5 / 6.5 LTS：Cumulative Hotfix for GRANITE-75052 |
 | [CVE-2026-119017](CVE-2026-119017) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager 6.5 Service Pack 25 及更早版本（Cloud Service 與 6.5 LTS 不受影響） | AEM 6.5：Cumulative Hotfix for GRANITE-75052 |
+| [CVE-2026-116386](CVE-2026-116386) | SMS Alert Order Notifications | 3.1 9.8 (GHSA) | SMS Alert Order Notifications <= 4.0.2 | 4.0.3 |
 
 ### AI / LLM (39)
 
