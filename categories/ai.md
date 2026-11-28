@@ -1,8 +1,8 @@
-# AI / LLM (39)
+# AI / LLM (41)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (39)
+### AI / LLM (41)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -45,3 +45,5 @@
 | [CVE-2026-104334](../CVE-2026-104334) | Langflow OSS | 3.1 9.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-110616](../CVE-2026-110616) | NullHub | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | NullHub through 2026.5.29 | unknown |
 | [CVE-2026-110769](../CVE-2026-110769) | holaOS | 4.0 8.3 (VulnCheck); 3.1 8.6 (VulnCheck) | holaOS through 2026.822.1 | unknown |
+| [CVE-2026-116692](../CVE-2026-116692) | MLflow | 3.1 9.8 (GHSA) | MLflow 3.12.0rc0–3.17.0 之前版本（第三方評分器反序列化） | 3.17.0 |
+| [CVE-2026-117574](../CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
