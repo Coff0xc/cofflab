@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T16:57:22Z",
+  "generated": "2026-11-28T17:49:01Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 853,
+  "entries": 859,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -15034,6 +15034,138 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-47gc-4jpf-3mgv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-113580",
+      "product": {
+        "en": "Adobe Experience Manager",
+        "zh-TW": "Adobe Experience Manager"
+      },
+      "score": "3.1 9.9 (Adobe)",
+      "affected": "Adobe Experience Manager Cloud Service ≤ 2026.10.29023、AEM 6.5 Service Pack 25 及更早版本、AEM 6.5 LTS Service Pack 3 及更早版本",
+      "fixed": "Cloud Service 2026.10.29251；AEM 6.5 / 6.5 LTS：Cumulative Hotfix for GRANITE-75052",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Adobe"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-11-28",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-8fg5-vfp7-7h9g",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-114371",
+      "product": {
+        "en": "Adobe Experience Manager",
+        "zh-TW": "Adobe Experience Manager"
+      },
+      "score": "3.1 9.9 (Adobe)",
+      "affected": "Adobe Experience Manager Cloud Service ≤ 2026.10.29023、AEM 6.5 Service Pack 25 及更早版本、AEM 6.5 LTS Service Pack 3 及更早版本",
+      "fixed": "Cloud Service 2026.10.29251；AEM 6.5 / 6.5 LTS：Cumulative Hotfix for GRANITE-75052",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Adobe"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-28",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-hfp7-7rp8-gh49",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119017",
+      "product": {
+        "en": "Adobe Experience Manager",
+        "zh-TW": "Adobe Experience Manager"
+      },
+      "score": "3.1 9.9 (Adobe)",
+      "affected": "Adobe Experience Manager 6.5 Service Pack 25 及更早版本（Cloud Service 與 6.5 LTS 不受影響）",
+      "fixed": "AEM 6.5：Cumulative Hotfix for GRANITE-75052",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Adobe"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-28",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6h8r-4q5x-xv3j",
           "license": "unknown"
         }
       ]
@@ -30980,6 +31112,55 @@
       ]
     },
     {
+      "id": "CVE-2026-114595",
+      "product": {
+        "en": "EPICS Base",
+        "zh-TW": "EPICS Base"
+      },
+      "score": "3.1 9.8 (ICS-CERT); 4.0 9.3 (ICS-CERT)",
+      "affected": "EPICS Base ≤ 7.0.10",
+      "fixed": "7.0.11",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "ICS-CERT"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "ICS-CERT"
+        }
+      ],
+      "cwe": [
+        "CWE-190"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-28",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-q8f9-5g2r-f3jg",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -36795,6 +36976,49 @@
       ]
     },
     {
+      "id": "CVE-2026-112732",
+      "product": {
+        "en": "Microsoft Office Visio",
+        "zh-TW": "Microsoft Office Visio"
+      },
+      "score": "3.1 9.8 (Microsoft)",
+      "affected": "Microsoft Office Visio",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-415"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-28",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6fg5-w8gh-qg5m",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -42120,6 +42344,49 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-x7hh-wg8w-g7jc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-113780",
+      "product": {
+        "en": "ESP-IDF",
+        "zh-TW": "ESP-IDF"
+      },
+      "score": "3.1 9.3 (GHSA)",
+      "affected": "ESP-IDF 5.5.5、6.0.0–6.0.3、6.1.0（ESP32-C5、ESP32-C6、ESP32-C61、ESP32-H2）",
+      "fixed": "5.5.6；6.0.4、6.1.1（已排定）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-28",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-113780",
           "license": "unknown"
         }
       ]
