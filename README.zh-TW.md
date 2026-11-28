@@ -15,9 +15,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 - [Web / CMS (311)](categories/web.zh-TW.md)
 - [AI / LLM (39)](categories/ai.zh-TW.md)
-- [網路與安全 (283)](categories/net.zh-TW.md)
+- [網路與安全 (284)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (117)](categories/runtime.zh-TW.md)
-- [資料庫 (25)](categories/db.zh-TW.md)
+- [資料庫 (26)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (84)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
@@ -239,7 +239,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2024-27923](CVE-2024-27923) | Grav CMS | 3.1 8.8 (GHSA) | Grav < 1.7.43 | 1.7.43 |
 | [CVE-2026-117593](CVE-2026-117593) | ITG vSRM | 3.1 9.1 (TR-CERT) | vSRM v14.08.3 至 v14.08.5 之前版本 | v14.08.5 |
 | [CVE-2026-119582](CVE-2026-119582) | ITG vSRM | 3.1 9.8 (TR-CERT) | vSRM v14.08.3 至 v14.08.5 之前版本 | v14.08.5 |
-| [CVE-2026-125812](CVE-2026-125812) | WP Rocket | 3.1 9.8 (Patchstack) | WP Rocket < 3.24.2 | 3.24.2 |
+| [CVE-2026-125812](CVE-2026-125812) | WP Rocket | 3.1 9.8 (Patchstack) | WP Rocket < 3.24.2（LazyLoad CSS 背景圖或 Host Fonts Locally 開啟時） | 3.24.2 |
 | [CVE-2026-73373](CVE-2026-73373) | Joomla! CMS | 3.1 9.8 (NVD); 4.0 8.9 (Joomla) | Joomla! CMS 1.0.0–5.4.7、6.0.0–6.1.2 | 5.4.8 / 6.1.3 |
 | [CVE-2026-82329](CVE-2026-82329) | JFrog Artifactory | 3.1 9.8 (JFrog) | Artifactory 7.111.4–7.111.20 / 7.117.0–7.117.27 / 7.125.0–7.125.19 / 7.133.0–7.133.28 / 7.146.0–7.146.36 / 7.161.0–7.161.19（自託管；Cloud 不受影響） | 7.111.21 / 7.117.28 / 7.125.20 / 7.133.29 / 7.146.38 / 7.161.20 |
 | [CVE-2016-3081](CVE-2016-3081) | Apache Struts | 3.1 8.1 (CISA-ADP) | Struts 2.3.19–2.3.20.2、2.3.21–2.3.24.1、2.3.25–2.3.28（啟用 Dynamic Method Invocation 時） | 2.3.20.3 / 2.3.24.3 / 2.3.28.1 |
@@ -383,7 +383,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-110616](CVE-2026-110616) | NullHub | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | NullHub through 2026.5.29 | unknown |
 | [CVE-2026-110769](CVE-2026-110769) | holaOS | 4.0 8.3 (VulnCheck); 3.1 8.6 (VulnCheck) | holaOS through 2026.822.1 | unknown |
 
-### 網路與安全 (283)
+### 網路與安全 (284)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -670,6 +670,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-107441](CVE-2026-107441) | Zyxel GS1900 series switches | 3.1 8.8 (Zyxel) | Zyxel GS1900 series firmware through 2.90(xxxx.2)C0 | 2.90(xxxx.3)C0 (Patch 3) |
 | [CVE-2026-110957](CVE-2026-110957) | Wavlink WL-WN530BE2-A | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Wavlink WL-WN530BE2-A up to M30BE2_V250604 | 2026-09-24-841a51c6d5_tclinux.bin |
 | [CVE-2026-114595](CVE-2026-114595) | EPICS Base | 3.1 9.8 (ICS-CERT); 4.0 9.3 (ICS-CERT) | EPICS Base ≤ 7.0.10 | 7.0.11 |
+| [CVE-2026-110536](CVE-2026-110536) | D-Link DIR-868L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | D-Link DIR-868L 2.01b05（/htdocs/cgibin HNAP CGI Handler） | unknown |
 
 ### 運行環境 / 框架 / 瀏覽器 (117)
 
@@ -793,7 +794,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-110879](CVE-2026-110879) | jackson-databind | 3.1 9.8 (HeroDevs) | jackson-databind 2.10.0–<2.18.12 / 2.19.0–<2.21.8 / 2.22.0–<2.22.4 / 3.0.0–<3.1.8 / 3.2.0–<3.2.4 | 2.18.12 / 2.21.8 / 2.22.4 / 3.1.8 / 3.2.4 |
 | [CVE-2026-112732](CVE-2026-112732) | Microsoft Office Visio | 3.1 9.8 (Microsoft) | Microsoft Office Visio | unknown |
 
-### 資料庫 (25)
+### 資料庫 (26)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -822,6 +823,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-101501](CVE-2026-101501) | Trusted Answer Search | 3.1 9.9 (Oracle) | Oracle Trusted Answer Search 26.1 | October 2026 Critical Patch Update |
 | [CVE-2026-101503](CVE-2026-101503) | Trusted Answer Search | 3.1 9.9 (Oracle) | Oracle Trusted Answer Search 26.1 | October 2026 Critical Patch Update |
 | [CVE-2026-101528](CVE-2026-101528) | Enterprise Manager for Oracle Database | 3.1 9.9 (Oracle) | Oracle Enterprise Manager for Oracle Database 13.5、24.1 | October 2026 Critical Patch Update |
+| [CVE-2026-116238](CVE-2026-116238) | pgAdmin 4 | 3.1 8.1 (pgAdmin); 4.0 9.2 (pgAdmin) | pgAdmin 4 < 9.19（伺服器模式；桌面模式不受影響） | 9.19 |
 
 ### 作業系統 / 系統 / DevOps (84)
 
