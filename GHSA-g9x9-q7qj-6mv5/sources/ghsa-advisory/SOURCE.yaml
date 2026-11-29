@@ -7,7 +7,7 @@ license: unknown
 review:
   executed: false
   static: true
-  notes: "只讀檢查：ghsa-g9x9-q7qj-6mv5.json 為 GitHub Advisory API 返回的通告全文，含摘要、已執行的 PoC（marker 檔案正反對照、修復後重測）、CVSS 3.1 8.1 及向量、CWE-78、影響版本（≤ 29.0）；本身無可執行代碼，無 PoC 代碼。deps checked: 0 — no dependency files"
+  notes: "Clone 內只有 GHSA 通告 JSON 快照，沙箱盤點確認可執行程式碼檔 0 個；通告描述報告者已執行的 PoC，但需有效加密 payload 與真實 AVideo 安裝，clone 內兩者皆無，無法在隔離環境重現。"
 issues:
   - "license: unknown"
   - "partial-snapshot: only the GHSA advisory record (JSON), not the vendor page"
