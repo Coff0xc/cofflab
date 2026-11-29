@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T17:54:08Z",
+  "generated": "2026-11-29T19:10:24Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 937,
+  "entries": 959,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -16423,6 +16423,143 @@
         {
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17032",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-18438",
+      "product": {
+        "en": "Templately (WordPress 外掛)",
+        "zh-TW": "Templately (WordPress 外掛)"
+      },
+      "score": "3.1 8.8 (Wordfence)",
+      "affected": "Templately WordPress 外掛 3.7.1 及之前版本",
+      "fixed": "3.7.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-18438",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-18452",
+      "product": {
+        "en": "DMS+ (Non-Mobile)",
+        "zh-TW": "DMS+ (Non-Mobile)"
+      },
+      "score": "3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT)",
+      "affected": "DMS+（Non-Mobile），版本未註明",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "TWCERT"
+        },
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "TWCERT"
+        }
+      ],
+      "cwe": [
+        "CWE-798"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-18452",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-18949",
+      "product": {
+        "en": "odh-dashboard (Open Data Hub)",
+        "zh-TW": "odh-dashboard (Open Data Hub)"
+      },
+      "score": "3.1 8.8 (Red Hat)",
+      "affected": "odh-dashboard（Open Data Hub）",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-250"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-18949",
           "license": "unknown"
         }
       ]
@@ -34262,6 +34399,467 @@
       ]
     },
     {
+      "id": "CVE-2026-138290",
+      "product": {
+        "en": "D-Link DSL-2640B",
+        "zh-TW": "D-Link DSL-2640B"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "D-Link DSL-2640B 3.0.6.0.41",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-138290",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17299",
+      "product": {
+        "en": "IBM API Connect",
+        "zh-TW": "IBM API Connect"
+      },
+      "score": "3.1 9.6 (IBM); 3.1 8.1 (NVD)",
+      "affected": "IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "IBM"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "ssrf"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17299",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17342",
+      "product": {
+        "en": "IBM API Connect",
+        "zh-TW": "IBM API Connect"
+      },
+      "score": "3.1 9.9 (IBM)",
+      "affected": "IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17342",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17359",
+      "product": {
+        "en": "IBM API Connect",
+        "zh-TW": "IBM API Connect"
+      },
+      "score": "3.1 9.9 (IBM)",
+      "affected": "IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17359",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17403",
+      "product": {
+        "en": "IBM API Connect",
+        "zh-TW": "IBM API Connect"
+      },
+      "score": "3.1 9.0 (IBM)",
+      "affected": "IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-798"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17403",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17407",
+      "product": {
+        "en": "IBM API Connect",
+        "zh-TW": "IBM API Connect"
+      },
+      "score": "3.1 8.5 (IBM)",
+      "affected": "IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "sqli"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17407",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-18607",
+      "product": {
+        "en": "Wavlink WN572 / WN570H / WN573 / WN529 / WN530 / WN531 / WN535 / WN536 / WN551 / WN557 / NU516",
+        "zh-TW": "Wavlink WN572 / WN570H / WN573 / WN529 / WN530 / WN531 / WN535 / WN536 / WN551 / WN557 / NU516"
+      },
+      "score": "3.1 8.8 (VulDB); 4.0 7.4 (VulDB)",
+      "affected": "Wavlink WN572、WN570H、WN573、WN529、WN530、WN531、WN535、WN536、WN551、WN557、NU516，韌體至 20260609",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 7.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-18607",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-18615",
+      "product": {
+        "en": "GL-iNet GL-MT3000",
+        "zh-TW": "GL-iNet GL-MT3000"
+      },
+      "score": "3.1 9.8 (VulDB); 4.0 8.9 (VulDB)",
+      "affected": "GL-iNet GL-MT3000 4.4.5 及之前版本",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.9,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-74"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-18615",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-19291",
+      "product": {
+        "en": "Silicon Labs RS9116W / SiWx91x",
+        "zh-TW": "Silicon Labs RS9116W / SiWx91x"
+      },
+      "score": "3.1 8.8 (Silicon Labs)",
+      "affected": "Silicon Labs RS9116W、SiWx91x",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Silicon Labs"
+        }
+      ],
+      "cwe": [
+        "CWE-290"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-19291",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-19292",
+      "product": {
+        "en": "Silicon Labs RS9116W / SiWx91x",
+        "zh-TW": "Silicon Labs RS9116W / SiWx91x"
+      },
+      "score": "3.1 8.8 (Silicon Labs)",
+      "affected": "Silicon Labs RS9116W、SiWx91x",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Silicon Labs"
+        }
+      ],
+      "cwe": [
+        "CWE-305"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-19292",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -41951,6 +42549,98 @@
       ]
     },
     {
+      "id": "CVE-2026-18692",
+      "product": {
+        "en": "MongoDB Server",
+        "zh-TW": "MongoDB Server"
+      },
+      "score": "3.1 8.8 (MongoDB); 4.0 7.7 (MongoDB)",
+      "affected": "MongoDB Server（具 timeseries 集合者）",
+      "fixed": "unknown",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "MongoDB"
+        },
+        {
+          "version": "4.0",
+          "score": 7.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "MongoDB"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-18692",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-19385",
+      "product": {
+        "en": "PostgreSQL pg_dump",
+        "zh-TW": "PostgreSQL pg_dump"
+      },
+      "score": "3.1 8.8 (PostgreSQL)",
+      "affected": "PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前",
+      "fixed": "18.6、17.11、16.15、15.19、14.24",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "PostgreSQL"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-19385",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-65094",
       "product": {
         "en": "NVIDIA VIRTIO-Net for BlueField",
@@ -46903,6 +47593,319 @@
         {
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17502",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17118",
+      "product": {
+        "en": "IBM AIX / PowerVM VIOS",
+        "zh-TW": "IBM AIX / PowerVM VIOS"
+      },
+      "score": "3.1 9.8 (IBM)",
+      "affected": "IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17118",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17141",
+      "product": {
+        "en": "IBM AIX / PowerVM VIOS",
+        "zh-TW": "IBM AIX / PowerVM VIOS"
+      },
+      "score": "3.1 9.8 (IBM)",
+      "affected": "IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17141",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17145",
+      "product": {
+        "en": "IBM AIX / PowerVM VIOS",
+        "zh-TW": "IBM AIX / PowerVM VIOS"
+      },
+      "score": "3.1 9.8 (IBM)",
+      "affected": "IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17145",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17223",
+      "product": {
+        "en": "IBM i",
+        "zh-TW": "IBM i"
+      },
+      "score": "3.1 8.8 (IBM)",
+      "affected": "IBM i 7.6、7.5、7.4、7.3",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17223",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17422",
+      "product": {
+        "en": "IBM AIX / PowerVM VIOS",
+        "zh-TW": "IBM AIX / PowerVM VIOS"
+      },
+      "score": "3.1 9.3 (IBM); 3.1 8.8 (NVD)",
+      "affected": "IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "IBM"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17422",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-18832",
+      "product": {
+        "en": "IBM AIX / PowerVM VIOS",
+        "zh-TW": "IBM AIX / PowerVM VIOS"
+      },
+      "score": "3.1 8.8 (IBM); 3.1 9.8 (NVD)",
+      "affected": "IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "IBM"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-18832",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-19449",
+      "product": {
+        "en": "IBM AIX / PowerVM VIOS",
+        "zh-TW": "IBM AIX / PowerVM VIOS"
+      },
+      "score": "3.1 8.8 (IBM)",
+      "affected": "IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-19449",
           "license": "unknown"
         }
       ]
