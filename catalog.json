@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T05:49:50Z",
+  "generated": "2026-11-29T05:53:18Z",
   "kev_catalog_version": "2026.11.27",
   "entries": 895,
   "items": [
@@ -1055,9 +1055,9 @@
         "leak"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -7039,9 +7039,9 @@
         "crash"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -27008,7 +27008,7 @@
       ],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "No target",
       "verified": false,
       "kev": true,
       "in_the_wild": false,
@@ -29410,7 +29410,7 @@
       ],
       "public_rce": true,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "No target",
       "verified": false,
       "kev": true,
       "in_the_wild": false,
@@ -30364,7 +30364,7 @@
       ],
       "public_rce": true,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "No target",
       "verified": false,
       "kev": true,
       "in_the_wild": false,
@@ -36518,9 +36518,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "No target",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
