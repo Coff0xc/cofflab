@@ -1,0 +1,7 @@
+VULN upload path=/../../ status=200 body={"success": true, "path": "/tmp/work/work/media/uploads/../../pwn-ghsa.txt"}
+VULN file outside uploads exists=True content='GHSA-RJ59-TRAVERSAL-MARKER-7f3a'
+VULN benign upload path=/ status=200 inside=True
+FIXED upload path=/../../ status=400 body={"error":"invalid path"}
+FIXED file outside uploads exists=False
+FIXED benign upload path=/ status=200 inside=True
+RESULT: VULN-WRITE-OUTSIDE-CONFIRMED FIXED-BLOCKS
