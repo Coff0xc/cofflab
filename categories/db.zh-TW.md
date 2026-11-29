@@ -1,8 +1,8 @@
-# 資料庫（33）
+# 資料庫（34）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (33)
+### 資料庫 (34)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -39,3 +39,4 @@
 | [CVE-2026-18408](../CVE-2026-18408) | PostgreSQL | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6、17.11、16.15、15.19、14.24 之前版本 | 18.6 / 17.11 / 16.15 / 15.19 / 14.24 |
 | [CVE-2026-18692](../CVE-2026-18692) | MongoDB Server | 3.1 8.8 (MongoDB); 4.0 7.7 (MongoDB) | MongoDB Server（具 timeseries 集合者） | unknown |
 | [CVE-2026-19385](../CVE-2026-19385) | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
+| [CVE-2014-3120](../CVE-2014-3120) | Elasticsearch | 3.1 8.1 (NVD) | Elasticsearch 1.2 之前版本（預設組態開啟動態腳本） | Elasticsearch 1.2 |
