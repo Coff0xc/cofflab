@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T10:11:17Z",
+  "generated": "2026-11-29T10:42:02Z",
   "kev_catalog_version": "2026.11.27",
   "entries": 904,
   "items": [
@@ -20179,7 +20179,7 @@
         }
       ],
       "cwe": [
-        "CWE-798"
+        "CWE-321"
       ],
       "demonstrated": [
         "trigger"
@@ -45350,7 +45350,8 @@
       "in_the_wild": false,
       "epss": null,
       "tags": [
-        "os"
+        "os",
+        "hardcoded-credentials"
       ],
       "collected": "2026-11-29",
       "sources": [
