@@ -1,8 +1,8 @@
-# Network & Security (301)
+# Network & Security (303)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (301)
+### Network & Security (303)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -307,3 +307,5 @@
 | [CVE-2026-131817](../CVE-2026-131817) | ChargePoint Home Flex | 3.0 8.8 (ZDI) | ChargePoint Home Flex（wpa_passphrase 端點） | Home Flex firmware 2024.02.00.259-alpha |
 | [CVE-2026-138225](../CVE-2026-138225) | D-Link R95 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP 介面 /bin/ssi，SetQoSHostInfo Hostname 參數） | unknown |
 | [CVE-2026-138226](../CVE-2026-138226) | D-Link R95 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP 介面 /bin/ssi，SetSecureDNSSettings URI 參數） | unknown |
+| [CVE-2026-138227](../CVE-2026-138227) | D-Link R95 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP 介面 /bin/ssi，SetTimeSettings TZLocation 參數） | unknown |
+| [CVE-2026-138274](../CVE-2026-138274) | Tenda W12 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Tenda W12 3.0.0.7（Web 管理介面 /bin/httpd，loginCheck 函數，POST /goform/modules） | unknown |
