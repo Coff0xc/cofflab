@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T04:51:53Z",
+  "generated": "2026-11-29T05:10:42Z",
   "kev_catalog_version": "2026.11.27",
   "entries": 893,
   "items": [
@@ -7413,11 +7413,18 @@
         "en": "Drupal core",
         "zh-TW": "Drupal core"
       },
-      "score": "unknown",
+      "score": "3.1 9.8 (NVD)",
       "affected": "Drupal core <10.6.22, 11.0.0-11.3.21, 11.4.0-11.4.12",
       "fixed": "10.6.22 / 11.3.22 / 11.4.13",
       "category": "web",
-      "cvss": [],
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
       "cwe": [
         "CWE-636"
       ],
@@ -7430,7 +7437,11 @@
       "verified": false,
       "kev": true,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.13979,
+        "percentile": 0.97216,
+        "date": "2026-11-29"
+      },
       "tags": [
         "web",
         "kev",
@@ -9954,7 +9965,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.02612,
+        "percentile": 0.8617,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -9997,7 +10012,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.00948,
+        "percentile": 0.59751,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "in-the-wild"
@@ -10404,7 +10423,11 @@
       "verified": false,
       "kev": true,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.05461,
+        "percentile": 0.93526,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "kev"
@@ -10593,7 +10616,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.01012,
+        "percentile": 0.6227,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "in-the-wild",
@@ -11000,7 +11027,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00667,
+        "percentile": 0.46928,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -11088,7 +11119,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00384,
+        "percentile": 0.24281,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "xss"
@@ -11266,7 +11301,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00763,
+        "percentile": 0.51752,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "file-upload"
@@ -11316,7 +11355,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.02455,
+        "percentile": 0.85147,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -11361,7 +11404,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00227,
+        "percentile": 0.07963,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -11404,7 +11451,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00347,
+        "percentile": 0.20768,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "sqli"
@@ -11448,7 +11499,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.04479,
+        "percentile": 0.92247,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "in-the-wild",
@@ -11493,7 +11548,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00622,
+        "percentile": 0.44178,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "path-traversal"
@@ -11537,7 +11596,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.02274,
+        "percentile": 0.83813,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "in-the-wild"
@@ -11581,7 +11644,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00245,
+        "percentile": 0.09456,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -11630,7 +11697,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00473,
+        "percentile": 0.3323,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -11677,7 +11748,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01031,
+        "percentile": 0.62987,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -11727,7 +11802,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00492,
+        "percentile": 0.35149,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -11776,7 +11855,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00899,
+        "percentile": 0.57679,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "path-traversal"
@@ -11826,7 +11909,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00579,
+        "percentile": 0.41606,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -12052,7 +12139,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00756,
+        "percentile": 0.51441,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -12102,7 +12193,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.02455,
+        "percentile": 0.85146,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -12374,7 +12469,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.29775,
+        "percentile": 0.98615,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "in-the-wild",
@@ -12425,7 +12524,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00735,
+        "percentile": 0.50508,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -12474,7 +12577,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.00378,
+        "percentile": 0.23718,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "in-the-wild",
@@ -12525,7 +12632,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.00678,
+        "percentile": 0.47503,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "in-the-wild"
@@ -12581,7 +12692,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.00935,
+        "percentile": 0.59166,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "in-the-wild"
@@ -12625,7 +12740,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00921,
+        "percentile": 0.58597,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "file-upload"
@@ -12675,7 +12794,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00527,
+        "percentile": 0.38039,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -12725,7 +12848,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00806,
+        "percentile": 0.53683,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "sqli"
@@ -12775,7 +12902,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00823,
+        "percentile": 0.54498,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -12824,7 +12955,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00699,
+        "percentile": 0.48699,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -12873,7 +13008,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00644,
+        "percentile": 0.45556,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -12927,7 +13066,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01096,
+        "percentile": 0.65185,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -12976,7 +13119,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0119,
+        "percentile": 0.6786,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -13020,7 +13167,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01239,
+        "percentile": 0.69122,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -13070,7 +13221,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01461,
+        "percentile": 0.73892,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "path-traversal"
@@ -13120,7 +13275,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00666,
+        "percentile": 0.4687,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -13165,7 +13324,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00402,
+        "percentile": 0.26067,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "xss"
@@ -13210,7 +13373,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00388,
+        "percentile": 0.24623,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "path-traversal"
@@ -13261,7 +13428,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00257,
+        "percentile": 0.10626,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "xss",
@@ -13312,7 +13483,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00506,
+        "percentile": 0.36356,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "xss"
@@ -13362,7 +13537,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00506,
+        "percentile": 0.36356,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "xss"
@@ -13413,7 +13592,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01082,
+        "percentile": 0.64792,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -13456,7 +13639,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00658,
+        "percentile": 0.46332,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "ssrf"
@@ -13544,7 +13731,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00802,
+        "percentile": 0.53496,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -13588,7 +13779,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00793,
+        "percentile": 0.53015,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -13632,7 +13827,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00641,
+        "percentile": 0.45342,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -13675,7 +13874,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00633,
+        "percentile": 0.4491,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -13718,7 +13921,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00959,
+        "percentile": 0.6016,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "path-traversal"
@@ -13762,7 +13969,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00551,
+        "percentile": 0.39792,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "deserialization"
@@ -13806,7 +14017,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00416,
+        "percentile": 0.27595,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "sqli"
@@ -13850,7 +14065,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00531,
+        "percentile": 0.38381,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -13899,7 +14118,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00385,
+        "percentile": 0.24375,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -13948,7 +14171,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00372,
+        "percentile": 0.23201,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -13997,7 +14224,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00448,
+        "percentile": 0.3081,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -14047,7 +14278,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01593,
+        "percentile": 0.76074,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -14091,7 +14326,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00472,
+        "percentile": 0.33039,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "file-upload"
@@ -14135,7 +14374,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0051,
+        "percentile": 0.36761,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "sqli"
@@ -14179,7 +14422,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00551,
+        "percentile": 0.39749,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -14228,7 +14475,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00614,
+        "percentile": 0.43705,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "file-upload"
@@ -14272,7 +14523,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00524,
+        "percentile": 0.37863,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "deserialization"
@@ -14316,7 +14571,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00756,
+        "percentile": 0.51463,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "path-traversal"
@@ -14360,7 +14619,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00508,
+        "percentile": 0.36577,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -14404,7 +14667,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00483,
+        "percentile": 0.34227,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -14448,7 +14715,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00483,
+        "percentile": 0.34236,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -14492,7 +14763,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00404,
+        "percentile": 0.26319,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -14536,7 +14811,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0109,
+        "percentile": 0.65021,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "deserialization"
@@ -14580,7 +14859,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00914,
+        "percentile": 0.58332,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "deserialization"
@@ -14624,7 +14907,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00913,
+        "percentile": 0.58299,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -14668,7 +14955,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01146,
+        "percentile": 0.66575,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -14718,7 +15009,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00505,
+        "percentile": 0.36351,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -14762,7 +15057,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00891,
+        "percentile": 0.57306,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -14805,7 +15104,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01008,
+        "percentile": 0.62089,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -14849,7 +15152,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00601,
+        "percentile": 0.42871,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -14892,7 +15199,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00704,
+        "percentile": 0.48934,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -14936,7 +15247,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00972,
+        "percentile": 0.60702,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "deserialization"
@@ -14980,7 +15295,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00918,
+        "percentile": 0.58506,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -15030,7 +15349,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00475,
+        "percentile": 0.33382,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -15074,7 +15397,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01146,
+        "percentile": 0.66575,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -15118,7 +15445,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01008,
+        "percentile": 0.6209,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -15162,7 +15493,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01008,
+        "percentile": 0.62089,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -15206,7 +15541,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00483,
+        "percentile": 0.34233,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -15249,7 +15588,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00822,
+        "percentile": 0.54483,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -15293,7 +15636,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01382,
+        "percentile": 0.72347,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "file-upload"
@@ -15337,7 +15684,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00458,
+        "percentile": 0.31736,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -15380,7 +15731,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00622,
+        "percentile": 0.44231,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -15423,7 +15778,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00404,
+        "percentile": 0.2632,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -15466,7 +15825,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00483,
+        "percentile": 0.3423,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -15509,7 +15872,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00842,
+        "percentile": 0.55339,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "ssrf"
@@ -15553,7 +15920,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01146,
+        "percentile": 0.66575,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -15603,7 +15974,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00512,
+        "percentile": 0.36935,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "auth-bypass"
@@ -15653,7 +16028,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01629,
+        "percentile": 0.76634,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "rce"
@@ -15697,7 +16076,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00898,
+        "percentile": 0.5765,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -15740,7 +16123,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00742,
+        "percentile": 0.50808,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web"
       ],
@@ -15789,7 +16176,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00656,
+        "percentile": 0.46237,
+        "date": "2026-11-28"
+      },
       "tags": [
         "web",
         "xss"
@@ -17281,7 +17672,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00553,
+        "percentile": 0.39855,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai",
         "ssrf"
@@ -17325,7 +17720,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00364,
+        "percentile": 0.22503,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai"
       ],
@@ -17374,7 +17773,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00711,
+        "percentile": 0.49321,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai",
         "auth-bypass"
@@ -17418,7 +17821,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01104,
+        "percentile": 0.65412,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai",
         "auth-bypass"
@@ -17468,7 +17875,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00799,
+        "percentile": 0.53302,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai"
       ],
@@ -17517,7 +17928,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00292,
+        "percentile": 0.14272,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai"
       ],
@@ -17566,7 +17981,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00885,
+        "percentile": 0.57089,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai"
       ],
@@ -17609,7 +18028,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0086,
+        "percentile": 0.56086,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai",
         "rce"
@@ -17659,7 +18082,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00807,
+        "percentile": 0.53751,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai",
         "auth-bypass"
@@ -17709,7 +18136,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00487,
+        "percentile": 0.34651,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai"
       ],
@@ -17752,7 +18183,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0371,
+        "percentile": 0.90549,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai",
         "rce"
@@ -17796,7 +18231,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00392,
+        "percentile": 0.25043,
+        "date": "2026-11-28"
+      },
       "tags": [
         "ai"
       ],
@@ -28127,7 +28566,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01801,
+        "percentile": 0.79052,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -28177,7 +28620,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01801,
+        "percentile": 0.79052,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -28227,7 +28674,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.02466,
+        "percentile": 0.8522,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -28278,7 +28729,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01009,
+        "percentile": 0.62128,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -28321,7 +28776,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01277,
+        "percentile": 0.70046,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -29913,7 +30372,11 @@
       "verified": false,
       "kev": true,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.78945,
+        "percentile": 0.99718,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "kev",
@@ -29957,7 +30420,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00215,
+        "percentile": 0.06928,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30004,7 +30471,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00427,
+        "percentile": 0.28682,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30051,7 +30522,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00389,
+        "percentile": 0.24731,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "sqli"
@@ -30091,7 +30566,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00999,
+        "percentile": 0.61737,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30130,7 +30609,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0086,
+        "percentile": 0.56088,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30171,7 +30654,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00507,
+        "percentile": 0.36497,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30222,7 +30709,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00814,
+        "percentile": 0.54051,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30271,7 +30762,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00318,
+        "percentile": 0.17216,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "hardcoded-credentials"
@@ -30321,7 +30816,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01041,
+        "percentile": 0.63352,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "path-traversal"
@@ -30365,7 +30864,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.03226,
+        "percentile": 0.8902,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -30409,7 +30912,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.02627,
+        "percentile": 0.86256,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -30453,7 +30960,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0054,
+        "percentile": 0.38972,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "auth-bypass"
@@ -30497,7 +31008,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00671,
+        "percentile": 0.47091,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30541,7 +31056,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00655,
+        "percentile": 0.46224,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "dos"
@@ -30585,7 +31104,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00147,
+        "percentile": 0.02013,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30628,7 +31151,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00873,
+        "percentile": 0.5664,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -30672,7 +31199,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00238,
+        "percentile": 0.08931,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "sqli"
@@ -30716,7 +31247,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01169,
+        "percentile": 0.67259,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -30760,7 +31295,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00307,
+        "percentile": 0.16013,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30803,7 +31342,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00246,
+        "percentile": 0.09601,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30852,7 +31395,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00661,
+        "percentile": 0.46575,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -30901,7 +31448,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.02142,
+        "percentile": 0.82754,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -30951,7 +31502,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00419,
+        "percentile": 0.28014,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "xss"
@@ -30995,7 +31550,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00508,
+        "percentile": 0.36591,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "auth-bypass"
@@ -31039,7 +31598,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00425,
+        "percentile": 0.28528,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "auth-bypass"
@@ -31089,7 +31652,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00519,
+        "percentile": 0.37467,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31138,7 +31705,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00522,
+        "percentile": 0.37701,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31187,7 +31758,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00349,
+        "percentile": 0.21021,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31236,7 +31811,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00649,
+        "percentile": 0.45793,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31285,7 +31864,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00649,
+        "percentile": 0.45793,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31334,7 +31917,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00365,
+        "percentile": 0.22546,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31383,7 +31970,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00375,
+        "percentile": 0.23473,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31432,7 +32023,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00838,
+        "percentile": 0.55153,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31481,7 +32076,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00519,
+        "percentile": 0.37466,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31531,7 +32130,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.03253,
+        "percentile": 0.89127,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -31581,7 +32184,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00411,
+        "percentile": 0.26997,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31631,7 +32238,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00902,
+        "percentile": 0.57797,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31674,7 +32285,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00969,
+        "percentile": 0.60602,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "auth-bypass"
@@ -31724,7 +32339,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00686,
+        "percentile": 0.47965,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31767,7 +32386,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.00382,
+        "percentile": 0.24054,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "in-the-wild"
@@ -31817,7 +32440,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.03456,
+        "percentile": 0.89811,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -31867,7 +32494,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00795,
+        "percentile": 0.53103,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -31916,7 +32547,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.04331,
+        "percentile": 0.91976,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net",
         "rce"
@@ -31960,7 +32595,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00906,
+        "percentile": 0.57963,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -32009,7 +32648,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01336,
+        "percentile": 0.71377,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -32208,7 +32851,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00591,
+        "percentile": 0.42317,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -32257,7 +32904,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00564,
+        "percentile": 0.40687,
+        "date": "2026-11-28"
+      },
       "tags": [
         "net"
       ],
@@ -37502,7 +38153,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.007,
+        "percentile": 0.48747,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime"
       ],
@@ -37546,7 +38201,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.00701,
+        "percentile": 0.48835,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "in-the-wild",
@@ -37591,7 +38250,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.00529,
+        "percentile": 0.38218,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "in-the-wild",
@@ -37637,7 +38300,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.00543,
+        "percentile": 0.3922,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "in-the-wild",
@@ -37682,7 +38349,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": true,
-      "epss": null,
+      "epss": {
+        "score": 0.00854,
+        "percentile": 0.55839,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "in-the-wild",
@@ -37733,7 +38404,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.005,
+        "percentile": 0.35862,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "auth-bypass"
@@ -37783,7 +38458,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.02891,
+        "percentile": 0.8765,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "auth-bypass"
@@ -37834,7 +38513,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0223,
+        "percentile": 0.83479,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "sqli"
@@ -37885,7 +38568,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.02391,
+        "percentile": 0.84726,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "path-traversal"
@@ -37935,7 +38622,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00208,
+        "percentile": 0.06175,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime"
       ],
@@ -37978,7 +38669,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00425,
+        "percentile": 0.28521,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "auth-bypass"
@@ -38022,7 +38717,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00587,
+        "percentile": 0.42081,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime"
       ],
@@ -38071,7 +38770,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.02801,
+        "percentile": 0.87211,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "rce"
@@ -38115,7 +38818,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01131,
+        "percentile": 0.66186,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "deserialization"
@@ -38159,7 +38866,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.01342,
+        "percentile": 0.71503,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime"
       ],
@@ -38202,7 +38913,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00701,
+        "percentile": 0.48832,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime",
         "deserialization"
@@ -38246,7 +38961,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00462,
+        "percentile": 0.32022,
+        "date": "2026-11-28"
+      },
       "tags": [
         "runtime"
       ],
@@ -39423,7 +40142,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00411,
+        "percentile": 0.26924,
+        "date": "2026-11-28"
+      },
       "tags": [
         "db",
         "dos"
@@ -39467,7 +40190,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00417,
+        "percentile": 0.27764,
+        "date": "2026-11-28"
+      },
       "tags": [
         "db"
       ],
@@ -39510,7 +40237,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00417,
+        "percentile": 0.27757,
+        "date": "2026-11-28"
+      },
       "tags": [
         "db"
       ],
@@ -39559,7 +40290,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.008,
+        "percentile": 0.53314,
+        "date": "2026-11-28"
+      },
       "tags": [
         "db"
       ],
@@ -39608,7 +40343,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00875,
+        "percentile": 0.56696,
+        "date": "2026-11-28"
+      },
       "tags": [
         "db"
       ],
@@ -42780,7 +43519,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.09228,
+        "percentile": 0.96092,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
@@ -43224,7 +43967,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0032,
+        "percentile": 0.17519,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os",
         "auth-bypass"
@@ -43269,7 +44016,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00326,
+        "percentile": 0.18229,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
@@ -43310,7 +44061,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00867,
+        "percentile": 0.56369,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os",
         "rce"
@@ -43354,7 +44109,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00225,
+        "percentile": 0.07798,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
@@ -43403,7 +44162,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0039,
+        "percentile": 0.24755,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
@@ -43444,7 +44207,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0108,
+        "percentile": 0.64694,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
@@ -43487,7 +44254,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00508,
+        "percentile": 0.36568,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os",
         "auth-bypass"
@@ -43531,7 +44302,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0082,
+        "percentile": 0.54384,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
@@ -43574,7 +44349,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00234,
+        "percentile": 0.08655,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
@@ -43623,7 +44402,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00512,
+        "percentile": 0.36993,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os",
         "auth-bypass"
@@ -43673,7 +44456,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.0069,
+        "percentile": 0.48137,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os",
         "deserialization"
@@ -43717,7 +44504,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00206,
+        "percentile": 0.05987,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
@@ -43766,7 +44557,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00593,
+        "percentile": 0.4242,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os",
         "auth-bypass"
@@ -43816,7 +44611,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00634,
+        "percentile": 0.44964,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os",
         "path-traversal"
@@ -43866,7 +44665,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00473,
+        "percentile": 0.33156,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
@@ -43909,7 +44712,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00527,
+        "percentile": 0.38029,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
@@ -43952,7 +44759,11 @@
       "verified": false,
       "kev": false,
       "in_the_wild": false,
-      "epss": null,
+      "epss": {
+        "score": 0.00527,
+        "percentile": 0.38029,
+        "date": "2026-11-28"
+      },
       "tags": [
         "os"
       ],
