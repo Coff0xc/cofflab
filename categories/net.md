@@ -1,8 +1,8 @@
-# Network & Security (296)
+# Network & Security (299)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (296)
+### Network & Security (299)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -302,3 +302,6 @@
 | [CVE-2026-138199](../CVE-2026-138199) | D-Link DIR-629 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | D-Link DIR-629 (Rev A) firmware v1.03.B01 CN |  |
 | [CVE-2026-138200](../CVE-2026-138200) | D-Link DIR-629 | 4.0 5.5 (VulDB); 3.1 7.3 (VulDB) | D-Link DIR-629 (Rev A) firmware v1.03.B01 CN |  |
 | [CVE-2026-138201](../CVE-2026-138201) | D-Link DIR-629 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | D-Link DIR-629 (Rev A) firmware v1.03.B01 CN |  |
+| [CVE-2026-127277](../CVE-2026-127277) | Linksys EA8100 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Linksys EA8100 1.0.3.216940（SMB Service） | 尚無 |
+| [CVE-2026-129453](../CVE-2026-129453) | DrayTek Vigor2960 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | DrayTek Vigor2960 1.5.1.6 | 1.5.1.7 |
+| [CVE-2026-131817](../CVE-2026-131817) | ChargePoint Home Flex | 3.0 8.8 (ZDI) | ChargePoint Home Flex（wpa_passphrase 端點） | Home Flex firmware 2024.02.00.259-alpha |

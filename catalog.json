@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T09:06:14Z",
+  "generated": "2026-11-29T10:11:17Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 900,
+  "entries": 904,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -9497,6 +9497,11 @@
           "id": "mandiant-mndt-2026-0048",
           "upstream": "https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md",
           "license": "unknown"
+        },
+        {
+          "id": "dinosn-poc",
+          "upstream": "https://github.com/dinosn/cve-2026-131914-poc",
+          "license": "unknown"
         }
       ]
     },
@@ -10637,6 +10642,11 @@
           "id": "patchstack-advisory",
           "upstream": "https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/",
           "license": "unknown"
+        },
+        {
+          "id": "dinosn-poc",
+          "upstream": "https://github.com/dinosn/cve-2026-125812-poc",
+          "license": "unknown"
         }
       ]
     },
@@ -11762,6 +11772,11 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-129110",
+          "license": "unknown"
+        },
+        {
+          "id": "psylinux-poc",
+          "upstream": "https://github.com/psylinux/CVE-2026-129110-sysPass",
           "license": "unknown"
         }
       ]
@@ -17121,6 +17136,11 @@
           "id": "ghsa-qc22-rmgc-vg94",
           "upstream": "https://github.com/Project-MONAI/MONAILabel/security/advisories/GHSA-qc22-rmgc-vg94",
           "license": "unknown"
+        },
+        {
+          "id": "googlesky-poc",
+          "upstream": "https://github.com/googlesky/CVE-2026-133968",
+          "license": "MIT"
         }
       ]
     },
@@ -26268,6 +26288,11 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        },
+        {
+          "id": "cveforge-poc",
+          "upstream": "https://github.com/cveForge/CVE-2026-115873",
+          "license": "unknown"
         }
       ]
     },
@@ -26322,6 +26347,11 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        },
+        {
+          "id": "cveforge-poc",
+          "upstream": "https://github.com/cveForge/CVE-2026-115899",
+          "license": "unknown"
         }
       ]
     },
@@ -33269,6 +33299,148 @@
       ]
     },
     {
+      "id": "CVE-2026-127277",
+      "product": {
+        "en": "Linksys EA8100",
+        "zh-TW": "Linksys EA8100"
+      },
+      "score": "4.0 9.3 (VulDB); 3.1 10.0 (VulDB)",
+      "affected": "Linksys EA8100 1.0.3.216940（SMB Service）",
+      "fixed": "尚無",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-665"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-129453",
+      "product": {
+        "en": "DrayTek Vigor2960",
+        "zh-TW": "DrayTek Vigor2960"
+      },
+      "score": "4.0 8.6 (VulDB); 3.1 9.9 (VulDB)",
+      "affected": "DrayTek Vigor2960 1.5.1.6",
+      "fixed": "1.5.1.7",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-131817",
+      "product": {
+        "en": "ChargePoint Home Flex",
+        "zh-TW": "ChargePoint Home Flex"
+      },
+      "score": "3.0 8.8 (ZDI)",
+      "affected": "ChargePoint Home Flex（wpa_passphrase 端點）",
+      "fixed": "Home Flex firmware 2024.02.00.259-alpha",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "ZDI"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -34600,6 +34772,11 @@
           "id": "evenomn-poc",
           "upstream": "https://github.com/evenomn/CVE-2026-132825",
           "license": "unknown"
+        },
+        {
+          "id": "googlesky-poc",
+          "upstream": "https://github.com/googlesky/CVE-2026-132825",
+          "license": "MIT"
         }
       ]
     },
@@ -39282,6 +39459,52 @@
       ]
     },
     {
+      "id": "CVE-2026-59273",
+      "product": {
+        "en": "Spring Security",
+        "zh-TW": "Spring Security"
+      },
+      "score": "3.1 9.8 (Spring)",
+      "affected": "Spring Security 7.1.0–7.1.2、7.0.0–7.0.8、6.5.0–6.5.12、6.4.0–6.4.19、5.8.0–5.8.28、5.7.26 及更早",
+      "fixed": "7.1.3 / 7.0.9（OSS）；6.5.13、6.4.20、5.8.29、5.7.27（Enterprise Support Only）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Spring"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-95",
+        "CWE-470"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "abraxas-poc",
+          "upstream": "https://github.com/abraxas/cve-2026-59273-spring-security-elmatcher",
+          "license": "AGPL-3.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -43841,6 +44064,11 @@
           "id": "rapid7-123903-analysis",
           "upstream": "https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter/",
           "license": "unknown"
+        },
+        {
+          "id": "dinosn-poc",
+          "upstream": "https://github.com/dinosn/CVE-2026-123903",
+          "license": "unknown"
         }
       ]
     },
@@ -44378,6 +44606,11 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/uniget-org/cli/security-advisories/GHSA-qqq4-5773-pmw5",
+          "license": "unknown"
+        },
+        {
+          "id": "0x5t4l1n-poc",
+          "upstream": "https://github.com/0x5t4l1n/CVE-2026-45152",
           "license": "unknown"
         }
       ]
