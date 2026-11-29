@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (120)
+# Runtime / Framework / Browser (121)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (120)
+### Runtime / Framework / Browser (121)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -126,3 +126,4 @@
 | [CVE-2026-118636](../CVE-2026-118636) | Apache MINA | 3.1 9.8 (Apache) | Apache MINA 3.0.0 分支（JavaNativeMessageDecoder） | 無修復；建議遷移至 MINA 2.2.x |
 | [CVE-2026-120931](../CVE-2026-120931) | Google Chrome (Android) | 3.1 9.6 (Google) | Google Chrome on Android < 156.0.8078.47 | 156.0.8078.47 |
 | [CVE-2026-59273](../CVE-2026-59273) | Spring Security | 3.1 9.8 (Spring) | Spring Security 7.1.0–7.1.2、7.0.0–7.0.8、6.5.0–6.5.12、6.4.0–6.4.19、5.8.0–5.8.28、5.7.26 及更早 | 7.1.3 / 7.0.9（OSS）；6.5.13、6.4.20、5.8.29、5.7.27（Enterprise Support Only） |
+| [CVE-2026-18245](../CVE-2026-18245) | @aws-amplify/codegen-ui-react | 3.1 9.0 (Amazon); 3.1 8.8 (NVD); 4.0 6.4 (Amazon) | @aws-amplify/codegen-ui-react 2.20.6 之前版本 | 2.20.6 |

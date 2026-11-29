@@ -16,11 +16,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 ## Categories
 
 - [Web / CMS (330)](categories/web.md)
-- [AI / LLM (41)](categories/ai.md)
-- [Network & Security (306)](categories/net.md)
-- [Runtime / Framework / Browser (120)](categories/runtime.md)
-- [Database (30)](categories/db.md)
-- [OS / System / DevOps (100)](categories/os.md)
+- [AI / LLM (42)](categories/ai.md)
+- [Network & Security (312)](categories/net.md)
+- [Runtime / Framework / Browser (121)](categories/runtime.md)
+- [Database (31)](categories/db.md)
+- [OS / System / DevOps (101)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -360,7 +360,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-15266](CVE-2026-15266) | IBM Concert | 3.1 9.8 (IBM) | IBM Concert 1.0–3.0.1.1 | IBM Concert Software 3.1.0 |
 | [CVE-2026-17032](CVE-2026-17032) | Supsystic Pro plugins | 3.1 9.8 (WPScan) | Supsystic Pro 外掛（經受損更新伺服器散布的含惡意代碼版本） | unknown |
 
-### AI / LLM (41)
+### AI / LLM (42)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -405,8 +405,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-110769](CVE-2026-110769) | holaOS | 4.0 8.3 (VulnCheck); 3.1 8.6 (VulnCheck) | holaOS through 2026.822.1 | unknown |
 | [CVE-2026-116692](CVE-2026-116692) | MLflow | 3.1 9.8 (GHSA) | MLflow 3.12.0rc0–3.17.0 之前版本（第三方評分器反序列化） | 3.17.0 |
 | [CVE-2026-117574](CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
+| [CVE-2026-138286](CVE-2026-138286) | ComputerUseAgent AutoCua | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | AutoCua 0.1.9 之前版本 | 0.2.0 |
 
-### Network & Security (306)
+### Network & Security (312)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -716,8 +717,14 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-138278](CVE-2026-138278) | D-Link DIR-X1860Z | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-X1860Z Rev A 1.0.7.260821.161908（routerd get_rand_key，liblubus.so hexString2bin，key_index 參數） | unknown |
 | [CVE-2026-138279](CVE-2026-138279) | D-Link DIR-X1860Z | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-X1860Z Rev A 1.0.7.260821.161908（/www/cgi-bin/telnet，查詢字串參數經 eval） | unknown |
 | [CVE-2026-138280](CVE-2026-138280) | Tenda FH1201 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Tenda FH1201 1.2.0.19(946)（httpd authSecurityHandler，/login.asp 子字串比對） | unknown |
+| [CVE-2017-20292](CVE-2017-20292) | Cerio DT-300N | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Cerio DT-300N CenOS 3.0 韌體 1.1.12 之前版本 | unknown |
+| [CVE-2026-138287](CVE-2026-138287) | D-Link DSL-2640B | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DSL-2640B 3.0.6.0.41 | unknown |
+| [CVE-2026-138288](CVE-2026-138288) | D-Link DSL-2640B | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DSL-2640B 3.0.6.0.41 | unknown |
+| [CVE-2026-138289](CVE-2026-138289) | D-Link DSL-2640B | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DSL-2640B 3.0.6.0.41 | unknown |
+| [CVE-2026-17561](CVE-2026-17561) | Logsign SIEM | 3.1 9.8 (USOM) | Logsign SIEM 6.4.115 之前版本 | 6.4.115 |
+| [CVE-2026-18199](CVE-2026-18199) | ManageEngine Password Manager Pro / PAM360 | 3.1 8.8 (ManageEngine) | Password Manager Pro 13236 之前版本、PAM360 8601 之前版本 | Password Manager Pro 13236、PAM360 8601 |
 
-### Runtime / Framework / Browser (120)
+### Runtime / Framework / Browser (121)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -841,8 +848,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-118636](CVE-2026-118636) | Apache MINA | 3.1 9.8 (Apache) | Apache MINA 3.0.0 分支（JavaNativeMessageDecoder） | 無修復；建議遷移至 MINA 2.2.x |
 | [CVE-2026-120931](CVE-2026-120931) | Google Chrome (Android) | 3.1 9.6 (Google) | Google Chrome on Android < 156.0.8078.47 | 156.0.8078.47 |
 | [CVE-2026-59273](CVE-2026-59273) | Spring Security | 3.1 9.8 (Spring) | Spring Security 7.1.0–7.1.2、7.0.0–7.0.8、6.5.0–6.5.12、6.4.0–6.4.19、5.8.0–5.8.28、5.7.26 及更早 | 7.1.3 / 7.0.9（OSS）；6.5.13、6.4.20、5.8.29、5.7.27（Enterprise Support Only） |
+| [CVE-2026-18245](CVE-2026-18245) | @aws-amplify/codegen-ui-react | 3.1 9.0 (Amazon); 3.1 8.8 (NVD); 4.0 6.4 (Amazon) | @aws-amplify/codegen-ui-react 2.20.6 之前版本 | 2.20.6 |
 
-### Database (30)
+### Database (31)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -876,8 +884,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-133464](CVE-2026-133464) | SeaweedFS | 3.1 9.1 (GHSA) | SeaweedFS < 4.46（SFTP 伺服器 FileStore.ValidatePassword） | 4.46 |
 | [CVE-2026-135145](CVE-2026-135145) | MongoDB Laravel integration | 3.1 8.1 (MongoDB); 4.0 7.6 (MongoDB) | MongoDB Laravel 整合中使用 morphMap 或 getMorphClass() 覆寫的應用（morphToMany 關聯查詢輔助 handleMorphToMany） |  |
 | [CVE-2026-135147](CVE-2026-135147) | MongoDB PHP integration | 3.1 8.2 (MongoDB); 4.0 8.3 (MongoDB) | MongoDB PHP 整合查詢建構器的 bulk counter-update 輔助（外部輸入可被解讀為查詢運算式） |  |
+| [CVE-2026-18408](CVE-2026-18408) | PostgreSQL | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6、17.11、16.15、15.19、14.24 之前版本 | 18.6 / 17.11 / 16.15 / 15.19 / 14.24 |
 
-### OS / System / DevOps (100)
+### OS / System / DevOps (101)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -981,6 +990,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-17029](CVE-2026-17029) | IBM i | 3.1 8.8 (IBM) | IBM i 7.6、7.5、7.4、7.3 | unknown |
 | [CVE-2026-17060](CVE-2026-17060) | IBM AIX | 3.1 8.1 (IBM) | IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1 | unknown |
 | [CVE-2026-17100](CVE-2026-17100) | IBM Power Systems Firmware | 3.1 8.2 (IBM) | Power Systems Firmware FW1120.00、FW1110.00–FW1110.30、FW1060.00–FW1060.80、FW950.00–FW950.H2、OP940.00–OP940.a1、OP940.00–OP940.81 | unknown |
+| [CVE-2026-17502](CVE-2026-17502) | IBM i | 3.1 8.6 (IBM); 3.1 7.5 (NVD) | IBM i 7.3、7.4、7.5、7.6 | unknown |
 
 
 See each CVE directory for details and references.
