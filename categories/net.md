@@ -1,8 +1,8 @@
-# Network & Security (322)
+# Network & Security (323)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (322)
+### Network & Security (323)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -328,3 +328,4 @@
 | [CVE-2026-18615](../CVE-2026-18615) | GL-iNet GL-MT3000 | 3.1 9.8 (VulDB); 4.0 8.9 (VulDB) | GL-iNet GL-MT3000 4.4.5 及之前版本 | unknown |
 | [CVE-2026-19291](../CVE-2026-19291) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
 | [CVE-2026-19292](../CVE-2026-19292) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
+| [CVE-2026-138294](../CVE-2026-138294) | GPAC | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GPAC before 26.07.0 (httpout read-only server) | 26.07.0 |
