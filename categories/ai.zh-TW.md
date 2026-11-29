@@ -1,8 +1,8 @@
-# AI / LLM（43）
+# AI / LLM（52）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (43)
+### AI / LLM (52)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -49,3 +49,12 @@
 | [CVE-2026-117574](../CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
 | [CVE-2026-138286](../CVE-2026-138286) | ComputerUseAgent AutoCua | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | AutoCua 0.1.9 之前版本 | 0.2.0 |
 | [CVE-2026-137567](../CVE-2026-137567) | llama.cpp | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | llama.cpp b11450 to before b12658 | b12658 |
+| [CVE-2026-19807](../CVE-2026-19807) | ByteCoreStack – MCP Connector for AI Tools | 3.1 8.8 (Wordfence) | ByteCoreStack – MCP Connector for AI Tools 1.2.3 及之前 | 1.2.4 |
+| [CVE-2026-32917](../CVE-2026-32917) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
+| [CVE-2026-32918](../CVE-2026-32918) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 8.4 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32922](../CVE-2026-32922) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32924](../CVE-2026-32924) | OpenClaw | 4.0 6.9 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
+| [CVE-2026-32973](../CVE-2026-32973) | OpenClaw | 4.0 8.8 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32975](../CVE-2026-32975) | OpenClaw | 4.0 6.9 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
+| [CVE-2026-32978](../CVE-2026-32978) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 8.0 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32987](../CVE-2026-32987) | OpenClaw | 4.0 9.3 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
