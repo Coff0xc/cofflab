@@ -16,8 +16,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 ## Categories
 
 - [Web / CMS (333)](categories/web.md)
-- [AI / LLM (42)](categories/ai.md)
-- [Network & Security (322)](categories/net.md)
+- [AI / LLM (43)](categories/ai.md)
+- [Network & Security (323)](categories/net.md)
 - [Runtime / Framework / Browser (121)](categories/runtime.md)
 - [Database (33)](categories/db.md)
 - [OS / System / DevOps (108)](categories/os.md)
@@ -363,7 +363,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-18452](CVE-2026-18452) | DMS+ (Non-Mobile) | 3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT) | DMS+（Non-Mobile），版本未註明 | unknown |
 | [CVE-2026-18949](CVE-2026-18949) | odh-dashboard (Open Data Hub) | 3.1 8.8 (Red Hat) | odh-dashboard（Open Data Hub） | unknown |
 
-### AI / LLM (42)
+### AI / LLM (43)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -409,8 +409,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-116692](CVE-2026-116692) | MLflow | 3.1 9.8 (GHSA) | MLflow 3.12.0rc0–3.17.0 之前版本（第三方評分器反序列化） | 3.17.0 |
 | [CVE-2026-117574](CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
 | [CVE-2026-138286](CVE-2026-138286) | ComputerUseAgent AutoCua | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | AutoCua 0.1.9 之前版本 | 0.2.0 |
+| [CVE-2026-137567](CVE-2026-137567) | llama.cpp | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | llama.cpp b11450 to before b12658 | b12658 |
 
-### Network & Security (322)
+### Network & Security (323)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -736,6 +737,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-18615](CVE-2026-18615) | GL-iNet GL-MT3000 | 3.1 9.8 (VulDB); 4.0 8.9 (VulDB) | GL-iNet GL-MT3000 4.4.5 及之前版本 | unknown |
 | [CVE-2026-19291](CVE-2026-19291) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
 | [CVE-2026-19292](CVE-2026-19292) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
+| [CVE-2026-138294](CVE-2026-138294) | GPAC | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GPAC before 26.07.0 (httpout read-only server) | 26.07.0 |
 
 ### Runtime / Framework / Browser (121)
 

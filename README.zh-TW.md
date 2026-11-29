@@ -16,8 +16,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 ## 分類
 
 - [Web / CMS (333)](categories/web.zh-TW.md)
-- [AI / LLM (42)](categories/ai.zh-TW.md)
-- [網路與安全 (322)](categories/net.zh-TW.md)
+- [AI / LLM (43)](categories/ai.zh-TW.md)
+- [網路與安全 (323)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (121)](categories/runtime.zh-TW.md)
 - [資料庫 (33)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (108)](categories/os.zh-TW.md)
@@ -363,7 +363,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-18452](CVE-2026-18452) | DMS+ (Non-Mobile) | 3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT) | DMS+（Non-Mobile），版本未註明 | unknown |
 | [CVE-2026-18949](CVE-2026-18949) | odh-dashboard (Open Data Hub) | 3.1 8.8 (Red Hat) | odh-dashboard（Open Data Hub） | unknown |
 
-### AI / LLM (42)
+### AI / LLM (43)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -409,8 +409,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-116692](CVE-2026-116692) | MLflow | 3.1 9.8 (GHSA) | MLflow 3.12.0rc0–3.17.0 之前版本（第三方評分器反序列化） | 3.17.0 |
 | [CVE-2026-117574](CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
 | [CVE-2026-138286](CVE-2026-138286) | ComputerUseAgent AutoCua | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | AutoCua 0.1.9 之前版本 | 0.2.0 |
+| [CVE-2026-137567](CVE-2026-137567) | llama.cpp | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | llama.cpp b11450 to before b12658 | b12658 |
 
-### 網路與安全 (322)
+### 網路與安全 (323)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -736,6 +737,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-18615](CVE-2026-18615) | GL-iNet GL-MT3000 | 3.1 9.8 (VulDB); 4.0 8.9 (VulDB) | GL-iNet GL-MT3000 4.4.5 及之前版本 | unknown |
 | [CVE-2026-19291](CVE-2026-19291) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
 | [CVE-2026-19292](CVE-2026-19292) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
+| [CVE-2026-138294](CVE-2026-138294) | GPAC | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GPAC before 26.07.0 (httpout read-only server) | 26.07.0 |
 
 ### 運行環境 / 框架 / 瀏覽器 (121)
 
