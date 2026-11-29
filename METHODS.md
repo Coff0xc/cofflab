@@ -8,12 +8,12 @@ dataset does not claim. It is the methods note for the dataset; the
 enforceable ingestion rules live in the local `ingest-spec.md`, and the
 machine-readable field definitions live in `dataset/SCHEMA.md`.
 
-## Scale (snapshot 2026-11-27)
+## Scale (snapshot 2026-11-29)
 
-747 entries. 103 in CISA KEV. 47 flagged as exploited in the wild.
-670 with EPSS scores. 4 with a fully reproduced exploit (`repro: Full`).
-Categories: web 263, network & security 249, runtime / framework /
-browser 108, OS / system / DevOps 75, AI / LLM 30, database 22.
+893 entries. 106 in CISA KEV. 49 flagged as exploited in the wild.
+871 with EPSS scores. 11 with a fully reproduced exploit (`repro: Full`).
+Categories: web 325, network & security 292, runtime / framework /
+browser 119, OS / system / DevOps 89, AI / LLM 41, database 27.
 The library grows hourly; the numbers above are a snapshot, not a
 promise. `catalog.json` always carries the current counts.
 
@@ -57,13 +57,27 @@ Reproduction is a separate step, done only in an isolated environment.
 
 - A PoC being in the library does not mean it was executed here.
   Most entries are verified by reading only. `verified` in
-  `catalog.json` is derived: it is true when a PoC was executed
-  (`review.executed`) or the reproduction is `Full`.
+  `catalog.json` is derived, never stored in `meta.yaml`: it is true
+  when `review_executed` is true or `repro` is `Full`
+  (`verified = review_executed OR repro == "Full"`).
+  `review_executed` is true when any of the entry's `SOURCE.yaml`
+  files has `review.executed: true`, meaning a PoC was executed in an
+  isolated environment; `repro` comes from `repro-status.json` and
+  defaults to `Pending`. `verified` therefore means the entry has
+  either an executed verification or a fully reproduced exploit; it
+  does not mean the PoC was executed for every source.
 - CVSS scores come from several authorities (CNA, NVD, CISA-ADP) and
   can disagree for one CVE. Every score in `meta.yaml` carries its
   version, value, and source; the catalog table shows them all.
 - EPSS scores lag for the newest CVEs: entries the FIRST model has
-  not scored yet have no EPSS value.
+  not scored yet have no EPSS value. EPSS scores are refreshed from
+  the FIRST EPSS API on a regular cycle (at least once per week, and
+  whenever a new catalog release is cut), with the model date recorded
+  in each entry's `epss.date` field. Every newly ingested entry gets
+  its EPSS score and percentile backfilled from the same API at intake
+  time; CVEs not yet present in the FIRST dataset are left without an
+  `epss` field and picked up on the next refresh cycle rather than
+  assigned an invented score.
 - Source concentration: a large share of the PoC sources point at a
   single upstream PoC monorepo. Every such source carries a
   `content_sha256` seal and a local mirror exists for byte-level
@@ -94,8 +108,14 @@ Reproduction is a separate step, done only in an isolated environment.
 
 ## Contributing
 
-The library is curated by its maintainer. External submissions are
-not currently accepted; the contribution templates are an open policy
-question. See `SECURITY.md` for reporting a bad entry (a backdoored
-source, a wrong PoC, a claim mismatch): report it, do not fix it
-silently, and do not ingest from the reported source.
+The library is curated by its maintainer, and external submissions are
+welcome through the contribution templates: open an issue with the
+new-entry or correction/update template, or open a pull request with
+the pull request template. Every submission is reviewed and curated by
+the maintainer, and submitting does not guarantee acceptance. A
+submission adds one commit per source, follows the entry layout in the
+ingestion specification, and must pass the local check_deps gate (and
+check_layout) before it is opened. See CONTRIBUTING.md for the full
+rules and SECURITY.md for reporting a bad entry (a backdoored source,
+a wrong PoC, a claim mismatch): report it, do not fix it silently,
+and do not ingest from the reported source.
