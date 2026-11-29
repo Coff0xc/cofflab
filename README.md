@@ -13,17 +13,17 @@ Only publicly available material is collected. For authorized security research 
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (327)](categories/web.md)
+- [Web / CMS (328)](categories/web.md)
 - [AI / LLM (41)](categories/ai.md)
 - [Network & Security (299)](categories/net.md)
 - [Runtime / Framework / Browser (120)](categories/runtime.md)
-- [Database (28)](categories/db.md)
+- [Database (30)](categories/db.md)
 - [OS / System / DevOps (90)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (327)
+### Web / CMS (328)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -354,6 +354,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-138119](CVE-2026-138119) | Kestra | 3.1 8.8 (GHSA); 4.0 8.7 (NVD) | Kestra before 1.3.36 | 1.3.36 |
 | [CVE-2026-12591](CVE-2026-12591) | ManageEngine M365 Manager Plus | 3.1 9.9 (GHSA) | M365 Manager Plus below 4818 | 4818 |
 | [CVE-2026-125160](CVE-2026-125160) | TYPO3 CMS | 4.0 6.3 (TYPO3) | TYPO3 CMS 10.0.0-10.4.62, 11.0.0-11.5.56, 12.0.0-12.4.51, 13.0.0-13.4.39, 14.0.0-14.3.11 | 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, 14.3.12 LTS |
+| [CVE-2026-135402](CVE-2026-135402) | Ever Gauzy | 3.1 8.6 (GHSA) | Ever Gauzy < 111.42.13（GitHub 整合 webhook 未驗證 x-hub-signature-256） | 111.42.13 |
 
 ### AI / LLM (41)
 
@@ -830,7 +831,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-120931](CVE-2026-120931) | Google Chrome (Android) | 3.1 9.6 (Google) | Google Chrome on Android < 156.0.8078.47 | 156.0.8078.47 |
 | [CVE-2026-59273](CVE-2026-59273) | Spring Security | 3.1 9.8 (Spring) | Spring Security 7.1.0–7.1.2、7.0.0–7.0.8、6.5.0–6.5.12、6.4.0–6.4.19、5.8.0–5.8.28、5.7.26 及更早 | 7.1.3 / 7.0.9（OSS）；6.5.13、6.4.20、5.8.29、5.7.27（Enterprise Support Only） |
 
-### Database (28)
+### Database (30)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -862,6 +863,8 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-116238](CVE-2026-116238) | pgAdmin 4 | 3.1 8.1 (pgAdmin); 4.0 9.2 (pgAdmin) | pgAdmin 4 < 9.19（伺服器模式；桌面模式不受影響） | 9.19 |
 | [CVE-2026-119923](CVE-2026-119923) | Babelfish for PostgreSQL | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | Babelfish for PostgreSQL 1.0–1.5、2.1–2.15、3.1–3.12、4.0–4.8、5.1–5.4；Amazon Aurora PostgreSQL 含 Babelfish | Babelfish 4.10 / 5.6 / 6.1 或更新版本 |
 | [CVE-2026-133464](CVE-2026-133464) | SeaweedFS | 3.1 9.1 (GHSA) | SeaweedFS < 4.46（SFTP 伺服器 FileStore.ValidatePassword） | 4.46 |
+| [CVE-2026-135145](CVE-2026-135145) | MongoDB Laravel integration | 3.1 8.1 (MongoDB); 4.0 7.6 (MongoDB) | MongoDB Laravel 整合中使用 morphMap 或 getMorphClass() 覆寫的應用（morphToMany 關聯查詢輔助 handleMorphToMany） |  |
+| [CVE-2026-135147](CVE-2026-135147) | MongoDB PHP integration | 3.1 8.2 (MongoDB); 4.0 8.3 (MongoDB) | MongoDB PHP 整合查詢建構器的 bulk counter-update 輔助（外部輸入可被解讀為查詢運算式） |  |
 
 ### OS / System / DevOps (90)
 
