@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T11:42:08Z",
+  "generated": "2026-11-29T12:44:30Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 905,
+  "entries": 908,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -16293,6 +16293,49 @@
         {
           "id": "typo3-advisory",
           "upstream": "https://typo3.org/security/advisory/typo3-core-sa-2026-029",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-135402",
+      "product": {
+        "en": "Ever Gauzy",
+        "zh-TW": "Ever Gauzy"
+      },
+      "score": "3.1 8.6 (GHSA)",
+      "affected": "Ever Gauzy < 111.42.13（GitHub 整合 webhook 未驗證 x-hub-signature-256）",
+      "fixed": "111.42.13",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-345"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-135402",
           "license": "unknown"
         }
       ]
@@ -40927,6 +40970,105 @@
         {
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-133464",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-135145",
+      "product": {
+        "en": "MongoDB Laravel integration",
+        "zh-TW": "MongoDB Laravel integration"
+      },
+      "score": "3.1 8.1 (MongoDB); 4.0 7.6 (MongoDB)",
+      "affected": "MongoDB Laravel 整合中使用 morphMap 或 getMorphClass() 覆寫的應用（morphToMany 關聯查詢輔助 handleMorphToMany）",
+      "fixed": "",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+          "source": "MongoDB"
+        },
+        {
+          "version": "4.0",
+          "score": 7.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "MongoDB"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-135145",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-135147",
+      "product": {
+        "en": "MongoDB PHP integration",
+        "zh-TW": "MongoDB PHP integration"
+      },
+      "score": "3.1 8.2 (MongoDB); 4.0 8.3 (MongoDB)",
+      "affected": "MongoDB PHP 整合查詢建構器的 bulk counter-update 輔助（外部輸入可被解讀為查詢運算式）",
+      "fixed": "",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+          "source": "MongoDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "MongoDB"
+        }
+      ],
+      "cwe": [
+        "CWE-943"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-135147",
           "license": "unknown"
         }
       ]
