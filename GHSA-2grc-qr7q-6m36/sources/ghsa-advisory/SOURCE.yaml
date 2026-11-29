@@ -1,7 +1,7 @@
 id: ghsa-advisory
 upstream: https://api.github.com/repos/gogs/gogs/security-advisories/GHSA-2grc-qr7q-6m36
 commit: "n/a"
-content_sha256: "3b35ea3cee3931c8de8ccb893280f3f130dcf91c8539ca16e351b2b394e399a2"
+content_sha256: "5173a94b66a663d1c16af985e5d7769434f1fe3fc40897547ec6e0dbf68ac15d"
 collected: 2026-11-26
 license: unknown
 review:
