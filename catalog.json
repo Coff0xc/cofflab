@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T15:55:39Z",
+  "generated": "2026-11-29T16:09:55Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 915,
+  "entries": 918,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -45896,6 +45896,135 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-42fc-m93g-j65w",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-16687",
+      "product": {
+        "en": "IBM Power Systems Firmware",
+        "zh-TW": "IBM Power Systems Firmware"
+      },
+      "score": "3.1 9.6 (IBM)",
+      "affected": "IBM Power Systems Firmware FW1120.00、FW1110.00–FW1110.30、FW1060.00–FW1060.80、FW950.00–FW950.H2（ASMI Web 介面）",
+      "fixed": "FW1120.01（1120_167）、FW1110.31（1110_134）或更新版本",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-16687",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-16862",
+      "product": {
+        "en": "IBM AIX / PowerVM VIOS",
+        "zh-TW": "IBM AIX / PowerVM VIOS"
+      },
+      "score": "3.1 9.8 (IBM)",
+      "affected": "IBM AIX 7.2、7.3，IBM PowerVM VIOS 4.1",
+      "fixed": "AIX 7.2.5 SP13、7.3.2 SP05、7.3.3 SP03、7.3.4 SP02（APAR IJ59566、IJ59565、IJ59564、IJ59563）；VIOS 4.1.0.50、4.1.1.30、4.1.2.20",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-16862",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-16872",
+      "product": {
+        "en": "IBM AIX / PowerVM VIOS",
+        "zh-TW": "IBM AIX / PowerVM VIOS"
+      },
+      "score": "3.1 9.8 (IBM)",
+      "affected": "IBM AIX 7.2、7.3，IBM PowerVM VIOS 4.1",
+      "fixed": "AIX 7.2.5 SP13、7.3.2 SP05、7.3.3 SP03、7.3.4 SP02（APAR IJ59566、IJ59565、IJ59564、IJ59563）；VIOS 4.1.0.50、4.1.1.30、4.1.2.20",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-16872",
           "license": "unknown"
         }
       ]

@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（90）
+# 作業系統 / 系統 / DevOps（93）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (90)
+### 作業系統 / 系統 / DevOps (93)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -96,3 +96,6 @@
 | [CVE-2026-123831](../CVE-2026-123831) | JetBrains CLion | 3.1 9.6 (JetBrains) | JetBrains CLion 2026.2 之前版本、2026.1.4 之前版本 | 2026.2 / 2026.1.4 |
 | [CVE-2026-123832](../CVE-2026-123832) | JetBrains CLion | 3.1 9.6 (JetBrains) | JetBrains CLion 2026.2 之前版本 | 2026.2 |
 | [CVE-2026-125370](../CVE-2026-125370) | Kubero | 3.1 9.8 (GHSA); 4.0 9.3 (VulnCheck) | Kubero 3.0.0 through 3.1.1 | unknown |
+| [CVE-2026-16687](../CVE-2026-16687) | IBM Power Systems Firmware | 3.1 9.6 (IBM) | IBM Power Systems Firmware FW1120.00、FW1110.00–FW1110.30、FW1060.00–FW1060.80、FW950.00–FW950.H2（ASMI Web 介面） | FW1120.01（1120_167）、FW1110.31（1110_134）或更新版本 |
+| [CVE-2026-16862](../CVE-2026-16862) | IBM AIX / PowerVM VIOS | 3.1 9.8 (IBM) | IBM AIX 7.2、7.3，IBM PowerVM VIOS 4.1 | AIX 7.2.5 SP13、7.3.2 SP05、7.3.3 SP03、7.3.4 SP02（APAR IJ59566、IJ59565、IJ59564、IJ59563）；VIOS 4.1.0.50、4.1.1.30、4.1.2.20 |
+| [CVE-2026-16872](../CVE-2026-16872) | IBM AIX / PowerVM VIOS | 3.1 9.8 (IBM) | IBM AIX 7.2、7.3，IBM PowerVM VIOS 4.1 | AIX 7.2.5 SP13、7.3.2 SP05、7.3.3 SP03、7.3.4 SP02（APAR IJ59566、IJ59565、IJ59564、IJ59563）；VIOS 4.1.0.50、4.1.1.30、4.1.2.20 |
