@@ -1,8 +1,8 @@
-# 資料庫（30）
+# 資料庫（31）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (30)
+### 資料庫 (31)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -36,3 +36,4 @@
 | [CVE-2026-133464](../CVE-2026-133464) | SeaweedFS | 3.1 9.1 (GHSA) | SeaweedFS < 4.46（SFTP 伺服器 FileStore.ValidatePassword） | 4.46 |
 | [CVE-2026-135145](../CVE-2026-135145) | MongoDB Laravel integration | 3.1 8.1 (MongoDB); 4.0 7.6 (MongoDB) | MongoDB Laravel 整合中使用 morphMap 或 getMorphClass() 覆寫的應用（morphToMany 關聯查詢輔助 handleMorphToMany） |  |
 | [CVE-2026-135147](../CVE-2026-135147) | MongoDB PHP integration | 3.1 8.2 (MongoDB); 4.0 8.3 (MongoDB) | MongoDB PHP 整合查詢建構器的 bulk counter-update 輔助（外部輸入可被解讀為查詢運算式） |  |
+| [CVE-2026-18408](../CVE-2026-18408) | PostgreSQL | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6、17.11、16.15、15.19、14.24 之前版本 | 18.6 / 17.11 / 16.15 / 15.19 / 14.24 |
