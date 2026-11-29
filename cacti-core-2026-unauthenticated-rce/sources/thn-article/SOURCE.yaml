@@ -1,7 +1,7 @@
 id: thn-article
 upstream: https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html
 commit: "n/a"
-content_sha256: "822cc2e03a0554894869b64b64da5d579e231e09c4c2f39d6f9d37a72707732d"
+content_sha256: "803231a3fc14abb7097fc7a630949cf0d183ba0a8bde74781fe81bc7184494b5"
 collected: 2026-11-27
 license: unknown
 review:
