@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T08:48:32Z",
+  "generated": "2026-11-29T08:57:27Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 899,
+  "entries": 900,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -16234,6 +16234,50 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-v53h-q7r3-wr4w",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-125160",
+      "product": {
+        "en": "TYPO3 CMS",
+        "zh-TW": "TYPO3 CMS"
+      },
+      "score": "4.0 6.3 (TYPO3)",
+      "affected": "TYPO3 CMS 10.0.0-10.4.62, 11.0.0-11.5.56, 12.0.0-12.4.51, 13.0.0-13.4.39, 14.0.0-14.3.11",
+      "fixed": "10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, 14.3.12 LTS",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 6.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:A",
+          "source": "TYPO3"
+        }
+      ],
+      "cwe": [
+        "CWE-209"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "typo3-advisory",
+          "upstream": "https://typo3.org/security/advisory/typo3-core-sa-2026-029",
           "license": "unknown"
         }
       ]
@@ -32734,7 +32778,8 @@
         }
       ],
       "cwe": [
-        "CWE-77"
+        "CWE-77",
+        "CWE-78"
       ],
       "demonstrated": [
         "trigger"
@@ -32756,6 +32801,11 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-fmg4-9mxh-pxj2",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
