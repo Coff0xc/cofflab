@@ -15,8 +15,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 - [Web / CMS (327)](categories/web.zh-TW.md)
 - [AI / LLM (41)](categories/ai.zh-TW.md)
-- [網路與安全 (296)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (119)](categories/runtime.zh-TW.md)
+- [網路與安全 (299)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (120)](categories/runtime.zh-TW.md)
 - [資料庫 (27)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (90)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -401,7 +401,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-116692](CVE-2026-116692) | MLflow | 3.1 9.8 (GHSA) | MLflow 3.12.0rc0–3.17.0 之前版本（第三方評分器反序列化） | 3.17.0 |
 | [CVE-2026-117574](CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
 
-### 網路與安全 (296)
+### 網路與安全 (299)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -701,8 +701,11 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-138199](CVE-2026-138199) | D-Link DIR-629 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | D-Link DIR-629 (Rev A) firmware v1.03.B01 CN |  |
 | [CVE-2026-138200](CVE-2026-138200) | D-Link DIR-629 | 4.0 5.5 (VulDB); 3.1 7.3 (VulDB) | D-Link DIR-629 (Rev A) firmware v1.03.B01 CN |  |
 | [CVE-2026-138201](CVE-2026-138201) | D-Link DIR-629 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | D-Link DIR-629 (Rev A) firmware v1.03.B01 CN |  |
+| [CVE-2026-127277](CVE-2026-127277) | Linksys EA8100 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Linksys EA8100 1.0.3.216940（SMB Service） | 尚無 |
+| [CVE-2026-129453](CVE-2026-129453) | DrayTek Vigor2960 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | DrayTek Vigor2960 1.5.1.6 | 1.5.1.7 |
+| [CVE-2026-131817](CVE-2026-131817) | ChargePoint Home Flex | 3.0 8.8 (ZDI) | ChargePoint Home Flex（wpa_passphrase 端點） | Home Flex firmware 2024.02.00.259-alpha |
 
-### 運行環境 / 框架 / 瀏覽器 (119)
+### 運行環境 / 框架 / 瀏覽器 (120)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -825,6 +828,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-112732](CVE-2026-112732) | Microsoft Office Visio | 3.1 9.8 (Microsoft) | Microsoft Office Visio | unknown |
 | [CVE-2026-118636](CVE-2026-118636) | Apache MINA | 3.1 9.8 (Apache) | Apache MINA 3.0.0 分支（JavaNativeMessageDecoder） | 無修復；建議遷移至 MINA 2.2.x |
 | [CVE-2026-120931](CVE-2026-120931) | Google Chrome (Android) | 3.1 9.6 (Google) | Google Chrome on Android < 156.0.8078.47 | 156.0.8078.47 |
+| [CVE-2026-59273](CVE-2026-59273) | Spring Security | 3.1 9.8 (Spring) | Spring Security 7.1.0–7.1.2、7.0.0–7.0.8、6.5.0–6.5.12、6.4.0–6.4.19、5.8.0–5.8.28、5.7.26 及更早 | 7.1.3 / 7.0.9（OSS）；6.5.13、6.4.20、5.8.29、5.7.27（Enterprise Support Only） |
 
 ### 資料庫 (27)
 
