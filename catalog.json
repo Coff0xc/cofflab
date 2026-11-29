@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T04:18:19Z",
+  "generated": "2026-11-29T04:51:53Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 892,
+  "entries": 893,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -15750,6 +15750,56 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138119",
+      "product": {
+        "en": "Kestra",
+        "zh-TW": "Kestra"
+      },
+      "score": "3.1 8.8 (GHSA); 4.0 8.7 (NVD)",
+      "affected": "Kestra before 1.3.36",
+      "fixed": "1.3.36",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3f8c-9f35-p7hr",
+          "license": "unknown"
         }
       ]
     },
