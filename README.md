@@ -13,17 +13,17 @@ Only publicly available material is collected. For authorized security research 
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (322)](categories/web.md)
+- [Web / CMS (324)](categories/web.md)
 - [AI / LLM (41)](categories/ai.md)
-- [Network & Security (291)](categories/net.md)
+- [Network & Security (292)](categories/net.md)
 - [Runtime / Framework / Browser (119)](categories/runtime.md)
 - [Database (27)](categories/db.md)
-- [OS / System / DevOps (87)](categories/os.md)
+- [OS / System / DevOps (89)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (322)
+### Web / CMS (324)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -349,6 +349,8 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-121892](CVE-2026-121892) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及更早版本（Windows） | 12.12.a / 12.11.i / 12.10.f / 12.9.a / 12.8.a |
 | [CVE-2026-123280](CVE-2026-123280) | JetBrains Datalore | 3.1 9.8 (NVD); 3.1 8.1 (JetBrains) | JetBrains Datalore 2026.2.4 之前版本 | 2026.2.4 |
 | [CVE-2026-123340](CVE-2026-123340) | XWEB Pro | 4.0 8.5 (CISA-ADP); 3.1 9.6 (CISA-ADP) | Copeland XWEB Pro 1.16.1 之前版本 | 1.16.1 |
+| [CVE-2026-123800](CVE-2026-123800) | SuperTokens Core | 3.1 9.9 (GHSA) | SuperTokens Core 6.0.0 至 12.3.1（多租戶部署，各分支修復版之前） | 6.0.24 / 7.0.23 / 8.0.7 / 9.0.6 / 9.1.6 / 9.2.7 / 9.3.5 / 10.0.8 / 10.1.9 / 11.0.9 / 11.1.4 / 11.2.4 / 11.3.8 / 11.4.8 / 12.0.11 / 12.1.2 / 12.2.1 / 12.3.1 |
+| [CVE-2026-124284](CVE-2026-124284) | Genetec Security Center | 3.1 9.8 (Genetec) | Genetec Security Center 5.10–5.14（特定認證方式：OIDC / SAML 2.0 / AD FS WS-Trust / WS-Federation） | 5.12.2 / 5.13.3 / 5.14.1（各分支修復版） |
 
 ### AI / LLM (41)
 
@@ -396,7 +398,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-116692](CVE-2026-116692) | MLflow | 3.1 9.8 (GHSA) | MLflow 3.12.0rc0–3.17.0 之前版本（第三方評分器反序列化） | 3.17.0 |
 | [CVE-2026-117574](CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
 
-### Network & Security (291)
+### Network & Security (292)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -691,6 +693,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-138091](CVE-2026-138091) | Tenda AC10U | 3.1 10.0 (NVD); 4.0 9.3 (NVD) | Tenda AC10U 15.03.06.48 | unknown |
 | [CVE-2026-121952](CVE-2026-121952) | FreeRDP | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | FreeRDP 3.32.2 之前版本（Proxy） | 3.32.2 |
 | [CVE-2026-121953](CVE-2026-121953) | FreeRDP | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | FreeRDP 3.32.2 之前版本（用戶端 rdpgfx 動態虛擬通道） | 3.32.2 |
+| [CVE-2026-138102](CVE-2026-138102) | D-Link DIR-620S | 3.1 9.9 (GHSA) | D-Link DIR-620S 4.0.2 | unknown |
 
 ### Runtime / Framework / Browser (119)
 
@@ -848,7 +851,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-116238](CVE-2026-116238) | pgAdmin 4 | 3.1 8.1 (pgAdmin); 4.0 9.2 (pgAdmin) | pgAdmin 4 < 9.19（伺服器模式；桌面模式不受影響） | 9.19 |
 | [CVE-2026-119923](CVE-2026-119923) | Babelfish for PostgreSQL | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | Babelfish for PostgreSQL 1.0–1.5、2.1–2.15、3.1–3.12、4.0–4.8、5.1–5.4；Amazon Aurora PostgreSQL 含 Babelfish | Babelfish 4.10 / 5.6 / 6.1 或更新版本 |
 
-### OS / System / DevOps (87)
+### OS / System / DevOps (89)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -939,6 +942,8 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-122304](CVE-2026-122304) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.17.0 至 1.19.2 之前版本 | 1.19.2 |
 | [CVE-2026-122311](CVE-2026-122311) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.16.0 至 1.19.2 之前版本 | 1.19.2 |
 | [CVE-2026-122313](CVE-2026-122313) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.17.0 至 1.19.2 之前版本 | 1.19.2 |
+| [CVE-2026-123831](CVE-2026-123831) | JetBrains CLion | 3.1 9.6 (JetBrains) | JetBrains CLion 2026.2 之前版本、2026.1.4 之前版本 | 2026.2 / 2026.1.4 |
+| [CVE-2026-123832](CVE-2026-123832) | JetBrains CLion | 3.1 9.6 (JetBrains) | JetBrains CLion 2026.2 之前版本 | 2026.2 |
 
 
 See each CVE directory for details and references.

@@ -1,8 +1,8 @@
-# Network & Security (291)
+# Network & Security (292)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (291)
+### Network & Security (292)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -297,3 +297,4 @@
 | [CVE-2026-138091](../CVE-2026-138091) | Tenda AC10U | 3.1 10.0 (NVD); 4.0 9.3 (NVD) | Tenda AC10U 15.03.06.48 | unknown |
 | [CVE-2026-121952](../CVE-2026-121952) | FreeRDP | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | FreeRDP 3.32.2 之前版本（Proxy） | 3.32.2 |
 | [CVE-2026-121953](../CVE-2026-121953) | FreeRDP | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | FreeRDP 3.32.2 之前版本（用戶端 rdpgfx 動態虛擬通道） | 3.32.2 |
+| [CVE-2026-138102](../CVE-2026-138102) | D-Link DIR-620S | 3.1 9.9 (GHSA) | D-Link DIR-620S 4.0.2 | unknown |

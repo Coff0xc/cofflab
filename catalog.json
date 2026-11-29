@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T03:20:28Z",
+  "generated": "2026-11-29T04:18:19Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 887,
+  "entries": 892,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -15664,6 +15664,92 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-123800",
+      "product": {
+        "en": "SuperTokens Core",
+        "zh-TW": "SuperTokens Core"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "SuperTokens Core 6.0.0 至 12.3.1（多租戶部署，各分支修復版之前）",
+      "fixed": "6.0.24 / 7.0.23 / 8.0.7 / 9.0.6 / 9.1.6 / 9.2.7 / 9.3.5 / 10.0.8 / 10.1.9 / 11.0.9 / 11.1.4 / 11.2.4 / 11.3.8 / 11.4.8 / 12.0.11 / 12.1.2 / 12.2.1 / 12.3.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-124284",
+      "product": {
+        "en": "Genetec Security Center",
+        "zh-TW": "Genetec Security Center"
+      },
+      "score": "3.1 9.8 (Genetec)",
+      "affected": "Genetec Security Center 5.10–5.14（特定認證方式：OIDC / SAML 2.0 / AD FS WS-Trust / WS-Federation）",
+      "fixed": "5.12.2 / 5.13.3 / 5.14.1（各分支修復版）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Genetec"
+        }
+      ],
+      "cwe": [
+        "CWE-522"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -32135,6 +32221,50 @@
       ]
     },
     {
+      "id": "CVE-2026-138102",
+      "product": {
+        "en": "D-Link DIR-620S",
+        "zh-TW": "D-Link DIR-620S"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "D-Link DIR-620S 4.0.2",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -43696,6 +43826,92 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-123831",
+      "product": {
+        "en": "JetBrains CLion",
+        "zh-TW": "JetBrains CLion"
+      },
+      "score": "3.1 9.6 (JetBrains)",
+      "affected": "JetBrains CLion 2026.2 之前版本、2026.1.4 之前版本",
+      "fixed": "2026.2 / 2026.1.4",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "JetBrains"
+        }
+      ],
+      "cwe": [
+        "CWE-829"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-123832",
+      "product": {
+        "en": "JetBrains CLion",
+        "zh-TW": "JetBrains CLion"
+      },
+      "score": "3.1 9.6 (JetBrains)",
+      "affected": "JetBrains CLion 2026.2 之前版本",
+      "fixed": "2026.2",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "JetBrains"
+        }
+      ],
+      "cwe": [
+        "CWE-829"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     }
