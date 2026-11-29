@@ -1,7 +1,7 @@
 id: ghsa-advisory
 upstream: https://api.github.com/repos/frappe/frappe/security-advisories/GHSA-vwqr-4mjv-ffrm
 commit: "n/a"
-content_sha256: "91783a0901b316afe61bb288ce7a544f7d558e3889f77a20c69a6ec027a34ee9"
+content_sha256: "3cf1b5bbf8a07299e309167d5c788604f5aec0fe16ec7aa94a9b52083f90c675"
 collected: 2026-11-26
 license: unknown
 review:

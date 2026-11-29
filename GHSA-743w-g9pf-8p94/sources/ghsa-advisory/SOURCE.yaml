@@ -1,7 +1,7 @@
 id: ghsa-advisory
 upstream: https://api.github.com/repos/tastyigniter/TastyIgniter/security-advisories/GHSA-743w-g9pf-8p94
 commit: "n/a"
-content_sha256: "20aaf7bfbcc654cd1eef983b13ea097d08e2553e4d1c8590fdd9ef8764b1f5f9"
+content_sha256: "44e3d0a86fc0ac932a230ecf3059d3cac67d99094bf208da36eafc38f1e6cd34"
 collected: 2026-11-26
 license: unknown
 review:

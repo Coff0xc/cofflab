@@ -1,7 +1,7 @@
 id: ghsa-advisory
 upstream: https://api.github.com/repos/Budibase/budibase/security-advisories/GHSA-5rq2-4mjm-m7q2
 commit: "n/a"
-content_sha256: "b22ea93e1c5a25b841e3296f51959c01c0f36b7b308ff8ad9a98d8b31b7fa1f6"
+content_sha256: "520d58eed14fd781aabf568d193d128ac3f71b03081dc18d19068862783e89ce"
 collected: 2026-11-26
 license: unknown
 review:

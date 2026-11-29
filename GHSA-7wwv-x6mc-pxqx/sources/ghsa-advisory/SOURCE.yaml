@@ -1,7 +1,7 @@
 id: ghsa-advisory
 upstream: https://api.github.com/repos/tastyigniter/tastyigniter/security-advisories/GHSA-7wwv-x6mc-pxqx
 commit: "n/a"
-content_sha256: "53e171dcc6f21903ed9d30569895e05e91db80fc95ffbf3681b788677736b798"
+content_sha256: "7c53d7bd474b5c18b40e972ee936a5a22ea6e6b4eb276bb06069b83e5c28c875"
 collected: 2026-11-26
 license: unknown
 review:

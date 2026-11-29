@@ -1,7 +1,7 @@
 id: ghsa-advisory
 upstream: https://api.github.com/repos/WWBN/AVideo/security-advisories/GHSA-g9x9-q7qj-6mv5
 commit: "n/a"
-content_sha256: "e7dcc59c48c31a8298573b07e627bbf67a17aacc1eb6edefa9d3489b08dc7df4"
+content_sha256: "c989ec28f539fd55468d857642c146d6a1f6358fc4a653407bfdcbba8f5974b8"
 collected: 2026-11-26
 license: unknown
 review:

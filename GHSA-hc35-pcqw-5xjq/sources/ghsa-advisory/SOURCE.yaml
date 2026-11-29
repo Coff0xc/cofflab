@@ -1,7 +1,7 @@
 id: ghsa-advisory
 upstream: https://api.github.com/repos/gogs/gogs/security-advisories/GHSA-hc35-pcqw-5xjq
 commit: "n/a"
-content_sha256: "12d0d444fccf6fd890415697063f60711b8c290061578ec4586bc90f74eb261f"
+content_sha256: "56ce52a2dfbad5075961cc3ba461bb1f94eb0f2d039a748efdbf572bdd663882"
 collected: 2026-11-26
 license: unknown
 review:
