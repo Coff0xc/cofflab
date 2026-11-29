@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T19:55:58Z",
+  "generated": "2026-11-29T20:03:53Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 961,
+  "entries": 962,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -48006,6 +48006,55 @@
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-19449",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138163",
+      "product": {
+        "en": "Gammu",
+        "zh-TW": "Gammu"
+      },
+      "score": "4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck)",
+      "affected": "Gammu before 1.45.2",
+      "fixed": "1.45.2",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "genaforvena-gammuwap2shell",
+          "upstream": "https://github.com/genaforvena/mishe-tauftauf2shell",
+          "license": "CC0-1.0"
         }
       ]
     }
