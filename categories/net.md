@@ -1,8 +1,8 @@
-# Network & Security (306)
+# Network & Security (312)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (306)
+### Network & Security (312)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -312,3 +312,9 @@
 | [CVE-2026-138278](../CVE-2026-138278) | D-Link DIR-X1860Z | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-X1860Z Rev A 1.0.7.260821.161908（routerd get_rand_key，liblubus.so hexString2bin，key_index 參數） | unknown |
 | [CVE-2026-138279](../CVE-2026-138279) | D-Link DIR-X1860Z | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-X1860Z Rev A 1.0.7.260821.161908（/www/cgi-bin/telnet，查詢字串參數經 eval） | unknown |
 | [CVE-2026-138280](../CVE-2026-138280) | Tenda FH1201 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Tenda FH1201 1.2.0.19(946)（httpd authSecurityHandler，/login.asp 子字串比對） | unknown |
+| [CVE-2017-20292](../CVE-2017-20292) | Cerio DT-300N | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Cerio DT-300N CenOS 3.0 韌體 1.1.12 之前版本 | unknown |
+| [CVE-2026-138287](../CVE-2026-138287) | D-Link DSL-2640B | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DSL-2640B 3.0.6.0.41 | unknown |
+| [CVE-2026-138288](../CVE-2026-138288) | D-Link DSL-2640B | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DSL-2640B 3.0.6.0.41 | unknown |
+| [CVE-2026-138289](../CVE-2026-138289) | D-Link DSL-2640B | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DSL-2640B 3.0.6.0.41 | unknown |
+| [CVE-2026-17561](../CVE-2026-17561) | Logsign SIEM | 3.1 9.8 (USOM) | Logsign SIEM 6.4.115 之前版本 | 6.4.115 |
+| [CVE-2026-18199](../CVE-2026-18199) | ManageEngine Password Manager Pro / PAM360 | 3.1 8.8 (ManageEngine) | Password Manager Pro 13236 之前版本、PAM360 8601 之前版本 | Password Manager Pro 13236、PAM360 8601 |

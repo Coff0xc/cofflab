@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（100）
+# 作業系統 / 系統 / DevOps（101）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (100)
+### 作業系統 / 系統 / DevOps (101)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -106,3 +106,4 @@
 | [CVE-2026-17029](../CVE-2026-17029) | IBM i | 3.1 8.8 (IBM) | IBM i 7.6、7.5、7.4、7.3 | unknown |
 | [CVE-2026-17060](../CVE-2026-17060) | IBM AIX | 3.1 8.1 (IBM) | IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1 | unknown |
 | [CVE-2026-17100](../CVE-2026-17100) | IBM Power Systems Firmware | 3.1 8.2 (IBM) | Power Systems Firmware FW1120.00、FW1110.00–FW1110.30、FW1060.00–FW1060.80、FW950.00–FW950.H2、OP940.00–OP940.a1、OP940.00–OP940.81 | unknown |
+| [CVE-2026-17502](../CVE-2026-17502) | IBM i | 3.1 8.6 (IBM); 3.1 7.5 (NVD) | IBM i 7.3、7.4、7.5、7.6 | unknown |
