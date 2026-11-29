@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T21:12:38Z",
+  "generated": "2026-11-29T22:32:48Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 976,
+  "entries": 978,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -35598,6 +35598,51 @@
       ]
     },
     {
+      "id": "CVE-2026-20127",
+      "product": {
+        "en": "Catalyst SD-WAN Controller",
+        "zh-TW": "Catalyst SD-WAN Controller"
+      },
+      "score": "3.1 10.0 (Cisco)",
+      "affected": "Catalyst SD-WAN Controller, Manager, Validator（多個版本，見通告 Fixed Software 表）",
+      "fixed": "20.9.8.2、20.12.5.3 / 20.12.6.1、20.15.4.2、20.18.2.1（按版本線；早於 20.9 須遷移）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "cisco-sa-sdwan-rpa",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -48740,6 +48785,49 @@
         {
           "id": "commvault-cv-2025-04-1",
           "upstream": "https://documentation.commvault.com/securityadvisories/CV_2025_04_1.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-130477",
+      "product": {
+        "en": "Zephyr RTOS",
+        "zh-TW": "Zephyr RTOS"
+      },
+      "score": "3.1 8.8 (Zephyr)",
+      "affected": "Zephyr >= 1.12.0",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Zephyr"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-624h-x2xx-2h3w",
           "license": "unknown"
         }
       ]

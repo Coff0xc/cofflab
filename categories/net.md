@@ -1,8 +1,8 @@
-# Network & Security (327)
+# Network & Security (328)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (327)
+### Network & Security (328)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -333,3 +333,4 @@
 | [CVE-2026-19811](../CVE-2026-19811) | A800R | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | A800R 4.1.2cu.5137_B20200730 | unknown |
 | [CVE-2026-19812](../CVE-2026-19812) | A800R | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | A800R 4.1.2cu.5137_B20200730 | unknown |
 | [CVE-2026-19822](../CVE-2026-19822) | W20E | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | W20E 15.11.0.6(1068_1546_841)_CN_TDC | unknown |
+| [CVE-2026-20127](../CVE-2026-20127) | Catalyst SD-WAN Controller | 3.1 10.0 (Cisco) | Catalyst SD-WAN Controller, Manager, Validator（多個版本，見通告 Fixed Software 表） | 20.9.8.2、20.12.5.3 / 20.12.6.1、20.15.4.2、20.18.2.1（按版本線；早於 20.9 須遷移） |

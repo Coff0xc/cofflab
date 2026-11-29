@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（110）
+# 作業系統 / 系統 / DevOps（111）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (110)
+### 作業系統 / 系統 / DevOps (111)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -116,3 +116,4 @@
 | [CVE-2026-19449](../CVE-2026-19449) | IBM AIX / PowerVM VIOS | 3.1 8.8 (IBM) | IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1 | unknown |
 | [CVE-2026-138163](../CVE-2026-138163) | Gammu | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Gammu before 1.45.2 | 1.45.2 |
 | [CVE-2025-34028](../CVE-2025-34028) | Command Center (Innovation Release) | 4.0 9.3 (VulnCheck) | Command Center Innovation Release 11.38.0–11.38.19 | 11.38.20 及以上 |
+| [CVE-2026-130477](../CVE-2026-130477) | Zephyr RTOS | 3.1 8.8 (Zephyr) | Zephyr >= 1.12.0 | unknown |
