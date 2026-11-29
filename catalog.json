@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T07:02:13Z",
+  "generated": "2026-11-29T07:04:28Z",
   "kev_catalog_version": "2026.11.27",
   "entries": 896,
   "items": [
@@ -10874,7 +10874,7 @@
       ],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "No target",
       "verified": false,
       "kev": true,
       "in_the_wild": false,
@@ -14471,7 +14471,7 @@
       ],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "No target",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -20968,9 +20968,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -21022,9 +21022,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -29300,7 +29300,7 @@
       ],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "No target",
       "verified": false,
       "kev": true,
       "in_the_wild": false,
@@ -34372,9 +34372,9 @@
         "crash"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -38242,9 +38242,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
+      "review_executed": true,
       "repro": "Pending",
-      "verified": false,
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -43134,7 +43134,7 @@
       ],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "No target",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
