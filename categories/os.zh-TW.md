@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（84）
+# 作業系統 / 系統 / DevOps（87）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (84)
+### 作業系統 / 系統 / DevOps (87)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -90,3 +90,6 @@
 | [CVE-2026-110867](../CVE-2026-110867) | Renovate | 4.0 9.0 (VulnCheck); 3.1 8.5 (VulnCheck) | Renovate before 44.60.1 | 44.60.1 |
 | [CVE-2026-111094](../CVE-2026-111094) | JetBrains TeamCity | 3.1 9.8 (NVD); 3.1 8.1 (JetBrains) | TeamCity before 2026.2 / 2026.1.4 / 2025.11.8 | 2026.2 / 2026.1.4 / 2025.11.8 |
 | [CVE-2026-113780](../CVE-2026-113780) | ESP-IDF | 3.1 9.3 (GHSA) | ESP-IDF 5.5.5、6.0.0–6.0.3、6.1.0（ESP32-C5、ESP32-C6、ESP32-C61、ESP32-H2） | 5.5.6；6.0.4、6.1.1（已排定） |
+| [CVE-2026-122304](../CVE-2026-122304) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.17.0 至 1.19.2 之前版本 | 1.19.2 |
+| [CVE-2026-122311](../CVE-2026-122311) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.16.0 至 1.19.2 之前版本 | 1.19.2 |
+| [CVE-2026-122313](../CVE-2026-122313) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.17.0 至 1.19.2 之前版本 | 1.19.2 |

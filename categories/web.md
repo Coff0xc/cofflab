@@ -1,8 +1,8 @@
-# Web / CMS (320)
+# Web / CMS (322)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (320)
+### Web / CMS (322)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -326,3 +326,5 @@
 | [CVE-2026-120844](../CVE-2026-120844) | miniOrange OAuth Single Sign On – SSO (OAuth Client) | 3.1 9.8 (Patchstack) | miniOrange OAuth Single Sign On – SSO (OAuth Client) ≤ 7.1.3 | unknown |
 | [CVE-2026-121889](../CVE-2026-121889) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及更早版本（Windows） | 12.12.a / 12.11.i / 12.10.f / 12.9.a / 12.8.a |
 | [CVE-2026-121892](../CVE-2026-121892) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及更早版本（Windows） | 12.12.a / 12.11.i / 12.10.f / 12.9.a / 12.8.a |
+| [CVE-2026-123280](../CVE-2026-123280) | JetBrains Datalore | 3.1 9.8 (NVD); 3.1 8.1 (JetBrains) | JetBrains Datalore 2026.2.4 之前版本 | 2026.2.4 |
+| [CVE-2026-123340](../CVE-2026-123340) | XWEB Pro | 4.0 8.5 (CISA-ADP); 3.1 9.6 (CISA-ADP) | Copeland XWEB Pro 1.16.1 之前版本 | 1.16.1 |
