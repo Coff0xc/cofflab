@@ -15,7 +15,7 @@ Only publicly available material is collected. For authorized security research 
 
 - [Web / CMS (328)](categories/web.md)
 - [AI / LLM (41)](categories/ai.md)
-- [Network & Security (299)](categories/net.md)
+- [Network & Security (301)](categories/net.md)
 - [Runtime / Framework / Browser (120)](categories/runtime.md)
 - [Database (30)](categories/db.md)
 - [OS / System / DevOps (90)](categories/os.md)
@@ -402,7 +402,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-116692](CVE-2026-116692) | MLflow | 3.1 9.8 (GHSA) | MLflow 3.12.0rc0–3.17.0 之前版本（第三方評分器反序列化） | 3.17.0 |
 | [CVE-2026-117574](CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
 
-### Network & Security (299)
+### Network & Security (301)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -705,6 +705,8 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-127277](CVE-2026-127277) | Linksys EA8100 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Linksys EA8100 1.0.3.216940（SMB Service） | 尚無 |
 | [CVE-2026-129453](CVE-2026-129453) | DrayTek Vigor2960 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | DrayTek Vigor2960 1.5.1.6 | 1.5.1.7 |
 | [CVE-2026-131817](CVE-2026-131817) | ChargePoint Home Flex | 3.0 8.8 (ZDI) | ChargePoint Home Flex（wpa_passphrase 端點） | Home Flex firmware 2024.02.00.259-alpha |
+| [CVE-2026-138225](CVE-2026-138225) | D-Link R95 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP 介面 /bin/ssi，SetQoSHostInfo Hostname 參數） | unknown |
+| [CVE-2026-138226](CVE-2026-138226) | D-Link R95 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP 介面 /bin/ssi，SetSecureDNSSettings URI 參數） | unknown |
 
 ### Runtime / Framework / Browser (120)
 
