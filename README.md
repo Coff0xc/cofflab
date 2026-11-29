@@ -20,7 +20,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Network & Security (323)](categories/net.md)
 - [Runtime / Framework / Browser (121)](categories/runtime.md)
 - [Database (33)](categories/db.md)
-- [OS / System / DevOps (108)](categories/os.md)
+- [OS / System / DevOps (109)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -903,7 +903,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-18692](CVE-2026-18692) | MongoDB Server | 3.1 8.8 (MongoDB); 4.0 7.7 (MongoDB) | MongoDB Server（具 timeseries 集合者） | unknown |
 | [CVE-2026-19385](CVE-2026-19385) | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
 
-### OS / System / DevOps (108)
+### OS / System / DevOps (109)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1015,6 +1015,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-17422](CVE-2026-17422) | IBM AIX / PowerVM VIOS | 3.1 9.3 (IBM); 3.1 8.8 (NVD) | IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1 | unknown |
 | [CVE-2026-18832](CVE-2026-18832) | IBM AIX / PowerVM VIOS | 3.1 8.8 (IBM); 3.1 9.8 (NVD) | IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1 | unknown |
 | [CVE-2026-19449](CVE-2026-19449) | IBM AIX / PowerVM VIOS | 3.1 8.8 (IBM) | IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1 | unknown |
+| [CVE-2026-138163](CVE-2026-138163) | Gammu | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Gammu before 1.45.2 | 1.45.2 |
 
 
 See each CVE directory for details and references.

@@ -960,3 +960,4 @@ CVE-2026-17223,os,IBM i,IBM i,3.1 8.8 (IBM),IBM i 7.6、7.5、7.4、7.3,unknown,
 CVE-2026-17422,os,IBM AIX / PowerVM VIOS,IBM AIX / PowerVM VIOS,3.1 9.3 (IBM); 3.1 8.8 (NVD),IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1,unknown,CWE-787,trigger,False,False,Pending,False,False,False,,,os,2026-11-29,nvd-record
 CVE-2026-18832,os,IBM AIX / PowerVM VIOS,IBM AIX / PowerVM VIOS,3.1 8.8 (IBM); 3.1 9.8 (NVD),IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1,unknown,CWE-787,trigger,False,False,Pending,False,False,False,,,os,2026-11-29,nvd-record
 CVE-2026-19449,os,IBM AIX / PowerVM VIOS,IBM AIX / PowerVM VIOS,3.1 8.8 (IBM),IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1,unknown,CWE-269,trigger,False,False,Pending,False,False,False,,,os,2026-11-29,nvd-record
+CVE-2026-138163,os,Gammu,Gammu,4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck),Gammu before 1.45.2,1.45.2,CWE-122,crash,False,False,Pending,False,False,False,,,os,2026-11-30,genaforvena-gammuwap2shell
