@@ -5,9 +5,9 @@ content_sha256: "39173018e1bc7774917f8e77504199a47919de94b680106abdd0e969430158b
 collected: 2026-11-26
 license: unknown
 review:
-  executed: false
+  executed: true
   static: true
-  notes: "只讀檢查：ghsa-r2q3-7m4h-63qg.json 為 GitHub Advisory API 返回的通告全文，含摘要、完整 PoC（本地實例環境表、payload 與執行結果）、CVSS 3.1 7.7 及向量、CWE-79/116/1021、影響版本（< 4.0.0）；本身無可執行代碼，無 PoC 代碼。deps checked: 0 — no dependency files"
+  notes: "與 CVE-2026-122244 同一通告（Budibase Builder 儲存型 XSS）。獨立重跑同一 mock 探針：漏洞版 key 位 payload <img src=x onerror=alert(1)> 以 live 標籤輸出（vuln live 標籤 1 個），修復版 live 標籤 0 個、payload 僅剩 &lt;img；value 位 payload 在漏洞版亦被轉義，與通告一致。有修復版差分，判 Full。"
 issues:
   - "license: unknown"
   - "partial-snapshot: only the GHSA advisory record (JSON), not the vendor page"
