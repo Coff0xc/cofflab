@@ -25,7 +25,8 @@ article. PoC repositories (GitHub, Exploit-DB, Packet Storm) are used
 when their code can be read and verified. The hunt priority is:
 CISA KEV entries with a public PoC first, then confirmed in-the-wild
 exploitation with a public PoC, then CVSS 9.0 and above with a public
-PoC, then other recent high-severity vulnerabilities.
+PoC, then other recent high-severity vulnerabilities with a public
+PoC and CVSS 8.5 or above (threshold set 2026-11-30).
 
 Confirmed in-the-wild exploitation is ingestible with no CVSS floor
 and no public PoC: the entry then cites the vendor advisory,
