@@ -1,8 +1,8 @@
-# Web / CMS (330)
+# Web / CMS (333)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (330)
+### Web / CMS (333)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -336,3 +336,6 @@
 | [CVE-2026-135402](../CVE-2026-135402) | Ever Gauzy | 3.1 8.6 (GHSA) | Ever Gauzy < 111.42.13（GitHub 整合 webhook 未驗證 x-hub-signature-256） | 111.42.13 |
 | [CVE-2026-15266](../CVE-2026-15266) | IBM Concert | 3.1 9.8 (IBM) | IBM Concert 1.0–3.0.1.1 | IBM Concert Software 3.1.0 |
 | [CVE-2026-17032](../CVE-2026-17032) | Supsystic Pro plugins | 3.1 9.8 (WPScan) | Supsystic Pro 外掛（經受損更新伺服器散布的含惡意代碼版本） | unknown |
+| [CVE-2026-18438](../CVE-2026-18438) | Templately (WordPress 外掛) | 3.1 8.8 (Wordfence) | Templately WordPress 外掛 3.7.1 及之前版本 | 3.7.2 |
+| [CVE-2026-18452](../CVE-2026-18452) | DMS+ (Non-Mobile) | 3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT) | DMS+（Non-Mobile），版本未註明 | unknown |
+| [CVE-2026-18949](../CVE-2026-18949) | odh-dashboard (Open Data Hub) | 3.1 8.8 (Red Hat) | odh-dashboard（Open Data Hub） | unknown |

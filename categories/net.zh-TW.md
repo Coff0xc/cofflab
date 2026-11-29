@@ -1,8 +1,8 @@
-# 網路與安全（312）
+# 網路與安全（322）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (312)
+### 網路與安全 (322)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -318,3 +318,13 @@
 | [CVE-2026-138289](../CVE-2026-138289) | D-Link DSL-2640B | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DSL-2640B 3.0.6.0.41 | unknown |
 | [CVE-2026-17561](../CVE-2026-17561) | Logsign SIEM | 3.1 9.8 (USOM) | Logsign SIEM 6.4.115 之前版本 | 6.4.115 |
 | [CVE-2026-18199](../CVE-2026-18199) | ManageEngine Password Manager Pro / PAM360 | 3.1 8.8 (ManageEngine) | Password Manager Pro 13236 之前版本、PAM360 8601 之前版本 | Password Manager Pro 13236、PAM360 8601 |
+| [CVE-2026-138290](../CVE-2026-138290) | D-Link DSL-2640B | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DSL-2640B 3.0.6.0.41 | unknown |
+| [CVE-2026-17299](../CVE-2026-17299) | IBM API Connect | 3.1 9.6 (IBM); 3.1 8.1 (NVD) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | unknown |
+| [CVE-2026-17342](../CVE-2026-17342) | IBM API Connect | 3.1 9.9 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | unknown |
+| [CVE-2026-17359](../CVE-2026-17359) | IBM API Connect | 3.1 9.9 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | unknown |
+| [CVE-2026-17403](../CVE-2026-17403) | IBM API Connect | 3.1 9.0 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | unknown |
+| [CVE-2026-17407](../CVE-2026-17407) | IBM API Connect | 3.1 8.5 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | unknown |
+| [CVE-2026-18607](../CVE-2026-18607) | Wavlink WN572 / WN570H / WN573 / WN529 / WN530 / WN531 / WN535 / WN536 / WN551 / WN557 / NU516 | 3.1 8.8 (VulDB); 4.0 7.4 (VulDB) | Wavlink WN572、WN570H、WN573、WN529、WN530、WN531、WN535、WN536、WN551、WN557、NU516，韌體至 20260609 | unknown |
+| [CVE-2026-18615](../CVE-2026-18615) | GL-iNet GL-MT3000 | 3.1 9.8 (VulDB); 4.0 8.9 (VulDB) | GL-iNet GL-MT3000 4.4.5 及之前版本 | unknown |
+| [CVE-2026-19291](../CVE-2026-19291) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
+| [CVE-2026-19292](../CVE-2026-19292) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
