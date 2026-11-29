@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-28T23:43:32Z",
+  "generated": "2026-11-29T00:49:30Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 876,
+  "entries": 878,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -15432,6 +15432,49 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-h936-6vxm-52p8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-120844",
+      "product": {
+        "en": "miniOrange OAuth Single Sign On – SSO (OAuth Client)",
+        "zh-TW": "miniOrange OAuth Single Sign On – SSO (OAuth Client)"
+      },
+      "score": "3.1 9.8 (Patchstack)",
+      "affected": "miniOrange OAuth Single Sign On – SSO (OAuth Client) ≤ 7.1.3",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-266"
+      ],
+      "demonstrated": [
+        "version-check"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7mfr-2gjx-xqcx",
           "license": "unknown"
         }
       ]
@@ -37703,6 +37746,49 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-gcvh-r85p-53mh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-120931",
+      "product": {
+        "en": "Google Chrome (Android)",
+        "zh-TW": "Google Chrome (Android)"
+      },
+      "score": "3.1 9.6 (Google)",
+      "affected": "Google Chrome on Android < 156.0.8078.47",
+      "fixed": "156.0.8078.47",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "Google"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "version-check"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-33qj-632f-3294",
           "license": "unknown"
         }
       ]

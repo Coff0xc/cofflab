@@ -1,8 +1,8 @@
-# Web / CMS (317)
+# Web / CMS (318)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (317)
+### Web / CMS (318)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -323,3 +323,4 @@
 | [CVE-2026-118762](../CVE-2026-118762) | Monkeytype | 3.1 9.3 (GHSA) | Monkeytype < 26.43.0 | 26.43.0 |
 | [CVE-2026-119075](../CVE-2026-119075) | Registration Form for WooCommerce | 3.1 9.8 (Wordfence) | Registration Form for WooCommerce ≤ 1.1.4 | 1.1.5 |
 | [CVE-2026-119506](../CVE-2026-119506) | Frontend Admin by DynamiApps | 3.1 9.1 (Patchstack) | Frontend Admin by DynamiApps ≤ 3.30.1 | 3.30.2 |
+| [CVE-2026-120844](../CVE-2026-120844) | miniOrange OAuth Single Sign On – SSO (OAuth Client) | 3.1 9.8 (Patchstack) | miniOrange OAuth Single Sign On – SSO (OAuth Client) ≤ 7.1.3 | unknown |
