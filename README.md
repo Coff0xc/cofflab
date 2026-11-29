@@ -17,10 +17,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (333)](categories/web.md)
 - [AI / LLM (52)](categories/ai.md)
-- [Network & Security (327)](categories/net.md)
+- [Network & Security (328)](categories/net.md)
 - [Runtime / Framework / Browser (121)](categories/runtime.md)
 - [Database (33)](categories/db.md)
-- [OS / System / DevOps (110)](categories/os.md)
+- [OS / System / DevOps (111)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -420,7 +420,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-32978](CVE-2026-32978) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 8.0 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
 | [CVE-2026-32987](CVE-2026-32987) | OpenClaw | 4.0 9.3 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
 
-### Network & Security (327)
+### Network & Security (328)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -751,6 +751,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-19811](CVE-2026-19811) | A800R | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | A800R 4.1.2cu.5137_B20200730 | unknown |
 | [CVE-2026-19812](CVE-2026-19812) | A800R | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | A800R 4.1.2cu.5137_B20200730 | unknown |
 | [CVE-2026-19822](CVE-2026-19822) | W20E | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | W20E 15.11.0.6(1068_1546_841)_CN_TDC | unknown |
+| [CVE-2026-20127](CVE-2026-20127) | Catalyst SD-WAN Controller | 3.1 10.0 (Cisco) | Catalyst SD-WAN Controller, Manager, Validator（多個版本，見通告 Fixed Software 表） | 20.9.8.2、20.12.5.3 / 20.12.6.1、20.15.4.2、20.18.2.1（按版本線；早於 20.9 須遷移） |
 
 ### Runtime / Framework / Browser (121)
 
@@ -916,7 +917,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-18692](CVE-2026-18692) | MongoDB Server | 3.1 8.8 (MongoDB); 4.0 7.7 (MongoDB) | MongoDB Server（具 timeseries 集合者） | unknown |
 | [CVE-2026-19385](CVE-2026-19385) | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
 
-### OS / System / DevOps (110)
+### OS / System / DevOps (111)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1030,6 +1031,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-19449](CVE-2026-19449) | IBM AIX / PowerVM VIOS | 3.1 8.8 (IBM) | IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1 | unknown |
 | [CVE-2026-138163](CVE-2026-138163) | Gammu | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Gammu before 1.45.2 | 1.45.2 |
 | [CVE-2025-34028](CVE-2025-34028) | Command Center (Innovation Release) | 4.0 9.3 (VulnCheck) | Command Center Innovation Release 11.38.0–11.38.19 | 11.38.20 及以上 |
+| [CVE-2026-130477](CVE-2026-130477) | Zephyr RTOS | 3.1 8.8 (Zephyr) | Zephyr >= 1.12.0 | unknown |
 
 
 See each CVE directory for details and references.
