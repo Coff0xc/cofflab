@@ -13,17 +13,17 @@ Only publicly available material is collected. For authorized security research 
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (325)](categories/web.md)
+- [Web / CMS (326)](categories/web.md)
 - [AI / LLM (41)](categories/ai.md)
 - [Network & Security (292)](categories/net.md)
 - [Runtime / Framework / Browser (119)](categories/runtime.md)
 - [Database (27)](categories/db.md)
-- [OS / System / DevOps (89)](categories/os.md)
+- [OS / System / DevOps (90)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (325)
+### Web / CMS (326)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -352,6 +352,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-123800](CVE-2026-123800) | SuperTokens Core | 3.1 9.9 (GHSA) | SuperTokens Core 6.0.0 至 12.3.1（多租戶部署，各分支修復版之前） | 6.0.24 / 7.0.23 / 8.0.7 / 9.0.6 / 9.1.6 / 9.2.7 / 9.3.5 / 10.0.8 / 10.1.9 / 11.0.9 / 11.1.4 / 11.2.4 / 11.3.8 / 11.4.8 / 12.0.11 / 12.1.2 / 12.2.1 / 12.3.1 |
 | [CVE-2026-124284](CVE-2026-124284) | Genetec Security Center | 3.1 9.8 (Genetec) | Genetec Security Center 5.10–5.14（特定認證方式：OIDC / SAML 2.0 / AD FS WS-Trust / WS-Federation） | 5.12.2 / 5.13.3 / 5.14.1（各分支修復版） |
 | [CVE-2026-138119](CVE-2026-138119) | Kestra | 3.1 8.8 (GHSA); 4.0 8.7 (NVD) | Kestra before 1.3.36 | 1.3.36 |
+| [CVE-2026-12591](CVE-2026-12591) | ManageEngine M365 Manager Plus | 3.1 9.9 (GHSA) | M365 Manager Plus below 4818 | 4818 |
 
 ### AI / LLM (41)
 
@@ -852,7 +853,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-116238](CVE-2026-116238) | pgAdmin 4 | 3.1 8.1 (pgAdmin); 4.0 9.2 (pgAdmin) | pgAdmin 4 < 9.19（伺服器模式；桌面模式不受影響） | 9.19 |
 | [CVE-2026-119923](CVE-2026-119923) | Babelfish for PostgreSQL | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | Babelfish for PostgreSQL 1.0–1.5、2.1–2.15、3.1–3.12、4.0–4.8、5.1–5.4；Amazon Aurora PostgreSQL 含 Babelfish | Babelfish 4.10 / 5.6 / 6.1 或更新版本 |
 
-### OS / System / DevOps (89)
+### OS / System / DevOps (90)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -945,6 +946,7 @@ Only publicly available material is collected. For authorized security research 
 | [CVE-2026-122313](CVE-2026-122313) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.17.0 至 1.19.2 之前版本 | 1.19.2 |
 | [CVE-2026-123831](CVE-2026-123831) | JetBrains CLion | 3.1 9.6 (JetBrains) | JetBrains CLion 2026.2 之前版本、2026.1.4 之前版本 | 2026.2 / 2026.1.4 |
 | [CVE-2026-123832](CVE-2026-123832) | JetBrains CLion | 3.1 9.6 (JetBrains) | JetBrains CLion 2026.2 之前版本 | 2026.2 |
+| [CVE-2026-125370](CVE-2026-125370) | Kubero | 3.1 9.8 (GHSA); 4.0 9.3 (VulnCheck) | Kubero 3.0.0 through 3.1.1 | unknown |
 
 
 See each CVE directory for details and references.
