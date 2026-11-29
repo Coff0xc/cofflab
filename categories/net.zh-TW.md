@@ -1,8 +1,8 @@
-# 網路與安全（323）
+# 網路與安全（327）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (323)
+### 網路與安全 (327)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -329,3 +329,7 @@
 | [CVE-2026-19291](../CVE-2026-19291) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
 | [CVE-2026-19292](../CVE-2026-19292) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
 | [CVE-2026-138294](../CVE-2026-138294) | GPAC | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GPAC before 26.07.0 (httpout read-only server) | 26.07.0 |
+| [CVE-2026-138099](../CVE-2026-138099) | AC10U | 4.0 8.7 (VulDB); 3.1 7.5 (VulDB) | AC10U V1.0，韌體 V15.03.06.48_multi_TDE01 | unknown |
+| [CVE-2026-19811](../CVE-2026-19811) | A800R | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | A800R 4.1.2cu.5137_B20200730 | unknown |
+| [CVE-2026-19812](../CVE-2026-19812) | A800R | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | A800R 4.1.2cu.5137_B20200730 | unknown |
+| [CVE-2026-19822](../CVE-2026-19822) | W20E | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | W20E 15.11.0.6(1068_1546_841)_CN_TDC | unknown |

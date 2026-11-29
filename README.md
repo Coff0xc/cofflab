@@ -16,11 +16,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 ## Categories
 
 - [Web / CMS (333)](categories/web.md)
-- [AI / LLM (43)](categories/ai.md)
-- [Network & Security (323)](categories/net.md)
+- [AI / LLM (52)](categories/ai.md)
+- [Network & Security (327)](categories/net.md)
 - [Runtime / Framework / Browser (121)](categories/runtime.md)
 - [Database (33)](categories/db.md)
-- [OS / System / DevOps (109)](categories/os.md)
+- [OS / System / DevOps (110)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -363,7 +363,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-18452](CVE-2026-18452) | DMS+ (Non-Mobile) | 3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT) | DMS+（Non-Mobile），版本未註明 | unknown |
 | [CVE-2026-18949](CVE-2026-18949) | odh-dashboard (Open Data Hub) | 3.1 8.8 (Red Hat) | odh-dashboard（Open Data Hub） | unknown |
 
-### AI / LLM (43)
+### AI / LLM (52)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -410,8 +410,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-117574](CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
 | [CVE-2026-138286](CVE-2026-138286) | ComputerUseAgent AutoCua | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | AutoCua 0.1.9 之前版本 | 0.2.0 |
 | [CVE-2026-137567](CVE-2026-137567) | llama.cpp | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | llama.cpp b11450 to before b12658 | b12658 |
+| [CVE-2026-19807](CVE-2026-19807) | ByteCoreStack – MCP Connector for AI Tools | 3.1 8.8 (Wordfence) | ByteCoreStack – MCP Connector for AI Tools 1.2.3 及之前 | 1.2.4 |
+| [CVE-2026-32917](CVE-2026-32917) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
+| [CVE-2026-32918](CVE-2026-32918) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 8.4 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32922](CVE-2026-32922) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32924](CVE-2026-32924) | OpenClaw | 4.0 6.9 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
+| [CVE-2026-32973](CVE-2026-32973) | OpenClaw | 4.0 8.8 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32975](CVE-2026-32975) | OpenClaw | 4.0 6.9 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
+| [CVE-2026-32978](CVE-2026-32978) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 8.0 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32987](CVE-2026-32987) | OpenClaw | 4.0 9.3 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
 
-### Network & Security (323)
+### Network & Security (327)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -738,6 +747,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-19291](CVE-2026-19291) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
 | [CVE-2026-19292](CVE-2026-19292) | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
 | [CVE-2026-138294](CVE-2026-138294) | GPAC | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GPAC before 26.07.0 (httpout read-only server) | 26.07.0 |
+| [CVE-2026-138099](CVE-2026-138099) | AC10U | 4.0 8.7 (VulDB); 3.1 7.5 (VulDB) | AC10U V1.0，韌體 V15.03.06.48_multi_TDE01 | unknown |
+| [CVE-2026-19811](CVE-2026-19811) | A800R | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | A800R 4.1.2cu.5137_B20200730 | unknown |
+| [CVE-2026-19812](CVE-2026-19812) | A800R | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | A800R 4.1.2cu.5137_B20200730 | unknown |
+| [CVE-2026-19822](CVE-2026-19822) | W20E | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | W20E 15.11.0.6(1068_1546_841)_CN_TDC | unknown |
 
 ### Runtime / Framework / Browser (121)
 
@@ -903,7 +916,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-18692](CVE-2026-18692) | MongoDB Server | 3.1 8.8 (MongoDB); 4.0 7.7 (MongoDB) | MongoDB Server（具 timeseries 集合者） | unknown |
 | [CVE-2026-19385](CVE-2026-19385) | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
 
-### OS / System / DevOps (109)
+### OS / System / DevOps (110)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1016,6 +1029,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-18832](CVE-2026-18832) | IBM AIX / PowerVM VIOS | 3.1 8.8 (IBM); 3.1 9.8 (NVD) | IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1 | unknown |
 | [CVE-2026-19449](CVE-2026-19449) | IBM AIX / PowerVM VIOS | 3.1 8.8 (IBM) | IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1 | unknown |
 | [CVE-2026-138163](CVE-2026-138163) | Gammu | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Gammu before 1.45.2 | 1.45.2 |
+| [CVE-2025-34028](CVE-2025-34028) | Command Center (Innovation Release) | 4.0 9.3 (VulnCheck) | Command Center Innovation Release 11.38.0–11.38.19 | 11.38.20 及以上 |
 
 
 See each CVE directory for details and references.
