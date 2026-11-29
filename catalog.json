@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T05:32:31Z",
+  "generated": "2026-11-29T05:34:46Z",
   "kev_catalog_version": "2026.11.27",
   "entries": 893,
   "items": [
@@ -2096,9 +2096,9 @@
         "sqli-read"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -7140,9 +7140,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -7588,9 +7588,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -7642,9 +7642,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -7964,9 +7964,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -8017,9 +8017,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -8070,9 +8070,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
@@ -8124,9 +8124,9 @@
         "trigger"
       ],
       "public_rce": false,
-      "review_executed": false,
-      "repro": "Pending",
-      "verified": false,
+      "review_executed": true,
+      "repro": "Partial",
+      "verified": true,
       "kev": false,
       "in_the_wild": false,
       "epss": {
