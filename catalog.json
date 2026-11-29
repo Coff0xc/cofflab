@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T09:00:48Z",
+  "generated": "2026-11-29T09:02:03Z",
   "kev_catalog_version": "2026.11.27",
   "entries": 900,
   "items": [
@@ -1584,7 +1584,7 @@
       ],
       "public_rce": false,
       "review_executed": true,
-      "repro": "Full",
+      "repro": "Pending",
       "verified": true,
       "kev": false,
       "in_the_wild": false,
@@ -2049,7 +2049,7 @@
       ],
       "public_rce": false,
       "review_executed": true,
-      "repro": "Partial",
+      "repro": "Pending",
       "verified": true,
       "kev": false,
       "in_the_wild": false,
@@ -12573,7 +12573,7 @@
       ],
       "public_rce": false,
       "review_executed": false,
-      "repro": "No target",
+      "repro": "Pending",
       "verified": false,
       "kev": false,
       "in_the_wild": true,
@@ -28503,7 +28503,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "No target",
+      "repro": "Pending",
       "verified": false,
       "kev": true,
       "in_the_wild": false,
@@ -32856,6 +32856,11 @@
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -32906,6 +32911,11 @@
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -37749,7 +37759,7 @@
       ],
       "public_rce": false,
       "review_executed": true,
-      "repro": "Full",
+      "repro": "Pending",
       "verified": true,
       "kev": false,
       "in_the_wild": false,
@@ -41332,7 +41342,7 @@
       ],
       "public_rce": false,
       "review_executed": true,
-      "repro": "Partial",
+      "repro": "Pending",
       "verified": true,
       "kev": false,
       "in_the_wild": false,
