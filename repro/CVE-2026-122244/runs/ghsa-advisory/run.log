@@ -1,0 +1,17 @@
+=== VULN formatter output ===
+{
+  <span style="color:key">"<img src=x onerror=alert(1)>":</span> <span style="color:string">"v"</span>,
+  <span style="color:key">"name":</span> <span style="color:string">"&lt;img src=x onerror=alert(document.domain)&gt;"</span>
+}
+=== FIXED formatter output ===
+{
+  &quot;&lt;img src=x onerror=alert(<span style="color:x">1</span>)&gt;&quot;: &quot;v&quot;,
+  &quot;name&quot;: &quot;&lt;img src=x onerror=alert(document.domain)&gt;&quot;
+}
+=== live <img> tags: vuln=1 fixed=0 ===
+VULN live tag: <img src=x onerror=alert(1)>
+FIXED contains escaped payload: True
+key payload live in vuln: True
+value payload escaped even in vuln (advisory: values ARE escaped): True
+RESULT: VULN-REPRODUCED + FIX-DIFFERS
+probe rc=0
