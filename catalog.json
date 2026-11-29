@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T16:20:16Z",
+  "generated": "2026-11-29T16:45:27Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 919,
+  "entries": 927,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -16381,6 +16381,49 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17032",
+      "product": {
+        "en": "Supsystic Pro plugins",
+        "zh-TW": "Supsystic Pro plugins"
+      },
+      "score": "3.1 9.8 (WPScan)",
+      "affected": "Supsystic Pro 外掛（經受損更新伺服器散布的含惡意代碼版本）",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "",
+          "source": "WPScan"
+        }
+      ],
+      "cwe": [
+        "CWE-912"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17032",
+          "license": "unknown"
         }
       ]
     },
@@ -46069,6 +46112,309 @@
         {
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-16872",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-16943",
+      "product": {
+        "en": "IBM AIX",
+        "zh-TW": "IBM AIX"
+      },
+      "score": "3.1 8.2 (IBM)",
+      "affected": "IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-16943",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-16975",
+      "product": {
+        "en": "IBM i",
+        "zh-TW": "IBM i"
+      },
+      "score": "3.1 8.8 (IBM)",
+      "affected": "IBM i 7.6、7.5、7.4、7.3",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-16975",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-16996",
+      "product": {
+        "en": "IBM AIX",
+        "zh-TW": "IBM AIX"
+      },
+      "score": "3.1 8.8 (IBM)",
+      "affected": "IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-191"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-16996",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17006",
+      "product": {
+        "en": "IBM AIX",
+        "zh-TW": "IBM AIX"
+      },
+      "score": "3.1 8.3 (IBM)",
+      "affected": "IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.3,
+          "vector": "",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17006",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17029",
+      "product": {
+        "en": "IBM i",
+        "zh-TW": "IBM i"
+      },
+      "score": "3.1 8.8 (IBM)",
+      "affected": "IBM i 7.6、7.5、7.4、7.3",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17029",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17060",
+      "product": {
+        "en": "IBM AIX",
+        "zh-TW": "IBM AIX"
+      },
+      "score": "3.1 8.1 (IBM)",
+      "affected": "IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-200"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "info-disclosure"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17060",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-17100",
+      "product": {
+        "en": "IBM Power Systems Firmware",
+        "zh-TW": "IBM Power Systems Firmware"
+      },
+      "score": "3.1 8.2 (IBM)",
+      "affected": "Power Systems Firmware FW1120.00、FW1110.00–FW1110.30、FW1060.00–FW1060.80、FW950.00–FW950.H2、OP940.00–OP940.a1、OP940.00–OP940.81",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-17100",
           "license": "unknown"
         }
       ]
