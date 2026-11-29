@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T14:43:18Z",
+  "generated": "2026-11-29T15:55:39Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 912,
+  "entries": 915,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33681,6 +33681,155 @@
         {
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-138274",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138278",
+      "product": {
+        "en": "D-Link DIR-X1860Z",
+        "zh-TW": "D-Link DIR-X1860Z"
+      },
+      "score": "4.0 9.3 (VulDB); 3.1 10.0 (VulDB)",
+      "affected": "D-Link DIR-X1860Z Rev A 1.0.7.260821.161908（routerd get_rand_key，liblubus.so hexString2bin，key_index 參數）",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-138278",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138279",
+      "product": {
+        "en": "D-Link DIR-X1860Z",
+        "zh-TW": "D-Link DIR-X1860Z"
+      },
+      "score": "4.0 9.3 (VulDB); 3.1 10.0 (VulDB)",
+      "affected": "D-Link DIR-X1860Z Rev A 1.0.7.260821.161908（/www/cgi-bin/telnet，查詢字串參數經 eval）",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-138279",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138280",
+      "product": {
+        "en": "Tenda FH1201",
+        "zh-TW": "Tenda FH1201"
+      },
+      "score": "4.0 9.3 (VulDB); 3.1 10.0 (VulDB)",
+      "affected": "Tenda FH1201 1.2.0.19(946)（httpd authSecurityHandler，/login.asp 子字串比對）",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-29",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-138280",
           "license": "unknown"
         }
       ]

@@ -1,8 +1,8 @@
-# Network & Security (303)
+# Network & Security (306)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (303)
+### Network & Security (306)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -309,3 +309,6 @@
 | [CVE-2026-138226](../CVE-2026-138226) | D-Link R95 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP 介面 /bin/ssi，SetSecureDNSSettings URI 參數） | unknown |
 | [CVE-2026-138227](../CVE-2026-138227) | D-Link R95 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP 介面 /bin/ssi，SetTimeSettings TZLocation 參數） | unknown |
 | [CVE-2026-138274](../CVE-2026-138274) | Tenda W12 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Tenda W12 3.0.0.7（Web 管理介面 /bin/httpd，loginCheck 函數，POST /goform/modules） | unknown |
+| [CVE-2026-138278](../CVE-2026-138278) | D-Link DIR-X1860Z | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-X1860Z Rev A 1.0.7.260821.161908（routerd get_rand_key，liblubus.so hexString2bin，key_index 參數） | unknown |
+| [CVE-2026-138279](../CVE-2026-138279) | D-Link DIR-X1860Z | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-X1860Z Rev A 1.0.7.260821.161908（/www/cgi-bin/telnet，查詢字串參數經 eval） | unknown |
+| [CVE-2026-138280](../CVE-2026-138280) | Tenda FH1201 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Tenda FH1201 1.2.0.19(946)（httpd authSecurityHandler，/login.asp 子字串比對） | unknown |
