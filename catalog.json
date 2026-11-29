@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T19:10:24Z",
+  "generated": "2026-11-29T19:55:58Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 959,
+  "entries": 961,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -18674,6 +18674,55 @@
       ]
     },
     {
+      "id": "CVE-2026-137567",
+      "product": {
+        "en": "llama.cpp",
+        "zh-TW": "llama.cpp"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "llama.cpp b11450 to before b12658",
+      "fixed": "b12658",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-130151",
       "product": {
         "en": "Okta Privileged Access Gateway",
@@ -34856,6 +34905,56 @@
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-19292",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138294",
+      "product": {
+        "en": "GPAC",
+        "zh-TW": "GPAC"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck)",
+      "affected": "GPAC before 26.07.0 (httpout read-only server)",
+      "fixed": "26.07.0",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "path-traversal"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "ostorlab-asteroid",
+          "upstream": "https://github.com/Ostorlab/agent_asteroid",
+          "license": "Apache-2.0"
         }
       ]
     },
