@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (411)](categories/web.md)
+- [Web / CMS (415)](categories/web.md)
 - [AI / LLM (83)](categories/ai.md)
-- [Network & Security (403)](categories/net.md)
-- [Runtime / Framework / Browser (170)](categories/runtime.md)
-- [Database (41)](categories/db.md)
-- [OS / System / DevOps (141)](categories/os.md)
+- [Network & Security (405)](categories/net.md)
+- [Runtime / Framework / Browser (172)](categories/runtime.md)
+- [Database (42)](categories/db.md)
+- [OS / System / DevOps (145)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (411)
+### Web / CMS (415)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -440,6 +440,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-83363](entries/2026/080000/CVE-2026-83363) | Oracle Contract Lifecycle Management for Public Sector | 3.1 8.8 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Award/PO 元件） | unknown |
 | [CVE-2026-83393](entries/2026/080000/CVE-2026-83393) | Oracle Product Hub | 3.1 8.5 (Oracle) | Oracle Product Hub 12.2.3–12.2.15（Internal Operations 元件） | unknown |
 | [CVE-2026-83402](entries/2026/080000/CVE-2026-83402) | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件） | unknown |
+| [CVE-2026-85295](entries/2026/080000/CVE-2026-85295) | Chartbrew | 3.1 9.8 (GitHub) | Chartbrew 5.2.3 之前版本 | 5.2.3 |
+| [CVE-2026-85632](entries/2026/080000/CVE-2026-85632) | WooCommerce Virtual POS Module | 3.1 9.1 (USOM) | Sipay WooCommerce Virtual POS Module 26.8.3 至 26.9.1 之前版本 | 26.9.1 |
+| [CVE-2026-85659](entries/2026/080000/CVE-2026-85659) | PilotPress (WordPress plugin) | 3.1 8.8 (Wordfence) | PilotPress WordPress 外掛 2.0.43 及之前版本 | unknown |
+| [CVE-2026-85714](entries/2026/080000/CVE-2026-85714) | Stirling-PDF | 3.1 9.1 (GitHub) | Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式） | 2.13.2 |
 
 ### AI / LLM (83)
 
@@ -529,7 +533,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-82033](entries/2026/080000/CVE-2026-82033) | DeepSeek Harness | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck) | DeepSeek Harness 0.1.2-alpha.2 之前版本（commit 3e24087） | 0.1.2-alpha.2 |
 | [CVE-2026-82418](entries/2026/080000/CVE-2026-82418) | IBM Watson Speech Services Cartridge | 3.1 9.8 (IBM) | IBM Watson Speech Services Cartridge 4.0.0 至 5.4.0 | unknown |
 
-### Network & Security (403)
+### Network & Security (405)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -936,8 +940,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-79614](entries/2026/070000/CVE-2026-79614) | Zyxel DX3301-T0 / EX3301-T0 | 3.1 9.8 (Zyxel) | Zyxel DX3301-T0 / EX3301-T0 韌體至 5.50(ABVY.8.3)C0 | unknown |
 | [CVE-2026-79800](entries/2026/070000/CVE-2026-79800) | HPE ClearPass Policy Manager | 3.1 8.8 (HPE) | HPE ClearPass Policy Manager（CLI；受影響版本見 HPESBNW05158） | unknown |
 | [CVE-2026-82391](entries/2026/080000/CVE-2026-82391) | Zephyr HTTP Server | 3.1 9.1 (Zephyr) | Zephyr HTTP Server（啟用 CONFIG_HTTP_SERVER_VERSION_2 與靜態檔案系統資源的應用） | unknown |
+| [CVE-2026-85101](entries/2026/080000/CVE-2026-85101) | DiskStation Manager (DSM) | 3.1 8.6 (Synology) | DSM 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 之前版本 | 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 |
+| [CVE-2026-138436](entries/2026/130000/CVE-2026-138436) | TRENDnet TEW-824DRU | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | TRENDnet TEW-824DRU 1.00b18 | unknown |
 
-### Runtime / Framework / Browser (170)
+### Runtime / Framework / Browser (172)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1111,8 +1117,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-83379](entries/2026/080000/CVE-2026-83379) | Oracle WebLogic Server Proxy Plug-in | 3.1 8.7 (Oracle) | Oracle WebLogic Server Proxy Plug-in 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0 | unknown |
 | [CVE-2026-83399](entries/2026/080000/CVE-2026-83399) | Oracle WebLogic Server | 3.1 9.8 (Oracle) | Oracle WebLogic Server 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0、15.1.1.0.0（Core 元件） | unknown |
 | [CVE-2026-83831](entries/2026/080000/CVE-2026-83831) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心，受影響版本見 MSRC） | unknown |
+| [CVE-2026-85890](entries/2026/080000/CVE-2026-85890) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本 | 154.0.4258.37 |
+| [CVE-2026-85897](entries/2026/080000/CVE-2026-85897) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本 | 154.0.4258.37 |
 
-### Database (41)
+### Database (42)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1157,8 +1165,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-138223](entries/2026/130000/CVE-2026-138223) | Databasement | 4.0 10.0 (VulnDB); 3.1 10.0 (VulnDB) | David-Crty Databasement ≤ 1.7.12 | 1.7.13 |
 | [CVE-2026-72642](entries/2026/070000/CVE-2026-72642) | Elasticsearch | 3.1 8.8 (Elastic) | Elasticsearch 8.x < 8.19.20、9.x < 9.4.5 | 8.19.20 / 9.4.5 / 9.5.1 |
 | [CVE-2026-83397](entries/2026/080000/CVE-2026-83397) | Oracle Data Integrator | 3.1 9.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Console / Repository Explorer 元件） | unknown |
+| [CVE-2026-85886](entries/2026/080000/CVE-2026-85886) | Microsoft SQL Server | 3.1 8.5 (Microsoft) | SQL Server 2017、2019、2022（受影響組建見 CPE 範圍） | 14.0.2140.2、14.0.3560.2、15.0.2200.2、15.0.4500.2、16.0.1210.3、16.0.4305.5（依版本分支） |
 
-### OS / System / DevOps (141)
+### OS / System / DevOps (145)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1303,6 +1312,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-73519](entries/2026/070000/CVE-2026-73519) | WolfStack | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | WolfStack < 25.9.2 | 25.9.2 |
 | [CVE-2026-77234](entries/2026/070000/CVE-2026-77234) | FreeRTOS-Kernel | 4.0 9.3 (Amazon); 3.1 8.8 (Amazon) | FreeRTOS-Kernel ≥7.0.0 且 ≤11.3.0（MPU 啟用埠） | 11.3.1 |
 | [CVE-2026-82952](entries/2026/080000/CVE-2026-82952) | LVRTC eParakstītājs 3.0 | 4.0 8.6 (ENISA); 3.1 8.8 (ENISA) | eParakstītājs 3.0 1.10.0.1（1.11.0 之前版本，Linux） | 1.11.0 |
+| [CVE-2026-85035](entries/2026/080000/CVE-2026-85035) | Zephyr RTOS | 3.1 8.8 (Zephyr) | Zephyr RTOS（啟用 CAN 子系統、呼叫 can_add_rx_filter_msgq() 的應用） | unknown |
+| [CVE-2026-86322](entries/2026/080000/CVE-2026-86322) | Foreman | 3.1 8.8 (Red Hat) | Foreman（Api::V2::PersonalAccessTokensController，受影響版本見 Red Hat 通告） | unknown |
+| [CVE-2026-86356](entries/2026/080000/CVE-2026-86356) | Dell PowerStore | 3.1 8.8 (Dell) | Dell PowerStore（受影響版本見 DSA-2026-479） | unknown |
+| [CVE-2026-86378](entries/2026/080000/CVE-2026-86378) | Dell PowerProtect Data Domain | 3.1 8.8 (Dell) | PowerProtect Data Domain：Feature Release 7.7.1.0–8.8；LTS2024 7.13.1.0–7.13.1.80；LTS2025 8.3.1.0–8.3.1.40；LTS2026 8.6.1.0–8.6.1.20 | 7.13.1.90、8.3.1.50、8.6.1.30（LTS 分支；Feature Release 修復版未確認） |
 
 
 See each CVE directory for details and references.

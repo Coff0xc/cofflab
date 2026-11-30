@@ -1,8 +1,8 @@
-# Network & Security (403)
+# Network & Security (405)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (403)
+### Network & Security (405)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -409,3 +409,5 @@
 | [CVE-2026-79614](../entries/2026/070000/CVE-2026-79614) | Zyxel DX3301-T0 / EX3301-T0 | 3.1 9.8 (Zyxel) | Zyxel DX3301-T0 / EX3301-T0 韌體至 5.50(ABVY.8.3)C0 | unknown |
 | [CVE-2026-79800](../entries/2026/070000/CVE-2026-79800) | HPE ClearPass Policy Manager | 3.1 8.8 (HPE) | HPE ClearPass Policy Manager（CLI；受影響版本見 HPESBNW05158） | unknown |
 | [CVE-2026-82391](../entries/2026/080000/CVE-2026-82391) | Zephyr HTTP Server | 3.1 9.1 (Zephyr) | Zephyr HTTP Server（啟用 CONFIG_HTTP_SERVER_VERSION_2 與靜態檔案系統資源的應用） | unknown |
+| [CVE-2026-85101](../entries/2026/080000/CVE-2026-85101) | DiskStation Manager (DSM) | 3.1 8.6 (Synology) | DSM 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 之前版本 | 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 |
+| [CVE-2026-138436](../entries/2026/130000/CVE-2026-138436) | TRENDnet TEW-824DRU | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | TRENDnet TEW-824DRU 1.00b18 | unknown |

@@ -1,8 +1,8 @@
-# Database (41)
+# Database (42)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Database (41)
+### Database (42)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -47,3 +47,4 @@
 | [CVE-2026-138223](../entries/2026/130000/CVE-2026-138223) | Databasement | 4.0 10.0 (VulnDB); 3.1 10.0 (VulnDB) | David-Crty Databasement ≤ 1.7.12 | 1.7.13 |
 | [CVE-2026-72642](../entries/2026/070000/CVE-2026-72642) | Elasticsearch | 3.1 8.8 (Elastic) | Elasticsearch 8.x < 8.19.20、9.x < 9.4.5 | 8.19.20 / 9.4.5 / 9.5.1 |
 | [CVE-2026-83397](../entries/2026/080000/CVE-2026-83397) | Oracle Data Integrator | 3.1 9.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Console / Repository Explorer 元件） | unknown |
+| [CVE-2026-85886](../entries/2026/080000/CVE-2026-85886) | Microsoft SQL Server | 3.1 8.5 (Microsoft) | SQL Server 2017、2019、2022（受影響組建見 CPE 範圍） | 14.0.2140.2、14.0.3560.2、15.0.2200.2、15.0.4500.2、16.0.1210.3、16.0.4305.5（依版本分支） |
