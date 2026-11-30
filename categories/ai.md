@@ -1,8 +1,8 @@
-# AI / LLM (85)
+# AI / LLM (86)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (85)
+### AI / LLM (86)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -91,3 +91,4 @@
 | [CVE-2026-82418](../entries/2026/080000/CVE-2026-82418) | IBM Watson Speech Services Cartridge | 3.1 9.8 (IBM) | IBM Watson Speech Services Cartridge 4.0.0 至 5.4.0 | unknown |
 | [CVE-2026-139989](../entries/2026/130000/CVE-2026-139989) | languagemodels | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | languagemodels <= 1.0.0 | 1.0.1 |
 | [CVE-2026-129995](../entries/2026/120000/CVE-2026-129995) | mcp-ssh-manager | 3.1 8.8 (GitHub) | mcp-ssh-manager 3.8.5 之前版本 | 3.8.5 |
+| [CVE-2026-137189](../entries/2026/130000/CVE-2026-137189) | Jupyter MCP Server | 4.0 9.3 (GHSA) | Jupyter MCP Server 2.1.3 之前版本 | 2.1.3 |
