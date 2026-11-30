@@ -1,8 +1,8 @@
-# 網路與安全（389）
+# 網路與安全（395）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (389)
+### 網路與安全 (395)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -395,3 +395,9 @@
 | [CVE-2026-76484](../entries/2026/070000/CVE-2026-76484) | Cisco License On-Prem | 3.1 8.8 (Cisco) | Cisco License On-Prem（前 SSM On-Prem） | 10-202609（10-202608 及更早；9-202601 及更早須遷移） |
 | [CVE-2026-76500](../entries/2026/070000/CVE-2026-76500) | Cisco Application Policy Infrastructure Controller | 3.1 9.8 (Cisco) | Cisco APIC | 6.0(9h) / 6.1(6g) / 6.2(3g)（5.3 及更早須遷移） |
 | [CVE-2026-76501](../entries/2026/070000/CVE-2026-76501) | Cisco NX-OS Software | 3.1 9.8 (Cisco) | Cisco NX-OS Nexus 3000/9000 standalone（NGOAM + SRv6 已啟用） | 10.3(10) / 10.4(8) / 10.5(6) / 10.6(4)（依 2026 年 10 月 NX-OS hardening 通告） |
+| [CVE-2026-76743](../entries/2026/070000/CVE-2026-76743) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76744](../entries/2026/070000/CVE-2026-76744) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76748](../entries/2026/070000/CVE-2026-76748) | HPE Networking AOS-Switch (AOS-S) | 3.1 8.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76955](../entries/2026/070000/CVE-2026-76955) | Zyxel NWA110AX | 3.1 8.8 (Zyxel) | NWA110AX 7.12(ABTG.0)C0 及之前版本（同批另有多款 AP／FWA7／安全路由器） | 7.12(ABTG.1)C0（NWA110AX） |
+| [CVE-2026-77638](../entries/2026/070000/CVE-2026-77638) | Tor | 3.1 8.9 (MITRE); 3.1 9.0 (NVD) | Tor 0.4.9.11 之前版本 | 0.4.9.11 |
+| [CVE-2026-138424](../entries/2026/130000/CVE-2026-138424) | TOTOLINK N350RT | 3.1 10.0 (VulnDB); 4.0 10.0 (VulnDB) | N350RT 9.3.5u.6466 / 9.3.5u.6468 | unknown |
