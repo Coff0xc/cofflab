@@ -1,8 +1,8 @@
-# AI / LLM（75）
+# AI / LLM（76）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (75)
+### AI / LLM (76)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -81,3 +81,4 @@
 | [CVE-2024-21577](../entries/2024/020000/CVE-2024-21577) | ComfyUI-Ace-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Ace-Nodes（ACE_ExpressionEval 節點） | unknown |
 | [CVE-2026-54145](../entries/2026/050000/CVE-2026-54145) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman < 0.57.5 | 0.57.5 |
 | [CVE-2026-54146](../entries/2026/050000/CVE-2026-54146) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman 0.53.15 至 0.57.5 之前（macOS） | 0.57.5 |
+| [CVE-2026-67547](../entries/2026/060000/CVE-2026-67547) | taOS | 3.1 8.8 (GitHub_M) | taOS < 1.0.0-beta.23 | 1.0.0-beta.23 |

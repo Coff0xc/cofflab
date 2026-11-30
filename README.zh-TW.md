@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (386)](categories/web.zh-TW.md)
-- [AI / LLM (75)](categories/ai.zh-TW.md)
-- [網路與安全 (369)](categories/net.zh-TW.md)
+- [Web / CMS (391)](categories/web.zh-TW.md)
+- [AI / LLM (76)](categories/ai.zh-TW.md)
+- [網路與安全 (371)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (138)](categories/runtime.zh-TW.md)
-- [資料庫 (34)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (127)](categories/os.zh-TW.md)
+- [資料庫 (35)](categories/db.zh-TW.md)
+- [作業系統 / 系統 / DevOps (131)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (386)
+### Web / CMS (391)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -415,8 +415,13 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2025-60235](entries/2025/060000/CVE-2025-60235) | Support Ticket System for WooCommerce (Premium) | 3.1 10.0 (Patchstack) | Support Ticket System for WooCommerce (Premium) ≤ 2.0.7 | unknown |
 | [CVE-2025-63314](entries/2025/060000/CVE-2025-63314) | Acora CMS | 3.1 10.0 (NVD) | Acora CMS v10.7.1 | unknown |
 | [CVE-2025-69828](entries/2025/060000/CVE-2025-69828) | TMS Management Console | 3.1 10.0 (NVD) | TMS Management Console v6.3.7.27386.20250818 | unknown |
+| [CVE-2026-67206](entries/2026/060000/CVE-2026-67206) | Wolf CMS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Wolf CMS ≤ 0.8.3.1 | unknown |
+| [CVE-2026-67208](entries/2026/060000/CVE-2026-67208) | Juggle | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Juggle ≤ 1.6.0 | unknown |
+| [CVE-2026-67351](entries/2026/060000/CVE-2026-67351) | Serendipity | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Serendipity < 2.6.1 | 2.6.1 |
+| [CVE-2026-67595](entries/2026/060000/CVE-2026-67595) | VaahCMS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | VaahCMS 2.0.0–2.3.4 | unknown |
+| [CVE-2026-67611](entries/2026/060000/CVE-2026-67611) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR ≤ 8.2.0 | unknown |
 
-### AI / LLM (75)
+### AI / LLM (76)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -495,8 +500,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2024-21577](entries/2024/020000/CVE-2024-21577) | ComfyUI-Ace-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Ace-Nodes（ACE_ExpressionEval 節點） | unknown |
 | [CVE-2026-54145](entries/2026/050000/CVE-2026-54145) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman < 0.57.5 | 0.57.5 |
 | [CVE-2026-54146](entries/2026/050000/CVE-2026-54146) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman 0.53.15 至 0.57.5 之前（macOS） | 0.57.5 |
+| [CVE-2026-67547](entries/2026/060000/CVE-2026-67547) | taOS | 3.1 8.8 (GitHub_M) | taOS < 1.0.0-beta.23 | 1.0.0-beta.23 |
 
-### 網路與安全 (369)
+### 網路與安全 (371)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -869,6 +875,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2023-4617](entries/2023/000000/CVE-2023-4617) | Govee Home | 3.1 10.0 (CERT.PL) | Govee Home Android／iOS 5.9 之前 | 5.9 |
 | [CVE-2025-61937](entries/2025/060000/CVE-2025-61937) | Process Optimization | 4.0 10.0 (ICS-CERT); 3.1 10.0 (ICS-CERT) | AVEVA Process Optimization ≤ 2024.1 | 2025 |
 | [CVE-2026-138391](entries/2026/130000/CVE-2026-138391) | DI-8100 | 4.0 9.3 (cna@vuldb.com); 3.1 10.0 (cna@vuldb.com) | D-Link DI-8100 16.07.26A1 | unknown |
+| [CVE-2026-67191](entries/2026/060000/CVE-2026-67191) | Xlight FTP Server | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Xlight FTP Server < 3.9.5 | 3.9.5 |
+| [CVE-2026-121606](entries/2026/120000/CVE-2026-121606) | D621-2 / D603-2 / D600-2 / D619 / D606-6 / D706 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 D621-2、D603-2、D600-2、D619、D606-6、D706 up to 6.4.9 | unknown |
 
 ### 運行環境 / 框架 / 瀏覽器 (138)
 
@@ -1013,7 +1021,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-54525](entries/2026/050000/CVE-2026-54525) | Markdown Preview Enhanced | 3.1 8.8 (GitHub_M) | Markdown Preview Enhanced < 0.8.28 | 0.8.28 |
 | [CVE-2024-56799](entries/2024/050000/CVE-2024-56799) | simofa | 3.1 10.0 (GitHub_M) | simofa < 0.2.7 | 0.2.7 |
 
-### 資料庫 (34)
+### 資料庫 (35)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1051,8 +1059,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-18692](entries/2026/010000/CVE-2026-18692) | MongoDB Server | 3.1 8.8 (MongoDB); 4.0 7.7 (MongoDB) | MongoDB Server（具 timeseries 集合者） | unknown |
 | [CVE-2026-19385](entries/2026/010000/CVE-2026-19385) | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
 | [CVE-2014-3120](entries/2014/000000/CVE-2014-3120) | Elasticsearch | 3.1 8.1 (NVD) | Elasticsearch 1.2 之前版本（預設組態開啟動態腳本） | Elasticsearch 1.2 |
+| [CVE-2026-66803](entries/2026/060000/CVE-2026-66803) | Azure Cosmos DB | 3.1 10.0 (Microsoft) | Azure Cosmos DB | unknown |
 
-### 作業系統 / 系統 / DevOps (127)
+### 作業系統 / 系統 / DevOps (131)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1183,6 +1192,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-130770](entries/2026/130000/CVE-2026-130770) | Incus | 3.1 8.4 (VulnCheck); 4.0 9.2 (VulnCheck) | Incus before 7.6.0（NBD 伺服器，虛擬機器遷移與磁碟匯出） | 7.6.0 |
 | [CVE-2025-27807](entries/2025/020000/CVE-2025-27807) | Samsung Exynos | 3.1 9.1 (NVD) | Samsung Exynos 980／990／850／1080／2100／1280／2200／1330／1380／1480／2400／1580／9110、W920／W930／W1000、Modem 5123／5300／5400 | unknown |
 | [CVE-2026-5490](entries/2026/000000/CVE-2026-5490) | DriveLock | 3.0 8.8 (ZDI) | DriveLock 25.2.2.61370 | unknown |
+| [CVE-2026-67074](entries/2026/060000/CVE-2026-67074) | BigFix AEX | 3.1 9.1 (HCL) | HCL BigFix AEX | unknown |
+| [CVE-2026-67269](entries/2026/060000/CVE-2026-67269) | Container Storage Modules Operator | 3.1 9.9 (Dell) | Dell Container Storage Modules Operator < 1.18.0 | 1.18.0 |
+| [CVE-2026-67273](entries/2026/060000/CVE-2026-67273) | Container Storage Modules | 3.1 9.6 (Dell); 3.1 9.6 (NVD) | Dell Container Storage Modules < 1.18.0 | 1.18.0 |
+| [CVE-2026-67567](entries/2026/060000/CVE-2026-67567) | multicloud-operators-subscription | 3.1 9.9 (Red Hat) | multicloud-operators-subscription | unknown |
 
 
 點進 CVE 目錄查看詳細內容與引用。
