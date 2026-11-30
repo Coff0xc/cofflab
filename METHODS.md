@@ -2,7 +2,12 @@
 
 A curated library of public CVE proof-of-concept records. Every entry is a
 directory named after its CVE or GHSA identifier, holding a `meta.yaml`,
-a `README.md`, and one `sources/` subdirectory per source. This note
+a `README.md`, and one `sources/` subdirectory per source. Entries live
+under `entries/`, sharded two levels deep by year and 10k CVE-number
+bucket (`entries/2026/130000/CVE-2026-138355/`); GHSA-only entries live
+under `entries/ghsa/`, descriptive ids under `entries/misc/`. GitHub
+shows only 1,000 items per directory, so the root no longer holds entry
+directories directly (two-level shard, 2026-11-30). This note
 describes how entries get in, how they are verified, and what the
 dataset does not claim. It is the methods note for the dataset; the
 enforceable ingestion rules live in the local `ingest-spec.md`, and the
