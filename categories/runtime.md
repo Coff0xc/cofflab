@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (144)
+# Runtime / Framework / Browser (146)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (144)
+### Runtime / Framework / Browser (146)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -150,3 +150,5 @@
 | [CVE-2026-71152](../entries/2026/070000/CVE-2026-71152) | Oracle Helidon | 3.1 9.8 (Oracle) | Oracle Helidon 3.0.0–3.2.17、4.0.0–4.4.1 | unknown |
 | [CVE-2026-71155](../entries/2026/070000/CVE-2026-71155) | Oracle Helidon | 3.1 8.5 (Oracle) | Oracle Helidon 3.0.0–3.2.17 | unknown |
 | [CVE-2026-71166](../entries/2026/070000/CVE-2026-71166) | Oracle Helidon | 3.1 9.4 (Oracle) | Oracle Helidon 3.0.0–3.2.17 | unknown |
+| [CVE-2026-73256](../entries/2026/070000/CVE-2026-73256) | Mongoose | 3.1 9.1 (GitHub_M) | Mongoose < 7.22 | 7.22 |
+| [CVE-2026-73653](../entries/2026/070000/CVE-2026-73653) | Vitest | 3.1 9.4 (GitHub_M) | Vitest Browser Mode < 3.2.7 / < 4.1.10 / < 5.0.0-beta.6 | 3.2.7 / 4.1.10 / 5.0.0-beta.6 |

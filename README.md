@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (396)](categories/web.md)
-- [AI / LLM (77)](categories/ai.md)
+- [Web / CMS (399)](categories/web.md)
+- [AI / LLM (79)](categories/ai.md)
 - [Network & Security (374)](categories/net.md)
-- [Runtime / Framework / Browser (144)](categories/runtime.md)
-- [Database (39)](categories/db.md)
-- [OS / System / DevOps (137)](categories/os.md)
+- [Runtime / Framework / Browser (146)](categories/runtime.md)
+- [Database (40)](categories/db.md)
+- [OS / System / DevOps (139)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (396)
+### Web / CMS (399)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -425,8 +425,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-71067](entries/2026/070000/CVE-2026-71067) | Oracle Agile PLM MCAD Connector | 3.1 8.8 (Oracle) | Oracle Agile PLM MCAD Connector 3.6 | unknown |
 | [CVE-2026-71150](entries/2026/070000/CVE-2026-71150) | Oracle Hyperion Financial Management | 3.1 8.8 (Oracle) | Oracle Hyperion Financial Management 11.2.25.0.000 | unknown |
 | [CVE-2026-71271](entries/2026/070000/CVE-2026-71271) | memos | 3.1 8.5 (TuranSec) | usememos memos | unknown |
+| [CVE-2026-72856](entries/2026/070000/CVE-2026-72856) | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 3.40.0（自托管實例） | 3.40.0 |
+| [CVE-2026-73532](entries/2026/070000/CVE-2026-73532) | Fluent Forms Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Fluent Forms Pro 6.2.7（受篡改構建） | 6.2.8+ |
+| [CVE-2026-73533](entries/2026/070000/CVE-2026-73533) | Ninja Tables Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ninja Tables Pro 5.2.11（受篡改構建） | 5.2.13+ |
 
-### AI / LLM (77)
+### AI / LLM (79)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -507,6 +510,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-54146](entries/2026/050000/CVE-2026-54146) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman 0.53.15 至 0.57.5 之前（macOS） | 0.57.5 |
 | [CVE-2026-67547](entries/2026/060000/CVE-2026-67547) | taOS | 3.1 8.8 (GitHub_M) | taOS < 1.0.0-beta.23 | 1.0.0-beta.23 |
 | [CVE-2026-67623](entries/2026/060000/CVE-2026-67623) | Mistral Vibe | 4.0 8.6 (VulnCheck); 3.1 8.8 (VulnCheck) | Mistral Vibe < 2.23.3 | 2.23.3 |
+| [CVE-2026-70482](entries/2026/070000/CVE-2026-70482) | Open WebUI | 3.1 8.1 (GitHub_M); 3.1 8.8 (NVD) | Open WebUI 0.8.0–< 0.11.0（ENABLE_OAUTH_TOKEN_EXCHANGE=True） | 0.11.0 |
+| [CVE-2026-72776](entries/2026/070000/CVE-2026-72776) | AgenticSeek | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | AgenticSeek commit fc242c7 及之前 | commit f1eb2cfc（PR #534） |
 
 ### Network & Security (374)
 
@@ -887,7 +892,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-71255](entries/2026/070000/CVE-2026-71255) | nanoMODBUS | 3.1 8.6 (TuranSec) | debevv nanoMODBUS ≤ 1.23.0 | unknown |
 | [CVE-2026-138407](entries/2026/130000/CVE-2026-138407) | Beetel 777VR1 | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | Beetel 777VR1 01.00.09 / 01.00.09_55 | unknown |
 
-### Runtime / Framework / Browser (144)
+### Runtime / Framework / Browser (146)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1035,8 +1040,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-71152](entries/2026/070000/CVE-2026-71152) | Oracle Helidon | 3.1 9.8 (Oracle) | Oracle Helidon 3.0.0–3.2.17、4.0.0–4.4.1 | unknown |
 | [CVE-2026-71155](entries/2026/070000/CVE-2026-71155) | Oracle Helidon | 3.1 8.5 (Oracle) | Oracle Helidon 3.0.0–3.2.17 | unknown |
 | [CVE-2026-71166](entries/2026/070000/CVE-2026-71166) | Oracle Helidon | 3.1 9.4 (Oracle) | Oracle Helidon 3.0.0–3.2.17 | unknown |
+| [CVE-2026-73256](entries/2026/070000/CVE-2026-73256) | Mongoose | 3.1 9.1 (GitHub_M) | Mongoose < 7.22 | 7.22 |
+| [CVE-2026-73653](entries/2026/070000/CVE-2026-73653) | Vitest | 3.1 9.4 (GitHub_M) | Vitest Browser Mode < 3.2.7 / < 4.1.10 / < 5.0.0-beta.6 | 3.2.7 / 4.1.10 / 5.0.0-beta.6 |
 
-### Database (39)
+### Database (40)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1079,8 +1086,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-71059](entries/2026/070000/CVE-2026-71059) | Oracle BI Publisher | 3.1 9.9 (Oracle) | Oracle BI Publisher 8.2.0.0.0、26.1.0.0.0 | unknown |
 | [CVE-2026-71062](entries/2026/070000/CVE-2026-71062) | Oracle Database Server | 3.1 8.5 (Oracle) | Oracle Database Server RDBMS 23.4.0–23.26.3 | unknown |
 | [CVE-2026-138223](entries/2026/130000/CVE-2026-138223) | Databasement | 4.0 10.0 (VulnDB); 3.1 10.0 (VulnDB) | David-Crty Databasement ≤ 1.7.12 | 1.7.13 |
+| [CVE-2026-72642](entries/2026/070000/CVE-2026-72642) | Elasticsearch | 3.1 8.8 (Elastic) | Elasticsearch 8.x < 8.19.20、9.x < 9.4.5 | 8.19.20 / 9.4.5 / 9.5.1 |
 
-### OS / System / DevOps (137)
+### OS / System / DevOps (139)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1221,6 +1229,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-71064](entries/2026/070000/CVE-2026-71064) | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
 | [CVE-2026-71131](entries/2026/070000/CVE-2026-71131) | Oracle VM VirtualBox | 3.1 8.6 (Oracle) | Oracle VM VirtualBox 7.2.14 | unknown |
 | [CVE-2026-71470](entries/2026/070000/CVE-2026-71470) | Red Hat Advanced Cluster Management | 3.1 9.1 (Red Hat) | Red Hat Advanced Cluster Management search-v2-operator | RHSA-2026:60386 |
+| [CVE-2026-73040](entries/2026/070000/CVE-2026-73040) | Dockge | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Dockge ≤ 1.5.0 | unknown |
+| [CVE-2026-73519](entries/2026/070000/CVE-2026-73519) | WolfStack | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | WolfStack < 25.9.2 | 25.9.2 |
 
 
 See each CVE directory for details and references.
