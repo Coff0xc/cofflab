@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T15:49:42Z",
+  "generated": "2026-11-30T16:59:36Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 1249,
+  "entries": 1262,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -20153,6 +20153,180 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83402",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85295",
+      "product": {
+        "en": "Chartbrew",
+        "zh-TW": "Chartbrew"
+      },
+      "score": "3.1 9.8 (GitHub)",
+      "affected": "Chartbrew 5.2.3 之前版本",
+      "fixed": "5.2.3",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GitHub"
+        }
+      ],
+      "cwe": [
+        "CWE-1394"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85295",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85632",
+      "product": {
+        "en": "WooCommerce Virtual POS Module",
+        "zh-TW": "WooCommerce Virtual POS Module"
+      },
+      "score": "3.1 9.1 (USOM)",
+      "affected": "Sipay WooCommerce Virtual POS Module 26.8.3 至 26.9.1 之前版本",
+      "fixed": "26.9.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "USOM"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85632",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85659",
+      "product": {
+        "en": "PilotPress (WordPress plugin)",
+        "zh-TW": "PilotPress (WordPress plugin)"
+      },
+      "score": "3.1 8.8 (Wordfence)",
+      "affected": "PilotPress WordPress 外掛 2.0.43 及之前版本",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85659",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85714",
+      "product": {
+        "en": "Stirling-PDF",
+        "zh-TW": "Stirling-PDF"
+      },
+      "score": "3.1 9.1 (GitHub)",
+      "affected": "Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式）",
+      "fixed": "2.13.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GitHub"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85714",
           "license": "unknown"
         }
       ]
@@ -44278,6 +44452,99 @@
       ]
     },
     {
+      "id": "CVE-2026-85101",
+      "product": {
+        "en": "DiskStation Manager (DSM)",
+        "zh-TW": "DiskStation Manager (DSM)"
+      },
+      "score": "3.1 8.6 (Synology)",
+      "affected": "DSM 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 之前版本",
+      "fixed": "7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+          "source": "Synology"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85101",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138436",
+      "product": {
+        "en": "TRENDnet TEW-824DRU",
+        "zh-TW": "TRENDnet TEW-824DRU"
+      },
+      "score": "4.0 8.5 (VulDB); 3.1 9.1 (VulDB)",
+      "affected": "TRENDnet TEW-824DRU 1.00b18",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-138436",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -52588,6 +52855,92 @@
       ]
     },
     {
+      "id": "CVE-2026-85890",
+      "product": {
+        "en": "Microsoft Edge (Chromium-based)",
+        "zh-TW": "Microsoft Edge (Chromium-based)"
+      },
+      "score": "3.1 8.8 (Microsoft)",
+      "affected": "Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本",
+      "fixed": "154.0.4258.37",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-415"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85890",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85897",
+      "product": {
+        "en": "Microsoft Edge (Chromium-based)",
+        "zh-TW": "Microsoft Edge (Chromium-based)"
+      },
+      "score": "3.1 8.8 (Microsoft)",
+      "affected": "Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本",
+      "fixed": "154.0.4258.37",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85897",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -54598,6 +54951,49 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83397",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85886",
+      "product": {
+        "en": "Microsoft SQL Server",
+        "zh-TW": "Microsoft SQL Server"
+      },
+      "score": "3.1 8.5 (Microsoft)",
+      "affected": "SQL Server 2017、2019、2022（受影響組建見 CPE 範圍）",
+      "fixed": "14.0.2140.2、14.0.3560.2、15.0.2200.2、15.0.4500.2、16.0.1210.3、16.0.4305.5（依版本分支）",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85886",
           "license": "unknown"
         }
       ]
@@ -61387,6 +61783,179 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82952",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85035",
+      "product": {
+        "en": "Zephyr RTOS",
+        "zh-TW": "Zephyr RTOS"
+      },
+      "score": "3.1 8.8 (Zephyr)",
+      "affected": "Zephyr RTOS（啟用 CAN 子系統、呼叫 can_add_rx_filter_msgq() 的應用）",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Zephyr"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85035",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86322",
+      "product": {
+        "en": "Foreman",
+        "zh-TW": "Foreman"
+      },
+      "score": "3.1 8.8 (Red Hat)",
+      "affected": "Foreman（Api::V2::PersonalAccessTokensController，受影響版本見 Red Hat 通告）",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-86322",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86356",
+      "product": {
+        "en": "Dell PowerStore",
+        "zh-TW": "Dell PowerStore"
+      },
+      "score": "3.1 8.8 (Dell)",
+      "affected": "Dell PowerStore（受影響版本見 DSA-2026-479）",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Dell"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-86356",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86378",
+      "product": {
+        "en": "Dell PowerProtect Data Domain",
+        "zh-TW": "Dell PowerProtect Data Domain"
+      },
+      "score": "3.1 8.8 (Dell)",
+      "affected": "PowerProtect Data Domain：Feature Release 7.7.1.0–8.8；LTS2024 7.13.1.0–7.13.1.80；LTS2025 8.3.1.0–8.3.1.40；LTS2026 8.6.1.0–8.6.1.20",
+      "fixed": "7.13.1.90、8.3.1.50、8.6.1.30（LTS 分支；Feature Release 修復版未確認）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Dell"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-86378",
           "license": "unknown"
         }
       ]

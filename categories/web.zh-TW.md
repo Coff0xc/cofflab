@@ -1,8 +1,8 @@
-# Web / CMS（411）
+# Web / CMS（415）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (411)
+### Web / CMS (415)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -417,3 +417,7 @@
 | [CVE-2026-83363](../entries/2026/080000/CVE-2026-83363) | Oracle Contract Lifecycle Management for Public Sector | 3.1 8.8 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Award/PO 元件） | unknown |
 | [CVE-2026-83393](../entries/2026/080000/CVE-2026-83393) | Oracle Product Hub | 3.1 8.5 (Oracle) | Oracle Product Hub 12.2.3–12.2.15（Internal Operations 元件） | unknown |
 | [CVE-2026-83402](../entries/2026/080000/CVE-2026-83402) | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件） | unknown |
+| [CVE-2026-85295](../entries/2026/080000/CVE-2026-85295) | Chartbrew | 3.1 9.8 (GitHub) | Chartbrew 5.2.3 之前版本 | 5.2.3 |
+| [CVE-2026-85632](../entries/2026/080000/CVE-2026-85632) | WooCommerce Virtual POS Module | 3.1 9.1 (USOM) | Sipay WooCommerce Virtual POS Module 26.8.3 至 26.9.1 之前版本 | 26.9.1 |
+| [CVE-2026-85659](../entries/2026/080000/CVE-2026-85659) | PilotPress (WordPress plugin) | 3.1 8.8 (Wordfence) | PilotPress WordPress 外掛 2.0.43 及之前版本 | unknown |
+| [CVE-2026-85714](../entries/2026/080000/CVE-2026-85714) | Stirling-PDF | 3.1 9.1 (GitHub) | Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式） | 2.13.2 |

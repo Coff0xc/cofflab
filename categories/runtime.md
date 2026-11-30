@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (170)
+# Runtime / Framework / Browser (172)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (170)
+### Runtime / Framework / Browser (172)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -176,3 +176,5 @@
 | [CVE-2026-83379](../entries/2026/080000/CVE-2026-83379) | Oracle WebLogic Server Proxy Plug-in | 3.1 8.7 (Oracle) | Oracle WebLogic Server Proxy Plug-in 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0 | unknown |
 | [CVE-2026-83399](../entries/2026/080000/CVE-2026-83399) | Oracle WebLogic Server | 3.1 9.8 (Oracle) | Oracle WebLogic Server 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0、15.1.1.0.0（Core 元件） | unknown |
 | [CVE-2026-83831](../entries/2026/080000/CVE-2026-83831) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心，受影響版本見 MSRC） | unknown |
+| [CVE-2026-85890](../entries/2026/080000/CVE-2026-85890) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本 | 154.0.4258.37 |
+| [CVE-2026-85897](../entries/2026/080000/CVE-2026-85897) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本 | 154.0.4258.37 |
