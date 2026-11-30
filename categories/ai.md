@@ -1,8 +1,8 @@
-# AI / LLM (80)
+# AI / LLM (81)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (80)
+### AI / LLM (81)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -86,3 +86,4 @@
 | [CVE-2026-70482](../entries/2026/070000/CVE-2026-70482) | Open WebUI | 3.1 8.1 (GitHub_M); 3.1 8.8 (NVD) | Open WebUI 0.8.0–< 0.11.0（ENABLE_OAUTH_TOKEN_EXCHANGE=True） | 0.11.0 |
 | [CVE-2026-72776](../entries/2026/070000/CVE-2026-72776) | AgenticSeek | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | AgenticSeek commit fc242c7 及之前 | commit f1eb2cfc（PR #534） |
 | [CVE-2026-75149](../entries/2026/070000/CVE-2026-75149) | marimo | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | marimo < 0.23.15 | 0.23.15 |
+| [CVE-2026-8182](../entries/2026/000000/CVE-2026-8182) | Langflow OSS | 3.1 8.8 (IBM) | Langflow OSS 1.0.0 至 1.10.3 | 1.11.0 |

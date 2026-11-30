@@ -1,8 +1,8 @@
-# Network & Security (395)
+# Network & Security (402)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (395)
+### Network & Security (402)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -401,3 +401,10 @@
 | [CVE-2026-76955](../entries/2026/070000/CVE-2026-76955) | Zyxel NWA110AX | 3.1 8.8 (Zyxel) | NWA110AX 7.12(ABTG.0)C0 及之前版本（同批另有多款 AP／FWA7／安全路由器） | 7.12(ABTG.1)C0（NWA110AX） |
 | [CVE-2026-77638](../entries/2026/070000/CVE-2026-77638) | Tor | 3.1 8.9 (MITRE); 3.1 9.0 (NVD) | Tor 0.4.9.11 之前版本 | 0.4.9.11 |
 | [CVE-2026-138424](../entries/2026/130000/CVE-2026-138424) | TOTOLINK N350RT | 3.1 10.0 (VulnDB); 4.0 10.0 (VulnDB) | N350RT 9.3.5u.6466 / 9.3.5u.6468 | unknown |
+| [CVE-2026-76742](../entries/2026/070000/CVE-2026-76742) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76745](../entries/2026/070000/CVE-2026-76745) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.6 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76746](../entries/2026/070000/CVE-2026-76746) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.3 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76747](../entries/2026/070000/CVE-2026-76747) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.1 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-77915](../entries/2026/070000/CVE-2026-77915) | rConfig Core | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | rConfig Core 8.0.0 至 8.2.10 之前版本 | 8.2.10 |
+| [CVE-2026-79614](../entries/2026/070000/CVE-2026-79614) | Zyxel DX3301-T0 / EX3301-T0 | 3.1 9.8 (Zyxel) | Zyxel DX3301-T0 / EX3301-T0 韌體至 5.50(ABVY.8.3)C0 | unknown |
+| [CVE-2026-79800](../entries/2026/070000/CVE-2026-79800) | HPE ClearPass Policy Manager | 3.1 8.8 (HPE) | HPE ClearPass Policy Manager（CLI；受影響版本見 HPESBNW05158） | unknown |
