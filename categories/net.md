@@ -1,8 +1,8 @@
-# Network & Security (356)
+# Network & Security (361)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (356)
+### Network & Security (361)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -362,3 +362,8 @@
 | [CVE-2026-138355](../entries/2026/130000/CVE-2026-138355) | D-Link R95 | 4.0 10.0 (VulDB); 4.0 9.3 (NVD); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP Handler /bin/ssi，SetTriggerPPPoEValidate Username 參數） | unknown |
 | [CVE-2026-138361](../entries/2026/130000/CVE-2026-138361) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 1.20.B01（DHMAPI 元件，/bin/httpd 的 is_session_valid 函式） | unknown |
 | [CVE-2026-138362](../entries/2026/130000/CVE-2026-138362) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（httpd 元件，GetDeviceSettings 函式） | unknown |
+| [CVE-2026-138356](../entries/2026/130000/CVE-2026-138356) | D-Link DMS-3130 / DXS-3130 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | D-Link DMS-3130 and DXS-3130 1.20.P006（application/webroot/lua/DataStore/369_copyfile.lua，http_src_file 參數） | unknown |
+| [CVE-2026-138357](../entries/2026/130000/CVE-2026-138357) | D-Link DMS-3130 / DXS-3130 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DMS-3130 and DXS-3130 1.20.P006（898_ssl_global.lua，SSL 憑證匯入端點，file_name 參數） | unknown |
+| [CVE-2026-138358](../entries/2026/130000/CVE-2026-138358) | D-Link DMS-3130 / DXS-3130 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DMS-3130 and DXS-3130 1.20.P006（464_Nuclias_Manager_Settings.lua，Nuclias Manager 設定檔匯入，http_import_nuclias_manager_profile 函式，nuclias_manager_profile_src_file_name 參數） | unknown |
+| [CVE-2026-138365](../entries/2026/130000/CVE-2026-138365) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，is_session_valid 函式） | unknown |
+| [CVE-2026-138366](../entries/2026/130000/CVE-2026-138366) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，GetDeviceSettings_put 函式，Target 參數） | unknown |
