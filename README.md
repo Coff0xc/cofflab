@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (348)](categories/web.md)
-- [AI / LLM (62)](categories/ai.md)
-- [Network & Security (346)](categories/net.md)
-- [Runtime / Framework / Browser (129)](categories/runtime.md)
+- [Web / CMS (360)](categories/web.md)
+- [AI / LLM (67)](categories/ai.md)
+- [Network & Security (352)](categories/net.md)
+- [Runtime / Framework / Browser (130)](categories/runtime.md)
 - [Database (34)](categories/db.md)
-- [OS / System / DevOps (118)](categories/os.md)
+- [OS / System / DevOps (124)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (348)
+### Web / CMS (360)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -377,8 +377,20 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-15014](CVE-2026-15014) | SMS Alert | 3.1 9.8 (Wordfence) | SMS Alert ≤3.9.7 |  |
 | [CVE-2026-27544](CVE-2026-27544) | QA Analytics | 3.1 10.0 (Patchstack) | QA Analytics ≤5.2.0.0 | 5.2.0.1 |
 | [CVE-2026-44986](CVE-2026-44986) | Penpot | 3.1 9.9 (GHSA) | Penpot 2.14.5 之前 | 2.14.5 |
+| [CVE-2026-108390](CVE-2026-108390) | Hestia Control Panel | 3.1 9.9 (GitHub_M) | Hestia Control Panel 1.9.7 至 1.10.4 |  |
+| [CVE-2026-109218](CVE-2026-109218) | Contact Manager | 3.1 9.8 (Wordfence) | Contact Manager ≤ 9.1.2 | 9.1.3 |
+| [CVE-2026-110002](CVE-2026-110002) | Snazzy Social Media Feed | 3.1 9.8 (Wordfence) | Snazzy Social Media Feed ≤ 2.5 |  |
+| [CVE-2026-110392](CVE-2026-110392) | QA-Board | 3.1 9.8 (samsung.tv_appliance) | QA-Board（影響版本見通告） |  |
+| [CVE-2026-121349](CVE-2026-121349) | Adobe Connect | 3.1 9.6 (adobe) | Adobe Connect 12.8 / 12.9 / 12.10 / 12.11 / 12.12（各分支上限見通告） | 12.8.a / 12.9.a / 12.10.f / 12.11.i / 12.12.a |
+| [CVE-2026-124490](CVE-2026-124490) | OpenEMR | 4.0 9.4 (VulnCheck); 3.1 9.1 (VulnCheck) | OpenEMR < 8.3.0 | 8.3.0 |
+| [CVE-2026-126800](CVE-2026-126800) | @hydrooj/ui-default | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | @hydrooj/ui-default < 4.59.1 | 4.59.1 |
+| [CVE-2026-32558](CVE-2026-32558) | Affiliate Pro - Affiliate Program for WooCommerce & WordPress | 3.1 9.8 (Patchstack) | Affiliate Pro ≤ 8.9.1 |  |
+| [CVE-2026-32563](CVE-2026-32563) | ACPT (Pro) - Custom Post Types Plugin for WordPress | 3.1 9.8 (Patchstack) | ACPT (Pro) ≤ 2.0.63 |  |
+| [CVE-2026-41939](CVE-2026-41939) | Care Everywhere Gateway | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Care Everywhere Gateway 14.3.10 |  |
+| [CVE-2026-54384](CVE-2026-54384) | VitaFit | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | VitaFit 雲端 API（2026-10-30 之前） | 2026-10-30 之後已修復（雲端） |
+| [CVE-2026-54856](CVE-2026-54856) | RexCoin | 3.1 9.8 (Patchstack) | RexCoin ≤ 1.2.6 |  |
 
-### AI / LLM (62)
+### AI / LLM (67)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -444,8 +456,13 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-30741](CVE-2026-30741) | OpenClaw Agent Platform | 3.1 9.8 (NVD) | OpenClaw Agent Platform ≤2026.2.6 | v2026.2.7（第三方加固指南所稱，未經廠商通告確認） |
 | [CVE-2026-33579](CVE-2026-33579) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenClaw 2026.3.28 之前 | 2026.3.28 |
 | [CVE-2026-7700](CVE-2026-7700) | Langflow | 3.1 8.8 (GHSA); 3.1 6.3 (VulDB) | Langflow 1.3.0 至 1.10.3 之前 | 1.10.3 |
+| [CVE-2026-110186](CVE-2026-110186) | Langflow OSS | 3.1 9.8 (ibm) | Langflow OSS 1.0.0 至 1.12.8 |  |
+| [CVE-2026-28446](CVE-2026-28446) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw < 2026.2.1（須啟用語音通話擴充） | 2026.2.2 |
+| [CVE-2026-32916](CVE-2026-32916) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw 2026.3.7 至 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-45018](CVE-2026-45018) | Chainlit | 3.1 9.8 (GitHub_M) | Chainlit 2.4.0rc0 至 2.12.0 之前（須啟用 MCP） | 2.12.0 |
+| [CVE-2026-54143](CVE-2026-54143) | OpenHuman | 3.1 9.8 (GitHub_M) | OpenHuman < 0.57.13 | 0.57.13 |
 
-### Network & Security (346)
+### Network & Security (352)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -795,8 +812,14 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-20160](CVE-2026-20160) | Cisco Smart Software Manager On-Prem | 3.1 9.8 (Cisco) | SSM On-Prem 9-202502、9-202504、9-202507、9-202510 | 9-202601 |
 | [CVE-2026-20272](CVE-2026-20272) | Cisco IOS XE Software | 3.1 9.8 (Cisco) | Cisco IOS XE 多訓練版（16.6.x、16.12.x、17.2.x、17.3.x 等） | 依訓練的安全加固版（無單一版號） |
 | [CVE-2026-20303](CVE-2026-20303) | Cisco Catalyst SD-WAN | 3.1 9.9 (Cisco) | Catalyst SD-WAN Controller／Manager 多分支（20.3–20.9、17.2–17.6、20.12–20.13） | 依分支首個修復版（20.9→20.9.10、20.10／20.11→20.12.8.1） |
+| [CVE-2026-102159](CVE-2026-102159) | CloudVision CUE | 3.1 9.8 (Arista); 4.0 9.3 (Arista) | CloudVision CUE 2022.3.0 至 2026.2.0 |  |
+| [CVE-2026-123959](CVE-2026-123959) | CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB); 3.0 9.1 (VulDB) | TOTOLINK CA300-PoE 6.2c.884 |  |
+| [CVE-2026-124058](CVE-2026-124058) | CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB); 3.0 9.1 (VulDB) | TOTOLINK CA300-PoE 6.2c.884 |  |
+| [CVE-2026-33789](CVE-2026-33789) | Junos OS / Junos OS Evolved | 3.1 9.8 (juniper); 4.0 9.2 (juniper) | Junos OS / Junos OS Evolved 多分支（修復版見通告） | 23.2R2-S7.7 / 23.4R2-S8.13 / 24.2R2-S5.5 / 24.4R2-S5 / 25.2R2-S2 / 25.4R1-S3 / 26.2R1-S2（各分支，Evolved 版號加 -EVO） |
+| [CVE-2026-33792](CVE-2026-33792) | Junos OS (SRX Series) | 3.1 9.8 (juniper); 4.0 9.3 (juniper) | Junos OS（SRX Series）多分支（修復版見通告） | 23.2R2-S7.7 / 23.4R2-S8.13 / 24.2R2-S5.5 / 24.4R2-S5 / 25.2R2-S2 / 25.4R1-S3 / 26.2R1-S2 |
+| [CVE-2026-3823](CVE-2026-3823) | EHG2408 / EHG2408-2SFP | 4.0 9.3 (twcert); 3.1 9.8 (twcert) | EHG2408 / EHG2408-2SFP < 3.36 | 3.36 |
 
-### Runtime / Framework / Browser (129)
+### Runtime / Framework / Browser (130)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -929,6 +952,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2025-22224](CVE-2025-22224) | VMware ESXi／Workstation | 3.1 9.3 (VMware) | VMware ESXi 7.0／8.0、Workstation 17.x、Cloud Foundation 5.x／4.5.x |  |
 | [CVE-2025-6554](CVE-2025-6554) | Google Chrome | 3.1 8.1 (NVD) | Google Chrome 138.0.7204.96 之前版本 | Chrome 138.0.7204.96 |
 | [CVE-2026-58192](CVE-2026-58192) | @appium/storage-plugin | 3.1 8.6 (GHSA); 3.1 10.0 (NVD) | @appium/storage-plugin 1.1.6 之前 | 1.1.6 |
+| [CVE-2026-55107](CVE-2026-55107) | Kobako | 3.1 10.0 (GitHub_M) | Kobako 0.1.0 至 0.9.1 之前 | 0.9.1 |
 
 ### Database (34)
 
@@ -969,7 +993,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-19385](CVE-2026-19385) | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
 | [CVE-2014-3120](CVE-2014-3120) | Elasticsearch | 3.1 8.1 (NVD) | Elasticsearch 1.2 之前版本（預設組態開啟動態腳本） | Elasticsearch 1.2 |
 
-### OS / System / DevOps (118)
+### OS / System / DevOps (124)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1091,6 +1115,12 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2024-53197](CVE-2024-53197) | Linux 核心 ALSA usb-audio | 3.1 7.8 (NVD) | Linux 核心（含 usb-audio 驅動，Extigy／Mbox 裝置） |  |
 | [CVE-2026-12627](CVE-2026-12627) | Fortra Core Privileged Access Manager (BoKS) | 3.1 9.8 (Fortra) | BoKS 8.1.0.0–8.1.0.23、9.0.0.0–9.0.0.6 |  |
 | [CVE-2026-16913](CVE-2026-16913) | IBM AIX / PowerVM VIOS | 3.1 9.8 (IBM) | IBM AIX 7.2、7.3、PowerVM VIOS 4.1 | VIOS 4.1.0.50／4.1.1.30／4.1.2.20（AIX 修復級別見 IBM 通告） |
+| [CVE-2026-120232](CVE-2026-120232) | Reboot Restore Standard | 4.0 9.3 (VulDB); 3.1 8.8 (VulDB); 3.0 8.8 (VulDB) | Reboot Restore Standard 13.0 / 13.1 / 13.2 |  |
+| [CVE-2026-129261](CVE-2026-129261) | FURY CTRL RGB Control Software | 4.0 9.3 (VulDB); 3.1 8.2 (VulDB); 3.0 8.2 (VulDB) | FURY CTRL RGB Control Software ≤ 2.0.66.0 |  |
+| [CVE-2026-130774](CVE-2026-130774) | Incus | 4.0 9.3 (VulnCheck); 3.1 8.8 (VulnCheck) | Incus < 7.6.0 | 7.6.0 |
+| [CVE-2026-16903](CVE-2026-16903) | AIX / PowerVM VIOS | 3.1 9.6 (ibm) | IBM AIX 7.2 / 7.3；IBM PowerVM VIOS 4.1 |  |
+| [CVE-2026-25289](CVE-2026-25289) | Snapdragon | 3.1 9.6 (qualcomm) | Snapdragon 多款平台（見通告） |  |
+| [CVE-2026-54120](CVE-2026-54120) | Surface Management Services | 3.1 9.9 (microsoft) | Surface Management Services（影響版本見通告） |  |
 
 
 See each CVE directory for details and references.
