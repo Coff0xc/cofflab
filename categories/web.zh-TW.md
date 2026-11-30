@@ -1,8 +1,8 @@
-# Web / CMS（373）
+# Web / CMS（386）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (373)
+### Web / CMS (386)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -279,7 +279,7 @@
 | [CVE-2026-133941](../entries/2026/130000/CVE-2026-133941) | JTL-Shop | 4.0 8.6 (JTL); 3.1 9.3 (JTL) | JTL-Shop 5.6.0–5.8.4（5.5.x 及更早不受影響） | 5.8.5；5.7.7；5.6.7 |
 | [CVE-2026-59103](../entries/2026/050000/CVE-2026-59103) | MONEO ERP | 4.0 9.3 (OffSeq); 3.1 9.8 (OffSeq) | MONEO ERP ≤ 1.8.45.6（於 1.8.45.6 確認） | 2026-08-03 發布版 |
 | [CVE-2026-126984](../entries/2026/120000/CVE-2026-126984) | pulp_python | 3.1 10.0 (GHSA) | pulp_python 啟用 pull-through caching 的 Python distribution（有 remote 者） |  |
-| [cacti-core-2026-unauthenticated-rce](../entries/misc/cacti-core-2026-unauthenticated-rce) | Cacti | unknown | Cacti Core 1.2.31（guest 帳號啟用時） |  |
+| [cacti-core-2026-unauthenticated-rce](../entries/misc/cacti-core-2026-unauthenticated-rce) | Cacti | 3.1 8.8 (GHSA) | Cacti Core 1.2.31（guest 帳號啟用時） | 1.2.32（未發佈；修復已合入 1.2.31 分支，commit 8910e2a，2026-11-28） |
 | [CVE-2026-114607](../entries/2026/110000/CVE-2026-114607) | better-auth | 3.1 9.1 (GHSA) | better-auth 1.4.0-beta.18 起，1.7.7 之前（須啟用 Magic Link 與 social 或 Generic OAuth 登入） | 1.7.7 |
 | [CVE-2026-134963](../entries/2026/130000/CVE-2026-134963) | WPMasterToolKit | 3.1 9.9 (Patchstack) | WPMasterToolKit through 2.26.1 | 2.26.2 |
 | [CVE-2026-135930](../entries/2026/130000/CVE-2026-135930) | Amelia | 3.1 9.1 (Patchstack) | Amelia through 2.4.14 | 2.4.15 |
@@ -379,3 +379,16 @@
 | [CVE-2026-14804](../entries/2026/010000/CVE-2026-14804) | HUMANIST Digital Human Resources | 3.1 9.1 (USOM) | HUMANIST Digital Human Resources 26.0 至 26.1 之前 | 26.1 |
 | [CVE-2026-55681](../entries/2026/050000/CVE-2026-55681) | WeGIA | 3.1 8.8 (GitHub_M) | WeGIA < 3.8.6 | 3.8.6 |
 | [CVE-2026-138445](../entries/2026/130000/CVE-2026-138445) | Umami | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Umami ≤ 3.5.0 | 3.5.0 之後（修復提交 98937e71） |
+| [CVE-2024-53822](../entries/2024/050000/CVE-2024-53822) | Pie Register Premium | 3.1 10.0 (Patchstack) | Pie Register Premium < 3.8.3.3 | 3.8.3.3 |
+| [CVE-2024-54261](../entries/2024/050000/CVE-2024-54261) | TAX SERVICE Electronic HDM | 3.1 10.0 (Patchstack) | TAX SERVICE Electronic HDM ≤ 1.2.2 | unknown |
+| [CVE-2025-6327](../entries/2025/000000/CVE-2025-6327) | King Addons for Elementor | 3.1 10.0 (Patchstack) | King Addons for Elementor ≤ 51.1.36 | unknown |
+| [CVE-2025-32660](../entries/2025/030000/CVE-2025-32660) | JS Job Manager | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | JS Job Manager ≤ 2.0.2 | unknown |
+| [CVE-2025-48106](../entries/2025/040000/CVE-2025-48106) | Clanora | 3.1 10.0 (Patchstack) | Clanora < 1.3.1 | 1.3.1 |
+| [CVE-2025-49060](../entries/2025/040000/CVE-2025-49060) | Wastia | 3.1 10.0 (Patchstack) | Wastia < 1.1.3 | 1.1.3 |
+| [CVE-2025-49372](../entries/2025/040000/CVE-2025-49372) | HAPPY | 3.1 10.0 (Patchstack) | HAPPY ≤ 1.0.7 | unknown |
+| [CVE-2025-53283](../entries/2025/050000/CVE-2025-53283) | Drop Uploader for CF7 | 3.1 10.0 (Patchstack) | Drop Uploader for CF7 ≤ 2.4.1 | unknown |
+| [CVE-2025-60206](../entries/2025/060000/CVE-2025-60206) | Alone | 3.1 10.0 (Patchstack) | Alone ≤ 7.8.3 | unknown |
+| [CVE-2025-60207](../entries/2025/060000/CVE-2025-60207) | Custom User Registration Fields for WooCommerce | 3.1 10.0 (Patchstack) | Custom User Registration Fields for WooCommerce ≤ 2.1.2 | unknown |
+| [CVE-2025-60235](../entries/2025/060000/CVE-2025-60235) | Support Ticket System for WooCommerce (Premium) | 3.1 10.0 (Patchstack) | Support Ticket System for WooCommerce (Premium) ≤ 2.0.7 | unknown |
+| [CVE-2025-63314](../entries/2025/060000/CVE-2025-63314) | Acora CMS | 3.1 10.0 (NVD) | Acora CMS v10.7.1 | unknown |
+| [CVE-2025-69828](../entries/2025/060000/CVE-2025-69828) | TMS Management Console | 3.1 10.0 (NVD) | TMS Management Console v6.3.7.27386.20250818 | unknown |
