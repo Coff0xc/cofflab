@@ -1,8 +1,8 @@
-# Network & Security (369)
+# Network & Security (371)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (369)
+### Network & Security (371)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -375,3 +375,5 @@
 | [CVE-2023-4617](../entries/2023/000000/CVE-2023-4617) | Govee Home | 3.1 10.0 (CERT.PL) | Govee Home Android／iOS 5.9 之前 | 5.9 |
 | [CVE-2025-61937](../entries/2025/060000/CVE-2025-61937) | Process Optimization | 4.0 10.0 (ICS-CERT); 3.1 10.0 (ICS-CERT) | AVEVA Process Optimization ≤ 2024.1 | 2025 |
 | [CVE-2026-138391](../entries/2026/130000/CVE-2026-138391) | DI-8100 | 4.0 9.3 (cna@vuldb.com); 3.1 10.0 (cna@vuldb.com) | D-Link DI-8100 16.07.26A1 | unknown |
+| [CVE-2026-67191](../entries/2026/060000/CVE-2026-67191) | Xlight FTP Server | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Xlight FTP Server < 3.9.5 | 3.9.5 |
+| [CVE-2026-121606](../entries/2026/120000/CVE-2026-121606) | D621-2 / D603-2 / D600-2 / D619 / D606-6 / D706 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 D621-2、D603-2、D600-2、D619、D606-6、D706 up to 6.4.9 | unknown |

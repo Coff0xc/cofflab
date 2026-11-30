@@ -1,8 +1,8 @@
-# Web / CMS（386）
+# Web / CMS（391）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (386)
+### Web / CMS (391)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -392,3 +392,8 @@
 | [CVE-2025-60235](../entries/2025/060000/CVE-2025-60235) | Support Ticket System for WooCommerce (Premium) | 3.1 10.0 (Patchstack) | Support Ticket System for WooCommerce (Premium) ≤ 2.0.7 | unknown |
 | [CVE-2025-63314](../entries/2025/060000/CVE-2025-63314) | Acora CMS | 3.1 10.0 (NVD) | Acora CMS v10.7.1 | unknown |
 | [CVE-2025-69828](../entries/2025/060000/CVE-2025-69828) | TMS Management Console | 3.1 10.0 (NVD) | TMS Management Console v6.3.7.27386.20250818 | unknown |
+| [CVE-2026-67206](../entries/2026/060000/CVE-2026-67206) | Wolf CMS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Wolf CMS ≤ 0.8.3.1 | unknown |
+| [CVE-2026-67208](../entries/2026/060000/CVE-2026-67208) | Juggle | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Juggle ≤ 1.6.0 | unknown |
+| [CVE-2026-67351](../entries/2026/060000/CVE-2026-67351) | Serendipity | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Serendipity < 2.6.1 | 2.6.1 |
+| [CVE-2026-67595](../entries/2026/060000/CVE-2026-67595) | VaahCMS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | VaahCMS 2.0.0–2.3.4 | unknown |
+| [CVE-2026-67611](../entries/2026/060000/CVE-2026-67611) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR ≤ 8.2.0 | unknown |
