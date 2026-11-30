@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (394)](categories/web.zh-TW.md)
+- [Web / CMS (396)](categories/web.zh-TW.md)
 - [AI / LLM (77)](categories/ai.zh-TW.md)
-- [網路與安全 (372)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (141)](categories/runtime.zh-TW.md)
-- [資料庫 (38)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (135)](categories/os.zh-TW.md)
+- [網路與安全 (374)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (144)](categories/runtime.zh-TW.md)
+- [資料庫 (39)](categories/db.zh-TW.md)
+- [作業系統 / 系統 / DevOps (137)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (394)
+### Web / CMS (396)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -423,6 +423,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-68587](entries/2026/060000/CVE-2026-68587) | SiYuan | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | SiYuan < v3.7.3 | v3.7.3 |
 | [CVE-2026-69102](entries/2026/060000/CVE-2026-69102) | MaxKey | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | MaxKey | commit 6cda394 |
 | [CVE-2026-71067](entries/2026/070000/CVE-2026-71067) | Oracle Agile PLM MCAD Connector | 3.1 8.8 (Oracle) | Oracle Agile PLM MCAD Connector 3.6 | unknown |
+| [CVE-2026-71150](entries/2026/070000/CVE-2026-71150) | Oracle Hyperion Financial Management | 3.1 8.8 (Oracle) | Oracle Hyperion Financial Management 11.2.25.0.000 | unknown |
+| [CVE-2026-71271](entries/2026/070000/CVE-2026-71271) | memos | 3.1 8.5 (TuranSec) | usememos memos | unknown |
 
 ### AI / LLM (77)
 
@@ -506,7 +508,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-67547](entries/2026/060000/CVE-2026-67547) | taOS | 3.1 8.8 (GitHub_M) | taOS < 1.0.0-beta.23 | 1.0.0-beta.23 |
 | [CVE-2026-67623](entries/2026/060000/CVE-2026-67623) | Mistral Vibe | 4.0 8.6 (VulnCheck); 3.1 8.8 (VulnCheck) | Mistral Vibe < 2.23.3 | 2.23.3 |
 
-### 網路與安全 (372)
+### 網路與安全 (374)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -882,8 +884,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-67191](entries/2026/060000/CVE-2026-67191) | Xlight FTP Server | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Xlight FTP Server < 3.9.5 | 3.9.5 |
 | [CVE-2026-121606](entries/2026/120000/CVE-2026-121606) | D621-2 / D603-2 / D600-2 / D619 / D606-6 / D706 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 D621-2、D603-2、D600-2、D619、D606-6、D706 up to 6.4.9 | unknown |
 | [CVE-2026-68960](entries/2026/060000/CVE-2026-68960) | SKYSEA Client View / SKYMEC IT Manager | 4.0 5.8 (JPCERT); 3.0 8.5 (JPCERT) | SKYSEA Client View ≤ Ver.21.210.01f；SKYMEC IT Manager 2023.225.03a、2024.005.10a | unknown |
+| [CVE-2026-71255](entries/2026/070000/CVE-2026-71255) | nanoMODBUS | 3.1 8.6 (TuranSec) | debevv nanoMODBUS ≤ 1.23.0 | unknown |
+| [CVE-2026-138407](entries/2026/130000/CVE-2026-138407) | Beetel 777VR1 | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | Beetel 777VR1 01.00.09 / 01.00.09_55 | unknown |
 
-### 運行環境 / 框架 / 瀏覽器 (141)
+### 運行環境 / 框架 / 瀏覽器 (144)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1028,8 +1032,11 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-69100](entries/2026/060000/CVE-2026-69100) | LAMP | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LAMP ≤ 5.6.2 | commit 84b0c27 |
 | [CVE-2026-71074](entries/2026/070000/CVE-2026-71074) | Oracle Helidon | 3.1 9.8 (Oracle) | Oracle Helidon 1.0.0–1.4.19、3.0.0–3.2.17 | unknown |
 | [CVE-2026-137907](entries/2026/130000/CVE-2026-137907) | FFmpeg | 4.0 8.5 (AISLE); 3.1 7.8 (AISLE) | FFmpeg 3.0–< 8.1.3 | 8.1.3 |
+| [CVE-2026-71152](entries/2026/070000/CVE-2026-71152) | Oracle Helidon | 3.1 9.8 (Oracle) | Oracle Helidon 3.0.0–3.2.17、4.0.0–4.4.1 | unknown |
+| [CVE-2026-71155](entries/2026/070000/CVE-2026-71155) | Oracle Helidon | 3.1 8.5 (Oracle) | Oracle Helidon 3.0.0–3.2.17 | unknown |
+| [CVE-2026-71166](entries/2026/070000/CVE-2026-71166) | Oracle Helidon | 3.1 9.4 (Oracle) | Oracle Helidon 3.0.0–3.2.17 | unknown |
 
-### 資料庫 (38)
+### 資料庫 (39)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1071,8 +1078,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-71057](entries/2026/070000/CVE-2026-71057) | Oracle BI Publisher | 3.1 8.5 (Oracle) | Oracle BI Publisher 8.2.0.0.0、12.2.1.4.0、26.1.0.0.0 | unknown |
 | [CVE-2026-71059](entries/2026/070000/CVE-2026-71059) | Oracle BI Publisher | 3.1 9.9 (Oracle) | Oracle BI Publisher 8.2.0.0.0、26.1.0.0.0 | unknown |
 | [CVE-2026-71062](entries/2026/070000/CVE-2026-71062) | Oracle Database Server | 3.1 8.5 (Oracle) | Oracle Database Server RDBMS 23.4.0–23.26.3 | unknown |
+| [CVE-2026-138223](entries/2026/130000/CVE-2026-138223) | Databasement | 4.0 10.0 (VulnDB); 3.1 10.0 (VulnDB) | David-Crty Databasement ≤ 1.7.12 | 1.7.13 |
 
-### 作業系統 / 系統 / DevOps (135)
+### 作業系統 / 系統 / DevOps (137)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1211,6 +1219,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-70461](entries/2026/070000/CVE-2026-70461) | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync 3.2.5–< 3.5.0 | 3.5.0 |
 | [CVE-2026-71063](entries/2026/070000/CVE-2026-71063) | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
 | [CVE-2026-71064](entries/2026/070000/CVE-2026-71064) | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
+| [CVE-2026-71131](entries/2026/070000/CVE-2026-71131) | Oracle VM VirtualBox | 3.1 8.6 (Oracle) | Oracle VM VirtualBox 7.2.14 | unknown |
+| [CVE-2026-71470](entries/2026/070000/CVE-2026-71470) | Red Hat Advanced Cluster Management | 3.1 9.1 (Red Hat) | Red Hat Advanced Cluster Management search-v2-operator | RHSA-2026:60386 |
 
 
 點進 CVE 目錄查看詳細內容與引用。

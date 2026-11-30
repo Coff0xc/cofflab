@@ -1,8 +1,8 @@
-# Network & Security (372)
+# Network & Security (374)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (372)
+### Network & Security (374)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -378,3 +378,5 @@
 | [CVE-2026-67191](../entries/2026/060000/CVE-2026-67191) | Xlight FTP Server | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Xlight FTP Server < 3.9.5 | 3.9.5 |
 | [CVE-2026-121606](../entries/2026/120000/CVE-2026-121606) | D621-2 / D603-2 / D600-2 / D619 / D606-6 / D706 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 D621-2、D603-2、D600-2、D619、D606-6、D706 up to 6.4.9 | unknown |
 | [CVE-2026-68960](../entries/2026/060000/CVE-2026-68960) | SKYSEA Client View / SKYMEC IT Manager | 4.0 5.8 (JPCERT); 3.0 8.5 (JPCERT) | SKYSEA Client View ≤ Ver.21.210.01f；SKYMEC IT Manager 2023.225.03a、2024.005.10a | unknown |
+| [CVE-2026-71255](../entries/2026/070000/CVE-2026-71255) | nanoMODBUS | 3.1 8.6 (TuranSec) | debevv nanoMODBUS ≤ 1.23.0 | unknown |
+| [CVE-2026-138407](../entries/2026/130000/CVE-2026-138407) | Beetel 777VR1 | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | Beetel 777VR1 01.00.09 / 01.00.09_55 | unknown |

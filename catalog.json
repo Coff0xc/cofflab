@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T09:04:44Z",
+  "generated": "2026-11-30T10:02:12Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 1157,
+  "entries": 1167,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -19376,6 +19376,93 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71067",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71150",
+      "product": {
+        "en": "Oracle Hyperion Financial Management",
+        "zh-TW": "Oracle Hyperion Financial Management"
+      },
+      "score": "3.1 8.8 (Oracle)",
+      "affected": "Oracle Hyperion Financial Management 11.2.25.0.000",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71150",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71271",
+      "product": {
+        "en": "memos",
+        "zh-TW": "memos"
+      },
+      "score": "3.1 8.5 (TuranSec)",
+      "affected": "usememos memos",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+          "source": "TuranSec"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "ssrf"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71271",
           "license": "unknown"
         }
       ]
@@ -41796,6 +41883,99 @@
       ]
     },
     {
+      "id": "CVE-2026-71255",
+      "product": {
+        "en": "nanoMODBUS",
+        "zh-TW": "nanoMODBUS"
+      },
+      "score": "3.1 8.6 (TuranSec)",
+      "affected": "debevv nanoMODBUS ≤ 1.23.0",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
+          "source": "TuranSec"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71255",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138407",
+      "product": {
+        "en": "Beetel 777VR1",
+        "zh-TW": "Beetel 777VR1"
+      },
+      "score": "4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB)",
+      "affected": "Beetel 777VR1 01.00.09 / 01.00.09_55",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulnDB"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "raghav20232023-ipjack",
+          "upstream": "https://gist.github.com/raghav20232023/5b4cc45af31cd12fc10afd0a6fca4660",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -48822,6 +49002,135 @@
       ]
     },
     {
+      "id": "CVE-2026-71152",
+      "product": {
+        "en": "Oracle Helidon",
+        "zh-TW": "Oracle Helidon"
+      },
+      "score": "3.1 9.8 (Oracle)",
+      "affected": "Oracle Helidon 3.0.0–3.2.17、4.0.0–4.4.1",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71152",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71155",
+      "product": {
+        "en": "Oracle Helidon",
+        "zh-TW": "Oracle Helidon"
+      },
+      "score": "3.1 8.5 (Oracle)",
+      "affected": "Oracle Helidon 3.0.0–3.2.17",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71155",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71166",
+      "product": {
+        "en": "Oracle Helidon",
+        "zh-TW": "Oracle Helidon"
+      },
+      "score": "3.1 9.4 (Oracle)",
+      "affected": "Oracle Helidon 3.0.0–3.2.17",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.4,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71166",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -50694,6 +51003,56 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71062",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138223",
+      "product": {
+        "en": "Databasement",
+        "zh-TW": "Databasement"
+      },
+      "score": "4.0 10.0 (VulnDB); 3.1 10.0 (VulnDB)",
+      "affected": "David-Crty Databasement ≤ 1.7.12",
+      "fixed": "1.7.13",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulnDB"
+        }
+      ],
+      "cwe": [
+        "CWE-791",
+        "CWE-1336"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-138223",
           "license": "unknown"
         }
       ]
@@ -57195,6 +57554,92 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71064",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71131",
+      "product": {
+        "en": "Oracle VM VirtualBox",
+        "zh-TW": "Oracle VM VirtualBox"
+      },
+      "score": "3.1 8.6 (Oracle)",
+      "affected": "Oracle VM VirtualBox 7.2.14",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71131",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71470",
+      "product": {
+        "en": "Red Hat Advanced Cluster Management",
+        "zh-TW": "Red Hat Advanced Cluster Management"
+      },
+      "score": "3.1 9.1 (Red Hat)",
+      "affected": "Red Hat Advanced Cluster Management search-v2-operator",
+      "fixed": "RHSA-2026:60386",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-913"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71470",
           "license": "unknown"
         }
       ]

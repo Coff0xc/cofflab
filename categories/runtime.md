@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (141)
+# Runtime / Framework / Browser (144)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (141)
+### Runtime / Framework / Browser (144)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -147,3 +147,6 @@
 | [CVE-2026-69100](../entries/2026/060000/CVE-2026-69100) | LAMP | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LAMP ≤ 5.6.2 | commit 84b0c27 |
 | [CVE-2026-71074](../entries/2026/070000/CVE-2026-71074) | Oracle Helidon | 3.1 9.8 (Oracle) | Oracle Helidon 1.0.0–1.4.19、3.0.0–3.2.17 | unknown |
 | [CVE-2026-137907](../entries/2026/130000/CVE-2026-137907) | FFmpeg | 4.0 8.5 (AISLE); 3.1 7.8 (AISLE) | FFmpeg 3.0–< 8.1.3 | 8.1.3 |
+| [CVE-2026-71152](../entries/2026/070000/CVE-2026-71152) | Oracle Helidon | 3.1 9.8 (Oracle) | Oracle Helidon 3.0.0–3.2.17、4.0.0–4.4.1 | unknown |
+| [CVE-2026-71155](../entries/2026/070000/CVE-2026-71155) | Oracle Helidon | 3.1 8.5 (Oracle) | Oracle Helidon 3.0.0–3.2.17 | unknown |
+| [CVE-2026-71166](../entries/2026/070000/CVE-2026-71166) | Oracle Helidon | 3.1 9.4 (Oracle) | Oracle Helidon 3.0.0–3.2.17 | unknown |

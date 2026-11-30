@@ -1,8 +1,8 @@
-# OS / System / DevOps (135)
+# OS / System / DevOps (137)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (135)
+### OS / System / DevOps (137)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -141,3 +141,5 @@
 | [CVE-2026-70461](../entries/2026/070000/CVE-2026-70461) | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync 3.2.5–< 3.5.0 | 3.5.0 |
 | [CVE-2026-71063](../entries/2026/070000/CVE-2026-71063) | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
 | [CVE-2026-71064](../entries/2026/070000/CVE-2026-71064) | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
+| [CVE-2026-71131](../entries/2026/070000/CVE-2026-71131) | Oracle VM VirtualBox | 3.1 8.6 (Oracle) | Oracle VM VirtualBox 7.2.14 | unknown |
+| [CVE-2026-71470](../entries/2026/070000/CVE-2026-71470) | Red Hat Advanced Cluster Management | 3.1 9.1 (Red Hat) | Red Hat Advanced Cluster Management search-v2-operator | RHSA-2026:60386 |
