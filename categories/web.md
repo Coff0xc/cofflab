@@ -1,8 +1,8 @@
-# Web / CMS (407)
+# Web / CMS (411)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (407)
+### Web / CMS (411)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -413,3 +413,7 @@
 | [CVE-2026-78262](../entries/2026/070000/CVE-2026-78262) | WP Project Manager (WordPress plugin) | 3.1 9.8 (Patchstack) | WP Project Manager ≤ 4.0.6 | unknown |
 | [CVE-2026-79774](../entries/2026/070000/CVE-2026-79774) | Winter CMS | 4.0 9.3 (VulnCheck); 3.1 8.4 (VulnCheck) | Winter CMS 1.2.13 之前版本 | 1.2.13 |
 | [CVE-2026-81534](../entries/2026/080000/CVE-2026-81534) | Email Customizer for WooCommerce (Pro) | 3.1 8.8 (Wordfence) | Email Customizer for WooCommerce (Pro) ≤ 3.9.5 | unknown |
+| [CVE-2026-82026](../entries/2026/080000/CVE-2026-82026) | Radar | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Radar 1.12.2 之前版本 | 1.12.2 |
+| [CVE-2026-83363](../entries/2026/080000/CVE-2026-83363) | Oracle Contract Lifecycle Management for Public Sector | 3.1 8.8 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Award/PO 元件） | unknown |
+| [CVE-2026-83393](../entries/2026/080000/CVE-2026-83393) | Oracle Product Hub | 3.1 8.5 (Oracle) | Oracle Product Hub 12.2.3–12.2.15（Internal Operations 元件） | unknown |
+| [CVE-2026-83402](../entries/2026/080000/CVE-2026-83402) | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件） | unknown |
