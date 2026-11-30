@@ -16,8 +16,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 ## 分類
 
 - [Web / CMS (360)](categories/web.zh-TW.md)
-- [AI / LLM (67)](categories/ai.zh-TW.md)
-- [網路與安全 (354)](categories/net.zh-TW.md)
+- [AI / LLM (68)](categories/ai.zh-TW.md)
+- [網路與安全 (356)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (135)](categories/runtime.zh-TW.md)
 - [資料庫 (34)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (124)](categories/os.zh-TW.md)
@@ -390,7 +390,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-54384](entries/2026/050000/CVE-2026-54384) | VitaFit | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | VitaFit 雲端 API（2026-10-30 之前） | 2026-10-30 之後已修復（雲端） |
 | [CVE-2026-54856](entries/2026/050000/CVE-2026-54856) | RexCoin | 3.1 9.8 (Patchstack) | RexCoin ≤ 1.2.6 |  |
 
-### AI / LLM (67)
+### AI / LLM (68)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -461,8 +461,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-32916](entries/2026/030000/CVE-2026-32916) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw 2026.3.7 至 2026.3.11 之前 | 2026.3.11 |
 | [CVE-2026-45018](entries/2026/040000/CVE-2026-45018) | Chainlit | 3.1 9.8 (GitHub_M) | Chainlit 2.4.0rc0 至 2.12.0 之前（須啟用 MCP） | 2.12.0 |
 | [CVE-2026-54143](entries/2026/050000/CVE-2026-54143) | OpenHuman | 3.1 9.8 (GitHub_M) | OpenHuman < 0.57.13 | 0.57.13 |
+| [CVE-2026-32913](entries/2026/030000/CVE-2026-32913) | OpenClaw | 3.1 9.3 (VulnCheck); 4.0 8.8 (VulnCheck) | OpenClaw 2026.3.7 之前版本 | 2026.3.7 |
 
-### 網路與安全 (354)
+### 網路與安全 (356)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -820,6 +821,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-3823](entries/2026/000000/CVE-2026-3823) | EHG2408 / EHG2408-2SFP | 4.0 9.3 (twcert); 3.1 9.8 (twcert) | EHG2408 / EHG2408-2SFP < 3.36 | 3.36 |
 | [CVE-2026-138354](entries/2026/130000/CVE-2026-138354) | Tenda AC6 | 4.0 9.4 (VulDB); 4.0 8.6 (NVD); 3.1 9.9 (VulDB) | Tenda AC6 15.03.05.19（/bin/httpd，libCfm.so GetValue 函數，Value 參數） | unknown |
 | [CVE-2026-138355](entries/2026/130000/CVE-2026-138355) | D-Link R95 | 4.0 10.0 (VulDB); 4.0 9.3 (NVD); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP Handler /bin/ssi，SetTriggerPPPoEValidate Username 參數） | unknown |
+| [CVE-2026-138361](entries/2026/130000/CVE-2026-138361) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 1.20.B01（DHMAPI 元件，/bin/httpd 的 is_session_valid 函式） | unknown |
+| [CVE-2026-138362](entries/2026/130000/CVE-2026-138362) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（httpd 元件，GetDeviceSettings 函式） | unknown |
 
 ### 運行環境 / 框架 / 瀏覽器 (135)
 
