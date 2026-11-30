@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（219）
+# 運行環境 / 框架 / 瀏覽器（229）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (219)
+### 運行環境 / 框架 / 瀏覽器 (229)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -225,3 +225,13 @@
 | [CVE-2026-91323](../entries/2026/090000/CVE-2026-91323) | Oracle WebLogic Server | 3.1 9.8 (Oracle) | Oracle WebLogic Server 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0、15.1.1.0.0（Core 元件） | unknown |
 | [CVE-2026-91326](../entries/2026/090000/CVE-2026-91326) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.4（Installation Security 元件） | unknown |
 | [CVE-2026-91340](../entries/2026/090000/CVE-2026-91340) | Oracle Outside In Technology | 3.1 8.8 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Clean Content SDK 元件） | unknown |
+| [CVE-2026-91347](../entries/2026/090000/CVE-2026-91347) | Oracle E-Business Suite iSupport | 3.1 8.5 (Oracle) | Oracle E-Business Suite iSupport 12.2.3–12.2.15（Service Requests 元件） | unknown |
+| [CVE-2026-91354](../entries/2026/090000/CVE-2026-91354) | Oracle Outside In Technology | 3.1 9.9 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Clean Content SDK 元件） | unknown |
+| [CVE-2026-91407](../entries/2026/090000/CVE-2026-91407) | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（REST WebServices 元件） | unknown |
+| [CVE-2026-91408](../entries/2026/090000/CVE-2026-91408) | Oracle Identity Manager | 3.1 9.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（End User Self Service 元件） | unknown |
+| [CVE-2026-91437](../entries/2026/090000/CVE-2026-91437) | Oracle Siebel CRM Deployment | 3.1 8.7 (Oracle) | Oracle Siebel CRM Deployment 17.0–26.9（Server Infrastructure 元件） | unknown |
+| [CVE-2026-91442](../entries/2026/090000/CVE-2026-91442) | Oracle Siebel CRM Deployment | 3.1 8.8 (Oracle) | Oracle Siebel CRM Deployment 17.0–26.9（Server Infrastructure 元件） | unknown |
+| [CVE-2026-91478](../entries/2026/090000/CVE-2026-91478) | Oracle PeopleSoft Enterprise SCM Strategic Sourcing | 3.1 8.8 (Oracle) | Oracle PeopleSoft Enterprise SCM Strategic Sourcing 9.2（Strategic Sourcing 元件） | unknown |
+| [CVE-2026-91495](../entries/2026/090000/CVE-2026-91495) | Oracle WebCenter Content | 3.1 9.8 (Oracle) | Oracle WebCenter Content 12.2.1.4.0、14.1.2.0.0（Content Server 元件） | unknown |
+| [CVE-2026-91520](../entries/2026/090000/CVE-2026-91520) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
+| [CVE-2026-91521](../entries/2026/090000/CVE-2026-91521) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
