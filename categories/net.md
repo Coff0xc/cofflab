@@ -1,8 +1,8 @@
-# Network & Security (337)
+# Network & Security (346)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (337)
+### Network & Security (346)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -343,3 +343,12 @@
 | [CVE-2024-12987](../CVE-2024-12987) | DrayTek Vigor2960／Vigor300B | 4.0 6.9 (VulDB); 3.1 7.3 (VulDB); 3.1 9.8 (NVD) | DrayTek Vigor2960／Vigor300B 1.5.1.4 |  |
 | [CVE-2024-21887](../CVE-2024-21887) | Ivanti Connect Secure／Policy Secure | 3.0 9.1 (HackerOne); 3.1 9.1 (NVD) | Ivanti Connect Secure 9.x、22.x、Policy Secure 9.x、22.x（9.1R18、22.6R2／22.6R1） |  |
 | [CVE-2026-20045](../CVE-2026-20045) | Cisco Unified Communications Manager 等 | 3.1 8.2 (Cisco); 3.1 9.8 (NVD) | Cisco Unified CM 12.5(1)–14SU3、Unified CM SME、IM&P、Unity Connection、Webex Calling Dedicated Instance |  |
+| [CVE-2026-120189](../CVE-2026-120189) | D-Link DIR-505 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | DIR-505 1.10B02 |  |
+| [CVE-2026-120281](../CVE-2026-120281) | WAVLINK WN536AX6-A | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | WN536AX6-A V260507 |  |
+| [CVE-2026-121597](../CVE-2026-121597) | TOTOLINK A950RG | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | A950RG 4.1.2cu.5268_B20221104 |  |
+| [CVE-2026-123957](../CVE-2026-123957) | TOTOLINK CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | CA300-PoE 6.2c.884 |  |
+| [CVE-2026-123958](../CVE-2026-123958) | TOTOLINK CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | CA300-PoE 6.2c.884 |  |
+| [CVE-2026-20093](../CVE-2026-20093) | Cisco Integrated Management Controller | 3.1 9.8 (Cisco) | NFVIS 承載的 IMC 及 UCS C／E 系列 IMC | NFVIS 4.15.5／4.18.3；IMC 4.3(2.260007)（M5）、4.3(6.260017)（M6）、6.0(1.250174)；E 系列 3.2.17／4.15.3 |
+| [CVE-2026-20160](../CVE-2026-20160) | Cisco Smart Software Manager On-Prem | 3.1 9.8 (Cisco) | SSM On-Prem 9-202502、9-202504、9-202507、9-202510 | 9-202601 |
+| [CVE-2026-20272](../CVE-2026-20272) | Cisco IOS XE Software | 3.1 9.8 (Cisco) | Cisco IOS XE 多訓練版（16.6.x、16.12.x、17.2.x、17.3.x 等） | 依訓練的安全加固版（無單一版號） |
+| [CVE-2026-20303](../CVE-2026-20303) | Cisco Catalyst SD-WAN | 3.1 9.9 (Cisco) | Catalyst SD-WAN Controller／Manager 多分支（20.3–20.9、17.2–17.6、20.12–20.13） | 依分支首個修復版（20.9→20.9.10、20.10／20.11→20.12.8.1） |
