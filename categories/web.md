@@ -1,8 +1,8 @@
-# Web / CMS (401)
+# Web / CMS (403)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (401)
+### Web / CMS (403)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -407,3 +407,5 @@
 | [CVE-2026-73533](../entries/2026/070000/CVE-2026-73533) | Ninja Tables Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ninja Tables Pro 5.2.11（受篡改構建） | 5.2.13+ |
 | [CVE-2026-73680](../entries/2026/070000/CVE-2026-73680) | Cockpit CMS | 3.1 8.8 (NVD) | Cockpit CMS ≤ 2.14.0 |  |
 | [CVE-2026-76010](../entries/2026/070000/CVE-2026-76010) | NextGEN Gallery | 3.1 8.8 (Wordfence) | NextGEN Gallery ≤ 4.4.1 | 4.5.0 |
+| [CVE-2026-76913](../entries/2026/070000/CVE-2026-76913) | NotrinosERP | 3.1 8.8 (GitHub_M) | NotrinosERP 1.0.0 至 1.1.0 之前版本 | 1.1.0 |
+| [CVE-2026-76981](../entries/2026/070000/CVE-2026-76981) | ManageEngine ADAudit Plus | 3.1 8.8 (Zohocorp) | ADAudit Plus 8711 之前版本 | 8711 |

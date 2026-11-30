@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (401)](categories/web.zh-TW.md)
+- [Web / CMS (403)](categories/web.zh-TW.md)
 - [AI / LLM (80)](categories/ai.zh-TW.md)
-- [網路與安全 (389)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (160)](categories/runtime.zh-TW.md)
+- [網路與安全 (395)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (163)](categories/runtime.zh-TW.md)
 - [資料庫 (40)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (139)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (140)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (401)
+### Web / CMS (403)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -430,6 +430,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-73533](entries/2026/070000/CVE-2026-73533) | Ninja Tables Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ninja Tables Pro 5.2.11（受篡改構建） | 5.2.13+ |
 | [CVE-2026-73680](entries/2026/070000/CVE-2026-73680) | Cockpit CMS | 3.1 8.8 (NVD) | Cockpit CMS ≤ 2.14.0 |  |
 | [CVE-2026-76010](entries/2026/070000/CVE-2026-76010) | NextGEN Gallery | 3.1 8.8 (Wordfence) | NextGEN Gallery ≤ 4.4.1 | 4.5.0 |
+| [CVE-2026-76913](entries/2026/070000/CVE-2026-76913) | NotrinosERP | 3.1 8.8 (GitHub_M) | NotrinosERP 1.0.0 至 1.1.0 之前版本 | 1.1.0 |
+| [CVE-2026-76981](entries/2026/070000/CVE-2026-76981) | ManageEngine ADAudit Plus | 3.1 8.8 (Zohocorp) | ADAudit Plus 8711 之前版本 | 8711 |
 
 ### AI / LLM (80)
 
@@ -516,7 +518,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-72776](entries/2026/070000/CVE-2026-72776) | AgenticSeek | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | AgenticSeek commit fc242c7 及之前 | commit f1eb2cfc（PR #534） |
 | [CVE-2026-75149](entries/2026/070000/CVE-2026-75149) | marimo | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | marimo < 0.23.15 | 0.23.15 |
 
-### 網路與安全 (389)
+### 網路與安全 (395)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -909,8 +911,14 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-76484](entries/2026/070000/CVE-2026-76484) | Cisco License On-Prem | 3.1 8.8 (Cisco) | Cisco License On-Prem（前 SSM On-Prem） | 10-202609（10-202608 及更早；9-202601 及更早須遷移） |
 | [CVE-2026-76500](entries/2026/070000/CVE-2026-76500) | Cisco Application Policy Infrastructure Controller | 3.1 9.8 (Cisco) | Cisco APIC | 6.0(9h) / 6.1(6g) / 6.2(3g)（5.3 及更早須遷移） |
 | [CVE-2026-76501](entries/2026/070000/CVE-2026-76501) | Cisco NX-OS Software | 3.1 9.8 (Cisco) | Cisco NX-OS Nexus 3000/9000 standalone（NGOAM + SRv6 已啟用） | 10.3(10) / 10.4(8) / 10.5(6) / 10.6(4)（依 2026 年 10 月 NX-OS hardening 通告） |
+| [CVE-2026-76743](entries/2026/070000/CVE-2026-76743) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76744](entries/2026/070000/CVE-2026-76744) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76748](entries/2026/070000/CVE-2026-76748) | HPE Networking AOS-Switch (AOS-S) | 3.1 8.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76955](entries/2026/070000/CVE-2026-76955) | Zyxel NWA110AX | 3.1 8.8 (Zyxel) | NWA110AX 7.12(ABTG.0)C0 及之前版本（同批另有多款 AP／FWA7／安全路由器） | 7.12(ABTG.1)C0（NWA110AX） |
+| [CVE-2026-77638](entries/2026/070000/CVE-2026-77638) | Tor | 3.1 8.9 (MITRE); 3.1 9.0 (NVD) | Tor 0.4.9.11 之前版本 | 0.4.9.11 |
+| [CVE-2026-138424](entries/2026/130000/CVE-2026-138424) | TOTOLINK N350RT | 3.1 10.0 (VulnDB); 4.0 10.0 (VulnDB) | N350RT 9.3.5u.6466 / 9.3.5u.6468 | unknown |
 
-### 運行環境 / 框架 / 瀏覽器 (160)
+### 運行環境 / 框架 / 瀏覽器 (163)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1074,6 +1082,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-73924](entries/2026/070000/CVE-2026-73924) | Helidon | 3.1 9.1 (NVD) | Helidon 1.0.0–1.4.18 |  |
 | [CVE-2026-73930](entries/2026/070000/CVE-2026-73930) | Helidon | 3.1 9.9 (NVD) | Helidon 3.0.0–3.2.19；4.0.0–4.5.2 |  |
 | [CVE-2026-73939](entries/2026/070000/CVE-2026-73939) | Helidon | 3.1 8.6 (Oracle) | Helidon 3.0.0–3.2.19 |  |
+| [CVE-2026-77087](entries/2026/070000/CVE-2026-77087) | paperclip | 4.0 9.4 (VulnCheck); 3.1 9.6 (VulnCheck) | paperclip 0.3.1 之前版本（default local_trusted 模式） | 0.3.1 |
+| [CVE-2026-77230](entries/2026/070000/CVE-2026-77230) | Camunda 8 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Camunda 8.8.0–8.8.47 之前、8.9.0–8.9.29 之前、8.10.0–8.10.10 之前、8.11.0-alpha1 | 8.8.47 / 8.9.29 / 8.10.10 |
+| [CVE-2026-77649](entries/2026/070000/CVE-2026-77649) | internment | 3.1 9.8 (MITRE) | internment 0.8.7 | unknown |
 
 ### 資料庫 (40)
 
@@ -1120,7 +1131,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-138223](entries/2026/130000/CVE-2026-138223) | Databasement | 4.0 10.0 (VulnDB); 3.1 10.0 (VulnDB) | David-Crty Databasement ≤ 1.7.12 | 1.7.13 |
 | [CVE-2026-72642](entries/2026/070000/CVE-2026-72642) | Elasticsearch | 3.1 8.8 (Elastic) | Elasticsearch 8.x < 8.19.20、9.x < 9.4.5 | 8.19.20 / 9.4.5 / 9.5.1 |
 
-### 作業系統 / 系統 / DevOps (139)
+### 作業系統 / 系統 / DevOps (140)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1263,6 +1274,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-71470](entries/2026/070000/CVE-2026-71470) | Red Hat Advanced Cluster Management | 3.1 9.1 (Red Hat) | Red Hat Advanced Cluster Management search-v2-operator | RHSA-2026:60386 |
 | [CVE-2026-73040](entries/2026/070000/CVE-2026-73040) | Dockge | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Dockge ≤ 1.5.0 | unknown |
 | [CVE-2026-73519](entries/2026/070000/CVE-2026-73519) | WolfStack | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | WolfStack < 25.9.2 | 25.9.2 |
+| [CVE-2026-77234](entries/2026/070000/CVE-2026-77234) | FreeRTOS-Kernel | 4.0 9.3 (Amazon); 3.1 8.8 (Amazon) | FreeRTOS-Kernel ≥7.0.0 且 ≤11.3.0（MPU 啟用埠） | 11.3.1 |
 
 
 點進 CVE 目錄查看詳細內容與引用。
