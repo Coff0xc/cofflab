@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-5x85-g4vc-gq53
+commit: n/a
+content_sha256: "f68df82d8766582409443a6b709e12189d234778d84557a99826af86f823411a"
+collected: 2026-11-30
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 通告快照（JSON，Cacti 倉庫 Advisory API 匯出；全域 advisories 端點查此 GHSA 報 404，疑似尚未同步進全域庫），含漏洞描述、CVSS 3.1 8.8 與向量、CWE-20／CWE-89、影響 ≤1.2.31、修復版 1.2.32（未發佈）；本身無可執行代碼，無 PoC 代碼。研究員 ek0ms savi0r 2026-11-26 公開的 4HTTP2SHELL PoC 代碼未收（Yxuan18/cacti-cve-4http2root 克隆被執行風險檢查標記，依自動換源改走通告源）。deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'global-advisory-404: gh api advisories/GHSA-5x85-g4vc-gq53 returns 404; snapshot taken from repos/Cacti/cacti/security-advisories endpoint instead'
+dropped: []
+maturity: rce-local
