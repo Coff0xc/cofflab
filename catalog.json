@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T02:20:36Z",
+  "generated": "2026-11-30T02:47:44Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 1070,
+  "entries": 1074,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -45415,6 +45415,181 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-62fg-53h6-6f68",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-63344",
+      "product": {
+        "en": "Refitter",
+        "zh-TW": "Refitter"
+      },
+      "score": "4.0 8.6 (GitHub_M)",
+      "affected": "Refitter 2.1.2 之前",
+      "fixed": "2.1.2",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GitHub_M"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-p32v-8v8j-j534",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-63345",
+      "product": {
+        "en": "Refitter",
+        "zh-TW": "Refitter"
+      },
+      "score": "4.0 8.6 (GitHub_M)",
+      "affected": "Refitter 2.1.2 之前",
+      "fixed": "2.1.2",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GitHub_M"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-3fhm-p725-h3g3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-63346",
+      "product": {
+        "en": "Refitter",
+        "zh-TW": "Refitter"
+      },
+      "score": "4.0 8.6 (GitHub_M)",
+      "affected": "Refitter 2.1.2 之前",
+      "fixed": "2.1.2",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GitHub_M"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-58x9-vjvp-6mx8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-105802",
+      "product": {
+        "en": "Git LFS",
+        "zh-TW": "Git LFS"
+      },
+      "score": "4.0 8.6 (GitHub_M)",
+      "affected": "Git LFS 0.6.0–3.8.0",
+      "fixed": "3.8.1",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "GitHub_M"
+        }
+      ],
+      "cwe": [
+        "CWE-144"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-xrgv-7vx6-5vx6",
           "license": "unknown"
         }
       ]
