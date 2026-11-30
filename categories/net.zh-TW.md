@@ -1,8 +1,8 @@
-# 網路與安全（361）
+# 網路與安全（366）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (361)
+### 網路與安全 (366)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -367,3 +367,8 @@
 | [CVE-2026-138358](../entries/2026/130000/CVE-2026-138358) | D-Link DMS-3130 / DXS-3130 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DMS-3130 and DXS-3130 1.20.P006（464_Nuclias_Manager_Settings.lua，Nuclias Manager 設定檔匯入，http_import_nuclias_manager_profile 函式，nuclias_manager_profile_src_file_name 參數） | unknown |
 | [CVE-2026-138365](../entries/2026/130000/CVE-2026-138365) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，is_session_valid 函式） | unknown |
 | [CVE-2026-138366](../entries/2026/130000/CVE-2026-138366) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，GetDeviceSettings_put 函式，Target 參數） | unknown |
+| [CVE-2026-15176](../entries/2026/010000/CVE-2026-15176) | NGINX | 3.1 8.1 (F5); 4.0 9.2 (F5) | NGINX Plus and NGINX Open Source（location 同時用 alias＋rewrite，參照 $request_filename） | unknown |
+| [CVE-2026-124001](../entries/2026/120000/CVE-2026-124001) | ION-DTN | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | ION-DTN 2.2.1b through 4.2.0（Datagram Retransmission convergence layer） | unknown |
+| [CVE-2026-124007](../entries/2026/120000/CVE-2026-124007) | XWEB EVO | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | XWEB EVO before 5.6.2 | 5.6.2 |
+| [CVE-2026-124012](../entries/2026/120000/CVE-2026-124012) | XWEB EVO | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | XWEB EVO 5.6.2 through 5.8.8 | unknown |
+| [CVE-2026-126251](../entries/2026/120000/CVE-2026-126251) | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0 through 8.0.3, 6.6.0 through 6.6.10 | unknown |
