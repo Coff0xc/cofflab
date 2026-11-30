@@ -1,8 +1,8 @@
-# 網路與安全（367）
+# 網路與安全（369）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (367)
+### 網路與安全 (369)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -373,3 +373,5 @@
 | [CVE-2026-124012](../entries/2026/120000/CVE-2026-124012) | XWEB EVO | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | XWEB EVO 5.6.2 through 5.8.8 | unknown |
 | [CVE-2026-126251](../entries/2026/120000/CVE-2026-126251) | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0 through 8.0.3, 6.6.0 through 6.6.10 | unknown |
 | [CVE-2023-4617](../entries/2023/000000/CVE-2023-4617) | Govee Home | 3.1 10.0 (CERT.PL) | Govee Home Android／iOS 5.9 之前 | 5.9 |
+| [CVE-2025-61937](../entries/2025/060000/CVE-2025-61937) | Process Optimization | 4.0 10.0 (ICS-CERT); 3.1 10.0 (ICS-CERT) | AVEVA Process Optimization ≤ 2024.1 | 2025 |
+| [CVE-2026-138391](../entries/2026/130000/CVE-2026-138391) | DI-8100 | 4.0 9.3 (cna@vuldb.com); 3.1 10.0 (cna@vuldb.com) | D-Link DI-8100 16.07.26A1 | unknown |
