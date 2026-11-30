@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (415)](categories/web.md)
+- [Web / CMS (417)](categories/web.md)
 - [AI / LLM (83)](categories/ai.md)
 - [Network & Security (405)](categories/net.md)
-- [Runtime / Framework / Browser (172)](categories/runtime.md)
+- [Runtime / Framework / Browser (178)](categories/runtime.md)
 - [Database (42)](categories/db.md)
-- [OS / System / DevOps (145)](categories/os.md)
+- [OS / System / DevOps (146)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (415)
+### Web / CMS (417)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -444,6 +444,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-85632](entries/2026/080000/CVE-2026-85632) | WooCommerce Virtual POS Module | 3.1 9.1 (USOM) | Sipay WooCommerce Virtual POS Module 26.8.3 至 26.9.1 之前版本 | 26.9.1 |
 | [CVE-2026-85659](entries/2026/080000/CVE-2026-85659) | PilotPress (WordPress plugin) | 3.1 8.8 (Wordfence) | PilotPress WordPress 外掛 2.0.43 及之前版本 | unknown |
 | [CVE-2026-85714](entries/2026/080000/CVE-2026-85714) | Stirling-PDF | 3.1 9.1 (GitHub) | Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式） | 2.13.2 |
+| [CVE-2026-87251](entries/2026/080000/CVE-2026-87251) | Oracle Access Manager | 3.1 9.8 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine） | unknown |
+| [CVE-2026-87263](entries/2026/080000/CVE-2026-87263) | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、26.01.0.0.0（Analytics Server） | unknown |
 
 ### AI / LLM (83)
 
@@ -943,7 +945,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-85101](entries/2026/080000/CVE-2026-85101) | DiskStation Manager (DSM) | 3.1 8.6 (Synology) | DSM 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 之前版本 | 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 |
 | [CVE-2026-138436](entries/2026/130000/CVE-2026-138436) | TRENDnet TEW-824DRU | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | TRENDnet TEW-824DRU 1.00b18 | unknown |
 
-### Runtime / Framework / Browser (172)
+### Runtime / Framework / Browser (178)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1119,6 +1121,12 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-83831](entries/2026/080000/CVE-2026-83831) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心，受影響版本見 MSRC） | unknown |
 | [CVE-2026-85890](entries/2026/080000/CVE-2026-85890) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本 | 154.0.4258.37 |
 | [CVE-2026-85897](entries/2026/080000/CVE-2026-85897) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本 | 154.0.4258.37 |
+| [CVE-2026-86567](entries/2026/080000/CVE-2026-86567) | DPDK lib/vhost | 3.1 8.8 (Red Hat) | DPDK lib/vhost（VDUSE 處理器，IOTLB 失效時未使 vring 指標失效） | unknown |
+| [CVE-2026-86848](entries/2026/080000/CVE-2026-86848) | DPDK lib/vhost | 3.1 8.8 (Red Hat) | DPDK lib/vhost vhost-crypto（間接描述符快照重複讀取客端描述符下一個索引） | unknown |
+| [CVE-2026-87300](entries/2026/080000/CVE-2026-87300) | Oracle WebLogic Server Proxy Plug-in | 3.1 8.7 (Oracle) | Oracle WebLogic Server Proxy Plug-in 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0（WebLogic Server Proxy Plug-In for Third-Party Web Servers） | unknown |
+| [CVE-2026-87304](entries/2026/080000/CVE-2026-87304) | Oracle Outside In Technology | 3.1 8.6 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Core） | unknown |
+| [CVE-2026-87310](entries/2026/080000/CVE-2026-87310) | Oracle JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | Oracle JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Database and Comm SEC） | unknown |
+| [CVE-2026-87313](entries/2026/080000/CVE-2026-87313) | Oracle JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | Oracle JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Interoperability SEC） | unknown |
 
 ### Database (42)
 
@@ -1167,7 +1175,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-83397](entries/2026/080000/CVE-2026-83397) | Oracle Data Integrator | 3.1 9.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Console / Repository Explorer 元件） | unknown |
 | [CVE-2026-85886](entries/2026/080000/CVE-2026-85886) | Microsoft SQL Server | 3.1 8.5 (Microsoft) | SQL Server 2017、2019、2022（受影響組建見 CPE 範圍） | 14.0.2140.2、14.0.3560.2、15.0.2200.2、15.0.4500.2、16.0.1210.3、16.0.4305.5（依版本分支） |
 
-### OS / System / DevOps (145)
+### OS / System / DevOps (146)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1316,6 +1324,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-86322](entries/2026/080000/CVE-2026-86322) | Foreman | 3.1 8.8 (Red Hat) | Foreman（Api::V2::PersonalAccessTokensController，受影響版本見 Red Hat 通告） | unknown |
 | [CVE-2026-86356](entries/2026/080000/CVE-2026-86356) | Dell PowerStore | 3.1 8.8 (Dell) | Dell PowerStore（受影響版本見 DSA-2026-479） | unknown |
 | [CVE-2026-86378](entries/2026/080000/CVE-2026-86378) | Dell PowerProtect Data Domain | 3.1 8.8 (Dell) | PowerProtect Data Domain：Feature Release 7.7.1.0–8.8；LTS2024 7.13.1.0–7.13.1.80；LTS2025 8.3.1.0–8.3.1.40；LTS2026 8.6.1.0–8.6.1.20 | 7.13.1.90、8.3.1.50、8.6.1.30（LTS 分支；Feature Release 修復版未確認） |
+| [CVE-2026-86400](entries/2026/080000/CVE-2026-86400) | Dell PowerProtect Data Domain | 3.1 9.8 (Dell) | Dell PowerProtect Data Domain：Feature Release 7.7.1.0–8.8、LTS2024 7.13.1.0–7.13.1.80、LTS2025 8.3.1.0–8.3.1.40、LTS2026 8.6.1.0–8.6.1.20 | unknown |
 
 
 See each CVE directory for details and references.
