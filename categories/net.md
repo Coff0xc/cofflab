@@ -1,8 +1,8 @@
-# Network & Security (377)
+# Network & Security (389)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (377)
+### Network & Security (389)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -383,3 +383,15 @@
 | [CVE-2026-73702](../entries/2026/070000/CVE-2026-73702) | Fabric Composer | 3.1 8.8 (NVD) | Fabric Composer 7.0.0–7.3.3 |  |
 | [CVE-2026-138416](../entries/2026/130000/CVE-2026-138416) | D-Link R15 | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB); 4.0 8.6 (NVD) | R15 韌體 1.22.01 |  |
 | [CVE-2026-138417](../entries/2026/130000/CVE-2026-138417) | Tenda AX9 | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB); 4.0 9.3 (NVD) | AX9 V1.0 / AX12 V1.0，韌體 V22.03.01.46 |  |
+| [CVE-2026-75491](../entries/2026/070000/CVE-2026-75491) | Cudy TR3000 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Cudy TR3000 < 2.5.42 | 2.5.42 |
+| [CVE-2026-75976](../entries/2026/070000/CVE-2026-75976) | TRENDnet TEW-823DRU | 4.0 8.6 (VulnDB); 3.1 9.9 (VulnDB) | TRENDnet TEW-823DRU 1.1.02b01 | unknown |
+| [CVE-2026-76003](../entries/2026/070000/CVE-2026-76003) | UTT HiPER 1200GW | 4.0 8.6 (VulnDB); 3.1 9.9 (VulnDB) | UTT HiPER 1200GW ≤ 2.5.3-170306 | unknown |
+| [CVE-2026-76070](../entries/2026/070000/CVE-2026-76070) | Netis NC63 | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Netis NC63 firmware ≤ V3.0.0.3327 | unknown |
+| [CVE-2026-76316](../entries/2026/070000/CVE-2026-76316) | Splunk Enterprise | 3.1 8.8 (Cisco) | Splunk Enterprise < 10.4.1 / < 10.2.5 / < 10.0.9 / < 9.4.14 | 10.4.1 / 10.2.5 / 10.0.9 / 9.4.14 |
+| [CVE-2026-76350](../entries/2026/070000/CVE-2026-76350) | Splunk Enterprise | 3.1 8.8 (Cisco) | Splunk Enterprise < 10.4.2 / < 10.2.6 / < 10.0.9 / < 9.4.14 | 10.4.2 / 10.2.6 / 10.0.9 / 9.4.14 |
+| [CVE-2026-76459](../entries/2026/070000/CVE-2026-76459) | Cisco NX-OS Software | 3.1 9.8 (Cisco) | Cisco NX-OS（Nexus 3000/9000 standalone、MDS 9000、Nexus 7000、ACI、UCS FI） | 10.3(10) / 10.4(8) / 10.5(6) / 10.6(4)（Nexus 3000/9000 standalone）；MDS 9.4(5a)；Nexus 7000 8.4(14)；ACI 16.0(9h) / 16.1(6g) / 16.2(3g) |
+| [CVE-2026-76464](../entries/2026/070000/CVE-2026-76464) | Cisco Campus Gateway | 3.1 9.6 (Cisco) | Cisco Campus Gateway CG 33.1.3 及更早；Meraki MR 30.6 / 32.1.7 / 32.2.3 / 32.2.4 / 33.1.1 / 33.1.2；Meraki MV 4.20 / 5.0 / 5.1 / 5.2 | CG 32.2.5 / 33.1.4（11 月中旬）；MR 30.7.3 / 31.1.8.1 / 32.2.5 / 33.1.3；MV 8.0 |
+| [CVE-2026-76465](../entries/2026/070000/CVE-2026-76465) | Cisco NX-OS Software | 3.1 9.8 (Cisco) | Cisco NX-OS Nexus 3000/9000 standalone（MPLS OAM 已啟用） | 10.3(10) / 10.4(8) / 10.5(6) / 10.6(4)（依 2026 年 10 月 NX-OS hardening 通告） |
+| [CVE-2026-76484](../entries/2026/070000/CVE-2026-76484) | Cisco License On-Prem | 3.1 8.8 (Cisco) | Cisco License On-Prem（前 SSM On-Prem） | 10-202609（10-202608 及更早；9-202601 及更早須遷移） |
+| [CVE-2026-76500](../entries/2026/070000/CVE-2026-76500) | Cisco Application Policy Infrastructure Controller | 3.1 9.8 (Cisco) | Cisco APIC | 6.0(9h) / 6.1(6g) / 6.2(3g)（5.3 及更早須遷移） |
+| [CVE-2026-76501](../entries/2026/070000/CVE-2026-76501) | Cisco NX-OS Software | 3.1 9.8 (Cisco) | Cisco NX-OS Nexus 3000/9000 standalone（NGOAM + SRv6 已啟用） | 10.3(10) / 10.4(8) / 10.5(6) / 10.6(4)（依 2026 年 10 月 NX-OS hardening 通告） |
