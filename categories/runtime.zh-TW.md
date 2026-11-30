@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（172）
+# 運行環境 / 框架 / 瀏覽器（178）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (172)
+### 運行環境 / 框架 / 瀏覽器 (178)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -178,3 +178,9 @@
 | [CVE-2026-83831](../entries/2026/080000/CVE-2026-83831) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心，受影響版本見 MSRC） | unknown |
 | [CVE-2026-85890](../entries/2026/080000/CVE-2026-85890) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本 | 154.0.4258.37 |
 | [CVE-2026-85897](../entries/2026/080000/CVE-2026-85897) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本 | 154.0.4258.37 |
+| [CVE-2026-86567](../entries/2026/080000/CVE-2026-86567) | DPDK lib/vhost | 3.1 8.8 (Red Hat) | DPDK lib/vhost（VDUSE 處理器，IOTLB 失效時未使 vring 指標失效） | unknown |
+| [CVE-2026-86848](../entries/2026/080000/CVE-2026-86848) | DPDK lib/vhost | 3.1 8.8 (Red Hat) | DPDK lib/vhost vhost-crypto（間接描述符快照重複讀取客端描述符下一個索引） | unknown |
+| [CVE-2026-87300](../entries/2026/080000/CVE-2026-87300) | Oracle WebLogic Server Proxy Plug-in | 3.1 8.7 (Oracle) | Oracle WebLogic Server Proxy Plug-in 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0（WebLogic Server Proxy Plug-In for Third-Party Web Servers） | unknown |
+| [CVE-2026-87304](../entries/2026/080000/CVE-2026-87304) | Oracle Outside In Technology | 3.1 8.6 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Core） | unknown |
+| [CVE-2026-87310](../entries/2026/080000/CVE-2026-87310) | Oracle JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | Oracle JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Database and Comm SEC） | unknown |
+| [CVE-2026-87313](../entries/2026/080000/CVE-2026-87313) | Oracle JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | Oracle JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Interoperability SEC） | unknown |
