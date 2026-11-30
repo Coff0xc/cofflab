@@ -1,8 +1,8 @@
-# Web / CMS (417)
+# Web / CMS (423)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (417)
+### Web / CMS (423)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -423,3 +423,9 @@
 | [CVE-2026-85714](../entries/2026/080000/CVE-2026-85714) | Stirling-PDF | 3.1 9.1 (GitHub) | Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式） | 2.13.2 |
 | [CVE-2026-87251](../entries/2026/080000/CVE-2026-87251) | Oracle Access Manager | 3.1 9.8 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine） | unknown |
 | [CVE-2026-87263](../entries/2026/080000/CVE-2026-87263) | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、26.01.0.0.0（Analytics Server） | unknown |
+| [CVE-2023-54424](../entries/2023/050000/CVE-2023-54424) | JIESHUN JieLink+ Intelligent Terminal Operation Platform | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | JieLink+ Intelligent Terminal Operation Platform（影響版本未注明） | unknown |
+| [CVE-2023-54425](../entries/2023/050000/CVE-2023-54425) | Kedacom Phoenix Surveillance Platform | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L | unknown |
+| [CVE-2026-69178](../entries/2026/060000/CVE-2026-69178) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
+| [CVE-2026-69179](../entries/2026/060000/CVE-2026-69179) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
+| [CVE-2026-91241](../entries/2026/090000/CVE-2026-91241) | Oracle Business Intelligence Enterprise Edition | 3.1 9.1 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web Administration） | unknown |
+| [CVE-2026-139990](../entries/2026/130000/CVE-2026-139990) | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |

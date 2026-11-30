@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (417)](categories/web.md)
-- [AI / LLM (83)](categories/ai.md)
+- [Web / CMS (423)](categories/web.md)
+- [AI / LLM (84)](categories/ai.md)
 - [Network & Security (405)](categories/net.md)
-- [Runtime / Framework / Browser (178)](categories/runtime.md)
+- [Runtime / Framework / Browser (198)](categories/runtime.md)
 - [Database (42)](categories/db.md)
 - [OS / System / DevOps (146)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (417)
+### Web / CMS (423)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -446,8 +446,14 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-85714](entries/2026/080000/CVE-2026-85714) | Stirling-PDF | 3.1 9.1 (GitHub) | Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式） | 2.13.2 |
 | [CVE-2026-87251](entries/2026/080000/CVE-2026-87251) | Oracle Access Manager | 3.1 9.8 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine） | unknown |
 | [CVE-2026-87263](entries/2026/080000/CVE-2026-87263) | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、26.01.0.0.0（Analytics Server） | unknown |
+| [CVE-2023-54424](entries/2023/050000/CVE-2023-54424) | JIESHUN JieLink+ Intelligent Terminal Operation Platform | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | JieLink+ Intelligent Terminal Operation Platform（影響版本未注明） | unknown |
+| [CVE-2023-54425](entries/2023/050000/CVE-2023-54425) | Kedacom Phoenix Surveillance Platform | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L | unknown |
+| [CVE-2026-69178](entries/2026/060000/CVE-2026-69178) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
+| [CVE-2026-69179](entries/2026/060000/CVE-2026-69179) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
+| [CVE-2026-91241](entries/2026/090000/CVE-2026-91241) | Oracle Business Intelligence Enterprise Edition | 3.1 9.1 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web Administration） | unknown |
+| [CVE-2026-139990](entries/2026/130000/CVE-2026-139990) | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |
 
-### AI / LLM (83)
+### AI / LLM (84)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -534,6 +540,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-8182](entries/2026/000000/CVE-2026-8182) | Langflow OSS | 3.1 8.8 (IBM) | Langflow OSS 1.0.0 至 1.10.3 | 1.11.0 |
 | [CVE-2026-82033](entries/2026/080000/CVE-2026-82033) | DeepSeek Harness | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck) | DeepSeek Harness 0.1.2-alpha.2 之前版本（commit 3e24087） | 0.1.2-alpha.2 |
 | [CVE-2026-82418](entries/2026/080000/CVE-2026-82418) | IBM Watson Speech Services Cartridge | 3.1 9.8 (IBM) | IBM Watson Speech Services Cartridge 4.0.0 至 5.4.0 | unknown |
+| [CVE-2026-139989](entries/2026/130000/CVE-2026-139989) | languagemodels | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | languagemodels <= 1.0.0 | 1.0.1 |
 
 ### Network & Security (405)
 
@@ -945,7 +952,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-85101](entries/2026/080000/CVE-2026-85101) | DiskStation Manager (DSM) | 3.1 8.6 (Synology) | DSM 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 之前版本 | 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 |
 | [CVE-2026-138436](entries/2026/130000/CVE-2026-138436) | TRENDnet TEW-824DRU | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | TRENDnet TEW-824DRU 1.00b18 | unknown |
 
-### Runtime / Framework / Browser (178)
+### Runtime / Framework / Browser (198)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1127,6 +1134,26 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-87304](entries/2026/080000/CVE-2026-87304) | Oracle Outside In Technology | 3.1 8.6 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Core） | unknown |
 | [CVE-2026-87310](entries/2026/080000/CVE-2026-87310) | Oracle JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | Oracle JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Database and Comm SEC） | unknown |
 | [CVE-2026-87313](entries/2026/080000/CVE-2026-87313) | Oracle JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | Oracle JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Interoperability SEC） | unknown |
+| [CVE-2026-91213](entries/2026/090000/CVE-2026-91213) | Oracle Business Process Management Suite | 3.1 8.8 (Oracle) | Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（BPM Composer） | unknown |
+| [CVE-2026-91214](entries/2026/090000/CVE-2026-91214) | Oracle SOA Suite | 3.1 9.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91215](entries/2026/090000/CVE-2026-91215) | Oracle SOA Suite | 3.1 8.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91216](entries/2026/090000/CVE-2026-91216) | Oracle SOA Suite | 3.1 10.0 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91218](entries/2026/090000/CVE-2026-91218) | Oracle SOA Suite | 3.1 9.6 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91220](entries/2026/090000/CVE-2026-91220) | Oracle Business Process Management Suite | 3.1 9.8 (Oracle) | Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Human Workflow） | unknown |
+| [CVE-2026-91221](entries/2026/090000/CVE-2026-91221) | Oracle SOA Suite | 3.1 10.0 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91222](entries/2026/090000/CVE-2026-91222) | Oracle Business Process Management Suite | 3.1 9.9 (Oracle) | Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Human Workflow (11g+)） | unknown |
+| [CVE-2026-91223](entries/2026/090000/CVE-2026-91223) | Oracle SOA Suite | 3.1 8.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91224](entries/2026/090000/CVE-2026-91224) | Oracle SOA Suite | 3.1 9.9 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91225](entries/2026/090000/CVE-2026-91225) | Oracle SOA Suite | 3.1 9.1 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters） | unknown |
+| [CVE-2026-91231](entries/2026/090000/CVE-2026-91231) | Oracle SOA Suite | 3.1 10.0 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters） | unknown |
+| [CVE-2026-91232](entries/2026/090000/CVE-2026-91232) | Oracle SOA Suite | 3.1 9.9 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91233](entries/2026/090000/CVE-2026-91233) | Oracle SOA Suite | 3.1 9.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Enterprise Scheduling System） | unknown |
+| [CVE-2026-91234](entries/2026/090000/CVE-2026-91234) | Oracle SOA Suite | 3.1 9.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91235](entries/2026/090000/CVE-2026-91235) | Oracle SOA Suite | 3.1 9.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91236](entries/2026/090000/CVE-2026-91236) | Oracle SOA Suite | 3.1 9.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91239](entries/2026/090000/CVE-2026-91239) | Oracle SOA Suite | 3.1 8.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91243](entries/2026/090000/CVE-2026-91243) | Oracle Business Process Management Suite | 3.1 9.6 (Oracle) | Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91250](entries/2026/090000/CVE-2026-91250) | Oracle SOA Suite | 3.1 9.9 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters） | unknown |
 
 ### Database (42)
 

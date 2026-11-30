@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（178）
+# 運行環境 / 框架 / 瀏覽器（198）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (178)
+### 運行環境 / 框架 / 瀏覽器 (198)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -184,3 +184,23 @@
 | [CVE-2026-87304](../entries/2026/080000/CVE-2026-87304) | Oracle Outside In Technology | 3.1 8.6 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Core） | unknown |
 | [CVE-2026-87310](../entries/2026/080000/CVE-2026-87310) | Oracle JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | Oracle JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Database and Comm SEC） | unknown |
 | [CVE-2026-87313](../entries/2026/080000/CVE-2026-87313) | Oracle JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | Oracle JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Interoperability SEC） | unknown |
+| [CVE-2026-91213](../entries/2026/090000/CVE-2026-91213) | Oracle Business Process Management Suite | 3.1 8.8 (Oracle) | Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（BPM Composer） | unknown |
+| [CVE-2026-91214](../entries/2026/090000/CVE-2026-91214) | Oracle SOA Suite | 3.1 9.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91215](../entries/2026/090000/CVE-2026-91215) | Oracle SOA Suite | 3.1 8.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91216](../entries/2026/090000/CVE-2026-91216) | Oracle SOA Suite | 3.1 10.0 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91218](../entries/2026/090000/CVE-2026-91218) | Oracle SOA Suite | 3.1 9.6 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91220](../entries/2026/090000/CVE-2026-91220) | Oracle Business Process Management Suite | 3.1 9.8 (Oracle) | Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Human Workflow） | unknown |
+| [CVE-2026-91221](../entries/2026/090000/CVE-2026-91221) | Oracle SOA Suite | 3.1 10.0 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91222](../entries/2026/090000/CVE-2026-91222) | Oracle Business Process Management Suite | 3.1 9.9 (Oracle) | Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Human Workflow (11g+)） | unknown |
+| [CVE-2026-91223](../entries/2026/090000/CVE-2026-91223) | Oracle SOA Suite | 3.1 8.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91224](../entries/2026/090000/CVE-2026-91224) | Oracle SOA Suite | 3.1 9.9 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91225](../entries/2026/090000/CVE-2026-91225) | Oracle SOA Suite | 3.1 9.1 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters） | unknown |
+| [CVE-2026-91231](../entries/2026/090000/CVE-2026-91231) | Oracle SOA Suite | 3.1 10.0 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters） | unknown |
+| [CVE-2026-91232](../entries/2026/090000/CVE-2026-91232) | Oracle SOA Suite | 3.1 9.9 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91233](../entries/2026/090000/CVE-2026-91233) | Oracle SOA Suite | 3.1 9.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Enterprise Scheduling System） | unknown |
+| [CVE-2026-91234](../entries/2026/090000/CVE-2026-91234) | Oracle SOA Suite | 3.1 9.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91235](../entries/2026/090000/CVE-2026-91235) | Oracle SOA Suite | 3.1 9.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91236](../entries/2026/090000/CVE-2026-91236) | Oracle SOA Suite | 3.1 9.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91239](../entries/2026/090000/CVE-2026-91239) | Oracle SOA Suite | 3.1 8.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91243](../entries/2026/090000/CVE-2026-91243) | Oracle Business Process Management Suite | 3.1 9.6 (Oracle) | Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
+| [CVE-2026-91250](../entries/2026/090000/CVE-2026-91250) | Oracle SOA Suite | 3.1 9.9 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters） | unknown |
