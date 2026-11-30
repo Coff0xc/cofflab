@@ -17,7 +17,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 - [Web / CMS (360)](categories/web.zh-TW.md)
 - [AI / LLM (67)](categories/ai.zh-TW.md)
-- [網路與安全 (352)](categories/net.zh-TW.md)
+- [網路與安全 (354)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (130)](categories/runtime.zh-TW.md)
 - [資料庫 (34)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (124)](categories/os.zh-TW.md)
@@ -462,7 +462,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-45018](CVE-2026-45018) | Chainlit | 3.1 9.8 (GitHub_M) | Chainlit 2.4.0rc0 至 2.12.0 之前（須啟用 MCP） | 2.12.0 |
 | [CVE-2026-54143](CVE-2026-54143) | OpenHuman | 3.1 9.8 (GitHub_M) | OpenHuman < 0.57.13 | 0.57.13 |
 
-### 網路與安全 (352)
+### 網路與安全 (354)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -818,6 +818,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-33789](CVE-2026-33789) | Junos OS / Junos OS Evolved | 3.1 9.8 (juniper); 4.0 9.2 (juniper) | Junos OS / Junos OS Evolved 多分支（修復版見通告） | 23.2R2-S7.7 / 23.4R2-S8.13 / 24.2R2-S5.5 / 24.4R2-S5 / 25.2R2-S2 / 25.4R1-S3 / 26.2R1-S2（各分支，Evolved 版號加 -EVO） |
 | [CVE-2026-33792](CVE-2026-33792) | Junos OS (SRX Series) | 3.1 9.8 (juniper); 4.0 9.3 (juniper) | Junos OS（SRX Series）多分支（修復版見通告） | 23.2R2-S7.7 / 23.4R2-S8.13 / 24.2R2-S5.5 / 24.4R2-S5 / 25.2R2-S2 / 25.4R1-S3 / 26.2R1-S2 |
 | [CVE-2026-3823](CVE-2026-3823) | EHG2408 / EHG2408-2SFP | 4.0 9.3 (twcert); 3.1 9.8 (twcert) | EHG2408 / EHG2408-2SFP < 3.36 | 3.36 |
+| [CVE-2026-138354](CVE-2026-138354) | Tenda AC6 | 4.0 9.4 (VulDB); 4.0 8.6 (NVD); 3.1 9.9 (VulDB) | Tenda AC6 15.03.05.19（/bin/httpd，libCfm.so GetValue 函數，Value 參數） | unknown |
+| [CVE-2026-138355](CVE-2026-138355) | D-Link R95 | 4.0 10.0 (VulDB); 4.0 9.3 (NVD); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP Handler /bin/ssi，SetTriggerPPPoEValidate Username 參數） | unknown |
 
 ### 運行環境 / 框架 / 瀏覽器 (130)
 

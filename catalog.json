@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T00:58:11Z",
+  "generated": "2026-11-30T01:52:08Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 1067,
+  "entries": 1069,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -38731,6 +38731,119 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-xwwx-hh9w-5r7f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138354",
+      "product": {
+        "en": "Tenda AC6",
+        "zh-TW": "Tenda AC6"
+      },
+      "score": "4.0 9.4 (VulDB); 4.0 8.6 (NVD); 3.1 9.9 (VulDB)",
+      "affected": "Tenda AC6 15.03.05.19（/bin/httpd，libCfm.so GetValue 函數，Value 參數）",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-138354",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138355",
+      "product": {
+        "en": "D-Link R95",
+        "zh-TW": "D-Link R95"
+      },
+      "score": "4.0 10.0 (VulDB); 4.0 9.3 (NVD); 3.1 10.0 (VulDB)",
+      "affected": "D-Link R95 1.04B04Beta（DHMAPI SOAP Handler /bin/ssi，SetTriggerPPPoEValidate Username 參數）",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-138355",
           "license": "unknown"
         }
       ]
