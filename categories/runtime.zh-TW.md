@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（229）
+# 運行環境 / 框架 / 瀏覽器（235）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (229)
+### 運行環境 / 框架 / 瀏覽器 (235)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -235,3 +235,9 @@
 | [CVE-2026-91495](../entries/2026/090000/CVE-2026-91495) | Oracle WebCenter Content | 3.1 9.8 (Oracle) | Oracle WebCenter Content 12.2.1.4.0、14.1.2.0.0（Content Server 元件） | unknown |
 | [CVE-2026-91520](../entries/2026/090000/CVE-2026-91520) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
 | [CVE-2026-91521](../entries/2026/090000/CVE-2026-91521) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
+| [CVE-2026-91532](../entries/2026/090000/CVE-2026-91532) | Oracle Applications Manager | 3.1 8.8 (Oracle) | Oracle E-Business Suite Applications Manager 12.2.3–12.2.15（Internal Operations 元件） | unknown |
+| [CVE-2026-91534](../entries/2026/090000/CVE-2026-91534) | Oracle Business Intelligence Enterprise Edition | 3.1 8.6 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web General 元件） | unknown |
+| [CVE-2026-91535](../entries/2026/090000/CVE-2026-91535) | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（BI Search 元件） | unknown |
+| [CVE-2026-91550](../entries/2026/090000/CVE-2026-91550) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
+| [CVE-2026-91610](../entries/2026/090000/CVE-2026-91610) | Oracle REST Data Services | 3.1 8.8 (Oracle) | Oracle REST Data Services 24.2.0–26.2.2（General 元件） | unknown |
+| [CVE-2026-91624](../entries/2026/090000/CVE-2026-91624) | Oracle Agile Product Lifecycle Management for Process | 3.1 9.1 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
