@@ -1,8 +1,8 @@
-# OS / System / DevOps (124)
+# OS / System / DevOps (125)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (124)
+### OS / System / DevOps (125)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -130,3 +130,4 @@
 | [CVE-2026-16903](../entries/2026/010000/CVE-2026-16903) | AIX / PowerVM VIOS | 3.1 9.6 (ibm) | IBM AIX 7.2 / 7.3；IBM PowerVM VIOS 4.1 |  |
 | [CVE-2026-25289](../entries/2026/020000/CVE-2026-25289) | Snapdragon | 3.1 9.6 (qualcomm) | Snapdragon 多款平台（見通告） |  |
 | [CVE-2026-54120](../entries/2026/050000/CVE-2026-54120) | Surface Management Services | 3.1 9.9 (microsoft) | Surface Management Services（影響版本見通告） |  |
+| [CVE-2026-130770](../entries/2026/130000/CVE-2026-130770) | Incus | 3.1 8.4 (VulnCheck); 4.0 9.2 (VulnCheck) | Incus before 7.6.0（NBD 伺服器，虛擬機器遷移與磁碟匯出） | 7.6.0 |
