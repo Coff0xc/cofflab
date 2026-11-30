@@ -1,8 +1,8 @@
-# AI / LLM（52）
+# AI / LLM（62）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (52)
+### AI / LLM (62)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -58,3 +58,13 @@
 | [CVE-2026-32975](../CVE-2026-32975) | OpenClaw | 4.0 6.9 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
 | [CVE-2026-32978](../CVE-2026-32978) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 8.0 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
 | [CVE-2026-32987](../CVE-2026-32987) | OpenClaw | 4.0 9.3 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
+| [CVE-2026-105192](../CVE-2026-105192) | LMCache | 3.1 9.8 (JFrog) | LMCache 0.3.9 至 0.5.6 之前 | 0.5.6 |
+| [CVE-2026-120307](../CVE-2026-120307) | Beta9 worker | 3.1 9.9 (JFrog) | Beta9 worker 0.1.756 之前 | worker 0.1.756 |
+| [CVE-2026-22172](../CVE-2026-22172) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
+| [CVE-2026-28391](../CVE-2026-28391) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.8 (VulnCheck) | OpenClaw 2026.2.2 之前 | 2026.2.2 |
+| [CVE-2026-28466](../CVE-2026-28466) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenClaw 2026.2.14 之前 | 2026.2.14 |
+| [CVE-2026-28470](../CVE-2026-28470) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.8 (VulnCheck) | OpenClaw 2026.2.2 之前 | 2026.2.2 |
+| [CVE-2026-28474](../CVE-2026-28474) | OpenClaw Nextcloud Talk | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | OpenClaw Nextcloud Talk 2026.2.6 之前 | 2026.2.6 |
+| [CVE-2026-30741](../CVE-2026-30741) | OpenClaw Agent Platform | 3.1 9.8 (NVD) | OpenClaw Agent Platform ≤2026.2.6 | v2026.2.7（第三方加固指南所稱，未經廠商通告確認） |
+| [CVE-2026-33579](../CVE-2026-33579) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenClaw 2026.3.28 之前 | 2026.3.28 |
+| [CVE-2026-7700](../CVE-2026-7700) | Langflow | 3.1 8.8 (GHSA); 3.1 6.3 (VulDB) | Langflow 1.3.0 至 1.10.3 之前 | 1.10.3 |
