@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (399)](categories/web.md)
+- [Web / CMS (400)](categories/web.md)
 - [AI / LLM (79)](categories/ai.md)
-- [Network & Security (374)](categories/net.md)
-- [Runtime / Framework / Browser (146)](categories/runtime.md)
+- [Network & Security (377)](categories/net.md)
+- [Runtime / Framework / Browser (159)](categories/runtime.md)
 - [Database (40)](categories/db.md)
 - [OS / System / DevOps (139)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (399)
+### Web / CMS (400)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -428,6 +428,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-72856](entries/2026/070000/CVE-2026-72856) | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 3.40.0（自托管實例） | 3.40.0 |
 | [CVE-2026-73532](entries/2026/070000/CVE-2026-73532) | Fluent Forms Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Fluent Forms Pro 6.2.7（受篡改構建） | 6.2.8+ |
 | [CVE-2026-73533](entries/2026/070000/CVE-2026-73533) | Ninja Tables Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ninja Tables Pro 5.2.11（受篡改構建） | 5.2.13+ |
+| [CVE-2026-73680](entries/2026/070000/CVE-2026-73680) | Cockpit CMS | 3.1 8.8 (NVD) | Cockpit CMS ≤ 2.14.0 |  |
 
 ### AI / LLM (79)
 
@@ -513,7 +514,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-70482](entries/2026/070000/CVE-2026-70482) | Open WebUI | 3.1 8.1 (GitHub_M); 3.1 8.8 (NVD) | Open WebUI 0.8.0–< 0.11.0（ENABLE_OAUTH_TOKEN_EXCHANGE=True） | 0.11.0 |
 | [CVE-2026-72776](entries/2026/070000/CVE-2026-72776) | AgenticSeek | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | AgenticSeek commit fc242c7 及之前 | commit f1eb2cfc（PR #534） |
 
-### Network & Security (374)
+### Network & Security (377)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -891,8 +892,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-68960](entries/2026/060000/CVE-2026-68960) | SKYSEA Client View / SKYMEC IT Manager | 4.0 5.8 (JPCERT); 3.0 8.5 (JPCERT) | SKYSEA Client View ≤ Ver.21.210.01f；SKYMEC IT Manager 2023.225.03a、2024.005.10a | unknown |
 | [CVE-2026-71255](entries/2026/070000/CVE-2026-71255) | nanoMODBUS | 3.1 8.6 (TuranSec) | debevv nanoMODBUS ≤ 1.23.0 | unknown |
 | [CVE-2026-138407](entries/2026/130000/CVE-2026-138407) | Beetel 777VR1 | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | Beetel 777VR1 01.00.09 / 01.00.09_55 | unknown |
+| [CVE-2026-73702](entries/2026/070000/CVE-2026-73702) | Fabric Composer | 3.1 8.8 (NVD) | Fabric Composer 7.0.0–7.3.3 |  |
+| [CVE-2026-138416](entries/2026/130000/CVE-2026-138416) | D-Link R15 | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB); 4.0 8.6 (NVD) | R15 韌體 1.22.01 |  |
+| [CVE-2026-138417](entries/2026/130000/CVE-2026-138417) | Tenda AX9 | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB); 4.0 9.3 (NVD) | AX9 V1.0 / AX12 V1.0，韌體 V22.03.01.46 |  |
 
-### Runtime / Framework / Browser (146)
+### Runtime / Framework / Browser (159)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1042,6 +1046,19 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-71166](entries/2026/070000/CVE-2026-71166) | Oracle Helidon | 3.1 9.4 (Oracle) | Oracle Helidon 3.0.0–3.2.17 | unknown |
 | [CVE-2026-73256](entries/2026/070000/CVE-2026-73256) | Mongoose | 3.1 9.1 (GitHub_M) | Mongoose < 7.22 | 7.22 |
 | [CVE-2026-73653](entries/2026/070000/CVE-2026-73653) | Vitest | 3.1 9.4 (GitHub_M) | Vitest Browser Mode < 3.2.7 / < 4.1.10 / < 5.0.0-beta.6 | 3.2.7 / 4.1.10 / 5.0.0-beta.6 |
+| [CVE-2026-73841](entries/2026/070000/CVE-2026-73841) | openchoreo | 3.1 8.8 (NVD) | openchoreo < 1.1.6；1.2.0-m.1–< 1.2.3 | 1.1.6、1.2.3 |
+| [CVE-2026-73842](entries/2026/070000/CVE-2026-73842) | openchoreo | 3.1 9.0 (NVD) | openchoreo < 1.0.3；1.1.0–< 1.1.3；1.2.0-rc.1–< 1.2.0-rc.2 | 1.0.3、1.1.3、1.2.0-rc.2 |
+| [CVE-2026-73865](entries/2026/070000/CVE-2026-73865) | Helidon | 3.1 9.1 (NVD) | Helidon 3.0.0–3.2.17 |  |
+| [CVE-2026-73866](entries/2026/070000/CVE-2026-73866) | Helidon | 3.1 9.1 (NVD) | Helidon 4.0.0–4.4.1 |  |
+| [CVE-2026-73905](entries/2026/070000/CVE-2026-73905) | Helidon | 3.1 9.8 (NVD) | Helidon 4.0.0–4.4.1 |  |
+| [CVE-2026-73912](entries/2026/070000/CVE-2026-73912) | Helidon | 3.1 9.8 (NVD) | Helidon 4.0.0–4.4.1 |  |
+| [CVE-2026-73916](entries/2026/070000/CVE-2026-73916) | Helidon | 3.1 9.1 (NVD) | Helidon 3.0.0–3.2.17 |  |
+| [CVE-2026-73917](entries/2026/070000/CVE-2026-73917) | Helidon | 3.1 9.1 (NVD) | Helidon 4.0.0–4.4.1 |  |
+| [CVE-2026-73920](entries/2026/070000/CVE-2026-73920) | Helidon | 3.1 9.4 (NVD) | Helidon 4.0.0–4.4.1 |  |
+| [CVE-2026-73921](entries/2026/070000/CVE-2026-73921) | Helidon | 3.1 9.8 (NVD) | Helidon 1.0.0–1.4.19 |  |
+| [CVE-2026-73922](entries/2026/070000/CVE-2026-73922) | Helidon | 3.1 9.1 (NVD) | Helidon 1.0.0–1.4.18 |  |
+| [CVE-2026-73924](entries/2026/070000/CVE-2026-73924) | Helidon | 3.1 9.1 (NVD) | Helidon 1.0.0–1.4.18 |  |
+| [CVE-2026-73930](entries/2026/070000/CVE-2026-73930) | Helidon | 3.1 9.9 (NVD) | Helidon 3.0.0–3.2.19；4.0.0–4.5.2 |  |
 
 ### Database (40)
 
