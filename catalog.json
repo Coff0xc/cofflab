@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T05:25:55Z",
+  "generated": "2026-11-30T06:01:44Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 1097,
+  "entries": 1113,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -18018,6 +18018,388 @@
       ]
     },
     {
+      "id": "CVE-2023-51409",
+      "product": {
+        "en": "AI Engine: ChatGPT Chatbot",
+        "zh-TW": "AI Engine: ChatGPT Chatbot"
+      },
+      "score": "3.1 10.0 (Patchstack); 3.1 9.8 (NVD)",
+      "affected": "AI Engine ≤ 1.9.98",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Patchstack"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-50498",
+      "product": {
+        "en": "WP Query Console",
+        "zh-TW": "WP Query Console"
+      },
+      "score": "3.1 10.0 (Patchstack); 3.1 9.8 (NVD)",
+      "affected": "WP Query Console ≤ 1.0",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Patchstack"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-36p8-9jxx-p4v9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-50526",
+      "product": {
+        "en": "Multi Purpose Mail Form",
+        "zh-TW": "Multi Purpose Mail Form"
+      },
+      "score": "3.1 10.0 (Patchstack); 3.1 9.8 (NVD)",
+      "affected": "Multi Purpose Mail Form ≤ 1.0.2",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Patchstack"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-51791",
+      "product": {
+        "en": "Forms",
+        "zh-TW": "Forms"
+      },
+      "score": "3.1 10.0 (Patchstack)",
+      "affected": "Forms ≤ 2.8.0",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-51793",
+      "product": {
+        "en": "RepairBuddy",
+        "zh-TW": "RepairBuddy"
+      },
+      "score": "3.1 10.0 (Patchstack); 3.1 9.8 (NVD)",
+      "affected": "RepairBuddy ≤ 3.8115",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Patchstack"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-14804",
+      "product": {
+        "en": "HUMANIST Digital Human Resources",
+        "zh-TW": "HUMANIST Digital Human Resources"
+      },
+      "score": "3.1 9.1 (USOM)",
+      "affected": "HUMANIST Digital Human Resources 26.0 至 26.1 之前",
+      "fixed": "26.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "USOM"
+        }
+      ],
+      "cwe": [
+        "CWE-321"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-55681",
+      "product": {
+        "en": "WeGIA",
+        "zh-TW": "WeGIA"
+      },
+      "score": "3.1 8.8 (GitHub_M)",
+      "affected": "WeGIA < 3.8.6",
+      "fixed": "3.8.6",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GitHub_M"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138445",
+      "product": {
+        "en": "Umami",
+        "zh-TW": "Umami"
+      },
+      "score": "4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck)",
+      "affected": "Umami ≤ 3.5.0",
+      "fixed": "3.5.0 之後（修復提交 98937e71）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "googlesky-poc",
+          "upstream": "https://github.com/googlesky/CVE-2026-138445",
+          "license": "MIT"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -21503,6 +21885,193 @@
       ],
       "cwe": [
         "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-21576",
+      "product": {
+        "en": "ComfyUI-Bmad-Nodes",
+        "zh-TW": "ComfyUI-Bmad-Nodes"
+      },
+      "score": "4.0 10.0 (Snyk); 3.1 10.0 (Snyk)",
+      "affected": "ComfyUI-Bmad-Nodes（BuildColorRangeHSVAdvanced、FilterContour、FindContour 節點）",
+      "fixed": "unknown",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "Snyk"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Snyk"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-21577",
+      "product": {
+        "en": "ComfyUI-Ace-Nodes",
+        "zh-TW": "ComfyUI-Ace-Nodes"
+      },
+      "score": "4.0 10.0 (Snyk); 3.1 10.0 (Snyk)",
+      "affected": "ComfyUI-Ace-Nodes（ACE_ExpressionEval 節點）",
+      "fixed": "unknown",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "Snyk"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Snyk"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-54145",
+      "product": {
+        "en": "OpenHuman",
+        "zh-TW": "OpenHuman"
+      },
+      "score": "3.1 8.8 (GitHub_M)",
+      "affected": "OpenHuman < 0.57.5",
+      "fixed": "0.57.5",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GitHub_M"
+        }
+      ],
+      "cwe": [
+        "CWE-200"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "info-disclosure"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-54146",
+      "product": {
+        "en": "OpenHuman",
+        "zh-TW": "OpenHuman"
+      },
+      "score": "3.1 8.8 (GitHub_M)",
+      "affected": "OpenHuman 0.53.15 至 0.57.5 之前（macOS）",
+      "fixed": "0.57.5",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GitHub_M"
+        }
+      ],
+      "cwe": [
+        "CWE-526"
       ],
       "demonstrated": [
         "trigger"
@@ -39862,6 +40431,50 @@
       ]
     },
     {
+      "id": "CVE-2023-4617",
+      "product": {
+        "en": "Govee Home",
+        "zh-TW": "Govee Home"
+      },
+      "score": "3.1 10.0 (CERT.PL)",
+      "affected": "Govee Home Android／iOS 5.9 之前",
+      "fixed": "5.9",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H",
+          "source": "CERT.PL"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -46647,6 +47260,50 @@
       "tags": [
         "runtime",
         "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-54525",
+      "product": {
+        "en": "Markdown Preview Enhanced",
+        "zh-TW": "Markdown Preview Enhanced"
+      },
+      "score": "3.1 8.8 (GitHub_M)",
+      "affected": "Markdown Preview Enhanced < 0.8.28",
+      "fixed": "0.8.28",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GitHub_M"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
       ],
       "collected": "2026-11-30",
       "sources": [
@@ -54403,6 +55060,93 @@
       "epss": null,
       "tags": [
         "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-27807",
+      "product": {
+        "en": "Samsung Exynos",
+        "zh-TW": "Samsung Exynos"
+      },
+      "score": "3.1 9.1 (NVD)",
+      "affected": "Samsung Exynos 980／990／850／1080／2100／1280／2200／1330／1380／1480／2400／1580／9110、W920／W930／W1000、Modem 5123／5300／5400",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-5490",
+      "product": {
+        "en": "DriveLock",
+        "zh-TW": "DriveLock"
+      },
+      "score": "3.0 8.8 (ZDI)",
+      "affected": "DriveLock 25.2.2.61370",
+      "fixed": "unknown",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "ZDI"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "sqli"
       ],
       "collected": "2026-11-30",
       "sources": [

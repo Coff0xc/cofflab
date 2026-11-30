@@ -1,8 +1,8 @@
-# Web / CMS（365）
+# Web / CMS（373）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (365)
+### Web / CMS (373)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -371,3 +371,11 @@
 | [CVE-2026-129167](../entries/2026/120000/CVE-2026-129167) | SeaDoc converter | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | SeaDoc converter 2.0.4 before 2.0.11, 3.0.0 before 3.0.8 | 2.0.11 / 3.0.8 |
 | [CVE-2026-130747](../entries/2026/130000/CVE-2026-130747) | Grav | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | Grav before 1.7.53.7, 2.x before 2.2.18 | 1.7.53.7 / 2.2.18 |
 | [CVE-2026-134173](../entries/2026/130000/CVE-2026-134173) | File Upload plugin | 3.1 9.1 (Wordfence) | WordPress File Upload plugin up to 5.3.1 | unknown |
+| [CVE-2023-51409](../entries/2023/050000/CVE-2023-51409) | AI Engine: ChatGPT Chatbot | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | AI Engine ≤ 1.9.98 | unknown |
+| [CVE-2024-50498](../entries/2024/050000/CVE-2024-50498) | WP Query Console | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | WP Query Console ≤ 1.0 | unknown |
+| [CVE-2024-50526](../entries/2024/050000/CVE-2024-50526) | Multi Purpose Mail Form | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | Multi Purpose Mail Form ≤ 1.0.2 | unknown |
+| [CVE-2024-51791](../entries/2024/050000/CVE-2024-51791) | Forms | 3.1 10.0 (Patchstack) | Forms ≤ 2.8.0 | unknown |
+| [CVE-2024-51793](../entries/2024/050000/CVE-2024-51793) | RepairBuddy | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | RepairBuddy ≤ 3.8115 | unknown |
+| [CVE-2026-14804](../entries/2026/010000/CVE-2026-14804) | HUMANIST Digital Human Resources | 3.1 9.1 (USOM) | HUMANIST Digital Human Resources 26.0 至 26.1 之前 | 26.1 |
+| [CVE-2026-55681](../entries/2026/050000/CVE-2026-55681) | WeGIA | 3.1 8.8 (GitHub_M) | WeGIA < 3.8.6 | 3.8.6 |
+| [CVE-2026-138445](../entries/2026/130000/CVE-2026-138445) | Umami | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Umami ≤ 3.5.0 | 3.5.0 之後（修復提交 98937e71） |

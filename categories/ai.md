@@ -1,8 +1,8 @@
-# AI / LLM (71)
+# AI / LLM (75)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (71)
+### AI / LLM (75)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -77,3 +77,7 @@
 | [CVE-2026-43631](../entries/2026/040000/CVE-2026-43631) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp builds b7492 through b9060（llama-server，--sleep-idle-seconds） | unknown |
 | [CVE-2026-43632](../entries/2026/040000/CVE-2026-43632) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp builds b7492 through b9060（llama-server 權杖化端點） | unknown |
 | [CVE-2026-118375](../entries/2026/110000/CVE-2026-118375) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp b8841 before b11865（ggml-rpc RDMA transport，rdma_recv() 函式） | b11865 |
+| [CVE-2024-21576](../entries/2024/020000/CVE-2024-21576) | ComfyUI-Bmad-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Bmad-Nodes（BuildColorRangeHSVAdvanced、FilterContour、FindContour 節點） | unknown |
+| [CVE-2024-21577](../entries/2024/020000/CVE-2024-21577) | ComfyUI-Ace-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Ace-Nodes（ACE_ExpressionEval 節點） | unknown |
+| [CVE-2026-54145](../entries/2026/050000/CVE-2026-54145) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman < 0.57.5 | 0.57.5 |
+| [CVE-2026-54146](../entries/2026/050000/CVE-2026-54146) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman 0.53.15 至 0.57.5 之前（macOS） | 0.57.5 |

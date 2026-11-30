@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (365)](categories/web.md)
-- [AI / LLM (71)](categories/ai.md)
-- [Network & Security (366)](categories/net.md)
-- [Runtime / Framework / Browser (136)](categories/runtime.md)
+- [Web / CMS (373)](categories/web.md)
+- [AI / LLM (75)](categories/ai.md)
+- [Network & Security (367)](categories/net.md)
+- [Runtime / Framework / Browser (137)](categories/runtime.md)
 - [Database (34)](categories/db.md)
-- [OS / System / DevOps (125)](categories/os.md)
+- [OS / System / DevOps (127)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (365)
+### Web / CMS (373)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -394,8 +394,16 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-129167](entries/2026/120000/CVE-2026-129167) | SeaDoc converter | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | SeaDoc converter 2.0.4 before 2.0.11, 3.0.0 before 3.0.8 | 2.0.11 / 3.0.8 |
 | [CVE-2026-130747](entries/2026/130000/CVE-2026-130747) | Grav | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | Grav before 1.7.53.7, 2.x before 2.2.18 | 1.7.53.7 / 2.2.18 |
 | [CVE-2026-134173](entries/2026/130000/CVE-2026-134173) | File Upload plugin | 3.1 9.1 (Wordfence) | WordPress File Upload plugin up to 5.3.1 | unknown |
+| [CVE-2023-51409](entries/2023/050000/CVE-2023-51409) | AI Engine: ChatGPT Chatbot | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | AI Engine ≤ 1.9.98 | unknown |
+| [CVE-2024-50498](entries/2024/050000/CVE-2024-50498) | WP Query Console | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | WP Query Console ≤ 1.0 | unknown |
+| [CVE-2024-50526](entries/2024/050000/CVE-2024-50526) | Multi Purpose Mail Form | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | Multi Purpose Mail Form ≤ 1.0.2 | unknown |
+| [CVE-2024-51791](entries/2024/050000/CVE-2024-51791) | Forms | 3.1 10.0 (Patchstack) | Forms ≤ 2.8.0 | unknown |
+| [CVE-2024-51793](entries/2024/050000/CVE-2024-51793) | RepairBuddy | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | RepairBuddy ≤ 3.8115 | unknown |
+| [CVE-2026-14804](entries/2026/010000/CVE-2026-14804) | HUMANIST Digital Human Resources | 3.1 9.1 (USOM) | HUMANIST Digital Human Resources 26.0 至 26.1 之前 | 26.1 |
+| [CVE-2026-55681](entries/2026/050000/CVE-2026-55681) | WeGIA | 3.1 8.8 (GitHub_M) | WeGIA < 3.8.6 | 3.8.6 |
+| [CVE-2026-138445](entries/2026/130000/CVE-2026-138445) | Umami | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Umami ≤ 3.5.0 | 3.5.0 之後（修復提交 98937e71） |
 
-### AI / LLM (71)
+### AI / LLM (75)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -470,8 +478,12 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-43631](entries/2026/040000/CVE-2026-43631) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp builds b7492 through b9060（llama-server，--sleep-idle-seconds） | unknown |
 | [CVE-2026-43632](entries/2026/040000/CVE-2026-43632) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp builds b7492 through b9060（llama-server 權杖化端點） | unknown |
 | [CVE-2026-118375](entries/2026/110000/CVE-2026-118375) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp b8841 before b11865（ggml-rpc RDMA transport，rdma_recv() 函式） | b11865 |
+| [CVE-2024-21576](entries/2024/020000/CVE-2024-21576) | ComfyUI-Bmad-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Bmad-Nodes（BuildColorRangeHSVAdvanced、FilterContour、FindContour 節點） | unknown |
+| [CVE-2024-21577](entries/2024/020000/CVE-2024-21577) | ComfyUI-Ace-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Ace-Nodes（ACE_ExpressionEval 節點） | unknown |
+| [CVE-2026-54145](entries/2026/050000/CVE-2026-54145) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman < 0.57.5 | 0.57.5 |
+| [CVE-2026-54146](entries/2026/050000/CVE-2026-54146) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman 0.53.15 至 0.57.5 之前（macOS） | 0.57.5 |
 
-### Network & Security (366)
+### Network & Security (367)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -841,8 +853,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-124007](entries/2026/120000/CVE-2026-124007) | XWEB EVO | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | XWEB EVO before 5.6.2 | 5.6.2 |
 | [CVE-2026-124012](entries/2026/120000/CVE-2026-124012) | XWEB EVO | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | XWEB EVO 5.6.2 through 5.8.8 | unknown |
 | [CVE-2026-126251](entries/2026/120000/CVE-2026-126251) | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0 through 8.0.3, 6.6.0 through 6.6.10 | unknown |
+| [CVE-2023-4617](entries/2023/000000/CVE-2023-4617) | Govee Home | 3.1 10.0 (CERT.PL) | Govee Home Android／iOS 5.9 之前 | 5.9 |
 
-### Runtime / Framework / Browser (136)
+### Runtime / Framework / Browser (137)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -982,6 +995,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-63346](entries/2026/060000/CVE-2026-63346) | Refitter | 4.0 8.6 (GitHub_M) | Refitter 2.1.2 之前 | 2.1.2 |
 | [CVE-2026-105802](entries/2026/100000/CVE-2026-105802) | Git LFS | 4.0 8.6 (GitHub_M) | Git LFS 0.6.0–3.8.0 | 3.8.1 |
 | [CVE-2026-129125](entries/2026/120000/CVE-2026-129125) | C-Kermit | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | C-Kermit 6.0.192 before 11.1.515 | 11.1.515 |
+| [CVE-2026-54525](entries/2026/050000/CVE-2026-54525) | Markdown Preview Enhanced | 3.1 8.8 (GitHub_M) | Markdown Preview Enhanced < 0.8.28 | 0.8.28 |
 
 ### Database (34)
 
@@ -1022,7 +1036,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-19385](entries/2026/010000/CVE-2026-19385) | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
 | [CVE-2014-3120](entries/2014/000000/CVE-2014-3120) | Elasticsearch | 3.1 8.1 (NVD) | Elasticsearch 1.2 之前版本（預設組態開啟動態腳本） | Elasticsearch 1.2 |
 
-### OS / System / DevOps (125)
+### OS / System / DevOps (127)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1151,6 +1165,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-25289](entries/2026/020000/CVE-2026-25289) | Snapdragon | 3.1 9.6 (qualcomm) | Snapdragon 多款平台（見通告） |  |
 | [CVE-2026-54120](entries/2026/050000/CVE-2026-54120) | Surface Management Services | 3.1 9.9 (microsoft) | Surface Management Services（影響版本見通告） |  |
 | [CVE-2026-130770](entries/2026/130000/CVE-2026-130770) | Incus | 3.1 8.4 (VulnCheck); 4.0 9.2 (VulnCheck) | Incus before 7.6.0（NBD 伺服器，虛擬機器遷移與磁碟匯出） | 7.6.0 |
+| [CVE-2025-27807](entries/2025/020000/CVE-2025-27807) | Samsung Exynos | 3.1 9.1 (NVD) | Samsung Exynos 980／990／850／1080／2100／1280／2200／1330／1380／1480／2400／1580／9110、W920／W930／W1000、Modem 5123／5300／5400 | unknown |
+| [CVE-2026-5490](entries/2026/000000/CVE-2026-5490) | DriveLock | 3.0 8.8 (ZDI) | DriveLock 25.2.2.61370 | unknown |
 
 
 See each CVE directory for details and references.
