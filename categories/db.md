@@ -1,8 +1,8 @@
-# Database (38)
+# Database (39)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Database (38)
+### Database (39)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -44,3 +44,4 @@
 | [CVE-2026-71057](../entries/2026/070000/CVE-2026-71057) | Oracle BI Publisher | 3.1 8.5 (Oracle) | Oracle BI Publisher 8.2.0.0.0、12.2.1.4.0、26.1.0.0.0 | unknown |
 | [CVE-2026-71059](../entries/2026/070000/CVE-2026-71059) | Oracle BI Publisher | 3.1 9.9 (Oracle) | Oracle BI Publisher 8.2.0.0.0、26.1.0.0.0 | unknown |
 | [CVE-2026-71062](../entries/2026/070000/CVE-2026-71062) | Oracle Database Server | 3.1 8.5 (Oracle) | Oracle Database Server RDBMS 23.4.0–23.26.3 | unknown |
+| [CVE-2026-138223](../entries/2026/130000/CVE-2026-138223) | Databasement | 4.0 10.0 (VulnDB); 3.1 10.0 (VulnDB) | David-Crty Databasement ≤ 1.7.12 | 1.7.13 |
