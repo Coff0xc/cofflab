@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (159)
+# Runtime / Framework / Browser (160)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (159)
+### Runtime / Framework / Browser (160)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -165,3 +165,4 @@
 | [CVE-2026-73922](../entries/2026/070000/CVE-2026-73922) | Helidon | 3.1 9.1 (NVD) | Helidon 1.0.0–1.4.18 |  |
 | [CVE-2026-73924](../entries/2026/070000/CVE-2026-73924) | Helidon | 3.1 9.1 (NVD) | Helidon 1.0.0–1.4.18 |  |
 | [CVE-2026-73930](../entries/2026/070000/CVE-2026-73930) | Helidon | 3.1 9.9 (NVD) | Helidon 3.0.0–3.2.19；4.0.0–4.5.2 |  |
+| [CVE-2026-73939](../entries/2026/070000/CVE-2026-73939) | Helidon | 3.1 8.6 (Oracle) | Helidon 3.0.0–3.2.19 |  |
