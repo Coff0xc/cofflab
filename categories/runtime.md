@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (198)
+# Runtime / Framework / Browser (219)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (198)
+### Runtime / Framework / Browser (219)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -204,3 +204,24 @@
 | [CVE-2026-91239](../entries/2026/090000/CVE-2026-91239) | Oracle SOA Suite | 3.1 8.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
 | [CVE-2026-91243](../entries/2026/090000/CVE-2026-91243) | Oracle Business Process Management Suite | 3.1 9.6 (Oracle) | Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
 | [CVE-2026-91250](../entries/2026/090000/CVE-2026-91250) | Oracle SOA Suite | 3.1 9.9 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters） | unknown |
+| [CVE-2026-87346](../entries/2026/080000/CVE-2026-87346) | Oracle HTTP Server | 3.1 8.7 (Oracle) | Oracle HTTP Server 12.2.1.4.0、14.1.2.0.0（Oracle WebLogic Server Proxy Plug-in 元件） | unknown |
+| [CVE-2026-87347](../entries/2026/080000/CVE-2026-87347) | Oracle HTTP Server | 3.1 9.6 (Oracle) | Oracle HTTP Server 12.2.1.4.0、14.1.2.0.0（OSSL Module 元件） | unknown |
+| [CVE-2026-87351](../entries/2026/080000/CVE-2026-87351) | Oracle GoldenGate | 3.1 8.8 (Oracle) | Oracle GoldenGate 19.1.0.0.0–19.32.0.0.0、21.3–21.23、23.4–23.26.3.0.0（Admin Server Executable 元件） | unknown |
+| [CVE-2026-87359](../entries/2026/080000/CVE-2026-87359) | Oracle Service Bus | 3.1 8.8 (Oracle) | Oracle Service Bus 12.2.1.4.0、14.1.2.0.0（Core 元件） | unknown |
+| [CVE-2026-87364](../entries/2026/080000/CVE-2026-87364) | Oracle Service Bus | 3.1 8.8 (Oracle) | Oracle Service Bus 12.2.1.4.0、14.1.2.0.0（Core 元件） | unknown |
+| [CVE-2026-87397](../entries/2026/080000/CVE-2026-87397) | Oracle Outside In Technology | 3.1 8.8 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Core 元件） | unknown |
+| [CVE-2026-87419](../entries/2026/080000/CVE-2026-87419) | Oracle Service Bus | 3.1 8.8 (Oracle) | Oracle Service Bus 12.2.1.4.0、14.1.2.0.0（Core 元件） | unknown |
+| [CVE-2026-87420](../entries/2026/080000/CVE-2026-87420) | Oracle Service Bus | 3.1 8.8 (Oracle) | Oracle Service Bus 14.1.2.0.0（Core 元件） | unknown |
+| [CVE-2026-88077](../entries/2026/080000/CVE-2026-88077) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心） | unknown |
+| [CVE-2026-91211](../entries/2026/090000/CVE-2026-91211) | Oracle Identity Manager Connector | 3.1 8.7 (Oracle) | Oracle Identity Manager Connector 12.2.1.4.0、14.1.2.1.0（Connectors and Connector Server 元件） | unknown |
+| [CVE-2026-91259](../entries/2026/090000/CVE-2026-91259) | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件） | unknown |
+| [CVE-2026-91265](../entries/2026/090000/CVE-2026-91265) | JD Edwards EnterpriseOne Tools | 3.1 9.1 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Enterprise Infrastructure SEC 元件） | unknown |
+| [CVE-2026-91267](../entries/2026/090000/CVE-2026-91267) | JD Edwards EnterpriseOne Tools | 3.1 8.6 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Interoperability SEC 元件） | unknown |
+| [CVE-2026-91268](../entries/2026/090000/CVE-2026-91268) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Web Runtime SEC 元件） | unknown |
+| [CVE-2026-91270](../entries/2026/090000/CVE-2026-91270) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Monitoring and Diagnostics SEC 元件） | unknown |
+| [CVE-2026-91295](../entries/2026/090000/CVE-2026-91295) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Enterprise Infrastructure SEC 元件） | unknown |
+| [CVE-2026-91296](../entries/2026/090000/CVE-2026-91296) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Enterprise Infrastructure SEC 元件） | unknown |
+| [CVE-2026-91310](../entries/2026/090000/CVE-2026-91310) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Installation SEC 元件） | unknown |
+| [CVE-2026-91323](../entries/2026/090000/CVE-2026-91323) | Oracle WebLogic Server | 3.1 9.8 (Oracle) | Oracle WebLogic Server 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0、15.1.1.0.0（Core 元件） | unknown |
+| [CVE-2026-91326](../entries/2026/090000/CVE-2026-91326) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.4（Installation Security 元件） | unknown |
+| [CVE-2026-91340](../entries/2026/090000/CVE-2026-91340) | Oracle Outside In Technology | 3.1 8.8 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Clean Content SDK 元件） | unknown |

@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (423)](categories/web.md)
-- [AI / LLM (84)](categories/ai.md)
-- [Network & Security (405)](categories/net.md)
-- [Runtime / Framework / Browser (198)](categories/runtime.md)
+- [Web / CMS (424)](categories/web.md)
+- [AI / LLM (85)](categories/ai.md)
+- [Network & Security (408)](categories/net.md)
+- [Runtime / Framework / Browser (219)](categories/runtime.md)
 - [Database (42)](categories/db.md)
-- [OS / System / DevOps (146)](categories/os.md)
+- [OS / System / DevOps (147)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (423)
+### Web / CMS (424)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -452,8 +452,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-69179](entries/2026/060000/CVE-2026-69179) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
 | [CVE-2026-91241](entries/2026/090000/CVE-2026-91241) | Oracle Business Intelligence Enterprise Edition | 3.1 9.1 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web Administration） | unknown |
 | [CVE-2026-139990](entries/2026/130000/CVE-2026-139990) | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |
+| [CVE-2026-89435](entries/2026/080000/CVE-2026-89435) | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
 
-### AI / LLM (84)
+### AI / LLM (85)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -541,8 +542,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-82033](entries/2026/080000/CVE-2026-82033) | DeepSeek Harness | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck) | DeepSeek Harness 0.1.2-alpha.2 之前版本（commit 3e24087） | 0.1.2-alpha.2 |
 | [CVE-2026-82418](entries/2026/080000/CVE-2026-82418) | IBM Watson Speech Services Cartridge | 3.1 9.8 (IBM) | IBM Watson Speech Services Cartridge 4.0.0 至 5.4.0 | unknown |
 | [CVE-2026-139989](entries/2026/130000/CVE-2026-139989) | languagemodels | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | languagemodels <= 1.0.0 | 1.0.1 |
+| [CVE-2026-129995](entries/2026/120000/CVE-2026-129995) | mcp-ssh-manager | 3.1 8.8 (GitHub) | mcp-ssh-manager 3.8.5 之前版本 | 3.8.5 |
 
-### Network & Security (405)
+### Network & Security (408)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -951,8 +953,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-82391](entries/2026/080000/CVE-2026-82391) | Zephyr HTTP Server | 3.1 9.1 (Zephyr) | Zephyr HTTP Server（啟用 CONFIG_HTTP_SERVER_VERSION_2 與靜態檔案系統資源的應用） | unknown |
 | [CVE-2026-85101](entries/2026/080000/CVE-2026-85101) | DiskStation Manager (DSM) | 3.1 8.6 (Synology) | DSM 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 之前版本 | 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 |
 | [CVE-2026-138436](entries/2026/130000/CVE-2026-138436) | TRENDnet TEW-824DRU | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | TRENDnet TEW-824DRU 1.00b18 | unknown |
+| [CVE-2026-90865](entries/2026/090000/CVE-2026-90865) | WS_FTP Server | 3.1 9.0 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
+| [CVE-2026-90866](entries/2026/090000/CVE-2026-90866) | WS_FTP Server | 3.1 9.1 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
+| [CVE-2026-90868](entries/2026/090000/CVE-2026-90868) | WS_FTP Server | 3.1 9.9 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 
-### Runtime / Framework / Browser (198)
+### Runtime / Framework / Browser (219)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1154,6 +1159,27 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-91239](entries/2026/090000/CVE-2026-91239) | Oracle SOA Suite | 3.1 8.8 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
 | [CVE-2026-91243](entries/2026/090000/CVE-2026-91243) | Oracle Business Process Management Suite | 3.1 9.6 (Oracle) | Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer） | unknown |
 | [CVE-2026-91250](entries/2026/090000/CVE-2026-91250) | Oracle SOA Suite | 3.1 9.9 (Oracle) | Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters） | unknown |
+| [CVE-2026-87346](entries/2026/080000/CVE-2026-87346) | Oracle HTTP Server | 3.1 8.7 (Oracle) | Oracle HTTP Server 12.2.1.4.0、14.1.2.0.0（Oracle WebLogic Server Proxy Plug-in 元件） | unknown |
+| [CVE-2026-87347](entries/2026/080000/CVE-2026-87347) | Oracle HTTP Server | 3.1 9.6 (Oracle) | Oracle HTTP Server 12.2.1.4.0、14.1.2.0.0（OSSL Module 元件） | unknown |
+| [CVE-2026-87351](entries/2026/080000/CVE-2026-87351) | Oracle GoldenGate | 3.1 8.8 (Oracle) | Oracle GoldenGate 19.1.0.0.0–19.32.0.0.0、21.3–21.23、23.4–23.26.3.0.0（Admin Server Executable 元件） | unknown |
+| [CVE-2026-87359](entries/2026/080000/CVE-2026-87359) | Oracle Service Bus | 3.1 8.8 (Oracle) | Oracle Service Bus 12.2.1.4.0、14.1.2.0.0（Core 元件） | unknown |
+| [CVE-2026-87364](entries/2026/080000/CVE-2026-87364) | Oracle Service Bus | 3.1 8.8 (Oracle) | Oracle Service Bus 12.2.1.4.0、14.1.2.0.0（Core 元件） | unknown |
+| [CVE-2026-87397](entries/2026/080000/CVE-2026-87397) | Oracle Outside In Technology | 3.1 8.8 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Core 元件） | unknown |
+| [CVE-2026-87419](entries/2026/080000/CVE-2026-87419) | Oracle Service Bus | 3.1 8.8 (Oracle) | Oracle Service Bus 12.2.1.4.0、14.1.2.0.0（Core 元件） | unknown |
+| [CVE-2026-87420](entries/2026/080000/CVE-2026-87420) | Oracle Service Bus | 3.1 8.8 (Oracle) | Oracle Service Bus 14.1.2.0.0（Core 元件） | unknown |
+| [CVE-2026-88077](entries/2026/080000/CVE-2026-88077) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心） | unknown |
+| [CVE-2026-91211](entries/2026/090000/CVE-2026-91211) | Oracle Identity Manager Connector | 3.1 8.7 (Oracle) | Oracle Identity Manager Connector 12.2.1.4.0、14.1.2.1.0（Connectors and Connector Server 元件） | unknown |
+| [CVE-2026-91259](entries/2026/090000/CVE-2026-91259) | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件） | unknown |
+| [CVE-2026-91265](entries/2026/090000/CVE-2026-91265) | JD Edwards EnterpriseOne Tools | 3.1 9.1 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Enterprise Infrastructure SEC 元件） | unknown |
+| [CVE-2026-91267](entries/2026/090000/CVE-2026-91267) | JD Edwards EnterpriseOne Tools | 3.1 8.6 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Interoperability SEC 元件） | unknown |
+| [CVE-2026-91268](entries/2026/090000/CVE-2026-91268) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Web Runtime SEC 元件） | unknown |
+| [CVE-2026-91270](entries/2026/090000/CVE-2026-91270) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Monitoring and Diagnostics SEC 元件） | unknown |
+| [CVE-2026-91295](entries/2026/090000/CVE-2026-91295) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Enterprise Infrastructure SEC 元件） | unknown |
+| [CVE-2026-91296](entries/2026/090000/CVE-2026-91296) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Enterprise Infrastructure SEC 元件） | unknown |
+| [CVE-2026-91310](entries/2026/090000/CVE-2026-91310) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Installation SEC 元件） | unknown |
+| [CVE-2026-91323](entries/2026/090000/CVE-2026-91323) | Oracle WebLogic Server | 3.1 9.8 (Oracle) | Oracle WebLogic Server 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0、15.1.1.0.0（Core 元件） | unknown |
+| [CVE-2026-91326](entries/2026/090000/CVE-2026-91326) | JD Edwards EnterpriseOne Tools | 3.1 8.8 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.4（Installation Security 元件） | unknown |
+| [CVE-2026-91340](entries/2026/090000/CVE-2026-91340) | Oracle Outside In Technology | 3.1 8.8 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Clean Content SDK 元件） | unknown |
 
 ### Database (42)
 
@@ -1202,7 +1228,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-83397](entries/2026/080000/CVE-2026-83397) | Oracle Data Integrator | 3.1 9.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Console / Repository Explorer 元件） | unknown |
 | [CVE-2026-85886](entries/2026/080000/CVE-2026-85886) | Microsoft SQL Server | 3.1 8.5 (Microsoft) | SQL Server 2017、2019、2022（受影響組建見 CPE 範圍） | 14.0.2140.2、14.0.3560.2、15.0.2200.2、15.0.4500.2、16.0.1210.3、16.0.4305.5（依版本分支） |
 
-### OS / System / DevOps (146)
+### OS / System / DevOps (147)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1352,6 +1378,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-86356](entries/2026/080000/CVE-2026-86356) | Dell PowerStore | 3.1 8.8 (Dell) | Dell PowerStore（受影響版本見 DSA-2026-479） | unknown |
 | [CVE-2026-86378](entries/2026/080000/CVE-2026-86378) | Dell PowerProtect Data Domain | 3.1 8.8 (Dell) | PowerProtect Data Domain：Feature Release 7.7.1.0–8.8；LTS2024 7.13.1.0–7.13.1.80；LTS2025 8.3.1.0–8.3.1.40；LTS2026 8.6.1.0–8.6.1.20 | 7.13.1.90、8.3.1.50、8.6.1.30（LTS 分支；Feature Release 修復版未確認） |
 | [CVE-2026-86400](entries/2026/080000/CVE-2026-86400) | Dell PowerProtect Data Domain | 3.1 9.8 (Dell) | Dell PowerProtect Data Domain：Feature Release 7.7.1.0–8.8、LTS2024 7.13.1.0–7.13.1.80、LTS2025 8.3.1.0–8.3.1.40、LTS2026 8.6.1.0–8.6.1.20 | unknown |
+| [CVE-2026-87789](entries/2026/080000/CVE-2026-87789) | eParakstītājs 3.0 (macOS) | 4.0 8.6 (ENISA); 3.1 8.8 (ENISA) | eParakstītājs 3.0 1.10.0（macOS） | unknown |
 
 
 See each CVE directory for details and references.
