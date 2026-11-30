@@ -1,8 +1,8 @@
-# Web / CMS（400）
+# Web / CMS（401）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (400)
+### Web / CMS (401)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -406,3 +406,4 @@
 | [CVE-2026-73532](../entries/2026/070000/CVE-2026-73532) | Fluent Forms Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Fluent Forms Pro 6.2.7（受篡改構建） | 6.2.8+ |
 | [CVE-2026-73533](../entries/2026/070000/CVE-2026-73533) | Ninja Tables Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ninja Tables Pro 5.2.11（受篡改構建） | 5.2.13+ |
 | [CVE-2026-73680](../entries/2026/070000/CVE-2026-73680) | Cockpit CMS | 3.1 8.8 (NVD) | Cockpit CMS ≤ 2.14.0 |  |
+| [CVE-2026-76010](../entries/2026/070000/CVE-2026-76010) | NextGEN Gallery | 3.1 8.8 (Wordfence) | NextGEN Gallery ≤ 4.4.1 | 4.5.0 |
