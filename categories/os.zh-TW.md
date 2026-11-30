@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（137）
+# 作業系統 / 系統 / DevOps（139）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (137)
+### 作業系統 / 系統 / DevOps (139)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -143,3 +143,5 @@
 | [CVE-2026-71064](../entries/2026/070000/CVE-2026-71064) | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
 | [CVE-2026-71131](../entries/2026/070000/CVE-2026-71131) | Oracle VM VirtualBox | 3.1 8.6 (Oracle) | Oracle VM VirtualBox 7.2.14 | unknown |
 | [CVE-2026-71470](../entries/2026/070000/CVE-2026-71470) | Red Hat Advanced Cluster Management | 3.1 9.1 (Red Hat) | Red Hat Advanced Cluster Management search-v2-operator | RHSA-2026:60386 |
+| [CVE-2026-73040](../entries/2026/070000/CVE-2026-73040) | Dockge | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Dockge ≤ 1.5.0 | unknown |
+| [CVE-2026-73519](../entries/2026/070000/CVE-2026-73519) | WolfStack | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | WolfStack < 25.9.2 | 25.9.2 |
