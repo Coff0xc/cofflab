@@ -1,8 +1,8 @@
-# Web / CMS（403）
+# Web / CMS（407）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (403)
+### Web / CMS (407)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -409,3 +409,7 @@
 | [CVE-2026-76010](../entries/2026/070000/CVE-2026-76010) | NextGEN Gallery | 3.1 8.8 (Wordfence) | NextGEN Gallery ≤ 4.4.1 | 4.5.0 |
 | [CVE-2026-76913](../entries/2026/070000/CVE-2026-76913) | NotrinosERP | 3.1 8.8 (GitHub_M) | NotrinosERP 1.0.0 至 1.1.0 之前版本 | 1.1.0 |
 | [CVE-2026-76981](../entries/2026/070000/CVE-2026-76981) | ManageEngine ADAudit Plus | 3.1 8.8 (Zohocorp) | ADAudit Plus 8711 之前版本 | 8711 |
+| [CVE-2026-77931](../entries/2026/070000/CVE-2026-77931) | MoviePilot | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | MoviePilot 至 3.1.5 | unknown |
+| [CVE-2026-78262](../entries/2026/070000/CVE-2026-78262) | WP Project Manager (WordPress plugin) | 3.1 9.8 (Patchstack) | WP Project Manager ≤ 4.0.6 | unknown |
+| [CVE-2026-79774](../entries/2026/070000/CVE-2026-79774) | Winter CMS | 4.0 9.3 (VulnCheck); 3.1 8.4 (VulnCheck) | Winter CMS 1.2.13 之前版本 | 1.2.13 |
+| [CVE-2026-81534](../entries/2026/080000/CVE-2026-81534) | Email Customizer for WooCommerce (Pro) | 3.1 8.8 (Wordfence) | Email Customizer for WooCommerce (Pro) ≤ 3.9.5 | unknown |
