@@ -15,9 +15,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (360)](categories/web.zh-TW.md)
+- [Web / CMS (361)](categories/web.zh-TW.md)
 - [AI / LLM (68)](categories/ai.zh-TW.md)
-- [網路與安全 (356)](categories/net.zh-TW.md)
+- [網路與安全 (361)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (135)](categories/runtime.zh-TW.md)
 - [資料庫 (34)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (124)](categories/os.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (360)
+### Web / CMS (361)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -389,6 +389,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-41939](entries/2026/040000/CVE-2026-41939) | Care Everywhere Gateway | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Care Everywhere Gateway 14.3.10 |  |
 | [CVE-2026-54384](entries/2026/050000/CVE-2026-54384) | VitaFit | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | VitaFit 雲端 API（2026-10-30 之前） | 2026-10-30 之後已修復（雲端） |
 | [CVE-2026-54856](entries/2026/050000/CVE-2026-54856) | RexCoin | 3.1 9.8 (Patchstack) | RexCoin ≤ 1.2.6 |  |
+| [CVE-2026-106621](entries/2026/100000/CVE-2026-106621) | Adobe ColdFusion | 3.1 9.1 (Adobe) | Adobe ColdFusion（APSB26-144） | unknown |
 
 ### AI / LLM (68)
 
@@ -463,7 +464,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-54143](entries/2026/050000/CVE-2026-54143) | OpenHuman | 3.1 9.8 (GitHub_M) | OpenHuman < 0.57.13 | 0.57.13 |
 | [CVE-2026-32913](entries/2026/030000/CVE-2026-32913) | OpenClaw | 3.1 9.3 (VulnCheck); 4.0 8.8 (VulnCheck) | OpenClaw 2026.3.7 之前版本 | 2026.3.7 |
 
-### 網路與安全 (356)
+### 網路與安全 (361)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -823,6 +824,11 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-138355](entries/2026/130000/CVE-2026-138355) | D-Link R95 | 4.0 10.0 (VulDB); 4.0 9.3 (NVD); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP Handler /bin/ssi，SetTriggerPPPoEValidate Username 參數） | unknown |
 | [CVE-2026-138361](entries/2026/130000/CVE-2026-138361) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 1.20.B01（DHMAPI 元件，/bin/httpd 的 is_session_valid 函式） | unknown |
 | [CVE-2026-138362](entries/2026/130000/CVE-2026-138362) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（httpd 元件，GetDeviceSettings 函式） | unknown |
+| [CVE-2026-138356](entries/2026/130000/CVE-2026-138356) | D-Link DMS-3130 / DXS-3130 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | D-Link DMS-3130 and DXS-3130 1.20.P006（application/webroot/lua/DataStore/369_copyfile.lua，http_src_file 參數） | unknown |
+| [CVE-2026-138357](entries/2026/130000/CVE-2026-138357) | D-Link DMS-3130 / DXS-3130 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DMS-3130 and DXS-3130 1.20.P006（898_ssl_global.lua，SSL 憑證匯入端點，file_name 參數） | unknown |
+| [CVE-2026-138358](entries/2026/130000/CVE-2026-138358) | D-Link DMS-3130 / DXS-3130 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DMS-3130 and DXS-3130 1.20.P006（464_Nuclias_Manager_Settings.lua，Nuclias Manager 設定檔匯入，http_import_nuclias_manager_profile 函式，nuclias_manager_profile_src_file_name 參數） | unknown |
+| [CVE-2026-138365](entries/2026/130000/CVE-2026-138365) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，is_session_valid 函式） | unknown |
+| [CVE-2026-138366](entries/2026/130000/CVE-2026-138366) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，GetDeviceSettings_put 函式，Target 參數） | unknown |
 
 ### 運行環境 / 框架 / 瀏覽器 (135)
 
