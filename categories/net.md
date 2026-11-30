@@ -1,8 +1,8 @@
-# Network & Security (354)
+# Network & Security (356)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (354)
+### Network & Security (356)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -360,3 +360,5 @@
 | [CVE-2026-3823](../entries/2026/000000/CVE-2026-3823) | EHG2408 / EHG2408-2SFP | 4.0 9.3 (twcert); 3.1 9.8 (twcert) | EHG2408 / EHG2408-2SFP < 3.36 | 3.36 |
 | [CVE-2026-138354](../entries/2026/130000/CVE-2026-138354) | Tenda AC6 | 4.0 9.4 (VulDB); 4.0 8.6 (NVD); 3.1 9.9 (VulDB) | Tenda AC6 15.03.05.19（/bin/httpd，libCfm.so GetValue 函數，Value 參數） | unknown |
 | [CVE-2026-138355](../entries/2026/130000/CVE-2026-138355) | D-Link R95 | 4.0 10.0 (VulDB); 4.0 9.3 (NVD); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP Handler /bin/ssi，SetTriggerPPPoEValidate Username 參數） | unknown |
+| [CVE-2026-138361](../entries/2026/130000/CVE-2026-138361) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 1.20.B01（DHMAPI 元件，/bin/httpd 的 is_session_valid 函式） | unknown |
+| [CVE-2026-138362](../entries/2026/130000/CVE-2026-138362) | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（httpd 元件，GetDeviceSettings 函式） | unknown |
