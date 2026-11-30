@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (136)
+# Runtime / Framework / Browser (137)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (136)
+### Runtime / Framework / Browser (137)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -142,3 +142,4 @@
 | [CVE-2026-63346](../entries/2026/060000/CVE-2026-63346) | Refitter | 4.0 8.6 (GitHub_M) | Refitter 2.1.2 之前 | 2.1.2 |
 | [CVE-2026-105802](../entries/2026/100000/CVE-2026-105802) | Git LFS | 4.0 8.6 (GitHub_M) | Git LFS 0.6.0–3.8.0 | 3.8.1 |
 | [CVE-2026-129125](../entries/2026/120000/CVE-2026-129125) | C-Kermit | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | C-Kermit 6.0.192 before 11.1.515 | 11.1.515 |
+| [CVE-2026-54525](../entries/2026/050000/CVE-2026-54525) | Markdown Preview Enhanced | 3.1 8.8 (GitHub_M) | Markdown Preview Enhanced < 0.8.28 | 0.8.28 |
