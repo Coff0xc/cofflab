@@ -1,8 +1,8 @@
-# Database (43)
+# Database (47)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Database (43)
+### Database (47)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -49,3 +49,7 @@
 | [CVE-2026-83397](../entries/2026/080000/CVE-2026-83397) | Oracle Data Integrator | 3.1 9.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Console / Repository Explorer 元件） | unknown |
 | [CVE-2026-85886](../entries/2026/080000/CVE-2026-85886) | Microsoft SQL Server | 3.1 8.5 (Microsoft) | SQL Server 2017、2019、2022（受影響組建見 CPE 範圍） | 14.0.2140.2、14.0.3560.2、15.0.2200.2、15.0.4500.2、16.0.1210.3、16.0.4305.5（依版本分支） |
 | [CVE-2026-91499](../entries/2026/090000/CVE-2026-91499) | Oracle Database Server | 3.1 8.8 (Oracle) | Oracle Database Server 23.4.0–23.26.3（RDBMS 元件） | unknown |
+| [CVE-2026-91563](../entries/2026/090000/CVE-2026-91563) | Oracle OLAP | 3.1 8.8 (Oracle) | Oracle Database Server 19.3–19.32、21.3–21.23、23.4.0–23.26.3（OLAP 元件） | unknown |
+| [CVE-2026-91637](../entries/2026/090000/CVE-2026-91637) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-91638](../entries/2026/090000/CVE-2026-91638) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-134019](../entries/2026/130000/CVE-2026-134019) | PyTables | 3.1 9.8 (GHSA) | PyTables（tables）3.11.1 及之前版本（tables/attributeset.py 自動 unpickle） | 3.12（新增 allow_pickle=False 選項，但預設仍自動 unpickle；預計 3.13 預設關閉） |

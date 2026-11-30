@@ -18,8 +18,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 - [Web / CMS (424)](categories/web.zh-TW.md)
 - [AI / LLM (86)](categories/ai.zh-TW.md)
 - [網路與安全 (408)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (229)](categories/runtime.zh-TW.md)
-- [資料庫 (43)](categories/db.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (235)](categories/runtime.zh-TW.md)
+- [資料庫 (47)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (148)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
@@ -958,7 +958,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-90866](entries/2026/090000/CVE-2026-90866) | WS_FTP Server | 3.1 9.1 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 | [CVE-2026-90868](entries/2026/090000/CVE-2026-90868) | WS_FTP Server | 3.1 9.9 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 
-### 運行環境 / 框架 / 瀏覽器 (229)
+### 運行環境 / 框架 / 瀏覽器 (235)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1191,8 +1191,14 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-91495](entries/2026/090000/CVE-2026-91495) | Oracle WebCenter Content | 3.1 9.8 (Oracle) | Oracle WebCenter Content 12.2.1.4.0、14.1.2.0.0（Content Server 元件） | unknown |
 | [CVE-2026-91520](entries/2026/090000/CVE-2026-91520) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
 | [CVE-2026-91521](entries/2026/090000/CVE-2026-91521) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
+| [CVE-2026-91532](entries/2026/090000/CVE-2026-91532) | Oracle Applications Manager | 3.1 8.8 (Oracle) | Oracle E-Business Suite Applications Manager 12.2.3–12.2.15（Internal Operations 元件） | unknown |
+| [CVE-2026-91534](entries/2026/090000/CVE-2026-91534) | Oracle Business Intelligence Enterprise Edition | 3.1 8.6 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web General 元件） | unknown |
+| [CVE-2026-91535](entries/2026/090000/CVE-2026-91535) | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（BI Search 元件） | unknown |
+| [CVE-2026-91550](entries/2026/090000/CVE-2026-91550) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
+| [CVE-2026-91610](entries/2026/090000/CVE-2026-91610) | Oracle REST Data Services | 3.1 8.8 (Oracle) | Oracle REST Data Services 24.2.0–26.2.2（General 元件） | unknown |
+| [CVE-2026-91624](entries/2026/090000/CVE-2026-91624) | Oracle Agile Product Lifecycle Management for Process | 3.1 9.1 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
 
-### 資料庫 (43)
+### 資料庫 (47)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1239,6 +1245,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-83397](entries/2026/080000/CVE-2026-83397) | Oracle Data Integrator | 3.1 9.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Console / Repository Explorer 元件） | unknown |
 | [CVE-2026-85886](entries/2026/080000/CVE-2026-85886) | Microsoft SQL Server | 3.1 8.5 (Microsoft) | SQL Server 2017、2019、2022（受影響組建見 CPE 範圍） | 14.0.2140.2、14.0.3560.2、15.0.2200.2、15.0.4500.2、16.0.1210.3、16.0.4305.5（依版本分支） |
 | [CVE-2026-91499](entries/2026/090000/CVE-2026-91499) | Oracle Database Server | 3.1 8.8 (Oracle) | Oracle Database Server 23.4.0–23.26.3（RDBMS 元件） | unknown |
+| [CVE-2026-91563](entries/2026/090000/CVE-2026-91563) | Oracle OLAP | 3.1 8.8 (Oracle) | Oracle Database Server 19.3–19.32、21.3–21.23、23.4.0–23.26.3（OLAP 元件） | unknown |
+| [CVE-2026-91637](entries/2026/090000/CVE-2026-91637) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-91638](entries/2026/090000/CVE-2026-91638) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-134019](entries/2026/130000/CVE-2026-134019) | PyTables | 3.1 9.8 (GHSA) | PyTables（tables）3.11.1 及之前版本（tables/attributeset.py 自動 unpickle） | 3.12（新增 allow_pickle=False 選項，但預設仍自動 unpickle；預計 3.13 預設關閉） |
 
 ### 作業系統 / 系統 / DevOps (148)
 
