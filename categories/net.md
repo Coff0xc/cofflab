@@ -1,8 +1,8 @@
-# Network & Security (346)
+# Network & Security (352)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (346)
+### Network & Security (352)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -352,3 +352,9 @@
 | [CVE-2026-20160](../CVE-2026-20160) | Cisco Smart Software Manager On-Prem | 3.1 9.8 (Cisco) | SSM On-Prem 9-202502、9-202504、9-202507、9-202510 | 9-202601 |
 | [CVE-2026-20272](../CVE-2026-20272) | Cisco IOS XE Software | 3.1 9.8 (Cisco) | Cisco IOS XE 多訓練版（16.6.x、16.12.x、17.2.x、17.3.x 等） | 依訓練的安全加固版（無單一版號） |
 | [CVE-2026-20303](../CVE-2026-20303) | Cisco Catalyst SD-WAN | 3.1 9.9 (Cisco) | Catalyst SD-WAN Controller／Manager 多分支（20.3–20.9、17.2–17.6、20.12–20.13） | 依分支首個修復版（20.9→20.9.10、20.10／20.11→20.12.8.1） |
+| [CVE-2026-102159](../CVE-2026-102159) | CloudVision CUE | 3.1 9.8 (Arista); 4.0 9.3 (Arista) | CloudVision CUE 2022.3.0 至 2026.2.0 |  |
+| [CVE-2026-123959](../CVE-2026-123959) | CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB); 3.0 9.1 (VulDB) | TOTOLINK CA300-PoE 6.2c.884 |  |
+| [CVE-2026-124058](../CVE-2026-124058) | CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB); 3.0 9.1 (VulDB) | TOTOLINK CA300-PoE 6.2c.884 |  |
+| [CVE-2026-33789](../CVE-2026-33789) | Junos OS / Junos OS Evolved | 3.1 9.8 (juniper); 4.0 9.2 (juniper) | Junos OS / Junos OS Evolved 多分支（修復版見通告） | 23.2R2-S7.7 / 23.4R2-S8.13 / 24.2R2-S5.5 / 24.4R2-S5 / 25.2R2-S2 / 25.4R1-S3 / 26.2R1-S2（各分支，Evolved 版號加 -EVO） |
+| [CVE-2026-33792](../CVE-2026-33792) | Junos OS (SRX Series) | 3.1 9.8 (juniper); 4.0 9.3 (juniper) | Junos OS（SRX Series）多分支（修復版見通告） | 23.2R2-S7.7 / 23.4R2-S8.13 / 24.2R2-S5.5 / 24.4R2-S5 / 25.2R2-S2 / 25.4R1-S3 / 26.2R1-S2 |
+| [CVE-2026-3823](../CVE-2026-3823) | EHG2408 / EHG2408-2SFP | 4.0 9.3 (twcert); 3.1 9.8 (twcert) | EHG2408 / EHG2408-2SFP < 3.36 | 3.36 |

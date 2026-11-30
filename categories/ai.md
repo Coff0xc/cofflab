@@ -1,8 +1,8 @@
-# AI / LLM (62)
+# AI / LLM (67)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (62)
+### AI / LLM (67)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -68,3 +68,8 @@
 | [CVE-2026-30741](../CVE-2026-30741) | OpenClaw Agent Platform | 3.1 9.8 (NVD) | OpenClaw Agent Platform ≤2026.2.6 | v2026.2.7（第三方加固指南所稱，未經廠商通告確認） |
 | [CVE-2026-33579](../CVE-2026-33579) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenClaw 2026.3.28 之前 | 2026.3.28 |
 | [CVE-2026-7700](../CVE-2026-7700) | Langflow | 3.1 8.8 (GHSA); 3.1 6.3 (VulDB) | Langflow 1.3.0 至 1.10.3 之前 | 1.10.3 |
+| [CVE-2026-110186](../CVE-2026-110186) | Langflow OSS | 3.1 9.8 (ibm) | Langflow OSS 1.0.0 至 1.12.8 |  |
+| [CVE-2026-28446](../CVE-2026-28446) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw < 2026.2.1（須啟用語音通話擴充） | 2026.2.2 |
+| [CVE-2026-32916](../CVE-2026-32916) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw 2026.3.7 至 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-45018](../CVE-2026-45018) | Chainlit | 3.1 9.8 (GitHub_M) | Chainlit 2.4.0rc0 至 2.12.0 之前（須啟用 MCP） | 2.12.0 |
+| [CVE-2026-54143](../CVE-2026-54143) | OpenHuman | 3.1 9.8 (GitHub_M) | OpenHuman < 0.57.13 | 0.57.13 |
