@@ -18,7 +18,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 - [Web / CMS (360)](categories/web.zh-TW.md)
 - [AI / LLM (67)](categories/ai.zh-TW.md)
 - [網路與安全 (354)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (131)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (135)](categories/runtime.zh-TW.md)
 - [資料庫 (34)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (124)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -821,7 +821,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-138354](entries/2026/130000/CVE-2026-138354) | Tenda AC6 | 4.0 9.4 (VulDB); 4.0 8.6 (NVD); 3.1 9.9 (VulDB) | Tenda AC6 15.03.05.19（/bin/httpd，libCfm.so GetValue 函數，Value 參數） | unknown |
 | [CVE-2026-138355](entries/2026/130000/CVE-2026-138355) | D-Link R95 | 4.0 10.0 (VulDB); 4.0 9.3 (NVD); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP Handler /bin/ssi，SetTriggerPPPoEValidate Username 參數） | unknown |
 
-### 運行環境 / 框架 / 瀏覽器 (131)
+### 運行環境 / 框架 / 瀏覽器 (135)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -956,6 +956,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-58192](entries/2026/050000/CVE-2026-58192) | @appium/storage-plugin | 3.1 8.6 (GHSA); 3.1 10.0 (NVD) | @appium/storage-plugin 1.1.6 之前 | 1.1.6 |
 | [CVE-2026-55107](entries/2026/050000/CVE-2026-55107) | Kobako | 3.1 10.0 (GitHub_M) | Kobako 0.1.0 至 0.9.1 之前 | 0.9.1 |
 | [CVE-2026-111183](entries/2026/110000/CVE-2026-111183) | GStreamer | 3.0 9.8 (GitHub_M) | gst-plugins-good 1.28.6 之前 | 1.28.6 |
+| [CVE-2026-63344](entries/2026/060000/CVE-2026-63344) | Refitter | 4.0 8.6 (GitHub_M) | Refitter 2.1.2 之前 | 2.1.2 |
+| [CVE-2026-63345](entries/2026/060000/CVE-2026-63345) | Refitter | 4.0 8.6 (GitHub_M) | Refitter 2.1.2 之前 | 2.1.2 |
+| [CVE-2026-63346](entries/2026/060000/CVE-2026-63346) | Refitter | 4.0 8.6 (GitHub_M) | Refitter 2.1.2 之前 | 2.1.2 |
+| [CVE-2026-105802](entries/2026/100000/CVE-2026-105802) | Git LFS | 4.0 8.6 (GitHub_M) | Git LFS 0.6.0–3.8.0 | 3.8.1 |
 
 ### 資料庫 (34)
 

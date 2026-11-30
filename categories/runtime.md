@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (131)
+# Runtime / Framework / Browser (135)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (131)
+### Runtime / Framework / Browser (135)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -137,3 +137,7 @@
 | [CVE-2026-58192](../entries/2026/050000/CVE-2026-58192) | @appium/storage-plugin | 3.1 8.6 (GHSA); 3.1 10.0 (NVD) | @appium/storage-plugin 1.1.6 之前 | 1.1.6 |
 | [CVE-2026-55107](../entries/2026/050000/CVE-2026-55107) | Kobako | 3.1 10.0 (GitHub_M) | Kobako 0.1.0 至 0.9.1 之前 | 0.9.1 |
 | [CVE-2026-111183](../entries/2026/110000/CVE-2026-111183) | GStreamer | 3.0 9.8 (GitHub_M) | gst-plugins-good 1.28.6 之前 | 1.28.6 |
+| [CVE-2026-63344](../entries/2026/060000/CVE-2026-63344) | Refitter | 4.0 8.6 (GitHub_M) | Refitter 2.1.2 之前 | 2.1.2 |
+| [CVE-2026-63345](../entries/2026/060000/CVE-2026-63345) | Refitter | 4.0 8.6 (GitHub_M) | Refitter 2.1.2 之前 | 2.1.2 |
+| [CVE-2026-63346](../entries/2026/060000/CVE-2026-63346) | Refitter | 4.0 8.6 (GitHub_M) | Refitter 2.1.2 之前 | 2.1.2 |
+| [CVE-2026-105802](../entries/2026/100000/CVE-2026-105802) | Git LFS | 4.0 8.6 (GitHub_M) | Git LFS 0.6.0–3.8.0 | 3.8.1 |
