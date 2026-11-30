@@ -1,8 +1,8 @@
-# Web / CMS（396）
+# Web / CMS（399）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (396)
+### Web / CMS (399)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -402,3 +402,6 @@
 | [CVE-2026-71067](../entries/2026/070000/CVE-2026-71067) | Oracle Agile PLM MCAD Connector | 3.1 8.8 (Oracle) | Oracle Agile PLM MCAD Connector 3.6 | unknown |
 | [CVE-2026-71150](../entries/2026/070000/CVE-2026-71150) | Oracle Hyperion Financial Management | 3.1 8.8 (Oracle) | Oracle Hyperion Financial Management 11.2.25.0.000 | unknown |
 | [CVE-2026-71271](../entries/2026/070000/CVE-2026-71271) | memos | 3.1 8.5 (TuranSec) | usememos memos | unknown |
+| [CVE-2026-72856](../entries/2026/070000/CVE-2026-72856) | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 3.40.0（自托管實例） | 3.40.0 |
+| [CVE-2026-73532](../entries/2026/070000/CVE-2026-73532) | Fluent Forms Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Fluent Forms Pro 6.2.7（受篡改構建） | 6.2.8+ |
+| [CVE-2026-73533](../entries/2026/070000/CVE-2026-73533) | Ninja Tables Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ninja Tables Pro 5.2.11（受篡改構建） | 5.2.13+ |
