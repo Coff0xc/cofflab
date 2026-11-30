@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T01:52:08Z",
+  "generated": "2026-11-30T02:20:36Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 1069,
+  "entries": 1070,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -45372,6 +45372,49 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-7pwq-q9jf-539h",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-111183",
+      "product": {
+        "en": "GStreamer",
+        "zh-TW": "GStreamer"
+      },
+      "score": "3.0 9.8 (GitHub_M)",
+      "affected": "gst-plugins-good 1.28.6 之前",
+      "fixed": "1.28.6",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GitHub_M"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-62fg-53h6-6f68",
           "license": "unknown"
         }
       ]

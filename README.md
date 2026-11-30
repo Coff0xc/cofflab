@@ -18,7 +18,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Web / CMS (360)](categories/web.md)
 - [AI / LLM (67)](categories/ai.md)
 - [Network & Security (354)](categories/net.md)
-- [Runtime / Framework / Browser (130)](categories/runtime.md)
+- [Runtime / Framework / Browser (131)](categories/runtime.md)
 - [Database (34)](categories/db.md)
 - [OS / System / DevOps (124)](categories/os.md)
 <!-- categories:end -->
@@ -821,7 +821,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-138354](CVE-2026-138354) | Tenda AC6 | 4.0 9.4 (VulDB); 4.0 8.6 (NVD); 3.1 9.9 (VulDB) | Tenda AC6 15.03.05.19（/bin/httpd，libCfm.so GetValue 函數，Value 參數） | unknown |
 | [CVE-2026-138355](CVE-2026-138355) | D-Link R95 | 4.0 10.0 (VulDB); 4.0 9.3 (NVD); 3.1 10.0 (VulDB) | D-Link R95 1.04B04Beta（DHMAPI SOAP Handler /bin/ssi，SetTriggerPPPoEValidate Username 參數） | unknown |
 
-### Runtime / Framework / Browser (130)
+### Runtime / Framework / Browser (131)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -955,6 +955,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2025-6554](CVE-2025-6554) | Google Chrome | 3.1 8.1 (NVD) | Google Chrome 138.0.7204.96 之前版本 | Chrome 138.0.7204.96 |
 | [CVE-2026-58192](CVE-2026-58192) | @appium/storage-plugin | 3.1 8.6 (GHSA); 3.1 10.0 (NVD) | @appium/storage-plugin 1.1.6 之前 | 1.1.6 |
 | [CVE-2026-55107](CVE-2026-55107) | Kobako | 3.1 10.0 (GitHub_M) | Kobako 0.1.0 至 0.9.1 之前 | 0.9.1 |
+| [CVE-2026-111183](CVE-2026-111183) | GStreamer | 3.0 9.8 (GitHub_M) | gst-plugins-good 1.28.6 之前 | 1.28.6 |
 
 ### Database (34)
 
