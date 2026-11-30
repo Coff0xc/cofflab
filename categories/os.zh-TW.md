@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（131）
+# 作業系統 / 系統 / DevOps（135）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (131)
+### 作業系統 / 系統 / DevOps (135)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -137,3 +137,7 @@
 | [CVE-2026-67269](../entries/2026/060000/CVE-2026-67269) | Container Storage Modules Operator | 3.1 9.9 (Dell) | Dell Container Storage Modules Operator < 1.18.0 | 1.18.0 |
 | [CVE-2026-67273](../entries/2026/060000/CVE-2026-67273) | Container Storage Modules | 3.1 9.6 (Dell); 3.1 9.6 (NVD) | Dell Container Storage Modules < 1.18.0 | 1.18.0 |
 | [CVE-2026-67567](../entries/2026/060000/CVE-2026-67567) | multicloud-operators-subscription | 3.1 9.9 (Red Hat) | multicloud-operators-subscription | unknown |
+| [CVE-2026-70458](../entries/2026/070000/CVE-2026-70458) | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync < 3.5.0 | 3.5.0 |
+| [CVE-2026-70461](../entries/2026/070000/CVE-2026-70461) | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync 3.2.5–< 3.5.0 | 3.5.0 |
+| [CVE-2026-71063](../entries/2026/070000/CVE-2026-71063) | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
+| [CVE-2026-71064](../entries/2026/070000/CVE-2026-71064) | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |

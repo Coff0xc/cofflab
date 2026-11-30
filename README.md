@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (391)](categories/web.md)
-- [AI / LLM (76)](categories/ai.md)
-- [Network & Security (371)](categories/net.md)
-- [Runtime / Framework / Browser (138)](categories/runtime.md)
-- [Database (35)](categories/db.md)
-- [OS / System / DevOps (131)](categories/os.md)
+- [Web / CMS (394)](categories/web.md)
+- [AI / LLM (77)](categories/ai.md)
+- [Network & Security (372)](categories/net.md)
+- [Runtime / Framework / Browser (141)](categories/runtime.md)
+- [Database (38)](categories/db.md)
+- [OS / System / DevOps (135)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (391)
+### Web / CMS (394)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -420,8 +420,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-67351](entries/2026/060000/CVE-2026-67351) | Serendipity | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Serendipity < 2.6.1 | 2.6.1 |
 | [CVE-2026-67595](entries/2026/060000/CVE-2026-67595) | VaahCMS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | VaahCMS 2.0.0–2.3.4 | unknown |
 | [CVE-2026-67611](entries/2026/060000/CVE-2026-67611) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR ≤ 8.2.0 | unknown |
+| [CVE-2026-68587](entries/2026/060000/CVE-2026-68587) | SiYuan | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | SiYuan < v3.7.3 | v3.7.3 |
+| [CVE-2026-69102](entries/2026/060000/CVE-2026-69102) | MaxKey | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | MaxKey | commit 6cda394 |
+| [CVE-2026-71067](entries/2026/070000/CVE-2026-71067) | Oracle Agile PLM MCAD Connector | 3.1 8.8 (Oracle) | Oracle Agile PLM MCAD Connector 3.6 | unknown |
 
-### AI / LLM (76)
+### AI / LLM (77)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -501,8 +504,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-54145](entries/2026/050000/CVE-2026-54145) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman < 0.57.5 | 0.57.5 |
 | [CVE-2026-54146](entries/2026/050000/CVE-2026-54146) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman 0.53.15 至 0.57.5 之前（macOS） | 0.57.5 |
 | [CVE-2026-67547](entries/2026/060000/CVE-2026-67547) | taOS | 3.1 8.8 (GitHub_M) | taOS < 1.0.0-beta.23 | 1.0.0-beta.23 |
+| [CVE-2026-67623](entries/2026/060000/CVE-2026-67623) | Mistral Vibe | 4.0 8.6 (VulnCheck); 3.1 8.8 (VulnCheck) | Mistral Vibe < 2.23.3 | 2.23.3 |
 
-### Network & Security (371)
+### Network & Security (372)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -877,8 +881,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-138391](entries/2026/130000/CVE-2026-138391) | DI-8100 | 4.0 9.3 (cna@vuldb.com); 3.1 10.0 (cna@vuldb.com) | D-Link DI-8100 16.07.26A1 | unknown |
 | [CVE-2026-67191](entries/2026/060000/CVE-2026-67191) | Xlight FTP Server | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Xlight FTP Server < 3.9.5 | 3.9.5 |
 | [CVE-2026-121606](entries/2026/120000/CVE-2026-121606) | D621-2 / D603-2 / D600-2 / D619 / D606-6 / D706 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 D621-2、D603-2、D600-2、D619、D606-6、D706 up to 6.4.9 | unknown |
+| [CVE-2026-68960](entries/2026/060000/CVE-2026-68960) | SKYSEA Client View / SKYMEC IT Manager | 4.0 5.8 (JPCERT); 3.0 8.5 (JPCERT) | SKYSEA Client View ≤ Ver.21.210.01f；SKYMEC IT Manager 2023.225.03a、2024.005.10a | unknown |
 
-### Runtime / Framework / Browser (138)
+### Runtime / Framework / Browser (141)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1020,8 +1025,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-129125](entries/2026/120000/CVE-2026-129125) | C-Kermit | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | C-Kermit 6.0.192 before 11.1.515 | 11.1.515 |
 | [CVE-2026-54525](entries/2026/050000/CVE-2026-54525) | Markdown Preview Enhanced | 3.1 8.8 (GitHub_M) | Markdown Preview Enhanced < 0.8.28 | 0.8.28 |
 | [CVE-2024-56799](entries/2024/050000/CVE-2024-56799) | simofa | 3.1 10.0 (GitHub_M) | simofa < 0.2.7 | 0.2.7 |
+| [CVE-2026-69100](entries/2026/060000/CVE-2026-69100) | LAMP | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LAMP ≤ 5.6.2 | commit 84b0c27 |
+| [CVE-2026-71074](entries/2026/070000/CVE-2026-71074) | Oracle Helidon | 3.1 9.8 (Oracle) | Oracle Helidon 1.0.0–1.4.19、3.0.0–3.2.17 | unknown |
+| [CVE-2026-137907](entries/2026/130000/CVE-2026-137907) | FFmpeg | 4.0 8.5 (AISLE); 3.1 7.8 (AISLE) | FFmpeg 3.0–< 8.1.3 | 8.1.3 |
 
-### Database (35)
+### Database (38)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1060,8 +1068,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-19385](entries/2026/010000/CVE-2026-19385) | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
 | [CVE-2014-3120](entries/2014/000000/CVE-2014-3120) | Elasticsearch | 3.1 8.1 (NVD) | Elasticsearch 1.2 之前版本（預設組態開啟動態腳本） | Elasticsearch 1.2 |
 | [CVE-2026-66803](entries/2026/060000/CVE-2026-66803) | Azure Cosmos DB | 3.1 10.0 (Microsoft) | Azure Cosmos DB | unknown |
+| [CVE-2026-71057](entries/2026/070000/CVE-2026-71057) | Oracle BI Publisher | 3.1 8.5 (Oracle) | Oracle BI Publisher 8.2.0.0.0、12.2.1.4.0、26.1.0.0.0 | unknown |
+| [CVE-2026-71059](entries/2026/070000/CVE-2026-71059) | Oracle BI Publisher | 3.1 9.9 (Oracle) | Oracle BI Publisher 8.2.0.0.0、26.1.0.0.0 | unknown |
+| [CVE-2026-71062](entries/2026/070000/CVE-2026-71062) | Oracle Database Server | 3.1 8.5 (Oracle) | Oracle Database Server RDBMS 23.4.0–23.26.3 | unknown |
 
-### OS / System / DevOps (131)
+### OS / System / DevOps (135)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1196,6 +1207,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-67269](entries/2026/060000/CVE-2026-67269) | Container Storage Modules Operator | 3.1 9.9 (Dell) | Dell Container Storage Modules Operator < 1.18.0 | 1.18.0 |
 | [CVE-2026-67273](entries/2026/060000/CVE-2026-67273) | Container Storage Modules | 3.1 9.6 (Dell); 3.1 9.6 (NVD) | Dell Container Storage Modules < 1.18.0 | 1.18.0 |
 | [CVE-2026-67567](entries/2026/060000/CVE-2026-67567) | multicloud-operators-subscription | 3.1 9.9 (Red Hat) | multicloud-operators-subscription | unknown |
+| [CVE-2026-70458](entries/2026/070000/CVE-2026-70458) | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync < 3.5.0 | 3.5.0 |
+| [CVE-2026-70461](entries/2026/070000/CVE-2026-70461) | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync 3.2.5–< 3.5.0 | 3.5.0 |
+| [CVE-2026-71063](entries/2026/070000/CVE-2026-71063) | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
+| [CVE-2026-71064](entries/2026/070000/CVE-2026-71064) | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
 
 
 See each CVE directory for details and references.

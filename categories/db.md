@@ -1,8 +1,8 @@
-# Database (35)
+# Database (38)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Database (35)
+### Database (38)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -41,3 +41,6 @@
 | [CVE-2026-19385](../entries/2026/010000/CVE-2026-19385) | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
 | [CVE-2014-3120](../entries/2014/000000/CVE-2014-3120) | Elasticsearch | 3.1 8.1 (NVD) | Elasticsearch 1.2 之前版本（預設組態開啟動態腳本） | Elasticsearch 1.2 |
 | [CVE-2026-66803](../entries/2026/060000/CVE-2026-66803) | Azure Cosmos DB | 3.1 10.0 (Microsoft) | Azure Cosmos DB | unknown |
+| [CVE-2026-71057](../entries/2026/070000/CVE-2026-71057) | Oracle BI Publisher | 3.1 8.5 (Oracle) | Oracle BI Publisher 8.2.0.0.0、12.2.1.4.0、26.1.0.0.0 | unknown |
+| [CVE-2026-71059](../entries/2026/070000/CVE-2026-71059) | Oracle BI Publisher | 3.1 9.9 (Oracle) | Oracle BI Publisher 8.2.0.0.0、26.1.0.0.0 | unknown |
+| [CVE-2026-71062](../entries/2026/070000/CVE-2026-71062) | Oracle Database Server | 3.1 8.5 (Oracle) | Oracle Database Server RDBMS 23.4.0–23.26.3 | unknown |

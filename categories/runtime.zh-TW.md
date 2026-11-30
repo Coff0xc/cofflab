@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（138）
+# 運行環境 / 框架 / 瀏覽器（141）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (138)
+### 運行環境 / 框架 / 瀏覽器 (141)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -144,3 +144,6 @@
 | [CVE-2026-129125](../entries/2026/120000/CVE-2026-129125) | C-Kermit | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | C-Kermit 6.0.192 before 11.1.515 | 11.1.515 |
 | [CVE-2026-54525](../entries/2026/050000/CVE-2026-54525) | Markdown Preview Enhanced | 3.1 8.8 (GitHub_M) | Markdown Preview Enhanced < 0.8.28 | 0.8.28 |
 | [CVE-2024-56799](../entries/2024/050000/CVE-2024-56799) | simofa | 3.1 10.0 (GitHub_M) | simofa < 0.2.7 | 0.2.7 |
+| [CVE-2026-69100](../entries/2026/060000/CVE-2026-69100) | LAMP | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LAMP ≤ 5.6.2 | commit 84b0c27 |
+| [CVE-2026-71074](../entries/2026/070000/CVE-2026-71074) | Oracle Helidon | 3.1 9.8 (Oracle) | Oracle Helidon 1.0.0–1.4.19、3.0.0–3.2.17 | unknown |
+| [CVE-2026-137907](../entries/2026/130000/CVE-2026-137907) | FFmpeg | 4.0 8.5 (AISLE); 3.1 7.8 (AISLE) | FFmpeg 3.0–< 8.1.3 | 8.1.3 |
