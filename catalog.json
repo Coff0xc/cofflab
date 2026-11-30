@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T18:20:39Z",
-  "kev_catalog_version": "2026.11.27",
-  "entries": 1271,
+  "generated": "2026-11-30T20:10:47Z",
+  "kev_catalog_version": "2026.11.30",
+  "entries": 1298,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -11604,7 +11604,7 @@
       "review_executed": false,
       "repro": "Pending",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "epss": {
         "score": 0.02274,
@@ -11613,6 +11613,7 @@
       },
       "tags": [
         "web",
+        "kev",
         "in-the-wild"
       ],
       "collected": "2026-11-26",
@@ -16294,11 +16295,12 @@
       "review_executed": false,
       "repro": "Pending",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "epss": null,
       "tags": [
         "web",
+        "kev",
         "in-the-wild"
       ],
       "collected": "2026-11-29",
@@ -20420,6 +20422,286 @@
       ]
     },
     {
+      "id": "CVE-2023-54424",
+      "product": {
+        "en": "JIESHUN JieLink+ Intelligent Terminal Operation Platform",
+        "zh-TW": "JIESHUN JieLink+ Intelligent Terminal Operation Platform"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck)",
+      "affected": "JieLink+ Intelligent Terminal Operation Platform（影響版本未注明）",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "sqli-read"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-54424",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2023-54425",
+      "product": {
+        "en": "Kedacom Phoenix Surveillance Platform",
+        "zh-TW": "Kedacom Phoenix Surveillance Platform"
+      },
+      "score": "4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck)",
+      "affected": "Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-54425",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-69178",
+      "product": {
+        "en": "TastyIgniter",
+        "zh-TW": "TastyIgniter"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "tastyigniter/tastyigniter < 4.3.1",
+      "fixed": "4.3.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-1336"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-743w-g9pf-8p94",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-69179",
+      "product": {
+        "en": "TastyIgniter",
+        "zh-TW": "TastyIgniter"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "tastyigniter/tastyigniter < 4.3.1",
+      "fixed": "4.3.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7wwv-x6mc-pxqx",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91241",
+      "product": {
+        "en": "Oracle Business Intelligence Enterprise Edition",
+        "zh-TW": "Oracle Business Intelligence Enterprise Edition"
+      },
+      "score": "3.1 9.1 (Oracle)",
+      "affected": "Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web Administration）",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91241",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-139990",
+      "product": {
+        "en": "GLPI",
+        "zh-TW": "GLPI"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck)",
+      "affected": "GLPI 11.0.0–11.0.8",
+      "fixed": "11.0.9",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "sqli-read"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-139990",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -24491,6 +24773,55 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82418",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-139989",
+      "product": {
+        "en": "languagemodels",
+        "zh-TW": "languagemodels"
+      },
+      "score": "4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck)",
+      "affected": "languagemodels <= 1.0.0",
+      "fixed": "1.0.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-1336"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-139989",
           "license": "unknown"
         }
       ]
@@ -53283,6 +53614,888 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-87313",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91213",
+      "product": {
+        "en": "Oracle Business Process Management Suite",
+        "zh-TW": "Oracle Business Process Management Suite"
+      },
+      "score": "3.1 8.8 (Oracle)",
+      "affected": "Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（BPM Composer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91213",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91214",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 9.8 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91214",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91215",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 8.8 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91215",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91216",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 10.0 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91216",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91218",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 9.6 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-863",
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91218",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91220",
+      "product": {
+        "en": "Oracle Business Process Management Suite",
+        "zh-TW": "Oracle Business Process Management Suite"
+      },
+      "score": "3.1 9.8 (Oracle)",
+      "affected": "Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Human Workflow）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91220",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91221",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 10.0 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91221",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91222",
+      "product": {
+        "en": "Oracle Business Process Management Suite",
+        "zh-TW": "Oracle Business Process Management Suite"
+      },
+      "score": "3.1 9.9 (Oracle)",
+      "affected": "Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Human Workflow (11g+)）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91222",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91223",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 8.8 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91223",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91224",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 9.9 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91224",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91225",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 9.1 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91225",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91231",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 10.0 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91231",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91232",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 9.9 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91232",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91233",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 9.8 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Enterprise Scheduling System）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91233",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91234",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 9.8 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91234",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91235",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 9.8 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91235",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91236",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 9.8 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91236",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91239",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 8.8 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91239",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91243",
+      "product": {
+        "en": "Oracle Business Process Management Suite",
+        "zh-TW": "Oracle Business Process Management Suite"
+      },
+      "score": "3.1 9.6 (Oracle)",
+      "affected": "Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91243",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91250",
+      "product": {
+        "en": "Oracle SOA Suite",
+        "zh-TW": "Oracle SOA Suite"
+      },
+      "score": "3.1 9.9 (Oracle)",
+      "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91250",
           "license": "unknown"
         }
       ]
