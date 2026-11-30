@@ -1,8 +1,8 @@
-# Web / CMS (415)
+# Web / CMS (417)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (415)
+### Web / CMS (417)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -421,3 +421,5 @@
 | [CVE-2026-85632](../entries/2026/080000/CVE-2026-85632) | WooCommerce Virtual POS Module | 3.1 9.1 (USOM) | Sipay WooCommerce Virtual POS Module 26.8.3 至 26.9.1 之前版本 | 26.9.1 |
 | [CVE-2026-85659](../entries/2026/080000/CVE-2026-85659) | PilotPress (WordPress plugin) | 3.1 8.8 (Wordfence) | PilotPress WordPress 外掛 2.0.43 及之前版本 | unknown |
 | [CVE-2026-85714](../entries/2026/080000/CVE-2026-85714) | Stirling-PDF | 3.1 9.1 (GitHub) | Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式） | 2.13.2 |
+| [CVE-2026-87251](../entries/2026/080000/CVE-2026-87251) | Oracle Access Manager | 3.1 9.8 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine） | unknown |
+| [CVE-2026-87263](../entries/2026/080000/CVE-2026-87263) | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、26.01.0.0.0（Analytics Server） | unknown |
