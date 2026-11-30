@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T15:19:13Z",
+  "generated": "2026-11-30T15:49:42Z",
   "kev_catalog_version": "2026.11.27",
-  "entries": 1237,
+  "entries": 1249,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -19979,6 +19979,185 @@
       ]
     },
     {
+      "id": "CVE-2026-82026",
+      "product": {
+        "en": "Radar",
+        "zh-TW": "Radar"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck)",
+      "affected": "Radar 1.12.2 之前版本",
+      "fixed": "1.12.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82026",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-83363",
+      "product": {
+        "en": "Oracle Contract Lifecycle Management for Public Sector",
+        "zh-TW": "Oracle Contract Lifecycle Management for Public Sector"
+      },
+      "score": "3.1 8.8 (Oracle)",
+      "affected": "Oracle E-Business Suite 12.2.3–12.2.15（Award/PO 元件）",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83363",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-83393",
+      "product": {
+        "en": "Oracle Product Hub",
+        "zh-TW": "Oracle Product Hub"
+      },
+      "score": "3.1 8.5 (Oracle)",
+      "affected": "Oracle Product Hub 12.2.3–12.2.15（Internal Operations 元件）",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83393",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-83402",
+      "product": {
+        "en": "Oracle Identity Manager",
+        "zh-TW": "Oracle Identity Manager"
+      },
+      "score": "3.1 8.8 (Oracle)",
+      "affected": "Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件）",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83402",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -23957,6 +24136,99 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-8182",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-82033",
+      "product": {
+        "en": "DeepSeek Harness",
+        "zh-TW": "DeepSeek Harness"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck)",
+      "affected": "DeepSeek Harness 0.1.2-alpha.2 之前版本（commit 3e24087）",
+      "fixed": "0.1.2-alpha.2",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82033",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-82418",
+      "product": {
+        "en": "IBM Watson Speech Services Cartridge",
+        "zh-TW": "IBM Watson Speech Services Cartridge"
+      },
+      "score": "3.1 9.8 (IBM)",
+      "affected": "IBM Watson Speech Services Cartridge 4.0.0 至 5.4.0",
+      "fixed": "unknown",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82418",
           "license": "unknown"
         }
       ]
@@ -43963,6 +44235,49 @@
       ]
     },
     {
+      "id": "CVE-2026-82391",
+      "product": {
+        "en": "Zephyr HTTP Server",
+        "zh-TW": "Zephyr HTTP Server"
+      },
+      "score": "3.1 9.1 (Zephyr)",
+      "affected": "Zephyr HTTP Server（啟用 CONFIG_HTTP_SERVER_VERSION_2 與靜態檔案系統資源的應用）",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "Zephyr"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82391",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -52142,6 +52457,137 @@
       ]
     },
     {
+      "id": "CVE-2026-83379",
+      "product": {
+        "en": "Oracle WebLogic Server Proxy Plug-in",
+        "zh-TW": "Oracle WebLogic Server Proxy Plug-in"
+      },
+      "score": "3.1 8.7 (Oracle)",
+      "affected": "Oracle WebLogic Server Proxy Plug-in 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:N",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83379",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-83399",
+      "product": {
+        "en": "Oracle WebLogic Server",
+        "zh-TW": "Oracle WebLogic Server"
+      },
+      "score": "3.1 9.8 (Oracle)",
+      "affected": "Oracle WebLogic Server 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0、15.1.1.0.0（Core 元件）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83399",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-83831",
+      "product": {
+        "en": "Microsoft Edge (Chromium-based)",
+        "zh-TW": "Microsoft Edge (Chromium-based)"
+      },
+      "score": "3.1 8.8 (Microsoft)",
+      "affected": "Microsoft Edge（Chromium 核心，受影響版本見 MSRC）",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-415"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83831",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -54107,6 +54553,51 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-72642",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-83397",
+      "product": {
+        "en": "Oracle Data Integrator",
+        "zh-TW": "Oracle Data Integrator"
+      },
+      "score": "3.1 9.8 (Oracle)",
+      "affected": "Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Console / Repository Explorer 元件）",
+      "fixed": "unknown",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "auth-bypass"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83397",
           "license": "unknown"
         }
       ]
@@ -60844,6 +61335,58 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-77234",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-82952",
+      "product": {
+        "en": "LVRTC eParakstītājs 3.0",
+        "zh-TW": "LVRTC eParakstītājs 3.0"
+      },
+      "score": "4.0 8.6 (ENISA); 3.1 8.8 (ENISA)",
+      "affected": "eParakstītājs 3.0 1.10.0.1（1.11.0 之前版本，Linux）",
+      "fixed": "1.11.0",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "ENISA"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "ENISA"
+        }
+      ],
+      "cwe": [
+        "CWE-73",
+        "CWE-78",
+        "CWE-88"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "rce"
+      ],
+      "collected": "2026-11-30",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82952",
           "license": "unknown"
         }
       ]

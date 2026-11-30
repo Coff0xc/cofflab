@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（167）
+# 運行環境 / 框架 / 瀏覽器（170）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (167)
+### 運行環境 / 框架 / 瀏覽器 (170)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -173,3 +173,6 @@
 | [CVE-2026-77651](../entries/2026/070000/CVE-2026-77651) | arrayref (Rust crate) | 3.1 9.8 (MITRE) | arrayref 0.3.10 | unknown |
 | [CVE-2026-78376](../entries/2026/070000/CVE-2026-78376) | WebKitGTK | 3.1 8.8 (Red Hat) | WebKitGTK（受影響版本見 Red Hat 通告 RHSA-2026:69098 等） | unknown |
 | [CVE-2026-78675](../entries/2026/070000/CVE-2026-78675) | GitPython | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck); 3.1 7.8 (NVD) | GitPython 3.1.59 之前版本 | 3.1.59 |
+| [CVE-2026-83379](../entries/2026/080000/CVE-2026-83379) | Oracle WebLogic Server Proxy Plug-in | 3.1 8.7 (Oracle) | Oracle WebLogic Server Proxy Plug-in 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0 | unknown |
+| [CVE-2026-83399](../entries/2026/080000/CVE-2026-83399) | Oracle WebLogic Server | 3.1 9.8 (Oracle) | Oracle WebLogic Server 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0、15.1.1.0.0（Core 元件） | unknown |
+| [CVE-2026-83831](../entries/2026/080000/CVE-2026-83831) | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心，受影響版本見 MSRC） | unknown |

@@ -1,8 +1,8 @@
-# AI / LLM (81)
+# AI / LLM (83)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (81)
+### AI / LLM (83)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -87,3 +87,5 @@
 | [CVE-2026-72776](../entries/2026/070000/CVE-2026-72776) | AgenticSeek | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | AgenticSeek commit fc242c7 及之前 | commit f1eb2cfc（PR #534） |
 | [CVE-2026-75149](../entries/2026/070000/CVE-2026-75149) | marimo | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | marimo < 0.23.15 | 0.23.15 |
 | [CVE-2026-8182](../entries/2026/000000/CVE-2026-8182) | Langflow OSS | 3.1 8.8 (IBM) | Langflow OSS 1.0.0 至 1.10.3 | 1.11.0 |
+| [CVE-2026-82033](../entries/2026/080000/CVE-2026-82033) | DeepSeek Harness | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck) | DeepSeek Harness 0.1.2-alpha.2 之前版本（commit 3e24087） | 0.1.2-alpha.2 |
+| [CVE-2026-82418](../entries/2026/080000/CVE-2026-82418) | IBM Watson Speech Services Cartridge | 3.1 9.8 (IBM) | IBM Watson Speech Services Cartridge 4.0.0 至 5.4.0 | unknown |

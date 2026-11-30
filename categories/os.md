@@ -1,8 +1,8 @@
-# OS / System / DevOps (140)
+# OS / System / DevOps (141)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (140)
+### OS / System / DevOps (141)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -146,3 +146,4 @@
 | [CVE-2026-73040](../entries/2026/070000/CVE-2026-73040) | Dockge | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Dockge ≤ 1.5.0 | unknown |
 | [CVE-2026-73519](../entries/2026/070000/CVE-2026-73519) | WolfStack | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | WolfStack < 25.9.2 | 25.9.2 |
 | [CVE-2026-77234](../entries/2026/070000/CVE-2026-77234) | FreeRTOS-Kernel | 4.0 9.3 (Amazon); 3.1 8.8 (Amazon) | FreeRTOS-Kernel ≥7.0.0 且 ≤11.3.0（MPU 啟用埠） | 11.3.1 |
+| [CVE-2026-82952](../entries/2026/080000/CVE-2026-82952) | LVRTC eParakstītājs 3.0 | 4.0 8.6 (ENISA); 3.1 8.8 (ENISA) | eParakstītājs 3.0 1.10.0.1（1.11.0 之前版本，Linux） | 1.11.0 |
