@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (163)
+# Runtime / Framework / Browser (167)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (163)
+### Runtime / Framework / Browser (167)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -169,3 +169,7 @@
 | [CVE-2026-77087](../entries/2026/070000/CVE-2026-77087) | paperclip | 4.0 9.4 (VulnCheck); 3.1 9.6 (VulnCheck) | paperclip 0.3.1 之前版本（default local_trusted 模式） | 0.3.1 |
 | [CVE-2026-77230](../entries/2026/070000/CVE-2026-77230) | Camunda 8 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Camunda 8.8.0–8.8.47 之前、8.9.0–8.9.29 之前、8.10.0–8.10.10 之前、8.11.0-alpha1 | 8.8.47 / 8.9.29 / 8.10.10 |
 | [CVE-2026-77649](../entries/2026/070000/CVE-2026-77649) | internment | 3.1 9.8 (MITRE) | internment 0.8.7 | unknown |
+| [CVE-2026-77650](../entries/2026/070000/CVE-2026-77650) | append-only-vec (Rust crate) | 3.1 9.8 (MITRE) | append-only-vec 0.1.9 | unknown |
+| [CVE-2026-77651](../entries/2026/070000/CVE-2026-77651) | arrayref (Rust crate) | 3.1 9.8 (MITRE) | arrayref 0.3.10 | unknown |
+| [CVE-2026-78376](../entries/2026/070000/CVE-2026-78376) | WebKitGTK | 3.1 8.8 (Red Hat) | WebKitGTK（受影響版本見 Red Hat 通告 RHSA-2026:69098 等） | unknown |
+| [CVE-2026-78675](../entries/2026/070000/CVE-2026-78675) | GitPython | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck); 3.1 7.8 (NVD) | GitPython 3.1.59 之前版本 | 3.1.59 |

@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (403)](categories/web.md)
-- [AI / LLM (80)](categories/ai.md)
-- [Network & Security (395)](categories/net.md)
-- [Runtime / Framework / Browser (163)](categories/runtime.md)
+- [Web / CMS (407)](categories/web.md)
+- [AI / LLM (81)](categories/ai.md)
+- [Network & Security (402)](categories/net.md)
+- [Runtime / Framework / Browser (167)](categories/runtime.md)
 - [Database (40)](categories/db.md)
 - [OS / System / DevOps (140)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (403)
+### Web / CMS (407)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -432,8 +432,12 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-76010](entries/2026/070000/CVE-2026-76010) | NextGEN Gallery | 3.1 8.8 (Wordfence) | NextGEN Gallery ≤ 4.4.1 | 4.5.0 |
 | [CVE-2026-76913](entries/2026/070000/CVE-2026-76913) | NotrinosERP | 3.1 8.8 (GitHub_M) | NotrinosERP 1.0.0 至 1.1.0 之前版本 | 1.1.0 |
 | [CVE-2026-76981](entries/2026/070000/CVE-2026-76981) | ManageEngine ADAudit Plus | 3.1 8.8 (Zohocorp) | ADAudit Plus 8711 之前版本 | 8711 |
+| [CVE-2026-77931](entries/2026/070000/CVE-2026-77931) | MoviePilot | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | MoviePilot 至 3.1.5 | unknown |
+| [CVE-2026-78262](entries/2026/070000/CVE-2026-78262) | WP Project Manager (WordPress plugin) | 3.1 9.8 (Patchstack) | WP Project Manager ≤ 4.0.6 | unknown |
+| [CVE-2026-79774](entries/2026/070000/CVE-2026-79774) | Winter CMS | 4.0 9.3 (VulnCheck); 3.1 8.4 (VulnCheck) | Winter CMS 1.2.13 之前版本 | 1.2.13 |
+| [CVE-2026-81534](entries/2026/080000/CVE-2026-81534) | Email Customizer for WooCommerce (Pro) | 3.1 8.8 (Wordfence) | Email Customizer for WooCommerce (Pro) ≤ 3.9.5 | unknown |
 
-### AI / LLM (80)
+### AI / LLM (81)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -517,8 +521,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-70482](entries/2026/070000/CVE-2026-70482) | Open WebUI | 3.1 8.1 (GitHub_M); 3.1 8.8 (NVD) | Open WebUI 0.8.0–< 0.11.0（ENABLE_OAUTH_TOKEN_EXCHANGE=True） | 0.11.0 |
 | [CVE-2026-72776](entries/2026/070000/CVE-2026-72776) | AgenticSeek | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | AgenticSeek commit fc242c7 及之前 | commit f1eb2cfc（PR #534） |
 | [CVE-2026-75149](entries/2026/070000/CVE-2026-75149) | marimo | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | marimo < 0.23.15 | 0.23.15 |
+| [CVE-2026-8182](entries/2026/000000/CVE-2026-8182) | Langflow OSS | 3.1 8.8 (IBM) | Langflow OSS 1.0.0 至 1.10.3 | 1.11.0 |
 
-### Network & Security (395)
+### Network & Security (402)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -917,8 +922,15 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-76955](entries/2026/070000/CVE-2026-76955) | Zyxel NWA110AX | 3.1 8.8 (Zyxel) | NWA110AX 7.12(ABTG.0)C0 及之前版本（同批另有多款 AP／FWA7／安全路由器） | 7.12(ABTG.1)C0（NWA110AX） |
 | [CVE-2026-77638](entries/2026/070000/CVE-2026-77638) | Tor | 3.1 8.9 (MITRE); 3.1 9.0 (NVD) | Tor 0.4.9.11 之前版本 | 0.4.9.11 |
 | [CVE-2026-138424](entries/2026/130000/CVE-2026-138424) | TOTOLINK N350RT | 3.1 10.0 (VulnDB); 4.0 10.0 (VulnDB) | N350RT 9.3.5u.6466 / 9.3.5u.6468 | unknown |
+| [CVE-2026-76742](entries/2026/070000/CVE-2026-76742) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76745](entries/2026/070000/CVE-2026-76745) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.6 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76746](entries/2026/070000/CVE-2026-76746) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.3 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76747](entries/2026/070000/CVE-2026-76747) | HPE Networking AOS-Switch (AOS-S) | 3.1 9.1 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-77915](entries/2026/070000/CVE-2026-77915) | rConfig Core | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | rConfig Core 8.0.0 至 8.2.10 之前版本 | 8.2.10 |
+| [CVE-2026-79614](entries/2026/070000/CVE-2026-79614) | Zyxel DX3301-T0 / EX3301-T0 | 3.1 9.8 (Zyxel) | Zyxel DX3301-T0 / EX3301-T0 韌體至 5.50(ABVY.8.3)C0 | unknown |
+| [CVE-2026-79800](entries/2026/070000/CVE-2026-79800) | HPE ClearPass Policy Manager | 3.1 8.8 (HPE) | HPE ClearPass Policy Manager（CLI；受影響版本見 HPESBNW05158） | unknown |
 
-### Runtime / Framework / Browser (163)
+### Runtime / Framework / Browser (167)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1085,6 +1097,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-77087](entries/2026/070000/CVE-2026-77087) | paperclip | 4.0 9.4 (VulnCheck); 3.1 9.6 (VulnCheck) | paperclip 0.3.1 之前版本（default local_trusted 模式） | 0.3.1 |
 | [CVE-2026-77230](entries/2026/070000/CVE-2026-77230) | Camunda 8 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Camunda 8.8.0–8.8.47 之前、8.9.0–8.9.29 之前、8.10.0–8.10.10 之前、8.11.0-alpha1 | 8.8.47 / 8.9.29 / 8.10.10 |
 | [CVE-2026-77649](entries/2026/070000/CVE-2026-77649) | internment | 3.1 9.8 (MITRE) | internment 0.8.7 | unknown |
+| [CVE-2026-77650](entries/2026/070000/CVE-2026-77650) | append-only-vec (Rust crate) | 3.1 9.8 (MITRE) | append-only-vec 0.1.9 | unknown |
+| [CVE-2026-77651](entries/2026/070000/CVE-2026-77651) | arrayref (Rust crate) | 3.1 9.8 (MITRE) | arrayref 0.3.10 | unknown |
+| [CVE-2026-78376](entries/2026/070000/CVE-2026-78376) | WebKitGTK | 3.1 8.8 (Red Hat) | WebKitGTK（受影響版本見 Red Hat 通告 RHSA-2026:69098 等） | unknown |
+| [CVE-2026-78675](entries/2026/070000/CVE-2026-78675) | GitPython | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck); 3.1 7.8 (NVD) | GitPython 3.1.59 之前版本 | 3.1.59 |
 
 ### Database (40)
 
