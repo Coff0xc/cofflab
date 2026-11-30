@@ -102,8 +102,12 @@ jobs:
           event = os.environ.get("GITHUB_EVENT_NAME", "")
           sha = os.environ.get("GITHUB_SHA", "")
           if event in ("schedule", "workflow_dispatch"):
-              # inspection sweep: every entry, not just the diff
-              entries = sorted(p.name for p in Path(".").iterdir()
+              # inspection sweep: every entry, not just the diff.
+              # Entries live under entries/ (two-level shard); store the
+              # repo-relative path, not just the name, so downstream
+              # steps (ROOT / name) resolve the entry dir.
+              entries_root = Path(".") / "entries"
+              entries = sorted(p.as_posix() for p in entries_root.rglob("*")
                                if p.is_dir() and (p / "meta.yaml").is_file())
               Path("changed-entries.txt").write_text(
                   "\n".join(entries) + ("\n" if entries else ""),
@@ -126,9 +130,14 @@ jobs:
               raise SystemExit(1)
           entries = set()
           for line in out.stdout.splitlines():
-              top = line.split("/", 1)[0]
-              if top and (Path(top) / "meta.yaml").is_file():
-                  entries.add(top)
+              # Find the entry dir: the deepest ancestor holding a
+              # meta.yaml (entries/<year>/<bucket>/<id> after sharding).
+              parts = Path(line).parts
+              for i in range(len(parts), 0, -1):
+                  cand = Path(*parts[:i])
+                  if (cand / "meta.yaml").is_file():
+                      entries.add(cand.as_posix())
+                      break
           Path("changed-entries.txt").write_text(
               "\n".join(sorted(entries)) + ("\n" if entries else ""),
               encoding="utf-8")
@@ -262,7 +271,7 @@ jobs:
           if en_ids != tw_ids:
               errors.append("catalog ID order differs between README.md "
                             "and README.zh-TW.md")
-          on_disk = sorted(p.name for p in ROOT.iterdir()
+          on_disk = sorted(p.name for p in (ROOT / "entries").rglob("*")
                            if p.is_dir() and (p / "meta.yaml").is_file())
           if sorted(en_ids) != on_disk:
               missing = sorted(set(on_disk) - set(en_ids))[:5]
