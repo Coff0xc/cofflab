@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T12:48:51Z",
+  "generated": "2026-12-01T12:54:10Z",
   "kev_catalog_version": "2026.11.30",
   "entries": 1403,
   "items": [
@@ -21155,10 +21155,11 @@
       "repro": "Pending",
       "verified": false,
       "kev": false,
-      "in_the_wild": false,
+      "in_the_wild": true,
       "epss": null,
       "tags": [
         "web",
+        "in-the-wild",
         "auth-bypass"
       ],
       "collected": "2026-12-01",
