@@ -1,8 +1,8 @@
-# Web / CMS (426)
+# Web / CMS (429)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (426)
+### Web / CMS (429)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -432,3 +432,6 @@
 | [CVE-2026-89435](../entries/2026/080000/CVE-2026-89435) | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
 | [CVE-2026-9273](../entries/2026/000000/CVE-2026-9273) | Kadence Memberships | 3.1 9.3 (Wordfence) | Kadence Memberships（WordPress）4.0.0 及之前版本 | 4.0.1 |
 | [CVE-2026-93584](../entries/2026/090000/CVE-2026-93584) | OTRS | 3.1 8.6 (OTRS) | OTRS 2024.3.1–2026.8.1（Survey 元件） | unknown |
+| [CVE-2026-96408](../entries/2026/090000/CVE-2026-96408) | Movable Type | 4.0 9.3 (JPCERT); 3.0 9.4 (JPCERT) | Movable Type（升級腳本） | unknown |
+| [CVE-2026-97291](../entries/2026/090000/CVE-2026-97291) | Schema & Structured Data for WP & AMP | 3.1 8.8 (Patchstack) | Schema & Structured Data for WP & AMP ≤ 1.66 | unknown |
+| [CVE-2026-97657](../entries/2026/090000/CVE-2026-97657) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (Wordfence) | Abandoned Cart Pro for WooCommerce ≤ 10.8.0 | unknown |
