@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T12:54:10Z",
+  "generated": "2026-12-01T14:45:30Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1403,
+  "entries": 1404,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -46654,6 +46654,50 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-vx8c-f5hh-c8pf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-cfvg-5q96-8mhm",
+      "product": {
+        "en": "RabbitMQ",
+        "zh-TW": "RabbitMQ"
+      },
+      "score": "4.0 9.1 (GHSA)",
+      "affected": "RabbitMQ 4.4.0、4.3.3–4.3.7、4.2.9–4.2.12（管理外掛程式啟用 OAuth2/OIDC SSO 且設定 management.oauth_client_secret）",
+      "fixed": "4.4.1、4.3.8、4.2.13",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.1,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/rabbitmq/rabbitmq-server/security-advisories/GHSA-cfvg-5q96-8mhm",
           "license": "unknown"
         }
       ]

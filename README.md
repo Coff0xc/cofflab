@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (433)](categories/web.md)
 - [AI / LLM (96)](categories/ai.md)
-- [Network & Security (419)](categories/net.md)
+- [Network & Security (420)](categories/net.md)
 - [Runtime / Framework / Browser (243)](categories/runtime.md)
 - [Database (54)](categories/db.md)
 - [OS / System / DevOps (158)](categories/os.md)
@@ -564,7 +564,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-125926](entries/2026/120000/CVE-2026-125926) | mcp-gateway-registry | 3.1 8.5 (GHSA); 4.0 6.3 (GHSA) | Amazon mcp-gateway-registry < 1.35.0 | 1.35.0 |
 | [CVE-2026-137186](entries/2026/130000/CVE-2026-137186) | pluggedin-app | 4.0 8.7 (GHSA) | pluggedin-app 4.0.0 之前 | 4.0.0 |
 
-### Network & Security (419)
+### Network & Security (420)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -987,6 +987,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-138670](entries/2026/130000/CVE-2026-138670) | TOTOLINK X6000R | 3.1 9.8 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK X6000R 9.4.0cu.1458_B20250708 及之前（測試於 V9.4.0cu.1360_B20241207） | 廠商已確認提供修復（修復版本未註明） |
 | [CVE-2026-135388](entries/2026/130000/CVE-2026-135388) | Pion DTLS | 3.1 9.1 (GHSA) | Pion DTLS 2.0.0–3.1.13（v3 修於 3.1.13；v2 至 2.2.12 未修） | 3.1.13（v3）；v2 無修復版 |
 | [CVE-2026-137182](entries/2026/130000/CVE-2026-137182) | Tinyauth | 3.1 9.1 (GHSA) | Tinyauth 5.0.5–5.2.0 之前（使用 /api/auth/nginx 端點且 Nginx 未覆寫 X-Original-URL 的部署） | 5.2.0 |
+| [GHSA-cfvg-5q96-8mhm](entries/ghsa/GHSA-cfvg-5q96-8mhm) | RabbitMQ | 4.0 9.1 (GHSA) | RabbitMQ 4.4.0、4.3.3–4.3.7、4.2.9–4.2.12（管理外掛程式啟用 OAuth2/OIDC SSO 且設定 management.oauth_client_secret） | 4.4.1、4.3.8、4.2.13 |
 
 ### Runtime / Framework / Browser (243)
 
