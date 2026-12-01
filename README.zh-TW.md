@@ -18,7 +18,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 - [Web / CMS (468)](categories/web.zh-TW.md)
 - [AI / LLM (97)](categories/ai.zh-TW.md)
 - [網路與安全 (426)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (248)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (251)](categories/runtime.zh-TW.md)
 - [資料庫 (57)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (162)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1031,7 +1031,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-137480](entries/2026/130000/CVE-2026-137480) | Traefik | 4.0 7.0 (VulnCheck); 3.1 8.7 (VulnCheck) | Traefik 3.7.15–<3.7.18, 3.8.0-rc.1–<3.8.0-rc.2 | 3.7.18, 3.8.0-rc.2 |
 | [CVE-2026-127182](entries/2026/120000/CVE-2026-127182) | NeuVector | 3.1 8.8 (SUSE) | NeuVector <5.5.6（5.5 線）、5.6.0–<5.6.5 | 5.5.6 / 5.6.5 |
 
-### 運行環境 / 框架 / 瀏覽器 (248)
+### 運行環境 / 框架 / 瀏覽器 (251)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1283,6 +1283,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-137510](entries/2026/130000/CVE-2026-137510) | Scriban | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Scriban / Scriban.Signed <7.6.0 | 7.6.0 |
 | [CVE-2026-140004](entries/2026/140000/CVE-2026-140004) | websocket-driver | 3.1 9.1 (GHSA) | websocket-driver <0.8.0 | 0.8.0 |
 | [CVE-2026-140016](entries/2026/140000/CVE-2026-140016) | websocket-driver-ruby | 3.1 9.1 (GHSA) | websocket-driver-ruby <0.9.0 | 0.9.0 |
+| [CVE-2026-85393](entries/2026/080000/CVE-2026-85393) | node-forge | 4.0 8.7 (VulnCheck); 3.1 7.5 (GHSA) | node-forge <= 1.4.0 | 1.4.1 |
+| [CVE-2026-140010](entries/2026/140000/CVE-2026-140010) | html-minifier-next | 4.0 8.7 (GHSA) | html-minifier-next <= 9.1.1；html-minifier >= 3.1.1, < 5.0.1 | 9.1.2（html-minifier-next）；5.0.1（html-minifier） |
+| [CVE-2026-140095](entries/2026/140000/CVE-2026-140095) | semver | 4.0 8.7 (GHSA) | semver <= 3.1.2 | 3.1.3 |
 
 ### 資料庫 (57)
 
