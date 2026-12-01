@@ -76,14 +76,13 @@ Reproduction is a separate step, done only in an isolated environment.
   can disagree for one CVE. Every score in `meta.yaml` carries its
   version, value, and source; the catalog table shows them all.
 - EPSS scores lag for the newest CVEs: entries the FIRST model has
-  not scored yet have no EPSS value. EPSS scores are refreshed from
-  the FIRST EPSS API on a regular cycle (at least once per week, and
-  whenever a new catalog release is cut), with the model date recorded
-  in each entry's `epss.date` field. Every newly ingested entry gets
-  its EPSS score and percentile backfilled from the same API at intake
-  time; CVEs not yet present in the FIRST dataset are left without an
-  `epss` field and picked up on the next refresh cycle rather than
-  assigned an invented score.
+  not scored yet have no EPSS value. EPSS scores are backfilled from
+  the FIRST EPSS API at intake time; there is no scheduled refresh
+  (no cron or workflow does it) and no refresh is promised at release
+  time — entries without an `epss` field are picked up when the
+  maintainer runs a manual refresh, not on a fixed cycle. CVEs not yet
+  present in the FIRST dataset are left without an `epss` field and
+  picked up on the next refresh rather than assigned an invented score.
 - Source concentration: a large share of the PoC sources point at a
   single upstream PoC monorepo. Every such source carries a
   `content_sha256` seal and a local mirror exists for byte-level
@@ -98,7 +97,11 @@ Reproduction is a separate step, done only in an isolated environment.
 
 - `README.md` (English, primary) and `README.zh-TW.md` (Traditional
   Chinese): the catalog tables, one per category, five columns
-  (ID, Product, Score, Affected, Fixed).
+  (ID, Product, Score, Affected, Fixed). Affected / Fixed reproduce
+  `meta.yaml` verbatim in both tables, so the English table carries
+  Traditional Chinese in those two columns whenever the curator wrote
+  the range that way; Product is curated per language (English in
+  `README.md`, Traditional Chinese in `README.zh-TW.md`).
 - `categories/`: one page per category, same five columns.
 - `catalog.json`: the machine-readable catalog (five table columns
   plus repro, review_executed, kev, in_the_wild, verified, tags,
@@ -120,8 +123,9 @@ new-entry or correction/update template, or open a pull request with
 the pull request template. Every submission is reviewed and curated by
 the maintainer, and submitting does not guarantee acceptance. A
 submission adds one commit per source, follows the entry layout in the
-ingestion specification, and must pass the local check_deps gate (and
-check_layout) before it is opened. See CONTRIBUTING.md for the full
+ingestion specification, and is checked by the CI workflow on every
+push and pull request; the maintainer runs the full local gates
+(check_layout, check_deps) before merging. See CONTRIBUTING.md for the full
 rules and SECURITY.md for reporting a bad entry (a backdoored source,
 a wrong PoC, a claim mismatch): report it, do not fix it silently,
 and do not ingest from the reported source.
