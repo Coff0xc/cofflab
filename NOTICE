@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1403 entries, 1467 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1404 entries, 1468 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4323,6 +4323,9 @@ GHSA-743w-g9pf-8p94
 GHSA-7wwv-x6mc-pxqx
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/tastyigniter/tastyigniter/security-advisories/GHSA-7wwv-x6mc-pxqx
+GHSA-cfvg-5q96-8mhm
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/rabbitmq/rabbitmq-server/security-advisories/GHSA-cfvg-5q96-8mhm
 GHSA-g9x9-q7qj-6mv5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/WWBN/AVideo/security-advisories/GHSA-g9x9-q7qj-6mv5
