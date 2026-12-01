@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（242）
+# 運行環境 / 框架 / 瀏覽器（243）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (242)
+### 運行環境 / 框架 / 瀏覽器 (243)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -248,3 +248,4 @@
 | [CVE-2026-96203](../entries/2026/090000/CVE-2026-96203) | Microsoft Edge | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium）155.0.4283.45 之前版本 | 155.0.4283.45 |
 | [CVE-2026-123270](../entries/2026/120000/CVE-2026-123270) | Redpanda Connect | 3.1 9.8 (CERT/CC) | Redpanda Connect v4.39.0–v4.110.0（streams 模式預設組態，管理 API 綁 0.0.0.0:4195 且無認證） | v4.111.0（預設不再註冊 streams CRUD 端點；以 --bind-http 執行時仍可達） |
 | [CVE-2026-137199](../entries/2026/130000/CVE-2026-137199) | cross-spawn | 4.0 9.2 (GHSA) | cross-spawn 6.0.7 之前、7.1.0 之前版本（Windows 上經 cmd.exe 執行的批次檔） | 6.0.7、7.1.0 |
+| [CVE-2025-55182](../entries/2025/050000/CVE-2025-55182) | React Server Components | 3.1 10.0 (GHSA) | React Server Components 19.0.0、19.1.0、19.1.1、19.2.0（react-server-dom-webpack、react-server-dom-parcel、react-server-dom-turbopack） | 19.0.1、19.1.2、19.2.1 |
