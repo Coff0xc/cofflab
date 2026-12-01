@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (425)](categories/web.md)
-- [AI / LLM (88)](categories/ai.md)
-- [Network & Security (410)](categories/net.md)
-- [Runtime / Framework / Browser (237)](categories/runtime.md)
+- [Web / CMS (426)](categories/web.md)
+- [AI / LLM (90)](categories/ai.md)
+- [Network & Security (412)](categories/net.md)
+- [Runtime / Framework / Browser (238)](categories/runtime.md)
 - [Database (53)](categories/db.md)
-- [OS / System / DevOps (152)](categories/os.md)
+- [OS / System / DevOps (156)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (425)
+### Web / CMS (426)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -454,8 +454,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-139990](entries/2026/130000/CVE-2026-139990) | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |
 | [CVE-2026-89435](entries/2026/080000/CVE-2026-89435) | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
 | [CVE-2026-9273](entries/2026/000000/CVE-2026-9273) | Kadence Memberships | 3.1 9.3 (Wordfence) | Kadence Memberships（WordPress）4.0.0 及之前版本 | 4.0.1 |
+| [CVE-2026-93584](entries/2026/090000/CVE-2026-93584) | OTRS | 3.1 8.6 (OTRS) | OTRS 2024.3.1–2026.8.1（Survey 元件） | unknown |
 
-### AI / LLM (88)
+### AI / LLM (90)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -547,8 +548,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-137189](entries/2026/130000/CVE-2026-137189) | Jupyter MCP Server | 4.0 9.3 (GHSA) | Jupyter MCP Server 2.1.3 之前版本 | 2.1.3 |
 | [CVE-2026-9198](entries/2026/000000/CVE-2026-9198) | IBM Langflow | 3.1 9.8 (IBM) | IBM Langflow OSS 1.0.0–1.10.0 | 1.10.1 |
 | [CVE-2026-93449](entries/2026/090000/CVE-2026-93449) | IBM Langflow | 3.1 8.5 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-93675](entries/2026/090000/CVE-2026-93675) | IBM Langflow | 3.1 8.8 (IBM); 3.1 9.8 (NVD) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-140281](entries/2026/140000/CVE-2026-140281) | GPT-SoVITS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GPT-SoVITS 20250606v2pro 及之前版本 | unknown |
 
-### Network & Security (410)
+### Network & Security (412)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -962,8 +965,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-90868](entries/2026/090000/CVE-2026-90868) | WS_FTP Server | 3.1 9.9 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 | [CVE-2026-91671](entries/2026/090000/CVE-2026-91671) | Oracle Access Manager | 3.1 8.5 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine 元件） | unknown |
 | [CVE-2026-92372](entries/2026/090000/CVE-2026-92372) | TeamViewer | 3.1 8.8 (TeamViewer) | TeamViewer Full Client for Linux／macOS 15.83 之前版本 | 15.83 |
+| [CVE-2026-93479](entries/2026/090000/CVE-2026-93479) | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Plus、NGINX Open Source（map 指令正則匹配且 root 或 access log 引用 capture 變數） | unknown |
+| [CVE-2026-94591](entries/2026/090000/CVE-2026-94591) | Armatura One | 4.0 8.6 (ICS-CERT); 3.1 8.4 (ICS-CERT) | Armatura One（安裝設定檔以 AES-128-CBC 加密儲存憑證） | unknown |
 
-### Runtime / Framework / Browser (237)
+### Runtime / Framework / Browser (238)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1204,6 +1209,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-91624](entries/2026/090000/CVE-2026-91624) | Oracle Agile Product Lifecycle Management for Process | 3.1 9.1 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
 | [CVE-2026-92817](entries/2026/090000/CVE-2026-92817) | Ignition | 4.0 8.7 (ICS-CERT); 3.1 8.8 (ICS-CERT) | Inductive Automation Ignition 8.1.0–8.1.54（Perspective 模組） | 8.1.55、8.3.9 |
 | [CVE-2026-140097](entries/2026/140000/CVE-2026-140097) | Vite | 4.0 9.1 (GHSA) | Vite 4.0.0–6.4.5、7.0.0–7.3.7、8.0.0–8.1.6、8.2.0–8.2.4、8.3.0–8.3.6；vite-plus 1.5.1 之前版本（僅以 --host 或 server.host 明確暴露於網路的開發伺服器受影響） | Vite 6.4.6、7.3.8、8.1.7、8.2.5、8.3.7；vite-plus 1.5.1 |
+| [CVE-2026-96192](entries/2026/090000/CVE-2026-96192) | Microsoft Edge for iOS | 3.1 8.8 (Microsoft) | Microsoft Edge for iOS 155.0.4283.45 之前版本 | 155.0.4283.45 |
 
 ### Database (53)
 
@@ -1263,7 +1269,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-91665](entries/2026/090000/CVE-2026-91665) | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-91668](entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
 
-### OS / System / DevOps (152)
+### OS / System / DevOps (156)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1419,6 +1425,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-91882](entries/2026/090000/CVE-2026-91882) | Dell Terraform Provider for OME | 3.1 8.6 (Dell) | Dell Terraform Provider for OME 1.0.0–1.2.3 | 1.2.4 |
 | [CVE-2026-92187](entries/2026/090000/CVE-2026-92187) | Quest Foglight for Databases | 3.0 8.8 (ZDI) | Quest Foglight for Databases（8.3 之前版本） | 8.3 |
 | [CVE-2026-92188](entries/2026/090000/CVE-2026-92188) | Quest Foglight for Databases | 3.0 9.8 (ZDI) | Quest Foglight for Databases（8.3 之前版本） | 8.3 |
+| [CVE-2026-93698](entries/2026/090000/CVE-2026-93698) | Multilang Adminbin | 3.0 9.9 (HackerOne) | Multilang Adminbin（cPanel） | unknown |
+| [CVE-2026-94290](entries/2026/090000/CVE-2026-94290) | SUSE Rancher Fleet | 3.1 9.1 (SUSE) | SUSE Rancher Fleet 0.13.0–0.13.17、0.14.0–0.14.12、0.15.0–0.15.8、0.16.0–0.16.3（及更早版本） | unknown |
+| [CVE-2026-94422](entries/2026/090000/CVE-2026-94422) | xdg-dbus-proxy | 4.0 8.7 (Red Hat); 3.1 8.8 (Red Hat) | xdg-dbus-proxy 0.1.9 之前版本 | 0.1.9 |
+| [CVE-2026-95778](entries/2026/090000/CVE-2026-95778) | HPE Morpheus Software | 3.1 8.8 (HPE) | HPE Morpheus Software | unknown |
 
 
 See each CVE directory for details and references.
