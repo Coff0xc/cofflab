@@ -1,8 +1,8 @@
-# 資料庫（47）
+# 資料庫（53）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (47)
+### 資料庫 (53)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -53,3 +53,9 @@
 | [CVE-2026-91637](../entries/2026/090000/CVE-2026-91637) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-91638](../entries/2026/090000/CVE-2026-91638) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-134019](../entries/2026/130000/CVE-2026-134019) | PyTables | 3.1 9.8 (GHSA) | PyTables（tables）3.11.1 及之前版本（tables/attributeset.py 自動 unpickle） | 3.12（新增 allow_pickle=False 選項，但預設仍自動 unpickle；預計 3.13 預設關閉） |
+| [CVE-2026-9203](../entries/2026/000000/CVE-2026-9203) | Progress MarkLogic Server | 3.1 8.5 (Progress) | Progress MarkLogic Server 11.3.6 之前、12.0.3 之前版本 | 11.3.6、12.0.3 |
+| [CVE-2026-91651](../entries/2026/090000/CVE-2026-91651) | Oracle Essbase | 3.1 8.5 (Oracle) | Oracle Essbase 21.8.3.0.0（Essbase Web Platform 元件） | unknown |
+| [CVE-2026-91658](../entries/2026/090000/CVE-2026-91658) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-91663](../entries/2026/090000/CVE-2026-91663) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件，T3／IIOP） | unknown |
+| [CVE-2026-91665](../entries/2026/090000/CVE-2026-91665) | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-91668](../entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
