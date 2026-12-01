@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (424)](categories/web.md)
-- [AI / LLM (86)](categories/ai.md)
-- [Network & Security (408)](categories/net.md)
-- [Runtime / Framework / Browser (235)](categories/runtime.md)
-- [Database (47)](categories/db.md)
-- [OS / System / DevOps (148)](categories/os.md)
+- [Web / CMS (425)](categories/web.md)
+- [AI / LLM (88)](categories/ai.md)
+- [Network & Security (410)](categories/net.md)
+- [Runtime / Framework / Browser (237)](categories/runtime.md)
+- [Database (53)](categories/db.md)
+- [OS / System / DevOps (152)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (424)
+### Web / CMS (425)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -453,8 +453,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-91241](entries/2026/090000/CVE-2026-91241) | Oracle Business Intelligence Enterprise Edition | 3.1 9.1 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web Administration） | unknown |
 | [CVE-2026-139990](entries/2026/130000/CVE-2026-139990) | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |
 | [CVE-2026-89435](entries/2026/080000/CVE-2026-89435) | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
+| [CVE-2026-9273](entries/2026/000000/CVE-2026-9273) | Kadence Memberships | 3.1 9.3 (Wordfence) | Kadence Memberships（WordPress）4.0.0 及之前版本 | 4.0.1 |
 
-### AI / LLM (86)
+### AI / LLM (88)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -544,8 +545,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-139989](entries/2026/130000/CVE-2026-139989) | languagemodels | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | languagemodels <= 1.0.0 | 1.0.1 |
 | [CVE-2026-129995](entries/2026/120000/CVE-2026-129995) | mcp-ssh-manager | 3.1 8.8 (GitHub) | mcp-ssh-manager 3.8.5 之前版本 | 3.8.5 |
 | [CVE-2026-137189](entries/2026/130000/CVE-2026-137189) | Jupyter MCP Server | 4.0 9.3 (GHSA) | Jupyter MCP Server 2.1.3 之前版本 | 2.1.3 |
+| [CVE-2026-9198](entries/2026/000000/CVE-2026-9198) | IBM Langflow | 3.1 9.8 (IBM) | IBM Langflow OSS 1.0.0–1.10.0 | 1.10.1 |
+| [CVE-2026-93449](entries/2026/090000/CVE-2026-93449) | IBM Langflow | 3.1 8.5 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 
-### Network & Security (408)
+### Network & Security (410)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -957,8 +960,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-90865](entries/2026/090000/CVE-2026-90865) | WS_FTP Server | 3.1 9.0 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 | [CVE-2026-90866](entries/2026/090000/CVE-2026-90866) | WS_FTP Server | 3.1 9.1 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 | [CVE-2026-90868](entries/2026/090000/CVE-2026-90868) | WS_FTP Server | 3.1 9.9 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
+| [CVE-2026-91671](entries/2026/090000/CVE-2026-91671) | Oracle Access Manager | 3.1 8.5 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine 元件） | unknown |
+| [CVE-2026-92372](entries/2026/090000/CVE-2026-92372) | TeamViewer | 3.1 8.8 (TeamViewer) | TeamViewer Full Client for Linux／macOS 15.83 之前版本 | 15.83 |
 
-### Runtime / Framework / Browser (235)
+### Runtime / Framework / Browser (237)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1197,8 +1202,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-91550](entries/2026/090000/CVE-2026-91550) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
 | [CVE-2026-91610](entries/2026/090000/CVE-2026-91610) | Oracle REST Data Services | 3.1 8.8 (Oracle) | Oracle REST Data Services 24.2.0–26.2.2（General 元件） | unknown |
 | [CVE-2026-91624](entries/2026/090000/CVE-2026-91624) | Oracle Agile Product Lifecycle Management for Process | 3.1 9.1 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件） | unknown |
+| [CVE-2026-92817](entries/2026/090000/CVE-2026-92817) | Ignition | 4.0 8.7 (ICS-CERT); 3.1 8.8 (ICS-CERT) | Inductive Automation Ignition 8.1.0–8.1.54（Perspective 模組） | 8.1.55、8.3.9 |
+| [CVE-2026-140097](entries/2026/140000/CVE-2026-140097) | Vite | 4.0 9.1 (GHSA) | Vite 4.0.0–6.4.5、7.0.0–7.3.7、8.0.0–8.1.6、8.2.0–8.2.4、8.3.0–8.3.6；vite-plus 1.5.1 之前版本（僅以 --host 或 server.host 明確暴露於網路的開發伺服器受影響） | Vite 6.4.6、7.3.8、8.1.7、8.2.5、8.3.7；vite-plus 1.5.1 |
 
-### Database (47)
+### Database (53)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1249,8 +1256,14 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-91637](entries/2026/090000/CVE-2026-91637) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-91638](entries/2026/090000/CVE-2026-91638) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-134019](entries/2026/130000/CVE-2026-134019) | PyTables | 3.1 9.8 (GHSA) | PyTables（tables）3.11.1 及之前版本（tables/attributeset.py 自動 unpickle） | 3.12（新增 allow_pickle=False 選項，但預設仍自動 unpickle；預計 3.13 預設關閉） |
+| [CVE-2026-9203](entries/2026/000000/CVE-2026-9203) | Progress MarkLogic Server | 3.1 8.5 (Progress) | Progress MarkLogic Server 11.3.6 之前、12.0.3 之前版本 | 11.3.6、12.0.3 |
+| [CVE-2026-91651](entries/2026/090000/CVE-2026-91651) | Oracle Essbase | 3.1 8.5 (Oracle) | Oracle Essbase 21.8.3.0.0（Essbase Web Platform 元件） | unknown |
+| [CVE-2026-91658](entries/2026/090000/CVE-2026-91658) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-91663](entries/2026/090000/CVE-2026-91663) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件，T3／IIOP） | unknown |
+| [CVE-2026-91665](entries/2026/090000/CVE-2026-91665) | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-91668](entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
 
-### OS / System / DevOps (148)
+### OS / System / DevOps (152)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1402,6 +1415,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-86400](entries/2026/080000/CVE-2026-86400) | Dell PowerProtect Data Domain | 3.1 9.8 (Dell) | Dell PowerProtect Data Domain：Feature Release 7.7.1.0–8.8、LTS2024 7.13.1.0–7.13.1.80、LTS2025 8.3.1.0–8.3.1.40、LTS2026 8.6.1.0–8.6.1.20 | unknown |
 | [CVE-2026-87789](entries/2026/080000/CVE-2026-87789) | eParakstītājs 3.0 (macOS) | 4.0 8.6 (ENISA); 3.1 8.8 (ENISA) | eParakstītājs 3.0 1.10.0（macOS） | unknown |
 | [CVE-2026-91527](entries/2026/090000/CVE-2026-91527) | Oracle ZFS Storage Appliance Kit | 3.1 8.8 (Oracle) | Oracle ZFS Storage Appliance Kit 8.8（Core 元件） | unknown |
+| [CVE-2026-91881](entries/2026/090000/CVE-2026-91881) | Dell Terraform Provider for Redfish | 3.1 9.0 (Dell) | Dell Terraform Provider for Redfish 1.6.2 之前版本 | 1.6.2 |
+| [CVE-2026-91882](entries/2026/090000/CVE-2026-91882) | Dell Terraform Provider for OME | 3.1 8.6 (Dell) | Dell Terraform Provider for OME 1.0.0–1.2.3 | 1.2.4 |
+| [CVE-2026-92187](entries/2026/090000/CVE-2026-92187) | Quest Foglight for Databases | 3.0 8.8 (ZDI) | Quest Foglight for Databases（8.3 之前版本） | 8.3 |
+| [CVE-2026-92188](entries/2026/090000/CVE-2026-92188) | Quest Foglight for Databases | 3.0 9.8 (ZDI) | Quest Foglight for Databases（8.3 之前版本） | 8.3 |
 
 
 See each CVE directory for details and references.

@@ -1,8 +1,8 @@
-# 網路與安全（408）
+# 網路與安全（410）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (408)
+### 網路與安全 (410)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -414,3 +414,5 @@
 | [CVE-2026-90865](../entries/2026/090000/CVE-2026-90865) | WS_FTP Server | 3.1 9.0 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 | [CVE-2026-90866](../entries/2026/090000/CVE-2026-90866) | WS_FTP Server | 3.1 9.1 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 | [CVE-2026-90868](../entries/2026/090000/CVE-2026-90868) | WS_FTP Server | 3.1 9.9 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
+| [CVE-2026-91671](../entries/2026/090000/CVE-2026-91671) | Oracle Access Manager | 3.1 8.5 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine 元件） | unknown |
+| [CVE-2026-92372](../entries/2026/090000/CVE-2026-92372) | TeamViewer | 3.1 8.8 (TeamViewer) | TeamViewer Full Client for Linux／macOS 15.83 之前版本 | 15.83 |

@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（148）
+# 作業系統 / 系統 / DevOps（152）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (148)
+### 作業系統 / 系統 / DevOps (152)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -154,3 +154,7 @@
 | [CVE-2026-86400](../entries/2026/080000/CVE-2026-86400) | Dell PowerProtect Data Domain | 3.1 9.8 (Dell) | Dell PowerProtect Data Domain：Feature Release 7.7.1.0–8.8、LTS2024 7.13.1.0–7.13.1.80、LTS2025 8.3.1.0–8.3.1.40、LTS2026 8.6.1.0–8.6.1.20 | unknown |
 | [CVE-2026-87789](../entries/2026/080000/CVE-2026-87789) | eParakstītājs 3.0 (macOS) | 4.0 8.6 (ENISA); 3.1 8.8 (ENISA) | eParakstītājs 3.0 1.10.0（macOS） | unknown |
 | [CVE-2026-91527](../entries/2026/090000/CVE-2026-91527) | Oracle ZFS Storage Appliance Kit | 3.1 8.8 (Oracle) | Oracle ZFS Storage Appliance Kit 8.8（Core 元件） | unknown |
+| [CVE-2026-91881](../entries/2026/090000/CVE-2026-91881) | Dell Terraform Provider for Redfish | 3.1 9.0 (Dell) | Dell Terraform Provider for Redfish 1.6.2 之前版本 | 1.6.2 |
+| [CVE-2026-91882](../entries/2026/090000/CVE-2026-91882) | Dell Terraform Provider for OME | 3.1 8.6 (Dell) | Dell Terraform Provider for OME 1.0.0–1.2.3 | 1.2.4 |
+| [CVE-2026-92187](../entries/2026/090000/CVE-2026-92187) | Quest Foglight for Databases | 3.0 8.8 (ZDI) | Quest Foglight for Databases（8.3 之前版本） | 8.3 |
+| [CVE-2026-92188](../entries/2026/090000/CVE-2026-92188) | Quest Foglight for Databases | 3.0 9.8 (ZDI) | Quest Foglight for Databases（8.3 之前版本） | 8.3 |
