@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T08:48:14Z",
+  "generated": "2026-12-01T09:47:35Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1397,
+  "entries": 1398,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -20930,6 +20930,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97291",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -20973,6 +20978,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97657",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -25601,6 +25611,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97655",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -25644,6 +25659,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97673",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -25688,6 +25708,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97693",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -46251,6 +46276,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97205",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -46392,6 +46422,58 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-126969",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138670",
+      "product": {
+        "en": "TOTOLINK X6000R",
+        "zh-TW": "TOTOLINK X6000R"
+      },
+      "score": "3.1 9.8 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "TOTOLINK X6000R 9.4.0cu.1458_B20250708 及之前（測試於 V9.4.0cu.1360_B20241207）",
+      "fixed": "廠商已確認提供修復（修復版本未註明）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass",
+        "rce"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-138670",
           "license": "unknown"
         }
       ]
@@ -67933,6 +68015,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97381",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
