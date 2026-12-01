@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1388 entries, 1444 sources, 643 with a known license, 114 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1395 entries, 1451 sources, 643 with a known license, 114 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -471,6 +471,9 @@ CVE-2026-106013
 CVE-2026-106125
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-106173
+  sources/fortinet-advisory     license unknown
+                                https://fortiguard.fortinet.com/psirt/FG-IR-26-180
 CVE-2026-106621
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-fg7m-h434-wj6q
@@ -1055,6 +1058,9 @@ CVE-2026-123214
 CVE-2026-123218
   sources/foxcornlab-faspex-scanner  MIT  Copyright (c) 2026 Vineeth Kumar
                                 https://github.com/foxcornlab/faspex-scanner
+CVE-2026-123270
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-123270
 CVE-2026-123280
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1130,6 +1136,9 @@ CVE-2026-123959
 CVE-2026-124001
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-124002
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/dixell-copeland-xweb-evo-pre-authentication-os-command-injection-via-username
 CVE-2026-124007
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1221,9 +1230,15 @@ CVE-2026-125812
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-125812
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/articles/critical-wp-rocket-rce-cve-2026-125812-under-active-attack/
+CVE-2026-125855
+  sources/patchstack-advisory   license unknown
+                                https://patchstack.com/database/wordpress/plugin/elex-helpdesk-customer-support-ticket-system/vulnerability/wordpress-elex-wordpress-helpdesk-customer-ticketing-system-plugin-3-3-9-php-object-injection-vulnerability?_s_id=cve
 CVE-2026-12591
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v53h-q7r3-wr4w
+CVE-2026-125926
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-125926
 CVE-2026-126088
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1311,6 +1326,9 @@ CVE-2026-126937
 CVE-2026-126967
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-126967
+CVE-2026-126969
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-126969
 CVE-2026-126978
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-126978
@@ -2320,6 +2338,9 @@ CVE-2026-13716
 CVE-2026-137189
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f8rf-rcrx-h6r9
+CVE-2026-137199
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-ghv9-86vm-4v8m
 CVE-2026-137305
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137305

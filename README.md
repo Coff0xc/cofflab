@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (430)](categories/web.md)
-- [AI / LLM (94)](categories/ai.md)
-- [Network & Security (414)](categories/net.md)
-- [Runtime / Framework / Browser (240)](categories/runtime.md)
+- [Web / CMS (431)](categories/web.md)
+- [AI / LLM (95)](categories/ai.md)
+- [Network & Security (416)](categories/net.md)
+- [Runtime / Framework / Browser (242)](categories/runtime.md)
 - [Database (53)](categories/db.md)
-- [OS / System / DevOps (157)](categories/os.md)
+- [OS / System / DevOps (158)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (430)
+### Web / CMS (431)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -459,8 +459,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-97291](entries/2026/090000/CVE-2026-97291) | Schema & Structured Data for WP & AMP | 3.1 8.8 (Patchstack) | Schema & Structured Data for WP & AMP ≤ 1.66 | unknown |
 | [CVE-2026-97657](entries/2026/090000/CVE-2026-97657) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (Wordfence) | Abandoned Cart Pro for WooCommerce ≤ 10.8.0 | unknown |
 | [CVE-2026-30956](entries/2026/030000/CVE-2026-30956) | OneUptime | 3.1 9.9 (GHSA) | OneUptime 10.0.21 之前版本 | 10.0.21 |
+| [CVE-2026-125855](entries/2026/120000/CVE-2026-125855) | ELEX WordPress HelpDesk & Customer Ticketing System | 3.1 9.8 (Patchstack) | ELEX WordPress HelpDesk & Customer Ticketing System ≤ 3.3.9 | 3.4.0 |
 
-### AI / LLM (94)
+### AI / LLM (95)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -558,8 +559,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-97655](entries/2026/090000/CVE-2026-97655) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-97673](entries/2026/090000/CVE-2026-97673) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-97693](entries/2026/090000/CVE-2026-97693) | Yuxi | 3.1 9.9 (GHSA) | Yuxi 知識庫平臺 0.6.0.beta1 至 0.7.1 之前版本 | 0.7.1 |
+| [CVE-2026-125926](entries/2026/120000/CVE-2026-125926) | mcp-gateway-registry | 3.1 8.5 (GHSA); 4.0 6.3 (GHSA) | Amazon mcp-gateway-registry < 1.35.0 | 1.35.0 |
 
-### Network & Security (414)
+### Network & Security (416)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -977,8 +979,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-94591](entries/2026/090000/CVE-2026-94591) | Armatura One | 4.0 8.6 (ICS-CERT); 3.1 8.4 (ICS-CERT) | Armatura One（安裝設定檔以 AES-128-CBC 加密儲存憑證） | unknown |
 | [CVE-2026-97205](entries/2026/090000/CVE-2026-97205) | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5); 3.1 9.8 (NVD) | NGINX Plus、NGINX Open Source（開啟 AIO 且處理含「include virtual」的 SSI 頁面） | unknown |
 | [CVE-2026-121966](entries/2026/120000/CVE-2026-121966) | Traefik | 3.1 8.7 (VulnCheck); 4.0 7.0 (VulnCheck) | Traefik v2 < 2.11.60、v3 < 3.7.16（v3.0–3.6 已 EOL 不修補） | 2.11.60／3.7.16 |
+| [CVE-2026-106173](entries/2026/100000/CVE-2026-106173) | FortiSIEM | 3.1 9.4 (Fortinet); 3.1 9.8 (NVD) | FortiSIEM 7.5.0（Fortinet 通告；NVD 另列 7.0–7.4 全版本） | 7.5.1 或以上；7.0–7.4 無修復版本，須遷移或限制 TCP 27918；7.6 不受影響 |
+| [CVE-2026-126969](entries/2026/120000/CVE-2026-126969) | SmarterMail | 3.0 9.1 (ZDI) | SmarterTools SmarterMail Build 9735 之前版本 | Build 9735 |
 
-### Runtime / Framework / Browser (240)
+### Runtime / Framework / Browser (242)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1222,6 +1226,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-96192](entries/2026/090000/CVE-2026-96192) | Microsoft Edge for iOS | 3.1 8.8 (Microsoft) | Microsoft Edge for iOS 155.0.4283.45 之前版本 | 155.0.4283.45 |
 | [CVE-2026-96198](entries/2026/090000/CVE-2026-96198) | Microsoft Edge | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium）154.0.4258.37 之前版本 | 154.0.4258.37 |
 | [CVE-2026-96203](entries/2026/090000/CVE-2026-96203) | Microsoft Edge | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium）155.0.4283.45 之前版本 | 155.0.4283.45 |
+| [CVE-2026-123270](entries/2026/120000/CVE-2026-123270) | Redpanda Connect | 3.1 9.8 (CERT/CC) | Redpanda Connect v4.39.0–v4.110.0（streams 模式預設組態，管理 API 綁 0.0.0.0:4195 且無認證） | v4.111.0（預設不再註冊 streams CRUD 端點；以 --bind-http 執行時仍可達） |
+| [CVE-2026-137199](entries/2026/130000/CVE-2026-137199) | cross-spawn | 4.0 9.2 (GHSA) | cross-spawn 6.0.7 之前、7.1.0 之前版本（Windows 上經 cmd.exe 執行的批次檔） | 6.0.7、7.1.0 |
 
 ### Database (53)
 
@@ -1281,7 +1287,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-91665](entries/2026/090000/CVE-2026-91665) | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-91668](entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
 
-### OS / System / DevOps (157)
+### OS / System / DevOps (158)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1442,6 +1448,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-94422](entries/2026/090000/CVE-2026-94422) | xdg-dbus-proxy | 4.0 8.7 (Red Hat); 3.1 8.8 (Red Hat) | xdg-dbus-proxy 0.1.9 之前版本 | 0.1.9 |
 | [CVE-2026-95778](entries/2026/090000/CVE-2026-95778) | HPE Morpheus Software | 3.1 8.8 (HPE) | HPE Morpheus Software | unknown |
 | [CVE-2026-97381](entries/2026/090000/CVE-2026-97381) | Legacy Update | 3.1 9.9 (GHSA) | Legacy Update 1.12.0–1.13.1 | 1.13.2 |
+| [CVE-2026-124002](entries/2026/120000/CVE-2026-124002) | XWEB EVO | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Copeland/Dixell XWEB EVO 5.2.3–5.7.0 之前版本 | 無修復版本（EOL 設備） |
 
 
 See each CVE directory for details and references.
