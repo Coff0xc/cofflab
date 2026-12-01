@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (432)](categories/web.md)
 - [AI / LLM (95)](categories/ai.md)
-- [Network & Security (416)](categories/net.md)
+- [Network & Security (417)](categories/net.md)
 - [Runtime / Framework / Browser (243)](categories/runtime.md)
 - [Database (53)](categories/db.md)
 - [OS / System / DevOps (158)](categories/os.md)
@@ -562,7 +562,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-97693](entries/2026/090000/CVE-2026-97693) | Yuxi | 3.1 9.9 (GHSA) | Yuxi 知識庫平臺 0.6.0.beta1 至 0.7.1 之前版本 | 0.7.1 |
 | [CVE-2026-125926](entries/2026/120000/CVE-2026-125926) | mcp-gateway-registry | 3.1 8.5 (GHSA); 4.0 6.3 (GHSA) | Amazon mcp-gateway-registry < 1.35.0 | 1.35.0 |
 
-### Network & Security (416)
+### Network & Security (417)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -982,6 +982,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-121966](entries/2026/120000/CVE-2026-121966) | Traefik | 3.1 8.7 (VulnCheck); 4.0 7.0 (VulnCheck) | Traefik v2 < 2.11.60、v3 < 3.7.16（v3.0–3.6 已 EOL 不修補） | 2.11.60／3.7.16 |
 | [CVE-2026-106173](entries/2026/100000/CVE-2026-106173) | FortiSIEM | 3.1 9.4 (Fortinet); 3.1 9.8 (NVD) | FortiSIEM 7.5.0（Fortinet 通告；NVD 另列 7.0–7.4 全版本） | 7.5.1 或以上；7.0–7.4 無修復版本，須遷移或限制 TCP 27918；7.6 不受影響 |
 | [CVE-2026-126969](entries/2026/120000/CVE-2026-126969) | SmarterMail | 3.0 9.1 (ZDI) | SmarterTools SmarterMail Build 9735 之前版本 | Build 9735 |
+| [CVE-2026-138670](entries/2026/130000/CVE-2026-138670) | TOTOLINK X6000R | 3.1 9.8 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK X6000R 9.4.0cu.1458_B20250708 及之前（測試於 V9.4.0cu.1360_B20241207） | 廠商已確認提供修復（修復版本未註明） |
 
 ### Runtime / Framework / Browser (243)
 
