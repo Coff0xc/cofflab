@@ -1,8 +1,8 @@
-# Web / CMS (458)
+# Web / CMS (460)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (458)
+### Web / CMS (460)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -464,3 +464,5 @@
 | [CVE-2026-82491](../entries/2026/080000/CVE-2026-82491) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-82492](../entries/2026/080000/CVE-2026-82492) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-137467](../entries/2026/130000/CVE-2026-137467) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SiYuan <3.8.11 | 3.8.11 |
+| [CVE-2026-91579](../entries/2026/090000/CVE-2026-91579) | Oracle BI Publisher | 3.1 8.8 (Oracle) | Oracle BI Publisher 8.2.0.0.0, 12.2.1.4.0, 26.01.0.0.0 |  |
+| [CVE-2026-137585](../entries/2026/130000/CVE-2026-137585) | Bazarr | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Bazarr 1.4.4–<1.6.1-beta.29 (Windows) | v1.6.1-beta.29 |

@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (458)](categories/web.zh-TW.md)
+- [Web / CMS (460)](categories/web.zh-TW.md)
 - [AI / LLM (97)](categories/ai.zh-TW.md)
 - [網路與安全 (425)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (246)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (248)](categories/runtime.zh-TW.md)
 - [資料庫 (54)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (160)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (458)
+### Web / CMS (460)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -487,6 +487,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-82491](entries/2026/080000/CVE-2026-82491) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-82492](entries/2026/080000/CVE-2026-82492) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-137467](entries/2026/130000/CVE-2026-137467) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SiYuan <3.8.11 | 3.8.11 |
+| [CVE-2026-91579](entries/2026/090000/CVE-2026-91579) | Oracle BI Publisher | 3.1 8.8 (Oracle) | Oracle BI Publisher 8.2.0.0.0, 12.2.1.4.0, 26.01.0.0.0 |  |
+| [CVE-2026-137585](entries/2026/130000/CVE-2026-137585) | Bazarr | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Bazarr 1.4.4–<1.6.1-beta.29 (Windows) | v1.6.1-beta.29 |
 
 ### AI / LLM (97)
 
@@ -1020,7 +1022,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-49990](entries/2026/040000/CVE-2026-49990) | BACnet Stack | 3.1 8.6 (GHSA) | 1.4.2–<1.4.5, 1.5.0–<1.5.1 | 1.4.5, 1.5.1 |
 | [CVE-2026-137480](entries/2026/130000/CVE-2026-137480) | Traefik | 4.0 7.0 (VulnCheck); 3.1 8.7 (VulnCheck) | Traefik 3.7.15–<3.7.18, 3.8.0-rc.1–<3.8.0-rc.2 | 3.7.18, 3.8.0-rc.2 |
 
-### 運行環境 / 框架 / 瀏覽器 (246)
+### 運行環境 / 框架 / 瀏覽器 (248)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1270,6 +1272,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-124286](entries/2026/120000/CVE-2026-124286) | Erlang/OTP | 4.0 9.1 (Erlang CNA) | OTP 17.0 起至 27.3.4.14 / 28.5.0.9 / 29.0.3 之前（ssl 5.3.4 起至 11.2.12.10 / 11.6.0.8 / 11.7.3 之前） | OTP 27.3.4.14、28.5.0.9、29.0.3 |
 | [CVE-2026-137504](entries/2026/130000/CVE-2026-137504) | actix-multipart | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | actix-multipart <0.8.7 | 0.8.7 |
 | [CVE-2026-137510](entries/2026/130000/CVE-2026-137510) | Scriban | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Scriban / Scriban.Signed <7.6.0 | 7.6.0 |
+| [CVE-2026-140004](entries/2026/140000/CVE-2026-140004) | websocket-driver | 3.1 9.1 (GHSA) | websocket-driver <0.8.0 | 0.8.0 |
+| [CVE-2026-140016](entries/2026/140000/CVE-2026-140016) | websocket-driver-ruby | 3.1 9.1 (GHSA) | websocket-driver-ruby <0.9.0 | 0.9.0 |
 
 ### 資料庫 (54)
 
