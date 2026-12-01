@@ -47,18 +47,25 @@ a pull request with the pull request template when the material is ready.
 
 ## Checks that must pass before a pull request is opened
 
-Run the local gates from the repository root and fix every failure before
-submitting:
+The local gates live outside the repository and cannot be run from a
+fresh clone: `tools/` is gitignored, so `tools/check_layout.py` and
+`tools/check_deps.py` are not in the checkout. Do not run them as a
+contributor, and do not ask contributors to run them.
 
-- `python tools/check_layout.py` must exit 0.
-- `python tools/check_deps.py --source sources/<author>-<slug>` must pass
-  for every new source. A dependency that is not on its registry, or that has
-  an OSV `MAL-*` record, blocks the submission.
+- Open the pull request: the CI workflow `.github/workflows/validate.yml`
+  runs a subset of the checks (layout + catalog tables + Traditional
+  Chinese check + dependency checks for changed entries) on every push
+  and pull request. Fix every CI failure before asking for review.
+- The maintainer runs the full local gates before merging, from the
+  maintainer's tool checkout: `python tools/check_layout.py` must exit
+  0, and `python tools/check_deps.py --source
+  entries/<YEAR>/<BUCKET>/<ID>/sources/<author>-<slug>` must pass for
+  every new source. A dependency that is not on its registry, or that
+  has an OSV `MAL-*` record, blocks the merge.
 
-The CI workflow `.github/workflows/validate.yml` runs a subset of these checks
-on every push and pull request. Passing CI does not replace the local gates:
-the local checks cover the full entry, including dependency files that CI
-checks only for changed entries.
+Passing CI does not replace the local gates: the local checks cover the
+full entry, including dependency files that CI checks only for changed
+entries.
 
 ## Review
 

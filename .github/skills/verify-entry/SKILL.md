@@ -39,9 +39,11 @@
    結果原樣貼進 `SOURCE.yaml review.notes`。**沒跑 check_deps 就不許寫“無外聯”。**
 5. **佈局**：跑 `python tools/check_layout.py`（檢查時臨時拷進倉庫 `tools/`、
    跑完立即 `rm -rf tools`、提交前 `git status` 確認乾淨）；退出碼非 0 不準 commit。
-6. **目錄同步**：新條目先在 `gen_catalog.py` 的 `CATEGORY_OF` 里加一行再跑
-   （133335 的教訓：缺這一行整庫目錄生成失敗）；跑 `gen_catalog.py` 同步
-   兩份根 README（英文 + 繁體中文），絕不手改表；兩份錶行數與順序一致。
+6. **目錄同步**：跑 `gen_catalog.py` 同步兩份根 README（英文 + 繁體中文），
+   絕不手改表；兩份錶行數與順序一致。新條目須在 `meta.yaml` 寫好
+   `category` 欄位再跑——`gen_catalog.py` 已無 `CATEGORY_OF` 對照表
+   （2026-12-01 刪除，全部條目都已有 `category`），缺 `category`
+   會直接報錯。
 
 ## Evidence（每條入庫要留的證據）
 
