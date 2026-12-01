@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（244）
+# 運行環境 / 框架 / 瀏覽器（246）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (244)
+### 運行環境 / 框架 / 瀏覽器 (246)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -250,3 +250,5 @@
 | [CVE-2026-137199](../entries/2026/130000/CVE-2026-137199) | cross-spawn | 4.0 9.2 (GHSA) | cross-spawn 6.0.7 之前、7.1.0 之前版本（Windows 上經 cmd.exe 執行的批次檔） | 6.0.7、7.1.0 |
 | [CVE-2025-55182](../entries/2025/050000/CVE-2025-55182) | React Server Components | 3.1 10.0 (GHSA) | React Server Components 19.0.0、19.1.0、19.1.1、19.2.0（react-server-dom-webpack、react-server-dom-parcel、react-server-dom-turbopack） | 19.0.1、19.1.2、19.2.1 |
 | [CVE-2026-124286](../entries/2026/120000/CVE-2026-124286) | Erlang/OTP | 4.0 9.1 (Erlang CNA) | OTP 17.0 起至 27.3.4.14 / 28.5.0.9 / 29.0.3 之前（ssl 5.3.4 起至 11.2.12.10 / 11.6.0.8 / 11.7.3 之前） | OTP 27.3.4.14、28.5.0.9、29.0.3 |
+| [CVE-2026-137504](../entries/2026/130000/CVE-2026-137504) | actix-multipart | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | actix-multipart <0.8.7 | 0.8.7 |
+| [CVE-2026-137510](../entries/2026/130000/CVE-2026-137510) | Scriban | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Scriban / Scriban.Signed <7.6.0 | 7.6.0 |
