@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (426)](categories/web.zh-TW.md)
-- [AI / LLM (90)](categories/ai.zh-TW.md)
-- [網路與安全 (412)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (238)](categories/runtime.zh-TW.md)
+- [Web / CMS (429)](categories/web.zh-TW.md)
+- [AI / LLM (94)](categories/ai.zh-TW.md)
+- [網路與安全 (414)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (240)](categories/runtime.zh-TW.md)
 - [資料庫 (53)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (156)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (157)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (426)
+### Web / CMS (429)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -455,8 +455,11 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-89435](entries/2026/080000/CVE-2026-89435) | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
 | [CVE-2026-9273](entries/2026/000000/CVE-2026-9273) | Kadence Memberships | 3.1 9.3 (Wordfence) | Kadence Memberships（WordPress）4.0.0 及之前版本 | 4.0.1 |
 | [CVE-2026-93584](entries/2026/090000/CVE-2026-93584) | OTRS | 3.1 8.6 (OTRS) | OTRS 2024.3.1–2026.8.1（Survey 元件） | unknown |
+| [CVE-2026-96408](entries/2026/090000/CVE-2026-96408) | Movable Type | 4.0 9.3 (JPCERT); 3.0 9.4 (JPCERT) | Movable Type（升級腳本） | unknown |
+| [CVE-2026-97291](entries/2026/090000/CVE-2026-97291) | Schema & Structured Data for WP & AMP | 3.1 8.8 (Patchstack) | Schema & Structured Data for WP & AMP ≤ 1.66 | unknown |
+| [CVE-2026-97657](entries/2026/090000/CVE-2026-97657) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (Wordfence) | Abandoned Cart Pro for WooCommerce ≤ 10.8.0 | unknown |
 
-### AI / LLM (90)
+### AI / LLM (94)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -550,8 +553,12 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-93449](entries/2026/090000/CVE-2026-93449) | IBM Langflow | 3.1 8.5 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-93675](entries/2026/090000/CVE-2026-93675) | IBM Langflow | 3.1 8.8 (IBM); 3.1 9.8 (NVD) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-140281](entries/2026/140000/CVE-2026-140281) | GPT-SoVITS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GPT-SoVITS 20250606v2pro 及之前版本 | unknown |
+| [CVE-2026-9764](entries/2026/000000/CVE-2026-9764) | IBM Bob | 3.1 8.8 (IBM) | IBM Bob 1.0.4–2.0.1 | unknown |
+| [CVE-2026-97655](entries/2026/090000/CVE-2026-97655) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-97673](entries/2026/090000/CVE-2026-97673) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-97693](entries/2026/090000/CVE-2026-97693) | Yuxi | 3.1 9.9 (GHSA) | Yuxi 知識庫平台 0.6.0.beta1 至 0.7.1 之前版本 | 0.7.1 |
 
-### 網路與安全 (412)
+### 網路與安全 (414)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -967,8 +974,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-92372](entries/2026/090000/CVE-2026-92372) | TeamViewer | 3.1 8.8 (TeamViewer) | TeamViewer Full Client for Linux／macOS 15.83 之前版本 | 15.83 |
 | [CVE-2026-93479](entries/2026/090000/CVE-2026-93479) | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Plus、NGINX Open Source（map 指令正則匹配且 root 或 access log 引用 capture 變數） | unknown |
 | [CVE-2026-94591](entries/2026/090000/CVE-2026-94591) | Armatura One | 4.0 8.6 (ICS-CERT); 3.1 8.4 (ICS-CERT) | Armatura One（安裝設定檔以 AES-128-CBC 加密儲存憑證） | unknown |
+| [CVE-2026-97205](entries/2026/090000/CVE-2026-97205) | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5); 3.1 9.8 (NVD) | NGINX Plus、NGINX Open Source（開啟 AIO 且處理含「include virtual」的 SSI 頁面） | unknown |
+| [CVE-2026-121966](entries/2026/120000/CVE-2026-121966) | Traefik | 3.1 8.7 (VulnCheck); 4.0 7.0 (VulnCheck) | Traefik v2 < 2.11.60、v3 < 3.7.16（v3.0–3.6 已 EOL 不修補） | 2.11.60／3.7.16 |
 
-### 運行環境 / 框架 / 瀏覽器 (238)
+### 運行環境 / 框架 / 瀏覽器 (240)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1210,6 +1219,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-92817](entries/2026/090000/CVE-2026-92817) | Ignition | 4.0 8.7 (ICS-CERT); 3.1 8.8 (ICS-CERT) | Inductive Automation Ignition 8.1.0–8.1.54（Perspective 模組） | 8.1.55、8.3.9 |
 | [CVE-2026-140097](entries/2026/140000/CVE-2026-140097) | Vite | 4.0 9.1 (GHSA) | Vite 4.0.0–6.4.5、7.0.0–7.3.7、8.0.0–8.1.6、8.2.0–8.2.4、8.3.0–8.3.6；vite-plus 1.5.1 之前版本（僅以 --host 或 server.host 明確暴露於網路的開發伺服器受影響） | Vite 6.4.6、7.3.8、8.1.7、8.2.5、8.3.7；vite-plus 1.5.1 |
 | [CVE-2026-96192](entries/2026/090000/CVE-2026-96192) | Microsoft Edge for iOS | 3.1 8.8 (Microsoft) | Microsoft Edge for iOS 155.0.4283.45 之前版本 | 155.0.4283.45 |
+| [CVE-2026-96198](entries/2026/090000/CVE-2026-96198) | Microsoft Edge | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium）154.0.4258.37 之前版本 | 154.0.4258.37 |
+| [CVE-2026-96203](entries/2026/090000/CVE-2026-96203) | Microsoft Edge | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium）155.0.4283.45 之前版本 | 155.0.4283.45 |
 
 ### 資料庫 (53)
 
@@ -1269,7 +1280,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-91665](entries/2026/090000/CVE-2026-91665) | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-91668](entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
 
-### 作業系統 / 系統 / DevOps (156)
+### 作業系統 / 系統 / DevOps (157)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1429,6 +1440,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-94290](entries/2026/090000/CVE-2026-94290) | SUSE Rancher Fleet | 3.1 9.1 (SUSE) | SUSE Rancher Fleet 0.13.0–0.13.17、0.14.0–0.14.12、0.15.0–0.15.8、0.16.0–0.16.3（及更早版本） | unknown |
 | [CVE-2026-94422](entries/2026/090000/CVE-2026-94422) | xdg-dbus-proxy | 4.0 8.7 (Red Hat); 3.1 8.8 (Red Hat) | xdg-dbus-proxy 0.1.9 之前版本 | 0.1.9 |
 | [CVE-2026-95778](entries/2026/090000/CVE-2026-95778) | HPE Morpheus Software | 3.1 8.8 (HPE) | HPE Morpheus Software | unknown |
+| [CVE-2026-97381](entries/2026/090000/CVE-2026-97381) | Legacy Update | 3.1 9.9 (GHSA) | Legacy Update 1.12.0–1.13.1 | 1.13.2 |
 
 
 點進 CVE 目錄查看詳細內容與引用。

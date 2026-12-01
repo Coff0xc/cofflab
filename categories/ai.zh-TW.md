@@ -1,8 +1,8 @@
-# AI / LLM（90）
+# AI / LLM（94）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (90)
+### AI / LLM (94)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -96,3 +96,7 @@
 | [CVE-2026-93449](../entries/2026/090000/CVE-2026-93449) | IBM Langflow | 3.1 8.5 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-93675](../entries/2026/090000/CVE-2026-93675) | IBM Langflow | 3.1 8.8 (IBM); 3.1 9.8 (NVD) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-140281](../entries/2026/140000/CVE-2026-140281) | GPT-SoVITS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GPT-SoVITS 20250606v2pro 及之前版本 | unknown |
+| [CVE-2026-9764](../entries/2026/000000/CVE-2026-9764) | IBM Bob | 3.1 8.8 (IBM) | IBM Bob 1.0.4–2.0.1 | unknown |
+| [CVE-2026-97655](../entries/2026/090000/CVE-2026-97655) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-97673](../entries/2026/090000/CVE-2026-97673) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-97693](../entries/2026/090000/CVE-2026-97693) | Yuxi | 3.1 9.9 (GHSA) | Yuxi 知識庫平台 0.6.0.beta1 至 0.7.1 之前版本 | 0.7.1 |

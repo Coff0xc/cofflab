@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（156）
+# 作業系統 / 系統 / DevOps（157）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (156)
+### 作業系統 / 系統 / DevOps (157)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -162,3 +162,4 @@
 | [CVE-2026-94290](../entries/2026/090000/CVE-2026-94290) | SUSE Rancher Fleet | 3.1 9.1 (SUSE) | SUSE Rancher Fleet 0.13.0–0.13.17、0.14.0–0.14.12、0.15.0–0.15.8、0.16.0–0.16.3（及更早版本） | unknown |
 | [CVE-2026-94422](../entries/2026/090000/CVE-2026-94422) | xdg-dbus-proxy | 4.0 8.7 (Red Hat); 3.1 8.8 (Red Hat) | xdg-dbus-proxy 0.1.9 之前版本 | 0.1.9 |
 | [CVE-2026-95778](../entries/2026/090000/CVE-2026-95778) | HPE Morpheus Software | 3.1 8.8 (HPE) | HPE Morpheus Software | unknown |
+| [CVE-2026-97381](../entries/2026/090000/CVE-2026-97381) | Legacy Update | 3.1 9.9 (GHSA) | Legacy Update 1.12.0–1.13.1 | 1.13.2 |
