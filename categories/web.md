@@ -1,8 +1,8 @@
-# Web / CMS (457)
+# Web / CMS (458)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (457)
+### Web / CMS (458)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -463,3 +463,4 @@
 | [CVE-2026-82490](../entries/2026/080000/CVE-2026-82490) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-82491](../entries/2026/080000/CVE-2026-82491) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-82492](../entries/2026/080000/CVE-2026-82492) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
+| [CVE-2026-137467](../entries/2026/130000/CVE-2026-137467) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SiYuan <3.8.11 | 3.8.11 |
