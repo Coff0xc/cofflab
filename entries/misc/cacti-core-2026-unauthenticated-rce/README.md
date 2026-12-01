@@ -4,7 +4,7 @@
 | --- | --- |
 | 產品 | Cacti |
 | CWE | CWE-20, CWE-89, CWE-78 |
-| 影響版本 | Cacti Core 1.2.31（guest 帳號啟用時） |
+| 影響版本 | Cacti Core 1.2.31（guest 帳號啟用時；具預設 Normal User 權限的登入使用者亦可到達） |
 | 修復版本 | 1.2.32（未發佈；修復已合入 1.2.31 分支，commit 8910e2a，2026-11-28） |
 | CVSS | 3.1 8.8（GHSA） |
 
