@@ -1,8 +1,8 @@
-# Database (54)
+# Database (57)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Database (54)
+### Database (57)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -60,3 +60,6 @@
 | [CVE-2026-91665](../entries/2026/090000/CVE-2026-91665) | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-91668](../entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
 | [CVE-2026-139877](../entries/2026/130000/CVE-2026-139877) | mysql2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | mysql2 3.25.0 之前 | 3.25.0 |
+| [CVE-2026-136155](../entries/2026/130000/CVE-2026-136155) | Valkey | 3.1 8.8 (Valkey) | Valkey 9.1.0–9.1.1 |  |
+| [CVE-2026-136156](../entries/2026/130000/CVE-2026-136156) | Valkey | 3.1 8.8 (Valkey) | Valkey <7.2.15、8.0.x <8.0.12、8.1.x <8.1.11、9.0.x <9.0.7、9.1.x <9.1.3、9.2.0-rc1（叢集模式） | 7.2.15、8.0.12、8.1.11、9.0.7、9.1.3 |
+| [CVE-2026-136158](../entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
