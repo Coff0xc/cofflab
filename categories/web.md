@@ -1,8 +1,8 @@
-# Web / CMS (460)
+# Web / CMS (468)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (460)
+### Web / CMS (468)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -466,3 +466,11 @@
 | [CVE-2026-137467](../entries/2026/130000/CVE-2026-137467) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SiYuan <3.8.11 | 3.8.11 |
 | [CVE-2026-91579](../entries/2026/090000/CVE-2026-91579) | Oracle BI Publisher | 3.1 8.8 (Oracle) | Oracle BI Publisher 8.2.0.0.0, 12.2.1.4.0, 26.01.0.0.0 |  |
 | [CVE-2026-137585](../entries/2026/130000/CVE-2026-137585) | Bazarr | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Bazarr 1.4.4–<1.6.1-beta.29 (Windows) | v1.6.1-beta.29 |
+| [CVE-2026-115935](../entries/2026/110000/CVE-2026-115935) | Craft CMS | 4.0 8.7 (GHSA); 3.1 8.8 (GHSA) | Craft CMS 4.0.0–4.18.8、5.0.0–5.11.1 | 4.18.9 / 5.11.2 |
+| [CVE-2026-133525](../entries/2026/130000/CVE-2026-133525) | Fusion Builder | 3.1 8.8 (Patchstack) | Fusion Builder <3.17.1 | 3.17.1 |
+| [CVE-2026-134705](../entries/2026/130000/CVE-2026-134705) | miniOrange OTP Verification | 3.1 8.8 (Patchstack) | miniorange-otp-verification ≤5.6.2 |  |
+| [CVE-2026-134708](../entries/2026/130000/CVE-2026-134708) | Video Share VOD | 3.1 8.6 (Patchstack) | Video Share VOD ≤3.15.1 |  |
+| [CVE-2026-134716](../entries/2026/130000/CVE-2026-134716) | Ninja Charts | 3.1 8.8 (Patchstack) | Ninja Charts ≤3.5.0 |  |
+| [CVE-2026-134986](../entries/2026/130000/CVE-2026-134986) | SureCart | 3.1 8.8 (Patchstack) | SureCart ≤4.13.1 |  |
+| [CVE-2026-136240](../entries/2026/130000/CVE-2026-136240) | PDF Invoice for WooCommerce + Drag and Drop Template Builder | 3.1 9.1 (Wordfence) | PDF Invoice for WooCommerce ≤7.2.0 | 7.2.1 |
+| [CVE-2026-137526](../entries/2026/130000/CVE-2026-137526) | ToolJet | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | ToolJet <3.21.96-LTS | 3.21.96-LTS |
