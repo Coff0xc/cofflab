@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T18:53:05Z",
+  "generated": "2026-12-01T19:52:49Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1440,
+  "entries": 1444,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -22294,6 +22294,99 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/siyuan-note/siyuan/security-advisories/GHSA-24v5-vjqf-qhv9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-91579",
+      "product": {
+        "en": "Oracle BI Publisher",
+        "zh-TW": "Oracle BI Publisher"
+      },
+      "score": "3.1 8.8 (Oracle)",
+      "affected": "Oracle BI Publisher 8.2.0.0.0, 12.2.1.4.0, 26.01.0.0.0",
+      "fixed": "",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-601"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-w2w2-v578-fc43",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137585",
+      "product": {
+        "en": "Bazarr",
+        "zh-TW": "Bazarr"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck)",
+      "affected": "Bazarr 1.4.4–<1.6.1-beta.29 (Windows)",
+      "fixed": "v1.6.1-beta.29",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/morpheus65535/bazarr/security-advisories/GHSA-v569-4w84-grxq",
           "license": "unknown"
         }
       ]
@@ -59778,6 +59871,92 @@
         {
           "id": "ghsa-advisory-2",
           "upstream": "https://api.github.com/repos/scriban/scriban/security-advisories/GHSA-wmmr-qjc6-rp53",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-140004",
+      "product": {
+        "en": "websocket-driver",
+        "zh-TW": "websocket-driver"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "websocket-driver <0.8.0",
+      "fixed": "0.8.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-248"
+      ],
+      "demonstrated": [
+        "dos"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/faye/websocket-driver-node/security-advisories/GHSA-v36f-rjg3-3v46",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-140016",
+      "product": {
+        "en": "websocket-driver-ruby",
+        "zh-TW": "websocket-driver-ruby"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "websocket-driver-ruby <0.9.0",
+      "fixed": "0.9.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-248"
+      ],
+      "demonstrated": [
+        "dos"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/faye/websocket-driver-ruby/security-advisories/GHSA-pf93-24xc-xgxc",
           "license": "unknown"
         }
       ]

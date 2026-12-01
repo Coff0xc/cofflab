@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1440 entries, 1506 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1444 entries, 1510 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2484,6 +2484,9 @@ CVE-2026-137550
 CVE-2026-137567
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-137585
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/morpheus65535/bazarr/security-advisories/GHSA-v569-4w84-grxq
 CVE-2026-13768
   sources/j4ck-poc              license unknown
                                 https://github.com/J4ck3LSyN-Gen2/CVE-2026-13768
@@ -2673,6 +2676,12 @@ CVE-2026-139989
 CVE-2026-139990
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-139990
+CVE-2026-140004
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/faye/websocket-driver-node/security-advisories/GHSA-v36f-rjg3-3v46
+CVE-2026-140016
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/faye/websocket-driver-ruby/security-advisories/GHSA-pf93-24xc-xgxc
 CVE-2026-140040
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-46ff-25xq-pjxq
@@ -4140,6 +4149,9 @@ CVE-2026-91563
 CVE-2026-91570
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-91579
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-w2w2-v578-fc43
 CVE-2026-91583
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
