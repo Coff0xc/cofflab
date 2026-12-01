@@ -1,0 +1,16 @@
+id: ghsa-advisory
+upstream: https://api.github.com/repos/rabbitmq/rabbitmq-server/security-advisories/GHSA-cfvg-5q96-8mhm
+commit: "n/a"
+content_sha256: "b72de375f35d3cc28e01c93441213a61b902326163799ef02bb2ac19b31686b1"
+collected: 2026-12-01
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: "只读检查：ghsa-cfvg-5q96-8mhm.json 为 GitHub Advisory API 返回的通告全文，含摘要、完整 PoC 步骤（curl 铸造权杖、whoami 验证管理员身份、PUT 建管理员账号、AMQP 跨监听接受）、CVSS 4.0 9.1 及向量、影响版本与修复版本；本身无可执行代码，无 PoC 代码。另经 GitHub API 唯读核实独立 PoC 仓 Rubby2001/CVE-POCS 的 poc.py 为真实（229 行、标准函数库、仅 HTTP 请求、无写入操作），但克隆被执行风险检查拦截，故未收代码。deps checked: 0 — no dependency files"
+issues:
+  - "license: unknown"
+  - "partial-snapshot: only the GHSA advisory record (JSON), not the vendor page"
+  - "no-cve: advisory carries no CVE identifier"
+dropped: []
+maturity: trigger
