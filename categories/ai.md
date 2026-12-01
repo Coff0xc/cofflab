@@ -1,8 +1,8 @@
-# AI / LLM (86)
+# AI / LLM (88)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (86)
+### AI / LLM (88)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -92,3 +92,5 @@
 | [CVE-2026-139989](../entries/2026/130000/CVE-2026-139989) | languagemodels | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | languagemodels <= 1.0.0 | 1.0.1 |
 | [CVE-2026-129995](../entries/2026/120000/CVE-2026-129995) | mcp-ssh-manager | 3.1 8.8 (GitHub) | mcp-ssh-manager 3.8.5 之前版本 | 3.8.5 |
 | [CVE-2026-137189](../entries/2026/130000/CVE-2026-137189) | Jupyter MCP Server | 4.0 9.3 (GHSA) | Jupyter MCP Server 2.1.3 之前版本 | 2.1.3 |
+| [CVE-2026-9198](../entries/2026/000000/CVE-2026-9198) | IBM Langflow | 3.1 9.8 (IBM) | IBM Langflow OSS 1.0.0–1.10.0 | 1.10.1 |
+| [CVE-2026-93449](../entries/2026/090000/CVE-2026-93449) | IBM Langflow | 3.1 8.5 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
