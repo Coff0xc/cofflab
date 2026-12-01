@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (453)](categories/web.md)
-- [AI / LLM (96)](categories/ai.md)
-- [Network & Security (423)](categories/net.md)
+- [Web / CMS (457)](categories/web.md)
+- [AI / LLM (97)](categories/ai.md)
+- [Network & Security (424)](categories/net.md)
 - [Runtime / Framework / Browser (244)](categories/runtime.md)
 - [Database (54)](categories/db.md)
-- [OS / System / DevOps (158)](categories/os.md)
+- [OS / System / DevOps (159)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (453)
+### Web / CMS (457)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -482,8 +482,12 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-121913](entries/2026/120000/CVE-2026-121913) | Adobe Connect | 3.1 8.8 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
 | [CVE-2026-122102](entries/2026/120000/CVE-2026-122102) | Adobe Connect | 3.1 8.7 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
 | [CVE-2026-135399](entries/2026/130000/CVE-2026-135399) | Ever Gauzy | 3.1 8.8 (GHSA) | Ever Gauzy 111.42.10 之前版本 | 111.42.10 |
+| [CVE-2026-76075](entries/2026/070000/CVE-2026-76075) | Warehouse Cargo | 3.1 8.8 (Wordfence) | Warehouse Cargo ≤2.7.4 | 2.7.5 |
+| [CVE-2026-82490](entries/2026/080000/CVE-2026-82490) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
+| [CVE-2026-82491](entries/2026/080000/CVE-2026-82491) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
+| [CVE-2026-82492](entries/2026/080000/CVE-2026-82492) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 
-### AI / LLM (96)
+### AI / LLM (97)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -583,8 +587,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-97693](entries/2026/090000/CVE-2026-97693) | Yuxi | 3.1 9.9 (GHSA) | Yuxi 知識庫平臺 0.6.0.beta1 至 0.7.1 之前版本 | 0.7.1 |
 | [CVE-2026-125926](entries/2026/120000/CVE-2026-125926) | mcp-gateway-registry | 3.1 8.5 (GHSA); 4.0 6.3 (GHSA) | Amazon mcp-gateway-registry < 1.35.0 | 1.35.0 |
 | [CVE-2026-137186](entries/2026/130000/CVE-2026-137186) | pluggedin-app | 4.0 8.7 (GHSA) | pluggedin-app 4.0.0 之前 | 4.0.0 |
+| [CVE-2026-127222](entries/2026/120000/CVE-2026-127222) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang 0.5.8–0.5.21 | 0.5.22 (commit 3fb7219) |
 
-### Network & Security (423)
+### Network & Security (424)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1011,6 +1016,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-140040](entries/2026/140000/CVE-2026-140040) | WAVLINK WL-WN530BE1-A | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | WAVLINK WL-WN530BE1-A，韌體 M30BE1_V251117 | unknown |
 | [CVE-2026-140041](entries/2026/140000/CVE-2026-140041) | WAVLINK WL-WN530BE1-A | 3.1 8.8 (VulDB); 4.0 8.5 (VulDB) | WAVLINK WL-WN530BE1-A，韌體 M30BE1_V251117 | unknown |
 | [CVE-2026-140263](entries/2026/140000/CVE-2026-140263) | TOTOLINK X6000R | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK X6000R 9.4.0cu.1640_B20260528 | unknown |
+| [CVE-2026-49990](entries/2026/040000/CVE-2026-49990) | BACnet Stack | 3.1 8.6 (GHSA) | 1.4.2–<1.4.5, 1.5.0–<1.5.1 | 1.4.5, 1.5.1 |
 
 ### Runtime / Framework / Browser (244)
 
@@ -1320,7 +1326,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-91668](entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
 | [CVE-2026-139877](entries/2026/130000/CVE-2026-139877) | mysql2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | mysql2 3.25.0 之前 | 3.25.0 |
 
-### OS / System / DevOps (158)
+### OS / System / DevOps (159)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1482,6 +1488,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-95778](entries/2026/090000/CVE-2026-95778) | HPE Morpheus Software | 3.1 8.8 (HPE) | HPE Morpheus Software | unknown |
 | [CVE-2026-97381](entries/2026/090000/CVE-2026-97381) | Legacy Update | 3.1 9.9 (GHSA) | Legacy Update 1.12.0–1.13.1 | 1.13.2 |
 | [CVE-2026-124002](entries/2026/120000/CVE-2026-124002) | XWEB EVO | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Copeland/Dixell XWEB EVO 5.2.3–5.7.0 之前版本 | 無修復版本（EOL 設備） |
+| [CVE-2026-92982](entries/2026/090000/CVE-2026-92982) | Ansible Operator Plugins | 3.1 8.5 (Red Hat) | Ansible-based operators（Go/Helm operators 不受影響） | unknown |
 
 
 See each CVE directory for details and references.
