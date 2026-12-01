@@ -29,7 +29,7 @@
 | [CVE-2026-126170](../entries/2026/120000/CVE-2026-126170) | Fortinet FortiManager / FortiAnalyzer | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.0-8.0.2, 7.6.0-7.6.7; FortiAnalyzer Cloud 8.0.1-8.0.2, 7.6.0-7.6.7; FortiAnalyzer-BigData 7.6.0-7.6.2; FortiManager 8.0.0-8.0.2, 7.6.0-7.6.7; FortiManager Cloud 8.0.1-8.0.2, 7.6.0-7.6.7; FortiSASE-Sovereign 25, 25.3, 25.4, 26.2 | 8.0.3, 7.6.8, FortiAnalyzer-BigData 7.6.3 |
 | [CVE-2026-124079](../entries/2026/120000/CVE-2026-124079) | rConfig Core / Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | rConfig Core >= 8.0.0, < 8.2.19; rConfig Pro < 8.4.1 | rConfig Core 8.2.19 (2026-10-27); rConfig Pro 8.4.1 |
 | [CVE-2026-121653](../entries/2026/120000/CVE-2026-121653) | Ivanti Endpoint Manager Core | 3.1 9.8 (Ivanti) | Ivanti EPM 2024 SU7 and prior | EPM 2024 SU8 |
-| [CVE-2026-111585](../entries/2026/110000/CVE-2026-111585) | TeamViewer 客户端 | 3.1 8.8 (TeamViewer) | TeamViewer clients prior to 15.83 (15.82.6 tested) | 15.83 (bulletin TV-2026-1011) |
+| [CVE-2026-111585](../entries/2026/110000/CVE-2026-111585) | TeamViewer 客戶端 | 3.1 8.8 (TeamViewer) | TeamViewer clients prior to 15.83 (15.82.6 tested) | 15.83 (bulletin TV-2026-1011) |
 | [CVE-2026-83548](../entries/2026/080000/CVE-2026-83548) | SonicWall SMA1000 | 3.1 10.0 (NVD) | SMA1000 6210 / 7210 / 8200v: 12.4.3-03453 and older, 12.5.0-02835 and older | 12.4.3-03526 and higher, 12.5.0-02952 and higher (platform-hotfix) |
 | [CVE-2026-83549](../entries/2026/080000/CVE-2026-83549) | SonicWall SMA1000 | 3.1 7.8 (NVD) | SMA1000 6210 / 7210 / 8200v: 12.4.3-03453 and older, 12.5.0-02835 and older | 12.4.3-03526 and higher, 12.5.0-02952 and higher (platform-hotfix) |
 | [CVE-2026-123633](../entries/2026/120000/CVE-2026-123633) | F5 NGINX HTTP/2 | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Open Source 1.19.7-1.30.6 and 1.31.0-1.31.8 with HTTP/2 proxying | 1.30.7 / 1.31.9 |
@@ -38,7 +38,7 @@
 | [CVE-2026-116448](../entries/2026/110000/CVE-2026-116448) | Dell PowerStore SDNAS | 3.1 9.8 (GHSA) | Dell PowerStore OS <= 3.6.0.0 with SDNAS enabled (per PoC README; GHSA lists no version range) | PowerStore OS 4.0.0.1 (per PoC README) |
 | [CVE-2026-123634](../entries/2026/120000/CVE-2026-123634) | F5 NGINX 解析器 (SSI) | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX 0.6.18-1.31.8 (proxy with SSI subrequests) | 1.30.7 / 1.31.9 |
 | [CVE-2026-121810](../entries/2026/120000/CVE-2026-121810) | F5 NGINX HTTP/3 (QUIC) | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX 1.25.0-1.31.8 (HTTP/3) | 1.30.7 / 1.31.9 |
-| [CVE-2026-113425](../entries/2026/110000/CVE-2026-113425) | F5 NGINX 邮件代理 | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX 0.5.33-1.31.8 (mail proxy) | 1.30.7 / 1.31.9 |
+| [CVE-2026-113425](../entries/2026/110000/CVE-2026-113425) | F5 NGINX 郵件代理 | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX 0.5.33-1.31.8 (mail proxy) | 1.30.7 / 1.31.9 |
 | [CVE-2026-118899](../entries/2026/110000/CVE-2026-118899) | F5 NGINX TLS 1.3 | 4.0 8.7 (F5); 3.1 7.5 (F5) | NGINX 1.13.0-1.31.8 (TLS 1.3, http block) | 1.30.7 / 1.31.9 |
 | [CVE-2026-116442](../entries/2026/110000/CVE-2026-116442) | Dell PowerStore NDMP | 3.1 8.1 (GHSA) | Dell PowerStore OS <= 3.6.0.0 with NDMP enabled (per PoC README; GHSA lists no version range) | PowerStore OS 4.0.0.1 (per PoC README) |
 | [CVE-2026-114202](../entries/2026/110000/CVE-2026-114202) | ASUS Control Center Express | 4.0 10.0 (NVD) | ASUS Control Center Express all firmware versions prior to patch (PoC tested through v1.7.27) | no fixed version published |
@@ -52,7 +52,7 @@
 | [CVE-2026-129351](../entries/2026/120000/CVE-2026-129351) | TRENDnet TEW-657BRM 路由器 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | TEW-657BRM v1.0R firmware 1.00.1 | none (EOL, no vendor fix) |
 | [CVE-2026-129353](../entries/2026/120000/CVE-2026-129353) | D-Link DIR-600L 路由器 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | DIR-600L B1 firmware 2.17, 2.17b02 | none (EOL, no vendor fix) |
 | [CVE-2026-129354](../entries/2026/120000/CVE-2026-129354) | D-Link DIR-600L 路由器 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | DIR-600L B1 firmware 2.17b02 | none (EOL, no vendor fix) |
-| [CVE-2026-110697](../entries/2026/110000/CVE-2026-110697) | Quay 容器镜像仓库 | 3.1 9.9 (Red Hat) | Quay < 3.9.28; 3.10 < 3.10.28; 3.12 < 3.12.24; 3.14 < 3.14.10; 3.15 < 3.15.9; 3.16 < 3.16.7; 3.17 < 3.17.7; 3.18 < 3.18.3 | 3.9.28 / 3.10.28 / 3.12.24 / 3.14.10 / 3.15.9 / 3.16.7 / 3.17.7 / 3.18.3 |
+| [CVE-2026-110697](../entries/2026/110000/CVE-2026-110697) | Quay 容器鏡像倉庫 | 3.1 9.9 (Red Hat) | Quay < 3.9.28; 3.10 < 3.10.28; 3.12 < 3.12.24; 3.14 < 3.14.10; 3.15 < 3.15.9; 3.16 < 3.16.7; 3.17 < 3.17.7; 3.18 < 3.18.3 | 3.9.28 / 3.10.28 / 3.12.24 / 3.14.10 / 3.15.9 / 3.16.7 / 3.17.7 / 3.18.3 |
 | [CVE-2026-126147](../entries/2026/120000/CVE-2026-126147) | FortiMail | 3.1 9.8 (Fortinet) | FortiMail 8.0.0–8.0.1, 7.6.0–7.6.6, 7.4.0–7.4.8, 7.2.0–7.2.9 | 8.0.2 / 7.6.7 / 7.4.9; migrate off 7.2 |
 | [CVE-2026-126148](../entries/2026/120000/CVE-2026-126148) | FortiMail | 3.1 9.8 (Fortinet) | FortiMail 8.0.0–8.0.1, 7.6.0–7.6.6 | 8.0.2 / 7.6.7 |
 | [CVE-2026-129352](../entries/2026/120000/CVE-2026-129352) | TRENDnet TEW-657BRM 路由器 | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | TEW-657BRM v1.0R firmware 1.00.1 | none (EOL, no vendor fix) |
@@ -61,8 +61,8 @@
 | [CVE-2026-129359](../entries/2026/120000/CVE-2026-129359) | Magma orc8r | 4.0 5.5 (VulnDB); 3.1 7.3 (VulnDB) | Magma <= 1.9.0 | no upstream fix (synthetic remediation in lab) |
 | [CVE-2026-129360](../entries/2026/120000/CVE-2026-129360) | Magma orc8r | 4.0 6.9 (VulnDB); 3.1 7.3 (VulnDB) | Magma <= 1.9.0 | no upstream fix (synthetic remediation in lab) |
 | [CVE-2026-76466](../entries/2026/070000/CVE-2026-76466) | Cisco Expressway | 3.1 9.8 (Cisco) | Expressway-C / Expressway-E clustered, X15.5.3 and earlier (X14 and earlier too) | X15.5.20 |
-| [CVE-2026-13249](../entries/2026/010000/CVE-2026-13249) | Honeywell PD45 打印机 | 3.1 9.8 (Honeywell) | Honeywell PD45 firmware >= F10.19.010040 and < F10.22.030745 | F10.22.030745 |
-| [CVE-2026-13768](../entries/2026/010000/CVE-2026-13768) | Gardyn 智能花园 | 4.0 9.5 (ICS-CERT); 3.1 10.0 (ICS-CERT) | Gardyn Home Kit and Studio devices (exposed iothubowner key) | Cloud-side fix deployed (2026-07); devices auto-update firmware when connected |
+| [CVE-2026-13249](../entries/2026/010000/CVE-2026-13249) | Honeywell PD45 打印機 | 3.1 9.8 (Honeywell) | Honeywell PD45 firmware >= F10.19.010040 and < F10.22.030745 | F10.22.030745 |
+| [CVE-2026-13768](../entries/2026/010000/CVE-2026-13768) | Gardyn 智能花園 | 4.0 9.5 (ICS-CERT); 3.1 10.0 (ICS-CERT) | Gardyn Home Kit and Studio devices (exposed iothubowner key) | Cloud-side fix deployed (2026-07); devices auto-update firmware when connected |
 | [CVE-2026-116440](../entries/2026/110000/CVE-2026-116440) | PowerStore SDNAS | 3.1 9.8 (Dell) | Dell PowerStore SDNAS versions before 5.1.0.0-2798105 | 5.1.0.0-2798105 (DSA-2026-479) |
 | [CVE-2026-132622](../entries/2026/130000/CVE-2026-132622) | GearUP Hyperev | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | GearUP Hyperev up to 20261020 |  |
 | [CVE-2026-133185](../entries/2026/130000/CVE-2026-133185) | goproxy | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | elazarl/goproxy before 1.9.4 | 1.9.4 |
@@ -283,14 +283,14 @@
 | [CVE-2026-102178](../entries/2026/100000/CVE-2026-102178) | Junos OS / Junos OS Evolved | 3.1 9.8 (Juniper); 4.0 9.3 (Juniper) | Junos OS / Junos OS Evolved：23.2 之前全部版本、23.4R2-S8.13 之前、24.2R2-S5.5 之前、24.4R2-S5 之前、25.2R2-S2 之前、25.4R1-S3 之前、26.2R1-S2 之前 | 23.2R2-S7.7、23.4R2-S8.13、24.2R2-S5.5、24.4R2-S5、25.2R2-S2、25.4R1-S3、25.4R2、26.2R1-S2、26.2R2、26.4R1 及後續版本；Junos OS Evolved：對應 -EVO 版本 |
 | [CVE-2026-138005](../entries/2026/130000/CVE-2026-138005) | TRENDnet TEW-751DR / TEW-752DRU | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TEW-751DR 1.03B01、TEW-752DRU 1.03B01 |  |
 | [CVE-2026-102182](../entries/2026/100000/CVE-2026-102182) | Junos OS (MX Series) | 3.1 9.8 (Juniper); 4.0 9.3 (Juniper) | Junos OS MX Series：21.2 之前全部版本、21.4R3-S12 之前、22.2R3-S8 之前、22.3R3-S5 之前、22.4R3-S9 之前（需啟用 IKE 與 RSA 簽章 IKE 政策） | 21.2R3-S11、21.4R3-S12、22.2R3-S8、22.3R3-S5、22.4R3-S9 及後續版本 |
-| [CVE-2026-104611](../entries/2026/100000/CVE-2026-104611) | Tenda AC9 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Tenda AC9 15.03.02.13 | 未公布修復版本 |
+| [CVE-2026-104611](../entries/2026/100000/CVE-2026-104611) | Tenda AC9 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Tenda AC9 15.03.02.13 | 未公佈修復版本 |
 | [CVE-2026-105105](../entries/2026/100000/CVE-2026-105105) | AIT-Core | 3.1 9.8 (TuranSec) | AIT-Core ≤3.1.1（ZeroMQ XSUB/XPUB 綁 0.0.0.0 無認證） | 3.1.2（GitHub releases 核實，2026-09-15） |
 | [CVE-2026-109445](../entries/2026/100000/CVE-2026-109445) | PLANET GS-5220-8P2T2S | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | PLANET GS-5220-8P2T2S（hardware v3.0），firmware < 3.2412b261008 | 3.2412b261008 |
 | [CVE-2026-107441](../entries/2026/100000/CVE-2026-107441) | Zyxel GS1900 series switches | 3.1 8.8 (Zyxel) | Zyxel GS1900 series firmware through 2.90(xxxx.2)C0 | 2.90(xxxx.3)C0 (Patch 3) |
 | [CVE-2026-110957](../entries/2026/110000/CVE-2026-110957) | Wavlink WL-WN530BE2-A | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Wavlink WL-WN530BE2-A up to M30BE2_V250604 | 2026-09-24-841a51c6d5_tclinux.bin |
 | [CVE-2026-114595](../entries/2026/110000/CVE-2026-114595) | EPICS Base | 3.1 9.8 (ICS-CERT); 4.0 9.3 (ICS-CERT) | EPICS Base ≤ 7.0.10 | 7.0.11 |
 | [CVE-2026-110536](../entries/2026/110000/CVE-2026-110536) | D-Link DIR-868L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | D-Link DIR-868L 2.01b05（/htdocs/cgibin HNAP CGI Handler） | unknown |
-| [CVE-2026-117691](../entries/2026/110000/CVE-2026-117691) | Keycloak | 3.1 9.1 (Red Hat) | Keycloak（SAML HTTP-Redirect binding；影響版本範圍未公布） | unknown |
+| [CVE-2026-117691](../entries/2026/110000/CVE-2026-117691) | Keycloak | 3.1 9.1 (Red Hat) | Keycloak（SAML HTTP-Redirect binding；影響版本範圍未公佈） | unknown |
 | [CVE-2026-118579](../entries/2026/110000/CVE-2026-118579) | D-Link DIR-505 | 3.1 9.8 (VulDB); 4.0 8.9 (VulDB) | D-Link DIR-505 1.10B02 | unknown |
 | [CVE-2026-138082](../entries/2026/130000/CVE-2026-138082) | Tenda AC10U | 3.1 10.0 (GHSA); 4.0 9.3 (GHSA) | Tenda AC10U 15.03.06.48_multi_TDE01 | unknown |
 | [CVE-2026-138090](../entries/2026/130000/CVE-2026-138090) | Tenda AC10U | 3.1 10.0 (NVD); 4.0 9.3 (NVD) | Tenda AC10U 15.03.06.48 | unknown |

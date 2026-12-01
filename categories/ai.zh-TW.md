@@ -40,7 +40,7 @@
 | [CVE-2026-137953](../entries/2026/130000/CVE-2026-137953) | Pydantic Deep | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Pydantic Deep 0.2.18–< 0.4.0 | 0.4.0 |
 | [CVE-2026-136441](../entries/2026/130000/CVE-2026-136441) | DBHub | 3.0 9.8 (ZDI) | Bytebase DBHub（MCP server） |  |
 | [CVE-2026-101882](../entries/2026/100000/CVE-2026-101882) | OpenClaw Windows Node | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 2026.7.1 之前版本 | 2026.7.1 |
-| [CVE-2026-102667](../entries/2026/100000/CVE-2026-102667) | Joyland.ai | 3.1 8.3 (CISA); 4.0 9.0 (CISA) | Joyland.ai（全部版本，CNA 記錄） | 未公布修復版本 |
+| [CVE-2026-102667](../entries/2026/100000/CVE-2026-102667) | Joyland.ai | 3.1 8.3 (CISA); 4.0 9.0 (CISA) | Joyland.ai（全部版本，CNA 記錄） | 未公佈修復版本 |
 | [CVE-2026-103764](../entries/2026/100000/CVE-2026-103764) | Mooncake transfer engine | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Mooncake transfer engine <0.3.13 | 0.3.13 |
 | [CVE-2026-104334](../entries/2026/100000/CVE-2026-104334) | Langflow OSS | 3.1 9.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-110616](../entries/2026/110000/CVE-2026-110616) | NullHub | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | NullHub through 2026.5.29 | unknown |
@@ -99,4 +99,4 @@
 | [CVE-2026-9764](../entries/2026/000000/CVE-2026-9764) | IBM Bob | 3.1 8.8 (IBM) | IBM Bob 1.0.4–2.0.1 | unknown |
 | [CVE-2026-97655](../entries/2026/090000/CVE-2026-97655) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-97673](../entries/2026/090000/CVE-2026-97673) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
-| [CVE-2026-97693](../entries/2026/090000/CVE-2026-97693) | Yuxi | 3.1 9.9 (GHSA) | Yuxi 知識庫平台 0.6.0.beta1 至 0.7.1 之前版本 | 0.7.1 |
+| [CVE-2026-97693](../entries/2026/090000/CVE-2026-97693) | Yuxi | 3.1 9.9 (GHSA) | Yuxi 知識庫平臺 0.6.0.beta1 至 0.7.1 之前版本 | 0.7.1 |

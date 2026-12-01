@@ -283,14 +283,14 @@
 | [CVE-2026-102178](../entries/2026/100000/CVE-2026-102178) | Junos OS / Junos OS Evolved | 3.1 9.8 (Juniper); 4.0 9.3 (Juniper) | Junos OS / Junos OS Evolved：23.2 之前全部版本、23.4R2-S8.13 之前、24.2R2-S5.5 之前、24.4R2-S5 之前、25.2R2-S2 之前、25.4R1-S3 之前、26.2R1-S2 之前 | 23.2R2-S7.7、23.4R2-S8.13、24.2R2-S5.5、24.4R2-S5、25.2R2-S2、25.4R1-S3、25.4R2、26.2R1-S2、26.2R2、26.4R1 及後續版本；Junos OS Evolved：對應 -EVO 版本 |
 | [CVE-2026-138005](../entries/2026/130000/CVE-2026-138005) | TRENDnet TEW-751DR / TEW-752DRU | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TEW-751DR 1.03B01、TEW-752DRU 1.03B01 |  |
 | [CVE-2026-102182](../entries/2026/100000/CVE-2026-102182) | Junos OS (MX Series) | 3.1 9.8 (Juniper); 4.0 9.3 (Juniper) | Junos OS MX Series：21.2 之前全部版本、21.4R3-S12 之前、22.2R3-S8 之前、22.3R3-S5 之前、22.4R3-S9 之前（需啟用 IKE 與 RSA 簽章 IKE 政策） | 21.2R3-S11、21.4R3-S12、22.2R3-S8、22.3R3-S5、22.4R3-S9 及後續版本 |
-| [CVE-2026-104611](../entries/2026/100000/CVE-2026-104611) | Tenda AC9 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Tenda AC9 15.03.02.13 | 未公布修復版本 |
+| [CVE-2026-104611](../entries/2026/100000/CVE-2026-104611) | Tenda AC9 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Tenda AC9 15.03.02.13 | 未公佈修復版本 |
 | [CVE-2026-105105](../entries/2026/100000/CVE-2026-105105) | AIT-Core | 3.1 9.8 (TuranSec) | AIT-Core ≤3.1.1（ZeroMQ XSUB/XPUB 綁 0.0.0.0 無認證） | 3.1.2（GitHub releases 核實，2026-09-15） |
 | [CVE-2026-109445](../entries/2026/100000/CVE-2026-109445) | PLANET GS-5220-8P2T2S | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | PLANET GS-5220-8P2T2S（hardware v3.0），firmware < 3.2412b261008 | 3.2412b261008 |
 | [CVE-2026-107441](../entries/2026/100000/CVE-2026-107441) | Zyxel GS1900 series switches | 3.1 8.8 (Zyxel) | Zyxel GS1900 series firmware through 2.90(xxxx.2)C0 | 2.90(xxxx.3)C0 (Patch 3) |
 | [CVE-2026-110957](../entries/2026/110000/CVE-2026-110957) | Wavlink WL-WN530BE2-A | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Wavlink WL-WN530BE2-A up to M30BE2_V250604 | 2026-09-24-841a51c6d5_tclinux.bin |
 | [CVE-2026-114595](../entries/2026/110000/CVE-2026-114595) | EPICS Base | 3.1 9.8 (ICS-CERT); 4.0 9.3 (ICS-CERT) | EPICS Base ≤ 7.0.10 | 7.0.11 |
 | [CVE-2026-110536](../entries/2026/110000/CVE-2026-110536) | D-Link DIR-868L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | D-Link DIR-868L 2.01b05（/htdocs/cgibin HNAP CGI Handler） | unknown |
-| [CVE-2026-117691](../entries/2026/110000/CVE-2026-117691) | Keycloak | 3.1 9.1 (Red Hat) | Keycloak（SAML HTTP-Redirect binding；影響版本範圍未公布） | unknown |
+| [CVE-2026-117691](../entries/2026/110000/CVE-2026-117691) | Keycloak | 3.1 9.1 (Red Hat) | Keycloak（SAML HTTP-Redirect binding；影響版本範圍未公佈） | unknown |
 | [CVE-2026-118579](../entries/2026/110000/CVE-2026-118579) | D-Link DIR-505 | 3.1 9.8 (VulDB); 4.0 8.9 (VulDB) | D-Link DIR-505 1.10B02 | unknown |
 | [CVE-2026-138082](../entries/2026/130000/CVE-2026-138082) | Tenda AC10U | 3.1 10.0 (GHSA); 4.0 9.3 (GHSA) | Tenda AC10U 15.03.06.48_multi_TDE01 | unknown |
 | [CVE-2026-138090](../entries/2026/130000/CVE-2026-138090) | Tenda AC10U | 3.1 10.0 (NVD); 4.0 9.3 (NVD) | Tenda AC10U 15.03.06.48 | unknown |
@@ -336,13 +336,13 @@
 | [CVE-2026-20127](../entries/2026/020000/CVE-2026-20127) | Catalyst SD-WAN Controller | 3.1 10.0 (Cisco) | Catalyst SD-WAN Controller, Manager, Validator（多個版本，見通告 Fixed Software 表） | 20.9.8.2、20.12.5.3 / 20.12.6.1、20.15.4.2、20.18.2.1（按版本線；早於 20.9 須遷移） |
 | [CVE-2017-0143](../entries/2017/000000/CVE-2017-0143) | Windows SMBv1 | 3.1 8.8 (NVD) | Windows Vista SP2、Server 2008 SP2／R2 SP1、Windows 7 SP1、8.1、Server 2012／R2、RT 8.1、Windows 10 Gold／1511／1607、Server 2016 的 SMBv1 伺服器 | MS17-010（2017-03-14） |
 | [CVE-2017-0148](../entries/2017/000000/CVE-2017-0148) | Windows SMBv1 | 3.1 8.1 (NVD) | Windows Vista SP2、Server 2008 SP2／R2 SP1、Windows 7 SP1、8.1、Server 2012／R2、RT 8.1、Windows 10 Gold／1511／1607、Server 2016 的 SMBv1 伺服器 | MS17-010（2017-03-14） |
-| [CVE-2019-3929](../entries/2019/000000/CVE-2019-3929) | Barco／Crestron 無線投影設備 | 3.1 9.8 (NVD) | Crestron AM-100／AM-101、Barco wePresent WiPG-1000P／WiPG-1600W、Extron ShareLink 200／250、Teq AV IT WIPS710、SHARP PN-L703WA、Optoma WPS-Pro、Blackbox HD WPS、InFocus LiteShow3／4（見 Tenable TRA-2019-20） |  |
+| [CVE-2019-3929](../entries/2019/000000/CVE-2019-3929) | Barco / Crestron wireless presentation system | 3.1 9.8 (NVD) | Crestron AM-100／AM-101、Barco wePresent WiPG-1000P／WiPG-1600W、Extron ShareLink 200／250、Teq AV IT WIPS710、SHARP PN-L703WA、Optoma WPS-Pro、Blackbox HD WPS、InFocus LiteShow3／4（見 Tenable TRA-2019-20） |  |
 | [CVE-2021-27876](../entries/2021/020000/CVE-2021-27876) | Veritas Backup Exec | 3.1 8.1 (MITRE) | Veritas Backup Exec 21.2 之前版本 | Veritas Backup Exec 21.2 |
 | [CVE-2023-6549](../entries/2023/000000/CVE-2023-6549) | NetScaler ADC／Gateway | 3.1 8.2 (Citrix) | NetScaler ADC／Gateway 12.1、12.1-FIPS、12.1-NDcPP、13.0、13.1、13.1-FIPS、14.1 |  |
 | [CVE-2024-12356](../entries/2024/010000/CVE-2024-12356) | BeyondTrust Remote Support／Privileged Remote Access | 3.1 9.8 (BeyondTrust) | BeyondTrust Privileged Remote Access（PRA）、Remote Support（RS） |  |
 | [CVE-2024-12987](../entries/2024/010000/CVE-2024-12987) | DrayTek Vigor2960／Vigor300B | 4.0 6.9 (VulDB); 3.1 7.3 (VulDB); 3.1 9.8 (NVD) | DrayTek Vigor2960／Vigor300B 1.5.1.4 |  |
 | [CVE-2024-21887](../entries/2024/020000/CVE-2024-21887) | Ivanti Connect Secure／Policy Secure | 3.0 9.1 (HackerOne); 3.1 9.1 (NVD) | Ivanti Connect Secure 9.x、22.x、Policy Secure 9.x、22.x（9.1R18、22.6R2／22.6R1） |  |
-| [CVE-2026-20045](../entries/2026/020000/CVE-2026-20045) | Cisco Unified Communications Manager 等 | 3.1 8.2 (Cisco); 3.1 9.8 (NVD) | Cisco Unified CM 12.5(1)–14SU3、Unified CM SME、IM&P、Unity Connection、Webex Calling Dedicated Instance |  |
+| [CVE-2026-20045](../entries/2026/020000/CVE-2026-20045) | Cisco Unified Communications Manager, etc. | 3.1 8.2 (Cisco); 3.1 9.8 (NVD) | Cisco Unified CM 12.5(1)–14SU3、Unified CM SME、IM&P、Unity Connection、Webex Calling Dedicated Instance |  |
 | [CVE-2026-120189](../entries/2026/120000/CVE-2026-120189) | D-Link DIR-505 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | DIR-505 1.10B02 |  |
 | [CVE-2026-120281](../entries/2026/120000/CVE-2026-120281) | WAVLINK WN536AX6-A | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | WN536AX6-A V260507 |  |
 | [CVE-2026-121597](../entries/2026/120000/CVE-2026-121597) | TOTOLINK A950RG | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | A950RG 4.1.2cu.5268_B20221104 |  |

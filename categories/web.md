@@ -10,8 +10,8 @@
 | [CVE-2026-40128](../entries/2026/040000/CVE-2026-40128) | SAP NetWeaver Application Server Java | 3.1 9.0 (SAP) | SAP NetWeaver Application Server Java (Web Container) | SAP Note 3727078 |
 | [CVE-2026-61532](../entries/2026/060000/CVE-2026-61532) | Chamilo LMS | 3.1 9.0 (GHSA) | Chamilo LMS <1.11.40 and <2.0.3 | 1.11.40 / 2.0.3 |
 | [CVE-2026-123488](../entries/2026/120000/CVE-2026-123488) | Craft CMS element search | 3.1 9.8 (GHSA / VulnCheck); 4.0 9.3 (GitHub Advisory Database) | 4.0.0–4.18.8 and 5.0.0–5.11.1 (MySQL/MariaDB, emulated PDO prepares) | 4.18.9 / 5.11.2 |
-| [CVE-2026-129448](../entries/2026/120000/CVE-2026-129448) | Apache Roller XML-RPC | 3.1 9.8 (ingest curator README (unverified against Apache/NVD in this pass)) | Roller 4.0.0–6.1.4 (CVE-2026-82384 lists 6.1.5 only; same bug) | 6.1.6 |
-| [CVE-2026-90817](../entries/2026/090000/CVE-2026-90817) | Vanderbilt REDCap | 3.1 9.8 (ingest curator README (unverified against vendor/NVD in this pass)) | REDCap 13.3.0+ before 16.0.49 LTS / 17.3.10 LTS / 17.4.4 | 16.0.49 LTS / 17.3.10 LTS / 17.4.4 |
+| [CVE-2026-129448](../entries/2026/120000/CVE-2026-129448) | Apache Roller XML-RPC | 3.1 9.8 (Apache) | Roller 4.0.0–6.1.4 (CVE-2026-82384 lists 6.1.5 only; same bug) | 6.1.6 |
+| [CVE-2026-90817](../entries/2026/090000/CVE-2026-90817) | Vanderbilt REDCap | 3.1 9.8 (Securifera) | REDCap 13.3.0+ before 16.0.49 LTS / 17.3.10 LTS / 17.4.4 | 16.0.49 LTS / 17.3.10 LTS / 17.4.4 |
 | [CVE-2026-123751](../entries/2026/120000/CVE-2026-123751) | WP Duplicate | 3.1 9.8 (CISA-ADP) | WP Duplicate through 1.1.11 | unknown |
 | [CVE-2026-126473](../entries/2026/120000/CVE-2026-126473) | OpenEMR | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | OpenEMR < 8.4.0 (8.3.0 tested) | 8.4.0 |
 | [CVE-2026-111559](../entries/2026/110000/CVE-2026-111559) | Batflat CMS | 4.0 9.3 (CERT.pl) | Batflat CMS 1.2.0–1.3.7 | none (project unmaintained) |
@@ -214,7 +214,7 @@
 | [CVE-2026-21589](../entries/2026/020000/CVE-2026-21589) | Atlassian Data Center | 4.0 9.3 (Atlassian); 3.1 7.5 (NVD) | All versions of Bitbucket Data Center, Confluence Data Center, Jira Software Data Center, Jira Service Management Data Center, Bamboo Data Center, Crowd Data Center, Crucible, Fisheye (before the fixed versions) | Bitbucket 9.4.26 / 10.2.8 / 10.5.1; Confluence 9.2.26 / 10.2.19; Jira Software 9.12.40 / 10.3.26 / 11.3.12; Jira Service Management 5.12.40 / 10.3.26 / 11.3.12; Bamboo 10.2.24 / 12.1.12; Crowd 6.3.7 / 7.0.3 / 7.1.7 / 7.2.4; Crucible 4.9.15; Fisheye 4.9.15 |
 | [CVE-2026-49952](../entries/2026/040000/CVE-2026-49952) | Discuz! X5.0 | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Discuz! X5.0 >= 20260320, <= 20260501 |  |
 | [CVE-2026-75650](../entries/2026/070000/CVE-2026-75650) | Adobe Commerce / Magento Open Source | 3.1 10.0 (Adobe) | Adobe Commerce 2.4.4-2.4.9 (2026-aug and earlier); Adobe Commerce B2B 1.3.3-1.5.3 (2026-aug and earlier); Magento Open Source 2.4.6-2.4.9 (2026-aug and earlier) | Hotfix VULN-39341 (APSB26-146) |
-| [CVE-2026-136716](../entries/2026/130000/CVE-2026-136716) | Drupal core | unknown | Drupal core <10.6.23, 11.0.0-11.3.22, 11.4.0-11.4.13 | 10.6.23 / 11.3.23 / 11.4.14 |
+| [CVE-2026-136716](../entries/2026/130000/CVE-2026-136716) | Drupal core | 3.1 9.8 (Drupal) | Drupal core <10.6.23, 11.0.0-11.3.22, 11.4.0-11.4.13 | 10.6.23 / 11.3.23 / 11.4.14 |
 | [CVE-2024-27923](../entries/2024/020000/CVE-2024-27923) | Grav CMS | 3.1 8.8 (GHSA) | Grav < 1.7.43 | 1.7.43 |
 | [CVE-2026-117593](../entries/2026/110000/CVE-2026-117593) | ITG vSRM | 3.1 9.1 (TR-CERT) | vSRM v14.08.3 至 v14.08.5 之前版本 | v14.08.5 |
 | [CVE-2026-119582](../entries/2026/110000/CVE-2026-119582) | ITG vSRM | 3.1 9.8 (TR-CERT) | vSRM v14.08.3 至 v14.08.5 之前版本 | v14.08.5 |
@@ -261,7 +261,7 @@
 | [CVE-2026-134447](../entries/2026/130000/CVE-2026-134447) | Webmin | 4.0 5.3 (VulnCheck); 3.1 6.1 (GHSA) | Webmin through 2.670 | 未發佈（修復提交 b8e0462，僅在 master） |
 | [CVE-2026-134643](../entries/2026/130000/CVE-2026-134643) | Webmin | 4.0 8.3 (VulnCheck); 3.1 6.5 (GHSA) | Webmin through 2.670 | 未發佈（修復僅在 master，2.670 仍為最新版） |
 | [CVE-2026-73695](../entries/2026/070000/CVE-2026-73695) | Control Web Panel (CWP) | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck); 3.1 9.8 (GHSA) | Control Web Panel < 1.16 | 1.16 |
-| [CVE-2026-115867](../entries/2026/110000/CVE-2026-115867) | Database for Contact Form 7（WPForms、Elementor 表單外掛） | 3.1 9.8 (Wordfence) | Database for Contact Form 7 ≤ 1.5.5 | 1.5.6 |
+| [CVE-2026-115867](../entries/2026/110000/CVE-2026-115867) | Database for Contact Form 7 (WPForms, Elementor form plugin) | 3.1 9.8 (Wordfence) | Database for Contact Form 7 ≤ 1.5.5 | 1.5.6 |
 | [CVE-2026-137706](../entries/2026/130000/CVE-2026-137706) | Smart Portal | 4.0 9.4 (TWCERT); 3.1 9.9 (TWCERT) | Smart Portal（Administrative Information Portal），版本未明 | 無修復版本（截至 2026-11-27，TWCERT 僅建議聯繫廠商處理） |
 | [CVE-2026-137491](../entries/2026/130000/CVE-2026-137491) | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 4.0.0 | 4.0.0 |
 | [CVE-2026-137492](../entries/2026/130000/CVE-2026-137492) | Budibase | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Budibase < 4.0.0 | 4.0.0 |
@@ -335,8 +335,8 @@
 | [CVE-2026-125160](../entries/2026/120000/CVE-2026-125160) | TYPO3 CMS | 4.0 6.3 (TYPO3) | TYPO3 CMS 10.0.0-10.4.62, 11.0.0-11.5.56, 12.0.0-12.4.51, 13.0.0-13.4.39, 14.0.0-14.3.11 | 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, 14.3.12 LTS |
 | [CVE-2026-135402](../entries/2026/130000/CVE-2026-135402) | Ever Gauzy | 3.1 8.6 (GHSA) | Ever Gauzy < 111.42.13（GitHub 整合 webhook 未驗證 x-hub-signature-256） | 111.42.13 |
 | [CVE-2026-15266](../entries/2026/010000/CVE-2026-15266) | IBM Concert | 3.1 9.8 (IBM) | IBM Concert 1.0–3.0.1.1 | IBM Concert Software 3.1.0 |
-| [CVE-2026-17032](../entries/2026/010000/CVE-2026-17032) | Supsystic Pro plugins | 3.1 9.8 (WPScan) | Supsystic Pro 外掛（經受損更新伺服器散布的含惡意代碼版本） | unknown |
-| [CVE-2026-18438](../entries/2026/010000/CVE-2026-18438) | Templately (WordPress 外掛) | 3.1 8.8 (Wordfence) | Templately WordPress 外掛 3.7.1 及之前版本 | 3.7.2 |
+| [CVE-2026-17032](../entries/2026/010000/CVE-2026-17032) | Supsystic Pro plugins | 3.1 9.8 (WPScan) | Supsystic Pro 外掛（經受損更新伺服器散佈的含惡意代碼版本） | unknown |
+| [CVE-2026-18438](../entries/2026/010000/CVE-2026-18438) | Templately (WordPress plugin) | 3.1 8.8 (Wordfence) | Templately WordPress 外掛 3.7.1 及之前版本 | 3.7.2 |
 | [CVE-2026-18452](../entries/2026/010000/CVE-2026-18452) | DMS+ (Non-Mobile) | 3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT) | DMS+（Non-Mobile），版本未註明 | unknown |
 | [CVE-2026-18949](../entries/2026/010000/CVE-2026-18949) | odh-dashboard (Open Data Hub) | 3.1 8.8 (Red Hat) | odh-dashboard（Open Data Hub） | unknown |
 | [CVE-2018-11776](../entries/2018/010000/CVE-2018-11776) | Apache Struts | 3.1 8.1 (NVD) | Apache Struts 2.3–2.3.34、2.5–2.5.16 | Struts 2.3.35、2.5.17 |
@@ -402,7 +402,7 @@
 | [CVE-2026-71067](../entries/2026/070000/CVE-2026-71067) | Oracle Agile PLM MCAD Connector | 3.1 8.8 (Oracle) | Oracle Agile PLM MCAD Connector 3.6 | unknown |
 | [CVE-2026-71150](../entries/2026/070000/CVE-2026-71150) | Oracle Hyperion Financial Management | 3.1 8.8 (Oracle) | Oracle Hyperion Financial Management 11.2.25.0.000 | unknown |
 | [CVE-2026-71271](../entries/2026/070000/CVE-2026-71271) | memos | 3.1 8.5 (TuranSec) | usememos memos | unknown |
-| [CVE-2026-72856](../entries/2026/070000/CVE-2026-72856) | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 3.40.0（自托管實例） | 3.40.0 |
+| [CVE-2026-72856](../entries/2026/070000/CVE-2026-72856) | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 3.40.0（自託管實例） | 3.40.0 |
 | [CVE-2026-73532](../entries/2026/070000/CVE-2026-73532) | Fluent Forms Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Fluent Forms Pro 6.2.7（受篡改構建） | 6.2.8+ |
 | [CVE-2026-73533](../entries/2026/070000/CVE-2026-73533) | Ninja Tables Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ninja Tables Pro 5.2.11（受篡改構建） | 5.2.13+ |
 | [CVE-2026-73680](../entries/2026/070000/CVE-2026-73680) | Cockpit CMS | 3.1 8.8 (NVD) | Cockpit CMS ≤ 2.14.0 |  |
@@ -423,7 +423,7 @@
 | [CVE-2026-85714](../entries/2026/080000/CVE-2026-85714) | Stirling-PDF | 3.1 9.1 (GitHub) | Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式） | 2.13.2 |
 | [CVE-2026-87251](../entries/2026/080000/CVE-2026-87251) | Oracle Access Manager | 3.1 9.8 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine） | unknown |
 | [CVE-2026-87263](../entries/2026/080000/CVE-2026-87263) | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、26.01.0.0.0（Analytics Server） | unknown |
-| [CVE-2023-54424](../entries/2023/050000/CVE-2023-54424) | JIESHUN JieLink+ Intelligent Terminal Operation Platform | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | JieLink+ Intelligent Terminal Operation Platform（影響版本未注明） | unknown |
+| [CVE-2023-54424](../entries/2023/050000/CVE-2023-54424) | JIESHUN JieLink+ Intelligent Terminal Operation Platform | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | JieLink+ Intelligent Terminal Operation Platform（影響版本未註明） | unknown |
 | [CVE-2023-54425](../entries/2023/050000/CVE-2023-54425) | Kedacom Phoenix Surveillance Platform | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L | unknown |
 | [CVE-2026-69178](../entries/2026/060000/CVE-2026-69178) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
 | [CVE-2026-69179](../entries/2026/060000/CVE-2026-69179) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
