@@ -18,7 +18,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Web / CMS (468)](categories/web.md)
 - [AI / LLM (97)](categories/ai.md)
 - [Network & Security (426)](categories/net.md)
-- [Runtime / Framework / Browser (248)](categories/runtime.md)
+- [Runtime / Framework / Browser (251)](categories/runtime.md)
 - [Database (57)](categories/db.md)
 - [OS / System / DevOps (162)](categories/os.md)
 <!-- categories:end -->
@@ -1031,7 +1031,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-137480](entries/2026/130000/CVE-2026-137480) | Traefik | 4.0 7.0 (VulnCheck); 3.1 8.7 (VulnCheck) | Traefik 3.7.15–<3.7.18, 3.8.0-rc.1–<3.8.0-rc.2 | 3.7.18, 3.8.0-rc.2 |
 | [CVE-2026-127182](entries/2026/120000/CVE-2026-127182) | NeuVector | 3.1 8.8 (SUSE) | NeuVector <5.5.6（5.5 線）、5.6.0–<5.6.5 | 5.5.6 / 5.6.5 |
 
-### Runtime / Framework / Browser (248)
+### Runtime / Framework / Browser (251)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1283,6 +1283,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-137510](entries/2026/130000/CVE-2026-137510) | Scriban | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Scriban / Scriban.Signed <7.6.0 | 7.6.0 |
 | [CVE-2026-140004](entries/2026/140000/CVE-2026-140004) | websocket-driver | 3.1 9.1 (GHSA) | websocket-driver <0.8.0 | 0.8.0 |
 | [CVE-2026-140016](entries/2026/140000/CVE-2026-140016) | websocket-driver-ruby | 3.1 9.1 (GHSA) | websocket-driver-ruby <0.9.0 | 0.9.0 |
+| [CVE-2026-85393](entries/2026/080000/CVE-2026-85393) | node-forge | 4.0 8.7 (VulnCheck); 3.1 7.5 (GHSA) | node-forge <= 1.4.0 | 1.4.1 |
+| [CVE-2026-140010](entries/2026/140000/CVE-2026-140010) | html-minifier-next | 4.0 8.7 (GHSA) | html-minifier-next <= 9.1.1；html-minifier >= 3.1.1, < 5.0.1 | 9.1.2（html-minifier-next）；5.0.1（html-minifier） |
+| [CVE-2026-140095](entries/2026/140000/CVE-2026-140095) | semver | 4.0 8.7 (GHSA) | semver <= 3.1.2 | 3.1.3 |
 
 ### Database (57)
 
