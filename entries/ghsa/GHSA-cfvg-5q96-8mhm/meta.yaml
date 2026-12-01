@@ -1,0 +1,24 @@
+id: GHSA-cfvg-5q96-8mhm
+category: net
+aliases: []
+product: "RabbitMQ"
+vendor: "RabbitMQ"
+cwe: [CWE-306]
+affected: "RabbitMQ 4.4.0、4.3.3–4.3.7、4.2.9–4.2.12（管理外掛程式啟用 OAuth2/OIDC SSO 且設定 management.oauth_client_secret）"
+fixed: "4.4.1、4.3.8、4.2.13"
+advisory:
+  - name: GHSA-cfvg-5q96-8mhm
+    url: https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-cfvg-5q96-8mhm
+    published: 2026-11-27
+cvss:
+  - version: "4.0"
+    score: 9.1
+    vector: "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N"
+    source: "GHSA"
+demonstrated: [trigger]
+public_rce: false
+notes: "無 CVE 編號。通告正文含完整 PoC：未認證 POST 至 /js/oidc-oauth/token-endpoint/<resource-server-id> 即可鑄造管理員 scope 的 JWT，通告作者以官方 rabbitmq:4.4.0-management 映像驗證（whoami 回 administrator、PUT /api/users 建管理員帳號 201、同一 JWT 可登入 AMQP 做佇列操作）。獨立 PoC 倉 Rubby2001/CVE-POCS 的 poc.py（229 行、標準函式庫）經 GitHub API 唯讀核實為真實，但克隆被執行風險檢查攔截，依自動換源規則改走 GHSA 通告源入庫，PoC 程式碼未收。本倉未運行 PoC。無在野利用確認、未進 KEV（無 CVE 故無法進 KEV）。"
+collected: '2026-12-01'
+sources:
+  - id: ghsa-advisory
+    path: sources/ghsa-advisory
