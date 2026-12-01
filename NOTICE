@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1402 entries, 1465 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1403 entries, 1467 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1976,6 +1976,11 @@ CVE-2026-133335
 CVE-2026-133336
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5rhh-fcq6-86qp
+CVE-2026-133349
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-q4hw-97mq-px54
+  sources/mysites-guru-edocman  license unknown
+                                https://mysites.guru/blog/edocman-unauthenticated-vulnerabilities-disclosure/
 CVE-2026-133464
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-133464

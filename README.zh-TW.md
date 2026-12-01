@@ -15,7 +15,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (432)](categories/web.zh-TW.md)
+- [Web / CMS (433)](categories/web.zh-TW.md)
 - [AI / LLM (96)](categories/ai.zh-TW.md)
 - [網路與安全 (419)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (243)](categories/runtime.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (432)
+### Web / CMS (433)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -461,6 +461,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-30956](entries/2026/030000/CVE-2026-30956) | OneUptime | 3.1 9.9 (GHSA) | OneUptime 10.0.21 之前版本 | 10.0.21 |
 | [CVE-2026-125855](entries/2026/120000/CVE-2026-125855) | ELEX WordPress HelpDesk & Customer Ticketing System | 3.1 9.8 (Patchstack) | ELEX WordPress HelpDesk & Customer Ticketing System ≤ 3.3.9 | 3.4.0 |
 | [CVE-2026-125615](entries/2026/120000/CVE-2026-125615) | Movable Type | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | Movable Type / Movable Type Advanced 9.3.1 及之前（9.3 系）、9.0.11 及之前（9.0 系）、8.8.7 及之前（8.8 系）；Movable Type Premium / Premium Advanced Edition 同系版本；EOL 版本 3.3 起全部 | 9.3.2、9.0.12、8.8.8；Movable Type Premium 9.3.2、9.0.12、2.20 |
+| [CVE-2026-133349](entries/2026/130000/CVE-2026-133349) | EDocman | 4.0 8.7 (Joomla) | EDocman 4.3 之前版本（Joomla 擴充套件 com_edocman） | 4.3 |
 
 ### AI / LLM (96)
 
