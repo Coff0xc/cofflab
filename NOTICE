@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1444 entries, 1510 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1461 entries, 1532 sources, 667 with a known license, 114 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -474,6 +474,9 @@ CVE-2026-105859
 CVE-2026-105899
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-105917
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-106013
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-106013
@@ -732,6 +735,9 @@ CVE-2026-114938
                                 https://github.com/ikow/java4shell-poc
   sources/r3dvei1-kit           MIT  Copyright (c) 2026 java4shell contributors
                                 https://github.com/r3dvei1/java4shell
+CVE-2026-115283
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-115290
   sources/googlesky-poc         license unknown
                                 https://github.com/googlesky/CVE-2026-115290
@@ -771,6 +777,9 @@ CVE-2026-115900
 CVE-2026-115901
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-115935
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/craftcms/cms/security-advisories/GHSA-9hp6-3565-gvh5
 CVE-2026-116238
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jq9v-4fgp-83ww
@@ -1406,6 +1415,9 @@ CVE-2026-126984
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x4cr-9jx8-g6ff
 CVE-2026-127064
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-127182
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-127222
@@ -2061,6 +2073,9 @@ CVE-2026-133500
 CVE-2026-133501
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-133525
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-5g2q-w3rp-x7p4
 CVE-2026-133528
   sources/drbloop2000-rce       MIT  Copyright (c) 2026 DrBloop
                                 https://github.com/drbloop2000/BeamNG-Drive-RCE
@@ -2191,6 +2206,15 @@ CVE-2026-134643
 CVE-2026-134654
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-134705
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-134708
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-134716
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-134753
   sources/vulnsvnc-dsniff       license unknown
                                 https://github.com/VulnSVNC/CVE-2026-134753
@@ -2229,13 +2253,20 @@ CVE-2026-134882
 CVE-2026-134963
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/wpmastertoolkit/vulnerability/wordpress-wpmastertoolkit-plugin-2-26-1-arbitrary-code-execution-vulnerability-2?_s_id=cve
+CVE-2026-134986
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-134987
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/wp-file-upload/vulnerability/wordpress-wordpress-file-upload-plugin-5-3-1-arbitrary-file-deletion-vulnerability?_s_id=cve
 CVE-2026-134994
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/revertix/vulnerability/wordpress-revertix-backup-migration-staging-clone-plugin-1-0-3-php-object-injection-vulnerability?_s_id=cve
 CVE-2026-135009
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/media-library-assistant/vulnerability/wordpress-media-library-assistant-plugin-3-43-sql-injection-vulnerability?_s_id=cve
 CVE-2026-135048
@@ -2338,12 +2369,18 @@ CVE-2026-135797
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-135797
 CVE-2026-135930
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/ameliabooking/vulnerability/wordpress-amelia-plugin-2-4-14-bypass-vulnerability-vulnerability?_s_id=cve
 CVE-2026-135933
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/webinar-ignition/vulnerability/wordpress-webinarignition-plugin-4-28-1-privilege-escalation-vulnerability?_s_id=cve
 CVE-2026-135968
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/themarketer/vulnerability/wordpress-themarketer-plugin-1-5-9-arbitrary-file-upload-vulnerability
 CVE-2026-136113
@@ -2355,6 +2392,18 @@ CVE-2026-136115
 CVE-2026-136126
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-7xqf-pp5p-rf5w
+CVE-2026-136155
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-136156
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-136158
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-136240
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-136404
   sources/ghsa-advisory         license unknown
                                 https://github.com/ntop/n2n/security/advisories/GHSA-6m96-96jm-r9r3
@@ -2472,6 +2521,9 @@ CVE-2026-137510
                                 https://api.github.com/repos/scriban/scriban/security-advisories/GHSA-28wr-xhqr-9mf4
   sources/ghsa-advisory-2       license unknown
                                 https://api.github.com/repos/scriban/scriban/security-advisories/GHSA-wmmr-qjc6-rp53
+CVE-2026-137526
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-137536
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/ToolJet/ToolJet/security-advisories/GHSA-7g4q-wmw6-7r36
@@ -2679,6 +2731,9 @@ CVE-2026-139990
 CVE-2026-140004
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/faye/websocket-driver-node/security-advisories/GHSA-v36f-rjg3-3v46
+CVE-2026-140010
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-9wmg-23wv-h297
 CVE-2026-140016
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/faye/websocket-driver-ruby/security-advisories/GHSA-pf93-24xc-xgxc
@@ -2691,6 +2746,9 @@ CVE-2026-140041
 CVE-2026-140044
   sources/fluidattacks-advisory  license unknown
                                 https://fluidattacks.com/advisories/pulp
+CVE-2026-140095
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-3qgw-g8j9-rcg4
 CVE-2026-140097
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/vitejs/vite/security-advisories/GHSA-p4f5-76q4-ffq7
@@ -3852,6 +3910,9 @@ CVE-2026-85228
 CVE-2026-85295
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85295
+CVE-2026-85393
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-2g46-22mc-6gwp
 CVE-2026-85632
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85632

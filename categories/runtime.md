@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (248)
+# Runtime / Framework / Browser (251)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (248)
+### Runtime / Framework / Browser (251)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -254,3 +254,6 @@
 | [CVE-2026-137510](../entries/2026/130000/CVE-2026-137510) | Scriban | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Scriban / Scriban.Signed <7.6.0 | 7.6.0 |
 | [CVE-2026-140004](../entries/2026/140000/CVE-2026-140004) | websocket-driver | 3.1 9.1 (GHSA) | websocket-driver <0.8.0 | 0.8.0 |
 | [CVE-2026-140016](../entries/2026/140000/CVE-2026-140016) | websocket-driver-ruby | 3.1 9.1 (GHSA) | websocket-driver-ruby <0.9.0 | 0.9.0 |
+| [CVE-2026-85393](../entries/2026/080000/CVE-2026-85393) | node-forge | 4.0 8.7 (VulnCheck); 3.1 7.5 (GHSA) | node-forge <= 1.4.0 | 1.4.1 |
+| [CVE-2026-140010](../entries/2026/140000/CVE-2026-140010) | html-minifier-next | 4.0 8.7 (GHSA) | html-minifier-next <= 9.1.1；html-minifier >= 3.1.1, < 5.0.1 | 9.1.2（html-minifier-next）；5.0.1（html-minifier） |
+| [CVE-2026-140095](../entries/2026/140000/CVE-2026-140095) | semver | 4.0 8.7 (GHSA) | semver <= 3.1.2 | 3.1.3 |
