@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T09:47:35Z",
+  "generated": "2026-12-01T10:44:30Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1398,
+  "entries": 1400,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -25762,6 +25762,50 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-125926",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137186",
+      "product": {
+        "en": "pluggedin-app",
+        "zh-TW": "pluggedin-app"
+      },
+      "score": "4.0 8.7 (GHSA)",
+      "affected": "pluggedin-app 4.0.0 之前",
+      "fixed": "4.0.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/VeriTeknik/pluggedin-app/security/advisories/GHSA-m623-vm42-63fg",
           "license": "unknown"
         }
       ]
@@ -60518,6 +60562,56 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91668",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-139877",
+      "product": {
+        "en": "mysql2",
+        "zh-TW": "mysql2"
+      },
+      "score": "4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck)",
+      "affected": "mysql2 3.25.0 之前",
+      "fixed": "3.25.0",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.1,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "sqli-read"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "sqli"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/sidorares/node-mysql2/security/advisories/GHSA-f763-mv98-7rv9",
           "license": "unknown"
         }
       ]

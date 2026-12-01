@@ -1,8 +1,8 @@
-# Database (53)
+# Database (54)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Database (53)
+### Database (54)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -59,3 +59,4 @@
 | [CVE-2026-91663](../entries/2026/090000/CVE-2026-91663) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件，T3／IIOP） | unknown |
 | [CVE-2026-91665](../entries/2026/090000/CVE-2026-91665) | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-91668](../entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
+| [CVE-2026-139877](../entries/2026/130000/CVE-2026-139877) | mysql2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | mysql2 3.25.0 之前 | 3.25.0 |
