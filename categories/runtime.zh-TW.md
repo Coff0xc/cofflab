@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（246）
+# 運行環境 / 框架 / 瀏覽器（248）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (246)
+### 運行環境 / 框架 / 瀏覽器 (248)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -252,3 +252,5 @@
 | [CVE-2026-124286](../entries/2026/120000/CVE-2026-124286) | Erlang/OTP | 4.0 9.1 (Erlang CNA) | OTP 17.0 起至 27.3.4.14 / 28.5.0.9 / 29.0.3 之前（ssl 5.3.4 起至 11.2.12.10 / 11.6.0.8 / 11.7.3 之前） | OTP 27.3.4.14、28.5.0.9、29.0.3 |
 | [CVE-2026-137504](../entries/2026/130000/CVE-2026-137504) | actix-multipart | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | actix-multipart <0.8.7 | 0.8.7 |
 | [CVE-2026-137510](../entries/2026/130000/CVE-2026-137510) | Scriban | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Scriban / Scriban.Signed <7.6.0 | 7.6.0 |
+| [CVE-2026-140004](../entries/2026/140000/CVE-2026-140004) | websocket-driver | 3.1 9.1 (GHSA) | websocket-driver <0.8.0 | 0.8.0 |
+| [CVE-2026-140016](../entries/2026/140000/CVE-2026-140016) | websocket-driver-ruby | 3.1 9.1 (GHSA) | websocket-driver-ruby <0.9.0 | 0.9.0 |
