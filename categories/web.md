@@ -1,8 +1,8 @@
-# Web / CMS (425)
+# Web / CMS (426)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (425)
+### Web / CMS (426)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -431,3 +431,4 @@
 | [CVE-2026-139990](../entries/2026/130000/CVE-2026-139990) | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |
 | [CVE-2026-89435](../entries/2026/080000/CVE-2026-89435) | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
 | [CVE-2026-9273](../entries/2026/000000/CVE-2026-9273) | Kadence Memberships | 3.1 9.3 (Wordfence) | Kadence Memberships（WordPress）4.0.0 及之前版本 | 4.0.1 |
+| [CVE-2026-93584](../entries/2026/090000/CVE-2026-93584) | OTRS | 3.1 8.6 (OTRS) | OTRS 2024.3.1–2026.8.1（Survey 元件） | unknown |

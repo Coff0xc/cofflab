@@ -1,8 +1,8 @@
-# AI / LLM (88)
+# AI / LLM (90)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (88)
+### AI / LLM (90)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -94,3 +94,5 @@
 | [CVE-2026-137189](../entries/2026/130000/CVE-2026-137189) | Jupyter MCP Server | 4.0 9.3 (GHSA) | Jupyter MCP Server 2.1.3 之前版本 | 2.1.3 |
 | [CVE-2026-9198](../entries/2026/000000/CVE-2026-9198) | IBM Langflow | 3.1 9.8 (IBM) | IBM Langflow OSS 1.0.0–1.10.0 | 1.10.1 |
 | [CVE-2026-93449](../entries/2026/090000/CVE-2026-93449) | IBM Langflow | 3.1 8.5 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-93675](../entries/2026/090000/CVE-2026-93675) | IBM Langflow | 3.1 8.8 (IBM); 3.1 9.8 (NVD) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-140281](../entries/2026/140000/CVE-2026-140281) | GPT-SoVITS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GPT-SoVITS 20250606v2pro 及之前版本 | unknown |
