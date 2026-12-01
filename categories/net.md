@@ -1,8 +1,8 @@
-# Network & Security (410)
+# Network & Security (412)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (410)
+### Network & Security (412)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -416,3 +416,5 @@
 | [CVE-2026-90868](../entries/2026/090000/CVE-2026-90868) | WS_FTP Server | 3.1 9.9 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 | [CVE-2026-91671](../entries/2026/090000/CVE-2026-91671) | Oracle Access Manager | 3.1 8.5 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine 元件） | unknown |
 | [CVE-2026-92372](../entries/2026/090000/CVE-2026-92372) | TeamViewer | 3.1 8.8 (TeamViewer) | TeamViewer Full Client for Linux／macOS 15.83 之前版本 | 15.83 |
+| [CVE-2026-93479](../entries/2026/090000/CVE-2026-93479) | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Plus、NGINX Open Source（map 指令正則匹配且 root 或 access log 引用 capture 變數） | unknown |
+| [CVE-2026-94591](../entries/2026/090000/CVE-2026-94591) | Armatura One | 4.0 8.6 (ICS-CERT); 3.1 8.4 (ICS-CERT) | Armatura One（安裝設定檔以 AES-128-CBC 加密儲存憑證） | unknown |
