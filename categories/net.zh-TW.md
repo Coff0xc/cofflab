@@ -1,8 +1,8 @@
-# 網路與安全（423）
+# 網路與安全（424）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (423)
+### 網路與安全 (424)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -429,3 +429,4 @@
 | [CVE-2026-140040](../entries/2026/140000/CVE-2026-140040) | WAVLINK WL-WN530BE1-A | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | WAVLINK WL-WN530BE1-A，韌體 M30BE1_V251117 | unknown |
 | [CVE-2026-140041](../entries/2026/140000/CVE-2026-140041) | WAVLINK WL-WN530BE1-A | 3.1 8.8 (VulDB); 4.0 8.5 (VulDB) | WAVLINK WL-WN530BE1-A，韌體 M30BE1_V251117 | unknown |
 | [CVE-2026-140263](../entries/2026/140000/CVE-2026-140263) | TOTOLINK X6000R | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK X6000R 9.4.0cu.1640_B20260528 | unknown |
+| [CVE-2026-49990](../entries/2026/040000/CVE-2026-49990) | BACnet Stack | 3.1 8.6 (GHSA) | 1.4.2–<1.4.5, 1.5.0–<1.5.1 | 1.4.5, 1.5.1 |

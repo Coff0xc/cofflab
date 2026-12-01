@@ -1,8 +1,8 @@
-# Web / CMS (453)
+# Web / CMS (457)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (453)
+### Web / CMS (457)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -459,3 +459,7 @@
 | [CVE-2026-121913](../entries/2026/120000/CVE-2026-121913) | Adobe Connect | 3.1 8.8 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
 | [CVE-2026-122102](../entries/2026/120000/CVE-2026-122102) | Adobe Connect | 3.1 8.7 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
 | [CVE-2026-135399](../entries/2026/130000/CVE-2026-135399) | Ever Gauzy | 3.1 8.8 (GHSA) | Ever Gauzy 111.42.10 之前版本 | 111.42.10 |
+| [CVE-2026-76075](../entries/2026/070000/CVE-2026-76075) | Warehouse Cargo | 3.1 8.8 (Wordfence) | Warehouse Cargo ≤2.7.4 | 2.7.5 |
+| [CVE-2026-82490](../entries/2026/080000/CVE-2026-82490) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
+| [CVE-2026-82491](../entries/2026/080000/CVE-2026-82491) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
+| [CVE-2026-82492](../entries/2026/080000/CVE-2026-82492) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
