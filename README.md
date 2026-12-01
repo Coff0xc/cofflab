@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (457)](categories/web.md)
+- [Web / CMS (458)](categories/web.md)
 - [AI / LLM (97)](categories/ai.md)
-- [Network & Security (424)](categories/net.md)
-- [Runtime / Framework / Browser (244)](categories/runtime.md)
+- [Network & Security (425)](categories/net.md)
+- [Runtime / Framework / Browser (246)](categories/runtime.md)
 - [Database (54)](categories/db.md)
-- [OS / System / DevOps (159)](categories/os.md)
+- [OS / System / DevOps (160)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (457)
+### Web / CMS (458)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -486,6 +486,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-82490](entries/2026/080000/CVE-2026-82490) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-82491](entries/2026/080000/CVE-2026-82491) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-82492](entries/2026/080000/CVE-2026-82492) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
+| [CVE-2026-137467](entries/2026/130000/CVE-2026-137467) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SiYuan <3.8.11 | 3.8.11 |
 
 ### AI / LLM (97)
 
@@ -589,7 +590,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-137186](entries/2026/130000/CVE-2026-137186) | pluggedin-app | 4.0 8.7 (GHSA) | pluggedin-app 4.0.0 之前 | 4.0.0 |
 | [CVE-2026-127222](entries/2026/120000/CVE-2026-127222) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang 0.5.8–0.5.21 | 0.5.22 (commit 3fb7219) |
 
-### Network & Security (424)
+### Network & Security (425)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1017,8 +1018,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-140041](entries/2026/140000/CVE-2026-140041) | WAVLINK WL-WN530BE1-A | 3.1 8.8 (VulDB); 4.0 8.5 (VulDB) | WAVLINK WL-WN530BE1-A，韌體 M30BE1_V251117 | unknown |
 | [CVE-2026-140263](entries/2026/140000/CVE-2026-140263) | TOTOLINK X6000R | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK X6000R 9.4.0cu.1640_B20260528 | unknown |
 | [CVE-2026-49990](entries/2026/040000/CVE-2026-49990) | BACnet Stack | 3.1 8.6 (GHSA) | 1.4.2–<1.4.5, 1.5.0–<1.5.1 | 1.4.5, 1.5.1 |
+| [CVE-2026-137480](entries/2026/130000/CVE-2026-137480) | Traefik | 4.0 7.0 (VulnCheck); 3.1 8.7 (VulnCheck) | Traefik 3.7.15–<3.7.18, 3.8.0-rc.1–<3.8.0-rc.2 | 3.7.18, 3.8.0-rc.2 |
 
-### Runtime / Framework / Browser (244)
+### Runtime / Framework / Browser (246)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1266,6 +1268,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-137199](entries/2026/130000/CVE-2026-137199) | cross-spawn | 4.0 9.2 (GHSA) | cross-spawn 6.0.7 之前、7.1.0 之前版本（Windows 上經 cmd.exe 執行的批次檔） | 6.0.7、7.1.0 |
 | [CVE-2025-55182](entries/2025/050000/CVE-2025-55182) | React Server Components | 3.1 10.0 (GHSA) | React Server Components 19.0.0、19.1.0、19.1.1、19.2.0（react-server-dom-webpack、react-server-dom-parcel、react-server-dom-turbopack） | 19.0.1、19.1.2、19.2.1 |
 | [CVE-2026-124286](entries/2026/120000/CVE-2026-124286) | Erlang/OTP | 4.0 9.1 (Erlang CNA) | OTP 17.0 起至 27.3.4.14 / 28.5.0.9 / 29.0.3 之前（ssl 5.3.4 起至 11.2.12.10 / 11.6.0.8 / 11.7.3 之前） | OTP 27.3.4.14、28.5.0.9、29.0.3 |
+| [CVE-2026-137504](entries/2026/130000/CVE-2026-137504) | actix-multipart | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | actix-multipart <0.8.7 | 0.8.7 |
+| [CVE-2026-137510](entries/2026/130000/CVE-2026-137510) | Scriban | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Scriban / Scriban.Signed <7.6.0 | 7.6.0 |
 
 ### Database (54)
 
@@ -1326,7 +1330,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-91668](entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
 | [CVE-2026-139877](entries/2026/130000/CVE-2026-139877) | mysql2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | mysql2 3.25.0 之前 | 3.25.0 |
 
-### OS / System / DevOps (159)
+### OS / System / DevOps (160)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1489,6 +1493,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-97381](entries/2026/090000/CVE-2026-97381) | Legacy Update | 3.1 9.9 (GHSA) | Legacy Update 1.12.0–1.13.1 | 1.13.2 |
 | [CVE-2026-124002](entries/2026/120000/CVE-2026-124002) | XWEB EVO | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Copeland/Dixell XWEB EVO 5.2.3–5.7.0 之前版本 | 無修復版本（EOL 設備） |
 | [CVE-2026-92982](entries/2026/090000/CVE-2026-92982) | Ansible Operator Plugins | 3.1 8.5 (Red Hat) | Ansible-based operators（Go/Helm operators 不受影響） | unknown |
+| [CVE-2026-140044](entries/2026/140000/CVE-2026-140044) | busybox-extras-openrc | 4.0 8.7 (Fluid Attacks) | busybox-extras-openrc 1.38.0-r8 | 1.38.0-r9 |
 
 
 See each CVE directory for details and references.

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1435 entries, 1500 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1440 entries, 1506 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2435,6 +2435,12 @@ CVE-2026-137306
 CVE-2026-137308
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mqxc-j2ww-xfvx
+CVE-2026-137467
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/siyuan-note/siyuan/security-advisories/GHSA-24v5-vjqf-qhv9
+CVE-2026-137480
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/traefik/traefik/security-advisories/GHSA-ccgh-9g52-6vwg
 CVE-2026-137481
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/traefik/traefik/security-advisories/GHSA-cp28-5662-543f
@@ -2458,6 +2464,14 @@ CVE-2026-137498
 CVE-2026-137499
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2h3j-mr6x-g97h
+CVE-2026-137504
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/actix/actix-web/security-advisories/GHSA-48p4-xj33-4fw4
+CVE-2026-137510
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/scriban/scriban/security-advisories/GHSA-28wr-xhqr-9mf4
+  sources/ghsa-advisory-2       license unknown
+                                https://api.github.com/repos/scriban/scriban/security-advisories/GHSA-wmmr-qjc6-rp53
 CVE-2026-137536
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/ToolJet/ToolJet/security-advisories/GHSA-7g4q-wmw6-7r36
@@ -2665,6 +2679,9 @@ CVE-2026-140040
 CVE-2026-140041
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5rp2-3wrx-8gh4
+CVE-2026-140044
+  sources/fluidattacks-advisory  license unknown
+                                https://fluidattacks.com/advisories/pulp
 CVE-2026-140097
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/vitejs/vite/security-advisories/GHSA-p4f5-76q4-ffq7

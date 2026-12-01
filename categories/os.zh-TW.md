@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（159）
+# 作業系統 / 系統 / DevOps（160）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (159)
+### 作業系統 / 系統 / DevOps (160)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -165,3 +165,4 @@
 | [CVE-2026-97381](../entries/2026/090000/CVE-2026-97381) | Legacy Update | 3.1 9.9 (GHSA) | Legacy Update 1.12.0–1.13.1 | 1.13.2 |
 | [CVE-2026-124002](../entries/2026/120000/CVE-2026-124002) | XWEB EVO | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Copeland/Dixell XWEB EVO 5.2.3–5.7.0 之前版本 | 無修復版本（EOL 設備） |
 | [CVE-2026-92982](../entries/2026/090000/CVE-2026-92982) | Ansible Operator Plugins | 3.1 8.5 (Red Hat) | Ansible-based operators（Go/Helm operators 不受影響） | unknown |
+| [CVE-2026-140044](../entries/2026/140000/CVE-2026-140044) | busybox-extras-openrc | 4.0 8.7 (Fluid Attacks) | busybox-extras-openrc 1.38.0-r8 | 1.38.0-r9 |
