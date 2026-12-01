@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T10:44:30Z",
+  "generated": "2026-12-01T11:41:50Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1400,
+  "entries": 1402,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -46518,6 +46518,92 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-138670",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-135388",
+      "product": {
+        "en": "Pion DTLS",
+        "zh-TW": "Pion DTLS"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "Pion DTLS 2.0.0–3.1.13（v3 修於 3.1.13；v2 至 2.2.12 未修）",
+      "fixed": "3.1.13（v3）；v2 無修復版",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-347"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7c2r-jhm9-43vf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137182",
+      "product": {
+        "en": "Tinyauth",
+        "zh-TW": "Tinyauth"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "Tinyauth 5.0.5–5.2.0 之前（使用 /api/auth/nginx 端點且 Nginx 未覆寫 X-Original-URL 的部署）",
+      "fixed": "5.2.0",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-807"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-vx8c-f5hh-c8pf",
           "license": "unknown"
         }
       ]

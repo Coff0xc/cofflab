@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1400 entries, 1463 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1402 entries, 1465 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2219,6 +2219,9 @@ CVE-2026-135279
 CVE-2026-135300
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/pomerium-0.30.0-before-0.34.0-missing-client-secret-verification-via-mcp-token-endpoint
+CVE-2026-135388
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-7c2r-jhm9-43vf
 CVE-2026-135402
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-135402
@@ -2341,6 +2344,9 @@ CVE-2026-137077
 CVE-2026-13716
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-2m7h-5589-9pp5
+CVE-2026-137182
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-vx8c-f5hh-c8pf
 CVE-2026-137186
   sources/ghsa-advisory         license unknown
                                 https://github.com/VeriTeknik/pluggedin-app/security/advisories/GHSA-m623-vm42-63fg
