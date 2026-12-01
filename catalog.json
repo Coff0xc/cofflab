@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T11:41:50Z",
+  "generated": "2026-12-01T12:48:51Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1402,
+  "entries": 1403,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -21122,6 +21122,55 @@
         {
           "id": "sixapart-advisory",
           "upstream": "https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-133349",
+      "product": {
+        "en": "EDocman",
+        "zh-TW": "EDocman"
+      },
+      "score": "4.0 8.7 (Joomla)",
+      "affected": "EDocman 4.3 之前版本（Joomla 擴充套件 com_edocman）",
+      "fixed": "4.3",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "Joomla"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-01",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-q4hw-97mq-px54",
+          "license": "unknown"
+        },
+        {
+          "id": "mysites-guru-edocman",
+          "upstream": "https://mysites.guru/blog/edocman-unauthenticated-vulnerabilities-disclosure/",
           "license": "unknown"
         }
       ]
