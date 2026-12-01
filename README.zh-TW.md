@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (460)](categories/web.zh-TW.md)
+- [Web / CMS (468)](categories/web.zh-TW.md)
 - [AI / LLM (97)](categories/ai.zh-TW.md)
-- [網路與安全 (425)](categories/net.zh-TW.md)
+- [網路與安全 (426)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (248)](categories/runtime.zh-TW.md)
-- [資料庫 (54)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (160)](categories/os.zh-TW.md)
+- [資料庫 (57)](categories/db.zh-TW.md)
+- [作業系統 / 系統 / DevOps (162)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (460)
+### Web / CMS (468)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -489,6 +489,14 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-137467](entries/2026/130000/CVE-2026-137467) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SiYuan <3.8.11 | 3.8.11 |
 | [CVE-2026-91579](entries/2026/090000/CVE-2026-91579) | Oracle BI Publisher | 3.1 8.8 (Oracle) | Oracle BI Publisher 8.2.0.0.0, 12.2.1.4.0, 26.01.0.0.0 |  |
 | [CVE-2026-137585](entries/2026/130000/CVE-2026-137585) | Bazarr | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Bazarr 1.4.4–<1.6.1-beta.29 (Windows) | v1.6.1-beta.29 |
+| [CVE-2026-115935](entries/2026/110000/CVE-2026-115935) | Craft CMS | 4.0 8.7 (GHSA); 3.1 8.8 (GHSA) | Craft CMS 4.0.0–4.18.8、5.0.0–5.11.1 | 4.18.9 / 5.11.2 |
+| [CVE-2026-133525](entries/2026/130000/CVE-2026-133525) | Fusion Builder | 3.1 8.8 (Patchstack) | Fusion Builder <3.17.1 | 3.17.1 |
+| [CVE-2026-134705](entries/2026/130000/CVE-2026-134705) | miniOrange OTP Verification | 3.1 8.8 (Patchstack) | miniorange-otp-verification ≤5.6.2 |  |
+| [CVE-2026-134708](entries/2026/130000/CVE-2026-134708) | Video Share VOD | 3.1 8.6 (Patchstack) | Video Share VOD ≤3.15.1 |  |
+| [CVE-2026-134716](entries/2026/130000/CVE-2026-134716) | Ninja Charts | 3.1 8.8 (Patchstack) | Ninja Charts ≤3.5.0 |  |
+| [CVE-2026-134986](entries/2026/130000/CVE-2026-134986) | SureCart | 3.1 8.8 (Patchstack) | SureCart ≤4.13.1 |  |
+| [CVE-2026-136240](entries/2026/130000/CVE-2026-136240) | PDF Invoice for WooCommerce + Drag and Drop Template Builder | 3.1 9.1 (Wordfence) | PDF Invoice for WooCommerce ≤7.2.0 | 7.2.1 |
+| [CVE-2026-137526](entries/2026/130000/CVE-2026-137526) | ToolJet | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | ToolJet <3.21.96-LTS | 3.21.96-LTS |
 
 ### AI / LLM (97)
 
@@ -592,7 +600,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-137186](entries/2026/130000/CVE-2026-137186) | pluggedin-app | 4.0 8.7 (GHSA) | pluggedin-app 4.0.0 之前 | 4.0.0 |
 | [CVE-2026-127222](entries/2026/120000/CVE-2026-127222) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang 0.5.8–0.5.21 | 0.5.22 (commit 3fb7219) |
 
-### 網路與安全 (425)
+### 網路與安全 (426)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1021,6 +1029,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-140263](entries/2026/140000/CVE-2026-140263) | TOTOLINK X6000R | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK X6000R 9.4.0cu.1640_B20260528 | unknown |
 | [CVE-2026-49990](entries/2026/040000/CVE-2026-49990) | BACnet Stack | 3.1 8.6 (GHSA) | 1.4.2–<1.4.5, 1.5.0–<1.5.1 | 1.4.5, 1.5.1 |
 | [CVE-2026-137480](entries/2026/130000/CVE-2026-137480) | Traefik | 4.0 7.0 (VulnCheck); 3.1 8.7 (VulnCheck) | Traefik 3.7.15–<3.7.18, 3.8.0-rc.1–<3.8.0-rc.2 | 3.7.18, 3.8.0-rc.2 |
+| [CVE-2026-127182](entries/2026/120000/CVE-2026-127182) | NeuVector | 3.1 8.8 (SUSE) | NeuVector <5.5.6（5.5 線）、5.6.0–<5.6.5 | 5.5.6 / 5.6.5 |
 
 ### 運行環境 / 框架 / 瀏覽器 (248)
 
@@ -1275,7 +1284,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-140004](entries/2026/140000/CVE-2026-140004) | websocket-driver | 3.1 9.1 (GHSA) | websocket-driver <0.8.0 | 0.8.0 |
 | [CVE-2026-140016](entries/2026/140000/CVE-2026-140016) | websocket-driver-ruby | 3.1 9.1 (GHSA) | websocket-driver-ruby <0.9.0 | 0.9.0 |
 
-### 資料庫 (54)
+### 資料庫 (57)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1333,8 +1342,11 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-91665](entries/2026/090000/CVE-2026-91665) | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-91668](entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
 | [CVE-2026-139877](entries/2026/130000/CVE-2026-139877) | mysql2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | mysql2 3.25.0 之前 | 3.25.0 |
+| [CVE-2026-136155](entries/2026/130000/CVE-2026-136155) | Valkey | 3.1 8.8 (Valkey) | Valkey 9.1.0–9.1.1 |  |
+| [CVE-2026-136156](entries/2026/130000/CVE-2026-136156) | Valkey | 3.1 8.8 (Valkey) | Valkey <7.2.15、8.0.x <8.0.12、8.1.x <8.1.11、9.0.x <9.0.7、9.1.x <9.1.3、9.2.0-rc1（叢集模式） | 7.2.15、8.0.12、8.1.11、9.0.7、9.1.3 |
+| [CVE-2026-136158](entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
 
-### 作業系統 / 系統 / DevOps (160)
+### 作業系統 / 系統 / DevOps (162)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1498,6 +1510,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-124002](entries/2026/120000/CVE-2026-124002) | XWEB EVO | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Copeland/Dixell XWEB EVO 5.2.3–5.7.0 之前版本 | 無修復版本（EOL 設備） |
 | [CVE-2026-92982](entries/2026/090000/CVE-2026-92982) | Ansible Operator Plugins | 3.1 8.5 (Red Hat) | Ansible-based operators（Go/Helm operators 不受影響） | unknown |
 | [CVE-2026-140044](entries/2026/140000/CVE-2026-140044) | busybox-extras-openrc | 4.0 8.7 (Fluid Attacks) | busybox-extras-openrc 1.38.0-r8 | 1.38.0-r9 |
+| [CVE-2026-105917](entries/2026/100000/CVE-2026-105917) | RV3000 Log Monitor for VMware | 3.1 8.8 (Hitachi) | RV3000 Log Monitor for VMware (CIM) <98-09、RV3000 Log Monitor for VMware <97-05 | 98-09 / 97-05 |
+| [CVE-2026-115283](entries/2026/110000/CVE-2026-115283) | BladeSymphony BS2500／BS500 Virtage | 3.1 8.8 (Hitachi) | BladeSymphony BS2500 02-02–02-76、BS500 01-01–02-76 |  |
 
 
 點進 CVE 目錄查看詳細內容與引用。
