@@ -1,8 +1,8 @@
-# Web / CMS（433）
+# Web / CMS（453）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (433)
+### Web / CMS (453)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -439,3 +439,23 @@
 | [CVE-2026-125855](../entries/2026/120000/CVE-2026-125855) | ELEX WordPress HelpDesk & Customer Ticketing System | 3.1 9.8 (Patchstack) | ELEX WordPress HelpDesk & Customer Ticketing System ≤ 3.3.9 | 3.4.0 |
 | [CVE-2026-125615](../entries/2026/120000/CVE-2026-125615) | Movable Type | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | Movable Type / Movable Type Advanced 9.3.1 及之前（9.3 系）、9.0.11 及之前（9.0 系）、8.8.7 及之前（8.8 系）；Movable Type Premium / Premium Advanced Edition 同系版本；EOL 版本 3.3 起全部 | 9.3.2、9.0.12、8.8.8；Movable Type Premium 9.3.2、9.0.12、2.20 |
 | [CVE-2026-133349](../entries/2026/130000/CVE-2026-133349) | EDocman | 4.0 8.7 (Joomla) | EDocman 4.3 之前版本（Joomla 擴充套件 com_edocman） | 4.3 |
+| [CVE-2026-91622](../entries/2026/090000/CVE-2026-91622) | Oracle Agile Product Lifecycle Management for Process | 3.1 9.3 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
+| [CVE-2026-101594](../entries/2026/100000/CVE-2026-101594) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
+| [CVE-2026-101596](../entries/2026/100000/CVE-2026-101596) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
+| [CVE-2026-121351](../entries/2026/120000/CVE-2026-121351) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121352](../entries/2026/120000/CVE-2026-121352) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121353](../entries/2026/120000/CVE-2026-121353) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121354](../entries/2026/120000/CVE-2026-121354) | Adobe Connect | 3.1 9.9 (Adobe); 3.1 7.7 (NVD) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121355](../entries/2026/120000/CVE-2026-121355) | Adobe Connect | 3.1 9.1 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121356](../entries/2026/120000/CVE-2026-121356) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121887](../entries/2026/120000/CVE-2026-121887) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121894](../entries/2026/120000/CVE-2026-121894) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121896](../entries/2026/120000/CVE-2026-121896) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121898](../entries/2026/120000/CVE-2026-121898) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121902](../entries/2026/120000/CVE-2026-121902) | Adobe Connect | 3.1 9.4 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121904](../entries/2026/120000/CVE-2026-121904) | Adobe Connect | 3.1 9.6 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121906](../entries/2026/120000/CVE-2026-121906) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121908](../entries/2026/120000/CVE-2026-121908) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121913](../entries/2026/120000/CVE-2026-121913) | Adobe Connect | 3.1 8.8 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-122102](../entries/2026/120000/CVE-2026-122102) | Adobe Connect | 3.1 8.7 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-135399](../entries/2026/130000/CVE-2026-135399) | Ever Gauzy | 3.1 8.8 (GHSA) | Ever Gauzy 111.42.10 之前版本 | 111.42.10 |

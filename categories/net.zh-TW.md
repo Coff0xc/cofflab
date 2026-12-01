@@ -1,8 +1,8 @@
-# 網路與安全（420）
+# 網路與安全（423）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (420)
+### 網路與安全 (423)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -426,3 +426,6 @@
 | [CVE-2026-135388](../entries/2026/130000/CVE-2026-135388) | Pion DTLS | 3.1 9.1 (GHSA) | Pion DTLS 2.0.0–3.1.13（v3 修於 3.1.13；v2 至 2.2.12 未修） | 3.1.13（v3）；v2 無修復版 |
 | [CVE-2026-137182](../entries/2026/130000/CVE-2026-137182) | Tinyauth | 3.1 9.1 (GHSA) | Tinyauth 5.0.5–5.2.0 之前（使用 /api/auth/nginx 端點且 Nginx 未覆寫 X-Original-URL 的部署） | 5.2.0 |
 | [GHSA-cfvg-5q96-8mhm](../entries/ghsa/GHSA-cfvg-5q96-8mhm) | RabbitMQ | 4.0 9.1 (GHSA) | RabbitMQ 4.4.0、4.3.3–4.3.7、4.2.9–4.2.12（管理外掛程式啟用 OAuth2/OIDC SSO 且設定 management.oauth_client_secret） | 4.4.1、4.3.8、4.2.13 |
+| [CVE-2026-140040](../entries/2026/140000/CVE-2026-140040) | WAVLINK WL-WN530BE1-A | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | WAVLINK WL-WN530BE1-A，韌體 M30BE1_V251117 | unknown |
+| [CVE-2026-140041](../entries/2026/140000/CVE-2026-140041) | WAVLINK WL-WN530BE1-A | 3.1 8.8 (VulDB); 4.0 8.5 (VulDB) | WAVLINK WL-WN530BE1-A，韌體 M30BE1_V251117 | unknown |
+| [CVE-2026-140263](../entries/2026/140000/CVE-2026-140263) | TOTOLINK X6000R | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK X6000R 9.4.0cu.1640_B20260528 | unknown |

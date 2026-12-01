@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1404 entries, 1468 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1428 entries, 1493 sources, 650 with a known license, 114 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -285,6 +285,12 @@ CVE-2026-101537
 CVE-2026-101590
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-101590
+CVE-2026-101594
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-101594
+CVE-2026-101596
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-101596
 CVE-2026-101763
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-101763
@@ -979,6 +985,24 @@ CVE-2026-121265
 CVE-2026-121349
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-9p7w-cmg5-6xgv
+CVE-2026-121351
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121351
+CVE-2026-121352
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121352
+CVE-2026-121353
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121353
+CVE-2026-121354
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121354
+CVE-2026-121355
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121355
+CVE-2026-121356
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121356
 CVE-2026-121529
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-121529
@@ -1000,12 +1024,39 @@ CVE-2026-121805
 CVE-2026-121810
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-121810
+CVE-2026-121887
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121887
 CVE-2026-121889
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-121892
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-121894
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121894
+CVE-2026-121896
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121896
+CVE-2026-121898
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121898
+CVE-2026-121902
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121902
+CVE-2026-121904
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121904
+CVE-2026-121906
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121906
+CVE-2026-121908
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121908
+CVE-2026-121913
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121913
 CVE-2026-121952
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1015,6 +1066,9 @@ CVE-2026-121953
 CVE-2026-121966
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121966
+CVE-2026-122102
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-122102
 CVE-2026-122244
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Budibase/budibase/security-advisories/GHSA-r2q3-7m4h-63qg
@@ -1176,6 +1230,11 @@ CVE-2026-124194
 CVE-2026-124284
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-124286
+  sources/cna-erlef             license unknown
+                                https://cna.erlef.org/cves/CVE-2026-124286.html
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/erlang/otp/security-advisories/GHSA-7mff-v332-665j
 CVE-2026-124450
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2227,6 +2286,9 @@ CVE-2026-135300
 CVE-2026-135388
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7c2r-jhm9-43vf
+CVE-2026-135399
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-135399
 CVE-2026-135402
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-135402
@@ -2594,9 +2656,18 @@ CVE-2026-139989
 CVE-2026-139990
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-139990
+CVE-2026-140040
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-46ff-25xq-pjxq
+CVE-2026-140041
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-5rp2-3wrx-8gh4
 CVE-2026-140097
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/vitejs/vite/security-advisories/GHSA-p4f5-76q4-ffq7
+CVE-2026-140263
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-ww3w-r3fh-h2f3
 CVE-2026-140281
   sources/bluerosemike-cve2     license unknown
                                 https://github.com/BlueRoseMike/CVE2
@@ -4046,6 +4117,9 @@ CVE-2026-91610
 CVE-2026-91618
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-91622
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91622
 CVE-2026-91624
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91624
