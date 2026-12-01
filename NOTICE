@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1395 entries, 1451 sources, 643 with a known license, 114 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-01): 1397 entries, 1453 sources, 643 with a known license, 114 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -216,6 +216,9 @@ CVE-2025-53283
 CVE-2025-54236
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2025-55182
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-fv66-9v8q-g76r
 CVE-2025-60206
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1223,6 +1226,9 @@ CVE-2026-125396
 CVE-2026-125423
   sources/grigorovichvlad-poc   license unknown
                                 https://github.com/grigorovichvlad/CVE-2026-125423
+CVE-2026-125615
+  sources/sixapart-advisory     license unknown
+                                https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html
 CVE-2026-125812
   sources/dinosn-poc            license unknown
                                 https://github.com/dinosn/cve-2026-125812-poc
