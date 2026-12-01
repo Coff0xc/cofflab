@@ -16,10 +16,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 ## 分類
 
 - [Web / CMS (432)](categories/web.zh-TW.md)
-- [AI / LLM (95)](categories/ai.zh-TW.md)
+- [AI / LLM (96)](categories/ai.zh-TW.md)
 - [網路與安全 (417)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (243)](categories/runtime.zh-TW.md)
-- [資料庫 (53)](categories/db.zh-TW.md)
+- [資料庫 (54)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (158)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
@@ -462,7 +462,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-125855](entries/2026/120000/CVE-2026-125855) | ELEX WordPress HelpDesk & Customer Ticketing System | 3.1 9.8 (Patchstack) | ELEX WordPress HelpDesk & Customer Ticketing System ≤ 3.3.9 | 3.4.0 |
 | [CVE-2026-125615](entries/2026/120000/CVE-2026-125615) | Movable Type | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | Movable Type / Movable Type Advanced 9.3.1 及之前（9.3 系）、9.0.11 及之前（9.0 系）、8.8.7 及之前（8.8 系）；Movable Type Premium / Premium Advanced Edition 同系版本；EOL 版本 3.3 起全部 | 9.3.2、9.0.12、8.8.8；Movable Type Premium 9.3.2、9.0.12、2.20 |
 
-### AI / LLM (95)
+### AI / LLM (96)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -561,6 +561,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-97673](entries/2026/090000/CVE-2026-97673) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-97693](entries/2026/090000/CVE-2026-97693) | Yuxi | 3.1 9.9 (GHSA) | Yuxi 知識庫平臺 0.6.0.beta1 至 0.7.1 之前版本 | 0.7.1 |
 | [CVE-2026-125926](entries/2026/120000/CVE-2026-125926) | mcp-gateway-registry | 3.1 8.5 (GHSA); 4.0 6.3 (GHSA) | Amazon mcp-gateway-registry < 1.35.0 | 1.35.0 |
+| [CVE-2026-137186](entries/2026/130000/CVE-2026-137186) | pluggedin-app | 4.0 8.7 (GHSA) | pluggedin-app 4.0.0 之前 | 4.0.0 |
 
 ### 網路與安全 (417)
 
@@ -1232,7 +1233,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-137199](entries/2026/130000/CVE-2026-137199) | cross-spawn | 4.0 9.2 (GHSA) | cross-spawn 6.0.7 之前、7.1.0 之前版本（Windows 上經 cmd.exe 執行的批次檔） | 6.0.7、7.1.0 |
 | [CVE-2025-55182](entries/2025/050000/CVE-2025-55182) | React Server Components | 3.1 10.0 (GHSA) | React Server Components 19.0.0、19.1.0、19.1.1、19.2.0（react-server-dom-webpack、react-server-dom-parcel、react-server-dom-turbopack） | 19.0.1、19.1.2、19.2.1 |
 
-### 資料庫 (53)
+### 資料庫 (54)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1289,6 +1290,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-91663](entries/2026/090000/CVE-2026-91663) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件，T3／IIOP） | unknown |
 | [CVE-2026-91665](entries/2026/090000/CVE-2026-91665) | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
 | [CVE-2026-91668](entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
+| [CVE-2026-139877](entries/2026/130000/CVE-2026-139877) | mysql2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | mysql2 3.25.0 之前 | 3.25.0 |
 
 ### 作業系統 / 系統 / DevOps (158)
 
