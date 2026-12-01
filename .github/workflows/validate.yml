@@ -28,8 +28,13 @@
 #      entry READMEs must not copy broken http://exploit/ links.
 #   B. Catalog consistency: README.md (EN) and README.zh-TW.md (Traditional
 #      Chinese) must agree in line count, order, and ID set, and match the entry
-#      directories on disk; score cells must carry version + source (no bare
-#      numbers); unknown is written as unknown.
+#      directories on disk; the ID / Score / Affected / Fixed cells must be
+#      identical in both tables (Product differs by language by design);
+#      score cells must carry version + source (no bare numbers); unknown is
+#      written as unknown.
+#   D. Language (Traditional Chinese check step): the Traditional Chinese
+#      table cells and meta.yaml text must carry no simplified glyphs, and
+#      the English table's Product column must carry no CJK at all.
 #   C. Dependencies (changed entries only): requirements*.txt / package.json /
 #      pyproject.toml / go.mod / Cargo.toml; registry 404 blocks, OSV MAL-*
 #      hits block; if registry or OSV cannot be reached, fail closed (retry,
@@ -52,9 +57,11 @@
 #   catalog tables) with no dependency checks (registry + OSV queries across
 #   the repo's 741 requirements files are slow and flaky; the full-repo
 #   dependency re-scan stays in the local monthly process). The first sweep
-#   will certainly go red: the 5 broken SOURCE.yaml files are real historical
-#   errors, and a new check must first fail on them — that is the expected
-#   proof, not a malfunction. A red sweep blocks no push (it is a scheduled
+#   ran 2026-11-29 11:35 UTC (cron slot 03:00 UTC; GitHub scheduled it
+#   ~8.5h late — scheduled runs slip under load, which is a GitHub-side
+#   delay, not a repo defect) over all 904 entries at that HEAD and passed;
+#   the 5 broken SOURCE.yaml files from the pre-launch local run had been
+#   fixed before it ran. A red sweep blocks no push (it is a scheduled
 #   job, not a gate); only push/PR is gated.
 #
 # Install: this file is .github/workflows/validate.yml; no secrets; permissions read-only.
@@ -271,6 +278,19 @@ jobs:
           if en_ids != tw_ids:
               errors.append("catalog ID order differs between README.md "
                             "and README.zh-TW.md")
+          # Cell contents, not just row counts and ID order (2026-12-01):
+          # ID / Score / Affected / Fixed must be identical in both
+          # tables. Product is excluded on purpose: it differs by
+          # language by design (curated English vs Traditional Chinese).
+          for i, (r_en, r_tw) in enumerate(zip(en, tw)):
+              for col, name in ((0, "ID"), (2, "Score"),
+                                (3, "Affected"), (4, "Fixed")):
+                  if len(r_en) <= col or len(r_tw) <= col:
+                      continue
+                  if r_en[col] != r_tw[col]:
+                      errors.append(f"catalog cell differs EN vs ZH-TW "
+                                    f"row {i} col {name}: "
+                                    f"{r_en[col][:60]!r} vs {r_tw[col][:60]!r}")
           on_disk = sorted(p.name for p in (ROOT / "entries").rglob("*")
                            if p.is_dir() and (p / "meta.yaml").is_file())
           if sorted(en_ids) != on_disk:
@@ -305,6 +325,86 @@ jobs:
                 f"{len(en)} catalog rows)")
           PYEOF
 
+      - name: Traditional Chinese check
+        # Finding #1 (2026-12-01): the zh-TW catalog carried 19 product
+        # cells in Simplified Chinese. The rule is enforced here (CI) and
+        # in the local generator (check_language): no simplified-only glyph
+        # in the Traditional Chinese table cells or in meta.yaml text, and
+        # no CJK at all in the English table's Product column. The
+        # character set is derived at runtime from OpenCC's single-char
+        # s2t mapping, minus characters that are valid Traditional in
+        # their own right (游, 台, 准, 干, 余, 冲, 叶, 范, 钟, 咸, 划, 征)
+        # — a blanket s2tw pass would also rewrite correct Traditional
+        # usage (後台, 證明了, 上游, 核准). Context-dependent simplified
+        # words are checked as substrings. Keep the exclusion and word
+        # lists in sync with gen_catalog.py (local tool).
+        run: |
+          pip install 'opencc-python-reimplemented==0.1.7'
+          python3 - <<'PYEOF'
+          import re, sys
+          from pathlib import Path
+
+          import yaml
+          from opencc import OpenCC
+
+          cc = OpenCC("s2tw")
+          EXCLUDE = set("游台准干余冲叶范钟咸划征")
+          strict = set()
+          for cp in (list(range(0x4E00, 0x9FFF + 1))
+                     + list(range(0x3400, 0x4DBF + 1))
+                     + list(range(0xF900, 0xFAFF + 1))):
+              ch = chr(cp)
+              conv = cc.convert(ch)
+              if conv != ch and len(conv) == 1 and ch not in EXCLUDE:
+                  strict.add(ch)
+          WORDS = ("复制", "平台", "散布", "托管", "存储", "注明", "外泄",
+                   "游戏", "旅游", "游览", "规范", "冲击", "特征", "象征",
+                   "其余", "公布")
+          CJK = re.compile(r"[\u4e00-\u9fff]")
+
+          def table_rows(path):
+              rows = []
+              for line in Path(path).read_text(encoding="utf-8").splitlines():
+                  if line.startswith("| ["):
+                      rows.append([c.strip() for c in
+                                   line.strip().strip("|").split("|")])
+              return rows
+
+          errors = []
+          for r in table_rows("README.md"):
+              if len(r) > 1 and CJK.search(r[1]):
+                  errors.append(f"README.md {r[0]}: Product has CJK: {r[1]!r}")
+          for r in table_rows("README.zh-TW.md"):
+              for col in (1, 3, 4):
+                  if len(r) <= col:
+                      continue
+                  v = r[col]
+                  hits = sorted({c for c in v if c in strict})
+                  words = [w for w in WORDS if w in v]
+                  if hits or words:
+                      errors.append(f"README.zh-TW.md {r[0]} col {col}: "
+                                    f"simplified {hits + words}: {v!r}")
+          for p in sorted(Path("entries").rglob("meta.yaml")):
+              m = yaml.safe_load(p.read_text(encoding="utf-8"))
+              if not isinstance(m, dict):
+                  continue
+              for f in ("product", "affected", "fixed", "notes"):
+                  v = m.get(f)
+                  if not isinstance(v, str) or not v:
+                      continue
+                  hits = sorted({c for c in v if c in strict})
+                  words = [w for w in WORDS if w in v]
+                  if hits or words:
+                      errors.append(f"{p}: {f} has simplified "
+                                    f"{hits + words}: {v[:60]!r}")
+          if errors:
+              print("TRADITIONAL FAIL")
+              for e in errors:
+                  print(f"  {e}")
+              sys.exit(1)
+          print(f"TRADITIONAL OK ({len(strict)}-char set, {len(WORDS)} words)")
+          PYEOF
+
       - name: Dependency check
         # push/PR only: the scheduled sweep is layout + catalog (see header).
         if: github.event_name == 'push' || github.event_name == 'pull_request'
@@ -328,6 +428,60 @@ jobs:
                   return e.code, b""
               except Exception:
                   return None, b""
+
+          def curl_get(url, timeout=15):
+              # curl fallback for http_get (2026-12-01; mirrors local
+              # check_deps.py _curl_get): urllib fails on some networks
+              # where curl succeeds. A transport failure alone must not
+              # mark a dep UNVERIFIED — try curl before failing closed.
+              # Returns (status, body) or (None, b"").
+              import os, subprocess, tempfile
+              path = ""
+              try:
+                  fd, path = tempfile.mkstemp()
+                  os.close(fd)
+                  r = subprocess.run(
+                      ["curl", "-s", "-S", "--max-time", str(timeout),
+                       "-o", path, "-w", "%{http_code}", url],
+                      capture_output=True, text=True, timeout=timeout + 5)
+                  code = int((r.stdout or "0").strip() or 0)
+                  return (code or None), b""
+              except Exception:
+                  return None, b""
+              finally:
+                  if path:
+                      try:
+                          os.unlink(path)
+                      except Exception:
+                          pass
+
+          def curl_post_json(url, body, timeout=30):
+              # curl fallback for the OSV querybatch POST (2026-12-01;
+              # mirrors local check_deps.py _curl_post_json). Returns
+              # parsed JSON or None.
+              import os, subprocess, tempfile
+              path = ""
+              try:
+                  fd, path = tempfile.mkstemp()
+                  os.close(fd)
+                  r = subprocess.run(
+                      ["curl", "-s", "-S", "--max-time", str(timeout),
+                       "-X", "POST", "-H", "Content-Type: application/json",
+                       "-H", f"User-Agent: {UA['User-Agent']}",
+                       "--data-binary", "@-", "-o", path, url],
+                      input=body, capture_output=True, timeout=timeout + 5)
+                  if r.returncode != 0:
+                      return None
+                  with open(path, encoding="utf-8") as f:
+                      return json.load(f)
+              except Exception:
+                  return None
+              finally:
+                  if path:
+                      try:
+                          os.unlink(path)
+                      except Exception:
+                          pass
 
           def req_name(spec):
               m = re.match(r"^\s*([A-Za-z0-9_.\-]+)", spec)
@@ -443,6 +597,8 @@ jobs:
                      "npm": f"https://registry.npmjs.org/{pname}",
                      "crates.io": f"https://crates.io/api/v1/crates/{pname}"}[eco]
               status, _ = http_get(url)
+              if status is None:
+                  status, _ = curl_get(url)
               if status == 404:
                   blocked.append(f"{eco}/{pname} not on registry (404) "
                                  f"— from {src}")
@@ -464,8 +620,11 @@ jobs:
                       with urllib.request.urlopen(req, timeout=30) as r:
                           payload = json.loads(r.read())
                   except Exception:
-                      osv_ok = False
-                      break
+                      payload = curl_post_json(
+                          "https://api.osv.dev/v1/querybatch", body)
+                      if payload is None:
+                          osv_ok = False
+                          break
                   for q, res in zip(queries[i:i + 200],
                                     payload.get("results", [])):
                       mal = [v["id"] for v in res.get("vulns", [])
