@@ -15,7 +15,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (429)](categories/web.zh-TW.md)
+- [Web / CMS (430)](categories/web.zh-TW.md)
 - [AI / LLM (94)](categories/ai.zh-TW.md)
 - [網路與安全 (414)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (240)](categories/runtime.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (429)
+### Web / CMS (430)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -458,6 +458,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-96408](entries/2026/090000/CVE-2026-96408) | Movable Type | 4.0 9.3 (JPCERT); 3.0 9.4 (JPCERT) | Movable Type（升級腳本） | unknown |
 | [CVE-2026-97291](entries/2026/090000/CVE-2026-97291) | Schema & Structured Data for WP & AMP | 3.1 8.8 (Patchstack) | Schema & Structured Data for WP & AMP ≤ 1.66 | unknown |
 | [CVE-2026-97657](entries/2026/090000/CVE-2026-97657) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (Wordfence) | Abandoned Cart Pro for WooCommerce ≤ 10.8.0 | unknown |
+| [CVE-2026-30956](entries/2026/030000/CVE-2026-30956) | OneUptime | 3.1 9.9 (GHSA) | OneUptime 10.0.21 之前版本 | 10.0.21 |
 
 ### AI / LLM (94)
 
