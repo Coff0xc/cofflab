@@ -18,7 +18,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 - [Web / CMS (431)](categories/web.zh-TW.md)
 - [AI / LLM (95)](categories/ai.zh-TW.md)
 - [網路與安全 (416)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (242)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (243)](categories/runtime.zh-TW.md)
 - [資料庫 (53)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (158)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -982,7 +982,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-106173](entries/2026/100000/CVE-2026-106173) | FortiSIEM | 3.1 9.4 (Fortinet); 3.1 9.8 (NVD) | FortiSIEM 7.5.0（Fortinet 通告；NVD 另列 7.0–7.4 全版本） | 7.5.1 或以上；7.0–7.4 無修復版本，須遷移或限制 TCP 27918；7.6 不受影響 |
 | [CVE-2026-126969](entries/2026/120000/CVE-2026-126969) | SmarterMail | 3.0 9.1 (ZDI) | SmarterTools SmarterMail Build 9735 之前版本 | Build 9735 |
 
-### 運行環境 / 框架 / 瀏覽器 (242)
+### 運行環境 / 框架 / 瀏覽器 (243)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1228,6 +1228,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-96203](entries/2026/090000/CVE-2026-96203) | Microsoft Edge | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium）155.0.4283.45 之前版本 | 155.0.4283.45 |
 | [CVE-2026-123270](entries/2026/120000/CVE-2026-123270) | Redpanda Connect | 3.1 9.8 (CERT/CC) | Redpanda Connect v4.39.0–v4.110.0（streams 模式預設組態，管理 API 綁 0.0.0.0:4195 且無認證） | v4.111.0（預設不再註冊 streams CRUD 端點；以 --bind-http 執行時仍可達） |
 | [CVE-2026-137199](entries/2026/130000/CVE-2026-137199) | cross-spawn | 4.0 9.2 (GHSA) | cross-spawn 6.0.7 之前、7.1.0 之前版本（Windows 上經 cmd.exe 執行的批次檔） | 6.0.7、7.1.0 |
+| [CVE-2025-55182](entries/2025/050000/CVE-2025-55182) | React Server Components | 3.1 10.0 (GHSA) | React Server Components 19.0.0、19.1.0、19.1.1、19.2.0（react-server-dom-webpack、react-server-dom-parcel、react-server-dom-turbopack） | 19.0.1、19.1.2、19.2.1 |
 
 ### 資料庫 (53)
 
