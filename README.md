@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (433)](categories/web.md)
+- [Web / CMS (453)](categories/web.md)
 - [AI / LLM (96)](categories/ai.md)
-- [Network & Security (420)](categories/net.md)
-- [Runtime / Framework / Browser (243)](categories/runtime.md)
+- [Network & Security (423)](categories/net.md)
+- [Runtime / Framework / Browser (244)](categories/runtime.md)
 - [Database (54)](categories/db.md)
 - [OS / System / DevOps (158)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (433)
+### Web / CMS (453)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -462,6 +462,26 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-125855](entries/2026/120000/CVE-2026-125855) | ELEX WordPress HelpDesk & Customer Ticketing System | 3.1 9.8 (Patchstack) | ELEX WordPress HelpDesk & Customer Ticketing System ≤ 3.3.9 | 3.4.0 |
 | [CVE-2026-125615](entries/2026/120000/CVE-2026-125615) | Movable Type | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | Movable Type / Movable Type Advanced 9.3.1 及之前（9.3 系）、9.0.11 及之前（9.0 系）、8.8.7 及之前（8.8 系）；Movable Type Premium / Premium Advanced Edition 同系版本；EOL 版本 3.3 起全部 | 9.3.2、9.0.12、8.8.8；Movable Type Premium 9.3.2、9.0.12、2.20 |
 | [CVE-2026-133349](entries/2026/130000/CVE-2026-133349) | EDocman | 4.0 8.7 (Joomla) | EDocman 4.3 之前版本（Joomla 擴充套件 com_edocman） | 4.3 |
+| [CVE-2026-91622](entries/2026/090000/CVE-2026-91622) | Oracle Agile Product Lifecycle Management for Process | 3.1 9.3 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
+| [CVE-2026-101594](entries/2026/100000/CVE-2026-101594) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
+| [CVE-2026-101596](entries/2026/100000/CVE-2026-101596) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
+| [CVE-2026-121351](entries/2026/120000/CVE-2026-121351) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121352](entries/2026/120000/CVE-2026-121352) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121353](entries/2026/120000/CVE-2026-121353) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121354](entries/2026/120000/CVE-2026-121354) | Adobe Connect | 3.1 9.9 (Adobe); 3.1 7.7 (NVD) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121355](entries/2026/120000/CVE-2026-121355) | Adobe Connect | 3.1 9.1 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121356](entries/2026/120000/CVE-2026-121356) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121887](entries/2026/120000/CVE-2026-121887) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121894](entries/2026/120000/CVE-2026-121894) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121896](entries/2026/120000/CVE-2026-121896) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121898](entries/2026/120000/CVE-2026-121898) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121902](entries/2026/120000/CVE-2026-121902) | Adobe Connect | 3.1 9.4 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121904](entries/2026/120000/CVE-2026-121904) | Adobe Connect | 3.1 9.6 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121906](entries/2026/120000/CVE-2026-121906) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121908](entries/2026/120000/CVE-2026-121908) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121913](entries/2026/120000/CVE-2026-121913) | Adobe Connect | 3.1 8.8 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-122102](entries/2026/120000/CVE-2026-122102) | Adobe Connect | 3.1 8.7 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-135399](entries/2026/130000/CVE-2026-135399) | Ever Gauzy | 3.1 8.8 (GHSA) | Ever Gauzy 111.42.10 之前版本 | 111.42.10 |
 
 ### AI / LLM (96)
 
@@ -564,7 +584,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-125926](entries/2026/120000/CVE-2026-125926) | mcp-gateway-registry | 3.1 8.5 (GHSA); 4.0 6.3 (GHSA) | Amazon mcp-gateway-registry < 1.35.0 | 1.35.0 |
 | [CVE-2026-137186](entries/2026/130000/CVE-2026-137186) | pluggedin-app | 4.0 8.7 (GHSA) | pluggedin-app 4.0.0 之前 | 4.0.0 |
 
-### Network & Security (420)
+### Network & Security (423)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -988,8 +1008,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-135388](entries/2026/130000/CVE-2026-135388) | Pion DTLS | 3.1 9.1 (GHSA) | Pion DTLS 2.0.0–3.1.13（v3 修於 3.1.13；v2 至 2.2.12 未修） | 3.1.13（v3）；v2 無修復版 |
 | [CVE-2026-137182](entries/2026/130000/CVE-2026-137182) | Tinyauth | 3.1 9.1 (GHSA) | Tinyauth 5.0.5–5.2.0 之前（使用 /api/auth/nginx 端點且 Nginx 未覆寫 X-Original-URL 的部署） | 5.2.0 |
 | [GHSA-cfvg-5q96-8mhm](entries/ghsa/GHSA-cfvg-5q96-8mhm) | RabbitMQ | 4.0 9.1 (GHSA) | RabbitMQ 4.4.0、4.3.3–4.3.7、4.2.9–4.2.12（管理外掛程式啟用 OAuth2/OIDC SSO 且設定 management.oauth_client_secret） | 4.4.1、4.3.8、4.2.13 |
+| [CVE-2026-140040](entries/2026/140000/CVE-2026-140040) | WAVLINK WL-WN530BE1-A | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | WAVLINK WL-WN530BE1-A，韌體 M30BE1_V251117 | unknown |
+| [CVE-2026-140041](entries/2026/140000/CVE-2026-140041) | WAVLINK WL-WN530BE1-A | 3.1 8.8 (VulDB); 4.0 8.5 (VulDB) | WAVLINK WL-WN530BE1-A，韌體 M30BE1_V251117 | unknown |
+| [CVE-2026-140263](entries/2026/140000/CVE-2026-140263) | TOTOLINK X6000R | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK X6000R 9.4.0cu.1640_B20260528 | unknown |
 
-### Runtime / Framework / Browser (243)
+### Runtime / Framework / Browser (244)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1236,6 +1259,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-123270](entries/2026/120000/CVE-2026-123270) | Redpanda Connect | 3.1 9.8 (CERT/CC) | Redpanda Connect v4.39.0–v4.110.0（streams 模式預設組態，管理 API 綁 0.0.0.0:4195 且無認證） | v4.111.0（預設不再註冊 streams CRUD 端點；以 --bind-http 執行時仍可達） |
 | [CVE-2026-137199](entries/2026/130000/CVE-2026-137199) | cross-spawn | 4.0 9.2 (GHSA) | cross-spawn 6.0.7 之前、7.1.0 之前版本（Windows 上經 cmd.exe 執行的批次檔） | 6.0.7、7.1.0 |
 | [CVE-2025-55182](entries/2025/050000/CVE-2025-55182) | React Server Components | 3.1 10.0 (GHSA) | React Server Components 19.0.0、19.1.0、19.1.1、19.2.0（react-server-dom-webpack、react-server-dom-parcel、react-server-dom-turbopack） | 19.0.1、19.1.2、19.2.1 |
+| [CVE-2026-124286](entries/2026/120000/CVE-2026-124286) | Erlang/OTP | 4.0 9.1 (Erlang CNA) | OTP 17.0 起至 27.3.4.14 / 28.5.0.9 / 29.0.3 之前（ssl 5.3.4 起至 11.2.12.10 / 11.6.0.8 / 11.7.3 之前） | OTP 27.3.4.14、28.5.0.9、29.0.3 |
 
 ### Database (54)
 
