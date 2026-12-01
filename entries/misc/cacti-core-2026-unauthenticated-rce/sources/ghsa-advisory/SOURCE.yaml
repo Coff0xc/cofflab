@@ -1,7 +1,7 @@
 id: ghsa-advisory
 upstream: https://github.com/advisories/GHSA-5x85-g4vc-gq53
 commit: n/a
-content_sha256: "f68df82d8766582409443a6b709e12189d234778d84557a99826af86f823411a"
+content_sha256: "5ce72fb96cd1da6bf8071bd0b43e5776b29c37a72d2869facdc67f3ea111d074"
 collected: 2026-11-30
 license: unknown
 review:
