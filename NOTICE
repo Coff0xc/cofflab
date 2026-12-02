@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1512 entries, 1584 sources, 692 with a known license, 116 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1520 entries, 1592 sources, 694 with a known license, 116 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2555,6 +2555,9 @@ CVE-2026-137306
 CVE-2026-137308
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mqxc-j2ww-xfvx
+CVE-2026-137330
+  sources/duartecsantos-vbulletin2shell  license unknown
+                                https://duartecsantos.github.io/posts/vbulletin2shell/
 CVE-2026-137467
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/siyuan-note/siyuan/security-advisories/GHSA-24v5-vjqf-qhv9
@@ -2877,6 +2880,15 @@ CVE-2026-142097
 CVE-2026-142098
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-142239
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/simplesamlphp/saml2/security-advisories/GHSA-h8fv-vm7c-r6fh
+CVE-2026-142241
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/mljar/mercury/security-advisories/GHSA-w823-3v59-v22p
+CVE-2026-142243
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/ncarlier/webhookd/security-advisories/GHSA-9g3f-ppc3-jx8p
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3532,6 +3544,9 @@ CVE-2026-69178
 CVE-2026-69179
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7wwv-x6mc-pxqx
+CVE-2026-69180
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-69899
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3730,6 +3745,12 @@ CVE-2026-76070
 CVE-2026-76075
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-g9rj-9pqp-8rm5
+CVE-2026-76092
+  sources/gikaku-mcp-gateway    license unknown
+                                https://gikaku.net/2026/08/20/cve-2026-76092/
+CVE-2026-76099
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/docker/mcp-gateway/security-advisories/GHSA-mqq5-qh4g-2g8g
 CVE-2026-76316
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-76316
@@ -4045,6 +4066,9 @@ CVE-2026-85101
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85101
 CVE-2026-85228
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-85253
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-85259
