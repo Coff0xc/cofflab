@@ -1,8 +1,8 @@
-# OS / System / DevOps (162)
+# OS / System / DevOps (163)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (162)
+### OS / System / DevOps (163)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -168,3 +168,4 @@
 | [CVE-2026-140044](../entries/2026/140000/CVE-2026-140044) | busybox-extras-openrc | 4.0 8.7 (Fluid Attacks) | busybox-extras-openrc 1.38.0-r8 | 1.38.0-r9 |
 | [CVE-2026-105917](../entries/2026/100000/CVE-2026-105917) | RV3000 Log Monitor for VMware | 3.1 8.8 (Hitachi) | RV3000 Log Monitor for VMware (CIM) <98-09、RV3000 Log Monitor for VMware <97-05 | 98-09 / 97-05 |
 | [CVE-2026-115283](../entries/2026/110000/CVE-2026-115283) | BladeSymphony BS2500／BS500 Virtage | 3.1 8.8 (Hitachi) | BladeSymphony BS2500 02-02–02-76、BS500 01-01–02-76 |  |
+| [CVE-2026-50240](../entries/2026/050000/CVE-2026-50240) | OpenShift Pipelines-as-Code | 3.1 8.8 (Red Hat) | OpenShift Pipelines-as-Code ≤ v0.50.0 | 0.51.0、0.50.1、0.48.2、0.42.4 |

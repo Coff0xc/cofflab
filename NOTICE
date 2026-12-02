@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1472 entries, 1543 sources, 670 with a known license, 115 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1473 entries, 1544 sources, 670 with a known license, 115 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3183,6 +3183,9 @@ CVE-2026-49952
 CVE-2026-49990
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/bacnet-stack/bacnet-stack/security-advisories/GHSA-8759-hx7g-94qx
+CVE-2026-50240
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-xgwg-gwg9-92cx
 CVE-2026-50691
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
