@@ -1,8 +1,8 @@
-# OS / System / DevOps (163)
+# OS / System / DevOps (164)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (163)
+### OS / System / DevOps (164)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -169,3 +169,4 @@
 | [CVE-2026-105917](../entries/2026/100000/CVE-2026-105917) | RV3000 Log Monitor for VMware | 3.1 8.8 (Hitachi) | RV3000 Log Monitor for VMware (CIM) <98-09、RV3000 Log Monitor for VMware <97-05 | 98-09 / 97-05 |
 | [CVE-2026-115283](../entries/2026/110000/CVE-2026-115283) | BladeSymphony BS2500／BS500 Virtage | 3.1 8.8 (Hitachi) | BladeSymphony BS2500 02-02–02-76、BS500 01-01–02-76 |  |
 | [CVE-2026-50240](../entries/2026/050000/CVE-2026-50240) | OpenShift Pipelines-as-Code | 3.1 8.8 (Red Hat) | OpenShift Pipelines-as-Code ≤ v0.50.0 | 0.51.0、0.50.1、0.48.2、0.42.4 |
+| [CVE-2026-130319](../entries/2026/130000/CVE-2026-130319) | Velociraptor | 3.1 8.8 (Rapid7) | Velociraptor（具 NOTEBOOK_EDIT 權限者可呼叫未授權 VQL 外掛；修復提交 4040d81c，2026-11-18） |  |

@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (471)](categories/web.zh-TW.md)
-- [AI / LLM (100)](categories/ai.zh-TW.md)
+- [Web / CMS (473)](categories/web.zh-TW.md)
+- [AI / LLM (101)](categories/ai.zh-TW.md)
 - [網路與安全 (430)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (252)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (255)](categories/runtime.zh-TW.md)
 - [資料庫 (57)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (163)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (164)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (471)
+### Web / CMS (473)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -500,8 +500,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [moxa-mgate-5121-2026-arping-command-injection](entries/misc/moxa-mgate-5121-2026-arping-command-injection) | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
 | [moxa-mgate-5121-2026-diff-command-injection](entries/misc/moxa-mgate-5121-2026-diff-command-injection) | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
 | [CVE-2026-140385](entries/2026/140000/CVE-2026-140385) | phpMyFAQ | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | phpMyFAQ 4.1.7 before 4.1.12 | 4.1.12 |
+| [CVE-2026-124997](entries/2026/120000/CVE-2026-124997) | WP Remote Users Sync | 3.1 9.8 (Wordfence) | WP Remote Users Sync ≤ 2.3.0 | 2.4.0 |
+| [CVE-2026-141599](entries/2026/140000/CVE-2026-141599) | Trigger.dev | 4.0 8.7 (VulnCheck); 3.1 8.3 (GHSA) | Trigger.dev 4.5.1–4.8.9 | 4.8.10 |
 
-### AI / LLM (100)
+### AI / LLM (101)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -605,6 +607,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-77383](entries/2026/070000/CVE-2026-77383) | mcp-ssh-manager | 4.0 8.7 (GHSA) | mcp-ssh-manager before 3.6.7 | 3.6.7 |
 | [CVE-2026-141339](entries/2026/140000/CVE-2026-141339) | dgenerate | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | dgenerate 6.0.0 development builds | commit b64fe08 |
 | [CVE-2026-141343](entries/2026/140000/CVE-2026-141343) | DLOmix | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | DLOmix 0.2.8 before 0.4.1 | 0.4.1 |
+| [CVE-2026-59417](entries/2026/050000/CVE-2026-59417) | Spring AI (spring-ai-redis-semantic-cache) | 3.1 9.1 (VMware) | Spring AI 2.0.0–2.0.2、1.1.0–1.1.9、1.0.0–1.0.10 | 2.0.3、1.1.10、1.0.11 |
 
 ### 網路與安全 (430)
 
@@ -1041,7 +1044,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-141471](entries/2026/140000/CVE-2026-141471) | Mongoose | 4.0 9.1 (GHSA) | Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client) | 7.24 |
 | [CVE-2026-141472](entries/2026/140000/CVE-2026-141472) | Mongoose | 4.0 8.7 (GHSA) | Mongoose before 7.24 (MG_TLS_BUILTIN server) | 7.24 |
 
-### 運行環境 / 框架 / 瀏覽器 (252)
+### 運行環境 / 框架 / 瀏覽器 (255)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1297,6 +1300,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-140010](entries/2026/140000/CVE-2026-140010) | html-minifier-next | 4.0 8.7 (GHSA) | html-minifier-next <= 9.1.1；html-minifier >= 3.1.1, < 5.0.1 | 9.1.2（html-minifier-next）；5.0.1（html-minifier） |
 | [CVE-2026-140095](entries/2026/140000/CVE-2026-140095) | semver | 4.0 8.7 (GHSA) | semver <= 3.1.2 | 3.1.3 |
 | [CVE-2026-141341](entries/2026/140000/CVE-2026-141341) | Coconut | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Coconut through 3.3.0 | 3.3.1 |
+| [CVE-2026-59367](entries/2026/050000/CVE-2026-59367) | Spring LDAP (spring-ldap-test) | 3.1 9.4 (VMware) | Spring LDAP 4.1.0–4.1.2、4.0.0–4.0.6、3.3.0–3.3.9、3.2.0–3.2.19、2.4.6 及更早 | 4.1.3、4.0.7、3.3.10、3.2.20、2.4.7 |
+| [CVE-2026-59411](entries/2026/050000/CVE-2026-59411) | Spring Boot | 3.1 9.1 (VMware) | Spring Boot 4.1.0–4.1.2、4.0.0–4.0.9、3.5.0–3.5.17 | 4.1.3、4.0.10、3.5.18 |
+| [CVE-2026-59414](entries/2026/050000/CVE-2026-59414) | Spring Boot | 3.1 9.1 (VMware) | Spring Boot 4.1.0–4.1.2、4.0.0–4.0.9、3.5.0–3.5.17、3.0.0–3.4.18、2.7.35 及更早 | 4.1.3、4.0.10、3.5.18、3.4.19、2.7.36 |
 
 ### 資料庫 (57)
 
@@ -1360,7 +1366,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-136156](entries/2026/130000/CVE-2026-136156) | Valkey | 3.1 8.8 (Valkey) | Valkey <7.2.15、8.0.x <8.0.12、8.1.x <8.1.11、9.0.x <9.0.7、9.1.x <9.1.3、9.2.0-rc1（叢集模式） | 7.2.15、8.0.12、8.1.11、9.0.7、9.1.3 |
 | [CVE-2026-136158](entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
 
-### 作業系統 / 系統 / DevOps (163)
+### 作業系統 / 系統 / DevOps (164)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1527,6 +1533,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-105917](entries/2026/100000/CVE-2026-105917) | RV3000 Log Monitor for VMware | 3.1 8.8 (Hitachi) | RV3000 Log Monitor for VMware (CIM) <98-09、RV3000 Log Monitor for VMware <97-05 | 98-09 / 97-05 |
 | [CVE-2026-115283](entries/2026/110000/CVE-2026-115283) | BladeSymphony BS2500／BS500 Virtage | 3.1 8.8 (Hitachi) | BladeSymphony BS2500 02-02–02-76、BS500 01-01–02-76 |  |
 | [CVE-2026-50240](entries/2026/050000/CVE-2026-50240) | OpenShift Pipelines-as-Code | 3.1 8.8 (Red Hat) | OpenShift Pipelines-as-Code ≤ v0.50.0 | 0.51.0、0.50.1、0.48.2、0.42.4 |
+| [CVE-2026-130319](entries/2026/130000/CVE-2026-130319) | Velociraptor | 3.1 8.8 (Rapid7) | Velociraptor（具 NOTEBOOK_EDIT 權限者可呼叫未授權 VQL 外掛；修復提交 4040d81c，2026-11-18） |  |
 
 
 點進 CVE 目錄查看詳細內容與引用。
