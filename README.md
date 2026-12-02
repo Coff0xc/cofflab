@@ -17,10 +17,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (481)](categories/web.md)
 - [AI / LLM (103)](categories/ai.md)
-- [Network & Security (431)](categories/net.md)
+- [Network & Security (437)](categories/net.md)
 - [Runtime / Framework / Browser (255)](categories/runtime.md)
 - [Database (57)](categories/db.md)
-- [OS / System / DevOps (164)](categories/os.md)
+- [OS / System / DevOps (165)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -619,7 +619,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-85259](entries/2026/080000/CVE-2026-85259) | Gemini CLI / run-gemini-cli | 4.0 10.0 (Google) | Gemini CLI 與 run-gemini-cli GitHub Action 2026-05-12 之前版本 | 0.39.1 / 0.40.0-preview.3（Gemini CLI），0.1.22（run-gemini-cli） |
 | [CVE-2026-141591](entries/2026/140000/CVE-2026-141591) | mcp-fetch-server | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | mcp-fetch-server <1.2.0 | 1.2.0 |
 
-### Network & Security (431)
+### Network & Security (437)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1054,6 +1054,12 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-141471](entries/2026/140000/CVE-2026-141471) | Mongoose | 4.0 9.1 (GHSA) | Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client) | 7.24 |
 | [CVE-2026-141472](entries/2026/140000/CVE-2026-141472) | Mongoose | 4.0 8.7 (GHSA) | Mongoose before 7.24 (MG_TLS_BUILTIN server) | 7.24 |
 | [CVE-2026-136666](entries/2026/130000/CVE-2026-136666) | WTW-NEKO | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | WTW-NEKO 4.9.63.0 及之前版本 | 4.9.67.1 |
+| [CVE-2026-137290](entries/2026/130000/CVE-2026-137290) | HPE Networking Central On-Premises (COP) | 3.1 9.6 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-137292](entries/2026/130000/CVE-2026-137292) | HPE Networking Central On-Premises (COP) | 3.1 9.3 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-137293](entries/2026/130000/CVE-2026-137293) | HPE Networking Central On-Premises (COP) | 3.1 9.3 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-137294](entries/2026/130000/CVE-2026-137294) | HPE Networking Central On-Premises (COP) | 3.1 9.1 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-137295](entries/2026/130000/CVE-2026-137295) | HPE Networking Central On-Premises (COP) | 3.1 9.1 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-137296](entries/2026/130000/CVE-2026-137296) | HPE Networking Central On-Premises (COP) | 3.1 9.0 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
 
 ### Runtime / Framework / Browser (255)
 
@@ -1377,7 +1383,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-136156](entries/2026/130000/CVE-2026-136156) | Valkey | 3.1 8.8 (Valkey) | Valkey <7.2.15、8.0.x <8.0.12、8.1.x <8.1.11、9.0.x <9.0.7、9.1.x <9.1.3、9.2.0-rc1（叢集模式） | 7.2.15、8.0.12、8.1.11、9.0.7、9.1.3 |
 | [CVE-2026-136158](entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
 
-### OS / System / DevOps (164)
+### OS / System / DevOps (165)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1545,6 +1551,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-115283](entries/2026/110000/CVE-2026-115283) | BladeSymphony BS2500／BS500 Virtage | 3.1 8.8 (Hitachi) | BladeSymphony BS2500 02-02–02-76、BS500 01-01–02-76 |  |
 | [CVE-2026-50240](entries/2026/050000/CVE-2026-50240) | OpenShift Pipelines-as-Code | 3.1 8.8 (Red Hat) | OpenShift Pipelines-as-Code ≤ v0.50.0 | 0.51.0、0.50.1、0.48.2、0.42.4 |
 | [CVE-2026-130319](entries/2026/130000/CVE-2026-130319) | Velociraptor | 3.1 8.8 (Rapid7) | Velociraptor（具 NOTEBOOK_EDIT 權限者可呼叫未授權 VQL 外掛；修復提交 4040d81c，2026-11-18） |  |
+| [CVE-2026-142065](entries/2026/140000/CVE-2026-142065) | FOG Project | 3.1 8.8 (GHSA) | FOG Project 1.5.10.2149 之前版本；1.6.0-alpha.980 至 1.6.0-beta.2765 之前版本 | 1.5.10.2149 / 1.6.0-beta.2765 |
 
 
 See each CVE directory for details and references.
