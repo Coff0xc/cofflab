@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1527 entries, 1599 sources, 701 with a known license, 116 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1539 entries, 1612 sources, 710 with a known license, 116 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -36,6 +36,9 @@ CVE-2017-0143
 CVE-2017-0148
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2017-0148
+CVE-2017-20291
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2017-20291
 CVE-2017-20292
   sources/exploitdb-42079       license unknown
                                 https://www.exploit-db.com/exploits/42079
@@ -402,6 +405,9 @@ CVE-2026-104099
 CVE-2026-104129
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-104204
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/bacnet-stack/bacnet-stack/security-advisories/GHSA-hg85-pmm3-jfcf
 CVE-2026-104286
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-104286
@@ -551,6 +557,9 @@ CVE-2026-109618
 CVE-2026-109619
   sources/the-cookie-bakery-actual-php2shell  license unknown
                                 https://github.com/the-cookie-bakery/actual-php2shell
+CVE-2026-109921
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-110002
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-cqr7-6967-pf9v
@@ -1092,6 +1101,9 @@ CVE-2026-121953
 CVE-2026-121966
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121966
+CVE-2026-122067
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-122067
 CVE-2026-122102
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-122102
@@ -1617,6 +1629,9 @@ CVE-2026-129794
 CVE-2026-129796
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-129959
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-129968
   sources/certpl-advisory       license unknown
                                 https://cert.pl/en/posts/2026/11/CVE-2026-129968
@@ -2091,6 +2106,9 @@ CVE-2026-133335
 CVE-2026-133336
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5rhh-fcq6-86qp
+CVE-2026-133342
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-v2ff-jvx3-wcw7
 CVE-2026-133349
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-q4hw-97mq-px54
@@ -2902,8 +2920,28 @@ CVE-2026-142241
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/mljar/mercury/security-advisories/GHSA-w823-3v59-v22p
 CVE-2026-142243
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/ncarlier/webhookd/security-advisories/GHSA-9g3f-ppc3-jx8p
+CVE-2026-142275
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-142278
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-142296
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-142319
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-142487
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-142488
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-142489
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
