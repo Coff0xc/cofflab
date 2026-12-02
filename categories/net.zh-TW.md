@@ -1,8 +1,8 @@
-# 網路與安全（446）
+# 網路與安全（449）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (446)
+### 網路與安全 (449)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -452,3 +452,6 @@
 | [CVE-2026-137288](../entries/2026/130000/CVE-2026-137288) | Central On-Premises (COP) | 3.1 9.9 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
 | [CVE-2026-137289](../entries/2026/130000/CVE-2026-137289) | Central On-Premises (COP) | 3.1 9.8 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
 | [CVE-2026-137291](../entries/2026/130000/CVE-2026-137291) | Central On-Premises (COP) | 3.1 9.3 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
+| [CVE-2017-20291](../entries/2017/020000/CVE-2017-20291) | Broadcom SiteMinder | 4.0 8.7 (Symantec) | Broadcom SiteMinder R12.52 SP1 before CR6 | R12.52 SP1 CR6 |
+| [CVE-2026-104204](../entries/2026/100000/CVE-2026-104204) | BACnet Stack | 4.0 8.7 (GHSA); 3.1 7.5 (NVD) | BACnet Stack prior to 1.6.1 | 1.6.1 |
+| [CVE-2026-142296](../entries/2026/140000/CVE-2026-142296) | Zoraxy | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Zoraxy through 3.3.5 | unknown |
