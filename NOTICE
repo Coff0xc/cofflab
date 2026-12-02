@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1570 entries, 1643 sources, 733 with a known license, 116 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1572 entries, 1645 sources, 735 with a known license, 116 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2552,6 +2552,9 @@ CVE-2026-136552
 CVE-2026-136553
   sources/vuldb-advisory        license unknown
                                 https://vuldb.com/vuln/443410
+CVE-2026-136612
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-136666
   sources/jvn-advisory          license unknown
                                 https://jvn.jp/en/jp/JVN02532046/
@@ -2570,6 +2573,9 @@ CVE-2026-136822
 CVE-2026-136823
   sources/zzzhangxxx-d-link-r32-flupl  license unknown
                                 https://github.com/Zzzhangxxx/cve/blob/main/D-Link_R32_A1_1.10B02_flupl_self_fpath_OS_Command_Injection.md
+CVE-2026-136858
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-137043
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137043
