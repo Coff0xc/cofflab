@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (498)](categories/web.md)
+- [Web / CMS (506)](categories/web.md)
 - [AI / LLM (108)](categories/ai.md)
-- [Network & Security (449)](categories/net.md)
-- [Runtime / Framework / Browser (261)](categories/runtime.md)
-- [Database (57)](categories/db.md)
-- [OS / System / DevOps (166)](categories/os.md)
+- [Network & Security (453)](categories/net.md)
+- [Runtime / Framework / Browser (264)](categories/runtime.md)
+- [Database (58)](categories/db.md)
+- [OS / System / DevOps (167)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (498)
+### Web / CMS (506)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -527,6 +527,14 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-142278](entries/2026/140000/CVE-2026-142278) | Papermerge Core | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Papermerge Core 3.6.0a5 through 3.6.0a16 | unknown |
 | [CVE-2026-142319](entries/2026/140000/CVE-2026-142319) | Palmr | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Palmr through 3.3.2-beta | unknown |
 | [CVE-2026-142488](entries/2026/140000/CVE-2026-142488) | Weborf | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Weborf before 1.8 | 1.8 |
+| [CVE-2026-48738](entries/2026/040000/CVE-2026-48738) | Coolify | 3.1 8.5 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
+| [CVE-2026-48739](entries/2026/040000/CVE-2026-48739) | Coolify | 3.1 9.9 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
+| [CVE-2026-48742](entries/2026/040000/CVE-2026-48742) | Coolify | 3.1 8.8 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
+| [CVE-2026-59737](entries/2026/050000/CVE-2026-59737) | Coolify | 3.1 9.9 (GHSA) | Coolify >= 4.0.0-beta.436, < 4.2.0 | 4.2.0 |
+| [CVE-2026-123210](entries/2026/120000/CVE-2026-123210) | Joomla | 4.0 8.9 (Joomla) | Joomla 4.0.0–5.4.10 / 6.0.0–6.2.0 | 5.4.11 / 6.2.1 |
+| [CVE-2026-133339](entries/2026/130000/CVE-2026-133339) | Joomla Visforms | 4.0 8.6 (Joomla) | Visforms 1.0.0–5.6.5 / 6.0.0–6.2.2 | 5.6.6 / 6.2.3 |
+| [CVE-2026-142150](entries/2026/140000/CVE-2026-142150) | CodeIgniter4 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | CodeIgniter4 before 4.7.6 | 4.7.6 |
+| [CVE-2026-142209](entries/2026/140000/CVE-2026-142209) | sabre/dav | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | sabre/dav through 4.7.1 |  |
 
 ### AI / LLM (108)
 
@@ -641,7 +649,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-76812](entries/2026/070000/CVE-2026-76812) | CKAN MCP Server | 3.1 9.3 (GHSA) | CKAN MCP Server < 0.4.110（隨附 HTTP 部署） | 0.4.110 |
 | [CVE-2026-142487](entries/2026/140000/CVE-2026-142487) | Joinly | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Joinly 0.3.2 before 0.5.4 | 0.5.4 |
 
-### Network & Security (449)
+### Network & Security (453)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1094,8 +1102,12 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2017-20291](entries/2017/020000/CVE-2017-20291) | Broadcom SiteMinder | 4.0 8.7 (Symantec) | Broadcom SiteMinder R12.52 SP1 before CR6 | R12.52 SP1 CR6 |
 | [CVE-2026-104204](entries/2026/100000/CVE-2026-104204) | BACnet Stack | 4.0 8.7 (GHSA); 3.1 7.5 (NVD) | BACnet Stack prior to 1.6.1 | 1.6.1 |
 | [CVE-2026-142296](entries/2026/140000/CVE-2026-142296) | Zoraxy | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Zoraxy through 3.3.5 | unknown |
+| [CVE-2026-133973](entries/2026/130000/CVE-2026-133973) | HPE AirWave | 3.1 9.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 |
+| [CVE-2026-133974](entries/2026/130000/CVE-2026-133974) | HPE AirWave | 3.1 8.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 |
+| [CVE-2026-133975](entries/2026/130000/CVE-2026-133975) | HPE AirWave | 3.1 8.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 |
+| [CVE-2026-133976](entries/2026/130000/CVE-2026-133976) | HPE AirWave | 3.1 8.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 |
 
-### Runtime / Framework / Browser (261)
+### Runtime / Framework / Browser (264)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1360,8 +1372,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-132092](entries/2026/130000/CVE-2026-132092) | Django | 4.0 9.3 (Django); 3.1 9.8 (Django) | Django 6.1 < 6.1.4；6.0 < 6.0.11；5.2 < 5.2.20 | 6.1.4 / 6.0.11 / 5.2.20 |
 | [CVE-2026-142154](entries/2026/140000/CVE-2026-142154) | CodeIgniter4 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | CodeIgniter4 < 4.7.5 | 4.7.5 |
 | [CVE-2026-129959](entries/2026/120000/CVE-2026-129959) | Apache Karaf | 3.1 8.8 (Apache) | Apache Karaf < 4.4.13 / < 4.5.0（sftpEnabled=true，預設開啟） | 4.4.13 / 4.5.0 |
+| [CVE-2026-103383](entries/2026/100000/CVE-2026-103383) | Eclipse MWE | 3.1 9.1 (134c704f-9b21-4f2e-91b3-4a467353bcc0) | Eclipse MWE through 2.27.0 | 2.28.0 |
+| [CVE-2026-129784](entries/2026/120000/CVE-2026-129784) | httpx | 3.1 8.5 (JFrog) | httpx 1.9.0 | 1.9.1 |
+| [CVE-2026-140008](entries/2026/140000/CVE-2026-140008) | minimatch | 4.0 8.7 (GHSA) | minimatch >= 11.0.0, <= 11.0.6 | 11.0.7 |
 
-### Database (57)
+### Database (58)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1422,8 +1437,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-136155](entries/2026/130000/CVE-2026-136155) | Valkey | 3.1 8.8 (Valkey) | Valkey 9.1.0–9.1.1 |  |
 | [CVE-2026-136156](entries/2026/130000/CVE-2026-136156) | Valkey | 3.1 8.8 (Valkey) | Valkey <7.2.15、8.0.x <8.0.12、8.1.x <8.1.11、9.0.x <9.0.7、9.1.x <9.1.3、9.2.0-rc1（叢集模式） | 7.2.15、8.0.12、8.1.11、9.0.7、9.1.3 |
 | [CVE-2026-136158](entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
+| [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
 
-### OS / System / DevOps (166)
+### OS / System / DevOps (167)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1593,6 +1609,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-130319](entries/2026/130000/CVE-2026-130319) | Velociraptor | 3.1 8.8 (Rapid7) | Velociraptor（具 NOTEBOOK_EDIT 權限者可呼叫未授權 VQL 外掛；修復提交 4040d81c，2026-11-18） |  |
 | [CVE-2026-142065](entries/2026/140000/CVE-2026-142065) | FOG Project | 3.1 8.8 (GHSA) | FOG Project 1.5.10.2149 之前版本；1.6.0-alpha.980 至 1.6.0-beta.2765 之前版本 | 1.5.10.2149 / 1.6.0-beta.2765 |
 | [CVE-2026-109921](entries/2026/100000/CVE-2026-109921) | Uyuni | 3.1 8.8 (SUSE) | Uyuni before 5.1.35；5.2.0 before 5.2.25；5.3.0 before 5.3.5 | 5.1.35 / 5.2.25 / 5.3.5 |
+| [CVE-2026-13637](entries/2026/010000/CVE-2026-13637) | Synology DSM Secure SignIn | 3.1 8.5 (Synology) | Secure SignIn Service before 1.1.7-0455 | 1.1.7-0455 |
 
 
 See each CVE directory for details and references.
