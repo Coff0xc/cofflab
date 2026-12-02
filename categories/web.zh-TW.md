@@ -1,8 +1,8 @@
-# Web / CMS（512）
+# Web / CMS（513）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (512)
+### Web / CMS (513)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -518,3 +518,4 @@
 | [CVE-2026-101813](../entries/2026/100000/CVE-2026-101813) | Oracle E-Business Suite | 3.1 8.8 (secalert_us@oracle.com) | Oracle E-Business Suite 12.2.3–12.2.15（Engineering／Change Management） |  |
 | [CVE-2026-126756](../entries/2026/120000/CVE-2026-126756) | Listdom (WordPress plugin) | 3.1 9.8 (security@wordfence.com) | Listdom <= 6.4.0 | 6.5.0 |
 | [CVE-2026-138114](../entries/2026/130000/CVE-2026-138114) | Devolutions Server | 4.0 9.1 (Devolutions); 3.1 9.1 (security-advisories@github.com) | Devolutions Server 2026.3.15.0 and earlier (2026.2.25.0 and earlier) | 2026.3.16.0 or higher (2026.2.26.0 or higher for 2026.2 line) |
+| [CVE-2026-136612](../entries/2026/130000/CVE-2026-136612) | Kiali | 3.1 8.8 (secalert@redhat.com) | Kiali（NVD／GHSA 未載明受影響版本範圍） | 修復版見 RHSA-2026:107028–107033（本輪未直讀核實） |

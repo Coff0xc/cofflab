@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（167）
+# 作業系統 / 系統 / DevOps（168）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (167)
+### 作業系統 / 系統 / DevOps (168)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -173,3 +173,4 @@
 | [CVE-2026-142065](../entries/2026/140000/CVE-2026-142065) | FOG Project | 3.1 8.8 (GHSA) | FOG Project 1.5.10.2149 之前版本；1.6.0-alpha.980 至 1.6.0-beta.2765 之前版本 | 1.5.10.2149 / 1.6.0-beta.2765 |
 | [CVE-2026-109921](../entries/2026/100000/CVE-2026-109921) | Uyuni | 3.1 8.8 (SUSE) | Uyuni before 5.1.35；5.2.0 before 5.2.25；5.3.0 before 5.3.5 | 5.1.35 / 5.2.25 / 5.3.5 |
 | [CVE-2026-13637](../entries/2026/010000/CVE-2026-13637) | Synology DSM Secure SignIn | 3.1 8.5 (Synology) | Secure SignIn Service before 1.1.7-0455 | 1.1.7-0455 |
+| [CVE-2026-136858](../entries/2026/130000/CVE-2026-136858) | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity < 2026.3（2026.2.x < 2026.2.3；2026.1.x < 2026.1.7） | 2026.3／2026.2.3／2026.1.7 |
