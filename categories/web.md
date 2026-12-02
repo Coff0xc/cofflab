@@ -1,8 +1,8 @@
-# Web / CMS (486)
+# Web / CMS (491)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (486)
+### Web / CMS (491)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -492,3 +492,8 @@
 | [CVE-2026-77612](../entries/2026/070000/CVE-2026-77612) | TastyIgniter | 3.1 9.1 (GHSA) | TastyIgniter 4.0.0–<4.3.1 | 4.3.1 |
 | [CVE-2026-104695](../entries/2026/100000/CVE-2026-104695) | Smart Mite Web Konsol | 3.1 9.8 (USOM) | Smart Mite Web Konsol < v1.1.0 | v1.1.0 |
 | [CVE-2026-140389](../entries/2026/140000/CVE-2026-140389) | phpMyFAQ | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | phpMyFAQ 4.1.11 | 4.1.12 |
+| [CVE-2026-69180](../entries/2026/060000/CVE-2026-69180) | TastyIgniter | 3.1 8.6 (GHSA) | TastyIgniter 4.0.0 to < 4.3.1 | 4.3.1 |
+| [CVE-2026-85253](../entries/2026/080000/CVE-2026-85253) | SailPoint IdentityIQ | 3.1 8.8 (SailPoint) | IdentityIQ all versions |  |
+| [CVE-2026-137330](../entries/2026/130000/CVE-2026-137330) | vBulletin | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | vBulletin 6.2.2 / 6.2.3 / 6.2.4 之前（未打 Patch Level 1） | 6.2.2 Patch Level 1、6.2.3 Patch Level 1、6.2.4 Patch Level 1 |
+| [CVE-2026-142239](../entries/2026/140000/CVE-2026-142239) | SimpleSAMLphp SAML2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | SimpleSAMLphp SAML2 library before 5.0.14, 6.1.11, 6.2.9, 6.3.5, 7.0.0-rc6 | 5.0.14 / 6.1.11 / 6.2.9 / 6.3.5 / 7.0.0-rc6 |
+| [CVE-2026-142241](../entries/2026/140000/CVE-2026-142241) | Mljar Mercury | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Mercury 3.0.1 before 3.2.12（> 3.0, <= 3.2.11） | 3.2.12 |
