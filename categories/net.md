@@ -1,8 +1,8 @@
-# Network & Security (428)
+# Network & Security (430)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (428)
+### Network & Security (430)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -434,3 +434,5 @@
 | [CVE-2026-127182](../entries/2026/120000/CVE-2026-127182) | NeuVector | 3.1 8.8 (SUSE) | NeuVector <5.5.6（5.5 線）、5.6.0–<5.6.5 | 5.5.6 / 5.6.5 |
 | [CVE-2026-121607](../entries/2026/120000/CVE-2026-121607) | Qihoo 360 D603-2 / D600-2 / D606-6 / D706 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 D603-2、D600-2、D606-6、D706 up to 6.4.9 | unknown |
 | [CVE-2026-121609](../entries/2026/120000/CVE-2026-121609) | Qihoo 360 Whole Home Router M5 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 Whole Home Router M5 4.0.17.1566 | unknown |
+| [CVE-2026-141471](../entries/2026/140000/CVE-2026-141471) | Mongoose | 4.0 9.1 (GHSA) | Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client) | 7.24 |
+| [CVE-2026-141472](../entries/2026/140000/CVE-2026-141472) | Mongoose | 4.0 8.7 (GHSA) | Mongoose before 7.24 (MG_TLS_BUILTIN server) | 7.24 |

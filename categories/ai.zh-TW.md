@@ -1,8 +1,8 @@
-# AI / LLM（97）
+# AI / LLM（100）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (97)
+### AI / LLM (100)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -103,3 +103,6 @@
 | [CVE-2026-125926](../entries/2026/120000/CVE-2026-125926) | mcp-gateway-registry | 3.1 8.5 (GHSA); 4.0 6.3 (GHSA) | Amazon mcp-gateway-registry < 1.35.0 | 1.35.0 |
 | [CVE-2026-137186](../entries/2026/130000/CVE-2026-137186) | pluggedin-app | 4.0 8.7 (GHSA) | pluggedin-app 4.0.0 之前 | 4.0.0 |
 | [CVE-2026-127222](../entries/2026/120000/CVE-2026-127222) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang 0.5.8–0.5.21 | 0.5.22 (commit 3fb7219) |
+| [CVE-2026-77383](../entries/2026/070000/CVE-2026-77383) | mcp-ssh-manager | 4.0 8.7 (GHSA) | mcp-ssh-manager before 3.6.7 | 3.6.7 |
+| [CVE-2026-141339](../entries/2026/140000/CVE-2026-141339) | dgenerate | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | dgenerate 6.0.0 development builds | commit b64fe08 |
+| [CVE-2026-141343](../entries/2026/140000/CVE-2026-141343) | DLOmix | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | DLOmix 0.2.8 before 0.4.1 | 0.4.1 |

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T03:26:36Z",
+  "generated": "2026-12-02T04:03:14Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1465,
+  "entries": 1472,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -22869,6 +22869,55 @@
       ]
     },
     {
+      "id": "CVE-2026-140385",
+      "product": {
+        "en": "phpMyFAQ",
+        "zh-TW": "phpMyFAQ"
+      },
+      "score": "4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck)",
+      "affected": "phpMyFAQ 4.1.7 before 4.1.12",
+      "fixed": "4.1.12",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.1,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-294"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/thorsten/phpMyFAQ/security-advisories/GHSA-9x3h-47wp-hxch",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -27598,6 +27647,150 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-m386-99gj-pq7p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-77383",
+      "product": {
+        "en": "mcp-ssh-manager",
+        "zh-TW": "mcp-ssh-manager"
+      },
+      "score": "4.0 8.7 (GHSA)",
+      "affected": "mcp-ssh-manager before 3.6.7",
+      "fixed": "3.6.7",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "bvisible-mcp-ssh-manager",
+          "upstream": "https://github.com/bvisible/mcp-ssh-manager",
+          "license": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-141339",
+      "product": {
+        "en": "dgenerate",
+        "zh-TW": "dgenerate"
+      },
+      "score": "4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck)",
+      "affected": "dgenerate 6.0.0 development builds",
+      "fixed": "commit b64fe08",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "deserialization"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/teriks-dgenerate-6.0.0-development-builds-before-commit-b64fe08-unsafe-deserialization-via-hunyuan-dit-ip-adapter",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-141343",
+      "product": {
+        "en": "DLOmix",
+        "zh-TW": "DLOmix"
+      },
+      "score": "4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck)",
+      "affected": "DLOmix 0.2.8 before 0.4.1",
+      "fixed": "0.4.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "deserialization"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/dlomix-0.2.8-before-0.4.1-unsafe-deserialization-via-inferencepipeline-load",
           "license": "unknown"
         }
       ]
@@ -48836,6 +49029,92 @@
       ]
     },
     {
+      "id": "CVE-2026-141471",
+      "product": {
+        "en": "Mongoose",
+        "zh-TW": "Mongoose"
+      },
+      "score": "4.0 9.1 (GHSA)",
+      "affected": "Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client)",
+      "fixed": "7.24",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.1,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-295"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/cesanta/mongoose/security-advisories/GHSA-wv74-vfp5-x4cp",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-141472",
+      "product": {
+        "en": "Mongoose",
+        "zh-TW": "Mongoose"
+      },
+      "score": "4.0 8.7 (GHSA)",
+      "affected": "Mongoose before 7.24 (MG_TLS_BUILTIN server)",
+      "fixed": "7.24",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-125"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/cesanta/mongoose/security-advisories/GHSA-5pqr-x9r9-jx3h",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -60712,6 +60991,55 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-3qgw-g8j9-rcg4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-141341",
+      "product": {
+        "en": "Coconut",
+        "zh-TW": "Coconut"
+      },
+      "score": "4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck)",
+      "affected": "Coconut through 3.3.0",
+      "fixed": "3.3.1",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-427"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/evhub/coconut/security-advisories/GHSA-85q3-whq8-63qq",
           "license": "unknown"
         }
       ]
