@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (255)
+# Runtime / Framework / Browser (257)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (255)
+### Runtime / Framework / Browser (257)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -261,3 +261,5 @@
 | [CVE-2026-59367](../entries/2026/050000/CVE-2026-59367) | Spring LDAP (spring-ldap-test) | 3.1 9.4 (VMware) | Spring LDAP 4.1.0–4.1.2、4.0.0–4.0.6、3.3.0–3.3.9、3.2.0–3.2.19、2.4.6 及更早 | 4.1.3、4.0.7、3.3.10、3.2.20、2.4.7 |
 | [CVE-2026-59411](../entries/2026/050000/CVE-2026-59411) | Spring Boot | 3.1 9.1 (VMware) | Spring Boot 4.1.0–4.1.2、4.0.0–4.0.9、3.5.0–3.5.17 | 4.1.3、4.0.10、3.5.18 |
 | [CVE-2026-59414](../entries/2026/050000/CVE-2026-59414) | Spring Boot | 3.1 9.1 (VMware) | Spring Boot 4.1.0–4.1.2、4.0.0–4.0.9、3.5.0–3.5.17、3.0.0–3.4.18、2.7.35 及更早 | 4.1.3、4.0.10、3.5.18、3.4.19、2.7.36 |
+| [CVE-2026-142096](../entries/2026/140000/CVE-2026-142096) | Swoole | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Swoole < 6.1.14；6.2.x < 6.2.7 | 6.1.14 / 6.2.7 |
+| [CVE-2026-142097](../entries/2026/140000/CVE-2026-142097) | Swoole | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Swoole < 6.1.14；6.2.x < 6.2.7 | 6.1.14 / 6.2.7 |
