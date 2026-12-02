@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (259)
+# Runtime / Framework / Browser (260)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (259)
+### Runtime / Framework / Browser (260)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -265,3 +265,4 @@
 | [CVE-2026-142097](../entries/2026/140000/CVE-2026-142097) | Swoole | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Swoole < 6.1.14；6.2.x < 6.2.7 | 6.1.14 / 6.2.7 |
 | [CVE-2026-124827](../entries/2026/120000/CVE-2026-124827) | Django | 4.0 8.7 (Django); 3.1 8.8 (Django) | Django 6.1 < 6.1.4；6.0 < 6.0.11；5.2 < 5.2.20 | 6.1.4 / 6.0.11 / 5.2.20 |
 | [CVE-2026-132092](../entries/2026/130000/CVE-2026-132092) | Django | 4.0 9.3 (Django); 3.1 9.8 (Django) | Django 6.1 < 6.1.4；6.0 < 6.0.11；5.2 < 5.2.20 | 6.1.4 / 6.0.11 / 5.2.20 |
+| [CVE-2026-142154](../entries/2026/140000/CVE-2026-142154) | CodeIgniter4 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | CodeIgniter4 < 4.7.5 | 4.7.5 |

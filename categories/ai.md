@@ -1,8 +1,8 @@
-# AI / LLM (106)
+# AI / LLM (107)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (106)
+### AI / LLM (107)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -112,3 +112,4 @@
 | [CVE-2026-140348](../entries/2026/140000/CVE-2026-140348) | PraisonAI aiui | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | aiui < 0.3.155 | 0.3.155 |
 | [CVE-2026-76092](../entries/2026/070000/CVE-2026-76092) | Docker MCP Gateway | 4.0 9.2 (GHSA) | MCP Gateway >= 0.25.0, < 0.43.1 | 0.43.1 |
 | [CVE-2026-76099](../entries/2026/070000/CVE-2026-76099) | Docker MCP Gateway | 4.0 9.0 (GHSA) | MCP Gateway 0.9.3 to < 0.43.1 | 0.43.1 |
+| [CVE-2026-76812](../entries/2026/070000/CVE-2026-76812) | CKAN MCP Server | 3.1 9.3 (GHSA) | CKAN MCP Server < 0.4.110（隨附 HTTP 部署） | 0.4.110 |

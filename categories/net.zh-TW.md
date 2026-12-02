@@ -1,8 +1,8 @@
-# 網路與安全（442）
+# 網路與安全（446）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (442)
+### 網路與安全 (446)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -448,3 +448,7 @@
 | [CVE-2026-137285](../entries/2026/130000/CVE-2026-137285) | Central On-Premises (COP) | 3.1 10.0 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
 | [CVE-2026-137286](../entries/2026/130000/CVE-2026-137286) | Central On-Premises (COP) | 3.1 10.0 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
 | [CVE-2026-142243](../entries/2026/140000/CVE-2026-142243) | webhookd | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | webhookd 1.21.0 before 1.22.1 | 1.22.1 |
+| [CVE-2026-137287](../entries/2026/130000/CVE-2026-137287) | Central On-Premises (COP) | 3.1 9.9 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
+| [CVE-2026-137288](../entries/2026/130000/CVE-2026-137288) | Central On-Premises (COP) | 3.1 9.9 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
+| [CVE-2026-137289](../entries/2026/130000/CVE-2026-137289) | Central On-Premises (COP) | 3.1 9.8 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
+| [CVE-2026-137291](../entries/2026/130000/CVE-2026-137291) | Central On-Premises (COP) | 3.1 9.3 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
