@@ -1,8 +1,8 @@
-# Web / CMS（481）
+# Web / CMS（483）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (481)
+### Web / CMS (483)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -487,3 +487,5 @@
 | [CVE-2026-125684](../entries/2026/120000/CVE-2026-125684) | ManageEngine ADManager Plus | 3.1 8.8 (Zohocorp) | ADManager Plus 8043 之前版本 | 8043 |
 | [CVE-2026-125692](../entries/2026/120000/CVE-2026-125692) | ManageEngine ADManager Plus | 3.1 8.5 (Zohocorp) | ADManager Plus 8043 之前版本 | 8043 |
 | [CVE-2026-142005](../entries/2026/140000/CVE-2026-142005) | Wren:AM | 3.1 9.8 (GHSA) | Wren:AM 15.3.0 及之前版本 | 15.3.1 |
+| [CVE-2026-136043](../entries/2026/130000/CVE-2026-136043) | ShopApper Mobile App for WooCommerce | 3.1 9.8 (Patchstack) | Mobile App for WooCommerce ≤ 0.5.1 | 0.5.2 |
+| [CVE-2026-142098](../entries/2026/140000/CVE-2026-142098) | Datenstrom Yellow | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Datenstrom Yellow 0.8.6 至 1.0.7 之前版本 | 1.0.7 |

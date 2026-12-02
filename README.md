@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (481)](categories/web.md)
+- [Web / CMS (483)](categories/web.md)
 - [AI / LLM (103)](categories/ai.md)
 - [Network & Security (437)](categories/net.md)
-- [Runtime / Framework / Browser (255)](categories/runtime.md)
+- [Runtime / Framework / Browser (257)](categories/runtime.md)
 - [Database (57)](categories/db.md)
 - [OS / System / DevOps (165)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (481)
+### Web / CMS (483)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -510,6 +510,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-125684](entries/2026/120000/CVE-2026-125684) | ManageEngine ADManager Plus | 3.1 8.8 (Zohocorp) | ADManager Plus 8043 之前版本 | 8043 |
 | [CVE-2026-125692](entries/2026/120000/CVE-2026-125692) | ManageEngine ADManager Plus | 3.1 8.5 (Zohocorp) | ADManager Plus 8043 之前版本 | 8043 |
 | [CVE-2026-142005](entries/2026/140000/CVE-2026-142005) | Wren:AM | 3.1 9.8 (GHSA) | Wren:AM 15.3.0 及之前版本 | 15.3.1 |
+| [CVE-2026-136043](entries/2026/130000/CVE-2026-136043) | ShopApper Mobile App for WooCommerce | 3.1 9.8 (Patchstack) | Mobile App for WooCommerce ≤ 0.5.1 | 0.5.2 |
+| [CVE-2026-142098](entries/2026/140000/CVE-2026-142098) | Datenstrom Yellow | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Datenstrom Yellow 0.8.6 至 1.0.7 之前版本 | 1.0.7 |
 
 ### AI / LLM (103)
 
@@ -1061,7 +1063,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-137295](entries/2026/130000/CVE-2026-137295) | HPE Networking Central On-Premises (COP) | 3.1 9.1 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
 | [CVE-2026-137296](entries/2026/130000/CVE-2026-137296) | HPE Networking Central On-Premises (COP) | 3.1 9.0 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
 
-### Runtime / Framework / Browser (255)
+### Runtime / Framework / Browser (257)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1320,6 +1322,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-59367](entries/2026/050000/CVE-2026-59367) | Spring LDAP (spring-ldap-test) | 3.1 9.4 (VMware) | Spring LDAP 4.1.0–4.1.2、4.0.0–4.0.6、3.3.0–3.3.9、3.2.0–3.2.19、2.4.6 及更早 | 4.1.3、4.0.7、3.3.10、3.2.20、2.4.7 |
 | [CVE-2026-59411](entries/2026/050000/CVE-2026-59411) | Spring Boot | 3.1 9.1 (VMware) | Spring Boot 4.1.0–4.1.2、4.0.0–4.0.9、3.5.0–3.5.17 | 4.1.3、4.0.10、3.5.18 |
 | [CVE-2026-59414](entries/2026/050000/CVE-2026-59414) | Spring Boot | 3.1 9.1 (VMware) | Spring Boot 4.1.0–4.1.2、4.0.0–4.0.9、3.5.0–3.5.17、3.0.0–3.4.18、2.7.35 及更早 | 4.1.3、4.0.10、3.5.18、3.4.19、2.7.36 |
+| [CVE-2026-142096](entries/2026/140000/CVE-2026-142096) | Swoole | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Swoole < 6.1.14；6.2.x < 6.2.7 | 6.1.14 / 6.2.7 |
+| [CVE-2026-142097](entries/2026/140000/CVE-2026-142097) | Swoole | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Swoole < 6.1.14；6.2.x < 6.2.7 | 6.1.14 / 6.2.7 |
 
 ### Database (57)
 
