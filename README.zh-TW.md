@@ -15,7 +15,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (468)](categories/web.zh-TW.md)
+- [Web / CMS (470)](categories/web.zh-TW.md)
 - [AI / LLM (97)](categories/ai.zh-TW.md)
 - [網路與安全 (428)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (251)](categories/runtime.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (468)
+### Web / CMS (470)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -497,6 +497,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-134986](entries/2026/130000/CVE-2026-134986) | SureCart | 3.1 8.8 (Patchstack) | SureCart ≤4.13.1 |  |
 | [CVE-2026-136240](entries/2026/130000/CVE-2026-136240) | PDF Invoice for WooCommerce + Drag and Drop Template Builder | 3.1 9.1 (Wordfence) | PDF Invoice for WooCommerce ≤7.2.0 | 7.2.1 |
 | [CVE-2026-137526](entries/2026/130000/CVE-2026-137526) | ToolJet | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | ToolJet <3.21.96-LTS | 3.21.96-LTS |
+| [moxa-mgate-5121-2026-arping-command-injection](entries/misc/moxa-mgate-5121-2026-arping-command-injection) | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
+| [moxa-mgate-5121-2026-diff-command-injection](entries/misc/moxa-mgate-5121-2026-diff-command-injection) | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
 
 ### AI / LLM (97)
 
