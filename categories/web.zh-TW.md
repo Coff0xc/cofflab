@@ -1,8 +1,8 @@
-# Web / CMS（498）
+# Web / CMS（506）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (498)
+### Web / CMS (506)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -504,3 +504,11 @@
 | [CVE-2026-142278](../entries/2026/140000/CVE-2026-142278) | Papermerge Core | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Papermerge Core 3.6.0a5 through 3.6.0a16 | unknown |
 | [CVE-2026-142319](../entries/2026/140000/CVE-2026-142319) | Palmr | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Palmr through 3.3.2-beta | unknown |
 | [CVE-2026-142488](../entries/2026/140000/CVE-2026-142488) | Weborf | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Weborf before 1.8 | 1.8 |
+| [CVE-2026-48738](../entries/2026/040000/CVE-2026-48738) | Coolify | 3.1 8.5 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
+| [CVE-2026-48739](../entries/2026/040000/CVE-2026-48739) | Coolify | 3.1 9.9 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
+| [CVE-2026-48742](../entries/2026/040000/CVE-2026-48742) | Coolify | 3.1 8.8 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
+| [CVE-2026-59737](../entries/2026/050000/CVE-2026-59737) | Coolify | 3.1 9.9 (GHSA) | Coolify >= 4.0.0-beta.436, < 4.2.0 | 4.2.0 |
+| [CVE-2026-123210](../entries/2026/120000/CVE-2026-123210) | Joomla | 4.0 8.9 (Joomla) | Joomla 4.0.0–5.4.10 / 6.0.0–6.2.0 | 5.4.11 / 6.2.1 |
+| [CVE-2026-133339](../entries/2026/130000/CVE-2026-133339) | Joomla Visforms | 4.0 8.6 (Joomla) | Visforms 1.0.0–5.6.5 / 6.0.0–6.2.2 | 5.6.6 / 6.2.3 |
+| [CVE-2026-142150](../entries/2026/140000/CVE-2026-142150) | CodeIgniter4 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | CodeIgniter4 before 4.7.6 | 4.7.6 |
+| [CVE-2026-142209](../entries/2026/140000/CVE-2026-142209) | sabre/dav | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | sabre/dav through 4.7.1 |  |

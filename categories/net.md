@@ -1,8 +1,8 @@
-# Network & Security (449)
+# Network & Security (453)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (449)
+### Network & Security (453)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -455,3 +455,7 @@
 | [CVE-2017-20291](../entries/2017/020000/CVE-2017-20291) | Broadcom SiteMinder | 4.0 8.7 (Symantec) | Broadcom SiteMinder R12.52 SP1 before CR6 | R12.52 SP1 CR6 |
 | [CVE-2026-104204](../entries/2026/100000/CVE-2026-104204) | BACnet Stack | 4.0 8.7 (GHSA); 3.1 7.5 (NVD) | BACnet Stack prior to 1.6.1 | 1.6.1 |
 | [CVE-2026-142296](../entries/2026/140000/CVE-2026-142296) | Zoraxy | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Zoraxy through 3.3.5 | unknown |
+| [CVE-2026-133973](../entries/2026/130000/CVE-2026-133973) | HPE AirWave | 3.1 9.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 |
+| [CVE-2026-133974](../entries/2026/130000/CVE-2026-133974) | HPE AirWave | 3.1 8.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 |
+| [CVE-2026-133975](../entries/2026/130000/CVE-2026-133975) | HPE AirWave | 3.1 8.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 |
+| [CVE-2026-133976](../entries/2026/130000/CVE-2026-133976) | HPE AirWave | 3.1 8.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 |
