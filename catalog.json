@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T18:22:11Z",
+  "generated": "2026-12-02T18:57:40Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1520,
+  "entries": 1527,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -23828,6 +23828,55 @@
       ]
     },
     {
+      "id": "CVE-2026-142489",
+      "product": {
+        "en": "Weborf",
+        "zh-TW": "Weborf"
+      },
+      "score": "4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck)",
+      "affected": "Weborf < 1.8",
+      "fixed": "1.8",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-93"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -28976,6 +29025,50 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/docker/mcp-gateway/security-advisories/GHSA-mqq5-qh4g-2g8g",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-76812",
+      "product": {
+        "en": "CKAN MCP Server",
+        "zh-TW": "CKAN MCP Server"
+      },
+      "score": "3.1 9.3 (GHSA)",
+      "affected": "CKAN MCP Server < 0.4.110（隨附 HTTP 部署）",
+      "fixed": "0.4.110",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-200"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -50833,6 +50926,181 @@
       ]
     },
     {
+      "id": "CVE-2026-137287",
+      "product": {
+        "en": "Central On-Premises (COP)",
+        "zh-TW": "Central On-Premises (COP)"
+      },
+      "score": "3.1 9.9 (HPE)",
+      "affected": "Central On-Premises (COP) 2.5.8.12 and below",
+      "fixed": "2.5.8.13 and above",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "HPE"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137288",
+      "product": {
+        "en": "Central On-Premises (COP)",
+        "zh-TW": "Central On-Premises (COP)"
+      },
+      "score": "3.1 9.9 (HPE)",
+      "affected": "Central On-Premises (COP) 2.5.8.12 and below",
+      "fixed": "2.5.8.13 and above",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+          "source": "HPE"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137289",
+      "product": {
+        "en": "Central On-Premises (COP)",
+        "zh-TW": "Central On-Premises (COP)"
+      },
+      "score": "3.1 9.8 (HPE)",
+      "affected": "Central On-Premises (COP) 2.5.8.12 and below",
+      "fixed": "2.5.8.13 and above",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "HPE"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "deserialization"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137291",
+      "product": {
+        "en": "Central On-Premises (COP)",
+        "zh-TW": "Central On-Premises (COP)"
+      },
+      "score": "3.1 9.3 (HPE)",
+      "affected": "Central On-Premises (COP) 2.5.8.12 and below",
+      "fixed": "2.5.8.13 and above",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
+          "source": "HPE"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -63083,6 +63351,56 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-c7wh-8726-4mmj",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142154",
+      "product": {
+        "en": "CodeIgniter4",
+        "zh-TW": "CodeIgniter4"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck)",
+      "affected": "CodeIgniter4 < 4.7.5",
+      "fixed": "4.7.5",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
