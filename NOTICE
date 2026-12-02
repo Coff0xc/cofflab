@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1502 entries, 1573 sources, 686 with a known license, 115 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1504 entries, 1575 sources, 686 with a known license, 115 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1268,6 +1268,9 @@ CVE-2026-124552
 CVE-2026-124626
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-124827
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-fh3p-824r-m74q
 CVE-2026-124981
   sources/siemens-advisory      license unknown
                                 https://cert-portal.siemens.com/productcert/html/ssa-545865.html
@@ -1868,6 +1871,9 @@ CVE-2026-131914
                                 https://github.com/dinosn/cve-2026-131914-poc
   sources/mandiant-mndt-2026-0048  license unknown
                                 https://github.com/mandiant/Vulnerability-Disclosures/blob/master/2026/MNDT-2026-0048.md
+CVE-2026-132092
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-c7wh-8726-4mmj
 CVE-2026-132139
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
