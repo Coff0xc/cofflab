@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T21:46:56Z",
+  "generated": "2026-12-02T01:54:42Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1461,
+  "entries": 1463,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -48634,6 +48634,108 @@
       "epss": null,
       "tags": [
         "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-121607",
+      "product": {
+        "en": "Qihoo 360 D603-2 / D600-2 / D606-6 / D706",
+        "zh-TW": "Qihoo 360 D603-2 / D600-2 / D606-6 / D706"
+      },
+      "score": "4.0 9.3 (VulDB); 3.1 10.0 (VulDB)",
+      "affected": "Qihoo 360 D603-2、D600-2、D606-6、D706 up to 6.4.9",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-121609",
+      "product": {
+        "en": "Qihoo 360 Whole Home Router M5",
+        "zh-TW": "Qihoo 360 Whole Home Router M5"
+      },
+      "score": "4.0 9.3 (VulDB); 3.1 10.0 (VulDB)",
+      "affected": "Qihoo 360 Whole Home Router M5 4.0.17.1566",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-259",
+        "CWE-798"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "hardcoded-credentials"
       ],
       "collected": "2026-12-02",
       "sources": [
