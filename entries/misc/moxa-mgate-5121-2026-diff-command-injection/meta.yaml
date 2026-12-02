@@ -1,0 +1,24 @@
+id: moxa-mgate-5121-2026-diff-command-injection
+category: web
+aliases: []
+product: "Moxa MGate 5121"
+vendor: Moxa
+cwe: [CWE-78]
+affected: "Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響）"
+fixed: "無修復"
+advisory:
+  - name: 0day Rubbish Advisory — Local Log Clear diff Command Injection
+    url: https://0day-rubbish.com/blog/diff-command-injection-root-rce
+    published: 2026-12-01
+cvss:
+- version: '3.1'
+  score: 9.8
+  vector: ""
+  source: 0day Rubbish
+demonstrated: [lab-repro]
+public_rce: false
+notes: "尚無 CVE 編號與 GHSA；0day Rubbish batch 19 於 2026-12-01 經 Full Disclosure 公開，CVSS 3.1 9.8（0day Rubbish），CWE-78。缺陷在 sysman 的 sys_rest_local_log_clear_post：POST /sys/local_log/clear 的 log_file_path 未經引用與過濾即進 diff %s %s 模板，snprintf 512 位元組緩衝後 system() 執行，分號注入任意命令。未授權可達，無需會話。通告驗證為 sink 層差分重現（注入執行寫入 /tmp/rce_v2_marker.txt，對照組無），無對實體設備的即時 HTTP 請求；通告明言未測工業協定逃逸、持久化與執行身份。通告未印出完整 CVSS 向量字串，vector 留空，分數 9.8 為通告刊載。public_rce=false：公開材料僅證明 sink 層重現，無真實部署利用證據。本倉未運行 PoC，PoC 代碼未收，僅收通告原文快照。"
+collected: '2026-12-02'
+sources:
+  - id: 0day-rubbish-advisory
+    path: sources/0day-rubbish-advisory
