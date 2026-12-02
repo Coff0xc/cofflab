@@ -1,0 +1,13 @@
+id: 0day-rubbish-advisory
+upstream: https://0day-rubbish.com/blog/diff-command-injection-root-rce
+commit: "n/a"
+content_sha256: "6e6df3950f7b177ffcdb73907526858b535d82ee51a926e75eacbf43cba6b1af"
+collected: 2026-12-02
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: "只读检查：通告原文快照（advisory.md，0day-rubbish.com .md 版，500 行）；PoC 未克隆（執行風險檢查攔截），依自動換源改走通告源，PoC 代碼未收；deps checked: 0 — no dependency files"
+issues: []
+dropped: []
+maturity: lab
