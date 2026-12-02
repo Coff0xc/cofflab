@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T10:52:09Z",
+  "generated": "2026-12-02T12:04:15Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1480,
+  "entries": 1486,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -23007,6 +23007,143 @@
       ]
     },
     {
+      "id": "CVE-2026-119067",
+      "product": {
+        "en": "Uploadcare File Uploader and Adaptive Delivery",
+        "zh-TW": "Uploadcare File Uploader and Adaptive Delivery"
+      },
+      "score": "3.1 8.8 (Wordfence)",
+      "affected": "Uploadcare File Uploader and Adaptive Delivery <=3.1.0",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-119067",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119231",
+      "product": {
+        "en": "3D Print Pricing Calculator",
+        "zh-TW": "3D Print Pricing Calculator"
+      },
+      "score": "3.1 9.1 (Wordfence)",
+      "affected": "3D Print Pricing Calculator <=1.4.8.9",
+      "fixed": "1.4.9.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "version-check"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-119231",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-141590",
+      "product": {
+        "en": "LimeSurvey",
+        "zh-TW": "LimeSurvey"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "LimeSurvey 6.16.0 至 7.10.0 之前版本",
+      "fixed": "7.10.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/limesurvey-6.16.0-before-7.10.0-authorization-bypass-via-participant-table-restore-oldtable",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -27922,6 +28059,100 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-mqpw-fvvg-55qf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85259",
+      "product": {
+        "en": "Gemini CLI / run-gemini-cli",
+        "zh-TW": "Gemini CLI / run-gemini-cli"
+      },
+      "score": "4.0 10.0 (Google)",
+      "affected": "Gemini CLI 與 run-gemini-cli GitHub Action 2026-05-12 之前版本",
+      "fixed": "0.39.1 / 0.40.0-preview.3（Gemini CLI），0.1.22（run-gemini-cli）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "Google"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "pillar-security-trustissues",
+          "upstream": "https://www.pillar.security/blog/my-agentic-trust-issues-from-prompt-injection-to-supply-chain-compromise-on-gemini-cli",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-141591",
+      "product": {
+        "en": "mcp-fetch-server",
+        "zh-TW": "mcp-fetch-server"
+      },
+      "score": "4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck)",
+      "affected": "mcp-fetch-server <1.2.0",
+      "fixed": "1.2.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:H/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "ssrf"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/zcaceres/fetch-mcp/security/advisories/GHSA-rmj9-628v-jcc7",
           "license": "unknown"
         }
       ]
@@ -49241,6 +49472,56 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/cesanta/mongoose/security-advisories/GHSA-5pqr-x9r9-jx3h",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-136666",
+      "product": {
+        "en": "WTW-NEKO",
+        "zh-TW": "WTW-NEKO"
+      },
+      "score": "3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC)",
+      "affected": "WTW-NEKO 4.9.63.0 及之前版本",
+      "fixed": "4.9.67.1",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "JPCERT/CC"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "JPCERT/CC"
+        }
+      ],
+      "cwe": [
+        "CWE-798"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "jvn-advisory",
+          "upstream": "https://jvn.jp/en/jp/JVN02532046/",
           "license": "unknown"
         }
       ]

@@ -1,8 +1,8 @@
-# Web / CMS (473)
+# Web / CMS (476)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (473)
+### Web / CMS (476)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -479,3 +479,6 @@
 | [CVE-2026-140385](../entries/2026/140000/CVE-2026-140385) | phpMyFAQ | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | phpMyFAQ 4.1.7 before 4.1.12 | 4.1.12 |
 | [CVE-2026-124997](../entries/2026/120000/CVE-2026-124997) | WP Remote Users Sync | 3.1 9.8 (Wordfence) | WP Remote Users Sync ≤ 2.3.0 | 2.4.0 |
 | [CVE-2026-141599](../entries/2026/140000/CVE-2026-141599) | Trigger.dev | 4.0 8.7 (VulnCheck); 3.1 8.3 (GHSA) | Trigger.dev 4.5.1–4.8.9 | 4.8.10 |
+| [CVE-2026-119067](../entries/2026/110000/CVE-2026-119067) | Uploadcare File Uploader and Adaptive Delivery | 3.1 8.8 (Wordfence) | Uploadcare File Uploader and Adaptive Delivery <=3.1.0 | unknown |
+| [CVE-2026-119231](../entries/2026/110000/CVE-2026-119231) | 3D Print Pricing Calculator | 3.1 9.1 (Wordfence) | 3D Print Pricing Calculator <=1.4.8.9 | 1.4.9.0 |
+| [CVE-2026-141590](../entries/2026/140000/CVE-2026-141590) | LimeSurvey | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | LimeSurvey 6.16.0 至 7.10.0 之前版本 | 7.10.0 |

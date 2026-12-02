@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1480 entries, 1551 sources, 670 with a known license, 115 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1486 entries, 1557 sources, 670 with a known license, 115 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -899,6 +899,9 @@ CVE-2026-118899
 CVE-2026-119017
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6h8r-4q5x-xv3j
+CVE-2026-119067
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-119067
 CVE-2026-119071
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -911,6 +914,9 @@ CVE-2026-119145
 CVE-2026-119179
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-119179
+CVE-2026-119231
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-119231
 CVE-2026-119258
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-119258
@@ -2451,6 +2457,9 @@ CVE-2026-136552
 CVE-2026-136553
   sources/vuldb-advisory        license unknown
                                 https://vuldb.com/vuln/443410
+CVE-2026-136666
+  sources/jvn-advisory          license unknown
+                                https://jvn.jp/en/jp/JVN02532046/
 CVE-2026-136692
   sources/vuldb-advisory        license unknown
                                 https://vuldb.com/vuln/443649
@@ -2788,6 +2797,12 @@ CVE-2026-141471
 CVE-2026-141472
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/cesanta/mongoose/security-advisories/GHSA-5pqr-x9r9-jx3h
+CVE-2026-141590
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/limesurvey-6.16.0-before-7.10.0-authorization-bypass-via-participant-table-restore-oldtable
+CVE-2026-141591
+  sources/ghsa-advisory         license unknown
+                                https://github.com/zcaceres/fetch-mcp/security/advisories/GHSA-rmj9-628v-jcc7
 CVE-2026-141599
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-j85r-4rcf-cx83
@@ -3958,6 +3973,9 @@ CVE-2026-85101
 CVE-2026-85228
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-85259
+  sources/pillar-security-trustissues  license unknown
+                                https://www.pillar.security/blog/my-agentic-trust-issues-from-prompt-injection-to-supply-chain-compromise-on-gemini-cli
 CVE-2026-85295
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85295

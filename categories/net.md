@@ -1,8 +1,8 @@
-# Network & Security (430)
+# Network & Security (431)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (430)
+### Network & Security (431)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -436,3 +436,4 @@
 | [CVE-2026-121609](../entries/2026/120000/CVE-2026-121609) | Qihoo 360 Whole Home Router M5 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 Whole Home Router M5 4.0.17.1566 | unknown |
 | [CVE-2026-141471](../entries/2026/140000/CVE-2026-141471) | Mongoose | 4.0 9.1 (GHSA) | Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client) | 7.24 |
 | [CVE-2026-141472](../entries/2026/140000/CVE-2026-141472) | Mongoose | 4.0 8.7 (GHSA) | Mongoose before 7.24 (MG_TLS_BUILTIN server) | 7.24 |
+| [CVE-2026-136666](../entries/2026/130000/CVE-2026-136666) | WTW-NEKO | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | WTW-NEKO 4.9.63.0 及之前版本 | 4.9.67.1 |
