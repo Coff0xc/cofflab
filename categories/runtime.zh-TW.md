@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（251）
+# 運行環境 / 框架 / 瀏覽器（252）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (251)
+### 運行環境 / 框架 / 瀏覽器 (252)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -257,3 +257,4 @@
 | [CVE-2026-85393](../entries/2026/080000/CVE-2026-85393) | node-forge | 4.0 8.7 (VulnCheck); 3.1 7.5 (GHSA) | node-forge <= 1.4.0 | 1.4.1 |
 | [CVE-2026-140010](../entries/2026/140000/CVE-2026-140010) | html-minifier-next | 4.0 8.7 (GHSA) | html-minifier-next <= 9.1.1；html-minifier >= 3.1.1, < 5.0.1 | 9.1.2（html-minifier-next）；5.0.1（html-minifier） |
 | [CVE-2026-140095](../entries/2026/140000/CVE-2026-140095) | semver | 4.0 8.7 (GHSA) | semver <= 3.1.2 | 3.1.3 |
+| [CVE-2026-141341](../entries/2026/140000/CVE-2026-141341) | Coconut | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Coconut through 3.3.0 | 3.3.1 |

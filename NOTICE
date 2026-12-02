@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1463 entries, 1534 sources, 669 with a known license, 114 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1472 entries, 1543 sources, 670 with a known license, 115 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2764,6 +2764,24 @@ CVE-2026-140263
 CVE-2026-140281
   sources/bluerosemike-cve2     license unknown
                                 https://github.com/BlueRoseMike/CVE2
+CVE-2026-140385
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/thorsten/phpMyFAQ/security-advisories/GHSA-9x3h-47wp-hxch
+CVE-2026-141339
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/teriks-dgenerate-6.0.0-development-builds-before-commit-b64fe08-unsafe-deserialization-via-hunyuan-dit-ip-adapter
+CVE-2026-141341
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/evhub/coconut/security-advisories/GHSA-85q3-whq8-63qq
+CVE-2026-141343
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/dlomix-0.2.8-before-0.4.1-unsafe-deserialization-via-inferencepipeline-load
+CVE-2026-141471
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/cesanta/mongoose/security-advisories/GHSA-wv74-vfp5-x4cp
+CVE-2026-141472
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/cesanta/mongoose/security-advisories/GHSA-5pqr-x9r9-jx3h
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3730,6 +3748,9 @@ CVE-2026-77367
 CVE-2026-77369
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-77383
+  sources/bvisible-mcp-ssh-manager  MIT  Copyright (c) 2024 MCP SSH Manager Contributors
+                                https://github.com/bvisible/mcp-ssh-manager
 CVE-2026-77423
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/jline/jline3/security-advisories/GHSA-2v9w-34q6-wpqx
@@ -4537,3 +4558,9 @@ cacti-core-2026-unauthenticated-rce
                                 https://github.com/advisories/GHSA-5x85-g4vc-gq53
   sources/thn-article           license unknown
                                 https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html
+moxa-mgate-5121-2026-arping-command-injection
+  sources/0day-rubbish-advisory  license unknown
+                                https://0day-rubbish.com/blog/arping-command-injection-root-rce
+moxa-mgate-5121-2026-diff-command-injection
+  sources/0day-rubbish-advisory  license unknown
+                                https://0day-rubbish.com/blog/diff-command-injection-root-rce
