@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (267)
+# Runtime / Framework / Browser (268)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (267)
+### Runtime / Framework / Browser (268)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -273,3 +273,4 @@
 | [CVE-2026-121016](../entries/2026/120000/CVE-2026-121016) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
 | [CVE-2026-121017](../entries/2026/120000/CVE-2026-121017) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
 | [CVE-2026-121018](../entries/2026/120000/CVE-2026-121018) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
+| [CVE-2026-141353](../entries/2026/140000/CVE-2026-141353) | NASA Trick Simulation Environment | 4.0 10.0 (security-advisories@github.com); 3.1 10.0 (security-advisories@github.com) | Trick Simulation Environment < 25.1.0 | 25.1.0 |
