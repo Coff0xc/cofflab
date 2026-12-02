@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T12:48:56Z",
+  "generated": "2026-12-02T14:15:47Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1491,
+  "entries": 1498,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -49746,6 +49746,252 @@
       ]
     },
     {
+      "id": "CVE-2026-137290",
+      "product": {
+        "en": "HPE Networking Central On-Premises (COP)",
+        "zh-TW": "HPE Networking Central On-Premises (COP)"
+      },
+      "score": "3.1 9.6 (HPE)",
+      "affected": "Central On-Premises (COP) 2.5.8.12 及之前版本",
+      "fixed": "2.5.8.13",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "HPE"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137292",
+      "product": {
+        "en": "HPE Networking Central On-Premises (COP)",
+        "zh-TW": "HPE Networking Central On-Premises (COP)"
+      },
+      "score": "3.1 9.3 (HPE)",
+      "affected": "Central On-Premises (COP) 2.5.8.12 及之前版本",
+      "fixed": "2.5.8.13",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+          "source": "HPE"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137293",
+      "product": {
+        "en": "HPE Networking Central On-Premises (COP)",
+        "zh-TW": "HPE Networking Central On-Premises (COP)"
+      },
+      "score": "3.1 9.3 (HPE)",
+      "affected": "Central On-Premises (COP) 2.5.8.12 及之前版本",
+      "fixed": "2.5.8.13",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
+          "source": "HPE"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137294",
+      "product": {
+        "en": "HPE Networking Central On-Premises (COP)",
+        "zh-TW": "HPE Networking Central On-Premises (COP)"
+      },
+      "score": "3.1 9.1 (HPE)",
+      "affected": "Central On-Premises (COP) 2.5.8.12 及之前版本",
+      "fixed": "2.5.8.13",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "HPE"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137295",
+      "product": {
+        "en": "HPE Networking Central On-Premises (COP)",
+        "zh-TW": "HPE Networking Central On-Premises (COP)"
+      },
+      "score": "3.1 9.1 (HPE)",
+      "affected": "Central On-Premises (COP) 2.5.8.12 及之前版本",
+      "fixed": "2.5.8.13",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "HPE"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137296",
+      "product": {
+        "en": "HPE Networking Central On-Premises (COP)",
+        "zh-TW": "HPE Networking Central On-Premises (COP)"
+      },
+      "score": "3.1 9.0 (HPE)",
+      "affected": "Central On-Premises (COP) 2.5.8.12 及之前版本",
+      "fixed": "2.5.8.13",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "HPE"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -72319,6 +72565,50 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-mv8v-jpvm-j26r",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142065",
+      "product": {
+        "en": "FOG Project",
+        "zh-TW": "FOG Project"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "FOG Project 1.5.10.2149 之前版本；1.6.0-alpha.980 至 1.6.0-beta.2765 之前版本",
+      "fixed": "1.5.10.2149 / 1.6.0-beta.2765",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "rce"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     }
