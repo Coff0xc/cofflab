@@ -1,8 +1,8 @@
-# AI / LLM (108)
+# AI / LLM (110)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (108)
+### AI / LLM (110)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -114,3 +114,5 @@
 | [CVE-2026-76099](../entries/2026/070000/CVE-2026-76099) | Docker MCP Gateway | 4.0 9.0 (GHSA) | MCP Gateway 0.9.3 to < 0.43.1 | 0.43.1 |
 | [CVE-2026-76812](../entries/2026/070000/CVE-2026-76812) | CKAN MCP Server | 3.1 9.3 (GHSA) | CKAN MCP Server < 0.4.110（隨附 HTTP 部署） | 0.4.110 |
 | [CVE-2026-142487](../entries/2026/140000/CVE-2026-142487) | Joinly | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Joinly 0.3.2 before 0.5.4 | 0.5.4 |
+| [CVE-2026-133453](../entries/2026/130000/CVE-2026-133453) | AutoGPT | 3.1 9.1 (security-advisories@github.com) | AutoGPT 0.7.1–0.10.0 | 0.11.0 |
+| [CVE-2026-133462](../entries/2026/130000/CVE-2026-133462) | AutoGPT | 3.1 8.7 (security-advisories@github.com) | AutoGPT 0.6.49–< 0.11.0 | 0.11.0 |

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T21:10:03Z",
+  "generated": "2026-12-02T22:16:40Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1556,
+  "entries": 1567,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -24529,6 +24529,186 @@
       ]
     },
     {
+      "id": "CVE-2026-32760",
+      "product": {
+        "en": "File Browser",
+        "zh-TW": "File Browser"
+      },
+      "score": "4.0 10.0 (security-advisories@github.com); 3.1 9.8 (nvd@nist.gov)",
+      "affected": "File Browser <= 2.61.2（signup = true 且預設 perm.admin = true）",
+      "fixed": "2.62.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "security-advisories@github.com"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov"
+        }
+      ],
+      "cwe": [
+        "CWE-269",
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "kittysploit-filebrowser-privesc",
+          "upstream": "https://github.com/SIA-IOTechnology/Kittysploit-framework",
+          "license": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-49259",
+      "product": {
+        "en": "NukeViet CMS",
+        "zh-TW": "NukeViet CMS"
+      },
+      "score": "3.1 8.7 (security-advisories@github.com)",
+      "affected": "NukeViet CMS 4.x–< 4.5.09",
+      "fixed": "4.5.09",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+          "source": "security-advisories@github.com"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-92122",
+      "product": {
+        "en": "Jenkins Script Security Plugin",
+        "zh-TW": "Jenkins Script Security Plugin"
+      },
+      "score": "3.1 8.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0)",
+      "affected": "Script Security Plugin <= 1415.v9a_f9b_3a_c253d",
+      "fixed": "1422.v06869826dd9b_",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+        }
+      ],
+      "cwe": [
+        "CWE-693"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": true,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "kittysploit-jenkins-rce",
+          "upstream": "https://github.com/SIA-IOTechnology/Kittysploit-framework",
+          "license": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-101813",
+      "product": {
+        "en": "Oracle E-Business Suite",
+        "zh-TW": "Oracle E-Business Suite"
+      },
+      "score": "3.1 8.8 (secalert_us@oracle.com)",
+      "affected": "Oracle E-Business Suite 12.2.3–12.2.15（Engineering／Change Management）",
+      "fixed": "",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secalert_us@oracle.com"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -29763,6 +29943,94 @@
       "epss": null,
       "tags": [
         "ai"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-133453",
+      "product": {
+        "en": "AutoGPT",
+        "zh-TW": "AutoGPT"
+      },
+      "score": "3.1 9.1 (security-advisories@github.com)",
+      "affected": "AutoGPT 0.7.1–0.10.0",
+      "fixed": "0.11.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:H/A:L",
+          "source": "security-advisories@github.com"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-133462",
+      "product": {
+        "en": "AutoGPT",
+        "zh-TW": "AutoGPT"
+      },
+      "score": "3.1 8.7 (security-advisories@github.com)",
+      "affected": "AutoGPT 0.6.49–< 0.11.0",
+      "fixed": "0.11.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+          "source": "security-advisories@github.com"
+        }
+      ],
+      "cwe": [
+        "CWE-441",
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
       ],
       "collected": "2026-12-02",
       "sources": [
@@ -52124,6 +52392,107 @@
       ]
     },
     {
+      "id": "CVE-2026-41176",
+      "product": {
+        "en": "rclone",
+        "zh-TW": "rclone"
+      },
+      "score": "4.0 9.2 (security-advisories@github.com); 3.1 9.8 (nvd@nist.gov)",
+      "affected": "rclone 1.45.0–< 1.73.5（未開全域 HTTP 認證的 RC 伺服器）",
+      "fixed": "1.73.5",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "security-advisories@github.com"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-15"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": true,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "kittysploit-rclone-rce",
+          "upstream": "https://github.com/SIA-IOTechnology/Kittysploit-framework",
+          "license": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-113497",
+      "product": {
+        "en": "Phoenix Contact FL WLAN",
+        "zh-TW": "Phoenix Contact FL WLAN"
+      },
+      "score": "4.0 8.7 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com)",
+      "affected": "FL WLAN 1020／1021／1022／1120／1121／1122／2330／2331／2340／2341，韌體 < 26.10",
+      "fixed": "26.10",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "info@cert.vde.com"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "info@cert.vde.com"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -64596,6 +64965,153 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/isaacs/minimatch/security-advisories/GHSA-cf2h-pxjq-68xw",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-121016",
+      "product": {
+        "en": "CODESYS Visualization",
+        "zh-TW": "CODESYS Visualization"
+      },
+      "score": "4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com)",
+      "affected": "CODESYS Visualization >= 3.0.0.0, < 4.11.0.0",
+      "fixed": "4.11.0.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "info@cert.vde.com"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "info@cert.vde.com"
+        }
+      ],
+      "cwe": [
+        "CWE-669"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-121017",
+      "product": {
+        "en": "CODESYS Visualization",
+        "zh-TW": "CODESYS Visualization"
+      },
+      "score": "4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com)",
+      "affected": "CODESYS Visualization >= 3.0.0.0, < 4.11.0.0",
+      "fixed": "4.11.0.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "info@cert.vde.com"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "info@cert.vde.com"
+        }
+      ],
+      "cwe": [
+        "CWE-669"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-121018",
+      "product": {
+        "en": "CODESYS Visualization",
+        "zh-TW": "CODESYS Visualization"
+      },
+      "score": "4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com)",
+      "affected": "CODESYS Visualization >= 3.0.0.0, < 4.11.0.0",
+      "fixed": "4.11.0.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "info@cert.vde.com"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "info@cert.vde.com"
+        }
+      ],
+      "cwe": [
+        "CWE-669"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },

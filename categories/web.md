@@ -1,8 +1,8 @@
-# Web / CMS (506)
+# Web / CMS (510)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (506)
+### Web / CMS (510)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -512,3 +512,7 @@
 | [CVE-2026-133339](../entries/2026/130000/CVE-2026-133339) | Joomla Visforms | 4.0 8.6 (Joomla) | Visforms 1.0.0–5.6.5 / 6.0.0–6.2.2 | 5.6.6 / 6.2.3 |
 | [CVE-2026-142150](../entries/2026/140000/CVE-2026-142150) | CodeIgniter4 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | CodeIgniter4 before 4.7.6 | 4.7.6 |
 | [CVE-2026-142209](../entries/2026/140000/CVE-2026-142209) | sabre/dav | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | sabre/dav through 4.7.1 |  |
+| [CVE-2026-32760](../entries/2026/030000/CVE-2026-32760) | File Browser | 4.0 10.0 (security-advisories@github.com); 3.1 9.8 (nvd@nist.gov) | File Browser <= 2.61.2（signup = true 且預設 perm.admin = true） | 2.62.0 |
+| [CVE-2026-49259](../entries/2026/040000/CVE-2026-49259) | NukeViet CMS | 3.1 8.7 (security-advisories@github.com) | NukeViet CMS 4.x–< 4.5.09 | 4.5.09 |
+| [CVE-2026-92122](../entries/2026/090000/CVE-2026-92122) | Jenkins Script Security Plugin | 3.1 8.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0) | Script Security Plugin <= 1415.v9a_f9b_3a_c253d | 1422.v06869826dd9b_ |
+| [CVE-2026-101813](../entries/2026/100000/CVE-2026-101813) | Oracle E-Business Suite | 3.1 8.8 (secalert_us@oracle.com) | Oracle E-Business Suite 12.2.3–12.2.15（Engineering／Change Management） |  |

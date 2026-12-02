@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (264)
+# Runtime / Framework / Browser (267)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (264)
+### Runtime / Framework / Browser (267)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -270,3 +270,6 @@
 | [CVE-2026-103383](../entries/2026/100000/CVE-2026-103383) | Eclipse MWE | 3.1 9.1 (134c704f-9b21-4f2e-91b3-4a467353bcc0) | Eclipse MWE through 2.27.0 | 2.28.0 |
 | [CVE-2026-129784](../entries/2026/120000/CVE-2026-129784) | httpx | 3.1 8.5 (JFrog) | httpx 1.9.0 | 1.9.1 |
 | [CVE-2026-140008](../entries/2026/140000/CVE-2026-140008) | minimatch | 4.0 8.7 (GHSA) | minimatch >= 11.0.0, <= 11.0.6 | 11.0.7 |
+| [CVE-2026-121016](../entries/2026/120000/CVE-2026-121016) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
+| [CVE-2026-121017](../entries/2026/120000/CVE-2026-121017) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
+| [CVE-2026-121018](../entries/2026/120000/CVE-2026-121018) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
