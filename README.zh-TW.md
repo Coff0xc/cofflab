@@ -15,7 +15,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (476)](categories/web.zh-TW.md)
+- [Web / CMS (481)](categories/web.zh-TW.md)
 - [AI / LLM (103)](categories/ai.zh-TW.md)
 - [網路與安全 (431)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (255)](categories/runtime.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (476)
+### Web / CMS (481)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -505,6 +505,11 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-119067](entries/2026/110000/CVE-2026-119067) | Uploadcare File Uploader and Adaptive Delivery | 3.1 8.8 (Wordfence) | Uploadcare File Uploader and Adaptive Delivery <=3.1.0 | unknown |
 | [CVE-2026-119231](entries/2026/110000/CVE-2026-119231) | 3D Print Pricing Calculator | 3.1 9.1 (Wordfence) | 3D Print Pricing Calculator <=1.4.8.9 | 1.4.9.0 |
 | [CVE-2026-141590](entries/2026/140000/CVE-2026-141590) | LimeSurvey | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | LimeSurvey 6.16.0 至 7.10.0 之前版本 | 7.10.0 |
+| [CVE-2026-125670](entries/2026/120000/CVE-2026-125670) | ManageEngine ADManager Plus | 3.1 8.8 (Zohocorp) | ADManager Plus 8050 之前版本 | 8050 |
+| [CVE-2026-125682](entries/2026/120000/CVE-2026-125682) | ManageEngine ADManager Plus | 3.1 8.8 (Zohocorp) | ADManager Plus 8043 之前版本 | 8043 |
+| [CVE-2026-125684](entries/2026/120000/CVE-2026-125684) | ManageEngine ADManager Plus | 3.1 8.8 (Zohocorp) | ADManager Plus 8043 之前版本 | 8043 |
+| [CVE-2026-125692](entries/2026/120000/CVE-2026-125692) | ManageEngine ADManager Plus | 3.1 8.5 (Zohocorp) | ADManager Plus 8043 之前版本 | 8043 |
+| [CVE-2026-142005](entries/2026/140000/CVE-2026-142005) | Wren:AM | 3.1 9.8 (GHSA) | Wren:AM 15.3.0 及之前版本 | 15.3.1 |
 
 ### AI / LLM (103)
 
