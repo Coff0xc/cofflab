@@ -1,0 +1,24 @@
+id: moxa-mgate-5121-2026-arping-command-injection
+category: web
+aliases: []
+product: "Moxa MGate 5121"
+vendor: Moxa
+cwe: [CWE-78]
+affected: "Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響）"
+fixed: "無修復"
+advisory:
+  - name: 0day Rubbish Advisory — Unauthenticated arping Diagnostic Command Injection
+    url: https://0day-rubbish.com/blog/arping-command-injection-root-rce
+    published: 2026-12-01
+cvss:
+- version: '3.1'
+  score: 9.8
+  vector: "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+  source: 0day Rubbish
+demonstrated: [lab-repro]
+public_rce: false
+notes: "尚無 CVE 編號與 GHSA；0day Rubbish batch 19 於 2026-12-01 經 Full Disclosure 公開，CVSS 3.1 9.8（0day Rubbish），CWE-78。缺陷在 sysman 的 sys_rest_network_patch 經 send_arp_probe_pkt：PATCH /sys/network 的 ip_address 未經驗證即進 arping -D -w 1 -c 1 -I %s %s; echo $? > %s 模板，system() 執行，$( ) 命令替換注入任意命令。未授權可達，無需會話。通告驗證為 sink 層差分重現（注入執行寫入 /tmp/rce_v3_marker.txt，對照組無），無對實體設備的即時 HTTP 請求、無設備回應擷取；通告明言記錄的 Cookie 參數與未授權分類存在未解矛盾（未見請求因缺會話被拒），分類仍按未授權。public_rce=false：公開材料僅證明 sink 層重現，無真實部署利用證據。本倉未運行 PoC，PoC 代碼未收，僅收通告原文快照。"
+collected: '2026-12-02'
+sources:
+  - id: 0day-rubbish-advisory
+    path: sources/0day-rubbish-advisory
