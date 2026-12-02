@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1567 entries, 1640 sources, 730 with a known license, 116 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1570 entries, 1643 sources, 733 with a known license, 116 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1453,6 +1453,9 @@ CVE-2026-126752
 CVE-2026-126755
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-126756
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-126800
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-mfr7-qrjx-rpgx
@@ -2757,6 +2760,9 @@ CVE-2026-138099
 CVE-2026-138102
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-138114
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-138119
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3f8c-9f35-p7hr
@@ -2931,6 +2937,9 @@ CVE-2026-141341
 CVE-2026-141343
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/dlomix-0.2.8-before-0.4.1-unsafe-deserialization-via-inferencepipeline-load
+CVE-2026-141353
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-141471
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/cesanta/mongoose/security-advisories/GHSA-wv74-vfp5-x4cp
