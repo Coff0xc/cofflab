@@ -15,9 +15,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (473)](categories/web.zh-TW.md)
-- [AI / LLM (101)](categories/ai.zh-TW.md)
-- [網路與安全 (430)](categories/net.zh-TW.md)
+- [Web / CMS (476)](categories/web.zh-TW.md)
+- [AI / LLM (103)](categories/ai.zh-TW.md)
+- [網路與安全 (431)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (255)](categories/runtime.zh-TW.md)
 - [資料庫 (57)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (164)](categories/os.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (473)
+### Web / CMS (476)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -502,8 +502,11 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-140385](entries/2026/140000/CVE-2026-140385) | phpMyFAQ | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | phpMyFAQ 4.1.7 before 4.1.12 | 4.1.12 |
 | [CVE-2026-124997](entries/2026/120000/CVE-2026-124997) | WP Remote Users Sync | 3.1 9.8 (Wordfence) | WP Remote Users Sync ≤ 2.3.0 | 2.4.0 |
 | [CVE-2026-141599](entries/2026/140000/CVE-2026-141599) | Trigger.dev | 4.0 8.7 (VulnCheck); 3.1 8.3 (GHSA) | Trigger.dev 4.5.1–4.8.9 | 4.8.10 |
+| [CVE-2026-119067](entries/2026/110000/CVE-2026-119067) | Uploadcare File Uploader and Adaptive Delivery | 3.1 8.8 (Wordfence) | Uploadcare File Uploader and Adaptive Delivery <=3.1.0 | unknown |
+| [CVE-2026-119231](entries/2026/110000/CVE-2026-119231) | 3D Print Pricing Calculator | 3.1 9.1 (Wordfence) | 3D Print Pricing Calculator <=1.4.8.9 | 1.4.9.0 |
+| [CVE-2026-141590](entries/2026/140000/CVE-2026-141590) | LimeSurvey | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | LimeSurvey 6.16.0 至 7.10.0 之前版本 | 7.10.0 |
 
-### AI / LLM (101)
+### AI / LLM (103)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -608,8 +611,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-141339](entries/2026/140000/CVE-2026-141339) | dgenerate | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | dgenerate 6.0.0 development builds | commit b64fe08 |
 | [CVE-2026-141343](entries/2026/140000/CVE-2026-141343) | DLOmix | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | DLOmix 0.2.8 before 0.4.1 | 0.4.1 |
 | [CVE-2026-59417](entries/2026/050000/CVE-2026-59417) | Spring AI (spring-ai-redis-semantic-cache) | 3.1 9.1 (VMware) | Spring AI 2.0.0–2.0.2、1.1.0–1.1.9、1.0.0–1.0.10 | 2.0.3、1.1.10、1.0.11 |
+| [CVE-2026-85259](entries/2026/080000/CVE-2026-85259) | Gemini CLI / run-gemini-cli | 4.0 10.0 (Google) | Gemini CLI 與 run-gemini-cli GitHub Action 2026-05-12 之前版本 | 0.39.1 / 0.40.0-preview.3（Gemini CLI），0.1.22（run-gemini-cli） |
+| [CVE-2026-141591](entries/2026/140000/CVE-2026-141591) | mcp-fetch-server | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | mcp-fetch-server <1.2.0 | 1.2.0 |
 
-### 網路與安全 (430)
+### 網路與安全 (431)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1043,6 +1048,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-121609](entries/2026/120000/CVE-2026-121609) | Qihoo 360 Whole Home Router M5 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 Whole Home Router M5 4.0.17.1566 | unknown |
 | [CVE-2026-141471](entries/2026/140000/CVE-2026-141471) | Mongoose | 4.0 9.1 (GHSA) | Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client) | 7.24 |
 | [CVE-2026-141472](entries/2026/140000/CVE-2026-141472) | Mongoose | 4.0 8.7 (GHSA) | Mongoose before 7.24 (MG_TLS_BUILTIN server) | 7.24 |
+| [CVE-2026-136666](entries/2026/130000/CVE-2026-136666) | WTW-NEKO | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | WTW-NEKO 4.9.63.0 及之前版本 | 4.9.67.1 |
 
 ### 運行環境 / 框架 / 瀏覽器 (255)
 
