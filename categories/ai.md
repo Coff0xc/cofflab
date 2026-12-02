@@ -1,8 +1,8 @@
-# AI / LLM (103)
+# AI / LLM (104)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (103)
+### AI / LLM (104)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -109,3 +109,4 @@
 | [CVE-2026-59417](../entries/2026/050000/CVE-2026-59417) | Spring AI (spring-ai-redis-semantic-cache) | 3.1 9.1 (VMware) | Spring AI 2.0.0–2.0.2、1.1.0–1.1.9、1.0.0–1.0.10 | 2.0.3、1.1.10、1.0.11 |
 | [CVE-2026-85259](../entries/2026/080000/CVE-2026-85259) | Gemini CLI / run-gemini-cli | 4.0 10.0 (Google) | Gemini CLI 與 run-gemini-cli GitHub Action 2026-05-12 之前版本 | 0.39.1 / 0.40.0-preview.3（Gemini CLI），0.1.22（run-gemini-cli） |
 | [CVE-2026-141591](../entries/2026/140000/CVE-2026-141591) | mcp-fetch-server | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | mcp-fetch-server <1.2.0 | 1.2.0 |
+| [CVE-2026-140348](../entries/2026/140000/CVE-2026-140348) | PraisonAI aiui | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | aiui < 0.3.155 | 0.3.155 |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1504 entries, 1575 sources, 686 with a known license, 115 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1512 entries, 1584 sources, 692 with a known license, 116 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -423,6 +423,9 @@ CVE-2026-104623
 CVE-2026-104692
   sources/libreoffice-advisory  license unknown
                                 https://www.libreoffice.org/about-us/security/advisories/cve-2026-104692
+CVE-2026-104695
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-104711
   sources/fixedbyreboot-poc     MIT  Copyright (c) 2026 fixedbyreboot
                                 https://github.com/fixedbyreboot/CVE-2026-104711-POC
@@ -723,6 +726,8 @@ CVE-2026-114713
   sources/sable-research        MIT  Copyright (c) 2026 Sable Research
                                 https://github.com/Sable-Research/CVE-2026-114713
 CVE-2026-114938
+  sources/akshutgoyal-java4shell  MIT  Copyright (c) 2026 Akshut Goyal
+                                https://github.com/akshutgoyal/Java4Shell
   sources/alt3kx-poc            GPL-3.0
                                 https://github.com/alt3kx/CVE-2026-114938
   sources/arkrwn-crashleak      license unknown
@@ -2517,6 +2522,12 @@ CVE-2026-137189
 CVE-2026-137199
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-ghv9-86vm-4v8m
+CVE-2026-137285
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-137286
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-137290
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2818,9 +2829,15 @@ CVE-2026-140263
 CVE-2026-140281
   sources/bluerosemike-cve2     license unknown
                                 https://github.com/BlueRoseMike/CVE2
+CVE-2026-140348
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/MervinPraison/PraisonAI/security-advisories/GHSA-2v5m-57pq-r9j3
 CVE-2026-140385
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/thorsten/phpMyFAQ/security-advisories/GHSA-9x3h-47wp-hxch
+CVE-2026-140389
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/thorsten/phpMyFAQ/security-advisories/GHSA-c6jj-w8jm-w235
 CVE-2026-141339
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/teriks-dgenerate-6.0.0-development-builds-before-commit-b64fe08-unsafe-deserialization-via-hunyuan-dit-ip-adapter
@@ -3856,6 +3873,9 @@ CVE-2026-77550
 CVE-2026-77554
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-77612
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/tastyigniter/TastyIgniter/security-advisories/GHSA-rxg2-q8m5-6fgq
 CVE-2026-77638
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-77638
@@ -4465,6 +4485,12 @@ CVE-2026-92982
 CVE-2026-93328
   sources/sustilliano-gate      MIT OR Apache-2.0
                                 https://github.com/sustilliano/cve-2026-93328-gate
+CVE-2026-93356
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-93361
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-93449
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-93449
