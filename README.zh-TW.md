@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (512)](categories/web.zh-TW.md)
+- [Web / CMS (513)](categories/web.zh-TW.md)
 - [AI / LLM (110)](categories/ai.zh-TW.md)
 - [網路與安全 (455)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (268)](categories/runtime.zh-TW.md)
 - [資料庫 (58)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (167)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (168)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (512)
+### Web / CMS (513)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -541,6 +541,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-101813](entries/2026/100000/CVE-2026-101813) | Oracle E-Business Suite | 3.1 8.8 (secalert_us@oracle.com) | Oracle E-Business Suite 12.2.3–12.2.15（Engineering／Change Management） |  |
 | [CVE-2026-126756](entries/2026/120000/CVE-2026-126756) | Listdom (WordPress plugin) | 3.1 9.8 (security@wordfence.com) | Listdom <= 6.4.0 | 6.5.0 |
 | [CVE-2026-138114](entries/2026/130000/CVE-2026-138114) | Devolutions Server | 4.0 9.1 (Devolutions); 3.1 9.1 (security-advisories@github.com) | Devolutions Server 2026.3.15.0 and earlier (2026.2.25.0 and earlier) | 2026.3.16.0 or higher (2026.2.26.0 or higher for 2026.2 line) |
+| [CVE-2026-136612](entries/2026/130000/CVE-2026-136612) | Kiali | 3.1 8.8 (secalert@redhat.com) | Kiali（NVD／GHSA 未載明受影響版本範圍） | 修復版見 RHSA-2026:107028–107033（本輪未直讀核實） |
 
 ### AI / LLM (110)
 
@@ -1453,7 +1454,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-136158](entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
 | [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
 
-### 作業系統 / 系統 / DevOps (167)
+### 作業系統 / 系統 / DevOps (168)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1624,6 +1625,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-142065](entries/2026/140000/CVE-2026-142065) | FOG Project | 3.1 8.8 (GHSA) | FOG Project 1.5.10.2149 之前版本；1.6.0-alpha.980 至 1.6.0-beta.2765 之前版本 | 1.5.10.2149 / 1.6.0-beta.2765 |
 | [CVE-2026-109921](entries/2026/100000/CVE-2026-109921) | Uyuni | 3.1 8.8 (SUSE) | Uyuni before 5.1.35；5.2.0 before 5.2.25；5.3.0 before 5.3.5 | 5.1.35 / 5.2.25 / 5.3.5 |
 | [CVE-2026-13637](entries/2026/010000/CVE-2026-13637) | Synology DSM Secure SignIn | 3.1 8.5 (Synology) | Secure SignIn Service before 1.1.7-0455 | 1.1.7-0455 |
+| [CVE-2026-136858](entries/2026/130000/CVE-2026-136858) | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity < 2026.3（2026.2.x < 2026.2.3；2026.1.x < 2026.1.7） | 2026.3／2026.2.3／2026.1.7 |
 
 
 點進 CVE 目錄查看詳細內容與引用。
