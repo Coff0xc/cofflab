@@ -15,9 +15,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (486)](categories/web.zh-TW.md)
-- [AI / LLM (104)](categories/ai.zh-TW.md)
-- [網路與安全 (441)](categories/net.zh-TW.md)
+- [Web / CMS (491)](categories/web.zh-TW.md)
+- [AI / LLM (106)](categories/ai.zh-TW.md)
+- [網路與安全 (442)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (259)](categories/runtime.zh-TW.md)
 - [資料庫 (57)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (165)](categories/os.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (486)
+### Web / CMS (491)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -515,8 +515,13 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-77612](entries/2026/070000/CVE-2026-77612) | TastyIgniter | 3.1 9.1 (GHSA) | TastyIgniter 4.0.0–<4.3.1 | 4.3.1 |
 | [CVE-2026-104695](entries/2026/100000/CVE-2026-104695) | Smart Mite Web Konsol | 3.1 9.8 (USOM) | Smart Mite Web Konsol < v1.1.0 | v1.1.0 |
 | [CVE-2026-140389](entries/2026/140000/CVE-2026-140389) | phpMyFAQ | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | phpMyFAQ 4.1.11 | 4.1.12 |
+| [CVE-2026-69180](entries/2026/060000/CVE-2026-69180) | TastyIgniter | 3.1 8.6 (GHSA) | TastyIgniter 4.0.0 to < 4.3.1 | 4.3.1 |
+| [CVE-2026-85253](entries/2026/080000/CVE-2026-85253) | SailPoint IdentityIQ | 3.1 8.8 (SailPoint) | IdentityIQ all versions |  |
+| [CVE-2026-137330](entries/2026/130000/CVE-2026-137330) | vBulletin | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | vBulletin 6.2.2 / 6.2.3 / 6.2.4 之前（未打 Patch Level 1） | 6.2.2 Patch Level 1、6.2.3 Patch Level 1、6.2.4 Patch Level 1 |
+| [CVE-2026-142239](entries/2026/140000/CVE-2026-142239) | SimpleSAMLphp SAML2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | SimpleSAMLphp SAML2 library before 5.0.14, 6.1.11, 6.2.9, 6.3.5, 7.0.0-rc6 | 5.0.14 / 6.1.11 / 6.2.9 / 6.3.5 / 7.0.0-rc6 |
+| [CVE-2026-142241](entries/2026/140000/CVE-2026-142241) | Mljar Mercury | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Mercury 3.0.1 before 3.2.12（> 3.0, <= 3.2.11） | 3.2.12 |
 
-### AI / LLM (104)
+### AI / LLM (106)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -624,8 +629,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-85259](entries/2026/080000/CVE-2026-85259) | Gemini CLI / run-gemini-cli | 4.0 10.0 (Google) | Gemini CLI 與 run-gemini-cli GitHub Action 2026-05-12 之前版本 | 0.39.1 / 0.40.0-preview.3（Gemini CLI），0.1.22（run-gemini-cli） |
 | [CVE-2026-141591](entries/2026/140000/CVE-2026-141591) | mcp-fetch-server | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | mcp-fetch-server <1.2.0 | 1.2.0 |
 | [CVE-2026-140348](entries/2026/140000/CVE-2026-140348) | PraisonAI aiui | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | aiui < 0.3.155 | 0.3.155 |
+| [CVE-2026-76092](entries/2026/070000/CVE-2026-76092) | Docker MCP Gateway | 4.0 9.2 (GHSA) | MCP Gateway >= 0.25.0, < 0.43.1 | 0.43.1 |
+| [CVE-2026-76099](entries/2026/070000/CVE-2026-76099) | Docker MCP Gateway | 4.0 9.0 (GHSA) | MCP Gateway 0.9.3 to < 0.43.1 | 0.43.1 |
 
-### 網路與安全 (441)
+### 網路與安全 (442)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1070,6 +1077,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-93361](entries/2026/090000/CVE-2026-93361) | WISE-6610 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | WISE-6610 firmware < 1.2.6 | 1.2.6 |
 | [CVE-2026-137285](entries/2026/130000/CVE-2026-137285) | Central On-Premises (COP) | 3.1 10.0 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
 | [CVE-2026-137286](entries/2026/130000/CVE-2026-137286) | Central On-Premises (COP) | 3.1 10.0 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
+| [CVE-2026-142243](entries/2026/140000/CVE-2026-142243) | webhookd | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | webhookd 1.21.0 before 1.22.1 | 1.22.1 |
 
 ### 運行環境 / 框架 / 瀏覽器 (259)
 

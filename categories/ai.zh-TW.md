@@ -1,8 +1,8 @@
-# AI / LLM（104）
+# AI / LLM（106）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (104)
+### AI / LLM (106)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -110,3 +110,5 @@
 | [CVE-2026-85259](../entries/2026/080000/CVE-2026-85259) | Gemini CLI / run-gemini-cli | 4.0 10.0 (Google) | Gemini CLI 與 run-gemini-cli GitHub Action 2026-05-12 之前版本 | 0.39.1 / 0.40.0-preview.3（Gemini CLI），0.1.22（run-gemini-cli） |
 | [CVE-2026-141591](../entries/2026/140000/CVE-2026-141591) | mcp-fetch-server | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | mcp-fetch-server <1.2.0 | 1.2.0 |
 | [CVE-2026-140348](../entries/2026/140000/CVE-2026-140348) | PraisonAI aiui | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | aiui < 0.3.155 | 0.3.155 |
+| [CVE-2026-76092](../entries/2026/070000/CVE-2026-76092) | Docker MCP Gateway | 4.0 9.2 (GHSA) | MCP Gateway >= 0.25.0, < 0.43.1 | 0.43.1 |
+| [CVE-2026-76099](../entries/2026/070000/CVE-2026-76099) | Docker MCP Gateway | 4.0 9.0 (GHSA) | MCP Gateway 0.9.3 to < 0.43.1 | 0.43.1 |
