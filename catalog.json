@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T14:15:47Z",
+  "generated": "2026-12-02T14:53:43Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1498,
+  "entries": 1502,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -23352,6 +23352,98 @@
       "tags": [
         "web",
         "deserialization"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-136043",
+      "product": {
+        "en": "ShopApper Mobile App for WooCommerce",
+        "zh-TW": "ShopApper Mobile App for WooCommerce"
+      },
+      "score": "3.1 9.8 (Patchstack)",
+      "affected": "Mobile App for WooCommerce ≤ 0.5.1",
+      "fixed": "0.5.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-266"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142098",
+      "product": {
+        "en": "Datenstrom Yellow",
+        "zh-TW": "Datenstrom Yellow"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck)",
+      "affected": "Datenstrom Yellow 0.8.6 至 1.0.7 之前版本",
+      "fixed": "1.0.7",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-93"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
       ],
       "collected": "2026-12-02",
       "sources": [
@@ -62043,6 +62135,104 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-qrf8-rpgm-gx6r",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142096",
+      "product": {
+        "en": "Swoole",
+        "zh-TW": "Swoole"
+      },
+      "score": "4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck)",
+      "affected": "Swoole < 6.1.14；6.2.x < 6.2.7",
+      "fixed": "6.1.14 / 6.2.7",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-125"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142097",
+      "product": {
+        "en": "Swoole",
+        "zh-TW": "Swoole"
+      },
+      "score": "4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck)",
+      "affected": "Swoole < 6.1.14；6.2.x < 6.2.7",
+      "fixed": "6.1.14 / 6.2.7",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-125"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
