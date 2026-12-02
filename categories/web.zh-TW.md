@@ -1,8 +1,8 @@
-# Web / CMS（510）
+# Web / CMS（512）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (510)
+### Web / CMS (512)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -516,3 +516,5 @@
 | [CVE-2026-49259](../entries/2026/040000/CVE-2026-49259) | NukeViet CMS | 3.1 8.7 (security-advisories@github.com) | NukeViet CMS 4.x–< 4.5.09 | 4.5.09 |
 | [CVE-2026-92122](../entries/2026/090000/CVE-2026-92122) | Jenkins Script Security Plugin | 3.1 8.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0) | Script Security Plugin <= 1415.v9a_f9b_3a_c253d | 1422.v06869826dd9b_ |
 | [CVE-2026-101813](../entries/2026/100000/CVE-2026-101813) | Oracle E-Business Suite | 3.1 8.8 (secalert_us@oracle.com) | Oracle E-Business Suite 12.2.3–12.2.15（Engineering／Change Management） |  |
+| [CVE-2026-126756](../entries/2026/120000/CVE-2026-126756) | Listdom (WordPress plugin) | 3.1 9.8 (security@wordfence.com) | Listdom <= 6.4.0 | 6.5.0 |
+| [CVE-2026-138114](../entries/2026/130000/CVE-2026-138114) | Devolutions Server | 4.0 9.1 (Devolutions); 3.1 9.1 (security-advisories@github.com) | Devolutions Server 2026.3.15.0 and earlier (2026.2.25.0 and earlier) | 2026.3.16.0 or higher (2026.2.26.0 or higher for 2026.2 line) |
