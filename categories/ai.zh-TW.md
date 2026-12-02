@@ -1,8 +1,8 @@
-# AI / LLM（100）
+# AI / LLM（101）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (100)
+### AI / LLM (101)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -106,3 +106,4 @@
 | [CVE-2026-77383](../entries/2026/070000/CVE-2026-77383) | mcp-ssh-manager | 4.0 8.7 (GHSA) | mcp-ssh-manager before 3.6.7 | 3.6.7 |
 | [CVE-2026-141339](../entries/2026/140000/CVE-2026-141339) | dgenerate | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | dgenerate 6.0.0 development builds | commit b64fe08 |
 | [CVE-2026-141343](../entries/2026/140000/CVE-2026-141343) | DLOmix | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | DLOmix 0.2.8 before 0.4.1 | 0.4.1 |
+| [CVE-2026-59417](../entries/2026/050000/CVE-2026-59417) | Spring AI (spring-ai-redis-semantic-cache) | 3.1 9.1 (VMware) | Spring AI 2.0.0–2.0.2、1.1.0–1.1.9、1.0.0–1.0.10 | 2.0.3、1.1.10、1.0.11 |
