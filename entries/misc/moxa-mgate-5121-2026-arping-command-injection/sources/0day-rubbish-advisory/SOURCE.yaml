@@ -1,0 +1,13 @@
+id: 0day-rubbish-advisory
+upstream: https://0day-rubbish.com/blog/arping-command-injection-root-rce
+commit: "n/a"
+content_sha256: "555f43d2cd623bdfd444b19d4ff734769b20c6a34d965a701ffbd4d76614f148"
+collected: 2026-12-02
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: "只读检查：通告原文快照（advisory.md，0day-rubbish.com .md 版，530 行）；PoC 未克隆（執行風險檢查攔截），依自動換源改走通告源，PoC 代碼未收；deps checked: 0 — no dependency files"
+issues: []
+dropped: []
+maturity: lab
