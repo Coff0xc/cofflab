@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (510)](categories/web.zh-TW.md)
+- [Web / CMS (512)](categories/web.zh-TW.md)
 - [AI / LLM (110)](categories/ai.zh-TW.md)
 - [網路與安全 (455)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (267)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (268)](categories/runtime.zh-TW.md)
 - [資料庫 (58)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (167)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (510)
+### Web / CMS (512)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -539,6 +539,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-49259](entries/2026/040000/CVE-2026-49259) | NukeViet CMS | 3.1 8.7 (security-advisories@github.com) | NukeViet CMS 4.x–< 4.5.09 | 4.5.09 |
 | [CVE-2026-92122](entries/2026/090000/CVE-2026-92122) | Jenkins Script Security Plugin | 3.1 8.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0) | Script Security Plugin <= 1415.v9a_f9b_3a_c253d | 1422.v06869826dd9b_ |
 | [CVE-2026-101813](entries/2026/100000/CVE-2026-101813) | Oracle E-Business Suite | 3.1 8.8 (secalert_us@oracle.com) | Oracle E-Business Suite 12.2.3–12.2.15（Engineering／Change Management） |  |
+| [CVE-2026-126756](entries/2026/120000/CVE-2026-126756) | Listdom (WordPress plugin) | 3.1 9.8 (security@wordfence.com) | Listdom <= 6.4.0 | 6.5.0 |
+| [CVE-2026-138114](entries/2026/130000/CVE-2026-138114) | Devolutions Server | 4.0 9.1 (Devolutions); 3.1 9.1 (security-advisories@github.com) | Devolutions Server 2026.3.15.0 and earlier (2026.2.25.0 and earlier) | 2026.3.16.0 or higher (2026.2.26.0 or higher for 2026.2 line) |
 
 ### AI / LLM (110)
 
@@ -1115,7 +1117,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-41176](entries/2026/040000/CVE-2026-41176) | rclone | 4.0 9.2 (security-advisories@github.com); 3.1 9.8 (nvd@nist.gov) | rclone 1.45.0–< 1.73.5（未開全域 HTTP 認證的 RC 伺服器） | 1.73.5 |
 | [CVE-2026-113497](entries/2026/110000/CVE-2026-113497) | Phoenix Contact FL WLAN | 4.0 8.7 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | FL WLAN 1020／1021／1022／1120／1121／1122／2330／2331／2340／2341，韌體 < 26.10 | 26.10 |
 
-### 運行環境 / 框架 / 瀏覽器 (267)
+### 運行環境 / 框架 / 瀏覽器 (268)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1386,6 +1388,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-121016](entries/2026/120000/CVE-2026-121016) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
 | [CVE-2026-121017](entries/2026/120000/CVE-2026-121017) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
 | [CVE-2026-121018](entries/2026/120000/CVE-2026-121018) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
+| [CVE-2026-141353](entries/2026/140000/CVE-2026-141353) | NASA Trick Simulation Environment | 4.0 10.0 (security-advisories@github.com); 3.1 10.0 (security-advisories@github.com) | Trick Simulation Environment < 25.1.0 | 25.1.0 |
 
 ### 資料庫 (58)
 
