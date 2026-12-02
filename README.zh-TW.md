@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (470)](categories/web.zh-TW.md)
-- [AI / LLM (97)](categories/ai.zh-TW.md)
-- [網路與安全 (428)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (251)](categories/runtime.zh-TW.md)
+- [Web / CMS (471)](categories/web.zh-TW.md)
+- [AI / LLM (100)](categories/ai.zh-TW.md)
+- [網路與安全 (430)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (252)](categories/runtime.zh-TW.md)
 - [資料庫 (57)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (162)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (470)
+### Web / CMS (471)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -499,8 +499,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-137526](entries/2026/130000/CVE-2026-137526) | ToolJet | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | ToolJet <3.21.96-LTS | 3.21.96-LTS |
 | [moxa-mgate-5121-2026-arping-command-injection](entries/misc/moxa-mgate-5121-2026-arping-command-injection) | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
 | [moxa-mgate-5121-2026-diff-command-injection](entries/misc/moxa-mgate-5121-2026-diff-command-injection) | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
+| [CVE-2026-140385](entries/2026/140000/CVE-2026-140385) | phpMyFAQ | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | phpMyFAQ 4.1.7 before 4.1.12 | 4.1.12 |
 
-### AI / LLM (97)
+### AI / LLM (100)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -601,8 +602,11 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-125926](entries/2026/120000/CVE-2026-125926) | mcp-gateway-registry | 3.1 8.5 (GHSA); 4.0 6.3 (GHSA) | Amazon mcp-gateway-registry < 1.35.0 | 1.35.0 |
 | [CVE-2026-137186](entries/2026/130000/CVE-2026-137186) | pluggedin-app | 4.0 8.7 (GHSA) | pluggedin-app 4.0.0 之前 | 4.0.0 |
 | [CVE-2026-127222](entries/2026/120000/CVE-2026-127222) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang 0.5.8–0.5.21 | 0.5.22 (commit 3fb7219) |
+| [CVE-2026-77383](entries/2026/070000/CVE-2026-77383) | mcp-ssh-manager | 4.0 8.7 (GHSA) | mcp-ssh-manager before 3.6.7 | 3.6.7 |
+| [CVE-2026-141339](entries/2026/140000/CVE-2026-141339) | dgenerate | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | dgenerate 6.0.0 development builds | commit b64fe08 |
+| [CVE-2026-141343](entries/2026/140000/CVE-2026-141343) | DLOmix | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | DLOmix 0.2.8 before 0.4.1 | 0.4.1 |
 
-### 網路與安全 (428)
+### 網路與安全 (430)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1034,8 +1038,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-127182](entries/2026/120000/CVE-2026-127182) | NeuVector | 3.1 8.8 (SUSE) | NeuVector <5.5.6（5.5 線）、5.6.0–<5.6.5 | 5.5.6 / 5.6.5 |
 | [CVE-2026-121607](entries/2026/120000/CVE-2026-121607) | Qihoo 360 D603-2 / D600-2 / D606-6 / D706 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 D603-2、D600-2、D606-6、D706 up to 6.4.9 | unknown |
 | [CVE-2026-121609](entries/2026/120000/CVE-2026-121609) | Qihoo 360 Whole Home Router M5 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 Whole Home Router M5 4.0.17.1566 | unknown |
+| [CVE-2026-141471](entries/2026/140000/CVE-2026-141471) | Mongoose | 4.0 9.1 (GHSA) | Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client) | 7.24 |
+| [CVE-2026-141472](entries/2026/140000/CVE-2026-141472) | Mongoose | 4.0 8.7 (GHSA) | Mongoose before 7.24 (MG_TLS_BUILTIN server) | 7.24 |
 
-### 運行環境 / 框架 / 瀏覽器 (251)
+### 運行環境 / 框架 / 瀏覽器 (252)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1290,6 +1296,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-85393](entries/2026/080000/CVE-2026-85393) | node-forge | 4.0 8.7 (VulnCheck); 3.1 7.5 (GHSA) | node-forge <= 1.4.0 | 1.4.1 |
 | [CVE-2026-140010](entries/2026/140000/CVE-2026-140010) | html-minifier-next | 4.0 8.7 (GHSA) | html-minifier-next <= 9.1.1；html-minifier >= 3.1.1, < 5.0.1 | 9.1.2（html-minifier-next）；5.0.1（html-minifier） |
 | [CVE-2026-140095](entries/2026/140000/CVE-2026-140095) | semver | 4.0 8.7 (GHSA) | semver <= 3.1.2 | 3.1.3 |
+| [CVE-2026-141341](entries/2026/140000/CVE-2026-141341) | Coconut | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Coconut through 3.3.0 | 3.3.1 |
 
 ### 資料庫 (57)
 
