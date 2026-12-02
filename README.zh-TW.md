@@ -15,9 +15,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (483)](categories/web.zh-TW.md)
-- [AI / LLM (103)](categories/ai.zh-TW.md)
-- [網路與安全 (437)](categories/net.zh-TW.md)
+- [Web / CMS (486)](categories/web.zh-TW.md)
+- [AI / LLM (104)](categories/ai.zh-TW.md)
+- [網路與安全 (441)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (259)](categories/runtime.zh-TW.md)
 - [資料庫 (57)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (165)](categories/os.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (483)
+### Web / CMS (486)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -512,8 +512,11 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-142005](entries/2026/140000/CVE-2026-142005) | Wren:AM | 3.1 9.8 (GHSA) | Wren:AM 15.3.0 及之前版本 | 15.3.1 |
 | [CVE-2026-136043](entries/2026/130000/CVE-2026-136043) | ShopApper Mobile App for WooCommerce | 3.1 9.8 (Patchstack) | Mobile App for WooCommerce ≤ 0.5.1 | 0.5.2 |
 | [CVE-2026-142098](entries/2026/140000/CVE-2026-142098) | Datenstrom Yellow | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Datenstrom Yellow 0.8.6 至 1.0.7 之前版本 | 1.0.7 |
+| [CVE-2026-77612](entries/2026/070000/CVE-2026-77612) | TastyIgniter | 3.1 9.1 (GHSA) | TastyIgniter 4.0.0–<4.3.1 | 4.3.1 |
+| [CVE-2026-104695](entries/2026/100000/CVE-2026-104695) | Smart Mite Web Konsol | 3.1 9.8 (USOM) | Smart Mite Web Konsol < v1.1.0 | v1.1.0 |
+| [CVE-2026-140389](entries/2026/140000/CVE-2026-140389) | phpMyFAQ | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | phpMyFAQ 4.1.11 | 4.1.12 |
 
-### AI / LLM (103)
+### AI / LLM (104)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -620,8 +623,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-59417](entries/2026/050000/CVE-2026-59417) | Spring AI (spring-ai-redis-semantic-cache) | 3.1 9.1 (VMware) | Spring AI 2.0.0–2.0.2、1.1.0–1.1.9、1.0.0–1.0.10 | 2.0.3、1.1.10、1.0.11 |
 | [CVE-2026-85259](entries/2026/080000/CVE-2026-85259) | Gemini CLI / run-gemini-cli | 4.0 10.0 (Google) | Gemini CLI 與 run-gemini-cli GitHub Action 2026-05-12 之前版本 | 0.39.1 / 0.40.0-preview.3（Gemini CLI），0.1.22（run-gemini-cli） |
 | [CVE-2026-141591](entries/2026/140000/CVE-2026-141591) | mcp-fetch-server | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | mcp-fetch-server <1.2.0 | 1.2.0 |
+| [CVE-2026-140348](entries/2026/140000/CVE-2026-140348) | PraisonAI aiui | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | aiui < 0.3.155 | 0.3.155 |
 
-### 網路與安全 (437)
+### 網路與安全 (441)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1062,6 +1066,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-137294](entries/2026/130000/CVE-2026-137294) | HPE Networking Central On-Premises (COP) | 3.1 9.1 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
 | [CVE-2026-137295](entries/2026/130000/CVE-2026-137295) | HPE Networking Central On-Premises (COP) | 3.1 9.1 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
 | [CVE-2026-137296](entries/2026/130000/CVE-2026-137296) | HPE Networking Central On-Premises (COP) | 3.1 9.0 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-93356](entries/2026/090000/CVE-2026-93356) | WISE-6610 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | WISE-6610 firmware < 1.2.6 | 1.2.6 |
+| [CVE-2026-93361](entries/2026/090000/CVE-2026-93361) | WISE-6610 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | WISE-6610 firmware < 1.2.6 | 1.2.6 |
+| [CVE-2026-137285](entries/2026/130000/CVE-2026-137285) | Central On-Premises (COP) | 3.1 10.0 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
+| [CVE-2026-137286](entries/2026/130000/CVE-2026-137286) | Central On-Premises (COP) | 3.1 10.0 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
 
 ### 運行環境 / 框架 / 瀏覽器 (259)
 
