@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T18:57:40Z",
+  "generated": "2026-12-02T20:04:49Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1527,
+  "entries": 1539,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -23877,6 +23877,291 @@
       ]
     },
     {
+      "id": "CVE-2026-122067",
+      "product": {
+        "en": "Drupal REST & JSON API Authentication",
+        "zh-TW": "Drupal REST & JSON API Authentication"
+      },
+      "score": "3.1 8.6 (Drupal)",
+      "affected": "REST & JSON API Authentication through 3.2.1",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+          "source": "Drupal"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-122067",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-133342",
+      "product": {
+        "en": "Events Booking (Joomla extension)",
+        "zh-TW": "Events Booking (Joomla extension)"
+      },
+      "score": "4.0 8.7 (Joomla)",
+      "affected": "Events Booking < 5.12.0（5.x）；< 4.9.7（Joomla 3，4.x）",
+      "fixed": "5.12.0 / 4.9.7",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "Joomla"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "sqli-read"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-v2ff-jvx3-wcw7",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142275",
+      "product": {
+        "en": "Filestash",
+        "zh-TW": "Filestash"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "Filestash before commit a634722",
+      "fixed": "commit a634722",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-601"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142278",
+      "product": {
+        "en": "Papermerge Core",
+        "zh-TW": "Papermerge Core"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck)",
+      "affected": "Papermerge Core 3.6.0a5 through 3.6.0a16",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142319",
+      "product": {
+        "en": "Palmr",
+        "zh-TW": "Palmr"
+      },
+      "score": "4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "Palmr through 3.3.2-beta",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142488",
+      "product": {
+        "en": "Weborf",
+        "zh-TW": "Weborf"
+      },
+      "score": "4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck)",
+      "affected": "Weborf before 1.8",
+      "fixed": "1.8",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -29062,6 +29347,55 @@
       "tags": [
         "ai",
         "info-disclosure"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142487",
+      "product": {
+        "en": "Joinly",
+        "zh-TW": "Joinly"
+      },
+      "score": "4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck)",
+      "affected": "Joinly 0.3.2 before 0.5.4",
+      "fixed": "0.5.4",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-470"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
       ],
       "collected": "2026-12-02",
       "sources": [
@@ -50922,6 +51256,11 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/ncarlier/webhookd/security-advisories/GHSA-9g3f-ppc3-jx8p",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -51090,6 +51429,148 @@
       "tags": [
         "net",
         "auth-bypass"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2017-20291",
+      "product": {
+        "en": "Broadcom SiteMinder",
+        "zh-TW": "Broadcom SiteMinder"
+      },
+      "score": "4.0 8.7 (Symantec)",
+      "affected": "Broadcom SiteMinder R12.52 SP1 before CR6",
+      "fixed": "R12.52 SP1 CR6",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "Symantec"
+        }
+      ],
+      "cwe": [
+        "CWE-611"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2017-20291",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-104204",
+      "product": {
+        "en": "BACnet Stack",
+        "zh-TW": "BACnet Stack"
+      },
+      "score": "4.0 8.7 (GHSA); 3.1 7.5 (NVD)",
+      "affected": "BACnet Stack prior to 1.6.1",
+      "fixed": "1.6.1",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-770"
+      ],
+      "demonstrated": [
+        "dos"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "dos"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/bacnet-stack/bacnet-stack/security-advisories/GHSA-hg85-pmm3-jfcf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142296",
+      "product": {
+        "en": "Zoraxy",
+        "zh-TW": "Zoraxy"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "Zoraxy through 3.3.5",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-601"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
       ],
       "collected": "2026-12-02",
       "sources": [
@@ -63405,6 +63886,50 @@
       ]
     },
     {
+      "id": "CVE-2026-129959",
+      "product": {
+        "en": "Apache Karaf",
+        "zh-TW": "Apache Karaf"
+      },
+      "score": "3.1 8.8 (Apache)",
+      "affected": "Apache Karaf < 4.4.13 / < 4.5.0（sftpEnabled=true，預設開啟）",
+      "fixed": "4.4.13 / 4.5.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Apache"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -73960,6 +74485,49 @@
       "tags": [
         "os",
         "rce"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-109921",
+      "product": {
+        "en": "Uyuni",
+        "zh-TW": "Uyuni"
+      },
+      "score": "3.1 8.8 (SUSE)",
+      "affected": "Uyuni before 5.1.35；5.2.0 before 5.2.25；5.3.0 before 5.3.5",
+      "fixed": "5.1.35 / 5.2.25 / 5.3.5",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "SUSE"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
       ],
       "collected": "2026-12-02",
       "sources": [

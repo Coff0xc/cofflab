@@ -1,8 +1,8 @@
-# Web / CMS (492)
+# Web / CMS (498)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (492)
+### Web / CMS (498)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -498,3 +498,9 @@
 | [CVE-2026-142239](../entries/2026/140000/CVE-2026-142239) | SimpleSAMLphp SAML2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | SimpleSAMLphp SAML2 library before 5.0.14, 6.1.11, 6.2.9, 6.3.5, 7.0.0-rc6 | 5.0.14 / 6.1.11 / 6.2.9 / 6.3.5 / 7.0.0-rc6 |
 | [CVE-2026-142241](../entries/2026/140000/CVE-2026-142241) | Mljar Mercury | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Mercury 3.0.1 before 3.2.12（> 3.0, <= 3.2.11） | 3.2.12 |
 | [CVE-2026-142489](../entries/2026/140000/CVE-2026-142489) | Weborf | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Weborf < 1.8 | 1.8 |
+| [CVE-2026-122067](../entries/2026/120000/CVE-2026-122067) | Drupal REST & JSON API Authentication | 3.1 8.6 (Drupal) | REST & JSON API Authentication through 3.2.1 | unknown |
+| [CVE-2026-133342](../entries/2026/130000/CVE-2026-133342) | Events Booking (Joomla extension) | 4.0 8.7 (Joomla) | Events Booking < 5.12.0（5.x）；< 4.9.7（Joomla 3，4.x） | 5.12.0 / 4.9.7 |
+| [CVE-2026-142275](../entries/2026/140000/CVE-2026-142275) | Filestash | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Filestash before commit a634722 | commit a634722 |
+| [CVE-2026-142278](../entries/2026/140000/CVE-2026-142278) | Papermerge Core | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Papermerge Core 3.6.0a5 through 3.6.0a16 | unknown |
+| [CVE-2026-142319](../entries/2026/140000/CVE-2026-142319) | Palmr | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Palmr through 3.3.2-beta | unknown |
+| [CVE-2026-142488](../entries/2026/140000/CVE-2026-142488) | Weborf | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Weborf before 1.8 | 1.8 |
