@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T14:53:43Z",
+  "generated": "2026-12-02T15:45:09Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1502,
+  "entries": 1504,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -62233,6 +62233,101 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-124827",
+      "product": {
+        "en": "Django",
+        "zh-TW": "Django"
+      },
+      "score": "4.0 8.7 (Django); 3.1 8.8 (Django)",
+      "affected": "Django 6.1 < 6.1.4；6.0 < 6.0.11；5.2 < 5.2.20",
+      "fixed": "6.1.4 / 6.0.11 / 5.2.20",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "Django"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Django"
+        }
+      ],
+      "cwe": [
+        "CWE-73"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-fh3p-824r-m74q",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-132092",
+      "product": {
+        "en": "Django",
+        "zh-TW": "Django"
+      },
+      "score": "4.0 9.3 (Django); 3.1 9.8 (Django)",
+      "affected": "Django 6.1 < 6.1.4；6.0 < 6.0.11；5.2 < 5.2.20",
+      "fixed": "6.1.4 / 6.0.11 / 5.2.20",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "Django"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Django"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "sqli"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-c7wh-8726-4mmj",
+          "license": "unknown"
         }
       ]
     },

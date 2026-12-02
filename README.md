@@ -18,7 +18,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Web / CMS (483)](categories/web.md)
 - [AI / LLM (103)](categories/ai.md)
 - [Network & Security (437)](categories/net.md)
-- [Runtime / Framework / Browser (257)](categories/runtime.md)
+- [Runtime / Framework / Browser (259)](categories/runtime.md)
 - [Database (57)](categories/db.md)
 - [OS / System / DevOps (165)](categories/os.md)
 <!-- categories:end -->
@@ -1063,7 +1063,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-137295](entries/2026/130000/CVE-2026-137295) | HPE Networking Central On-Premises (COP) | 3.1 9.1 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
 | [CVE-2026-137296](entries/2026/130000/CVE-2026-137296) | HPE Networking Central On-Premises (COP) | 3.1 9.0 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
 
-### Runtime / Framework / Browser (257)
+### Runtime / Framework / Browser (259)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1324,6 +1324,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-59414](entries/2026/050000/CVE-2026-59414) | Spring Boot | 3.1 9.1 (VMware) | Spring Boot 4.1.0–4.1.2、4.0.0–4.0.9、3.5.0–3.5.17、3.0.0–3.4.18、2.7.35 及更早 | 4.1.3、4.0.10、3.5.18、3.4.19、2.7.36 |
 | [CVE-2026-142096](entries/2026/140000/CVE-2026-142096) | Swoole | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Swoole < 6.1.14；6.2.x < 6.2.7 | 6.1.14 / 6.2.7 |
 | [CVE-2026-142097](entries/2026/140000/CVE-2026-142097) | Swoole | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Swoole < 6.1.14；6.2.x < 6.2.7 | 6.1.14 / 6.2.7 |
+| [CVE-2026-124827](entries/2026/120000/CVE-2026-124827) | Django | 4.0 8.7 (Django); 3.1 8.8 (Django) | Django 6.1 < 6.1.4；6.0 < 6.0.11；5.2 < 5.2.20 | 6.1.4 / 6.0.11 / 5.2.20 |
+| [CVE-2026-132092](entries/2026/130000/CVE-2026-132092) | Django | 4.0 9.3 (Django); 3.1 9.8 (Django) | Django 6.1 < 6.1.4；6.0 < 6.0.11；5.2 < 5.2.20 | 6.1.4 / 6.0.11 / 5.2.20 |
 
 ### Database (57)
 
