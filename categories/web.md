@@ -1,8 +1,8 @@
-# Web / CMS (471)
+# Web / CMS (473)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (471)
+### Web / CMS (473)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -477,3 +477,5 @@
 | [moxa-mgate-5121-2026-arping-command-injection](../entries/misc/moxa-mgate-5121-2026-arping-command-injection) | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
 | [moxa-mgate-5121-2026-diff-command-injection](../entries/misc/moxa-mgate-5121-2026-diff-command-injection) | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
 | [CVE-2026-140385](../entries/2026/140000/CVE-2026-140385) | phpMyFAQ | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | phpMyFAQ 4.1.7 before 4.1.12 | 4.1.12 |
+| [CVE-2026-124997](../entries/2026/120000/CVE-2026-124997) | WP Remote Users Sync | 3.1 9.8 (Wordfence) | WP Remote Users Sync ≤ 2.3.0 | 2.4.0 |
+| [CVE-2026-141599](../entries/2026/140000/CVE-2026-141599) | Trigger.dev | 4.0 8.7 (VulnCheck); 3.1 8.3 (GHSA) | Trigger.dev 4.5.1–4.8.9 | 4.8.10 |
