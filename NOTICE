@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1556 entries, 1629 sources, 719 with a known license, 116 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1567 entries, 1640 sources, 730 with a known license, 116 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -306,6 +306,9 @@ CVE-2026-101767
 CVE-2026-101808
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-101808
+CVE-2026-101813
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-101882
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-101882
@@ -689,6 +692,9 @@ CVE-2026-112816
 CVE-2026-113425
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-113425
+CVE-2026-113497
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-113580
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8fg5-vfp7-7h9g
@@ -1011,6 +1017,15 @@ CVE-2026-120967
 CVE-2026-120993
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-120993
+CVE-2026-121016
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-121017
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-121018
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-121265
   sources/googlesky-poc         license unknown
                                 https://github.com/googlesky/CVE-2026-121265
@@ -2126,6 +2141,12 @@ CVE-2026-133349
                                 https://api.github.com/advisories/GHSA-q4hw-97mq-px54
   sources/mysites-guru-edocman  license unknown
                                 https://mysites.guru/blog/edocman-unauthenticated-vulnerabilities-disclosure/
+CVE-2026-133453
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-133462
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-133464
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-133464
@@ -3249,6 +3270,9 @@ CVE-2026-32558
 CVE-2026-32563
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-89vc-p8p8-f8q8
+CVE-2026-32760
+  sources/kittysploit-filebrowser-privesc  MIT
+                                https://github.com/SIA-IOTechnology/Kittysploit-framework
 CVE-2026-32913
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3317,6 +3341,9 @@ CVE-2026-40128
 CVE-2026-40217
   sources/learner202649         license unknown
                                 https://github.com/learner202649/CVE-2026-40217-PoC
+CVE-2026-41176
+  sources/kittysploit-rclone-rce  MIT
+                                https://github.com/SIA-IOTechnology/Kittysploit-framework
 CVE-2026-41709
   sources/ghsa-vpqj-56x2-gp9p   license unknown
                                 https://github.com/advisories/GHSA-vpqj-56x2-gp9p
@@ -3388,6 +3415,9 @@ CVE-2026-48742
 CVE-2026-48907
   sources/0xgh057r3c0n-poc      MIT  Copyright (c) 2026 Gaurav Bhattacharjee
                                 https://github.com/0xgh057r3c0n/CVE-2026-48907
+CVE-2026-49259
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-49952
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/discuz-x5-0-authentication-bypass-via-dbbak-php-encryption-oracle
@@ -4544,6 +4574,9 @@ CVE-2026-9198
 CVE-2026-9203
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-9203
+CVE-2026-92122
+  sources/kittysploit-jenkins-rce  MIT
+                                https://github.com/SIA-IOTechnology/Kittysploit-framework
 CVE-2026-92182
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-92182
