@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1539 entries, 1612 sources, 710 with a known license, 116 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1556 entries, 1629 sources, 719 with a known license, 116 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -375,6 +375,9 @@ CVE-2026-103039
 CVE-2026-103119
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-103383
+  sources/vendor-advisory       license unknown
+                                https://gitlab.eclipse.org/security/cve-assignment/-/work_items/355
 CVE-2026-103406
   sources/juniper-jsa112183     license unknown
                                 https://supportportal.juniper.net/JSA112183
@@ -1147,6 +1150,9 @@ CVE-2026-123158
                                 https://github.com/leonjza/sshhole-lab
   sources/predkambrij-sshhole-repro  MIT  Copyright (c) 2026 Alojzij Blatnik
                                 https://github.com/predkambrij/sshhole-repro
+CVE-2026-123210
+  sources/vendor-advisory       license unknown
+                                https://developer.joomla.org/security-centre/1105-20261107-core-insufficient-file-extension-checks-in-com-media-rename-and-copy-actions.html
 CVE-2026-123214
   sources/joomla-advisory       license unknown
                                 https://developer.joomla.org/security-centre/1109-20261111-core-missing-authentication-in-web-installer.html
@@ -1623,6 +1629,9 @@ CVE-2026-129504
 CVE-2026-129514
   sources/hexpm-ghsa-9pmm-hf4r-27pg  license unknown
                                 https://github.com/hexpm/hexpm/security/advisories/GHSA-9pmm-hf4r-27pg
+CVE-2026-129784
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-129794
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2106,6 +2115,9 @@ CVE-2026-133335
 CVE-2026-133336
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5rhh-fcq6-86qp
+CVE-2026-133339
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-c23x-49v4-x7j4
 CVE-2026-133342
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v2ff-jvx3-wcw7
@@ -2175,6 +2187,18 @@ CVE-2026-133971
 CVE-2026-133972
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-133972
+CVE-2026-133973
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-133974
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-133975
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-133976
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-133985
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2464,6 +2488,9 @@ CVE-2026-136158
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-136240
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-13637
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-136404
@@ -2835,6 +2862,9 @@ CVE-2026-139990
 CVE-2026-140004
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/faye/websocket-driver-node/security-advisories/GHSA-v36f-rjg3-3v46
+CVE-2026-140008
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/isaacs/minimatch/security-advisories/GHSA-cf2h-pxjq-68xw
 CVE-2026-140010
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-9wmg-23wv-h297
@@ -2910,7 +2940,16 @@ CVE-2026-142097
 CVE-2026-142098
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-142150
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-142154
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-142181
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-142209
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-142239
@@ -3337,6 +3376,15 @@ CVE-2026-48356
 CVE-2026-48705
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-48738
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/coollabsio/coolify/security-advisories/GHSA-v2wc-fchq-pcgr
+CVE-2026-48739
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/coollabsio/coolify/security-advisories/GHSA-j395-3pqh-9r5g
+CVE-2026-48742
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/coollabsio/coolify/security-advisories/GHSA-4vv5-7vg4-3v6x
 CVE-2026-48907
   sources/0xgh057r3c0n-poc      MIT  Copyright (c) 2026 Gaurav Bhattacharjee
                                 https://github.com/0xgh057r3c0n/CVE-2026-48907
@@ -3445,6 +3493,9 @@ CVE-2026-59417
 CVE-2026-59726
   sources/exploitdb-52705       license unknown
                                 https://www.exploit-db.com/exploits/52705
+CVE-2026-59737
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/coollabsio/coolify/security-advisories/GHSA-8g8g-9pv7-8jmg
 CVE-2026-59822
   sources/litellm-ghsa          license unknown
                                 https://github.com/advisories/GHSA-7488-6r32-c95q
