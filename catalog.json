@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T01:54:42Z",
+  "generated": "2026-12-02T02:53:39Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1463,
+  "entries": 1465,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -22776,6 +22776,94 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "moxa-mgate-5121-2026-arping-command-injection",
+      "product": {
+        "en": "Moxa MGate 5121",
+        "zh-TW": "Moxa MGate 5121"
+      },
+      "score": "3.1 9.8 (0day Rubbish)",
+      "affected": "Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響）",
+      "fixed": "無修復",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "0day Rubbish"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "0day-rubbish-advisory",
+          "upstream": "https://0day-rubbish.com/blog/arping-command-injection-root-rce",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "moxa-mgate-5121-2026-diff-command-injection",
+      "product": {
+        "en": "Moxa MGate 5121",
+        "zh-TW": "Moxa MGate 5121"
+      },
+      "score": "3.1 9.8 (0day Rubbish)",
+      "affected": "Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響）",
+      "fixed": "無修復",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "",
+          "source": "0day Rubbish"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "0day-rubbish-advisory",
+          "upstream": "https://0day-rubbish.com/blog/diff-command-injection-root-rce",
+          "license": "unknown"
         }
       ]
     },
