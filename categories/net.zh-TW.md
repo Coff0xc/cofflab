@@ -1,8 +1,8 @@
-# 網路與安全（431）
+# 網路與安全（437）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (431)
+### 網路與安全 (437)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -437,3 +437,9 @@
 | [CVE-2026-141471](../entries/2026/140000/CVE-2026-141471) | Mongoose | 4.0 9.1 (GHSA) | Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client) | 7.24 |
 | [CVE-2026-141472](../entries/2026/140000/CVE-2026-141472) | Mongoose | 4.0 8.7 (GHSA) | Mongoose before 7.24 (MG_TLS_BUILTIN server) | 7.24 |
 | [CVE-2026-136666](../entries/2026/130000/CVE-2026-136666) | WTW-NEKO | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | WTW-NEKO 4.9.63.0 及之前版本 | 4.9.67.1 |
+| [CVE-2026-137290](../entries/2026/130000/CVE-2026-137290) | HPE Networking Central On-Premises (COP) | 3.1 9.6 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-137292](../entries/2026/130000/CVE-2026-137292) | HPE Networking Central On-Premises (COP) | 3.1 9.3 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-137293](../entries/2026/130000/CVE-2026-137293) | HPE Networking Central On-Premises (COP) | 3.1 9.3 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-137294](../entries/2026/130000/CVE-2026-137294) | HPE Networking Central On-Premises (COP) | 3.1 9.1 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-137295](../entries/2026/130000/CVE-2026-137295) | HPE Networking Central On-Premises (COP) | 3.1 9.1 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
+| [CVE-2026-137296](../entries/2026/130000/CVE-2026-137296) | HPE Networking Central On-Premises (COP) | 3.1 9.0 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
