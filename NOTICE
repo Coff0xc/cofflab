@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1592 entries, 1668 sources, 753 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1597 entries, 1673 sources, 755 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -63,12 +63,21 @@ CVE-2019-25782
 CVE-2019-3929
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2020-16846
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-qr38-h96j-2j3w
+CVE-2020-25592
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-29j3-2446-5j4w
 CVE-2020-6819
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2020-6820
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2021-21975
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-px27-325w-m34c
 CVE-2021-27876
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -949,6 +958,9 @@ CVE-2026-119258
 CVE-2026-119348
   sources/aheybati-cve-2026-119348  MIT  Copyright (c) 2026 Abbas
                                 https://github.com/aheybati/CVE-2026-119348
+CVE-2026-119356
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-119506
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-h936-6vxm-52p8
@@ -4278,6 +4290,9 @@ CVE-2026-84939
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-27j2-h3m2-8237
 CVE-2026-85018
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-85027
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-85035
