@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1660 entries, 1736 sources, 788 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1667 entries, 1745 sources, 788 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3515,6 +3515,15 @@ CVE-2026-46300
 CVE-2026-46595
   sources/sdodson-proof         license unknown
                                 https://github.com/sdodson/CVE-2026-46595-proof
+CVE-2026-47811
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-47811
+CVE-2026-47815
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-47815
+CVE-2026-47817
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-47817
 CVE-2026-47884
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-47884
@@ -3617,6 +3626,16 @@ CVE-2026-57510
 CVE-2026-57898
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-58072
+  sources/cyber-centre-av26-777  license unknown
+                                https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777
+  sources/veeam-kb4893          license unknown
+                                https://www.veeam.com/kb4893
+CVE-2026-58073
+  sources/cyber-centre-av26-777  license unknown
+                                https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777
+  sources/veeam-kb4893          license unknown
+                                https://www.veeam.com/kb4893
 CVE-2026-58150
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3647,6 +3666,9 @@ CVE-2026-59103
 CVE-2026-59177
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-59177
+CVE-2026-59185
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-59185
 CVE-2026-59191
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-hq9r-72jq-2pxp
@@ -3856,6 +3878,9 @@ CVE-2026-65578
 CVE-2026-65581
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65581
+CVE-2026-65895
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65895
 CVE-2026-65907
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65907
