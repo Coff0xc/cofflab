@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (268)
+# Runtime / Framework / Browser (269)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (268)
+### Runtime / Framework / Browser (269)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -274,3 +274,4 @@
 | [CVE-2026-121017](../entries/2026/120000/CVE-2026-121017) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
 | [CVE-2026-121018](../entries/2026/120000/CVE-2026-121018) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
 | [CVE-2026-141353](../entries/2026/140000/CVE-2026-141353) | NASA Trick Simulation Environment | 4.0 10.0 (security-advisories@github.com); 3.1 10.0 (security-advisories@github.com) | Trick Simulation Environment < 25.1.0 | 25.1.0 |
+| [CVE-2026-133442](../entries/2026/130000/CVE-2026-133442) | Hibernate ORM | 3.1 8.8 (psirt@us.ibm.com) | Hibernate ORM 7.0.0.Beta2–7.2.25.Final、7.3.0.CR1–7.4.16.Final、8.0.0.Alpha1–8.0.0.CR1 | 未載明（IBM 通告 node/7297919；緩解：升級，或在 7.x 關 hibernate.query.hql.json_functions_enabled，預設即 false） |
