@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T23:44:28Z",
+  "generated": "2026-12-03T01:51:39Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1572,
+  "entries": 1575,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -24846,6 +24846,56 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142693",
+      "product": {
+        "en": "walt.id Wallet API",
+        "zh-TW": "walt.id Wallet API"
+      },
+      "score": "3.1 8.6 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com)",
+      "affected": "walt.id Wallet API v2 < 1.2.1",
+      "fixed": "1.2.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+          "source": "disclosure@vulncheck.com"
+        },
+        {
+          "version": "4.0",
+          "score": 7.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:N/SA:N",
+          "source": "disclosure@vulncheck.com"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "ssrf"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/walt-id/waltid-identity/security-advisories/GHSA-pq2g-f62f-4j99",
+          "license": "unknown"
         }
       ]
     },
@@ -52630,6 +52680,104 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-58498",
+      "product": {
+        "en": "BACnet Stack",
+        "zh-TW": "BACnet Stack"
+      },
+      "score": "3.1 8.6 (security-advisories@github.com); 3.1 8.2 (nvd@nist.gov)",
+      "affected": "BACnet Stack router-ipv6 ≤ 1.6.0-rc1",
+      "fixed": "PR",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:H",
+          "source": "security-advisories@github.com"
+        },
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:H",
+          "source": "nvd@nist.gov"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/bacnet-stack/bacnet-stack/security-advisories/GHSA-4p4w-m434-jrhj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142692",
+      "product": {
+        "en": "pound",
+        "zh-TW": "pound"
+      },
+      "score": "4.0 8.7 (disclosure@vulncheck.com); 3.1 7.5 (disclosure@vulncheck.com)",
+      "affected": "pound 4.17–4.23",
+      "fixed": "4.24",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+          "source": "disclosure@vulncheck.com"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "disclosure@vulncheck.com"
+        }
+      ],
+      "cwe": [
+        "CWE-191"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "johnjean-advisory",
+          "upstream": "https://johnjean.io/advisories/pound-unauthenticated-remote-dos/",
+          "license": "unknown"
         }
       ]
     },
