@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T03:47:53Z",
+  "generated": "2026-12-03T05:16:06Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1582,
+  "entries": 1592,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -23724,6 +23724,11 @@
           "id": "duartecsantos-vbulletin2shell",
           "upstream": "https://duartecsantos.github.io/posts/vbulletin2shell/",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -30380,6 +30385,356 @@
       ]
     },
     {
+      "id": "CVE-2026-120069",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 8.8 (psirt@us.ibm.com)",
+      "affected": "Langflow 1.0.0 至 1.13.0",
+      "fixed": "1.13.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-693"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-120601",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 8.8 (psirt@us.ibm.com)",
+      "affected": "Langflow 1.0.0 至 1.13.0",
+      "fixed": "1.13.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-122088",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 8.8 (psirt@us.ibm.com)",
+      "affected": "Langflow 1.0.0 至 1.13.0",
+      "fixed": "1.13.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-95"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-127065",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 8.8 (psirt@us.ibm.com)",
+      "affected": "Langflow 1.0.0 至 1.13.0",
+      "fixed": "1.13.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-127067",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 8.8 (psirt@us.ibm.com)",
+      "affected": "Langflow 1.0.0 至 1.13.0",
+      "fixed": "1.13.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [
+        "version-check",
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-128867",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 8.8 (psirt@us.ibm.com)",
+      "affected": "Langflow 1.0.0 至 1.13.0",
+      "fixed": "1.13.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-128876",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 8.8 (psirt@us.ibm.com)",
+      "affected": "Langflow 1.0.0 至 1.13.0",
+      "fixed": "1.13.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-128877",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 8.5 (psirt@us.ibm.com)",
+      "affected": "Langflow 1.0.0 至 1.13.0",
+      "fixed": "1.13.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "ssrf"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-130151",
       "product": {
         "en": "Okta Privileged Access Gateway",
@@ -33178,6 +33533,11 @@
           "id": "dinosn-cve-2026-76466",
           "upstream": "https://github.com/dinosn/cve-2026-76466",
           "license": "unknown"
+        },
+        {
+          "id": "wa6n3r-cve-2026-76466",
+          "upstream": "https://github.com/wa6n3r/cve-2026-76466",
+          "license": "MIT"
         }
       ]
     },
@@ -53007,6 +53367,50 @@
       "tags": [
         "net",
         "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-15660",
+      "product": {
+        "en": "Synology MailPlus Server",
+        "zh-TW": "Synology MailPlus Server"
+      },
+      "score": "3.1 9.6 (security@synology.com)",
+      "affected": "Synology MailPlus Server 4.0.1-21663 之前與 4.0.1-31663 之前",
+      "fixed": "4.0.1-21663／4.0.1-31663",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "security@synology.com"
+        }
+      ],
+      "cwe": [
+        "CWE-338"
+      ],
+      "demonstrated": [
+        "version-check",
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
       ],
       "collected": "2026-12-03",
       "sources": [
@@ -76516,6 +76920,51 @@
       "tags": [
         "os",
         "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-121835",
+      "product": {
+        "en": "IBM AIX NIM",
+        "zh-TW": "IBM AIX NIM"
+      },
+      "score": "3.1 9.8 (psirt@us.ibm.com)",
+      "affected": "IBM AIX 7.2、7.3 與 VIOS 4.1",
+      "fixed": "未載明（IBM 通告 node/7298611）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "version-check",
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "rce"
       ],
       "collected": "2026-12-03",
       "sources": [
