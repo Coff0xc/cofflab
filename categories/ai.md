@@ -1,8 +1,8 @@
-# AI / LLM (120)
+# AI / LLM (122)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (120)
+### AI / LLM (122)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -126,3 +126,5 @@
 | [CVE-2026-128867](../entries/2026/120000/CVE-2026-128867) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-128876](../entries/2026/120000/CVE-2026-128876) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-128877](../entries/2026/120000/CVE-2026-128877) | Langflow | 3.1 8.5 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
+| [CVE-2026-115550](../entries/2026/110000/CVE-2026-115550) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
+| [CVE-2026-115555](../entries/2026/110000/CVE-2026-115555) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
