@@ -1,8 +1,8 @@
-# OS / System / DevOps (182)
+# OS / System / DevOps (185)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (182)
+### OS / System / DevOps (185)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -188,3 +188,6 @@
 | [CVE-2026-63688](../entries/2026/060000/CVE-2026-63688) | Dell Container Storage Modules | 3.1 10.0 (security_alert@emc.com) | Dell Container Storage Modules v1.18.0 之前版本 | v1.18.0 |
 | [CVE-2026-119106](../entries/2026/110000/CVE-2026-119106) | IBM AIX / VIOS | 3.1 9.8 (psirt@us.ibm.com) | IBM AIX 7.2、7.3、VIOS 4.1 | 未載明（見 IBM node/7298611） |
 | [CVE-2026-142475](../entries/2026/140000/CVE-2026-142475) | Shenzhen Hugsun HS86Pro14 | 3.1 9.9 (cna@vuldb.com); 4.0 8.6 (cna@vuldb.com) | Shenzhen Hugsun HS86Pro14 E1010.667.FE | 未載明 |
+| [CVE-2026-19689](../entries/2026/010000/CVE-2026-19689) | Synology DSM Central Management System | 3.1 8.7 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-63017](../entries/2026/060000/CVE-2026-63017) | PowerSYSTEM Center | 3.1 9.0 (ics-cert@hq.dhs.gov); 4.0 9.4 (ics-cert@hq.dhs.gov) | PowerSYSTEM Center 4.0（未載明版本範圍，見 CISA ICSA-26-307-01） | 未載明（見 CISA ICSA-26-307-01） |
+| [CVE-2026-65907](../entries/2026/060000/CVE-2026-65907) | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity 2026.1.2 之前、2025.11.6 之前版本 | 2026.1.2、2025.11.6 |

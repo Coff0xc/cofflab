@@ -1,8 +1,8 @@
-# 網路與安全（464）
+# 網路與安全（469）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (464)
+### 網路與安全 (469)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -470,3 +470,8 @@
 | [CVE-2026-58275](../entries/2026/050000/CVE-2026-58275) | Microsoft Azure DNS | 3.1 10.0 (secure@microsoft.com) | Microsoft Azure DNS（未載明版本範圍） | 未載明（見 MSRC 通告） |
 | [CVE-2026-62825](../entries/2026/060000/CVE-2026-62825) | Microsoft Azure Key Vault | 3.1 10.0 (secure@microsoft.com) | Microsoft Azure Key Vault（未載明版本範圍） | 未載明（見 MSRC 通告） |
 | [CVE-2026-125618](../entries/2026/120000/CVE-2026-125618) | IBM Aspera HTTP Gateway | 3.1 9.8 (psirt@us.ibm.com) | IBM Aspera HTTP Gateway 1.4.1–2.3.5 | 未載明（見 IBM node/7298096） |
+| [CVE-2026-58157](../entries/2026/050000/CVE-2026-58157) | Apache Traffic Server | 3.1 8.7 (security@apache.org); 4.0 6.9 (security@apache.org) | Apache Traffic Server 8.0.0–8.1.11、9.0.0–9.2.14、10.0.0–10.1.3 | 9.2.15、10.1.4 |
+| [CVE-2026-61730](../entries/2026/060000/CVE-2026-61730) | SOCFortress CoPilot | 3.1 9.3 (security-advisories@github.com) | SOCFortress CoPilot 0.1.77 之前版本 | 0.1.77 |
+| [CVE-2026-71948](../entries/2026/070000/CVE-2026-71948) | D-Link DWR-M961 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | D-Link DWR-M961 硬體 C1、韌體 1.1.5_C1_202607071108 之前版本 | 1.1.5_C1_202607071108 |
+| [CVE-2026-71957](../entries/2026/070000/CVE-2026-71957) | D-Link DWR-M961 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | D-Link DWR-M961 硬體 C1、軟體 1.1.2_C1_202602110044 | 未載明（見 D-Link SAP10512） |
+| [CVE-2026-71991](../entries/2026/070000/CVE-2026-71991) | MSI Radix AXE6600 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | MSI Radix AXE6600 韌體 v781521 | 未載明（見 MSI 通告） |
