@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1702 entries, 1784 sources, 803 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1704 entries, 1786 sources, 805 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3147,6 +3147,9 @@ CVE-2026-142488
 CVE-2026-142489
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-142651
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-142691
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5153,6 +5156,9 @@ CVE-2026-96203
 CVE-2026-96408
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-96408
+CVE-2026-96433
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-96652
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-96652
