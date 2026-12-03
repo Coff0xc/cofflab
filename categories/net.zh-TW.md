@@ -1,8 +1,8 @@
-# 網路與安全（460）
+# 網路與安全（464）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (460)
+### 網路與安全 (464)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -466,3 +466,7 @@
 | [CVE-2026-135392](../entries/2026/130000/CVE-2026-135392) | Pion DTLS | 4.0 8.7 (security-advisories@github.com) | Pion DTLS < v3.1.13 | v3.1.13 |
 | [CVE-2026-13136](../entries/2026/010000/CVE-2026-13136) | Synology MailPlus Server | 3.1 10.0 (security@synology.com) | Synology MailPlus Server 4.0.1-21663 之前與 4.0.1-31663 之前 | 4.0.1-21663／4.0.1-31663 |
 | [CVE-2025-15660](../entries/2025/010000/CVE-2025-15660) | Synology MailPlus Server | 3.1 9.6 (security@synology.com) | Synology MailPlus Server 4.0.1-21663 之前與 4.0.1-31663 之前 | 4.0.1-21663／4.0.1-31663 |
+| [CVE-2026-58150](../entries/2026/050000/CVE-2026-58150) | Apache Traffic Server | 3.1 10.0 (security@apache.org); 4.0 7.8 (security@apache.org) | Apache Traffic Server 8.0.0–8.1.11、9.0.0–9.2.14、10.0.0–10.1.3 | 9.2.15、10.1.4 |
+| [CVE-2026-58275](../entries/2026/050000/CVE-2026-58275) | Microsoft Azure DNS | 3.1 10.0 (secure@microsoft.com) | Microsoft Azure DNS（未載明版本範圍） | 未載明（見 MSRC 通告） |
+| [CVE-2026-62825](../entries/2026/060000/CVE-2026-62825) | Microsoft Azure Key Vault | 3.1 10.0 (secure@microsoft.com) | Microsoft Azure Key Vault（未載明版本範圍） | 未載明（見 MSRC 通告） |
+| [CVE-2026-125618](../entries/2026/120000/CVE-2026-125618) | IBM Aspera HTTP Gateway | 3.1 9.8 (psirt@us.ibm.com) | IBM Aspera HTTP Gateway 1.4.1–2.3.5 | 未載明（見 IBM node/7298096） |
