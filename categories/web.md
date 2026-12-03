@@ -1,8 +1,8 @@
-# Web / CMS (572)
+# Web / CMS (573)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (572)
+### Web / CMS (573)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -578,3 +578,4 @@
 | [CVE-2026-57862](../entries/2026/050000/CVE-2026-57862) | Kanboard | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.4 (disclosure@vulncheck.com) | Kanboard 1.2.52 and prior |  |
 | [CVE-2026-143966](../entries/2026/140000/CVE-2026-143966) | Nik Voice Ticketing AI (WordPress plugin) | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | Nik Voice Ticketing AI before 1.2.5 | 1.2.5 |
 | [CVE-2026-77291](../entries/2026/070000/CVE-2026-77291) | Janssen Project | 3.1 9.3 (security-advisories@github.com) | Janssen Project < 2.2.0 | 2.2.0 |
+| [CVE-2026-96433](../entries/2026/090000/CVE-2026-96433) | Grafana Snowflake datasource plugin | 3.1 8.7 (security@grafana.com) | Grafana Snowflake datasource plugin < 1.17.0 | 1.17.0 |
