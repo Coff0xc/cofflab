@@ -15,9 +15,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (567)](categories/web.zh-TW.md)
+- [Web / CMS (569)](categories/web.zh-TW.md)
 - [AI / LLM (128)](categories/ai.zh-TW.md)
-- [網路與安全 (470)](categories/net.zh-TW.md)
+- [網路與安全 (471)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (275)](categories/runtime.zh-TW.md)
 - [資料庫 (59)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (195)](categories/os.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (567)
+### Web / CMS (569)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -596,6 +596,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-93643](entries/2026/090000/CVE-2026-93643) | Zimbra Collaboration Suite | 3.1 9.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.22（OnlyOffice／Document Editing 啟用） | 無完整確認修復 |
 | [CVE-2026-93647](entries/2026/090000/CVE-2026-93647) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.21 之前版本 | 10.1.21 |
 | [CVE-2026-137848](entries/2026/130000/CVE-2026-137848) | Zimbra Collaboration Suite | 3.1 8.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Archiving and Discovery 啟用） | 無確認修復 |
+| [CVE-2026-10054](entries/2026/010000/CVE-2026-10054) | Eclipse Theia | 3.1 8.8 (emo@eclipse.org) | @theia/core / @theia/terminal 1.8.1–1.72.x | 1.73.0 |
+| [CVE-2026-10055](entries/2026/010000/CVE-2026-10055) | Eclipse Theia | 3.1 8.5 (emo@eclipse.org) | @theia/core / @theia/request 1.26.0–1.72.x | 1.73.0 |
 
 ### AI / LLM (128)
 
@@ -730,7 +732,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-62674](entries/2026/060000/CVE-2026-62674) | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
 | [CVE-2026-63378](entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
 
-### 網路與安全 (470)
+### 網路與安全 (471)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1204,6 +1206,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-71957](entries/2026/070000/CVE-2026-71957) | D-Link DWR-M961 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | D-Link DWR-M961 硬體 C1、軟體 1.1.2_C1_202602110044 | 未載明（見 D-Link SAP10512） |
 | [CVE-2026-71991](entries/2026/070000/CVE-2026-71991) | MSI Radix AXE6600 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | MSI Radix AXE6600 韌體 v781521 | 未載明（見 MSI 通告） |
 | [CVE-2026-142708](entries/2026/140000/CVE-2026-142708) | TRENDnet TEW-821DAP | 3.1 9.1 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | TRENDnet TEW-821DAP 1.12B01 |  |
+| [CVE-2026-135389](entries/2026/130000/CVE-2026-135389) | Pion DTLS | 3.1 9.1 (security-advisories@github.com) | DTLS v3 < 3.1.14；v4 < 4.0.0-rc.6；v2 2.1.0–2.2.12（未修復） | v3.1.14 / v4.0.0-rc.6 |
 
 ### 運行環境 / 框架 / 瀏覽器 (275)
 

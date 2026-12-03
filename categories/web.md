@@ -1,8 +1,8 @@
-# Web / CMS (567)
+# Web / CMS (569)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (567)
+### Web / CMS (569)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -573,3 +573,5 @@
 | [CVE-2026-93643](../entries/2026/090000/CVE-2026-93643) | Zimbra Collaboration Suite | 3.1 9.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.22（OnlyOffice／Document Editing 啟用） | 無完整確認修復 |
 | [CVE-2026-93647](../entries/2026/090000/CVE-2026-93647) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.21 之前版本 | 10.1.21 |
 | [CVE-2026-137848](../entries/2026/130000/CVE-2026-137848) | Zimbra Collaboration Suite | 3.1 8.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Archiving and Discovery 啟用） | 無確認修復 |
+| [CVE-2026-10054](../entries/2026/010000/CVE-2026-10054) | Eclipse Theia | 3.1 8.8 (emo@eclipse.org) | @theia/core / @theia/terminal 1.8.1–1.72.x | 1.73.0 |
+| [CVE-2026-10055](../entries/2026/010000/CVE-2026-10055) | Eclipse Theia | 3.1 8.5 (emo@eclipse.org) | @theia/core / @theia/request 1.26.0–1.72.x | 1.73.0 |
