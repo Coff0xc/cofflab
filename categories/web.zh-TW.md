@@ -1,8 +1,8 @@
-# Web / CMS（544）
+# Web / CMS（548）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (544)
+### Web / CMS (548)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -550,3 +550,7 @@
 | [CVE-2026-66613](../entries/2026/060000/CVE-2026-66613) | JetEngine | 3.1 9.8 (audit@patchstack.com) | JetEngine ≤3.8.14 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-66682](../entries/2026/060000/CVE-2026-66682) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (audit@patchstack.com) | Abandoned Cart Pro for WooCommerce ≤10.4.0 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-71965](../entries/2026/070000/CVE-2026-71965) | CyberPanel | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | CyberPanel 2.4.3 | 修復提交 eca0c3c |
+| [CVE-2026-58072](../entries/2026/050000/CVE-2026-58072) | Veeam Service Provider Console | 4.0 9.0 (support@hackerone.com) | Veeam Service Provider Console 9.2.1.33875 及之前全部 v9 構建 | 9.3.0.35057 |
+| [CVE-2026-58073](../entries/2026/050000/CVE-2026-58073) | Veeam Service Provider Console | 4.0 9.5 (support@hackerone.com) | Veeam Service Provider Console 9.2.1.33875 及之前全部 v9 構建 | 9.3.0.35057 |
+| [CVE-2026-59185](../entries/2026/050000/CVE-2026-59185) | identrail | 3.1 8.5 (security-advisories@github.com) | identrail 1.0.2 之前版本 | 1.0.2 |
+| [CVE-2026-65895](../entries/2026/060000/CVE-2026-65895) | Grav API Plugin | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.2 (disclosure@vulncheck.com) | Grav API Plugin 1.0.10 之前版本 | 1.0.10 |
