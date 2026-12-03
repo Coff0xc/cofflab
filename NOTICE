@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1597 entries, 1673 sources, 755 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1600 entries, 1676 sources, 758 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -776,6 +776,12 @@ CVE-2026-115283
 CVE-2026-115290
   sources/googlesky-poc         license unknown
                                 https://github.com/googlesky/CVE-2026-115290
+CVE-2026-115550
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-115555
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-115560
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-115560
@@ -2192,6 +2198,9 @@ CVE-2026-133349
                                 https://api.github.com/advisories/GHSA-q4hw-97mq-px54
   sources/mysites-guru-edocman  license unknown
                                 https://mysites.guru/blog/edocman-unauthenticated-vulnerabilities-disclosure/
+CVE-2026-133442
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-133453
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
