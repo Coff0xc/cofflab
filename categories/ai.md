@@ -1,8 +1,8 @@
-# AI / LLM (112)
+# AI / LLM (120)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (112)
+### AI / LLM (120)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -118,3 +118,11 @@
 | [CVE-2026-133462](../entries/2026/130000/CVE-2026-133462) | AutoGPT | 3.1 8.7 (security-advisories@github.com) | AutoGPT 0.6.49–< 0.11.0 | 0.11.0 |
 | [CVE-2026-14534](../entries/2026/010000/CVE-2026-14534) | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082) | fickling ≤ 0.1.10 | 0.1.11 |
 | [CVE-2026-14535](../entries/2026/010000/CVE-2026-14535) | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082); 3.1 9.8 (nvd@nist.gov) | fickling ≤ 0.1.11 | 0.1.12 |
+| [CVE-2026-120069](../entries/2026/120000/CVE-2026-120069) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
+| [CVE-2026-120601](../entries/2026/120000/CVE-2026-120601) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
+| [CVE-2026-122088](../entries/2026/120000/CVE-2026-122088) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
+| [CVE-2026-127065](../entries/2026/120000/CVE-2026-127065) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
+| [CVE-2026-127067](../entries/2026/120000/CVE-2026-127067) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
+| [CVE-2026-128867](../entries/2026/120000/CVE-2026-128867) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
+| [CVE-2026-128876](../entries/2026/120000/CVE-2026-128876) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
+| [CVE-2026-128877](../entries/2026/120000/CVE-2026-128877) | Langflow | 3.1 8.5 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
