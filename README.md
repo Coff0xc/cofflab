@@ -17,10 +17,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (515)](categories/web.md)
 - [AI / LLM (112)](categories/ai.md)
-- [Network & Security (458)](categories/net.md)
+- [Network & Security (459)](categories/net.md)
 - [Runtime / Framework / Browser (268)](categories/runtime.md)
-- [Database (58)](categories/db.md)
-- [OS / System / DevOps (168)](categories/os.md)
+- [Database (59)](categories/db.md)
+- [OS / System / DevOps (169)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -662,7 +662,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-14534](entries/2026/010000/CVE-2026-14534) | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082) | fickling ≤ 0.1.10 | 0.1.11 |
 | [CVE-2026-14535](entries/2026/010000/CVE-2026-14535) | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082); 3.1 9.8 (nvd@nist.gov) | fickling ≤ 0.1.11 | 0.1.12 |
 
-### Network & Security (458)
+### Network & Security (459)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1124,6 +1124,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-58498](entries/2026/050000/CVE-2026-58498) | BACnet Stack | 3.1 8.6 (security-advisories@github.com); 3.1 8.2 (nvd@nist.gov) | BACnet Stack router-ipv6 ≤ 1.6.0-rc1 | PR |
 | [CVE-2026-142692](entries/2026/140000/CVE-2026-142692) | pound | 4.0 8.7 (disclosure@vulncheck.com); 3.1 7.5 (disclosure@vulncheck.com) | pound 4.17–4.23 | 4.24 |
 | [CVE-2026-135392](entries/2026/130000/CVE-2026-135392) | Pion DTLS | 4.0 8.7 (security-advisories@github.com) | Pion DTLS < v3.1.13 | v3.1.13 |
+| [CVE-2026-13136](entries/2026/010000/CVE-2026-13136) | Synology MailPlus Server | 3.1 10.0 (security@synology.com) | Synology MailPlus Server 4.0.1-21663 之前與 4.0.1-31663 之前 | 4.0.1-21663／4.0.1-31663 |
 
 ### Runtime / Framework / Browser (268)
 
@@ -1398,7 +1399,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-121018](entries/2026/120000/CVE-2026-121018) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
 | [CVE-2026-141353](entries/2026/140000/CVE-2026-141353) | NASA Trick Simulation Environment | 4.0 10.0 (security-advisories@github.com); 3.1 10.0 (security-advisories@github.com) | Trick Simulation Environment < 25.1.0 | 25.1.0 |
 
-### Database (58)
+### Database (59)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1460,8 +1461,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-136156](entries/2026/130000/CVE-2026-136156) | Valkey | 3.1 8.8 (Valkey) | Valkey <7.2.15、8.0.x <8.0.12、8.1.x <8.1.11、9.0.x <9.0.7、9.1.x <9.1.3、9.2.0-rc1（叢集模式） | 7.2.15、8.0.12、8.1.11、9.0.7、9.1.3 |
 | [CVE-2026-136158](entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
 | [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
+| [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 
-### OS / System / DevOps (168)
+### OS / System / DevOps (169)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1633,6 +1635,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-109921](entries/2026/100000/CVE-2026-109921) | Uyuni | 3.1 8.8 (SUSE) | Uyuni before 5.1.35；5.2.0 before 5.2.25；5.3.0 before 5.3.5 | 5.1.35 / 5.2.25 / 5.3.5 |
 | [CVE-2026-13637](entries/2026/010000/CVE-2026-13637) | Synology DSM Secure SignIn | 3.1 8.5 (Synology) | Secure SignIn Service before 1.1.7-0455 | 1.1.7-0455 |
 | [CVE-2026-136858](entries/2026/130000/CVE-2026-136858) | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity < 2026.3（2026.2.x < 2026.2.3；2026.1.x < 2026.1.7） | 2026.3／2026.2.3／2026.1.7 |
+| [CVE-2026-126924](entries/2026/120000/CVE-2026-126924) | IBM AIX NIM | 3.1 8.8 (psirt@us.ibm.com) | IBM AIX 7.2、7.3 與 VIOS 4.1 | 未載明（IBM 通告 node/7298611） |
 
 
 See each CVE directory for details and references.

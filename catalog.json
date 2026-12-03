@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T02:52:46Z",
+  "generated": "2026-12-03T03:47:53Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1579,
+  "entries": 1582,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -52973,6 +52973,51 @@
       ]
     },
     {
+      "id": "CVE-2026-13136",
+      "product": {
+        "en": "Synology MailPlus Server",
+        "zh-TW": "Synology MailPlus Server"
+      },
+      "score": "3.1 10.0 (security@synology.com)",
+      "affected": "Synology MailPlus Server 4.0.1-21663 之前與 4.0.1-31663 之前",
+      "fixed": "4.0.1-21663／4.0.1-31663",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "security@synology.com"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "version-check",
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -68410,6 +68455,51 @@
       ]
     },
     {
+      "id": "CVE-2026-75119",
+      "product": {
+        "en": "IBM iDb2 Mirror for i",
+        "zh-TW": "IBM iDb2 Mirror for i"
+      },
+      "score": "3.1 9.8 (psirt@us.ibm.com)",
+      "affected": "IBM iDb2 Mirror for i 7.4、7.5、7.6",
+      "fixed": "未載明（IBM 通告 node/7298833）",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "version-check",
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-65094",
       "product": {
         "en": "NVIDIA VIRTIO-Net for BlueField",
@@ -76383,6 +76473,51 @@
         "os"
       ],
       "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-126924",
+      "product": {
+        "en": "IBM AIX NIM",
+        "zh-TW": "IBM AIX NIM"
+      },
+      "score": "3.1 8.8 (psirt@us.ibm.com)",
+      "affected": "IBM AIX 7.2、7.3 與 VIOS 4.1",
+      "fixed": "未載明（IBM 通告 node/7298611）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "version-check",
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
       "sources": [
         {
           "id": "fankh-poc",
