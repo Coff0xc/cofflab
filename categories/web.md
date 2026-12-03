@@ -1,8 +1,8 @@
-# Web / CMS (549)
+# Web / CMS (560)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (549)
+### Web / CMS (560)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -555,3 +555,14 @@
 | [CVE-2026-59185](../entries/2026/050000/CVE-2026-59185) | identrail | 3.1 8.5 (security-advisories@github.com) | identrail 1.0.2 之前版本 | 1.0.2 |
 | [CVE-2026-65895](../entries/2026/060000/CVE-2026-65895) | Grav API Plugin | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.2 (disclosure@vulncheck.com) | Grav API Plugin 1.0.10 之前版本 | 1.0.10 |
 | [CVE-2026-141455](../entries/2026/140000/CVE-2026-141455) | WP Event Aggregator | 3.1 9.8 (security@wordfence.com) | WP Event Aggregator ≤ 1.9.5 | 1.9.6 |
+| [CVE-2026-93644](../entries/2026/090000/CVE-2026-93644) | Zimbra Collaboration Suite | 3.1 8.6 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.22 |  |
+| [CVE-2026-93646](../entries/2026/090000/CVE-2026-93646) | Zimbra Collaboration Suite | 3.1 9.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.20（OnlyOffice／Document Editing 啟用） | 10.1.21（僅封堵公開 DocBuilder 路徑，未改底層授權邏輯） |
+| [CVE-2026-93648](../entries/2026/090000/CVE-2026-93648) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
+| [CVE-2026-137834](../entries/2026/130000/CVE-2026-137834) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client） |  |
+| [CVE-2026-137835](../entries/2026/130000/CVE-2026-137835) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Attach Mail Zimlet 啟用） |  |
+| [CVE-2026-137836](../entries/2026/130000/CVE-2026-137836) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
+| [CVE-2026-137837](../entries/2026/130000/CVE-2026-137837) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
+| [CVE-2026-137838](../entries/2026/130000/CVE-2026-137838) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client） |  |
+| [CVE-2026-137839](../entries/2026/130000/CVE-2026-137839) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client） |  |
+| [CVE-2026-137840](../entries/2026/130000/CVE-2026-137840) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
+| [CVE-2026-137841](../entries/2026/130000/CVE-2026-137841) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client） |  |
