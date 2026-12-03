@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T21:56:46Z",
+  "generated": "2026-12-03T22:43:52Z",
   "kev_catalog_version": "2026.12.03",
-  "entries": 1709,
+  "entries": 1711,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -57062,6 +57062,56 @@
       ]
     },
     {
+      "id": "CVE-2026-143935",
+      "product": {
+        "en": "BR-6208AC",
+        "zh-TW": "BR-6208AC"
+      },
+      "score": "4.0 8.5 (cna@vuldb.com); 3.1 9.1 (cna@vuldb.com)",
+      "affected": "Edimax BR-6208AC 1.03",
+      "fixed": "無修復（廠商未回應）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "",
+          "source": "cna@vuldb.com"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "cna@vuldb.com"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -82232,6 +82282,50 @@
           "id": "danners-poc",
           "upstream": "https://github.com/Dannners/CVE-2026-118148_POC",
           "license": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-108183",
+      "product": {
+        "en": "Advanced Job Scheduler for i",
+        "zh-TW": "Advanced Job Scheduler for i"
+      },
+      "score": "3.1 9.8 (psirt@us.ibm.com)",
+      "affected": "IBM i 7.3, 7.4, 7.5, 7.6（Advanced Job Scheduler）",
+      "fixed": "未公佈",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     }
