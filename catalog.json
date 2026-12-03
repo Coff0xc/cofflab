@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T05:16:06Z",
+  "generated": "2026-12-03T05:56:06Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1592,
+  "entries": 1597,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -24949,6 +24949,94 @@
       "tags": [
         "web",
         "path-traversal"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85027",
+      "product": {
+        "en": "IBM InfoSphere Information Server",
+        "zh-TW": "IBM InfoSphere Information Server"
+      },
+      "score": "3.1 8.8 (psirt@us.ibm.com)",
+      "affected": "11.7.0.0–11.7.1.6",
+      "fixed": "11.7.1.6 Service Pack 4（IBM 通告 node/7297549）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [
+        "version-check",
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119356",
+      "product": {
+        "en": "IBM Concert",
+        "zh-TW": "IBM Concert"
+      },
+      "score": "3.1 9.1 (psirt@us.ibm.com)",
+      "affected": "IBM Concert 1.0–3.0.1.1",
+      "fixed": "未載明（IBM 通告 node/7297667）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-345"
+      ],
+      "demonstrated": [
+        "version-check",
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
       ],
       "collected": "2026-12-03",
       "sources": [
@@ -76972,6 +77060,147 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-16846",
+      "product": {
+        "en": "Salt",
+        "zh-TW": "Salt"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov)",
+      "affected": "Salt ≤3002（Salt API 啟用 SSH client）",
+      "fixed": "3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "rce"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-qr38-h96j-2j3w",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-25592",
+      "product": {
+        "en": "Salt",
+        "zh-TW": "Salt"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov)",
+      "affected": "Salt ≤3002（salt-netapi）",
+      "fixed": "3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-29j3-2446-5j4w",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2021-21975",
+      "product": {
+        "en": "VMware vRealize Operations Manager",
+        "zh-TW": "VMware vRealize Operations Manager"
+      },
+      "score": "3.1 9.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0); 3.1 7.5 (nvd@nist.gov)",
+      "affected": "vROps 7.0.0–8.3.0（8.4.0 修復不完全，殘留風險 CVSS 4.3）",
+      "fixed": "8.5.0；8.4.0 需 VMSA-2021-0018 hotfix（KB85383）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "leak",
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "ssrf"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-px27-325w-m34c",
+          "license": "unknown"
         }
       ]
     }

@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (515)](categories/web.md)
+- [Web / CMS (517)](categories/web.md)
 - [AI / LLM (120)](categories/ai.md)
 - [Network & Security (460)](categories/net.md)
 - [Runtime / Framework / Browser (268)](categories/runtime.md)
 - [Database (59)](categories/db.md)
-- [OS / System / DevOps (170)](categories/os.md)
+- [OS / System / DevOps (173)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (515)
+### Web / CMS (517)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -544,6 +544,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-136612](entries/2026/130000/CVE-2026-136612) | Kiali | 3.1 8.8 (secalert@redhat.com) | Kiali（NVD／GHSA 未載明受影響版本範圍） | 修復版見 RHSA-2026:107028–107033（本輪未直讀核實） |
 | [CVE-2026-142693](entries/2026/140000/CVE-2026-142693) | walt.id Wallet API | 3.1 8.6 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | walt.id Wallet API v2 < 1.2.1 | 1.2.1 |
 | [CVE-2026-142691](entries/2026/140000/CVE-2026-142691) | Dolibarr ERP CRM | 4.0 9.2 (disclosure@vulncheck.com); 3.1 8.1 (disclosure@vulncheck.com) | Dolibarr ERP CRM 8.0.0–24.0.4 | PR |
+| [CVE-2026-85027](entries/2026/080000/CVE-2026-85027) | IBM InfoSphere Information Server | 3.1 8.8 (psirt@us.ibm.com) | 11.7.0.0–11.7.1.6 | 11.7.1.6 Service Pack 4（IBM 通告 node/7297549） |
+| [CVE-2026-119356](entries/2026/110000/CVE-2026-119356) | IBM Concert | 3.1 9.1 (psirt@us.ibm.com) | IBM Concert 1.0–3.0.1.1 | 未載明（IBM 通告 node/7297667） |
 
 ### AI / LLM (120)
 
@@ -1472,7 +1474,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 
-### OS / System / DevOps (170)
+### OS / System / DevOps (173)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1646,6 +1648,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-136858](entries/2026/130000/CVE-2026-136858) | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity < 2026.3（2026.2.x < 2026.2.3；2026.1.x < 2026.1.7） | 2026.3／2026.2.3／2026.1.7 |
 | [CVE-2026-126924](entries/2026/120000/CVE-2026-126924) | IBM AIX NIM | 3.1 8.8 (psirt@us.ibm.com) | IBM AIX 7.2、7.3 與 VIOS 4.1 | 未載明（IBM 通告 node/7298611） |
 | [CVE-2026-121835](entries/2026/120000/CVE-2026-121835) | IBM AIX NIM | 3.1 9.8 (psirt@us.ibm.com) | IBM AIX 7.2、7.3 與 VIOS 4.1 | 未載明（IBM 通告 node/7298611） |
+| [CVE-2020-16846](entries/2020/010000/CVE-2020-16846) | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（Salt API 啟用 SSH client） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
+| [CVE-2020-25592](entries/2020/020000/CVE-2020-25592) | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（salt-netapi） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
+| [CVE-2021-21975](entries/2021/020000/CVE-2021-21975) | VMware vRealize Operations Manager | 3.1 9.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0); 3.1 7.5 (nvd@nist.gov) | vROps 7.0.0–8.3.0（8.4.0 修復不完全，殘留風險 CVSS 4.3） | 8.5.0；8.4.0 需 VMSA-2021-0018 hotfix（KB85383） |
 
 
 See each CVE directory for details and references.
