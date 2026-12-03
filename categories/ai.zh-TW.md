@@ -1,8 +1,8 @@
-# AI / LLM（122）
+# AI / LLM（124）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (122)
+### AI / LLM (124)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -128,3 +128,5 @@
 | [CVE-2026-128877](../entries/2026/120000/CVE-2026-128877) | Langflow | 3.1 8.5 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-115550](../entries/2026/110000/CVE-2026-115550) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
 | [CVE-2026-115555](../entries/2026/110000/CVE-2026-115555) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
+| [CVE-2026-61539](../entries/2026/060000/CVE-2026-61539) | Xinference | 3.1 10.0 (security-advisories@github.com) | Xinference 2.5.0 及之前版本 | v2.7.0（修復提交 1b3d220） |
+| [CVE-2026-61808](../entries/2026/060000/CVE-2026-61808) | LightRAG | 3.1 9.8 (security-advisories@github.com) | LightRAG 1.5.4 及之前版本 | 未載明（修復提交 0bd1024；見 GHSA-mmg5-8x8q-v934） |
