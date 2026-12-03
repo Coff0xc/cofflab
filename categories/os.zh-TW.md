@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（185）
+# 作業系統 / 系統 / DevOps（188）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (185)
+### 作業系統 / 系統 / DevOps (188)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -191,3 +191,6 @@
 | [CVE-2026-19689](../entries/2026/010000/CVE-2026-19689) | Synology DSM Central Management System | 3.1 8.7 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
 | [CVE-2026-63017](../entries/2026/060000/CVE-2026-63017) | PowerSYSTEM Center | 3.1 9.0 (ics-cert@hq.dhs.gov); 4.0 9.4 (ics-cert@hq.dhs.gov) | PowerSYSTEM Center 4.0（未載明版本範圍，見 CISA ICSA-26-307-01） | 未載明（見 CISA ICSA-26-307-01） |
 | [CVE-2026-65907](../entries/2026/060000/CVE-2026-65907) | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity 2026.1.2 之前、2025.11.6 之前版本 | 2026.1.2、2025.11.6 |
+| [CVE-2026-47811](../entries/2026/040000/CVE-2026-47811) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47815](../entries/2026/040000/CVE-2026-47815) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47817](../entries/2026/040000/CVE-2026-47817) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |

@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (544)](categories/web.md)
+- [Web / CMS (548)](categories/web.md)
 - [AI / LLM (128)](categories/ai.md)
 - [Network & Security (469)](categories/net.md)
 - [Runtime / Framework / Browser (275)](categories/runtime.md)
 - [Database (59)](categories/db.md)
-- [OS / System / DevOps (185)](categories/os.md)
+- [OS / System / DevOps (188)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (544)
+### Web / CMS (548)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -573,6 +573,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-66613](entries/2026/060000/CVE-2026-66613) | JetEngine | 3.1 9.8 (audit@patchstack.com) | JetEngine ≤3.8.14 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-66682](entries/2026/060000/CVE-2026-66682) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (audit@patchstack.com) | Abandoned Cart Pro for WooCommerce ≤10.4.0 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-71965](entries/2026/070000/CVE-2026-71965) | CyberPanel | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | CyberPanel 2.4.3 | 修復提交 eca0c3c |
+| [CVE-2026-58072](entries/2026/050000/CVE-2026-58072) | Veeam Service Provider Console | 4.0 9.0 (support@hackerone.com) | Veeam Service Provider Console 9.2.1.33875 及之前全部 v9 構建 | 9.3.0.35057 |
+| [CVE-2026-58073](entries/2026/050000/CVE-2026-58073) | Veeam Service Provider Console | 4.0 9.5 (support@hackerone.com) | Veeam Service Provider Console 9.2.1.33875 及之前全部 v9 構建 | 9.3.0.35057 |
+| [CVE-2026-59185](entries/2026/050000/CVE-2026-59185) | identrail | 3.1 8.5 (security-advisories@github.com) | identrail 1.0.2 之前版本 | 1.0.2 |
+| [CVE-2026-65895](entries/2026/060000/CVE-2026-65895) | Grav API Plugin | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.2 (disclosure@vulncheck.com) | Grav API Plugin 1.0.10 之前版本 | 1.0.10 |
 
 ### AI / LLM (128)
 
@@ -1525,7 +1529,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 
-### OS / System / DevOps (185)
+### OS / System / DevOps (188)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1714,6 +1718,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-19689](entries/2026/010000/CVE-2026-19689) | Synology DSM Central Management System | 3.1 8.7 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
 | [CVE-2026-63017](entries/2026/060000/CVE-2026-63017) | PowerSYSTEM Center | 3.1 9.0 (ics-cert@hq.dhs.gov); 4.0 9.4 (ics-cert@hq.dhs.gov) | PowerSYSTEM Center 4.0（未載明版本範圍，見 CISA ICSA-26-307-01） | 未載明（見 CISA ICSA-26-307-01） |
 | [CVE-2026-65907](entries/2026/060000/CVE-2026-65907) | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity 2026.1.2 之前、2025.11.6 之前版本 | 2026.1.2、2025.11.6 |
+| [CVE-2026-47811](entries/2026/040000/CVE-2026-47811) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47815](entries/2026/040000/CVE-2026-47815) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47817](entries/2026/040000/CVE-2026-47817) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
 
 
 See each CVE directory for details and references.
