@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1582 entries, 1656 sources, 741 with a known license, 117 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1592 entries, 1668 sources, 753 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -180,6 +180,9 @@ CVE-2024-56799
 CVE-2024-6387
   sources/zgzhang-regresshion   license unknown
                                 https://github.com/zgzhang/cve-2024-6387-poc
+CVE-2025-15660
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2025-22224
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -966,6 +969,9 @@ CVE-2026-119958
 CVE-2026-119977
   sources/tc4dy-toolkit         MIT  Copyright (c) 2026 tc4dy
                                 https://github.com/tc4dy/CVE-2026-119977-Toolkit
+CVE-2026-120069
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-120189
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -991,6 +997,9 @@ CVE-2026-120539
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-120539
 CVE-2026-120556
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-120601
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-120681
@@ -1077,6 +1086,9 @@ CVE-2026-121805
 CVE-2026-121810
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-121810
+CVE-2026-121835
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-121887
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121887
@@ -1122,6 +1134,9 @@ CVE-2026-121966
 CVE-2026-122067
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-122067
+CVE-2026-122088
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-122102
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-122102
@@ -1491,6 +1506,12 @@ CVE-2026-126984
 CVE-2026-127064
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-127065
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-127067
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-127182
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1516,6 +1537,15 @@ CVE-2026-128134
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-128134
 CVE-2026-128138
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-128867
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-128876
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-128877
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-128915
@@ -2654,6 +2684,8 @@ CVE-2026-137308
 CVE-2026-137330
   sources/duartecsantos-vbulletin2shell  license unknown
                                 https://duartecsantos.github.io/posts/vbulletin2shell/
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-137467
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/siyuan-note/siyuan/security-advisories/GHSA-24v5-vjqf-qhv9
@@ -3959,6 +3991,8 @@ CVE-2026-76465
 CVE-2026-76466
   sources/dinosn-cve-2026-76466  license unknown
                                 https://github.com/dinosn/cve-2026-76466
+  sources/wa6n3r-cve-2026-76466  MIT  Copyright (c) 2026 wa6n3r
+                                https://github.com/wa6n3r/cve-2026-76466
 CVE-2026-76484
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-76484
