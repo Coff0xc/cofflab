@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (572)](categories/web.md)
+- [Web / CMS (573)](categories/web.md)
 - [AI / LLM (128)](categories/ai.md)
 - [Network & Security (471)](categories/net.md)
 - [Runtime / Framework / Browser (275)](categories/runtime.md)
-- [Database (59)](categories/db.md)
+- [Database (60)](categories/db.md)
 - [OS / System / DevOps (197)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (572)
+### Web / CMS (573)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -601,6 +601,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-57862](entries/2026/050000/CVE-2026-57862) | Kanboard | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.4 (disclosure@vulncheck.com) | Kanboard 1.2.52 and prior |  |
 | [CVE-2026-143966](entries/2026/140000/CVE-2026-143966) | Nik Voice Ticketing AI (WordPress plugin) | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | Nik Voice Ticketing AI before 1.2.5 | 1.2.5 |
 | [CVE-2026-77291](entries/2026/070000/CVE-2026-77291) | Janssen Project | 3.1 9.3 (security-advisories@github.com) | Janssen Project < 2.2.0 | 2.2.0 |
+| [CVE-2026-96433](entries/2026/090000/CVE-2026-96433) | Grafana Snowflake datasource plugin | 3.1 8.7 (security@grafana.com) | Grafana Snowflake datasource plugin < 1.17.0 | 1.17.0 |
 
 ### AI / LLM (128)
 
@@ -1491,7 +1492,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-59387](entries/2026/050000/CVE-2026-59387) | VMware Cloud Controller | 3.1 8.8 (security@vmware.com) | VMware Cloud Controller（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
 | [CVE-2026-64832](entries/2026/060000/CVE-2026-64832) | FFmpeg | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | FFmpeg 4.4–8.1.2 | 未載明（見 FFmpeg 修復提交 4c62174） |
 
-### Database (59)
+### Database (60)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1554,6 +1555,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-136158](entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
 | [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
+| [CVE-2026-142651](entries/2026/140000/CVE-2026-142651) | WhoDB | 3.1 8.6 (security-advisories@github.com) | WhoDB 0.47.0 - 0.133.x | 0.134.0 |
 
 ### OS / System / DevOps (197)
 

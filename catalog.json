@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T17:59:09Z",
-  "kev_catalog_version": "2026.11.30",
-  "entries": 1702,
+  "generated": "2026-12-03T19:03:46Z",
+  "kev_catalog_version": "2026.12.03",
+  "entries": 1704,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -27483,6 +27483,49 @@
         "xss"
       ],
       "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-96433",
+      "product": {
+        "en": "Grafana Snowflake datasource plugin",
+        "zh-TW": "Grafana Snowflake datasource plugin"
+      },
+      "score": "3.1 8.7 (security@grafana.com)",
+      "affected": "Grafana Snowflake datasource plugin < 1.17.0",
+      "fixed": "1.17.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+          "source": "security@grafana.com"
+        }
+      ],
+      "cwe": [
+        "CWE-184"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-03",
       "sources": [
         {
           "id": "fankh-poc",
@@ -72635,6 +72678,51 @@
       ]
     },
     {
+      "id": "CVE-2026-142651",
+      "product": {
+        "en": "WhoDB",
+        "zh-TW": "WhoDB"
+      },
+      "score": "3.1 8.6 (security-advisories@github.com)",
+      "affected": "WhoDB 0.47.0 - 0.133.x",
+      "fixed": "0.134.0",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+          "source": "security-advisories@github.com"
+        }
+      ],
+      "cwe": [
+        "CWE-73",
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-65094",
       "product": {
         "en": "NVIDIA VIRTIO-Net for BlueField",
@@ -81848,11 +81936,12 @@
       "review_executed": false,
       "repro": "Pending",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "epss": null,
       "tags": [
         "os",
+        "kev",
         "in-the-wild",
         "auth-bypass"
       ],
