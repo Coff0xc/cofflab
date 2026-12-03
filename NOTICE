@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-02): 1572 entries, 1645 sources, 735 with a known license, 116 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1575 entries, 1648 sources, 735 with a known license, 116 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3020,6 +3020,12 @@ CVE-2026-142488
 CVE-2026-142489
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-142692
+  sources/johnjean-advisory     license unknown
+                                https://johnjean.io/advisories/pound-unauthenticated-remote-dos/
+CVE-2026-142693
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/walt-id/waltid-identity/security-advisories/GHSA-pq2g-f62f-4j99
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3505,6 +3511,9 @@ CVE-2026-58400
 CVE-2026-58443
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/go-gitea/gitea/security-advisories/GHSA-xxjv-752h-3vp2
+CVE-2026-58498
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/bacnet-stack/bacnet-stack/security-advisories/GHSA-4p4w-m434-jrhj
 CVE-2026-59103
   sources/offseq-article        license unknown
                                 https://offseq.com/en/research/moneo-cve-2026-59103/
