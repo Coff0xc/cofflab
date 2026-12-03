@@ -1,8 +1,8 @@
-# Web / CMS（517）
+# Web / CMS（530）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (517)
+### Web / CMS (530)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -523,3 +523,16 @@
 | [CVE-2026-142691](../entries/2026/140000/CVE-2026-142691) | Dolibarr ERP CRM | 4.0 9.2 (disclosure@vulncheck.com); 3.1 8.1 (disclosure@vulncheck.com) | Dolibarr ERP CRM 8.0.0–24.0.4 | PR |
 | [CVE-2026-85027](../entries/2026/080000/CVE-2026-85027) | IBM InfoSphere Information Server | 3.1 8.8 (psirt@us.ibm.com) | 11.7.0.0–11.7.1.6 | 11.7.1.6 Service Pack 4（IBM 通告 node/7297549） |
 | [CVE-2026-119356](../entries/2026/110000/CVE-2026-119356) | IBM Concert | 3.1 9.1 (psirt@us.ibm.com) | IBM Concert 1.0–3.0.1.1 | 未載明（IBM 通告 node/7297667） |
+| [CVE-2026-59543](../entries/2026/050000/CVE-2026-59543) | Advanced Views | 3.1 9.9 (audit@patchstack.com) | Advanced Views ≤3.8.11 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-60112](../entries/2026/060000/CVE-2026-60112) | AMMOS Instrument Toolkit (AIT) GUI | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | AMMOS Instrument Toolkit (AIT) GUI 2.5.1 之前版本 | 2.5.1 |
+| [CVE-2026-61511](../entries/2026/060000/CVE-2026-61511) | vBulletin | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | vBulletin 5.x–5.7.5、6.x–6.2.1 | 6.2.2（5.x 見 vBulletin 安全補丁通告） |
+| [CVE-2026-61564](../entries/2026/060000/CVE-2026-61564) | AVideo | 3.1 10.0 (security-advisories@github.com) | AVideo 8.1.0 之前版本 | v8.1.0 |
+| [CVE-2026-61567](../entries/2026/060000/CVE-2026-61567) | AVideo | 3.1 10.0 (security-advisories@github.com) | AVideo 8.1.0 之前版本 | v8.1.0 |
+| [CVE-2026-61991](../entries/2026/060000/CVE-2026-61991) | AjaxLoadMore Cache | 3.1 10.0 (audit@patchstack.com) | AjaxLoadMore Cache ≤3.1.1 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-61998](../entries/2026/060000/CVE-2026-61998) | Le Truffe | 3.1 9.8 (audit@patchstack.com) | Le Truffe ≤1.1.7 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-62011](../entries/2026/060000/CVE-2026-62011) | Bonbon | 3.1 9.8 (audit@patchstack.com) | Bonbon ≤1.11 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-62013](../entries/2026/060000/CVE-2026-62013) | Edge Decor | 3.1 9.8 (audit@patchstack.com) | Edge Decor ≤2.9 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-62014](../entries/2026/060000/CVE-2026-62014) | EmojiNation | 3.1 9.8 (audit@patchstack.com) | EmojiNation ≤1.0.12 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-62017](../entries/2026/060000/CVE-2026-62017) | Good Homes | 3.1 9.8 (audit@patchstack.com) | Good Homes ≤1.3.13 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-65548](../entries/2026/060000/CVE-2026-65548) | Betheme | 3.1 9.9 (audit@patchstack.com) | Betheme ≤28.4.2 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-71550](../entries/2026/070000/CVE-2026-71550) | SuiteCRM | 3.1 9.9 (security-advisories@github.com) | SuiteCRM 7.15.2 之前、8.10.2 之前版本 | 7.15.2、8.10.2 |

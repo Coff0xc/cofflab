@@ -1,8 +1,8 @@
-# OS / System / DevOps (173)
+# OS / System / DevOps (182)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (173)
+### OS / System / DevOps (182)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -179,3 +179,12 @@
 | [CVE-2020-16846](../entries/2020/010000/CVE-2020-16846) | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（Salt API 啟用 SSH client） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2020-25592](../entries/2020/020000/CVE-2020-25592) | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（salt-netapi） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2021-21975](../entries/2021/020000/CVE-2021-21975) | VMware vRealize Operations Manager | 3.1 9.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0); 3.1 7.5 (nvd@nist.gov) | vROps 7.0.0–8.3.0（8.4.0 修復不完全，殘留風險 CVSS 4.3） | 8.5.0；8.4.0 需 VMSA-2021-0018 hotfix（KB85383） |
+| [CVE-2026-18919](../entries/2026/010000/CVE-2026-18919) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-19214](../entries/2026/010000/CVE-2026-19214) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-19215](../entries/2026/010000/CVE-2026-19215) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-19216](../entries/2026/010000/CVE-2026-19216) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-56165](../entries/2026/050000/CVE-2026-56165) | Microsoft Account | 3.1 9.8 (secure@microsoft.com) | Microsoft Account（未載明版本範圍） | 未載明（見 MSRC 通告） |
+| [CVE-2026-63077](../entries/2026/060000/CVE-2026-63077) | JetBrains TeamCity | 3.1 9.8 (cve@jetbrains.com) | TeamCity 2026.1.3 之前、2025.11.7 之前版本 | 2026.1.3、2025.11.7 |
+| [CVE-2026-63688](../entries/2026/060000/CVE-2026-63688) | Dell Container Storage Modules | 3.1 10.0 (security_alert@emc.com) | Dell Container Storage Modules v1.18.0 之前版本 | v1.18.0 |
+| [CVE-2026-119106](../entries/2026/110000/CVE-2026-119106) | IBM AIX / VIOS | 3.1 9.8 (psirt@us.ibm.com) | IBM AIX 7.2、7.3、VIOS 4.1 | 未載明（見 IBM node/7298611） |
+| [CVE-2026-142475](../entries/2026/140000/CVE-2026-142475) | Shenzhen Hugsun HS86Pro14 | 3.1 9.9 (cna@vuldb.com); 4.0 8.6 (cna@vuldb.com) | Shenzhen Hugsun HS86Pro14 E1010.667.FE | 未載明 |

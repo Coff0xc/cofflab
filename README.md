@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (517)](categories/web.md)
-- [AI / LLM (122)](categories/ai.md)
-- [Network & Security (460)](categories/net.md)
-- [Runtime / Framework / Browser (269)](categories/runtime.md)
+- [Web / CMS (530)](categories/web.md)
+- [AI / LLM (124)](categories/ai.md)
+- [Network & Security (464)](categories/net.md)
+- [Runtime / Framework / Browser (271)](categories/runtime.md)
 - [Database (59)](categories/db.md)
-- [OS / System / DevOps (173)](categories/os.md)
+- [OS / System / DevOps (182)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (517)
+### Web / CMS (530)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -546,8 +546,21 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-142691](entries/2026/140000/CVE-2026-142691) | Dolibarr ERP CRM | 4.0 9.2 (disclosure@vulncheck.com); 3.1 8.1 (disclosure@vulncheck.com) | Dolibarr ERP CRM 8.0.0–24.0.4 | PR |
 | [CVE-2026-85027](entries/2026/080000/CVE-2026-85027) | IBM InfoSphere Information Server | 3.1 8.8 (psirt@us.ibm.com) | 11.7.0.0–11.7.1.6 | 11.7.1.6 Service Pack 4（IBM 通告 node/7297549） |
 | [CVE-2026-119356](entries/2026/110000/CVE-2026-119356) | IBM Concert | 3.1 9.1 (psirt@us.ibm.com) | IBM Concert 1.0–3.0.1.1 | 未載明（IBM 通告 node/7297667） |
+| [CVE-2026-59543](entries/2026/050000/CVE-2026-59543) | Advanced Views | 3.1 9.9 (audit@patchstack.com) | Advanced Views ≤3.8.11 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-60112](entries/2026/060000/CVE-2026-60112) | AMMOS Instrument Toolkit (AIT) GUI | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | AMMOS Instrument Toolkit (AIT) GUI 2.5.1 之前版本 | 2.5.1 |
+| [CVE-2026-61511](entries/2026/060000/CVE-2026-61511) | vBulletin | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | vBulletin 5.x–5.7.5、6.x–6.2.1 | 6.2.2（5.x 見 vBulletin 安全補丁通告） |
+| [CVE-2026-61564](entries/2026/060000/CVE-2026-61564) | AVideo | 3.1 10.0 (security-advisories@github.com) | AVideo 8.1.0 之前版本 | v8.1.0 |
+| [CVE-2026-61567](entries/2026/060000/CVE-2026-61567) | AVideo | 3.1 10.0 (security-advisories@github.com) | AVideo 8.1.0 之前版本 | v8.1.0 |
+| [CVE-2026-61991](entries/2026/060000/CVE-2026-61991) | AjaxLoadMore Cache | 3.1 10.0 (audit@patchstack.com) | AjaxLoadMore Cache ≤3.1.1 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-61998](entries/2026/060000/CVE-2026-61998) | Le Truffe | 3.1 9.8 (audit@patchstack.com) | Le Truffe ≤1.1.7 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-62011](entries/2026/060000/CVE-2026-62011) | Bonbon | 3.1 9.8 (audit@patchstack.com) | Bonbon ≤1.11 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-62013](entries/2026/060000/CVE-2026-62013) | Edge Decor | 3.1 9.8 (audit@patchstack.com) | Edge Decor ≤2.9 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-62014](entries/2026/060000/CVE-2026-62014) | EmojiNation | 3.1 9.8 (audit@patchstack.com) | EmojiNation ≤1.0.12 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-62017](entries/2026/060000/CVE-2026-62017) | Good Homes | 3.1 9.8 (audit@patchstack.com) | Good Homes ≤1.3.13 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-65548](entries/2026/060000/CVE-2026-65548) | Betheme | 3.1 9.9 (audit@patchstack.com) | Betheme ≤28.4.2 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-71550](entries/2026/070000/CVE-2026-71550) | SuiteCRM | 3.1 9.9 (security-advisories@github.com) | SuiteCRM 7.15.2 之前、8.10.2 之前版本 | 7.15.2、8.10.2 |
 
-### AI / LLM (122)
+### AI / LLM (124)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -673,8 +686,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-128877](entries/2026/120000/CVE-2026-128877) | Langflow | 3.1 8.5 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-115550](entries/2026/110000/CVE-2026-115550) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
 | [CVE-2026-115555](entries/2026/110000/CVE-2026-115555) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
+| [CVE-2026-61539](entries/2026/060000/CVE-2026-61539) | Xinference | 3.1 10.0 (security-advisories@github.com) | Xinference 2.5.0 及之前版本 | v2.7.0（修復提交 1b3d220） |
+| [CVE-2026-61808](entries/2026/060000/CVE-2026-61808) | LightRAG | 3.1 9.8 (security-advisories@github.com) | LightRAG 1.5.4 及之前版本 | 未載明（修復提交 0bd1024；見 GHSA-mmg5-8x8q-v934） |
 
-### Network & Security (460)
+### Network & Security (464)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1138,8 +1153,12 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-135392](entries/2026/130000/CVE-2026-135392) | Pion DTLS | 4.0 8.7 (security-advisories@github.com) | Pion DTLS < v3.1.13 | v3.1.13 |
 | [CVE-2026-13136](entries/2026/010000/CVE-2026-13136) | Synology MailPlus Server | 3.1 10.0 (security@synology.com) | Synology MailPlus Server 4.0.1-21663 之前與 4.0.1-31663 之前 | 4.0.1-21663／4.0.1-31663 |
 | [CVE-2025-15660](entries/2025/010000/CVE-2025-15660) | Synology MailPlus Server | 3.1 9.6 (security@synology.com) | Synology MailPlus Server 4.0.1-21663 之前與 4.0.1-31663 之前 | 4.0.1-21663／4.0.1-31663 |
+| [CVE-2026-58150](entries/2026/050000/CVE-2026-58150) | Apache Traffic Server | 3.1 10.0 (security@apache.org); 4.0 7.8 (security@apache.org) | Apache Traffic Server 8.0.0–8.1.11、9.0.0–9.2.14、10.0.0–10.1.3 | 9.2.15、10.1.4 |
+| [CVE-2026-58275](entries/2026/050000/CVE-2026-58275) | Microsoft Azure DNS | 3.1 10.0 (secure@microsoft.com) | Microsoft Azure DNS（未載明版本範圍） | 未載明（見 MSRC 通告） |
+| [CVE-2026-62825](entries/2026/060000/CVE-2026-62825) | Microsoft Azure Key Vault | 3.1 10.0 (secure@microsoft.com) | Microsoft Azure Key Vault（未載明版本範圍） | 未載明（見 MSRC 通告） |
+| [CVE-2026-125618](entries/2026/120000/CVE-2026-125618) | IBM Aspera HTTP Gateway | 3.1 9.8 (psirt@us.ibm.com) | IBM Aspera HTTP Gateway 1.4.1–2.3.5 | 未載明（見 IBM node/7298096） |
 
-### Runtime / Framework / Browser (269)
+### Runtime / Framework / Browser (271)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1412,6 +1431,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-121018](entries/2026/120000/CVE-2026-121018) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
 | [CVE-2026-141353](entries/2026/140000/CVE-2026-141353) | NASA Trick Simulation Environment | 4.0 10.0 (security-advisories@github.com); 3.1 10.0 (security-advisories@github.com) | Trick Simulation Environment < 25.1.0 | 25.1.0 |
 | [CVE-2026-133442](entries/2026/130000/CVE-2026-133442) | Hibernate ORM | 3.1 8.8 (psirt@us.ibm.com) | Hibernate ORM 7.0.0.Beta2–7.2.25.Final、7.3.0.CR1–7.4.16.Final、8.0.0.Alpha1–8.0.0.CR1 | 未載明（IBM 通告 node/7297919；緩解：升級，或在 7.x 關 hibernate.query.hql.json_functions_enabled，預設即 false） |
+| [CVE-2026-65093](entries/2026/060000/CVE-2026-65093) | NVIDIA OpenShell | 3.1 9.9 (psirt@nvidia.com) | NVIDIA OpenShell for Linux（未載明版本範圍） | 未載明（見 NVIDIA 通告 5872） |
+| [CVE-2026-142155](entries/2026/140000/CVE-2026-142155) | CodeIgniter4 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | CodeIgniter4 4.7.5 之前版本 | 4.7.5 |
 
 ### Database (59)
 
@@ -1477,7 +1498,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 
-### OS / System / DevOps (173)
+### OS / System / DevOps (182)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1654,6 +1675,15 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2020-16846](entries/2020/010000/CVE-2020-16846) | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（Salt API 啟用 SSH client） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2020-25592](entries/2020/020000/CVE-2020-25592) | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（salt-netapi） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2021-21975](entries/2021/020000/CVE-2021-21975) | VMware vRealize Operations Manager | 3.1 9.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0); 3.1 7.5 (nvd@nist.gov) | vROps 7.0.0–8.3.0（8.4.0 修復不完全，殘留風險 CVSS 4.3） | 8.5.0；8.4.0 需 VMSA-2021-0018 hotfix（KB85383） |
+| [CVE-2026-18919](entries/2026/010000/CVE-2026-18919) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-19214](entries/2026/010000/CVE-2026-19214) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-19215](entries/2026/010000/CVE-2026-19215) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-19216](entries/2026/010000/CVE-2026-19216) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-56165](entries/2026/050000/CVE-2026-56165) | Microsoft Account | 3.1 9.8 (secure@microsoft.com) | Microsoft Account（未載明版本範圍） | 未載明（見 MSRC 通告） |
+| [CVE-2026-63077](entries/2026/060000/CVE-2026-63077) | JetBrains TeamCity | 3.1 9.8 (cve@jetbrains.com) | TeamCity 2026.1.3 之前、2025.11.7 之前版本 | 2026.1.3、2025.11.7 |
+| [CVE-2026-63688](entries/2026/060000/CVE-2026-63688) | Dell Container Storage Modules | 3.1 10.0 (security_alert@emc.com) | Dell Container Storage Modules v1.18.0 之前版本 | v1.18.0 |
+| [CVE-2026-119106](entries/2026/110000/CVE-2026-119106) | IBM AIX / VIOS | 3.1 9.8 (psirt@us.ibm.com) | IBM AIX 7.2、7.3、VIOS 4.1 | 未載明（見 IBM node/7298611） |
+| [CVE-2026-142475](entries/2026/140000/CVE-2026-142475) | Shenzhen Hugsun HS86Pro14 | 3.1 9.9 (cna@vuldb.com); 4.0 8.6 (cna@vuldb.com) | Shenzhen Hugsun HS86Pro14 E1010.667.FE | 未載明 |
 
 
 See each CVE directory for details and references.
