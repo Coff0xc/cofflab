@@ -15,9 +15,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (574)](categories/web.md)
+- [Web / CMS (576)](categories/web.md)
 - [AI / LLM (128)](categories/ai.md)
-- [Network & Security (471)](categories/net.md)
+- [Network & Security (472)](categories/net.md)
 - [Runtime / Framework / Browser (275)](categories/runtime.md)
 - [Database (60)](categories/db.md)
 - [OS / System / DevOps (198)](categories/os.md)
@@ -25,7 +25,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (574)
+### Web / CMS (576)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -603,6 +603,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-77291](entries/2026/070000/CVE-2026-77291) | Janssen Project | 3.1 9.3 (security-advisories@github.com) | Janssen Project < 2.2.0 | 2.2.0 |
 | [CVE-2026-96433](entries/2026/090000/CVE-2026-96433) | Grafana Snowflake datasource plugin | 3.1 8.7 (security@grafana.com) | Grafana Snowflake datasource plugin < 1.17.0 | 1.17.0 |
 | [CVE-2026-144268](entries/2026/140000/CVE-2026-144268) | Zealot | 4.0 8.7 (disclosure@vulncheck.com); 3.1 8.8 (disclosure@vulncheck.com) | Zealot 5.3.0 - 6.2.2 | 未發版（修復提交 07d3bf5d，已合併 2026-12-02） |
+| [CVE-2026-18155](entries/2026/010000/CVE-2026-18155) | Financial Transaction Manager (FTM) | 3.1 9.6 (psirt@us.ibm.com) | IBM FTM 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, 4.0.11.0 - 4.0.11.1 | 未公佈 |
+| [CVE-2026-18168](entries/2026/010000/CVE-2026-18168) | Financial Transaction Manager (FTM) | 3.1 9.8 (psirt@us.ibm.com) | IBM FTM 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, 4.0.11.0 - 4.0.11.1 | 未公佈 |
 
 ### AI / LLM (128)
 
@@ -737,7 +739,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-62674](entries/2026/060000/CVE-2026-62674) | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
 | [CVE-2026-63378](entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
 
-### Network & Security (471)
+### Network & Security (472)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1212,6 +1214,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-71991](entries/2026/070000/CVE-2026-71991) | MSI Radix AXE6600 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | MSI Radix AXE6600 韌體 v781521 | 未載明（見 MSI 通告） |
 | [CVE-2026-142708](entries/2026/140000/CVE-2026-142708) | TRENDnet TEW-821DAP | 3.1 9.1 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | TRENDnet TEW-821DAP 1.12B01 |  |
 | [CVE-2026-135389](entries/2026/130000/CVE-2026-135389) | Pion DTLS | 3.1 9.1 (security-advisories@github.com) | DTLS v3 < 3.1.14；v4 < 4.0.0-rc.6；v2 2.1.0–2.2.12（未修復） | v3.1.14 / v4.0.0-rc.6 |
+| [CVE-2026-143883](entries/2026/140000/CVE-2026-143883) | BR-6208AC | 4.0 8.5 (cna@vuldb.com); 3.1 9.1 (cna@vuldb.com) | Edimax BR-6208AC 1.03 | 無修復（廠商未回應） |
 
 ### Runtime / Framework / Browser (275)
 
