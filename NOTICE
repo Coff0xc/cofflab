@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1697 entries, 1775 sources, 796 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1699 entries, 1781 sources, 802 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2814,18 +2814,26 @@ CVE-2026-137836
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137836
 CVE-2026-137837
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137837
 CVE-2026-137838
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137838
 CVE-2026-137839
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137839
 CVE-2026-137840
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137840
 CVE-2026-137841
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137841
 CVE-2026-137848
@@ -3153,6 +3161,9 @@ CVE-2026-142693
 CVE-2026-142708
   sources/yegeg-tew-821dap      license unknown
                                 https://github.com/yegeg/TEW-821DAP-cves
+CVE-2026-143966
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3689,6 +3700,9 @@ CVE-2026-56828
 CVE-2026-57510
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-57510
+CVE-2026-57862
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-57898
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
