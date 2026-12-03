@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T05:56:06Z",
+  "generated": "2026-12-03T07:00:05Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1597,
+  "entries": 1600,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -30812,6 +30812,96 @@
       "tags": [
         "ai",
         "ssrf"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-115550",
+      "product": {
+        "en": "Langflow OSS",
+        "zh-TW": "Langflow OSS"
+      },
+      "score": "3.1 9.9 (psirt@us.ibm.com)",
+      "affected": "Langflow OSS 1.0.0–1.13.0",
+      "fixed": "1.13.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "version-check",
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-115555",
+      "product": {
+        "en": "Langflow OSS",
+        "zh-TW": "Langflow OSS"
+      },
+      "score": "3.1 9.9 (psirt@us.ibm.com)",
+      "affected": "Langflow OSS 1.0.0–1.13.0",
+      "fixed": "1.13.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "version-check",
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
       ],
       "collected": "2026-12-03",
       "sources": [
@@ -66175,6 +66265,51 @@
         "auth-bypass"
       ],
       "collected": "2026-12-02",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-133442",
+      "product": {
+        "en": "Hibernate ORM",
+        "zh-TW": "Hibernate ORM"
+      },
+      "score": "3.1 8.8 (psirt@us.ibm.com)",
+      "affected": "Hibernate ORM 7.0.0.Beta2–7.2.25.Final、7.3.0.CR1–7.4.16.Final、8.0.0.Alpha1–8.0.0.CR1",
+      "fixed": "未載明（IBM 通告 node/7297919；緩解：升級，或在 7.x 關 hibernate.query.hql.json_functions_enabled，預設即 false）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@us.ibm.com"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "version-check",
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "sqli"
+      ],
+      "collected": "2026-12-03",
       "sources": [
         {
           "id": "fankh-poc",
