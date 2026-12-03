@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T10:55:41Z",
+  "generated": "2026-12-03T11:55:19Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1667,
+  "entries": 1676,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -26437,6 +26437,50 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65895",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-141455",
+      "product": {
+        "en": "WP Event Aggregator",
+        "zh-TW": "WP Event Aggregator"
+      },
+      "score": "3.1 9.8 (security@wordfence.com)",
+      "affected": "WP Event Aggregator ≤ 1.9.5",
+      "fixed": "1.9.6",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@wordfence.com"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -55687,6 +55731,57 @@
       ]
     },
     {
+      "id": "CVE-2026-142708",
+      "product": {
+        "en": "TRENDnet TEW-821DAP",
+        "zh-TW": "TRENDnet TEW-821DAP"
+      },
+      "score": "3.1 9.1 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com)",
+      "affected": "TRENDnet TEW-821DAP 1.12B01",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "cna@vuldb.com"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "cna@vuldb.com"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "yegeg-tew-821dap",
+          "upstream": "https://github.com/yegeg/TEW-821DAP-cves",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -80369,6 +80464,312 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-47817",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-13660",
+      "product": {
+        "en": "Synology DSM Central Management System",
+        "zh-TW": "Synology DSM Central Management System"
+      },
+      "score": "3.1 9.6 (security@synology.com)",
+      "affected": "DSM Central Management System < 3.2.0-1257",
+      "fixed": "3.2.0-1257",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:H",
+          "source": "security@synology.com"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-16549",
+      "product": {
+        "en": "Synology DSM Central Management System",
+        "zh-TW": "Synology DSM Central Management System"
+      },
+      "score": "3.1 8.8 (security@synology.com)",
+      "affected": "DSM Central Management System < 2.1.5-0744、< 3.1.2-1025、< 3.2.1-1259",
+      "fixed": "2.1.5-0744、3.1.2-1025、3.2.1-1259",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@synology.com"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-41867",
+      "product": {
+        "en": "Salt",
+        "zh-TW": "Salt"
+      },
+      "score": "3.1 8.8 (security@vmware.com)",
+      "affected": "3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31",
+      "fixed": "3006.31、3007.18、3008.6",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@vmware.com"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "rce"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-47798",
+      "product": {
+        "en": "Salt",
+        "zh-TW": "Salt"
+      },
+      "score": "3.1 8.8 (security@vmware.com)",
+      "affected": "3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31",
+      "fixed": "3006.31、3007.18、3008.6",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "security@vmware.com"
+        }
+      ],
+      "cwe": [
+        "CWE-732"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-47804",
+      "product": {
+        "en": "Salt",
+        "zh-TW": "Salt"
+      },
+      "score": "3.1 8.8 (security@vmware.com)",
+      "affected": "3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31",
+      "fixed": "3006.31、3007.18、3008.6",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@vmware.com"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-47805",
+      "product": {
+        "en": "Salt",
+        "zh-TW": "Salt"
+      },
+      "score": "3.1 8.8 (security@vmware.com)",
+      "affected": "3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31",
+      "fixed": "3006.31、3007.18、3008.6",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@vmware.com"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "path-traversal"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-47810",
+      "product": {
+        "en": "Salt",
+        "zh-TW": "Salt"
+      },
+      "score": "3.1 8.8 (security@vmware.com)",
+      "affected": "3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31",
+      "fixed": "3006.31、3007.18、3008.6",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "security@vmware.com"
+        }
+      ],
+      "cwe": [
+        "CWE-942"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     }

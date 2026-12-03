@@ -1,8 +1,8 @@
-# OS / System / DevOps (188)
+# OS / System / DevOps (195)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (188)
+### OS / System / DevOps (195)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -194,3 +194,10 @@
 | [CVE-2026-47811](../entries/2026/040000/CVE-2026-47811) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
 | [CVE-2026-47815](../entries/2026/040000/CVE-2026-47815) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
 | [CVE-2026-47817](../entries/2026/040000/CVE-2026-47817) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
+| [CVE-2026-13660](../entries/2026/010000/CVE-2026-13660) | Synology DSM Central Management System | 3.1 9.6 (security@synology.com) | DSM Central Management System < 3.2.0-1257 | 3.2.0-1257 |
+| [CVE-2026-16549](../entries/2026/010000/CVE-2026-16549) | Synology DSM Central Management System | 3.1 8.8 (security@synology.com) | DSM Central Management System < 2.1.5-0744、< 3.1.2-1025、< 3.2.1-1259 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-41867](../entries/2026/040000/CVE-2026-41867) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47798](../entries/2026/040000/CVE-2026-47798) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47804](../entries/2026/040000/CVE-2026-47804) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47805](../entries/2026/040000/CVE-2026-47805) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47810](../entries/2026/040000/CVE-2026-47810) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
