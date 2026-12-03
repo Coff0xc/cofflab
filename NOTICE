@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1667 entries, 1745 sources, 788 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1676 entries, 1754 sources, 796 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2618,6 +2618,9 @@ CVE-2026-136552
 CVE-2026-136553
   sources/vuldb-advisory        license unknown
                                 https://vuldb.com/vuln/443410
+CVE-2026-13660
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-136612
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3014,6 +3017,9 @@ CVE-2026-141343
 CVE-2026-141353
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-141455
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-141471
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/cesanta/mongoose/security-advisories/GHSA-wv74-vfp5-x4cp
@@ -3105,6 +3111,9 @@ CVE-2026-142693
                                 https://github.com/fankh/vulnerability-poc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/walt-id/waltid-identity/security-advisories/GHSA-pq2g-f62f-4j99
+CVE-2026-142708
+  sources/yegeg-tew-821dap      license unknown
+                                https://github.com/yegeg/TEW-821DAP-cves
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3146,6 +3155,9 @@ CVE-2026-15826
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
+CVE-2026-16549
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-16687
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-16687
@@ -3471,6 +3483,9 @@ CVE-2026-41176
 CVE-2026-41709
   sources/ghsa-vpqj-56x2-gp9p   license unknown
                                 https://github.com/advisories/GHSA-vpqj-56x2-gp9p
+CVE-2026-41867
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-41939
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-pr7r-jf2h-77g3
@@ -3515,6 +3530,18 @@ CVE-2026-46300
 CVE-2026-46595
   sources/sdodson-proof         license unknown
                                 https://github.com/sdodson/CVE-2026-46595-proof
+CVE-2026-47798
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-47804
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-47805
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-47810
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-47811
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-47811
