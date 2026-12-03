@@ -15,9 +15,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (513)](categories/web.zh-TW.md)
+- [Web / CMS (514)](categories/web.zh-TW.md)
 - [AI / LLM (110)](categories/ai.zh-TW.md)
-- [網路與安全 (455)](categories/net.zh-TW.md)
+- [網路與安全 (457)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (268)](categories/runtime.zh-TW.md)
 - [資料庫 (58)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (168)](categories/os.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (513)
+### Web / CMS (514)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -542,6 +542,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-126756](entries/2026/120000/CVE-2026-126756) | Listdom (WordPress plugin) | 3.1 9.8 (security@wordfence.com) | Listdom <= 6.4.0 | 6.5.0 |
 | [CVE-2026-138114](entries/2026/130000/CVE-2026-138114) | Devolutions Server | 4.0 9.1 (Devolutions); 3.1 9.1 (security-advisories@github.com) | Devolutions Server 2026.3.15.0 and earlier (2026.2.25.0 and earlier) | 2026.3.16.0 or higher (2026.2.26.0 or higher for 2026.2 line) |
 | [CVE-2026-136612](entries/2026/130000/CVE-2026-136612) | Kiali | 3.1 8.8 (secalert@redhat.com) | Kiali（NVD／GHSA 未載明受影響版本範圍） | 修復版見 RHSA-2026:107028–107033（本輪未直讀核實） |
+| [CVE-2026-142693](entries/2026/140000/CVE-2026-142693) | walt.id Wallet API | 3.1 8.6 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | walt.id Wallet API v2 < 1.2.1 | 1.2.1 |
 
 ### AI / LLM (110)
 
@@ -658,7 +659,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-133453](entries/2026/130000/CVE-2026-133453) | AutoGPT | 3.1 9.1 (security-advisories@github.com) | AutoGPT 0.7.1–0.10.0 | 0.11.0 |
 | [CVE-2026-133462](entries/2026/130000/CVE-2026-133462) | AutoGPT | 3.1 8.7 (security-advisories@github.com) | AutoGPT 0.6.49–< 0.11.0 | 0.11.0 |
 
-### 網路與安全 (455)
+### 網路與安全 (457)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1117,6 +1118,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-133976](entries/2026/130000/CVE-2026-133976) | HPE AirWave | 3.1 8.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 |
 | [CVE-2026-41176](entries/2026/040000/CVE-2026-41176) | rclone | 4.0 9.2 (security-advisories@github.com); 3.1 9.8 (nvd@nist.gov) | rclone 1.45.0–< 1.73.5（未開全域 HTTP 認證的 RC 伺服器） | 1.73.5 |
 | [CVE-2026-113497](entries/2026/110000/CVE-2026-113497) | Phoenix Contact FL WLAN | 4.0 8.7 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | FL WLAN 1020／1021／1022／1120／1121／1122／2330／2331／2340／2341，韌體 < 26.10 | 26.10 |
+| [CVE-2026-58498](entries/2026/050000/CVE-2026-58498) | BACnet Stack | 3.1 8.6 (security-advisories@github.com); 3.1 8.2 (nvd@nist.gov) | BACnet Stack router-ipv6 ≤ 1.6.0-rc1 | PR |
+| [CVE-2026-142692](entries/2026/140000/CVE-2026-142692) | pound | 4.0 8.7 (disclosure@vulncheck.com); 3.1 7.5 (disclosure@vulncheck.com) | pound 4.17–4.23 | 4.24 |
 
 ### 運行環境 / 框架 / 瀏覽器 (268)
 
