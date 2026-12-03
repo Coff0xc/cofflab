@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1706 entries, 1788 sources, 807 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1709 entries, 1791 sources, 810 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3170,6 +3170,9 @@ CVE-2026-142708
 CVE-2026-143825
   sources/hax0r31337-acfilter64  license unknown
                                 https://github.com/hax0r31337/vuln-driver-acfilter64
+CVE-2026-143883
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-143966
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3295,6 +3298,12 @@ CVE-2026-17502
 CVE-2026-17561
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-17561
+CVE-2026-18155
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-18168
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-18199
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-18199
