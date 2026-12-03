@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T19:03:46Z",
+  "generated": "2026-12-03T19:54:23Z",
   "kev_catalog_version": "2026.12.03",
-  "entries": 1704,
+  "entries": 1706,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -27524,6 +27524,56 @@
       "epss": null,
       "tags": [
         "web"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144268",
+      "product": {
+        "en": "Zealot",
+        "zh-TW": "Zealot"
+      },
+      "score": "4.0 8.7 (disclosure@vulncheck.com); 3.1 8.8 (disclosure@vulncheck.com)",
+      "affected": "Zealot 5.3.0 - 6.2.2",
+      "fixed": "未發版（修復提交 07d3bf5d，已合併 2026-12-02）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "disclosure@vulncheck.com"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "disclosure@vulncheck.com"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
       ],
       "collected": "2026-12-03",
       "sources": [
@@ -82000,6 +82050,50 @@
           "id": "hax0r31337-acfilter64",
           "upstream": "https://github.com/hax0r31337/vuln-driver-acfilter64",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-118148",
+      "product": {
+        "en": "Active Directory Domain Services",
+        "zh-TW": "Active Directory Domain Services"
+      },
+      "score": "3.1 8.8 (secure@microsoft.com)",
+      "affected": "Windows Server（AD DS；2026 年 11 月累積更新之前）",
+      "fixed": "Windows Server 2025 build 26100.33822（KB5131080，2026 年 11 月累積更新）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "danners-poc",
+          "upstream": "https://github.com/Dannners/CVE-2026-118148_POC",
+          "license": "MIT"
         }
       ]
     }
