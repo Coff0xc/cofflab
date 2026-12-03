@@ -1,8 +1,8 @@
-# Web / CMS（515）
+# Web / CMS（517）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (515)
+### Web / CMS (517)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -521,3 +521,5 @@
 | [CVE-2026-136612](../entries/2026/130000/CVE-2026-136612) | Kiali | 3.1 8.8 (secalert@redhat.com) | Kiali（NVD／GHSA 未載明受影響版本範圍） | 修復版見 RHSA-2026:107028–107033（本輪未直讀核實） |
 | [CVE-2026-142693](../entries/2026/140000/CVE-2026-142693) | walt.id Wallet API | 3.1 8.6 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | walt.id Wallet API v2 < 1.2.1 | 1.2.1 |
 | [CVE-2026-142691](../entries/2026/140000/CVE-2026-142691) | Dolibarr ERP CRM | 4.0 9.2 (disclosure@vulncheck.com); 3.1 8.1 (disclosure@vulncheck.com) | Dolibarr ERP CRM 8.0.0–24.0.4 | PR |
+| [CVE-2026-85027](../entries/2026/080000/CVE-2026-85027) | IBM InfoSphere Information Server | 3.1 8.8 (psirt@us.ibm.com) | 11.7.0.0–11.7.1.6 | 11.7.1.6 Service Pack 4（IBM 通告 node/7297549） |
+| [CVE-2026-119356](../entries/2026/110000/CVE-2026-119356) | IBM Concert | 3.1 9.1 (psirt@us.ibm.com) | IBM Concert 1.0–3.0.1.1 | 未載明（IBM 通告 node/7297667） |
