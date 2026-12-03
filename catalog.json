@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T14:59:16Z",
+  "generated": "2026-12-03T16:01:28Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1697,
+  "entries": 1699,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -26775,6 +26775,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137837",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -26859,6 +26864,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137839",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -26901,6 +26911,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137840",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -26943,6 +26958,11 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137841",
           "license": "unknown"
+        },
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
@@ -27324,6 +27344,106 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-2m57-xxmh-v696",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-57862",
+      "product": {
+        "en": "Kanboard",
+        "zh-TW": "Kanboard"
+      },
+      "score": "3.1 8.5 (disclosure@vulncheck.com); 4.0 8.4 (disclosure@vulncheck.com)",
+      "affected": "Kanboard 1.2.52 and prior",
+      "fixed": "",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+          "source": "disclosure@vulncheck.com"
+        },
+        {
+          "version": "4.0",
+          "score": 8.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N",
+          "source": "disclosure@vulncheck.com"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "ssrf"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-143966",
+      "product": {
+        "en": "Nik Voice Ticketing AI (WordPress plugin)",
+        "zh-TW": "Nik Voice Ticketing AI (WordPress plugin)"
+      },
+      "score": "3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com)",
+      "affected": "Nik Voice Ticketing AI before 1.2.5",
+      "fixed": "1.2.5",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "disclosure@vulncheck.com"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "disclosure@vulncheck.com"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },

@@ -15,7 +15,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (569)](categories/web.zh-TW.md)
+- [Web / CMS (571)](categories/web.zh-TW.md)
 - [AI / LLM (128)](categories/ai.zh-TW.md)
 - [網路與安全 (471)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (275)](categories/runtime.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (569)
+### Web / CMS (571)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -598,6 +598,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-137848](entries/2026/130000/CVE-2026-137848) | Zimbra Collaboration Suite | 3.1 8.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Archiving and Discovery 啟用） | 無確認修復 |
 | [CVE-2026-10054](entries/2026/010000/CVE-2026-10054) | Eclipse Theia | 3.1 8.8 (emo@eclipse.org) | @theia/core / @theia/terminal 1.8.1–1.72.x | 1.73.0 |
 | [CVE-2026-10055](entries/2026/010000/CVE-2026-10055) | Eclipse Theia | 3.1 8.5 (emo@eclipse.org) | @theia/core / @theia/request 1.26.0–1.72.x | 1.73.0 |
+| [CVE-2026-57862](entries/2026/050000/CVE-2026-57862) | Kanboard | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.4 (disclosure@vulncheck.com) | Kanboard 1.2.52 and prior |  |
+| [CVE-2026-143966](entries/2026/140000/CVE-2026-143966) | Nik Voice Ticketing AI (WordPress plugin) | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | Nik Voice Ticketing AI before 1.2.5 | 1.2.5 |
 
 ### AI / LLM (128)
 
