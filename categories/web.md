@@ -1,8 +1,8 @@
-# Web / CMS (548)
+# Web / CMS (549)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (548)
+### Web / CMS (549)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -554,3 +554,4 @@
 | [CVE-2026-58073](../entries/2026/050000/CVE-2026-58073) | Veeam Service Provider Console | 4.0 9.5 (support@hackerone.com) | Veeam Service Provider Console 9.2.1.33875 及之前全部 v9 構建 | 9.3.0.35057 |
 | [CVE-2026-59185](../entries/2026/050000/CVE-2026-59185) | identrail | 3.1 8.5 (security-advisories@github.com) | identrail 1.0.2 之前版本 | 1.0.2 |
 | [CVE-2026-65895](../entries/2026/060000/CVE-2026-65895) | Grav API Plugin | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.2 (disclosure@vulncheck.com) | Grav API Plugin 1.0.10 之前版本 | 1.0.10 |
+| [CVE-2026-141455](../entries/2026/140000/CVE-2026-141455) | WP Event Aggregator | 3.1 9.8 (security@wordfence.com) | WP Event Aggregator ≤ 1.9.5 | 1.9.6 |

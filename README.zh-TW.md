@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (548)](categories/web.zh-TW.md)
+- [Web / CMS (549)](categories/web.zh-TW.md)
 - [AI / LLM (128)](categories/ai.zh-TW.md)
-- [網路與安全 (469)](categories/net.zh-TW.md)
+- [網路與安全 (470)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (275)](categories/runtime.zh-TW.md)
 - [資料庫 (59)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (188)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (195)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (548)
+### Web / CMS (549)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -577,6 +577,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-58073](entries/2026/050000/CVE-2026-58073) | Veeam Service Provider Console | 4.0 9.5 (support@hackerone.com) | Veeam Service Provider Console 9.2.1.33875 及之前全部 v9 構建 | 9.3.0.35057 |
 | [CVE-2026-59185](entries/2026/050000/CVE-2026-59185) | identrail | 3.1 8.5 (security-advisories@github.com) | identrail 1.0.2 之前版本 | 1.0.2 |
 | [CVE-2026-65895](entries/2026/060000/CVE-2026-65895) | Grav API Plugin | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.2 (disclosure@vulncheck.com) | Grav API Plugin 1.0.10 之前版本 | 1.0.10 |
+| [CVE-2026-141455](entries/2026/140000/CVE-2026-141455) | WP Event Aggregator | 3.1 9.8 (security@wordfence.com) | WP Event Aggregator ≤ 1.9.5 | 1.9.6 |
 
 ### AI / LLM (128)
 
@@ -711,7 +712,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-62674](entries/2026/060000/CVE-2026-62674) | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
 | [CVE-2026-63378](entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
 
-### 網路與安全 (469)
+### 網路與安全 (470)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1184,6 +1185,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-71948](entries/2026/070000/CVE-2026-71948) | D-Link DWR-M961 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | D-Link DWR-M961 硬體 C1、韌體 1.1.5_C1_202607071108 之前版本 | 1.1.5_C1_202607071108 |
 | [CVE-2026-71957](entries/2026/070000/CVE-2026-71957) | D-Link DWR-M961 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | D-Link DWR-M961 硬體 C1、軟體 1.1.2_C1_202602110044 | 未載明（見 D-Link SAP10512） |
 | [CVE-2026-71991](entries/2026/070000/CVE-2026-71991) | MSI Radix AXE6600 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | MSI Radix AXE6600 韌體 v781521 | 未載明（見 MSI 通告） |
+| [CVE-2026-142708](entries/2026/140000/CVE-2026-142708) | TRENDnet TEW-821DAP | 3.1 9.1 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | TRENDnet TEW-821DAP 1.12B01 |  |
 
 ### 運行環境 / 框架 / 瀏覽器 (275)
 
@@ -1529,7 +1531,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 
-### 作業系統 / 系統 / DevOps (188)
+### 作業系統 / 系統 / DevOps (195)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1721,6 +1723,13 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-47811](entries/2026/040000/CVE-2026-47811) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
 | [CVE-2026-47815](entries/2026/040000/CVE-2026-47815) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
 | [CVE-2026-47817](entries/2026/040000/CVE-2026-47817) | Salt | 3.1 8.8 (security@vmware.com) | Salt 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31（見 Salt 通告） | 3006.31、3007.18、3008.6 |
+| [CVE-2026-13660](entries/2026/010000/CVE-2026-13660) | Synology DSM Central Management System | 3.1 9.6 (security@synology.com) | DSM Central Management System < 3.2.0-1257 | 3.2.0-1257 |
+| [CVE-2026-16549](entries/2026/010000/CVE-2026-16549) | Synology DSM Central Management System | 3.1 8.8 (security@synology.com) | DSM Central Management System < 2.1.5-0744、< 3.1.2-1025、< 3.2.1-1259 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-41867](entries/2026/040000/CVE-2026-41867) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47798](entries/2026/040000/CVE-2026-47798) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47804](entries/2026/040000/CVE-2026-47804) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47805](entries/2026/040000/CVE-2026-47805) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
+| [CVE-2026-47810](entries/2026/040000/CVE-2026-47810) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
 
 
 點進 CVE 目錄查看詳細內容與引用。
