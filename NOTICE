@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1699 entries, 1781 sources, 802 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1702 entries, 1784 sources, 803 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3161,6 +3161,9 @@ CVE-2026-142693
 CVE-2026-142708
   sources/yegeg-tew-821dap      license unknown
                                 https://github.com/yegeg/TEW-821DAP-cves
+CVE-2026-143825
+  sources/hax0r31337-acfilter64  license unknown
+                                https://github.com/hax0r31337/vuln-driver-acfilter64
 CVE-2026-143966
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4380,6 +4383,9 @@ CVE-2026-77230
 CVE-2026-77234
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-77234
+CVE-2026-77291
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-77309
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/NASA-AMMOS/AIT-GUI/security-advisories/GHSA-jrjx-9jjw-747m
@@ -4703,6 +4709,9 @@ CVE-2026-87420
 CVE-2026-87789
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-87789
+CVE-2026-87887
+  sources/acronis-sec-12645     license unknown
+                                https://security-advisory.acronis.com/advisories/SEC-12645
 CVE-2026-87902
   sources/wordpress-ghsa-7hp8-65ch-5whp  license unknown
                                 https://github.com/WordPress/wordpress-develop/security/advisories/GHSA-7hp8-65ch-5whp
