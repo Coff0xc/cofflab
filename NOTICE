@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1694 entries, 1772 sources, 796 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1697 entries, 1775 sources, 796 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -273,6 +273,12 @@ CVE-2026-100105
 CVE-2026-100397
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-100397
+CVE-2026-10054
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-78g8-vm3p-97c6
+CVE-2026-10055
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-2m57-xxmh-v696
 CVE-2026-101158
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-101158
@@ -2493,6 +2499,9 @@ CVE-2026-135300
 CVE-2026-135388
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7c2r-jhm9-43vf
+CVE-2026-135389
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-hhpj-h56m-9f2p
 CVE-2026-135392
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-135392
