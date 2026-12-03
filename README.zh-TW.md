@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (573)](categories/web.zh-TW.md)
+- [Web / CMS (574)](categories/web.zh-TW.md)
 - [AI / LLM (128)](categories/ai.zh-TW.md)
 - [網路與安全 (471)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (275)](categories/runtime.zh-TW.md)
 - [資料庫 (60)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (197)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (198)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (573)
+### Web / CMS (574)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -602,6 +602,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-143966](entries/2026/140000/CVE-2026-143966) | Nik Voice Ticketing AI (WordPress plugin) | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | Nik Voice Ticketing AI before 1.2.5 | 1.2.5 |
 | [CVE-2026-77291](entries/2026/070000/CVE-2026-77291) | Janssen Project | 3.1 9.3 (security-advisories@github.com) | Janssen Project < 2.2.0 | 2.2.0 |
 | [CVE-2026-96433](entries/2026/090000/CVE-2026-96433) | Grafana Snowflake datasource plugin | 3.1 8.7 (security@grafana.com) | Grafana Snowflake datasource plugin < 1.17.0 | 1.17.0 |
+| [CVE-2026-144268](entries/2026/140000/CVE-2026-144268) | Zealot | 4.0 8.7 (disclosure@vulncheck.com); 3.1 8.8 (disclosure@vulncheck.com) | Zealot 5.3.0 - 6.2.2 | 未發版（修復提交 07d3bf5d，已合併 2026-12-02） |
 
 ### AI / LLM (128)
 
@@ -1557,7 +1558,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 | [CVE-2026-142651](entries/2026/140000/CVE-2026-142651) | WhoDB | 3.1 8.6 (security-advisories@github.com) | WhoDB 0.47.0 - 0.133.x | 0.134.0 |
 
-### 作業系統 / 系統 / DevOps (197)
+### 作業系統 / 系統 / DevOps (198)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1758,6 +1759,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-47810](entries/2026/040000/CVE-2026-47810) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
 | [CVE-2026-87887](entries/2026/080000/CVE-2026-87887) | Acronis Backup plugin for cPanel & WHM / Acronis Backup extension for Plesk | 3.0 7.5 (Acronis) | Acronis Backup plugin for cPanel & WHM (Linux) before 1.9.3.1031 and version 1.9.4; Acronis Backup extension for Plesk (Linux) before 1.8.12.659 | 1.9.3.1031 / 1.8.12.659（1.9.4 修復版待發布，先降級至 1.9.3） |
 | [CVE-2026-143825](entries/2026/140000/CVE-2026-143825) | AcFilter64 | 3.1 8.8 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | NetEase AcFilter64 2.0.1.7 |  |
+| [CVE-2026-118148](entries/2026/110000/CVE-2026-118148) | Active Directory Domain Services | 3.1 8.8 (secure@microsoft.com) | Windows Server（AD DS；2026 年 11 月累積更新之前） | Windows Server 2025 build 26100.33822（KB5131080，2026 年 11 月累積更新） |
 
 
 點進 CVE 目錄查看詳細內容與引用。
