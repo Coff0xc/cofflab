@@ -1,8 +1,8 @@
-# 網路與安全（472）
+# 網路與安全（473）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (472)
+### 網路與安全 (473)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -478,3 +478,4 @@
 | [CVE-2026-142708](../entries/2026/140000/CVE-2026-142708) | TRENDnet TEW-821DAP | 3.1 9.1 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | TRENDnet TEW-821DAP 1.12B01 |  |
 | [CVE-2026-135389](../entries/2026/130000/CVE-2026-135389) | Pion DTLS | 3.1 9.1 (security-advisories@github.com) | DTLS v3 < 3.1.14；v4 < 4.0.0-rc.6；v2 2.1.0–2.2.12（未修復） | v3.1.14 / v4.0.0-rc.6 |
 | [CVE-2026-143883](../entries/2026/140000/CVE-2026-143883) | BR-6208AC | 4.0 8.5 (cna@vuldb.com); 3.1 9.1 (cna@vuldb.com) | Edimax BR-6208AC 1.03 | 無修復（廠商未回應） |
+| [CVE-2026-143935](../entries/2026/140000/CVE-2026-143935) | BR-6208AC | 4.0 8.5 (cna@vuldb.com); 3.1 9.1 (cna@vuldb.com) | Edimax BR-6208AC 1.03 | 無修復（廠商未回應） |

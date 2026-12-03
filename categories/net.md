@@ -1,8 +1,8 @@
-# Network & Security (472)
+# Network & Security (473)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (472)
+### Network & Security (473)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -478,3 +478,4 @@
 | [CVE-2026-142708](../entries/2026/140000/CVE-2026-142708) | TRENDnet TEW-821DAP | 3.1 9.1 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | TRENDnet TEW-821DAP 1.12B01 |  |
 | [CVE-2026-135389](../entries/2026/130000/CVE-2026-135389) | Pion DTLS | 3.1 9.1 (security-advisories@github.com) | DTLS v3 < 3.1.14；v4 < 4.0.0-rc.6；v2 2.1.0–2.2.12（未修復） | v3.1.14 / v4.0.0-rc.6 |
 | [CVE-2026-143883](../entries/2026/140000/CVE-2026-143883) | BR-6208AC | 4.0 8.5 (cna@vuldb.com); 3.1 9.1 (cna@vuldb.com) | Edimax BR-6208AC 1.03 | 無修復（廠商未回應） |
+| [CVE-2026-143935](../entries/2026/140000/CVE-2026-143935) | BR-6208AC | 4.0 8.5 (cna@vuldb.com); 3.1 9.1 (cna@vuldb.com) | Edimax BR-6208AC 1.03 | 無修復（廠商未回應） |
