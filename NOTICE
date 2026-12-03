@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1579 entries, 1653 sources, 738 with a known license, 117 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-03): 1582 entries, 1656 sources, 741 with a known license, 117 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1465,6 +1465,9 @@ CVE-2026-126837
 CVE-2026-126910
   sources/abraxas-maglev-stale  AGPL-3.0
                                 https://github.com/abraxas/chrome-v8-maglev-literal-stale
+CVE-2026-126924
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-126937
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-126937
@@ -1872,6 +1875,9 @@ CVE-2026-131304
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-131305
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
+CVE-2026-13136
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-131701
@@ -3893,6 +3899,9 @@ CVE-2026-73969
 CVE-2026-74127
   sources/google-ghsa-74127     license unknown
                                 https://github.com/google/security-research/security/advisories/GHSA-7g3h-59cw-27vf
+CVE-2026-75119
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-75149
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-75149
