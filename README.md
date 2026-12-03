@@ -15,9 +15,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (567)](categories/web.md)
+- [Web / CMS (569)](categories/web.md)
 - [AI / LLM (128)](categories/ai.md)
-- [Network & Security (470)](categories/net.md)
+- [Network & Security (471)](categories/net.md)
 - [Runtime / Framework / Browser (275)](categories/runtime.md)
 - [Database (59)](categories/db.md)
 - [OS / System / DevOps (195)](categories/os.md)
@@ -25,7 +25,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (567)
+### Web / CMS (569)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -596,6 +596,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-93643](entries/2026/090000/CVE-2026-93643) | Zimbra Collaboration Suite | 3.1 9.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.22（OnlyOffice／Document Editing 啟用） | 無完整確認修復 |
 | [CVE-2026-93647](entries/2026/090000/CVE-2026-93647) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.21 之前版本 | 10.1.21 |
 | [CVE-2026-137848](entries/2026/130000/CVE-2026-137848) | Zimbra Collaboration Suite | 3.1 8.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Archiving and Discovery 啟用） | 無確認修復 |
+| [CVE-2026-10054](entries/2026/010000/CVE-2026-10054) | Eclipse Theia | 3.1 8.8 (emo@eclipse.org) | @theia/core / @theia/terminal 1.8.1–1.72.x | 1.73.0 |
+| [CVE-2026-10055](entries/2026/010000/CVE-2026-10055) | Eclipse Theia | 3.1 8.5 (emo@eclipse.org) | @theia/core / @theia/request 1.26.0–1.72.x | 1.73.0 |
 
 ### AI / LLM (128)
 
@@ -730,7 +732,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-62674](entries/2026/060000/CVE-2026-62674) | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
 | [CVE-2026-63378](entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
 
-### Network & Security (470)
+### Network & Security (471)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1204,6 +1206,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-71957](entries/2026/070000/CVE-2026-71957) | D-Link DWR-M961 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | D-Link DWR-M961 硬體 C1、軟體 1.1.2_C1_202602110044 | 未載明（見 D-Link SAP10512） |
 | [CVE-2026-71991](entries/2026/070000/CVE-2026-71991) | MSI Radix AXE6600 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | MSI Radix AXE6600 韌體 v781521 | 未載明（見 MSI 通告） |
 | [CVE-2026-142708](entries/2026/140000/CVE-2026-142708) | TRENDnet TEW-821DAP | 3.1 9.1 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | TRENDnet TEW-821DAP 1.12B01 |  |
+| [CVE-2026-135389](entries/2026/130000/CVE-2026-135389) | Pion DTLS | 3.1 9.1 (security-advisories@github.com) | DTLS v3 < 3.1.14；v4 < 4.0.0-rc.6；v2 2.1.0–2.2.12（未修復） | v3.1.14 / v4.0.0-rc.6 |
 
 ### Runtime / Framework / Browser (275)
 

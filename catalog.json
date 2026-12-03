@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T13:50:44Z",
+  "generated": "2026-12-03T14:59:16Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1694,
+  "entries": 1697,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -27236,6 +27236,93 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137848",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-10054",
+      "product": {
+        "en": "Eclipse Theia",
+        "zh-TW": "Eclipse Theia"
+      },
+      "score": "3.1 8.8 (emo@eclipse.org)",
+      "affected": "@theia/core / @theia/terminal 1.8.1–1.72.x",
+      "fixed": "1.73.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "emo@eclipse.org"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-1385"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-78g8-vm3p-97c6",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-10055",
+      "product": {
+        "en": "Eclipse Theia",
+        "zh-TW": "Eclipse Theia"
+      },
+      "score": "3.1 8.5 (emo@eclipse.org)",
+      "affected": "@theia/core / @theia/request 1.26.0–1.72.x",
+      "fixed": "1.73.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+          "source": "emo@eclipse.org"
+        }
+      ],
+      "cwe": [
+        "CWE-200",
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "info-disclosure",
+        "ssrf"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-2m57-xxmh-v696",
           "license": "unknown"
         }
       ]
@@ -56533,6 +56620,48 @@
         {
           "id": "yegeg-tew-821dap",
           "upstream": "https://github.com/yegeg/TEW-821DAP-cves",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-135389",
+      "product": {
+        "en": "Pion DTLS",
+        "zh-TW": "Pion DTLS"
+      },
+      "score": "3.1 9.1 (security-advisories@github.com)",
+      "affected": "DTLS v3 < 3.1.14；v4 < 4.0.0-rc.6；v2 2.1.0–2.2.12（未修復）",
+      "fixed": "v3.1.14 / v4.0.0-rc.6",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "security-advisories@github.com"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-hhpj-h56m-9f2p",
           "license": "unknown"
         }
       ]
