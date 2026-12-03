@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (530)](categories/web.zh-TW.md)
-- [AI / LLM (124)](categories/ai.zh-TW.md)
-- [網路與安全 (464)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (271)](categories/runtime.zh-TW.md)
+- [Web / CMS (544)](categories/web.zh-TW.md)
+- [AI / LLM (128)](categories/ai.zh-TW.md)
+- [網路與安全 (469)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (275)](categories/runtime.zh-TW.md)
 - [資料庫 (59)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (182)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (185)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (530)
+### Web / CMS (544)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -559,8 +559,22 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-62017](entries/2026/060000/CVE-2026-62017) | Good Homes | 3.1 9.8 (audit@patchstack.com) | Good Homes ≤1.3.13 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-65548](entries/2026/060000/CVE-2026-65548) | Betheme | 3.1 9.9 (audit@patchstack.com) | Betheme ≤28.4.2 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-71550](entries/2026/070000/CVE-2026-71550) | SuiteCRM | 3.1 9.9 (security-advisories@github.com) | SuiteCRM 7.15.2 之前、8.10.2 之前版本 | 7.15.2、8.10.2 |
+| [CVE-2026-18543](entries/2026/010000/CVE-2026-18543) | GoAnywhere MFT | 3.1 9.3 (df4dee71-de3a-4139-9588-11b62fe6c0ff) | GoAnywhere MFT（未載明版本範圍，見 Fortra FI-2026-021） | 未載明（見 Fortra FI-2026-021） |
+| [CVE-2026-56660](entries/2026/050000/CVE-2026-56660) | GetSimple CMS CE | 3.1 9.1 (security-advisories@github.com) | GetSimple CMS CE 1.5 之前版本 | 1.5 |
+| [CVE-2026-56828](entries/2026/050000/CVE-2026-56828) | Shopper | 3.1 8.8 (security-advisories@github.com) | Shopper 2.8.0–2.8.1 | 未載明（見 GHSA-j328-xmgp-j4q3） |
+| [CVE-2026-58256](entries/2026/050000/CVE-2026-58256) | GRR | 3.1 9.1 (security-advisories@github.com) | GRR 4.5.0 之前版本 | 4.5.0 |
+| [CVE-2026-59177](entries/2026/050000/CVE-2026-59177) | ESPHome Device Builder | 3.1 8.8 (security-advisories@github.com) | ESPHome Device Builder 1.0.10 之前版本 | 1.0.10 |
+| [CVE-2026-62018](entries/2026/060000/CVE-2026-62018) | Gunslinger | 3.1 9.8 (audit@patchstack.com) | Gunslinger ≤1.11 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-63229](entries/2026/060000/CVE-2026-63229) | Koollab LMS | 3.1 9.1 (5f57b9bf-260d-4433-bf07-b6a79e9bb7d4) | Koollab LMS（未載明版本範圍，見 CSA AL-2026-094） | 未載明（見 CSA AL-2026-094） |
+| [CVE-2026-65571](entries/2026/060000/CVE-2026-65571) | 69 Clothing | 3.1 9.8 (audit@patchstack.com) | 69 Clothing ≤1.2.11.1 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-65578](entries/2026/060000/CVE-2026-65578) | Agora | 3.1 9.8 (audit@patchstack.com) | Agora ≤1.9 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-65581](entries/2026/060000/CVE-2026-65581) | AI ANN | 3.1 9.8 (audit@patchstack.com) | AI ANN ≤1.29.0 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-66052](entries/2026/060000/CVE-2026-66052) | Comviva Revenue Plus | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | Comviva Revenue Plus 3.0.0 | 未載明（產品已終止支援，見 Comviva 終止支援通知） |
+| [CVE-2026-66613](entries/2026/060000/CVE-2026-66613) | JetEngine | 3.1 9.8 (audit@patchstack.com) | JetEngine ≤3.8.14 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-66682](entries/2026/060000/CVE-2026-66682) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (audit@patchstack.com) | Abandoned Cart Pro for WooCommerce ≤10.4.0 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-71965](entries/2026/070000/CVE-2026-71965) | CyberPanel | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | CyberPanel 2.4.3 | 修復提交 eca0c3c |
 
-### AI / LLM (124)
+### AI / LLM (128)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -688,8 +702,12 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-115555](entries/2026/110000/CVE-2026-115555) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
 | [CVE-2026-61539](entries/2026/060000/CVE-2026-61539) | Xinference | 3.1 10.0 (security-advisories@github.com) | Xinference 2.5.0 及之前版本 | v2.7.0（修復提交 1b3d220） |
 | [CVE-2026-61808](entries/2026/060000/CVE-2026-61808) | LightRAG | 3.1 9.8 (security-advisories@github.com) | LightRAG 1.5.4 及之前版本 | 未載明（修復提交 0bd1024；見 GHSA-mmg5-8x8q-v934） |
+| [CVE-2026-62217](entries/2026/060000/CVE-2026-62217) | OpenClaw | 3.1 8.8 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | OpenClaw 2026.5.14-beta.1–2026.5.27 之前版本 | 2026.5.27 |
+| [CVE-2026-62316](entries/2026/060000/CVE-2026-62316) | Microsoft UFO | 3.1 8.8 (security-advisories@github.com) | Microsoft UFO 3.0.8 之前版本 | 3.0.8 |
+| [CVE-2026-62674](entries/2026/060000/CVE-2026-62674) | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
+| [CVE-2026-63378](entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
 
-### 網路與安全 (464)
+### 網路與安全 (469)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1157,8 +1175,13 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-58275](entries/2026/050000/CVE-2026-58275) | Microsoft Azure DNS | 3.1 10.0 (secure@microsoft.com) | Microsoft Azure DNS（未載明版本範圍） | 未載明（見 MSRC 通告） |
 | [CVE-2026-62825](entries/2026/060000/CVE-2026-62825) | Microsoft Azure Key Vault | 3.1 10.0 (secure@microsoft.com) | Microsoft Azure Key Vault（未載明版本範圍） | 未載明（見 MSRC 通告） |
 | [CVE-2026-125618](entries/2026/120000/CVE-2026-125618) | IBM Aspera HTTP Gateway | 3.1 9.8 (psirt@us.ibm.com) | IBM Aspera HTTP Gateway 1.4.1–2.3.5 | 未載明（見 IBM node/7298096） |
+| [CVE-2026-58157](entries/2026/050000/CVE-2026-58157) | Apache Traffic Server | 3.1 8.7 (security@apache.org); 4.0 6.9 (security@apache.org) | Apache Traffic Server 8.0.0–8.1.11、9.0.0–9.2.14、10.0.0–10.1.3 | 9.2.15、10.1.4 |
+| [CVE-2026-61730](entries/2026/060000/CVE-2026-61730) | SOCFortress CoPilot | 3.1 9.3 (security-advisories@github.com) | SOCFortress CoPilot 0.1.77 之前版本 | 0.1.77 |
+| [CVE-2026-71948](entries/2026/070000/CVE-2026-71948) | D-Link DWR-M961 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | D-Link DWR-M961 硬體 C1、韌體 1.1.5_C1_202607071108 之前版本 | 1.1.5_C1_202607071108 |
+| [CVE-2026-71957](entries/2026/070000/CVE-2026-71957) | D-Link DWR-M961 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | D-Link DWR-M961 硬體 C1、軟體 1.1.2_C1_202602110044 | 未載明（見 D-Link SAP10512） |
+| [CVE-2026-71991](entries/2026/070000/CVE-2026-71991) | MSI Radix AXE6600 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | MSI Radix AXE6600 韌體 v781521 | 未載明（見 MSI 通告） |
 
-### 運行環境 / 框架 / 瀏覽器 (271)
+### 運行環境 / 框架 / 瀏覽器 (275)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1433,6 +1456,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-133442](entries/2026/130000/CVE-2026-133442) | Hibernate ORM | 3.1 8.8 (psirt@us.ibm.com) | Hibernate ORM 7.0.0.Beta2–7.2.25.Final、7.3.0.CR1–7.4.16.Final、8.0.0.Alpha1–8.0.0.CR1 | 未載明（IBM 通告 node/7297919；緩解：升級，或在 7.x 關 hibernate.query.hql.json_functions_enabled，預設即 false） |
 | [CVE-2026-65093](entries/2026/060000/CVE-2026-65093) | NVIDIA OpenShell | 3.1 9.9 (psirt@nvidia.com) | NVIDIA OpenShell for Linux（未載明版本範圍） | 未載明（見 NVIDIA 通告 5872） |
 | [CVE-2026-142155](entries/2026/140000/CVE-2026-142155) | CodeIgniter4 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | CodeIgniter4 4.7.5 之前版本 | 4.7.5 |
+| [CVE-2026-57510](entries/2026/050000/CVE-2026-57510) | SuperPlane | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | SuperPlane 0.27.0 之前版本 | 0.27.0 |
+| [CVE-2026-59335](entries/2026/050000/CVE-2026-59335) | VMware Identity Zone (UAA) | 3.1 8.7 (security@vmware.com) | VMware Identity Zone（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
+| [CVE-2026-59387](entries/2026/050000/CVE-2026-59387) | VMware Cloud Controller | 3.1 8.8 (security@vmware.com) | VMware Cloud Controller（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
+| [CVE-2026-64832](entries/2026/060000/CVE-2026-64832) | FFmpeg | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | FFmpeg 4.4–8.1.2 | 未載明（見 FFmpeg 修復提交 4c62174） |
 
 ### 資料庫 (59)
 
@@ -1498,7 +1525,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 
-### 作業系統 / 系統 / DevOps (182)
+### 作業系統 / 系統 / DevOps (185)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1684,6 +1711,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-63688](entries/2026/060000/CVE-2026-63688) | Dell Container Storage Modules | 3.1 10.0 (security_alert@emc.com) | Dell Container Storage Modules v1.18.0 之前版本 | v1.18.0 |
 | [CVE-2026-119106](entries/2026/110000/CVE-2026-119106) | IBM AIX / VIOS | 3.1 9.8 (psirt@us.ibm.com) | IBM AIX 7.2、7.3、VIOS 4.1 | 未載明（見 IBM node/7298611） |
 | [CVE-2026-142475](entries/2026/140000/CVE-2026-142475) | Shenzhen Hugsun HS86Pro14 | 3.1 9.9 (cna@vuldb.com); 4.0 8.6 (cna@vuldb.com) | Shenzhen Hugsun HS86Pro14 E1010.667.FE | 未載明 |
+| [CVE-2026-19689](entries/2026/010000/CVE-2026-19689) | Synology DSM Central Management System | 3.1 8.7 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
+| [CVE-2026-63017](entries/2026/060000/CVE-2026-63017) | PowerSYSTEM Center | 3.1 9.0 (ics-cert@hq.dhs.gov); 4.0 9.4 (ics-cert@hq.dhs.gov) | PowerSYSTEM Center 4.0（未載明版本範圍，見 CISA ICSA-26-307-01） | 未載明（見 CISA ICSA-26-307-01） |
+| [CVE-2026-65907](entries/2026/060000/CVE-2026-65907) | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity 2026.1.2 之前、2025.11.6 之前版本 | 2026.1.2、2025.11.6 |
 
 
 點進 CVE 目錄查看詳細內容與引用。

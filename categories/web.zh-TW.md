@@ -1,8 +1,8 @@
-# Web / CMS（530）
+# Web / CMS（544）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (530)
+### Web / CMS (544)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -536,3 +536,17 @@
 | [CVE-2026-62017](../entries/2026/060000/CVE-2026-62017) | Good Homes | 3.1 9.8 (audit@patchstack.com) | Good Homes ≤1.3.13 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-65548](../entries/2026/060000/CVE-2026-65548) | Betheme | 3.1 9.9 (audit@patchstack.com) | Betheme ≤28.4.2 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-71550](../entries/2026/070000/CVE-2026-71550) | SuiteCRM | 3.1 9.9 (security-advisories@github.com) | SuiteCRM 7.15.2 之前、8.10.2 之前版本 | 7.15.2、8.10.2 |
+| [CVE-2026-18543](../entries/2026/010000/CVE-2026-18543) | GoAnywhere MFT | 3.1 9.3 (df4dee71-de3a-4139-9588-11b62fe6c0ff) | GoAnywhere MFT（未載明版本範圍，見 Fortra FI-2026-021） | 未載明（見 Fortra FI-2026-021） |
+| [CVE-2026-56660](../entries/2026/050000/CVE-2026-56660) | GetSimple CMS CE | 3.1 9.1 (security-advisories@github.com) | GetSimple CMS CE 1.5 之前版本 | 1.5 |
+| [CVE-2026-56828](../entries/2026/050000/CVE-2026-56828) | Shopper | 3.1 8.8 (security-advisories@github.com) | Shopper 2.8.0–2.8.1 | 未載明（見 GHSA-j328-xmgp-j4q3） |
+| [CVE-2026-58256](../entries/2026/050000/CVE-2026-58256) | GRR | 3.1 9.1 (security-advisories@github.com) | GRR 4.5.0 之前版本 | 4.5.0 |
+| [CVE-2026-59177](../entries/2026/050000/CVE-2026-59177) | ESPHome Device Builder | 3.1 8.8 (security-advisories@github.com) | ESPHome Device Builder 1.0.10 之前版本 | 1.0.10 |
+| [CVE-2026-62018](../entries/2026/060000/CVE-2026-62018) | Gunslinger | 3.1 9.8 (audit@patchstack.com) | Gunslinger ≤1.11 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-63229](../entries/2026/060000/CVE-2026-63229) | Koollab LMS | 3.1 9.1 (5f57b9bf-260d-4433-bf07-b6a79e9bb7d4) | Koollab LMS（未載明版本範圍，見 CSA AL-2026-094） | 未載明（見 CSA AL-2026-094） |
+| [CVE-2026-65571](../entries/2026/060000/CVE-2026-65571) | 69 Clothing | 3.1 9.8 (audit@patchstack.com) | 69 Clothing ≤1.2.11.1 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-65578](../entries/2026/060000/CVE-2026-65578) | Agora | 3.1 9.8 (audit@patchstack.com) | Agora ≤1.9 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-65581](../entries/2026/060000/CVE-2026-65581) | AI ANN | 3.1 9.8 (audit@patchstack.com) | AI ANN ≤1.29.0 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-66052](../entries/2026/060000/CVE-2026-66052) | Comviva Revenue Plus | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | Comviva Revenue Plus 3.0.0 | 未載明（產品已終止支援，見 Comviva 終止支援通知） |
+| [CVE-2026-66613](../entries/2026/060000/CVE-2026-66613) | JetEngine | 3.1 9.8 (audit@patchstack.com) | JetEngine ≤3.8.14 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-66682](../entries/2026/060000/CVE-2026-66682) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (audit@patchstack.com) | Abandoned Cart Pro for WooCommerce ≤10.4.0 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-71965](../entries/2026/070000/CVE-2026-71965) | CyberPanel | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | CyberPanel 2.4.3 | 修復提交 eca0c3c |
