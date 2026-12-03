@@ -1,8 +1,8 @@
-# OS / System / DevOps (195)
+# OS / System / DevOps (197)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (195)
+### OS / System / DevOps (197)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -201,3 +201,5 @@
 | [CVE-2026-47804](../entries/2026/040000/CVE-2026-47804) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
 | [CVE-2026-47805](../entries/2026/040000/CVE-2026-47805) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
 | [CVE-2026-47810](../entries/2026/040000/CVE-2026-47810) | Salt | 3.1 8.8 (security@vmware.com) | 3008.x < 3008.6、3007.x < 3007.18、3006.x < 3006.31 | 3006.31、3007.18、3008.6 |
+| [CVE-2026-87887](../entries/2026/080000/CVE-2026-87887) | Acronis Backup plugin for cPanel & WHM / Acronis Backup extension for Plesk | 3.0 7.5 (Acronis) | Acronis Backup plugin for cPanel & WHM (Linux) before 1.9.3.1031 and version 1.9.4; Acronis Backup extension for Plesk (Linux) before 1.8.12.659 | 1.9.3.1031 / 1.8.12.659（1.9.4 修復版待發布，先降級至 1.9.3） |
+| [CVE-2026-143825](../entries/2026/140000/CVE-2026-143825) | AcFilter64 | 3.1 8.8 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | NetEase AcFilter64 2.0.1.7 |  |

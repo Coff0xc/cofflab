@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-03T16:01:28Z",
+  "generated": "2026-12-03T17:59:09Z",
   "kev_catalog_version": "2026.11.30",
-  "entries": 1699,
+  "entries": 1702,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -27439,6 +27439,50 @@
         "file-upload"
       ],
       "collected": "2026-12-03",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-77291",
+      "product": {
+        "en": "Janssen Project",
+        "zh-TW": "Janssen Project"
+      },
+      "score": "3.1 9.3 (security-advisories@github.com)",
+      "affected": "Janssen Project < 2.2.0",
+      "fixed": "2.2.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+          "source": "security-advisories@github.com"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-04",
       "sources": [
         {
           "id": "fankh-poc",
@@ -81775,6 +81819,98 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-87887",
+      "product": {
+        "en": "Acronis Backup plugin for cPanel & WHM / Acronis Backup extension for Plesk",
+        "zh-TW": "Acronis Backup plugin for cPanel & WHM / Acronis Backup extension for Plesk"
+      },
+      "score": "3.0 7.5 (Acronis)",
+      "affected": "Acronis Backup plugin for cPanel & WHM (Linux) before 1.9.3.1031 and version 1.9.4; Acronis Backup extension for Plesk (Linux) before 1.8.12.659",
+      "fixed": "1.9.3.1031 / 1.8.12.659（1.9.4 修復版待發布，先降級至 1.9.3）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Acronis"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "os",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "acronis-sec-12645",
+          "upstream": "https://security-advisory.acronis.com/advisories/SEC-12645",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-143825",
+      "product": {
+        "en": "AcFilter64",
+        "zh-TW": "AcFilter64"
+      },
+      "score": "3.1 8.8 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com)",
+      "affected": "NetEase AcFilter64 2.0.1.7",
+      "fixed": "",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "cna@vuldb.com"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "cna@vuldb.com"
+        }
+      ],
+      "cwe": [
+        "CWE-749"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "hax0r31337-acfilter64",
+          "upstream": "https://github.com/hax0r31337/vuln-driver-acfilter64",
+          "license": "unknown"
         }
       ]
     }
