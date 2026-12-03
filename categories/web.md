@@ -1,8 +1,8 @@
-# Web / CMS (514)
+# Web / CMS (515)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (514)
+### Web / CMS (515)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -520,3 +520,4 @@
 | [CVE-2026-138114](../entries/2026/130000/CVE-2026-138114) | Devolutions Server | 4.0 9.1 (Devolutions); 3.1 9.1 (security-advisories@github.com) | Devolutions Server 2026.3.15.0 and earlier (2026.2.25.0 and earlier) | 2026.3.16.0 or higher (2026.2.26.0 or higher for 2026.2 line) |
 | [CVE-2026-136612](../entries/2026/130000/CVE-2026-136612) | Kiali | 3.1 8.8 (secalert@redhat.com) | Kiali（NVD／GHSA 未載明受影響版本範圍） | 修復版見 RHSA-2026:107028–107033（本輪未直讀核實） |
 | [CVE-2026-142693](../entries/2026/140000/CVE-2026-142693) | walt.id Wallet API | 3.1 8.6 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | walt.id Wallet API v2 < 1.2.1 | 1.2.1 |
+| [CVE-2026-142691](../entries/2026/140000/CVE-2026-142691) | Dolibarr ERP CRM | 4.0 9.2 (disclosure@vulncheck.com); 3.1 8.1 (disclosure@vulncheck.com) | Dolibarr ERP CRM 8.0.0–24.0.4 | PR |

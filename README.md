@@ -15,9 +15,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (514)](categories/web.md)
-- [AI / LLM (110)](categories/ai.md)
-- [Network & Security (457)](categories/net.md)
+- [Web / CMS (515)](categories/web.md)
+- [AI / LLM (112)](categories/ai.md)
+- [Network & Security (458)](categories/net.md)
 - [Runtime / Framework / Browser (268)](categories/runtime.md)
 - [Database (58)](categories/db.md)
 - [OS / System / DevOps (168)](categories/os.md)
@@ -25,7 +25,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (514)
+### Web / CMS (515)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -543,8 +543,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-138114](entries/2026/130000/CVE-2026-138114) | Devolutions Server | 4.0 9.1 (Devolutions); 3.1 9.1 (security-advisories@github.com) | Devolutions Server 2026.3.15.0 and earlier (2026.2.25.0 and earlier) | 2026.3.16.0 or higher (2026.2.26.0 or higher for 2026.2 line) |
 | [CVE-2026-136612](entries/2026/130000/CVE-2026-136612) | Kiali | 3.1 8.8 (secalert@redhat.com) | Kiali（NVD／GHSA 未載明受影響版本範圍） | 修復版見 RHSA-2026:107028–107033（本輪未直讀核實） |
 | [CVE-2026-142693](entries/2026/140000/CVE-2026-142693) | walt.id Wallet API | 3.1 8.6 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | walt.id Wallet API v2 < 1.2.1 | 1.2.1 |
+| [CVE-2026-142691](entries/2026/140000/CVE-2026-142691) | Dolibarr ERP CRM | 4.0 9.2 (disclosure@vulncheck.com); 3.1 8.1 (disclosure@vulncheck.com) | Dolibarr ERP CRM 8.0.0–24.0.4 | PR |
 
-### AI / LLM (110)
+### AI / LLM (112)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -658,8 +659,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-142487](entries/2026/140000/CVE-2026-142487) | Joinly | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Joinly 0.3.2 before 0.5.4 | 0.5.4 |
 | [CVE-2026-133453](entries/2026/130000/CVE-2026-133453) | AutoGPT | 3.1 9.1 (security-advisories@github.com) | AutoGPT 0.7.1–0.10.0 | 0.11.0 |
 | [CVE-2026-133462](entries/2026/130000/CVE-2026-133462) | AutoGPT | 3.1 8.7 (security-advisories@github.com) | AutoGPT 0.6.49–< 0.11.0 | 0.11.0 |
+| [CVE-2026-14534](entries/2026/010000/CVE-2026-14534) | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082) | fickling ≤ 0.1.10 | 0.1.11 |
+| [CVE-2026-14535](entries/2026/010000/CVE-2026-14535) | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082); 3.1 9.8 (nvd@nist.gov) | fickling ≤ 0.1.11 | 0.1.12 |
 
-### Network & Security (457)
+### Network & Security (458)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1120,6 +1123,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-113497](entries/2026/110000/CVE-2026-113497) | Phoenix Contact FL WLAN | 4.0 8.7 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | FL WLAN 1020／1021／1022／1120／1121／1122／2330／2331／2340／2341，韌體 < 26.10 | 26.10 |
 | [CVE-2026-58498](entries/2026/050000/CVE-2026-58498) | BACnet Stack | 3.1 8.6 (security-advisories@github.com); 3.1 8.2 (nvd@nist.gov) | BACnet Stack router-ipv6 ≤ 1.6.0-rc1 | PR |
 | [CVE-2026-142692](entries/2026/140000/CVE-2026-142692) | pound | 4.0 8.7 (disclosure@vulncheck.com); 3.1 7.5 (disclosure@vulncheck.com) | pound 4.17–4.23 | 4.24 |
+| [CVE-2026-135392](entries/2026/130000/CVE-2026-135392) | Pion DTLS | 4.0 8.7 (security-advisories@github.com) | Pion DTLS < v3.1.13 | v3.1.13 |
 
 ### Runtime / Framework / Browser (268)
 

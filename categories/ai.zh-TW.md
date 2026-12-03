@@ -1,8 +1,8 @@
-# AI / LLM（110）
+# AI / LLM（112）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (110)
+### AI / LLM (112)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -116,3 +116,5 @@
 | [CVE-2026-142487](../entries/2026/140000/CVE-2026-142487) | Joinly | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Joinly 0.3.2 before 0.5.4 | 0.5.4 |
 | [CVE-2026-133453](../entries/2026/130000/CVE-2026-133453) | AutoGPT | 3.1 9.1 (security-advisories@github.com) | AutoGPT 0.7.1–0.10.0 | 0.11.0 |
 | [CVE-2026-133462](../entries/2026/130000/CVE-2026-133462) | AutoGPT | 3.1 8.7 (security-advisories@github.com) | AutoGPT 0.6.49–< 0.11.0 | 0.11.0 |
+| [CVE-2026-14534](../entries/2026/010000/CVE-2026-14534) | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082) | fickling ≤ 0.1.10 | 0.1.11 |
+| [CVE-2026-14535](../entries/2026/010000/CVE-2026-14535) | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082); 3.1 9.8 (nvd@nist.gov) | fickling ≤ 0.1.11 | 0.1.12 |
