@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (587)](categories/web.zh-TW.md)
-- [AI / LLM (130)](categories/ai.zh-TW.md)
-- [網路與安全 (487)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (287)](categories/runtime.zh-TW.md)
-- [資料庫 (60)](categories/db.zh-TW.md)
+- [Web / CMS (592)](categories/web.zh-TW.md)
+- [AI / LLM (131)](categories/ai.zh-TW.md)
+- [網路與安全 (491)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (289)](categories/runtime.zh-TW.md)
+- [資料庫 (61)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (204)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (587)
+### Web / CMS (592)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -616,8 +616,13 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-143961](entries/2026/140000/CVE-2026-143961) | Foodle Add-on for Democracy Poll | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Foodle Add-on for Democracy Poll < 2.6.1.3 | 2.6.1.3 |
 | [CVE-2026-144501](entries/2026/140000/CVE-2026-144501) | Hermine | 3.1 8.8 (GitLab) | Hermine < 0.7.1 | 0.7.1 |
 | [CVE-2026-133300](entries/2026/130000/CVE-2026-133300) | Azure Center for SAP Solutions | 3.1 10.0 (Microsoft) | Azure Center for SAP Solutions | 服務端修復（見 MSRC） |
+| [CVE-2026-3854](entries/2026/000000/CVE-2026-3854) | GitHub Enterprise Server | 4.0 8.7 (GitHub); 3.1 8.8 (NVD) | GitHub Enterprise Server ≤ 3.19.1 | 3.14.24、3.15.19、3.16.15、3.17.12、3.18.6、3.19.3 |
+| [CVE-2026-82384](entries/2026/080000/CVE-2026-82384) | Apache Roller | 3.1 9.8 (Apache) | Apache Roller 6.1.5 | 6.1.6+（PR #171） |
+| [CVE-2026-101864](entries/2026/100000/CVE-2026-101864) | EUSurvey | 4.0 9.2 (VulnCheck); 3.1 7.7 (VulnCheck) | EUSurvey 1.6 及之前版本 | commit a4161a9 |
+| [CVE-2026-123266](entries/2026/120000/CVE-2026-123266) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager | 見 APSB26-104 |
+| [CVE-2026-137556](entries/2026/130000/CVE-2026-137556) | Dockhand | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Dockhand 1.0.57 之前版本 | 1.0.57 |
 
-### AI / LLM (130)
+### AI / LLM (131)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -751,8 +756,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-63378](entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
 | [CVE-2026-65091](entries/2026/060000/CVE-2026-65091) | NVIDIA OpenShell | 3.1 8.8 (NVIDIA) | NVIDIA OpenShell 0–0.0.33（全部平臺） | v0.0.34 |
 | [CVE-2026-118743](entries/2026/110000/CVE-2026-118743) | Microsoft Copilot | 3.1 9.6 (Microsoft) | Microsoft Copilot | 服務端修復（見 MSRC） |
+| [CVE-2026-68934](entries/2026/060000/CVE-2026-68934) | code-review-mcp-server | 4.0 8.7 (GHSA) | code-review-mcp-server 1.5.3 之前版本 | 1.5.3 |
 
-### 網路與安全 (487)
+### 網路與安全 (491)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1243,8 +1249,12 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-63626](entries/2026/060000/CVE-2026-63626) | Mongoose | 3.1 8.8 (GHSA) | Mongoose < 7.23（啟用 MG_ENABLE_TCPIP 與 MG_ENABLE_IPV6 的 PPP／PPPoE 連結） | 7.23 |
 | [CVE-2026-65952](entries/2026/060000/CVE-2026-65952) | Lenovo XClarity Essentials OneCLI | 4.0 5.8 (Lenovo); 3.1 8.5 (Lenovo) | Lenovo XClarity Essentials OneCLI 5.5.0 for Linux | 見 Lenovo 支援通告 ht116433 |
 | [CVE-2026-66032](entries/2026/060000/CVE-2026-66032) | libssh2 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | libssh2 ≤ 1.11.1 | commit 5e47761 |
+| [CVE-2026-105101](entries/2026/100000/CVE-2026-105101) | Elinktek UZ801 4G LTE USB Dongle | 3.1 8.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
+| [CVE-2026-105102](entries/2026/100000/CVE-2026-105102) | BDCOM Router | 3.1 8.8 (NVD) | BDCOM 路由器（Boa Web 介面） | 尚無修復資訊 |
+| [CVE-2026-105103](entries/2026/100000/CVE-2026-105103) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
+| [CVE-2026-105104](entries/2026/100000/CVE-2026-105104) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
 
-### 運行環境 / 框架 / 瀏覽器 (287)
+### 運行環境 / 框架 / 瀏覽器 (289)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1535,8 +1545,10 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-144500](entries/2026/140000/CVE-2026-144500) | ASN1SCC | 4.0 9.2 (AISLE); 3.1 8.1 (AISLE) | ASN1SCC < 4.7.0.1 | 4.7.0.1 |
 | [CVE-2026-62870](entries/2026/060000/CVE-2026-62870) | Microsoft Office Excel | 3.1 8.8 (Microsoft) | Microsoft Office Excel | Microsoft 已發布安全性更新（見 MSRC） |
 | [CVE-2026-65908](entries/2026/060000/CVE-2026-65908) | JetBrains PyCharm | 3.1 8.6 (JetBrains) | JetBrains PyCharm < 2026.1.4、2026.2 之前版本 | 2026.1.4 |
+| [CVE-2026-75521](entries/2026/070000/CVE-2026-75521) | Miren Runtime | 4.0 10.0 (GHSA) | Miren Runtime 0.11.1 之前版本 | 0.11.1 |
+| [CVE-2026-92027](entries/2026/090000/CVE-2026-92027) | Mozilla Firefox | 3.1 8.8 (Mozilla) | Firefox 156 之前、Firefox ESR 115.41／140.16／153.3 之前、Tor Browser 15.0.22 及之前版本 | Firefox 156、Firefox ESR 115.41／140.16／153.3、Tor Browser 15.0.23 |
 
-### 資料庫 (60)
+### 資料庫 (61)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1600,6 +1612,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 | [CVE-2026-142651](entries/2026/140000/CVE-2026-142651) | WhoDB | 3.1 8.6 (security-advisories@github.com) | WhoDB 0.47.0 - 0.133.x | 0.134.0 |
+| [CVE-2026-144665](entries/2026/140000/CVE-2026-144665) | Supabase Studio | 3.1 8.8 (NVD) | Supabase Studio commit 0433eeb5f5cc 之前（supabase/studio Docker image 2026.06.01-sha-a4334a2 之前） | commit 0433eeb5f5cc（supabase/studio Docker image 2026.06.01-sha-a4334a2） |
 
 ### 作業系統 / 系統 / DevOps (204)
 
