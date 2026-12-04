@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1783 entries, 1865 sources, 816 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1793 entries, 1875 sources, 816 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3335,9 +3335,27 @@ CVE-2026-144665
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-145039
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-vjx3-h5hv-9fm4
+CVE-2026-145051
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-9wm7-g9h5-92xq
+CVE-2026-145061
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-vwqr-4mjv-ffrm
+CVE-2026-145062
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-hg84-q73q-5p33
 CVE-2026-14512
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-145157
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-j5gg-hxv4-74gm
+CVE-2026-145173
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-cgg8-43mg-rp6h
 CVE-2026-14534
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/trailofbits/fickling/security-advisories/GHSA-m6fh-58r7-x697
@@ -3760,12 +3778,18 @@ CVE-2026-45152
                                 https://github.com/0x5t4l1n/CVE-2026-45152
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/uniget-org/cli/security-advisories/GHSA-qqq4-5773-pmw5
+CVE-2026-45262
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-5qmh-x653-g8qj
 CVE-2026-46300
   sources/ghsa-47jg-vqrv-5f8v   license unknown
                                 https://github.com/advisories/GHSA-47jg-vqrv-5f8v
 CVE-2026-46595
   sources/sdodson-proof         license unknown
                                 https://github.com/sdodson/CVE-2026-46595-proof
+CVE-2026-47677
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-c67f-gmxw-mj93
 CVE-2026-47798
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4055,6 +4079,9 @@ CVE-2026-62217
 CVE-2026-62316
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-62316
+CVE-2026-62360
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-hvjc-whr9-649f
 CVE-2026-62674
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-62674
@@ -4646,6 +4673,9 @@ CVE-2026-77418
 CVE-2026-77423
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/jline/jline3/security-advisories/GHSA-2v9w-34q6-wpqx
+CVE-2026-77432
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-h5xx-m7vj-5vg2
 CVE-2026-77537
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
