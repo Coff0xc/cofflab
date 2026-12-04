@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1730 entries, 1812 sources, 812 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1743 entries, 1825 sources, 812 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3058,6 +3058,9 @@ CVE-2026-138670
 CVE-2026-139877
   sources/ghsa-advisory         license unknown
                                 https://github.com/sidorares/node-mysql2/security/advisories/GHSA-f763-mv98-7rv9
+CVE-2026-139934
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-139934
 CVE-2026-139989
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-139989
@@ -3236,6 +3239,33 @@ CVE-2026-143966
 CVE-2026-144268
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-144446
+  sources/r3vpwnx-issue-88      license unknown
+                                https://github.com/hit9/bitproto/issues/88
+CVE-2026-144447
+  sources/r3vpwnx-issue-7       license unknown
+                                https://github.com/huaxuyu/masscube/issues/7
+CVE-2026-144448
+  sources/r3vpwnx-issue-1333    license unknown
+                                https://github.com/SchmollerLab/Cell_ACDC/issues/1333
+CVE-2026-144449
+  sources/r3vpwnx-issue-595     license unknown
+                                https://github.com/NNPDF/eko/issues/595
+CVE-2026-144450
+  sources/r3vpwnx-issue-1979    license unknown
+                                https://github.com/jobovy/galpy/issues/1979
+CVE-2026-144451
+  sources/r3vpwnx-issue-744     license unknown
+                                https://github.com/vortex-exoplanet/VIP/issues/744
+CVE-2026-144499
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144499
+CVE-2026-144500
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144500
+CVE-2026-144501
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144501
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4461,6 +4491,9 @@ CVE-2026-77234
 CVE-2026-77291
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-77308
+  sources/ghsa-advisory         license unknown
+                                https://github.com/in-toto/witness/security/advisories/GHSA-ggg4-v8vp-jxqh
 CVE-2026-77309
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/NASA-AMMOS/AIT-GUI/security-advisories/GHSA-jrjx-9jjw-747m
@@ -4490,6 +4523,12 @@ CVE-2026-77369
 CVE-2026-77383
   sources/bvisible-mcp-ssh-manager  MIT  Copyright (c) 2024 MCP SSH Manager Contributors
                                 https://github.com/bvisible/mcp-ssh-manager
+CVE-2026-77417
+  sources/ghsa-advisory         license unknown
+                                https://github.com/redwoodjs/local-ci/security/advisories/GHSA-pg6p-g2qm-765c
+CVE-2026-77418
+  sources/ghsa-advisory         license unknown
+                                https://github.com/redwoodjs/local-ci/security/advisories/GHSA-pjxq-wxv9-26gv
 CVE-2026-77423
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/jline/jline3/security-advisories/GHSA-2v9w-34q6-wpqx
