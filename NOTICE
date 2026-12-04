@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1774 entries, 1856 sources, 813 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1777 entries, 1859 sources, 816 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1188,6 +1188,9 @@ CVE-2026-121805
 CVE-2026-121810
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-121810
+CVE-2026-121827
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-121835
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1880,6 +1883,9 @@ CVE-2026-130477
 CVE-2026-130587
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-130587
+CVE-2026-130609
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-130648
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-130648
@@ -3287,6 +3293,9 @@ CVE-2026-144450
 CVE-2026-144451
   sources/r3vpwnx-issue-744     license unknown
                                 https://github.com/vortex-exoplanet/VIP/issues/744
+CVE-2026-144467
+  sources/fankh-poc             Apache-2.0
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-144499
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144499
