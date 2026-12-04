@@ -1,8 +1,8 @@
-# Web / CMS（576）
+# Web / CMS（585）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (576)
+### Web / CMS (585)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -582,3 +582,12 @@
 | [CVE-2026-144268](../entries/2026/140000/CVE-2026-144268) | Zealot | 4.0 8.7 (disclosure@vulncheck.com); 3.1 8.8 (disclosure@vulncheck.com) | Zealot 5.3.0 - 6.2.2 | 未發版（修復提交 07d3bf5d，已合併 2026-12-02） |
 | [CVE-2026-18155](../entries/2026/010000/CVE-2026-18155) | Financial Transaction Manager (FTM) | 3.1 9.6 (psirt@us.ibm.com) | IBM FTM 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, 4.0.11.0 - 4.0.11.1 | 未公佈 |
 | [CVE-2026-18168](../entries/2026/010000/CVE-2026-18168) | Financial Transaction Manager (FTM) | 3.1 9.8 (psirt@us.ibm.com) | IBM FTM 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, 4.0.11.0 - 4.0.11.1 | 未公佈 |
+| [CVE-2026-101863](../entries/2026/100000/CVE-2026-101863) | EUSurvey | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | EUSurvey 1.5.5–1.6 | commit d5295d5 |
+| [CVE-2026-102092](../entries/2026/100000/CVE-2026-102092) | Kiteworks Core | 3.1 8.7 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102100](../entries/2026/100000/CVE-2026-102100) | Kiteworks Core | 3.1 8.7 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102115](../entries/2026/100000/CVE-2026-102115) | Kiteworks Core | 3.1 9.8 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102120](../entries/2026/100000/CVE-2026-102120) | Kiteworks Core | 3.1 8.8 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
+| [CVE-2026-102121](../entries/2026/100000/CVE-2026-102121) | Kiteworks Secure Data Forms | 3.1 8.6 (GHSA) | Kiteworks Secure Data Forms < 9.5.1 | 9.5.1 |
+| [CVE-2026-102125](../entries/2026/100000/CVE-2026-102125) | Kiteworks Core | 3.1 8.8 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102147](../entries/2026/100000/CVE-2026-102147) | Kiteworks Core | 3.1 9.3 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
+| [CVE-2026-143961](../entries/2026/140000/CVE-2026-143961) | Foodle Add-on for Democracy Poll | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Foodle Add-on for Democracy Poll < 2.6.1.3 | 2.6.1.3 |

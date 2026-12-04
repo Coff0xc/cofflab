@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (576)](categories/web.zh-TW.md)
+- [Web / CMS (585)](categories/web.zh-TW.md)
 - [AI / LLM (128)](categories/ai.zh-TW.md)
-- [網路與安全 (473)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (275)](categories/runtime.zh-TW.md)
+- [網路與安全 (481)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (277)](categories/runtime.zh-TW.md)
 - [資料庫 (60)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (199)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (576)
+### Web / CMS (585)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -605,6 +605,15 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-144268](entries/2026/140000/CVE-2026-144268) | Zealot | 4.0 8.7 (disclosure@vulncheck.com); 3.1 8.8 (disclosure@vulncheck.com) | Zealot 5.3.0 - 6.2.2 | 未發版（修復提交 07d3bf5d，已合併 2026-12-02） |
 | [CVE-2026-18155](entries/2026/010000/CVE-2026-18155) | Financial Transaction Manager (FTM) | 3.1 9.6 (psirt@us.ibm.com) | IBM FTM 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, 4.0.11.0 - 4.0.11.1 | 未公佈 |
 | [CVE-2026-18168](entries/2026/010000/CVE-2026-18168) | Financial Transaction Manager (FTM) | 3.1 9.8 (psirt@us.ibm.com) | IBM FTM 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, 4.0.11.0 - 4.0.11.1 | 未公佈 |
+| [CVE-2026-101863](entries/2026/100000/CVE-2026-101863) | EUSurvey | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | EUSurvey 1.5.5–1.6 | commit d5295d5 |
+| [CVE-2026-102092](entries/2026/100000/CVE-2026-102092) | Kiteworks Core | 3.1 8.7 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102100](entries/2026/100000/CVE-2026-102100) | Kiteworks Core | 3.1 8.7 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102115](entries/2026/100000/CVE-2026-102115) | Kiteworks Core | 3.1 9.8 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102120](entries/2026/100000/CVE-2026-102120) | Kiteworks Core | 3.1 8.8 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
+| [CVE-2026-102121](entries/2026/100000/CVE-2026-102121) | Kiteworks Secure Data Forms | 3.1 8.6 (GHSA) | Kiteworks Secure Data Forms < 9.5.1 | 9.5.1 |
+| [CVE-2026-102125](entries/2026/100000/CVE-2026-102125) | Kiteworks Core | 3.1 8.8 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102147](entries/2026/100000/CVE-2026-102147) | Kiteworks Core | 3.1 9.3 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
+| [CVE-2026-143961](entries/2026/140000/CVE-2026-143961) | Foodle Add-on for Democracy Poll | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Foodle Add-on for Democracy Poll < 2.6.1.3 | 2.6.1.3 |
 
 ### AI / LLM (128)
 
@@ -739,7 +748,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-62674](entries/2026/060000/CVE-2026-62674) | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
 | [CVE-2026-63378](entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
 
-### 網路與安全 (473)
+### 網路與安全 (481)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1216,8 +1225,16 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-135389](entries/2026/130000/CVE-2026-135389) | Pion DTLS | 3.1 9.1 (security-advisories@github.com) | DTLS v3 < 3.1.14；v4 < 4.0.0-rc.6；v2 2.1.0–2.2.12（未修復） | v3.1.14 / v4.0.0-rc.6 |
 | [CVE-2026-143883](entries/2026/140000/CVE-2026-143883) | BR-6208AC | 4.0 8.5 (cna@vuldb.com); 3.1 9.1 (cna@vuldb.com) | Edimax BR-6208AC 1.03 | 無修復（廠商未回應） |
 | [CVE-2026-143935](entries/2026/140000/CVE-2026-143935) | BR-6208AC | 4.0 8.5 (cna@vuldb.com); 3.1 9.1 (cna@vuldb.com) | Edimax BR-6208AC 1.03 | 無修復（廠商未回應） |
+| [CVE-2026-86345](entries/2026/080000/CVE-2026-86345) | 389-ds-base | 3.1 9.0 (Red Hat) | 389-ds-base | Red Hat 已發修復（RHSA-2026:105331–105336） |
+| [CVE-2026-102095](entries/2026/100000/CVE-2026-102095) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102102](entries/2026/100000/CVE-2026-102102) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102103](entries/2026/100000/CVE-2026-102103) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102104](entries/2026/100000/CVE-2026-102104) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102105](entries/2026/100000/CVE-2026-102105) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102106](entries/2026/100000/CVE-2026-102106) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102149](entries/2026/100000/CVE-2026-102149) | Kiteworks Email Protection Gateway | 3.1 9.4 (GHSA) | Kiteworks Email Protection Gateway < 9.5.1 | 9.5.1 |
 
-### 運行環境 / 框架 / 瀏覽器 (275)
+### 運行環境 / 框架 / 瀏覽器 (277)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1496,6 +1513,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-59335](entries/2026/050000/CVE-2026-59335) | VMware Identity Zone (UAA) | 3.1 8.7 (security@vmware.com) | VMware Identity Zone（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
 | [CVE-2026-59387](entries/2026/050000/CVE-2026-59387) | VMware Cloud Controller | 3.1 8.8 (security@vmware.com) | VMware Cloud Controller（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
 | [CVE-2026-64832](entries/2026/060000/CVE-2026-64832) | FFmpeg | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | FFmpeg 4.4–8.1.2 | 未載明（見 FFmpeg 修復提交 4c62174） |
+| [CVE-2026-79954](entries/2026/070000/CVE-2026-79954) | CryptoLib | 4.0 8.7 (Fluid Attacks) | CryptoLib 1.5.0 | commit 7400bb0（2026-09-22） |
+| [CVE-2026-137456](entries/2026/130000/CVE-2026-137456) | FreeRDP | 3.1 9.8 (NVD); 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | FreeRDP < 3.33.0 | 3.33.0 |
 
 ### 資料庫 (60)
 
