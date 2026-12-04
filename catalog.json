@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T18:09:51Z",
+  "generated": "2026-12-04T18:47:38Z",
   "kev_catalog_version": "2026.12.03",
-  "entries": 1793,
+  "entries": 1795,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -29204,6 +29204,98 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-hg84-q73q-5p33",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-77526",
+      "product": {
+        "en": "FacturaScripts",
+        "zh-TW": "FacturaScripts"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "2025 至 2026.3 之前",
+      "fixed": "2026.3",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal",
+        "file-upload"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-hgjx-r89m-m7v4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144410",
+      "product": {
+        "en": "Emby Server",
+        "zh-TW": "Emby Server"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "4.10.2.0 之前；beta 4.11.0.9 之前",
+      "fixed": "4.10.2.0；4.11.0.9（beta）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-639",
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "priv-esc",
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-vhxj-2424-338h",
           "license": "unknown"
         }
       ]
