@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (611)](categories/web.md)
+- [Web / CMS (612)](categories/web.md)
 - [AI / LLM (132)](categories/ai.md)
-- [Network & Security (496)](categories/net.md)
-- [Runtime / Framework / Browser (292)](categories/runtime.md)
+- [Network & Security (497)](categories/net.md)
+- [Runtime / Framework / Browser (293)](categories/runtime.md)
 - [Database (62)](categories/db.md)
 - [OS / System / DevOps (205)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (611)
+### Web / CMS (612)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -640,6 +640,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145062](entries/2026/140000/CVE-2026-145062) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 3.8.10 | 3.8.11 |
 | [CVE-2026-77526](entries/2026/070000/CVE-2026-77526) | FacturaScripts | 3.1 9.9 (GHSA) | 2025 至 2026.3 之前 | 2026.3 |
 | [CVE-2026-144410](entries/2026/140000/CVE-2026-144410) | Emby Server | 3.1 8.8 (GHSA) | 4.10.2.0 之前；beta 4.11.0.9 之前 | 4.10.2.0；4.11.0.9（beta） |
+| [CVE-2026-68548](entries/2026/060000/CVE-2026-68548) | Algernon | 3.1 9.4 (GHSA) | Algernon v1.17.9 及之前 | v1.17.10 |
 
 ### AI / LLM (132)
 
@@ -778,7 +779,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-68934](entries/2026/060000/CVE-2026-68934) | code-review-mcp-server | 4.0 8.7 (GHSA) | code-review-mcp-server 1.5.3 之前版本 | 1.5.3 |
 | [CVE-2026-144607](entries/2026/140000/CVE-2026-144607) | Tencent WeKnora | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Tencent WeKnora 0.3.2–0.9.1 | commit e4f6a4ce（PR #6343） |
 
-### Network & Security (496)
+### Network & Security (497)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1278,8 +1279,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-80325](entries/2026/080000/CVE-2026-80325) | PingIDM | 4.0 9.3 (Ping Identity) | 8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3 | 8.1.2、8.0.3、7.5.4（全新安裝預設不受影響，升級須另做設定更新）；7.4／7.3 分支 CNA 未給修復版 |
 | [CVE-2026-80326](entries/2026/080000/CVE-2026-80326) | PingIDM | 4.0 9.3 (Ping Identity) | 8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3、7.2.0–7.2.2、7.1.0–7.1.6、7.0.0–7.0.4 | CNA 未給修復版 |
 | [mitel-micollab-mivb-svi-2026-actively-exploited](entries/misc/mitel-micollab-mivb-svi-2026-actively-exploited) | Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) | unknown | MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-2 及更早版本 | 無修復（安全更新開發中，僅提供加固指引與腳本） |
+| [CVE-2026-144884](entries/2026/140000/CVE-2026-144884) | D-Link DIR-505 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-505 1.10B02 | 無修復（已停產，建議汰換設備） |
 
-### Runtime / Framework / Browser (292)
+### Runtime / Framework / Browser (293)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1575,6 +1577,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-144588](entries/2026/140000/CVE-2026-144588) | turbo-graph | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | turbo-graph 2.8.9–3.0.0 之前版本（@yeger/turbo-graph） | 3.0.0 |
 | [CVE-2026-144579](entries/2026/140000/CVE-2026-144579) | curl_cffi | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | curl_cffi 0.15.0–0.17.0 | 尚無修復資訊 |
 | [CVE-2026-145173](entries/2026/140000/CVE-2026-145173) | radare2 | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | 6.1.6 至 6.2.6 | 待發佈（修復 commit e7cd9b81） |
+| [CVE-2026-127148](entries/2026/120000/CVE-2026-127148) | CODESYS Control | 3.1 9.8 (CERT@VDE); 4.0 9.3 (CERT@VDE) | CODESYS Control <3.5.22.50（3.x 產品線）；<4.24.0.0（4.x 產品線） | 3.5.22.50（3.x）；4.24.0.0（4.x，2026 年 12 月計畫發布） |
 
 ### Database (62)
 
