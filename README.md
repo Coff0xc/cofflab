@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (593)](categories/web.md)
 - [AI / LLM (132)](categories/ai.md)
-- [Network & Security (492)](categories/net.md)
+- [Network & Security (493)](categories/net.md)
 - [Runtime / Framework / Browser (291)](categories/runtime.md)
 - [Database (61)](categories/db.md)
 - [OS / System / DevOps (204)](categories/os.md)
@@ -760,7 +760,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-68934](entries/2026/060000/CVE-2026-68934) | code-review-mcp-server | 4.0 8.7 (GHSA) | code-review-mcp-server 1.5.3 之前版本 | 1.5.3 |
 | [CVE-2026-144607](entries/2026/140000/CVE-2026-144607) | Tencent WeKnora | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Tencent WeKnora 0.3.2–0.9.1 | commit e4f6a4ce（PR #6343） |
 
-### Network & Security (492)
+### Network & Security (493)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1256,6 +1256,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-105103](entries/2026/100000/CVE-2026-105103) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
 | [CVE-2026-105104](entries/2026/100000/CVE-2026-105104) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
 | [CVE-2026-118966](entries/2026/110000/CVE-2026-118966) | SR Linux | 3.1 8.8 (GHSA) | SR Linux < 24.10.9、< 25.10.7、< 26.10.1（7215 IXS、7220 IXR、7250 IXR） | 24.10.9 / 25.10.7 / 26.10.1 |
+| [CVE-2026-20131](entries/2026/020000/CVE-2026-20131) | Cisco Secure Firewall Management Center (FMC) Software | 3.1 10.0 (psirt@cisco.com) | Cisco Secure FMC Software（各版本修復版見 Cisco Software Checker）；Cisco Security Cloud Control (SCC) Firewall Management（SaaS，已由 Cisco 部署修復） | 依 Cisco Software Checker 查詢最早修復版；SCC 已由 Cisco 修復，無需用戶操作 |
 
 ### Runtime / Framework / Browser (291)
 

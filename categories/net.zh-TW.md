@@ -1,8 +1,8 @@
-# 網路與安全（492）
+# 網路與安全（493）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (492)
+### 網路與安全 (493)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -498,3 +498,4 @@
 | [CVE-2026-105103](../entries/2026/100000/CVE-2026-105103) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
 | [CVE-2026-105104](../entries/2026/100000/CVE-2026-105104) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
 | [CVE-2026-118966](../entries/2026/110000/CVE-2026-118966) | SR Linux | 3.1 8.8 (GHSA) | SR Linux < 24.10.9、< 25.10.7、< 26.10.1（7215 IXS、7220 IXR、7250 IXR） | 24.10.9 / 25.10.7 / 26.10.1 |
+| [CVE-2026-20131](../entries/2026/020000/CVE-2026-20131) | Cisco Secure Firewall Management Center (FMC) Software | 3.1 10.0 (psirt@cisco.com) | Cisco Secure FMC Software（各版本修復版見 Cisco Software Checker）；Cisco Security Cloud Control (SCC) Firewall Management（SaaS，已由 Cisco 部署修復） | 依 Cisco Software Checker 查詢最早修復版；SCC 已由 Cisco 修復，無需用戶操作 |
