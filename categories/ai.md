@@ -1,8 +1,8 @@
-# AI / LLM (132)
+# AI / LLM (133)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (132)
+### AI / LLM (133)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -138,3 +138,4 @@
 | [CVE-2026-118743](../entries/2026/110000/CVE-2026-118743) | Microsoft Copilot | 3.1 9.6 (Microsoft) | Microsoft Copilot | 服務端修復（見 MSRC） |
 | [CVE-2026-68934](../entries/2026/060000/CVE-2026-68934) | code-review-mcp-server | 4.0 8.7 (GHSA) | code-review-mcp-server 1.5.3 之前版本 | 1.5.3 |
 | [CVE-2026-144607](../entries/2026/140000/CVE-2026-144607) | Tencent WeKnora | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Tencent WeKnora 0.3.2–0.9.1 | commit e4f6a4ce（PR #6343） |
+| [CVE-2026-145359](../entries/2026/140000/CVE-2026-145359) | MCPJungle | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | MCPJungle 0.1.11–0.4.7 | 未確認（截至 2026-12-05 尚無修復版本） |
