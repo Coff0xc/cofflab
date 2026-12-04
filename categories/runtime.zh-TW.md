@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（291）
+# 運行環境 / 框架 / 瀏覽器（292）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (291)
+### 運行環境 / 框架 / 瀏覽器 (292)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -297,3 +297,4 @@
 | [CVE-2026-92027](../entries/2026/090000/CVE-2026-92027) | Mozilla Firefox | 3.1 8.8 (Mozilla) | Firefox 156 之前、Firefox ESR 115.41／140.16／153.3 之前、Tor Browser 15.0.22 及之前版本 | Firefox 156、Firefox ESR 115.41／140.16／153.3、Tor Browser 15.0.23 |
 | [CVE-2026-144588](../entries/2026/140000/CVE-2026-144588) | turbo-graph | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | turbo-graph 2.8.9–3.0.0 之前版本（@yeger/turbo-graph） | 3.0.0 |
 | [CVE-2026-144579](../entries/2026/140000/CVE-2026-144579) | curl_cffi | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | curl_cffi 0.15.0–0.17.0 | 尚無修復資訊 |
+| [CVE-2026-145173](../entries/2026/140000/CVE-2026-145173) | radare2 | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | 6.1.6 至 6.2.6 | 待發佈（修復 commit e7cd9b81） |
