@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T21:00:31Z",
+  "generated": "2026-12-04T21:49:43Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1798,
+  "entries": 1801,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -29296,6 +29296,52 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-vhxj-2424-338h",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-68548",
+      "product": {
+        "en": "Algernon",
+        "zh-TW": "Algernon"
+      },
+      "score": "3.1 9.4 (GHSA)",
+      "affected": "Algernon v1.17.9 及之前",
+      "fixed": "v1.17.10",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.4,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-178",
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "priv-esc",
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-vm84-8c4p-64hx",
           "license": "unknown"
         }
       ]
@@ -59928,6 +59974,54 @@
       ]
     },
     {
+      "id": "CVE-2026-144884",
+      "product": {
+        "en": "D-Link DIR-505",
+        "zh-TW": "D-Link DIR-505"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "DIR-505 1.10B02",
+      "fixed": "無修復（已停產，建議汰換設備）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-2fcg-v789-rmfj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -73738,6 +73832,53 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-cgg8-43mg-rp6h",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-127148",
+      "product": {
+        "en": "CODESYS Control",
+        "zh-TW": "CODESYS Control"
+      },
+      "score": "3.1 9.8 (CERT@VDE); 4.0 9.3 (CERT@VDE)",
+      "affected": "CODESYS Control <3.5.22.50（3.x 產品線）；<4.24.0.0（4.x 產品線）",
+      "fixed": "3.5.22.50（3.x）；4.24.0.0（4.x，2026 年 12 月計畫發布）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CERT@VDE"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "CERT@VDE"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-f6r2-ww33-hvhq",
           "license": "unknown"
         }
       ]
