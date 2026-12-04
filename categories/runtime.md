@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (292)
+# Runtime / Framework / Browser (293)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (292)
+### Runtime / Framework / Browser (293)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -298,3 +298,4 @@
 | [CVE-2026-144588](../entries/2026/140000/CVE-2026-144588) | turbo-graph | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | turbo-graph 2.8.9–3.0.0 之前版本（@yeger/turbo-graph） | 3.0.0 |
 | [CVE-2026-144579](../entries/2026/140000/CVE-2026-144579) | curl_cffi | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | curl_cffi 0.15.0–0.17.0 | 尚無修復資訊 |
 | [CVE-2026-145173](../entries/2026/140000/CVE-2026-145173) | radare2 | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | 6.1.6 至 6.2.6 | 待發佈（修復 commit e7cd9b81） |
+| [CVE-2026-127148](../entries/2026/120000/CVE-2026-127148) | CODESYS Control | 3.1 9.8 (CERT@VDE); 4.0 9.3 (CERT@VDE) | CODESYS Control <3.5.22.50（3.x 產品線）；<4.24.0.0（4.x 產品線） | 3.5.22.50（3.x）；4.24.0.0（4.x，2026 年 12 月計畫發布） |
