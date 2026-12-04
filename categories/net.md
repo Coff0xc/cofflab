@@ -1,8 +1,8 @@
-# Network & Security (487)
+# Network & Security (491)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (487)
+### Network & Security (491)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -493,3 +493,7 @@
 | [CVE-2026-63626](../entries/2026/060000/CVE-2026-63626) | Mongoose | 3.1 8.8 (GHSA) | Mongoose < 7.23（啟用 MG_ENABLE_TCPIP 與 MG_ENABLE_IPV6 的 PPP／PPPoE 連結） | 7.23 |
 | [CVE-2026-65952](../entries/2026/060000/CVE-2026-65952) | Lenovo XClarity Essentials OneCLI | 4.0 5.8 (Lenovo); 3.1 8.5 (Lenovo) | Lenovo XClarity Essentials OneCLI 5.5.0 for Linux | 見 Lenovo 支援通告 ht116433 |
 | [CVE-2026-66032](../entries/2026/060000/CVE-2026-66032) | libssh2 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | libssh2 ≤ 1.11.1 | commit 5e47761 |
+| [CVE-2026-105101](../entries/2026/100000/CVE-2026-105101) | Elinktek UZ801 4G LTE USB Dongle | 3.1 8.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
+| [CVE-2026-105102](../entries/2026/100000/CVE-2026-105102) | BDCOM Router | 3.1 8.8 (NVD) | BDCOM 路由器（Boa Web 介面） | 尚無修復資訊 |
+| [CVE-2026-105103](../entries/2026/100000/CVE-2026-105103) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
+| [CVE-2026-105104](../entries/2026/100000/CVE-2026-105104) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
