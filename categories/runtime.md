@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (275)
+# Runtime / Framework / Browser (277)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (275)
+### Runtime / Framework / Browser (277)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -281,3 +281,5 @@
 | [CVE-2026-59335](../entries/2026/050000/CVE-2026-59335) | VMware Identity Zone (UAA) | 3.1 8.7 (security@vmware.com) | VMware Identity Zone（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
 | [CVE-2026-59387](../entries/2026/050000/CVE-2026-59387) | VMware Cloud Controller | 3.1 8.8 (security@vmware.com) | VMware Cloud Controller（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
 | [CVE-2026-64832](../entries/2026/060000/CVE-2026-64832) | FFmpeg | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | FFmpeg 4.4–8.1.2 | 未載明（見 FFmpeg 修復提交 4c62174） |
+| [CVE-2026-79954](../entries/2026/070000/CVE-2026-79954) | CryptoLib | 4.0 8.7 (Fluid Attacks) | CryptoLib 1.5.0 | commit 7400bb0（2026-09-22） |
+| [CVE-2026-137456](../entries/2026/130000/CVE-2026-137456) | FreeRDP | 3.1 9.8 (NVD); 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | FreeRDP < 3.33.0 | 3.33.0 |

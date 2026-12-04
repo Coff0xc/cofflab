@@ -1,8 +1,8 @@
-# 網路與安全（473）
+# 網路與安全（481）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (473)
+### 網路與安全 (481)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -479,3 +479,11 @@
 | [CVE-2026-135389](../entries/2026/130000/CVE-2026-135389) | Pion DTLS | 3.1 9.1 (security-advisories@github.com) | DTLS v3 < 3.1.14；v4 < 4.0.0-rc.6；v2 2.1.0–2.2.12（未修復） | v3.1.14 / v4.0.0-rc.6 |
 | [CVE-2026-143883](../entries/2026/140000/CVE-2026-143883) | BR-6208AC | 4.0 8.5 (cna@vuldb.com); 3.1 9.1 (cna@vuldb.com) | Edimax BR-6208AC 1.03 | 無修復（廠商未回應） |
 | [CVE-2026-143935](../entries/2026/140000/CVE-2026-143935) | BR-6208AC | 4.0 8.5 (cna@vuldb.com); 3.1 9.1 (cna@vuldb.com) | Edimax BR-6208AC 1.03 | 無修復（廠商未回應） |
+| [CVE-2026-86345](../entries/2026/080000/CVE-2026-86345) | 389-ds-base | 3.1 9.0 (Red Hat) | 389-ds-base | Red Hat 已發修復（RHSA-2026:105331–105336） |
+| [CVE-2026-102095](../entries/2026/100000/CVE-2026-102095) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102102](../entries/2026/100000/CVE-2026-102102) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102103](../entries/2026/100000/CVE-2026-102103) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102104](../entries/2026/100000/CVE-2026-102104) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102105](../entries/2026/100000/CVE-2026-102105) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102106](../entries/2026/100000/CVE-2026-102106) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
+| [CVE-2026-102149](../entries/2026/100000/CVE-2026-102149) | Kiteworks Email Protection Gateway | 3.1 9.4 (GHSA) | Kiteworks Email Protection Gateway < 9.5.1 | 9.5.1 |
