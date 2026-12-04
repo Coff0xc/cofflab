@@ -1,8 +1,8 @@
-# Network & Security (491)
+# Network & Security (492)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (491)
+### Network & Security (492)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -497,3 +497,4 @@
 | [CVE-2026-105102](../entries/2026/100000/CVE-2026-105102) | BDCOM Router | 3.1 8.8 (NVD) | BDCOM 路由器（Boa Web 介面） | 尚無修復資訊 |
 | [CVE-2026-105103](../entries/2026/100000/CVE-2026-105103) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
 | [CVE-2026-105104](../entries/2026/100000/CVE-2026-105104) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
+| [CVE-2026-118966](../entries/2026/110000/CVE-2026-118966) | SR Linux | 3.1 8.8 (GHSA) | SR Linux < 24.10.9、< 25.10.7、< 26.10.1（7215 IXS、7220 IXR、7250 IXR） | 24.10.9 / 25.10.7 / 26.10.1 |
