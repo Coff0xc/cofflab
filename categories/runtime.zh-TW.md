@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（289）
+# 運行環境 / 框架 / 瀏覽器（290）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (289)
+### 運行環境 / 框架 / 瀏覽器 (290)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -295,3 +295,4 @@
 | [CVE-2026-65908](../entries/2026/060000/CVE-2026-65908) | JetBrains PyCharm | 3.1 8.6 (JetBrains) | JetBrains PyCharm < 2026.1.4、2026.2 之前版本 | 2026.1.4 |
 | [CVE-2026-75521](../entries/2026/070000/CVE-2026-75521) | Miren Runtime | 4.0 10.0 (GHSA) | Miren Runtime 0.11.1 之前版本 | 0.11.1 |
 | [CVE-2026-92027](../entries/2026/090000/CVE-2026-92027) | Mozilla Firefox | 3.1 8.8 (Mozilla) | Firefox 156 之前、Firefox ESR 115.41／140.16／153.3 之前、Tor Browser 15.0.22 及之前版本 | Firefox 156、Firefox ESR 115.41／140.16／153.3、Tor Browser 15.0.23 |
+| [CVE-2026-144588](../entries/2026/140000/CVE-2026-144588) | turbo-graph | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | turbo-graph 2.8.9–3.0.0 之前版本（@yeger/turbo-graph） | 3.0.0 |
