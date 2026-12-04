@@ -1,8 +1,8 @@
-# 網路與安全（495）
+# 網路與安全（496）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (495)
+### 網路與安全 (496)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -501,3 +501,4 @@
 | [CVE-2026-20131](../entries/2026/020000/CVE-2026-20131) | Cisco Secure Firewall Management Center (FMC) Software | 3.1 10.0 (psirt@cisco.com) | Cisco Secure FMC Software（各版本修復版見 Cisco Software Checker）；Cisco Security Cloud Control (SCC) Firewall Management（SaaS，已由 Cisco 部署修復） | 依 Cisco Software Checker 查詢最早修復版；SCC 已由 Cisco 修復，無需用戶操作 |
 | [CVE-2026-80325](../entries/2026/080000/CVE-2026-80325) | PingIDM | 4.0 9.3 (Ping Identity) | 8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3 | 8.1.2、8.0.3、7.5.4（全新安裝預設不受影響，升級須另做設定更新）；7.4／7.3 分支 CNA 未給修復版 |
 | [CVE-2026-80326](../entries/2026/080000/CVE-2026-80326) | PingIDM | 4.0 9.3 (Ping Identity) | 8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3、7.2.0–7.2.2、7.1.0–7.1.6、7.0.0–7.0.4 | CNA 未給修復版 |
+| [mitel-micollab-mivb-svi-2026-actively-exploited](../entries/misc/mitel-micollab-mivb-svi-2026-actively-exploited) | Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) | unknown | MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-2 及更早版本 | 無修復（安全更新開發中，僅提供加固指引與腳本） |
