@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (585)](categories/web.md)
+- [Web / CMS (586)](categories/web.md)
 - [AI / LLM (128)](categories/ai.md)
-- [Network & Security (481)](categories/net.md)
-- [Runtime / Framework / Browser (277)](categories/runtime.md)
+- [Network & Security (482)](categories/net.md)
+- [Runtime / Framework / Browser (285)](categories/runtime.md)
 - [Database (60)](categories/db.md)
-- [OS / System / DevOps (199)](categories/os.md)
+- [OS / System / DevOps (202)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (585)
+### Web / CMS (586)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -614,6 +614,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-102125](entries/2026/100000/CVE-2026-102125) | Kiteworks Core | 3.1 8.8 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
 | [CVE-2026-102147](entries/2026/100000/CVE-2026-102147) | Kiteworks Core | 3.1 9.3 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
 | [CVE-2026-143961](entries/2026/140000/CVE-2026-143961) | Foodle Add-on for Democracy Poll | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Foodle Add-on for Democracy Poll < 2.6.1.3 | 2.6.1.3 |
+| [CVE-2026-144501](entries/2026/140000/CVE-2026-144501) | Hermine | 3.1 8.8 (GitLab) | Hermine < 0.7.1 | 0.7.1 |
 
 ### AI / LLM (128)
 
@@ -748,7 +749,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-62674](entries/2026/060000/CVE-2026-62674) | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
 | [CVE-2026-63378](entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
 
-### Network & Security (481)
+### Network & Security (482)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1233,8 +1234,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-102105](entries/2026/100000/CVE-2026-102105) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
 | [CVE-2026-102106](entries/2026/100000/CVE-2026-102106) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
 | [CVE-2026-102149](entries/2026/100000/CVE-2026-102149) | Kiteworks Email Protection Gateway | 3.1 9.4 (GHSA) | Kiteworks Email Protection Gateway < 9.5.1 | 9.5.1 |
+| [CVE-2026-139934](entries/2026/130000/CVE-2026-139934) | Azure API Management | 3.1 9.8 (Microsoft) | Azure API Management Classic tiers（Developer、Basic、Standard、Premium；未依安全指引配置者） | 服務端修復 2026-11-19（Classic 執行期 0.52.31936／0.53.31938 起） |
 
-### Runtime / Framework / Browser (277)
+### Runtime / Framework / Browser (285)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1515,6 +1517,14 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-64832](entries/2026/060000/CVE-2026-64832) | FFmpeg | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | FFmpeg 4.4–8.1.2 | 未載明（見 FFmpeg 修復提交 4c62174） |
 | [CVE-2026-79954](entries/2026/070000/CVE-2026-79954) | CryptoLib | 4.0 8.7 (Fluid Attacks) | CryptoLib 1.5.0 | commit 7400bb0（2026-09-22） |
 | [CVE-2026-137456](entries/2026/130000/CVE-2026-137456) | FreeRDP | 3.1 9.8 (NVD); 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | FreeRDP < 3.33.0 | 3.33.0 |
+| [CVE-2026-144446](entries/2026/140000/CVE-2026-144446) | bitproto | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | bitproto < 1.3.3 | 1.3.3 |
+| [CVE-2026-144447](entries/2026/140000/CVE-2026-144447) | MassCube | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | MassCube < 1.2.23 | 1.2.23 |
+| [CVE-2026-144448](entries/2026/140000/CVE-2026-144448) | Cell-ACDC | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Cell-ACDC ≤ 1.9.0 | commit bd77970 |
+| [CVE-2026-144449](entries/2026/140000/CVE-2026-144449) | EKO | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | NNPDF EKO ≤ 0.15.8 | commit 1f70df9 |
+| [CVE-2026-144450](entries/2026/140000/CVE-2026-144450) | galpy | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | galpy ≤ 1.12.2 | commit 77ccfd5 |
+| [CVE-2026-144451](entries/2026/140000/CVE-2026-144451) | VIP | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | VIP (vip-hci) ≤ 2.1.2 | commit a2665bc |
+| [CVE-2026-144499](entries/2026/140000/CVE-2026-144499) | ASN1SCC | 4.0 9.2 (AISLE); 3.1 8.1 (AISLE) | ASN1SCC < 4.7.0.1 | 4.7.0.1 |
+| [CVE-2026-144500](entries/2026/140000/CVE-2026-144500) | ASN1SCC | 4.0 9.2 (AISLE); 3.1 8.1 (AISLE) | ASN1SCC < 4.7.0.1 | 4.7.0.1 |
 
 ### Database (60)
 
@@ -1581,7 +1591,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 | [CVE-2026-142651](entries/2026/140000/CVE-2026-142651) | WhoDB | 3.1 8.6 (security-advisories@github.com) | WhoDB 0.47.0 - 0.133.x | 0.134.0 |
 
-### OS / System / DevOps (199)
+### OS / System / DevOps (202)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1784,6 +1794,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-143825](entries/2026/140000/CVE-2026-143825) | AcFilter64 | 3.1 8.8 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | NetEase AcFilter64 2.0.1.7 |  |
 | [CVE-2026-118148](entries/2026/110000/CVE-2026-118148) | Active Directory Domain Services | 3.1 8.8 (secure@microsoft.com) | Windows Server（AD DS；2026 年 11 月累積更新之前） | Windows Server 2025 build 26100.33822（KB5131080，2026 年 11 月累積更新） |
 | [CVE-2026-108183](entries/2026/100000/CVE-2026-108183) | Advanced Job Scheduler for i | 3.1 9.8 (psirt@us.ibm.com) | IBM i 7.3, 7.4, 7.5, 7.6（Advanced Job Scheduler） | 未公佈 |
+| [CVE-2026-77308](entries/2026/070000/CVE-2026-77308) | Witness | 4.0 9.3 (GHSA) | Witness < 0.11.0 | 0.11.0 |
+| [CVE-2026-77417](entries/2026/070000/CVE-2026-77417) | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.3.0–<0.17.0 | 0.17.0 |
+| [CVE-2026-77418](entries/2026/070000/CVE-2026-77418) | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.8.1–<0.17.0 | 0.17.0 |
 
 
 See each CVE directory for details and references.

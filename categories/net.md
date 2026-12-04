@@ -1,8 +1,8 @@
-# Network & Security (481)
+# Network & Security (482)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (481)
+### Network & Security (482)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -487,3 +487,4 @@
 | [CVE-2026-102105](../entries/2026/100000/CVE-2026-102105) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
 | [CVE-2026-102106](../entries/2026/100000/CVE-2026-102106) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
 | [CVE-2026-102149](../entries/2026/100000/CVE-2026-102149) | Kiteworks Email Protection Gateway | 3.1 9.4 (GHSA) | Kiteworks Email Protection Gateway < 9.5.1 | 9.5.1 |
+| [CVE-2026-139934](../entries/2026/130000/CVE-2026-139934) | Azure API Management | 3.1 9.8 (Microsoft) | Azure API Management Classic tiers（Developer、Basic、Standard、Premium；未依安全指引配置者） | 服務端修復 2026-11-19（Classic 執行期 0.52.31936／0.53.31938 起） |

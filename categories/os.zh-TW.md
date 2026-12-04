@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（199）
+# 作業系統 / 系統 / DevOps（202）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (199)
+### 作業系統 / 系統 / DevOps (202)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -205,3 +205,6 @@
 | [CVE-2026-143825](../entries/2026/140000/CVE-2026-143825) | AcFilter64 | 3.1 8.8 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | NetEase AcFilter64 2.0.1.7 |  |
 | [CVE-2026-118148](../entries/2026/110000/CVE-2026-118148) | Active Directory Domain Services | 3.1 8.8 (secure@microsoft.com) | Windows Server（AD DS；2026 年 11 月累積更新之前） | Windows Server 2025 build 26100.33822（KB5131080，2026 年 11 月累積更新） |
 | [CVE-2026-108183](../entries/2026/100000/CVE-2026-108183) | Advanced Job Scheduler for i | 3.1 9.8 (psirt@us.ibm.com) | IBM i 7.3, 7.4, 7.5, 7.6（Advanced Job Scheduler） | 未公佈 |
+| [CVE-2026-77308](../entries/2026/070000/CVE-2026-77308) | Witness | 4.0 9.3 (GHSA) | Witness < 0.11.0 | 0.11.0 |
+| [CVE-2026-77417](../entries/2026/070000/CVE-2026-77417) | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.3.0–<0.17.0 | 0.17.0 |
+| [CVE-2026-77418](../entries/2026/070000/CVE-2026-77418) | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.8.1–<0.17.0 | 0.17.0 |
