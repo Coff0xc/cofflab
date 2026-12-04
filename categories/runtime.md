@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (285)
+# Runtime / Framework / Browser (287)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (285)
+### Runtime / Framework / Browser (287)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -291,3 +291,5 @@
 | [CVE-2026-144451](../entries/2026/140000/CVE-2026-144451) | VIP | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | VIP (vip-hci) ≤ 2.1.2 | commit a2665bc |
 | [CVE-2026-144499](../entries/2026/140000/CVE-2026-144499) | ASN1SCC | 4.0 9.2 (AISLE); 3.1 8.1 (AISLE) | ASN1SCC < 4.7.0.1 | 4.7.0.1 |
 | [CVE-2026-144500](../entries/2026/140000/CVE-2026-144500) | ASN1SCC | 4.0 9.2 (AISLE); 3.1 8.1 (AISLE) | ASN1SCC < 4.7.0.1 | 4.7.0.1 |
+| [CVE-2026-62870](../entries/2026/060000/CVE-2026-62870) | Microsoft Office Excel | 3.1 8.8 (Microsoft) | Microsoft Office Excel | Microsoft 已發布安全性更新（見 MSRC） |
+| [CVE-2026-65908](../entries/2026/060000/CVE-2026-65908) | JetBrains PyCharm | 3.1 8.6 (JetBrains) | JetBrains PyCharm < 2026.1.4、2026.2 之前版本 | 2026.1.4 |

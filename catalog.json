@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T02:13:32Z",
+  "generated": "2026-12-04T02:54:22Z",
   "kev_catalog_version": "2026.12.03",
-  "entries": 1743,
+  "entries": 1755,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -28127,6 +28127,50 @@
       ]
     },
     {
+      "id": "CVE-2026-133300",
+      "product": {
+        "en": "Azure Center for SAP Solutions",
+        "zh-TW": "Azure Center for SAP Solutions"
+      },
+      "score": "3.1 10.0 (Microsoft)",
+      "affected": "Azure Center for SAP Solutions",
+      "fixed": "服務端修復（見 MSRC）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-133300",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -34257,6 +34301,94 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-63378",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-65091",
+      "product": {
+        "en": "NVIDIA OpenShell",
+        "zh-TW": "NVIDIA OpenShell"
+      },
+      "score": "3.1 8.8 (NVIDIA)",
+      "affected": "NVIDIA OpenShell 0–0.0.33（全部平臺）",
+      "fixed": "v0.0.34",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVIDIA"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65091",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-118743",
+      "product": {
+        "en": "Microsoft Copilot",
+        "zh-TW": "Microsoft Copilot"
+      },
+      "score": "3.1 9.6 (Microsoft)",
+      "affected": "Microsoft Copilot",
+      "fixed": "服務端修復（見 MSRC）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "ssrf"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-118743",
           "license": "unknown"
         }
       ]
@@ -57960,6 +58092,235 @@
       ]
     },
     {
+      "id": "CVE-2026-59567",
+      "product": {
+        "en": "Zscaler Client Connector",
+        "zh-TW": "Zscaler Client Connector"
+      },
+      "score": "3.1 8.8 (Zscaler)",
+      "affected": "Zscaler Client Connector 4.8.0.232／4.7.0.317／4.6.0.457／4.9.0.372 之前版本（Windows）",
+      "fixed": "4.8.0.232、4.7.0.317、4.6.0.457、4.9.0.372（Windows，2026-06-01）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Zscaler"
+        }
+      ],
+      "cwe": [
+        "CWE-280"
+      ],
+      "demonstrated": [
+        "version-check"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-59567",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59568",
+      "product": {
+        "en": "Zscaler Client Connector",
+        "zh-TW": "Zscaler Client Connector"
+      },
+      "score": "3.1 9.1 (Zscaler)",
+      "affected": "Zscaler Client Connector 4.8.0.232／4.7.0.317／4.6.0.457／4.9.0.372 之前版本（Windows）",
+      "fixed": "4.8.0.232、4.7.0.317、4.6.0.457、4.9.0.372（Windows，2026-06-01）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "Zscaler"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-59568",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-63626",
+      "product": {
+        "en": "Mongoose",
+        "zh-TW": "Mongoose"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "Mongoose < 7.23（啟用 MG_ENABLE_TCPIP 與 MG_ENABLE_IPV6 的 PPP／PPPoE 連結）",
+      "fixed": "7.23",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-122",
+        "CWE-125"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-63626",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-65952",
+      "product": {
+        "en": "Lenovo XClarity Essentials OneCLI",
+        "zh-TW": "Lenovo XClarity Essentials OneCLI"
+      },
+      "score": "4.0 5.8 (Lenovo); 3.1 8.5 (Lenovo)",
+      "affected": "Lenovo XClarity Essentials OneCLI 5.5.0 for Linux",
+      "fixed": "見 Lenovo 支援通告 ht116433",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 5.8,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "Lenovo"
+        },
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Lenovo"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65952",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-66032",
+      "product": {
+        "en": "libssh2",
+        "zh-TW": "libssh2"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck)",
+      "affected": "libssh2 ≤ 1.11.1",
+      "fixed": "commit 5e47761",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-415"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-66032",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -71453,6 +71814,92 @@
       ]
     },
     {
+      "id": "CVE-2026-62870",
+      "product": {
+        "en": "Microsoft Office Excel",
+        "zh-TW": "Microsoft Office Excel"
+      },
+      "score": "3.1 8.8 (Microsoft)",
+      "affected": "Microsoft Office Excel",
+      "fixed": "Microsoft 已發布安全性更新（見 MSRC）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-62870",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-65908",
+      "product": {
+        "en": "JetBrains PyCharm",
+        "zh-TW": "JetBrains PyCharm"
+      },
+      "score": "3.1 8.6 (JetBrains)",
+      "affected": "JetBrains PyCharm < 2026.1.4、2026.2 之前版本",
+      "fixed": "2026.1.4",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "JetBrains"
+        }
+      ],
+      "cwe": [
+        "CWE-829"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65908",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -83801,6 +84248,92 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/redwoodjs/local-ci/security/advisories/GHSA-pjxq-wxv9-26gv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-59346",
+      "product": {
+        "en": "VMware Workstation／Fusion",
+        "zh-TW": "VMware Workstation／Fusion"
+      },
+      "score": "3.1 9.3 (Broadcom)",
+      "affected": "VMware Workstation 25H2、26H1；VMware Fusion 25H2、26H1（具 VMXNET3 虛擬網路介面卡的虛擬機器）",
+      "fixed": "26H1u1",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Broadcom"
+        }
+      ],
+      "cwe": [
+        "CWE-190"
+      ],
+      "demonstrated": [
+        "version-check"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-59346",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-65136",
+      "product": {
+        "en": "NVIDIA Jetson Linux",
+        "zh-TW": "NVIDIA Jetson Linux"
+      },
+      "score": "3.1 8.8 (NVIDIA)",
+      "affected": "Jetson Linux 35.6.4 及更早／36.5.1 及更早／39.2（Jetson Orin／Thor 系列）",
+      "fixed": "35.6.5、36.5.2、39.2.1 及更新版本",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVIDIA"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65136",
           "license": "unknown"
         }
       ]

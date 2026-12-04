@@ -1,8 +1,8 @@
-# Web / CMS（586）
+# Web / CMS（587）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (586)
+### Web / CMS (587)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -592,3 +592,4 @@
 | [CVE-2026-102147](../entries/2026/100000/CVE-2026-102147) | Kiteworks Core | 3.1 9.3 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
 | [CVE-2026-143961](../entries/2026/140000/CVE-2026-143961) | Foodle Add-on for Democracy Poll | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Foodle Add-on for Democracy Poll < 2.6.1.3 | 2.6.1.3 |
 | [CVE-2026-144501](../entries/2026/140000/CVE-2026-144501) | Hermine | 3.1 8.8 (GitLab) | Hermine < 0.7.1 | 0.7.1 |
+| [CVE-2026-133300](../entries/2026/130000/CVE-2026-133300) | Azure Center for SAP Solutions | 3.1 10.0 (Microsoft) | Azure Center for SAP Solutions | 服務端修復（見 MSRC） |

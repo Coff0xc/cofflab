@@ -1,8 +1,8 @@
-# OS / System / DevOps (202)
+# OS / System / DevOps (204)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (202)
+### OS / System / DevOps (204)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -208,3 +208,5 @@
 | [CVE-2026-77308](../entries/2026/070000/CVE-2026-77308) | Witness | 4.0 9.3 (GHSA) | Witness < 0.11.0 | 0.11.0 |
 | [CVE-2026-77417](../entries/2026/070000/CVE-2026-77417) | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.3.0–<0.17.0 | 0.17.0 |
 | [CVE-2026-77418](../entries/2026/070000/CVE-2026-77418) | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.8.1–<0.17.0 | 0.17.0 |
+| [CVE-2026-59346](../entries/2026/050000/CVE-2026-59346) | VMware Workstation／Fusion | 3.1 9.3 (Broadcom) | VMware Workstation 25H2、26H1；VMware Fusion 25H2、26H1（具 VMXNET3 虛擬網路介面卡的虛擬機器） | 26H1u1 |
+| [CVE-2026-65136](../entries/2026/060000/CVE-2026-65136) | NVIDIA Jetson Linux | 3.1 8.8 (NVIDIA) | Jetson Linux 35.6.4 及更早／36.5.1 及更早／39.2（Jetson Orin／Thor 系列） | 35.6.5、36.5.2、39.2.1 及更新版本 |

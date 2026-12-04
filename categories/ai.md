@@ -1,8 +1,8 @@
-# AI / LLM (128)
+# AI / LLM (130)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (128)
+### AI / LLM (130)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -134,3 +134,5 @@
 | [CVE-2026-62316](../entries/2026/060000/CVE-2026-62316) | Microsoft UFO | 3.1 8.8 (security-advisories@github.com) | Microsoft UFO 3.0.8 之前版本 | 3.0.8 |
 | [CVE-2026-62674](../entries/2026/060000/CVE-2026-62674) | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
 | [CVE-2026-63378](../entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
+| [CVE-2026-65091](../entries/2026/060000/CVE-2026-65091) | NVIDIA OpenShell | 3.1 8.8 (NVIDIA) | NVIDIA OpenShell 0–0.0.33（全部平臺） | v0.0.34 |
+| [CVE-2026-118743](../entries/2026/110000/CVE-2026-118743) | Microsoft Copilot | 3.1 9.6 (Microsoft) | Microsoft Copilot | 服務端修復（見 MSRC） |
