@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (592)](categories/web.md)
-- [AI / LLM (131)](categories/ai.md)
+- [Web / CMS (593)](categories/web.md)
+- [AI / LLM (132)](categories/ai.md)
 - [Network & Security (491)](categories/net.md)
-- [Runtime / Framework / Browser (289)](categories/runtime.md)
+- [Runtime / Framework / Browser (290)](categories/runtime.md)
 - [Database (61)](categories/db.md)
 - [OS / System / DevOps (204)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (592)
+### Web / CMS (593)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -621,8 +621,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-101864](entries/2026/100000/CVE-2026-101864) | EUSurvey | 4.0 9.2 (VulnCheck); 3.1 7.7 (VulnCheck) | EUSurvey 1.6 及之前版本 | commit a4161a9 |
 | [CVE-2026-123266](entries/2026/120000/CVE-2026-123266) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager | 見 APSB26-104 |
 | [CVE-2026-137556](entries/2026/130000/CVE-2026-137556) | Dockhand | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Dockhand 1.0.57 之前版本 | 1.0.57 |
+| [CVE-2026-144598](entries/2026/140000/CVE-2026-144598) | Homebox | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Homebox 0.22.0-rc.2–0.27.1 | 見 VulnCheck 通告 |
 
-### AI / LLM (131)
+### AI / LLM (132)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -757,6 +758,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-65091](entries/2026/060000/CVE-2026-65091) | NVIDIA OpenShell | 3.1 8.8 (NVIDIA) | NVIDIA OpenShell 0–0.0.33（全部平臺） | v0.0.34 |
 | [CVE-2026-118743](entries/2026/110000/CVE-2026-118743) | Microsoft Copilot | 3.1 9.6 (Microsoft) | Microsoft Copilot | 服務端修復（見 MSRC） |
 | [CVE-2026-68934](entries/2026/060000/CVE-2026-68934) | code-review-mcp-server | 4.0 8.7 (GHSA) | code-review-mcp-server 1.5.3 之前版本 | 1.5.3 |
+| [CVE-2026-144607](entries/2026/140000/CVE-2026-144607) | Tencent WeKnora | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Tencent WeKnora 0.3.2–0.9.1 | commit e4f6a4ce（PR #6343） |
 
 ### Network & Security (491)
 
@@ -1254,7 +1256,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-105103](entries/2026/100000/CVE-2026-105103) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
 | [CVE-2026-105104](entries/2026/100000/CVE-2026-105104) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
 
-### Runtime / Framework / Browser (289)
+### Runtime / Framework / Browser (290)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1547,6 +1549,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-65908](entries/2026/060000/CVE-2026-65908) | JetBrains PyCharm | 3.1 8.6 (JetBrains) | JetBrains PyCharm < 2026.1.4、2026.2 之前版本 | 2026.1.4 |
 | [CVE-2026-75521](entries/2026/070000/CVE-2026-75521) | Miren Runtime | 4.0 10.0 (GHSA) | Miren Runtime 0.11.1 之前版本 | 0.11.1 |
 | [CVE-2026-92027](entries/2026/090000/CVE-2026-92027) | Mozilla Firefox | 3.1 8.8 (Mozilla) | Firefox 156 之前、Firefox ESR 115.41／140.16／153.3 之前、Tor Browser 15.0.22 及之前版本 | Firefox 156、Firefox ESR 115.41／140.16／153.3、Tor Browser 15.0.23 |
+| [CVE-2026-144588](entries/2026/140000/CVE-2026-144588) | turbo-graph | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | turbo-graph 2.8.9–3.0.0 之前版本（@yeger/turbo-graph） | 3.0.0 |
 
 ### Database (61)
 
