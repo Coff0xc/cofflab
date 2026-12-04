@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (290)
+# Runtime / Framework / Browser (291)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (290)
+### Runtime / Framework / Browser (291)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -296,3 +296,4 @@
 | [CVE-2026-75521](../entries/2026/070000/CVE-2026-75521) | Miren Runtime | 4.0 10.0 (GHSA) | Miren Runtime 0.11.1 之前版本 | 0.11.1 |
 | [CVE-2026-92027](../entries/2026/090000/CVE-2026-92027) | Mozilla Firefox | 3.1 8.8 (Mozilla) | Firefox 156 之前、Firefox ESR 115.41／140.16／153.3 之前、Tor Browser 15.0.22 及之前版本 | Firefox 156、Firefox ESR 115.41／140.16／153.3、Tor Browser 15.0.23 |
 | [CVE-2026-144588](../entries/2026/140000/CVE-2026-144588) | turbo-graph | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | turbo-graph 2.8.9–3.0.0 之前版本（@yeger/turbo-graph） | 3.0.0 |
+| [CVE-2026-144579](../entries/2026/140000/CVE-2026-144579) | curl_cffi | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | curl_cffi 0.15.0–0.17.0 | 尚無修復資訊 |
