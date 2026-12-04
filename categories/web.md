@@ -1,8 +1,8 @@
-# Web / CMS (602)
+# Web / CMS (609)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (602)
+### Web / CMS (609)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -608,3 +608,10 @@
 | [CVE-2026-124469](../entries/2026/120000/CVE-2026-124469) | OpenEMR | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
 | [CVE-2026-124488](../entries/2026/120000/CVE-2026-124488) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
 | [CVE-2026-126443](../entries/2026/120000/CVE-2026-126443) | OpenEMR | 4.0 7.1 (VulnCheck); 3.1 6.5 (VulnCheck) | OpenEMR 8.5.0 之前 | 8.5.0 |
+| [CVE-2026-45262](../entries/2026/040000/CVE-2026-45262) | FacturaScripts | 3.1 9.9 (GHSA) | 2026.2 之前 | 2026.2 |
+| [CVE-2026-47677](../entries/2026/040000/CVE-2026-47677) | FacturaScripts | 4.0 9.3 (GHSA) | 2026.3 之前 | 2026.3 |
+| [CVE-2026-77432](../entries/2026/070000/CVE-2026-77432) | activity_notification | 4.0 9.3 (GHSA) | 2.7.0 之前 | 2.7.0 |
+| [CVE-2026-145039](../entries/2026/140000/CVE-2026-145039) | SiYuan | 4.0 9.4 (VulnCheck); 3.1 9.0 (VulnCheck) | 3.8.11 之前 | 3.8.11 |
+| [CVE-2026-145051](../entries/2026/140000/CVE-2026-145051) | AVideo | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 29.9.0 之前 | 29.9.0 |
+| [CVE-2026-145061](../entries/2026/140000/CVE-2026-145061) | Frappe | 4.0 8.4 (VulnCheck); 3.1 8.5 (VulnCheck) | 15.127.1 之前；16.0.0 至 16.60.1 之前 | 15.127.1；16.60.1 |
+| [CVE-2026-145062](../entries/2026/140000/CVE-2026-145062) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 3.8.10 | 3.8.11 |
