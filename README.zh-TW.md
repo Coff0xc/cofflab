@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (602)](categories/web.zh-TW.md)
+- [Web / CMS (609)](categories/web.zh-TW.md)
 - [AI / LLM (132)](categories/ai.zh-TW.md)
 - [網路與安全 (493)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (291)](categories/runtime.zh-TW.md)
-- [資料庫 (61)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (204)](categories/os.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (292)](categories/runtime.zh-TW.md)
+- [資料庫 (62)](categories/db.zh-TW.md)
+- [作業系統 / 系統 / DevOps (205)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (602)
+### Web / CMS (609)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -631,6 +631,13 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-124469](entries/2026/120000/CVE-2026-124469) | OpenEMR | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
 | [CVE-2026-124488](entries/2026/120000/CVE-2026-124488) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
 | [CVE-2026-126443](entries/2026/120000/CVE-2026-126443) | OpenEMR | 4.0 7.1 (VulnCheck); 3.1 6.5 (VulnCheck) | OpenEMR 8.5.0 之前 | 8.5.0 |
+| [CVE-2026-45262](entries/2026/040000/CVE-2026-45262) | FacturaScripts | 3.1 9.9 (GHSA) | 2026.2 之前 | 2026.2 |
+| [CVE-2026-47677](entries/2026/040000/CVE-2026-47677) | FacturaScripts | 4.0 9.3 (GHSA) | 2026.3 之前 | 2026.3 |
+| [CVE-2026-77432](entries/2026/070000/CVE-2026-77432) | activity_notification | 4.0 9.3 (GHSA) | 2.7.0 之前 | 2.7.0 |
+| [CVE-2026-145039](entries/2026/140000/CVE-2026-145039) | SiYuan | 4.0 9.4 (VulnCheck); 3.1 9.0 (VulnCheck) | 3.8.11 之前 | 3.8.11 |
+| [CVE-2026-145051](entries/2026/140000/CVE-2026-145051) | AVideo | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 29.9.0 之前 | 29.9.0 |
+| [CVE-2026-145061](entries/2026/140000/CVE-2026-145061) | Frappe | 4.0 8.4 (VulnCheck); 3.1 8.5 (VulnCheck) | 15.127.1 之前；16.0.0 至 16.60.1 之前 | 15.127.1；16.60.1 |
+| [CVE-2026-145062](entries/2026/140000/CVE-2026-145062) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 3.8.10 | 3.8.11 |
 
 ### AI / LLM (132)
 
@@ -1267,7 +1274,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-118966](entries/2026/110000/CVE-2026-118966) | SR Linux | 3.1 8.8 (GHSA) | SR Linux < 24.10.9、< 25.10.7、< 26.10.1（7215 IXS、7220 IXR、7250 IXR） | 24.10.9 / 25.10.7 / 26.10.1 |
 | [CVE-2026-20131](entries/2026/020000/CVE-2026-20131) | Cisco Secure Firewall Management Center (FMC) Software | 3.1 10.0 (psirt@cisco.com) | Cisco Secure FMC Software（各版本修復版見 Cisco Software Checker）；Cisco Security Cloud Control (SCC) Firewall Management（SaaS，已由 Cisco 部署修復） | 依 Cisco Software Checker 查詢最早修復版；SCC 已由 Cisco 修復，無需用戶操作 |
 
-### 運行環境 / 框架 / 瀏覽器 (291)
+### 運行環境 / 框架 / 瀏覽器 (292)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1562,8 +1569,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-92027](entries/2026/090000/CVE-2026-92027) | Mozilla Firefox | 3.1 8.8 (Mozilla) | Firefox 156 之前、Firefox ESR 115.41／140.16／153.3 之前、Tor Browser 15.0.22 及之前版本 | Firefox 156、Firefox ESR 115.41／140.16／153.3、Tor Browser 15.0.23 |
 | [CVE-2026-144588](entries/2026/140000/CVE-2026-144588) | turbo-graph | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | turbo-graph 2.8.9–3.0.0 之前版本（@yeger/turbo-graph） | 3.0.0 |
 | [CVE-2026-144579](entries/2026/140000/CVE-2026-144579) | curl_cffi | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | curl_cffi 0.15.0–0.17.0 | 尚無修復資訊 |
+| [CVE-2026-145173](entries/2026/140000/CVE-2026-145173) | radare2 | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | 6.1.6 至 6.2.6 | 待發佈（修復 commit e7cd9b81） |
 
-### 資料庫 (61)
+### 資料庫 (62)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1628,8 +1636,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 | [CVE-2026-142651](entries/2026/140000/CVE-2026-142651) | WhoDB | 3.1 8.6 (security-advisories@github.com) | WhoDB 0.47.0 - 0.133.x | 0.134.0 |
 | [CVE-2026-144665](entries/2026/140000/CVE-2026-144665) | Supabase Studio | 3.1 8.8 (NVD) | Supabase Studio commit 0433eeb5f5cc 之前（supabase/studio Docker image 2026.06.01-sha-a4334a2 之前） | commit 0433eeb5f5cc（supabase/studio Docker image 2026.06.01-sha-a4334a2） |
+| [CVE-2026-145157](entries/2026/140000/CVE-2026-145157) | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |
 
-### 作業系統 / 系統 / DevOps (204)
+### 作業系統 / 系統 / DevOps (205)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1837,6 +1846,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-77418](entries/2026/070000/CVE-2026-77418) | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.8.1–<0.17.0 | 0.17.0 |
 | [CVE-2026-59346](entries/2026/050000/CVE-2026-59346) | VMware Workstation／Fusion | 3.1 9.3 (Broadcom) | VMware Workstation 25H2、26H1；VMware Fusion 25H2、26H1（具 VMXNET3 虛擬網路介面卡的虛擬機器） | 26H1u1 |
 | [CVE-2026-65136](entries/2026/060000/CVE-2026-65136) | NVIDIA Jetson Linux | 3.1 8.8 (NVIDIA) | Jetson Linux 35.6.4 及更早／36.5.1 及更早／39.2（Jetson Orin／Thor 系列） | 35.6.5、36.5.2、39.2.1 及更新版本 |
+| [CVE-2026-62360](entries/2026/060000/CVE-2026-62360) | RabbitMQ Cluster Kubernetes Operator | 4.0 8.8 (GHSA) | 2.22.0 之前 | 2.22.0 |
 
 
 點進 CVE 目錄查看詳細內容與引用。
