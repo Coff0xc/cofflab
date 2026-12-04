@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1798 entries, 1880 sources, 816 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1801 entries, 1883 sources, 816 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1635,6 +1635,9 @@ CVE-2026-127065
 CVE-2026-127067
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-127148
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-f6r2-ww33-hvhq
 CVE-2026-127182
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3335,6 +3338,9 @@ CVE-2026-144607
 CVE-2026-144665
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144665
+CVE-2026-144884
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-2fcg-v789-rmfj
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4267,6 +4273,9 @@ CVE-2026-67611
 CVE-2026-67623
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-67623
+CVE-2026-68548
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-vm84-8c4p-64hx
 CVE-2026-68587
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-68587
