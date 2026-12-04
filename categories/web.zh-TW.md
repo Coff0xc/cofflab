@@ -1,8 +1,8 @@
-# Web / CMS（587）
+# Web / CMS（592）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (587)
+### Web / CMS (592)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -593,3 +593,8 @@
 | [CVE-2026-143961](../entries/2026/140000/CVE-2026-143961) | Foodle Add-on for Democracy Poll | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Foodle Add-on for Democracy Poll < 2.6.1.3 | 2.6.1.3 |
 | [CVE-2026-144501](../entries/2026/140000/CVE-2026-144501) | Hermine | 3.1 8.8 (GitLab) | Hermine < 0.7.1 | 0.7.1 |
 | [CVE-2026-133300](../entries/2026/130000/CVE-2026-133300) | Azure Center for SAP Solutions | 3.1 10.0 (Microsoft) | Azure Center for SAP Solutions | 服務端修復（見 MSRC） |
+| [CVE-2026-3854](../entries/2026/000000/CVE-2026-3854) | GitHub Enterprise Server | 4.0 8.7 (GitHub); 3.1 8.8 (NVD) | GitHub Enterprise Server ≤ 3.19.1 | 3.14.24、3.15.19、3.16.15、3.17.12、3.18.6、3.19.3 |
+| [CVE-2026-82384](../entries/2026/080000/CVE-2026-82384) | Apache Roller | 3.1 9.8 (Apache) | Apache Roller 6.1.5 | 6.1.6+（PR #171） |
+| [CVE-2026-101864](../entries/2026/100000/CVE-2026-101864) | EUSurvey | 4.0 9.2 (VulnCheck); 3.1 7.7 (VulnCheck) | EUSurvey 1.6 及之前版本 | commit a4161a9 |
+| [CVE-2026-123266](../entries/2026/120000/CVE-2026-123266) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager | 見 APSB26-104 |
+| [CVE-2026-137556](../entries/2026/130000/CVE-2026-137556) | Dockhand | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Dockhand 1.0.57 之前版本 | 1.0.57 |

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (287)
+# Runtime / Framework / Browser (289)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (287)
+### Runtime / Framework / Browser (289)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -293,3 +293,5 @@
 | [CVE-2026-144500](../entries/2026/140000/CVE-2026-144500) | ASN1SCC | 4.0 9.2 (AISLE); 3.1 8.1 (AISLE) | ASN1SCC < 4.7.0.1 | 4.7.0.1 |
 | [CVE-2026-62870](../entries/2026/060000/CVE-2026-62870) | Microsoft Office Excel | 3.1 8.8 (Microsoft) | Microsoft Office Excel | Microsoft 已發布安全性更新（見 MSRC） |
 | [CVE-2026-65908](../entries/2026/060000/CVE-2026-65908) | JetBrains PyCharm | 3.1 8.6 (JetBrains) | JetBrains PyCharm < 2026.1.4、2026.2 之前版本 | 2026.1.4 |
+| [CVE-2026-75521](../entries/2026/070000/CVE-2026-75521) | Miren Runtime | 4.0 10.0 (GHSA) | Miren Runtime 0.11.1 之前版本 | 0.11.1 |
+| [CVE-2026-92027](../entries/2026/090000/CVE-2026-92027) | Mozilla Firefox | 3.1 8.8 (Mozilla) | Firefox 156 之前、Firefox ESR 115.41／140.16／153.3 之前、Tor Browser 15.0.22 及之前版本 | Firefox 156、Firefox ESR 115.41／140.16／153.3、Tor Browser 15.0.23 |
