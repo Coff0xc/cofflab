@@ -1,8 +1,8 @@
-# AI / LLM (131)
+# AI / LLM (132)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (131)
+### AI / LLM (132)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -137,3 +137,4 @@
 | [CVE-2026-65091](../entries/2026/060000/CVE-2026-65091) | NVIDIA OpenShell | 3.1 8.8 (NVIDIA) | NVIDIA OpenShell 0–0.0.33（全部平臺） | v0.0.34 |
 | [CVE-2026-118743](../entries/2026/110000/CVE-2026-118743) | Microsoft Copilot | 3.1 9.6 (Microsoft) | Microsoft Copilot | 服務端修復（見 MSRC） |
 | [CVE-2026-68934](../entries/2026/060000/CVE-2026-68934) | code-review-mcp-server | 4.0 8.7 (GHSA) | code-review-mcp-server 1.5.3 之前版本 | 1.5.3 |
+| [CVE-2026-144607](../entries/2026/140000/CVE-2026-144607) | Tencent WeKnora | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Tencent WeKnora 0.3.2–0.9.1 | commit e4f6a4ce（PR #6343） |
