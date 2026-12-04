@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T12:13:01Z",
+  "generated": "2026-12-04T13:10:55Z",
   "kev_catalog_version": "2026.12.03",
-  "entries": 1773,
+  "entries": 1774,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -58916,6 +58916,52 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20131",
+      "product": {
+        "en": "Cisco Secure Firewall Management Center (FMC) Software",
+        "zh-TW": "Cisco Secure Firewall Management Center (FMC) Software"
+      },
+      "score": "3.1 10.0 (psirt@cisco.com)",
+      "affected": "Cisco Secure FMC Software（各版本修復版見 Cisco Software Checker）；Cisco Security Cloud Control (SCC) Firewall Management（SaaS，已由 Cisco 部署修復）",
+      "fixed": "依 Cisco Software Checker 查詢最早修復版；SCC 已由 Cisco 修復，無需用戶操作",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "psirt@cisco.com"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "sak110-poc",
+          "upstream": "https://github.com/sak110/CVE-2026-20131",
+          "license": "unknown"
         }
       ]
     },
