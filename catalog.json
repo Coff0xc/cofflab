@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T04:50:21Z",
+  "generated": "2026-12-04T10:43:19Z",
   "kev_catalog_version": "2026.12.03",
-  "entries": 1772,
+  "entries": 1773,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -58872,6 +58872,50 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-105104",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-118966",
+      "product": {
+        "en": "SR Linux",
+        "zh-TW": "SR Linux"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "SR Linux < 24.10.9、< 25.10.7、< 26.10.1（7215 IXS、7220 IXR、7250 IXR）",
+      "fixed": "24.10.9 / 25.10.7 / 26.10.1",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
