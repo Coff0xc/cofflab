@@ -15,7 +15,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (609)](categories/web.md)
+- [Web / CMS (611)](categories/web.md)
 - [AI / LLM (132)](categories/ai.md)
 - [Network & Security (493)](categories/net.md)
 - [Runtime / Framework / Browser (292)](categories/runtime.md)
@@ -25,7 +25,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (609)
+### Web / CMS (611)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -638,6 +638,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145051](entries/2026/140000/CVE-2026-145051) | AVideo | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 29.9.0 之前 | 29.9.0 |
 | [CVE-2026-145061](entries/2026/140000/CVE-2026-145061) | Frappe | 4.0 8.4 (VulnCheck); 3.1 8.5 (VulnCheck) | 15.127.1 之前；16.0.0 至 16.60.1 之前 | 15.127.1；16.60.1 |
 | [CVE-2026-145062](entries/2026/140000/CVE-2026-145062) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 3.8.10 | 3.8.11 |
+| [CVE-2026-77526](entries/2026/070000/CVE-2026-77526) | FacturaScripts | 3.1 9.9 (GHSA) | 2025 至 2026.3 之前 | 2026.3 |
+| [CVE-2026-144410](entries/2026/140000/CVE-2026-144410) | Emby Server | 3.1 8.8 (GHSA) | 4.10.2.0 之前；beta 4.11.0.9 之前 | 4.10.2.0；4.11.0.9（beta） |
 
 ### AI / LLM (132)
 
