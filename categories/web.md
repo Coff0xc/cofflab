@@ -1,8 +1,8 @@
-# Web / CMS (596)
+# Web / CMS (602)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (596)
+### Web / CMS (602)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -602,3 +602,9 @@
 | [CVE-2026-121827](../entries/2026/120000/CVE-2026-121827) | ManageEngine Applications Manager | 3.1 9.8 (GHSA) | ≤ 182800 | 182900 及以上（另見 182006–182009） |
 | [CVE-2026-130609](../entries/2026/130000/CVE-2026-130609) | DİA ERP | 3.1 9.8 (GHSA) | DİA ERP e300928f495bdcd09298d641f008d713584a024a 之前 | e300928f495bdcd09298d641f008d713584a024a（commit） |
 | [CVE-2026-144467](../entries/2026/140000/CVE-2026-144467) | Dolibarr ERP CRM | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Dolibarr ERP CRM 6.0.0–24.0.0 之前 | 24.0.0 |
+| [CVE-2026-24849](../entries/2026/020000/CVE-2026-24849) | OpenEMR | 3.1 9.9 (GHSA) | OpenEMR 7.0.4 之前 | 7.0.4 |
+| [CVE-2026-32238](../entries/2026/030000/CVE-2026-32238) | OpenEMR | 3.1 9.1 (GHSA) | OpenEMR 8.0.0.2 之前 | 8.0.0.2 |
+| [CVE-2026-124446](../entries/2026/120000/CVE-2026-124446) | OpenEMR | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
+| [CVE-2026-124469](../entries/2026/120000/CVE-2026-124469) | OpenEMR | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
+| [CVE-2026-124488](../entries/2026/120000/CVE-2026-124488) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
+| [CVE-2026-126443](../entries/2026/120000/CVE-2026-126443) | OpenEMR | 4.0 7.1 (VulnCheck); 3.1 6.5 (VulnCheck) | OpenEMR 8.5.0 之前 | 8.5.0 |

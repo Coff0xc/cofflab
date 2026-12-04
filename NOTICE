@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1777 entries, 1859 sources, 816 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1783 entries, 1865 sources, 816 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1417,9 +1417,18 @@ CVE-2026-124286
                                 https://cna.erlef.org/cves/CVE-2026-124286.html
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/erlang/otp/security-advisories/GHSA-7mff-v332-665j
+CVE-2026-124446
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-wmj2-9cqm-wfcq
 CVE-2026-124450
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-124469
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-v2w6-cjv6-3m3w
+CVE-2026-124488
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-3754-2xg9-wmj5
 CVE-2026-124490
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-mgh3-39q6-f7mx
@@ -1564,6 +1573,9 @@ CVE-2026-126274
 CVE-2026-126380
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-126443
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-hjvh-f5wr-5p8w
 CVE-2026-126473
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-126473
@@ -3579,6 +3591,9 @@ CVE-2026-23696
 CVE-2026-24061
   sources/redteam-blog          license unknown
                                 https://redteam.ae/blog/cve-2026-24061-inetutils-telnetd-root-bypass
+CVE-2026-24849
+  sources/ghsa-advisory         license unknown
+                                https://github.com/openemr/openemr/security/advisories/GHSA-w6vc-hx2x-48pc
 CVE-2026-25243
   sources/redis-advisory        license unknown
                                 https://redis.io/blog/security-advisory-cve202623479-cve202625243-cve-2026-25588-cve202625589-cve-2026-23631/
@@ -3615,6 +3630,9 @@ CVE-2026-30956
 CVE-2026-31431
   sources/linux-advisory        license unknown
                                 http://www.openwall.com/lists/oss-security/2026/04/29/23
+CVE-2026-32238
+  sources/ghsa-advisory         license unknown
+                                https://github.com/openemr/openemr/security/advisories/GHSA-6pmc-3xm7-pm86
 CVE-2026-32558
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-8fhj-262x-44vc
