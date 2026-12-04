@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（277）
+# 運行環境 / 框架 / 瀏覽器（285）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (277)
+### 運行環境 / 框架 / 瀏覽器 (285)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -283,3 +283,11 @@
 | [CVE-2026-64832](../entries/2026/060000/CVE-2026-64832) | FFmpeg | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | FFmpeg 4.4–8.1.2 | 未載明（見 FFmpeg 修復提交 4c62174） |
 | [CVE-2026-79954](../entries/2026/070000/CVE-2026-79954) | CryptoLib | 4.0 8.7 (Fluid Attacks) | CryptoLib 1.5.0 | commit 7400bb0（2026-09-22） |
 | [CVE-2026-137456](../entries/2026/130000/CVE-2026-137456) | FreeRDP | 3.1 9.8 (NVD); 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | FreeRDP < 3.33.0 | 3.33.0 |
+| [CVE-2026-144446](../entries/2026/140000/CVE-2026-144446) | bitproto | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | bitproto < 1.3.3 | 1.3.3 |
+| [CVE-2026-144447](../entries/2026/140000/CVE-2026-144447) | MassCube | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | MassCube < 1.2.23 | 1.2.23 |
+| [CVE-2026-144448](../entries/2026/140000/CVE-2026-144448) | Cell-ACDC | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Cell-ACDC ≤ 1.9.0 | commit bd77970 |
+| [CVE-2026-144449](../entries/2026/140000/CVE-2026-144449) | EKO | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | NNPDF EKO ≤ 0.15.8 | commit 1f70df9 |
+| [CVE-2026-144450](../entries/2026/140000/CVE-2026-144450) | galpy | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | galpy ≤ 1.12.2 | commit 77ccfd5 |
+| [CVE-2026-144451](../entries/2026/140000/CVE-2026-144451) | VIP | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | VIP (vip-hci) ≤ 2.1.2 | commit a2665bc |
+| [CVE-2026-144499](../entries/2026/140000/CVE-2026-144499) | ASN1SCC | 4.0 9.2 (AISLE); 3.1 8.1 (AISLE) | ASN1SCC < 4.7.0.1 | 4.7.0.1 |
+| [CVE-2026-144500](../entries/2026/140000/CVE-2026-144500) | ASN1SCC | 4.0 9.2 (AISLE); 3.1 8.1 (AISLE) | ASN1SCC < 4.7.0.1 | 4.7.0.1 |
