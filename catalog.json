@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T18:47:38Z",
-  "kev_catalog_version": "2026.12.03",
-  "entries": 1795,
+  "generated": "2026-12-04T19:51:29Z",
+  "kev_catalog_version": "2026.12.04",
+  "entries": 1797,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -59298,11 +59298,12 @@
       "review_executed": false,
       "repro": "Pending",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "epss": null,
       "tags": [
         "net",
+        "kev",
         "in-the-wild",
         "auth-bypass"
       ],
@@ -59805,6 +59806,90 @@
         {
           "id": "sak110-poc",
           "upstream": "https://github.com/sak110/CVE-2026-20131",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-80325",
+      "product": {
+        "en": "PingIDM",
+        "zh-TW": "PingIDM"
+      },
+      "score": "4.0 9.3 (Ping Identity)",
+      "affected": "8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3",
+      "fixed": "8.1.2、8.0.3、7.5.4（全新安裝預設不受影響，升級須另做設定更新）；7.4／7.3 分支 CNA 未給修復版",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+          "source": "Ping Identity"
+        }
+      ],
+      "cwe": [
+        "CWE-732"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-80325",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-80326",
+      "product": {
+        "en": "PingIDM",
+        "zh-TW": "PingIDM"
+      },
+      "score": "4.0 9.3 (Ping Identity)",
+      "affected": "8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3、7.2.0–7.2.2、7.1.0–7.1.6、7.0.0–7.0.4",
+      "fixed": "CNA 未給修復版",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+          "source": "Ping Identity"
+        }
+      ],
+      "cwe": [
+        "CWE-281"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev"
+      ],
+      "collected": "2026-12-04",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-80326",
           "license": "unknown"
         }
       ]
