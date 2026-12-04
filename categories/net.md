@@ -1,8 +1,8 @@
-# Network & Security (482)
+# Network & Security (487)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (482)
+### Network & Security (487)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -488,3 +488,8 @@
 | [CVE-2026-102106](../entries/2026/100000/CVE-2026-102106) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
 | [CVE-2026-102149](../entries/2026/100000/CVE-2026-102149) | Kiteworks Email Protection Gateway | 3.1 9.4 (GHSA) | Kiteworks Email Protection Gateway < 9.5.1 | 9.5.1 |
 | [CVE-2026-139934](../entries/2026/130000/CVE-2026-139934) | Azure API Management | 3.1 9.8 (Microsoft) | Azure API Management Classic tiers（Developer、Basic、Standard、Premium；未依安全指引配置者） | 服務端修復 2026-11-19（Classic 執行期 0.52.31936／0.53.31938 起） |
+| [CVE-2026-59567](../entries/2026/050000/CVE-2026-59567) | Zscaler Client Connector | 3.1 8.8 (Zscaler) | Zscaler Client Connector 4.8.0.232／4.7.0.317／4.6.0.457／4.9.0.372 之前版本（Windows） | 4.8.0.232、4.7.0.317、4.6.0.457、4.9.0.372（Windows，2026-06-01） |
+| [CVE-2026-59568](../entries/2026/050000/CVE-2026-59568) | Zscaler Client Connector | 3.1 9.1 (Zscaler) | Zscaler Client Connector 4.8.0.232／4.7.0.317／4.6.0.457／4.9.0.372 之前版本（Windows） | 4.8.0.232、4.7.0.317、4.6.0.457、4.9.0.372（Windows，2026-06-01） |
+| [CVE-2026-63626](../entries/2026/060000/CVE-2026-63626) | Mongoose | 3.1 8.8 (GHSA) | Mongoose < 7.23（啟用 MG_ENABLE_TCPIP 與 MG_ENABLE_IPV6 的 PPP／PPPoE 連結） | 7.23 |
+| [CVE-2026-65952](../entries/2026/060000/CVE-2026-65952) | Lenovo XClarity Essentials OneCLI | 4.0 5.8 (Lenovo); 3.1 8.5 (Lenovo) | Lenovo XClarity Essentials OneCLI 5.5.0 for Linux | 見 Lenovo 支援通告 ht116433 |
+| [CVE-2026-66032](../entries/2026/060000/CVE-2026-66032) | libssh2 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | libssh2 ≤ 1.11.1 | commit 5e47761 |

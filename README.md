@@ -15,17 +15,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (586)](categories/web.md)
-- [AI / LLM (128)](categories/ai.md)
-- [Network & Security (482)](categories/net.md)
-- [Runtime / Framework / Browser (285)](categories/runtime.md)
+- [Web / CMS (587)](categories/web.md)
+- [AI / LLM (130)](categories/ai.md)
+- [Network & Security (487)](categories/net.md)
+- [Runtime / Framework / Browser (287)](categories/runtime.md)
 - [Database (60)](categories/db.md)
-- [OS / System / DevOps (202)](categories/os.md)
+- [OS / System / DevOps (204)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (586)
+### Web / CMS (587)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -615,8 +615,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-102147](entries/2026/100000/CVE-2026-102147) | Kiteworks Core | 3.1 9.3 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
 | [CVE-2026-143961](entries/2026/140000/CVE-2026-143961) | Foodle Add-on for Democracy Poll | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Foodle Add-on for Democracy Poll < 2.6.1.3 | 2.6.1.3 |
 | [CVE-2026-144501](entries/2026/140000/CVE-2026-144501) | Hermine | 3.1 8.8 (GitLab) | Hermine < 0.7.1 | 0.7.1 |
+| [CVE-2026-133300](entries/2026/130000/CVE-2026-133300) | Azure Center for SAP Solutions | 3.1 10.0 (Microsoft) | Azure Center for SAP Solutions | 服務端修復（見 MSRC） |
 
-### AI / LLM (128)
+### AI / LLM (130)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -748,8 +749,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-62316](entries/2026/060000/CVE-2026-62316) | Microsoft UFO | 3.1 8.8 (security-advisories@github.com) | Microsoft UFO 3.0.8 之前版本 | 3.0.8 |
 | [CVE-2026-62674](entries/2026/060000/CVE-2026-62674) | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
 | [CVE-2026-63378](entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
+| [CVE-2026-65091](entries/2026/060000/CVE-2026-65091) | NVIDIA OpenShell | 3.1 8.8 (NVIDIA) | NVIDIA OpenShell 0–0.0.33（全部平臺） | v0.0.34 |
+| [CVE-2026-118743](entries/2026/110000/CVE-2026-118743) | Microsoft Copilot | 3.1 9.6 (Microsoft) | Microsoft Copilot | 服務端修復（見 MSRC） |
 
-### Network & Security (482)
+### Network & Security (487)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1235,8 +1238,13 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-102106](entries/2026/100000/CVE-2026-102106) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
 | [CVE-2026-102149](entries/2026/100000/CVE-2026-102149) | Kiteworks Email Protection Gateway | 3.1 9.4 (GHSA) | Kiteworks Email Protection Gateway < 9.5.1 | 9.5.1 |
 | [CVE-2026-139934](entries/2026/130000/CVE-2026-139934) | Azure API Management | 3.1 9.8 (Microsoft) | Azure API Management Classic tiers（Developer、Basic、Standard、Premium；未依安全指引配置者） | 服務端修復 2026-11-19（Classic 執行期 0.52.31936／0.53.31938 起） |
+| [CVE-2026-59567](entries/2026/050000/CVE-2026-59567) | Zscaler Client Connector | 3.1 8.8 (Zscaler) | Zscaler Client Connector 4.8.0.232／4.7.0.317／4.6.0.457／4.9.0.372 之前版本（Windows） | 4.8.0.232、4.7.0.317、4.6.0.457、4.9.0.372（Windows，2026-06-01） |
+| [CVE-2026-59568](entries/2026/050000/CVE-2026-59568) | Zscaler Client Connector | 3.1 9.1 (Zscaler) | Zscaler Client Connector 4.8.0.232／4.7.0.317／4.6.0.457／4.9.0.372 之前版本（Windows） | 4.8.0.232、4.7.0.317、4.6.0.457、4.9.0.372（Windows，2026-06-01） |
+| [CVE-2026-63626](entries/2026/060000/CVE-2026-63626) | Mongoose | 3.1 8.8 (GHSA) | Mongoose < 7.23（啟用 MG_ENABLE_TCPIP 與 MG_ENABLE_IPV6 的 PPP／PPPoE 連結） | 7.23 |
+| [CVE-2026-65952](entries/2026/060000/CVE-2026-65952) | Lenovo XClarity Essentials OneCLI | 4.0 5.8 (Lenovo); 3.1 8.5 (Lenovo) | Lenovo XClarity Essentials OneCLI 5.5.0 for Linux | 見 Lenovo 支援通告 ht116433 |
+| [CVE-2026-66032](entries/2026/060000/CVE-2026-66032) | libssh2 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | libssh2 ≤ 1.11.1 | commit 5e47761 |
 
-### Runtime / Framework / Browser (285)
+### Runtime / Framework / Browser (287)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1525,6 +1533,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-144451](entries/2026/140000/CVE-2026-144451) | VIP | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | VIP (vip-hci) ≤ 2.1.2 | commit a2665bc |
 | [CVE-2026-144499](entries/2026/140000/CVE-2026-144499) | ASN1SCC | 4.0 9.2 (AISLE); 3.1 8.1 (AISLE) | ASN1SCC < 4.7.0.1 | 4.7.0.1 |
 | [CVE-2026-144500](entries/2026/140000/CVE-2026-144500) | ASN1SCC | 4.0 9.2 (AISLE); 3.1 8.1 (AISLE) | ASN1SCC < 4.7.0.1 | 4.7.0.1 |
+| [CVE-2026-62870](entries/2026/060000/CVE-2026-62870) | Microsoft Office Excel | 3.1 8.8 (Microsoft) | Microsoft Office Excel | Microsoft 已發布安全性更新（見 MSRC） |
+| [CVE-2026-65908](entries/2026/060000/CVE-2026-65908) | JetBrains PyCharm | 3.1 8.6 (JetBrains) | JetBrains PyCharm < 2026.1.4、2026.2 之前版本 | 2026.1.4 |
 
 ### Database (60)
 
@@ -1591,7 +1601,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 | [CVE-2026-142651](entries/2026/140000/CVE-2026-142651) | WhoDB | 3.1 8.6 (security-advisories@github.com) | WhoDB 0.47.0 - 0.133.x | 0.134.0 |
 
-### OS / System / DevOps (202)
+### OS / System / DevOps (204)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1797,6 +1807,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-77308](entries/2026/070000/CVE-2026-77308) | Witness | 4.0 9.3 (GHSA) | Witness < 0.11.0 | 0.11.0 |
 | [CVE-2026-77417](entries/2026/070000/CVE-2026-77417) | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.3.0–<0.17.0 | 0.17.0 |
 | [CVE-2026-77418](entries/2026/070000/CVE-2026-77418) | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.8.1–<0.17.0 | 0.17.0 |
+| [CVE-2026-59346](entries/2026/050000/CVE-2026-59346) | VMware Workstation／Fusion | 3.1 9.3 (Broadcom) | VMware Workstation 25H2、26H1；VMware Fusion 25H2、26H1（具 VMXNET3 虛擬網路介面卡的虛擬機器） | 26H1u1 |
+| [CVE-2026-65136](entries/2026/060000/CVE-2026-65136) | NVIDIA Jetson Linux | 3.1 8.8 (NVIDIA) | Jetson Linux 35.6.4 及更早／36.5.1 及更早／39.2（Jetson Orin／Thor 系列） | 35.6.5、36.5.2、39.2.1 及更新版本 |
 
 
 See each CVE directory for details and references.
