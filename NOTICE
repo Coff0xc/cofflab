@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-05): 1811 entries, 1893 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-05): 1820 entries, 1903 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3359,6 +3359,29 @@ CVE-2026-144884
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-144937
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144937
+CVE-2026-144939
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144939
+CVE-2026-144988
+  sources/appattic-aa-2026-001  license unknown
+                                https://www.appattic.com/cyber/advisories/aa-2026-001
+CVE-2026-144990
+  sources/appattic-aa-2026-002  license unknown
+                                https://www.appattic.com/cyber/advisories/aa-2026-002
+CVE-2026-144991
+  sources/appattic-aa-2026-003  license unknown
+                                https://www.appattic.com/cyber/advisories/aa-2026-003
+  sources/appattic-aa-2026-004  license unknown
+                                https://www.appattic.com/cyber/advisories/aa-2026-004
+CVE-2026-144993
+  sources/appattic-aa-2026-005  license unknown
+                                https://www.appattic.com/cyber/advisories/aa-2026-005
+CVE-2026-144994
+  sources/appattic-aa-2026-006  license unknown
+                                https://www.appattic.com/cyber/advisories/aa-2026-006
 CVE-2026-145039
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-vjx3-h5hv-9fm4
@@ -3392,9 +3415,15 @@ CVE-2026-145359
 CVE-2026-145360
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/bb-browser-0.12.0-through-0.14.2-missing-authentication-via-hub-mode-browser-clip
+CVE-2026-145556
+  sources/ghsa-43f7-xj5x-mc34   license unknown
+                                https://github.com/siyuan-note/siyuan/security/advisories/GHSA-43f7-xj5x-mc34
 CVE-2026-145558
   sources/hieund-hackmd         license unknown
                                 https://hackmd.io/@hieund/wukongim-default-jwt-secret-manager-api-auth-bypass
+CVE-2026-145572
+  sources/ghsa-g66r-rqjj-3fr2   license unknown
+                                https://github.com/verbb/formie/security/advisories/GHSA-g66r-rqjj-3fr2
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
