@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-05): 1825 entries, 1908 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-05): 1826 entries, 1909 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3767,6 +3767,9 @@ CVE-2026-3300
 CVE-2026-33017
   sources/langflow-ghsa         license unknown
                                 https://github.com/advisories/GHSA-vwmf-pq79-vjvx
+CVE-2026-33057
+  sources/ghsa-gjgx-rvqr-6w6v   license unknown
+                                https://github.com/mesop-dev/mesop/security/advisories/GHSA-gjgx-rvqr-6w6v
 CVE-2026-33186
   sources/grpc-ghsa             license unknown
                                 https://github.com/advisories/GHSA-p77j-4mvh-x3m3
