@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T14:32:28Z",
+  "generated": "2026-12-05T15:21:24Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1810,
+  "entries": 1811,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -60331,6 +60331,53 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-2fcg-v789-rmfj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145558",
+      "product": {
+        "en": "WuKongIM",
+        "zh-TW": "WuKongIM"
+      },
+      "score": "4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck)",
+      "affected": "2.0.8-20241129 through 2.2.5-20260422",
+      "fixed": "尚無修復版本；v3 分支 PR #1167（2026-12-05 合併）僅在使用已知預設密鑰時發出啟動警告，未更改預設值",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-1394"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "hieund-hackmd",
+          "upstream": "https://hackmd.io/@hieund/wukongim-default-jwt-secret-manager-api-auth-bypass",
           "license": "unknown"
         }
       ]

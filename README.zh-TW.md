@@ -17,7 +17,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 - [Web / CMS (618)](categories/web.zh-TW.md)
 - [AI / LLM (133)](categories/ai.zh-TW.md)
-- [網路與安全 (497)](categories/net.zh-TW.md)
+- [網路與安全 (498)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (295)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (205)](categories/os.zh-TW.md)
@@ -786,7 +786,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-144607](entries/2026/140000/CVE-2026-144607) | Tencent WeKnora | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Tencent WeKnora 0.3.2–0.9.1 | commit e4f6a4ce（PR #6343） |
 | [CVE-2026-145359](entries/2026/140000/CVE-2026-145359) | MCPJungle | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | MCPJungle 0.1.11–0.4.7 | 未確認（截至 2026-12-05 尚無修復版本） |
 
-### 網路與安全 (497)
+### 網路與安全 (498)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1287,6 +1287,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-80326](entries/2026/080000/CVE-2026-80326) | PingIDM | 4.0 9.3 (Ping Identity) | 8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3、7.2.0–7.2.2、7.1.0–7.1.6、7.0.0–7.0.4 | CNA 未給修復版 |
 | [mitel-micollab-mivb-svi-2026-actively-exploited](entries/misc/mitel-micollab-mivb-svi-2026-actively-exploited) | Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) | unknown | MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-2 及更早版本 | 無修復（安全更新開發中，僅提供加固指引與腳本） |
 | [CVE-2026-144884](entries/2026/140000/CVE-2026-144884) | D-Link DIR-505 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-505 1.10B02 | 無修復（已停產，建議汰換設備） |
+| [CVE-2026-145558](entries/2026/140000/CVE-2026-145558) | WuKongIM | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | 2.0.8-20241129 through 2.2.5-20260422 | 尚無修復版本；v3 分支 PR #1167（2026-12-05 合併）僅在使用已知預設密鑰時發出啟動警告，未更改預設值 |
 
 ### 運行環境 / 框架 / 瀏覽器 (295)
 
