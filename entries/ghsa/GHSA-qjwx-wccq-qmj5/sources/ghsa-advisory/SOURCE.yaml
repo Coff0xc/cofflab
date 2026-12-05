@@ -1,0 +1,14 @@
+id: ghsa-advisory
+upstream: https://api.github.com/repos/OpenMage/magento-lts/security-advisories/GHSA-qjwx-wccq-qmj5
+commit: "n/a"
+content_sha256: "b7b493c5d9b56224421d8fdbea4ba72d140e3649b58fdbc6e59dd208f3613cd9"
+collected: 2026-12-05
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: "只讀檢查：ghsa-qjwx-wccq-qmj5.json 為 GitHub Advisory API 返回的通告全文，含摘要、技術細節、CVSS 3.1 6.6 及向量、影響版本（≤ 20.18.5、20.19.0–20.19.3、21.0.0-beta1–beta6）；本身無可執行程式碼，無 PoC 代碼。deps checked: 0 — no dependency files"
+issues:
+- 'license: unknown'
+dropped: []
+maturity: trigger

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T22:55:31Z",
+  "generated": "2026-12-05T00:51:42Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1803,
+  "entries": 1804,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -29342,6 +29342,50 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-vm84-8c4p-64hx",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-qjwx-wccq-qmj5",
+      "product": {
+        "en": "OpenMage LTS",
+        "zh-TW": "OpenMage LTS"
+      },
+      "score": "3.1 6.6 (GHSA)",
+      "affected": "OpenMage LTS ≤ 20.18.5、20.19.0–20.19.3、21.0.0-beta1–21.0.0-beta6",
+      "fixed": "20.19.4 / 20.18.6 / 21.0.0-beta7",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.6,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal",
+        "file-upload"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/OpenMage/magento-lts/security-advisories/GHSA-qjwx-wccq-qmj5",
           "license": "unknown"
         }
       ]
