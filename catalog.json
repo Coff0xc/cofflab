@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T11:42:20Z",
+  "generated": "2026-12-05T12:51:18Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1808,
+  "entries": 1809,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -74198,6 +74198,56 @@
         {
           "id": "vulncheck-advisory",
           "upstream": "https://www.vulncheck.com/advisories/bb-browser-0.12.0-through-0.14.2-missing-authentication-via-hub-mode-browser-clip",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144233",
+      "product": {
+        "en": "RabbitMQ",
+        "zh-TW": "RabbitMQ"
+      },
+      "score": "4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck)",
+      "affected": "4.2.9 至 4.2.13 之前；4.3.3 至 4.3.8 之前；4.4.0 至 4.4.1 之前",
+      "fixed": "4.2.13；4.3.8；4.4.1",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.1,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-cfvg-5q96-8mhm",
           "license": "unknown"
         }
       ]

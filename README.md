@@ -18,7 +18,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Web / CMS (617)](categories/web.md)
 - [AI / LLM (133)](categories/ai.md)
 - [Network & Security (497)](categories/net.md)
-- [Runtime / Framework / Browser (294)](categories/runtime.md)
+- [Runtime / Framework / Browser (295)](categories/runtime.md)
 - [Database (62)](categories/db.md)
 - [OS / System / DevOps (205)](categories/os.md)
 <!-- categories:end -->
@@ -1287,7 +1287,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [mitel-micollab-mivb-svi-2026-actively-exploited](entries/misc/mitel-micollab-mivb-svi-2026-actively-exploited) | Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) | unknown | MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-2 及更早版本 | 無修復（安全更新開發中，僅提供加固指引與腳本） |
 | [CVE-2026-144884](entries/2026/140000/CVE-2026-144884) | D-Link DIR-505 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-505 1.10B02 | 無修復（已停產，建議汰換設備） |
 
-### Runtime / Framework / Browser (294)
+### Runtime / Framework / Browser (295)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1585,6 +1585,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145173](entries/2026/140000/CVE-2026-145173) | radare2 | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | 6.1.6 至 6.2.6 | 待發佈（修復 commit e7cd9b81） |
 | [CVE-2026-127148](entries/2026/120000/CVE-2026-127148) | CODESYS Control | 3.1 9.8 (CERT@VDE); 4.0 9.3 (CERT@VDE) | CODESYS Control <3.5.22.50（3.x 產品線）；<4.24.0.0（4.x 產品線） | 3.5.22.50（3.x）；4.24.0.0（4.x，2026 年 12 月計畫發布） |
 | [CVE-2026-145360](entries/2026/140000/CVE-2026-145360) | bb-browser | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | bb-browser 0.12.0–0.14.2 | 未確認（截至 2026-12-05 尚無修復版本） |
+| [CVE-2026-144233](entries/2026/140000/CVE-2026-144233) | RabbitMQ | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | 4.2.9 至 4.2.13 之前；4.3.3 至 4.3.8 之前；4.4.0 至 4.4.1 之前 | 4.2.13；4.3.8；4.4.1 |
 
 ### Database (62)
 
