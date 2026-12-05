@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T01:47:59Z",
+  "generated": "2026-12-05T04:00:34Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1805,
+  "entries": 1806,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -29444,6 +29444,42 @@
           "id": "abraxas-phpmyadmin-designer-json-sqli",
           "upstream": "https://github.com/abraxas/phpmyadmin-designer-json-sqli",
           "license": "AGPL-3.0"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-86w8-pwv3-4vph",
+      "product": {
+        "en": "CubeCart",
+        "zh-TW": "CubeCart"
+      },
+      "score": "unknown",
+      "affected": "CubeCart 6.6.0–6.8.6",
+      "fixed": "6.8.7",
+      "category": "web",
+      "cvss": [],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/cubecart/v6/security-advisories/GHSA-86w8-pwv3-4vph",
+          "license": "unknown"
         }
       ]
     },

@@ -1,8 +1,8 @@
-# Web / CMS (614)
+# Web / CMS (615)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (614)
+### Web / CMS (615)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -620,3 +620,4 @@
 | [CVE-2026-68548](../entries/2026/060000/CVE-2026-68548) | Algernon | 3.1 9.4 (GHSA) | Algernon v1.17.9 及之前 | v1.17.10 |
 | [GHSA-qjwx-wccq-qmj5](../entries/ghsa/GHSA-qjwx-wccq-qmj5) | OpenMage LTS | 3.1 6.6 (GHSA) | OpenMage LTS ≤ 20.18.5、20.19.0–20.19.3、21.0.0-beta1–21.0.0-beta6 | 20.19.4 / 20.18.6 / 21.0.0-beta7 |
 | [CVE-2026-119427](../entries/2026/110000/CVE-2026-119427) | phpMyAdmin | 3.1 8.8 (NVD); 4.0 6.0 (VulnCheck); 3.1 5.9 (VulnCheck) | phpMyAdmin through 5.2.3 (RELEASE_5_2_3) | 6.x |
+| [GHSA-86w8-pwv3-4vph](../entries/ghsa/GHSA-86w8-pwv3-4vph) | CubeCart | unknown | CubeCart 6.6.0–6.8.6 | 6.8.7 |
