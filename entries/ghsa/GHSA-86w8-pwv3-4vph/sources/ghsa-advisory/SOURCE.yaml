@@ -1,7 +1,7 @@
 id: ghsa-advisory
 upstream: https://api.github.com/repos/cubecart/v6/security-advisories/GHSA-86w8-pwv3-4vph
 commit: "n/a"
-content_sha256: "0556f94e3aa148a043c9d4e1c48c95314c1b8e7321bd1ce08029d5864d173cb7"
+content_sha256: "0327fa8f627cb59fa5e6b25f6ef34a2936ffb2e45c869881b7b07cd71e539aff"
 collected: 2026-12-05
 license: unknown
 review:
