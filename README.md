@@ -15,9 +15,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (620)](categories/web.md)
-- [AI / LLM (133)](categories/ai.md)
-- [Network & Security (503)](categories/net.md)
+- [Web / CMS (623)](categories/web.md)
+- [AI / LLM (134)](categories/ai.md)
+- [Network & Security (506)](categories/net.md)
 - [Runtime / Framework / Browser (295)](categories/runtime.md)
 - [Database (62)](categories/db.md)
 - [OS / System / DevOps (205)](categories/os.md)
@@ -25,7 +25,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (620)
+### Web / CMS (623)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -649,8 +649,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-138540](entries/2026/130000/CVE-2026-138540) | GP Populate Anything | 3.1 9.8 (Patchstack) | GP Populate Anything 2.1.40–2.1.83 | 2.1.84 |
 | [CVE-2026-145556](entries/2026/140000/CVE-2026-145556) | SiYuan | 3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck) | 3.9.0-alpha.14 之前 | 3.9.0-alpha.14 |
 | [CVE-2026-145572](entries/2026/140000/CVE-2026-145572) | Verbb Formie | 3.1 8.2 (VulnCheck); 4.0 8.8 (VulnCheck) | 1.4.22 before 1.7.0、2.x before 2.2.34、3.x before 3.1.37 | 1.7.0、2.2.34、3.1.37（依分支） |
+| [CVE-2022-3180](entries/2022/000000/CVE-2022-3180) | WPGateway | 3.1 9.8 (Wordfence) | 3.5 及之前 | 無修復版本（Wordfence 建議立即移除插件） |
+| [CVE-2026-144337](entries/2026/140000/CVE-2026-144337) | osTicket | 3.1 9.3 (VulnCheck); 4.0 8.6 (VulnCheck) | 1.17.9 之前、1.18.0–1.18.4 | 1.17.9 / 1.18.5 |
+| [CVE-2026-144944](entries/2026/140000/CVE-2026-144944) | Dolibarr ERP CRM | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.0.0–24.0.3 | 24.0.4 |
 
-### AI / LLM (133)
+### AI / LLM (134)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -787,8 +790,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-68934](entries/2026/060000/CVE-2026-68934) | code-review-mcp-server | 4.0 8.7 (GHSA) | code-review-mcp-server 1.5.3 之前版本 | 1.5.3 |
 | [CVE-2026-144607](entries/2026/140000/CVE-2026-144607) | Tencent WeKnora | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Tencent WeKnora 0.3.2–0.9.1 | commit e4f6a4ce（PR #6343） |
 | [CVE-2026-145359](entries/2026/140000/CVE-2026-145359) | MCPJungle | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | MCPJungle 0.1.11–0.4.7 | 未確認（截至 2026-12-05 尚無修復版本） |
+| [CVE-2026-137056](entries/2026/130000/CVE-2026-137056) | DeepSeek-Reasonix | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 2.53.0 之前（1.x 含 v1.39.7） | 2.53.0 |
 
-### Network & Security (503)
+### Network & Security (506)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1295,6 +1299,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-144991](entries/2026/140000/CVE-2026-144991) | TOTOLINK CA1200-PoE | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
 | [CVE-2026-144993](entries/2026/140000/CVE-2026-144993) | TOTOLINK CA1200-PoE | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
 | [CVE-2026-144994](entries/2026/140000/CVE-2026-144994) | TOTOLINK CA1200-PoE | 3.1 10.0 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
+| [CVE-2026-42533](entries/2026/040000/CVE-2026-42533) | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Open Source 1.30.0–1.30.3、1.31.2；NGINX Plus 37.0.0.1–37.0.2.1 | 1.30.4 / 1.31.3 |
+| [CVE-2026-63079](entries/2026/060000/CVE-2026-63079) | RBH Integra32 | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 5.1.11 R5.0 |  |
+| [CVE-2026-136132](entries/2026/130000/CVE-2026-136132) | Pangolin | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | 1.21.0 之前 | 1.21.0 |
 
 ### Runtime / Framework / Browser (295)
 

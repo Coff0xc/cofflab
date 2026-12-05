@@ -1,8 +1,8 @@
-# Network & Security (503)
+# Network & Security (506)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (503)
+### Network & Security (506)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -509,3 +509,6 @@
 | [CVE-2026-144991](../entries/2026/140000/CVE-2026-144991) | TOTOLINK CA1200-PoE | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
 | [CVE-2026-144993](../entries/2026/140000/CVE-2026-144993) | TOTOLINK CA1200-PoE | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
 | [CVE-2026-144994](../entries/2026/140000/CVE-2026-144994) | TOTOLINK CA1200-PoE | 3.1 10.0 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
+| [CVE-2026-42533](../entries/2026/040000/CVE-2026-42533) | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Open Source 1.30.0–1.30.3、1.31.2；NGINX Plus 37.0.0.1–37.0.2.1 | 1.30.4 / 1.31.3 |
+| [CVE-2026-63079](../entries/2026/060000/CVE-2026-63079) | RBH Integra32 | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 5.1.11 R5.0 |  |
+| [CVE-2026-136132](../entries/2026/130000/CVE-2026-136132) | Pangolin | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | 1.21.0 之前 | 1.21.0 |
