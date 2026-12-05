@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T15:21:24Z",
+  "generated": "2026-12-05T17:58:28Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1811,
+  "entries": 1820,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -29608,6 +29608,105 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-138540",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145556",
+      "product": {
+        "en": "SiYuan",
+        "zh-TW": "SiYuan"
+      },
+      "score": "3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck)",
+      "affected": "3.9.0-alpha.14 之前",
+      "fixed": "3.9.0-alpha.14",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "ghsa-43f7-xj5x-mc34",
+          "upstream": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-43f7-xj5x-mc34",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145572",
+      "product": {
+        "en": "Verbb Formie",
+        "zh-TW": "Verbb Formie"
+      },
+      "score": "3.1 8.2 (VulnCheck); 4.0 8.8 (VulnCheck)",
+      "affected": "1.4.22 before 1.7.0、2.x before 2.2.34、3.x before 3.1.37",
+      "fixed": "1.7.0、2.2.34、3.1.37（依分支）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-1336"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "ghsa-g66r-rqjj-3fr2",
+          "upstream": "https://github.com/verbb/formie/security/advisories/GHSA-g66r-rqjj-3fr2",
           "license": "unknown"
         }
       ]
@@ -60378,6 +60477,353 @@
         {
           "id": "hieund-hackmd",
           "upstream": "https://hackmd.io/@hieund/wukongim-default-jwt-secret-manager-api-auth-bypass",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144937",
+      "product": {
+        "en": "Tenda AC5",
+        "zh-TW": "Tenda AC5"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 9.4 (VulDB)",
+      "affected": "03.03.14.11",
+      "fixed": "尚無修復版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144937",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144939",
+      "product": {
+        "en": "Tenda AC5",
+        "zh-TW": "Tenda AC5"
+      },
+      "score": "3.1 8.8 (VulDB); 4.0 8.5 (VulDB)",
+      "affected": "03.03.14.11",
+      "fixed": "尚無修復版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144939",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144988",
+      "product": {
+        "en": "TOTOLINK CA1200-PoE",
+        "zh-TW": "TOTOLINK CA1200-PoE"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "5.9c.3994_B20190326",
+      "fixed": "尚無修復版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "appattic-aa-2026-001",
+          "upstream": "https://www.appattic.com/cyber/advisories/aa-2026-001",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144990",
+      "product": {
+        "en": "TOTOLINK CA1200-PoE",
+        "zh-TW": "TOTOLINK CA1200-PoE"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "5.9c.3994_B20190326",
+      "fixed": "尚無修復版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "appattic-aa-2026-002",
+          "upstream": "https://www.appattic.com/cyber/advisories/aa-2026-002",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144991",
+      "product": {
+        "en": "TOTOLINK CA1200-PoE",
+        "zh-TW": "TOTOLINK CA1200-PoE"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "5.9c.3994_B20190326",
+      "fixed": "尚無修復版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "appattic-aa-2026-003",
+          "upstream": "https://www.appattic.com/cyber/advisories/aa-2026-003",
+          "license": "unknown"
+        },
+        {
+          "id": "appattic-aa-2026-004",
+          "upstream": "https://www.appattic.com/cyber/advisories/aa-2026-004",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144993",
+      "product": {
+        "en": "TOTOLINK CA1200-PoE",
+        "zh-TW": "TOTOLINK CA1200-PoE"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "5.9c.3994_B20190326",
+      "fixed": "尚無修復版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "appattic-aa-2026-005",
+          "upstream": "https://www.appattic.com/cyber/advisories/aa-2026-005",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144994",
+      "product": {
+        "en": "TOTOLINK CA1200-PoE",
+        "zh-TW": "TOTOLINK CA1200-PoE"
+      },
+      "score": "3.1 10.0 (VulDB)",
+      "affected": "5.9c.3994_B20190326",
+      "fixed": "尚無修復版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "appattic-aa-2026-006",
+          "upstream": "https://www.appattic.com/cyber/advisories/aa-2026-006",
           "license": "unknown"
         }
       ]

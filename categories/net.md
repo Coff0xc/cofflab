@@ -1,8 +1,8 @@
-# Network & Security (498)
+# Network & Security (505)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (498)
+### Network & Security (505)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -504,3 +504,10 @@
 | [mitel-micollab-mivb-svi-2026-actively-exploited](../entries/misc/mitel-micollab-mivb-svi-2026-actively-exploited) | Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) | unknown | MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-2 及更早版本 | 無修復（安全更新開發中，僅提供加固指引與腳本） |
 | [CVE-2026-144884](../entries/2026/140000/CVE-2026-144884) | D-Link DIR-505 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-505 1.10B02 | 無修復（已停產，建議汰換設備） |
 | [CVE-2026-145558](../entries/2026/140000/CVE-2026-145558) | WuKongIM | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | 2.0.8-20241129 through 2.2.5-20260422 | 尚無修復版本；v3 分支 PR #1167（2026-12-05 合併）僅在使用已知預設密鑰時發出啟動警告，未更改預設值 |
+| [CVE-2026-144937](../entries/2026/140000/CVE-2026-144937) | Tenda AC5 | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB) | 03.03.14.11 | 尚無修復版本 |
+| [CVE-2026-144939](../entries/2026/140000/CVE-2026-144939) | Tenda AC5 | 3.1 8.8 (VulDB); 4.0 8.5 (VulDB) | 03.03.14.11 | 尚無修復版本 |
+| [CVE-2026-144988](../entries/2026/140000/CVE-2026-144988) | TOTOLINK CA1200-PoE | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
+| [CVE-2026-144990](../entries/2026/140000/CVE-2026-144990) | TOTOLINK CA1200-PoE | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
+| [CVE-2026-144991](../entries/2026/140000/CVE-2026-144991) | TOTOLINK CA1200-PoE | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
+| [CVE-2026-144993](../entries/2026/140000/CVE-2026-144993) | TOTOLINK CA1200-PoE | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
+| [CVE-2026-144994](../entries/2026/140000/CVE-2026-144994) | TOTOLINK CA1200-PoE | 3.1 10.0 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
