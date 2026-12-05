@@ -15,7 +15,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (617)](categories/web.zh-TW.md)
+- [Web / CMS (618)](categories/web.zh-TW.md)
 - [AI / LLM (133)](categories/ai.zh-TW.md)
 - [網路與安全 (497)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (295)](categories/runtime.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (617)
+### Web / CMS (618)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -646,6 +646,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [GHSA-86w8-pwv3-4vph](entries/ghsa/GHSA-86w8-pwv3-4vph) | CubeCart | unknown | CubeCart 6.6.0–6.8.6 | 6.8.7 |
 | [CVE-2026-142640](entries/2026/140000/CVE-2026-142640) | FireBox – WooCommerce Popup Builder | 3.1 9.8 (Wordfence) | FireBox ≤ 3.1.17 | 3.1.18 |
 | [CVE-2026-142685](entries/2026/140000/CVE-2026-142685) | Essential Widgets | 3.1 9.8 (Wordfence) | Essential Widgets ≤ 3.2.1 | 3.2.2 |
+| [CVE-2026-138540](entries/2026/130000/CVE-2026-138540) | GP Populate Anything | 3.1 9.8 (Patchstack) | GP Populate Anything 2.1.40–2.1.83 | 2.1.84 |
 
 ### AI / LLM (133)
 
