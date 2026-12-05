@@ -1,8 +1,8 @@
-# Web / CMS (612)
+# Web / CMS (613)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (612)
+### Web / CMS (613)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -618,3 +618,4 @@
 | [CVE-2026-77526](../entries/2026/070000/CVE-2026-77526) | FacturaScripts | 3.1 9.9 (GHSA) | 2025 至 2026.3 之前 | 2026.3 |
 | [CVE-2026-144410](../entries/2026/140000/CVE-2026-144410) | Emby Server | 3.1 8.8 (GHSA) | 4.10.2.0 之前；beta 4.11.0.9 之前 | 4.10.2.0；4.11.0.9（beta） |
 | [CVE-2026-68548](../entries/2026/060000/CVE-2026-68548) | Algernon | 3.1 9.4 (GHSA) | Algernon v1.17.9 及之前 | v1.17.10 |
+| [GHSA-qjwx-wccq-qmj5](../entries/ghsa/GHSA-qjwx-wccq-qmj5) | OpenMage LTS | 3.1 6.6 (GHSA) | OpenMage LTS ≤ 20.18.5、20.19.0–20.19.3、21.0.0-beta1–21.0.0-beta6 | 20.19.4 / 20.18.6 / 21.0.0-beta7 |
