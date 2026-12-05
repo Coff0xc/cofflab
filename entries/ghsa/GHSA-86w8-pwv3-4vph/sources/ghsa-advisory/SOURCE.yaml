@@ -1,0 +1,14 @@
+id: ghsa-advisory
+upstream: https://api.github.com/repos/cubecart/v6/security-advisories/GHSA-86w8-pwv3-4vph
+commit: "n/a"
+content_sha256: "0556f94e3aa148a043c9d4e1c48c95314c1b8e7321bd1ce08029d5864d173cb7"
+collected: 2026-12-05
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: "只讀檢查：ghsa-86w8-pwv3-4vph.json 為 GitHub Advisory API 返回的通告全文，含摘要、技術細節、CWE-502、影響版本（>= 6.6.0, <= 6.8.6）、在野利用說明（2026-12-02 針對 6.7.5 商店）；本身無可執行程式碼，無 PoC 代碼。deps checked: 0 — no dependency files"
+issues:
+- 'license: unknown'
+dropped: []
+maturity: trigger
