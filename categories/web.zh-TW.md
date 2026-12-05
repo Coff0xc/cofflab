@@ -1,8 +1,8 @@
-# Web / CMS（620）
+# Web / CMS（623）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (620)
+### Web / CMS (623)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -626,3 +626,6 @@
 | [CVE-2026-138540](../entries/2026/130000/CVE-2026-138540) | GP Populate Anything | 3.1 9.8 (Patchstack) | GP Populate Anything 2.1.40–2.1.83 | 2.1.84 |
 | [CVE-2026-145556](../entries/2026/140000/CVE-2026-145556) | SiYuan | 3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck) | 3.9.0-alpha.14 之前 | 3.9.0-alpha.14 |
 | [CVE-2026-145572](../entries/2026/140000/CVE-2026-145572) | Verbb Formie | 3.1 8.2 (VulnCheck); 4.0 8.8 (VulnCheck) | 1.4.22 before 1.7.0、2.x before 2.2.34、3.x before 3.1.37 | 1.7.0、2.2.34、3.1.37（依分支） |
+| [CVE-2022-3180](../entries/2022/000000/CVE-2022-3180) | WPGateway | 3.1 9.8 (Wordfence) | 3.5 及之前 | 無修復版本（Wordfence 建議立即移除插件） |
+| [CVE-2026-144337](../entries/2026/140000/CVE-2026-144337) | osTicket | 3.1 9.3 (VulnCheck); 4.0 8.6 (VulnCheck) | 1.17.9 之前、1.18.0–1.18.4 | 1.17.9 / 1.18.5 |
+| [CVE-2026-144944](../entries/2026/140000/CVE-2026-144944) | Dolibarr ERP CRM | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.0.0–24.0.3 | 24.0.4 |
