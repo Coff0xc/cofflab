@@ -16,7 +16,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 ## 分類
 
 - [Web / CMS (623)](categories/web.zh-TW.md)
-- [AI / LLM (134)](categories/ai.zh-TW.md)
+- [AI / LLM (135)](categories/ai.zh-TW.md)
 - [網路與安全 (506)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (295)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
@@ -653,7 +653,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-144337](entries/2026/140000/CVE-2026-144337) | osTicket | 3.1 9.3 (VulnCheck); 4.0 8.6 (VulnCheck) | 1.17.9 之前、1.18.0–1.18.4 | 1.17.9 / 1.18.5 |
 | [CVE-2026-144944](entries/2026/140000/CVE-2026-144944) | Dolibarr ERP CRM | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.0.0–24.0.3 | 24.0.4 |
 
-### AI / LLM (134)
+### AI / LLM (135)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -791,6 +791,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-144607](entries/2026/140000/CVE-2026-144607) | Tencent WeKnora | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Tencent WeKnora 0.3.2–0.9.1 | commit e4f6a4ce（PR #6343） |
 | [CVE-2026-145359](entries/2026/140000/CVE-2026-145359) | MCPJungle | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | MCPJungle 0.1.11–0.4.7 | 未確認（截至 2026-12-05 尚無修復版本） |
 | [CVE-2026-137056](entries/2026/130000/CVE-2026-137056) | DeepSeek-Reasonix | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 2.53.0 之前（1.x 含 v1.39.7） | 2.53.0 |
+| [CVE-2026-33057](entries/2026/030000/CVE-2026-33057) | Mesop | 3.1 9.8 (GHSA) | 1.2.2 之前 | 1.2.3 |
 
 ### 網路與安全 (506)
 
