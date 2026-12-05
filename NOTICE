@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-04): 1803 entries, 1885 sources, 816 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-05): 1805 entries, 1887 sources, 817 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1051,6 +1051,9 @@ CVE-2026-119348
 CVE-2026-119356
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-119427
+  sources/abraxas-phpmyadmin-designer-json-sqli  AGPL-3.0
+                                https://github.com/abraxas/phpmyadmin-designer-json-sqli
 CVE-2026-119506
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-h936-6vxm-52p8
@@ -5556,6 +5559,9 @@ GHSA-g9x9-q7qj-6mv5
 GHSA-hc35-pcqw-5xjq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/gogs/gogs/security-advisories/GHSA-hc35-pcqw-5xjq
+GHSA-qjwx-wccq-qmj5
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/OpenMage/magento-lts/security-advisories/GHSA-qjwx-wccq-qmj5
 GHSA-r2q3-7m4h-63qg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Budibase/budibase/security-advisories/GHSA-r2q3-7m4h-63qg
