@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T12:51:18Z",
+  "generated": "2026-12-05T14:32:28Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1809,
+  "entries": 1810,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -29566,6 +29566,49 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-138540",
+      "product": {
+        "en": "GP Populate Anything",
+        "zh-TW": "GP Populate Anything"
+      },
+      "score": "3.1 9.8 (Patchstack)",
+      "affected": "GP Populate Anything 2.1.40–2.1.83",
+      "fixed": "2.1.84",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-138540",
+          "license": "unknown"
         }
       ]
     },
