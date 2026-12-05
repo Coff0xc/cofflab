@@ -15,7 +15,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (615)](categories/web.md)
+- [Web / CMS (617)](categories/web.md)
 - [AI / LLM (133)](categories/ai.md)
 - [Network & Security (497)](categories/net.md)
 - [Runtime / Framework / Browser (294)](categories/runtime.md)
@@ -25,7 +25,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (615)
+### Web / CMS (617)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -644,6 +644,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [GHSA-qjwx-wccq-qmj5](entries/ghsa/GHSA-qjwx-wccq-qmj5) | OpenMage LTS | 3.1 6.6 (GHSA) | OpenMage LTS ≤ 20.18.5、20.19.0–20.19.3、21.0.0-beta1–21.0.0-beta6 | 20.19.4 / 20.18.6 / 21.0.0-beta7 |
 | [CVE-2026-119427](entries/2026/110000/CVE-2026-119427) | phpMyAdmin | 3.1 8.8 (NVD); 4.0 6.0 (VulnCheck); 3.1 5.9 (VulnCheck) | phpMyAdmin through 5.2.3 (RELEASE_5_2_3) | 6.x |
 | [GHSA-86w8-pwv3-4vph](entries/ghsa/GHSA-86w8-pwv3-4vph) | CubeCart | unknown | CubeCart 6.6.0–6.8.6 | 6.8.7 |
+| [CVE-2026-142640](entries/2026/140000/CVE-2026-142640) | FireBox – WooCommerce Popup Builder | 3.1 9.8 (Wordfence) | FireBox ≤ 3.1.17 | 3.1.18 |
+| [CVE-2026-142685](entries/2026/140000/CVE-2026-142685) | Essential Widgets | 3.1 9.8 (Wordfence) | Essential Widgets ≤ 3.2.1 | 3.2.2 |
 
 ### AI / LLM (133)
 
