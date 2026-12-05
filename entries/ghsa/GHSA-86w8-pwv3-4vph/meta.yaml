@@ -1,0 +1,20 @@
+id: GHSA-86w8-pwv3-4vph
+category: web
+aliases: []
+product: "CubeCart"
+vendor: CubeCart
+cwe: [CWE-502]
+affected: "CubeCart 6.6.0–6.8.6"
+fixed: "6.8.7"
+advisory:
+  - name: GHSA-86w8-pwv3-4vph
+    url: https://github.com/cubecart/v6/security/advisories/GHSA-86w8-pwv3-4vph
+    published: 2026-12-02
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "CubeCart 6.6.0 起自行把 session 存入資料庫；Session::_start() 以嚴格 unserialize（allowed_classes => false）解碼失敗時退回 _decodePhpSession()，以 allowed_classes => true 反序列化攻擊者可控文字。未登入訪客可經 Referer 標頭（由 Session::setBack() 存入 session）觸發退回——sqlSafe() 對序列化 blob 跑 stripslashes() 改變字串長度，使嚴格解碼失敗。偽造 Config 物件可把 Smarty 模板寫入 config.store_copyright，由 GUI 以 $smarty->fetch('string:...') 渲染執行命令。廠商通告原文明言 2026-12-02 已在野利用（針對 6.7.5 商店：改 copyright、執行命令、寫 webshell 至 images/，再把原 copyright 文字還原）。尚無 CVE 編號；無 CVSS（通告 cvss_v3／cvss_v4 皆為 null），索引寫 unknown。暫無公開 PoC，本倉僅收 GHSA 通告快照，PoC 代碼未收。未進 CISA KEV（2026.12.04 版、1814 條）。本倉未運行 PoC。"
+collected: '2026-12-05'
+sources:
+  - id: ghsa-advisory
+    path: sources/ghsa-advisory
