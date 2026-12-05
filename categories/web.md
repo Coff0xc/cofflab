@@ -1,8 +1,8 @@
-# Web / CMS (617)
+# Web / CMS (618)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (617)
+### Web / CMS (618)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -623,3 +623,4 @@
 | [GHSA-86w8-pwv3-4vph](../entries/ghsa/GHSA-86w8-pwv3-4vph) | CubeCart | unknown | CubeCart 6.6.0–6.8.6 | 6.8.7 |
 | [CVE-2026-142640](../entries/2026/140000/CVE-2026-142640) | FireBox – WooCommerce Popup Builder | 3.1 9.8 (Wordfence) | FireBox ≤ 3.1.17 | 3.1.18 |
 | [CVE-2026-142685](../entries/2026/140000/CVE-2026-142685) | Essential Widgets | 3.1 9.8 (Wordfence) | Essential Widgets ≤ 3.2.1 | 3.2.2 |
+| [CVE-2026-138540](../entries/2026/130000/CVE-2026-138540) | GP Populate Anything | 3.1 9.8 (Patchstack) | GP Populate Anything 2.1.40–2.1.83 | 2.1.84 |
