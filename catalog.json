@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T00:54:13Z",
+  "generated": "2026-12-05T01:47:59Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1804,
+  "entries": 1805,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -29388,6 +29388,62 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/OpenMage/magento-lts/security-advisories/GHSA-qjwx-wccq-qmj5",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-119427",
+      "product": {
+        "en": "phpMyAdmin",
+        "zh-TW": "phpMyAdmin"
+      },
+      "score": "3.1 8.8 (NVD); 4.0 6.0 (VulnCheck); 3.1 5.9 (VulnCheck)",
+      "affected": "phpMyAdmin through 5.2.3 (RELEASE_5_2_3)",
+      "fixed": "6.x",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "4.0",
+          "score": 6.0,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 5.9,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:L/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "sqli-write"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-12-05",
+      "sources": [
+        {
+          "id": "abraxas-phpmyadmin-designer-json-sqli",
+          "upstream": "https://github.com/abraxas/phpmyadmin-designer-json-sqli",
+          "license": "AGPL-3.0"
         }
       ]
     },
