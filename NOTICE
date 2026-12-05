@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-05): 1818 entries, 1901 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-05): 1825 entries, 1908 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -96,6 +96,9 @@ CVE-2022-26485
 CVE-2022-26925
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-3180
+  sources/wordfence-wpgateway   license unknown
+                                https://www.wordfence.com/blog/2022/09/psa-zero-day-vulnerability-in-wpgateway-actively-exploited-in-the-wild/
 CVE-2022-41082
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2682,6 +2685,9 @@ CVE-2026-136115
 CVE-2026-136126
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-7xqf-pp5p-rf5w
+CVE-2026-136132
+  sources/ghsa-5h3v-3645-78xj   license unknown
+                                https://github.com/fosrl/pangolin/security/advisories/GHSA-5h3v-3645-78xj
 CVE-2026-136155
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2762,6 +2768,9 @@ CVE-2026-136858
 CVE-2026-137043
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137043
+CVE-2026-137056
+  sources/ghsa-m46m-j2rc-6ff4   license unknown
+                                https://github.com/esengine/DeepSeek-Reasonix/security/advisories/GHSA-m46m-j2rc-6ff4
 CVE-2026-137077
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/FreeRDP/FreeRDP/security-advisories/GHSA-q8p6-8mmj-j4ph
@@ -3305,6 +3314,9 @@ CVE-2026-144233
 CVE-2026-144268
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-144337
+  sources/ghsa-c7xx-cfff-m72m   license unknown
+                                https://github.com/advisories/GHSA-c7xx-cfff-m72m
 CVE-2026-144410
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-vhxj-2424-338h
@@ -3359,6 +3371,9 @@ CVE-2026-144884
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-144944
+  sources/ghsa-vcw7-xh5c-xj35   license unknown
+                                https://github.com/advisories/GHSA-vcw7-xh5c-xj35
 CVE-2026-144988
   sources/appattic-aa-2026-001  license unknown
                                 https://www.appattic.com/cyber/advisories/aa-2026-001
@@ -3805,6 +3820,9 @@ CVE-2026-41940
 CVE-2026-42290
   sources/0x5t4l1n-pbts         license unknown
                                 https://github.com/0x5t4l1n/CVE-2026-42290
+CVE-2026-42533
+  sources/f5-k000162097         license unknown
+                                https://my.f5.com/manage/s/article/K000162097
 CVE-2026-42588
   sources/apache-oss-security   license unknown
                                 http://www.openwall.com/lists/oss-security/2026/05/31/18
@@ -4159,6 +4177,9 @@ CVE-2026-63030
 CVE-2026-63077
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-63079
+  sources/vamorales-gist        license unknown
+                                https://gist.github.com/VAMorales/b981c0062a9a7e8942439f97246669b6
 CVE-2026-63129
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-63129
