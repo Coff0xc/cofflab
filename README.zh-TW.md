@@ -15,7 +15,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (628)](categories/web.zh-TW.md)
+- [Web / CMS (629)](categories/web.zh-TW.md)
 - [AI / LLM (143)](categories/ai.zh-TW.md)
 - [網路與安全 (507)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (298)](categories/runtime.zh-TW.md)
@@ -25,7 +25,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 ## 目錄
 
-### Web / CMS (628)
+### Web / CMS (629)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -657,6 +657,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-145620](entries/2026/140000/CVE-2026-145620) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.8.0 之前 | 8.8.0 |
 | [CVE-2026-145627](entries/2026/140000/CVE-2026-145627) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.7.0–8.7.x | 8.8.0 |
 | [CVE-2026-145831](entries/2026/140000/CVE-2026-145831) | Tbed | 3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck) | 20240319 及之前 |  |
+| [CVE-2026-145814](entries/2026/140000/CVE-2026-145814) | MeterSphere | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.6.4-lts 至 3.6.10-lts | 無已發佈修復版；修復提交 aa51942b 僅在 v3.x 分支 |
 
 ### AI / LLM (143)
 
