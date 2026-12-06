@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-06): 1846 entries, 1929 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-06): 1847 entries, 1930 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3481,6 +3481,9 @@ CVE-2026-145797
 CVE-2026-145801
   sources/ghsa-wj9x-vf3p-jwx4   license unknown
                                 https://github.com/cminyard/gensio/security/advisories/GHSA-wj9x-vf3p-jwx4
+CVE-2026-145814
+  sources/exploitintel-eip-pocs  license unknown
+                                https://github.com/exploitintel/eip-pocs-and-cves
 CVE-2026-145822
   sources/dreadsec-redstar-os   license unknown
                                 https://dreadsec.co/p/exploiting-the-fuck-out-of-north-korea-s-redstar-os.html
