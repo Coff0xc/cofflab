@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（205）
+# 作業系統 / 系統 / DevOps（208）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (205)
+### 作業系統 / 系統 / DevOps (208)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -211,3 +211,6 @@
 | [CVE-2026-59346](../entries/2026/050000/CVE-2026-59346) | VMware Workstation／Fusion | 3.1 9.3 (Broadcom) | VMware Workstation 25H2、26H1；VMware Fusion 25H2、26H1（具 VMXNET3 虛擬網路介面卡的虛擬機器） | 26H1u1 |
 | [CVE-2026-65136](../entries/2026/060000/CVE-2026-65136) | NVIDIA Jetson Linux | 3.1 8.8 (NVIDIA) | Jetson Linux 35.6.4 及更早／36.5.1 及更早／39.2（Jetson Orin／Thor 系列） | 35.6.5、36.5.2、39.2.1 及更新版本 |
 | [CVE-2026-62360](../entries/2026/060000/CVE-2026-62360) | RabbitMQ Cluster Kubernetes Operator | 4.0 8.8 (GHSA) | 2.22.0 之前 | 2.22.0 |
+| [CVE-2026-145822](../entries/2026/140000/CVE-2026-145822) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
+| [CVE-2026-145823](../entries/2026/140000/CVE-2026-145823) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
+| [CVE-2026-145824](../entries/2026/140000/CVE-2026-145824) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
