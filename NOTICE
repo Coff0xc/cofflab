@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-05): 1826 entries, 1909 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-06): 1838 entries, 1921 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3433,6 +3433,42 @@ CVE-2026-145558
 CVE-2026-145572
   sources/ghsa-g66r-rqjj-3fr2   license unknown
                                 https://github.com/verbb/formie/security/advisories/GHSA-g66r-rqjj-3fr2
+CVE-2026-145581
+  sources/ghsa-8mxv-qwjg-g2vc   license unknown
+                                https://github.com/Finsys/dockhand/security/advisories/GHSA-8mxv-qwjg-g2vc
+CVE-2026-145600
+  sources/ghsa-gh54-3mj7-84w5   license unknown
+                                https://github.com/siyuan-note/siyuan/security/advisories/GHSA-gh54-3mj7-84w5
+CVE-2026-145607
+  sources/ghsa-f45g-w7qf-g6cv   license unknown
+                                https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-f45g-w7qf-g6cv
+CVE-2026-145608
+  sources/ghsa-987m-fcvp-pfxm   license unknown
+                                https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-987m-fcvp-pfxm
+CVE-2026-145610
+  sources/ghsa-8wp8-g6wq-2m6r   license unknown
+                                https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-8wp8-g6wq-2m6r
+CVE-2026-145611
+  sources/ghsa-jx6w-46x8-v3r5   license unknown
+                                https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-jx6w-46x8-v3r5
+CVE-2026-145614
+  sources/ghsa-4724-w94g-2rfp   license unknown
+                                https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-4724-w94g-2rfp
+CVE-2026-145620
+  sources/ghsa-f32g-98wf-c63c   license unknown
+                                https://github.com/grokability/snipe-it/security/advisories/GHSA-f32g-98wf-c63c
+CVE-2026-145627
+  sources/ghsa-gc22-r333-8q45   license unknown
+                                https://github.com/grokability/snipe-it/security/advisories/GHSA-gc22-r333-8q45
+CVE-2026-145650
+  sources/ghsa-jg5c-8mvg-5wph   license unknown
+                                https://github.com/pnpm/pnpm/security/advisories/GHSA-jg5c-8mvg-5wph
+CVE-2026-145654
+  sources/ghsa-cp2w-pc8v-r54p   license unknown
+                                https://github.com/obot-platform/obot/security/advisories/GHSA-cp2w-pc8v-r54p
+CVE-2026-145661
+  sources/ghsa-m4h4-qcv8-x4c8   license unknown
+                                https://github.com/BaaRai/ARTEX/security/advisories/GHSA-m4h4-qcv8-x4c8
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
