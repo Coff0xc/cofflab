@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (623)](categories/web.zh-TW.md)
-- [AI / LLM (135)](categories/ai.zh-TW.md)
+- [Web / CMS (627)](categories/web.zh-TW.md)
+- [AI / LLM (142)](categories/ai.zh-TW.md)
 - [網路與安全 (506)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (295)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (296)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (205)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (623)
+### Web / CMS (627)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -652,8 +652,12 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2022-3180](entries/2022/000000/CVE-2022-3180) | WPGateway | 3.1 9.8 (Wordfence) | 3.5 及之前 | 無修復版本（Wordfence 建議立即移除插件） |
 | [CVE-2026-144337](entries/2026/140000/CVE-2026-144337) | osTicket | 3.1 9.3 (VulnCheck); 4.0 8.6 (VulnCheck) | 1.17.9 之前、1.18.0–1.18.4 | 1.17.9 / 1.18.5 |
 | [CVE-2026-144944](entries/2026/140000/CVE-2026-144944) | Dolibarr ERP CRM | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.0.0–24.0.3 | 24.0.4 |
+| [CVE-2026-145581](entries/2026/140000/CVE-2026-145581) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.0.43 之前 | 1.0.43 |
+| [CVE-2026-145600](entries/2026/140000/CVE-2026-145600) | SiYuan | 3.1 8.0 (VulnCheck); 4.0 8.8 (VulnCheck) | 3.8.12 之前 | 3.8.12 |
+| [CVE-2026-145620](entries/2026/140000/CVE-2026-145620) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.8.0 之前 | 8.8.0 |
+| [CVE-2026-145627](entries/2026/140000/CVE-2026-145627) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.7.0–8.7.x | 8.8.0 |
 
-### AI / LLM (135)
+### AI / LLM (142)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -792,6 +796,13 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-145359](entries/2026/140000/CVE-2026-145359) | MCPJungle | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | MCPJungle 0.1.11–0.4.7 | 未確認（截至 2026-12-05 尚無修復版本） |
 | [CVE-2026-137056](entries/2026/130000/CVE-2026-137056) | DeepSeek-Reasonix | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 2.53.0 之前（1.x 含 v1.39.7） | 2.53.0 |
 | [CVE-2026-33057](entries/2026/030000/CVE-2026-33057) | Mesop | 3.1 9.8 (GHSA) | 1.2.2 之前 | 1.2.3 |
+| [CVE-2026-145607](entries/2026/140000/CVE-2026-145607) | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145608](entries/2026/140000/CVE-2026-145608) | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.0.0–1.6.1 | 1.6.2 |
+| [CVE-2026-145610](entries/2026/140000/CVE-2026-145610) | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145611](entries/2026/140000/CVE-2026-145611) | MONAI | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145614](entries/2026/140000/CVE-2026-145614) | MONAI | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145654](entries/2026/140000/CVE-2026-145654) | Obot | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck) | 0.21.1–0.28.1 | 0.28.2 |
+| [CVE-2026-145661](entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
 
 ### 網路與安全 (506)
 
@@ -1304,7 +1315,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-63079](entries/2026/060000/CVE-2026-63079) | RBH Integra32 | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 5.1.11 R5.0 |  |
 | [CVE-2026-136132](entries/2026/130000/CVE-2026-136132) | Pangolin | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | 1.21.0 之前 | 1.21.0 |
 
-### 運行環境 / 框架 / 瀏覽器 (295)
+### 運行環境 / 框架 / 瀏覽器 (296)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1603,6 +1614,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-127148](entries/2026/120000/CVE-2026-127148) | CODESYS Control | 3.1 9.8 (CERT@VDE); 4.0 9.3 (CERT@VDE) | CODESYS Control <3.5.22.50（3.x 產品線）；<4.24.0.0（4.x 產品線） | 3.5.22.50（3.x）；4.24.0.0（4.x，2026 年 12 月計畫發布） |
 | [CVE-2026-145360](entries/2026/140000/CVE-2026-145360) | bb-browser | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | bb-browser 0.12.0–0.14.2 | 未確認（截至 2026-12-05 尚無修復版本） |
 | [CVE-2026-144233](entries/2026/140000/CVE-2026-144233) | RabbitMQ | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | 4.2.9 至 4.2.13 之前；4.3.3 至 4.3.8 之前；4.4.0 至 4.4.1 之前 | 4.2.13；4.3.8；4.4.1 |
+| [CVE-2026-145650](entries/2026/140000/CVE-2026-145650) | pnpm | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | 12.0.0–12.9.x | 12.10.0 |
 
 ### 資料庫 (62)
 
