@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T20:46:38Z",
+  "generated": "2026-12-06T03:03:30Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1826,
+  "entries": 1838,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -29856,6 +29856,205 @@
       ]
     },
     {
+      "id": "CVE-2026-145581",
+      "product": {
+        "en": "Dockhand",
+        "zh-TW": "Dockhand"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "1.0.43 之前",
+      "fixed": "1.0.43",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-8mxv-qwjg-g2vc",
+          "upstream": "https://github.com/Finsys/dockhand/security/advisories/GHSA-8mxv-qwjg-g2vc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145600",
+      "product": {
+        "en": "SiYuan",
+        "zh-TW": "SiYuan"
+      },
+      "score": "3.1 8.0 (VulnCheck); 4.0 8.8 (VulnCheck)",
+      "affected": "3.8.12 之前",
+      "fixed": "3.8.12",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-940"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-gh54-3mj7-84w5",
+          "upstream": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-gh54-3mj7-84w5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145620",
+      "product": {
+        "en": "Snipe-IT",
+        "zh-TW": "Snipe-IT"
+      },
+      "score": "3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "8.8.0 之前",
+      "fixed": "8.8.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-f32g-98wf-c63c",
+          "upstream": "https://github.com/grokability/snipe-it/security/advisories/GHSA-f32g-98wf-c63c",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145627",
+      "product": {
+        "en": "Snipe-IT",
+        "zh-TW": "Snipe-IT"
+      },
+      "score": "3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "8.7.0–8.7.x",
+      "fixed": "8.8.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-gc22-r333-8q45",
+          "upstream": "https://github.com/grokability/snipe-it/security/advisories/GHSA-gc22-r333-8q45",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -36309,6 +36508,355 @@
         {
           "id": "ghsa-gjgx-rvqr-6w6v",
           "upstream": "https://github.com/mesop-dev/mesop/security/advisories/GHSA-gjgx-rvqr-6w6v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145607",
+      "product": {
+        "en": "MONAI",
+        "zh-TW": "MONAI"
+      },
+      "score": "3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck)",
+      "affected": "1.6.2 之前",
+      "fixed": "1.6.2",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-95"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-f45g-w7qf-g6cv",
+          "upstream": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-f45g-w7qf-g6cv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145608",
+      "product": {
+        "en": "MONAI",
+        "zh-TW": "MONAI"
+      },
+      "score": "3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck)",
+      "affected": "1.0.0–1.6.1",
+      "fixed": "1.6.2",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-95"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-987m-fcvp-pfxm",
+          "upstream": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-987m-fcvp-pfxm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145610",
+      "product": {
+        "en": "MONAI",
+        "zh-TW": "MONAI"
+      },
+      "score": "3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck)",
+      "affected": "1.6.2 之前",
+      "fixed": "1.6.2",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-8wp8-g6wq-2m6r",
+          "upstream": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-8wp8-g6wq-2m6r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145611",
+      "product": {
+        "en": "MONAI",
+        "zh-TW": "MONAI"
+      },
+      "score": "3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "1.6.2 之前",
+      "fixed": "1.6.2",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "path-traversal"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-jx6w-46x8-v3r5",
+          "upstream": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-jx6w-46x8-v3r5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145614",
+      "product": {
+        "en": "MONAI",
+        "zh-TW": "MONAI"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "1.6.2 之前",
+      "fixed": "1.6.2",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-4724-w94g-2rfp",
+          "upstream": "https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-4724-w94g-2rfp",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145654",
+      "product": {
+        "en": "Obot",
+        "zh-TW": "Obot"
+      },
+      "score": "3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "0.21.1–0.28.1",
+      "fixed": "0.28.2",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-cp2w-pc8v-r54p",
+          "upstream": "https://github.com/obot-platform/obot/security/advisories/GHSA-cp2w-pc8v-r54p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145661",
+      "product": {
+        "en": "ARTEX",
+        "zh-TW": "ARTEX"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "0.7.0 之前",
+      "fixed": "0.7.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-552"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-m4h4-qcv8-x4c8",
+          "upstream": "https://github.com/BaaRai/ARTEX/security/advisories/GHSA-m4h4-qcv8-x4c8",
           "license": "unknown"
         }
       ]
@@ -75072,6 +75620,56 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-cfvg-5q96-8mhm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145650",
+      "product": {
+        "en": "pnpm",
+        "zh-TW": "pnpm"
+      },
+      "score": "3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck)",
+      "affected": "12.0.0–12.9.x",
+      "fixed": "12.10.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "path-traversal"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-jg5c-8mvg-5wph",
+          "upstream": "https://github.com/pnpm/pnpm/security/advisories/GHSA-jg5c-8mvg-5wph",
           "license": "unknown"
         }
       ]
