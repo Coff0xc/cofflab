@@ -17,8 +17,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 
 - [Web / CMS (628)](categories/web.zh-TW.md)
 - [AI / LLM (143)](categories/ai.zh-TW.md)
-- [網路與安全 (506)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (296)](categories/runtime.zh-TW.md)
+- [網路與安全 (507)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (298)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (208)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -806,7 +806,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-145661](entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
 | [CVE-2026-145672](entries/2026/140000/CVE-2026-145672) | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
 
-### 網路與安全 (506)
+### 網路與安全 (507)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1316,8 +1316,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-42533](entries/2026/040000/CVE-2026-42533) | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Open Source 1.30.0–1.30.3、1.31.2；NGINX Plus 37.0.0.1–37.0.2.1 | 1.30.4 / 1.31.3 |
 | [CVE-2026-63079](entries/2026/060000/CVE-2026-63079) | RBH Integra32 | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 5.1.11 R5.0 |  |
 | [CVE-2026-136132](entries/2026/130000/CVE-2026-136132) | Pangolin | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | 1.21.0 之前 | 1.21.0 |
+| [CVE-2026-145797](entries/2026/140000/CVE-2026-145797) | Pi-hole FTL | 3.1 7.2 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com) | Pi-hole FTL 6.8（Pi-hole Core 6.6 之前） | FTL 6.9 / Pi-hole Core 6.6 |
 
-### 運行環境 / 框架 / 瀏覽器 (296)
+### 運行環境 / 框架 / 瀏覽器 (298)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1617,6 +1618,8 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-145360](entries/2026/140000/CVE-2026-145360) | bb-browser | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | bb-browser 0.12.0–0.14.2 | 未確認（截至 2026-12-05 尚無修復版本） |
 | [CVE-2026-144233](entries/2026/140000/CVE-2026-144233) | RabbitMQ | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | 4.2.9 至 4.2.13 之前；4.3.3 至 4.3.8 之前；4.4.0 至 4.4.1 之前 | 4.2.13；4.3.8；4.4.1 |
 | [CVE-2026-145650](entries/2026/140000/CVE-2026-145650) | pnpm | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | 12.0.0–12.9.x | 12.10.0 |
+| [CVE-2026-145796](entries/2026/140000/CVE-2026-145796) | Lcapy | 3.1 7.8 (disclosure@vulncheck.com); 4.0 8.5 (disclosure@vulncheck.com) | Lcapy 1.26 及之前版本 | 未發版（修復 PR |
+| [CVE-2026-145801](entries/2026/140000/CVE-2026-145801) | gensio | 3.1 8.2 (disclosure@vulncheck.com); 4.0 8.8 (disclosure@vulncheck.com) | 2.1.2 至 2.8.15；3.0.0 至 3.0.5 之前 | 3.0.5 |
 
 ### 資料庫 (62)
 
