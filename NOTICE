@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-06): 1839 entries, 1922 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-06): 1843 entries, 1926 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3472,6 +3472,18 @@ CVE-2026-145661
 CVE-2026-145672
   sources/ghsa-w4c7-34wj-hqm8   license unknown
                                 https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8
+CVE-2026-145822
+  sources/dreadsec-redstar-os   license unknown
+                                https://dreadsec.co/p/exploiting-the-fuck-out-of-north-korea-s-redstar-os.html
+CVE-2026-145823
+  sources/dreadsec-redstar-os   license unknown
+                                https://dreadsec.co/p/exploiting-the-fuck-out-of-north-korea-s-redstar-os.html
+CVE-2026-145824
+  sources/dreadsec-redstar-os   license unknown
+                                https://dreadsec.co/p/exploiting-the-fuck-out-of-north-korea-s-redstar-os.html
+CVE-2026-145831
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145831
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
