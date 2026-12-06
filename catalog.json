@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T19:55:07Z",
+  "generated": "2026-12-06T20:53:41Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1843,
+  "entries": 1846,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -61764,6 +61764,56 @@
       ]
     },
     {
+      "id": "CVE-2026-145797",
+      "product": {
+        "en": "Pi-hole FTL",
+        "zh-TW": "Pi-hole FTL"
+      },
+      "score": "3.1 7.2 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com)",
+      "affected": "Pi-hole FTL 6.8（Pi-hole Core 6.6 之前）",
+      "fixed": "FTL 6.9 / Pi-hole Core 6.6",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "disclosure@vulncheck.com"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "disclosure@vulncheck.com"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "sqli"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-pj9m-9623-2g75",
+          "upstream": "https://github.com/pi-hole/FTL/security/advisories/GHSA-pj9m-9623-2g75",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -75769,6 +75819,106 @@
         {
           "id": "ghsa-jg5c-8mvg-5wph",
           "upstream": "https://github.com/pnpm/pnpm/security/advisories/GHSA-jg5c-8mvg-5wph",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145796",
+      "product": {
+        "en": "Lcapy",
+        "zh-TW": "Lcapy"
+      },
+      "score": "3.1 7.8 (disclosure@vulncheck.com); 4.0 8.5 (disclosure@vulncheck.com)",
+      "affected": "Lcapy 1.26 及之前版本",
+      "fixed": "未發版（修復 PR",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "disclosure@vulncheck.com"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "disclosure@vulncheck.com"
+        }
+      ],
+      "cwe": [
+        "CWE-95"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "mph-lcapy-175",
+          "upstream": "https://github.com/mph-/lcapy/issues/175",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145801",
+      "product": {
+        "en": "gensio",
+        "zh-TW": "gensio"
+      },
+      "score": "3.1 8.2 (disclosure@vulncheck.com); 4.0 8.8 (disclosure@vulncheck.com)",
+      "affected": "2.1.2 至 2.8.15；3.0.0 至 3.0.5 之前",
+      "fixed": "3.0.5",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+          "source": "disclosure@vulncheck.com"
+        },
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "disclosure@vulncheck.com"
+        }
+      ],
+      "cwe": [
+        "CWE-191"
+      ],
+      "demonstrated": [
+        "leak",
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "ghsa-wj9x-vf3p-jwx4",
+          "upstream": "https://github.com/cminyard/gensio/security/advisories/GHSA-wj9x-vf3p-jwx4",
           "license": "unknown"
         }
       ]
