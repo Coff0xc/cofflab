@@ -1,8 +1,8 @@
-# AI / LLM (142)
+# AI / LLM (143)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (142)
+### AI / LLM (143)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -148,3 +148,4 @@
 | [CVE-2026-145614](../entries/2026/140000/CVE-2026-145614) | MONAI | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
 | [CVE-2026-145654](../entries/2026/140000/CVE-2026-145654) | Obot | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck) | 0.21.1–0.28.1 | 0.28.2 |
 | [CVE-2026-145661](../entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
+| [CVE-2026-145672](../entries/2026/140000/CVE-2026-145672) | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
