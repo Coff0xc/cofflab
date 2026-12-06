@@ -1,8 +1,8 @@
-# AI / LLM (135)
+# AI / LLM (142)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (135)
+### AI / LLM (142)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -141,3 +141,10 @@
 | [CVE-2026-145359](../entries/2026/140000/CVE-2026-145359) | MCPJungle | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | MCPJungle 0.1.11–0.4.7 | 未確認（截至 2026-12-05 尚無修復版本） |
 | [CVE-2026-137056](../entries/2026/130000/CVE-2026-137056) | DeepSeek-Reasonix | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 2.53.0 之前（1.x 含 v1.39.7） | 2.53.0 |
 | [CVE-2026-33057](../entries/2026/030000/CVE-2026-33057) | Mesop | 3.1 9.8 (GHSA) | 1.2.2 之前 | 1.2.3 |
+| [CVE-2026-145607](../entries/2026/140000/CVE-2026-145607) | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145608](../entries/2026/140000/CVE-2026-145608) | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.0.0–1.6.1 | 1.6.2 |
+| [CVE-2026-145610](../entries/2026/140000/CVE-2026-145610) | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145611](../entries/2026/140000/CVE-2026-145611) | MONAI | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145614](../entries/2026/140000/CVE-2026-145614) | MONAI | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145654](../entries/2026/140000/CVE-2026-145654) | Obot | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck) | 0.21.1–0.28.1 | 0.28.2 |
+| [CVE-2026-145661](../entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |

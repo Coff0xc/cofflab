@@ -1,8 +1,8 @@
-# Web / CMS（623）
+# Web / CMS（627）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (623)
+### Web / CMS (627)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -629,3 +629,7 @@
 | [CVE-2022-3180](../entries/2022/000000/CVE-2022-3180) | WPGateway | 3.1 9.8 (Wordfence) | 3.5 及之前 | 無修復版本（Wordfence 建議立即移除插件） |
 | [CVE-2026-144337](../entries/2026/140000/CVE-2026-144337) | osTicket | 3.1 9.3 (VulnCheck); 4.0 8.6 (VulnCheck) | 1.17.9 之前、1.18.0–1.18.4 | 1.17.9 / 1.18.5 |
 | [CVE-2026-144944](../entries/2026/140000/CVE-2026-144944) | Dolibarr ERP CRM | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.0.0–24.0.3 | 24.0.4 |
+| [CVE-2026-145581](../entries/2026/140000/CVE-2026-145581) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.0.43 之前 | 1.0.43 |
+| [CVE-2026-145600](../entries/2026/140000/CVE-2026-145600) | SiYuan | 3.1 8.0 (VulnCheck); 4.0 8.8 (VulnCheck) | 3.8.12 之前 | 3.8.12 |
+| [CVE-2026-145620](../entries/2026/140000/CVE-2026-145620) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.8.0 之前 | 8.8.0 |
+| [CVE-2026-145627](../entries/2026/140000/CVE-2026-145627) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.7.0–8.7.x | 8.8.0 |
