@@ -1,8 +1,8 @@
-# Web / CMS（627）
+# Web / CMS（628）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (627)
+### Web / CMS (628)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -633,3 +633,4 @@
 | [CVE-2026-145600](../entries/2026/140000/CVE-2026-145600) | SiYuan | 3.1 8.0 (VulnCheck); 4.0 8.8 (VulnCheck) | 3.8.12 之前 | 3.8.12 |
 | [CVE-2026-145620](../entries/2026/140000/CVE-2026-145620) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.8.0 之前 | 8.8.0 |
 | [CVE-2026-145627](../entries/2026/140000/CVE-2026-145627) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.7.0–8.7.x | 8.8.0 |
+| [CVE-2026-145831](../entries/2026/140000/CVE-2026-145831) | Tbed | 3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck) | 20240319 及之前 |  |

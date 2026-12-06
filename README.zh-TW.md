@@ -15,17 +15,17 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (627)](categories/web.zh-TW.md)
+- [Web / CMS (628)](categories/web.zh-TW.md)
 - [AI / LLM (143)](categories/ai.zh-TW.md)
 - [網路與安全 (506)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (296)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (205)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (208)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (627)
+### Web / CMS (628)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -656,6 +656,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-145600](entries/2026/140000/CVE-2026-145600) | SiYuan | 3.1 8.0 (VulnCheck); 4.0 8.8 (VulnCheck) | 3.8.12 之前 | 3.8.12 |
 | [CVE-2026-145620](entries/2026/140000/CVE-2026-145620) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.8.0 之前 | 8.8.0 |
 | [CVE-2026-145627](entries/2026/140000/CVE-2026-145627) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.7.0–8.7.x | 8.8.0 |
+| [CVE-2026-145831](entries/2026/140000/CVE-2026-145831) | Tbed | 3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck) | 20240319 及之前 |  |
 
 ### AI / LLM (143)
 
@@ -1684,7 +1685,7 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-144665](entries/2026/140000/CVE-2026-144665) | Supabase Studio | 3.1 8.8 (NVD) | Supabase Studio commit 0433eeb5f5cc 之前（supabase/studio Docker image 2026.06.01-sha-a4334a2 之前） | commit 0433eeb5f5cc（supabase/studio Docker image 2026.06.01-sha-a4334a2） |
 | [CVE-2026-145157](entries/2026/140000/CVE-2026-145157) | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |
 
-### 作業系統 / 系統 / DevOps (205)
+### 作業系統 / 系統 / DevOps (208)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1893,6 +1894,9 @@ Coff0xc 維護的公開 PoC 策展庫，收錄 CVE 與非 CVE 漏洞。每條記
 | [CVE-2026-59346](entries/2026/050000/CVE-2026-59346) | VMware Workstation／Fusion | 3.1 9.3 (Broadcom) | VMware Workstation 25H2、26H1；VMware Fusion 25H2、26H1（具 VMXNET3 虛擬網路介面卡的虛擬機器） | 26H1u1 |
 | [CVE-2026-65136](entries/2026/060000/CVE-2026-65136) | NVIDIA Jetson Linux | 3.1 8.8 (NVIDIA) | Jetson Linux 35.6.4 及更早／36.5.1 及更早／39.2（Jetson Orin／Thor 系列） | 35.6.5、36.5.2、39.2.1 及更新版本 |
 | [CVE-2026-62360](entries/2026/060000/CVE-2026-62360) | RabbitMQ Cluster Kubernetes Operator | 4.0 8.8 (GHSA) | 2.22.0 之前 | 2.22.0 |
+| [CVE-2026-145822](entries/2026/140000/CVE-2026-145822) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
+| [CVE-2026-145823](entries/2026/140000/CVE-2026-145823) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
+| [CVE-2026-145824](entries/2026/140000/CVE-2026-145824) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
 
 
 點進 CVE 目錄查看詳細內容與引用。

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T11:43:52Z",
+  "generated": "2026-12-06T19:55:07Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1839,
+  "entries": 1843,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -30050,6 +30050,56 @@
         {
           "id": "ghsa-gc22-r333-8q45",
           "upstream": "https://github.com/grokability/snipe-it/security/advisories/GHSA-gc22-r333-8q45",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145831",
+      "product": {
+        "en": "Tbed",
+        "zh-TW": "Tbed"
+      },
+      "score": "3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck)",
+      "affected": "20240319 及之前",
+      "fixed": "",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145831",
           "license": "unknown"
         }
       ]
@@ -88295,6 +88345,156 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-hvjc-whr9-649f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145822",
+      "product": {
+        "en": "Red Star OS",
+        "zh-TW": "Red Star OS"
+      },
+      "score": "3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck)",
+      "affected": "Red Star OS 3.0",
+      "fixed": "",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "rce"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "dreadsec-redstar-os",
+          "upstream": "https://dreadsec.co/p/exploiting-the-fuck-out-of-north-korea-s-redstar-os.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145823",
+      "product": {
+        "en": "Red Star OS",
+        "zh-TW": "Red Star OS"
+      },
+      "score": "3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck)",
+      "affected": "Red Star OS 3.0",
+      "fixed": "",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "rce"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "dreadsec-redstar-os",
+          "upstream": "https://dreadsec.co/p/exploiting-the-fuck-out-of-north-korea-s-redstar-os.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145824",
+      "product": {
+        "en": "Red Star OS",
+        "zh-TW": "Red Star OS"
+      },
+      "score": "3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck)",
+      "affected": "Red Star OS 3.0",
+      "fixed": "",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-06",
+      "sources": [
+        {
+          "id": "dreadsec-redstar-os",
+          "upstream": "https://dreadsec.co/p/exploiting-the-fuck-out-of-north-korea-s-redstar-os.html",
           "license": "unknown"
         }
       ]
