@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1870 entries, 1954 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1880 entries, 1964 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2359,6 +2359,12 @@ CVE-2026-133528
                                 https://github.com/drbloop2000/BeamNG-Drive-RCE
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-133538
+  sources/aha-advisory          license unknown
+                                https://takeonme.org/cves/cve-2026-133538/
+CVE-2026-133539
+  sources/aha-advisory          license unknown
+                                https://takeonme.org/cves/cve-2026-133539/
 CVE-2026-13355
   sources/murrez-poc            MIT  Copyright (c) 2026 CVE-2026-13355 PoC contributors
                                 https://github.com/murrez/CVE-2026-13355
@@ -3442,6 +3448,9 @@ CVE-2026-145359
 CVE-2026-145360
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/bb-browser-0.12.0-through-0.14.2-missing-authentication-via-hub-mode-browser-clip
+CVE-2026-145373
+  sources/ghsa-6rrj-86cw-gg9j   license unknown
+                                https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-6rrj-86cw-gg9j
 CVE-2026-145556
   sources/ghsa-43f7-xj5x-mc34   license unknown
                                 https://github.com/siyuan-note/siyuan/security/advisories/GHSA-43f7-xj5x-mc34
@@ -3567,6 +3576,24 @@ CVE-2026-145875
 CVE-2026-145883
   sources/raisecnull-setwifi-bof  license unknown
                                 https://github.com/raisecnull/Security-Research/blob/main/TENDA-AC8/setWifi-BOF.md
+CVE-2026-145890
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145890
+CVE-2026-145892
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145892
+CVE-2026-145893
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145893
+CVE-2026-145894
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145894
+CVE-2026-146607
+  sources/yulun-skillhub        license unknown
+                                https://vul.yulun.ac.cn/20261119/skillhub/
+CVE-2026-146610
+  sources/yulun-dootask         license unknown
+                                https://vul.yulun.ac.cn/20261119/dootask/
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4846,6 +4873,9 @@ CVE-2026-77230
 CVE-2026-77234
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-77234
+CVE-2026-77245
+  sources/ghsa-6rrj-86cw-gg9j   license unknown
+                                https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-6rrj-86cw-gg9j
 CVE-2026-77291
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
