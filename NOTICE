@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1853 entries, 1936 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1855 entries, 1938 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3472,6 +3472,9 @@ CVE-2026-145661
 CVE-2026-145672
   sources/ghsa-w4c7-34wj-hqm8   license unknown
                                 https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8
+CVE-2026-145693
+  sources/microsoft-exchange-team  license unknown
+                                https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588
 CVE-2026-145767
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-2x3f-f6f8-84mh
@@ -3514,6 +3517,9 @@ CVE-2026-145824
 CVE-2026-145831
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145831
+CVE-2026-145858
+  sources/fizz-is-on-the-way-rce-mp  license unknown
+                                https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_mp
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
