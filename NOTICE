@@ -1,7 +1,6 @@
-The MIT license in LICENSE covers original curator documentation, metadata, templates, and tools in this repository.
-Third-party snapshots keep their original licenses, listed below and in each sources/*/SOURCE.yaml.
+Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1858 entries, 1941 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1859 entries, 1943 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3518,6 +3517,11 @@ CVE-2026-145823
 CVE-2026-145824
   sources/dreadsec-redstar-os   license unknown
                                 https://dreadsec.co/p/exploiting-the-fuck-out-of-north-korea-s-redstar-os.html
+CVE-2026-145825
+  sources/steiner254-issue-335  license unknown
+                                https://github.com/superstreamlabs/memphis/issues/335
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/memphis-through-1.4.4-default-root-password-authentication-bypass
 CVE-2026-145831
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145831
