@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T04:44:41Z",
+  "generated": "2026-12-07T05:44:19Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1855,
+  "entries": 1858,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -62210,6 +62210,104 @@
       ]
     },
     {
+      "id": "CVE-2026-145860",
+      "product": {
+        "en": "Edimax BR-6288ACL",
+        "zh-TW": "Edimax BR-6288ACL"
+      },
+      "score": "3.1 9.1 (VulDB); 4.0 8.5 (VulDB)",
+      "affected": "1.12",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "fizz-is-on-the-way-bof-formwlsitesurvey",
+          "upstream": "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/BufferOverflow_formWlSiteSurvey",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145861",
+      "product": {
+        "en": "Edimax BR-6288ACL",
+        "zh-TW": "Edimax BR-6288ACL"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "1.12",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "fizz-is-on-the-way-bof-formwlsitesurvey5g",
+          "upstream": "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/BufferOverflow_formWlSiteSurvey5G",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -76315,6 +76413,55 @@
         {
           "id": "ghsa-wj9x-vf3p-jwx4",
           "upstream": "https://github.com/cminyard/gensio/security/advisories/GHSA-wj9x-vf3p-jwx4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-125742",
+      "product": {
+        "en": "7-Zip",
+        "zh-TW": "7-Zip"
+      },
+      "score": "3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck)",
+      "affected": "< 26.06",
+      "fixed": "26.06",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/7-zip-before-26.06-heap-out-of-bounds-write-via-lzx-decoder-in-cab-extraction",
           "license": "unknown"
         }
       ]

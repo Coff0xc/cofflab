@@ -17,8 +17,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (630)](categories/web.md)
 - [AI / LLM (143)](categories/ai.md)
-- [Network & Security (513)](categories/net.md)
-- [Runtime / Framework / Browser (298)](categories/runtime.md)
+- [Network & Security (515)](categories/net.md)
+- [Runtime / Framework / Browser (299)](categories/runtime.md)
 - [Database (63)](categories/db.md)
 - [OS / System / DevOps (208)](categories/os.md)
 <!-- categories:end -->
@@ -808,7 +808,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145661](entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
 | [CVE-2026-145672](entries/2026/140000/CVE-2026-145672) | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
 
-### Network & Security (513)
+### Network & Security (515)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1325,8 +1325,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145770](entries/2026/140000/CVE-2026-145770) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
 | [CVE-2026-145771](entries/2026/140000/CVE-2026-145771) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
 | [CVE-2026-145858](entries/2026/140000/CVE-2026-145858) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
+| [CVE-2026-145860](entries/2026/140000/CVE-2026-145860) | Edimax BR-6288ACL | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | 1.12 |  |
+| [CVE-2026-145861](entries/2026/140000/CVE-2026-145861) | Edimax BR-6288ACL | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 1.12 |  |
 
-### Runtime / Framework / Browser (298)
+### Runtime / Framework / Browser (299)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1628,6 +1630,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145650](entries/2026/140000/CVE-2026-145650) | pnpm | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | 12.0.0–12.9.x | 12.10.0 |
 | [CVE-2026-145796](entries/2026/140000/CVE-2026-145796) | Lcapy | 3.1 7.8 (disclosure@vulncheck.com); 4.0 8.5 (disclosure@vulncheck.com) | Lcapy 1.26 及之前版本 | 未發版（修復 PR |
 | [CVE-2026-145801](entries/2026/140000/CVE-2026-145801) | gensio | 3.1 8.2 (disclosure@vulncheck.com); 4.0 8.8 (disclosure@vulncheck.com) | 2.1.2 至 2.8.15；3.0.0 至 3.0.5 之前 | 3.0.5 |
+| [CVE-2026-125742](entries/2026/120000/CVE-2026-125742) | 7-Zip | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | < 26.06 | 26.06 |
 
 ### Database (63)
 
