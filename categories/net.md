@@ -1,8 +1,8 @@
-# Network & Security (517)
+# Network & Security (518)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (517)
+### Network & Security (518)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -523,3 +523,4 @@
 | [CVE-2026-145861](../entries/2026/140000/CVE-2026-145861) | Edimax BR-6288ACL | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 1.12 |  |
 | [CVE-2026-145825](../entries/2026/140000/CVE-2026-145825) | Memphis | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | <= 1.4.4 |  |
 | [CVE-2026-145875](../entries/2026/140000/CVE-2026-145875) | TOTOLINK LR350 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 9.3.5u |  |
+| [CVE-2026-145883](../entries/2026/140000/CVE-2026-145883) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | AC8 V2, V02.03.01.90_multi |  |

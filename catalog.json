@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T10:42:36Z",
+  "generated": "2026-12-07T11:46:22Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1860,
+  "entries": 1862,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -30196,6 +30196,50 @@
         {
           "id": "microsoft-exchange-team",
           "upstream": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-116512",
+      "product": {
+        "en": "Project Manager – AI Powered Project Management, Task Management, Kanban Board & Time Tracker",
+        "zh-TW": "Project Manager – AI Powered Project Management, Task Management, Kanban Board & Time Tracker"
+      },
+      "score": "3.1 9.8 (security@wordfence.com)",
+      "affected": "≤ 4.1.1",
+      "fixed": "4.1.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@wordfence.com"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3j45-2638-6g5h",
           "license": "unknown"
         }
       ]
@@ -62408,6 +62452,56 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-7wrh-52w5-6m2p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145883",
+      "product": {
+        "en": "Tenda AC8",
+        "zh-TW": "Tenda AC8"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "AC8 V2, V02.03.01.90_multi",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "raisecnull-setwifi-bof",
+          "upstream": "https://github.com/raisecnull/Security-Research/blob/main/TENDA-AC8/setWifi-BOF.md",
           "license": "unknown"
         }
       ]
