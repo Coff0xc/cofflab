@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-06): 1847 entries, 1930 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1849 entries, 1932 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3472,6 +3472,12 @@ CVE-2026-145661
 CVE-2026-145672
   sources/ghsa-w4c7-34wj-hqm8   license unknown
                                 https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8
+CVE-2026-145767
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-2x3f-f6f8-84mh
+CVE-2026-145768
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-w4c5-q9x2-8c95
 CVE-2026-145796
   sources/mph-lcapy-175         license unknown
                                 https://github.com/mph-/lcapy/issues/175
