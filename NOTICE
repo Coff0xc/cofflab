@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1862 entries, 1946 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1866 entries, 1950 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3377,6 +3377,15 @@ CVE-2026-144884
 CVE-2026-14492
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-144937
+  sources/deepakraj-vuldb-submit  license unknown
+                                https://vuldb.com/submit/1093671
+CVE-2026-144939
+  sources/deepakraj-vuldb-submit  license unknown
+                                https://vuldb.com/submit/1093672
+CVE-2026-144940
+  sources/deepakraj-vuldb-submit  license unknown
+                                https://vuldb.com/submit/1093673
 CVE-2026-144944
   sources/ghsa-vcw7-xh5c-xj35   license unknown
                                 https://github.com/advisories/GHSA-vcw7-xh5c-xj35
@@ -3528,6 +3537,9 @@ CVE-2026-145825
 CVE-2026-145831
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145831
+CVE-2026-145835
+  sources/deepakraj-vuldb-submit  license unknown
+                                https://vuldb.com/submit/1093681
 CVE-2026-145858
   sources/fizz-is-on-the-way-rce-mp  license unknown
                                 https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_mp

@@ -19,7 +19,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (631)](categories/web.md)
 - [AI / LLM (143)](categories/ai.md)
-- [Network & Security (518)](categories/net.md)
+- [Network & Security (522)](categories/net.md)
 - [Runtime / Framework / Browser (299)](categories/runtime.md)
 - [Database (63)](categories/db.md)
 - [OS / System / DevOps (208)](categories/os.md)
@@ -811,7 +811,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145661](entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
 | [CVE-2026-145672](entries/2026/140000/CVE-2026-145672) | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
 
-### Network & Security (518)
+### Network & Security (522)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1333,6 +1333,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145825](entries/2026/140000/CVE-2026-145825) | Memphis | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | <= 1.4.4 |  |
 | [CVE-2026-145875](entries/2026/140000/CVE-2026-145875) | TOTOLINK LR350 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 9.3.5u |  |
 | [CVE-2026-145883](entries/2026/140000/CVE-2026-145883) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | AC8 V2, V02.03.01.90_multi |  |
+| [CVE-2026-144937](entries/2026/140000/CVE-2026-144937) | Tenda AC5 | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB) | AC5 03.03.14.11_multi_TDE01 |  |
+| [CVE-2026-144939](entries/2026/140000/CVE-2026-144939) | Tenda AC5 | 3.1 8.8 (VulDB); 4.0 8.5 (VulDB) | AC5 03.03.14.11 |  |
+| [CVE-2026-144940](entries/2026/140000/CVE-2026-144940) | Tenda AC5 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | AC5 03.03.14.11_multi_TDE01 |  |
+| [CVE-2026-145835](entries/2026/140000/CVE-2026-145835) | Tenda AC5 | 3.1 7.2 (VulDB); 4.0 8.6 (VulDB) | AC5 03.03.14.11 |  |
 
 ### Runtime / Framework / Browser (299)
 
