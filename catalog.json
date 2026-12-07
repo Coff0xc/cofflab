@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T05:44:19Z",
+  "generated": "2026-12-07T08:43:36Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1858,
+  "entries": 1859,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -62303,6 +62303,60 @@
         {
           "id": "fizz-is-on-the-way-bof-formwlsitesurvey5g",
           "upstream": "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/BufferOverflow_formWlSiteSurvey5G",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145825",
+      "product": {
+        "en": "Memphis",
+        "zh-TW": "Memphis"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "<= 1.4.4",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-1392"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "steiner254-issue-335",
+          "upstream": "https://github.com/superstreamlabs/memphis/issues/335",
+          "license": "unknown"
+        },
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/memphis-through-1.4.4-default-root-password-authentication-bypass",
           "license": "unknown"
         }
       ]
