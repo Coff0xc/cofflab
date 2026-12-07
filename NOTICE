@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1893 entries, 1977 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1895 entries, 1979 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3627,6 +3627,12 @@ CVE-2026-146750
 CVE-2026-146751
   sources/mobeta-guppy-preauth-rce  license unknown
                                 https://mobeta.fr/blog/pre-auth-rce-sur-guppy-cms/
+CVE-2026-146756
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146756
+CVE-2026-146758
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146758
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

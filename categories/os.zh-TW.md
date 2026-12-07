@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（208）
+# 作業系統 / 系統 / DevOps（209）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (208)
+### 作業系統 / 系統 / DevOps (209)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -214,3 +214,4 @@
 | [CVE-2026-145822](../entries/2026/140000/CVE-2026-145822) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
 | [CVE-2026-145823](../entries/2026/140000/CVE-2026-145823) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
 | [CVE-2026-145824](../entries/2026/140000/CVE-2026-145824) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
+| [CVE-2026-146758](../entries/2026/140000/CVE-2026-146758) | OneDev | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | OneDev before 17.2.5 | 17.2.5 |
