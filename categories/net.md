@@ -1,8 +1,8 @@
-# Network & Security (518)
+# Network & Security (522)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (518)
+### Network & Security (522)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -524,3 +524,7 @@
 | [CVE-2026-145825](../entries/2026/140000/CVE-2026-145825) | Memphis | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | <= 1.4.4 |  |
 | [CVE-2026-145875](../entries/2026/140000/CVE-2026-145875) | TOTOLINK LR350 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 9.3.5u |  |
 | [CVE-2026-145883](../entries/2026/140000/CVE-2026-145883) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | AC8 V2, V02.03.01.90_multi |  |
+| [CVE-2026-144937](../entries/2026/140000/CVE-2026-144937) | Tenda AC5 | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB) | AC5 03.03.14.11_multi_TDE01 |  |
+| [CVE-2026-144939](../entries/2026/140000/CVE-2026-144939) | Tenda AC5 | 3.1 8.8 (VulDB); 4.0 8.5 (VulDB) | AC5 03.03.14.11 |  |
+| [CVE-2026-144940](../entries/2026/140000/CVE-2026-144940) | Tenda AC5 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | AC5 03.03.14.11_multi_TDE01 |  |
+| [CVE-2026-145835](../entries/2026/140000/CVE-2026-145835) | Tenda AC5 | 3.1 7.2 (VulDB); 4.0 8.6 (VulDB) | AC5 03.03.14.11 |  |
