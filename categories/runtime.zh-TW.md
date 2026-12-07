@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（298）
+# 運行環境 / 框架 / 瀏覽器（299）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (298)
+### 運行環境 / 框架 / 瀏覽器 (299)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -304,3 +304,4 @@
 | [CVE-2026-145650](../entries/2026/140000/CVE-2026-145650) | pnpm | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | 12.0.0–12.9.x | 12.10.0 |
 | [CVE-2026-145796](../entries/2026/140000/CVE-2026-145796) | Lcapy | 3.1 7.8 (disclosure@vulncheck.com); 4.0 8.5 (disclosure@vulncheck.com) | Lcapy 1.26 及之前版本 | 未發版（修復 PR |
 | [CVE-2026-145801](../entries/2026/140000/CVE-2026-145801) | gensio | 3.1 8.2 (disclosure@vulncheck.com); 4.0 8.8 (disclosure@vulncheck.com) | 2.1.2 至 2.8.15；3.0.0 至 3.0.5 之前 | 3.0.5 |
+| [CVE-2026-125742](../entries/2026/120000/CVE-2026-125742) | 7-Zip | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | < 26.06 | 26.06 |
