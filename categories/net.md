@@ -1,8 +1,8 @@
-# Network & Security (512)
+# Network & Security (513)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (512)
+### Network & Security (513)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -518,3 +518,4 @@
 | [CVE-2026-145769](../entries/2026/140000/CVE-2026-145769) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
 | [CVE-2026-145770](../entries/2026/140000/CVE-2026-145770) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
 | [CVE-2026-145771](../entries/2026/140000/CVE-2026-145771) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
+| [CVE-2026-145858](../entries/2026/140000/CVE-2026-145858) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
