@@ -1,8 +1,8 @@
-# Network & Security (531)
+# Network & Security (532)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (531)
+### Network & Security (532)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -537,3 +537,4 @@
 | [CVE-2026-145894](../entries/2026/140000/CVE-2026-145894) | D-Link DCS-6501LH | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 3.03.02 |  |
 | [CVE-2026-133540](../entries/2026/130000/CVE-2026-133540) | Komodo | 3.1 8.8 (AHA!) | v2.3.4 and earlier |  |
 | [CVE-2026-133541](../entries/2026/130000/CVE-2026-133541) | Komodo | 3.1 8.8 (AHA!) | v2.3.4 and earlier |  |
+| [CVE-2026-110781](../entries/2026/110000/CVE-2026-110781) | ESPHome | 3.1 8.8 (GHSA) | ESPHome before 2026.7.3 | 2026.7.3 |
