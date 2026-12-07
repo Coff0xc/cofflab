@@ -1,8 +1,8 @@
-# Web / CMS (631)
+# Web / CMS (633)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (631)
+### Web / CMS (633)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -637,3 +637,5 @@
 | [CVE-2026-145814](../entries/2026/140000/CVE-2026-145814) | MeterSphere | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.6.4-lts 至 3.6.10-lts | 無已發佈修復版；修復提交 aa51942b 僅在 v3.x 分支 |
 | [CVE-2026-145693](../entries/2026/140000/CVE-2026-145693) | Microsoft Exchange Server | 3.1 9.3 (Microsoft) | Subscription Edition (SE), all update levels; Exchange Server 2016 and 2019 permanently vulnerable; Exchange Online not affected | 尚無修復版，僅緊急緩解（EM Service／EOMT，沿用 CVE-2026-42897 CSP 緩解） |
 | [CVE-2026-116512](../entries/2026/110000/CVE-2026-116512) | Project Manager – AI Powered Project Management, Task Management, Kanban Board & Time Tracker | 3.1 9.8 (security@wordfence.com) | ≤ 4.1.1 | 4.1.2 |
+| [CVE-2026-142118](../entries/2026/140000/CVE-2026-142118) | ONLYOFFICE Workspace | 3.1 9.8 (Airbus CERT) | 12.8.0 及之前 | 12.9 |
+| [CVE-2026-145669](../entries/2026/140000/CVE-2026-145669) | JeecgBoot | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.9.6 之前 | 3.9.6 |
