@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1880 entries, 1964 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1888 entries, 1972 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2365,6 +2365,12 @@ CVE-2026-133538
 CVE-2026-133539
   sources/aha-advisory          license unknown
                                 https://takeonme.org/cves/cve-2026-133539/
+CVE-2026-133540
+  sources/aha-advisory          license unknown
+                                https://takeonme.org/cves/cve-2026-133540/
+CVE-2026-133541
+  sources/aha-advisory          license unknown
+                                https://takeonme.org/cves/cve-2026-133541/
 CVE-2026-13355
   sources/murrez-poc            MIT  Copyright (c) 2026 CVE-2026-13355 PoC contributors
                                 https://github.com/murrez/CVE-2026-13355
@@ -3588,12 +3594,30 @@ CVE-2026-145893
 CVE-2026-145894
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145894
+CVE-2026-146602
+  sources/ghsa-vxq2-5769-9q48   license unknown
+                                https://github.com/advisories/GHSA-vxq2-5769-9q48
+CVE-2026-146603
+  sources/ghsa-5j57-fgrr-hw77   license unknown
+                                https://github.com/advisories/GHSA-5j57-fgrr-hw77
 CVE-2026-146607
   sources/yulun-skillhub        license unknown
                                 https://vul.yulun.ac.cn/20261119/skillhub/
+CVE-2026-146608
+  sources/yulun-dootask         license unknown
+                                https://vul.yulun.ac.cn/20261119/dootask/
 CVE-2026-146610
   sources/yulun-dootask         license unknown
                                 https://vul.yulun.ac.cn/20261119/dootask/
+CVE-2026-146655
+  sources/ghsa-v2hg-3vq5-gf6f   license unknown
+                                https://github.com/gramps-project/gramps-web-api/security/advisories/GHSA-v2hg-3vq5-gf6f
+CVE-2026-146658
+  sources/ghsa-7q7w-85p5-6899   license unknown
+                                https://github.com/advisories/GHSA-7q7w-85p5-6899
+CVE-2026-146705
+  sources/ghsa-6h5c-f24w-fhvc   license unknown
+                                https://github.com/Tavotsu/BaseSec/security/advisories/GHSA-6h5c-f24w-fhvc
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

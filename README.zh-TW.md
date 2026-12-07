@@ -17,17 +17,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (634)](categories/web.zh-TW.md)
+- [Web / CMS (639)](categories/web.zh-TW.md)
 - [AI / LLM (147)](categories/ai.zh-TW.md)
-- [網路與安全 (529)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (299)](categories/runtime.zh-TW.md)
+- [網路與安全 (531)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (300)](categories/runtime.zh-TW.md)
 - [資料庫 (63)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (208)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (634)
+### Web / CMS (639)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -665,6 +665,11 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-142118](entries/2026/140000/CVE-2026-142118) | ONLYOFFICE Workspace | 3.1 9.8 (Airbus CERT) | 12.8.0 及之前 | 12.9 |
 | [CVE-2026-145669](entries/2026/140000/CVE-2026-145669) | JeecgBoot | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.9.6 之前 | 3.9.6 |
 | [CVE-2026-146610](entries/2026/140000/CVE-2026-146610) | DooTask | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | 0.25.39 through 1.11.0 |  |
+| [CVE-2026-146602](entries/2026/140000/CVE-2026-146602) | CRMEB | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | 5.2.0 through 6.0.0 |  |
+| [CVE-2026-146603](entries/2026/140000/CVE-2026-146603) | CRMEB | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | 4.4.2 through 6.0.0 |  |
+| [CVE-2026-146608](entries/2026/140000/CVE-2026-146608) | DooTask | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 0.4.0 through 1.11.0 |  |
+| [CVE-2026-146655](entries/2026/140000/CVE-2026-146655) | Gramps Web API | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | from 0.3.0 before 3.21.1 | 3.21.1 |
+| [CVE-2026-146658](entries/2026/140000/CVE-2026-146658) | Banana Slides | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | through 0.4.0 |  |
 
 ### AI / LLM (147)
 
@@ -818,7 +823,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145373](entries/2026/140000/CVE-2026-145373) | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
 | [CVE-2026-146607](entries/2026/140000/CVE-2026-146607) | SkillHub | 3.1 7.4 (VulnCheck); 4.0 9.1 (VulnCheck) | 0.2.4 through 0.2.30 |  |
 
-### 網路與安全 (529)
+### 網路與安全 (531)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1351,8 +1356,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145892](entries/2026/140000/CVE-2026-145892) | D-Link DCS-6501LH | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 3.03.02 |  |
 | [CVE-2026-145893](entries/2026/140000/CVE-2026-145893) | D-Link DCS-6501LH | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 3.03.02 |  |
 | [CVE-2026-145894](entries/2026/140000/CVE-2026-145894) | D-Link DCS-6501LH | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 3.03.02 |  |
+| [CVE-2026-133540](entries/2026/130000/CVE-2026-133540) | Komodo | 3.1 8.8 (AHA!) | v2.3.4 and earlier |  |
+| [CVE-2026-133541](entries/2026/130000/CVE-2026-133541) | Komodo | 3.1 8.8 (AHA!) | v2.3.4 and earlier |  |
 
-### 運行環境 / 框架 / 瀏覽器 (299)
+### 運行環境 / 框架 / 瀏覽器 (300)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1655,6 +1662,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145796](entries/2026/140000/CVE-2026-145796) | Lcapy | 3.1 7.8 (disclosure@vulncheck.com); 4.0 8.5 (disclosure@vulncheck.com) | Lcapy 1.26 及之前版本 | 未發版（修復 PR |
 | [CVE-2026-145801](entries/2026/140000/CVE-2026-145801) | gensio | 3.1 8.2 (disclosure@vulncheck.com); 4.0 8.8 (disclosure@vulncheck.com) | 2.1.2 至 2.8.15；3.0.0 至 3.0.5 之前 | 3.0.5 |
 | [CVE-2026-125742](entries/2026/120000/CVE-2026-125742) | 7-Zip | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | < 26.06 | 26.06 |
+| [CVE-2026-146705](entries/2026/140000/CVE-2026-146705) | basesec | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | before 0.2.1 | 0.2.1 |
 
 ### 資料庫 (63)
 
