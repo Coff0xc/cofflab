@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1900 entries, 1984 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1903 entries, 1987 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3618,6 +3618,15 @@ CVE-2026-146608
 CVE-2026-146610
   sources/yulun-dootask         license unknown
                                 https://vul.yulun.ac.cn/20261119/dootask/
+CVE-2026-146634
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146634
+CVE-2026-146635
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146635
+CVE-2026-146636
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146636
 CVE-2026-146655
   sources/ghsa-v2hg-3vq5-gf6f   license unknown
                                 https://github.com/gramps-project/gramps-web-api/security/advisories/GHSA-v2hg-3vq5-gf6f
