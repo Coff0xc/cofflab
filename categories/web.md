@@ -1,8 +1,8 @@
-# Web / CMS (634)
+# Web / CMS (639)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (634)
+### Web / CMS (639)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -640,3 +640,8 @@
 | [CVE-2026-142118](../entries/2026/140000/CVE-2026-142118) | ONLYOFFICE Workspace | 3.1 9.8 (Airbus CERT) | 12.8.0 及之前 | 12.9 |
 | [CVE-2026-145669](../entries/2026/140000/CVE-2026-145669) | JeecgBoot | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.9.6 之前 | 3.9.6 |
 | [CVE-2026-146610](../entries/2026/140000/CVE-2026-146610) | DooTask | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | 0.25.39 through 1.11.0 |  |
+| [CVE-2026-146602](../entries/2026/140000/CVE-2026-146602) | CRMEB | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | 5.2.0 through 6.0.0 |  |
+| [CVE-2026-146603](../entries/2026/140000/CVE-2026-146603) | CRMEB | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | 4.4.2 through 6.0.0 |  |
+| [CVE-2026-146608](../entries/2026/140000/CVE-2026-146608) | DooTask | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 0.4.0 through 1.11.0 |  |
+| [CVE-2026-146655](../entries/2026/140000/CVE-2026-146655) | Gramps Web API | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | from 0.3.0 before 3.21.1 | 3.21.1 |
+| [CVE-2026-146658](../entries/2026/140000/CVE-2026-146658) | Banana Slides | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | through 0.4.0 |  |
