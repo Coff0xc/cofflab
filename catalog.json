@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T18:46:10Z",
+  "generated": "2026-12-07T19:53:13Z",
   "kev_catalog_version": "2026.12.07",
-  "entries": 1890,
+  "entries": 1893,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -30733,6 +30733,93 @@
         {
           "id": "mobeta-guppy-preauth-rce",
           "upstream": "https://mobeta.fr/blog/pre-auth-rce-sur-guppy-cms/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-88991",
+      "product": {
+        "en": "Silverstripe UserForms",
+        "zh-TW": "Silverstripe UserForms"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "Silverstripe UserForms before 6.4.10 and before 7.1.4",
+      "fixed": "6.4.10 / 7.1.4",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-1336"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-8f3c-h6mw-83ch",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-97388",
+      "product": {
+        "en": "Sylius PayPal Plugin",
+        "zh-TW": "Sylius PayPal Plugin"
+      },
+      "score": "3.1 10.0 (GHSA)",
+      "affected": "Sylius PayPal Plugin before 1.7.9 and before 2.0.11",
+      "fixed": "1.7.9 / 2.0.11",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "ssrf"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97388",
           "license": "unknown"
         }
       ]
@@ -63802,6 +63889,50 @@
         {
           "id": "aha-advisory",
           "upstream": "https://takeonme.org/cves/cve-2026-133541/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-110781",
+      "product": {
+        "en": "ESPHome",
+        "zh-TW": "ESPHome"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "ESPHome before 2026.7.3",
+      "fixed": "2026.7.3",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "xss"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-110781",
           "license": "unknown"
         }
       ]

@@ -17,9 +17,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (641)](categories/web.md)
+- [Web / CMS (643)](categories/web.md)
 - [AI / LLM (147)](categories/ai.md)
-- [Network & Security (531)](categories/net.md)
+- [Network & Security (532)](categories/net.md)
 - [Runtime / Framework / Browser (300)](categories/runtime.md)
 - [Database (63)](categories/db.md)
 - [OS / System / DevOps (208)](categories/os.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (641)
+### Web / CMS (643)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -672,6 +672,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146658](entries/2026/140000/CVE-2026-146658) | Banana Slides | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | through 0.4.0 |  |
 | [CVE-2026-146750](entries/2026/140000/CVE-2026-146750) | GuppY | 3.1 9.4 (VulnCheck); 4.0 8.8 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
 | [CVE-2026-146751](entries/2026/140000/CVE-2026-146751) | GuppY | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
+| [CVE-2026-88991](entries/2026/080000/CVE-2026-88991) | Silverstripe UserForms | 3.1 8.8 (GHSA) | Silverstripe UserForms before 6.4.10 and before 7.1.4 | 6.4.10 / 7.1.4 |
+| [CVE-2026-97388](entries/2026/090000/CVE-2026-97388) | Sylius PayPal Plugin | 3.1 10.0 (GHSA) | Sylius PayPal Plugin before 1.7.9 and before 2.0.11 | 1.7.9 / 2.0.11 |
 
 ### AI / LLM (147)
 
@@ -825,7 +827,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145373](entries/2026/140000/CVE-2026-145373) | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
 | [CVE-2026-146607](entries/2026/140000/CVE-2026-146607) | SkillHub | 3.1 7.4 (VulnCheck); 4.0 9.1 (VulnCheck) | 0.2.4 through 0.2.30 |  |
 
-### Network & Security (531)
+### Network & Security (532)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1360,6 +1362,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145894](entries/2026/140000/CVE-2026-145894) | D-Link DCS-6501LH | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 3.03.02 |  |
 | [CVE-2026-133540](entries/2026/130000/CVE-2026-133540) | Komodo | 3.1 8.8 (AHA!) | v2.3.4 and earlier |  |
 | [CVE-2026-133541](entries/2026/130000/CVE-2026-133541) | Komodo | 3.1 8.8 (AHA!) | v2.3.4 and earlier |  |
+| [CVE-2026-110781](entries/2026/110000/CVE-2026-110781) | ESPHome | 3.1 8.8 (GHSA) | ESPHome before 2026.7.3 | 2026.7.3 |
 
 ### Runtime / Framework / Browser (300)
 
