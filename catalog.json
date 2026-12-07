@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T18:42:24Z",
-  "kev_catalog_version": "2026.12.04",
+  "generated": "2026-12-07T18:46:10Z",
+  "kev_catalog_version": "2026.12.07",
   "entries": 1890,
   "items": [
     {
@@ -30183,11 +30183,12 @@
       "review_executed": false,
       "repro": "Pending",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "epss": null,
       "tags": [
         "web",
+        "kev",
         "in-the-wild",
         "xss"
       ],
