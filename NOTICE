@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1860 entries, 1944 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1862 entries, 1946 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -944,6 +944,9 @@ CVE-2026-116449
 CVE-2026-116499
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-116512
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-3j45-2638-6g5h
 CVE-2026-116606
   sources/watchtowrlabs-barracuda-rce  license unknown
                                 https://github.com/watchtowrlabs/watchTowr-vs-Barracuda-RCE-CVE-2026-116606-CVE-2026-111560
@@ -3537,6 +3540,9 @@ CVE-2026-145861
 CVE-2026-145875
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7wrh-52w5-6m2p
+CVE-2026-145883
+  sources/raisecnull-setwifi-bof  license unknown
+                                https://github.com/raisecnull/Security-Research/blob/main/TENDA-AC8/setWifi-BOF.md
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
