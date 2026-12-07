@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1888 entries, 1972 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1893 entries, 1977 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -692,6 +692,9 @@ CVE-2026-110697
 CVE-2026-110769
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v8pm-qrjg-7q78
+CVE-2026-110781
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-110781
 CVE-2026-110811
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3618,6 +3621,12 @@ CVE-2026-146658
 CVE-2026-146705
   sources/ghsa-6h5c-f24w-fhvc   license unknown
                                 https://github.com/Tavotsu/BaseSec/security/advisories/GHSA-6h5c-f24w-fhvc
+CVE-2026-146750
+  sources/mobeta-guppy-preauth-rce  license unknown
+                                https://mobeta.fr/blog/pre-auth-rce-sur-guppy-cms/
+CVE-2026-146751
+  sources/mobeta-guppy-preauth-rce  license unknown
+                                https://mobeta.fr/blog/pre-auth-rce-sur-guppy-cms/
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5280,6 +5289,9 @@ CVE-2026-88772
 CVE-2026-88779
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-88779
+CVE-2026-88991
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-8f3c-h6mw-83ch
 CVE-2026-89095
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5741,6 +5753,9 @@ CVE-2026-97381
                                 https://github.com/fankh/vulnerability-poc
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97381
+CVE-2026-97388
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97388
 CVE-2026-97631
   sources/slabbdev-uefi-pxe-harness  MIT
                                 https://github.com/slabbdev/uefi-pxe-cve-2026-97631

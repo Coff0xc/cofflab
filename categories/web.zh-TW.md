@@ -1,8 +1,8 @@
-# Web / CMS（641）
+# Web / CMS（643）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (641)
+### Web / CMS (643)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -647,3 +647,5 @@
 | [CVE-2026-146658](../entries/2026/140000/CVE-2026-146658) | Banana Slides | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | through 0.4.0 |  |
 | [CVE-2026-146750](../entries/2026/140000/CVE-2026-146750) | GuppY | 3.1 9.4 (VulnCheck); 4.0 8.8 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
 | [CVE-2026-146751](../entries/2026/140000/CVE-2026-146751) | GuppY | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
+| [CVE-2026-88991](../entries/2026/080000/CVE-2026-88991) | Silverstripe UserForms | 3.1 8.8 (GHSA) | Silverstripe UserForms before 6.4.10 and before 7.1.4 | 6.4.10 / 7.1.4 |
+| [CVE-2026-97388](../entries/2026/090000/CVE-2026-97388) | Sylius PayPal Plugin | 3.1 10.0 (GHSA) | Sylius PayPal Plugin before 1.7.9 and before 2.0.11 | 1.7.9 / 2.0.11 |
