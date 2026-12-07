@@ -1,8 +1,8 @@
-# Web / CMS（645）
+# Web / CMS（648）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (645)
+### Web / CMS (648)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -651,3 +651,6 @@
 | [CVE-2026-97388](../entries/2026/090000/CVE-2026-97388) | Sylius PayPal Plugin | 3.1 10.0 (GHSA) | Sylius PayPal Plugin before 1.7.9 and before 2.0.11 | 1.7.9 / 2.0.11 |
 | [CVE-2026-82401](../entries/2026/080000/CVE-2026-82401) | Gogs | 3.1 9.6 (GHSA) | Gogs 0.14.4-rc.1 之前 | 0.14.4 |
 | [CVE-2026-104883](../entries/2026/100000/CVE-2026-104883) | Contao | 3.1 8.8 (NVD) | Contao 5.0.0 至 5.3.49、5.7.0 至 5.7.11 | 5.3.50、5.7.12 |
+| [CVE-2026-146634](../entries/2026/140000/CVE-2026-146634) | supertokens-node | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.1.2、23.1.1 及 24.0.4 之前版本 | 22.1.2 / 23.1.1 / 24.0.4 |
+| [CVE-2026-146635](../entries/2026/140000/CVE-2026-146635) | supertokens-python | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.29.3、0.30.4 及 0.31.4 之前版本 | 0.29.3 / 0.30.4 / 0.31.4 |
+| [CVE-2026-146636](../entries/2026/140000/CVE-2026-146636) | supertokens-golang | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.26.1 之前版本 | 0.26.1 |
