@@ -8,6 +8,8 @@ A curated collection of public PoCs for CVE and non-CVE vulnerabilities, maintai
 
 Only publicly available material is collected. For authorized security research and defense only.
 
+The MIT license covers original curator documentation, metadata, templates, and tools. Third-party snapshots keep the licenses listed in NOTICE.
+
 Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exploitation, an entry needs a public PoC and CVSS 8.5 or above.
 
 ---
