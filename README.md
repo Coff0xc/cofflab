@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (629)](categories/web.md)
 - [AI / LLM (143)](categories/ai.md)
-- [Network & Security (507)](categories/net.md)
+- [Network & Security (509)](categories/net.md)
 - [Runtime / Framework / Browser (298)](categories/runtime.md)
 - [Database (62)](categories/db.md)
 - [OS / System / DevOps (208)](categories/os.md)
@@ -807,7 +807,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145661](entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
 | [CVE-2026-145672](entries/2026/140000/CVE-2026-145672) | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
 
-### Network & Security (507)
+### Network & Security (509)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1318,6 +1318,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-63079](entries/2026/060000/CVE-2026-63079) | RBH Integra32 | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 5.1.11 R5.0 |  |
 | [CVE-2026-136132](entries/2026/130000/CVE-2026-136132) | Pangolin | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | 1.21.0 之前 | 1.21.0 |
 | [CVE-2026-145797](entries/2026/140000/CVE-2026-145797) | Pi-hole FTL | 3.1 7.2 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com) | Pi-hole FTL 6.8（Pi-hole Core 6.6 之前） | FTL 6.9 / Pi-hole Core 6.6 |
+| [CVE-2026-145767](entries/2026/140000/CVE-2026-145767) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
+| [CVE-2026-145768](entries/2026/140000/CVE-2026-145768) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
 
 ### Runtime / Framework / Browser (298)
 

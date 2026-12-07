@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T23:47:34Z",
+  "generated": "2026-12-07T00:43:18Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1847,
+  "entries": 1849,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -61860,6 +61860,105 @@
         {
           "id": "ghsa-pj9m-9623-2g75",
           "upstream": "https://github.com/pi-hole/FTL/security/advisories/GHSA-pj9m-9623-2g75",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145767",
+      "product": {
+        "en": "Edimax BR-6288ACL",
+        "zh-TW": "Edimax BR-6288ACL"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "1.12",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-74"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-2x3f-f6f8-84mh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145768",
+      "product": {
+        "en": "Edimax BR-6288ACL",
+        "zh-TW": "Edimax BR-6288ACL"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "1.12",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-w4c5-q9x2-8c95",
           "license": "unknown"
         }
       ]

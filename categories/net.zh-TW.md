@@ -1,8 +1,8 @@
-# 網路與安全（507）
+# 網路與安全（509）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (507)
+### 網路與安全 (509)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -513,3 +513,5 @@
 | [CVE-2026-63079](../entries/2026/060000/CVE-2026-63079) | RBH Integra32 | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 5.1.11 R5.0 |  |
 | [CVE-2026-136132](../entries/2026/130000/CVE-2026-136132) | Pangolin | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | 1.21.0 之前 | 1.21.0 |
 | [CVE-2026-145797](../entries/2026/140000/CVE-2026-145797) | Pi-hole FTL | 3.1 7.2 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com) | Pi-hole FTL 6.8（Pi-hole Core 6.6 之前） | FTL 6.9 / Pi-hole Core 6.6 |
+| [CVE-2026-145767](../entries/2026/140000/CVE-2026-145767) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
+| [CVE-2026-145768](../entries/2026/140000/CVE-2026-145768) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
