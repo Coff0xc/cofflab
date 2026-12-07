@@ -19,7 +19,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [AI / LLM (143)](categories/ai.md)
 - [Network & Security (512)](categories/net.md)
 - [Runtime / Framework / Browser (298)](categories/runtime.md)
-- [Database (62)](categories/db.md)
+- [Database (63)](categories/db.md)
 - [OS / System / DevOps (208)](categories/os.md)
 <!-- categories:end -->
 
@@ -1627,7 +1627,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145796](entries/2026/140000/CVE-2026-145796) | Lcapy | 3.1 7.8 (disclosure@vulncheck.com); 4.0 8.5 (disclosure@vulncheck.com) | Lcapy 1.26 及之前版本 | 未發版（修復 PR |
 | [CVE-2026-145801](entries/2026/140000/CVE-2026-145801) | gensio | 3.1 8.2 (disclosure@vulncheck.com); 4.0 8.8 (disclosure@vulncheck.com) | 2.1.2 至 2.8.15；3.0.0 至 3.0.5 之前 | 3.0.5 |
 
-### Database (62)
+### Database (63)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1693,6 +1693,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-142651](entries/2026/140000/CVE-2026-142651) | WhoDB | 3.1 8.6 (security-advisories@github.com) | WhoDB 0.47.0 - 0.133.x | 0.134.0 |
 | [CVE-2026-144665](entries/2026/140000/CVE-2026-144665) | Supabase Studio | 3.1 8.8 (NVD) | Supabase Studio commit 0433eeb5f5cc 之前（supabase/studio Docker image 2026.06.01-sha-a4334a2 之前） | commit 0433eeb5f5cc（supabase/studio Docker image 2026.06.01-sha-a4334a2） |
 | [CVE-2026-145157](entries/2026/140000/CVE-2026-145157) | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |
+| [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 
 ### OS / System / DevOps (208)
 

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T02:40:53Z",
+  "generated": "2026-12-07T03:42:28Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1852,
+  "entries": 1853,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -79165,6 +79165,56 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-j5gg-hxv4-74gm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145810",
+      "product": {
+        "en": "NebulaGraph",
+        "zh-TW": "NebulaGraph"
+      },
+      "score": "3.1 9.8 (GHSA); 4.0 9.3 (NVD)",
+      "affected": "through 3.8.0",
+      "fixed": "上游未發佈修復版",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-8g3m-pcc4-6gw7",
           "license": "unknown"
         }
       ]
