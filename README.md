@@ -19,10 +19,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (643)](categories/web.md)
 - [AI / LLM (147)](categories/ai.md)
-- [Network & Security (532)](categories/net.md)
+- [Network & Security (533)](categories/net.md)
 - [Runtime / Framework / Browser (300)](categories/runtime.md)
 - [Database (63)](categories/db.md)
-- [OS / System / DevOps (208)](categories/os.md)
+- [OS / System / DevOps (209)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -827,7 +827,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145373](entries/2026/140000/CVE-2026-145373) | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
 | [CVE-2026-146607](entries/2026/140000/CVE-2026-146607) | SkillHub | 3.1 7.4 (VulnCheck); 4.0 9.1 (VulnCheck) | 0.2.4 through 0.2.30 |  |
 
-### Network & Security (532)
+### Network & Security (533)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1363,6 +1363,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-133540](entries/2026/130000/CVE-2026-133540) | Komodo | 3.1 8.8 (AHA!) | v2.3.4 and earlier |  |
 | [CVE-2026-133541](entries/2026/130000/CVE-2026-133541) | Komodo | 3.1 8.8 (AHA!) | v2.3.4 and earlier |  |
 | [CVE-2026-110781](entries/2026/110000/CVE-2026-110781) | ESPHome | 3.1 8.8 (GHSA) | ESPHome before 2026.7.3 | 2026.7.3 |
+| [CVE-2026-146756](entries/2026/140000/CVE-2026-146756) | ser2net | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | ser2net 4.2.1 to 4.6.9 | 4.6.10 |
 
 ### Runtime / Framework / Browser (300)
 
@@ -1737,7 +1738,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145157](entries/2026/140000/CVE-2026-145157) | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 
-### OS / System / DevOps (208)
+### OS / System / DevOps (209)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1949,6 +1950,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145822](entries/2026/140000/CVE-2026-145822) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
 | [CVE-2026-145823](entries/2026/140000/CVE-2026-145823) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
 | [CVE-2026-145824](entries/2026/140000/CVE-2026-145824) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
+| [CVE-2026-146758](entries/2026/140000/CVE-2026-146758) | OneDev | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | OneDev before 17.2.5 | 17.2.5 |
 
 
 See each CVE directory for details and references.
