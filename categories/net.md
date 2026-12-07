@@ -1,8 +1,8 @@
-# Network & Security (509)
+# Network & Security (512)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (509)
+### Network & Security (512)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -515,3 +515,6 @@
 | [CVE-2026-145797](../entries/2026/140000/CVE-2026-145797) | Pi-hole FTL | 3.1 7.2 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com) | Pi-hole FTL 6.8（Pi-hole Core 6.6 之前） | FTL 6.9 / Pi-hole Core 6.6 |
 | [CVE-2026-145767](../entries/2026/140000/CVE-2026-145767) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
 | [CVE-2026-145768](../entries/2026/140000/CVE-2026-145768) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
+| [CVE-2026-145769](../entries/2026/140000/CVE-2026-145769) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
+| [CVE-2026-145770](../entries/2026/140000/CVE-2026-145770) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
+| [CVE-2026-145771](../entries/2026/140000/CVE-2026-145771) | Edimax BR-6288ACL | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 1.12 |  |
