@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T11:46:22Z",
+  "generated": "2026-12-07T12:43:00Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1862,
+  "entries": 1866,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -62502,6 +62502,202 @@
         {
           "id": "raisecnull-setwifi-bof",
           "upstream": "https://github.com/raisecnull/Security-Research/blob/main/TENDA-AC8/setWifi-BOF.md",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144937",
+      "product": {
+        "en": "Tenda AC5",
+        "zh-TW": "Tenda AC5"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 9.4 (VulDB)",
+      "affected": "AC5 03.03.14.11_multi_TDE01",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "deepakraj-vuldb-submit",
+          "upstream": "https://vuldb.com/submit/1093671",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144939",
+      "product": {
+        "en": "Tenda AC5",
+        "zh-TW": "Tenda AC5"
+      },
+      "score": "3.1 8.8 (VulDB); 4.0 8.5 (VulDB)",
+      "affected": "AC5 03.03.14.11",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "deepakraj-vuldb-submit",
+          "upstream": "https://vuldb.com/submit/1093672",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144940",
+      "product": {
+        "en": "Tenda AC5",
+        "zh-TW": "Tenda AC5"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "AC5 03.03.14.11_multi_TDE01",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "deepakraj-vuldb-submit",
+          "upstream": "https://vuldb.com/submit/1093673",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145835",
+      "product": {
+        "en": "Tenda AC5",
+        "zh-TW": "Tenda AC5"
+      },
+      "score": "3.1 7.2 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "AC5 03.03.14.11",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-494"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "deepakraj-vuldb-submit",
+          "upstream": "https://vuldb.com/submit/1093681",
           "license": "unknown"
         }
       ]
