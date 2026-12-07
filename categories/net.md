@@ -1,8 +1,8 @@
-# Network & Security (516)
+# Network & Security (517)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (516)
+### Network & Security (517)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -522,3 +522,4 @@
 | [CVE-2026-145860](../entries/2026/140000/CVE-2026-145860) | Edimax BR-6288ACL | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | 1.12 |  |
 | [CVE-2026-145861](../entries/2026/140000/CVE-2026-145861) | Edimax BR-6288ACL | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 1.12 |  |
 | [CVE-2026-145825](../entries/2026/140000/CVE-2026-145825) | Memphis | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | <= 1.4.4 |  |
+| [CVE-2026-145875](../entries/2026/140000/CVE-2026-145875) | TOTOLINK LR350 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 9.3.5u |  |
