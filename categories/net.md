@@ -1,8 +1,8 @@
-# Network & Security (533)
+# Network & Security (534)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (533)
+### Network & Security (534)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -539,3 +539,4 @@
 | [CVE-2026-133541](../entries/2026/130000/CVE-2026-133541) | Komodo | 3.1 8.8 (AHA!) | v2.3.4 and earlier |  |
 | [CVE-2026-110781](../entries/2026/110000/CVE-2026-110781) | ESPHome | 3.1 8.8 (GHSA) | ESPHome before 2026.7.3 | 2026.7.3 |
 | [CVE-2026-146756](../entries/2026/140000/CVE-2026-146756) | ser2net | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | ser2net 4.2.1 to 4.6.9 | 4.6.10 |
+| [CVE-2026-64854](../entries/2026/060000/CVE-2026-64854) | Versity Gateway | 3.1 9.8 (GHSA) | versitygw 1.7.0 之前 | 1.7.0 |

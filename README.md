@@ -17,9 +17,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (643)](categories/web.md)
-- [AI / LLM (147)](categories/ai.md)
-- [Network & Security (533)](categories/net.md)
+- [Web / CMS (645)](categories/web.md)
+- [AI / LLM (149)](categories/ai.md)
+- [Network & Security (534)](categories/net.md)
 - [Runtime / Framework / Browser (300)](categories/runtime.md)
 - [Database (63)](categories/db.md)
 - [OS / System / DevOps (209)](categories/os.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (643)
+### Web / CMS (645)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -674,8 +674,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146751](entries/2026/140000/CVE-2026-146751) | GuppY | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
 | [CVE-2026-88991](entries/2026/080000/CVE-2026-88991) | Silverstripe UserForms | 3.1 8.8 (GHSA) | Silverstripe UserForms before 6.4.10 and before 7.1.4 | 6.4.10 / 7.1.4 |
 | [CVE-2026-97388](entries/2026/090000/CVE-2026-97388) | Sylius PayPal Plugin | 3.1 10.0 (GHSA) | Sylius PayPal Plugin before 1.7.9 and before 2.0.11 | 1.7.9 / 2.0.11 |
+| [CVE-2026-82401](entries/2026/080000/CVE-2026-82401) | Gogs | 3.1 9.6 (GHSA) | Gogs 0.14.4-rc.1 之前 | 0.14.4 |
+| [CVE-2026-104883](entries/2026/100000/CVE-2026-104883) | Contao | 3.1 8.8 (NVD) | Contao 5.0.0 至 5.3.49、5.7.0 至 5.7.11 | 5.3.50、5.7.12 |
 
-### AI / LLM (147)
+### AI / LLM (149)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -826,8 +828,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-77245](entries/2026/070000/CVE-2026-77245) | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
 | [CVE-2026-145373](entries/2026/140000/CVE-2026-145373) | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
 | [CVE-2026-146607](entries/2026/140000/CVE-2026-146607) | SkillHub | 3.1 7.4 (VulnCheck); 4.0 9.1 (VulnCheck) | 0.2.4 through 0.2.30 |  |
+| [CVE-2026-62970](entries/2026/060000/CVE-2026-62970) | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
+| [CVE-2026-108391](entries/2026/100000/CVE-2026-108391) | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
 
-### Network & Security (533)
+### Network & Security (534)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1364,6 +1368,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-133541](entries/2026/130000/CVE-2026-133541) | Komodo | 3.1 8.8 (AHA!) | v2.3.4 and earlier |  |
 | [CVE-2026-110781](entries/2026/110000/CVE-2026-110781) | ESPHome | 3.1 8.8 (GHSA) | ESPHome before 2026.7.3 | 2026.7.3 |
 | [CVE-2026-146756](entries/2026/140000/CVE-2026-146756) | ser2net | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | ser2net 4.2.1 to 4.6.9 | 4.6.10 |
+| [CVE-2026-64854](entries/2026/060000/CVE-2026-64854) | Versity Gateway | 3.1 9.8 (GHSA) | versitygw 1.7.0 之前 | 1.7.0 |
 
 ### Runtime / Framework / Browser (300)
 

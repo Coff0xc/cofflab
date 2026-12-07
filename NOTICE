@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1895 entries, 1979 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1900 entries, 1984 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -516,6 +516,9 @@ CVE-2026-104798
 CVE-2026-104846
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-104846
+CVE-2026-104883
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-104883
 CVE-2026-104935
   sources/volexity-blog         license unknown
                                 https://www.volexity.com/blog/2026/10/13/a-series-of-unauthenticated-events-chained-exploitation-of-ivanti-connect-secure-zero-days/
@@ -612,6 +615,9 @@ CVE-2026-108183
 CVE-2026-108390
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-r9q4-pmcm-5qqf
+CVE-2026-108391
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-108391
 CVE-2026-109218
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-gfc3-vp5h-pp8w
@@ -4371,6 +4377,9 @@ CVE-2026-62841
 CVE-2026-62870
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-62870
+CVE-2026-62970
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-62970
 CVE-2026-63017
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-63017
@@ -4442,6 +4451,9 @@ CVE-2026-64832
 CVE-2026-64849
   sources/isaca0315-mlflow      license unknown
                                 https://github.com/isaca0315/CVE-2026-64849-poc-lab
+CVE-2026-64854
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-64854
 CVE-2026-64855
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/hitoshyamamoto/soapbar/security-advisories/GHSA-859w-52fx-hcm6
@@ -5079,6 +5091,9 @@ CVE-2026-82384
 CVE-2026-82391
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82391
+CVE-2026-82401
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82401
 CVE-2026-82418
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82418
