@@ -17,9 +17,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (631)](categories/web.zh-TW.md)
-- [AI / LLM (143)](categories/ai.zh-TW.md)
-- [網路與安全 (522)](categories/net.zh-TW.md)
+- [Web / CMS (633)](categories/web.zh-TW.md)
+- [AI / LLM (144)](categories/ai.zh-TW.md)
+- [網路與安全 (523)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (299)](categories/runtime.zh-TW.md)
 - [資料庫 (63)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (208)](categories/os.zh-TW.md)
@@ -27,7 +27,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 ## 目錄
 
-### Web / CMS (631)
+### Web / CMS (633)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -662,8 +662,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145814](entries/2026/140000/CVE-2026-145814) | MeterSphere | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.6.4-lts 至 3.6.10-lts | 無已發佈修復版；修復提交 aa51942b 僅在 v3.x 分支 |
 | [CVE-2026-145693](entries/2026/140000/CVE-2026-145693) | Microsoft Exchange Server | 3.1 9.3 (Microsoft) | Subscription Edition (SE), all update levels; Exchange Server 2016 and 2019 permanently vulnerable; Exchange Online not affected | 尚無修復版，僅緊急緩解（EM Service／EOMT，沿用 CVE-2026-42897 CSP 緩解） |
 | [CVE-2026-116512](entries/2026/110000/CVE-2026-116512) | Project Manager – AI Powered Project Management, Task Management, Kanban Board & Time Tracker | 3.1 9.8 (security@wordfence.com) | ≤ 4.1.1 | 4.1.2 |
+| [CVE-2026-142118](entries/2026/140000/CVE-2026-142118) | ONLYOFFICE Workspace | 3.1 9.8 (Airbus CERT) | 12.8.0 及之前 | 12.9 |
+| [CVE-2026-145669](entries/2026/140000/CVE-2026-145669) | JeecgBoot | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.9.6 之前 | 3.9.6 |
 
-### AI / LLM (143)
+### AI / LLM (144)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -810,8 +812,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145654](entries/2026/140000/CVE-2026-145654) | Obot | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck) | 0.21.1–0.28.1 | 0.28.2 |
 | [CVE-2026-145661](entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
 | [CVE-2026-145672](entries/2026/140000/CVE-2026-145672) | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
+| [CVE-2026-145805](entries/2026/140000/CVE-2026-145805) | FiftyOne | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.22.1 及之前 |  |
 
-### 網路與安全 (522)
+### 網路與安全 (523)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1337,6 +1340,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-144939](entries/2026/140000/CVE-2026-144939) | Tenda AC5 | 3.1 8.8 (VulDB); 4.0 8.5 (VulDB) | AC5 03.03.14.11 |  |
 | [CVE-2026-144940](entries/2026/140000/CVE-2026-144940) | Tenda AC5 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | AC5 03.03.14.11_multi_TDE01 |  |
 | [CVE-2026-145835](entries/2026/140000/CVE-2026-145835) | Tenda AC5 | 3.1 7.2 (VulDB); 4.0 8.6 (VulDB) | AC5 03.03.14.11 |  |
+| [CVE-2026-145811](entries/2026/140000/CVE-2026-145811) | Mycodo | 3.1 9.4 (VulnCheck); 4.0 8.8 (VulnCheck) | 8.18.0 之前 | 8.18.0 |
 
 ### 運行環境 / 框架 / 瀏覽器 (299)
 

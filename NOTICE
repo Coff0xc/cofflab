@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1866 entries, 1950 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1870 entries, 1954 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3226,6 +3226,9 @@ CVE-2026-142097
 CVE-2026-142098
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-142118
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-142118
 CVE-2026-142150
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3484,6 +3487,9 @@ CVE-2026-145654
 CVE-2026-145661
   sources/ghsa-m4h4-qcv8-x4c8   license unknown
                                 https://github.com/BaaRai/ARTEX/security/advisories/GHSA-m4h4-qcv8-x4c8
+CVE-2026-145669
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145669
 CVE-2026-145672
   sources/ghsa-w4c7-34wj-hqm8   license unknown
                                 https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8
@@ -3514,9 +3520,15 @@ CVE-2026-145797
 CVE-2026-145801
   sources/ghsa-wj9x-vf3p-jwx4   license unknown
                                 https://github.com/cminyard/gensio/security/advisories/GHSA-wj9x-vf3p-jwx4
+CVE-2026-145805
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145805
 CVE-2026-145810
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8g3m-pcc4-6gw7
+CVE-2026-145811
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145811
 CVE-2026-145814
   sources/exploitintel-eip-pocs  license unknown
                                 https://github.com/exploitintel/eip-pocs-and-cves
