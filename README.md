@@ -17,9 +17,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (630)](categories/web.md)
+- [Web / CMS (631)](categories/web.md)
 - [AI / LLM (143)](categories/ai.md)
-- [Network & Security (517)](categories/net.md)
+- [Network & Security (518)](categories/net.md)
 - [Runtime / Framework / Browser (299)](categories/runtime.md)
 - [Database (63)](categories/db.md)
 - [OS / System / DevOps (208)](categories/os.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (630)
+### Web / CMS (631)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -661,6 +661,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145831](entries/2026/140000/CVE-2026-145831) | Tbed | 3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck) | 20240319 及之前 |  |
 | [CVE-2026-145814](entries/2026/140000/CVE-2026-145814) | MeterSphere | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.6.4-lts 至 3.6.10-lts | 無已發佈修復版；修復提交 aa51942b 僅在 v3.x 分支 |
 | [CVE-2026-145693](entries/2026/140000/CVE-2026-145693) | Microsoft Exchange Server | 3.1 9.3 (Microsoft) | Subscription Edition (SE), all update levels; Exchange Server 2016 and 2019 permanently vulnerable; Exchange Online not affected | 尚無修復版，僅緊急緩解（EM Service／EOMT，沿用 CVE-2026-42897 CSP 緩解） |
+| [CVE-2026-116512](entries/2026/110000/CVE-2026-116512) | Project Manager – AI Powered Project Management, Task Management, Kanban Board & Time Tracker | 3.1 9.8 (security@wordfence.com) | ≤ 4.1.1 | 4.1.2 |
 
 ### AI / LLM (143)
 
@@ -810,7 +811,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145661](entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
 | [CVE-2026-145672](entries/2026/140000/CVE-2026-145672) | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
 
-### Network & Security (517)
+### Network & Security (518)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1331,6 +1332,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145861](entries/2026/140000/CVE-2026-145861) | Edimax BR-6288ACL | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 1.12 |  |
 | [CVE-2026-145825](entries/2026/140000/CVE-2026-145825) | Memphis | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | <= 1.4.4 |  |
 | [CVE-2026-145875](entries/2026/140000/CVE-2026-145875) | TOTOLINK LR350 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 9.3.5u |  |
+| [CVE-2026-145883](entries/2026/140000/CVE-2026-145883) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | AC8 V2, V02.03.01.90_multi |  |
 
 ### Runtime / Framework / Browser (299)
 
