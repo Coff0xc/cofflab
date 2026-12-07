@@ -19,7 +19,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (630)](categories/web.zh-TW.md)
 - [AI / LLM (143)](categories/ai.zh-TW.md)
-- [網路與安全 (516)](categories/net.zh-TW.md)
+- [網路與安全 (517)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (299)](categories/runtime.zh-TW.md)
 - [資料庫 (63)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (208)](categories/os.zh-TW.md)
@@ -810,7 +810,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145661](entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
 | [CVE-2026-145672](entries/2026/140000/CVE-2026-145672) | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
 
-### 網路與安全 (516)
+### 網路與安全 (517)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1330,6 +1330,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145860](entries/2026/140000/CVE-2026-145860) | Edimax BR-6288ACL | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | 1.12 |  |
 | [CVE-2026-145861](entries/2026/140000/CVE-2026-145861) | Edimax BR-6288ACL | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 1.12 |  |
 | [CVE-2026-145825](entries/2026/140000/CVE-2026-145825) | Memphis | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | <= 1.4.4 |  |
+| [CVE-2026-145875](entries/2026/140000/CVE-2026-145875) | TOTOLINK LR350 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | 9.3.5u |  |
 
 ### 運行環境 / 框架 / 瀏覽器 (299)
 
