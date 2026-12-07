@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T03:42:28Z",
+  "generated": "2026-12-07T04:44:41Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1853,
+  "entries": 1855,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -30151,6 +30151,51 @@
         {
           "id": "exploitintel-eip-pocs",
           "upstream": "https://github.com/exploitintel/eip-pocs-and-cves",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145693",
+      "product": {
+        "en": "Microsoft Exchange Server",
+        "zh-TW": "Microsoft Exchange Server"
+      },
+      "score": "3.1 9.3 (Microsoft)",
+      "affected": "Subscription Edition (SE), all update levels; Exchange Server 2016 and 2019 permanently vulnerable; Exchange Online not affected",
+      "fixed": "尚無修復版，僅緊急緩解（EM Service／EOMT，沿用 CVE-2026-42897 CSP 緩解）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "microsoft-exchange-team",
+          "upstream": "https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588",
           "license": "unknown"
         }
       ]
@@ -62109,6 +62154,57 @@
         {
           "id": "fizz-is-on-the-way-rce-formwlbasic5g",
           "upstream": "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_formWlbasic5G",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145858",
+      "product": {
+        "en": "Edimax BR-6288ACL",
+        "zh-TW": "Edimax BR-6288ACL"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "1.12",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "fizz-is-on-the-way-rce-mp",
+          "upstream": "https://github.com/fizz-is-on-the-way/IoT_vuls2/tree/master/BR-6288ACL/RCE_mp",
           "license": "unknown"
         }
       ]
