@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (639)](categories/web.md)
+- [Web / CMS (641)](categories/web.md)
 - [AI / LLM (147)](categories/ai.md)
 - [Network & Security (531)](categories/net.md)
 - [Runtime / Framework / Browser (300)](categories/runtime.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (639)
+### Web / CMS (641)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -670,6 +670,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146608](entries/2026/140000/CVE-2026-146608) | DooTask | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 0.4.0 through 1.11.0 |  |
 | [CVE-2026-146655](entries/2026/140000/CVE-2026-146655) | Gramps Web API | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | from 0.3.0 before 3.21.1 | 3.21.1 |
 | [CVE-2026-146658](entries/2026/140000/CVE-2026-146658) | Banana Slides | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | through 0.4.0 |  |
+| [CVE-2026-146750](entries/2026/140000/CVE-2026-146750) | GuppY | 3.1 9.4 (VulnCheck); 4.0 8.8 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
+| [CVE-2026-146751](entries/2026/140000/CVE-2026-146751) | GuppY | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
 
 ### AI / LLM (147)
 
