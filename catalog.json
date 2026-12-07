@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-07T12:43:00Z",
+  "generated": "2026-12-07T14:57:17Z",
   "kev_catalog_version": "2026.12.04",
-  "entries": 1866,
+  "entries": 1870,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -30245,6 +30245,100 @@
       ]
     },
     {
+      "id": "CVE-2026-142118",
+      "product": {
+        "en": "ONLYOFFICE Workspace",
+        "zh-TW": "ONLYOFFICE Workspace"
+      },
+      "score": "3.1 9.8 (Airbus CERT)",
+      "affected": "12.8.0 及之前",
+      "fixed": "12.9",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Airbus CERT"
+        }
+      ],
+      "cwe": [
+        "CWE-321"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-142118",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145669",
+      "product": {
+        "en": "JeecgBoot",
+        "zh-TW": "JeecgBoot"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "3.9.6 之前",
+      "fixed": "3.9.6",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145669",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -37096,6 +37190,56 @@
         {
           "id": "ghsa-w4c7-34wj-hqm8",
           "upstream": "https://github.com/BerriAI/litellm/security/advisories/GHSA-w4c7-34wj-hqm8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145805",
+      "product": {
+        "en": "FiftyOne",
+        "zh-TW": "FiftyOne"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "1.22.1 及之前",
+      "fixed": "",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-352"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "csrf"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145805",
           "license": "unknown"
         }
       ]
@@ -62698,6 +62842,56 @@
         {
           "id": "deepakraj-vuldb-submit",
           "upstream": "https://vuldb.com/submit/1093681",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145811",
+      "product": {
+        "en": "Mycodo",
+        "zh-TW": "Mycodo"
+      },
+      "score": "3.1 9.4 (VulnCheck); 4.0 8.8 (VulnCheck)",
+      "affected": "8.18.0 之前",
+      "fixed": "8.18.0",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.4,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-07",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-145811",
           "license": "unknown"
         }
       ]

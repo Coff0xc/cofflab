@@ -1,8 +1,8 @@
-# Network & Security (522)
+# Network & Security (523)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (522)
+### Network & Security (523)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -528,3 +528,4 @@
 | [CVE-2026-144939](../entries/2026/140000/CVE-2026-144939) | Tenda AC5 | 3.1 8.8 (VulDB); 4.0 8.5 (VulDB) | AC5 03.03.14.11 |  |
 | [CVE-2026-144940](../entries/2026/140000/CVE-2026-144940) | Tenda AC5 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | AC5 03.03.14.11_multi_TDE01 |  |
 | [CVE-2026-145835](../entries/2026/140000/CVE-2026-145835) | Tenda AC5 | 3.1 7.2 (VulDB); 4.0 8.6 (VulDB) | AC5 03.03.14.11 |  |
+| [CVE-2026-145811](../entries/2026/140000/CVE-2026-145811) | Mycodo | 3.1 9.4 (VulnCheck); 4.0 8.8 (VulnCheck) | 8.18.0 之前 | 8.18.0 |
