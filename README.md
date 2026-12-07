@@ -17,9 +17,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (633)](categories/web.md)
-- [AI / LLM (144)](categories/ai.md)
-- [Network & Security (523)](categories/net.md)
+- [Web / CMS (634)](categories/web.md)
+- [AI / LLM (147)](categories/ai.md)
+- [Network & Security (529)](categories/net.md)
 - [Runtime / Framework / Browser (299)](categories/runtime.md)
 - [Database (63)](categories/db.md)
 - [OS / System / DevOps (208)](categories/os.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (633)
+### Web / CMS (634)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -664,8 +664,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-116512](entries/2026/110000/CVE-2026-116512) | Project Manager – AI Powered Project Management, Task Management, Kanban Board & Time Tracker | 3.1 9.8 (security@wordfence.com) | ≤ 4.1.1 | 4.1.2 |
 | [CVE-2026-142118](entries/2026/140000/CVE-2026-142118) | ONLYOFFICE Workspace | 3.1 9.8 (Airbus CERT) | 12.8.0 及之前 | 12.9 |
 | [CVE-2026-145669](entries/2026/140000/CVE-2026-145669) | JeecgBoot | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.9.6 之前 | 3.9.6 |
+| [CVE-2026-146610](entries/2026/140000/CVE-2026-146610) | DooTask | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | 0.25.39 through 1.11.0 |  |
 
-### AI / LLM (144)
+### AI / LLM (147)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -813,8 +814,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145661](entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
 | [CVE-2026-145672](entries/2026/140000/CVE-2026-145672) | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
 | [CVE-2026-145805](entries/2026/140000/CVE-2026-145805) | FiftyOne | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.22.1 及之前 |  |
+| [CVE-2026-77245](entries/2026/070000/CVE-2026-77245) | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
+| [CVE-2026-145373](entries/2026/140000/CVE-2026-145373) | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
+| [CVE-2026-146607](entries/2026/140000/CVE-2026-146607) | SkillHub | 3.1 7.4 (VulnCheck); 4.0 9.1 (VulnCheck) | 0.2.4 through 0.2.30 |  |
 
-### Network & Security (523)
+### Network & Security (529)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1341,6 +1345,12 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-144940](entries/2026/140000/CVE-2026-144940) | Tenda AC5 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | AC5 03.03.14.11_multi_TDE01 |  |
 | [CVE-2026-145835](entries/2026/140000/CVE-2026-145835) | Tenda AC5 | 3.1 7.2 (VulDB); 4.0 8.6 (VulDB) | AC5 03.03.14.11 |  |
 | [CVE-2026-145811](entries/2026/140000/CVE-2026-145811) | Mycodo | 3.1 9.4 (VulnCheck); 4.0 8.8 (VulnCheck) | 8.18.0 之前 | 8.18.0 |
+| [CVE-2026-133538](entries/2026/130000/CVE-2026-133538) | Komodo | 3.1 9.8 (AHA!) | 1.13.0 through 2.3.4 |  |
+| [CVE-2026-133539](entries/2026/130000/CVE-2026-133539) | Komodo Periphery | 3.1 9.8 (AHA!) | v1 through 1.19.5 | v2.0.0 |
+| [CVE-2026-145890](entries/2026/140000/CVE-2026-145890) | D-Link DCS-6501LH | 3.1 9.8 (VulDB); 4.0 8.9 (VulDB) | 3.03.02 |  |
+| [CVE-2026-145892](entries/2026/140000/CVE-2026-145892) | D-Link DCS-6501LH | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 3.03.02 |  |
+| [CVE-2026-145893](entries/2026/140000/CVE-2026-145893) | D-Link DCS-6501LH | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 3.03.02 |  |
+| [CVE-2026-145894](entries/2026/140000/CVE-2026-145894) | D-Link DCS-6501LH | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 3.03.02 |  |
 
 ### Runtime / Framework / Browser (299)
 
