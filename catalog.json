@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08T03:47:31Z",
+  "generated": "2026-12-08T04:45:37Z",
   "kev_catalog_version": "2026.12.07",
-  "entries": 1911,
+  "entries": 1912,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31105,6 +31105,50 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144465",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-118423",
+      "product": {
+        "en": "WP Libre Form",
+        "zh-TW": "WP Libre Form"
+      },
+      "score": "3.1 10.0 (contact@wpscan.com)",
+      "affected": "≤ 1.5.0.1",
+      "fixed": "",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "contact@wpscan.com"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mhrf-qjwq-4j74",
           "license": "unknown"
         }
       ]
