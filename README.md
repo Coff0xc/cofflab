@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (650)](categories/web.md)
+- [Web / CMS (651)](categories/web.md)
 - [AI / LLM (149)](categories/ai.md)
 - [Network & Security (540)](categories/net.md)
 - [Runtime / Framework / Browser (300)](categories/runtime.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (650)
+### Web / CMS (651)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -681,6 +681,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146636](entries/2026/140000/CVE-2026-146636) | supertokens-golang | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.26.1 之前版本 | 0.26.1 |
 | [CVE-2026-144465](entries/2026/140000/CVE-2026-144465) | Payload CMS | 3.1 8.3 (GHSA); 4.0 8.7 (GHSA) | 3.0.0 至 3.89.0 之前；4.0.0-canary.0 至 4.0.0-canary.29 之前 | 3.89.0、4.0.0-canary.29 |
 | [CVE-2026-118423](entries/2026/110000/CVE-2026-118423) | WP Libre Form | 3.1 10.0 (contact@wpscan.com) | ≤ 1.5.0.1 |  |
+| [CVE-2026-120171](entries/2026/120000/CVE-2026-120171) | SAP Commerce Cloud | 3.1 10.0 (SAP) | SAP Commerce Cloud（受影響部署；配置問題致 HAC 元件未授權外部可達，影響版本見 SAP Note 3847861） | unknown |
 
 ### AI / LLM (149)
 
