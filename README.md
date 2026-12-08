@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (658)](categories/web.md)
+- [Web / CMS (659)](categories/web.md)
 - [AI / LLM (152)](categories/ai.md)
 - [Network & Security (541)](categories/net.md)
 - [Runtime / Framework / Browser (301)](categories/runtime.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (658)
+### Web / CMS (659)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -689,6 +689,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-144014](entries/2026/140000/CVE-2026-144014) | Breeze | 3.1 8.8 (Patchstack) | Breeze < 2.6.6 | 2.6.6 |
 | [CVE-2026-147017](entries/2026/140000/CVE-2026-147017) | MISP | 4.0 9.2 (NVD) | MISP < 2.5.54 | 2.5.54 |
 | [CVE-2026-48282](entries/2026/040000/CVE-2026-48282) | ColdFusion | 3.1 10.0 (Adobe) | ColdFusion 2025 Update 9 and earlier, ColdFusion 2023 Update 20 and earlier | 2025 Update 10 / 2023 Update 21 (APSB26-68) |
+| [GHSA-783c-g97w-mq7q](entries/ghsa/GHSA-783c-g97w-mq7q) | d9 | 3.1 8.6 (GHSA) | @wbce-d9/api < 12.5.11 | 12.5.11 |
 
 ### AI / LLM (152)
 
