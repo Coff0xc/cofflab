@@ -19,7 +19,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (648)](categories/web.zh-TW.md)
 - [AI / LLM (149)](categories/ai.zh-TW.md)
-- [網路與安全 (534)](categories/net.zh-TW.md)
+- [網路與安全 (535)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (300)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (209)](categories/os.zh-TW.md)
@@ -834,7 +834,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-62970](entries/2026/060000/CVE-2026-62970) | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
 | [CVE-2026-108391](entries/2026/100000/CVE-2026-108391) | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
 
-### 網路與安全 (534)
+### 網路與安全 (535)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1372,6 +1372,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-110781](entries/2026/110000/CVE-2026-110781) | ESPHome | 3.1 8.8 (GHSA) | ESPHome before 2026.7.3 | 2026.7.3 |
 | [CVE-2026-146756](entries/2026/140000/CVE-2026-146756) | ser2net | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | ser2net 4.2.1 to 4.6.9 | 4.6.10 |
 | [CVE-2026-64854](entries/2026/060000/CVE-2026-64854) | Versity Gateway | 3.1 9.8 (GHSA) | versitygw 1.7.0 之前 | 1.7.0 |
+| [CVE-2026-146728](entries/2026/140000/CVE-2026-146728) | D-Link DCS-931L / DCS-932L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L / DCS-932L 1.12.02 / 1.12.03 | 無（產品已停止支援） |
 
 ### 運行環境 / 框架 / 瀏覽器 (300)
 
