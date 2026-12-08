@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-08): 1923 entries, 2007 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-08): 1924 entries, 2008 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4166,6 +4166,9 @@ CVE-2026-47884
 CVE-2026-47892
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-9qf2-26p9-2q2q
+CVE-2026-48282
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-jfrp-7pp5-772c
 CVE-2026-48356
   sources/ghost-bx1-poc         Unlicense
                                 https://github.com/Ghost-Bx1/cve-2026-48356-magento-file-upload-rce
