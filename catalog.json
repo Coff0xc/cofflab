@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08T19:54:49Z",
+  "generated": "2026-12-08T20:46:47Z",
   "kev_catalog_version": "2026.12.08",
-  "entries": 1923,
+  "entries": 1924,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31464,6 +31464,52 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-mp52-584q-2xq9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-48282",
+      "product": {
+        "en": "ColdFusion",
+        "zh-TW": "ColdFusion"
+      },
+      "score": "3.1 10.0 (Adobe)",
+      "affected": "ColdFusion 2025 Update 9 and earlier, ColdFusion 2023 Update 20 and earlier",
+      "fixed": "2025 Update 10 / 2023 Update 21 (APSB26-68)",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Adobe"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-jfrp-7pp5-772c",
           "license": "unknown"
         }
       ]

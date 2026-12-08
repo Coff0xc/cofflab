@@ -1,8 +1,8 @@
-# Web / CMS（657）
+# Web / CMS（658）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (657)
+### Web / CMS (658)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -663,3 +663,4 @@
 | [CVE-2026-144487](../entries/2026/140000/CVE-2026-144487) | Vendure | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Vendure < 3.7.3 | 3.7.3（Admin API 不再返回 token；3.8.0 停止寫入 job data） |
 | [CVE-2026-144014](../entries/2026/140000/CVE-2026-144014) | Breeze | 3.1 8.8 (Patchstack) | Breeze < 2.6.6 | 2.6.6 |
 | [CVE-2026-147017](../entries/2026/140000/CVE-2026-147017) | MISP | 4.0 9.2 (NVD) | MISP < 2.5.54 | 2.5.54 |
+| [CVE-2026-48282](../entries/2026/040000/CVE-2026-48282) | ColdFusion | 3.1 10.0 (Adobe) | ColdFusion 2025 Update 9 and earlier, ColdFusion 2023 Update 20 and earlier | 2025 Update 10 / 2023 Update 21 (APSB26-68) |
