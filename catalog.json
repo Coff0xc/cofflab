@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T14:41:42Z",
+  "generated": "2026-12-08T16:47:34Z",
   "kev_catalog_version": "2026.12.07",
   "entries": 1920,
   "items": [
@@ -45839,7 +45839,7 @@
         "en": "FortiAnalyzer / FortiManager",
         "zh-TW": "FortiAnalyzer / FortiManager"
       },
-      "score": "3.1 9.0 (Fortinet)",
+      "score": "3.1 9.0 (Fortinet); 3.1 9.8 (NVD (Fortinet PSIRT))",
       "affected": "FortiAnalyzer / FortiManager 8.0.0 / 7.6.0-7.6.7 / 7.4.0-7.4.11 (7.2 not affected)",
       "fixed": "8.0.1 / 7.6.8 / 7.4.12",
       "category": "net",
@@ -45849,6 +45849,12 @@
           "score": 9.0,
           "vector": "",
           "source": "Fortinet"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD (Fortinet PSIRT)"
         }
       ],
       "cwe": [
