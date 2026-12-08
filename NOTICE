@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-08): 1914 entries, 1998 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-08): 1917 entries, 2001 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -874,6 +874,9 @@ CVE-2026-115560
 CVE-2026-115576
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-115576
+CVE-2026-115670
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-115670
 CVE-2026-115731
   sources/openvox-advisory-poc  license unknown
                                 https://github.com/OpenVoxProject/openvox/security/advisories/GHSA-ffr6-rwpm-p5wq
@@ -2810,6 +2813,9 @@ CVE-2026-137077
 CVE-2026-13716
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-2m7h-5589-9pp5
+CVE-2026-137167
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137167
 CVE-2026-137182
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vx8c-f5hh-c8pf
@@ -3347,6 +3353,9 @@ CVE-2026-143961
 CVE-2026-143966
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-144158
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144158
 CVE-2026-144233
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-cfvg-5q96-8mhm
