@@ -1,8 +1,8 @@
-# Web / CMS（649）
+# Web / CMS（650）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (649)
+### Web / CMS (650)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -655,3 +655,4 @@
 | [CVE-2026-146635](../entries/2026/140000/CVE-2026-146635) | supertokens-python | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.29.3、0.30.4 及 0.31.4 之前版本 | 0.29.3 / 0.30.4 / 0.31.4 |
 | [CVE-2026-146636](../entries/2026/140000/CVE-2026-146636) | supertokens-golang | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.26.1 之前版本 | 0.26.1 |
 | [CVE-2026-144465](../entries/2026/140000/CVE-2026-144465) | Payload CMS | 3.1 8.3 (GHSA); 4.0 8.7 (GHSA) | 3.0.0 至 3.89.0 之前；4.0.0-canary.0 至 4.0.0-canary.29 之前 | 3.89.0、4.0.0-canary.29 |
+| [CVE-2026-118423](../entries/2026/110000/CVE-2026-118423) | WP Libre Form | 3.1 10.0 (contact@wpscan.com) | ≤ 1.5.0.1 |  |
