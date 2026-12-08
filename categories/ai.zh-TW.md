@@ -1,8 +1,8 @@
-# AI / LLM（149）
+# AI / LLM（150）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (149)
+### AI / LLM (150)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -155,3 +155,4 @@
 | [CVE-2026-146607](../entries/2026/140000/CVE-2026-146607) | SkillHub | 3.1 7.4 (VulnCheck); 4.0 9.1 (VulnCheck) | 0.2.4 through 0.2.30 |  |
 | [CVE-2026-62970](../entries/2026/060000/CVE-2026-62970) | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
 | [CVE-2026-108391](../entries/2026/100000/CVE-2026-108391) | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
+| [CVE-2026-88062](../entries/2026/080000/CVE-2026-88062) | OmniRoute | 4.0 9.5 (GHSA) | OmniRoute ≤ 3.8.49（NVD；GHSA 列 ≤ 3.8.50） | unknown |

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08T13:45:13Z",
+  "generated": "2026-12-08T14:41:42Z",
   "kev_catalog_version": "2026.12.07",
-  "entries": 1919,
+  "entries": 1920,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -38555,6 +38555,52 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-108391",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-88062",
+      "product": {
+        "en": "OmniRoute",
+        "zh-TW": "OmniRoute"
+      },
+      "score": "4.0 9.5 (GHSA)",
+      "affected": "OmniRoute ≤ 3.8.49（NVD；GHSA 列 ≤ 3.8.50）",
+      "fixed": "unknown",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.5,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-hf57-cqmx-p4gr",
           "license": "unknown"
         }
       ]

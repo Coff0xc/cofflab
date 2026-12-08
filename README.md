@@ -18,7 +18,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 ## Categories
 
 - [Web / CMS (656)](categories/web.md)
-- [AI / LLM (149)](categories/ai.md)
+- [AI / LLM (150)](categories/ai.md)
 - [Network & Security (540)](categories/net.md)
 - [Runtime / Framework / Browser (300)](categories/runtime.md)
 - [Database (64)](categories/db.md)
@@ -688,7 +688,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-144487](entries/2026/140000/CVE-2026-144487) | Vendure | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Vendure < 3.7.3 | 3.7.3（Admin API 不再返回 token；3.8.0 停止寫入 job data） |
 | [CVE-2026-144014](entries/2026/140000/CVE-2026-144014) | Breeze | 3.1 8.8 (Patchstack) | Breeze < 2.6.6 | 2.6.6 |
 
-### AI / LLM (149)
+### AI / LLM (150)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -841,6 +841,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146607](entries/2026/140000/CVE-2026-146607) | SkillHub | 3.1 7.4 (VulnCheck); 4.0 9.1 (VulnCheck) | 0.2.4 through 0.2.30 |  |
 | [CVE-2026-62970](entries/2026/060000/CVE-2026-62970) | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
 | [CVE-2026-108391](entries/2026/100000/CVE-2026-108391) | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
+| [CVE-2026-88062](entries/2026/080000/CVE-2026-88062) | OmniRoute | 4.0 9.5 (GHSA) | OmniRoute ≤ 3.8.49（NVD；GHSA 列 ≤ 3.8.50） | unknown |
 
 ### Network & Security (540)
 
