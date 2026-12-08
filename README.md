@@ -20,7 +20,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Web / CMS (651)](categories/web.md)
 - [AI / LLM (149)](categories/ai.md)
 - [Network & Security (540)](categories/net.md)
-- [Runtime / Framework / Browser (300)](categories/runtime.md)
+- [Runtime / Framework / Browser (301)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (209)](categories/os.md)
 <!-- categories:end -->
@@ -1382,7 +1382,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146732](entries/2026/140000/CVE-2026-146732) | D-Link DCS-931L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L 1.13.0 及之前版本 | 無（產品已停止支援） |
 | [CVE-2026-146733](entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
 
-### Runtime / Framework / Browser (300)
+### Runtime / Framework / Browser (301)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1686,6 +1686,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145801](entries/2026/140000/CVE-2026-145801) | gensio | 3.1 8.2 (disclosure@vulncheck.com); 4.0 8.8 (disclosure@vulncheck.com) | 2.1.2 至 2.8.15；3.0.0 至 3.0.5 之前 | 3.0.5 |
 | [CVE-2026-125742](entries/2026/120000/CVE-2026-125742) | 7-Zip | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | < 26.06 | 26.06 |
 | [CVE-2026-146705](entries/2026/140000/CVE-2026-146705) | basesec | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | before 0.2.1 | 0.2.1 |
+| [CVE-2026-120166](entries/2026/120000/CVE-2026-120166) | SAP Cloud SDK for JavaScript | 3.1 9.6 (SAP) | SAP Cloud SDK for JavaScript >=1.41.0 <4.9.2 | 4.9.2 |
 
 ### Database (64)
 
