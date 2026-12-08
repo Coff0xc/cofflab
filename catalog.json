@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T22:47:48Z",
+  "generated": "2026-12-08T22:49:50Z",
   "kev_catalog_version": "2026.12.08",
   "entries": 1926,
   "items": [
@@ -24267,7 +24267,7 @@
         "en": "Coolify",
         "zh-TW": "Coolify"
       },
-      "score": "3.1 8.8 (GHSA)",
+      "score": "3.1 8.8 (GHSA); 3.1 9.9 (NVD)",
       "affected": "Coolify >= 4.0.0, < 4.1.1",
       "fixed": "4.1.1",
       "category": "web",
@@ -24277,6 +24277,12 @@
           "score": 8.8,
           "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
           "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD"
         }
       ],
       "cwe": [

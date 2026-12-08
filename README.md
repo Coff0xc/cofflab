@@ -531,7 +531,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-142488](entries/2026/140000/CVE-2026-142488) | Weborf | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Weborf before 1.8 | 1.8 |
 | [CVE-2026-48738](entries/2026/040000/CVE-2026-48738) | Coolify | 3.1 8.5 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
 | [CVE-2026-48739](entries/2026/040000/CVE-2026-48739) | Coolify | 3.1 9.9 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
-| [CVE-2026-48742](entries/2026/040000/CVE-2026-48742) | Coolify | 3.1 8.8 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
+| [CVE-2026-48742](entries/2026/040000/CVE-2026-48742) | Coolify | 3.1 8.8 (GHSA); 3.1 9.9 (NVD) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
 | [CVE-2026-59737](entries/2026/050000/CVE-2026-59737) | Coolify | 3.1 9.9 (GHSA) | Coolify >= 4.0.0-beta.436, < 4.2.0 | 4.2.0 |
 | [CVE-2026-123210](entries/2026/120000/CVE-2026-123210) | Joomla | 4.0 8.9 (Joomla) | Joomla 4.0.0–5.4.10 / 6.0.0–6.2.0 | 5.4.11 / 6.2.1 |
 | [CVE-2026-133339](entries/2026/130000/CVE-2026-133339) | Joomla Visforms | 4.0 8.6 (Joomla) | Visforms 1.0.0–5.6.5 / 6.0.0–6.2.2 | 5.6.6 / 6.2.3 |
