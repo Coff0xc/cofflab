@@ -18,7 +18,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 ## 分類
 
 - [Web / CMS (656)](categories/web.zh-TW.md)
-- [AI / LLM (149)](categories/ai.zh-TW.md)
+- [AI / LLM (150)](categories/ai.zh-TW.md)
 - [網路與安全 (540)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (300)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
@@ -688,7 +688,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-144487](entries/2026/140000/CVE-2026-144487) | Vendure | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Vendure < 3.7.3 | 3.7.3（Admin API 不再返回 token；3.8.0 停止寫入 job data） |
 | [CVE-2026-144014](entries/2026/140000/CVE-2026-144014) | Breeze | 3.1 8.8 (Patchstack) | Breeze < 2.6.6 | 2.6.6 |
 
-### AI / LLM (149)
+### AI / LLM (150)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -841,6 +841,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-146607](entries/2026/140000/CVE-2026-146607) | SkillHub | 3.1 7.4 (VulnCheck); 4.0 9.1 (VulnCheck) | 0.2.4 through 0.2.30 |  |
 | [CVE-2026-62970](entries/2026/060000/CVE-2026-62970) | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
 | [CVE-2026-108391](entries/2026/100000/CVE-2026-108391) | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
+| [CVE-2026-88062](entries/2026/080000/CVE-2026-88062) | OmniRoute | 4.0 9.5 (GHSA) | OmniRoute ≤ 3.8.49（NVD；GHSA 列 ≤ 3.8.50） | unknown |
 
 ### 網路與安全 (540)
 
