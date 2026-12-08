@@ -17,9 +17,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (648)](categories/web.md)
+- [Web / CMS (649)](categories/web.md)
 - [AI / LLM (149)](categories/ai.md)
-- [Network & Security (539)](categories/net.md)
+- [Network & Security (540)](categories/net.md)
 - [Runtime / Framework / Browser (300)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (209)](categories/os.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (648)
+### Web / CMS (649)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -679,6 +679,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146634](entries/2026/140000/CVE-2026-146634) | supertokens-node | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.1.2、23.1.1 及 24.0.4 之前版本 | 22.1.2 / 23.1.1 / 24.0.4 |
 | [CVE-2026-146635](entries/2026/140000/CVE-2026-146635) | supertokens-python | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.29.3、0.30.4 及 0.31.4 之前版本 | 0.29.3 / 0.30.4 / 0.31.4 |
 | [CVE-2026-146636](entries/2026/140000/CVE-2026-146636) | supertokens-golang | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.26.1 之前版本 | 0.26.1 |
+| [CVE-2026-144465](entries/2026/140000/CVE-2026-144465) | Payload CMS | 3.1 8.3 (GHSA); 4.0 8.7 (GHSA) | 3.0.0 至 3.89.0 之前；4.0.0-canary.0 至 4.0.0-canary.29 之前 | 3.89.0、4.0.0-canary.29 |
 
 ### AI / LLM (149)
 
@@ -834,7 +835,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-62970](entries/2026/060000/CVE-2026-62970) | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
 | [CVE-2026-108391](entries/2026/100000/CVE-2026-108391) | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
 
-### Network & Security (539)
+### Network & Security (540)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1377,6 +1378,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146730](entries/2026/140000/CVE-2026-146730) | D-Link DCS-931L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L 1.12.03 | 無（產品已停止支援） |
 | [CVE-2026-146731](entries/2026/140000/CVE-2026-146731) | D-Link DCS-931L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | DCS-931L 1.12.03 | 無（產品已停止支援） |
 | [CVE-2026-146732](entries/2026/140000/CVE-2026-146732) | D-Link DCS-931L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L 1.13.0 及之前版本 | 無（產品已停止支援） |
+| [CVE-2026-146733](entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
 
 ### Runtime / Framework / Browser (300)
 
