@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-08): 1924 entries, 2008 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-08): 1926 entries, 2011 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1218,6 +1218,8 @@ CVE-2026-121810
 CVE-2026-121827
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+  sources/ostorlab-article      license unknown
+                                https://blog.ostorlab.co/manageengine-applications-manager-rce-cve-2026-121827.html
 CVE-2026-121835
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5058,6 +5060,9 @@ CVE-2026-77554
 CVE-2026-77612
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/tastyigniter/TastyIgniter/security-advisories/GHSA-rxg2-q8m5-6fgq
+CVE-2026-77631
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-77631
 CVE-2026-77638
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-77638
@@ -5937,6 +5942,9 @@ cacti-core-2026-unauthenticated-rce
                                 https://github.com/advisories/GHSA-5x85-g4vc-gq53
   sources/thn-article           license unknown
                                 https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html
+d-link-dap-1350-2026-unauth-root-rce
+  sources/0day-rubbish-advisory  license unknown
+                                https://0day-rubbish.com/blog/sqli-login-bypass-ping-command-injection-root-rce
 mitel-micollab-mivb-svi-2026-actively-exploited
   sources/mitel-advisory        license unknown
                                 https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
