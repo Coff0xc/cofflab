@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（209）
+# 作業系統 / 系統 / DevOps（227）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (209)
+### 作業系統 / 系統 / DevOps (227)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -215,3 +215,21 @@
 | [CVE-2026-145823](../entries/2026/140000/CVE-2026-145823) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
 | [CVE-2026-145824](../entries/2026/140000/CVE-2026-145824) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
 | [CVE-2026-146758](../entries/2026/140000/CVE-2026-146758) | OneDev | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | OneDev before 17.2.5 | 17.2.5 |
+| [CVE-2026-107480](../entries/2026/100000/CVE-2026-107480) | JP1/Integrated Management 3 - Manager | 3.1 8.8 (Hitachi) | JP1/Integrated Management 3 - Manager: 13-00 至 13-50-32 之前；JP1/Integrated Management 2 - Manager: 12-50 至 12-50-71 之前 | 13-50-32、12-50-71 |
+| [CVE-2026-107481](../entries/2026/100000/CVE-2026-107481) | JP1/Integrated Management 3 - Manager | 3.1 8.8 (Hitachi) | JP1/Integrated Management 3 - Manager: 13-00 至 13-50-32 之前；JP1/Integrated Management 2 - Manager: 12-50 至 12-50-71 之前 | 13-50-32、12-50-71 |
+| [CVE-2026-107483](../entries/2026/100000/CVE-2026-107483) | JP1/Integrated Management 3 - Manager | 3.1 8.8 (Hitachi) | JP1/Integrated Management 3 - Manager: 13-00 至 13-50-32 之前；JP1/Integrated Management 2 - Manager: 12-50 至 12-50-71 之前 | 13-50-32、12-50-71 |
+| [CVE-2026-115670](../entries/2026/110000/CVE-2026-115670) | JP1/Automatic Job Management System 3 - Manager | 3.1 8.8 (Hitachi) | JP1/Automatic Job Management System 3 - Manager: 12-50 至 13-50-32 之前 | 13-50-32 |
+| [CVE-2026-129558](../entries/2026/120000/CVE-2026-129558) | JP1/IT Desktop Management 2 | 3.1 10.0 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129559](../entries/2026/120000/CVE-2026-129559) | JP1/IT Desktop Management 2 | 3.1 10.0 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129560](../entries/2026/120000/CVE-2026-129560) | JP1/IT Desktop Management 2 | 3.1 10.0 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129561](../entries/2026/120000/CVE-2026-129561) | JP1/IT Desktop Management 2 | 3.1 10.0 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129562](../entries/2026/120000/CVE-2026-129562) | JP1/IT Desktop Management 2 | 3.1 9.8 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129563](../entries/2026/120000/CVE-2026-129563) | JP1/IT Desktop Management 2 | 3.1 9.8 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 11-00 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前 | 13-50-07 |
+| [CVE-2026-129564](../entries/2026/120000/CVE-2026-129564) | JP1/IT Desktop Management 2 | 3.1 9.8 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 12-10 至 13-50-07 之前；Operations Director: 12-10 至 13-50-07 之前 | 13-50-07 |
+| [CVE-2026-129566](../entries/2026/120000/CVE-2026-129566) | JP1/IT Desktop Management 2 | 3.1 9.8 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129567](../entries/2026/120000/CVE-2026-129567) | JP1/IT Desktop Management 2 | 3.1 9.6 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129568](../entries/2026/120000/CVE-2026-129568) | JP1/IT Desktop Management 2 | 3.1 9.4 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129569](../entries/2026/120000/CVE-2026-129569) | JP1/IT Desktop Management 2 | 3.1 9.4 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129570](../entries/2026/120000/CVE-2026-129570) | JP1/IT Desktop Management 2 | 3.1 9.1 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129571](../entries/2026/120000/CVE-2026-129571) | JP1/IT Desktop Management 2 | 3.1 9.1 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；Job Management Partner 1/IT Desktop Management 2 - Manager: 10-50 至 10-50-11 | 13-50-07 |
+| [CVE-2026-129608](../entries/2026/120000/CVE-2026-129608) | JP1/IT Desktop Management 2 | 3.1 9.8 (Hitachi) | JP1/IT Desktop Management 2 - Manager: 10-50 至 13-50-07 之前；Operations Director: 11-01 至 13-50-07 之前；JP1/IT Desktop Management - Manager: 10-00 至 10-10-16；Job Management Partner 1/IT Desktop Management - Manager: 10-01 至 10-10-16 | 13-50-07 |
