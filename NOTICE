@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-07): 1903 entries, 1987 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-08): 1905 entries, 1989 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3636,6 +3636,9 @@ CVE-2026-146658
 CVE-2026-146705
   sources/ghsa-6h5c-f24w-fhvc   license unknown
                                 https://github.com/Tavotsu/BaseSec/security/advisories/GHSA-6h5c-f24w-fhvc
+CVE-2026-146728
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146728
 CVE-2026-146750
   sources/mobeta-guppy-preauth-rce  license unknown
                                 https://mobeta.fr/blog/pre-auth-rce-sur-guppy-cms/
@@ -3889,6 +3892,9 @@ CVE-2026-22310
 CVE-2026-22683
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/windmill-labs/windmill/security-advisories/GHSA-9q9g-rp9x-244h
+CVE-2026-23479
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-23479
 CVE-2026-23696
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/windmill-labs/windmill/security-advisories/GHSA-34m2-qrpf-6v7q
