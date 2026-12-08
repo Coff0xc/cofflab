@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08T11:49:19Z",
+  "generated": "2026-12-08T13:45:13Z",
   "kev_catalog_version": "2026.12.07",
-  "entries": 1918,
+  "entries": 1919,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31378,6 +31378,49 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144487",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144014",
+      "product": {
+        "en": "Breeze",
+        "zh-TW": "Breeze"
+      },
+      "score": "3.1 8.8 (Patchstack)",
+      "affected": "Breeze < 2.6.6",
+      "fixed": "2.6.6",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-98"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144014",
           "license": "unknown"
         }
       ]
