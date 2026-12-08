@@ -1,0 +1,24 @@
+id: GHSA-783c-g97w-mq7q
+category: web
+aliases: []
+product: "d9"
+vendor: LaWebcapsule
+cwe: [CWE-200, CWE-209]
+affected: "@wbce-d9/api < 12.5.11"
+fixed: "12.5.11"
+advisory:
+  - name: GHSA-783c-g97w-mq7q
+    url: https://github.com/LaWebcapsule/d9/security/advisories/GHSA-783c-g97w-mq7q
+    published: 2026-12-08
+cvss:
+  - version: "3.1"
+    score: 8.6
+    vector: "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N"
+    source: "GHSA"
+demonstrated: [trigger]
+public_rce: false
+notes: "上游 Directus 同款漏洞 CVE-2025-30353（GHSA-fm3h-p9wm-h74h，3.1 8.6）的 d9 移植版；d9 繼承 Directus 9 含漏洞程式碼，修於 @wbce-d9/api 12.5.11（PR #400）。通告正文含可直接照做的 To Reproduce 步驟（建 Webhook 觸發 + Data of Last Operation 回應體的 Flow、加一個會失敗的條件、觸發後回應含 $env、Authorization 標頭、$accountability 等敏感資料），此為 demonstrated=trigger 的依據。倉庫級通告建於 2026-10-13，全域發佈 2026-12-08。未進 KEV（2026.12.08 版、1815 條），無在野利用報告。本倉未運行 PoC。"
+collected: '2026-12-08'
+sources:
+  - id: ghsa-advisory
+    path: sources/ghsa-advisory
