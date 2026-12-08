@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08T22:49:50Z",
+  "generated": "2026-12-08T23:49:35Z",
   "kev_catalog_version": "2026.12.08",
-  "entries": 1926,
+  "entries": 1927,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31522,6 +31522,51 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-jfrp-7pp5-772c",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-783c-g97w-mq7q",
+      "product": {
+        "en": "d9",
+        "zh-TW": "d9"
+      },
+      "score": "3.1 8.6 (GHSA)",
+      "affected": "@wbce-d9/api < 12.5.11",
+      "fixed": "12.5.11",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-200",
+        "CWE-209"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/LaWebcapsule/d9/security-advisories/GHSA-783c-g97w-mq7q",
           "license": "unknown"
         }
       ]
