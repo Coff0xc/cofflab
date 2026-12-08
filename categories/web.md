@@ -1,8 +1,8 @@
-# Web / CMS (655)
+# Web / CMS (656)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (655)
+### Web / CMS (656)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -661,3 +661,4 @@
 | [CVE-2026-137167](../entries/2026/130000/CVE-2026-137167) | JMA Standard Receipt Software WebORCA On-Premises Edition | 4.0 8.7 (JPCERT/CC); 3.0 8.8 (JPCERT/CC) | JMA Standard Receipt Software WebORCA On-Premises Edition |  |
 | [CVE-2026-144158](../entries/2026/140000/CVE-2026-144158) | Seriously Simple Podcasting | 3.1 8.8 (Patchstack) | Seriously Simple Podcasting: n/a 至 3.18.0 之前 | 3.18.0 |
 | [CVE-2026-144487](../entries/2026/140000/CVE-2026-144487) | Vendure | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Vendure < 3.7.3 | 3.7.3（Admin API 不再返回 token；3.8.0 停止寫入 job data） |
+| [CVE-2026-144014](../entries/2026/140000/CVE-2026-144014) | Breeze | 3.1 8.8 (Patchstack) | Breeze < 2.6.6 | 2.6.6 |
