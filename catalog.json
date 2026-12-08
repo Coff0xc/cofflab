@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08T02:42:15Z",
+  "generated": "2026-12-08T03:47:31Z",
   "kev_catalog_version": "2026.12.07",
-  "entries": 1909,
+  "entries": 1911,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31055,6 +31055,56 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146636",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144465",
+      "product": {
+        "en": "Payload CMS",
+        "zh-TW": "Payload CMS"
+      },
+      "score": "3.1 8.3 (GHSA); 4.0 8.7 (GHSA)",
+      "affected": "3.0.0 至 3.89.0 之前；4.0.0-canary.0 至 4.0.0-canary.29 之前",
+      "fixed": "3.89.0、4.0.0-canary.29",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144465",
           "license": "unknown"
         }
       ]
@@ -64599,6 +64649,56 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146732",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-146733",
+      "product": {
+        "en": "D-Link DCS-931L",
+        "zh-TW": "D-Link DCS-931L"
+      },
+      "score": "3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB)",
+      "affected": "DCS-931L 至 1.13.0",
+      "fixed": "無（產品已停止支援）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulnDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146733",
           "license": "unknown"
         }
       ]
