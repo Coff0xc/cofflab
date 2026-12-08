@@ -1,0 +1,13 @@
+id: 0day-rubbish-advisory
+upstream: https://0day-rubbish.com/blog/sqli-login-bypass-ping-command-injection-root-rce
+commit: "n/a"
+content_sha256: "38a19df1029d2572fe8cc96fedfd31a26572ad5a0eac9c003f5b8d3f2658b456"
+collected: 2026-12-08
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: "只讀檢查：通告原文快照（advisory.md，0day-rubbish.com .md 版，659 行），含完整根因分析與仿真驗證（第 9 節 Dynamic Verification：登錄表插 session 行、注入 marker 檔案出現，三種元字符形態皆執行、良性對照無 marker）；PoC 未克隆（執行風險檢查攔截），依自動換源改走通告源，PoC 代碼未收；deps checked: 0 — no dependency files"
+issues: []
+dropped: []
+maturity: lab

@@ -1,0 +1,31 @@
+id: d-link-dap-1350-2026-unauth-root-rce
+category: net
+aliases: []
+product: "D-Link DAP-1350"
+vendor: D-Link
+cwe:
+- CWE-78
+- CWE-89
+- CWE-306
+affected: "D-Link DAP-1350 HW A1, FW 1.14WWB01"
+fixed: "無修復"
+advisory:
+- name: 0day Rubbish batch 20 — D-Link DAP-1350 SQL Injection Login Bypass Chained to ping_test Command Injection
+  url: https://0day-rubbish.com/blog/sqli-login-bypass-ping-command-injection-root-rce
+  published: '2026-12-07'
+- name: Full Disclosure — 0day Rubbish batch 20 (6 advisories)
+  url: https://seclists.org/fulldisclosure/2026/Dec/16
+  published: '2026-12-07'
+cvss:
+- version: '3.1'
+  score: 9.8
+  vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+  source: 0day Rubbish
+demonstrated:
+- lab-repro
+public_rce: false
+notes: "尚無 CVE 編號與 GHSA，NVD 無記錄；0day Rubbish batch 20 於 2026-12-07 經 Full Disclosure 公開，CVSS 3.1 9.8（0day Rubbish 研究員自評，非 NVD／廠商評分），CWE-78 為主、鏈頭 CWE-89、另 CWE-306。兩步未授權 HTTP POST：login 經 base64 編碼的 admin'-- 注入繞過密碼比對、插 session 行；ping_test 經 ip_addr 注入 127.0.0.1;touch <marker>; 進 ping -c 1 %s，system() 以 root 執行、輸出隨 HTTP 回應回顯；三種元字符形態（分號、反引號、$( )）皆執行，良性對照無 marker。PoC 經唯讀 API 讀取核實為真實（Exploit-Garbage/0day-Rubbish，commit c38d0703c8af7a8dbd3cdbcea6bab576375da426，exploit/dlink_dap1350_sqli_ping_poc.py，僅建 marker、不收任意命令）；克隆被執行風險檢查攔截，依自動換源改走通告源，PoC 代碼未收，僅收通告原文快照（advisory.md，.md 版 659 行）。遠程管理預設關閉、管理面預設僅局域網可達，研究員按 AV:N 評分；登錄 SQLi 本身屬已公開的 CVE-2014-3872 類別，新材料為 ping 命令注入 sink。public_rce=false：公開材料僅證明仿真環境命令執行，無真實部署利用證據。本倉未運行 PoC。"
+collected: '2026-12-08'
+sources:
+- id: 0day-rubbish-advisory
+  path: sources/0day-rubbish-advisory
