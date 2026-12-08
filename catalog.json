@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08T05:47:02Z",
+  "generated": "2026-12-08T06:44:46Z",
   "kev_catalog_version": "2026.12.07",
-  "entries": 1913,
+  "entries": 1914,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -78994,6 +78994,50 @@
         {
           "id": "ghsa-6h5c-f24w-fhvc",
           "upstream": "https://github.com/Tavotsu/BaseSec/security/advisories/GHSA-6h5c-f24w-fhvc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-120166",
+      "product": {
+        "en": "SAP Cloud SDK for JavaScript",
+        "zh-TW": "SAP Cloud SDK for JavaScript"
+      },
+      "score": "3.1 9.6 (SAP)",
+      "affected": "SAP Cloud SDK for JavaScript >=1.41.0 <4.9.2",
+      "fixed": "4.9.2",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "SAP"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-120166",
           "license": "unknown"
         }
       ]
