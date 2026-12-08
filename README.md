@@ -21,7 +21,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [AI / LLM (149)](categories/ai.md)
 - [Network & Security (534)](categories/net.md)
 - [Runtime / Framework / Browser (300)](categories/runtime.md)
-- [Database (63)](categories/db.md)
+- [Database (64)](categories/db.md)
 - [OS / System / DevOps (209)](categories/os.md)
 <!-- categories:end -->
 
@@ -1678,7 +1678,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-125742](entries/2026/120000/CVE-2026-125742) | 7-Zip | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | < 26.06 | 26.06 |
 | [CVE-2026-146705](entries/2026/140000/CVE-2026-146705) | basesec | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | before 0.2.1 | 0.2.1 |
 
-### Database (63)
+### Database (64)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1745,6 +1745,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-144665](entries/2026/140000/CVE-2026-144665) | Supabase Studio | 3.1 8.8 (NVD) | Supabase Studio commit 0433eeb5f5cc 之前（supabase/studio Docker image 2026.06.01-sha-a4334a2 之前） | commit 0433eeb5f5cc（supabase/studio Docker image 2026.06.01-sha-a4334a2） |
 | [CVE-2026-145157](entries/2026/140000/CVE-2026-145157) | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
+| [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 
 ### OS / System / DevOps (209)
 
