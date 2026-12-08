@@ -19,7 +19,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (655)](categories/web.zh-TW.md)
 - [AI / LLM (149)](categories/ai.zh-TW.md)
-- [網路與安全 (541)](categories/net.zh-TW.md)
+- [網路與安全 (540)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (300)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (210)](categories/os.zh-TW.md)
@@ -841,7 +841,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-62970](entries/2026/060000/CVE-2026-62970) | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
 | [CVE-2026-108391](entries/2026/100000/CVE-2026-108391) | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
 
-### 網路與安全 (541)
+### 網路與安全 (540)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1385,7 +1385,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-146731](entries/2026/140000/CVE-2026-146731) | D-Link DCS-931L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | DCS-931L 1.12.03 | 無（產品已停止支援） |
 | [CVE-2026-146732](entries/2026/140000/CVE-2026-146732) | D-Link DCS-931L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L 1.13.0 及之前版本 | 無（產品已停止支援） |
 | [CVE-2026-146733](entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
-| [CVE-2026-104088](entries/2026/100000/CVE-2026-104088) | OpenBao | 4.0 9.2 (GHSA) | OpenBao < 2.6.2 | 2.6.2 |
 
 ### 運行環境 / 框架 / 瀏覽器 (300)
 
