@@ -1,8 +1,8 @@
-# AI / LLM (150)
+# AI / LLM (151)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (150)
+### AI / LLM (151)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -156,3 +156,4 @@
 | [CVE-2026-62970](../entries/2026/060000/CVE-2026-62970) | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
 | [CVE-2026-108391](../entries/2026/100000/CVE-2026-108391) | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
 | [CVE-2026-88062](../entries/2026/080000/CVE-2026-88062) | OmniRoute | 4.0 9.5 (GHSA) | OmniRoute ≤ 3.8.49（NVD；GHSA 列 ≤ 3.8.50） | unknown |
+| [CVE-2026-147579](../entries/2026/140000/CVE-2026-147579) | AIO Sandbox | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | AIO Sandbox through 1.11.0 | unknown |
