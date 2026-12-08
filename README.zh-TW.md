@@ -20,7 +20,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (651)](categories/web.zh-TW.md)
 - [AI / LLM (149)](categories/ai.zh-TW.md)
 - [網路與安全 (540)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (301)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (300)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (209)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1382,7 +1382,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-146732](entries/2026/140000/CVE-2026-146732) | D-Link DCS-931L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L 1.13.0 及之前版本 | 無（產品已停止支援） |
 | [CVE-2026-146733](entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
 
-### 運行環境 / 框架 / 瀏覽器 (301)
+### 運行環境 / 框架 / 瀏覽器 (300)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1686,7 +1686,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145801](entries/2026/140000/CVE-2026-145801) | gensio | 3.1 8.2 (disclosure@vulncheck.com); 4.0 8.8 (disclosure@vulncheck.com) | 2.1.2 至 2.8.15；3.0.0 至 3.0.5 之前 | 3.0.5 |
 | [CVE-2026-125742](entries/2026/120000/CVE-2026-125742) | 7-Zip | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | < 26.06 | 26.06 |
 | [CVE-2026-146705](entries/2026/140000/CVE-2026-146705) | basesec | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | before 0.2.1 | 0.2.1 |
-| [CVE-2026-120166](entries/2026/120000/CVE-2026-120166) | SAP Cloud SDK for JavaScript | 3.1 9.6 (SAP) | SAP Cloud SDK for JavaScript >=1.41.0 <4.9.2 | 4.9.2 |
 
 ### 資料庫 (64)
 
