@@ -1,8 +1,8 @@
-# Web / CMS (656)
+# Web / CMS (657)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (656)
+### Web / CMS (657)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -662,3 +662,4 @@
 | [CVE-2026-144158](../entries/2026/140000/CVE-2026-144158) | Seriously Simple Podcasting | 3.1 8.8 (Patchstack) | Seriously Simple Podcasting: n/a 至 3.18.0 之前 | 3.18.0 |
 | [CVE-2026-144487](../entries/2026/140000/CVE-2026-144487) | Vendure | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Vendure < 3.7.3 | 3.7.3（Admin API 不再返回 token；3.8.0 停止寫入 job data） |
 | [CVE-2026-144014](../entries/2026/140000/CVE-2026-144014) | Breeze | 3.1 8.8 (Patchstack) | Breeze < 2.6.6 | 2.6.6 |
+| [CVE-2026-147017](../entries/2026/140000/CVE-2026-147017) | MISP | 4.0 9.2 (NVD) | MISP < 2.5.54 | 2.5.54 |
