@@ -1,8 +1,8 @@
-# Network & Security (540)
+# Network & Security (541)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (540)
+### Network & Security (541)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -546,3 +546,4 @@
 | [CVE-2026-146731](../entries/2026/140000/CVE-2026-146731) | D-Link DCS-931L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | DCS-931L 1.12.03 | 無（產品已停止支援） |
 | [CVE-2026-146732](../entries/2026/140000/CVE-2026-146732) | D-Link DCS-931L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L 1.13.0 及之前版本 | 無（產品已停止支援） |
 | [CVE-2026-146733](../entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
+| [CVE-2026-104088](../entries/2026/100000/CVE-2026-104088) | OpenBao | 4.0 9.2 (GHSA) | OpenBao < 2.6.2 | 2.6.2 |
