@@ -1,8 +1,8 @@
-# Network & Security (535)
+# Network & Security (539)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (535)
+### Network & Security (539)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -541,3 +541,7 @@
 | [CVE-2026-146756](../entries/2026/140000/CVE-2026-146756) | ser2net | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | ser2net 4.2.1 to 4.6.9 | 4.6.10 |
 | [CVE-2026-64854](../entries/2026/060000/CVE-2026-64854) | Versity Gateway | 3.1 9.8 (GHSA) | versitygw 1.7.0 之前 | 1.7.0 |
 | [CVE-2026-146728](../entries/2026/140000/CVE-2026-146728) | D-Link DCS-931L / DCS-932L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L / DCS-932L 1.12.02 / 1.12.03 | 無（產品已停止支援） |
+| [CVE-2026-146729](../entries/2026/140000/CVE-2026-146729) | D-Link DCS-931L / DCS-932L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L / DCS-932L 1.12.02 / 1.12.03 | 無（產品已停止支援） |
+| [CVE-2026-146730](../entries/2026/140000/CVE-2026-146730) | D-Link DCS-931L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L 1.12.03 | 無（產品已停止支援） |
+| [CVE-2026-146731](../entries/2026/140000/CVE-2026-146731) | D-Link DCS-931L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | DCS-931L 1.12.03 | 無（產品已停止支援） |
+| [CVE-2026-146732](../entries/2026/140000/CVE-2026-146732) | D-Link DCS-931L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L 1.13.0 及之前版本 | 無（產品已停止支援） |
