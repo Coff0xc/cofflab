@@ -17,9 +17,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (654)](categories/web.md)
+- [Web / CMS (655)](categories/web.md)
 - [AI / LLM (149)](categories/ai.md)
-- [Network & Security (540)](categories/net.md)
+- [Network & Security (541)](categories/net.md)
 - [Runtime / Framework / Browser (300)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (210)](categories/os.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (654)
+### Web / CMS (655)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -685,6 +685,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-142119](entries/2026/140000/CVE-2026-142119) | ONLYOFFICE Workspace | 3.1 9.8 (cert@airbus.com) | Workspace 1.0–12.8.0（Mono／Linux） | 12.9.0 |
 | [CVE-2026-137167](entries/2026/130000/CVE-2026-137167) | JMA Standard Receipt Software WebORCA On-Premises Edition | 4.0 8.7 (JPCERT/CC); 3.0 8.8 (JPCERT/CC) | JMA Standard Receipt Software WebORCA On-Premises Edition |  |
 | [CVE-2026-144158](entries/2026/140000/CVE-2026-144158) | Seriously Simple Podcasting | 3.1 8.8 (Patchstack) | Seriously Simple Podcasting: n/a 至 3.18.0 之前 | 3.18.0 |
+| [CVE-2026-144487](entries/2026/140000/CVE-2026-144487) | Vendure | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Vendure < 3.7.3 | 3.7.3（Admin API 不再返回 token；3.8.0 停止寫入 job data） |
 
 ### AI / LLM (149)
 
@@ -840,7 +841,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-62970](entries/2026/060000/CVE-2026-62970) | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
 | [CVE-2026-108391](entries/2026/100000/CVE-2026-108391) | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
 
-### Network & Security (540)
+### Network & Security (541)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1384,6 +1385,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146731](entries/2026/140000/CVE-2026-146731) | D-Link DCS-931L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | DCS-931L 1.12.03 | 無（產品已停止支援） |
 | [CVE-2026-146732](entries/2026/140000/CVE-2026-146732) | D-Link DCS-931L | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | DCS-931L 1.13.0 及之前版本 | 無（產品已停止支援） |
 | [CVE-2026-146733](entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
+| [CVE-2026-104088](entries/2026/100000/CVE-2026-104088) | OpenBao | 4.0 9.2 (GHSA) | OpenBao < 2.6.2 | 2.6.2 |
 
 ### Runtime / Framework / Browser (300)
 
