@@ -1,8 +1,8 @@
-# Web / CMS（655）
+# Web / CMS（654）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (655)
+### Web / CMS (654)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -660,4 +660,3 @@
 | [CVE-2026-142119](../entries/2026/140000/CVE-2026-142119) | ONLYOFFICE Workspace | 3.1 9.8 (cert@airbus.com) | Workspace 1.0–12.8.0（Mono／Linux） | 12.9.0 |
 | [CVE-2026-137167](../entries/2026/130000/CVE-2026-137167) | JMA Standard Receipt Software WebORCA On-Premises Edition | 4.0 8.7 (JPCERT/CC); 3.0 8.8 (JPCERT/CC) | JMA Standard Receipt Software WebORCA On-Premises Edition |  |
 | [CVE-2026-144158](../entries/2026/140000/CVE-2026-144158) | Seriously Simple Podcasting | 3.1 8.8 (Patchstack) | Seriously Simple Podcasting: n/a 至 3.18.0 之前 | 3.18.0 |
-| [CVE-2026-146462](../entries/2026/140000/CVE-2026-146462) | Electronic Bulletin Board System | 4.0 9.3 (TWCERT/CC); 3.1 9.8 (TWCERT/CC) | Excellent Infotek Electronic Bulletin Board System |  |
