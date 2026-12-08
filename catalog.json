@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-08T20:46:47Z",
+  "generated": "2026-12-08T22:47:48Z",
   "kev_catalog_version": "2026.12.08",
-  "entries": 1924,
+  "entries": 1926,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -28481,7 +28481,8 @@
         "CWE-306"
       ],
       "demonstrated": [
-        "trigger"
+        "trigger",
+        "rce-local"
       ],
       "public_rce": false,
       "review_executed": false,
@@ -28500,6 +28501,11 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        },
+        {
+          "id": "ostorlab-article",
+          "upstream": "https://blog.ostorlab.co/manageengine-applications-manager-rce-cve-2026-121827.html",
+          "license": "unknown"
         }
       ]
     },
@@ -38740,6 +38746,50 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-phf3-hfc9-3jh6",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-77631",
+      "product": {
+        "en": "SQLite MCP Server",
+        "zh-TW": "SQLite MCP Server"
+      },
+      "score": "4.0 9.3 (GHSA)",
+      "affected": "SQLite MCP Server < 1.1.0（Streamable HTTP 部署未認證可達）",
+      "fixed": "1.1.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "sqli-write"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "sqli"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-77631",
           "license": "unknown"
         }
       ]
@@ -65206,6 +65256,54 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146733",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "d-link-dap-1350-2026-unauth-root-rce",
+      "product": {
+        "en": "D-Link DAP-1350",
+        "zh-TW": "D-Link DAP-1350"
+      },
+      "score": "3.1 9.8 (0day Rubbish)",
+      "affected": "D-Link DAP-1350 HW A1, FW 1.14WWB01",
+      "fixed": "無修復",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "0day Rubbish"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-89",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce",
+        "sqli",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-08",
+      "sources": [
+        {
+          "id": "0day-rubbish-advisory",
+          "upstream": "https://0day-rubbish.com/blog/sqli-login-bypass-ping-command-injection-root-rce",
           "license": "unknown"
         }
       ]
