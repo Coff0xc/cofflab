@@ -20,7 +20,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Web / CMS (662)](categories/web.md)
 - [AI / LLM (157)](categories/ai.md)
 - [Network & Security (541)](categories/net.md)
-- [Runtime / Framework / Browser (302)](categories/runtime.md)
+- [Runtime / Framework / Browser (303)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (210)](categories/os.md)
 <!-- categories:end -->
@@ -1402,7 +1402,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146733](entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
 | [d-link-dap-1350-2026-unauth-root-rce](entries/misc/d-link-dap-1350-2026-unauth-root-rce) | D-Link DAP-1350 | 3.1 9.8 (0day Rubbish) | D-Link DAP-1350 HW A1, FW 1.14WWB01 | 無修復 |
 
-### Runtime / Framework / Browser (302)
+### Runtime / Framework / Browser (303)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1708,6 +1708,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146705](entries/2026/140000/CVE-2026-146705) | basesec | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | before 0.2.1 | 0.2.1 |
 | [CVE-2026-144223](entries/2026/140000/CVE-2026-144223) | Autodesk Fusion | 3.1 8.6 (Autodesk) | Autodesk Fusion（內嵌 WebView 除錯介面） | unknown |
 | [CVE-2026-33453](entries/2026/030000/CVE-2026-33453) | Apache Camel | 3.1 10.0 (GHSA) | Camel 4.14.0–4.14.5、4.15.0–4.18.0 | 4.14.6 / 4.18.1 / 4.19.0 |
+| [CVE-2026-142748](entries/2026/140000/CVE-2026-142748) | .NET Framework (ASP.NET) | 3.1 9.8 (NVD) | .NET Framework 3.5、4.6.2–4.8.1（classic ASP.NET on IIS；Windows Server 2012–2025） | 2026-12-08 .NET Framework 安全性更新（須重啟；Server 2012 無修復版） |
 
 ### Database (64)
 

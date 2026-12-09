@@ -20,7 +20,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (662)](categories/web.zh-TW.md)
 - [AI / LLM (157)](categories/ai.zh-TW.md)
 - [網路與安全 (541)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (302)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (303)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (210)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1402,7 +1402,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-146733](entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
 | [d-link-dap-1350-2026-unauth-root-rce](entries/misc/d-link-dap-1350-2026-unauth-root-rce) | D-Link DAP-1350 | 3.1 9.8 (0day Rubbish) | D-Link DAP-1350 HW A1, FW 1.14WWB01 | 無修復 |
 
-### 運行環境 / 框架 / 瀏覽器 (302)
+### 運行環境 / 框架 / 瀏覽器 (303)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1708,6 +1708,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-146705](entries/2026/140000/CVE-2026-146705) | basesec | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | before 0.2.1 | 0.2.1 |
 | [CVE-2026-144223](entries/2026/140000/CVE-2026-144223) | Autodesk Fusion | 3.1 8.6 (Autodesk) | Autodesk Fusion（內嵌 WebView 除錯介面） | unknown |
 | [CVE-2026-33453](entries/2026/030000/CVE-2026-33453) | Apache Camel | 3.1 10.0 (GHSA) | Camel 4.14.0–4.14.5、4.15.0–4.18.0 | 4.14.6 / 4.18.1 / 4.19.0 |
+| [CVE-2026-142748](entries/2026/140000/CVE-2026-142748) | .NET Framework (ASP.NET) | 3.1 9.8 (NVD) | .NET Framework 3.5、4.6.2–4.8.1（classic ASP.NET on IIS；Windows Server 2012–2025） | 2026-12-08 .NET Framework 安全性更新（須重啟；Server 2012 無修復版） |
 
 ### 資料庫 (64)
 
