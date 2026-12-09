@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T06:44:28Z",
+  "generated": "2026-12-09T10:07:36Z",
   "kev_catalog_version": "2026.12.08",
-  "entries": 1930,
+  "entries": 1936,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31534,6 +31534,183 @@
       ]
     },
     {
+      "id": "CVE-2024-36401",
+      "product": {
+        "en": "GeoServer",
+        "zh-TW": "GeoServer"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "GeoServer < 2.22.6、2.23.0–2.23.5、2.24.0–2.24.3、2.25.0–2.25.1",
+      "fixed": "2.22.6 / 2.23.6 / 2.24.4 / 2.25.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-95"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "rce"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "wtfwhoyouare-poc",
+          "upstream": "https://github.com/wtfwhoyouare/GeoServer-CVE-2024-36401-Unauthenticated-RCE",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-32475",
+      "product": {
+        "en": "Elementor Pro",
+        "zh-TW": "Elementor Pro"
+      },
+      "score": "3.1 9.0 (GHSA)",
+      "affected": "Elementor Pro ≤ 4.2.1",
+      "fixed": "4.2.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "jonathan1010-poc",
+          "upstream": "https://github.com/Jonathan1010/CVE-2026-32475",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-33032",
+      "product": {
+        "en": "nginx-ui",
+        "zh-TW": "nginx-ui"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "nginx-ui ≤ 2.3.3（GHSA；NVD 記至 2.3.5）",
+      "fixed": "2.3.4",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "ghsa-h6c2-x2m2-mwhf",
+          "upstream": "https://github.com/advisories/GHSA-h6c2-x2m2-mwhf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-34156",
+      "product": {
+        "en": "NocoBase",
+        "zh-TW": "NocoBase"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "NocoBase < 2.0.28",
+      "fixed": "2.0.28",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-913"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "jonathan1010-poc",
+          "upstream": "https://github.com/Jonathan1010/CVE-2026-34156",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -32898,7 +33075,7 @@
         "CWE-94"
       ],
       "demonstrated": [
-        "trigger"
+        "rce-local"
       ],
       "public_rce": false,
       "review_executed": false,
@@ -32921,6 +33098,11 @@
         {
           "id": "langflow-ghsa",
           "upstream": "https://github.com/advisories/GHSA-vwmf-pq79-vjvx",
+          "license": "unknown"
+        },
+        {
+          "id": "jonathan1010-poc",
+          "upstream": "https://github.com/Jonathan1010/CVE-2026-33017",
           "license": "unknown"
         }
       ]
@@ -37969,7 +38151,7 @@
         "CWE-94"
       ],
       "demonstrated": [
-        "trigger"
+        "rce-local"
       ],
       "public_rce": false,
       "review_executed": false,
@@ -37987,6 +38169,11 @@
         {
           "id": "ghsa-gjgx-rvqr-6w6v",
           "upstream": "https://github.com/mesop-dev/mesop/security/advisories/GHSA-gjgx-rvqr-6w6v",
+          "license": "unknown"
+        },
+        {
+          "id": "jonathan1010-poc",
+          "upstream": "https://github.com/Jonathan1010/CVE-2026-33057",
           "license": "unknown"
         }
       ]
@@ -38995,6 +39182,50 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-9qxp-v2pv-j4x9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-33309",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "Langflow 1.2.0–1.8.1",
+      "fixed": "1.9.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "path-traversal"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "jonathan1010-poc",
+          "upstream": "https://github.com/Jonathan1010/CVE-2026-33309",
           "license": "unknown"
         }
       ]
@@ -48907,6 +49138,11 @@
         {
           "id": "apache-advisory",
           "upstream": "https://activemq.apache.org/security-advisories.data/CVE-2026-34197-announcement.txt",
+          "license": "unknown"
+        },
+        {
+          "id": "jonathan1010-poc",
+          "upstream": "https://github.com/Jonathan1010/CVE-2026-34197",
           "license": "unknown"
         }
       ]
@@ -79760,6 +79996,49 @@
         {
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-33453",
+      "product": {
+        "en": "Apache Camel",
+        "zh-TW": "Apache Camel"
+      },
+      "score": "3.1 10.0 (GHSA)",
+      "affected": "Camel 4.14.0–4.14.5、4.15.0–4.18.0",
+      "fixed": "4.14.6 / 4.18.1 / 4.19.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-668"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "jonathan1010-poc",
+          "upstream": "https://github.com/Jonathan1010/CVE-2026-33453",
           "license": "unknown"
         }
       ]

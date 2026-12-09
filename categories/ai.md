@@ -1,8 +1,8 @@
-# AI / LLM (156)
+# AI / LLM (157)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (156)
+### AI / LLM (157)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -162,3 +162,4 @@
 | [CVE-2026-22812](../entries/2026/020000/CVE-2026-22812) | OpenCode | 3.1 8.8 (GHSA) | OpenCode < 1.0.216 | 1.0.216 |
 | [CVE-2026-88899](../entries/2026/080000/CVE-2026-88899) | Knowns | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | knowns < 0.31.0 | 0.31.0 |
 | [CVE-2026-129817](../entries/2026/120000/CVE-2026-129817) | Apache Submarine | 3.1 9.8 (CISA-ADP) | Apache Submarine all versions (<= 0.8.0) | none (project retired, no fix planned) |
+| [CVE-2026-33309](../entries/2026/030000/CVE-2026-33309) | Langflow | 3.1 9.9 (GHSA) | Langflow 1.2.0–1.8.1 | 1.9.0 |
