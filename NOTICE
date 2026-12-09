@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1940 entries, 2030 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1940 entries, 2031 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3358,6 +3358,8 @@ CVE-2026-142708
   sources/yegeg-tew-821dap      license unknown
                                 https://github.com/yegeg/TEW-821DAP-cves
 CVE-2026-142748
+  sources/searchlight-writeup   license unknown
+                                https://www.slcyber.io/research/nemesiis-writeup
   sources/vulncheck-article     license unknown
                                 https://www.vulncheck.com/blog/cve-2026-142748-nemesiis
 CVE-2026-143825
