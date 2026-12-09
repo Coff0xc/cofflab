@@ -18,8 +18,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 ## 分類
 
 - [Web / CMS (664)](categories/web.zh-TW.md)
-- [AI / LLM (157)](categories/ai.zh-TW.md)
-- [網路與安全 (542)](categories/net.zh-TW.md)
+- [AI / LLM (158)](categories/ai.zh-TW.md)
+- [網路與安全 (544)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (303)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (210)](categories/os.zh-TW.md)
@@ -696,7 +696,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2024-35233](entries/2024/030000/CVE-2024-35233) | GeoServer | 3.1 9.1 (NVD); 3.1 7.2 (GHSA) | < 2.27.6、< 2.28.5 | 2.27.6、2.28.5、3.0.0 |
 | [CVE-2026-130526](entries/2026/130000/CVE-2026-130526) | Adobe ColdFusion | 3.1 10.0 (NVD) | ColdFusion 2025 ≤2025.14、ColdFusion 2023 ≤2023.26 | ColdFusion 2025 2025.15、ColdFusion 2023 2023.27 |
 
-### AI / LLM (157)
+### AI / LLM (158)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -857,8 +857,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-88899](entries/2026/080000/CVE-2026-88899) | Knowns | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | knowns < 0.31.0 | 0.31.0 |
 | [CVE-2026-129817](entries/2026/120000/CVE-2026-129817) | Apache Submarine | 3.1 9.8 (CISA-ADP) | Apache Submarine all versions (<= 0.8.0) | none (project retired, no fix planned) |
 | [CVE-2026-33309](entries/2026/030000/CVE-2026-33309) | Langflow | 3.1 9.9 (GHSA) | Langflow 1.2.0–1.8.1 | 1.9.0 |
+| [CVE-2026-144435](entries/2026/140000/CVE-2026-144435) | F5 AI Guardrails and F5 AI Red Team | 3.1 6.5 (F5); 4.0 8.5 (F5) | F5 AI Guardrails and F5 AI Red Team 10.102.0–10.160.5（CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL 設為非默認值 True 時） | 10.160.5.1 |
 
-### 網路與安全 (542)
+### 網路與安全 (544)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1404,6 +1405,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-146733](entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
 | [d-link-dap-1350-2026-unauth-root-rce](entries/misc/d-link-dap-1350-2026-unauth-root-rce) | D-Link DAP-1350 | 3.1 9.8 (0day Rubbish) | D-Link DAP-1350 HW A1, FW 1.14WWB01 | 無修復 |
 | [CVE-2026-96240](entries/2026/090000/CVE-2026-96240) | Microsoft Identity Manager | 3.1 9.9 (NVD) | Microsoft Identity Manager on Windows Server 2022 | 5137037 |
+| [CVE-2026-131530](entries/2026/130000/CVE-2026-131530) | Cisco Secure Email Gateway | 3.1 6.5 (Cisco) | AsyncOS 13.0–16.5（Anti-Spam 引擎 < 3.13.3-118）；任何配置均受影響 | Anti-Spam 引擎 3.13.3-118 或更高（無需升級重啟）；思科雲網關已由思科直接修好 |
+| [CVE-2026-145717](entries/2026/140000/CVE-2026-145717) | BIG-IP APM | 3.1 9.8 (F5); 4.0 9.3 (F5) | BIG-IP APM 21.1.0；17.5.0–17.5.1、17.1.0–17.1.3（已配 VDI profile） | 工程熱修復 21.1.0.4.0.48.3-EHF、17.5.1.11.0.177.12／17.5.1.10.0.104.35-EHF、17.1.3.7.0.57.4／17.1.3.6.0.17.20-EHF |
 
 ### 運行環境 / 框架 / 瀏覽器 (303)
 

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T16:51:26Z",
-  "kev_catalog_version": "2026.12.08",
-  "entries": 1940,
+  "generated": "2026-12-09T19:05:31Z",
+  "kev_catalog_version": "2026.12.09",
+  "entries": 1943,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -39327,6 +39327,56 @@
       ]
     },
     {
+      "id": "CVE-2026-144435",
+      "product": {
+        "en": "F5 AI Guardrails and F5 AI Red Team",
+        "zh-TW": "F5 AI Guardrails and F5 AI Red Team"
+      },
+      "score": "3.1 6.5 (F5); 4.0 8.5 (F5)",
+      "affected": "F5 AI Guardrails and F5 AI Red Team 10.102.0–10.160.5（CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL 設為非默認值 True 時）",
+      "fixed": "10.160.5.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+          "source": "F5"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "F5"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "ai",
+        "kev",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "f5-k000163962",
+          "upstream": "https://my.f5.com/manage/s/article/K000163962",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-130151",
       "product": {
         "en": "Okta Privileged Access Gateway",
@@ -65890,6 +65940,100 @@
       ]
     },
     {
+      "id": "CVE-2026-131530",
+      "product": {
+        "en": "Cisco Secure Email Gateway",
+        "zh-TW": "Cisco Secure Email Gateway"
+      },
+      "score": "3.1 6.5 (Cisco)",
+      "affected": "AsyncOS 13.0–16.5（Anti-Spam 引擎 < 3.13.3-118）；任何配置均受影響",
+      "fixed": "Anti-Spam 引擎 3.13.3-118 或更高（無需升級重啟）；思科雲網關已由思科直接修好",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-95"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145717",
+      "product": {
+        "en": "BIG-IP APM",
+        "zh-TW": "BIG-IP APM"
+      },
+      "score": "3.1 9.8 (F5); 4.0 9.3 (F5)",
+      "affected": "BIG-IP APM 21.1.0；17.5.0–17.5.1、17.1.0–17.1.3（已配 VDI profile）",
+      "fixed": "工程熱修復 21.1.0.4.0.48.3-EHF、17.5.1.11.0.177.12／17.5.1.10.0.104.35-EHF、17.1.3.7.0.57.4／17.1.3.6.0.17.20-EHF",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "F5"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "F5"
+        }
+      ],
+      "cwe": [
+        "CWE-95"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "f5-k000163963",
+          "upstream": "https://my.f5.com/manage/s/article/K000163963",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -80211,11 +80355,12 @@
       "review_executed": false,
       "repro": "Pending",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "epss": null,
       "tags": [
         "runtime",
+        "kev",
         "in-the-wild",
         "rce"
       ],
