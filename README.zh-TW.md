@@ -22,7 +22,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [網路與安全 (544)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (303)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (210)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (211)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
@@ -1785,7 +1785,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 
-### 作業系統 / 系統 / DevOps (210)
+### 作業系統 / 系統 / DevOps (211)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1999,6 +1999,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145824](entries/2026/140000/CVE-2026-145824) | Red Star OS | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | Red Star OS 3.0 |  |
 | [CVE-2026-146758](entries/2026/140000/CVE-2026-146758) | OneDev | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | OneDev before 17.2.5 | 17.2.5 |
 | [CVE-2026-115670](entries/2026/110000/CVE-2026-115670) | JP1/Automatic Job Management System 3 - Manager | 3.1 8.8 (Hitachi) | JP1/Automatic Job Management System 3 - Manager: 12-50 至 13-50-32 之前 | 13-50-32 |
+| [CVE-2026-52910](entries/2026/050000/CVE-2026-52910) | Linux kernel | 3.1 7.8 (kernel.org); 3.1 6.4 (Red Hat) | Linux kernel 4.5–6.19 多個穩定分支（修復前版本：5.10.259、5.15.210、6.1.176、6.6.143、6.12.94、6.18.36、7.0.13 之前） | 上游修復 commit 18fc650ccd7fe3376eca89203668cfb8268f60df（2026-04-26）；stable backport 08264d5bba0bdd3a79bc2984fee09286aba0c4eb 等（2026-06-19） |
 
 
 點進 CVE 目錄查看詳細內容與引用。
