@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1930 entries, 2017 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1936 entries, 2026 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -159,6 +159,9 @@ CVE-2024-27834
 CVE-2024-27923
   sources/ghsa-advisory         license unknown
                                 https://github.com/getgrav/grav/security/advisories/GHSA-f6g2-h7qv-3m5v
+CVE-2024-36401
+  sources/wtfwhoyouare-poc      license unknown
+                                https://github.com/wtfwhoyouare/GeoServer-CVE-2024-36401-Unauthenticated-RCE
 CVE-2024-50498
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-36p8-9jxx-p4v9
@@ -4007,6 +4010,9 @@ CVE-2026-31431
 CVE-2026-32238
   sources/ghsa-advisory         license unknown
                                 https://github.com/openemr/openemr/security/advisories/GHSA-6pmc-3xm7-pm86
+CVE-2026-32475
+  sources/jonathan1010-poc      license unknown
+                                https://github.com/Jonathan1010/CVE-2026-32475
 CVE-2026-32558
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-8fhj-262x-44vc
@@ -4050,14 +4056,27 @@ CVE-2026-3300
   sources/horkimhab-poc         license unknown  Copyright (c) 2026
                                 https://github.com/HORKimhab/CVE-2026-3300
 CVE-2026-33017
+  sources/jonathan1010-poc      license unknown
+                                https://github.com/Jonathan1010/CVE-2026-33017
   sources/langflow-ghsa         license unknown
                                 https://github.com/advisories/GHSA-vwmf-pq79-vjvx
+CVE-2026-33032
+  sources/ghsa-h6c2-x2m2-mwhf   license unknown
+                                https://github.com/advisories/GHSA-h6c2-x2m2-mwhf
 CVE-2026-33057
   sources/ghsa-gjgx-rvqr-6w6v   license unknown
                                 https://github.com/mesop-dev/mesop/security/advisories/GHSA-gjgx-rvqr-6w6v
+  sources/jonathan1010-poc      license unknown
+                                https://github.com/Jonathan1010/CVE-2026-33057
 CVE-2026-33186
   sources/grpc-ghsa             license unknown
                                 https://github.com/advisories/GHSA-p77j-4mvh-x3m3
+CVE-2026-33309
+  sources/jonathan1010-poc      license unknown
+                                https://github.com/Jonathan1010/CVE-2026-33309
+CVE-2026-33453
+  sources/jonathan1010-poc      license unknown
+                                https://github.com/Jonathan1010/CVE-2026-33453
 CVE-2026-33579
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4067,9 +4086,14 @@ CVE-2026-33789
 CVE-2026-33792
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-8g7f-8jqh-v9wr
+CVE-2026-34156
+  sources/jonathan1010-poc      license unknown
+                                https://github.com/Jonathan1010/CVE-2026-34156
 CVE-2026-34197
   sources/apache-advisory       license unknown
                                 https://activemq.apache.org/security-advisories.data/CVE-2026-34197-announcement.txt
+  sources/jonathan1010-poc      license unknown
+                                https://github.com/Jonathan1010/CVE-2026-34197
 CVE-2026-34486
   sources/apache-advisory       license unknown
                                 https://tomcat.apache.org/security-11.html
