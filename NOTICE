@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1929 entries, 2015 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1930 entries, 2017 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1850,6 +1850,11 @@ CVE-2026-129794
 CVE-2026-129796
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-129817
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-9qxp-v2pv-j4x9
+  sources/zeroscience-zsl-2026-6007  license unknown
+                                https://github.com/zeroscience/advisory
 CVE-2026-129959
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
