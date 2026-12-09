@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T23:03:27Z",
+  "generated": "2026-12-09T23:09:00Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 1944,
+  "entries": 1945,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -66029,6 +66029,49 @@
         {
           "id": "f5-k000163963",
           "upstream": "https://my.f5.com/manage/s/article/K000163963",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-23871",
+      "product": {
+        "en": "WhatsApp for Android",
+        "zh-TW": "WhatsApp for Android"
+      },
+      "score": "3.1 3.5 (Meta)",
+      "affected": "WhatsApp for Android 與 WhatsApp Business for Android 2.20.198.3 至 2.26.17.4 之前",
+      "fixed": "2.26.17.4",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 3.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+          "source": "Meta"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "ssrf"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "meta-advisory",
+          "upstream": "https://www.facebook.com/security/advisories/cve-2026-23871",
           "license": "unknown"
         }
       ]
