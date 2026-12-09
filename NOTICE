@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1938 entries, 2028 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1940 entries, 2030 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1941,6 +1941,9 @@ CVE-2026-13043
 CVE-2026-130477
   sources/ghsa-advisory         license unknown
                                 https://github.com/zephyrproject-rtos/zephyr/security/advisories/GHSA-624h-x2xx-2h3w
+CVE-2026-130526
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-m9cp-w6h4-8xvv
 CVE-2026-130587
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-130587
@@ -5856,6 +5859,9 @@ CVE-2026-96198
 CVE-2026-96203
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-96203
+CVE-2026-96240
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-5mpr-9fxm-6rm5
 CVE-2026-96408
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-96408
