@@ -1,8 +1,8 @@
-# Web / CMS（664）
+# Web / CMS（672）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (664)
+### Web / CMS (672)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -670,3 +670,11 @@
 | [CVE-2026-34156](../entries/2026/030000/CVE-2026-34156) | NocoBase | 3.1 9.9 (GHSA) | NocoBase < 2.0.28 | 2.0.28 |
 | [CVE-2024-35233](../entries/2024/030000/CVE-2024-35233) | GeoServer | 3.1 9.1 (NVD); 3.1 7.2 (GHSA) | < 2.27.6、< 2.28.5 | 2.27.6、2.28.5、3.0.0 |
 | [CVE-2026-130526](../entries/2026/130000/CVE-2026-130526) | Adobe ColdFusion | 3.1 10.0 (NVD) | ColdFusion 2025 ≤2025.14、ColdFusion 2023 ≤2023.26 | ColdFusion 2025 2025.15、ColdFusion 2023 2023.27 |
+| [CVE-2026-77513](../entries/2026/070000/CVE-2026-77513) | Taskosaur | 4.0 8.7 (GHSA) | Taskosaur <= 0.1.0 | 0.1.1 |
+| [CVE-2026-92148](../entries/2026/090000/CVE-2026-92148) | SkillTree | 3.1 8.8 (GHSA) | skills-service <= 4.6.0 | 4.6.1 |
+| [CVE-2026-147484](../entries/2026/140000/CVE-2026-147484) | Finsys Dockhand | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | Finsys Dockhand <= 1.0.54 | 1.0.55 |
+| [CVE-2026-147791](../entries/2026/140000/CVE-2026-147791) | OpenL Studio | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | OpenL Studio 5.25.0 before 7.0.0 | 7.0.0 |
+| [CVE-2026-147792](../entries/2026/140000/CVE-2026-147792) | OpenL Studio | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | OpenL Studio 5.26.0 before 7.0.0 | 7.0.0 |
+| [CVE-2026-147801](../entries/2026/140000/CVE-2026-147801) | JumpServer | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | JumpServer >= 3.0.0, < 5.1.0 | 5.1.0 |
+| [CVE-2026-147802](../entries/2026/140000/CVE-2026-147802) | borg-ui | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | borg-ui < 2.3.4 | 2.3.4 |
+| [CVE-2026-149139](../entries/2026/140000/CVE-2026-149139) | AlchemyCMS | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | AlchemyCMS >= 8.4.0, < 8.4.8 | 8.4.8 |

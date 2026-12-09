@@ -17,17 +17,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (664)](categories/web.md)
-- [AI / LLM (158)](categories/ai.md)
-- [Network & Security (545)](categories/net.md)
-- [Runtime / Framework / Browser (303)](categories/runtime.md)
+- [Web / CMS (672)](categories/web.md)
+- [AI / LLM (161)](categories/ai.md)
+- [Network & Security (548)](categories/net.md)
+- [Runtime / Framework / Browser (306)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (211)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (664)
+### Web / CMS (672)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -695,8 +695,16 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-34156](entries/2026/030000/CVE-2026-34156) | NocoBase | 3.1 9.9 (GHSA) | NocoBase < 2.0.28 | 2.0.28 |
 | [CVE-2024-35233](entries/2024/030000/CVE-2024-35233) | GeoServer | 3.1 9.1 (NVD); 3.1 7.2 (GHSA) | < 2.27.6、< 2.28.5 | 2.27.6、2.28.5、3.0.0 |
 | [CVE-2026-130526](entries/2026/130000/CVE-2026-130526) | Adobe ColdFusion | 3.1 10.0 (NVD) | ColdFusion 2025 ≤2025.14、ColdFusion 2023 ≤2023.26 | ColdFusion 2025 2025.15、ColdFusion 2023 2023.27 |
+| [CVE-2026-77513](entries/2026/070000/CVE-2026-77513) | Taskosaur | 4.0 8.7 (GHSA) | Taskosaur <= 0.1.0 | 0.1.1 |
+| [CVE-2026-92148](entries/2026/090000/CVE-2026-92148) | SkillTree | 3.1 8.8 (GHSA) | skills-service <= 4.6.0 | 4.6.1 |
+| [CVE-2026-147484](entries/2026/140000/CVE-2026-147484) | Finsys Dockhand | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | Finsys Dockhand <= 1.0.54 | 1.0.55 |
+| [CVE-2026-147791](entries/2026/140000/CVE-2026-147791) | OpenL Studio | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | OpenL Studio 5.25.0 before 7.0.0 | 7.0.0 |
+| [CVE-2026-147792](entries/2026/140000/CVE-2026-147792) | OpenL Studio | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | OpenL Studio 5.26.0 before 7.0.0 | 7.0.0 |
+| [CVE-2026-147801](entries/2026/140000/CVE-2026-147801) | JumpServer | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | JumpServer >= 3.0.0, < 5.1.0 | 5.1.0 |
+| [CVE-2026-147802](entries/2026/140000/CVE-2026-147802) | borg-ui | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | borg-ui < 2.3.4 | 2.3.4 |
+| [CVE-2026-149139](entries/2026/140000/CVE-2026-149139) | AlchemyCMS | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | AlchemyCMS >= 8.4.0, < 8.4.8 | 8.4.8 |
 
-### AI / LLM (158)
+### AI / LLM (161)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -858,8 +866,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-129817](entries/2026/120000/CVE-2026-129817) | Apache Submarine | 3.1 9.8 (CISA-ADP) | Apache Submarine all versions (<= 0.8.0) | none (project retired, no fix planned) |
 | [CVE-2026-33309](entries/2026/030000/CVE-2026-33309) | Langflow | 3.1 9.9 (GHSA) | Langflow 1.2.0–1.8.1 | 1.9.0 |
 | [CVE-2026-144435](entries/2026/140000/CVE-2026-144435) | F5 AI Guardrails and F5 AI Red Team | 3.1 6.5 (F5); 4.0 8.5 (F5) | F5 AI Guardrails and F5 AI Red Team 10.102.0–10.160.5（CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL 設為非默認值 True 時） | 10.160.5.1 |
+| [CVE-2026-149091](entries/2026/140000/CVE-2026-149091) | Witsy | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Witsy through 3.5.2 |  |
+| [CVE-2026-149132](entries/2026/140000/CVE-2026-149132) | OmniRoute | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | OmniRoute before v3.8.52 | 3.8.52 |
+| [CVE-2026-149140](entries/2026/140000/CVE-2026-149140) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang through 1.0.0 |  |
 
-### Network & Security (545)
+### Network & Security (548)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1408,8 +1419,11 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-131530](entries/2026/130000/CVE-2026-131530) | Cisco Secure Email Gateway | 3.1 6.5 (Cisco) | AsyncOS 13.0–16.5（Anti-Spam 引擎 < 3.13.3-118）；任何配置均受影響 | Anti-Spam 引擎 3.13.3-118 或更高（無需升級重啟）；思科雲網關已由思科直接修好 |
 | [CVE-2026-145717](entries/2026/140000/CVE-2026-145717) | BIG-IP APM | 3.1 9.8 (F5); 4.0 9.3 (F5) | BIG-IP APM 21.1.0；17.5.0–17.5.1、17.1.0–17.1.3（已配 VDI profile） | 工程熱修復 21.1.0.4.0.48.3-EHF、17.5.1.11.0.177.12／17.5.1.10.0.104.35-EHF、17.1.3.7.0.57.4／17.1.3.6.0.17.20-EHF |
 | [CVE-2026-23871](entries/2026/020000/CVE-2026-23871) | WhatsApp for Android | 3.1 3.5 (Meta) | WhatsApp for Android 與 WhatsApp Business for Android 2.20.198.3 至 2.26.17.4 之前 | 2.26.17.4 |
+| [CVE-2026-149136](entries/2026/140000/CVE-2026-149136) | FortiAnalyzer / FortiManager | 3.1 9.1 (Fortinet) | FortiAnalyzer 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0 |  |
+| [CVE-2026-149137](entries/2026/140000/CVE-2026-149137) | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12（含 Cloud 版） |  |
+| [CVE-2026-149138](entries/2026/140000/CVE-2026-149138) | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0–8.0.4, 6.6.0–6.6.11 |  |
 
-### Runtime / Framework / Browser (303)
+### Runtime / Framework / Browser (306)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1716,6 +1730,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-144223](entries/2026/140000/CVE-2026-144223) | Autodesk Fusion | 3.1 8.6 (Autodesk) | Autodesk Fusion（內嵌 WebView 除錯介面） | unknown |
 | [CVE-2026-33453](entries/2026/030000/CVE-2026-33453) | Apache Camel | 3.1 10.0 (GHSA) | Camel 4.14.0–4.14.5、4.15.0–4.18.0 | 4.14.6 / 4.18.1 / 4.19.0 |
 | [CVE-2026-142748](entries/2026/140000/CVE-2026-142748) | .NET Framework (ASP.NET) | 3.1 9.8 (NVD) | .NET Framework 3.5、4.6.2–4.8.1（classic ASP.NET on IIS；Windows Server 2012–2025） | 2026-12-08 .NET Framework 安全性更新（須重啟；Server 2012 無修復版） |
+| [CVE-2026-85282](entries/2026/080000/CVE-2026-85282) | enclave-vm | 3.1 10.0 (GHSA) | enclave-vm < 2.15.0 | 2.15.0 |
+| [CVE-2026-85283](entries/2026/080000/CVE-2026-85283) | enclave-vm | 3.1 10.0 (GHSA) | enclave-vm < 2.15.0 | 2.15.0 |
+| [CVE-2026-103934](entries/2026/100000/CVE-2026-103934) | @enclave-vm/core | 4.0 10.0 (GHSA) | @enclave-vm/core <= 2.15.0 | 2.15.1 |
 
 ### Database (64)
 
