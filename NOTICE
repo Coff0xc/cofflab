@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-08): 1927 entries, 2012 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1927 entries, 2013 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1084,6 +1084,9 @@ CVE-2026-119582
 CVE-2026-119618
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-119618
+CVE-2026-119706
+  sources/fankh-poc             license unknown
+                                https://github.com/fankh/vulnerability-poc
 CVE-2026-119923
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-g64g-7679-7c73
@@ -5166,6 +5169,8 @@ CVE-2026-82391
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82391
 CVE-2026-82401
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/gogs/gogs/security-advisories/GHSA-2grc-qr7q-6m36
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82401
 CVE-2026-82418
@@ -5901,9 +5906,6 @@ CVE-2026-99362
 CVE-2026-99491
   sources/woshigenm-cve-2026-99491  GPL-2.0
                                 https://github.com/woshigenm/CVE-2026-99491
-GHSA-2grc-qr7q-6m36
-  sources/ghsa-advisory         license unknown
-                                https://api.github.com/repos/gogs/gogs/security-advisories/GHSA-2grc-qr7q-6m36
 GHSA-5rq2-4mjm-m7q2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Budibase/budibase/security-advisories/GHSA-5rq2-4mjm-m7q2
