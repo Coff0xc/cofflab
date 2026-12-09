@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (662)](categories/web.md)
+- [Web / CMS (663)](categories/web.md)
 - [AI / LLM (157)](categories/ai.md)
 - [Network & Security (541)](categories/net.md)
 - [Runtime / Framework / Browser (303)](categories/runtime.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (662)
+### Web / CMS (663)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -693,6 +693,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-32475](entries/2026/030000/CVE-2026-32475) | Elementor Pro | 3.1 9.0 (GHSA) | Elementor Pro ≤ 4.2.1 | 4.2.2 |
 | [CVE-2026-33032](entries/2026/030000/CVE-2026-33032) | nginx-ui | 3.1 9.8 (GHSA) | nginx-ui ≤ 2.3.3（GHSA；NVD 記至 2.3.5） | 2.3.4 |
 | [CVE-2026-34156](entries/2026/030000/CVE-2026-34156) | NocoBase | 3.1 9.9 (GHSA) | NocoBase < 2.0.28 | 2.0.28 |
+| [CVE-2024-35233](entries/2024/030000/CVE-2024-35233) | GeoServer | 3.1 9.1 (NVD); 3.1 7.2 (GHSA) | < 2.27.6、< 2.28.5 | 2.27.6、2.28.5、3.0.0 |
 
 ### AI / LLM (157)
 
