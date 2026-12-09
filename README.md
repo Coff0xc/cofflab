@@ -18,7 +18,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 ## Categories
 
 - [Web / CMS (658)](categories/web.md)
-- [AI / LLM (153)](categories/ai.md)
+- [AI / LLM (155)](categories/ai.md)
 - [Network & Security (541)](categories/net.md)
 - [Runtime / Framework / Browser (301)](categories/runtime.md)
 - [Database (64)](categories/db.md)
@@ -690,7 +690,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-48282](entries/2026/040000/CVE-2026-48282) | ColdFusion | 3.1 10.0 (Adobe) | ColdFusion 2025 Update 9 and earlier, ColdFusion 2023 Update 20 and earlier | 2025 Update 10 / 2023 Update 21 (APSB26-68) |
 | [GHSA-783c-g97w-mq7q](entries/ghsa/GHSA-783c-g97w-mq7q) | d9 | 3.1 8.6 (GHSA) | @wbce-d9/api < 12.5.11 | 12.5.11 |
 
-### AI / LLM (153)
+### AI / LLM (155)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -847,6 +847,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-147579](entries/2026/140000/CVE-2026-147579) | AIO Sandbox | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | AIO Sandbox through 1.11.0 | unknown |
 | [CVE-2026-77631](entries/2026/070000/CVE-2026-77631) | SQLite MCP Server | 4.0 9.3 (GHSA) | SQLite MCP Server < 1.1.0（Streamable HTTP 部署未認證可達） | 1.1.0 |
 | [CVE-2026-119706](entries/2026/110000/CVE-2026-119706) | InternLM LMDeploy | 3.1 9.8 (GHSA); 4.0 9.3 (VulnCheck) | LMDeploy 0.9.0–0.18.0 | unknown |
+| [CVE-2026-22812](entries/2026/020000/CVE-2026-22812) | OpenCode | 3.1 8.8 (GHSA) | OpenCode < 1.0.216 | 1.0.216 |
+| [CVE-2026-88899](entries/2026/080000/CVE-2026-88899) | Knowns | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | knowns < 0.31.0 | 0.31.0 |
 
 ### Network & Security (541)
 

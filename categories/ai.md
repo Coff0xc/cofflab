@@ -1,8 +1,8 @@
-# AI / LLM (153)
+# AI / LLM (155)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (153)
+### AI / LLM (155)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -159,3 +159,5 @@
 | [CVE-2026-147579](../entries/2026/140000/CVE-2026-147579) | AIO Sandbox | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | AIO Sandbox through 1.11.0 | unknown |
 | [CVE-2026-77631](../entries/2026/070000/CVE-2026-77631) | SQLite MCP Server | 4.0 9.3 (GHSA) | SQLite MCP Server < 1.1.0（Streamable HTTP 部署未認證可達） | 1.1.0 |
 | [CVE-2026-119706](../entries/2026/110000/CVE-2026-119706) | InternLM LMDeploy | 3.1 9.8 (GHSA); 4.0 9.3 (VulnCheck) | LMDeploy 0.9.0–0.18.0 | unknown |
+| [CVE-2026-22812](../entries/2026/020000/CVE-2026-22812) | OpenCode | 3.1 8.8 (GHSA) | OpenCode < 1.0.216 | 1.0.216 |
+| [CVE-2026-88899](../entries/2026/080000/CVE-2026-88899) | Knowns | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | knowns < 0.31.0 | 0.31.0 |
