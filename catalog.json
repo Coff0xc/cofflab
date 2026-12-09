@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T19:05:31Z",
+  "generated": "2026-12-09T23:03:27Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 1943,
+  "entries": 1944,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -93291,6 +93291,56 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-115670",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-52910",
+      "product": {
+        "en": "Linux kernel",
+        "zh-TW": "Linux kernel"
+      },
+      "score": "3.1 7.8 (kernel.org); 3.1 6.4 (Red Hat)",
+      "affected": "Linux kernel 4.5–6.19 多個穩定分支（修復前版本：5.10.259、5.15.210、6.1.176、6.6.143、6.12.94、6.18.36、7.0.13 之前）",
+      "fixed": "上游修復 commit 18fc650ccd7fe3376eca89203668cfb8268f60df（2026-04-26）；stable backport 08264d5bba0bdd3a79bc2984fee09286aba0c4eb 等（2026-06-19）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "kernel.org"
+        },
+        {
+          "version": "3.1",
+          "score": 6.4,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-125",
+        "CWE-362",
+        "CWE-364"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "kernel-reuseport-fix",
+          "upstream": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
           "license": "unknown"
         }
       ]
