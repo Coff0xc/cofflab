@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T16:21:31Z",
+  "generated": "2026-12-09T16:51:26Z",
   "kev_catalog_version": "2026.12.08",
   "entries": 1940,
   "items": [
@@ -80212,10 +80212,11 @@
       "repro": "Pending",
       "verified": false,
       "kev": false,
-      "in_the_wild": false,
+      "in_the_wild": true,
       "epss": null,
       "tags": [
         "runtime",
+        "in-the-wild",
         "rce"
       ],
       "collected": "2026-12-09",
@@ -80223,6 +80224,11 @@
         {
           "id": "vulncheck-article",
           "upstream": "https://www.vulncheck.com/blog/cve-2026-142748-nemesiis",
+          "license": "unknown"
+        },
+        {
+          "id": "searchlight-writeup",
+          "upstream": "https://www.slcyber.io/research/nemesiis-writeup",
           "license": "unknown"
         }
       ]
