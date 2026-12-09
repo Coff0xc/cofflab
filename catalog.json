@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T10:26:26Z",
+  "generated": "2026-12-09T13:46:09Z",
   "kev_catalog_version": "2026.12.08",
-  "entries": 1937,
+  "entries": 1938,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31707,6 +31707,58 @@
         {
           "id": "jonathan1010-poc",
           "upstream": "https://github.com/Jonathan1010/CVE-2026-34156",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-35233",
+      "product": {
+        "en": "GeoServer",
+        "zh-TW": "GeoServer"
+      },
+      "score": "3.1 9.1 (NVD); 3.1 7.2 (GHSA)",
+      "affected": "< 2.27.6、< 2.28.5",
+      "fixed": "2.27.6、2.28.5、3.0.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal",
+        "file-upload"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/geoserver/geoserver/security/advisories/GHSA-hw87-7mx2-47cw",
           "license": "unknown"
         }
       ]
