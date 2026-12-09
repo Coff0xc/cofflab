@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1944 entries, 2035 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1945 entries, 2036 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3985,6 +3985,9 @@ CVE-2026-23479
 CVE-2026-23696
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/windmill-labs/windmill/security-advisories/GHSA-34m2-qrpf-6v7q
+CVE-2026-23871
+  sources/meta-advisory         license unknown
+                                https://www.facebook.com/security/advisories/cve-2026-23871
 CVE-2026-24061
   sources/redteam-blog          license unknown
                                 https://redteam.ae/blog/cve-2026-24061-inetutils-telnetd-root-bypass
