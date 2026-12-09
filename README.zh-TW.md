@@ -17,8 +17,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (659)](categories/web.zh-TW.md)
-- [AI / LLM (152)](categories/ai.zh-TW.md)
+- [Web / CMS (658)](categories/web.zh-TW.md)
+- [AI / LLM (153)](categories/ai.zh-TW.md)
 - [網路與安全 (541)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (301)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
@@ -27,7 +27,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 ## 目錄
 
-### Web / CMS (659)
+### Web / CMS (658)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -254,7 +254,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-137305](entries/2026/130000/CVE-2026-137305) | Grav Form plugin | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Grav Form plugin <= 9.2.3 (before 9.2.4) | 9.2.4 |
 | [GHSA-743w-g9pf-8p94](entries/ghsa/GHSA-743w-g9pf-8p94) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter <= v4.2.4 | v4.3.1 |
 | [CVE-2026-64670](entries/2026/060000/CVE-2026-64670) | @waline/client | 3.1 9.3 (GHSA) | @waline/client <= 3.15.2 | No fixed release yet |
-| [GHSA-2grc-qr7q-6m36](entries/ghsa/GHSA-2grc-qr7q-6m36) | Gogs | 3.1 9.6 (GHSA) | Gogs <= 0.14.3 | 0.14.4 |
 | [GHSA-hc35-pcqw-5xjq](entries/ghsa/GHSA-hc35-pcqw-5xjq) | Gogs | 3.1 9.9 (GHSA) | Gogs <= 0.14.3 | No fixed release yet |
 | [GHSA-rj59-9f77-mvg5](entries/ghsa/GHSA-rj59-9f77-mvg5) | TastyIgniter | 3.1 7.6 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | v4.3.1 |
 | [CVE-2026-133336](entries/2026/130000/CVE-2026-133336) | ChronoForms | 4.0 9.5 (Joomla) | ChronoForms 8.0.0–8.0.53 | 8.0.54 |
@@ -691,7 +690,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-48282](entries/2026/040000/CVE-2026-48282) | ColdFusion | 3.1 10.0 (Adobe) | ColdFusion 2025 Update 9 and earlier, ColdFusion 2023 Update 20 and earlier | 2025 Update 10 / 2023 Update 21 (APSB26-68) |
 | [GHSA-783c-g97w-mq7q](entries/ghsa/GHSA-783c-g97w-mq7q) | d9 | 3.1 8.6 (GHSA) | @wbce-d9/api < 12.5.11 | 12.5.11 |
 
-### AI / LLM (152)
+### AI / LLM (153)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -847,6 +846,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-88062](entries/2026/080000/CVE-2026-88062) | OmniRoute | 4.0 9.5 (GHSA) | OmniRoute ≤ 3.8.49（NVD；GHSA 列 ≤ 3.8.50） | unknown |
 | [CVE-2026-147579](entries/2026/140000/CVE-2026-147579) | AIO Sandbox | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | AIO Sandbox through 1.11.0 | unknown |
 | [CVE-2026-77631](entries/2026/070000/CVE-2026-77631) | SQLite MCP Server | 4.0 9.3 (GHSA) | SQLite MCP Server < 1.1.0（Streamable HTTP 部署未認證可達） | 1.1.0 |
+| [CVE-2026-119706](entries/2026/110000/CVE-2026-119706) | InternLM LMDeploy | 3.1 9.8 (GHSA); 4.0 9.3 (VulnCheck) | LMDeploy 0.9.0–0.18.0 | unknown |
 
 ### 網路與安全 (541)
 

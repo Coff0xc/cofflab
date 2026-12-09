@@ -1,8 +1,8 @@
-# AI / LLM（152）
+# AI / LLM（153）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (152)
+### AI / LLM (153)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -158,3 +158,4 @@
 | [CVE-2026-88062](../entries/2026/080000/CVE-2026-88062) | OmniRoute | 4.0 9.5 (GHSA) | OmniRoute ≤ 3.8.49（NVD；GHSA 列 ≤ 3.8.50） | unknown |
 | [CVE-2026-147579](../entries/2026/140000/CVE-2026-147579) | AIO Sandbox | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | AIO Sandbox through 1.11.0 | unknown |
 | [CVE-2026-77631](../entries/2026/070000/CVE-2026-77631) | SQLite MCP Server | 4.0 9.3 (GHSA) | SQLite MCP Server < 1.1.0（Streamable HTTP 部署未認證可達） | 1.1.0 |
+| [CVE-2026-119706](../entries/2026/110000/CVE-2026-119706) | InternLM LMDeploy | 3.1 9.8 (GHSA); 4.0 9.3 (VulnCheck) | LMDeploy 0.9.0–0.18.0 | unknown |

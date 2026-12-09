@@ -1,8 +1,8 @@
-# Web / CMS (659)
+# Web / CMS (658)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (659)
+### Web / CMS (658)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -229,7 +229,6 @@
 | [CVE-2026-137305](../entries/2026/130000/CVE-2026-137305) | Grav Form plugin | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Grav Form plugin <= 9.2.3 (before 9.2.4) | 9.2.4 |
 | [GHSA-743w-g9pf-8p94](../entries/ghsa/GHSA-743w-g9pf-8p94) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter <= v4.2.4 | v4.3.1 |
 | [CVE-2026-64670](../entries/2026/060000/CVE-2026-64670) | @waline/client | 3.1 9.3 (GHSA) | @waline/client <= 3.15.2 | No fixed release yet |
-| [GHSA-2grc-qr7q-6m36](../entries/ghsa/GHSA-2grc-qr7q-6m36) | Gogs | 3.1 9.6 (GHSA) | Gogs <= 0.14.3 | 0.14.4 |
 | [GHSA-hc35-pcqw-5xjq](../entries/ghsa/GHSA-hc35-pcqw-5xjq) | Gogs | 3.1 9.9 (GHSA) | Gogs <= 0.14.3 | No fixed release yet |
 | [GHSA-rj59-9f77-mvg5](../entries/ghsa/GHSA-rj59-9f77-mvg5) | TastyIgniter | 3.1 7.6 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | v4.3.1 |
 | [CVE-2026-133336](../entries/2026/130000/CVE-2026-133336) | ChronoForms | 4.0 9.5 (Joomla) | ChronoForms 8.0.0–8.0.53 | 8.0.54 |
