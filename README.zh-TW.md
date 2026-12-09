@@ -18,7 +18,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 ## 分類
 
 - [Web / CMS (658)](categories/web.zh-TW.md)
-- [AI / LLM (155)](categories/ai.zh-TW.md)
+- [AI / LLM (156)](categories/ai.zh-TW.md)
 - [網路與安全 (541)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (301)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
@@ -690,7 +690,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-48282](entries/2026/040000/CVE-2026-48282) | ColdFusion | 3.1 10.0 (Adobe) | ColdFusion 2025 Update 9 and earlier, ColdFusion 2023 Update 20 and earlier | 2025 Update 10 / 2023 Update 21 (APSB26-68) |
 | [GHSA-783c-g97w-mq7q](entries/ghsa/GHSA-783c-g97w-mq7q) | d9 | 3.1 8.6 (GHSA) | @wbce-d9/api < 12.5.11 | 12.5.11 |
 
-### AI / LLM (155)
+### AI / LLM (156)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -849,6 +849,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-119706](entries/2026/110000/CVE-2026-119706) | InternLM LMDeploy | 3.1 9.8 (GHSA); 4.0 9.3 (VulnCheck) | LMDeploy 0.9.0–0.18.0 | unknown |
 | [CVE-2026-22812](entries/2026/020000/CVE-2026-22812) | OpenCode | 3.1 8.8 (GHSA) | OpenCode < 1.0.216 | 1.0.216 |
 | [CVE-2026-88899](entries/2026/080000/CVE-2026-88899) | Knowns | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | knowns < 0.31.0 | 0.31.0 |
+| [CVE-2026-129817](entries/2026/120000/CVE-2026-129817) | Apache Submarine | 3.1 9.8 (CISA-ADP) | Apache Submarine all versions (<= 0.8.0) | none (project retired, no fix planned) |
 
 ### 網路與安全 (541)
 

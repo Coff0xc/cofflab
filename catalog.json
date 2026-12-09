@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T05:49:41Z",
+  "generated": "2026-12-09T06:44:28Z",
   "kev_catalog_version": "2026.12.08",
-  "entries": 1929,
+  "entries": 1930,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -38946,6 +38946,55 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/knowns-dev/knowns/security/advisories/GHSA-9h2q-r9fh-f98w",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-129817",
+      "product": {
+        "en": "Apache Submarine",
+        "zh-TW": "Apache Submarine"
+      },
+      "score": "3.1 9.8 (CISA-ADP)",
+      "affected": "Apache Submarine all versions (<= 0.8.0)",
+      "fixed": "none (project retired, no fix planned)",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "zeroscience-zsl-2026-6007",
+          "upstream": "https://github.com/zeroscience/advisory",
+          "license": "unknown"
+        },
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-9qxp-v2pv-j4x9",
           "license": "unknown"
         }
       ]
