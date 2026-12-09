@@ -1,8 +1,8 @@
-# AI / LLM (155)
+# AI / LLM (156)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (155)
+### AI / LLM (156)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -161,3 +161,4 @@
 | [CVE-2026-119706](../entries/2026/110000/CVE-2026-119706) | InternLM LMDeploy | 3.1 9.8 (GHSA); 4.0 9.3 (VulnCheck) | LMDeploy 0.9.0–0.18.0 | unknown |
 | [CVE-2026-22812](../entries/2026/020000/CVE-2026-22812) | OpenCode | 3.1 8.8 (GHSA) | OpenCode < 1.0.216 | 1.0.216 |
 | [CVE-2026-88899](../entries/2026/080000/CVE-2026-88899) | Knowns | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | knowns < 0.31.0 | 0.31.0 |
+| [CVE-2026-129817](../entries/2026/120000/CVE-2026-129817) | Apache Submarine | 3.1 9.8 (CISA-ADP) | Apache Submarine all versions (<= 0.8.0) | none (project retired, no fix planned) |
