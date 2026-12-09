@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T13:46:09Z",
+  "generated": "2026-12-09T16:21:31Z",
   "kev_catalog_version": "2026.12.08",
-  "entries": 1938,
+  "entries": 1940,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31759,6 +31759,49 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/geoserver/geoserver/security/advisories/GHSA-hw87-7mx2-47cw",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-130526",
+      "product": {
+        "en": "Adobe ColdFusion",
+        "zh-TW": "Adobe ColdFusion"
+      },
+      "score": "3.1 10.0 (NVD)",
+      "affected": "ColdFusion 2025 ≤2025.14、ColdFusion 2023 ≤2023.26",
+      "fixed": "ColdFusion 2025 2025.15、ColdFusion 2023 2023.27",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-611"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-m9cp-w6h4-8xvv",
           "license": "unknown"
         }
       ]
@@ -65798,6 +65841,50 @@
         {
           "id": "0day-rubbish-advisory",
           "upstream": "https://0day-rubbish.com/blog/sqli-login-bypass-ping-command-injection-root-rce",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-96240",
+      "product": {
+        "en": "Microsoft Identity Manager",
+        "zh-TW": "Microsoft Identity Manager"
+      },
+      "score": "3.1 9.9 (NVD)",
+      "affected": "Microsoft Identity Manager on Windows Server 2022",
+      "fixed": "5137037",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-09",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-5mpr-9fxm-6rm5",
           "license": "unknown"
         }
       ]

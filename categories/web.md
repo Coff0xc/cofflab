@@ -1,8 +1,8 @@
-# Web / CMS (663)
+# Web / CMS (664)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (663)
+### Web / CMS (664)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -669,3 +669,4 @@
 | [CVE-2026-33032](../entries/2026/030000/CVE-2026-33032) | nginx-ui | 3.1 9.8 (GHSA) | nginx-ui ≤ 2.3.3（GHSA；NVD 記至 2.3.5） | 2.3.4 |
 | [CVE-2026-34156](../entries/2026/030000/CVE-2026-34156) | NocoBase | 3.1 9.9 (GHSA) | NocoBase < 2.0.28 | 2.0.28 |
 | [CVE-2024-35233](../entries/2024/030000/CVE-2024-35233) | GeoServer | 3.1 9.1 (NVD); 3.1 7.2 (GHSA) | < 2.27.6、< 2.28.5 | 2.27.6、2.28.5、3.0.0 |
+| [CVE-2026-130526](../entries/2026/130000/CVE-2026-130526) | Adobe ColdFusion | 3.1 10.0 (NVD) | ColdFusion 2025 ≤2025.14、ColdFusion 2023 ≤2023.26 | ColdFusion 2025 2025.15、ColdFusion 2023 2023.27 |
