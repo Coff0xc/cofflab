@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1940 entries, 2031 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1943 entries, 2034 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2088,6 +2088,9 @@ CVE-2026-131305
 CVE-2026-13136
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-131530
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW
 CVE-2026-131701
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3398,6 +3401,9 @@ CVE-2026-144337
 CVE-2026-144410
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-vhxj-2424-338h
+CVE-2026-144435
+  sources/f5-k000163962         license unknown
+                                https://my.f5.com/manage/s/article/K000163962
 CVE-2026-144446
   sources/r3vpwnx-issue-88      license unknown
                                 https://github.com/hit9/bitproto/issues/88
@@ -3574,6 +3580,9 @@ CVE-2026-145672
 CVE-2026-145693
   sources/microsoft-exchange-team  license unknown
                                 https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588
+CVE-2026-145717
+  sources/f5-k000163963         license unknown
+                                https://my.f5.com/manage/s/article/K000163963
 CVE-2026-145767
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-2x3f-f6f8-84mh
