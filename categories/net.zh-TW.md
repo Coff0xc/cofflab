@@ -1,8 +1,8 @@
-# 網路與安全（545）
+# 網路與安全（548）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (545)
+### 網路與安全 (548)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -551,3 +551,6 @@
 | [CVE-2026-131530](../entries/2026/130000/CVE-2026-131530) | Cisco Secure Email Gateway | 3.1 6.5 (Cisco) | AsyncOS 13.0–16.5（Anti-Spam 引擎 < 3.13.3-118）；任何配置均受影響 | Anti-Spam 引擎 3.13.3-118 或更高（無需升級重啟）；思科雲網關已由思科直接修好 |
 | [CVE-2026-145717](../entries/2026/140000/CVE-2026-145717) | BIG-IP APM | 3.1 9.8 (F5); 4.0 9.3 (F5) | BIG-IP APM 21.1.0；17.5.0–17.5.1、17.1.0–17.1.3（已配 VDI profile） | 工程熱修復 21.1.0.4.0.48.3-EHF、17.5.1.11.0.177.12／17.5.1.10.0.104.35-EHF、17.1.3.7.0.57.4／17.1.3.6.0.17.20-EHF |
 | [CVE-2026-23871](../entries/2026/020000/CVE-2026-23871) | WhatsApp for Android | 3.1 3.5 (Meta) | WhatsApp for Android 與 WhatsApp Business for Android 2.20.198.3 至 2.26.17.4 之前 | 2.26.17.4 |
+| [CVE-2026-149136](../entries/2026/140000/CVE-2026-149136) | FortiAnalyzer / FortiManager | 3.1 9.1 (Fortinet) | FortiAnalyzer 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0 |  |
+| [CVE-2026-149137](../entries/2026/140000/CVE-2026-149137) | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12（含 Cloud 版） |  |
+| [CVE-2026-149138](../entries/2026/140000/CVE-2026-149138) | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0–8.0.4, 6.6.0–6.6.11 |  |

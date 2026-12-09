@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T23:09:00Z",
+  "generated": "2026-12-09T23:55:09Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 1945,
+  "entries": 1962,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31807,6 +31807,392 @@
       ]
     },
     {
+      "id": "CVE-2026-77513",
+      "product": {
+        "en": "Taskosaur",
+        "zh-TW": "Taskosaur"
+      },
+      "score": "4.0 8.7 (GHSA)",
+      "affected": "Taskosaur <= 0.1.0",
+      "fixed": "0.1.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-269",
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/Taskosaur/Taskosaur/security-advisories/GHSA-fjwc-33jp-r5xr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-92148",
+      "product": {
+        "en": "SkillTree",
+        "zh-TW": "SkillTree"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "skills-service <= 4.6.0",
+      "fixed": "4.6.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-285"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/NationalSecurityAgency/skills-service/security-advisories/GHSA-gx26-q78q-6hxr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-147484",
+      "product": {
+        "en": "Finsys Dockhand",
+        "zh-TW": "Finsys Dockhand"
+      },
+      "score": "3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB)",
+      "affected": "Finsys Dockhand <= 1.0.54",
+      "fixed": "1.0.55",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulnDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulnDB"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/Finsys/dockhand/security-advisories/GHSA-jg6j-7fgr-6jm7",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-147791",
+      "product": {
+        "en": "OpenL Studio",
+        "zh-TW": "OpenL Studio"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "OpenL Studio 5.25.0 before 7.0.0",
+      "fixed": "7.0.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-917"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "codeant-article",
+          "upstream": "https://codeant.ai/security-research/cve-2026-147791-openl-studio-el-injection-rce",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-147792",
+      "product": {
+        "en": "OpenL Studio",
+        "zh-TW": "OpenL Studio"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "OpenL Studio 5.26.0 before 7.0.0",
+      "fixed": "7.0.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "codeant-article",
+          "upstream": "https://codeant.ai/security-research/cve-2026-147792-openl-studio-excel-compare-rce",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-147801",
+      "product": {
+        "en": "JumpServer",
+        "zh-TW": "JumpServer"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck)",
+      "affected": "JumpServer >= 3.0.0, < 5.1.0",
+      "fixed": "5.1.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-1336"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/jumpserver-before-5.1.0-server-side-template-injection-via-database-asset-spec-info-db-name",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-147802",
+      "product": {
+        "en": "borg-ui",
+        "zh-TW": "borg-ui"
+      },
+      "score": "3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck)",
+      "affected": "borg-ui < 2.3.4",
+      "fixed": "2.3.4",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-88"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/karanhudia/borg-ui/security-advisories/GHSA-5gq9-m24g-rxw5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149139",
+      "product": {
+        "en": "AlchemyCMS",
+        "zh-TW": "AlchemyCMS"
+      },
+      "score": "4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck)",
+      "affected": "AlchemyCMS >= 8.4.0, < 8.4.8",
+      "fixed": "8.4.8",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/AlchemyCMS/alchemy_cms/security-advisories/GHSA-7m4x-9j76-7pcp",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -39372,6 +39758,153 @@
         {
           "id": "f5-k000163962",
           "upstream": "https://my.f5.com/manage/s/article/K000163962",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149091",
+      "product": {
+        "en": "Witsy",
+        "zh-TW": "Witsy"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck)",
+      "affected": "Witsy through 3.5.2",
+      "fixed": "",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "witsy-issue-599",
+          "upstream": "https://github.com/Kochava-Studios/witsy/issues/599",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149132",
+      "product": {
+        "en": "OmniRoute",
+        "zh-TW": "OmniRoute"
+      },
+      "score": "4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck)",
+      "affected": "OmniRoute before v3.8.52",
+      "fixed": "3.8.52",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/omniroute-before-3.8.52-command-injection-via-tokenizer-backslash-folding",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149140",
+      "product": {
+        "en": "SGLang",
+        "zh-TW": "SGLang"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck)",
+      "affected": "SGLang through 1.0.0",
+      "fixed": "",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-129"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "sglang-issue-54626",
+          "upstream": "https://github.com/sgl-project/sglang/issues/54626",
           "license": "unknown"
         }
       ]
@@ -66077,6 +66610,135 @@
       ]
     },
     {
+      "id": "CVE-2026-149136",
+      "product": {
+        "en": "FortiAnalyzer / FortiManager",
+        "zh-TW": "FortiAnalyzer / FortiManager"
+      },
+      "score": "3.1 9.1 (Fortinet)",
+      "affected": "FortiAnalyzer 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "Fortinet"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-149136",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149137",
+      "product": {
+        "en": "FortiAnalyzer / FortiManager",
+        "zh-TW": "FortiAnalyzer / FortiManager"
+      },
+      "score": "3.1 9.8 (Fortinet)",
+      "affected": "FortiAnalyzer 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12（含 Cloud 版）",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Fortinet"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "path-traversal"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-149137",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149138",
+      "product": {
+        "en": "FortiAuthenticator",
+        "zh-TW": "FortiAuthenticator"
+      },
+      "score": "3.1 9.1 (Fortinet)",
+      "affected": "FortiAuthenticator 8.0.0–8.0.4, 6.6.0–6.6.11",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "Fortinet"
+        }
+      ],
+      "cwe": [
+        "CWE-640"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-149138",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -80417,6 +81079,139 @@
         {
           "id": "searchlight-writeup",
           "upstream": "https://www.slcyber.io/research/nemesiis-writeup",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85282",
+      "product": {
+        "en": "enclave-vm",
+        "zh-TW": "enclave-vm"
+      },
+      "score": "3.1 10.0 (GHSA)",
+      "affected": "enclave-vm < 2.15.0",
+      "fixed": "2.15.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-693"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/agentfront/enclave/security-advisories/GHSA-grmc-r8vw-226r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85283",
+      "product": {
+        "en": "enclave-vm",
+        "zh-TW": "enclave-vm"
+      },
+      "score": "3.1 10.0 (GHSA)",
+      "affected": "enclave-vm < 2.15.0",
+      "fixed": "2.15.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-693"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/agentfront/enclave/security-advisories/GHSA-6mpw-63xj-mghh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-103934",
+      "product": {
+        "en": "@enclave-vm/core",
+        "zh-TW": "@enclave-vm/core"
+      },
+      "score": "4.0 10.0 (GHSA)",
+      "affected": "@enclave-vm/core <= 2.15.0",
+      "fixed": "2.15.1",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-693"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/agentfront/enclave/security-advisories/GHSA-r2vf-x7cg-3g52",
           "license": "unknown"
         }
       ]

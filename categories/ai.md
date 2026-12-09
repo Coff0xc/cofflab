@@ -1,8 +1,8 @@
-# AI / LLM (158)
+# AI / LLM (161)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (158)
+### AI / LLM (161)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -164,3 +164,6 @@
 | [CVE-2026-129817](../entries/2026/120000/CVE-2026-129817) | Apache Submarine | 3.1 9.8 (CISA-ADP) | Apache Submarine all versions (<= 0.8.0) | none (project retired, no fix planned) |
 | [CVE-2026-33309](../entries/2026/030000/CVE-2026-33309) | Langflow | 3.1 9.9 (GHSA) | Langflow 1.2.0–1.8.1 | 1.9.0 |
 | [CVE-2026-144435](../entries/2026/140000/CVE-2026-144435) | F5 AI Guardrails and F5 AI Red Team | 3.1 6.5 (F5); 4.0 8.5 (F5) | F5 AI Guardrails and F5 AI Red Team 10.102.0–10.160.5（CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL 設為非默認值 True 時） | 10.160.5.1 |
+| [CVE-2026-149091](../entries/2026/140000/CVE-2026-149091) | Witsy | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Witsy through 3.5.2 |  |
+| [CVE-2026-149132](../entries/2026/140000/CVE-2026-149132) | OmniRoute | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | OmniRoute before v3.8.52 | 3.8.52 |
+| [CVE-2026-149140](../entries/2026/140000/CVE-2026-149140) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang through 1.0.0 |  |

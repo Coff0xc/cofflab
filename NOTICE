@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1945 entries, 2036 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1962 entries, 2053 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -474,6 +474,9 @@ CVE-2026-103783
 CVE-2026-103788
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-103934
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/agentfront/enclave/security-advisories/GHSA-r2vf-x7cg-3g52
 CVE-2026-104007
   sources/libreoffice-advisory  license unknown
                                 https://www.libreoffice.org/about-us/security/advisories/cve-2026-104007
@@ -3732,15 +3735,51 @@ CVE-2026-146758
 CVE-2026-147017
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-mp52-584q-2xq9
+CVE-2026-147484
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/Finsys/dockhand/security-advisories/GHSA-jg6j-7fgr-6jm7
 CVE-2026-147579
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-phf3-hfc9-3jh6
+CVE-2026-147791
+  sources/codeant-article       license unknown
+                                https://codeant.ai/security-research/cve-2026-147791-openl-studio-el-injection-rce
+CVE-2026-147792
+  sources/codeant-article       license unknown
+                                https://codeant.ai/security-research/cve-2026-147792-openl-studio-excel-compare-rce
+CVE-2026-147801
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/jumpserver-before-5.1.0-server-side-template-injection-via-database-asset-spec-info-db-name
+CVE-2026-147802
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/karanhudia/borg-ui/security-advisories/GHSA-5gq9-m24g-rxw5
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-149091
+  sources/witsy-issue-599       license unknown
+                                https://github.com/Kochava-Studios/witsy/issues/599
+CVE-2026-149132
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/omniroute-before-3.8.52-command-injection-via-tokenizer-backslash-folding
+CVE-2026-149136
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-149136
+CVE-2026-149137
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-149137
+CVE-2026-149138
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-149138
+CVE-2026-149139
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/AlchemyCMS/alchemy_cms/security-advisories/GHSA-7m4x-9j76-7pcp
 CVE-2026-14914
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-149140
+  sources/sglang-issue-54626    license unknown
+                                https://github.com/sgl-project/sglang/issues/54626
 CVE-2026-1492
   sources/nxploited-cve-2026-1492  Nxploited Limited License 1.0  Copyright © 2025 Nxploited | Khaled Alenazi
                                 https://github.com/Nxploited/CVE-2026-1492
@@ -5106,6 +5145,9 @@ CVE-2026-77423
 CVE-2026-77432
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-h5xx-m7vj-5vg2
+CVE-2026-77513
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/Taskosaur/Taskosaur/security-advisories/GHSA-fjwc-33jp-r5xr
 CVE-2026-77526
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-hgjx-r89m-m7v4
@@ -5321,6 +5363,12 @@ CVE-2026-85253
 CVE-2026-85259
   sources/pillar-security-trustissues  license unknown
                                 https://www.pillar.security/blog/my-agentic-trust-issues-from-prompt-injection-to-supply-chain-compromise-on-gemini-cli
+CVE-2026-85282
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/agentfront/enclave/security-advisories/GHSA-grmc-r8vw-226r
+CVE-2026-85283
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/agentfront/enclave/security-advisories/GHSA-6mpw-63xj-mghh
 CVE-2026-85295
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85295
@@ -5702,6 +5750,9 @@ CVE-2026-9203
 CVE-2026-92122
   sources/kittysploit-jenkins-rce  MIT
                                 https://github.com/SIA-IOTechnology/Kittysploit-framework
+CVE-2026-92148
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/NationalSecurityAgency/skills-service/security-advisories/GHSA-gx26-q78q-6hxr
 CVE-2026-92182
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-92182
