@@ -17,17 +17,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (658)](categories/web.zh-TW.md)
-- [AI / LLM (156)](categories/ai.zh-TW.md)
+- [Web / CMS (662)](categories/web.zh-TW.md)
+- [AI / LLM (157)](categories/ai.zh-TW.md)
 - [網路與安全 (541)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (301)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (302)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (210)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (658)
+### Web / CMS (662)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -689,8 +689,12 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-147017](entries/2026/140000/CVE-2026-147017) | MISP | 4.0 9.2 (NVD) | MISP < 2.5.54 | 2.5.54 |
 | [CVE-2026-48282](entries/2026/040000/CVE-2026-48282) | ColdFusion | 3.1 10.0 (Adobe) | ColdFusion 2025 Update 9 and earlier, ColdFusion 2023 Update 20 and earlier | 2025 Update 10 / 2023 Update 21 (APSB26-68) |
 | [GHSA-783c-g97w-mq7q](entries/ghsa/GHSA-783c-g97w-mq7q) | d9 | 3.1 8.6 (GHSA) | @wbce-d9/api < 12.5.11 | 12.5.11 |
+| [CVE-2024-36401](entries/2024/030000/CVE-2024-36401) | GeoServer | 3.1 9.8 (GHSA) | GeoServer < 2.22.6、2.23.0–2.23.5、2.24.0–2.24.3、2.25.0–2.25.1 | 2.22.6 / 2.23.6 / 2.24.4 / 2.25.2 |
+| [CVE-2026-32475](entries/2026/030000/CVE-2026-32475) | Elementor Pro | 3.1 9.0 (GHSA) | Elementor Pro ≤ 4.2.1 | 4.2.2 |
+| [CVE-2026-33032](entries/2026/030000/CVE-2026-33032) | nginx-ui | 3.1 9.8 (GHSA) | nginx-ui ≤ 2.3.3（GHSA；NVD 記至 2.3.5） | 2.3.4 |
+| [CVE-2026-34156](entries/2026/030000/CVE-2026-34156) | NocoBase | 3.1 9.9 (GHSA) | NocoBase < 2.0.28 | 2.0.28 |
 
-### AI / LLM (156)
+### AI / LLM (157)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -850,6 +854,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-22812](entries/2026/020000/CVE-2026-22812) | OpenCode | 3.1 8.8 (GHSA) | OpenCode < 1.0.216 | 1.0.216 |
 | [CVE-2026-88899](entries/2026/080000/CVE-2026-88899) | Knowns | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | knowns < 0.31.0 | 0.31.0 |
 | [CVE-2026-129817](entries/2026/120000/CVE-2026-129817) | Apache Submarine | 3.1 9.8 (CISA-ADP) | Apache Submarine all versions (<= 0.8.0) | none (project retired, no fix planned) |
+| [CVE-2026-33309](entries/2026/030000/CVE-2026-33309) | Langflow | 3.1 9.9 (GHSA) | Langflow 1.2.0–1.8.1 | 1.9.0 |
 
 ### 網路與安全 (541)
 
@@ -1397,7 +1402,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-146733](entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
 | [d-link-dap-1350-2026-unauth-root-rce](entries/misc/d-link-dap-1350-2026-unauth-root-rce) | D-Link DAP-1350 | 3.1 9.8 (0day Rubbish) | D-Link DAP-1350 HW A1, FW 1.14WWB01 | 無修復 |
 
-### 運行環境 / 框架 / 瀏覽器 (301)
+### 運行環境 / 框架 / 瀏覽器 (302)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1702,6 +1707,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-125742](entries/2026/120000/CVE-2026-125742) | 7-Zip | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | < 26.06 | 26.06 |
 | [CVE-2026-146705](entries/2026/140000/CVE-2026-146705) | basesec | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | before 0.2.1 | 0.2.1 |
 | [CVE-2026-144223](entries/2026/140000/CVE-2026-144223) | Autodesk Fusion | 3.1 8.6 (Autodesk) | Autodesk Fusion（內嵌 WebView 除錯介面） | unknown |
+| [CVE-2026-33453](entries/2026/030000/CVE-2026-33453) | Apache Camel | 3.1 10.0 (GHSA) | Camel 4.14.0–4.14.5、4.15.0–4.18.0 | 4.14.6 / 4.18.1 / 4.19.0 |
 
 ### 資料庫 (64)
 

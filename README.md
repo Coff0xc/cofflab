@@ -17,17 +17,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (658)](categories/web.md)
-- [AI / LLM (156)](categories/ai.md)
+- [Web / CMS (662)](categories/web.md)
+- [AI / LLM (157)](categories/ai.md)
 - [Network & Security (541)](categories/net.md)
-- [Runtime / Framework / Browser (301)](categories/runtime.md)
+- [Runtime / Framework / Browser (302)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (210)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (658)
+### Web / CMS (662)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -689,8 +689,12 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-147017](entries/2026/140000/CVE-2026-147017) | MISP | 4.0 9.2 (NVD) | MISP < 2.5.54 | 2.5.54 |
 | [CVE-2026-48282](entries/2026/040000/CVE-2026-48282) | ColdFusion | 3.1 10.0 (Adobe) | ColdFusion 2025 Update 9 and earlier, ColdFusion 2023 Update 20 and earlier | 2025 Update 10 / 2023 Update 21 (APSB26-68) |
 | [GHSA-783c-g97w-mq7q](entries/ghsa/GHSA-783c-g97w-mq7q) | d9 | 3.1 8.6 (GHSA) | @wbce-d9/api < 12.5.11 | 12.5.11 |
+| [CVE-2024-36401](entries/2024/030000/CVE-2024-36401) | GeoServer | 3.1 9.8 (GHSA) | GeoServer < 2.22.6、2.23.0–2.23.5、2.24.0–2.24.3、2.25.0–2.25.1 | 2.22.6 / 2.23.6 / 2.24.4 / 2.25.2 |
+| [CVE-2026-32475](entries/2026/030000/CVE-2026-32475) | Elementor Pro | 3.1 9.0 (GHSA) | Elementor Pro ≤ 4.2.1 | 4.2.2 |
+| [CVE-2026-33032](entries/2026/030000/CVE-2026-33032) | nginx-ui | 3.1 9.8 (GHSA) | nginx-ui ≤ 2.3.3（GHSA；NVD 記至 2.3.5） | 2.3.4 |
+| [CVE-2026-34156](entries/2026/030000/CVE-2026-34156) | NocoBase | 3.1 9.9 (GHSA) | NocoBase < 2.0.28 | 2.0.28 |
 
-### AI / LLM (156)
+### AI / LLM (157)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -850,6 +854,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-22812](entries/2026/020000/CVE-2026-22812) | OpenCode | 3.1 8.8 (GHSA) | OpenCode < 1.0.216 | 1.0.216 |
 | [CVE-2026-88899](entries/2026/080000/CVE-2026-88899) | Knowns | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | knowns < 0.31.0 | 0.31.0 |
 | [CVE-2026-129817](entries/2026/120000/CVE-2026-129817) | Apache Submarine | 3.1 9.8 (CISA-ADP) | Apache Submarine all versions (<= 0.8.0) | none (project retired, no fix planned) |
+| [CVE-2026-33309](entries/2026/030000/CVE-2026-33309) | Langflow | 3.1 9.9 (GHSA) | Langflow 1.2.0–1.8.1 | 1.9.0 |
 
 ### Network & Security (541)
 
@@ -1397,7 +1402,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-146733](entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
 | [d-link-dap-1350-2026-unauth-root-rce](entries/misc/d-link-dap-1350-2026-unauth-root-rce) | D-Link DAP-1350 | 3.1 9.8 (0day Rubbish) | D-Link DAP-1350 HW A1, FW 1.14WWB01 | 無修復 |
 
-### Runtime / Framework / Browser (301)
+### Runtime / Framework / Browser (302)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1702,6 +1707,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-125742](entries/2026/120000/CVE-2026-125742) | 7-Zip | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | < 26.06 | 26.06 |
 | [CVE-2026-146705](entries/2026/140000/CVE-2026-146705) | basesec | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | before 0.2.1 | 0.2.1 |
 | [CVE-2026-144223](entries/2026/140000/CVE-2026-144223) | Autodesk Fusion | 3.1 8.6 (Autodesk) | Autodesk Fusion（內嵌 WebView 除錯介面） | unknown |
+| [CVE-2026-33453](entries/2026/030000/CVE-2026-33453) | Apache Camel | 3.1 10.0 (GHSA) | Camel 4.14.0–4.14.5、4.15.0–4.18.0 | 4.14.6 / 4.18.1 / 4.19.0 |
 
 ### Database (64)
 
