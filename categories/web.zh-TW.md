@@ -1,8 +1,8 @@
-# Web / CMS（684）
+# Web / CMS（686）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (684)
+### Web / CMS (686)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -690,3 +690,5 @@
 | [CVE-2026-149203](../entries/2026/140000/CVE-2026-149203) | Vendure | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Vendure 3.6.0 before 3.7.4 | 3.7.4 |
 | [CVE-2026-149204](../entries/2026/140000/CVE-2026-149204) | LaraPaper | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LaraPaper before 0.46.0 | 0.46.0 |
 | [CVE-2026-149212](../entries/2026/140000/CVE-2026-149212) | Taskview Community | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Taskview Community before 1.57.0 | 1.57.0 |
+| [CVE-2026-149064](../entries/2026/140000/CVE-2026-149064) | Trudesk | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Trudesk through 1.2.11 |  |
+| [CVE-2026-149068](../entries/2026/140000/CVE-2026-149068) | Algernon | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | Algernon before 1.19.0 | 1.19.0 |
