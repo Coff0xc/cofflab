@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (306)
+# Runtime / Framework / Browser (308)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (306)
+### Runtime / Framework / Browser (308)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -312,3 +312,5 @@
 | [CVE-2026-85282](../entries/2026/080000/CVE-2026-85282) | enclave-vm | 3.1 10.0 (GHSA) | enclave-vm < 2.15.0 | 2.15.0 |
 | [CVE-2026-85283](../entries/2026/080000/CVE-2026-85283) | enclave-vm | 3.1 10.0 (GHSA) | enclave-vm < 2.15.0 | 2.15.0 |
 | [CVE-2026-103934](../entries/2026/100000/CVE-2026-103934) | @enclave-vm/core | 4.0 10.0 (GHSA) | @enclave-vm/core <= 2.15.0 | 2.15.1 |
+| [CVE-2026-135499](../entries/2026/130000/CVE-2026-135499) | jsonpath-plus | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | jsonpath-plus < 11.0.1 | 11.0.1 |
+| [CVE-2026-149029](../entries/2026/140000/CVE-2026-149029) | Goat Simulator | 4.0 9.3 (VulnCheck); 3.1 8.6 (VulnCheck) | Goat Simulator through build 1629888 on Windows |  |

@@ -1,8 +1,8 @@
-# Network & Security (548)
+# Network & Security (557)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (548)
+### Network & Security (557)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -554,3 +554,12 @@
 | [CVE-2026-149136](../entries/2026/140000/CVE-2026-149136) | FortiAnalyzer / FortiManager | 3.1 9.1 (Fortinet) | FortiAnalyzer 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0 |  |
 | [CVE-2026-149137](../entries/2026/140000/CVE-2026-149137) | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12（含 Cloud 版） |  |
 | [CVE-2026-149138](../entries/2026/140000/CVE-2026-149138) | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0–8.0.4, 6.6.0–6.6.11 |  |
+| [CVE-2026-125690](../entries/2026/120000/CVE-2026-125690) | TeamViewer Remote / Tensor / ONE | 3.1 10.0 (TeamViewer) | TeamViewer Remote / Tensor / ONE < 15.84.7 | 15.84.7 |
+| [CVE-2026-129557](../entries/2026/120000/CVE-2026-129557) | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
+| [CVE-2026-133570](../entries/2026/130000/CVE-2026-133570) | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
+| [CVE-2026-142383](../entries/2026/140000/CVE-2026-142383) | FortiWeb | 3.1 9.8 (Fortinet) | FortiWeb 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.12, 7.2.12 |  |
+| [CVE-2026-142388](../entries/2026/140000/CVE-2026-142388) | FortiSIEM | 3.1 8.8 (Fortinet) | FortiSIEM 7.5.0 |  |
+| [CVE-2026-144316](../entries/2026/140000/CVE-2026-144316) | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
+| [CVE-2026-147482](../entries/2026/140000/CVE-2026-147482) | ABUS Secvest | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | ABUS Secvest firmware up to and including 3.01.31 | 3.01.32 |
+| [CVE-2026-147577](../entries/2026/140000/CVE-2026-147577) | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.1–8.0.2, 7.6.8; FortiAnalyzer Cloud 8.0.1–8.0.2, 7.6.8; FortiManager 8.0.1–8.0.2, 7.6.8; FortiManager Cloud 8.0.1–8.0.2, 7.6.8 |  |
+| [CVE-2026-149030](../entries/2026/140000/CVE-2026-149030) | D-Link DSL-224 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | D-Link DSL-224 firmware 2.5.0–3.0.10 |  |

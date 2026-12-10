@@ -1,8 +1,8 @@
-# Web / CMS（672）
+# Web / CMS（676）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (672)
+### Web / CMS (676)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -678,3 +678,7 @@
 | [CVE-2026-147801](../entries/2026/140000/CVE-2026-147801) | JumpServer | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | JumpServer >= 3.0.0, < 5.1.0 | 5.1.0 |
 | [CVE-2026-147802](../entries/2026/140000/CVE-2026-147802) | borg-ui | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | borg-ui < 2.3.4 | 2.3.4 |
 | [CVE-2026-149139](../entries/2026/140000/CVE-2026-149139) | AlchemyCMS | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | AlchemyCMS >= 8.4.0, < 8.4.8 | 8.4.8 |
+| [CVE-2026-83804](../entries/2026/080000/CVE-2026-83804) | MagnusBilling | 3.1 9.8 (GHSA) | MagnusBilling 7 through 7.3.0 and later source builds |  |
+| [CVE-2026-83824](../entries/2026/080000/CVE-2026-83824) | IXP Manager | 3.1 9.9 (GHSA) | IXP Manager 4.7.1–7.3.0 | 7.3.1 |
+| [CVE-2026-84454](../entries/2026/080000/CVE-2026-84454) | PicPeak | 3.1 9.9 (GHSA) | PicPeak prior to 3.45.1 and 3.89.0-beta.0 | 3.45.1 / 3.89.0-beta.0 |
+| [CVE-2026-84468](../entries/2026/080000/CVE-2026-84468) | PicPeak | 3.1 8.8 (GHSA) | PicPeak prior to 3.45.2 and 3.90.1-beta.0 | 3.45.2 / 3.90.1-beta.0 |

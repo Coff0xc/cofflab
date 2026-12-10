@@ -1,8 +1,8 @@
-# AI / LLM (161)
+# AI / LLM (165)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (161)
+### AI / LLM (165)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -167,3 +167,7 @@
 | [CVE-2026-149091](../entries/2026/140000/CVE-2026-149091) | Witsy | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Witsy through 3.5.2 |  |
 | [CVE-2026-149132](../entries/2026/140000/CVE-2026-149132) | OmniRoute | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | OmniRoute before v3.8.52 | 3.8.52 |
 | [CVE-2026-149140](../entries/2026/140000/CVE-2026-149140) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang through 1.0.0 |  |
+| [CVE-2026-95857](../entries/2026/090000/CVE-2026-95857) | CircleCI MCP Server | 3.1 8.8 (GHSA) | mcp-server-circleci < 0.19.1 | 0.19.1 |
+| [CVE-2026-133994](../entries/2026/130000/CVE-2026-133994) | LM Studio | 3.0 9.1 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
+| [CVE-2026-133995](../entries/2026/130000/CVE-2026-133995) | LM Studio | 3.0 9.8 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
+| [CVE-2026-149027](../entries/2026/140000/CVE-2026-149027) | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
