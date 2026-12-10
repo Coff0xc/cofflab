@@ -17,17 +17,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (696)](categories/web.zh-TW.md)
+- [Web / CMS (697)](categories/web.zh-TW.md)
 - [AI / LLM (166)](categories/ai.zh-TW.md)
 - [網路與安全 (563)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (311)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (216)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (217)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (696)
+### Web / CMS (697)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -727,6 +727,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-137278](entries/2026/130000/CVE-2026-137278) | Ultimate Classified Listings – Classifieds, Directory & Marketplace | 3.1 8.8 (Wordfence) | Ultimate Classified Listings <= 2.5 | 2.6 |
 | [CVE-2026-116625](entries/2026/110000/CVE-2026-116625) | LocateAndFilter | 3.1 9.8 (Wordfence) | LocateAndFilter <= 1.7.1 | unknown |
 | [CVE-2026-130175](entries/2026/130000/CVE-2026-130175) | Snipe-IT | 3.1 8.5 (GHSA) | Snipe-IT 8.7.0 to 8.8.0 (strict FMCS deployments with null_company_is_floater set to false) | 8.8.0 |
+| [CVE-2026-129842](entries/2026/120000/CVE-2026-129842) | windesk.fm | 3.1 9.8 (USOM) | windesk.fm: from 2026-02-27 through 2026-12-01 | unknown |
 
 ### AI / LLM (166)
 
@@ -1852,7 +1853,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 
-### 作業系統 / 系統 / DevOps (216)
+### 作業系統 / 系統 / DevOps (217)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2072,6 +2073,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-109113](entries/2026/100000/CVE-2026-109113) | GitLab CE/EE | 3.1 8.5 (GitLab) | GitLab CE/EE 18.1–19.4.11、19.5–19.5.9、19.6–19.6.2 | 19.4.12 / 19.5.10 / 19.6.3 |
 | [CVE-2026-149213](entries/2026/140000/CVE-2026-149213) | Webmin / Usermin | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Webmin before 2.680 and Usermin before 2.580 | 2.680 / 2.580 |
 | [CVE-2026-145705](entries/2026/140000/CVE-2026-145705) | Windows HTTP.sys (IIS) | 3.1 7.5 (Microsoft) | Windows HTTP.sys with IIS over HTTP/2 or HTTP/3 | 2026-12-08 security update |
+| [CVE-2026-122991](entries/2026/120000/CVE-2026-122991) | OpenStack Ironic | 3.1 8.6 (GHSA) | OpenStack Ironic < 39.0.1 | 39.0.1 |
 
 
 點進 CVE 目錄查看詳細內容與引用。
