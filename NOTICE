@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2023 entries, 2114 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2030 entries, 2121 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3929,6 +3929,27 @@ CVE-2026-149212
 CVE-2026-149213
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/webmin-before-2.680-and-usermin-before-2.580-authentication-bypass-via-miniserv-external-authentication-newline-injection
+CVE-2026-149307
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-47j2-8gg3-mg4q
+CVE-2026-149308
+  sources/vuldb-advisory        license unknown
+                                https://vuldb.com/vuln/455781
+CVE-2026-149309
+  sources/vuldb-advisory        license unknown
+                                https://vuldb.com/vuln/455780
+CVE-2026-149408
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/Finsys/dockhand/security-advisories/GHSA-v84w-wfwr-xv8p
+CVE-2026-149409
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/Finsys/dockhand/security-advisories/GHSA-cqff-2v78-x7qx
+CVE-2026-149410
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/Finsys/dockhand/security-advisories/GHSA-jx5f-24p2-3m39
+CVE-2026-149473
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/Admidio/admidio/security-advisories/GHSA-fwrq-76wv-7mvf
 CVE-2026-15014
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
