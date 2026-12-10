@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2020 entries, 2111 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2023 entries, 2114 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -276,6 +276,9 @@ CVE-2025-71481
 CVE-2026-0322
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-0322
+CVE-2026-0342
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-p6w6-23f4-735x
 CVE-2026-0881
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3030,6 +3033,9 @@ CVE-2026-137724
 CVE-2026-137738
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-v49f-q363-3644
+CVE-2026-137827
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-frqp-x45v-3g2x
 CVE-2026-137834
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137834
@@ -5573,6 +5579,9 @@ CVE-2026-86312
 CVE-2026-86322
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-86322
+CVE-2026-86329
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-83mh-rh26-wmh8
 CVE-2026-86345
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-c4v7-fhgq-r988

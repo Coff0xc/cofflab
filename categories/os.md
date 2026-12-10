@@ -1,8 +1,8 @@
-# OS / System / DevOps (217)
+# OS / System / DevOps (218)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (217)
+### OS / System / DevOps (218)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -223,3 +223,4 @@
 | [CVE-2026-149213](../entries/2026/140000/CVE-2026-149213) | Webmin / Usermin | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Webmin before 2.680 and Usermin before 2.580 | 2.680 / 2.580 |
 | [CVE-2026-145705](../entries/2026/140000/CVE-2026-145705) | Windows HTTP.sys (IIS) | 3.1 7.5 (Microsoft) | Windows HTTP.sys with IIS over HTTP/2 or HTTP/3 | 2026-12-08 security update |
 | [CVE-2026-122991](../entries/2026/120000/CVE-2026-122991) | OpenStack Ironic | 3.1 8.6 (GHSA) | OpenStack Ironic < 39.0.1 | 39.0.1 |
+| [CVE-2026-86329](../entries/2026/080000/CVE-2026-86329) | NooBaa (Multi-Cloud Object Gateway) | 3.1 9.8 (Red Hat) | NooBaa (Multi-Cloud Object Gateway, OpenShift Data Foundation) — account_api.create_account endpoint |  |

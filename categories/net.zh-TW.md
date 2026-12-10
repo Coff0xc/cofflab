@@ -1,8 +1,8 @@
-# 網路與安全（563）
+# 網路與安全（564）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (563)
+### 網路與安全 (564)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -569,3 +569,4 @@
 | [CVE-2026-148948](../entries/2026/140000/CVE-2026-148948) | iNetVu 7715 | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | C-COM iNetVu 7715 Firmware before 9.11.1.1 | 9.11.1.1 |
 | [CVE-2026-149073](../entries/2026/140000/CVE-2026-149073) | Shairport Sync | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Shairport Sync before 5.8 | 5.8 |
 | [CVE-2026-86218](../entries/2026/080000/CVE-2026-86218) | N-central | 4.0 10.0 (N-able); 3.1 9.8 (NVD) | N-central before 2026.3.1.14 | 2026.3.1.14 |
+| [CVE-2026-0342](../entries/2026/000000/CVE-2026-0342) | PAN-OS | 4.0 8.3 (Palo Alto Networks) | PAN-OS on PA-Series and VM-Series firewalls and Panorama (virtual and M-Series) with any SAML Authentication Profile configured and active; Cloud NGFW not affected | 12.2.4-h5; 12.1.11-h1 (or 12.1.10-h7 / 12.1.7-h16 / 12.1.4-h16); 11.2.16-h4; 11.1.16-h8; 10.2.18-h16 |
