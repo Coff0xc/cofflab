@@ -1,8 +1,8 @@
-# Web / CMS (692)
+# Web / CMS (694)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (692)
+### Web / CMS (694)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -698,3 +698,5 @@
 | [CVE-2026-148929](../entries/2026/140000/CVE-2026-148929) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
 | [CVE-2026-148923](../entries/2026/140000/CVE-2026-148923) | OpenEMR | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
 | [CVE-2026-148873](../entries/2026/140000/CVE-2026-148873) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
+| [CVE-2026-130636](../entries/2026/130000/CVE-2026-130636) | Infocob CRM Forms | 3.1 9.8 (Wordfence) | Infocob CRM Forms <= 2.7.0 | unknown |
+| [CVE-2026-137278](../entries/2026/130000/CVE-2026-137278) | Ultimate Classified Listings – Classifieds, Directory & Marketplace | 3.1 8.8 (Wordfence) | Ultimate Classified Listings <= 2.5 | 2.6 |

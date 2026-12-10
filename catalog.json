@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T07:52:23Z",
+  "generated": "2026-12-10T08:53:21Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 2012,
+  "entries": 2014,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33088,6 +33088,89 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-rr5v-8rf7-vjg9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-130636",
+      "product": {
+        "en": "Infocob CRM Forms",
+        "zh-TW": "Infocob CRM Forms"
+      },
+      "score": "3.1 9.8 (Wordfence)",
+      "affected": "Infocob CRM Forms <= 2.7.0",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-130636",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137278",
+      "product": {
+        "en": "Ultimate Classified Listings – Classifieds, Directory & Marketplace",
+        "zh-TW": "Ultimate Classified Listings – Classifieds, Directory & Marketplace"
+      },
+      "score": "3.1 8.8 (Wordfence)",
+      "affected": "Ultimate Classified Listings <= 2.5",
+      "fixed": "2.6",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-137278",
           "license": "unknown"
         }
       ]
