@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T05:03:23Z",
+  "generated": "2026-12-10T05:52:13Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 2004,
+  "entries": 2008,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -32808,6 +32808,190 @@
         {
           "id": "vulncheck-advisory",
           "upstream": "https://www.vulncheck.com/advisories/algernon-before-1.19.0-permission-bypass-via-dot-prefixed-host-header",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-71481",
+      "product": {
+        "en": "Shinobi",
+        "zh-TW": "Shinobi"
+      },
+      "score": "4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "Shinobi before commit faf94ed6",
+      "fixed": "commit faf94ed6",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-836"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3qwq-px66-7vhq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-142540",
+      "product": {
+        "en": "WP Database Backup",
+        "zh-TW": "WP Database Backup"
+      },
+      "score": "3.1 9.1 (Wordfence)",
+      "affected": "WP Database Backup <= 7.16 (WordPress Multisite)",
+      "fixed": "7.17",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-142540",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-148925",
+      "product": {
+        "en": "OpenEMR",
+        "zh-TW": "OpenEMR"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "OpenEMR before 8.6.0",
+      "fixed": "8.6.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-f5mf-hrcp-2227",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-148929",
+      "product": {
+        "en": "OpenEMR",
+        "zh-TW": "OpenEMR"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "OpenEMR before 8.6.0",
+      "fixed": "8.6.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-cj4q-622j-xcv5",
           "license": "unknown"
         }
       ]
