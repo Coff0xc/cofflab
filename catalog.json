@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T17:49:28Z",
+  "generated": "2026-12-10T20:03:43Z",
   "kev_catalog_version": "2026.12.10",
-  "entries": 2032,
+  "entries": 2034,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33732,6 +33732,56 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-cpm6-5jp8-2999",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149428",
+      "product": {
+        "en": "SiYuan",
+        "zh-TW": "SiYuan"
+      },
+      "score": "3.1 8.1 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com)",
+      "affected": "SiYuan < 3.9.0",
+      "fixed": "3.9.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+          "source": "disclosure@vulncheck.com"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "disclosure@vulncheck.com"
+        }
+      ],
+      "cwe": [
+        "CWE-95"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/siyuan-note/siyuan/security-advisories/GHSA-wg9g-8rgx-q53p",
           "license": "unknown"
         }
       ]
@@ -69392,6 +69442,55 @@
         {
           "id": "vuldb-advisory",
           "upstream": "https://vuldb.com/vuln/455780",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-130900",
+      "product": {
+        "en": "Lenovo Emulator Application",
+        "zh-TW": "Lenovo Emulator Application"
+      },
+      "score": "3.1 8.8 (psirt@lenovo.com); 4.0 8.7 (psirt@lenovo.com)",
+      "affected": "Lenovo Emulator Application（僅中國市場發售；通告未列明確受影響版本範圍）",
+      "fixed": "9.2.8.2",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@lenovo.com"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "psirt@lenovo.com"
+        }
+      ],
+      "cwe": [
+        "CWE-1327"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "lenovo-advisory",
+          "upstream": "https://iknow.lenovo.com.cn/detail/443377",
           "license": "unknown"
         }
       ]

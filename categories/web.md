@@ -1,8 +1,8 @@
-# Web / CMS (706)
+# Web / CMS (707)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (706)
+### Web / CMS (707)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -712,3 +712,4 @@
 | [CVE-2026-149473](../entries/2026/140000/CVE-2026-149473) | Admidio | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Admidio before 5.0.19 | 5.0.19 |
 | [CVE-2026-149483](../entries/2026/140000/CVE-2026-149483) | Reposilite | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Reposilite 3.0.0 - 3.6.6 | 3.6.7 |
 | [CVE-2026-149491](../entries/2026/140000/CVE-2026-149491) | OpenRemote | 3.1 9.0 (VulnCheck); 4.0 9.4 (VulnCheck) | OpenRemote core before 1.35.0 | 1.35.0 |
+| [CVE-2026-149428](../entries/2026/140000/CVE-2026-149428) | SiYuan | 3.1 8.1 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com) | SiYuan < 3.9.0 | 3.9.0 |
