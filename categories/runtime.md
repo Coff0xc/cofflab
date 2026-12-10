@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (309)
+# Runtime / Framework / Browser (310)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (309)
+### Runtime / Framework / Browser (310)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -315,3 +315,4 @@
 | [CVE-2026-135499](../entries/2026/130000/CVE-2026-135499) | jsonpath-plus | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | jsonpath-plus < 11.0.1 | 11.0.1 |
 | [CVE-2026-149029](../entries/2026/140000/CVE-2026-149029) | Goat Simulator | 4.0 9.3 (VulnCheck); 3.1 8.6 (VulnCheck) | Goat Simulator through build 1629888 on Windows |  |
 | [CVE-2026-77402](../entries/2026/070000/CVE-2026-77402) | Spiral Framework | 3.1 9.8 (GHSA) | Spiral Framework < 3.13.1；3.14.0–< 3.17.1（spiral/session 同範圍） | 3.13.1 / 3.17.1 |
+| [CVE-2026-128875](../entries/2026/120000/CVE-2026-128875) | Erlang/OTP (erts inet_drv) | 4.0 9.2 (ERLEF) | OTP 26.2.5.3–27.0, 27.1–27.3.4.21, 28.0–28.5.0.10, 29.0–29.2 (erts 14.2.5.3–15.0, 15.1–15.2.7.16, 16.0–16.4.0.9, 17.0–17.1.3) | OTP 27.0 / 27.3.4.21 / 28.5.0.10 / 29.2 |

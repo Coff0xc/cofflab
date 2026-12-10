@@ -1,8 +1,8 @@
-# Web / CMS (676)
+# Web / CMS (678)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (676)
+### Web / CMS (678)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -682,3 +682,5 @@
 | [CVE-2026-83824](../entries/2026/080000/CVE-2026-83824) | IXP Manager | 3.1 9.9 (GHSA) | IXP Manager 4.7.1–7.3.0 | 7.3.1 |
 | [CVE-2026-84454](../entries/2026/080000/CVE-2026-84454) | PicPeak | 3.1 9.9 (GHSA) | PicPeak prior to 3.45.1 and 3.89.0-beta.0 | 3.45.1 / 3.89.0-beta.0 |
 | [CVE-2026-84468](../entries/2026/080000/CVE-2026-84468) | PicPeak | 3.1 8.8 (GHSA) | PicPeak prior to 3.45.2 and 3.90.1-beta.0 | 3.45.2 / 3.90.1-beta.0 |
+| [CVE-2026-21606](../entries/2026/020000/CVE-2026-21606) | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
+| [CVE-2026-21607](../entries/2026/020000/CVE-2026-21607) | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
