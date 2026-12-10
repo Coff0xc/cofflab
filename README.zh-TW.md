@@ -17,7 +17,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (704)](categories/web.zh-TW.md)
+- [Web / CMS (706)](categories/web.zh-TW.md)
 - [AI / LLM (166)](categories/ai.zh-TW.md)
 - [網路與安全 (567)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (311)](categories/runtime.zh-TW.md)
@@ -27,7 +27,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 ## 目錄
 
-### Web / CMS (704)
+### Web / CMS (706)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -735,6 +735,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-149409](entries/2026/140000/CVE-2026-149409) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
 | [CVE-2026-149410](entries/2026/140000/CVE-2026-149410) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
 | [CVE-2026-149473](entries/2026/140000/CVE-2026-149473) | Admidio | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Admidio before 5.0.19 | 5.0.19 |
+| [CVE-2026-149483](entries/2026/140000/CVE-2026-149483) | Reposilite | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Reposilite 3.0.0 - 3.6.6 | 3.6.7 |
+| [CVE-2026-149491](entries/2026/140000/CVE-2026-149491) | OpenRemote | 3.1 9.0 (VulnCheck); 4.0 9.4 (VulnCheck) | OpenRemote core before 1.35.0 | 1.35.0 |
 
 ### AI / LLM (166)
 
