@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2036 entries, 2127 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2038 entries, 2129 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5600,6 +5600,9 @@ CVE-2026-85890
 CVE-2026-85897
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85897
+CVE-2026-86004
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/bphndigitalservice/ildis/security-advisories/GHSA-prrm-3g6v-35vv
 CVE-2026-86017
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -6167,6 +6170,9 @@ CVE-2026-96655
 CVE-2026-96656
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-96656
+CVE-2026-96796
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/horilla/horilla-hr/security-advisories/GHSA-2h9f-hrmh-gx8r
 CVE-2026-96951
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-96951
