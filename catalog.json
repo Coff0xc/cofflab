@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T09:45:34Z",
+  "generated": "2026-12-10T10:53:28Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 2016,
+  "entries": 2018,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33254,6 +33254,48 @@
         {
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-130175",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-129842",
+      "product": {
+        "en": "windesk.fm",
+        "zh-TW": "windesk.fm"
+      },
+      "score": "3.1 9.8 (USOM)",
+      "affected": "windesk.fm: from 2026-02-27 through 2026-12-01",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "USOM"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wmf4-cm5h-pq37",
           "license": "unknown"
         }
       ]
@@ -96607,6 +96649,48 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-grhg-ph4p-9cr6",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-122991",
+      "product": {
+        "en": "OpenStack Ironic",
+        "zh-TW": "OpenStack Ironic"
+      },
+      "score": "3.1 8.6 (GHSA)",
+      "affected": "OpenStack Ironic < 39.0.1",
+      "fixed": "39.0.1",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-ph8x-qmp4-w2v6",
           "license": "unknown"
         }
       ]

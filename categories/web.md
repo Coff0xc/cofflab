@@ -1,8 +1,8 @@
-# Web / CMS (696)
+# Web / CMS (697)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (696)
+### Web / CMS (697)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -702,3 +702,4 @@
 | [CVE-2026-137278](../entries/2026/130000/CVE-2026-137278) | Ultimate Classified Listings – Classifieds, Directory & Marketplace | 3.1 8.8 (Wordfence) | Ultimate Classified Listings <= 2.5 | 2.6 |
 | [CVE-2026-116625](../entries/2026/110000/CVE-2026-116625) | LocateAndFilter | 3.1 9.8 (Wordfence) | LocateAndFilter <= 1.7.1 | unknown |
 | [CVE-2026-130175](../entries/2026/130000/CVE-2026-130175) | Snipe-IT | 3.1 8.5 (GHSA) | Snipe-IT 8.7.0 to 8.8.0 (strict FMCS deployments with null_company_is_floater set to false) | 8.8.0 |
+| [CVE-2026-129842](../entries/2026/120000/CVE-2026-129842) | windesk.fm | 3.1 9.8 (USOM) | windesk.fm: from 2026-02-27 through 2026-12-01 | unknown |

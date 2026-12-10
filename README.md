@@ -17,17 +17,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (696)](categories/web.md)
+- [Web / CMS (697)](categories/web.md)
 - [AI / LLM (166)](categories/ai.md)
 - [Network & Security (563)](categories/net.md)
 - [Runtime / Framework / Browser (311)](categories/runtime.md)
 - [Database (64)](categories/db.md)
-- [OS / System / DevOps (216)](categories/os.md)
+- [OS / System / DevOps (217)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (696)
+### Web / CMS (697)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -727,6 +727,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-137278](entries/2026/130000/CVE-2026-137278) | Ultimate Classified Listings – Classifieds, Directory & Marketplace | 3.1 8.8 (Wordfence) | Ultimate Classified Listings <= 2.5 | 2.6 |
 | [CVE-2026-116625](entries/2026/110000/CVE-2026-116625) | LocateAndFilter | 3.1 9.8 (Wordfence) | LocateAndFilter <= 1.7.1 | unknown |
 | [CVE-2026-130175](entries/2026/130000/CVE-2026-130175) | Snipe-IT | 3.1 8.5 (GHSA) | Snipe-IT 8.7.0 to 8.8.0 (strict FMCS deployments with null_company_is_floater set to false) | 8.8.0 |
+| [CVE-2026-129842](entries/2026/120000/CVE-2026-129842) | windesk.fm | 3.1 9.8 (USOM) | windesk.fm: from 2026-02-27 through 2026-12-01 | unknown |
 
 ### AI / LLM (166)
 
@@ -1852,7 +1853,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 
-### OS / System / DevOps (216)
+### OS / System / DevOps (217)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2072,6 +2073,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-109113](entries/2026/100000/CVE-2026-109113) | GitLab CE/EE | 3.1 8.5 (GitLab) | GitLab CE/EE 18.1–19.4.11、19.5–19.5.9、19.6–19.6.2 | 19.4.12 / 19.5.10 / 19.6.3 |
 | [CVE-2026-149213](entries/2026/140000/CVE-2026-149213) | Webmin / Usermin | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Webmin before 2.680 and Usermin before 2.580 | 2.680 / 2.580 |
 | [CVE-2026-145705](entries/2026/140000/CVE-2026-145705) | Windows HTTP.sys (IIS) | 3.1 7.5 (Microsoft) | Windows HTTP.sys with IIS over HTTP/2 or HTTP/3 | 2026-12-08 security update |
+| [CVE-2026-122991](entries/2026/120000/CVE-2026-122991) | OpenStack Ironic | 3.1 8.6 (GHSA) | OpenStack Ironic < 39.0.1 | 39.0.1 |
 
 
 See each CVE directory for details and references.
