@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T02:55:42Z",
+  "generated": "2026-12-10T03:04:53Z",
   "kev_catalog_version": "2026.12.09",
   "entries": 1990,
   "items": [
@@ -32386,10 +32386,11 @@
       "repro": "Pending",
       "verified": false,
       "kev": false,
-      "in_the_wild": false,
+      "in_the_wild": true,
       "epss": null,
       "tags": [
         "web",
+        "in-the-wild",
         "path-traversal"
       ],
       "collected": "2026-12-10",
@@ -32428,10 +32429,11 @@
       "repro": "Pending",
       "verified": false,
       "kev": false,
-      "in_the_wild": false,
+      "in_the_wild": true,
       "epss": null,
       "tags": [
         "web",
+        "in-the-wild",
         "path-traversal"
       ],
       "collected": "2026-12-10",
