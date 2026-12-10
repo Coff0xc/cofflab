@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2000 entries, 2091 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2004 entries, 2095 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3798,6 +3798,9 @@ CVE-2026-14804
 CVE-2026-148488
   sources/launchpad-repro       license unknown
                                 https://launchpadlibrarian.net/883729339/F-135-repro.sh
+CVE-2026-148948
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-qjq5-wh52-5xmp
 CVE-2026-148952
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-148952
@@ -3816,6 +3819,15 @@ CVE-2026-149029
 CVE-2026-149030
   sources/harelyak1-article     license unknown
                                 https://harelyak1.github.io/posts/dlink-tr069-rce/
+CVE-2026-149064
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-93g4-rh94-vm2h
+CVE-2026-149068
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/algernon-before-1.19.0-permission-bypass-via-dot-prefixed-host-header
+CVE-2026-149073
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-3fwm-r7fp-gcxr
 CVE-2026-149091
   sources/witsy-issue-599       license unknown
                                 https://github.com/Kochava-Studios/witsy/issues/599
