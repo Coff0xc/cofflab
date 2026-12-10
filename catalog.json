@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T13:03:20Z",
+  "generated": "2026-12-10T14:02:13Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 2019,
+  "entries": 2020,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33346,6 +33346,49 @@
           "id": "fankh-poc",
           "upstream": "https://github.com/fankh/vulnerability-poc",
           "license": "Apache-2.0"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-146629",
+      "product": {
+        "en": "Nav Menu Manager",
+        "zh-TW": "Nav Menu Manager"
+      },
+      "score": "3.1 9.8 (Wordfence)",
+      "affected": "Nav Menu Manager <= 3.2.7.1 (WordPress)",
+      "fixed": "3.2.7.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4m9w-mhpg-chgj",
+          "license": "unknown"
         }
       ]
     },
