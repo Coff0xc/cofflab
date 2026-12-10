@@ -1,8 +1,8 @@
-# Web / CMS (709)
+# Web / CMS (711)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (709)
+### Web / CMS (711)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -715,3 +715,5 @@
 | [CVE-2026-149428](../entries/2026/140000/CVE-2026-149428) | SiYuan | 3.1 8.1 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com) | SiYuan < 3.9.0 | 3.9.0 |
 | [CVE-2026-105519](../entries/2026/100000/CVE-2026-105519) | Microsoft Internet Information Services (IIS) | 3.1 8.1 (Microsoft) | IIS on supported Windows and Windows Server; exploitation requires an affected application using ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint | 帶外更新 2026-12-10（依 Windows／.NET Framework 版本安裝對應更新，見 MSRC 通告） |
 | [microsoft-power-bi-report-server-2026-viewstate-rce](../entries/misc/microsoft-power-bi-report-server-2026-viewstate-rce) | Microsoft Power BI Report Server | unknown | Power BI Report Server（受影響版本未公開；Zscaler 未披露目標組織與版本） | 無修復（截至 Zscaler 2026-12-10 更新，未見 Microsoft 通告或修補程式） |
+| [CVE-2026-86004](../entries/2026/080000/CVE-2026-86004) | ILDIS | 3.1 9.6 (GHSA) | ILDIS prior to 4.17.1 | 4.17.1 |
+| [CVE-2026-96796](../entries/2026/090000/CVE-2026-96796) | Horilla | 3.1 8.8 (GHSA) | Horilla 1.2.1 – 1.6.0 | 1.6.1 |

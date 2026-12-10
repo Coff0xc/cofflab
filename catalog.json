@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T20:52:27Z",
+  "generated": "2026-12-10T21:00:43Z",
   "kev_catalog_version": "2026.12.10",
-  "entries": 2036,
+  "entries": 2038,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33858,6 +33858,90 @@
         {
           "id": "zscaler-threatlabz",
           "upstream": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86004",
+      "product": {
+        "en": "ILDIS",
+        "zh-TW": "ILDIS"
+      },
+      "score": "3.1 9.6 (GHSA)",
+      "affected": "ILDIS prior to 4.17.1",
+      "fixed": "4.17.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:L",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/bphndigitalservice/ildis/security-advisories/GHSA-prrm-3g6v-35vv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-96796",
+      "product": {
+        "en": "Horilla",
+        "zh-TW": "Horilla"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "Horilla 1.2.1 – 1.6.0",
+      "fixed": "1.6.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/horilla/horilla-hr/security-advisories/GHSA-2h9f-hrmh-gx8r",
           "license": "unknown"
         }
       ]
