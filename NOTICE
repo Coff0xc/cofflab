@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-09): 1962 entries, 2053 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 1983 entries, 2074 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1538,6 +1538,9 @@ CVE-2026-125682
 CVE-2026-125684
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-125690
+  sources/teamviewer-advisory   license unknown
+                                https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
 CVE-2026-125692
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1850,6 +1853,9 @@ CVE-2026-129504
 CVE-2026-129514
   sources/hexpm-ghsa-9pmm-hf4r-27pg  license unknown
                                 https://github.com/hexpm/hexpm/security/advisories/GHSA-9pmm-hf4r-27pg
+CVE-2026-129557
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-r2mw-hw5r-fr72
 CVE-2026-129784
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2417,6 +2423,9 @@ CVE-2026-133541
 CVE-2026-13355
   sources/murrez-poc            MIT  Copyright (c) 2026 CVE-2026-13355 PoC contributors
                                 https://github.com/murrez/CVE-2026-13355
+CVE-2026-133570
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-w66c-33hw-93qg
 CVE-2026-133680
   sources/roit-wolf-poc         license unknown
                                 https://github.com/roit-wolf/CVE
@@ -2467,6 +2476,12 @@ CVE-2026-133985
 CVE-2026-133993
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-133994
+  sources/zdi-advisory          license unknown
+                                https://www.zerodayinitiative.com/advisories/ZDI-26-1120/
+CVE-2026-133995
+  sources/zdi-advisory          license unknown
+                                https://www.zerodayinitiative.com/advisories/ZDI-26-1121/
 CVE-2026-134019
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3r7g-mq96-7hhc
@@ -2683,6 +2698,9 @@ CVE-2026-135429
 CVE-2026-135436
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-135499
+  sources/jsonpath-fix-commit   license unknown
+                                https://github.com/JSONPath-Plus/JSONPath/commit/78862510d400384f6310f03a30c7eb91149b7f78
 CVE-2026-1357
   sources/halilkirazkaya-poc    license unknown
                                 https://github.com/halilkirazkaya/CVE-2026-1357
@@ -3328,6 +3346,12 @@ CVE-2026-142296
 CVE-2026-142319
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-142383
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-8rv4-82v8-7pcf
+CVE-2026-142388
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-mr83-hpf2-mq2c
 CVE-2026-142475
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3398,6 +3422,9 @@ CVE-2026-144233
 CVE-2026-144268
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-144316
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-7w3q-p36r-xx43
 CVE-2026-144337
   sources/ghsa-c7xx-cfff-m72m   license unknown
                                 https://github.com/advisories/GHSA-c7xx-cfff-m72m
@@ -3735,9 +3762,15 @@ CVE-2026-146758
 CVE-2026-147017
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-mp52-584q-2xq9
+CVE-2026-147482
+  sources/turingpoint-advisory  license unknown
+                                https://turingpoint.de/en/advisories/tp-2026-129/
 CVE-2026-147484
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Finsys/dockhand/security-advisories/GHSA-jg6j-7fgr-6jm7
+CVE-2026-147577
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-x8ww-qjvr-29h7
 CVE-2026-147579
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-phf3-hfc9-3jh6
@@ -3756,6 +3789,18 @@ CVE-2026-147802
 CVE-2026-14804
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-148488
+  sources/launchpad-repro       license unknown
+                                https://launchpadlibrarian.net/883729339/F-135-repro.sh
+CVE-2026-149027
+  sources/adversa-article       license unknown
+                                https://adversa.ai/blog/cursor-security-deepjack-deeplink-vulnerability-mcp-rce/
+CVE-2026-149029
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/goat-simulator-through-build-1629888-workshop-mod-sandbox-escape-rce-via-launchurl
+CVE-2026-149030
+  sources/harelyak1-article     license unknown
+                                https://harelyak1.github.io/posts/dlink-tr069-rce/
 CVE-2026-149091
   sources/witsy-issue-599       license unknown
                                 https://github.com/Kochava-Studios/witsy/issues/599
@@ -5324,6 +5369,12 @@ CVE-2026-83548
 CVE-2026-83549
   sources/0xterror-sma1000-toolkit  MIT  Copyright (c) 2026 0xTerror
                                 https://github.com/0xTerror/CVE-2026-83548-CVE-2026-83549
+CVE-2026-83804
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-83804
+CVE-2026-83824
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/inex/IXP-Manager/security-advisories/GHSA-qvrw-9585-275f
 CVE-2026-83831
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83831
@@ -5336,6 +5387,12 @@ CVE-2026-84273
 CVE-2026-84295
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-84454
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/PicPeak/picpeak/security-advisories/GHSA-qxfx-4493-4v8f
+CVE-2026-84468
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/PicPeak/picpeak/security-advisories/GHSA-4j34-x562-5vfq
 CVE-2026-84869
   sources/huntress-blog         license unknown
                                 https://www.huntress.com/blog/rogue-screenconnect-installations
@@ -5426,6 +5483,9 @@ CVE-2026-86829
 CVE-2026-86848
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-86848
+CVE-2026-87049
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-8333-3xcx-hm2p
 CVE-2026-87251
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-87251
@@ -5918,6 +5978,9 @@ CVE-2026-95787
 CVE-2026-95793
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-95857
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/CircleCI-Public/mcp-server-circleci/security-advisories/GHSA-4pxc-9x5p-39fc
 CVE-2026-96192
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-96192

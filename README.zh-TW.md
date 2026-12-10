@@ -17,17 +17,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (672)](categories/web.zh-TW.md)
-- [AI / LLM (161)](categories/ai.zh-TW.md)
-- [網路與安全 (548)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (306)](categories/runtime.zh-TW.md)
+- [Web / CMS (676)](categories/web.zh-TW.md)
+- [AI / LLM (165)](categories/ai.zh-TW.md)
+- [網路與安全 (557)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (308)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (211)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (213)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (672)
+### Web / CMS (676)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -703,8 +703,12 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-147801](entries/2026/140000/CVE-2026-147801) | JumpServer | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | JumpServer >= 3.0.0, < 5.1.0 | 5.1.0 |
 | [CVE-2026-147802](entries/2026/140000/CVE-2026-147802) | borg-ui | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | borg-ui < 2.3.4 | 2.3.4 |
 | [CVE-2026-149139](entries/2026/140000/CVE-2026-149139) | AlchemyCMS | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | AlchemyCMS >= 8.4.0, < 8.4.8 | 8.4.8 |
+| [CVE-2026-83804](entries/2026/080000/CVE-2026-83804) | MagnusBilling | 3.1 9.8 (GHSA) | MagnusBilling 7 through 7.3.0 and later source builds |  |
+| [CVE-2026-83824](entries/2026/080000/CVE-2026-83824) | IXP Manager | 3.1 9.9 (GHSA) | IXP Manager 4.7.1–7.3.0 | 7.3.1 |
+| [CVE-2026-84454](entries/2026/080000/CVE-2026-84454) | PicPeak | 3.1 9.9 (GHSA) | PicPeak prior to 3.45.1 and 3.89.0-beta.0 | 3.45.1 / 3.89.0-beta.0 |
+| [CVE-2026-84468](entries/2026/080000/CVE-2026-84468) | PicPeak | 3.1 8.8 (GHSA) | PicPeak prior to 3.45.2 and 3.90.1-beta.0 | 3.45.2 / 3.90.1-beta.0 |
 
-### AI / LLM (161)
+### AI / LLM (165)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -869,8 +873,12 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-149091](entries/2026/140000/CVE-2026-149091) | Witsy | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Witsy through 3.5.2 |  |
 | [CVE-2026-149132](entries/2026/140000/CVE-2026-149132) | OmniRoute | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | OmniRoute before v3.8.52 | 3.8.52 |
 | [CVE-2026-149140](entries/2026/140000/CVE-2026-149140) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang through 1.0.0 |  |
+| [CVE-2026-95857](entries/2026/090000/CVE-2026-95857) | CircleCI MCP Server | 3.1 8.8 (GHSA) | mcp-server-circleci < 0.19.1 | 0.19.1 |
+| [CVE-2026-133994](entries/2026/130000/CVE-2026-133994) | LM Studio | 3.0 9.1 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
+| [CVE-2026-133995](entries/2026/130000/CVE-2026-133995) | LM Studio | 3.0 9.8 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
+| [CVE-2026-149027](entries/2026/140000/CVE-2026-149027) | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
 
-### 網路與安全 (548)
+### 網路與安全 (557)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1422,8 +1430,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-149136](entries/2026/140000/CVE-2026-149136) | FortiAnalyzer / FortiManager | 3.1 9.1 (Fortinet) | FortiAnalyzer 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0 |  |
 | [CVE-2026-149137](entries/2026/140000/CVE-2026-149137) | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12（含 Cloud 版） |  |
 | [CVE-2026-149138](entries/2026/140000/CVE-2026-149138) | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0–8.0.4, 6.6.0–6.6.11 |  |
+| [CVE-2026-125690](entries/2026/120000/CVE-2026-125690) | TeamViewer Remote / Tensor / ONE | 3.1 10.0 (TeamViewer) | TeamViewer Remote / Tensor / ONE < 15.84.7 | 15.84.7 |
+| [CVE-2026-129557](entries/2026/120000/CVE-2026-129557) | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
+| [CVE-2026-133570](entries/2026/130000/CVE-2026-133570) | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
+| [CVE-2026-142383](entries/2026/140000/CVE-2026-142383) | FortiWeb | 3.1 9.8 (Fortinet) | FortiWeb 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.12, 7.2.12 |  |
+| [CVE-2026-142388](entries/2026/140000/CVE-2026-142388) | FortiSIEM | 3.1 8.8 (Fortinet) | FortiSIEM 7.5.0 |  |
+| [CVE-2026-144316](entries/2026/140000/CVE-2026-144316) | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
+| [CVE-2026-147482](entries/2026/140000/CVE-2026-147482) | ABUS Secvest | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | ABUS Secvest firmware up to and including 3.01.31 | 3.01.32 |
+| [CVE-2026-147577](entries/2026/140000/CVE-2026-147577) | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.1–8.0.2, 7.6.8; FortiAnalyzer Cloud 8.0.1–8.0.2, 7.6.8; FortiManager 8.0.1–8.0.2, 7.6.8; FortiManager Cloud 8.0.1–8.0.2, 7.6.8 |  |
+| [CVE-2026-149030](entries/2026/140000/CVE-2026-149030) | D-Link DSL-224 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | D-Link DSL-224 firmware 2.5.0–3.0.10 |  |
 
-### 運行環境 / 框架 / 瀏覽器 (306)
+### 運行環境 / 框架 / 瀏覽器 (308)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1733,6 +1750,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-85282](entries/2026/080000/CVE-2026-85282) | enclave-vm | 3.1 10.0 (GHSA) | enclave-vm < 2.15.0 | 2.15.0 |
 | [CVE-2026-85283](entries/2026/080000/CVE-2026-85283) | enclave-vm | 3.1 10.0 (GHSA) | enclave-vm < 2.15.0 | 2.15.0 |
 | [CVE-2026-103934](entries/2026/100000/CVE-2026-103934) | @enclave-vm/core | 4.0 10.0 (GHSA) | @enclave-vm/core <= 2.15.0 | 2.15.1 |
+| [CVE-2026-135499](entries/2026/130000/CVE-2026-135499) | jsonpath-plus | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | jsonpath-plus < 11.0.1 | 11.0.1 |
+| [CVE-2026-149029](entries/2026/140000/CVE-2026-149029) | Goat Simulator | 4.0 9.3 (VulnCheck); 3.1 8.6 (VulnCheck) | Goat Simulator through build 1629888 on Windows |  |
 
 ### 資料庫 (64)
 
@@ -1803,7 +1822,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 
-### 作業系統 / 系統 / DevOps (211)
+### 作業系統 / 系統 / DevOps (213)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2018,6 +2037,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-146758](entries/2026/140000/CVE-2026-146758) | OneDev | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | OneDev before 17.2.5 | 17.2.5 |
 | [CVE-2026-115670](entries/2026/110000/CVE-2026-115670) | JP1/Automatic Job Management System 3 - Manager | 3.1 8.8 (Hitachi) | JP1/Automatic Job Management System 3 - Manager: 12-50 至 13-50-32 之前 | 13-50-32 |
 | [CVE-2026-52910](entries/2026/050000/CVE-2026-52910) | Linux kernel | 3.1 7.8 (kernel.org); 3.1 6.4 (Red Hat) | Linux kernel 4.5–6.19 多個穩定分支（修復前版本：5.10.259、5.15.210、6.1.176、6.6.143、6.12.94、6.18.36、7.0.13 之前） | 上游修復 commit 18fc650ccd7fe3376eca89203668cfb8268f60df（2026-04-26）；stable backport 08264d5bba0bdd3a79bc2984fee09286aba0c4eb 等（2026-06-19） |
+| [CVE-2026-87049](entries/2026/080000/CVE-2026-87049) | operator-foundry | 3.1 8.7 (Red Hat) | operator-foundry |  |
+| [CVE-2026-148488](entries/2026/140000/CVE-2026-148488) | OpenStack Ironic | 3.1 8.8 (MITRE) | OpenStack Ironic before 39.0.0 | 39.0.0 |
 
 
 點進 CVE 目錄查看詳細內容與引用。
