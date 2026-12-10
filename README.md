@@ -17,9 +17,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (700)](categories/web.md)
+- [Web / CMS (704)](categories/web.md)
 - [AI / LLM (166)](categories/ai.md)
-- [Network & Security (564)](categories/net.md)
+- [Network & Security (567)](categories/net.md)
 - [Runtime / Framework / Browser (311)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (218)](categories/os.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (700)
+### Web / CMS (704)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -731,6 +731,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-104071](entries/2026/100000/CVE-2026-104071) | ACS plugin for SPIP | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ACS plugin for SPIP < 4.3.7, and 5.1.0 development release | 4.3.7 |
 | [CVE-2026-146629](entries/2026/140000/CVE-2026-146629) | Nav Menu Manager | 3.1 9.8 (Wordfence) | Nav Menu Manager <= 3.2.7.1 (WordPress) | 3.2.7.2 |
 | [CVE-2026-137827](entries/2026/130000/CVE-2026-137827) | Apache HTTP Server | 3.1 9.8 (GHSA) | Apache HTTP Server 2.4.17–2.4.71 with HTTP/2 enabled and a configuration that resolves the client's name (Require host / Allow from <host> / HostnameLookups On with a reader of the name / UseCanonicalName DNS) | 2.4.72 |
+| [CVE-2026-149408](entries/2026/140000/CVE-2026-149408) | Dockhand | 3.1 8.5 (VulnCheck); 4.0 9.0 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
+| [CVE-2026-149409](entries/2026/140000/CVE-2026-149409) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
+| [CVE-2026-149410](entries/2026/140000/CVE-2026-149410) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
+| [CVE-2026-149473](entries/2026/140000/CVE-2026-149473) | Admidio | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Admidio before 5.0.19 | 5.0.19 |
 
 ### AI / LLM (166)
 
@@ -903,7 +907,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-149027](entries/2026/140000/CVE-2026-149027) | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
 | [CVE-2026-149207](entries/2026/140000/CVE-2026-149207) | @platformatic/mcp | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @platformatic/mcp 1.1.0 before 2.5.3 | 2.5.3 |
 
-### Network & Security (564)
+### Network & Security (567)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1471,6 +1475,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-149073](entries/2026/140000/CVE-2026-149073) | Shairport Sync | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Shairport Sync before 5.8 | 5.8 |
 | [CVE-2026-86218](entries/2026/080000/CVE-2026-86218) | N-central | 4.0 10.0 (N-able); 3.1 9.8 (NVD) | N-central before 2026.3.1.14 | 2026.3.1.14 |
 | [CVE-2026-0342](entries/2026/000000/CVE-2026-0342) | PAN-OS | 4.0 8.3 (Palo Alto Networks) | PAN-OS on PA-Series and VM-Series firewalls and Panorama (virtual and M-Series) with any SAML Authentication Profile configured and active; Cloud NGFW not affected | 12.2.4-h5; 12.1.11-h1 (or 12.1.10-h7 / 12.1.7-h16 / 12.1.4-h16); 11.2.16-h4; 11.1.16-h8; 10.2.18-h16 |
+| [CVE-2026-149307](entries/2026/140000/CVE-2026-149307) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01 | No fixed release yet |
+| [CVE-2026-149308](entries/2026/140000/CVE-2026-149308) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.03b01 | No fixed release yet |
+| [CVE-2026-149309](entries/2026/140000/CVE-2026-149309) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.03b01 | No fixed release yet |
 
 ### Runtime / Framework / Browser (311)
 
