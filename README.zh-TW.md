@@ -17,9 +17,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (711)](categories/web.zh-TW.md)
+- [Web / CMS (712)](categories/web.zh-TW.md)
 - [AI / LLM (166)](categories/ai.zh-TW.md)
-- [網路與安全 (568)](categories/net.zh-TW.md)
+- [網路與安全 (569)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (311)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (218)](categories/os.zh-TW.md)
@@ -27,7 +27,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 ## 目錄
 
-### Web / CMS (711)
+### Web / CMS (712)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -742,6 +742,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [microsoft-power-bi-report-server-2026-viewstate-rce](entries/misc/microsoft-power-bi-report-server-2026-viewstate-rce) | Microsoft Power BI Report Server | unknown | Power BI Report Server（受影響版本未公開；Zscaler 未披露目標組織與版本） | 無修復（截至 Zscaler 2026-12-10 更新，未見 Microsoft 通告或修補程式） |
 | [CVE-2026-86004](entries/2026/080000/CVE-2026-86004) | ILDIS | 3.1 9.6 (GHSA) | ILDIS prior to 4.17.1 | 4.17.1 |
 | [CVE-2026-96796](entries/2026/090000/CVE-2026-96796) | Horilla | 3.1 8.8 (GHSA) | Horilla 1.2.1 – 1.6.0 | 1.6.1 |
+| [CVE-2026-149798](entries/2026/140000/CVE-2026-149798) | Sharry | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Sharry 1.9.0 through 1.17.0 |  |
 
 ### AI / LLM (166)
 
@@ -914,7 +915,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-149027](entries/2026/140000/CVE-2026-149027) | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
 | [CVE-2026-149207](entries/2026/140000/CVE-2026-149207) | @platformatic/mcp | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @platformatic/mcp 1.1.0 before 2.5.3 | 2.5.3 |
 
-### 網路與安全 (568)
+### 網路與安全 (569)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1486,6 +1487,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-149308](entries/2026/140000/CVE-2026-149308) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.03b01 | No fixed release yet |
 | [CVE-2026-149309](entries/2026/140000/CVE-2026-149309) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.03b01 | No fixed release yet |
 | [CVE-2026-130900](entries/2026/130000/CVE-2026-130900) | Lenovo Emulator Application | 3.1 8.8 (psirt@lenovo.com); 4.0 8.7 (psirt@lenovo.com) | Lenovo Emulator Application（僅中國市場發售；通告未列明確受影響版本範圍） | 9.2.8.2 |
+| [CVE-2026-149771](entries/2026/140000/CVE-2026-149771) | OpenNMS Meridian and Horizon | 3.1 9.8 (GHSA) | OpenNMS Meridian and Horizon with Hawtio console (opennms-webapp-hawtio) installed, prior to fixed versions | Meridian 2024.3.16 / 2025.0.13 / 2026.0.3; Horizon 37.0.0 |
 
 ### 運行環境 / 框架 / 瀏覽器 (311)
 
