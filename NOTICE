@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2008 entries, 2099 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2009 entries, 2100 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3804,6 +3804,9 @@ CVE-2026-14804
 CVE-2026-148488
   sources/launchpad-repro       license unknown
                                 https://launchpadlibrarian.net/883729339/F-135-repro.sh
+CVE-2026-148923
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-m8hc-526v-m2g3
 CVE-2026-148925
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f5mf-hrcp-2227

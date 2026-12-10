@@ -1,8 +1,8 @@
-# Web / CMS（690）
+# Web / CMS（691）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (690)
+### Web / CMS (691)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -696,3 +696,4 @@
 | [CVE-2026-142540](../entries/2026/140000/CVE-2026-142540) | WP Database Backup | 3.1 9.1 (Wordfence) | WP Database Backup <= 7.16 (WordPress Multisite) | 7.17 |
 | [CVE-2026-148925](../entries/2026/140000/CVE-2026-148925) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
 | [CVE-2026-148929](../entries/2026/140000/CVE-2026-148929) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
+| [CVE-2026-148923](../entries/2026/140000/CVE-2026-148923) | OpenEMR | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
