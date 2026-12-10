@@ -1,8 +1,8 @@
-# OS / System / DevOps (214)
+# OS / System / DevOps (215)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (214)
+### OS / System / DevOps (215)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -220,3 +220,4 @@
 | [CVE-2026-87049](../entries/2026/080000/CVE-2026-87049) | operator-foundry | 3.1 8.7 (Red Hat) | operator-foundry |  |
 | [CVE-2026-148488](../entries/2026/140000/CVE-2026-148488) | OpenStack Ironic | 3.1 8.8 (MITRE) | OpenStack Ironic before 39.0.0 | 39.0.0 |
 | [CVE-2026-109113](../entries/2026/100000/CVE-2026-109113) | GitLab CE/EE | 3.1 8.5 (GitLab) | GitLab CE/EE 18.1–19.4.11、19.5–19.5.9、19.6–19.6.2 | 19.4.12 / 19.5.10 / 19.6.3 |
+| [CVE-2026-149213](../entries/2026/140000/CVE-2026-149213) | Webmin / Usermin | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Webmin before 2.680 and Usermin before 2.580 | 2.680 / 2.580 |
