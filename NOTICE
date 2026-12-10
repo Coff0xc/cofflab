@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 1983 entries, 2074 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 1987 entries, 2078 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -627,6 +627,9 @@ CVE-2026-108390
 CVE-2026-108391
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-108391
+CVE-2026-109113
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-v836-cjpv-w3vc
 CVE-2026-109218
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-gfc3-vp5h-pp8w
@@ -3792,6 +3795,12 @@ CVE-2026-14804
 CVE-2026-148488
   sources/launchpad-repro       license unknown
                                 https://launchpadlibrarian.net/883729339/F-135-repro.sh
+CVE-2026-148954
+  sources/longqx223-advisory    license unknown
+                                https://github.com/longqx223/firmware-update-advisories/blob/main/D-Link-DIR-816-A1/2026-11-17-D-Link-DIR-816-A1-unsigned-firmware-update-advisory-EN.pdf
+CVE-2026-148955
+  sources/orangeyyc-report      license unknown
+                                https://github.com/OrangeYYC/cve-report/tree/main/DLink/DIR-2150-v1.06b01/vuln01
 CVE-2026-149027
   sources/adversa-article       license unknown
                                 https://adversa.ai/blog/cursor-security-deepjack-deeplink-vulnerability-mcp-rce/
@@ -5178,6 +5187,9 @@ CVE-2026-77369
 CVE-2026-77383
   sources/bvisible-mcp-ssh-manager  MIT  Copyright (c) 2024 MCP SSH Manager Contributors
                                 https://github.com/bvisible/mcp-ssh-manager
+CVE-2026-77402
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/spiral/framework/security-advisories/GHSA-c84m-p8px-4wpx
 CVE-2026-77417
   sources/ghsa-advisory         license unknown
                                 https://github.com/redwoodjs/local-ci/security/advisories/GHSA-pg6p-g2qm-765c
