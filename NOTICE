@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2009 entries, 2100 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2011 entries, 2102 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3622,6 +3622,9 @@ CVE-2026-145672
 CVE-2026-145693
   sources/microsoft-exchange-team  license unknown
                                 https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588
+CVE-2026-145705
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-grhg-ph4p-9cr6
 CVE-2026-145717
   sources/f5-k000163963         license unknown
                                 https://my.f5.com/manage/s/article/K000163963
@@ -5534,6 +5537,9 @@ CVE-2026-86017
 CVE-2026-86060
   sources/mikrotik-september-2026  license unknown
                                 https://mikrotik.com/supportsec/september-2026-vulnerability/
+CVE-2026-86218
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-5f24-g9g9-m3v8
 CVE-2026-86312
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
