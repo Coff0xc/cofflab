@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T12:10:55Z",
+  "generated": "2026-12-10T13:03:20Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 2018,
+  "entries": 2019,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33297,6 +33297,55 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-6mpq-pqch-2mcp",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-104071",
+      "product": {
+        "en": "ACS plugin for SPIP",
+        "zh-TW": "ACS plugin for SPIP"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "ACS plugin for SPIP < 4.3.7, and 5.1.0 development release",
+      "fixed": "4.3.7",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-98"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "fankh-poc",
+          "upstream": "https://github.com/fankh/vulnerability-poc",
+          "license": "Apache-2.0"
         }
       ]
     },
