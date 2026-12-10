@@ -17,17 +17,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (678)](categories/web.md)
-- [AI / LLM (165)](categories/ai.md)
-- [Network & Security (559)](categories/net.md)
-- [Runtime / Framework / Browser (310)](categories/runtime.md)
+- [Web / CMS (684)](categories/web.md)
+- [AI / LLM (166)](categories/ai.md)
+- [Network & Security (560)](categories/net.md)
+- [Runtime / Framework / Browser (311)](categories/runtime.md)
 - [Database (64)](categories/db.md)
-- [OS / System / DevOps (214)](categories/os.md)
+- [OS / System / DevOps (215)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (678)
+### Web / CMS (684)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -709,8 +709,14 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-84468](entries/2026/080000/CVE-2026-84468) | PicPeak | 3.1 8.8 (GHSA) | PicPeak prior to 3.45.2 and 3.90.1-beta.0 | 3.45.2 / 3.90.1-beta.0 |
 | [CVE-2026-21606](entries/2026/020000/CVE-2026-21606) | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
 | [CVE-2026-21607](entries/2026/020000/CVE-2026-21607) | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
+| [CVE-2026-19496](entries/2026/010000/CVE-2026-19496) | sources-api-go | 3.1 8.8 (Red Hat) | sources-api-go |  |
+| [CVE-2026-77509](entries/2026/070000/CVE-2026-77509) | Taskosaur | 3.1 9.6 (GHSA) | Taskosaur 0.1.0 and earlier | 0.1.1 |
+| [CVE-2026-149098](entries/2026/140000/CVE-2026-149098) | ButterBase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | ButterBase through 0.2.0 |  |
+| [CVE-2026-149203](entries/2026/140000/CVE-2026-149203) | Vendure | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Vendure 3.6.0 before 3.7.4 | 3.7.4 |
+| [CVE-2026-149204](entries/2026/140000/CVE-2026-149204) | LaraPaper | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LaraPaper before 0.46.0 | 0.46.0 |
+| [CVE-2026-149212](entries/2026/140000/CVE-2026-149212) | Taskview Community | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Taskview Community before 1.57.0 | 1.57.0 |
 
-### AI / LLM (165)
+### AI / LLM (166)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -879,8 +885,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-133994](entries/2026/130000/CVE-2026-133994) | LM Studio | 3.0 9.1 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
 | [CVE-2026-133995](entries/2026/130000/CVE-2026-133995) | LM Studio | 3.0 9.8 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
 | [CVE-2026-149027](entries/2026/140000/CVE-2026-149027) | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
+| [CVE-2026-149207](entries/2026/140000/CVE-2026-149207) | @platformatic/mcp | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @platformatic/mcp 1.1.0 before 2.5.3 | 2.5.3 |
 
-### Network & Security (559)
+### Network & Security (560)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1443,8 +1450,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-149030](entries/2026/140000/CVE-2026-149030) | D-Link DSL-224 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | D-Link DSL-224 firmware 2.5.0–3.0.10 |  |
 | [CVE-2026-148954](entries/2026/140000/CVE-2026-148954) | D-Link DIR-816 | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | D-Link DIR-816 A1（CN），韌體 1.01CNB04 |  |
 | [CVE-2026-148955](entries/2026/140000/CVE-2026-148955) | D-Link DIR-2150 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-2150 A1，韌體 1.06B01 |  |
+| [CVE-2026-148952](entries/2026/140000/CVE-2026-148952) | D-Link DIR-685 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-685 firmware 1.01 / 2.02b02 |  |
 
-### Runtime / Framework / Browser (310)
+### Runtime / Framework / Browser (311)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1758,6 +1766,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-149029](entries/2026/140000/CVE-2026-149029) | Goat Simulator | 4.0 9.3 (VulnCheck); 3.1 8.6 (VulnCheck) | Goat Simulator through build 1629888 on Windows |  |
 | [CVE-2026-77402](entries/2026/070000/CVE-2026-77402) | Spiral Framework | 3.1 9.8 (GHSA) | Spiral Framework < 3.13.1；3.14.0–< 3.17.1（spiral/session 同範圍） | 3.13.1 / 3.17.1 |
 | [CVE-2026-128875](entries/2026/120000/CVE-2026-128875) | Erlang/OTP (erts inet_drv) | 4.0 9.2 (ERLEF) | OTP 26.2.5.3–27.0, 27.1–27.3.4.21, 28.0–28.5.0.10, 29.0–29.2 (erts 14.2.5.3–15.0, 15.1–15.2.7.16, 16.0–16.4.0.9, 17.0–17.1.3) | OTP 27.0 / 27.3.4.21 / 28.5.0.10 / 29.2 |
+| [CVE-2026-149205](entries/2026/140000/CVE-2026-149205) | numcodecs | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, 0.17.0 before 0.17.1 | 0.15.2 / 0.16.6 / 0.17.1 |
 
 ### Database (64)
 
@@ -1828,7 +1837,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 
-### OS / System / DevOps (214)
+### OS / System / DevOps (215)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2046,6 +2055,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-87049](entries/2026/080000/CVE-2026-87049) | operator-foundry | 3.1 8.7 (Red Hat) | operator-foundry |  |
 | [CVE-2026-148488](entries/2026/140000/CVE-2026-148488) | OpenStack Ironic | 3.1 8.8 (MITRE) | OpenStack Ironic before 39.0.0 | 39.0.0 |
 | [CVE-2026-109113](entries/2026/100000/CVE-2026-109113) | GitLab CE/EE | 3.1 8.5 (GitLab) | GitLab CE/EE 18.1–19.4.11、19.5–19.5.9、19.6–19.6.2 | 19.4.12 / 19.5.10 / 19.6.3 |
+| [CVE-2026-149213](entries/2026/140000/CVE-2026-149213) | Webmin / Usermin | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Webmin before 2.680 and Usermin before 2.580 | 2.680 / 2.580 |
 
 
 See each CVE directory for details and references.

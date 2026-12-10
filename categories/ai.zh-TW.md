@@ -1,8 +1,8 @@
-# AI / LLM（165）
+# AI / LLM（166）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (165)
+### AI / LLM (166)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -171,3 +171,4 @@
 | [CVE-2026-133994](../entries/2026/130000/CVE-2026-133994) | LM Studio | 3.0 9.1 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
 | [CVE-2026-133995](../entries/2026/130000/CVE-2026-133995) | LM Studio | 3.0 9.8 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
 | [CVE-2026-149027](../entries/2026/140000/CVE-2026-149027) | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
+| [CVE-2026-149207](../entries/2026/140000/CVE-2026-149207) | @platformatic/mcp | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @platformatic/mcp 1.1.0 before 2.5.3 | 2.5.3 |

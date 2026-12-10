@@ -1,8 +1,8 @@
-# Web / CMS（678）
+# Web / CMS（684）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (678)
+### Web / CMS (684)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -684,3 +684,9 @@
 | [CVE-2026-84468](../entries/2026/080000/CVE-2026-84468) | PicPeak | 3.1 8.8 (GHSA) | PicPeak prior to 3.45.2 and 3.90.1-beta.0 | 3.45.2 / 3.90.1-beta.0 |
 | [CVE-2026-21606](../entries/2026/020000/CVE-2026-21606) | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
 | [CVE-2026-21607](../entries/2026/020000/CVE-2026-21607) | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
+| [CVE-2026-19496](../entries/2026/010000/CVE-2026-19496) | sources-api-go | 3.1 8.8 (Red Hat) | sources-api-go |  |
+| [CVE-2026-77509](../entries/2026/070000/CVE-2026-77509) | Taskosaur | 3.1 9.6 (GHSA) | Taskosaur 0.1.0 and earlier | 0.1.1 |
+| [CVE-2026-149098](../entries/2026/140000/CVE-2026-149098) | ButterBase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | ButterBase through 0.2.0 |  |
+| [CVE-2026-149203](../entries/2026/140000/CVE-2026-149203) | Vendure | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Vendure 3.6.0 before 3.7.4 | 3.7.4 |
+| [CVE-2026-149204](../entries/2026/140000/CVE-2026-149204) | LaraPaper | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LaraPaper before 0.46.0 | 0.46.0 |
+| [CVE-2026-149212](../entries/2026/140000/CVE-2026-149212) | Taskview Community | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Taskview Community before 1.57.0 | 1.57.0 |
