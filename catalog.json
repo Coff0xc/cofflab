@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T05:56:26Z",
+  "generated": "2026-12-10T07:05:18Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 2009,
+  "entries": 2011,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -68460,6 +68460,56 @@
       ]
     },
     {
+      "id": "CVE-2026-86218",
+      "product": {
+        "en": "N-central",
+        "zh-TW": "N-central"
+      },
+      "score": "4.0 10.0 (N-able); 3.1 9.8 (NVD)",
+      "affected": "N-central before 2026.3.1.14",
+      "fixed": "2026.3.1.14",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "N-able"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-96"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-5f24-g9g9-m3v8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -96301,6 +96351,48 @@
         {
           "id": "vulncheck-advisory",
           "upstream": "https://www.vulncheck.com/advisories/webmin-before-2.680-and-usermin-before-2.580-authentication-bypass-via-miniserv-external-authentication-newline-injection",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145705",
+      "product": {
+        "en": "Windows HTTP.sys (IIS)",
+        "zh-TW": "Windows HTTP.sys (IIS)"
+      },
+      "score": "3.1 7.5 (Microsoft)",
+      "affected": "Windows HTTP.sys with IIS over HTTP/2 or HTTP/3",
+      "fixed": "2026-12-08 security update",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-125"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "os",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-grhg-ph4p-9cr6",
           "license": "unknown"
         }
       ]

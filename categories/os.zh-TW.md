@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（215）
+# 作業系統 / 系統 / DevOps（216）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (215)
+### 作業系統 / 系統 / DevOps (216)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -221,3 +221,4 @@
 | [CVE-2026-148488](../entries/2026/140000/CVE-2026-148488) | OpenStack Ironic | 3.1 8.8 (MITRE) | OpenStack Ironic before 39.0.0 | 39.0.0 |
 | [CVE-2026-109113](../entries/2026/100000/CVE-2026-109113) | GitLab CE/EE | 3.1 8.5 (GitLab) | GitLab CE/EE 18.1–19.4.11、19.5–19.5.9、19.6–19.6.2 | 19.4.12 / 19.5.10 / 19.6.3 |
 | [CVE-2026-149213](../entries/2026/140000/CVE-2026-149213) | Webmin / Usermin | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Webmin before 2.680 and Usermin before 2.580 | 2.680 / 2.580 |
+| [CVE-2026-145705](../entries/2026/140000/CVE-2026-145705) | Windows HTTP.sys (IIS) | 3.1 7.5 (Microsoft) | Windows HTTP.sys with IIS over HTTP/2 or HTTP/3 | 2026-12-08 security update |

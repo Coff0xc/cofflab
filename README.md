@@ -19,10 +19,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (691)](categories/web.md)
 - [AI / LLM (166)](categories/ai.md)
-- [Network & Security (562)](categories/net.md)
+- [Network & Security (563)](categories/net.md)
 - [Runtime / Framework / Browser (311)](categories/runtime.md)
 - [Database (64)](categories/db.md)
-- [OS / System / DevOps (215)](categories/os.md)
+- [OS / System / DevOps (216)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -894,7 +894,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-149027](entries/2026/140000/CVE-2026-149027) | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
 | [CVE-2026-149207](entries/2026/140000/CVE-2026-149207) | @platformatic/mcp | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @platformatic/mcp 1.1.0 before 2.5.3 | 2.5.3 |
 
-### Network & Security (562)
+### Network & Security (563)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1460,6 +1460,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-148952](entries/2026/140000/CVE-2026-148952) | D-Link DIR-685 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-685 firmware 1.01 / 2.02b02 |  |
 | [CVE-2026-148948](entries/2026/140000/CVE-2026-148948) | iNetVu 7715 | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | C-COM iNetVu 7715 Firmware before 9.11.1.1 | 9.11.1.1 |
 | [CVE-2026-149073](entries/2026/140000/CVE-2026-149073) | Shairport Sync | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Shairport Sync before 5.8 | 5.8 |
+| [CVE-2026-86218](entries/2026/080000/CVE-2026-86218) | N-central | 4.0 10.0 (N-able); 3.1 9.8 (NVD) | N-central before 2026.3.1.14 | 2026.3.1.14 |
 
 ### Runtime / Framework / Browser (311)
 
@@ -1846,7 +1847,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 
-### OS / System / DevOps (215)
+### OS / System / DevOps (216)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2065,6 +2066,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-148488](entries/2026/140000/CVE-2026-148488) | OpenStack Ironic | 3.1 8.8 (MITRE) | OpenStack Ironic before 39.0.0 | 39.0.0 |
 | [CVE-2026-109113](entries/2026/100000/CVE-2026-109113) | GitLab CE/EE | 3.1 8.5 (GitLab) | GitLab CE/EE 18.1–19.4.11、19.5–19.5.9、19.6–19.6.2 | 19.4.12 / 19.5.10 / 19.6.3 |
 | [CVE-2026-149213](entries/2026/140000/CVE-2026-149213) | Webmin / Usermin | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Webmin before 2.680 and Usermin before 2.580 | 2.680 / 2.580 |
+| [CVE-2026-145705](entries/2026/140000/CVE-2026-145705) | Windows HTTP.sys (IIS) | 3.1 7.5 (Microsoft) | Windows HTTP.sys with IIS over HTTP/2 or HTTP/3 | 2026-12-08 security update |
 
 
 See each CVE directory for details and references.

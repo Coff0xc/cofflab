@@ -1,8 +1,8 @@
-# Network & Security (562)
+# Network & Security (563)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (562)
+### Network & Security (563)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -568,3 +568,4 @@
 | [CVE-2026-148952](../entries/2026/140000/CVE-2026-148952) | D-Link DIR-685 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-685 firmware 1.01 / 2.02b02 |  |
 | [CVE-2026-148948](../entries/2026/140000/CVE-2026-148948) | iNetVu 7715 | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | C-COM iNetVu 7715 Firmware before 9.11.1.1 | 9.11.1.1 |
 | [CVE-2026-149073](../entries/2026/140000/CVE-2026-149073) | Shairport Sync | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Shairport Sync before 5.8 | 5.8 |
+| [CVE-2026-86218](../entries/2026/080000/CVE-2026-86218) | N-central | 4.0 10.0 (N-able); 3.1 9.8 (NVD) | N-central before 2026.3.1.14 | 2026.3.1.14 |
