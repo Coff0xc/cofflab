@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T21:00:43Z",
+  "generated": "2026-12-10T23:01:52Z",
   "kev_catalog_version": "2026.12.10",
-  "entries": 2038,
+  "entries": 2040,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33942,6 +33942,53 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/horilla/horilla-hr/security-advisories/GHSA-2h9f-hrmh-gx8r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149798",
+      "product": {
+        "en": "Sharry",
+        "zh-TW": "Sharry"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck)",
+      "affected": "Sharry 1.9.0 through 1.17.0",
+      "fixed": "",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-whw3-qjh4-cqrm",
           "license": "unknown"
         }
       ]
@@ -69651,6 +69698,50 @@
         {
           "id": "lenovo-advisory",
           "upstream": "https://iknow.lenovo.com.cn/detail/443377",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149771",
+      "product": {
+        "en": "OpenNMS Meridian and Horizon",
+        "zh-TW": "OpenNMS Meridian and Horizon"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "OpenNMS Meridian and Horizon with Hawtio console (opennms-webapp-hawtio) installed, prior to fixed versions",
+      "fixed": "Meridian 2024.3.16 / 2025.0.13 / 2026.0.3; Horizon 37.0.0",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass",
+        "ssrf"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6cxq-g82h-qjrr",
           "license": "unknown"
         }
       ]

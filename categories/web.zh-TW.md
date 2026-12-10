@@ -1,8 +1,8 @@
-# Web / CMS（711）
+# Web / CMS（712）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (711)
+### Web / CMS (712)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -717,3 +717,4 @@
 | [microsoft-power-bi-report-server-2026-viewstate-rce](../entries/misc/microsoft-power-bi-report-server-2026-viewstate-rce) | Microsoft Power BI Report Server | unknown | Power BI Report Server（受影響版本未公開；Zscaler 未披露目標組織與版本） | 無修復（截至 Zscaler 2026-12-10 更新，未見 Microsoft 通告或修補程式） |
 | [CVE-2026-86004](../entries/2026/080000/CVE-2026-86004) | ILDIS | 3.1 9.6 (GHSA) | ILDIS prior to 4.17.1 | 4.17.1 |
 | [CVE-2026-96796](../entries/2026/090000/CVE-2026-96796) | Horilla | 3.1 8.8 (GHSA) | Horilla 1.2.1 – 1.6.0 | 1.6.1 |
+| [CVE-2026-149798](../entries/2026/140000/CVE-2026-149798) | Sharry | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Sharry 1.9.0 through 1.17.0 |  |
