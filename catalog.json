@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T08:53:21Z",
+  "generated": "2026-12-10T09:45:34Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 2014,
+  "entries": 2016,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33171,6 +33171,89 @@
         {
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-137278",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-116625",
+      "product": {
+        "en": "LocateAndFilter",
+        "zh-TW": "LocateAndFilter"
+      },
+      "score": "3.1 9.8 (Wordfence)",
+      "affected": "LocateAndFilter <= 1.7.1",
+      "fixed": "unknown",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-hgfm-7jv9-9698",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-130175",
+      "product": {
+        "en": "Snipe-IT",
+        "zh-TW": "Snipe-IT"
+      },
+      "score": "3.1 8.5 (GHSA)",
+      "affected": "Snipe-IT 8.7.0 to 8.8.0 (strict FMCS deployments with null_company_is_floater set to false)",
+      "fixed": "8.8.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:L",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-130175",
           "license": "unknown"
         }
       ]
