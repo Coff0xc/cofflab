@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (696)](categories/web.md)
+- [Web / CMS (697)](categories/web.md)
 - [AI / LLM (166)](categories/ai.md)
 - [Network & Security (563)](categories/net.md)
 - [Runtime / Framework / Browser (311)](categories/runtime.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (696)
+### Web / CMS (697)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -727,6 +727,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-137278](entries/2026/130000/CVE-2026-137278) | Ultimate Classified Listings – Classifieds, Directory & Marketplace | 3.1 8.8 (Wordfence) | Ultimate Classified Listings <= 2.5 | 2.6 |
 | [CVE-2026-116625](entries/2026/110000/CVE-2026-116625) | LocateAndFilter | 3.1 9.8 (Wordfence) | LocateAndFilter <= 1.7.1 | unknown |
 | [CVE-2026-130175](entries/2026/130000/CVE-2026-130175) | Snipe-IT | 3.1 8.5 (GHSA) | Snipe-IT 8.7.0 to 8.8.0 (strict FMCS deployments with null_company_is_floater set to false) | 8.8.0 |
+| [CVE-2026-144060](entries/2026/140000/CVE-2026-144060) | Save as PDF | 3.1 9.9 (GHSA) | Save as PDF < 5.0.1 | 5.0.1 |
 
 ### AI / LLM (166)
 
