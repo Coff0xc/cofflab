@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T07:05:18Z",
+  "generated": "2026-12-10T07:52:23Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 2011,
+  "entries": 2012,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33040,6 +33040,54 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-m8hc-526v-m2g3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-148873",
+      "product": {
+        "en": "OpenEMR",
+        "zh-TW": "OpenEMR"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "OpenEMR before 8.6.0",
+      "fixed": "8.6.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-rr5v-8rf7-vjg9",
           "license": "unknown"
         }
       ]
