@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T11:01:04Z",
+  "generated": "2026-12-10T11:44:46Z",
   "kev_catalog_version": "2026.12.09",
-  "entries": 2017,
+  "entries": 2018,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33254,6 +33254,48 @@
         {
           "id": "nvd-record",
           "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-130175",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144060",
+      "product": {
+        "en": "Save as PDF",
+        "zh-TW": "Save as PDF"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "Save as PDF < 5.0.1",
+      "fixed": "5.0.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6mpq-pqch-2mcp",
           "license": "unknown"
         }
       ]
