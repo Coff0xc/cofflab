@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T14:02:13Z",
-  "kev_catalog_version": "2026.12.09",
-  "entries": 2020,
+  "generated": "2026-12-10T15:56:36Z",
+  "kev_catalog_version": "2026.12.10",
+  "entries": 2023,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33388,6 +33388,49 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-4m9w-mhpg-chgj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-137827",
+      "product": {
+        "en": "Apache HTTP Server",
+        "zh-TW": "Apache HTTP Server"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "Apache HTTP Server 2.4.17–2.4.71 with HTTP/2 enabled and a configuration that resolves the client's name (Require host / Allow from <host> / HostnameLookups On with a reader of the name / UseCanonicalName DNS)",
+      "fixed": "2.4.72",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-820"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-frqp-x45v-3g2x",
           "license": "unknown"
         }
       ]
@@ -68501,11 +68544,12 @@
       "review_executed": false,
       "repro": "Pending",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "epss": null,
       "tags": [
         "net",
+        "kev",
         "in-the-wild",
         "auth-bypass"
       ],
@@ -68854,6 +68898,48 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-5f24-g9g9-m3v8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-0342",
+      "product": {
+        "en": "PAN-OS",
+        "zh-TW": "PAN-OS"
+      },
+      "score": "4.0 8.3 (Palo Alto Networks)",
+      "affected": "PAN-OS on PA-Series and VM-Series firewalls and Panorama (virtual and M-Series) with any SAML Authentication Profile configured and active; Cloud NGFW not affected",
+      "fixed": "12.2.4-h5; 12.1.11-h1 (or 12.1.10-h7 / 12.1.7-h16 / 12.1.4-h16); 11.2.16-h4; 11.1.16-h8; 10.2.18-h16",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:N/R:U/V:D/RE:M/U:Red",
+          "source": "Palo Alto Networks"
+        }
+      ],
+      "cwe": [
+        "CWE-347"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-p6w6-23f4-735x",
           "license": "unknown"
         }
       ]
@@ -94576,11 +94662,12 @@
       "review_executed": false,
       "repro": "Pending",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "epss": null,
       "tags": [
         "os",
+        "kev",
         "in-the-wild"
       ],
       "collected": "2026-12-02",
@@ -96784,6 +96871,50 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-ph8x-qmp4-w2v6",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86329",
+      "product": {
+        "en": "NooBaa (Multi-Cloud Object Gateway)",
+        "zh-TW": "NooBaa (Multi-Cloud Object Gateway)"
+      },
+      "score": "3.1 9.8 (Red Hat)",
+      "affected": "NooBaa (Multi-Cloud Object Gateway, OpenShift Data Foundation) — account_api.create_account endpoint",
+      "fixed": "",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-83mh-rh26-wmh8",
           "license": "unknown"
         }
       ]

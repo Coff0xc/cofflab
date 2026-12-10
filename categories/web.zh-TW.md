@@ -1,8 +1,8 @@
-# Web / CMS（699）
+# Web / CMS（700）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (699)
+### Web / CMS (700)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -705,3 +705,4 @@
 | [CVE-2026-144060](../entries/2026/140000/CVE-2026-144060) | Save as PDF | 3.1 9.9 (GHSA) | Save as PDF < 5.0.1 | 5.0.1 |
 | [CVE-2026-104071](../entries/2026/100000/CVE-2026-104071) | ACS plugin for SPIP | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ACS plugin for SPIP < 4.3.7, and 5.1.0 development release | 4.3.7 |
 | [CVE-2026-146629](../entries/2026/140000/CVE-2026-146629) | Nav Menu Manager | 3.1 9.8 (Wordfence) | Nav Menu Manager <= 3.2.7.1 (WordPress) | 3.2.7.2 |
+| [CVE-2026-137827](../entries/2026/130000/CVE-2026-137827) | Apache HTTP Server | 3.1 9.8 (GHSA) | Apache HTTP Server 2.4.17–2.4.71 with HTTP/2 enabled and a configuration that resolves the client's name (Require host / Allow from <host> / HostnameLookups On with a reader of the name / UseCanonicalName DNS) | 2.4.72 |
