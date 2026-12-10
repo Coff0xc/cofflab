@@ -17,7 +17,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (707)](categories/web.zh-TW.md)
+- [Web / CMS (709)](categories/web.zh-TW.md)
 - [AI / LLM (166)](categories/ai.zh-TW.md)
 - [網路與安全 (568)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (311)](categories/runtime.zh-TW.md)
@@ -27,7 +27,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 ## 目錄
 
-### Web / CMS (707)
+### Web / CMS (709)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -738,6 +738,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-149483](entries/2026/140000/CVE-2026-149483) | Reposilite | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Reposilite 3.0.0 - 3.6.6 | 3.6.7 |
 | [CVE-2026-149491](entries/2026/140000/CVE-2026-149491) | OpenRemote | 3.1 9.0 (VulnCheck); 4.0 9.4 (VulnCheck) | OpenRemote core before 1.35.0 | 1.35.0 |
 | [CVE-2026-149428](entries/2026/140000/CVE-2026-149428) | SiYuan | 3.1 8.1 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com) | SiYuan < 3.9.0 | 3.9.0 |
+| [CVE-2026-105519](entries/2026/100000/CVE-2026-105519) | Microsoft Internet Information Services (IIS) | 3.1 8.1 (Microsoft) | IIS on supported Windows and Windows Server; exploitation requires an affected application using ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint | 帶外更新 2026-12-10（依 Windows／.NET Framework 版本安裝對應更新，見 MSRC 通告） |
+| [microsoft-power-bi-report-server-2026-viewstate-rce](entries/misc/microsoft-power-bi-report-server-2026-viewstate-rce) | Microsoft Power BI Report Server | unknown | Power BI Report Server（受影響版本未公開；Zscaler 未披露目標組織與版本） | 無修復（截至 Zscaler 2026-12-10 更新，未見 Microsoft 通告或修補程式） |
 
 ### AI / LLM (166)
 

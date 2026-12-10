@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2034 entries, 2125 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2036 entries, 2127 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -573,6 +573,9 @@ CVE-2026-105304
 CVE-2026-105437
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-105437
+CVE-2026-105519
+  sources/msrc-advisory         license unknown
+                                https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519
 CVE-2026-105769
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-105769
@@ -6281,6 +6284,9 @@ cacti-core-2026-unauthenticated-rce
 d-link-dap-1350-2026-unauth-root-rce
   sources/0day-rubbish-advisory  license unknown
                                 https://0day-rubbish.com/blog/sqli-login-bypass-ping-command-injection-root-rce
+microsoft-power-bi-report-server-2026-viewstate-rce
+  sources/zscaler-threatlabz    license unknown
+                                https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
 mitel-micollab-mivb-svi-2026-actively-exploited
   sources/mitel-advisory        license unknown
                                 https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015

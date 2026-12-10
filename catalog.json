@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T20:03:43Z",
+  "generated": "2026-12-10T20:52:27Z",
   "kev_catalog_version": "2026.12.10",
-  "entries": 2034,
+  "entries": 2036,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33782,6 +33782,82 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/siyuan-note/siyuan/security-advisories/GHSA-wg9g-8rgx-q53p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-105519",
+      "product": {
+        "en": "Microsoft Internet Information Services (IIS)",
+        "zh-TW": "Microsoft Internet Information Services (IIS)"
+      },
+      "score": "3.1 8.1 (Microsoft)",
+      "affected": "IIS on supported Windows and Windows Server; exploitation requires an affected application using ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint",
+      "fixed": "帶外更新 2026-12-10（依 Windows／.NET Framework 版本安裝對應更新，見 MSRC 通告）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-41"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "msrc-advisory",
+          "upstream": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-power-bi-report-server-2026-viewstate-rce",
+      "product": {
+        "en": "Microsoft Power BI Report Server",
+        "zh-TW": "Microsoft Power BI Report Server"
+      },
+      "score": "unknown",
+      "affected": "Power BI Report Server（受影響版本未公開；Zscaler 未披露目標組織與版本）",
+      "fixed": "無修復（截至 Zscaler 2026-12-10 更新，未見 Microsoft 通告或修補程式）",
+      "category": "web",
+      "cvss": [],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": true,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-10",
+      "sources": [
+        {
+          "id": "zscaler-threatlabz",
+          "upstream": "https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack",
           "license": "unknown"
         }
       ]
