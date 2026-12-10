@@ -17,7 +17,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (686)](categories/web.zh-TW.md)
+- [Web / CMS (690)](categories/web.zh-TW.md)
 - [AI / LLM (166)](categories/ai.zh-TW.md)
 - [網路與安全 (562)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (311)](categories/runtime.zh-TW.md)
@@ -27,7 +27,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 ## 目錄
 
-### Web / CMS (686)
+### Web / CMS (690)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -717,6 +717,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-149212](entries/2026/140000/CVE-2026-149212) | Taskview Community | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Taskview Community before 1.57.0 | 1.57.0 |
 | [CVE-2026-149064](entries/2026/140000/CVE-2026-149064) | Trudesk | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Trudesk through 1.2.11 |  |
 | [CVE-2026-149068](entries/2026/140000/CVE-2026-149068) | Algernon | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | Algernon before 1.19.0 | 1.19.0 |
+| [CVE-2025-71481](entries/2025/070000/CVE-2025-71481) | Shinobi | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Shinobi before commit faf94ed6 | commit faf94ed6 |
+| [CVE-2026-142540](entries/2026/140000/CVE-2026-142540) | WP Database Backup | 3.1 9.1 (Wordfence) | WP Database Backup <= 7.16 (WordPress Multisite) | 7.17 |
+| [CVE-2026-148925](entries/2026/140000/CVE-2026-148925) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
+| [CVE-2026-148929](entries/2026/140000/CVE-2026-148929) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
 
 ### AI / LLM (166)
 
