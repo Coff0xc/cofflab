@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（308）
+# 運行環境 / 框架 / 瀏覽器（309）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (308)
+### 運行環境 / 框架 / 瀏覽器 (309)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -314,3 +314,4 @@
 | [CVE-2026-103934](../entries/2026/100000/CVE-2026-103934) | @enclave-vm/core | 4.0 10.0 (GHSA) | @enclave-vm/core <= 2.15.0 | 2.15.1 |
 | [CVE-2026-135499](../entries/2026/130000/CVE-2026-135499) | jsonpath-plus | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | jsonpath-plus < 11.0.1 | 11.0.1 |
 | [CVE-2026-149029](../entries/2026/140000/CVE-2026-149029) | Goat Simulator | 4.0 9.3 (VulnCheck); 3.1 8.6 (VulnCheck) | Goat Simulator through build 1629888 on Windows |  |
+| [CVE-2026-77402](../entries/2026/070000/CVE-2026-77402) | Spiral Framework | 3.1 9.8 (GHSA) | Spiral Framework < 3.13.1；3.14.0–< 3.17.1（spiral/session 同範圍） | 3.13.1 / 3.17.1 |

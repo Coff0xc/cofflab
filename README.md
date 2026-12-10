@@ -19,10 +19,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 - [Web / CMS (676)](categories/web.md)
 - [AI / LLM (165)](categories/ai.md)
-- [Network & Security (557)](categories/net.md)
-- [Runtime / Framework / Browser (308)](categories/runtime.md)
+- [Network & Security (559)](categories/net.md)
+- [Runtime / Framework / Browser (309)](categories/runtime.md)
 - [Database (64)](categories/db.md)
-- [OS / System / DevOps (213)](categories/os.md)
+- [OS / System / DevOps (214)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -878,7 +878,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-133995](entries/2026/130000/CVE-2026-133995) | LM Studio | 3.0 9.8 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
 | [CVE-2026-149027](entries/2026/140000/CVE-2026-149027) | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
 
-### Network & Security (557)
+### Network & Security (559)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1439,8 +1439,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-147482](entries/2026/140000/CVE-2026-147482) | ABUS Secvest | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | ABUS Secvest firmware up to and including 3.01.31 | 3.01.32 |
 | [CVE-2026-147577](entries/2026/140000/CVE-2026-147577) | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.1–8.0.2, 7.6.8; FortiAnalyzer Cloud 8.0.1–8.0.2, 7.6.8; FortiManager 8.0.1–8.0.2, 7.6.8; FortiManager Cloud 8.0.1–8.0.2, 7.6.8 |  |
 | [CVE-2026-149030](entries/2026/140000/CVE-2026-149030) | D-Link DSL-224 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | D-Link DSL-224 firmware 2.5.0–3.0.10 |  |
+| [CVE-2026-148954](entries/2026/140000/CVE-2026-148954) | D-Link DIR-816 | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | D-Link DIR-816 A1（CN），韌體 1.01CNB04 |  |
+| [CVE-2026-148955](entries/2026/140000/CVE-2026-148955) | D-Link DIR-2150 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-2150 A1，韌體 1.06B01 |  |
 
-### Runtime / Framework / Browser (308)
+### Runtime / Framework / Browser (309)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1752,6 +1754,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-103934](entries/2026/100000/CVE-2026-103934) | @enclave-vm/core | 4.0 10.0 (GHSA) | @enclave-vm/core <= 2.15.0 | 2.15.1 |
 | [CVE-2026-135499](entries/2026/130000/CVE-2026-135499) | jsonpath-plus | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | jsonpath-plus < 11.0.1 | 11.0.1 |
 | [CVE-2026-149029](entries/2026/140000/CVE-2026-149029) | Goat Simulator | 4.0 9.3 (VulnCheck); 3.1 8.6 (VulnCheck) | Goat Simulator through build 1629888 on Windows |  |
+| [CVE-2026-77402](entries/2026/070000/CVE-2026-77402) | Spiral Framework | 3.1 9.8 (GHSA) | Spiral Framework < 3.13.1；3.14.0–< 3.17.1（spiral/session 同範圍） | 3.13.1 / 3.17.1 |
 
 ### Database (64)
 
@@ -1822,7 +1825,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 
-### OS / System / DevOps (213)
+### OS / System / DevOps (214)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2039,6 +2042,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-52910](entries/2026/050000/CVE-2026-52910) | Linux kernel | 3.1 7.8 (kernel.org); 3.1 6.4 (Red Hat) | Linux kernel 4.5–6.19 多個穩定分支（修復前版本：5.10.259、5.15.210、6.1.176、6.6.143、6.12.94、6.18.36、7.0.13 之前） | 上游修復 commit 18fc650ccd7fe3376eca89203668cfb8268f60df（2026-04-26）；stable backport 08264d5bba0bdd3a79bc2984fee09286aba0c4eb 等（2026-06-19） |
 | [CVE-2026-87049](entries/2026/080000/CVE-2026-87049) | operator-foundry | 3.1 8.7 (Red Hat) | operator-foundry |  |
 | [CVE-2026-148488](entries/2026/140000/CVE-2026-148488) | OpenStack Ironic | 3.1 8.8 (MITRE) | OpenStack Ironic before 39.0.0 | 39.0.0 |
+| [CVE-2026-109113](entries/2026/100000/CVE-2026-109113) | GitLab CE/EE | 3.1 8.5 (GitLab) | GitLab CE/EE 18.1–19.4.11、19.5–19.5.9、19.6–19.6.2 | 19.4.12 / 19.5.10 / 19.6.3 |
 
 
 See each CVE directory for details and references.
