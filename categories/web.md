@@ -1,8 +1,8 @@
-# Web / CMS (700)
+# Web / CMS (704)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (700)
+### Web / CMS (704)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -706,3 +706,7 @@
 | [CVE-2026-104071](../entries/2026/100000/CVE-2026-104071) | ACS plugin for SPIP | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ACS plugin for SPIP < 4.3.7, and 5.1.0 development release | 4.3.7 |
 | [CVE-2026-146629](../entries/2026/140000/CVE-2026-146629) | Nav Menu Manager | 3.1 9.8 (Wordfence) | Nav Menu Manager <= 3.2.7.1 (WordPress) | 3.2.7.2 |
 | [CVE-2026-137827](../entries/2026/130000/CVE-2026-137827) | Apache HTTP Server | 3.1 9.8 (GHSA) | Apache HTTP Server 2.4.17–2.4.71 with HTTP/2 enabled and a configuration that resolves the client's name (Require host / Allow from <host> / HostnameLookups On with a reader of the name / UseCanonicalName DNS) | 2.4.72 |
+| [CVE-2026-149408](../entries/2026/140000/CVE-2026-149408) | Dockhand | 3.1 8.5 (VulnCheck); 4.0 9.0 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
+| [CVE-2026-149409](../entries/2026/140000/CVE-2026-149409) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
+| [CVE-2026-149410](../entries/2026/140000/CVE-2026-149410) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
+| [CVE-2026-149473](../entries/2026/140000/CVE-2026-149473) | Admidio | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Admidio before 5.0.19 | 5.0.19 |
