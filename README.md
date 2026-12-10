@@ -17,17 +17,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (676)](categories/web.md)
+- [Web / CMS (678)](categories/web.md)
 - [AI / LLM (165)](categories/ai.md)
 - [Network & Security (559)](categories/net.md)
-- [Runtime / Framework / Browser (309)](categories/runtime.md)
+- [Runtime / Framework / Browser (310)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (214)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (676)
+### Web / CMS (678)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -707,6 +707,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-83824](entries/2026/080000/CVE-2026-83824) | IXP Manager | 3.1 9.9 (GHSA) | IXP Manager 4.7.1–7.3.0 | 7.3.1 |
 | [CVE-2026-84454](entries/2026/080000/CVE-2026-84454) | PicPeak | 3.1 9.9 (GHSA) | PicPeak prior to 3.45.1 and 3.89.0-beta.0 | 3.45.1 / 3.89.0-beta.0 |
 | [CVE-2026-84468](entries/2026/080000/CVE-2026-84468) | PicPeak | 3.1 8.8 (GHSA) | PicPeak prior to 3.45.2 and 3.90.1-beta.0 | 3.45.2 / 3.90.1-beta.0 |
+| [CVE-2026-21606](entries/2026/020000/CVE-2026-21606) | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
+| [CVE-2026-21607](entries/2026/020000/CVE-2026-21607) | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
 
 ### AI / LLM (165)
 
@@ -1442,7 +1444,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-148954](entries/2026/140000/CVE-2026-148954) | D-Link DIR-816 | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | D-Link DIR-816 A1（CN），韌體 1.01CNB04 |  |
 | [CVE-2026-148955](entries/2026/140000/CVE-2026-148955) | D-Link DIR-2150 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-2150 A1，韌體 1.06B01 |  |
 
-### Runtime / Framework / Browser (309)
+### Runtime / Framework / Browser (310)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1755,6 +1757,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-135499](entries/2026/130000/CVE-2026-135499) | jsonpath-plus | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | jsonpath-plus < 11.0.1 | 11.0.1 |
 | [CVE-2026-149029](entries/2026/140000/CVE-2026-149029) | Goat Simulator | 4.0 9.3 (VulnCheck); 3.1 8.6 (VulnCheck) | Goat Simulator through build 1629888 on Windows |  |
 | [CVE-2026-77402](entries/2026/070000/CVE-2026-77402) | Spiral Framework | 3.1 9.8 (GHSA) | Spiral Framework < 3.13.1；3.14.0–< 3.17.1（spiral/session 同範圍） | 3.13.1 / 3.17.1 |
+| [CVE-2026-128875](entries/2026/120000/CVE-2026-128875) | Erlang/OTP (erts inet_drv) | 4.0 9.2 (ERLEF) | OTP 26.2.5.3–27.0, 27.1–27.3.4.21, 28.0–28.5.0.10, 29.0–29.2 (erts 14.2.5.3–15.0, 15.1–15.2.7.16, 16.0–16.4.0.9, 17.0–17.1.3) | OTP 27.0 / 27.3.4.21 / 28.5.0.10 / 29.2 |
 
 ### Database (64)
 

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 1987 entries, 2078 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 1990 entries, 2081 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1718,6 +1718,9 @@ CVE-2026-128138
 CVE-2026-128867
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-128875
+  sources/erlef-advisory        license unknown
+                                https://cna.erlef.org/cves/CVE-2026-128875.html
 CVE-2026-128876
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4051,6 +4054,12 @@ CVE-2026-20320
 CVE-2026-21589
   sources/atlassian-advisory    license unknown
                                 https://confluence.atlassian.com/security/cve-2026-21589-arbitrary-file-access-vulnerability-impacts-multiple-products-1870495748.html
+CVE-2026-21606
+  sources/atlassian-advisory    license unknown
+                                https://confluence.atlassian.com/pages/viewpage.action?pageId=1874690748
+CVE-2026-21607
+  sources/atlassian-advisory    license unknown
+                                https://confluence.atlassian.com/pages/viewpage.action?pageId=1874690748
 CVE-2026-21962
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
