@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2032 entries, 2123 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2034 entries, 2125 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2043,6 +2043,9 @@ CVE-2026-130796
 CVE-2026-130886
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-130900
+  sources/lenovo-advisory       license unknown
+                                https://iknow.lenovo.com.cn/detail/443377
 CVE-2026-131199
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3947,6 +3950,9 @@ CVE-2026-149409
 CVE-2026-149410
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Finsys/dockhand/security-advisories/GHSA-jx5f-24p2-3m39
+CVE-2026-149428
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/siyuan-note/siyuan/security-advisories/GHSA-wg9g-8rgx-q53p
 CVE-2026-149473
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Admidio/admidio/security-advisories/GHSA-fwrq-76wv-7mvf
