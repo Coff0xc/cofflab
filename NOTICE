@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2014 entries, 2105 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2016 entries, 2107 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -977,6 +977,9 @@ CVE-2026-116512
 CVE-2026-116606
   sources/watchtowrlabs-barracuda-rce  license unknown
                                 https://github.com/watchtowrlabs/watchTowr-vs-Barracuda-RCE-CVE-2026-116606-CVE-2026-111560
+CVE-2026-116625
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-hgfm-7jv9-9698
 CVE-2026-116692
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-26p8-2jq9-3vq9
@@ -1929,6 +1932,9 @@ CVE-2026-130160
 CVE-2026-130169
   sources/ghsa-24q6-6h89-f9p7   license unknown
                                 https://github.com/Significant-Gravitas/AutoGPT/security/advisories/GHSA-24q6-6h89-f9p7
+CVE-2026-130175
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-130175
 CVE-2026-130179
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
