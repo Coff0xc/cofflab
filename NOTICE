@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 1990 entries, 2081 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-10): 2000 entries, 2091 sources, 819 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3798,6 +3798,9 @@ CVE-2026-14804
 CVE-2026-148488
   sources/launchpad-repro       license unknown
                                 https://launchpadlibrarian.net/883729339/F-135-repro.sh
+CVE-2026-148952
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-148952
 CVE-2026-148954
   sources/longqx223-advisory    license unknown
                                 https://github.com/longqx223/firmware-update-advisories/blob/main/D-Link-DIR-816-A1/2026-11-17-D-Link-DIR-816-A1-unsigned-firmware-update-advisory-EN.pdf
@@ -3816,6 +3819,9 @@ CVE-2026-149030
 CVE-2026-149091
   sources/witsy-issue-599       license unknown
                                 https://github.com/Kochava-Studios/witsy/issues/599
+CVE-2026-149098
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/butterbase-through-0.2.0-cross-tenant-integration-access-via-control-api-routes
 CVE-2026-149132
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/omniroute-before-3.8.52-command-injection-via-tokenizer-backslash-folding
@@ -3842,6 +3848,24 @@ CVE-2026-1492
                                 https://github.com/Nxploited/CVE-2026-1492
   sources/the8frust-cve-2026-1492  license unknown
                                 https://github.com/the8frust/CVE-2026-1492
+CVE-2026-149203
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-74fv-vfp7-vqwh
+CVE-2026-149204
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-vw2j-x6vj-4w2q
+CVE-2026-149205
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-jhx3-h4jg-xvj3
+CVE-2026-149207
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-3gq7-wc7v-hqjg
+CVE-2026-149212
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-38jw-r66m-xc8m
+CVE-2026-149213
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/webmin-before-2.680-and-usermin-before-2.580-authentication-bypass-via-miniserv-external-authentication-newline-injection
 CVE-2026-15014
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4004,6 +4028,9 @@ CVE-2026-19385
 CVE-2026-19449
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-19449
+CVE-2026-19496
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-5884-64pj-99c2
 CVE-2026-19586
   sources/mattg-blog            license unknown
                                 https://mattg.systems/posts/cve-2026-19586/
@@ -5211,6 +5238,9 @@ CVE-2026-77423
 CVE-2026-77432
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-h5xx-m7vj-5vg2
+CVE-2026-77509
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-77509
 CVE-2026-77513
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Taskosaur/Taskosaur/security-advisories/GHSA-fjwc-33jp-r5xr
