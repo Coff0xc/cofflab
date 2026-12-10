@@ -1,0 +1,26 @@
+id: microsoft-power-bi-report-server-2026-viewstate-rce
+category: web
+aliases: []
+product: Microsoft Power BI Report Server
+vendor: Microsoft
+cwe: []
+affected: Power BI Report Server（受影響版本未公開；Zscaler 未披露目標組織與版本）
+fixed: 無修復（截至 Zscaler 2026-12-10 更新，未見 Microsoft 通告或修補程式）
+advisory:
+- name: Zscaler ThreatLabz — China-Nexus Threat Actor Weaponizes Cairn in Large-Scale
+    AI-Assisted Attack
+  url: https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
+  published: '2026-12-09'
+cvss: []
+demonstrated: []
+public_rce: true
+notes: Zscaler ThreatLabz 2026-12-09 報告：未具名中文行為體於 2026 年 9–11 月以開源 agentic 攻擊框架
+  Cairn（Claude Code 作 harness、DeepSeek-Flash-Cyber 模型）攻擊 50 多家組織（主要台灣與東南亞）；其中一起 Power
+  BI Report Server 入侵中，Cairn 發現零日漏洞、可洩漏 ASP.NET machine key，隨後偽造 __VIEWSTATE 載荷取得 RCE。無
+  CVE 編號、無修補程式；Zscaler 未披露受影響版本、洩漏途徑與目標組織。public_rce true：公開材料表明對真實部署取得程式碼執行（非實驗室）。暫無公開
+  PoC，本倉僅收研究員文章快照，PoC 程式碼未收。本倉未運行 PoC。IOC：170.205.30.211、170.205.31.53、asdqwe.faoiai68.xyz（見文章
+  IOC 節，本文快照未含該節）。
+collected: '2026-12-10'
+sources:
+- id: zscaler-threatlabz
+  path: sources/zscaler-threatlabz
