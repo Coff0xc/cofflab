@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (690)](categories/web.md)
+- [Web / CMS (691)](categories/web.md)
 - [AI / LLM (166)](categories/ai.md)
 - [Network & Security (562)](categories/net.md)
 - [Runtime / Framework / Browser (311)](categories/runtime.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (690)
+### Web / CMS (691)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -721,6 +721,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-142540](entries/2026/140000/CVE-2026-142540) | WP Database Backup | 3.1 9.1 (Wordfence) | WP Database Backup <= 7.16 (WordPress Multisite) | 7.17 |
 | [CVE-2026-148925](entries/2026/140000/CVE-2026-148925) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
 | [CVE-2026-148929](entries/2026/140000/CVE-2026-148929) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
+| [CVE-2026-148923](entries/2026/140000/CVE-2026-148923) | OpenEMR | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
 
 ### AI / LLM (166)
 
