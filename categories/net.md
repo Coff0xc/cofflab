@@ -1,8 +1,8 @@
-# Network & Security (567)
+# Network & Security (568)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (567)
+### Network & Security (568)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -573,3 +573,4 @@
 | [CVE-2026-149307](../entries/2026/140000/CVE-2026-149307) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01 | No fixed release yet |
 | [CVE-2026-149308](../entries/2026/140000/CVE-2026-149308) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.03b01 | No fixed release yet |
 | [CVE-2026-149309](../entries/2026/140000/CVE-2026-149309) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.03b01 | No fixed release yet |
+| [CVE-2026-130900](../entries/2026/130000/CVE-2026-130900) | Lenovo Emulator Application | 3.1 8.8 (psirt@lenovo.com); 4.0 8.7 (psirt@lenovo.com) | Lenovo Emulator Application（僅中國市場發售；通告未列明確受影響版本範圍） | 9.2.8.2 |
