@@ -17,17 +17,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (717)](categories/web.md)
+- [Web / CMS (719)](categories/web.md)
 - [AI / LLM (168)](categories/ai.md)
-- [Network & Security (569)](categories/net.md)
-- [Runtime / Framework / Browser (311)](categories/runtime.md)
+- [Network & Security (571)](categories/net.md)
+- [Runtime / Framework / Browser (312)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (218)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (717)
+### Web / CMS (719)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -748,6 +748,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-149920](entries/2026/140000/CVE-2026-149920) | Craft CMS | 3.1 9.8 (Hackrate); 4.0 9.3 (Hackrate) | Craft CMS < 4.18.10, < 5.12.6, < 6.0.0-beta.4 with public GraphQL endpoint allowing anonymous queries | 4.18.10 / 5.12.6 / 6.0.0-beta.4 |
 | [CVE-2026-63480](entries/2026/060000/CVE-2026-63480) | DevGuard | 3.1 8.8 (GHSA) | DevGuard < 1.8.0 | 1.8.0 |
 | [CVE-2026-96785](entries/2026/090000/CVE-2026-96785) | MaxKey | 4.0 10.0 (GHSA) | MaxKey < 4.2.0 with LOGIN_MFA_ENABLED=false | 4.2.0 |
+| [CVE-2026-127238](entries/2026/120000/CVE-2026-127238) | Web Help Desk | 3.1 9.8 (GHSA) | Web Help Desk ≤ 2026.2.1 | 2026.4 |
+| [CVE-2026-149411](entries/2026/140000/CVE-2026-149411) | AVideo | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | AVideo 29.1.0–< 29.10.0 | 29.10.0 |
 
 ### AI / LLM (168)
 
@@ -922,7 +924,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-63631](entries/2026/060000/CVE-2026-63631) | Kubeflow Model Registry | 3.1 9.9 (GHSA) | Kubeflow Model Registry < 0.3.11 (py) | 0.3.11 |
 | [CVE-2026-96779](entries/2026/090000/CVE-2026-96779) | NewClaw | 3.1 9.8 (GHSA) | NewClaw < 2.0.1 (dashboard password set via UI without DASHBOARD_PASSWORD env) | 2.0.1 |
 
-### Network & Security (569)
+### Network & Security (571)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1495,8 +1497,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-149309](entries/2026/140000/CVE-2026-149309) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.03b01 | No fixed release yet |
 | [CVE-2026-130900](entries/2026/130000/CVE-2026-130900) | Lenovo Emulator Application | 3.1 8.8 (psirt@lenovo.com); 4.0 8.7 (psirt@lenovo.com) | Lenovo Emulator Application（僅中國市場發售；通告未列明確受影響版本範圍） | 9.2.8.2 |
 | [CVE-2026-149771](entries/2026/140000/CVE-2026-149771) | OpenNMS Meridian and Horizon | 3.1 9.8 (GHSA) | OpenNMS Meridian and Horizon with Hawtio console (opennms-webapp-hawtio) installed, prior to fixed versions | Meridian 2024.3.16 / 2025.0.13 / 2026.0.3; Horizon 37.0.0 |
+| [CVE-2026-100284](entries/2026/100000/CVE-2026-100284) | My Cloud OS 3 | 4.0 9.3 (NVD); 3.1 9.8 (GHSA) | My Cloud OS 3 |  |
+| [CVE-2026-129519](entries/2026/120000/CVE-2026-129519) | Malcolm | 4.0 9.3 (CISA); 3.1 9.3 (CISA) | Malcolm ≤ v26.10.0 | v26.11.0 |
 
-### Runtime / Framework / Browser (311)
+### Runtime / Framework / Browser (312)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1811,6 +1815,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-77402](entries/2026/070000/CVE-2026-77402) | Spiral Framework | 3.1 9.8 (GHSA) | Spiral Framework < 3.13.1；3.14.0–< 3.17.1（spiral/session 同範圍） | 3.13.1 / 3.17.1 |
 | [CVE-2026-128875](entries/2026/120000/CVE-2026-128875) | Erlang/OTP (erts inet_drv) | 4.0 9.2 (ERLEF) | OTP 26.2.5.3–27.0, 27.1–27.3.4.21, 28.0–28.5.0.10, 29.0–29.2 (erts 14.2.5.3–15.0, 15.1–15.2.7.16, 16.0–16.4.0.9, 17.0–17.1.3) | OTP 27.0 / 27.3.4.21 / 28.5.0.10 / 29.2 |
 | [CVE-2026-149205](entries/2026/140000/CVE-2026-149205) | numcodecs | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, 0.17.0 before 0.17.1 | 0.15.2 / 0.16.6 / 0.17.1 |
+| [CVE-2026-149991](entries/2026/140000/CVE-2026-149991) | Ocelot | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Ocelot through 25.0.3 | unknown |
 
 ### Database (64)
 

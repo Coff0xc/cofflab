@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-11): 2047 entries, 2138 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-11): 2052 entries, 2143 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -285,6 +285,9 @@ CVE-2026-0881
 CVE-2026-100105
   sources/googlesky-poc         license unknown
                                 https://github.com/googlesky/CVE-2026-100105
+CVE-2026-100284
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-3qpq-m954-rhfq
 CVE-2026-100397
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-100397
@@ -1712,6 +1715,9 @@ CVE-2026-127182
 CVE-2026-127222
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m386-99gj-pq7p
+CVE-2026-127238
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-mc88-35h7-55mx
 CVE-2026-127277
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1877,6 +1883,9 @@ CVE-2026-129504
 CVE-2026-129514
   sources/hexpm-ghsa-9pmm-hf4r-27pg  license unknown
                                 https://github.com/hexpm/hexpm/security/advisories/GHSA-9pmm-hf4r-27pg
+CVE-2026-129519
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-129519
 CVE-2026-129557
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r2mw-hw5r-fr72
@@ -3959,6 +3968,9 @@ CVE-2026-149409
 CVE-2026-149410
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Finsys/dockhand/security-advisories/GHSA-jx5f-24p2-3m39
+CVE-2026-149411
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-m5wg-jr87-q4v5
 CVE-2026-149428
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/siyuan-note/siyuan/security-advisories/GHSA-wg9g-8rgx-q53p
@@ -3980,6 +3992,9 @@ CVE-2026-149798
 CVE-2026-149920
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-149920
+CVE-2026-149991
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-6m42-fw7j-8mpv
 CVE-2026-15014
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
