@@ -1,8 +1,8 @@
-# Web / CMS (719)
+# Web / CMS (722)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (719)
+### Web / CMS (722)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -725,3 +725,6 @@
 | [CVE-2026-96785](../entries/2026/090000/CVE-2026-96785) | MaxKey | 4.0 10.0 (GHSA) | MaxKey < 4.2.0 with LOGIN_MFA_ENABLED=false | 4.2.0 |
 | [CVE-2026-127238](../entries/2026/120000/CVE-2026-127238) | Web Help Desk | 3.1 9.8 (GHSA) | Web Help Desk ≤ 2026.2.1 | 2026.4 |
 | [CVE-2026-149411](../entries/2026/140000/CVE-2026-149411) | AVideo | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | AVideo 29.1.0–< 29.10.0 | 29.10.0 |
+| [CVE-2026-3296](../entries/2026/000000/CVE-2026-3296) | Everest Forms | 3.1 9.8 (Wordfence) | Everest Forms ≤ 3.4.3 | 3.4.4 |
+| [CVE-2026-149399](../entries/2026/140000/CVE-2026-149399) | PictShare | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | PictShare < 3.8.0 | 3.8.0 |
+| [CVE-2026-149959](../entries/2026/140000/CVE-2026-149959) | Kite | 4.0 9.0 (VulnCheck); 3.1 8.3 (VulnCheck) | Kite < 0.19.0 | 0.19.0 |
