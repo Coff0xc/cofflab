@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-11): 2052 entries, 2143 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-11): 2057 entries, 2148 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2740,6 +2740,9 @@ CVE-2026-135429
 CVE-2026-135436
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-135497
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-fv5g-499j-f55m
 CVE-2026-135499
   sources/jsonpath-fix-commit   license unknown
                                 https://github.com/JSONPath-Plus/JSONPath/commit/78862510d400384f6310f03a30c7eb91149b7f78
@@ -3394,6 +3397,9 @@ CVE-2026-142296
 CVE-2026-142319
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-142347
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-x8vr-267w-49qq
 CVE-2026-142383
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8rv4-82v8-7pcf
@@ -3959,6 +3965,9 @@ CVE-2026-149308
 CVE-2026-149309
   sources/vuldb-advisory        license unknown
                                 https://vuldb.com/vuln/455780
+CVE-2026-149399
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-wvfp-f327-rhwh
 CVE-2026-149408
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Finsys/dockhand/security-advisories/GHSA-v84w-wfwr-xv8p
@@ -3992,6 +4001,9 @@ CVE-2026-149798
 CVE-2026-149920
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-149920
+CVE-2026-149959
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-x984-fp3f-4rv2
 CVE-2026-149991
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6m42-fw7j-8mpv
@@ -4321,6 +4333,9 @@ CVE-2026-32922
 CVE-2026-32924
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/openclaw-authorization-bypass-via-misclassified-reaction-events-in-feishu
+CVE-2026-3296
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-rc2g-jh8w-mqh9
 CVE-2026-32973
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/openclaw-exec-allowlist-pattern-overmatch-via-posix-path-normalization
