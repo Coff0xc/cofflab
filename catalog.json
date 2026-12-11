@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11T00:14:35Z",
+  "generated": "2026-12-11T00:53:49Z",
   "kev_catalog_version": "2026.12.10",
-  "entries": 2043,
+  "entries": 2047,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -34144,6 +34144,94 @@
       ]
     },
     {
+      "id": "CVE-2026-63480",
+      "product": {
+        "en": "DevGuard",
+        "zh-TW": "DevGuard"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "DevGuard < 1.8.0",
+      "fixed": "1.8.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-55x7-cxhh-m8j3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-96785",
+      "product": {
+        "en": "MaxKey",
+        "zh-TW": "MaxKey"
+      },
+      "score": "4.0 10.0 (GHSA)",
+      "affected": "MaxKey < 4.2.0 with LOGIN_MFA_ENABLED=false",
+      "fixed": "4.2.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/dromara/MaxKey/security-advisories/GHSA-923q-pfgg-g74r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -42078,6 +42166,92 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-3gq7-wc7v-hqjg",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-63631",
+      "product": {
+        "en": "Kubeflow Model Registry",
+        "zh-TW": "Kubeflow Model Registry"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "Kubeflow Model Registry < 0.3.11 (py)",
+      "fixed": "0.3.11",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-668"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-r7g8-78wq-m666",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-96779",
+      "product": {
+        "en": "NewClaw",
+        "zh-TW": "NewClaw"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "NewClaw < 2.0.1 (dashboard password set via UI without DASHBOARD_PASSWORD env)",
+      "fixed": "2.0.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-347"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/rovanni/NewClaw/security-advisories/GHSA-jpx8-29mp-v4hw",
           "license": "unknown"
         }
       ]

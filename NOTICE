@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-11): 2043 entries, 2134 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-11): 2047 entries, 2138 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4805,9 +4805,15 @@ CVE-2026-63378
 CVE-2026-63471
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/koxudaxi/fastapi-code-generator/security-advisories/GHSA-p2mm-64f6-gmpp
+CVE-2026-63480
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-55x7-cxhh-m8j3
 CVE-2026-63626
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-63626
+CVE-2026-63631
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-r7g8-78wq-m666
 CVE-2026-63688
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -6185,6 +6191,12 @@ CVE-2026-96655
 CVE-2026-96656
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-96656
+CVE-2026-96779
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/rovanni/NewClaw/security-advisories/GHSA-jpx8-29mp-v4hw
+CVE-2026-96785
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/dromara/MaxKey/security-advisories/GHSA-923q-pfgg-g74r
 CVE-2026-96796
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/horilla/horilla-hr/security-advisories/GHSA-2h9f-hrmh-gx8r
