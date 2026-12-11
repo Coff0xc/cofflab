@@ -1,8 +1,8 @@
-# Web / CMS (717)
+# Web / CMS (719)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (717)
+### Web / CMS (719)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -723,3 +723,5 @@
 | [CVE-2026-149920](../entries/2026/140000/CVE-2026-149920) | Craft CMS | 3.1 9.8 (Hackrate); 4.0 9.3 (Hackrate) | Craft CMS < 4.18.10, < 5.12.6, < 6.0.0-beta.4 with public GraphQL endpoint allowing anonymous queries | 4.18.10 / 5.12.6 / 6.0.0-beta.4 |
 | [CVE-2026-63480](../entries/2026/060000/CVE-2026-63480) | DevGuard | 3.1 8.8 (GHSA) | DevGuard < 1.8.0 | 1.8.0 |
 | [CVE-2026-96785](../entries/2026/090000/CVE-2026-96785) | MaxKey | 4.0 10.0 (GHSA) | MaxKey < 4.2.0 with LOGIN_MFA_ENABLED=false | 4.2.0 |
+| [CVE-2026-127238](../entries/2026/120000/CVE-2026-127238) | Web Help Desk | 3.1 9.8 (GHSA) | Web Help Desk ≤ 2026.2.1 | 2026.4 |
+| [CVE-2026-149411](../entries/2026/140000/CVE-2026-149411) | AVideo | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | AVideo 29.1.0–< 29.10.0 | 29.10.0 |

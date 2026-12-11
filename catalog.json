@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11T00:53:49Z",
+  "generated": "2026-12-11T03:26:37Z",
   "kev_catalog_version": "2026.12.10",
-  "entries": 2047,
+  "entries": 2052,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -34227,6 +34227,99 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/dromara/MaxKey/security-advisories/GHSA-923q-pfgg-g74r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-127238",
+      "product": {
+        "en": "Web Help Desk",
+        "zh-TW": "Web Help Desk"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "Web Help Desk ≤ 2026.2.1",
+      "fixed": "2026.4",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mc88-35h7-55mx",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149411",
+      "product": {
+        "en": "AVideo",
+        "zh-TW": "AVideo"
+      },
+      "score": "4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "AVideo 29.1.0–< 29.10.0",
+      "fixed": "29.10.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-m5wg-jr87-q4v5",
           "license": "unknown"
         }
       ]
@@ -70071,6 +70164,105 @@
       ]
     },
     {
+      "id": "CVE-2026-100284",
+      "product": {
+        "en": "My Cloud OS 3",
+        "zh-TW": "My Cloud OS 3"
+      },
+      "score": "4.0 9.3 (NVD); 3.1 9.8 (GHSA)",
+      "affected": "My Cloud OS 3",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3qpq-m954-rhfq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-129519",
+      "product": {
+        "en": "Malcolm",
+        "zh-TW": "Malcolm"
+      },
+      "score": "4.0 9.3 (CISA); 3.1 9.3 (CISA)",
+      "affected": "Malcolm ≤ v26.10.0",
+      "fixed": "v26.11.0",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "CISA"
+        },
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+          "source": "CISA"
+        }
+      ],
+      "cwe": [
+        "CWE-441"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-129519",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -84772,6 +84964,55 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-jhx3-h4jg-xvj3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149991",
+      "product": {
+        "en": "Ocelot",
+        "zh-TW": "Ocelot"
+      },
+      "score": "4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck)",
+      "affected": "Ocelot through 25.0.3",
+      "fixed": "unknown",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-697"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6m42-fw7j-8mpv",
           "license": "unknown"
         }
       ]
