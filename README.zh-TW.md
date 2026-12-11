@@ -17,7 +17,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (728)](categories/web.zh-TW.md)
+- [Web / CMS (729)](categories/web.zh-TW.md)
 - [AI / LLM (168)](categories/ai.zh-TW.md)
 - [網路與安全 (573)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (313)](categories/runtime.zh-TW.md)
@@ -27,7 +27,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 ## 目錄
 
-### Web / CMS (728)
+### Web / CMS (729)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -759,6 +759,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-84981](entries/2026/080000/CVE-2026-84981) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.4 | 1.9.5 |
 | [CVE-2026-84984](entries/2026/080000/CVE-2026-84984) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.6 | 1.9.7 |
 | [CVE-2026-137009](entries/2026/130000/CVE-2026-137009) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP >= 1.9.0, <= 1.9.7 | 1.9.8 |
+| [GHSA-g5c8-w9fp-h5vm](entries/ghsa/GHSA-g5c8-w9fp-h5vm) | convex-helpers | 4.0 8.8 (GHSA) | convex-helpers >= 0.1.64, < 0.1.127 | 0.1.127 |
 
 ### AI / LLM (168)
 
