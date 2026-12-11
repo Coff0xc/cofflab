@@ -17,8 +17,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (715)](categories/web.md)
-- [AI / LLM (166)](categories/ai.md)
+- [Web / CMS (717)](categories/web.md)
+- [AI / LLM (168)](categories/ai.md)
 - [Network & Security (569)](categories/net.md)
 - [Runtime / Framework / Browser (311)](categories/runtime.md)
 - [Database (64)](categories/db.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (715)
+### Web / CMS (717)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -746,8 +746,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145783](entries/2026/140000/CVE-2026-145783) | pgAdmin 4 | 3.1 9.1 (GHSA); 4.0 9.3 (GHSA) | pgAdmin 4 server mode with Kerberos authentication enabled, 4.30 to before 9.20 | 9.20 |
 | [CVE-2026-145785](entries/2026/140000/CVE-2026-145785) | pgAdmin 4 | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | pgAdmin 4 server mode with MFA enabled, 6.3 to before 9.20 | 9.20 |
 | [CVE-2026-149920](entries/2026/140000/CVE-2026-149920) | Craft CMS | 3.1 9.8 (Hackrate); 4.0 9.3 (Hackrate) | Craft CMS < 4.18.10, < 5.12.6, < 6.0.0-beta.4 with public GraphQL endpoint allowing anonymous queries | 4.18.10 / 5.12.6 / 6.0.0-beta.4 |
+| [CVE-2026-63480](entries/2026/060000/CVE-2026-63480) | DevGuard | 3.1 8.8 (GHSA) | DevGuard < 1.8.0 | 1.8.0 |
+| [CVE-2026-96785](entries/2026/090000/CVE-2026-96785) | MaxKey | 4.0 10.0 (GHSA) | MaxKey < 4.2.0 with LOGIN_MFA_ENABLED=false | 4.2.0 |
 
-### AI / LLM (166)
+### AI / LLM (168)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -917,6 +919,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-133995](entries/2026/130000/CVE-2026-133995) | LM Studio | 3.0 9.8 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
 | [CVE-2026-149027](entries/2026/140000/CVE-2026-149027) | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
 | [CVE-2026-149207](entries/2026/140000/CVE-2026-149207) | @platformatic/mcp | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @platformatic/mcp 1.1.0 before 2.5.3 | 2.5.3 |
+| [CVE-2026-63631](entries/2026/060000/CVE-2026-63631) | Kubeflow Model Registry | 3.1 9.9 (GHSA) | Kubeflow Model Registry < 0.3.11 (py) | 0.3.11 |
+| [CVE-2026-96779](entries/2026/090000/CVE-2026-96779) | NewClaw | 3.1 9.8 (GHSA) | NewClaw < 2.0.1 (dashboard password set via UI without DASHBOARD_PASSWORD env) | 2.0.1 |
 
 ### Network & Security (569)
 
