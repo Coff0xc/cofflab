@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (712)](categories/web.md)
+- [Web / CMS (715)](categories/web.md)
 - [AI / LLM (166)](categories/ai.md)
 - [Network & Security (569)](categories/net.md)
 - [Runtime / Framework / Browser (311)](categories/runtime.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (712)
+### Web / CMS (715)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -743,6 +743,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-86004](entries/2026/080000/CVE-2026-86004) | ILDIS | 3.1 9.6 (GHSA) | ILDIS prior to 4.17.1 | 4.17.1 |
 | [CVE-2026-96796](entries/2026/090000/CVE-2026-96796) | Horilla | 3.1 8.8 (GHSA) | Horilla 1.2.1 – 1.6.0 | 1.6.1 |
 | [CVE-2026-149798](entries/2026/140000/CVE-2026-149798) | Sharry | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Sharry 1.9.0 through 1.17.0 |  |
+| [CVE-2026-145783](entries/2026/140000/CVE-2026-145783) | pgAdmin 4 | 3.1 9.1 (GHSA); 4.0 9.3 (GHSA) | pgAdmin 4 server mode with Kerberos authentication enabled, 4.30 to before 9.20 | 9.20 |
+| [CVE-2026-145785](entries/2026/140000/CVE-2026-145785) | pgAdmin 4 | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | pgAdmin 4 server mode with MFA enabled, 6.3 to before 9.20 | 9.20 |
+| [CVE-2026-149920](entries/2026/140000/CVE-2026-149920) | Craft CMS | 3.1 9.8 (Hackrate); 4.0 9.3 (Hackrate) | Craft CMS < 4.18.10, < 5.12.6, < 6.0.0-beta.4 with public GraphQL endpoint allowing anonymous queries | 4.18.10 / 5.12.6 / 6.0.0-beta.4 |
 
 ### AI / LLM (166)
 
