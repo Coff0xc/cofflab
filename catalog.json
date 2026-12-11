@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11T03:51:02Z",
+  "generated": "2026-12-11T04:28:07Z",
   "kev_catalog_version": "2026.12.10",
-  "entries": 2057,
+  "entries": 2060,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -34462,6 +34462,56 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-x984-fp3f-4rv2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149412",
+      "product": {
+        "en": "AVideo",
+        "zh-TW": "AVideo"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck)",
+      "affected": "AVideo before 29.10.0",
+      "fixed": "29.10.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "ssrf"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/WWBN/AVideo/security-advisories/GHSA-42x7-8gfw-6347",
           "license": "unknown"
         }
       ]
@@ -85260,6 +85310,50 @@
       ]
     },
     {
+      "id": "CVE-2026-18407",
+      "product": {
+        "en": "node-wkhtmltopdf",
+        "zh-TW": "node-wkhtmltopdf"
+      },
+      "score": "4.0 9.3 (Fluid Attacks)",
+      "affected": "node-wkhtmltopdf 0.3.0 through 0.4.0",
+      "fixed": "",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "Fluid Attacks"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "fluidattacks-advisory",
+          "upstream": "https://fluidattacks.com/advisories/au5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -88300,6 +88394,55 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-23479",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149921",
+      "product": {
+        "en": "PyMongo",
+        "zh-TW": "PyMongo"
+      },
+      "score": "3.1 9.1 (MongoDB); 4.0 8.3 (MongoDB)",
+      "affected": "PyMongo >= 4.12, < 4.20.2",
+      "fixed": "4.20.3",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "MongoDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "MongoDB"
+        }
+      ],
+      "cwe": [
+        "CWE-943"
+      ],
+      "demonstrated": [
+        "sqli-write"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/mongodb/mongo-python-driver/security-advisories/GHSA-h32m-hh92-jhj8",
           "license": "unknown"
         }
       ]

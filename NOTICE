@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-11): 2057 entries, 2148 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-11): 2060 entries, 2151 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3980,6 +3980,9 @@ CVE-2026-149410
 CVE-2026-149411
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m5wg-jr87-q4v5
+CVE-2026-149412
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/WWBN/AVideo/security-advisories/GHSA-42x7-8gfw-6347
 CVE-2026-149428
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/siyuan-note/siyuan/security-advisories/GHSA-wg9g-8rgx-q53p
@@ -4001,6 +4004,9 @@ CVE-2026-149798
 CVE-2026-149920
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-149920
+CVE-2026-149921
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/mongodb/mongo-python-driver/security-advisories/GHSA-h32m-hh92-jhj8
 CVE-2026-149959
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x984-fp3f-4rv2
@@ -4115,6 +4121,9 @@ CVE-2026-18199
 CVE-2026-18245
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-18245
+CVE-2026-18407
+  sources/fluidattacks-advisory  license unknown
+                                https://fluidattacks.com/advisories/au5
 CVE-2026-18408
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-18408
