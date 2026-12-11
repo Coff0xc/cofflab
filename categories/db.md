@@ -1,8 +1,8 @@
-# Database (64)
+# Database (65)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Database (64)
+### Database (65)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -70,3 +70,4 @@
 | [CVE-2026-145157](../entries/2026/140000/CVE-2026-145157) | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |
 | [CVE-2026-145810](../entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 | [CVE-2026-23479](../entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
+| [CVE-2026-149921](../entries/2026/140000/CVE-2026-149921) | PyMongo | 3.1 9.1 (MongoDB); 4.0 8.3 (MongoDB) | PyMongo >= 4.12, < 4.20.2 | 4.20.3 |
