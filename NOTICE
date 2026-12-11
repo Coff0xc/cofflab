@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-11): 2061 entries, 2152 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-11): 2065 entries, 2156 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2889,6 +2889,9 @@ CVE-2026-136823
 CVE-2026-136858
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-137009
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/hestiacp/hestiacp/security-advisories/GHSA-2xw3-7h62-v4gf
 CVE-2026-137043
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137043
@@ -5612,6 +5615,15 @@ CVE-2026-84869
 CVE-2026-84939
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-27j2-h3m2-8237
+CVE-2026-84979
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/hestiacp/hestiacp/security-advisories/GHSA-5fpv-c8rg-x6r3
+CVE-2026-84981
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/hestiacp/hestiacp/security-advisories/GHSA-w3mx-xq85-8qqc
+CVE-2026-84984
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/hestiacp/hestiacp/security-advisories/GHSA-cr7q-frhq-xw4v
 CVE-2026-85018
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

@@ -17,7 +17,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (724)](categories/web.zh-TW.md)
+- [Web / CMS (728)](categories/web.zh-TW.md)
 - [AI / LLM (168)](categories/ai.zh-TW.md)
 - [網路與安全 (573)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (313)](categories/runtime.zh-TW.md)
@@ -27,7 +27,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 ## 目錄
 
-### Web / CMS (724)
+### Web / CMS (728)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -755,6 +755,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-149959](entries/2026/140000/CVE-2026-149959) | Kite | 4.0 9.0 (VulnCheck); 3.1 8.3 (VulnCheck) | Kite < 0.19.0 | 0.19.0 |
 | [CVE-2026-149412](entries/2026/140000/CVE-2026-149412) | AVideo | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | AVideo before 29.10.0 | 29.10.0 |
 | [CVE-2026-150304](entries/2026/150000/CVE-2026-150304) | AzuraCast | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | AzuraCast <= 0.24.1 | unknown |
+| [CVE-2026-84979](entries/2026/080000/CVE-2026-84979) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.4 | 1.9.5 |
+| [CVE-2026-84981](entries/2026/080000/CVE-2026-84981) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.4 | 1.9.5 |
+| [CVE-2026-84984](entries/2026/080000/CVE-2026-84984) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.6 | 1.9.7 |
+| [CVE-2026-137009](entries/2026/130000/CVE-2026-137009) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP >= 1.9.0, <= 1.9.7 | 1.9.8 |
 
 ### AI / LLM (168)
 
