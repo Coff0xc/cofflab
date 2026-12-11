@@ -17,17 +17,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (722)](categories/web.md)
+- [Web / CMS (723)](categories/web.md)
 - [AI / LLM (168)](categories/ai.md)
 - [Network & Security (573)](categories/net.md)
-- [Runtime / Framework / Browser (312)](categories/runtime.md)
-- [Database (64)](categories/db.md)
+- [Runtime / Framework / Browser (313)](categories/runtime.md)
+- [Database (65)](categories/db.md)
 - [OS / System / DevOps (218)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (722)
+### Web / CMS (723)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -753,6 +753,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-3296](entries/2026/000000/CVE-2026-3296) | Everest Forms | 3.1 9.8 (Wordfence) | Everest Forms ≤ 3.4.3 | 3.4.4 |
 | [CVE-2026-149399](entries/2026/140000/CVE-2026-149399) | PictShare | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | PictShare < 3.8.0 | 3.8.0 |
 | [CVE-2026-149959](entries/2026/140000/CVE-2026-149959) | Kite | 4.0 9.0 (VulnCheck); 3.1 8.3 (VulnCheck) | Kite < 0.19.0 | 0.19.0 |
+| [CVE-2026-149412](entries/2026/140000/CVE-2026-149412) | AVideo | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | AVideo before 29.10.0 | 29.10.0 |
 
 ### AI / LLM (168)
 
@@ -1505,7 +1506,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-135497](entries/2026/130000/CVE-2026-135497) | Mi Router 3 / Pro / HD / 3C | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Mi Router 3（R3）< 2.26.41、2.27.120；Pro（R3P）< 2.16.31；HD（R3D）≤ 2.29.5；3C（R3L）≤ 2.14.46 |  |
 | [CVE-2026-142347](entries/2026/140000/CVE-2026-142347) | IR302 / IR305 / IR315 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | IR302 < 3.5.120；IR305 / IR315 < 1.0.130 | IR302 3.5.120；IR305 / IR315 1.0.130 |
 
-### Runtime / Framework / Browser (312)
+### Runtime / Framework / Browser (313)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1821,8 +1822,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-128875](entries/2026/120000/CVE-2026-128875) | Erlang/OTP (erts inet_drv) | 4.0 9.2 (ERLEF) | OTP 26.2.5.3–27.0, 27.1–27.3.4.21, 28.0–28.5.0.10, 29.0–29.2 (erts 14.2.5.3–15.0, 15.1–15.2.7.16, 16.0–16.4.0.9, 17.0–17.1.3) | OTP 27.0 / 27.3.4.21 / 28.5.0.10 / 29.2 |
 | [CVE-2026-149205](entries/2026/140000/CVE-2026-149205) | numcodecs | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, 0.17.0 before 0.17.1 | 0.15.2 / 0.16.6 / 0.17.1 |
 | [CVE-2026-149991](entries/2026/140000/CVE-2026-149991) | Ocelot | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Ocelot through 25.0.3 | unknown |
+| [CVE-2026-18407](entries/2026/010000/CVE-2026-18407) | node-wkhtmltopdf | 4.0 9.3 (Fluid Attacks) | node-wkhtmltopdf 0.3.0 through 0.4.0 |  |
 
-### Database (64)
+### Database (65)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1890,6 +1892,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145157](entries/2026/140000/CVE-2026-145157) | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
+| [CVE-2026-149921](entries/2026/140000/CVE-2026-149921) | PyMongo | 3.1 9.1 (MongoDB); 4.0 8.3 (MongoDB) | PyMongo >= 4.12, < 4.20.2 | 4.20.3 |
 
 ### OS / System / DevOps (218)
 
