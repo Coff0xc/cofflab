@@ -1,0 +1,24 @@
+id: GHSA-g5c8-w9fp-h5vm
+category: web
+aliases: []
+product: "convex-helpers"
+vendor: "Convex"
+cwe: [CWE-20, CWE-639]
+affected: "convex-helpers >= 0.1.64, < 0.1.127"
+fixed: "0.1.127"
+advisory:
+- name: GHSA-g5c8-w9fp-h5vm
+  url: https://github.com/advisories/GHSA-g5c8-w9fp-h5vm
+  published: '2026-12-11'
+cvss:
+- version: '4.0'
+  score: 8.8
+  vector: "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N"
+  source: GHSA
+demonstrated: [leak]
+public_rce: false
+notes: "無 CVE 編號，GHSA-only 條目。公開 PoC 存在：GHSA 通告正文含 Proof of concept 節，給出最小應用（schema 與 getMyDocuments query 全文）、攻擊者以 paginationOpts.cursor 填入他人 userId 的 JSON 索引鍵載荷，以及讀回對照（0.1.126 返回他人 documents、0.1.127 返回空 page）；PoC 未獨立成倉，隨通告快照一併收錄。機制：stream 與 paginator 輔助函式未驗證 cursor 是否落在查詢宣告的索引範圍內，cursor 為未簽名的 JSON 索引鍵，客戶端可自製或挪用其他查詢的 cursor 逃出範圍讀取他人資料，無需知道有效 ID。Convex 已對全部 cloud 部署推送暫時伺服器端修復，套件修復版 0.1.127。無在野利用報告。本倉未運行 PoC。"
+collected: '2026-12-11'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
