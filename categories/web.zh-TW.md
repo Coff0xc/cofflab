@@ -1,8 +1,8 @@
-# Web / CMS（729）
+# Web / CMS（730）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (729)
+### Web / CMS (730)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -735,3 +735,4 @@
 | [CVE-2026-84984](../entries/2026/080000/CVE-2026-84984) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.6 | 1.9.7 |
 | [CVE-2026-137009](../entries/2026/130000/CVE-2026-137009) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP >= 1.9.0, <= 1.9.7 | 1.9.8 |
 | [GHSA-g5c8-w9fp-h5vm](../entries/ghsa/GHSA-g5c8-w9fp-h5vm) | convex-helpers | 4.0 8.8 (GHSA) | convex-helpers >= 0.1.64, < 0.1.127 | 0.1.127 |
+| [CVE-2026-102348](../entries/2026/100000/CVE-2026-102348) | NextCRM | 3.1 9.1 (GHSA) | NextCRM < 0.18.0 | 0.18.0 |
