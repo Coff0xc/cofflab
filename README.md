@@ -17,9 +17,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (719)](categories/web.md)
+- [Web / CMS (722)](categories/web.md)
 - [AI / LLM (168)](categories/ai.md)
-- [Network & Security (571)](categories/net.md)
+- [Network & Security (573)](categories/net.md)
 - [Runtime / Framework / Browser (312)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (218)](categories/os.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (719)
+### Web / CMS (722)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -750,6 +750,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-96785](entries/2026/090000/CVE-2026-96785) | MaxKey | 4.0 10.0 (GHSA) | MaxKey < 4.2.0 with LOGIN_MFA_ENABLED=false | 4.2.0 |
 | [CVE-2026-127238](entries/2026/120000/CVE-2026-127238) | Web Help Desk | 3.1 9.8 (GHSA) | Web Help Desk ≤ 2026.2.1 | 2026.4 |
 | [CVE-2026-149411](entries/2026/140000/CVE-2026-149411) | AVideo | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | AVideo 29.1.0–< 29.10.0 | 29.10.0 |
+| [CVE-2026-3296](entries/2026/000000/CVE-2026-3296) | Everest Forms | 3.1 9.8 (Wordfence) | Everest Forms ≤ 3.4.3 | 3.4.4 |
+| [CVE-2026-149399](entries/2026/140000/CVE-2026-149399) | PictShare | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | PictShare < 3.8.0 | 3.8.0 |
+| [CVE-2026-149959](entries/2026/140000/CVE-2026-149959) | Kite | 4.0 9.0 (VulnCheck); 3.1 8.3 (VulnCheck) | Kite < 0.19.0 | 0.19.0 |
 
 ### AI / LLM (168)
 
@@ -924,7 +927,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-63631](entries/2026/060000/CVE-2026-63631) | Kubeflow Model Registry | 3.1 9.9 (GHSA) | Kubeflow Model Registry < 0.3.11 (py) | 0.3.11 |
 | [CVE-2026-96779](entries/2026/090000/CVE-2026-96779) | NewClaw | 3.1 9.8 (GHSA) | NewClaw < 2.0.1 (dashboard password set via UI without DASHBOARD_PASSWORD env) | 2.0.1 |
 
-### Network & Security (571)
+### Network & Security (573)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1499,6 +1502,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-149771](entries/2026/140000/CVE-2026-149771) | OpenNMS Meridian and Horizon | 3.1 9.8 (GHSA) | OpenNMS Meridian and Horizon with Hawtio console (opennms-webapp-hawtio) installed, prior to fixed versions | Meridian 2024.3.16 / 2025.0.13 / 2026.0.3; Horizon 37.0.0 |
 | [CVE-2026-100284](entries/2026/100000/CVE-2026-100284) | My Cloud OS 3 | 4.0 9.3 (NVD); 3.1 9.8 (GHSA) | My Cloud OS 3 |  |
 | [CVE-2026-129519](entries/2026/120000/CVE-2026-129519) | Malcolm | 4.0 9.3 (CISA); 3.1 9.3 (CISA) | Malcolm ≤ v26.10.0 | v26.11.0 |
+| [CVE-2026-135497](entries/2026/130000/CVE-2026-135497) | Mi Router 3 / Pro / HD / 3C | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Mi Router 3（R3）< 2.26.41、2.27.120；Pro（R3P）< 2.16.31；HD（R3D）≤ 2.29.5；3C（R3L）≤ 2.14.46 |  |
+| [CVE-2026-142347](entries/2026/140000/CVE-2026-142347) | IR302 / IR305 / IR315 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | IR302 < 3.5.120；IR305 / IR315 < 1.0.130 | IR302 3.5.120；IR305 / IR315 1.0.130 |
 
 ### Runtime / Framework / Browser (312)
 
