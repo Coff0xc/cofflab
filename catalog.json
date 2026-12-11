@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11T22:43:13Z",
+  "generated": "2026-12-11T23:42:04Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2066,
+  "entries": 2067,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -34786,6 +34786,50 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-g5c8-w9fp-h5vm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-102348",
+      "product": {
+        "en": "NextCRM",
+        "zh-TW": "NextCRM"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "NextCRM < 0.18.0",
+      "fixed": "0.18.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:L",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "ssrf"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/pdovhomilja/nextcrm-app/security-advisories/GHSA-f5r5-f2v5-74ww",
           "license": "unknown"
         }
       ]
