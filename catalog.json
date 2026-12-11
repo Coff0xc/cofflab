@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-10T23:01:52Z",
+  "generated": "2026-12-11T00:14:35Z",
   "kev_catalog_version": "2026.12.10",
-  "entries": 2040,
+  "entries": 2043,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -33989,6 +33989,156 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-whw3-qjh4-cqrm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145783",
+      "product": {
+        "en": "pgAdmin 4",
+        "zh-TW": "pgAdmin 4"
+      },
+      "score": "3.1 9.1 (GHSA); 4.0 9.3 (GHSA)",
+      "affected": "pgAdmin 4 server mode with Kerberos authentication enabled, 4.30 to before 9.20",
+      "fixed": "9.20",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-xf9f-mv9x-68gf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145785",
+      "product": {
+        "en": "pgAdmin 4",
+        "zh-TW": "pgAdmin 4"
+      },
+      "score": "3.1 8.8 (GHSA); 4.0 8.7 (GHSA)",
+      "affected": "pgAdmin 4 server mode with MFA enabled, 6.3 to before 9.20",
+      "fixed": "9.20",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-qvx9-9rq9-hqr3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149920",
+      "product": {
+        "en": "Craft CMS",
+        "zh-TW": "Craft CMS"
+      },
+      "score": "3.1 9.8 (Hackrate); 4.0 9.3 (Hackrate)",
+      "affected": "Craft CMS < 4.18.10, < 5.12.6, < 6.0.0-beta.4 with public GraphQL endpoint allowing anonymous queries",
+      "fixed": "4.18.10 / 5.12.6 / 6.0.0-beta.4",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Hackrate"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Red",
+          "source": "Hackrate"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-12-11",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-149920",
           "license": "unknown"
         }
       ]

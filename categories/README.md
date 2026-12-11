@@ -1,5 +1,5 @@
 # Categories
-- [Web / CMS (712)](web.md)
+- [Web / CMS (715)](web.md)
 - [AI / LLM (166)](ai.md)
 - [Network & Security (569)](net.md)
 - [Runtime / Framework / Browser (311)](runtime.md)
