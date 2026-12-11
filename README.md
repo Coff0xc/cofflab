@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (724)](categories/web.md)
+- [Web / CMS (728)](categories/web.md)
 - [AI / LLM (168)](categories/ai.md)
 - [Network & Security (573)](categories/net.md)
 - [Runtime / Framework / Browser (313)](categories/runtime.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (724)
+### Web / CMS (728)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -755,6 +755,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-149959](entries/2026/140000/CVE-2026-149959) | Kite | 4.0 9.0 (VulnCheck); 3.1 8.3 (VulnCheck) | Kite < 0.19.0 | 0.19.0 |
 | [CVE-2026-149412](entries/2026/140000/CVE-2026-149412) | AVideo | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | AVideo before 29.10.0 | 29.10.0 |
 | [CVE-2026-150304](entries/2026/150000/CVE-2026-150304) | AzuraCast | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | AzuraCast <= 0.24.1 | unknown |
+| [CVE-2026-84979](entries/2026/080000/CVE-2026-84979) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.4 | 1.9.5 |
+| [CVE-2026-84981](entries/2026/080000/CVE-2026-84981) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.4 | 1.9.5 |
+| [CVE-2026-84984](entries/2026/080000/CVE-2026-84984) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.6 | 1.9.7 |
+| [CVE-2026-137009](entries/2026/130000/CVE-2026-137009) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP >= 1.9.0, <= 1.9.7 | 1.9.8 |
 
 ### AI / LLM (168)
 
