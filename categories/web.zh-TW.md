@@ -1,8 +1,8 @@
-# Web / CMS（723）
+# Web / CMS（724）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (723)
+### Web / CMS (724)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -729,3 +729,4 @@
 | [CVE-2026-149399](../entries/2026/140000/CVE-2026-149399) | PictShare | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | PictShare < 3.8.0 | 3.8.0 |
 | [CVE-2026-149959](../entries/2026/140000/CVE-2026-149959) | Kite | 4.0 9.0 (VulnCheck); 3.1 8.3 (VulnCheck) | Kite < 0.19.0 | 0.19.0 |
 | [CVE-2026-149412](../entries/2026/140000/CVE-2026-149412) | AVideo | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | AVideo before 29.10.0 | 29.10.0 |
+| [CVE-2026-150304](../entries/2026/150000/CVE-2026-150304) | AzuraCast | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | AzuraCast <= 0.24.1 | unknown |
