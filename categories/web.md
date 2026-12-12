@@ -1,8 +1,8 @@
-# Web / CMS (732)
+# Web / CMS (736)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (732)
+### Web / CMS (736)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -738,3 +738,7 @@
 | [CVE-2026-102348](../entries/2026/100000/CVE-2026-102348) | NextCRM | 3.1 9.1 (GHSA) | NextCRM < 0.18.0 | 0.18.0 |
 | [CVE-2026-45659](../entries/2026/040000/CVE-2026-45659) | Microsoft SharePoint Server | 3.1 8.8 (GHSA) | Microsoft SharePoint Server (on-premises, pre-2026-05 security update) | 2026-05 Microsoft security update |
 | [CVE-2026-56164](../entries/2026/050000/CVE-2026-56164) | Microsoft SharePoint Server | 3.1 5.3 (GHSA) | Microsoft SharePoint Server Subscription Edition < 16.0.19725.20434; SharePoint Server 2016; SharePoint Server 2019 | 2026-07 Microsoft security update |
+| [CVE-2026-150504](../entries/2026/150000/CVE-2026-150504) | Wizarr | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | Wizarr >= 2025.7.5, < 2026.12.0 | 2026.12.0 |
+| [CVE-2026-150511](../entries/2026/150000/CVE-2026-150511) | Wiki.js | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Wiki.js 3.0.0 - 3.3.0 | 3.3.1 |
+| [CVE-2026-150515](../entries/2026/150000/CVE-2026-150515) | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV < 5.14.2 | 5.14.2 |
+| [CVE-2026-150516](../entries/2026/150000/CVE-2026-150516) | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV >= 5.14.2, <= 5.15.0 | 5.15.1 |
