@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-12): 2077 entries, 2168 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-12): 2078 entries, 2169 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4034,6 +4034,9 @@ CVE-2026-150304
 CVE-2026-150504
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/wizarrrr/wizarr/security-advisories/GHSA-3wc3-pjc7-wg3m
+CVE-2026-150505
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-92w4-hj54-wvgp
 CVE-2026-150511
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/requarks/wiki/security-advisories/GHSA-x6q9-c4vx-rf3g

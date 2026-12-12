@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-12T02:42:22Z",
+  "generated": "2026-12-12T03:40:37Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2077,
+  "entries": 2078,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -35264,6 +35264,56 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-p8mc-r577-q897",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150505",
+      "product": {
+        "en": "Cockpit CMS",
+        "zh-TW": "Cockpit CMS"
+      },
+      "score": "3.1 8.8 (GHSA); 4.0 8.7 (GHSA)",
+      "affected": "Cockpit CMS < 2.14.2",
+      "fixed": "2.14.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-92w4-hj54-wvgp",
           "license": "unknown"
         }
       ]
