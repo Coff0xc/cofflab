@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-12): 2069 entries, 2160 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-12): 2074 entries, 2165 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4025,6 +4025,21 @@ CVE-2026-15014
 CVE-2026-150304
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/AzuraCast/AzuraCast/security-advisories/GHSA-3j87-7pwq-q255
+CVE-2026-150504
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/wizarrrr/wizarr/security-advisories/GHSA-3wc3-pjc7-wg3m
+CVE-2026-150511
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/requarks/wiki/security-advisories/GHSA-x6q9-c4vx-rf3g
+CVE-2026-150514
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/wollomatic/socket-proxy/security-advisories/GHSA-c7vj-4cqh-8cv9
+CVE-2026-150515
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/hacdias/webdav/security-advisories/GHSA-chxv-mvjv-f92j
+CVE-2026-150516
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/hacdias/webdav/security-advisories/GHSA-93vf-vcw9-7v4f
 CVE-2026-15176
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

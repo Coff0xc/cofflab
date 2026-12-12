@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-12T00:45:20Z",
+  "generated": "2026-12-12T01:42:43Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2069,
+  "entries": 2074,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -34917,6 +34917,209 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/advisories/GHSA-hc2f-r46j-4w6x",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150504",
+      "product": {
+        "en": "Wizarr",
+        "zh-TW": "Wizarr"
+      },
+      "score": "4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA)",
+      "affected": "Wizarr >= 2025.7.5, < 2026.12.0",
+      "fixed": "2026.12.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-308"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/wizarrrr/wizarr/security-advisories/GHSA-3wc3-pjc7-wg3m",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150511",
+      "product": {
+        "en": "Wiki.js",
+        "zh-TW": "Wiki.js"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck)",
+      "affected": "Wiki.js 3.0.0 - 3.3.0",
+      "fixed": "3.3.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-59"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "path-traversal"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/requarks/wiki/security-advisories/GHSA-x6q9-c4vx-rf3g",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150515",
+      "product": {
+        "en": "hacdias WebDAV",
+        "zh-TW": "hacdias WebDAV"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA)",
+      "affected": "hacdias WebDAV < 5.14.2",
+      "fixed": "5.14.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-41",
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/hacdias/webdav/security-advisories/GHSA-chxv-mvjv-f92j",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150516",
+      "product": {
+        "en": "hacdias WebDAV",
+        "zh-TW": "hacdias WebDAV"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA)",
+      "affected": "hacdias WebDAV >= 5.14.2, <= 5.15.0",
+      "fixed": "5.15.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/hacdias/webdav/security-advisories/GHSA-93vf-vcw9-7v4f",
           "license": "unknown"
         }
       ]
@@ -99073,6 +99276,57 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-83mh-rh26-wmh8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150514",
+      "product": {
+        "en": "socket-proxy",
+        "zh-TW": "socket-proxy"
+      },
+      "score": "3.1 9.6 (GHSA); 4.0 9.4 (VulnCheck)",
+      "affected": "socket-proxy >= 1.8.0, <= 1.12.3",
+      "fixed": "1.13.0",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-424",
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/wollomatic/socket-proxy/security-advisories/GHSA-c7vj-4cqh-8cv9",
           "license": "unknown"
         }
       ]
