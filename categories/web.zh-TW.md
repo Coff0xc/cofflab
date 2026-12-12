@@ -1,8 +1,8 @@
-# Web / CMS（739）
+# Web / CMS（740）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (739)
+### Web / CMS (740)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -745,3 +745,4 @@
 | [CVE-2026-147652](../entries/2026/140000/CVE-2026-147652) | Froxlor | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | Froxlor >= 2.2.0, <= 2.3.16 | 2.3.17 |
 | [CVE-2026-147671](../entries/2026/140000/CVE-2026-147671) | Kerberos.io Agent | 4.0 8.7 (VulnCheck); 3.1 7.5 (GHSA) | Kerberos.io Agent <= 3.14.3 | 3.14.4 |
 | [GHSA-p8mc-r577-q897](../entries/ghsa/GHSA-p8mc-r577-q897) | convex | 4.0 8.7 (GHSA) | convex >= 1.22.0, < 1.41.0 | 1.41.0 |
+| [CVE-2026-150505](../entries/2026/150000/CVE-2026-150505) | Cockpit CMS | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | Cockpit CMS < 2.14.2 | 2.14.2 |
