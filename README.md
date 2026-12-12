@@ -17,9 +17,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (741)](categories/web.md)
+- [Web / CMS (743)](categories/web.md)
 - [AI / LLM (168)](categories/ai.md)
-- [Network & Security (573)](categories/net.md)
+- [Network & Security (574)](categories/net.md)
 - [Runtime / Framework / Browser (313)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (219)](categories/os.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (741)
+### Web / CMS (743)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -772,6 +772,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [GHSA-p8mc-r577-q897](entries/ghsa/GHSA-p8mc-r577-q897) | convex | 4.0 8.7 (GHSA) | convex >= 1.22.0, < 1.41.0 | 1.41.0 |
 | [CVE-2026-150505](entries/2026/150000/CVE-2026-150505) | Cockpit CMS | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | Cockpit CMS < 2.14.2 | 2.14.2 |
 | [CVE-2026-9020](entries/2026/000000/CVE-2026-9020) | Simple User Registration | 3.1 8.8 (Wordfence) | Simple User Registration <= 6.8 |  |
+| [CVE-2026-150640](entries/2026/150000/CVE-2026-150640) | Soul | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | soul-cli <= 0.14.2 | 0.14.3 |
+| [CVE-2026-150644](entries/2026/150000/CVE-2026-150644) | Hanko | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Hanko backend <= 3.2.1 (deployments without secret_keys configured) | 3.2.2 |
 
 ### AI / LLM (168)
 
@@ -946,7 +948,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-63631](entries/2026/060000/CVE-2026-63631) | Kubeflow Model Registry | 3.1 9.9 (GHSA) | Kubeflow Model Registry < 0.3.11 (py) | 0.3.11 |
 | [CVE-2026-96779](entries/2026/090000/CVE-2026-96779) | NewClaw | 3.1 9.8 (GHSA) | NewClaw < 2.0.1 (dashboard password set via UI without DASHBOARD_PASSWORD env) | 2.0.1 |
 
-### Network & Security (573)
+### Network & Security (574)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1523,6 +1525,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-129519](entries/2026/120000/CVE-2026-129519) | Malcolm | 4.0 9.3 (CISA); 3.1 9.3 (CISA) | Malcolm ≤ v26.10.0 | v26.11.0 |
 | [CVE-2026-135497](entries/2026/130000/CVE-2026-135497) | Mi Router 3 / Pro / HD / 3C | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Mi Router 3（R3）< 2.26.41、2.27.120；Pro（R3P）< 2.16.31；HD（R3D）≤ 2.29.5；3C（R3L）≤ 2.14.46 |  |
 | [CVE-2026-142347](entries/2026/140000/CVE-2026-142347) | IR302 / IR305 / IR315 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | IR302 < 3.5.120；IR305 / IR315 < 1.0.130 | IR302 3.5.120；IR305 / IR315 1.0.130 |
+| [CVE-2026-150421](entries/2026/150000/CVE-2026-150421) | WAVLINK WL-WN570HA1-B / WL-WN570HA2 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | WAVLINK WL-WN570HA1-B / WL-WN570HA2 firmware M_V260622, FirstLogin=1 | unknown |
 
 ### Runtime / Framework / Browser (313)
 
