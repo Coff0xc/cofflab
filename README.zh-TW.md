@@ -17,7 +17,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (736)](categories/web.zh-TW.md)
+- [Web / CMS (739)](categories/web.zh-TW.md)
 - [AI / LLM (168)](categories/ai.zh-TW.md)
 - [網路與安全 (573)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (313)](categories/runtime.zh-TW.md)
@@ -27,7 +27,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 ## 目錄
 
-### Web / CMS (736)
+### Web / CMS (739)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -767,6 +767,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150511](entries/2026/150000/CVE-2026-150511) | Wiki.js | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Wiki.js 3.0.0 - 3.3.0 | 3.3.1 |
 | [CVE-2026-150515](entries/2026/150000/CVE-2026-150515) | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV < 5.14.2 | 5.14.2 |
 | [CVE-2026-150516](entries/2026/150000/CVE-2026-150516) | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV >= 5.14.2, <= 5.15.0 | 5.15.1 |
+| [CVE-2026-147652](entries/2026/140000/CVE-2026-147652) | Froxlor | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | Froxlor >= 2.2.0, <= 2.3.16 | 2.3.17 |
+| [CVE-2026-147671](entries/2026/140000/CVE-2026-147671) | Kerberos.io Agent | 4.0 8.7 (VulnCheck); 3.1 7.5 (GHSA) | Kerberos.io Agent <= 3.14.3 | 3.14.4 |
+| [GHSA-p8mc-r577-q897](entries/ghsa/GHSA-p8mc-r577-q897) | convex | 4.0 8.7 (GHSA) | convex >= 1.22.0, < 1.41.0 | 1.41.0 |
 
 ### AI / LLM (168)
 

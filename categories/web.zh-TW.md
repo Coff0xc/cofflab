@@ -1,8 +1,8 @@
-# Web / CMS（736）
+# Web / CMS（739）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (736)
+### Web / CMS (739)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -742,3 +742,6 @@
 | [CVE-2026-150511](../entries/2026/150000/CVE-2026-150511) | Wiki.js | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Wiki.js 3.0.0 - 3.3.0 | 3.3.1 |
 | [CVE-2026-150515](../entries/2026/150000/CVE-2026-150515) | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV < 5.14.2 | 5.14.2 |
 | [CVE-2026-150516](../entries/2026/150000/CVE-2026-150516) | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV >= 5.14.2, <= 5.15.0 | 5.15.1 |
+| [CVE-2026-147652](../entries/2026/140000/CVE-2026-147652) | Froxlor | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | Froxlor >= 2.2.0, <= 2.3.16 | 2.3.17 |
+| [CVE-2026-147671](../entries/2026/140000/CVE-2026-147671) | Kerberos.io Agent | 4.0 8.7 (VulnCheck); 3.1 7.5 (GHSA) | Kerberos.io Agent <= 3.14.3 | 3.14.4 |
+| [GHSA-p8mc-r577-q897](../entries/ghsa/GHSA-p8mc-r577-q897) | convex | 4.0 8.7 (GHSA) | convex >= 1.22.0, < 1.41.0 | 1.41.0 |
