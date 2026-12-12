@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-12): 2074 entries, 2165 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-12): 2077 entries, 2168 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3852,6 +3852,12 @@ CVE-2026-147577
 CVE-2026-147579
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-phf3-hfc9-3jh6
+CVE-2026-147652
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/Froxlor/Froxlor/security-advisories/GHSA-vgc5-jvp9-hxjm
+CVE-2026-147671
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/kerberos-io/agent/security-advisories/GHSA-q87w-x826-g4jr
 CVE-2026-147791
   sources/codeant-article       license unknown
                                 https://codeant.ai/security-research/cve-2026-147791-openl-studio-el-injection-rce
@@ -6378,6 +6384,9 @@ GHSA-g9x9-q7qj-6mv5
 GHSA-hc35-pcqw-5xjq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/gogs/gogs/security-advisories/GHSA-hc35-pcqw-5xjq
+GHSA-p8mc-r577-q897
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-p8mc-r577-q897
 GHSA-qjwx-wccq-qmj5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/OpenMage/magento-lts/security-advisories/GHSA-qjwx-wccq-qmj5
