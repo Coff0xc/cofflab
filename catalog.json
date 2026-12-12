@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11T23:42:04Z",
+  "generated": "2026-12-12T00:42:03Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2067,
+  "entries": 2069,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -34830,6 +34830,92 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/pdovhomilja/nextcrm-app/security-advisories/GHSA-f5r5-f2v5-74ww",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-45659",
+      "product": {
+        "en": "Microsoft SharePoint Server",
+        "zh-TW": "Microsoft SharePoint Server"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "Microsoft SharePoint Server (on-premises, pre-2026-05 security update)",
+      "fixed": "2026-05 Microsoft security update",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "deserialization"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-w3mh-jmwv-56f3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-56164",
+      "product": {
+        "en": "Microsoft SharePoint Server",
+        "zh-TW": "Microsoft SharePoint Server"
+      },
+      "score": "3.1 5.3 (GHSA)",
+      "affected": "Microsoft SharePoint Server Subscription Edition < 16.0.19725.20434; SharePoint Server 2016; SharePoint Server 2019",
+      "fixed": "2026-07 Microsoft security update",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-hc2f-r46j-4w6x",
           "license": "unknown"
         }
       ]
