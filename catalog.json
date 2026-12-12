@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-12T03:40:37Z",
+  "generated": "2026-12-12T14:43:00Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2078,
+  "entries": 2079,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -35314,6 +35314,49 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-92w4-hj54-wvgp",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-9020",
+      "product": {
+        "en": "Simple User Registration",
+        "zh-TW": "Simple User Registration"
+      },
+      "score": "3.1 8.8 (Wordfence)",
+      "affected": "Simple User Registration <= 6.8",
+      "fixed": "",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-9020",
           "license": "unknown"
         }
       ]
