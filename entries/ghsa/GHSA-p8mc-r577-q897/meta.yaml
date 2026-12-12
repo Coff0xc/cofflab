@@ -1,0 +1,24 @@
+id: GHSA-p8mc-r577-q897
+category: web
+aliases: []
+product: "convex"
+vendor: "Convex"
+cwe: [CWE-522, CWE-942]
+affected: "convex >= 1.22.0, < 1.41.0"
+fixed: "1.41.0"
+advisory:
+- name: GHSA-p8mc-r577-q897
+  url: https://github.com/advisories/GHSA-p8mc-r577-q897
+  published: '2026-12-12'
+cvss:
+- version: '4.0'
+  score: 8.7
+  vector: "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+  source: GHSA
+demonstrated: [leak]
+public_rce: false
+notes: "無 CVE 編號，GHSA-only 條目。公開 PoC 存在：GHSA 通告正文含 Proof of concept 節，給出安裝 convex 1.40.0 匿名模式啟動、任意源網頁 fetch 本地 6791 埠 deployments API 的完整腳本，以及頁面讀回部署名稱、URL 與 admin key 之結果，並載明 1.41.0 後該埠不再監聽之對照；PoC 未獨立成倉，隨通告快照一併收錄。機制：匿名模式本地 HTTP 伺服器以 Access-Control-Allow-Origin 星號返回全部匿名部署的管理金鑰，任一網站可讀取後推送 Node action 於開發者電腦執行。通告建議更新至 1.48.0（1.41.0 至 1.47.0 仍受 GHSA-qw8j-4xj7-6f28 DNS rebinding 影響，該項 4.0 7.7 低於門檻未入庫）。無在野利用報告。本倉未運行 PoC。"
+collected: '2026-12-12'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
