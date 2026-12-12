@@ -17,17 +17,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (732)](categories/web.md)
+- [Web / CMS (736)](categories/web.md)
 - [AI / LLM (168)](categories/ai.md)
 - [Network & Security (573)](categories/net.md)
 - [Runtime / Framework / Browser (313)](categories/runtime.md)
 - [Database (65)](categories/db.md)
-- [OS / System / DevOps (218)](categories/os.md)
+- [OS / System / DevOps (219)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (732)
+### Web / CMS (736)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -763,6 +763,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-102348](entries/2026/100000/CVE-2026-102348) | NextCRM | 3.1 9.1 (GHSA) | NextCRM < 0.18.0 | 0.18.0 |
 | [CVE-2026-45659](entries/2026/040000/CVE-2026-45659) | Microsoft SharePoint Server | 3.1 8.8 (GHSA) | Microsoft SharePoint Server (on-premises, pre-2026-05 security update) | 2026-05 Microsoft security update |
 | [CVE-2026-56164](entries/2026/050000/CVE-2026-56164) | Microsoft SharePoint Server | 3.1 5.3 (GHSA) | Microsoft SharePoint Server Subscription Edition < 16.0.19725.20434; SharePoint Server 2016; SharePoint Server 2019 | 2026-07 Microsoft security update |
+| [CVE-2026-150504](entries/2026/150000/CVE-2026-150504) | Wizarr | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | Wizarr >= 2025.7.5, < 2026.12.0 | 2026.12.0 |
+| [CVE-2026-150511](entries/2026/150000/CVE-2026-150511) | Wiki.js | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Wiki.js 3.0.0 - 3.3.0 | 3.3.1 |
+| [CVE-2026-150515](entries/2026/150000/CVE-2026-150515) | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV < 5.14.2 | 5.14.2 |
+| [CVE-2026-150516](entries/2026/150000/CVE-2026-150516) | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV >= 5.14.2, <= 5.15.0 | 5.15.1 |
 
 ### AI / LLM (168)
 
@@ -1903,7 +1907,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 | [CVE-2026-149921](entries/2026/140000/CVE-2026-149921) | PyMongo | 3.1 9.1 (MongoDB); 4.0 8.3 (MongoDB) | PyMongo >= 4.12, < 4.20.2 | 4.20.3 |
 
-### OS / System / DevOps (218)
+### OS / System / DevOps (219)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2125,6 +2129,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-145705](entries/2026/140000/CVE-2026-145705) | Windows HTTP.sys (IIS) | 3.1 7.5 (Microsoft) | Windows HTTP.sys with IIS over HTTP/2 or HTTP/3 | 2026-12-08 security update |
 | [CVE-2026-122991](entries/2026/120000/CVE-2026-122991) | OpenStack Ironic | 3.1 8.6 (GHSA) | OpenStack Ironic < 39.0.1 | 39.0.1 |
 | [CVE-2026-86329](entries/2026/080000/CVE-2026-86329) | NooBaa (Multi-Cloud Object Gateway) | 3.1 9.8 (Red Hat) | NooBaa (Multi-Cloud Object Gateway, OpenShift Data Foundation) — account_api.create_account endpoint |  |
+| [CVE-2026-150514](entries/2026/150000/CVE-2026-150514) | socket-proxy | 3.1 9.6 (GHSA); 4.0 9.4 (VulnCheck) | socket-proxy >= 1.8.0, <= 1.12.3 | 1.13.0 |
 
 
 See each CVE directory for details and references.
