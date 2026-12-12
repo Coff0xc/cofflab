@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-12T17:46:10Z",
+  "generated": "2026-12-12T19:43:06Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2082,
+  "entries": 2085,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -35461,6 +35461,56 @@
       ]
     },
     {
+      "id": "CVE-2026-150705",
+      "product": {
+        "en": "goshs",
+        "zh-TW": "goshs"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck)",
+      "affected": "goshs 2.1.1 through 2.1.9",
+      "fixed": "v2.2.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-636"
+      ],
+      "demonstrated": [
+        "leak",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/goshs-labs/goshs/security-advisories/GHSA-3q39-wmcx-q397",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -43481,6 +43531,56 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/rovanni/NewClaw/security-advisories/GHSA-jpx8-29mp-v4hw",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150649",
+      "product": {
+        "en": "Letta",
+        "zh-TW": "Letta"
+      },
+      "score": "4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck)",
+      "affected": "Letta <= 0.16.8 (default compose.yaml deployment)",
+      "fixed": "unknown",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-1392"
+      ],
+      "demonstrated": [
+        "leak",
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/letta-through-0.16.8-default-postgresql-superuser-credentials-exposed-via-compose-yaml",
           "license": "unknown"
         }
       ]
@@ -86345,6 +86445,50 @@
         {
           "id": "fluidattacks-advisory",
           "upstream": "https://fluidattacks.com/advisories/au5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144982",
+      "product": {
+        "en": "Mint",
+        "zh-TW": "Mint"
+      },
+      "score": "4.0 9.1 (EEF)",
+      "affected": "mint >= 0.1.0, < 1.12.0 (clients whose trust store contains an end-entity certificate)",
+      "fixed": "1.12.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.1,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "EEF"
+        }
+      ],
+      "cwe": [
+        "CWE-297"
+      ],
+      "demonstrated": [
+        "leak",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/elixir-mint/mint/security-advisories/GHSA-7hwx-r6jm-pwgw",
           "license": "unknown"
         }
       ]
