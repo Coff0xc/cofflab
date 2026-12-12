@@ -17,7 +17,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (730)](categories/web.md)
+- [Web / CMS (732)](categories/web.md)
 - [AI / LLM (168)](categories/ai.md)
 - [Network & Security (573)](categories/net.md)
 - [Runtime / Framework / Browser (313)](categories/runtime.md)
@@ -27,7 +27,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 ## Catalog
 
-### Web / CMS (730)
+### Web / CMS (732)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -761,6 +761,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-137009](entries/2026/130000/CVE-2026-137009) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP >= 1.9.0, <= 1.9.7 | 1.9.8 |
 | [GHSA-g5c8-w9fp-h5vm](entries/ghsa/GHSA-g5c8-w9fp-h5vm) | convex-helpers | 4.0 8.8 (GHSA) | convex-helpers >= 0.1.64, < 0.1.127 | 0.1.127 |
 | [CVE-2026-102348](entries/2026/100000/CVE-2026-102348) | NextCRM | 3.1 9.1 (GHSA) | NextCRM < 0.18.0 | 0.18.0 |
+| [CVE-2026-45659](entries/2026/040000/CVE-2026-45659) | Microsoft SharePoint Server | 3.1 8.8 (GHSA) | Microsoft SharePoint Server (on-premises, pre-2026-05 security update) | 2026-05 Microsoft security update |
+| [CVE-2026-56164](entries/2026/050000/CVE-2026-56164) | Microsoft SharePoint Server | 3.1 5.3 (GHSA) | Microsoft SharePoint Server Subscription Edition < 16.0.19725.20434; SharePoint Server 2016; SharePoint Server 2019 | 2026-07 Microsoft security update |
 
 ### AI / LLM (168)
 
