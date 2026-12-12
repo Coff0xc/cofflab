@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (313)
+# Runtime / Framework / Browser (314)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (313)
+### Runtime / Framework / Browser (314)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -319,3 +319,4 @@
 | [CVE-2026-149205](../entries/2026/140000/CVE-2026-149205) | numcodecs | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, 0.17.0 before 0.17.1 | 0.15.2 / 0.16.6 / 0.17.1 |
 | [CVE-2026-149991](../entries/2026/140000/CVE-2026-149991) | Ocelot | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Ocelot through 25.0.3 | unknown |
 | [CVE-2026-18407](../entries/2026/010000/CVE-2026-18407) | node-wkhtmltopdf | 4.0 9.3 (Fluid Attacks) | node-wkhtmltopdf 0.3.0 through 0.4.0 |  |
+| [CVE-2026-144982](../entries/2026/140000/CVE-2026-144982) | Mint | 4.0 9.1 (EEF) | mint >= 0.1.0, < 1.12.0 (clients whose trust store contains an end-entity certificate) | 1.12.0 |

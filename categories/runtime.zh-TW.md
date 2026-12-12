@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（313）
+# 運行環境 / 框架 / 瀏覽器（314）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (313)
+### 運行環境 / 框架 / 瀏覽器 (314)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -319,3 +319,4 @@
 | [CVE-2026-149205](../entries/2026/140000/CVE-2026-149205) | numcodecs | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, 0.17.0 before 0.17.1 | 0.15.2 / 0.16.6 / 0.17.1 |
 | [CVE-2026-149991](../entries/2026/140000/CVE-2026-149991) | Ocelot | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Ocelot through 25.0.3 | unknown |
 | [CVE-2026-18407](../entries/2026/010000/CVE-2026-18407) | node-wkhtmltopdf | 4.0 9.3 (Fluid Attacks) | node-wkhtmltopdf 0.3.0 through 0.4.0 |  |
+| [CVE-2026-144982](../entries/2026/140000/CVE-2026-144982) | Mint | 4.0 9.1 (EEF) | mint >= 0.1.0, < 1.12.0 (clients whose trust store contains an end-entity certificate) | 1.12.0 |

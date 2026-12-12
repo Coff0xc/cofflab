@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-12): 2082 entries, 2173 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-12): 2085 entries, 2176 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3569,6 +3569,9 @@ CVE-2026-144940
 CVE-2026-144944
   sources/ghsa-vcw7-xh5c-xj35   license unknown
                                 https://github.com/advisories/GHSA-vcw7-xh5c-xj35
+CVE-2026-144982
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/elixir-mint/mint/security-advisories/GHSA-7hwx-r6jm-pwgw
 CVE-2026-144988
   sources/appattic-aa-2026-001  license unknown
                                 https://www.appattic.com/cyber/advisories/aa-2026-001
@@ -4058,6 +4061,12 @@ CVE-2026-150640
 CVE-2026-150644
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/teamhanko/hanko/security-advisories/GHSA-f69f-xmgp-jr7p
+CVE-2026-150649
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/letta-through-0.16.8-default-postgresql-superuser-credentials-exposed-via-compose-yaml
+CVE-2026-150705
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/goshs-labs/goshs/security-advisories/GHSA-3q39-wmcx-q397
 CVE-2026-15176
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

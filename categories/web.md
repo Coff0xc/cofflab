@@ -1,8 +1,8 @@
-# Web / CMS (743)
+# Web / CMS (744)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (743)
+### Web / CMS (744)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -749,3 +749,4 @@
 | [CVE-2026-9020](../entries/2026/000000/CVE-2026-9020) | Simple User Registration | 3.1 8.8 (Wordfence) | Simple User Registration <= 6.8 |  |
 | [CVE-2026-150640](../entries/2026/150000/CVE-2026-150640) | Soul | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | soul-cli <= 0.14.2 | 0.14.3 |
 | [CVE-2026-150644](../entries/2026/150000/CVE-2026-150644) | Hanko | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Hanko backend <= 3.2.1 (deployments without secret_keys configured) | 3.2.2 |
+| [CVE-2026-150705](../entries/2026/150000/CVE-2026-150705) | goshs | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | goshs 2.1.1 through 2.1.9 | v2.2.0 |

@@ -17,17 +17,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (743)](categories/web.zh-TW.md)
-- [AI / LLM (168)](categories/ai.zh-TW.md)
+- [Web / CMS (744)](categories/web.zh-TW.md)
+- [AI / LLM (169)](categories/ai.zh-TW.md)
 - [網路與安全 (574)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (313)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (314)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (219)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (743)
+### Web / CMS (744)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -774,8 +774,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-9020](entries/2026/000000/CVE-2026-9020) | Simple User Registration | 3.1 8.8 (Wordfence) | Simple User Registration <= 6.8 |  |
 | [CVE-2026-150640](entries/2026/150000/CVE-2026-150640) | Soul | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | soul-cli <= 0.14.2 | 0.14.3 |
 | [CVE-2026-150644](entries/2026/150000/CVE-2026-150644) | Hanko | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Hanko backend <= 3.2.1 (deployments without secret_keys configured) | 3.2.2 |
+| [CVE-2026-150705](entries/2026/150000/CVE-2026-150705) | goshs | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | goshs 2.1.1 through 2.1.9 | v2.2.0 |
 
-### AI / LLM (168)
+### AI / LLM (169)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -947,6 +948,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-149207](entries/2026/140000/CVE-2026-149207) | @platformatic/mcp | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @platformatic/mcp 1.1.0 before 2.5.3 | 2.5.3 |
 | [CVE-2026-63631](entries/2026/060000/CVE-2026-63631) | Kubeflow Model Registry | 3.1 9.9 (GHSA) | Kubeflow Model Registry < 0.3.11 (py) | 0.3.11 |
 | [CVE-2026-96779](entries/2026/090000/CVE-2026-96779) | NewClaw | 3.1 9.8 (GHSA) | NewClaw < 2.0.1 (dashboard password set via UI without DASHBOARD_PASSWORD env) | 2.0.1 |
+| [CVE-2026-150649](entries/2026/150000/CVE-2026-150649) | Letta | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Letta <= 0.16.8 (default compose.yaml deployment) | unknown |
 
 ### 網路與安全 (574)
 
@@ -1527,7 +1529,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-142347](entries/2026/140000/CVE-2026-142347) | IR302 / IR305 / IR315 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | IR302 < 3.5.120；IR305 / IR315 < 1.0.130 | IR302 3.5.120；IR305 / IR315 1.0.130 |
 | [CVE-2026-150421](entries/2026/150000/CVE-2026-150421) | WAVLINK WL-WN570HA1-B / WL-WN570HA2 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | WAVLINK WL-WN570HA1-B / WL-WN570HA2 firmware M_V260622, FirstLogin=1 | unknown |
 
-### 運行環境 / 框架 / 瀏覽器 (313)
+### 運行環境 / 框架 / 瀏覽器 (314)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1844,6 +1846,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-149205](entries/2026/140000/CVE-2026-149205) | numcodecs | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | numcodecs 0.1.0 before 0.15.2, 0.16.0 before 0.16.6, 0.17.0 before 0.17.1 | 0.15.2 / 0.16.6 / 0.17.1 |
 | [CVE-2026-149991](entries/2026/140000/CVE-2026-149991) | Ocelot | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Ocelot through 25.0.3 | unknown |
 | [CVE-2026-18407](entries/2026/010000/CVE-2026-18407) | node-wkhtmltopdf | 4.0 9.3 (Fluid Attacks) | node-wkhtmltopdf 0.3.0 through 0.4.0 |  |
+| [CVE-2026-144982](entries/2026/140000/CVE-2026-144982) | Mint | 4.0 9.1 (EEF) | mint >= 0.1.0, < 1.12.0 (clients whose trust store contains an end-entity certificate) | 1.12.0 |
 
 ### 資料庫 (65)
 
