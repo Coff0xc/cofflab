@@ -1,8 +1,8 @@
-# Web / CMS (741)
+# Web / CMS (743)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (741)
+### Web / CMS (743)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -747,3 +747,5 @@
 | [GHSA-p8mc-r577-q897](../entries/ghsa/GHSA-p8mc-r577-q897) | convex | 4.0 8.7 (GHSA) | convex >= 1.22.0, < 1.41.0 | 1.41.0 |
 | [CVE-2026-150505](../entries/2026/150000/CVE-2026-150505) | Cockpit CMS | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | Cockpit CMS < 2.14.2 | 2.14.2 |
 | [CVE-2026-9020](../entries/2026/000000/CVE-2026-9020) | Simple User Registration | 3.1 8.8 (Wordfence) | Simple User Registration <= 6.8 |  |
+| [CVE-2026-150640](../entries/2026/150000/CVE-2026-150640) | Soul | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | soul-cli <= 0.14.2 | 0.14.3 |
+| [CVE-2026-150644](../entries/2026/150000/CVE-2026-150644) | Hanko | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Hanko backend <= 3.2.1 (deployments without secret_keys configured) | 3.2.2 |

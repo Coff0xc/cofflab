@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-12T14:43:00Z",
+  "generated": "2026-12-12T17:46:10Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2079,
+  "entries": 2082,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -35357,6 +35357,105 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-9020",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150640",
+      "product": {
+        "en": "Soul",
+        "zh-TW": "Soul"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck)",
+      "affected": "soul-cli <= 0.14.2",
+      "fixed": "0.14.3",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-248"
+      ],
+      "demonstrated": [
+        "dos"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/thevahidal/soul/security-advisories/GHSA-7mg9-9594-mpjx",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150644",
+      "product": {
+        "en": "Hanko",
+        "zh-TW": "Hanko"
+      },
+      "score": "4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck)",
+      "affected": "Hanko backend <= 3.2.1 (deployments without secret_keys configured)",
+      "fixed": "3.2.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-1394"
+      ],
+      "demonstrated": [
+        "priv-esc",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/teamhanko/hanko/security-advisories/GHSA-f69f-xmgp-jr7p",
           "license": "unknown"
         }
       ]
@@ -71395,6 +71494,57 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-x8vr-267w-49qq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150421",
+      "product": {
+        "en": "WAVLINK WL-WN570HA1-B / WL-WN570HA2",
+        "zh-TW": "WAVLINK WL-WN570HA1-B / WL-WN570HA2"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "WAVLINK WL-WN570HA1-B / WL-WN570HA2 firmware M_V260622, FirstLogin=1",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-12",
+      "sources": [
+        {
+          "id": "levi-5002-advisory",
+          "upstream": "https://github.com/levi-5002/wavlink-firstlogin-auth-bypass",
           "license": "unknown"
         }
       ]
