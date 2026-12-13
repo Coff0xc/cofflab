@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T10:45:07Z",
+  "generated": "2026-12-13T11:39:56Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2097,
+  "entries": 2098,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -86903,6 +86903,40 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-xvpp-4q24-p64r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-76h5-c8qf-952r",
+      "product": {
+        "en": "@undefineds.co/xpod-darwin-arm64 (npm)",
+        "zh-TW": "@undefineds.co/xpod-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@undefineds.co/xpod-darwin-arm64 = 0.4.38",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-76h5-c8qf-952r",
           "license": "unknown"
         }
       ]
