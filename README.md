@@ -20,7 +20,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Web / CMS (745)](categories/web.md)
 - [AI / LLM (174)](categories/ai.md)
 - [Network & Security (579)](categories/net.md)
-- [Runtime / Framework / Browser (366)](categories/runtime.md)
+- [Runtime / Framework / Browser (368)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
@@ -1540,7 +1540,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-150724](entries/2026/150000/CVE-2026-150724) | D-Link E15 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | D-Link E15 1.20 |  |
 | [CVE-2026-150737](entries/2026/150000/CVE-2026-150737) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda AC8 V2 firmware V02.03.01.90_multi |  |
 
-### Runtime / Framework / Browser (366)
+### Runtime / Framework / Browser (368)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1910,6 +1910,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [GHSA-77xg-2hc8-c9pq](entries/ghsa/GHSA-77xg-2hc8-c9pq) | @acidify/yogurt-darwin-arm64 (npm) | unknown | @acidify/yogurt-darwin-arm64 = 0.1.0-dev.277 | 無修復版 |
 | [GHSA-pq2f-894x-m46c](entries/ghsa/GHSA-pq2f-894x-m46c) | @mightybot/chief-darwin-arm64 (npm) | unknown | @mightybot/chief-darwin-arm64 = 0.3.9-rc.2 | 無修復版 |
 | [GHSA-w463-4672-x897](entries/ghsa/GHSA-w463-4672-x897) | @appthreat/parsa-darwin-x64 (npm) | unknown | @appthreat/parsa-darwin-x64 = 2.0.3 | 無修復版 |
+| [GHSA-mcrx-f8qh-m42q](entries/ghsa/GHSA-mcrx-f8qh-m42q) | lib-python-v1-7 (PyPI) | unknown | lib-python-v1-7 = 1.7.1 | 無修復版 |
+| [GHSA-phf2-q8v7-954q](entries/ghsa/GHSA-phf2-q8v7-954q) | miloco (PyPI) | unknown | miloco = 99.0.0 | 無修復版 |
 
 ### Database (65)
 
