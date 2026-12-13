@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（362）
+# 運行環境 / 框架 / 瀏覽器（366）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (362)
+### 運行環境 / 框架 / 瀏覽器 (366)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -368,3 +368,7 @@
 | [GHSA-jp6r-x9hv-7fv3](../entries/ghsa/GHSA-jp6r-x9hv-7fv3) | hsight (npm) | unknown | hsight = 0.1.1 | 無修復版 |
 | [GHSA-9cc8-9758-9h2g](../entries/ghsa/GHSA-9cc8-9758-9h2g) | pairtty-darwin-arm64 (npm) | unknown | pairtty-darwin-arm64 = 0.2.1 | 無修復版 |
 | [GHSA-fr4c-g78m-cgf2](../entries/ghsa/GHSA-fr4c-g78m-cgf2) | @threadedstack/wmd-darwin-arm64 (npm) | unknown | @threadedstack/wmd-darwin-arm64 = 0.1.135 / = 0.1.117 / = 0.1.113 | 無修復版 |
+| [GHSA-3vxg-r4wc-jp5x](../entries/ghsa/GHSA-3vxg-r4wc-jp5x) | @deveco-test/deveco-code-darwin-arm64 (npm) | unknown | @deveco-test/deveco-code-darwin-arm64 = 0.0.0-daily-20261214 | 無修復版 |
+| [GHSA-77xg-2hc8-c9pq](../entries/ghsa/GHSA-77xg-2hc8-c9pq) | @acidify/yogurt-darwin-arm64 (npm) | unknown | @acidify/yogurt-darwin-arm64 = 0.1.0-dev.277 | 無修復版 |
+| [GHSA-pq2f-894x-m46c](../entries/ghsa/GHSA-pq2f-894x-m46c) | @mightybot/chief-darwin-arm64 (npm) | unknown | @mightybot/chief-darwin-arm64 = 0.3.9-rc.2 | 無修復版 |
+| [GHSA-w463-4672-x897](../entries/ghsa/GHSA-w463-4672-x897) | @appthreat/parsa-darwin-x64 (npm) | unknown | @appthreat/parsa-darwin-x64 = 2.0.3 | 無修復版 |
