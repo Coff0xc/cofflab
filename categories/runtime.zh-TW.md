@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（320）
+# 運行環境 / 框架 / 瀏覽器（321）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (320)
+### 運行環境 / 框架 / 瀏覽器 (321)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -326,3 +326,4 @@
 | [GHSA-xvpp-4q24-p64r](../entries/ghsa/GHSA-xvpp-4q24-p64r) | @yoonseoklee/lac (npm) | unknown | @yoonseoklee/lac = 1.4.2 | 無修復版 |
 | [GHSA-76h5-c8qf-952r](../entries/ghsa/GHSA-76h5-c8qf-952r) | @undefineds.co/xpod-darwin-arm64 (npm) | unknown | @undefineds.co/xpod-darwin-arm64 = 0.4.38 | 無修復版 |
 | [GHSA-2h6m-rrhg-cvvf](../entries/ghsa/GHSA-2h6m-rrhg-cvvf) | lib-python-v1-1 (PyPI) | unknown | lib-python-v1-1 = 1.1.0 | 無修復版 |
+| [GHSA-74rj-pf8x-frv3](../entries/ghsa/GHSA-74rj-pf8x-frv3) | @ttsc/graph-darwin-arm64 (npm) | unknown | @ttsc/graph-darwin-arm64 = 0.39.8 | 無修復版 |

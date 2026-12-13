@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T12:40:27Z",
+  "generated": "2026-12-13T13:39:53Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2099,
+  "entries": 2100,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -86971,6 +86971,40 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-2h6m-rrhg-cvvf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-74rj-pf8x-frv3",
+      "product": {
+        "en": "@ttsc/graph-darwin-arm64 (npm)",
+        "zh-TW": "@ttsc/graph-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@ttsc/graph-darwin-arm64 = 0.39.8",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-74rj-pf8x-frv3",
           "license": "unknown"
         }
       ]
