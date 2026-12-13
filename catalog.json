@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T18:42:13Z",
+  "generated": "2026-12-13T21:40:24Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2149,
+  "entries": 2151,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -88729,6 +88729,74 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-w463-4672-x897",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mcrx-f8qh-m42q",
+      "product": {
+        "en": "lib-python-v1-7 (PyPI)",
+        "zh-TW": "lib-python-v1-7 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "lib-python-v1-7 = 1.7.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mcrx-f8qh-m42q",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-phf2-q8v7-954q",
+      "product": {
+        "en": "miloco (PyPI)",
+        "zh-TW": "miloco (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "miloco = 99.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-phf2-q8v7-954q",
           "license": "unknown"
         }
       ]
