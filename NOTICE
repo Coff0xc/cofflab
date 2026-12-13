@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-13): 2142 entries, 2233 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-13): 2144 entries, 2235 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -6477,6 +6477,9 @@ GHSA-8rvr-83wp-c889
 GHSA-997x-r2vh-w8r5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-997x-r2vh-w8r5
+GHSA-9cc8-9758-9h2g
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-9cc8-9758-9h2g
 GHSA-9jw4-3q5g-h92r
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-9jw4-3q5g-h92r
@@ -6492,6 +6495,9 @@ GHSA-fpgq-99rm-fpv2
 GHSA-fpq2-6p78-rcmg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fpq2-6p78-rcmg
+GHSA-fr4c-g78m-cgf2
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-fr4c-g78m-cgf2
 GHSA-g5c8-w9fp-h5vm
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-g5c8-w9fp-h5vm

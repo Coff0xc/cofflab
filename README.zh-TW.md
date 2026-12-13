@@ -20,7 +20,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (745)](categories/web.zh-TW.md)
 - [AI / LLM (174)](categories/ai.zh-TW.md)
 - [網路與安全 (578)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (360)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (362)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1539,7 +1539,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-141275](entries/2026/140000/CVE-2026-141275) | Ivanti Virtual Traffic Manager | 3.1 9.8 (GHSA) | 22.9R6 及更早 | 22.9R7 |
 | [CVE-2026-150724](entries/2026/150000/CVE-2026-150724) | D-Link E15 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | D-Link E15 1.20 |  |
 
-### 運行環境 / 框架 / 瀏覽器 (360)
+### 運行環境 / 框架 / 瀏覽器 (362)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1903,6 +1903,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-rr7x-2gg5-2g7v](entries/ghsa/GHSA-rr7x-2gg5-2g7v) | @disjukr/execute (npm) | unknown | @disjukr/execute = 0.1.11 | 無修復版 |
 | [GHSA-4rm8-c2c7-2qhv](entries/ghsa/GHSA-4rm8-c2c7-2qhv) | dsh-pcwork (npm) | unknown | dsh-pcwork = 0.3.0 | 無修復版 |
 | [GHSA-jp6r-x9hv-7fv3](entries/ghsa/GHSA-jp6r-x9hv-7fv3) | hsight (npm) | unknown | hsight = 0.1.1 | 無修復版 |
+| [GHSA-9cc8-9758-9h2g](entries/ghsa/GHSA-9cc8-9758-9h2g) | pairtty-darwin-arm64 (npm) | unknown | pairtty-darwin-arm64 = 0.2.1 | 無修復版 |
+| [GHSA-fr4c-g78m-cgf2](entries/ghsa/GHSA-fr4c-g78m-cgf2) | @threadedstack/wmd-darwin-arm64 (npm) | unknown | @threadedstack/wmd-darwin-arm64 = 0.1.135 / = 0.1.117 / = 0.1.113 | 無修復版 |
 
 ### 資料庫 (65)
 

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T16:42:18Z",
+  "generated": "2026-12-13T17:40:40Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2142,
+  "entries": 2144,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -88475,6 +88475,74 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-jp6r-x9hv-7fv3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9cc8-9758-9h2g",
+      "product": {
+        "en": "pairtty-darwin-arm64 (npm)",
+        "zh-TW": "pairtty-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "pairtty-darwin-arm64 = 0.2.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-9cc8-9758-9h2g",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-fr4c-g78m-cgf2",
+      "product": {
+        "en": "@threadedstack/wmd-darwin-arm64 (npm)",
+        "zh-TW": "@threadedstack/wmd-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@threadedstack/wmd-darwin-arm64 = 0.1.135 / = 0.1.117 / = 0.1.113",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-fr4c-g78m-cgf2",
           "license": "unknown"
         }
       ]

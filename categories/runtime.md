@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (360)
+# Runtime / Framework / Browser (362)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (360)
+### Runtime / Framework / Browser (362)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -366,3 +366,5 @@
 | [GHSA-rr7x-2gg5-2g7v](../entries/ghsa/GHSA-rr7x-2gg5-2g7v) | @disjukr/execute (npm) | unknown | @disjukr/execute = 0.1.11 | 無修復版 |
 | [GHSA-4rm8-c2c7-2qhv](../entries/ghsa/GHSA-4rm8-c2c7-2qhv) | dsh-pcwork (npm) | unknown | dsh-pcwork = 0.3.0 | 無修復版 |
 | [GHSA-jp6r-x9hv-7fv3](../entries/ghsa/GHSA-jp6r-x9hv-7fv3) | hsight (npm) | unknown | hsight = 0.1.1 | 無修復版 |
+| [GHSA-9cc8-9758-9h2g](../entries/ghsa/GHSA-9cc8-9758-9h2g) | pairtty-darwin-arm64 (npm) | unknown | pairtty-darwin-arm64 = 0.2.1 | 無修復版 |
+| [GHSA-fr4c-g78m-cgf2](../entries/ghsa/GHSA-fr4c-g78m-cgf2) | @threadedstack/wmd-darwin-arm64 (npm) | unknown | @threadedstack/wmd-darwin-arm64 = 0.1.135 / = 0.1.117 / = 0.1.113 | 無修復版 |
