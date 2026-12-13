@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T17:40:40Z",
+  "generated": "2026-12-13T18:42:13Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2144,
+  "entries": 2149,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -72072,6 +72072,56 @@
       ]
     },
     {
+      "id": "CVE-2026-150737",
+      "product": {
+        "en": "Tenda AC8",
+        "zh-TW": "Tenda AC8"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "Tenda AC8 V2 firmware V02.03.01.90_multi",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-121",
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-ww4x-rmq3-qhgj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -88543,6 +88593,142 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-fr4c-g78m-cgf2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3vxg-r4wc-jp5x",
+      "product": {
+        "en": "@deveco-test/deveco-code-darwin-arm64 (npm)",
+        "zh-TW": "@deveco-test/deveco-code-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@deveco-test/deveco-code-darwin-arm64 = 0.0.0-daily-20261214",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3vxg-r4wc-jp5x",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-77xg-2hc8-c9pq",
+      "product": {
+        "en": "@acidify/yogurt-darwin-arm64 (npm)",
+        "zh-TW": "@acidify/yogurt-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@acidify/yogurt-darwin-arm64 = 0.1.0-dev.277",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-77xg-2hc8-c9pq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pq2f-894x-m46c",
+      "product": {
+        "en": "@mightybot/chief-darwin-arm64 (npm)",
+        "zh-TW": "@mightybot/chief-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@mightybot/chief-darwin-arm64 = 0.3.9-rc.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-pq2f-894x-m46c",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-w463-4672-x897",
+      "product": {
+        "en": "@appthreat/parsa-darwin-x64 (npm)",
+        "zh-TW": "@appthreat/parsa-darwin-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@appthreat/parsa-darwin-x64 = 2.0.3",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-w463-4672-x897",
           "license": "unknown"
         }
       ]
