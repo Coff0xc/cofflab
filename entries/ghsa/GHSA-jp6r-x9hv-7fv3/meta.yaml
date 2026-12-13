@@ -1,0 +1,20 @@
+id: GHSA-jp6r-x9hv-7fv3
+category: runtime
+aliases: []
+product: "hsight (npm)"
+vendor: "npm"
+cwe: [CWE-506]
+affected: "hsight = 0.1.1"
+fixed: "無修復版"
+advisory:
+- name: GHSA-jp6r-x9hv-7fv3
+  url: https://github.com/advisories/GHSA-jp6r-x9hv-7fv3
+  published: '2026-12-13'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm hsight = 0.1.1 為惡意版本，通告載明裝過或跑過此包的機器應視為完全失陷、所有密鑰須在另一台機器上立即輪換，且無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。"
+collected: '2026-12-13'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
