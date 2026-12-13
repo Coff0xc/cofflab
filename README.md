@@ -18,9 +18,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 ## Categories
 
 - [Web / CMS (745)](categories/web.md)
-- [AI / LLM (169)](categories/ai.md)
+- [AI / LLM (173)](categories/ai.md)
 - [Network & Security (576)](categories/net.md)
-- [Runtime / Framework / Browser (314)](categories/runtime.md)
+- [Runtime / Framework / Browser (318)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
@@ -777,7 +777,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-150705](entries/2026/150000/CVE-2026-150705) | goshs | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | goshs 2.1.1 through 2.1.9 | v2.2.0 |
 | [CVE-2026-141170](entries/2026/140000/CVE-2026-141170) | Magnolia DX Core / CMS Community Edition | 3.1 9.8 (GHSA) | Magnolia 6.2 < 6.2.78-sp1, 6.3 < 6.3.28-sp1, 6.4 < 6.4.11-sp1 | 6.2.78-sp1 / 6.3.28-sp1 / 6.4.11-sp1 |
 
-### AI / LLM (169)
+### AI / LLM (173)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -950,6 +950,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-63631](entries/2026/060000/CVE-2026-63631) | Kubeflow Model Registry | 3.1 9.9 (GHSA) | Kubeflow Model Registry < 0.3.11 (py) | 0.3.11 |
 | [CVE-2026-96779](entries/2026/090000/CVE-2026-96779) | NewClaw | 3.1 9.8 (GHSA) | NewClaw < 2.0.1 (dashboard password set via UI without DASHBOARD_PASSWORD env) | 2.0.1 |
 | [CVE-2026-150649](entries/2026/150000/CVE-2026-150649) | Letta | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Letta <= 0.16.8 (default compose.yaml deployment) | unknown |
+| [GHSA-997x-r2vh-w8r5](entries/ghsa/GHSA-997x-r2vh-w8r5) | zotero-mcp-server (PyPI) | unknown | zotero-mcp-server = 0.18.1 | 無修復版；乾淨版 0.18.0 已重成 PyPI 最新版 |
+| [GHSA-pwmf-wpm2-3jgm](entries/ghsa/GHSA-pwmf-wpm2-3jgm) | @zebbern/hacktricks-mcp (npm) | unknown | @zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8 | 無修復版 |
+| [GHSA-qxxf-4692-6m35](entries/ghsa/GHSA-qxxf-4692-6m35) | anthropic-utils (PyPI) | unknown | anthropic-utils = 0.28.1、0.28.2 | 無修復版 |
+| [GHSA-rgcw-2wxx-4x2f](entries/ghsa/GHSA-rgcw-2wxx-4x2f) | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
 
 ### Network & Security (576)
 
@@ -1532,7 +1536,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-150457](entries/2026/150000/CVE-2026-150457) | BlackVue DR590X-2CH | 4.0 8.5 (VulDB); 3.1 8.8 (VulDB) | BlackVue DR590X-2CH firmware 1.010 | unknown |
 | [CVE-2026-150458](entries/2026/150000/CVE-2026-150458) | BlackVue K970X Plus | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | BlackVue K970X Plus firmware 1.003 | unknown |
 
-### Runtime / Framework / Browser (314)
+### Runtime / Framework / Browser (318)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1850,6 +1854,10 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-149991](entries/2026/140000/CVE-2026-149991) | Ocelot | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Ocelot through 25.0.3 | unknown |
 | [CVE-2026-18407](entries/2026/010000/CVE-2026-18407) | node-wkhtmltopdf | 4.0 9.3 (Fluid Attacks) | node-wkhtmltopdf 0.3.0 through 0.4.0 |  |
 | [CVE-2026-144982](entries/2026/140000/CVE-2026-144982) | Mint | 4.0 9.1 (EEF) | mint >= 0.1.0, < 1.12.0 (clients whose trust store contains an end-entity certificate) | 1.12.0 |
+| [GHSA-42qq-v8qw-r2xv](entries/ghsa/GHSA-42qq-v8qw-r2xv) | dsh-blender-hud (npm) | unknown | dsh-blender-hud = 0.1.0、0.1.1 | 無修復版 |
+| [GHSA-4vhx-6c2m-55hv](entries/ghsa/GHSA-4vhx-6c2m-55hv) | @piezas/mock-win32-x64 (npm) | unknown | @piezas/mock-win32-x64 = 0.1.0 | 無修復版 |
+| [GHSA-j4mf-g8g4-5rjq](entries/ghsa/GHSA-j4mf-g8g4-5rjq) | argus-fim (PyPI) | unknown | argus-fim = 1.1.0、1.2.0、1.3.0 | 無修復版 |
+| [GHSA-xvpp-4q24-p64r](entries/ghsa/GHSA-xvpp-4q24-p64r) | @yoonseoklee/lac (npm) | unknown | @yoonseoklee/lac = 1.4.2 | 無修復版 |
 
 ### Database (65)
 

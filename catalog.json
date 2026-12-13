@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T02:46:50Z",
+  "generated": "2026-12-13T10:45:07Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2089,
+  "entries": 2097,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -43628,6 +43628,142 @@
       ]
     },
     {
+      "id": "GHSA-997x-r2vh-w8r5",
+      "product": {
+        "en": "zotero-mcp-server (PyPI)",
+        "zh-TW": "zotero-mcp-server (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "zotero-mcp-server = 0.18.1",
+      "fixed": "無修復版；乾淨版 0.18.0 已重成 PyPI 最新版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-997x-r2vh-w8r5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pwmf-wpm2-3jgm",
+      "product": {
+        "en": "@zebbern/hacktricks-mcp (npm)",
+        "zh-TW": "@zebbern/hacktricks-mcp (npm)"
+      },
+      "score": "unknown",
+      "affected": "@zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-pwmf-wpm2-3jgm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-qxxf-4692-6m35",
+      "product": {
+        "en": "anthropic-utils (PyPI)",
+        "zh-TW": "anthropic-utils (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "anthropic-utils = 0.28.1、0.28.2",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-qxxf-4692-6m35",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-rgcw-2wxx-4x2f",
+      "product": {
+        "en": "claude-utils (PyPI)",
+        "zh-TW": "claude-utils (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "claude-utils = 1.0.0、1.0.2、1.0.3",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-rgcw-2wxx-4x2f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-130151",
       "product": {
         "en": "Okta Privileged Access Gateway",
@@ -86631,6 +86767,142 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/elixir-mint/mint/security-advisories/GHSA-7hwx-r6jm-pwgw",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-42qq-v8qw-r2xv",
+      "product": {
+        "en": "dsh-blender-hud (npm)",
+        "zh-TW": "dsh-blender-hud (npm)"
+      },
+      "score": "unknown",
+      "affected": "dsh-blender-hud = 0.1.0、0.1.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-42qq-v8qw-r2xv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4vhx-6c2m-55hv",
+      "product": {
+        "en": "@piezas/mock-win32-x64 (npm)",
+        "zh-TW": "@piezas/mock-win32-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@piezas/mock-win32-x64 = 0.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4vhx-6c2m-55hv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-j4mf-g8g4-5rjq",
+      "product": {
+        "en": "argus-fim (PyPI)",
+        "zh-TW": "argus-fim (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "argus-fim = 1.1.0、1.2.0、1.3.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-j4mf-g8g4-5rjq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-xvpp-4q24-p64r",
+      "product": {
+        "en": "@yoonseoklee/lac (npm)",
+        "zh-TW": "@yoonseoklee/lac (npm)"
+      },
+      "score": "unknown",
+      "affected": "@yoonseoklee/lac = 1.4.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-xvpp-4q24-p64r",
           "license": "unknown"
         }
       ]

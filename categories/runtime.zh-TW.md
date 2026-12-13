@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（314）
+# 運行環境 / 框架 / 瀏覽器（318）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (314)
+### 運行環境 / 框架 / 瀏覽器 (318)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -320,3 +320,7 @@
 | [CVE-2026-149991](../entries/2026/140000/CVE-2026-149991) | Ocelot | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Ocelot through 25.0.3 | unknown |
 | [CVE-2026-18407](../entries/2026/010000/CVE-2026-18407) | node-wkhtmltopdf | 4.0 9.3 (Fluid Attacks) | node-wkhtmltopdf 0.3.0 through 0.4.0 |  |
 | [CVE-2026-144982](../entries/2026/140000/CVE-2026-144982) | Mint | 4.0 9.1 (EEF) | mint >= 0.1.0, < 1.12.0 (clients whose trust store contains an end-entity certificate) | 1.12.0 |
+| [GHSA-42qq-v8qw-r2xv](../entries/ghsa/GHSA-42qq-v8qw-r2xv) | dsh-blender-hud (npm) | unknown | dsh-blender-hud = 0.1.0、0.1.1 | 無修復版 |
+| [GHSA-4vhx-6c2m-55hv](../entries/ghsa/GHSA-4vhx-6c2m-55hv) | @piezas/mock-win32-x64 (npm) | unknown | @piezas/mock-win32-x64 = 0.1.0 | 無修復版 |
+| [GHSA-j4mf-g8g4-5rjq](../entries/ghsa/GHSA-j4mf-g8g4-5rjq) | argus-fim (PyPI) | unknown | argus-fim = 1.1.0、1.2.0、1.3.0 | 無修復版 |
+| [GHSA-xvpp-4q24-p64r](../entries/ghsa/GHSA-xvpp-4q24-p64r) | @yoonseoklee/lac (npm) | unknown | @yoonseoklee/lac = 1.4.2 | 無修復版 |
