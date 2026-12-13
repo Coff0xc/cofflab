@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (321)
+# Runtime / Framework / Browser (350)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (321)
+### Runtime / Framework / Browser (350)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -327,3 +327,32 @@
 | [GHSA-76h5-c8qf-952r](../entries/ghsa/GHSA-76h5-c8qf-952r) | @undefineds.co/xpod-darwin-arm64 (npm) | unknown | @undefineds.co/xpod-darwin-arm64 = 0.4.38 | 無修復版 |
 | [GHSA-2h6m-rrhg-cvvf](../entries/ghsa/GHSA-2h6m-rrhg-cvvf) | lib-python-v1-1 (PyPI) | unknown | lib-python-v1-1 = 1.1.0 | 無修復版 |
 | [GHSA-74rj-pf8x-frv3](../entries/ghsa/GHSA-74rj-pf8x-frv3) | @ttsc/graph-darwin-arm64 (npm) | unknown | @ttsc/graph-darwin-arm64 = 0.39.8 | 無修復版 |
+| [GHSA-347q-j6h8-g3hw](../entries/ghsa/GHSA-347q-j6h8-g3hw) | liobc-ug-afayafuyig (npm) | unknown | liobc-ug-afayafuyig = 1.1.4 | 無修復版 |
+| [GHSA-39qq-m3wr-j8qv](../entries/ghsa/GHSA-39qq-m3wr-j8qv) | @avi2dg/subquo-darwin-arm64 (npm) | unknown | @avi2dg/subquo-darwin-arm64 = 0.2.1 | 無修復版 |
+| [GHSA-43wm-q9mp-xc73](../entries/ghsa/GHSA-43wm-q9mp-xc73) | ing-feat-itsme-oidc-authentication (npm) | unknown | ing-feat-itsme-oidc-authentication = 0.0.0-stage | 無修復版 |
+| [GHSA-4mgc-wjxw-v5ph](../entries/ghsa/GHSA-4mgc-wjxw-v5ph) | libc-ubg-atag (npm) | unknown | libc-ubg-atag = 1.1.4 | 無修復版 |
+| [GHSA-5chq-6c9c-j7pc](../entries/ghsa/GHSA-5chq-6c9c-j7pc) | thinuzbaileys (npm) | unknown | thinuzbaileys = 0.0.0-stage | 無修復版 |
+| [GHSA-5wpq-gm9f-c4j5](../entries/ghsa/GHSA-5wpq-gm9f-c4j5) | liobc-ug-agfiag (npm) | unknown | liobc-ug-agfiag = 1.1.4 | 無修復版 |
+| [GHSA-7rrw-w9v2-cchh](../entries/ghsa/GHSA-7rrw-w9v2-cchh) | recurring_tasks (rubygems) | unknown | recurring_tasks = 0.1.0 | 無修復版 |
+| [GHSA-8hj4-pp6g-jrj2](../entries/ghsa/GHSA-8hj4-pp6g-jrj2) | @dyyxyzz/baileys-mod (npm) | unknown | @dyyxyzz/baileys-mod >= 0 | 無修復版 |
+| [GHSA-8mqv-6xx9-23jf](../entries/ghsa/GHSA-8mqv-6xx9-23jf) | redmine_custom_workflows (rubygems) | unknown | redmine_custom_workflows = 0.1.0 | 無修復版 |
+| [GHSA-8rvr-83wp-c889](../entries/ghsa/GHSA-8rvr-83wp-c889) | redmine_datetime_field (rubygems) | unknown | redmine_datetime_field = 0.1.0 | 無修復版 |
+| [GHSA-c6v2-r6gf-p6mw](../entries/ghsa/GHSA-c6v2-r6gf-p6mw) | liamwilson (npm) | unknown | liamwilson = 1.0.0 | 無修復版 |
+| [GHSA-fpgq-99rm-fpv2](../entries/ghsa/GHSA-fpgq-99rm-fpv2) | itm-dashboard (npm) | unknown | itm-dashboard = 0.0.0-stage | 無修復版 |
+| [GHSA-fpq2-6p78-rcmg](../entries/ghsa/GHSA-fpq2-6p78-rcmg) | libc-ubg-atafuificafaffaig (npm) | unknown | libc-ubg-atafuificafaffaig = 1.1.4 | 無修復版 |
+| [GHSA-gr4g-6ppf-fw2j](../entries/ghsa/GHSA-gr4g-6ppf-fw2j) | ecto-probe-x7q (npm) | unknown | ecto-probe-x7q = 0.0.0-stage | 無修復版 |
+| [GHSA-h8jp-6348-c85r](../entries/ghsa/GHSA-h8jp-6348-c85r) | @robihostingid/baileys (npm) | unknown | @robihostingid/baileys = 8.0.8 | 無修復版 |
+| [GHSA-hm53-rvc9-5q26](../entries/ghsa/GHSA-hm53-rvc9-5q26) | redmica_s3 (rubygems) | unknown | redmica_s3 = 0.1.0 | 無修復版 |
+| [GHSA-hv67-f55f-3332](../entries/ghsa/GHSA-hv67-f55f-3332) | libc-ubg-atafuaig (npm) | unknown | libc-ubg-atafuaig = 1.1.4 | 無修復版 |
+| [GHSA-jjq4-g8r6-m6cg](../entries/ghsa/GHSA-jjq4-g8r6-m6cg) | redmine_omniauth_google (rubygems) | unknown | redmine_omniauth_google = 0.1.0 | 無修復版 |
+| [GHSA-jpg7-8xc8-4j37](../entries/ghsa/GHSA-jpg7-8xc8-4j37) | reycode-baileys (npm) | unknown | reycode-baileys = 0.0.0-stage | 無修復版 |
+| [GHSA-jq88-3q69-4v6q](../entries/ghsa/GHSA-jq88-3q69-4v6q) | tillo (rubygems) | unknown | tillo = 99.0.0 | 無修復版 |
+| [GHSA-p7hw-whq9-gg28](../entries/ghsa/GHSA-p7hw-whq9-gg28) | imap_authenticate (rubygems) | unknown | imap_authenticate = 0.1.0 | 無修復版 |
+| [GHSA-pmv3-h4p4-3g37](../entries/ghsa/GHSA-pmv3-h4p4-3g37) | bilderlings (rubygems) | unknown | bilderlings = 0.1.0 | 無修復版 |
+| [GHSA-w885-95cv-5gh4](../entries/ghsa/GHSA-w885-95cv-5gh4) | @dyyxyzz/baileys (npm) | unknown | @dyyxyzz/baileys >= 0 | 無修復版 |
+| [GHSA-wjvp-4xc4-2h5w](../entries/ghsa/GHSA-wjvp-4xc4-2h5w) | redmine_slack (rubygems) | unknown | redmine_slack = 0.1.0 | 無修復版 |
+| [GHSA-x47w-pcwp-j3ff](../entries/ghsa/GHSA-x47w-pcwp-j3ff) | @rizzxdc/libsignal (npm) | unknown | @rizzxdc/libsignal >= 0 | 無修復版 |
+| [GHSA-x9cr-x6xr-hvrp](../entries/ghsa/GHSA-x9cr-x6xr-hvrp) | @whatsappbot/baileys (npm) | unknown | @whatsappbot/baileys = 1.0.0 | 無修復版 |
+| [GHSA-xr53-m4f4-3446](../entries/ghsa/GHSA-xr53-m4f4-3446) | @rizzxdc/baileys (npm) | unknown | @rizzxdc/baileys >= 0 | 無修復版 |
+| [GHSA-xrmq-fjjj-phvf](../entries/ghsa/GHSA-xrmq-fjjj-phvf) | @dyyxyzz/libsignal-dyysilence (npm) | unknown | @dyyxyzz/libsignal-dyysilence >= 0 | 無修復版 |
+| [GHSA-xv64-x48r-66cf](../entries/ghsa/GHSA-xv64-x48r-66cf) | bilderlingspay (rubygems) | unknown | bilderlingspay = 0.1.0 | 無修復版 |
