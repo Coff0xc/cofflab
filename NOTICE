@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-12): 2085 entries, 2176 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-13): 2089 entries, 2180 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3314,6 +3314,9 @@ CVE-2026-140385
 CVE-2026-140389
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/thorsten/phpMyFAQ/security-advisories/GHSA-c6jj-w8jm-w235
+CVE-2026-141170
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-fq74-298c-mfgx
 CVE-2026-141339
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/teriks-dgenerate-6.0.0-development-builds-before-commit-b64fe08-unsafe-deserialization-via-hunyuan-dit-ip-adapter
@@ -4037,6 +4040,15 @@ CVE-2026-150304
 CVE-2026-150421
   sources/levi-5002-advisory    license unknown
                                 https://github.com/levi-5002/wavlink-firstlogin-auth-bypass
+CVE-2026-150454
+  sources/axelioc-cfs-to-lab    license unknown
+                                https://github.com/Axelioc/CVE/tree/main/NASA/cFS/TO_LAB_ProcessGroundCommand
+CVE-2026-150457
+  sources/zimo-blackvue-dr590x  license unknown
+                                https://github.com/Zimo-666/cves/tree/main/blackvue-dr590x/01-upload-cgi-config-command-injection
+CVE-2026-150458
+  sources/zimo-blackvue-k970x   license unknown
+                                https://github.com/Zimo-666/cves/tree/main/blackvue-k970x-plus/01-gps-cgi-query-string-overflow
 CVE-2026-150504
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/wizarrrr/wizarr/security-advisories/GHSA-3wc3-pjc7-wg3m
