@@ -1,0 +1,22 @@
+id: GHSA-phf2-q8v7-954q
+category: runtime
+aliases: []
+product: miloco (PyPI)
+vendor: PyPI
+cwe:
+- CWE-506
+affected: miloco = 99.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-phf2-q8v7-954q
+  url: https://github.com/advisories/GHSA-phf2-q8v7-954q
+  published: '2026-12-13'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。PyPI miloco = 99.0.0 為惡意版本，通告載明安裝或匯入時外送主機基本資訊、setup.py
+  覆寫安裝指令於安裝時執行惡意代碼，且無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-13'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
