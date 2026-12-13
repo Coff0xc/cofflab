@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T11:39:56Z",
+  "generated": "2026-12-13T12:40:27Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2098,
+  "entries": 2099,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -86937,6 +86937,40 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-76h5-c8qf-952r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2h6m-rrhg-cvvf",
+      "product": {
+        "en": "lib-python-v1-1 (PyPI)",
+        "zh-TW": "lib-python-v1-1 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "lib-python-v1-1 = 1.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-2h6m-rrhg-cvvf",
           "license": "unknown"
         }
       ]
