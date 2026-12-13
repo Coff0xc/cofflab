@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (350)
+# Runtime / Framework / Browser (358)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (350)
+### Runtime / Framework / Browser (358)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -356,3 +356,11 @@
 | [GHSA-xr53-m4f4-3446](../entries/ghsa/GHSA-xr53-m4f4-3446) | @rizzxdc/baileys (npm) | unknown | @rizzxdc/baileys >= 0 | 無修復版 |
 | [GHSA-xrmq-fjjj-phvf](../entries/ghsa/GHSA-xrmq-fjjj-phvf) | @dyyxyzz/libsignal-dyysilence (npm) | unknown | @dyyxyzz/libsignal-dyysilence >= 0 | 無修復版 |
 | [GHSA-xv64-x48r-66cf](../entries/ghsa/GHSA-xv64-x48r-66cf) | bilderlingspay (rubygems) | unknown | bilderlingspay = 0.1.0 | 無修復版 |
+| [GHSA-35x7-6f5p-949f](../entries/ghsa/GHSA-35x7-6f5p-949f) | liamharris (npm) | unknown | liamharris = 1.0.0 | 無修復版 |
+| [GHSA-5x2f-2vr8-542m](../entries/ghsa/GHSA-5x2f-2vr8-542m) | native-hello-plugin (npm) | unknown | native-hello-plugin = 1.0.0, native-hello-plugin = 1.1.0, native-hello-plugin = 1.2.0 | 無修復版 |
+| [GHSA-6h4f-44fc-hwxw](../entries/ghsa/GHSA-6h4f-44fc-hwxw) | liamthomas (npm) | unknown | liamthomas = 1.0.0 | 無修復版 |
+| [GHSA-9jw4-3q5g-h92r](../entries/ghsa/GHSA-9jw4-3q5g-h92r) | lexiokan (npm) | unknown | lexiokan = 1.0.0 | 無修復版 |
+| [GHSA-gmqg-mvmh-m6j3](../entries/ghsa/GHSA-gmqg-mvmh-m6j3) | plasmite (npm) | unknown | plasmite = 2.0.3 | 無修復版 |
+| [GHSA-mv9v-w9vx-g3jg](../entries/ghsa/GHSA-mv9v-w9vx-g3jg) | leticiacosta (npm) | unknown | leticiacosta = 1.0.0 | 無修復版 |
+| [GHSA-rmfj-8v3r-h2fc](../entries/ghsa/GHSA-rmfj-8v3r-h2fc) | panrouter-admin (npm) | unknown | panrouter-admin = 5.0.0 | 無修復版 |
+| [GHSA-rr7x-2gg5-2g7v](../entries/ghsa/GHSA-rr7x-2gg5-2g7v) | @disjukr/execute (npm) | unknown | @disjukr/execute = 0.1.11 | 無修復版 |

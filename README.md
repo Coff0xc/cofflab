@@ -20,7 +20,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Web / CMS (745)](categories/web.md)
 - [AI / LLM (173)](categories/ai.md)
 - [Network & Security (577)](categories/net.md)
-- [Runtime / Framework / Browser (350)](categories/runtime.md)
+- [Runtime / Framework / Browser (358)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
@@ -1537,7 +1537,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-150458](entries/2026/150000/CVE-2026-150458) | BlackVue K970X Plus | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | BlackVue K970X Plus firmware 1.003 | unknown |
 | [CVE-2026-141275](entries/2026/140000/CVE-2026-141275) | Ivanti Virtual Traffic Manager | 3.1 9.8 (GHSA) | 22.9R6 及更早 | 22.9R7 |
 
-### Runtime / Framework / Browser (350)
+### Runtime / Framework / Browser (358)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1891,6 +1891,14 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [GHSA-xr53-m4f4-3446](entries/ghsa/GHSA-xr53-m4f4-3446) | @rizzxdc/baileys (npm) | unknown | @rizzxdc/baileys >= 0 | 無修復版 |
 | [GHSA-xrmq-fjjj-phvf](entries/ghsa/GHSA-xrmq-fjjj-phvf) | @dyyxyzz/libsignal-dyysilence (npm) | unknown | @dyyxyzz/libsignal-dyysilence >= 0 | 無修復版 |
 | [GHSA-xv64-x48r-66cf](entries/ghsa/GHSA-xv64-x48r-66cf) | bilderlingspay (rubygems) | unknown | bilderlingspay = 0.1.0 | 無修復版 |
+| [GHSA-35x7-6f5p-949f](entries/ghsa/GHSA-35x7-6f5p-949f) | liamharris (npm) | unknown | liamharris = 1.0.0 | 無修復版 |
+| [GHSA-5x2f-2vr8-542m](entries/ghsa/GHSA-5x2f-2vr8-542m) | native-hello-plugin (npm) | unknown | native-hello-plugin = 1.0.0, native-hello-plugin = 1.1.0, native-hello-plugin = 1.2.0 | 無修復版 |
+| [GHSA-6h4f-44fc-hwxw](entries/ghsa/GHSA-6h4f-44fc-hwxw) | liamthomas (npm) | unknown | liamthomas = 1.0.0 | 無修復版 |
+| [GHSA-9jw4-3q5g-h92r](entries/ghsa/GHSA-9jw4-3q5g-h92r) | lexiokan (npm) | unknown | lexiokan = 1.0.0 | 無修復版 |
+| [GHSA-gmqg-mvmh-m6j3](entries/ghsa/GHSA-gmqg-mvmh-m6j3) | plasmite (npm) | unknown | plasmite = 2.0.3 | 無修復版 |
+| [GHSA-mv9v-w9vx-g3jg](entries/ghsa/GHSA-mv9v-w9vx-g3jg) | leticiacosta (npm) | unknown | leticiacosta = 1.0.0 | 無修復版 |
+| [GHSA-rmfj-8v3r-h2fc](entries/ghsa/GHSA-rmfj-8v3r-h2fc) | panrouter-admin (npm) | unknown | panrouter-admin = 5.0.0 | 無修復版 |
+| [GHSA-rr7x-2gg5-2g7v](entries/ghsa/GHSA-rr7x-2gg5-2g7v) | @disjukr/execute (npm) | unknown | @disjukr/execute = 0.1.11 | 無修復版 |
 
 ### Database (65)
 

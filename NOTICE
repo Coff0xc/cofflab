@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-13): 2130 entries, 2221 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-13): 2138 entries, 2229 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -6402,6 +6402,9 @@ GHSA-2h6m-rrhg-cvvf
 GHSA-347q-j6h8-g3hw
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-347q-j6h8-g3hw
+GHSA-35x7-6f5p-949f
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-35x7-6f5p-949f
 GHSA-39qq-m3wr-j8qv
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-39qq-m3wr-j8qv
@@ -6426,6 +6429,12 @@ GHSA-5rq2-4mjm-m7q2
 GHSA-5wpq-gm9f-c4j5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5wpq-gm9f-c4j5
+GHSA-5x2f-2vr8-542m
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-5x2f-2vr8-542m
+GHSA-6h4f-44fc-hwxw
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-6h4f-44fc-hwxw
 GHSA-743w-g9pf-8p94
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/tastyigniter/TastyIgniter/security-advisories/GHSA-743w-g9pf-8p94
@@ -6459,6 +6468,9 @@ GHSA-8rvr-83wp-c889
 GHSA-997x-r2vh-w8r5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-997x-r2vh-w8r5
+GHSA-9jw4-3q5g-h92r
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-9jw4-3q5g-h92r
 GHSA-c6v2-r6gf-p6mw
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c6v2-r6gf-p6mw
@@ -6477,6 +6489,9 @@ GHSA-g5c8-w9fp-h5vm
 GHSA-g9x9-q7qj-6mv5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/WWBN/AVideo/security-advisories/GHSA-g9x9-q7qj-6mv5
+GHSA-gmqg-mvmh-m6j3
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-gmqg-mvmh-m6j3
 GHSA-gr4g-6ppf-fw2j
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gr4g-6ppf-fw2j
@@ -6504,6 +6519,9 @@ GHSA-jpg7-8xc8-4j37
 GHSA-jq88-3q69-4v6q
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jq88-3q69-4v6q
+GHSA-mv9v-w9vx-g3jg
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-mv9v-w9vx-g3jg
 GHSA-p7hw-whq9-gg28
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-p7hw-whq9-gg28
@@ -6531,6 +6549,12 @@ GHSA-rgcw-2wxx-4x2f
 GHSA-rj59-9f77-mvg5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/tastyigniter/tastyigniter/security-advisories/GHSA-rj59-9f77-mvg5
+GHSA-rmfj-8v3r-h2fc
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-rmfj-8v3r-h2fc
+GHSA-rr7x-2gg5-2g7v
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-rr7x-2gg5-2g7v
 GHSA-vwqr-4mjv-ffrm
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/frappe/frappe/security-advisories/GHSA-vwqr-4mjv-ffrm
