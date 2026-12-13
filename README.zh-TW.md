@@ -19,8 +19,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (745)](categories/web.zh-TW.md)
 - [AI / LLM (174)](categories/ai.zh-TW.md)
-- [網路與安全 (578)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (362)](categories/runtime.zh-TW.md)
+- [網路與安全 (579)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (366)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -956,7 +956,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-rgcw-2wxx-4x2f](entries/ghsa/GHSA-rgcw-2wxx-4x2f) | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
 | [CVE-2026-151063](entries/2026/150000/CVE-2026-151063) | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07) |  |
 
-### 網路與安全 (578)
+### 網路與安全 (579)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1538,8 +1538,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150458](entries/2026/150000/CVE-2026-150458) | BlackVue K970X Plus | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | BlackVue K970X Plus firmware 1.003 | unknown |
 | [CVE-2026-141275](entries/2026/140000/CVE-2026-141275) | Ivanti Virtual Traffic Manager | 3.1 9.8 (GHSA) | 22.9R6 及更早 | 22.9R7 |
 | [CVE-2026-150724](entries/2026/150000/CVE-2026-150724) | D-Link E15 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | D-Link E15 1.20 |  |
+| [CVE-2026-150737](entries/2026/150000/CVE-2026-150737) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda AC8 V2 firmware V02.03.01.90_multi |  |
 
-### 運行環境 / 框架 / 瀏覽器 (362)
+### 運行環境 / 框架 / 瀏覽器 (366)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1905,6 +1906,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-jp6r-x9hv-7fv3](entries/ghsa/GHSA-jp6r-x9hv-7fv3) | hsight (npm) | unknown | hsight = 0.1.1 | 無修復版 |
 | [GHSA-9cc8-9758-9h2g](entries/ghsa/GHSA-9cc8-9758-9h2g) | pairtty-darwin-arm64 (npm) | unknown | pairtty-darwin-arm64 = 0.2.1 | 無修復版 |
 | [GHSA-fr4c-g78m-cgf2](entries/ghsa/GHSA-fr4c-g78m-cgf2) | @threadedstack/wmd-darwin-arm64 (npm) | unknown | @threadedstack/wmd-darwin-arm64 = 0.1.135 / = 0.1.117 / = 0.1.113 | 無修復版 |
+| [GHSA-3vxg-r4wc-jp5x](entries/ghsa/GHSA-3vxg-r4wc-jp5x) | @deveco-test/deveco-code-darwin-arm64 (npm) | unknown | @deveco-test/deveco-code-darwin-arm64 = 0.0.0-daily-20261214 | 無修復版 |
+| [GHSA-77xg-2hc8-c9pq](entries/ghsa/GHSA-77xg-2hc8-c9pq) | @acidify/yogurt-darwin-arm64 (npm) | unknown | @acidify/yogurt-darwin-arm64 = 0.1.0-dev.277 | 無修復版 |
+| [GHSA-pq2f-894x-m46c](entries/ghsa/GHSA-pq2f-894x-m46c) | @mightybot/chief-darwin-arm64 (npm) | unknown | @mightybot/chief-darwin-arm64 = 0.3.9-rc.2 | 無修復版 |
+| [GHSA-w463-4672-x897](entries/ghsa/GHSA-w463-4672-x897) | @appthreat/parsa-darwin-x64 (npm) | unknown | @appthreat/parsa-darwin-x64 = 2.0.3 | 無修復版 |
 
 ### 資料庫 (65)
 
