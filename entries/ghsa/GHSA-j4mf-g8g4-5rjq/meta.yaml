@@ -1,0 +1,20 @@
+id: GHSA-j4mf-g8g4-5rjq
+category: runtime
+aliases: []
+product: "argus-fim (PyPI)"
+vendor: "PyPI"
+cwe: [CWE-506]
+affected: "argus-fim = 1.1.0、1.2.0、1.3.0"
+fixed: "無修復版"
+advisory:
+- name: GHSA-j4mf-g8g4-5rjq
+  url: https://github.com/advisories/GHSA-j4mf-g8g4-5rjq
+  published: '2026-12-12'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 決定入庫，PoC 程式碼不收。PyPI argus-fim 1.1.0、1.2.0、1.3.0 為惡意版本：setup.py 內混淆代碼於安裝時蒐集系統資訊（硬體、可用資源、IP、名稱等）並外送至 Telegram webhook（OpenSSF MAL-2026-21795）。裝過者應視為整機失陷並從另一台機器輪換密鑰。本倉未執行任何包代碼，僅收 GHSA 通告快照。"
+collected: '2026-12-13'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
