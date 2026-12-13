@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (320)
+# Runtime / Framework / Browser (321)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (320)
+### Runtime / Framework / Browser (321)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -326,3 +326,4 @@
 | [GHSA-xvpp-4q24-p64r](../entries/ghsa/GHSA-xvpp-4q24-p64r) | @yoonseoklee/lac (npm) | unknown | @yoonseoklee/lac = 1.4.2 | 無修復版 |
 | [GHSA-76h5-c8qf-952r](../entries/ghsa/GHSA-76h5-c8qf-952r) | @undefineds.co/xpod-darwin-arm64 (npm) | unknown | @undefineds.co/xpod-darwin-arm64 = 0.4.38 | 無修復版 |
 | [GHSA-2h6m-rrhg-cvvf](../entries/ghsa/GHSA-2h6m-rrhg-cvvf) | lib-python-v1-1 (PyPI) | unknown | lib-python-v1-1 = 1.1.0 | 無修復版 |
+| [GHSA-74rj-pf8x-frv3](../entries/ghsa/GHSA-74rj-pf8x-frv3) | @ttsc/graph-darwin-arm64 (npm) | unknown | @ttsc/graph-darwin-arm64 = 0.39.8 | 無修復版 |
