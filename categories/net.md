@@ -1,8 +1,8 @@
-# Network & Security (579)
+# Network & Security (580)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (579)
+### Network & Security (580)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -585,3 +585,4 @@
 | [CVE-2026-141275](../entries/2026/140000/CVE-2026-141275) | Ivanti Virtual Traffic Manager | 3.1 9.8 (GHSA) | 22.9R6 及更早 | 22.9R7 |
 | [CVE-2026-150724](../entries/2026/150000/CVE-2026-150724) | D-Link E15 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | D-Link E15 1.20 |  |
 | [CVE-2026-150737](../entries/2026/150000/CVE-2026-150737) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda AC8 V2 firmware V02.03.01.90_multi |  |
+| [CVE-2026-6204](../entries/2026/000000/CVE-2026-6204) | LibreNMS | 4.0 8.5 (GHSA); 3.1 7.2 (NVD) | LibreNMS >= 1.48, < 26.3.0 | 26.3.0 |
