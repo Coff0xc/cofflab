@@ -1,0 +1,20 @@
+id: GHSA-pwmf-wpm2-3jgm
+category: ai
+aliases: []
+product: "@zebbern/hacktricks-mcp (npm)"
+vendor: "npm"
+cwe: [CWE-506]
+affected: "@zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8"
+fixed: "無修復版"
+advisory:
+- name: GHSA-pwmf-wpm2-3jgm
+  url: https://github.com/advisories/GHSA-pwmf-wpm2-3jgm
+  published: '2026-12-12'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 決定入庫，PoC 程式碼不收。npm @zebbern/hacktricks-mcp 0.3.2、0.3.6、0.3.8 為惡意版本，通告未載明具體竊取手法，僅載明裝過或運行過的電腦應視為整機失陷、全部密鑰須從另一台機器輪換、移除包不保證清除全部惡意軟體，且無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。"
+collected: '2026-12-13'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
