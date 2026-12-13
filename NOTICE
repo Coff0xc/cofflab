@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-13): 2089 entries, 2180 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-13): 2097 entries, 2188 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -6393,6 +6393,12 @@ CVE-2026-99362
 CVE-2026-99491
   sources/woshigenm-cve-2026-99491  GPL-2.0
                                 https://github.com/woshigenm/CVE-2026-99491
+GHSA-42qq-v8qw-r2xv
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-42qq-v8qw-r2xv
+GHSA-4vhx-6c2m-55hv
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-4vhx-6c2m-55hv
 GHSA-5rq2-4mjm-m7q2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Budibase/budibase/security-advisories/GHSA-5rq2-4mjm-m7q2
@@ -6408,6 +6414,9 @@ GHSA-7wwv-x6mc-pxqx
 GHSA-86w8-pwv3-4vph
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/cubecart/v6/security-advisories/GHSA-86w8-pwv3-4vph
+GHSA-997x-r2vh-w8r5
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-997x-r2vh-w8r5
 GHSA-cfvg-5q96-8mhm
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/rabbitmq/rabbitmq-server/security-advisories/GHSA-cfvg-5q96-8mhm
@@ -6420,21 +6429,36 @@ GHSA-g9x9-q7qj-6mv5
 GHSA-hc35-pcqw-5xjq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/gogs/gogs/security-advisories/GHSA-hc35-pcqw-5xjq
+GHSA-j4mf-g8g4-5rjq
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-j4mf-g8g4-5rjq
 GHSA-p8mc-r577-q897
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-p8mc-r577-q897
+GHSA-pwmf-wpm2-3jgm
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-pwmf-wpm2-3jgm
 GHSA-qjwx-wccq-qmj5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/OpenMage/magento-lts/security-advisories/GHSA-qjwx-wccq-qmj5
+GHSA-qxxf-4692-6m35
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-qxxf-4692-6m35
 GHSA-r2q3-7m4h-63qg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/Budibase/budibase/security-advisories/GHSA-r2q3-7m4h-63qg
+GHSA-rgcw-2wxx-4x2f
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-rgcw-2wxx-4x2f
 GHSA-rj59-9f77-mvg5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/tastyigniter/tastyigniter/security-advisories/GHSA-rj59-9f77-mvg5
 GHSA-vwqr-4mjv-ffrm
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/frappe/frappe/security-advisories/GHSA-vwqr-4mjv-ffrm
+GHSA-xvpp-4q24-p64r
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-xvpp-4q24-p64r
 cacti-core-2026-unauthenticated-rce
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5x85-g4vc-gq53
