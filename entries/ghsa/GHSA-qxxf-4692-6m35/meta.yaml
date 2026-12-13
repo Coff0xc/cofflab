@@ -1,0 +1,20 @@
+id: GHSA-qxxf-4692-6m35
+category: ai
+aliases: []
+product: "anthropic-utils (PyPI)"
+vendor: "PyPI"
+cwe: [CWE-506]
+affected: "anthropic-utils = 0.28.1、0.28.2"
+fixed: "無修復版"
+advisory:
+- name: GHSA-qxxf-4692-6m35
+  url: https://github.com/advisories/GHSA-qxxf-4692-6m35
+  published: '2026-12-13'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 決定入庫，PoC 程式碼不收。PyPI anthropic-utils 0.28.1、0.28.2 為仿冒包：意圖覆蓋真 anthropic 包、在官方 SDK 安裝時觸發，安裝與匯入時外洩瀏覽器資料、加密貨幣錢包、SSH 密鑰、環境變數與其他憑證，setup.py 覆寫 install 命令執行惡意代碼（OpenSSF MAL-2026-21797，戰役 2026-12-anthropic-utils）。裝過者應視為整機失陷並從另一台機器輪換密鑰。本倉未執行任何包代碼，僅收 GHSA 通告快照。"
+collected: '2026-12-13'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
