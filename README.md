@@ -20,7 +20,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Web / CMS (745)](categories/web.md)
 - [AI / LLM (174)](categories/ai.md)
 - [Network & Security (578)](categories/net.md)
-- [Runtime / Framework / Browser (360)](categories/runtime.md)
+- [Runtime / Framework / Browser (362)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
@@ -1539,7 +1539,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-141275](entries/2026/140000/CVE-2026-141275) | Ivanti Virtual Traffic Manager | 3.1 9.8 (GHSA) | 22.9R6 及更早 | 22.9R7 |
 | [CVE-2026-150724](entries/2026/150000/CVE-2026-150724) | D-Link E15 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | D-Link E15 1.20 |  |
 
-### Runtime / Framework / Browser (360)
+### Runtime / Framework / Browser (362)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1903,6 +1903,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [GHSA-rr7x-2gg5-2g7v](entries/ghsa/GHSA-rr7x-2gg5-2g7v) | @disjukr/execute (npm) | unknown | @disjukr/execute = 0.1.11 | 無修復版 |
 | [GHSA-4rm8-c2c7-2qhv](entries/ghsa/GHSA-4rm8-c2c7-2qhv) | dsh-pcwork (npm) | unknown | dsh-pcwork = 0.3.0 | 無修復版 |
 | [GHSA-jp6r-x9hv-7fv3](entries/ghsa/GHSA-jp6r-x9hv-7fv3) | hsight (npm) | unknown | hsight = 0.1.1 | 無修復版 |
+| [GHSA-9cc8-9758-9h2g](entries/ghsa/GHSA-9cc8-9758-9h2g) | pairtty-darwin-arm64 (npm) | unknown | pairtty-darwin-arm64 = 0.2.1 | 無修復版 |
+| [GHSA-fr4c-g78m-cgf2](entries/ghsa/GHSA-fr4c-g78m-cgf2) | @threadedstack/wmd-darwin-arm64 (npm) | unknown | @threadedstack/wmd-darwin-arm64 = 0.1.135 / = 0.1.117 / = 0.1.113 | 無修復版 |
 
 ### Database (65)
 
