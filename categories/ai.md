@@ -1,8 +1,8 @@
-# AI / LLM (173)
+# AI / LLM (174)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (173)
+### AI / LLM (174)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -179,3 +179,4 @@
 | [GHSA-pwmf-wpm2-3jgm](../entries/ghsa/GHSA-pwmf-wpm2-3jgm) | @zebbern/hacktricks-mcp (npm) | unknown | @zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8 | 無修復版 |
 | [GHSA-qxxf-4692-6m35](../entries/ghsa/GHSA-qxxf-4692-6m35) | anthropic-utils (PyPI) | unknown | anthropic-utils = 0.28.1、0.28.2 | 無修復版 |
 | [GHSA-rgcw-2wxx-4x2f](../entries/ghsa/GHSA-rgcw-2wxx-4x2f) | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
+| [CVE-2026-151063](../entries/2026/150000/CVE-2026-151063) | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07) |  |

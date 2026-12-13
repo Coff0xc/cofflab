@@ -18,9 +18,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 ## 分類
 
 - [Web / CMS (745)](categories/web.zh-TW.md)
-- [AI / LLM (173)](categories/ai.zh-TW.md)
-- [網路與安全 (577)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (358)](categories/runtime.zh-TW.md)
+- [AI / LLM (174)](categories/ai.zh-TW.md)
+- [網路與安全 (578)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (360)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -777,7 +777,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150705](entries/2026/150000/CVE-2026-150705) | goshs | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | goshs 2.1.1 through 2.1.9 | v2.2.0 |
 | [CVE-2026-141170](entries/2026/140000/CVE-2026-141170) | Magnolia DX Core / CMS Community Edition | 3.1 9.8 (GHSA) | Magnolia 6.2 < 6.2.78-sp1, 6.3 < 6.3.28-sp1, 6.4 < 6.4.11-sp1 | 6.2.78-sp1 / 6.3.28-sp1 / 6.4.11-sp1 |
 
-### AI / LLM (173)
+### AI / LLM (174)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -954,8 +954,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-pwmf-wpm2-3jgm](entries/ghsa/GHSA-pwmf-wpm2-3jgm) | @zebbern/hacktricks-mcp (npm) | unknown | @zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8 | 無修復版 |
 | [GHSA-qxxf-4692-6m35](entries/ghsa/GHSA-qxxf-4692-6m35) | anthropic-utils (PyPI) | unknown | anthropic-utils = 0.28.1、0.28.2 | 無修復版 |
 | [GHSA-rgcw-2wxx-4x2f](entries/ghsa/GHSA-rgcw-2wxx-4x2f) | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
+| [CVE-2026-151063](entries/2026/150000/CVE-2026-151063) | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07) |  |
 
-### 網路與安全 (577)
+### 網路與安全 (578)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1536,8 +1537,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150457](entries/2026/150000/CVE-2026-150457) | BlackVue DR590X-2CH | 4.0 8.5 (VulDB); 3.1 8.8 (VulDB) | BlackVue DR590X-2CH firmware 1.010 | unknown |
 | [CVE-2026-150458](entries/2026/150000/CVE-2026-150458) | BlackVue K970X Plus | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | BlackVue K970X Plus firmware 1.003 | unknown |
 | [CVE-2026-141275](entries/2026/140000/CVE-2026-141275) | Ivanti Virtual Traffic Manager | 3.1 9.8 (GHSA) | 22.9R6 及更早 | 22.9R7 |
+| [CVE-2026-150724](entries/2026/150000/CVE-2026-150724) | D-Link E15 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | D-Link E15 1.20 |  |
 
-### 運行環境 / 框架 / 瀏覽器 (358)
+### 運行環境 / 框架 / 瀏覽器 (360)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1899,6 +1901,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-mv9v-w9vx-g3jg](entries/ghsa/GHSA-mv9v-w9vx-g3jg) | leticiacosta (npm) | unknown | leticiacosta = 1.0.0 | 無修復版 |
 | [GHSA-rmfj-8v3r-h2fc](entries/ghsa/GHSA-rmfj-8v3r-h2fc) | panrouter-admin (npm) | unknown | panrouter-admin = 5.0.0 | 無修復版 |
 | [GHSA-rr7x-2gg5-2g7v](entries/ghsa/GHSA-rr7x-2gg5-2g7v) | @disjukr/execute (npm) | unknown | @disjukr/execute = 0.1.11 | 無修復版 |
+| [GHSA-4rm8-c2c7-2qhv](entries/ghsa/GHSA-4rm8-c2c7-2qhv) | dsh-pcwork (npm) | unknown | dsh-pcwork = 0.3.0 | 無修復版 |
+| [GHSA-jp6r-x9hv-7fv3](entries/ghsa/GHSA-jp6r-x9hv-7fv3) | hsight (npm) | unknown | hsight = 0.1.1 | 無修復版 |
 
 ### 資料庫 (65)
 
