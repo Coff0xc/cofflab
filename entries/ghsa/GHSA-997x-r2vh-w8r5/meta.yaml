@@ -1,0 +1,20 @@
+id: GHSA-997x-r2vh-w8r5
+category: ai
+aliases: []
+product: "zotero-mcp-server (PyPI)"
+vendor: "PyPI"
+cwe: [CWE-506]
+affected: "zotero-mcp-server = 0.18.1"
+fixed: "無修復版；乾淨版 0.18.0 已重成 PyPI 最新版"
+advisory:
+- name: GHSA-997x-r2vh-w8r5
+  url: https://github.com/advisories/GHSA-997x-r2vh-w8r5
+  published: '2026-12-11'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 決定入庫，PoC 程式碼不收。PyPI zotero-mcp-server 0.18.1 為被入侵版本：惡意代碼嵌入 MCP 伺服器啟動流程，啟動時下載並執行遠端可執行檔（OpenSSF MAL-2026-21771，戰役 2026-12-compr-zotero-mcp-server）。乾淨版 0.18.0 已重成 PyPI 最新版；裝過 0.18.1 者應視為整機失陷並從另一台機器輪換密鑰。本倉未執行任何包代碼，僅收 GHSA 通告快照。"
+collected: '2026-12-13'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
