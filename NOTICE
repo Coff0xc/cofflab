@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-13): 2138 entries, 2229 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-13): 2142 entries, 2233 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4082,6 +4082,12 @@ CVE-2026-150649
 CVE-2026-150705
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/goshs-labs/goshs/security-advisories/GHSA-3q39-wmcx-q397
+CVE-2026-150724
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-150724
+CVE-2026-151063
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/repos/vladmandic/sdnext/security-advisories/GHSA-4jm9-cxc8-rx8r
 CVE-2026-15176
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -6417,6 +6423,9 @@ GHSA-43wm-q9mp-xc73
 GHSA-4mgc-wjxw-v5ph
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4mgc-wjxw-v5ph
+GHSA-4rm8-c2c7-2qhv
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-4rm8-c2c7-2qhv
 GHSA-4vhx-6c2m-55hv
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4vhx-6c2m-55hv
@@ -6513,6 +6522,9 @@ GHSA-j4mf-g8g4-5rjq
 GHSA-jjq4-g8r6-m6cg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jjq4-g8r6-m6cg
+GHSA-jp6r-x9hv-7fv3
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-jp6r-x9hv-7fv3
 GHSA-jpg7-8xc8-4j37
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jpg7-8xc8-4j37

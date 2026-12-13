@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T15:41:38Z",
+  "generated": "2026-12-13T16:42:18Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2138,
+  "entries": 2142,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -43764,6 +43764,56 @@
       ]
     },
     {
+      "id": "CVE-2026-151063",
+      "product": {
+        "en": "SD.Next",
+        "zh-TW": "SD.Next"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07)",
+      "fixed": "",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-352"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "csrf"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/repos/vladmandic/sdnext/security-advisories/GHSA-4jm9-cxc8-rx8r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-130151",
       "product": {
         "en": "Okta Privileged Access Gateway",
@@ -71972,6 +72022,56 @@
       ]
     },
     {
+      "id": "CVE-2026-150724",
+      "product": {
+        "en": "D-Link E15",
+        "zh-TW": "D-Link E15"
+      },
+      "score": "3.1 9.1 (VulDB); 4.0 8.5 (VulDB)",
+      "affected": "D-Link E15 1.20",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-150724",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -88307,6 +88407,74 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-rr7x-2gg5-2g7v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4rm8-c2c7-2qhv",
+      "product": {
+        "en": "dsh-pcwork (npm)",
+        "zh-TW": "dsh-pcwork (npm)"
+      },
+      "score": "unknown",
+      "affected": "dsh-pcwork = 0.3.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4rm8-c2c7-2qhv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-jp6r-x9hv-7fv3",
+      "product": {
+        "en": "hsight (npm)",
+        "zh-TW": "hsight (npm)"
+      },
+      "score": "unknown",
+      "affected": "hsight = 0.1.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-13",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-jp6r-x9hv-7fv3",
           "license": "unknown"
         }
       ]

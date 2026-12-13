@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（358）
+# 運行環境 / 框架 / 瀏覽器（360）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (358)
+### 運行環境 / 框架 / 瀏覽器 (360)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -364,3 +364,5 @@
 | [GHSA-mv9v-w9vx-g3jg](../entries/ghsa/GHSA-mv9v-w9vx-g3jg) | leticiacosta (npm) | unknown | leticiacosta = 1.0.0 | 無修復版 |
 | [GHSA-rmfj-8v3r-h2fc](../entries/ghsa/GHSA-rmfj-8v3r-h2fc) | panrouter-admin (npm) | unknown | panrouter-admin = 5.0.0 | 無修復版 |
 | [GHSA-rr7x-2gg5-2g7v](../entries/ghsa/GHSA-rr7x-2gg5-2g7v) | @disjukr/execute (npm) | unknown | @disjukr/execute = 0.1.11 | 無修復版 |
+| [GHSA-4rm8-c2c7-2qhv](../entries/ghsa/GHSA-4rm8-c2c7-2qhv) | dsh-pcwork (npm) | unknown | dsh-pcwork = 0.3.0 | 無修復版 |
+| [GHSA-jp6r-x9hv-7fv3](../entries/ghsa/GHSA-jp6r-x9hv-7fv3) | hsight (npm) | unknown | hsight = 0.1.1 | 無修復版 |
