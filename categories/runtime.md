@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (366)
+# Runtime / Framework / Browser (368)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (366)
+### Runtime / Framework / Browser (368)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -372,3 +372,5 @@
 | [GHSA-77xg-2hc8-c9pq](../entries/ghsa/GHSA-77xg-2hc8-c9pq) | @acidify/yogurt-darwin-arm64 (npm) | unknown | @acidify/yogurt-darwin-arm64 = 0.1.0-dev.277 | 無修復版 |
 | [GHSA-pq2f-894x-m46c](../entries/ghsa/GHSA-pq2f-894x-m46c) | @mightybot/chief-darwin-arm64 (npm) | unknown | @mightybot/chief-darwin-arm64 = 0.3.9-rc.2 | 無修復版 |
 | [GHSA-w463-4672-x897](../entries/ghsa/GHSA-w463-4672-x897) | @appthreat/parsa-darwin-x64 (npm) | unknown | @appthreat/parsa-darwin-x64 = 2.0.3 | 無修復版 |
+| [GHSA-mcrx-f8qh-m42q](../entries/ghsa/GHSA-mcrx-f8qh-m42q) | lib-python-v1-7 (PyPI) | unknown | lib-python-v1-7 = 1.7.1 | 無修復版 |
+| [GHSA-phf2-q8v7-954q](../entries/ghsa/GHSA-phf2-q8v7-954q) | miloco (PyPI) | unknown | miloco = 99.0.0 | 無修復版 |
