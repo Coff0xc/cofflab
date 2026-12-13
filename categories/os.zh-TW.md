@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（219）
+# 作業系統 / 系統 / DevOps（220）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (219)
+### 作業系統 / 系統 / DevOps (220)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -225,3 +225,4 @@
 | [CVE-2026-122991](../entries/2026/120000/CVE-2026-122991) | OpenStack Ironic | 3.1 8.6 (GHSA) | OpenStack Ironic < 39.0.1 | 39.0.1 |
 | [CVE-2026-86329](../entries/2026/080000/CVE-2026-86329) | NooBaa (Multi-Cloud Object Gateway) | 3.1 9.8 (Red Hat) | NooBaa (Multi-Cloud Object Gateway, OpenShift Data Foundation) — account_api.create_account endpoint |  |
 | [CVE-2026-150514](../entries/2026/150000/CVE-2026-150514) | socket-proxy | 3.1 9.6 (GHSA); 4.0 9.4 (VulnCheck) | socket-proxy >= 1.8.0, <= 1.12.3 | 1.13.0 |
+| [CVE-2026-150454](../entries/2026/150000/CVE-2026-150454) | NASA Core Flight System (cFS) TO_LAB | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | NASA Core Flight System up to 7.0.2-rc2-oss (TO_LAB, all public revisions of nasa/to_lab) | unknown |
