@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T14:41:30Z",
+  "generated": "2026-12-14T15:40:35Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2193,
+  "entries": 2194,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -90387,6 +90387,40 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-wcgc-mf3r-26vf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-hh8x-9pp5-cpq6",
+      "product": {
+        "en": "@artzen/uibox (>= 0)",
+        "zh-TW": "@artzen/uibox (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "@artzen/uibox >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-hh8x-9pp5-cpq6",
           "license": "unknown"
         }
       ]
