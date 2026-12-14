@@ -1,0 +1,23 @@
+id: GHSA-h3qc-qw2c-23r9
+category: runtime
+aliases: []
+product: '@danielparker04051997/glow-tele (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@danielparker04051997/glow-tele = 0.1.0／= 0.1.1'
+fixed: 無修復版
+advisory:
+- name: GHSA-h3qc-qw2c-23r9
+  url: https://github.com/advisories/GHSA-h3qc-qw2c-23r9
+  published: '2026-12-14'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm @danielparker04051997/glow-tele
+  = 0.1.0／= 0.1.1 為惡意版本，通告載明：與同帳號 glow-vaults-sdk 共用同一 install hook，postinstall 執行 src/tele.js，蒐集主機名、Node
+  版本、CI 與 GitHub 倉庫變數、~/.npmrc 是否存在，及名稱符合 PK／KEY／SECRET／TOKEN 等樣式之環境變數前 8 字元並外送。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-14'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
