@@ -1,0 +1,20 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-grv4-qgx2-9qp7
+commit: n/a
+content_sha256: 3ca63f70b72783c31c9877830bd07e7f514604b4fef6f28b04906b5b5e169b3f
+collected: '2026-12-14'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：全球 Advisory API 通告全文 JSON 快照（CRLF 已轉 LF 後計算目錄雜湊），惡意包通告（無 CVE、無 CVSS
+    分數、CWE-506），載明影響版本（@camera.ui/camera-ui-nvr-darwin-amd64 = 1.8.5）與修復情形（無修復版）；快照為
+    JSON 文字，未執行任何包代碼；已掃描常見密鑰格式，無命中。
+
+
+    deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory JSON only; PoC/malicious package code not taken'
+dropped: []
+maturity: trigger
