@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-14): 2168 entries, 2259 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-14): 2171 entries, 2262 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3500,6 +3500,9 @@ CVE-2026-144316
 CVE-2026-144337
   sources/ghsa-c7xx-cfff-m72m   license unknown
                                 https://github.com/advisories/GHSA-c7xx-cfff-m72m
+CVE-2026-144346
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-m54r-5xwr-7qhc
 CVE-2026-144410
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-vhxj-2424-338h
@@ -5912,6 +5915,9 @@ CVE-2026-90866
 CVE-2026-90868
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-90868
+CVE-2026-90898
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-gqjq-cgxr-8c7c
 CVE-2026-91115
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -6414,6 +6420,9 @@ CVE-2026-99362
 CVE-2026-99491
   sources/woshigenm-cve-2026-99491  GPL-2.0
                                 https://github.com/woshigenm/CVE-2026-99491
+GHSA-28cj-36g5-9g4m
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-28cj-36g5-9g4m
 GHSA-2h6m-rrhg-cvvf
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2h6m-rrhg-cvvf
