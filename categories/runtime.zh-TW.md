@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（370）
+# 運行環境 / 框架 / 瀏覽器（371）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (370)
+### 運行環境 / 框架 / 瀏覽器 (371)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -376,3 +376,4 @@
 | [GHSA-phf2-q8v7-954q](../entries/ghsa/GHSA-phf2-q8v7-954q) | miloco (PyPI) | unknown | miloco = 99.0.0 | 無修復版 |
 | [GHSA-3g2f-6qvx-69ww](../entries/ghsa/GHSA-3g2f-6qvx-69ww) | ravi.bot (npm) | unknown | ravi.bot = 3.261213.12 | 無修復版 |
 | [GHSA-ff67-9mcm-2ffq](../entries/ghsa/GHSA-ff67-9mcm-2ffq) | @dcl-regenesislabs/bevy-headless-server-darwin-x64 (npm) | unknown | @dcl-regenesislabs/bevy-headless-server-darwin-x64 = 0.1.0-49136094955.commit-93b7eef / = 0.1.0-49156024318.commit-b9e6273 | 無修復版 |
+| [GHSA-mmmc-mf7w-pmrp](../entries/ghsa/GHSA-mmmc-mf7w-pmrp) | @imferno/darwin-x64 (npm) | unknown | @imferno/darwin-x64 = 4.0.0-beta.b1fea0f8 | 無修復版 |

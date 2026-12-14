@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T02:40:58Z",
+  "generated": "2026-12-14T03:41:33Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2154,
+  "entries": 2155,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -88915,6 +88915,40 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-ff67-9mcm-2ffq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mmmc-mf7w-pmrp",
+      "product": {
+        "en": "@imferno/darwin-x64 (npm)",
+        "zh-TW": "@imferno/darwin-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@imferno/darwin-x64 = 4.0.0-beta.b1fea0f8",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mmmc-mf7w-pmrp",
           "license": "unknown"
         }
       ]

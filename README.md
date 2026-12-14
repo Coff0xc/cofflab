@@ -20,7 +20,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 - [Web / CMS (745)](categories/web.md)
 - [AI / LLM (174)](categories/ai.md)
 - [Network & Security (580)](categories/net.md)
-- [Runtime / Framework / Browser (370)](categories/runtime.md)
+- [Runtime / Framework / Browser (371)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
@@ -1541,7 +1541,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-150737](entries/2026/150000/CVE-2026-150737) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda AC8 V2 firmware V02.03.01.90_multi |  |
 | [CVE-2026-6204](entries/2026/000000/CVE-2026-6204) | LibreNMS | 4.0 8.5 (GHSA); 3.1 7.2 (NVD) | LibreNMS >= 1.48, < 26.3.0 | 26.3.0 |
 
-### Runtime / Framework / Browser (370)
+### Runtime / Framework / Browser (371)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1915,6 +1915,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [GHSA-phf2-q8v7-954q](entries/ghsa/GHSA-phf2-q8v7-954q) | miloco (PyPI) | unknown | miloco = 99.0.0 | 無修復版 |
 | [GHSA-3g2f-6qvx-69ww](entries/ghsa/GHSA-3g2f-6qvx-69ww) | ravi.bot (npm) | unknown | ravi.bot = 3.261213.12 | 無修復版 |
 | [GHSA-ff67-9mcm-2ffq](entries/ghsa/GHSA-ff67-9mcm-2ffq) | @dcl-regenesislabs/bevy-headless-server-darwin-x64 (npm) | unknown | @dcl-regenesislabs/bevy-headless-server-darwin-x64 = 0.1.0-49136094955.commit-93b7eef / = 0.1.0-49156024318.commit-b9e6273 | 無修復版 |
+| [GHSA-mmmc-mf7w-pmrp](entries/ghsa/GHSA-mmmc-mf7w-pmrp) | @imferno/darwin-x64 (npm) | unknown | @imferno/darwin-x64 = 4.0.0-beta.b1fea0f8 | 無修復版 |
 
 ### Database (65)
 
