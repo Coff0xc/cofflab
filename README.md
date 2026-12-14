@@ -17,17 +17,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (745)](categories/web.md)
-- [AI / LLM (175)](categories/ai.md)
+- [Web / CMS (746)](categories/web.md)
+- [AI / LLM (176)](categories/ai.md)
 - [Network & Security (581)](categories/net.md)
-- [Runtime / Framework / Browser (382)](categories/runtime.md)
+- [Runtime / Framework / Browser (383)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (745)
+### Web / CMS (746)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -776,8 +776,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-150644](entries/2026/150000/CVE-2026-150644) | Hanko | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Hanko backend <= 3.2.1 (deployments without secret_keys configured) | 3.2.2 |
 | [CVE-2026-150705](entries/2026/150000/CVE-2026-150705) | goshs | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | goshs 2.1.1 through 2.1.9 | v2.2.0 |
 | [CVE-2026-141170](entries/2026/140000/CVE-2026-141170) | Magnolia DX Core / CMS Community Edition | 3.1 9.8 (GHSA) | Magnolia 6.2 < 6.2.78-sp1, 6.3 < 6.3.28-sp1, 6.4 < 6.4.11-sp1 | 6.2.78-sp1 / 6.3.28-sp1 / 6.4.11-sp1 |
+| [CVE-2026-144346](entries/2026/140000/CVE-2026-144346) | JetAppointment (jet-appointments-booking) | 3.1 9.8 (GHSA) | JetAppointment（jet-appointments-booking）≤ 2.5.3（須 JetEngine 啟用，經 JetFormBuilder 預約表單） | 2.5.4 |
 
-### AI / LLM (175)
+### AI / LLM (176)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -956,6 +957,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [GHSA-rgcw-2wxx-4x2f](entries/ghsa/GHSA-rgcw-2wxx-4x2f) | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
 | [CVE-2026-151063](entries/2026/150000/CVE-2026-151063) | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07) |  |
 | [CVE-2026-150804](entries/2026/150000/CVE-2026-150804) | open-gsd gsd-core | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | open-gsd gsd-core ≤ 1.24.0（gsd-mcp-server） | 修復 commit 96844df6e5c5e9adab0d9ebd9605bc73e1c52b97 |
+| [CVE-2026-90898](entries/2026/090000/CVE-2026-90898) | Bifrost AI gateway | 3.1 9.8 (JFrog) | Bifrost transports < 2.1.0（含 1.6.x 全線；管理認證關閉時，governance.auth_config.is_enabled=false 為預設） | transports 2.1.0 |
 
 ### Network & Security (581)
 
@@ -1543,7 +1545,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-6204](entries/2026/000000/CVE-2026-6204) | LibreNMS | 4.0 8.5 (GHSA); 3.1 7.2 (NVD) | LibreNMS >= 1.48, < 26.3.0 | 26.3.0 |
 | [CVE-2026-150795](entries/2026/150000/CVE-2026-150795) | TOTOLINK A950RG | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK A950RG 4.1.2cu.5204_B20210112／4.1.2cu.5268_B20221104 |  |
 
-### Runtime / Framework / Browser (382)
+### Runtime / Framework / Browser (383)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1929,6 +1931,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [GHSA-vhgg-jx5j-29f2](entries/ghsa/GHSA-vhgg-jx5j-29f2) | danzvip (npm) | unknown | danzvip = 1.0.0 | 無修復版 |
 | [GHSA-w8rm-44g3-wr5p](entries/ghsa/GHSA-w8rm-44g3-wr5p) | arslanmd-baileys (npm) | unknown | arslanmd-baileys = 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7／= 1.0.8 | 無修復版 |
 | [GHSA-xppx-qcw2-2rr2](entries/ghsa/GHSA-xppx-qcw2-2rr2) | github.com/zannbryan-lab/go-sdk (Go) | unknown | github.com/zannbryan-lab/go-sdk < 0.1.0 | 0.1.0 |
+| [GHSA-28cj-36g5-9g4m](entries/ghsa/GHSA-28cj-36g5-9g4m) | @uniclipboard/cli-linux-x64 (npm) | unknown | @uniclipboard/cli-linux-x64 = 2.4.0-build.2 | 無修復版 |
 
 ### Database (65)
 
