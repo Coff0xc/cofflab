@@ -1,8 +1,8 @@
-# 網路與安全（588）
+# 網路與安全（590）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (588)
+### 網路與安全 (590)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -594,3 +594,5 @@
 | [CVE-2026-151116](../entries/2026/150000/CVE-2026-151116) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151117](../entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151118](../entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
+| [CVE-2026-151302](../entries/2026/150000/CVE-2026-151302) | Tenda W18E | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Tenda W18E V2.0 16.01.0.23(5258) | 無修復版 |
+| [CVE-2026-151308](../entries/2026/150000/CVE-2026-151308) | D-Link DCS-6501LH | 3.1 9.0 (VulDB); 4.0 9.0 (VulDB) | D-Link DCS-6501LH 3.03.02 | 無修復版 |
