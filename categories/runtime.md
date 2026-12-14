@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (444)
+# Runtime / Framework / Browser (454)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (444)
+### Runtime / Framework / Browser (454)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -450,3 +450,13 @@
 | [GHSA-v4x5-chgw-vmfr](../entries/ghsa/GHSA-v4x5-chgw-vmfr) | aetheria-baileys (>= 0) | unknown | aetheria-baileys >= 0 | 無修復版 |
 | [GHSA-vx92-2fxx-7p3j](../entries/ghsa/GHSA-vx92-2fxx-7p3j) | mycore-common (>= 0) | unknown | mycore-common >= 0 | 無修復版 |
 | [GHSA-x6v4-xgh7-xv9p](../entries/ghsa/GHSA-x6v4-xgh7-xv9p) | mycore-processor-sdk (>= 0) | unknown | mycore-processor-sdk >= 0 | 無修復版 |
+| [GHSA-5cr9-vm24-6jcj](../entries/ghsa/GHSA-5cr9-vm24-6jcj) | @betterleaks/cli-darwin-x64 (= 2.0.0-rc.21) | unknown | @betterleaks/cli-darwin-x64 = 2.0.0-rc.21 | 無修復版 |
+| [GHSA-97ff-p4fw-9xpj](../entries/ghsa/GHSA-97ff-p4fw-9xpj) | @dcloude/baileys (>= 0) | unknown | @dcloude/baileys >= 0 | 無修復版 |
+| [GHSA-9jm5-6gfj-3wrc](../entries/ghsa/GHSA-9jm5-6gfj-3wrc) | @brrrty/darwin-x64 (= 0.2.78) | unknown | @brrrty/darwin-x64 = 0.2.78 | 無修復版 |
+| [GHSA-f8wm-jh3r-5jcj](../entries/ghsa/GHSA-f8wm-jh3r-5jcj) | @exla/rudder (= 5.1.49, = 5.1.57) | unknown | @exla/rudder = 5.1.49, @exla/rudder = 5.1.57 | 無修復版 |
+| [GHSA-grv4-qgx2-9qp7](../entries/ghsa/GHSA-grv4-qgx2-9qp7) | @camera.ui/camera-ui-nvr-darwin-amd64 (= 1.8.5) | unknown | @camera.ui/camera-ui-nvr-darwin-amd64 = 1.8.5 | 無修復版 |
+| [GHSA-hcv6-4mww-7p6r](../entries/ghsa/GHSA-hcv6-4mww-7p6r) | ludus-cli-darwin-x64 (= 0.13.1) | unknown | ludus-cli-darwin-x64 = 0.13.1 | 無修復版 |
+| [GHSA-mjm7-prwf-rx4m](../entries/ghsa/GHSA-mjm7-prwf-rx4m) | @0xff-ai/ael-darwin-arm64 (= 0.2.0) | unknown | @0xff-ai/ael-darwin-arm64 = 0.2.0 | 無修復版 |
+| [GHSA-pgpp-33m2-78rf](../entries/ghsa/GHSA-pgpp-33m2-78rf) | @sedge-hq/sedge-darwin-arm64 (= 0.26.2) | unknown | @sedge-hq/sedge-darwin-arm64 = 0.26.2 | 無修復版 |
+| [GHSA-r2x5-rvqj-h9wr](../entries/ghsa/GHSA-r2x5-rvqj-h9wr) | @keb-org/consol-darwin-x64 (= 0.4.0) | unknown | @keb-org/consol-darwin-x64 = 0.4.0 | 無修復版 |
+| [GHSA-r3g8-pm3x-hm5m](../entries/ghsa/GHSA-r3g8-pm3x-hm5m) | @xuansi/darwin-arm64 (= 0.8.0) | unknown | @xuansi/darwin-arm64 = 0.8.0 | 無修復版 |
