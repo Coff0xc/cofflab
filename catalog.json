@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T17:40:37Z",
+  "generated": "2026-12-14T18:42:28Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2218,
+  "entries": 2239,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -91237,6 +91237,720 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-vvgh-pjc9-9hrc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2f79-64cw-mcw3",
+      "product": {
+        "en": "enfuce-mca-sdk (>= 0)",
+        "zh-TW": "enfuce-mca-sdk (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "enfuce-mca-sdk >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-2f79-64cw-mcw3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-34c6-hjrr-p3cw",
+      "product": {
+        "en": "neun-by-neun (>= 0)",
+        "zh-TW": "neun-by-neun (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "neun-by-neun >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-34c6-hjrr-p3cw",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3vrg-7qqp-h2cj",
+      "product": {
+        "en": "@system-inc/cohere-darwin-arm64 (= 0.2.989)",
+        "zh-TW": "@system-inc/cohere-darwin-arm64 (= 0.2.989)"
+      },
+      "score": "unknown",
+      "affected": "@system-inc/cohere-darwin-arm64 = 0.2.989",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3vrg-7qqp-h2cj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-449p-jjgr-h25m",
+      "product": {
+        "en": "@fullstacked/darwin-x64 (= 1.0.2-1946)",
+        "zh-TW": "@fullstacked/darwin-x64 (= 1.0.2-1946)"
+      },
+      "score": "unknown",
+      "affected": "@fullstacked/darwin-x64 = 1.0.2-1946",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-449p-jjgr-h25m",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4cpj-9v67-fvh8",
+      "product": {
+        "en": "@imferno/darwin-arm64 (= 4.0.0-feat-scm-signer-asset-map-folder.4c8997c, = 4.0.0-beta.96f12be5)",
+        "zh-TW": "@imferno/darwin-arm64 (= 4.0.0-feat-scm-signer-asset-map-folder.4c8997c, = 4.0.0-beta.96f12be5)"
+      },
+      "score": "unknown",
+      "affected": "@imferno/darwin-arm64 = 4.0.0-feat-scm-signer-asset-map-folder.4c8997c, @imferno/darwin-arm64 = 4.0.0-beta.96f12be5",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4cpj-9v67-fvh8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-55j5-j2wc-53w3",
+      "product": {
+        "en": "demo-pkg-e2e (>= 0)",
+        "zh-TW": "demo-pkg-e2e (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "demo-pkg-e2e >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-55j5-j2wc-53w3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6pcj-3qhj-gqqh",
+      "product": {
+        "en": "gate-local-mcp (>= 0)",
+        "zh-TW": "gate-local-mcp (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "gate-local-mcp >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6pcj-3qhj-gqqh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-7px5-hjh2-pwhh",
+      "product": {
+        "en": "mycore-ledger-sdk (>= 0)",
+        "zh-TW": "mycore-ledger-sdk (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "mycore-ledger-sdk >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7px5-hjh2-pwhh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-95w7-9vg2-7fr7",
+      "product": {
+        "en": "mycore-core (>= 0)",
+        "zh-TW": "mycore-core (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "mycore-core >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-95w7-9vg2-7fr7",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-96h6-877q-32wv",
+      "product": {
+        "en": "@qinghuangniao/heron-ai (= 0.0.63-darwin-x64)",
+        "zh-TW": "@qinghuangniao/heron-ai (= 0.0.63-darwin-x64)"
+      },
+      "score": "unknown",
+      "affected": "@qinghuangniao/heron-ai = 0.0.63-darwin-x64",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-96h6-877q-32wv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-cc62-qfjh-rqrr",
+      "product": {
+        "en": "dakumangalsingh (= 1.0.0, = 1.0.1, = 1.1.0, = 1.2.0, = 2.0.1)",
+        "zh-TW": "dakumangalsingh (= 1.0.0, = 1.0.1, = 1.1.0, = 1.2.0, = 2.0.1)"
+      },
+      "score": "unknown",
+      "affected": "dakumangalsingh = 1.0.0, dakumangalsingh = 1.0.1, dakumangalsingh = 1.1.0, dakumangalsingh = 1.2.0, dakumangalsingh = 2.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-cc62-qfjh-rqrr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-cv8m-9hj3-7qxc",
+      "product": {
+        "en": "kaspacore-lib (>= 0)",
+        "zh-TW": "kaspacore-lib (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "kaspacore-lib >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-cv8m-9hj3-7qxc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-h6f4-q4wv-hhq5",
+      "product": {
+        "en": "cargo-hub-ui-internal-api (>= 0)",
+        "zh-TW": "cargo-hub-ui-internal-api (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "cargo-hub-ui-internal-api >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-h6f4-q4wv-hhq5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mfg3-4hmp-q22h",
+      "product": {
+        "en": "ra-icons-ide (>= 0)",
+        "zh-TW": "ra-icons-ide (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "ra-icons-ide >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mfg3-4hmp-q22h",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mx42-mr2h-rhhj",
+      "product": {
+        "en": "nine-by-nine (>= 0)",
+        "zh-TW": "nine-by-nine (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "nine-by-nine >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mx42-mr2h-rhhj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-p8c6-v276-v8x5",
+      "product": {
+        "en": "rand-util-sdk (>= 0)",
+        "zh-TW": "rand-util-sdk (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "rand-util-sdk >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-p8c6-v276-v8x5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pr8x-rqwm-rwp3",
+      "product": {
+        "en": "@helder.build/darwin-x64 (= 0.1.0-nightly.20261211.605930e)",
+        "zh-TW": "@helder.build/darwin-x64 (= 0.1.0-nightly.20261211.605930e)"
+      },
+      "score": "unknown",
+      "affected": "@helder.build/darwin-x64 = 0.1.0-nightly.20261211.605930e",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-pr8x-rqwm-rwp3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-r6qq-pvgw-r6q2",
+      "product": {
+        "en": "mycore-sdk (>= 0)",
+        "zh-TW": "mycore-sdk (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "mycore-sdk >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-r6qq-pvgw-r6q2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v4x5-chgw-vmfr",
+      "product": {
+        "en": "aetheria-baileys (>= 0)",
+        "zh-TW": "aetheria-baileys (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "aetheria-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-v4x5-chgw-vmfr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-vx92-2fxx-7p3j",
+      "product": {
+        "en": "mycore-common (>= 0)",
+        "zh-TW": "mycore-common (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "mycore-common >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-vx92-2fxx-7p3j",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-x6v4-xgh7-xv9p",
+      "product": {
+        "en": "mycore-processor-sdk (>= 0)",
+        "zh-TW": "mycore-processor-sdk (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "mycore-processor-sdk >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-x6v4-xgh7-xv9p",
           "license": "unknown"
         }
       ]

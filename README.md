@@ -22,7 +22,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 - [Web / CMS (746)](categories/web.md)
 - [AI / LLM (176)](categories/ai.md)
 - [Network & Security (588)](categories/net.md)
-- [Runtime / Framework / Browser (423)](categories/runtime.md)
+- [Runtime / Framework / Browser (444)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
@@ -1554,7 +1554,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-151117](entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151118](entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 
-### Runtime / Framework / Browser (423)
+### Runtime / Framework / Browser (444)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1981,6 +1981,27 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [GHSA-prmg-2rh6-h892](entries/ghsa/GHSA-prmg-2rh6-h892) | @supercov/cli-darwin-arm64 (= 5.1.0) | unknown | @supercov/cli-darwin-arm64 = 5.1.0 | 無修復版 |
 | [GHSA-qw3q-xmpf-3cwv](entries/ghsa/GHSA-qw3q-xmpf-3cwv) | solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x (>= 0) | unknown | solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x >= 0 | 無修復版 |
 | [GHSA-vvgh-pjc9-9hrc](entries/ghsa/GHSA-vvgh-pjc9-9hrc) | tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf (>= 0) | unknown | tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf >= 0 | 無修復版 |
+| [GHSA-2f79-64cw-mcw3](entries/ghsa/GHSA-2f79-64cw-mcw3) | enfuce-mca-sdk (>= 0) | unknown | enfuce-mca-sdk >= 0 | 無修復版 |
+| [GHSA-34c6-hjrr-p3cw](entries/ghsa/GHSA-34c6-hjrr-p3cw) | neun-by-neun (>= 0) | unknown | neun-by-neun >= 0 | 無修復版 |
+| [GHSA-3vrg-7qqp-h2cj](entries/ghsa/GHSA-3vrg-7qqp-h2cj) | @system-inc/cohere-darwin-arm64 (= 0.2.989) | unknown | @system-inc/cohere-darwin-arm64 = 0.2.989 | 無修復版 |
+| [GHSA-449p-jjgr-h25m](entries/ghsa/GHSA-449p-jjgr-h25m) | @fullstacked/darwin-x64 (= 1.0.2-1946) | unknown | @fullstacked/darwin-x64 = 1.0.2-1946 | 無修復版 |
+| [GHSA-4cpj-9v67-fvh8](entries/ghsa/GHSA-4cpj-9v67-fvh8) | @imferno/darwin-arm64 (= 4.0.0-feat-scm-signer-asset-map-folder.4c8997c, = 4.0.0-beta.96f12be5) | unknown | @imferno/darwin-arm64 = 4.0.0-feat-scm-signer-asset-map-folder.4c8997c, @imferno/darwin-arm64 = 4.0.0-beta.96f12be5 | 無修復版 |
+| [GHSA-55j5-j2wc-53w3](entries/ghsa/GHSA-55j5-j2wc-53w3) | demo-pkg-e2e (>= 0) | unknown | demo-pkg-e2e >= 0 | 無修復版 |
+| [GHSA-6pcj-3qhj-gqqh](entries/ghsa/GHSA-6pcj-3qhj-gqqh) | gate-local-mcp (>= 0) | unknown | gate-local-mcp >= 0 | 無修復版 |
+| [GHSA-7px5-hjh2-pwhh](entries/ghsa/GHSA-7px5-hjh2-pwhh) | mycore-ledger-sdk (>= 0) | unknown | mycore-ledger-sdk >= 0 | 無修復版 |
+| [GHSA-95w7-9vg2-7fr7](entries/ghsa/GHSA-95w7-9vg2-7fr7) | mycore-core (>= 0) | unknown | mycore-core >= 0 | 無修復版 |
+| [GHSA-96h6-877q-32wv](entries/ghsa/GHSA-96h6-877q-32wv) | @qinghuangniao/heron-ai (= 0.0.63-darwin-x64) | unknown | @qinghuangniao/heron-ai = 0.0.63-darwin-x64 | 無修復版 |
+| [GHSA-cc62-qfjh-rqrr](entries/ghsa/GHSA-cc62-qfjh-rqrr) | dakumangalsingh (= 1.0.0, = 1.0.1, = 1.1.0, = 1.2.0, = 2.0.1) | unknown | dakumangalsingh = 1.0.0, dakumangalsingh = 1.0.1, dakumangalsingh = 1.1.0, dakumangalsingh = 1.2.0, dakumangalsingh = 2.0.1 | 無修復版 |
+| [GHSA-cv8m-9hj3-7qxc](entries/ghsa/GHSA-cv8m-9hj3-7qxc) | kaspacore-lib (>= 0) | unknown | kaspacore-lib >= 0 | 無修復版 |
+| [GHSA-h6f4-q4wv-hhq5](entries/ghsa/GHSA-h6f4-q4wv-hhq5) | cargo-hub-ui-internal-api (>= 0) | unknown | cargo-hub-ui-internal-api >= 0 | 無修復版 |
+| [GHSA-mfg3-4hmp-q22h](entries/ghsa/GHSA-mfg3-4hmp-q22h) | ra-icons-ide (>= 0) | unknown | ra-icons-ide >= 0 | 無修復版 |
+| [GHSA-mx42-mr2h-rhhj](entries/ghsa/GHSA-mx42-mr2h-rhhj) | nine-by-nine (>= 0) | unknown | nine-by-nine >= 0 | 無修復版 |
+| [GHSA-p8c6-v276-v8x5](entries/ghsa/GHSA-p8c6-v276-v8x5) | rand-util-sdk (>= 0) | unknown | rand-util-sdk >= 0 | 無修復版 |
+| [GHSA-pr8x-rqwm-rwp3](entries/ghsa/GHSA-pr8x-rqwm-rwp3) | @helder.build/darwin-x64 (= 0.1.0-nightly.20261211.605930e) | unknown | @helder.build/darwin-x64 = 0.1.0-nightly.20261211.605930e | 無修復版 |
+| [GHSA-r6qq-pvgw-r6q2](entries/ghsa/GHSA-r6qq-pvgw-r6q2) | mycore-sdk (>= 0) | unknown | mycore-sdk >= 0 | 無修復版 |
+| [GHSA-v4x5-chgw-vmfr](entries/ghsa/GHSA-v4x5-chgw-vmfr) | aetheria-baileys (>= 0) | unknown | aetheria-baileys >= 0 | 無修復版 |
+| [GHSA-vx92-2fxx-7p3j](entries/ghsa/GHSA-vx92-2fxx-7p3j) | mycore-common (>= 0) | unknown | mycore-common >= 0 | 無修復版 |
+| [GHSA-x6v4-xgh7-xv9p](entries/ghsa/GHSA-x6v4-xgh7-xv9p) | mycore-processor-sdk (>= 0) | unknown | mycore-processor-sdk >= 0 | 無修復版 |
 
 ### Database (65)
 
