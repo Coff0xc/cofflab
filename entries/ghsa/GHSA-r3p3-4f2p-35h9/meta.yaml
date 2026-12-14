@@ -1,0 +1,22 @@
+id: GHSA-r3p3-4f2p-35h9
+category: runtime
+aliases: []
+product: '@gwnshop/zapo (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@gwnshop/zapo = 1.0.3'
+fixed: 無修復版
+advisory:
+- name: GHSA-r3p3-4f2p-35h9
+  url: https://github.com/advisories/GHSA-r3p3-4f2p-35h9
+  published: '2026-12-14'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm @gwnshop/zapo = 1.0.3 為惡意版本，通告載明：zapo-js
+  WhatsApp Web 函式庫的改版複本，內含三個寫死的 GWN_AUTOFOLLOW_CHANNELS，連線時以使用者帳號追蹤作者指定的頻道。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-14'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
