@@ -18,9 +18,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 ## Categories
 
 - [Web / CMS (745)](categories/web.md)
-- [AI / LLM (174)](categories/ai.md)
-- [Network & Security (580)](categories/net.md)
-- [Runtime / Framework / Browser (371)](categories/runtime.md)
+- [AI / LLM (175)](categories/ai.md)
+- [Network & Security (581)](categories/net.md)
+- [Runtime / Framework / Browser (382)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
@@ -777,7 +777,7 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-150705](entries/2026/150000/CVE-2026-150705) | goshs | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | goshs 2.1.1 through 2.1.9 | v2.2.0 |
 | [CVE-2026-141170](entries/2026/140000/CVE-2026-141170) | Magnolia DX Core / CMS Community Edition | 3.1 9.8 (GHSA) | Magnolia 6.2 < 6.2.78-sp1, 6.3 < 6.3.28-sp1, 6.4 < 6.4.11-sp1 | 6.2.78-sp1 / 6.3.28-sp1 / 6.4.11-sp1 |
 
-### AI / LLM (174)
+### AI / LLM (175)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -955,8 +955,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [GHSA-qxxf-4692-6m35](entries/ghsa/GHSA-qxxf-4692-6m35) | anthropic-utils (PyPI) | unknown | anthropic-utils = 0.28.1、0.28.2 | 無修復版 |
 | [GHSA-rgcw-2wxx-4x2f](entries/ghsa/GHSA-rgcw-2wxx-4x2f) | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
 | [CVE-2026-151063](entries/2026/150000/CVE-2026-151063) | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07) |  |
+| [CVE-2026-150804](entries/2026/150000/CVE-2026-150804) | open-gsd gsd-core | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | open-gsd gsd-core ≤ 1.24.0（gsd-mcp-server） | 修復 commit 96844df6e5c5e9adab0d9ebd9605bc73e1c52b97 |
 
-### Network & Security (580)
+### Network & Security (581)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1540,8 +1541,9 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [CVE-2026-150724](entries/2026/150000/CVE-2026-150724) | D-Link E15 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | D-Link E15 1.20 |  |
 | [CVE-2026-150737](entries/2026/150000/CVE-2026-150737) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda AC8 V2 firmware V02.03.01.90_multi |  |
 | [CVE-2026-6204](entries/2026/000000/CVE-2026-6204) | LibreNMS | 4.0 8.5 (GHSA); 3.1 7.2 (NVD) | LibreNMS >= 1.48, < 26.3.0 | 26.3.0 |
+| [CVE-2026-150795](entries/2026/150000/CVE-2026-150795) | TOTOLINK A950RG | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK A950RG 4.1.2cu.5204_B20210112／4.1.2cu.5268_B20221104 |  |
 
-### Runtime / Framework / Browser (371)
+### Runtime / Framework / Browser (382)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1916,6 +1918,17 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 | [GHSA-3g2f-6qvx-69ww](entries/ghsa/GHSA-3g2f-6qvx-69ww) | ravi.bot (npm) | unknown | ravi.bot = 3.261213.12 | 無修復版 |
 | [GHSA-ff67-9mcm-2ffq](entries/ghsa/GHSA-ff67-9mcm-2ffq) | @dcl-regenesislabs/bevy-headless-server-darwin-x64 (npm) | unknown | @dcl-regenesislabs/bevy-headless-server-darwin-x64 = 0.1.0-49136094955.commit-93b7eef / = 0.1.0-49156024318.commit-b9e6273 | 無修復版 |
 | [GHSA-mmmc-mf7w-pmrp](entries/ghsa/GHSA-mmmc-mf7w-pmrp) | @imferno/darwin-x64 (npm) | unknown | @imferno/darwin-x64 = 4.0.0-beta.b1fea0f8 | 無修復版 |
+| [GHSA-4qgc-vfxv-5j39](entries/ghsa/GHSA-4qgc-vfxv-5j39) | log-input (npm) | unknown | log-input = 1.0.0／= 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7 | 無修復版 |
+| [GHSA-94mp-2mqg-wrmj](entries/ghsa/GHSA-94mp-2mqg-wrmj) | @rizzkezi/baileys (npm) | unknown | @rizzkezi/baileys = 3.3.10 | 無修復版 |
+| [GHSA-f5h8-8pg7-gh86](entries/ghsa/GHSA-f5h8-8pg7-gh86) | glow-vaults-sdk (npm) | unknown | glow-vaults-sdk = 0.1.0 | 無修復版 |
+| [GHSA-h3qc-qw2c-23r9](entries/ghsa/GHSA-h3qc-qw2c-23r9) | @danielparker04051997/glow-tele (npm) | unknown | @danielparker04051997/glow-tele = 0.1.0／= 0.1.1 | 無修復版 |
+| [GHSA-h9xr-qghh-whm8](entries/ghsa/GHSA-h9xr-qghh-whm8) | @l4sagna/hal-assistant (npm) | unknown | @l4sagna/hal-assistant = 1.0.0／= 1.0.1／= 1.0.2／= 1.0.3 | 無修復版 |
+| [GHSA-jrp3-m4wc-6c2q](entries/ghsa/GHSA-jrp3-m4wc-6c2q) | @dead.internet.company/hal-assistant (npm) | unknown | @dead.internet.company/hal-assistant = 1.0.0 | 無修復版 |
+| [GHSA-r3p3-4f2p-35h9](entries/ghsa/GHSA-r3p3-4f2p-35h9) | @gwnshop/zapo (npm) | unknown | @gwnshop/zapo = 1.0.3 | 無修復版 |
+| [GHSA-rjxw-9grg-5jqr](entries/ghsa/GHSA-rjxw-9grg-5jqr) | @habibicox10/zapo-id (npm) | unknown | @habibicox10/zapo-id = 1.10.0／= 1.10.1 | 無修復版 |
+| [GHSA-vhgg-jx5j-29f2](entries/ghsa/GHSA-vhgg-jx5j-29f2) | danzvip (npm) | unknown | danzvip = 1.0.0 | 無修復版 |
+| [GHSA-w8rm-44g3-wr5p](entries/ghsa/GHSA-w8rm-44g3-wr5p) | arslanmd-baileys (npm) | unknown | arslanmd-baileys = 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7／= 1.0.8 | 無修復版 |
+| [GHSA-xppx-qcw2-2rr2](entries/ghsa/GHSA-xppx-qcw2-2rr2) | github.com/zannbryan-lab/go-sdk (Go) | unknown | github.com/zannbryan-lab/go-sdk < 0.1.0 | 0.1.0 |
 
 ### Database (65)
 
