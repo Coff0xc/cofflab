@@ -21,7 +21,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 
 - [Web / CMS (746)](categories/web.md)
 - [AI / LLM (185)](categories/ai.md)
-- [Network & Security (590)](categories/net.md)
+- [Network & Security (591)](categories/net.md)
 - [Runtime / Framework / Browser (480)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
@@ -970,7 +970,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-151921](entries/2026/150000/CVE-2026-151921) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
 | [CVE-2026-151925](entries/2026/150000/CVE-2026-151925) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
 
-### Network & Security (590)
+### Network & Security (591)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1564,6 +1564,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-151118](entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151302](entries/2026/150000/CVE-2026-151302) | Tenda W18E | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Tenda W18E V2.0 16.01.0.23(5258) | 無修復版 |
 | [CVE-2026-151308](entries/2026/150000/CVE-2026-151308) | D-Link DCS-6501LH | 3.1 9.0 (VulDB); 4.0 9.0 (VulDB) | D-Link DCS-6501LH 3.03.02 | 無修復版 |
+| [CVE-2026-151342](entries/2026/150000/CVE-2026-151342) | D-Link DIR-600L | 3.1 9.6 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-600L rev B 2.17b02 | 無修復版 |
 
 ### Runtime / Framework / Browser (480)
 
