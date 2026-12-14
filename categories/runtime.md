@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (371)
+# Runtime / Framework / Browser (382)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (371)
+### Runtime / Framework / Browser (382)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -377,3 +377,14 @@
 | [GHSA-3g2f-6qvx-69ww](../entries/ghsa/GHSA-3g2f-6qvx-69ww) | ravi.bot (npm) | unknown | ravi.bot = 3.261213.12 | 無修復版 |
 | [GHSA-ff67-9mcm-2ffq](../entries/ghsa/GHSA-ff67-9mcm-2ffq) | @dcl-regenesislabs/bevy-headless-server-darwin-x64 (npm) | unknown | @dcl-regenesislabs/bevy-headless-server-darwin-x64 = 0.1.0-49136094955.commit-93b7eef / = 0.1.0-49156024318.commit-b9e6273 | 無修復版 |
 | [GHSA-mmmc-mf7w-pmrp](../entries/ghsa/GHSA-mmmc-mf7w-pmrp) | @imferno/darwin-x64 (npm) | unknown | @imferno/darwin-x64 = 4.0.0-beta.b1fea0f8 | 無修復版 |
+| [GHSA-4qgc-vfxv-5j39](../entries/ghsa/GHSA-4qgc-vfxv-5j39) | log-input (npm) | unknown | log-input = 1.0.0／= 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7 | 無修復版 |
+| [GHSA-94mp-2mqg-wrmj](../entries/ghsa/GHSA-94mp-2mqg-wrmj) | @rizzkezi/baileys (npm) | unknown | @rizzkezi/baileys = 3.3.10 | 無修復版 |
+| [GHSA-f5h8-8pg7-gh86](../entries/ghsa/GHSA-f5h8-8pg7-gh86) | glow-vaults-sdk (npm) | unknown | glow-vaults-sdk = 0.1.0 | 無修復版 |
+| [GHSA-h3qc-qw2c-23r9](../entries/ghsa/GHSA-h3qc-qw2c-23r9) | @danielparker04051997/glow-tele (npm) | unknown | @danielparker04051997/glow-tele = 0.1.0／= 0.1.1 | 無修復版 |
+| [GHSA-h9xr-qghh-whm8](../entries/ghsa/GHSA-h9xr-qghh-whm8) | @l4sagna/hal-assistant (npm) | unknown | @l4sagna/hal-assistant = 1.0.0／= 1.0.1／= 1.0.2／= 1.0.3 | 無修復版 |
+| [GHSA-jrp3-m4wc-6c2q](../entries/ghsa/GHSA-jrp3-m4wc-6c2q) | @dead.internet.company/hal-assistant (npm) | unknown | @dead.internet.company/hal-assistant = 1.0.0 | 無修復版 |
+| [GHSA-r3p3-4f2p-35h9](../entries/ghsa/GHSA-r3p3-4f2p-35h9) | @gwnshop/zapo (npm) | unknown | @gwnshop/zapo = 1.0.3 | 無修復版 |
+| [GHSA-rjxw-9grg-5jqr](../entries/ghsa/GHSA-rjxw-9grg-5jqr) | @habibicox10/zapo-id (npm) | unknown | @habibicox10/zapo-id = 1.10.0／= 1.10.1 | 無修復版 |
+| [GHSA-vhgg-jx5j-29f2](../entries/ghsa/GHSA-vhgg-jx5j-29f2) | danzvip (npm) | unknown | danzvip = 1.0.0 | 無修復版 |
+| [GHSA-w8rm-44g3-wr5p](../entries/ghsa/GHSA-w8rm-44g3-wr5p) | arslanmd-baileys (npm) | unknown | arslanmd-baileys = 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7／= 1.0.8 | 無修復版 |
+| [GHSA-xppx-qcw2-2rr2](../entries/ghsa/GHSA-xppx-qcw2-2rr2) | github.com/zannbryan-lab/go-sdk (Go) | unknown | github.com/zannbryan-lab/go-sdk < 0.1.0 | 0.1.0 |
