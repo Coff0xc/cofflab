@@ -1,8 +1,8 @@
-# Network & Security (581)
+# Network & Security (583)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (581)
+### Network & Security (583)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -587,3 +587,5 @@
 | [CVE-2026-150737](../entries/2026/150000/CVE-2026-150737) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda AC8 V2 firmware V02.03.01.90_multi |  |
 | [CVE-2026-6204](../entries/2026/000000/CVE-2026-6204) | LibreNMS | 4.0 8.5 (GHSA); 3.1 7.2 (NVD) | LibreNMS >= 1.48, < 26.3.0 | 26.3.0 |
 | [CVE-2026-150795](../entries/2026/150000/CVE-2026-150795) | TOTOLINK A950RG | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK A950RG 4.1.2cu.5204_B20210112／4.1.2cu.5268_B20221104 |  |
+| [CVE-2026-151104](../entries/2026/150000/CVE-2026-151104) | Fanvil i16S | 3.1 10.0 (VulDB) | Fanvil i16S ≤2.12.19 |  |
+| [CVE-2026-151105](../entries/2026/150000/CVE-2026-151105) | Fanvil V64 | 3.1 10.0 (VulDB) | Fanvil V64 ≤2.12.17.7/2.12.26.1 |  |
