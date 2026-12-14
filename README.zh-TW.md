@@ -22,7 +22,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (746)](categories/web.zh-TW.md)
 - [AI / LLM (176)](categories/ai.zh-TW.md)
 - [網路與安全 (588)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (398)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (399)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1554,7 +1554,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151117](entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151118](entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 
-### 運行環境 / 框架 / 瀏覽器 (398)
+### 運行環境 / 框架 / 瀏覽器 (399)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1956,6 +1956,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-j4qj-4mmp-j69q](entries/ghsa/GHSA-j4qj-4mmp-j69q) | fca-mmtat (>= 0) | unknown | fca-mmtat >= 0 | 無修復版 |
 | [GHSA-ppvr-4fxp-562m](entries/ghsa/GHSA-ppvr-4fxp-562m) | zca-mt (>= 0) | unknown | zca-mt >= 0 | 無修復版 |
 | [GHSA-wcgc-mf3r-26vf](entries/ghsa/GHSA-wcgc-mf3r-26vf) | fca-mt (>= 0) | unknown | fca-mt >= 0 | 無修復版 |
+| [GHSA-hh8x-9pp5-cpq6](entries/ghsa/GHSA-hh8x-9pp5-cpq6) | @artzen/uibox (>= 0) | unknown | @artzen/uibox >= 0 | 無修復版 |
 
 ### 資料庫 (65)
 
