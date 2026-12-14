@@ -22,7 +22,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 - [Web / CMS (746)](categories/web.md)
 - [AI / LLM (176)](categories/ai.md)
 - [Network & Security (588)](categories/net.md)
-- [Runtime / Framework / Browser (406)](categories/runtime.md)
+- [Runtime / Framework / Browser (423)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
@@ -1554,7 +1554,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-151117](entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151118](entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 
-### Runtime / Framework / Browser (406)
+### Runtime / Framework / Browser (423)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1964,6 +1964,23 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [GHSA-jwg2-86fv-xwx9](entries/ghsa/GHSA-jwg2-86fv-xwx9) | jexkcode-baileys (>= 0) | unknown | jexkcode-baileys >= 0 | 無修復版 |
 | [GHSA-p4wx-9hmq-59xp](entries/ghsa/GHSA-p4wx-9hmq-59xp) | @yassinsan/fca (>= 0) | unknown | @yassinsan/fca >= 0 | 無修復版 |
 | [GHSA-pxwj-c7w6-4r3c](entries/ghsa/GHSA-pxwj-c7w6-4r3c) | @krispedia/baileys (>= 0) | unknown | @krispedia/baileys >= 0 | 無修復版 |
+| [GHSA-5pvj-qmjg-9287](entries/ghsa/GHSA-5pvj-qmjg-9287) | crypt-validater (>= 0) | unknown | crypt-validater >= 0 | 無修復版 |
+| [GHSA-627f-w35h-g27p](entries/ghsa/GHSA-627f-w35h-g27p) | node-crypto-validater (>= 0) | unknown | node-crypto-validater >= 0 | 無修復版 |
+| [GHSA-6739-cqh9-33cc](entries/ghsa/GHSA-6739-cqh9-33cc) | 0zmucx_mtb (>= 0) | unknown | 0zmucx_mtb >= 0 | 無修復版 |
+| [GHSA-7qgw-h5wq-qxhv](entries/ghsa/GHSA-7qgw-h5wq-qxhv) | grammy-guards (>= 0) | unknown | grammy-guards >= 0 | 無修復版 |
+| [GHSA-87hq-x4w2-348q](entries/ghsa/GHSA-87hq-x4w2-348q) | native_instruments_strummed_acoustic_crack_cekg4 (>= 0) | unknown | native_instruments_strummed_acoustic_crack_cekg4 >= 0 | 無修復版 |
+| [GHSA-8cc3-grv8-gq4f](entries/ghsa/GHSA-8cc3-grv8-gq4f) | crypter-validater (>= 0) | unknown | crypter-validater >= 0 | 無修復版 |
+| [GHSA-c3gc-3j29-2fc6](entries/ghsa/GHSA-c3gc-3j29-2fc6) | motorola_gm360_programming_software_link_2fyu1 (>= 0) | unknown | motorola_gm360_programming_software_link_2fyu1 >= 0 | 無修復版 |
+| [GHSA-ccwv-rj68-g6qq](entries/ghsa/GHSA-ccwv-rj68-g6qq) | r0h8_cdkzw (>= 0) | unknown | r0h8_cdkzw >= 0 | 無修復版 |
+| [GHSA-g6rw-rh6x-qfc3](entries/ghsa/GHSA-g6rw-rh6x-qfc3) | @betterleaks/sdk-darwin-arm64 (= 2.0.0-rc.20, = 2.0.0-rc.21) | unknown | @betterleaks/sdk-darwin-arm64 = 2.0.0-rc.20, = 2.0.0-rc.21 | 無修復版 |
+| [GHSA-hf9v-8gp6-q29j](entries/ghsa/GHSA-hf9v-8gp6-q29j) | grammy-tools (>= 0) | unknown | grammy-tools >= 0 | 無修復版 |
+| [GHSA-jwx2-pc3f-r3r5](entries/ghsa/GHSA-jwx2-pc3f-r3r5) | motorola_gm360_programming_software_link_3h (>= 0) | unknown | motorola_gm360_programming_software_link_3h >= 0 | 無修復版 |
+| [GHSA-m548-mrgf-h595](entries/ghsa/GHSA-m548-mrgf-h595) | malwarebytes_4_0_crack_key_full_bb (>= 0) | unknown | malwarebytes_4_0_crack_key_full_bb >= 0 | 無修復版 |
+| [GHSA-p82x-7j5h-fh84](entries/ghsa/GHSA-p82x-7j5h-fh84) | movie_khuda_gawah_dvdrip_torrent_8a (>= 0) | unknown | movie_khuda_gawah_dvdrip_torrent_8a >= 0 | 無修復版 |
+| [GHSA-pcw7-g2rc-hvjh](entries/ghsa/GHSA-pcw7-g2rc-hvjh) | @gruntas/cli-darwin-x64 (= 2026.12.15) | unknown | @gruntas/cli-darwin-x64 = 2026.12.15 | 無修復版 |
+| [GHSA-prmg-2rh6-h892](entries/ghsa/GHSA-prmg-2rh6-h892) | @supercov/cli-darwin-arm64 (= 5.1.0) | unknown | @supercov/cli-darwin-arm64 = 5.1.0 | 無修復版 |
+| [GHSA-qw3q-xmpf-3cwv](entries/ghsa/GHSA-qw3q-xmpf-3cwv) | solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x (>= 0) | unknown | solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x >= 0 | 無修復版 |
+| [GHSA-vvgh-pjc9-9hrc](entries/ghsa/GHSA-vvgh-pjc9-9hrc) | tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf (>= 0) | unknown | tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf >= 0 | 無修復版 |
 
 ### Database (65)
 
