@@ -22,7 +22,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (746)](categories/web.zh-TW.md)
 - [AI / LLM (176)](categories/ai.zh-TW.md)
 - [網路與安全 (588)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (454)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (472)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1554,7 +1554,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151117](entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151118](entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 
-### 運行環境 / 框架 / 瀏覽器 (454)
+### 運行環境 / 框架 / 瀏覽器 (472)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2012,6 +2012,24 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-pgpp-33m2-78rf](entries/ghsa/GHSA-pgpp-33m2-78rf) | @sedge-hq/sedge-darwin-arm64 (= 0.26.2) | unknown | @sedge-hq/sedge-darwin-arm64 = 0.26.2 | 無修復版 |
 | [GHSA-r2x5-rvqj-h9wr](entries/ghsa/GHSA-r2x5-rvqj-h9wr) | @keb-org/consol-darwin-x64 (= 0.4.0) | unknown | @keb-org/consol-darwin-x64 = 0.4.0 | 無修復版 |
 | [GHSA-r3g8-pm3x-hm5m](entries/ghsa/GHSA-r3g8-pm3x-hm5m) | @xuansi/darwin-arm64 (= 0.8.0) | unknown | @xuansi/darwin-arm64 = 0.8.0 | 無修復版 |
+| [GHSA-29m9-j7j4-rvhw](entries/ghsa/GHSA-29m9-j7j4-rvhw) | @shirokocode/shiroko-baileys (>= 0) | unknown | @shirokocode/shiroko-baileys >= 0 | 無修復版 |
+| [GHSA-3pm6-9fqc-mr9g](entries/ghsa/GHSA-3pm6-9fqc-mr9g) | vimalitecc (>= 0) | unknown | vimalitecc >= 0 | 無修復版 |
+| [GHSA-4hr4-vfrh-rrfx](entries/ghsa/GHSA-4hr4-vfrh-rrfx) | @asukaaaa/baileys (>= 0) | unknown | @asukaaaa/baileys >= 0 | 無修復版 |
+| [GHSA-5r3f-vjch-vv2j](entries/ghsa/GHSA-5r3f-vjch-vv2j) | davexbaileys (>= 0) | unknown | davexbaileys >= 0 | 無修復版 |
+| [GHSA-6f2v-f6gq-8rm9](entries/ghsa/GHSA-6f2v-f6gq-8rm9) | davebaileys (>= 0) | unknown | davebaileys >= 0 | 無修復版 |
+| [GHSA-7j4h-j9qw-f46f](entries/ghsa/GHSA-7j4h-j9qw-f46f) | @udmodz0/baileys (>= 0) | unknown | @udmodz0/baileys >= 0 | 無修復版 |
+| [GHSA-88v9-vxpg-3c8x](entries/ghsa/GHSA-88v9-vxpg-3c8x) | @rennstore/baileys (>= 0) | unknown | @rennstore/baileys >= 0 | 無修復版 |
+| [GHSA-94qg-v9hc-gpvv](entries/ghsa/GHSA-94qg-v9hc-gpvv) | davex-bot (>= 0) | unknown | davex-bot >= 0 | 無修復版 |
+| [GHSA-9gjf-gmjg-769p](entries/ghsa/GHSA-9gjf-gmjg-769p) | raza-baileys (>= 0) | unknown | raza-baileys >= 0 | 無修復版 |
+| [GHSA-crfc-frhg-46rx](entries/ghsa/GHSA-crfc-frhg-46rx) | jsdecryptor (>= 0) | unknown | jsdecryptor >= 0 | 無修復版 |
+| [GHSA-fcrg-qxwj-gvpp](entries/ghsa/GHSA-fcrg-qxwj-gvpp) | vimalitedd (>= 0) | unknown | vimalitedd >= 0 | 無修復版 |
+| [GHSA-h72f-jjc7-p3q3](entries/ghsa/GHSA-h72f-jjc7-p3q3) | vimalite2 (>= 0) | unknown | vimalite2 >= 0 | 無修復版 |
+| [GHSA-m3rc-7vxc-rc75](entries/ghsa/GHSA-m3rc-7vxc-rc75) | vimalite (>= 0) | unknown | vimalite >= 0 | 無修復版 |
+| [GHSA-mc37-8cg5-v29g](entries/ghsa/GHSA-mc37-8cg5-v29g) | @ferzey/baileys (>= 0) | unknown | @ferzey/baileys >= 0 | 無修復版 |
+| [GHSA-qj27-mqx5-4892](entries/ghsa/GHSA-qj27-mqx5-4892) | xyooly (>= 0) | unknown | xyooly >= 0 | 無修復版 |
+| [GHSA-r877-c352-r395](entries/ghsa/GHSA-r877-c352-r395) | vimukthilib (>= 0) | unknown | vimukthilib >= 0 | 無修復版 |
+| [GHSA-rwhm-h537-hmq6](entries/ghsa/GHSA-rwhm-h537-hmq6) | dgedgyuyb (>= 0) | unknown | dgedgyuyb >= 0 | 無修復版 |
+| [GHSA-vq6q-24jm-xv39](entries/ghsa/GHSA-vq6q-24jm-xv39) | shirokocode (>= 0) | unknown | shirokocode >= 0 | 無修復版 |
 
 ### 資料庫 (65)
 
