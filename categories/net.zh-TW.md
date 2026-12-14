@@ -12,15 +12,15 @@
 | [CVE-2026-104935](../entries/2026/100000/CVE-2026-104935) | Ivanti Connect Secure | 3.1 8.6 (Ivanti) | Ivanti Connect Secure 25.1.1.2 and prior; 25.1.2.2 and prior; 22.8R2.5 and prior | 25.1.1.3 / 22.8R2.6 |
 | [CVE-2026-111357](../entries/2026/110000/CVE-2026-111357) | Ivanti Connect Secure | 3.1 7.0 (NVD); 3.1 8.8 (Ivanti) | Ivanti Connect Secure 25.1.1.2 and prior; 25.1.2.2 and prior; 22.8R2.5 and prior | 25.1.1.3 / 22.8R2.6 |
 | [CVE-2026-118527](../entries/2026/110000/CVE-2026-118527) | Ivanti Connect Secure | 3.1 4.3 (Ivanti) | Ivanti Connect Secure 25.1.1.2 and prior; 25.1.2.2 and prior; 22.8R2.5 and prior | 25.1.1.3 / 22.8R2.6 |
-| [CVE-2026-123007](../entries/2026/120000/CVE-2026-123007) | F5 NGINX HTTP/2 | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Open Source 1.9.5–1.30.6 and 1.31.0–1.31.8 with HTTP/2 enabled | Open Source 1.30.7 / 1.31.9; NGINX Plus 37.3.0.1 / 37.0.8.1 |
+| [CVE-2026-123007](../entries/2026/120000/CVE-2026-123007) 🔥 | F5 NGINX HTTP/2 | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Open Source 1.9.5–1.30.6 and 1.31.0–1.31.8 with HTTP/2 enabled | Open Source 1.30.7 / 1.31.9; NGINX Plus 37.3.0.1 / 37.0.8.1 |
 | [CVE-2026-129287](../entries/2026/120000/CVE-2026-129287) | N-able N-central | 4.0 8.3 (N-able (CNA)) | before 2026.4.1 Hotfix 3 | 2026.4.1 Hotfix 3 (build 2026.4.1.39) |
 | [CVE-2026-119958](../entries/2026/110000/CVE-2026-119958) | Windows LDAP | 3.1 9.8 (Microsoft) | Windows 10 1607–Windows 11 26H2、Windows Server 2016–2025 | 2026 年 11 月安全更新 |
 | [CVE-2026-123039](../entries/2026/120000/CVE-2026-123039) | Check Point Gaia OS | 3.1 7.8 (Check Point) | Gaia OS R81–R82.20（Quantum 網關、Force 防火牆、安全管理/日誌服務器、多域、Maestro） | Jumbo Hotfix：R82.20 Take 14、R82.10 Take 52、R82 Take 132、R81.20 Take 174 |
-| [CVE-2026-123158](../entries/2026/120000/CVE-2026-123158) | OpenSSH sshd | 3.1 8.1 (MITRE) | OpenSSH < 10.6p2（Linux + musl libc 且無 PAM，如 Alpine Linux） | OpenSSH 10.6p2 |
+| [CVE-2026-123158](../entries/2026/120000/CVE-2026-123158) 🔥 | OpenSSH sshd | 3.1 8.1 (MITRE) | OpenSSH < 10.6p2（Linux + musl libc 且無 PAM，如 Alpine Linux） | OpenSSH 10.6p2 |
 | [CVE-2026-123218](../entries/2026/120000/CVE-2026-123218) | IBM Aspera Faspex 5 | 3.1 9.8 (IBM) | Faspex 5.0.0–5.0.19 | 5.0.19 PL1（Fix Pack 1） |
-| [CVE-2026-111560](../entries/2026/110000/CVE-2026-111560) | Barracuda ESG / ADC / WAF / WSG | 4.0 8.6 (Mandiant); 3.1 7.2 (NVD) | ESG ≤ 9.4.0.27；ADC ≤ 6.4.0；WAF ≤ 11.0.1；WSG ≤ 16.1.100.100；BMA ≤ 5.5.4.0；WCC ≤ 2.2.1 | ESG 9.4.0.030；其餘產品按廠商通告補丁升級 |
-| [CVE-2026-116606](../entries/2026/110000/CVE-2026-116606) | Barracuda ESG | 4.0 9.3 (Mandiant); 3.1 9.8 (NVD) | ESG < 9.4.0.030 | 9.4.0.030 |
-| [CVE-2026-19868](../entries/2026/010000/CVE-2026-19868) | SonicWall SonicOS | 3.1 7.5 (CISA-ADP); 3.1 7.1 (SonicWall) | Gen7 7.3.3-7015 及更早；Gen8 8.2.2-8015 及更早 | Gen7 7.3.4-7013 及更高；Gen8 8.2.3-8015 及更高 |
+| [CVE-2026-111560](../entries/2026/110000/CVE-2026-111560) 🔥 | Barracuda ESG / ADC / WAF / WSG | 4.0 8.6 (Mandiant); 3.1 7.2 (NVD) | ESG ≤ 9.4.0.27；ADC ≤ 6.4.0；WAF ≤ 11.0.1；WSG ≤ 16.1.100.100；BMA ≤ 5.5.4.0；WCC ≤ 2.2.1 | ESG 9.4.0.030；其餘產品按廠商通告補丁升級 |
+| [CVE-2026-116606](../entries/2026/110000/CVE-2026-116606) 🔥 | Barracuda ESG | 4.0 9.3 (Mandiant); 3.1 9.8 (NVD) | ESG < 9.4.0.030 | 9.4.0.030 |
+| [CVE-2026-19868](../entries/2026/010000/CVE-2026-19868) 🔥 | SonicWall SonicOS | 3.1 7.5 (CISA-ADP); 3.1 7.1 (SonicWall) | Gen7 7.3.3-7015 及更早；Gen8 8.2.2-8015 及更早 | Gen7 7.3.4-7013 及更高；Gen8 8.2.3-8015 及更高 |
 | [CVE-2026-129271](../entries/2026/120000/CVE-2026-129271) | N-able N-central Patch Management | 4.0 8.5 (N-able) | Patch Management Component < 2.14.4.5829 | 2.14.4.5829（隨 N-central 2026.4.1 Hotfix 3，build 2026.4.1.39，2026-11-16） |
 | [CVE-2026-129280](../entries/2026/120000/CVE-2026-129280) | N-able N-central | 4.0 9.3 (N-able) | N-central < 2026.4.1 HF3 | 2026.4.1 HF3（build 2026.4.1.39，2026-11-16） |
 | [CVE-2026-114713](../entries/2026/110000/CVE-2026-114713) | UnrealIRCd | 3.1 8.6 (GHSA) | 6.0.0–6.2.7 (5.x EOL also affected) | 6.2.7.1 / hotfix bundle-20261107 |
@@ -60,7 +60,7 @@
 | [CVE-2026-129355](../entries/2026/120000/CVE-2026-129355) | dufs | 4.0 6.9 (VulnDB); 3.1 6.5 (VulnDB) | dufs 0.1.0–0.46.0 | 0.47.0 |
 | [CVE-2026-129359](../entries/2026/120000/CVE-2026-129359) | Magma orc8r | 4.0 5.5 (VulnDB); 3.1 7.3 (VulnDB) | Magma <= 1.9.0 | no upstream fix (synthetic remediation in lab) |
 | [CVE-2026-129360](../entries/2026/120000/CVE-2026-129360) | Magma orc8r | 4.0 6.9 (VulnDB); 3.1 7.3 (VulnDB) | Magma <= 1.9.0 | no upstream fix (synthetic remediation in lab) |
-| [CVE-2026-76466](../entries/2026/070000/CVE-2026-76466) | Cisco Expressway | 3.1 9.8 (Cisco) | Expressway-C / Expressway-E clustered, X15.5.3 and earlier (X14 and earlier too) | X15.5.20 |
+| [CVE-2026-76466](../entries/2026/070000/CVE-2026-76466) 🔥 | Cisco Expressway | 3.1 9.8 (Cisco) | Expressway-C / Expressway-E clustered, X15.5.3 and earlier (X14 and earlier too) | X15.5.20 |
 | [CVE-2026-13249](../entries/2026/010000/CVE-2026-13249) | Honeywell PD45 打印機 | 3.1 9.8 (Honeywell) | Honeywell PD45 firmware >= F10.19.010040 and < F10.22.030745 | F10.22.030745 |
 | [CVE-2026-13768](../entries/2026/010000/CVE-2026-13768) | Gardyn 智能花園 | 4.0 9.5 (ICS-CERT); 3.1 10.0 (ICS-CERT) | Gardyn Home Kit and Studio devices (exposed iothubowner key) | Cloud-side fix deployed (2026-07); devices auto-update firmware when connected |
 | [CVE-2026-116440](../entries/2026/110000/CVE-2026-116440) | PowerStore SDNAS | 3.1 9.8 (Dell) | Dell PowerStore SDNAS versions before 5.1.0.0-2798105 | 5.1.0.0-2798105 (DSA-2026-479) |
@@ -144,7 +144,7 @@
 | [CVE-2026-131282](../entries/2026/130000/CVE-2026-131282) | Splunk SOAR | 3.1 8.1 (Splunk) | Splunk SOAR <8.8.0 | 8.8.0 |
 | [CVE-2026-131297](../entries/2026/130000/CVE-2026-131297) | Splunk SOAR | 3.1 8.1 (Splunk) | Splunk SOAR <8.8.0 | 8.8.0 |
 | [CVE-2026-133493](../entries/2026/130000/CVE-2026-133493) | DIR-600L | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-600L 2.17b02 | No fixed firmware confirmed |
-| [CVE-2026-20320](../entries/2026/020000/CVE-2026-20320) | Cisco BroadWorks | 3.1 7.5 (Cisco) | BroadWorks earlier than RI.2026.07 | RI.2026.07 |
+| [CVE-2026-20320](../entries/2026/020000/CVE-2026-20320) 🔥 | Cisco BroadWorks | 3.1 7.5 (Cisco) | BroadWorks earlier than RI.2026.07 | RI.2026.07 |
 | [CVE-2026-111793](../entries/2026/110000/CVE-2026-111793) | Openwave Webtop Media Transcoder | 3.1 4.3 (MITRE) | Webtop Media Transcoder < 1.1.22.0 | 1.1.22.0 |
 | [CVE-2026-126262](../entries/2026/120000/CVE-2026-126262) | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.0-8.0.1 / 7.6.0-7.6.7 / 7.4.0-7.4.11 / 7.2.0-7.2.12; FortiManager (FA features) 8.0.0 / 7.6.0-7.6.7 / 7.4.0-7.4.11 / 7.2.0-7.2.12 | FortiAnalyzer 8.0.2 / FortiManager 8.0.1 / 7.6.8 / 7.4.12 / 7.2.13 |
 | [CVE-2026-126261](../entries/2026/120000/CVE-2026-126261) | FortiManager | 3.1 9.8 (Fortinet) | FortiManager 8.0.0 / 7.6.0-7.6.7 / 7.4.0-7.4.5 / 7.2.0-7.2.8 | 8.0.1 / 7.6.8 / 7.4.6 / 7.2.9 |
@@ -172,7 +172,7 @@
 | [CVE-2026-101218](../entries/2026/100000/CVE-2026-101218) | Dell Enterprise Sonic Distribution | 3.1 8.2 (Dell) | Dell Enterprise Sonic Distribution before 4.6.1 | 4.6.1 |
 | [CVE-2026-103783](../entries/2026/100000/CVE-2026-103783) | Dell Enterprise Sonic Distribution | 3.1 8.2 (Dell) | Dell Enterprise Sonic Distribution before 4.6.1 | 4.6.1 |
 | [CVE-2026-103788](../entries/2026/100000/CVE-2026-103788) | Dell Enterprise Sonic Distribution | 3.1 9.6 (Dell) | Dell Enterprise Sonic Distribution before 4.6.1 | 4.6.1 |
-| [CVE-2026-134624](../entries/2026/130000/CVE-2026-134624) | N-able MailAssure (SpamExperts) | 4.0 9.3 (N-able) | N-able MailAssure (SpamExperts) before 20261121.1943 | 20261121.1943 |
+| [CVE-2026-134624](../entries/2026/130000/CVE-2026-134624) 🔥 | N-able MailAssure (SpamExperts) | 4.0 9.3 (N-able) | N-able MailAssure (SpamExperts) before 20261121.1943 | 20261121.1943 |
 | [CVE-2026-110631](../entries/2026/110000/CVE-2026-110631) | Komodo Periphery | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Komodo through 2.3.3 (default install: no core_public_keys / passkeys configured) |  |
 | [CVE-2026-114203](../entries/2026/110000/CVE-2026-114203) | ASUS GPU Tweak III | 4.0 9.3 (ASUS) | ASUS GPU Tweak III V.1.6.9.4 to v2.2.1.1 (Mobile Module service installed) | v2.2.2.3 |
 | [CVE-2026-70229](../entries/2026/070000/CVE-2026-70229) | Active Directory Domain Services | 3.1 8.1 (Microsoft) | Windows Server with Active Directory Domain Services | 2026 年 10 月安全更新 |
@@ -193,8 +193,8 @@
 | [CVE-2026-88772](../entries/2026/080000/CVE-2026-88772) | Citrix NetScaler ADC / Gateway | 4.0 9.5 (Citrix); 3.1 8.1 (NVD) | NetScaler ADC 14.1 before 14.1-73.37, 13.1 before 13.1-64.23, 14.1-FIPS before 14.1-73.37, 13.1-FIPS/NDcPP before 13.1.37.279; NetScaler Gateway 14.1 before 14.1-73.37, 13.1 before 13.1-64.23; requires DTLS enabled (on by default for VPN virtual servers) | 14.1-73.37 and later; 13.1-64.23 and later; 14.1-73.37 FIPS and later; 13.1.37.279 FIPS/NDcPP and later |
 | [CVE-2026-136411](../entries/2026/130000/CVE-2026-136411) | BusyBox | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | BusyBox through 1.38.0, tftpd started without a DIR argument (no chroot, no chdir) | Upstream commit b67f7b7d14ac98ca84491718d364b955d21a9cd5 (tftpd: strip leading slashes from the requested file name) |
 | [CVE-2026-19586](../entries/2026/010000/CVE-2026-19586) | TP-Link Omada Gateways | 4.0 9.3 (CNA); 3.1 9.8 (NVD) | Omada gateways with the SSL VPN (OpenVPN) server enabled; shared checkpsw.sh authentication code across the Omada gateway range | Fixed firmware per model (TP-Link FAQ 5256; 19 models, e.g. ER605 V2 2.4.4 Build 20260630 Rel.14398, ER7406 V1 1.3.4 Build 20260625 Rel.43136) |
-| [CVE-2026-24061](../entries/2026/020000/CVE-2026-24061) | GNU InetUtils telnetd | 3.1 9.8 (MITRE) | GNU InetUtils telnetd through 2.7 | Upstream fix commit ccba9f748aa8d50a38d7748e2e60362edd6a32cc |
-| [CVE-2026-84869](../entries/2026/080000/CVE-2026-84869) | ScreenConnect | 3.1 9.9 (ConnectWise) | ScreenConnect client before 26.6.5 (Client Support and Access sessions, cloud and on-premise; servers not impacted) | 26.6.5 |
+| [CVE-2026-24061](../entries/2026/020000/CVE-2026-24061) 🔥 | GNU InetUtils telnetd | 3.1 9.8 (MITRE) | GNU InetUtils telnetd through 2.7 | Upstream fix commit ccba9f748aa8d50a38d7748e2e60362edd6a32cc |
+| [CVE-2026-84869](../entries/2026/080000/CVE-2026-84869) 🔥 | ScreenConnect | 3.1 9.9 (ConnectWise) | ScreenConnect client before 26.6.5 (Client Support and Access sessions, cloud and on-premise; servers not impacted) | 26.6.5 |
 | [CVE-2026-136126](../entries/2026/130000/CVE-2026-136126) | c-icap-server | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | c-icap-server through 0.5.15 and 0.6.5 | unknown |
 | [CVE-2026-136404](../entries/2026/130000/CVE-2026-136404) | n2n | 4.0 9.3 (VulnCheck); 3.1 9.8 (GHSA) | n2n 3.0 through 3.1.1 | No fixed release yet |
 | [CVE-2026-136547](../entries/2026/130000/CVE-2026-136547) | RX3 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Tenda RX3 firmware V16.03.13.11_multi | unknown |
@@ -246,7 +246,7 @@
 | [CVE-2026-96654](../entries/2026/090000/CVE-2026-96654) | Plex Media Server | 4.0 6.9 (CISA); 3.1 6.5 (CISA) | Plex Media Server 1.43.3.10861 之前 | 1.43.3.10861 |
 | [CVE-2026-96655](../entries/2026/090000/CVE-2026-96655) | Plex Media Server | 4.0 5.3 (CISA); 3.1 4.3 (CISA) | Plex Media Server 1.43.3.10861 之前 | 1.43.3.10861 |
 | [CVE-2026-96656](../entries/2026/090000/CVE-2026-96656) | Plex Media Server | 4.0 8.6 (CISA); 3.1 7.2 (CISA) | Plex Media Server 1.43.3.10861 之前（管理員權限） | 1.43.3.10861 |
-| [CVE-2026-16232](../entries/2026/010000/CVE-2026-16232) | Check Point SmartConsole | 3.1 9.1 (GHSA) | Security Management / MDS：R77.30、R80–R80.30、R81–R82.10 | Jumbo Hotfix：R82.10 Take 36+ / R82 Take 118+ / R81.20 Take 158+ |
+| [CVE-2026-16232](../entries/2026/010000/CVE-2026-16232) 🔥 | Check Point SmartConsole | 3.1 9.1 (GHSA) | Security Management / MDS：R77.30、R80–R80.30、R81–R82.10 | Jumbo Hotfix：R82.10 Take 36+ / R82 Take 118+ / R81.20 Take 158+ |
 | [CVE-2026-115576](../entries/2026/110000/CVE-2026-115576) | NetBird | 3.1 8.8 (GHSA) | NetBird 0.5.0 through 0.75.1 | 0.76.0 |
 | [CVE-2026-123685](../entries/2026/120000/CVE-2026-123685) | StellarProtect Linux / Stellar Agent (Linux) | 4.0 8.7 (TXOne); 3.1 8.8 (TXOne) | StellarProtect Linux 1.0 and earlier; Stellar Agent (Linux) before 1.2.54 | Stellar Agent (Linux) 1.2.54 |
 | [CVE-2026-123689](../entries/2026/120000/CVE-2026-123689) | StellarOne | 4.0 8.6 (TXOne); 3.1 8.1 (TXOne) | StellarOne before 5.0.3232 | 5.0.3232 |
@@ -286,7 +286,7 @@
 | [CVE-2026-104611](../entries/2026/100000/CVE-2026-104611) | Tenda AC9 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Tenda AC9 15.03.02.13 | 未公佈修復版本 |
 | [CVE-2026-105105](../entries/2026/100000/CVE-2026-105105) | AIT-Core | 3.1 9.8 (TuranSec) | AIT-Core ≤3.1.1（ZeroMQ XSUB/XPUB 綁 0.0.0.0 無認證） | 3.1.2（GitHub releases 核實，2026-09-15） |
 | [CVE-2026-109445](../entries/2026/100000/CVE-2026-109445) | PLANET GS-5220-8P2T2S | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | PLANET GS-5220-8P2T2S（hardware v3.0），firmware < 3.2412b261008 | 3.2412b261008 |
-| [CVE-2026-107441](../entries/2026/100000/CVE-2026-107441) | Zyxel GS1900 series switches | 3.1 8.8 (Zyxel) | Zyxel GS1900 series firmware through 2.90(xxxx.2)C0 | 2.90(xxxx.3)C0 (Patch 3) |
+| [CVE-2026-107441](../entries/2026/100000/CVE-2026-107441) 🔥 | Zyxel GS1900 series switches | 3.1 8.8 (Zyxel) | Zyxel GS1900 series firmware through 2.90(xxxx.2)C0 | 2.90(xxxx.3)C0 (Patch 3) |
 | [CVE-2026-110957](../entries/2026/110000/CVE-2026-110957) | Wavlink WL-WN530BE2-A | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Wavlink WL-WN530BE2-A up to M30BE2_V250604 | 2026-09-24-841a51c6d5_tclinux.bin |
 | [CVE-2026-114595](../entries/2026/110000/CVE-2026-114595) | EPICS Base | 3.1 9.8 (ICS-CERT); 4.0 9.3 (ICS-CERT) | EPICS Base ≤ 7.0.10 | 7.0.11 |
 | [CVE-2026-110536](../entries/2026/110000/CVE-2026-110536) | D-Link DIR-868L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | D-Link DIR-868L 2.01b05（/htdocs/cgibin HNAP CGI Handler） | unknown |
@@ -487,7 +487,7 @@
 | [CVE-2026-102105](../entries/2026/100000/CVE-2026-102105) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
 | [CVE-2026-102106](../entries/2026/100000/CVE-2026-102106) | Kiteworks Email Protection Gateway | 3.1 9.1 (GHSA) | Kiteworks Email Protection Gateway < 9.5.0 | 9.5.0 |
 | [CVE-2026-102149](../entries/2026/100000/CVE-2026-102149) | Kiteworks Email Protection Gateway | 3.1 9.4 (GHSA) | Kiteworks Email Protection Gateway < 9.5.1 | 9.5.1 |
-| [CVE-2026-139934](../entries/2026/130000/CVE-2026-139934) | Azure API Management | 3.1 9.8 (Microsoft) | Azure API Management Classic tiers（Developer、Basic、Standard、Premium；未依安全指引配置者） | 服務端修復 2026-11-19（Classic 執行期 0.52.31936／0.53.31938 起） |
+| [CVE-2026-139934](../entries/2026/130000/CVE-2026-139934) 🔥 | Azure API Management | 3.1 9.8 (Microsoft) | Azure API Management Classic tiers（Developer、Basic、Standard、Premium；未依安全指引配置者） | 服務端修復 2026-11-19（Classic 執行期 0.52.31936／0.53.31938 起） |
 | [CVE-2026-59567](../entries/2026/050000/CVE-2026-59567) | Zscaler Client Connector | 3.1 8.8 (Zscaler) | Zscaler Client Connector 4.8.0.232／4.7.0.317／4.6.0.457／4.9.0.372 之前版本（Windows） | 4.8.0.232、4.7.0.317、4.6.0.457、4.9.0.372（Windows，2026-06-01） |
 | [CVE-2026-59568](../entries/2026/050000/CVE-2026-59568) | Zscaler Client Connector | 3.1 9.1 (Zscaler) | Zscaler Client Connector 4.8.0.232／4.7.0.317／4.6.0.457／4.9.0.372 之前版本（Windows） | 4.8.0.232、4.7.0.317、4.6.0.457、4.9.0.372（Windows，2026-06-01） |
 | [CVE-2026-63626](../entries/2026/060000/CVE-2026-63626) | Mongoose | 3.1 8.8 (GHSA) | Mongoose < 7.23（啟用 MG_ENABLE_TCPIP 與 MG_ENABLE_IPV6 的 PPP／PPPoE 連結） | 7.23 |
@@ -498,10 +498,10 @@
 | [CVE-2026-105103](../entries/2026/100000/CVE-2026-105103) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
 | [CVE-2026-105104](../entries/2026/100000/CVE-2026-105104) | Elinktek UZ801 4G LTE USB Dongle | 3.1 9.8 (NVD) | Elinktek UZ801 韌體 UFI003S_V03_ZX_DD_250226 及之前版本 | 尚無修復資訊 |
 | [CVE-2026-118966](../entries/2026/110000/CVE-2026-118966) | SR Linux | 3.1 8.8 (GHSA) | SR Linux < 24.10.9、< 25.10.7、< 26.10.1（7215 IXS、7220 IXR、7250 IXR） | 24.10.9 / 25.10.7 / 26.10.1 |
-| [CVE-2026-20131](../entries/2026/020000/CVE-2026-20131) | Cisco Secure Firewall Management Center (FMC) Software | 3.1 10.0 (psirt@cisco.com) | Cisco Secure FMC Software（各版本修復版見 Cisco Software Checker）；Cisco Security Cloud Control (SCC) Firewall Management（SaaS，已由 Cisco 部署修復） | 依 Cisco Software Checker 查詢最早修復版；SCC 已由 Cisco 修復，無需用戶操作 |
+| [CVE-2026-20131](../entries/2026/020000/CVE-2026-20131) 🔥 | Cisco Secure Firewall Management Center (FMC) Software | 3.1 10.0 (psirt@cisco.com) | Cisco Secure FMC Software（各版本修復版見 Cisco Software Checker）；Cisco Security Cloud Control (SCC) Firewall Management（SaaS，已由 Cisco 部署修復） | 依 Cisco Software Checker 查詢最早修復版；SCC 已由 Cisco 修復，無需用戶操作 |
 | [CVE-2026-80325](../entries/2026/080000/CVE-2026-80325) | PingIDM | 4.0 9.3 (Ping Identity) | 8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3 | 8.1.2、8.0.3、7.5.4（全新安裝預設不受影響，升級須另做設定更新）；7.4／7.3 分支 CNA 未給修復版 |
 | [CVE-2026-80326](../entries/2026/080000/CVE-2026-80326) | PingIDM | 4.0 9.3 (Ping Identity) | 8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3、7.2.0–7.2.2、7.1.0–7.1.6、7.0.0–7.0.4 | CNA 未給修復版 |
-| [mitel-micollab-mivb-svi-2026-actively-exploited](../entries/misc/mitel-micollab-mivb-svi-2026-actively-exploited) | Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) | unknown | MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-2 及更早版本 | 無修復（安全更新開發中，僅提供加固指引與腳本） |
+| [mitel-micollab-mivb-svi-2026-actively-exploited](../entries/misc/mitel-micollab-mivb-svi-2026-actively-exploited) 🔥 | Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) | unknown | MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-2 及更早版本 | 無修復（安全更新開發中，僅提供加固指引與腳本） |
 | [CVE-2026-144884](../entries/2026/140000/CVE-2026-144884) | D-Link DIR-505 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-505 1.10B02 | 無修復（已停產，建議汰換設備） |
 | [CVE-2026-145558](../entries/2026/140000/CVE-2026-145558) | WuKongIM | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | 2.0.8-20241129 through 2.2.5-20260422 | 尚無修復版本；v3 分支 PR #1167（2026-12-05 合併）僅在使用已知預設密鑰時發出啟動警告，未更改預設值 |
 | [CVE-2026-144988](../entries/2026/140000/CVE-2026-144988) | TOTOLINK CA1200-PoE | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
@@ -548,8 +548,8 @@
 | [CVE-2026-146733](../entries/2026/140000/CVE-2026-146733) | D-Link DCS-931L | 3.1 9.1 (VulnDB); 4.0 8.5 (VulnDB) | DCS-931L 至 1.13.0 | 無（產品已停止支援） |
 | [d-link-dap-1350-2026-unauth-root-rce](../entries/misc/d-link-dap-1350-2026-unauth-root-rce) | D-Link DAP-1350 | 3.1 9.8 (0day Rubbish) | D-Link DAP-1350 HW A1, FW 1.14WWB01 | 無修復 |
 | [CVE-2026-96240](../entries/2026/090000/CVE-2026-96240) | Microsoft Identity Manager | 3.1 9.9 (NVD) | Microsoft Identity Manager on Windows Server 2022 | 5137037 |
-| [CVE-2026-131530](../entries/2026/130000/CVE-2026-131530) | Cisco Secure Email Gateway | 3.1 6.5 (Cisco) | AsyncOS 13.0–16.5（Anti-Spam 引擎 < 3.13.3-118）；任何配置均受影響 | Anti-Spam 引擎 3.13.3-118 或更高（無需升級重啟）；思科雲網關已由思科直接修好 |
-| [CVE-2026-145717](../entries/2026/140000/CVE-2026-145717) | BIG-IP APM | 3.1 9.8 (F5); 4.0 9.3 (F5) | BIG-IP APM 21.1.0；17.5.0–17.5.1、17.1.0–17.1.3（已配 VDI profile） | 工程熱修復 21.1.0.4.0.48.3-EHF、17.5.1.11.0.177.12／17.5.1.10.0.104.35-EHF、17.1.3.7.0.57.4／17.1.3.6.0.17.20-EHF |
+| [CVE-2026-131530](../entries/2026/130000/CVE-2026-131530) 🔥 | Cisco Secure Email Gateway | 3.1 6.5 (Cisco) | AsyncOS 13.0–16.5（Anti-Spam 引擎 < 3.13.3-118）；任何配置均受影響 | Anti-Spam 引擎 3.13.3-118 或更高（無需升級重啟）；思科雲網關已由思科直接修好 |
+| [CVE-2026-145717](../entries/2026/140000/CVE-2026-145717) 🔥 | BIG-IP APM | 3.1 9.8 (F5); 4.0 9.3 (F5) | BIG-IP APM 21.1.0；17.5.0–17.5.1、17.1.0–17.1.3（已配 VDI profile） | 工程熱修復 21.1.0.4.0.48.3-EHF、17.5.1.11.0.177.12／17.5.1.10.0.104.35-EHF、17.1.3.7.0.57.4／17.1.3.6.0.17.20-EHF |
 | [CVE-2026-23871](../entries/2026/020000/CVE-2026-23871) | WhatsApp for Android | 3.1 3.5 (Meta) | WhatsApp for Android 與 WhatsApp Business for Android 2.20.198.3 至 2.26.17.4 之前 | 2.26.17.4 |
 | [CVE-2026-149136](../entries/2026/140000/CVE-2026-149136) | FortiAnalyzer / FortiManager | 3.1 9.1 (Fortinet) | FortiAnalyzer 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0 |  |
 | [CVE-2026-149137](../entries/2026/140000/CVE-2026-149137) | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12（含 Cloud 版） |  |
@@ -561,15 +561,15 @@
 | [CVE-2026-142388](../entries/2026/140000/CVE-2026-142388) | FortiSIEM | 3.1 8.8 (Fortinet) | FortiSIEM 7.5.0 |  |
 | [CVE-2026-144316](../entries/2026/140000/CVE-2026-144316) | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
 | [CVE-2026-147482](../entries/2026/140000/CVE-2026-147482) | ABUS Secvest | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | ABUS Secvest firmware up to and including 3.01.31 | 3.01.32 |
-| [CVE-2026-147577](../entries/2026/140000/CVE-2026-147577) | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.1–8.0.2, 7.6.8; FortiAnalyzer Cloud 8.0.1–8.0.2, 7.6.8; FortiManager 8.0.1–8.0.2, 7.6.8; FortiManager Cloud 8.0.1–8.0.2, 7.6.8 |  |
+| [CVE-2026-147577](../entries/2026/140000/CVE-2026-147577) 🔥 | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.1–8.0.2, 7.6.8; FortiAnalyzer Cloud 8.0.1–8.0.2, 7.6.8; FortiManager 8.0.1–8.0.2, 7.6.8; FortiManager Cloud 8.0.1–8.0.2, 7.6.8 |  |
 | [CVE-2026-149030](../entries/2026/140000/CVE-2026-149030) | D-Link DSL-224 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | D-Link DSL-224 firmware 2.5.0–3.0.10 |  |
 | [CVE-2026-148954](../entries/2026/140000/CVE-2026-148954) | D-Link DIR-816 | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | D-Link DIR-816 A1（CN），韌體 1.01CNB04 |  |
 | [CVE-2026-148955](../entries/2026/140000/CVE-2026-148955) | D-Link DIR-2150 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-2150 A1，韌體 1.06B01 |  |
 | [CVE-2026-148952](../entries/2026/140000/CVE-2026-148952) | D-Link DIR-685 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-685 firmware 1.01 / 2.02b02 |  |
 | [CVE-2026-148948](../entries/2026/140000/CVE-2026-148948) | iNetVu 7715 | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | C-COM iNetVu 7715 Firmware before 9.11.1.1 | 9.11.1.1 |
 | [CVE-2026-149073](../entries/2026/140000/CVE-2026-149073) | Shairport Sync | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Shairport Sync before 5.8 | 5.8 |
-| [CVE-2026-86218](../entries/2026/080000/CVE-2026-86218) | N-central | 4.0 10.0 (N-able); 3.1 9.8 (NVD) | N-central before 2026.3.1.14 | 2026.3.1.14 |
-| [CVE-2026-0342](../entries/2026/000000/CVE-2026-0342) | PAN-OS | 4.0 8.3 (Palo Alto Networks) | PAN-OS on PA-Series and VM-Series firewalls and Panorama (virtual and M-Series) with any SAML Authentication Profile configured and active; Cloud NGFW not affected | 12.2.4-h5; 12.1.11-h1 (or 12.1.10-h7 / 12.1.7-h16 / 12.1.4-h16); 11.2.16-h4; 11.1.16-h8; 10.2.18-h16 |
+| [CVE-2026-86218](../entries/2026/080000/CVE-2026-86218) 🔥 | N-central | 4.0 10.0 (N-able); 3.1 9.8 (NVD) | N-central before 2026.3.1.14 | 2026.3.1.14 |
+| [CVE-2026-0342](../entries/2026/000000/CVE-2026-0342) 🔥 | PAN-OS | 4.0 8.3 (Palo Alto Networks) | PAN-OS on PA-Series and VM-Series firewalls and Panorama (virtual and M-Series) with any SAML Authentication Profile configured and active; Cloud NGFW not affected | 12.2.4-h5; 12.1.11-h1 (or 12.1.10-h7 / 12.1.7-h16 / 12.1.4-h16); 11.2.16-h4; 11.1.16-h8; 10.2.18-h16 |
 | [CVE-2026-149307](../entries/2026/140000/CVE-2026-149307) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.01b05/2.03b01/2.05/2.05WW/2.05b01 | No fixed release yet |
 | [CVE-2026-149308](../entries/2026/140000/CVE-2026-149308) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.03b01 | No fixed release yet |
 | [CVE-2026-149309](../entries/2026/140000/CVE-2026-149309) | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.03b01 | No fixed release yet |
