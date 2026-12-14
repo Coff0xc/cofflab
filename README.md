@@ -22,7 +22,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 - [Web / CMS (746)](categories/web.md)
 - [AI / LLM (176)](categories/ai.md)
 - [Network & Security (588)](categories/net.md)
-- [Runtime / Framework / Browser (398)](categories/runtime.md)
+- [Runtime / Framework / Browser (399)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
@@ -1554,7 +1554,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-151117](entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151118](entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 
-### Runtime / Framework / Browser (398)
+### Runtime / Framework / Browser (399)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1956,6 +1956,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [GHSA-j4qj-4mmp-j69q](entries/ghsa/GHSA-j4qj-4mmp-j69q) | fca-mmtat (>= 0) | unknown | fca-mmtat >= 0 | 無修復版 |
 | [GHSA-ppvr-4fxp-562m](entries/ghsa/GHSA-ppvr-4fxp-562m) | zca-mt (>= 0) | unknown | zca-mt >= 0 | 無修復版 |
 | [GHSA-wcgc-mf3r-26vf](entries/ghsa/GHSA-wcgc-mf3r-26vf) | fca-mt (>= 0) | unknown | fca-mt >= 0 | 無修復版 |
+| [GHSA-hh8x-9pp5-cpq6](entries/ghsa/GHSA-hh8x-9pp5-cpq6) | @artzen/uibox (>= 0) | unknown | @artzen/uibox >= 0 | 無修復版 |
 
 ### Database (65)
 

@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（398）
+# 運行環境 / 框架 / 瀏覽器（399）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (398)
+### 運行環境 / 框架 / 瀏覽器 (399)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -404,3 +404,4 @@
 | [GHSA-j4qj-4mmp-j69q](../entries/ghsa/GHSA-j4qj-4mmp-j69q) | fca-mmtat (>= 0) | unknown | fca-mmtat >= 0 | 無修復版 |
 | [GHSA-ppvr-4fxp-562m](../entries/ghsa/GHSA-ppvr-4fxp-562m) | zca-mt (>= 0) | unknown | zca-mt >= 0 | 無修復版 |
 | [GHSA-wcgc-mf3r-26vf](../entries/ghsa/GHSA-wcgc-mf3r-26vf) | fca-mt (>= 0) | unknown | fca-mt >= 0 | 無修復版 |
+| [GHSA-hh8x-9pp5-cpq6](../entries/ghsa/GHSA-hh8x-9pp5-cpq6) | @artzen/uibox (>= 0) | unknown | @artzen/uibox >= 0 | 無修復版 |
