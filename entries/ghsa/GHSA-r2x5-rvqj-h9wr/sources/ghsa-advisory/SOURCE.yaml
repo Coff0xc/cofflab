@@ -1,0 +1,19 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-r2x5-rvqj-h9wr
+commit: n/a
+content_sha256: 6eb6450848b5c0837d2b01090bbb1c0be11ba5db8347179f96d1f3ba495304b4
+collected: '2026-12-14'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：全球 Advisory API 通告全文 JSON 快照（CRLF 已轉 LF 後計算目錄雜湊），惡意包通告（無 CVE、無 CVSS
+    分數、CWE-506），載明影響版本（@keb-org/consol-darwin-x64 = 0.4.0）與修復情形（無修復版）；快照為 JSON 文字，未執行任何包代碼；已掃描常見密鑰格式，無命中。
+
+
+    deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory JSON only; PoC/malicious package code not taken'
+dropped: []
+maturity: trigger
