@@ -21,7 +21,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (746)](categories/web.zh-TW.md)
 - [AI / LLM (176)](categories/ai.zh-TW.md)
-- [網路與安全 (583)](categories/net.zh-TW.md)
+- [網路與安全 (584)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (385)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
@@ -961,7 +961,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150804](entries/2026/150000/CVE-2026-150804) | open-gsd gsd-core | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | open-gsd gsd-core ≤ 1.24.0（gsd-mcp-server） | 修復 commit 96844df6e5c5e9adab0d9ebd9605bc73e1c52b97 |
 | [CVE-2026-90898](entries/2026/090000/CVE-2026-90898) 🔥 | Bifrost AI gateway | 3.1 9.8 (JFrog) | Bifrost transports < 2.1.0（含 1.6.x 全線；管理認證關閉時，governance.auth_config.is_enabled=false 為預設） | transports 2.1.0 |
 
-### 網路與安全 (583)
+### 網路與安全 (584)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1548,6 +1548,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150795](entries/2026/150000/CVE-2026-150795) | TOTOLINK A950RG | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK A950RG 4.1.2cu.5204_B20210112／4.1.2cu.5268_B20221104 |  |
 | [CVE-2026-151104](entries/2026/150000/CVE-2026-151104) | Fanvil i16S | 3.1 10.0 (VulDB) | Fanvil i16S ≤2.12.19 |  |
 | [CVE-2026-151105](entries/2026/150000/CVE-2026-151105) | Fanvil V64 | 3.1 10.0 (VulDB) | Fanvil V64 ≤2.12.17.7/2.12.26.1 |  |
+| [CVE-2026-151106](entries/2026/150000/CVE-2026-151106) | BlackVue K970X Plus | 3.1 10.0 (VulDB) | BlackVue K970X Plus 1.003 |  |
 
 ### 運行環境 / 框架 / 瀏覽器 (385)
 
