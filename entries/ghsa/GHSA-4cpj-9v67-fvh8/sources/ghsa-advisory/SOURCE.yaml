@@ -1,0 +1,20 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-4cpj-9v67-fvh8
+commit: n/a
+content_sha256: 8d17fbdfc8d52ba06bb7c7890bf8cf16c7f797a741ee3b5b65213a23706d3096
+collected: '2026-12-14'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：全球 Advisory API 通告全文 JSON 快照（CRLF 已轉 LF 後計算目錄雜湊），惡意包通告（無 CVE、無 CVSS
+    分數、CWE-506），載明影響版本（@imferno/darwin-arm64 = 4.0.0-feat-scm-signer-asset-map-folder.4c8997c,
+    @imferno/darwin-arm64 = 4.0.0-beta.96f12be5）與修復情形（無修復版）；快照為 JSON 文字，未執行任何包代碼；已掃描常見密鑰格式，無命中。
+
+
+    deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory JSON only; PoC/malicious package code not taken'
+dropped: []
+maturity: trigger
