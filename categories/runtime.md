@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (399)
+# Runtime / Framework / Browser (406)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (399)
+### Runtime / Framework / Browser (406)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -405,3 +405,10 @@
 | [GHSA-ppvr-4fxp-562m](../entries/ghsa/GHSA-ppvr-4fxp-562m) | zca-mt (>= 0) | unknown | zca-mt >= 0 | 無修復版 |
 | [GHSA-wcgc-mf3r-26vf](../entries/ghsa/GHSA-wcgc-mf3r-26vf) | fca-mt (>= 0) | unknown | fca-mt >= 0 | 無修復版 |
 | [GHSA-hh8x-9pp5-cpq6](../entries/ghsa/GHSA-hh8x-9pp5-cpq6) | @artzen/uibox (>= 0) | unknown | @artzen/uibox >= 0 | 無修復版 |
+| [GHSA-9x74-jqxc-vx35](../entries/ghsa/GHSA-9x74-jqxc-vx35) | @dongdev/fca-unofficial (>= 0) | unknown | @dongdev/fca-unofficial >= 0 | 無修復版 |
+| [GHSA-f6r2-243v-v9qv](../entries/ghsa/GHSA-f6r2-243v-v9qv) | nakano-baileys (>= 0) | unknown | nakano-baileys >= 0 | 無修復版 |
+| [GHSA-gcv3-6g64-83cc](../entries/ghsa/GHSA-gcv3-6g64-83cc) | @nakanoxd/baileys-test (>= 0) | unknown | @nakanoxd/baileys-test >= 0 | 無修復版 |
+| [GHSA-jh3m-4r5c-c4p8](../entries/ghsa/GHSA-jh3m-4r5c-c4p8) | netvein-mcp (>= 0) | unknown | netvein-mcp >= 0 | 無修復版 |
+| [GHSA-jwg2-86fv-xwx9](../entries/ghsa/GHSA-jwg2-86fv-xwx9) | jexkcode-baileys (>= 0) | unknown | jexkcode-baileys >= 0 | 無修復版 |
+| [GHSA-p4wx-9hmq-59xp](../entries/ghsa/GHSA-p4wx-9hmq-59xp) | @yassinsan/fca (>= 0) | unknown | @yassinsan/fca >= 0 | 無修復版 |
+| [GHSA-pxwj-c7w6-4r3c](../entries/ghsa/GHSA-pxwj-c7w6-4r3c) | @krispedia/baileys (>= 0) | unknown | @krispedia/baileys >= 0 | 無修復版 |

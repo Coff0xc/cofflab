@@ -22,7 +22,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (746)](categories/web.zh-TW.md)
 - [AI / LLM (176)](categories/ai.zh-TW.md)
 - [網路與安全 (588)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (399)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (406)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1554,7 +1554,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151117](entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151118](entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 
-### 運行環境 / 框架 / 瀏覽器 (399)
+### 運行環境 / 框架 / 瀏覽器 (406)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1957,6 +1957,13 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-ppvr-4fxp-562m](entries/ghsa/GHSA-ppvr-4fxp-562m) | zca-mt (>= 0) | unknown | zca-mt >= 0 | 無修復版 |
 | [GHSA-wcgc-mf3r-26vf](entries/ghsa/GHSA-wcgc-mf3r-26vf) | fca-mt (>= 0) | unknown | fca-mt >= 0 | 無修復版 |
 | [GHSA-hh8x-9pp5-cpq6](entries/ghsa/GHSA-hh8x-9pp5-cpq6) | @artzen/uibox (>= 0) | unknown | @artzen/uibox >= 0 | 無修復版 |
+| [GHSA-9x74-jqxc-vx35](entries/ghsa/GHSA-9x74-jqxc-vx35) | @dongdev/fca-unofficial (>= 0) | unknown | @dongdev/fca-unofficial >= 0 | 無修復版 |
+| [GHSA-f6r2-243v-v9qv](entries/ghsa/GHSA-f6r2-243v-v9qv) | nakano-baileys (>= 0) | unknown | nakano-baileys >= 0 | 無修復版 |
+| [GHSA-gcv3-6g64-83cc](entries/ghsa/GHSA-gcv3-6g64-83cc) | @nakanoxd/baileys-test (>= 0) | unknown | @nakanoxd/baileys-test >= 0 | 無修復版 |
+| [GHSA-jh3m-4r5c-c4p8](entries/ghsa/GHSA-jh3m-4r5c-c4p8) | netvein-mcp (>= 0) | unknown | netvein-mcp >= 0 | 無修復版 |
+| [GHSA-jwg2-86fv-xwx9](entries/ghsa/GHSA-jwg2-86fv-xwx9) | jexkcode-baileys (>= 0) | unknown | jexkcode-baileys >= 0 | 無修復版 |
+| [GHSA-p4wx-9hmq-59xp](entries/ghsa/GHSA-p4wx-9hmq-59xp) | @yassinsan/fca (>= 0) | unknown | @yassinsan/fca >= 0 | 無修復版 |
+| [GHSA-pxwj-c7w6-4r3c](entries/ghsa/GHSA-pxwj-c7w6-4r3c) | @krispedia/baileys (>= 0) | unknown | @krispedia/baileys >= 0 | 無修復版 |
 
 ### 資料庫 (65)
 
