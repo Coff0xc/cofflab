@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（472）
+# 運行環境 / 框架 / 瀏覽器（480）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (472)
+### 運行環境 / 框架 / 瀏覽器 (480)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -478,3 +478,11 @@
 | [GHSA-r877-c352-r395](../entries/ghsa/GHSA-r877-c352-r395) | vimukthilib (>= 0) | unknown | vimukthilib >= 0 | 無修復版 |
 | [GHSA-rwhm-h537-hmq6](../entries/ghsa/GHSA-rwhm-h537-hmq6) | dgedgyuyb (>= 0) | unknown | dgedgyuyb >= 0 | 無修復版 |
 | [GHSA-vq6q-24jm-xv39](../entries/ghsa/GHSA-vq6q-24jm-xv39) | shirokocode (>= 0) | unknown | shirokocode >= 0 | 無修復版 |
+| [GHSA-3grx-rcfh-hq85](../entries/ghsa/GHSA-3grx-rcfh-hq85) | @exchangedevlab/check (>= 0) | unknown | @exchangedevlab/check >= 0 | 無修復版 |
+| [GHSA-6wpm-6984-5wqg](../entries/ghsa/GHSA-6wpm-6984-5wqg) | claude-code-privacy-guard (= 1.0.4) | unknown | claude-code-privacy-guard = 1.0.4 | 無修復版 |
+| [GHSA-f9ph-j2f5-xqq8](../entries/ghsa/GHSA-f9ph-j2f5-xqq8) | @exchangedevlab/ws (>= 0) | unknown | @exchangedevlab/ws >= 0 | 無修復版 |
+| [GHSA-hp3g-v3mj-qm2j](../entries/ghsa/GHSA-hp3g-v3mj-qm2j) | @exchangedevlab/devserver (>= 0) | unknown | @exchangedevlab/devserver >= 0 | 無修復版 |
+| [GHSA-rcg9-h69w-6rfw](../entries/ghsa/GHSA-rcg9-h69w-6rfw) | @exchangedevlab/ui (>= 0) | unknown | @exchangedevlab/ui >= 0 | 無修復版 |
+| [GHSA-rgfp-m6j9-gmrm](../entries/ghsa/GHSA-rgfp-m6j9-gmrm) | @exchangedevlab/core (>= 0) | unknown | @exchangedevlab/core >= 0 | 無修復版 |
+| [GHSA-vj4r-jvv5-2g25](../entries/ghsa/GHSA-vj4r-jvv5-2g25) | @vitest-core/vitest (>= 0) | unknown | @vitest-core/vitest >= 0 | 無修復版 |
+| [GHSA-xm5p-vw85-m5j5](../entries/ghsa/GHSA-xm5p-vw85-m5j5) | @exchangedevlab/types (>= 0) | unknown | @exchangedevlab/types >= 0 | 無修復版 |

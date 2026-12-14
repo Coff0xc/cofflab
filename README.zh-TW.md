@@ -20,9 +20,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 ## 分類
 
 - [Web / CMS (746)](categories/web.zh-TW.md)
-- [AI / LLM (176)](categories/ai.zh-TW.md)
-- [網路與安全 (588)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (472)](categories/runtime.zh-TW.md)
+- [AI / LLM (185)](categories/ai.zh-TW.md)
+- [網路與安全 (590)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (480)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -780,7 +780,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-141170](entries/2026/140000/CVE-2026-141170) 🔥 | Magnolia DX Core / CMS Community Edition | 3.1 9.8 (GHSA) | Magnolia 6.2 < 6.2.78-sp1, 6.3 < 6.3.28-sp1, 6.4 < 6.4.11-sp1 | 6.2.78-sp1 / 6.3.28-sp1 / 6.4.11-sp1 |
 | [CVE-2026-144346](entries/2026/140000/CVE-2026-144346) | JetAppointment (jet-appointments-booking) | 3.1 9.8 (GHSA) | JetAppointment（jet-appointments-booking）≤ 2.5.3（須 JetEngine 啟用，經 JetFormBuilder 預約表單） | 2.5.4 |
 
-### AI / LLM (176)
+### AI / LLM (185)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -960,8 +960,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151063](entries/2026/150000/CVE-2026-151063) | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07) |  |
 | [CVE-2026-150804](entries/2026/150000/CVE-2026-150804) | open-gsd gsd-core | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | open-gsd gsd-core ≤ 1.24.0（gsd-mcp-server） | 修復 commit 96844df6e5c5e9adab0d9ebd9605bc73e1c52b97 |
 | [CVE-2026-90898](entries/2026/090000/CVE-2026-90898) 🔥 | Bifrost AI gateway | 3.1 9.8 (JFrog) | Bifrost transports < 2.1.0（含 1.6.x 全線；管理認證關閉時，governance.auth_config.is_enabled=false 為預設） | transports 2.1.0 |
+| [CVE-2026-151883](entries/2026/150000/CVE-2026-151883) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.1 | 0.7.2 |
+| [CVE-2026-151906](entries/2026/150000/CVE-2026-151906) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.1 | 0.7.2 |
+| [CVE-2026-151911](entries/2026/150000/CVE-2026-151911) | ARTEX | 3.1 9.6 (VulnCheck); 4.0 9.4 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151915](entries/2026/150000/CVE-2026-151915) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151918](entries/2026/150000/CVE-2026-151918) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151919](entries/2026/150000/CVE-2026-151919) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151920](entries/2026/150000/CVE-2026-151920) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151921](entries/2026/150000/CVE-2026-151921) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151925](entries/2026/150000/CVE-2026-151925) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
 
-### 網路與安全 (588)
+### 網路與安全 (590)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1553,8 +1562,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151116](entries/2026/150000/CVE-2026-151116) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151117](entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151118](entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
+| [CVE-2026-151302](entries/2026/150000/CVE-2026-151302) | Tenda W18E | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Tenda W18E V2.0 16.01.0.23(5258) | 無修復版 |
+| [CVE-2026-151308](entries/2026/150000/CVE-2026-151308) | D-Link DCS-6501LH | 3.1 9.0 (VulDB); 4.0 9.0 (VulDB) | D-Link DCS-6501LH 3.03.02 | 無修復版 |
 
-### 運行環境 / 框架 / 瀏覽器 (472)
+### 運行環境 / 框架 / 瀏覽器 (480)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2030,6 +2041,14 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-r877-c352-r395](entries/ghsa/GHSA-r877-c352-r395) | vimukthilib (>= 0) | unknown | vimukthilib >= 0 | 無修復版 |
 | [GHSA-rwhm-h537-hmq6](entries/ghsa/GHSA-rwhm-h537-hmq6) | dgedgyuyb (>= 0) | unknown | dgedgyuyb >= 0 | 無修復版 |
 | [GHSA-vq6q-24jm-xv39](entries/ghsa/GHSA-vq6q-24jm-xv39) | shirokocode (>= 0) | unknown | shirokocode >= 0 | 無修復版 |
+| [GHSA-3grx-rcfh-hq85](entries/ghsa/GHSA-3grx-rcfh-hq85) | @exchangedevlab/check (>= 0) | unknown | @exchangedevlab/check >= 0 | 無修復版 |
+| [GHSA-6wpm-6984-5wqg](entries/ghsa/GHSA-6wpm-6984-5wqg) | claude-code-privacy-guard (= 1.0.4) | unknown | claude-code-privacy-guard = 1.0.4 | 無修復版 |
+| [GHSA-f9ph-j2f5-xqq8](entries/ghsa/GHSA-f9ph-j2f5-xqq8) | @exchangedevlab/ws (>= 0) | unknown | @exchangedevlab/ws >= 0 | 無修復版 |
+| [GHSA-hp3g-v3mj-qm2j](entries/ghsa/GHSA-hp3g-v3mj-qm2j) | @exchangedevlab/devserver (>= 0) | unknown | @exchangedevlab/devserver >= 0 | 無修復版 |
+| [GHSA-rcg9-h69w-6rfw](entries/ghsa/GHSA-rcg9-h69w-6rfw) | @exchangedevlab/ui (>= 0) | unknown | @exchangedevlab/ui >= 0 | 無修復版 |
+| [GHSA-rgfp-m6j9-gmrm](entries/ghsa/GHSA-rgfp-m6j9-gmrm) | @exchangedevlab/core (>= 0) | unknown | @exchangedevlab/core >= 0 | 無修復版 |
+| [GHSA-vj4r-jvv5-2g25](entries/ghsa/GHSA-vj4r-jvv5-2g25) | @vitest-core/vitest (>= 0) | unknown | @vitest-core/vitest >= 0 | 無修復版 |
+| [GHSA-xm5p-vw85-m5j5](entries/ghsa/GHSA-xm5p-vw85-m5j5) | @exchangedevlab/types (>= 0) | unknown | @exchangedevlab/types >= 0 | 無修復版 |
 
 ### 資料庫 (65)
 
