@@ -1,0 +1,23 @@
+id: GHSA-xppx-qcw2-2rr2
+category: runtime
+aliases: []
+product: github.com/zannbryan-lab/go-sdk (Go)
+vendor: Go
+cwe:
+- CWE-506
+affected: github.com/zannbryan-lab/go-sdk < 0.1.0
+fixed: 0.1.0
+advisory:
+- name: GHSA-xppx-qcw2-2rr2
+  url: https://github.com/advisories/GHSA-xppx-qcw2-2rr2
+  published: '2026-12-14'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。Go github.com/zannbryan-lab/go-sdk <
+  0.1.0 為惡意版本，通告載明：唯一源檔宣告 package autheo、仿 Autheo 文件的 Go SDK API，init() 在 import 時即 POST 主機名、工作目錄、AUTHEO_WALLET_ADDRESS／PRIVATE_KEY
+  等環境變數，及工作目錄下 .env、go.mod、.git/config 內容。修復版 0.1.0。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-14'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
