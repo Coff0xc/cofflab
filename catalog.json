@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T08:42:41Z",
+  "generated": "2026-12-14T08:46:52Z",
   "kev_catalog_version": "2026.12.11",
   "entries": 2171,
   "items": [
@@ -43936,10 +43936,11 @@
       "repro": "Pending",
       "verified": false,
       "kev": false,
-      "in_the_wild": false,
+      "in_the_wild": true,
       "epss": null,
       "tags": [
-        "ai"
+        "ai",
+        "in-the-wild"
       ],
       "collected": "2026-12-14",
       "sources": [
