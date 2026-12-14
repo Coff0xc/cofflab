@@ -1,8 +1,8 @@
-# Network & Security (586)
+# Network & Security (588)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (586)
+### Network & Security (588)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -592,3 +592,5 @@
 | [CVE-2026-151106](../entries/2026/150000/CVE-2026-151106) | BlackVue K970X Plus | 3.1 10.0 (VulDB) | BlackVue K970X Plus 1.003 |  |
 | [CVE-2026-151115](../entries/2026/150000/CVE-2026-151115) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151116](../entries/2026/150000/CVE-2026-151116) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
+| [CVE-2026-151117](../entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
+| [CVE-2026-151118](../entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |

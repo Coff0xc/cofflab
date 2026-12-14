@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T13:43:32Z",
+  "generated": "2026-12-14T14:41:30Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2187,
+  "entries": 2193,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -72591,6 +72591,107 @@
       ]
     },
     {
+      "id": "CVE-2026-151117",
+      "product": {
+        "en": "TRENDnet TEW-635BRM",
+        "zh-TW": "TRENDnet TEW-635BRM"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "TRENDnet TEW-635BRM 1.00.1C",
+      "fixed": "無修復版",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-151117",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-151118",
+      "product": {
+        "en": "TRENDnet TEW-635BRM",
+        "zh-TW": "TRENDnet TEW-635BRM"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "TRENDnet TEW-635BRM 1.00.1C",
+      "fixed": "無修復版",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "lab-repro",
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-151118",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -90150,6 +90251,142 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-xxph-w3j9-grrr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-5459-9jwv-xc3h",
+      "product": {
+        "en": "@fcamt/fca (>= 0)",
+        "zh-TW": "@fcamt/fca (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "@fcamt/fca >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-5459-9jwv-xc3h",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-j4qj-4mmp-j69q",
+      "product": {
+        "en": "fca-mmtat (>= 0)",
+        "zh-TW": "fca-mmtat (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "fca-mmtat >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-j4qj-4mmp-j69q",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-ppvr-4fxp-562m",
+      "product": {
+        "en": "zca-mt (>= 0)",
+        "zh-TW": "zca-mt (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "zca-mt >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-ppvr-4fxp-562m",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-wcgc-mf3r-26vf",
+      "product": {
+        "en": "fca-mt (>= 0)",
+        "zh-TW": "fca-mt (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "fca-mt >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wcgc-mf3r-26vf",
           "license": "unknown"
         }
       ]
