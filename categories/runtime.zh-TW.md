@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（385）
+# 運行環境 / 框架 / 瀏覽器（394）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (385)
+### 運行環境 / 框架 / 瀏覽器 (394)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -391,3 +391,12 @@
 | [GHSA-28cj-36g5-9g4m](../entries/ghsa/GHSA-28cj-36g5-9g4m) | @uniclipboard/cli-linux-x64 (npm) | unknown | @uniclipboard/cli-linux-x64 = 2.4.0-build.2 | 無修復版 |
 | [GHSA-3r6q-99q5-gx6g](../entries/ghsa/GHSA-3r6q-99q5-gx6g) | dsh-qx-purge (npm) | unknown | dsh-qx-purge = 2.2.1, = 3.0.0 | 無修復版 |
 | [GHSA-v8mf-67wq-xq49](../entries/ghsa/GHSA-v8mf-67wq-xq49) | @compmd/lsp-darwin-arm64 (= 0.20.0) | unknown | @compmd/lsp-darwin-arm64 = 0.20.0 | 無修復版 |
+| [GHSA-4242-69wj-g373](../entries/ghsa/GHSA-4242-69wj-g373) | myxl-core (= 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4, = 1.0.5, = 1.0.6, = 1.0.7) | unknown | myxl-core = 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4, = 1.0.5, = 1.0.6, = 1.0.7 | 無修復版 |
+| [GHSA-5cqr-qg4r-v426](../entries/ghsa/GHSA-5cqr-qg4r-v426) | cantarelass (>= 0) | unknown | cantarelass >= 0 | 無修復版 |
+| [GHSA-7qvg-q2g9-46mh](../entries/ghsa/GHSA-7qvg-q2g9-46mh) | @zzqxv1796902590/zzqxv-all_pa-1796905108 (>= 0) | unknown | @zzqxv1796902590/zzqxv-all_pa-1796905108 >= 0 | 無修復版 |
+| [GHSA-g9q2-g2xw-9h5m](../entries/ghsa/GHSA-g9q2-g2xw-9h5m) | @zzqxv1796902590/zzqxv-m1796905010 (>= 0) | unknown | @zzqxv1796902590/zzqxv-m1796905010 >= 0 | 無修復版 |
+| [GHSA-h782-p36q-v9cj](../entries/ghsa/GHSA-h782-p36q-v9cj) | @danielparker04051997/zzqxv-new-pkg-1796884949 (>= 0) | unknown | @danielparker04051997/zzqxv-new-pkg-1796884949 >= 0 | 無修復版 |
+| [GHSA-hxp5-g87g-gww9](../entries/ghsa/GHSA-hxp5-g87g-gww9) | @danielparker04051997/glow-tele (>= 0) | unknown | @danielparker04051997/glow-tele >= 0 | 無修復版 |
+| [GHSA-rv3p-qwvw-cph5](../entries/ghsa/GHSA-rv3p-qwvw-cph5) | @zzqxv1796902590/zzqxv-after_-1796905108 (>= 0) | unknown | @zzqxv1796902590/zzqxv-after_-1796905108 >= 0 | 無修復版 |
+| [GHSA-vvjr-r4gp-qhjm](../entries/ghsa/GHSA-vvjr-r4gp-qhjm) | glow-vaults-sdk (>= 0) | unknown | glow-vaults-sdk >= 0 | 無修復版 |
+| [GHSA-xxph-w3j9-grrr](../entries/ghsa/GHSA-xxph-w3j9-grrr) | @zzqxv1796902590/zzqxv-probe-1796902591 (>= 0) | unknown | @zzqxv1796902590/zzqxv-probe-1796902591 >= 0 | 無修復版 |

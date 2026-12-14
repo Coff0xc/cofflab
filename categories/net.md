@@ -1,8 +1,8 @@
-# Network & Security (584)
+# Network & Security (586)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (584)
+### Network & Security (586)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -590,3 +590,5 @@
 | [CVE-2026-151104](../entries/2026/150000/CVE-2026-151104) | Fanvil i16S | 3.1 10.0 (VulDB) | Fanvil i16S ≤2.12.19 |  |
 | [CVE-2026-151105](../entries/2026/150000/CVE-2026-151105) | Fanvil V64 | 3.1 10.0 (VulDB) | Fanvil V64 ≤2.12.17.7/2.12.26.1 |  |
 | [CVE-2026-151106](../entries/2026/150000/CVE-2026-151106) | BlackVue K970X Plus | 3.1 10.0 (VulDB) | BlackVue K970X Plus 1.003 |  |
+| [CVE-2026-151115](../entries/2026/150000/CVE-2026-151115) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
+| [CVE-2026-151116](../entries/2026/150000/CVE-2026-151116) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
