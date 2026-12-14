@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-g9q2-g2xw-9h5m
+commit: n/a
+content_sha256: "776f29c499f2a7c0c8ed6c72de8362785bb31a818c27a726a5bbb1d955e4c95c"
+collected: 2026-12-14
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: "只讀檢查：全球 Advisory API 通告全文 JSON 快照（CRLF 已轉 LF 後計算目錄雜湊），惡意包通告（severity critical、無 CVE、無 CVSS 分數、CWE-506），載明影響版本（@zzqxv1796902590/zzqxv-m1796905010 >= 0）與修復情形（無修復版）；快照為 JSON 文字，未執行任何包代碼；已掃描常見密鑰格式，無命中。\n\ndeps checked: 0 — no dependency files"
+issues:
+- "license: unknown"
+- "partial-snapshot: advisory JSON only; PoC/malicious package code not taken"
+dropped: []
+maturity: trigger
