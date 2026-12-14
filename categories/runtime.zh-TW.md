@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（382）
+# 運行環境 / 框架 / 瀏覽器（383）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (382)
+### 運行環境 / 框架 / 瀏覽器 (383)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -388,3 +388,4 @@
 | [GHSA-vhgg-jx5j-29f2](../entries/ghsa/GHSA-vhgg-jx5j-29f2) | danzvip (npm) | unknown | danzvip = 1.0.0 | 無修復版 |
 | [GHSA-w8rm-44g3-wr5p](../entries/ghsa/GHSA-w8rm-44g3-wr5p) | arslanmd-baileys (npm) | unknown | arslanmd-baileys = 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7／= 1.0.8 | 無修復版 |
 | [GHSA-xppx-qcw2-2rr2](../entries/ghsa/GHSA-xppx-qcw2-2rr2) | github.com/zannbryan-lab/go-sdk (Go) | unknown | github.com/zannbryan-lab/go-sdk < 0.1.0 | 0.1.0 |
+| [GHSA-28cj-36g5-9g4m](../entries/ghsa/GHSA-28cj-36g5-9g4m) | @uniclipboard/cli-linux-x64 (npm) | unknown | @uniclipboard/cli-linux-x64 = 2.4.0-build.2 | 無修復版 |
