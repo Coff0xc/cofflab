@@ -21,8 +21,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (746)](categories/web.zh-TW.md)
 - [AI / LLM (176)](categories/ai.zh-TW.md)
-- [網路與安全 (586)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (394)](categories/runtime.zh-TW.md)
+- [網路與安全 (588)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (398)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -961,7 +961,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150804](entries/2026/150000/CVE-2026-150804) | open-gsd gsd-core | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | open-gsd gsd-core ≤ 1.24.0（gsd-mcp-server） | 修復 commit 96844df6e5c5e9adab0d9ebd9605bc73e1c52b97 |
 | [CVE-2026-90898](entries/2026/090000/CVE-2026-90898) 🔥 | Bifrost AI gateway | 3.1 9.8 (JFrog) | Bifrost transports < 2.1.0（含 1.6.x 全線；管理認證關閉時，governance.auth_config.is_enabled=false 為預設） | transports 2.1.0 |
 
-### 網路與安全 (586)
+### 網路與安全 (588)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1551,8 +1551,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151106](entries/2026/150000/CVE-2026-151106) | BlackVue K970X Plus | 3.1 10.0 (VulDB) | BlackVue K970X Plus 1.003 |  |
 | [CVE-2026-151115](entries/2026/150000/CVE-2026-151115) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151116](entries/2026/150000/CVE-2026-151116) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
+| [CVE-2026-151117](entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
+| [CVE-2026-151118](entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 
-### 運行環境 / 框架 / 瀏覽器 (394)
+### 運行環境 / 框架 / 瀏覽器 (398)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1950,6 +1952,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-rv3p-qwvw-cph5](entries/ghsa/GHSA-rv3p-qwvw-cph5) | @zzqxv1796902590/zzqxv-after_-1796905108 (>= 0) | unknown | @zzqxv1796902590/zzqxv-after_-1796905108 >= 0 | 無修復版 |
 | [GHSA-vvjr-r4gp-qhjm](entries/ghsa/GHSA-vvjr-r4gp-qhjm) | glow-vaults-sdk (>= 0) | unknown | glow-vaults-sdk >= 0 | 無修復版 |
 | [GHSA-xxph-w3j9-grrr](entries/ghsa/GHSA-xxph-w3j9-grrr) | @zzqxv1796902590/zzqxv-probe-1796902591 (>= 0) | unknown | @zzqxv1796902590/zzqxv-probe-1796902591 >= 0 | 無修復版 |
+| [GHSA-5459-9jwv-xc3h](entries/ghsa/GHSA-5459-9jwv-xc3h) | @fcamt/fca (>= 0) | unknown | @fcamt/fca >= 0 | 無修復版 |
+| [GHSA-j4qj-4mmp-j69q](entries/ghsa/GHSA-j4qj-4mmp-j69q) | fca-mmtat (>= 0) | unknown | fca-mmtat >= 0 | 無修復版 |
+| [GHSA-ppvr-4fxp-562m](entries/ghsa/GHSA-ppvr-4fxp-562m) | zca-mt (>= 0) | unknown | zca-mt >= 0 | 無修復版 |
+| [GHSA-wcgc-mf3r-26vf](entries/ghsa/GHSA-wcgc-mf3r-26vf) | fca-mt (>= 0) | unknown | fca-mt >= 0 | 無修復版 |
 
 ### 資料庫 (65)
 

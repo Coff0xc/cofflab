@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (394)
+# Runtime / Framework / Browser (398)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (394)
+### Runtime / Framework / Browser (398)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -400,3 +400,7 @@
 | [GHSA-rv3p-qwvw-cph5](../entries/ghsa/GHSA-rv3p-qwvw-cph5) | @zzqxv1796902590/zzqxv-after_-1796905108 (>= 0) | unknown | @zzqxv1796902590/zzqxv-after_-1796905108 >= 0 | 無修復版 |
 | [GHSA-vvjr-r4gp-qhjm](../entries/ghsa/GHSA-vvjr-r4gp-qhjm) | glow-vaults-sdk (>= 0) | unknown | glow-vaults-sdk >= 0 | 無修復版 |
 | [GHSA-xxph-w3j9-grrr](../entries/ghsa/GHSA-xxph-w3j9-grrr) | @zzqxv1796902590/zzqxv-probe-1796902591 (>= 0) | unknown | @zzqxv1796902590/zzqxv-probe-1796902591 >= 0 | 無修復版 |
+| [GHSA-5459-9jwv-xc3h](../entries/ghsa/GHSA-5459-9jwv-xc3h) | @fcamt/fca (>= 0) | unknown | @fcamt/fca >= 0 | 無修復版 |
+| [GHSA-j4qj-4mmp-j69q](../entries/ghsa/GHSA-j4qj-4mmp-j69q) | fca-mmtat (>= 0) | unknown | fca-mmtat >= 0 | 無修復版 |
+| [GHSA-ppvr-4fxp-562m](../entries/ghsa/GHSA-ppvr-4fxp-562m) | zca-mt (>= 0) | unknown | zca-mt >= 0 | 無修復版 |
+| [GHSA-wcgc-mf3r-26vf](../entries/ghsa/GHSA-wcgc-mf3r-26vf) | fca-mt (>= 0) | unknown | fca-mt >= 0 | 無修復版 |
