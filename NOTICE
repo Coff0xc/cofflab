@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-14): 2172 entries, 2263 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-14): 2175 entries, 2266 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4100,6 +4100,12 @@ CVE-2026-150804
 CVE-2026-151063
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/vladmandic/sdnext/security-advisories/GHSA-4jm9-cxc8-rx8r
+CVE-2026-151104
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-151104
+CVE-2026-151105
+  sources/nvd-record            license unknown
+                                https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-151105
 CVE-2026-15176
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -6645,6 +6651,9 @@ GHSA-rmfj-8v3r-h2fc
 GHSA-rr7x-2gg5-2g7v
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rr7x-2gg5-2g7v
+GHSA-v8mf-67wq-xq49
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-v8mf-67wq-xq49
 GHSA-vhgg-jx5j-29f2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vhgg-jx5j-29f2

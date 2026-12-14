@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (384)
+# Runtime / Framework / Browser (385)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (384)
+### Runtime / Framework / Browser (385)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -390,3 +390,4 @@
 | [GHSA-xppx-qcw2-2rr2](../entries/ghsa/GHSA-xppx-qcw2-2rr2) | github.com/zannbryan-lab/go-sdk (Go) | unknown | github.com/zannbryan-lab/go-sdk < 0.1.0 | 0.1.0 |
 | [GHSA-28cj-36g5-9g4m](../entries/ghsa/GHSA-28cj-36g5-9g4m) | @uniclipboard/cli-linux-x64 (npm) | unknown | @uniclipboard/cli-linux-x64 = 2.4.0-build.2 | 無修復版 |
 | [GHSA-3r6q-99q5-gx6g](../entries/ghsa/GHSA-3r6q-99q5-gx6g) | dsh-qx-purge (npm) | unknown | dsh-qx-purge = 2.2.1, = 3.0.0 | 無修復版 |
+| [GHSA-v8mf-67wq-xq49](../entries/ghsa/GHSA-v8mf-67wq-xq49) | @compmd/lsp-darwin-arm64 (= 0.20.0) | unknown | @compmd/lsp-darwin-arm64 = 0.20.0 | 無修復版 |
