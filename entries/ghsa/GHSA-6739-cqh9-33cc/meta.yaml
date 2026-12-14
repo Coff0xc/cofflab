@@ -1,0 +1,21 @@
+id: GHSA-6739-cqh9-33cc
+category: runtime
+aliases: []
+product: "0zmucx_mtb (>= 0)"
+vendor: npm
+cwe:
+- CWE-506
+affected: "0zmucx_mtb >= 0"
+fixed: 無修復版
+advisory:
+- name: GHSA-6739-cqh9-33cc
+  url: https://github.com/advisories/GHSA-6739-cqh9-33cc
+  published: '2026-12-14'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：裝有或運行此包的電腦應視為完全淪陷，機上所有密鑰應自另一台電腦立即輪換並移除此包。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-14'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
