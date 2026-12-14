@@ -1,0 +1,23 @@
+id: GHSA-h9xr-qghh-whm8
+category: runtime
+aliases: []
+product: '@l4sagna/hal-assistant (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@l4sagna/hal-assistant = 1.0.0／= 1.0.1／= 1.0.2／= 1.0.3'
+fixed: 無修復版
+advisory:
+- name: GHSA-h9xr-qghh-whm8
+  url: https://github.com/advisories/GHSA-h9xr-qghh-whm8
+  published: '2026-12-14'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm @l4sagna/hal-assistant = 1.0.0／=
+  1.0.1／= 1.0.2／= 1.0.3 為惡意版本，通告載明：自稱個人 AI 助理，hal 指令在 127.0.0.1:7777 開本機伺服器；程式碼經自訂字母表 base64＋RC4 混淆，靜態解碼見未揭露的遠端檔案存取通道，與
+  README 說法矛盾。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-14'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
