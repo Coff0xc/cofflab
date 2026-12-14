@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T23:41:21Z",
+  "generated": "2026-12-14T02:40:58Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2152,
+  "entries": 2154,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -88847,6 +88847,74 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-phf2-q8v7-954q",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3g2f-6qvx-69ww",
+      "product": {
+        "en": "ravi.bot (npm)",
+        "zh-TW": "ravi.bot (npm)"
+      },
+      "score": "unknown",
+      "affected": "ravi.bot = 3.261213.12",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3g2f-6qvx-69ww",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-ff67-9mcm-2ffq",
+      "product": {
+        "en": "@dcl-regenesislabs/bevy-headless-server-darwin-x64 (npm)",
+        "zh-TW": "@dcl-regenesislabs/bevy-headless-server-darwin-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@dcl-regenesislabs/bevy-headless-server-darwin-x64 = 0.1.0-49136094955.commit-93b7eef / = 0.1.0-49156024318.commit-b9e6273",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-ff67-9mcm-2ffq",
           "license": "unknown"
         }
       ]

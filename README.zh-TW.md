@@ -20,7 +20,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (745)](categories/web.zh-TW.md)
 - [AI / LLM (174)](categories/ai.zh-TW.md)
 - [網路與安全 (580)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (368)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (370)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1541,7 +1541,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150737](entries/2026/150000/CVE-2026-150737) | Tenda AC8 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Tenda AC8 V2 firmware V02.03.01.90_multi |  |
 | [CVE-2026-6204](entries/2026/000000/CVE-2026-6204) | LibreNMS | 4.0 8.5 (GHSA); 3.1 7.2 (NVD) | LibreNMS >= 1.48, < 26.3.0 | 26.3.0 |
 
-### 運行環境 / 框架 / 瀏覽器 (368)
+### 運行環境 / 框架 / 瀏覽器 (370)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1913,6 +1913,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-w463-4672-x897](entries/ghsa/GHSA-w463-4672-x897) | @appthreat/parsa-darwin-x64 (npm) | unknown | @appthreat/parsa-darwin-x64 = 2.0.3 | 無修復版 |
 | [GHSA-mcrx-f8qh-m42q](entries/ghsa/GHSA-mcrx-f8qh-m42q) | lib-python-v1-7 (PyPI) | unknown | lib-python-v1-7 = 1.7.1 | 無修復版 |
 | [GHSA-phf2-q8v7-954q](entries/ghsa/GHSA-phf2-q8v7-954q) | miloco (PyPI) | unknown | miloco = 99.0.0 | 無修復版 |
+| [GHSA-3g2f-6qvx-69ww](entries/ghsa/GHSA-3g2f-6qvx-69ww) | ravi.bot (npm) | unknown | ravi.bot = 3.261213.12 | 無修復版 |
+| [GHSA-ff67-9mcm-2ffq](entries/ghsa/GHSA-ff67-9mcm-2ffq) | @dcl-regenesislabs/bevy-headless-server-darwin-x64 (npm) | unknown | @dcl-regenesislabs/bevy-headless-server-darwin-x64 = 0.1.0-49136094955.commit-93b7eef / = 0.1.0-49156024318.commit-b9e6273 | 無修復版 |
 
 ### 資料庫 (65)
 

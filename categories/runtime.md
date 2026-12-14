@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (368)
+# Runtime / Framework / Browser (370)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (368)
+### Runtime / Framework / Browser (370)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -374,3 +374,5 @@
 | [GHSA-w463-4672-x897](../entries/ghsa/GHSA-w463-4672-x897) | @appthreat/parsa-darwin-x64 (npm) | unknown | @appthreat/parsa-darwin-x64 = 2.0.3 | 無修復版 |
 | [GHSA-mcrx-f8qh-m42q](../entries/ghsa/GHSA-mcrx-f8qh-m42q) | lib-python-v1-7 (PyPI) | unknown | lib-python-v1-7 = 1.7.1 | 無修復版 |
 | [GHSA-phf2-q8v7-954q](../entries/ghsa/GHSA-phf2-q8v7-954q) | miloco (PyPI) | unknown | miloco = 99.0.0 | 無修復版 |
+| [GHSA-3g2f-6qvx-69ww](../entries/ghsa/GHSA-3g2f-6qvx-69ww) | ravi.bot (npm) | unknown | ravi.bot = 3.261213.12 | 無修復版 |
+| [GHSA-ff67-9mcm-2ffq](../entries/ghsa/GHSA-ff67-9mcm-2ffq) | @dcl-regenesislabs/bevy-headless-server-darwin-x64 (npm) | unknown | @dcl-regenesislabs/bevy-headless-server-darwin-x64 = 0.1.0-49136094955.commit-93b7eef / = 0.1.0-49156024318.commit-b9e6273 | 無修復版 |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-13): 2152 entries, 2243 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-14): 2154 entries, 2245 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -6420,6 +6420,9 @@ GHSA-35x7-6f5p-949f
 GHSA-39qq-m3wr-j8qv
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-39qq-m3wr-j8qv
+GHSA-3g2f-6qvx-69ww
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-3g2f-6qvx-69ww
 GHSA-3vxg-r4wc-jp5x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3vxg-r4wc-jp5x
@@ -6501,6 +6504,9 @@ GHSA-c6v2-r6gf-p6mw
 GHSA-cfvg-5q96-8mhm
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/rabbitmq/rabbitmq-server/security-advisories/GHSA-cfvg-5q96-8mhm
+GHSA-ff67-9mcm-2ffq
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-ff67-9mcm-2ffq
 GHSA-fpgq-99rm-fpv2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fpgq-99rm-fpv2
