@@ -21,8 +21,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (746)](categories/web.zh-TW.md)
 - [AI / LLM (176)](categories/ai.zh-TW.md)
-- [網路與安全 (584)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (385)](categories/runtime.zh-TW.md)
+- [網路與安全 (586)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (394)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -961,7 +961,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150804](entries/2026/150000/CVE-2026-150804) | open-gsd gsd-core | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | open-gsd gsd-core ≤ 1.24.0（gsd-mcp-server） | 修復 commit 96844df6e5c5e9adab0d9ebd9605bc73e1c52b97 |
 | [CVE-2026-90898](entries/2026/090000/CVE-2026-90898) 🔥 | Bifrost AI gateway | 3.1 9.8 (JFrog) | Bifrost transports < 2.1.0（含 1.6.x 全線；管理認證關閉時，governance.auth_config.is_enabled=false 為預設） | transports 2.1.0 |
 
-### 網路與安全 (584)
+### 網路與安全 (586)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1549,8 +1549,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151104](entries/2026/150000/CVE-2026-151104) | Fanvil i16S | 3.1 10.0 (VulDB) | Fanvil i16S ≤2.12.19 |  |
 | [CVE-2026-151105](entries/2026/150000/CVE-2026-151105) | Fanvil V64 | 3.1 10.0 (VulDB) | Fanvil V64 ≤2.12.17.7/2.12.26.1 |  |
 | [CVE-2026-151106](entries/2026/150000/CVE-2026-151106) | BlackVue K970X Plus | 3.1 10.0 (VulDB) | BlackVue K970X Plus 1.003 |  |
+| [CVE-2026-151115](entries/2026/150000/CVE-2026-151115) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
+| [CVE-2026-151116](entries/2026/150000/CVE-2026-151116) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 
-### 運行環境 / 框架 / 瀏覽器 (385)
+### 運行環境 / 框架 / 瀏覽器 (394)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1939,6 +1941,15 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-28cj-36g5-9g4m](entries/ghsa/GHSA-28cj-36g5-9g4m) | @uniclipboard/cli-linux-x64 (npm) | unknown | @uniclipboard/cli-linux-x64 = 2.4.0-build.2 | 無修復版 |
 | [GHSA-3r6q-99q5-gx6g](entries/ghsa/GHSA-3r6q-99q5-gx6g) | dsh-qx-purge (npm) | unknown | dsh-qx-purge = 2.2.1, = 3.0.0 | 無修復版 |
 | [GHSA-v8mf-67wq-xq49](entries/ghsa/GHSA-v8mf-67wq-xq49) | @compmd/lsp-darwin-arm64 (= 0.20.0) | unknown | @compmd/lsp-darwin-arm64 = 0.20.0 | 無修復版 |
+| [GHSA-4242-69wj-g373](entries/ghsa/GHSA-4242-69wj-g373) | myxl-core (= 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4, = 1.0.5, = 1.0.6, = 1.0.7) | unknown | myxl-core = 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4, = 1.0.5, = 1.0.6, = 1.0.7 | 無修復版 |
+| [GHSA-5cqr-qg4r-v426](entries/ghsa/GHSA-5cqr-qg4r-v426) | cantarelass (>= 0) | unknown | cantarelass >= 0 | 無修復版 |
+| [GHSA-7qvg-q2g9-46mh](entries/ghsa/GHSA-7qvg-q2g9-46mh) | @zzqxv1796902590/zzqxv-all_pa-1796905108 (>= 0) | unknown | @zzqxv1796902590/zzqxv-all_pa-1796905108 >= 0 | 無修復版 |
+| [GHSA-g9q2-g2xw-9h5m](entries/ghsa/GHSA-g9q2-g2xw-9h5m) | @zzqxv1796902590/zzqxv-m1796905010 (>= 0) | unknown | @zzqxv1796902590/zzqxv-m1796905010 >= 0 | 無修復版 |
+| [GHSA-h782-p36q-v9cj](entries/ghsa/GHSA-h782-p36q-v9cj) | @danielparker04051997/zzqxv-new-pkg-1796884949 (>= 0) | unknown | @danielparker04051997/zzqxv-new-pkg-1796884949 >= 0 | 無修復版 |
+| [GHSA-hxp5-g87g-gww9](entries/ghsa/GHSA-hxp5-g87g-gww9) | @danielparker04051997/glow-tele (>= 0) | unknown | @danielparker04051997/glow-tele >= 0 | 無修復版 |
+| [GHSA-rv3p-qwvw-cph5](entries/ghsa/GHSA-rv3p-qwvw-cph5) | @zzqxv1796902590/zzqxv-after_-1796905108 (>= 0) | unknown | @zzqxv1796902590/zzqxv-after_-1796905108 >= 0 | 無修復版 |
+| [GHSA-vvjr-r4gp-qhjm](entries/ghsa/GHSA-vvjr-r4gp-qhjm) | glow-vaults-sdk (>= 0) | unknown | glow-vaults-sdk >= 0 | 無修復版 |
+| [GHSA-xxph-w3j9-grrr](entries/ghsa/GHSA-xxph-w3j9-grrr) | @zzqxv1796902590/zzqxv-probe-1796902591 (>= 0) | unknown | @zzqxv1796902590/zzqxv-probe-1796902591 >= 0 | 無修復版 |
 
 ### 資料庫 (65)
 
