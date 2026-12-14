@@ -1,0 +1,22 @@
+id: GHSA-3g2f-6qvx-69ww
+category: runtime
+aliases: []
+product: ravi.bot (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: ravi.bot = 3.261213.12
+fixed: 無修復版
+advisory:
+- name: GHSA-3g2f-6qvx-69ww
+  url: https://github.com/advisories/GHSA-3g2f-6qvx-69ww
+  published: '2026-12-14'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm ravi.bot = 3.261213.12
+  為惡意版本，通告載明裝過即整機失陷、密鑰須在另一台機器輪換，且無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-14'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
