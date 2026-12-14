@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T11:57:19Z",
+  "generated": "2026-12-14T12:55:55Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2175,
+  "entries": 2176,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -72445,6 +72445,49 @@
         {
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-151105",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-151106",
+      "product": {
+        "en": "BlackVue K970X Plus",
+        "zh-TW": "BlackVue K970X Plus"
+      },
+      "score": "3.1 10.0 (VulDB)",
+      "affected": "BlackVue K970X Plus 1.003",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-151106",
           "license": "unknown"
         }
       ]
