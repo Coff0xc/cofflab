@@ -22,7 +22,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (746)](categories/web.zh-TW.md)
 - [AI / LLM (176)](categories/ai.zh-TW.md)
 - [網路與安全 (588)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (444)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (454)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1554,7 +1554,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151117](entries/2026/150000/CVE-2026-151117) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 | [CVE-2026-151118](entries/2026/150000/CVE-2026-151118) | TRENDnet TEW-635BRM | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TRENDnet TEW-635BRM 1.00.1C | 無修復版 |
 
-### 運行環境 / 框架 / 瀏覽器 (444)
+### 運行環境 / 框架 / 瀏覽器 (454)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2002,6 +2002,16 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-v4x5-chgw-vmfr](entries/ghsa/GHSA-v4x5-chgw-vmfr) | aetheria-baileys (>= 0) | unknown | aetheria-baileys >= 0 | 無修復版 |
 | [GHSA-vx92-2fxx-7p3j](entries/ghsa/GHSA-vx92-2fxx-7p3j) | mycore-common (>= 0) | unknown | mycore-common >= 0 | 無修復版 |
 | [GHSA-x6v4-xgh7-xv9p](entries/ghsa/GHSA-x6v4-xgh7-xv9p) | mycore-processor-sdk (>= 0) | unknown | mycore-processor-sdk >= 0 | 無修復版 |
+| [GHSA-5cr9-vm24-6jcj](entries/ghsa/GHSA-5cr9-vm24-6jcj) | @betterleaks/cli-darwin-x64 (= 2.0.0-rc.21) | unknown | @betterleaks/cli-darwin-x64 = 2.0.0-rc.21 | 無修復版 |
+| [GHSA-97ff-p4fw-9xpj](entries/ghsa/GHSA-97ff-p4fw-9xpj) | @dcloude/baileys (>= 0) | unknown | @dcloude/baileys >= 0 | 無修復版 |
+| [GHSA-9jm5-6gfj-3wrc](entries/ghsa/GHSA-9jm5-6gfj-3wrc) | @brrrty/darwin-x64 (= 0.2.78) | unknown | @brrrty/darwin-x64 = 0.2.78 | 無修復版 |
+| [GHSA-f8wm-jh3r-5jcj](entries/ghsa/GHSA-f8wm-jh3r-5jcj) | @exla/rudder (= 5.1.49, = 5.1.57) | unknown | @exla/rudder = 5.1.49, @exla/rudder = 5.1.57 | 無修復版 |
+| [GHSA-grv4-qgx2-9qp7](entries/ghsa/GHSA-grv4-qgx2-9qp7) | @camera.ui/camera-ui-nvr-darwin-amd64 (= 1.8.5) | unknown | @camera.ui/camera-ui-nvr-darwin-amd64 = 1.8.5 | 無修復版 |
+| [GHSA-hcv6-4mww-7p6r](entries/ghsa/GHSA-hcv6-4mww-7p6r) | ludus-cli-darwin-x64 (= 0.13.1) | unknown | ludus-cli-darwin-x64 = 0.13.1 | 無修復版 |
+| [GHSA-mjm7-prwf-rx4m](entries/ghsa/GHSA-mjm7-prwf-rx4m) | @0xff-ai/ael-darwin-arm64 (= 0.2.0) | unknown | @0xff-ai/ael-darwin-arm64 = 0.2.0 | 無修復版 |
+| [GHSA-pgpp-33m2-78rf](entries/ghsa/GHSA-pgpp-33m2-78rf) | @sedge-hq/sedge-darwin-arm64 (= 0.26.2) | unknown | @sedge-hq/sedge-darwin-arm64 = 0.26.2 | 無修復版 |
+| [GHSA-r2x5-rvqj-h9wr](entries/ghsa/GHSA-r2x5-rvqj-h9wr) | @keb-org/consol-darwin-x64 (= 0.4.0) | unknown | @keb-org/consol-darwin-x64 = 0.4.0 | 無修復版 |
+| [GHSA-r3g8-pm3x-hm5m](entries/ghsa/GHSA-r3g8-pm3x-hm5m) | @xuansi/darwin-arm64 (= 0.8.0) | unknown | @xuansi/darwin-arm64 = 0.8.0 | 無修復版 |
 
 ### 資料庫 (65)
 
