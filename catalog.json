@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T16:39:52Z",
+  "generated": "2026-12-14T17:40:37Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2201,
+  "entries": 2218,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -90659,6 +90659,584 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-pxwj-c7w6-4r3c",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-5pvj-qmjg-9287",
+      "product": {
+        "en": "crypt-validater (>= 0)",
+        "zh-TW": "crypt-validater (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "crypt-validater >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-5pvj-qmjg-9287",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-627f-w35h-g27p",
+      "product": {
+        "en": "node-crypto-validater (>= 0)",
+        "zh-TW": "node-crypto-validater (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "node-crypto-validater >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-627f-w35h-g27p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6739-cqh9-33cc",
+      "product": {
+        "en": "0zmucx_mtb (>= 0)",
+        "zh-TW": "0zmucx_mtb (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "0zmucx_mtb >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6739-cqh9-33cc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-7qgw-h5wq-qxhv",
+      "product": {
+        "en": "grammy-guards (>= 0)",
+        "zh-TW": "grammy-guards (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "grammy-guards >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7qgw-h5wq-qxhv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-87hq-x4w2-348q",
+      "product": {
+        "en": "native_instruments_strummed_acoustic_crack_cekg4 (>= 0)",
+        "zh-TW": "native_instruments_strummed_acoustic_crack_cekg4 (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "native_instruments_strummed_acoustic_crack_cekg4 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-87hq-x4w2-348q",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8cc3-grv8-gq4f",
+      "product": {
+        "en": "crypter-validater (>= 0)",
+        "zh-TW": "crypter-validater (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "crypter-validater >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-8cc3-grv8-gq4f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-c3gc-3j29-2fc6",
+      "product": {
+        "en": "motorola_gm360_programming_software_link_2fyu1 (>= 0)",
+        "zh-TW": "motorola_gm360_programming_software_link_2fyu1 (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "motorola_gm360_programming_software_link_2fyu1 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-c3gc-3j29-2fc6",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-ccwv-rj68-g6qq",
+      "product": {
+        "en": "r0h8_cdkzw (>= 0)",
+        "zh-TW": "r0h8_cdkzw (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "r0h8_cdkzw >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-ccwv-rj68-g6qq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-g6rw-rh6x-qfc3",
+      "product": {
+        "en": "@betterleaks/sdk-darwin-arm64 (= 2.0.0-rc.20, = 2.0.0-rc.21)",
+        "zh-TW": "@betterleaks/sdk-darwin-arm64 (= 2.0.0-rc.20, = 2.0.0-rc.21)"
+      },
+      "score": "unknown",
+      "affected": "@betterleaks/sdk-darwin-arm64 = 2.0.0-rc.20, = 2.0.0-rc.21",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-g6rw-rh6x-qfc3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-hf9v-8gp6-q29j",
+      "product": {
+        "en": "grammy-tools (>= 0)",
+        "zh-TW": "grammy-tools (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "grammy-tools >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-hf9v-8gp6-q29j",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-jwx2-pc3f-r3r5",
+      "product": {
+        "en": "motorola_gm360_programming_software_link_3h (>= 0)",
+        "zh-TW": "motorola_gm360_programming_software_link_3h (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "motorola_gm360_programming_software_link_3h >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-jwx2-pc3f-r3r5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-m548-mrgf-h595",
+      "product": {
+        "en": "malwarebytes_4_0_crack_key_full_bb (>= 0)",
+        "zh-TW": "malwarebytes_4_0_crack_key_full_bb (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "malwarebytes_4_0_crack_key_full_bb >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-m548-mrgf-h595",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-p82x-7j5h-fh84",
+      "product": {
+        "en": "movie_khuda_gawah_dvdrip_torrent_8a (>= 0)",
+        "zh-TW": "movie_khuda_gawah_dvdrip_torrent_8a (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "movie_khuda_gawah_dvdrip_torrent_8a >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-p82x-7j5h-fh84",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pcw7-g2rc-hvjh",
+      "product": {
+        "en": "@gruntas/cli-darwin-x64 (= 2026.12.15)",
+        "zh-TW": "@gruntas/cli-darwin-x64 (= 2026.12.15)"
+      },
+      "score": "unknown",
+      "affected": "@gruntas/cli-darwin-x64 = 2026.12.15",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-pcw7-g2rc-hvjh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-prmg-2rh6-h892",
+      "product": {
+        "en": "@supercov/cli-darwin-arm64 (= 5.1.0)",
+        "zh-TW": "@supercov/cli-darwin-arm64 (= 5.1.0)"
+      },
+      "score": "unknown",
+      "affected": "@supercov/cli-darwin-arm64 = 5.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-prmg-2rh6-h892",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-qw3q-xmpf-3cwv",
+      "product": {
+        "en": "solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x (>= 0)",
+        "zh-TW": "solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-qw3q-xmpf-3cwv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-vvgh-pjc9-9hrc",
+      "product": {
+        "en": "tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf (>= 0)",
+        "zh-TW": "tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-14",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-vvgh-pjc9-9hrc",
           "license": "unknown"
         }
       ]
