@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (383)
+# Runtime / Framework / Browser (384)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (383)
+### Runtime / Framework / Browser (384)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -389,3 +389,4 @@
 | [GHSA-w8rm-44g3-wr5p](../entries/ghsa/GHSA-w8rm-44g3-wr5p) | arslanmd-baileys (npm) | unknown | arslanmd-baileys = 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7／= 1.0.8 | 無修復版 |
 | [GHSA-xppx-qcw2-2rr2](../entries/ghsa/GHSA-xppx-qcw2-2rr2) | github.com/zannbryan-lab/go-sdk (Go) | unknown | github.com/zannbryan-lab/go-sdk < 0.1.0 | 0.1.0 |
 | [GHSA-28cj-36g5-9g4m](../entries/ghsa/GHSA-28cj-36g5-9g4m) | @uniclipboard/cli-linux-x64 (npm) | unknown | @uniclipboard/cli-linux-x64 = 2.4.0-build.2 | 無修復版 |
+| [GHSA-3r6q-99q5-gx6g](../entries/ghsa/GHSA-3r6q-99q5-gx6g) | dsh-qx-purge (npm) | unknown | dsh-qx-purge = 2.2.1, = 3.0.0 | 無修復版 |
