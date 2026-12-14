@@ -1,0 +1,22 @@
+id: GHSA-vhgg-jx5j-29f2
+category: runtime
+aliases: []
+product: danzvip (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: danzvip = 1.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-vhgg-jx5j-29f2
+  url: https://github.com/advisories/GHSA-vhgg-jx5j-29f2
+  published: '2026-12-14'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm danzvip = 1.0.0 為惡意版本，通告載明：Baileys
+  WhatsApp Web 函式庫的改版複本，連線開啟時以使用者 WhatsApp 帳號訂閱作者指定的頻道。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-14'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
