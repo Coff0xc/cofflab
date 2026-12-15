@@ -22,7 +22,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (746)](categories/web.zh-TW.md)
 - [AI / LLM (185)](categories/ai.zh-TW.md)
 - [網路與安全 (591)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (480)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (481)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1566,7 +1566,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151308](entries/2026/150000/CVE-2026-151308) | D-Link DCS-6501LH | 3.1 9.0 (VulDB); 4.0 9.0 (VulDB) | D-Link DCS-6501LH 3.03.02 | 無修復版 |
 | [CVE-2026-151342](entries/2026/150000/CVE-2026-151342) | D-Link DIR-600L | 3.1 9.6 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-600L rev B 2.17b02 | 無修復版 |
 
-### 運行環境 / 框架 / 瀏覽器 (480)
+### 運行環境 / 框架 / 瀏覽器 (481)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2050,6 +2050,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-rgfp-m6j9-gmrm](entries/ghsa/GHSA-rgfp-m6j9-gmrm) | @exchangedevlab/core (>= 0) | unknown | @exchangedevlab/core >= 0 | 無修復版 |
 | [GHSA-vj4r-jvv5-2g25](entries/ghsa/GHSA-vj4r-jvv5-2g25) | @vitest-core/vitest (>= 0) | unknown | @vitest-core/vitest >= 0 | 無修復版 |
 | [GHSA-xm5p-vw85-m5j5](entries/ghsa/GHSA-xm5p-vw85-m5j5) | @exchangedevlab/types (>= 0) | unknown | @exchangedevlab/types >= 0 | 無修復版 |
+| [GHSA-hw4m-vcr5-w3c7](entries/ghsa/GHSA-hw4m-vcr5-w3c7) | stillwatch (= 0.1.0-alpha.3) | unknown | stillwatch = 0.1.0-alpha.3 | 無修復版 |
 
 ### 資料庫 (65)
 
