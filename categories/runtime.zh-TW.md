@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（491）
+# 運行環境 / 框架 / 瀏覽器（493）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (491)
+### 運行環境 / 框架 / 瀏覽器 (493)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -497,3 +497,5 @@
 | [GHSA-9hq7-pf57-p2mq](../entries/ghsa/GHSA-9hq7-pf57-p2mq) | @onecrew/lite-win32-x64 (npm) | unknown | @onecrew/lite-win32-x64 = 0.9.23 | 無修復版 |
 | [GHSA-rrgq-5gfr-vf76](../entries/ghsa/GHSA-rrgq-5gfr-vf76) | asyn-scan (pip) | unknown | asyn-scan = 1.4.0／= 1.4.1／= 1.4.2／= 1.4.3 | 無修復版 |
 | [GHSA-w55g-wmqj-qm4f](../entries/ghsa/GHSA-w55g-wmqj-qm4f) | tickmetric (pip) | unknown | tickmetric = 1.0 | 無修復版 |
+| [GHSA-3qrx-gggc-6rv4](../entries/ghsa/GHSA-3qrx-gggc-6rv4) | @dead.internet.company/hal-assistant (npm) | unknown | @dead.internet.company/hal-assistant >= 0 | 無修復版 |
+| [GHSA-v2jh-p2cm-8vm9](../entries/ghsa/GHSA-v2jh-p2cm-8vm9) | @dead.internet.company/llm-redteam-fuzzer (npm) | unknown | @dead.internet.company/llm-redteam-fuzzer >= 0 | 無修復版 |

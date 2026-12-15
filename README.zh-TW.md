@@ -21,8 +21,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (747)](categories/web.zh-TW.md)
 - [AI / LLM (187)](categories/ai.zh-TW.md)
-- [網路與安全 (610)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (491)](categories/runtime.zh-TW.md)
+- [網路與安全 (611)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (493)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (221)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -973,7 +973,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-152634](entries/2026/150000/CVE-2026-152634) | Schmitech ORBIT | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 8.2 (GHSA) | Schmitech ORBIT <= 2.23.0 | 2.23.1 |
 | [GHSA-3jf7-33vc-hgf4](entries/ghsa/GHSA-3jf7-33vc-hgf4) | network-ai (npm) | 3.1 8.6 (GHSA) | network-ai <= 5.13.3 | 5.13.4 |
 
-### 網路與安全 (610)
+### 網路與安全 (611)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1587,8 +1587,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-152628](entries/2026/150000/CVE-2026-152628) | Pangolin | 3.1 8.5 (VulnCheck); 4.0 8.4 (VulnCheck); 3.1 7.1 (GHSA) | Pangolin before 1.27.2 | 1.27.2 |
 | [CVE-2026-141110](entries/2026/140000/CVE-2026-141110) | Citrix NetScaler SVM (SDX Management Service) | 4.0 9.4 (NVD) | NetScaler SVM before 14.1-73.64 and before 13.1-64.43 | 14.1-73.64 / 13.1-64.43 |
 | [CVE-2026-152603](entries/2026/150000/CVE-2026-152603) | D-Link DIR-629 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-629 Rev A firmware 1.03.B01_CN | unknown |
+| [CVE-2026-132152](entries/2026/130000/CVE-2026-132152) | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD) | SmartOS 26.6.7.1 and prior | unknown |
 
-### 運行環境 / 框架 / 瀏覽器 (491)
+### 運行環境 / 框架 / 瀏覽器 (493)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2083,6 +2084,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-9hq7-pf57-p2mq](entries/ghsa/GHSA-9hq7-pf57-p2mq) | @onecrew/lite-win32-x64 (npm) | unknown | @onecrew/lite-win32-x64 = 0.9.23 | 無修復版 |
 | [GHSA-rrgq-5gfr-vf76](entries/ghsa/GHSA-rrgq-5gfr-vf76) | asyn-scan (pip) | unknown | asyn-scan = 1.4.0／= 1.4.1／= 1.4.2／= 1.4.3 | 無修復版 |
 | [GHSA-w55g-wmqj-qm4f](entries/ghsa/GHSA-w55g-wmqj-qm4f) | tickmetric (pip) | unknown | tickmetric = 1.0 | 無修復版 |
+| [GHSA-3qrx-gggc-6rv4](entries/ghsa/GHSA-3qrx-gggc-6rv4) | @dead.internet.company/hal-assistant (npm) | unknown | @dead.internet.company/hal-assistant >= 0 | 無修復版 |
+| [GHSA-v2jh-p2cm-8vm9](entries/ghsa/GHSA-v2jh-p2cm-8vm9) | @dead.internet.company/llm-redteam-fuzzer (npm) | unknown | @dead.internet.company/llm-redteam-fuzzer >= 0 | 無修復版 |
 
 ### 資料庫 (65)
 

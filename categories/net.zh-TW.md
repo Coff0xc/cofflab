@@ -1,8 +1,8 @@
-# 網路與安全（610）
+# 網路與安全（611）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (610)
+### 網路與安全 (611)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -616,3 +616,4 @@
 | [CVE-2026-152628](../entries/2026/150000/CVE-2026-152628) | Pangolin | 3.1 8.5 (VulnCheck); 4.0 8.4 (VulnCheck); 3.1 7.1 (GHSA) | Pangolin before 1.27.2 | 1.27.2 |
 | [CVE-2026-141110](../entries/2026/140000/CVE-2026-141110) | Citrix NetScaler SVM (SDX Management Service) | 4.0 9.4 (NVD) | NetScaler SVM before 14.1-73.64 and before 13.1-64.43 | 14.1-73.64 / 13.1-64.43 |
 | [CVE-2026-152603](../entries/2026/150000/CVE-2026-152603) | D-Link DIR-629 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-629 Rev A firmware 1.03.B01_CN | unknown |
+| [CVE-2026-132152](../entries/2026/130000/CVE-2026-132152) | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD) | SmartOS 26.6.7.1 and prior | unknown |
