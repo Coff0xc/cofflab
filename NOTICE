@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2321 entries, 2412 sources, 822 with a known license, 120 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2324 entries, 2415 sources, 822 with a known license, 120 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -2204,6 +2204,9 @@ CVE-2026-132142
 CVE-2026-132143
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-132152
+  sources/rileytheriault-report  license unknown
+                                https://github.com/rileytheriault/smartos-vulnerabilities
 CVE-2026-132165
   sources/abraxas-drupal-install-takeover  AGPL-3.0
                                 https://github.com/abraxas/drupal-install-takeover
@@ -6585,6 +6588,9 @@ GHSA-3jf7-33vc-hgf4
 GHSA-3pm6-9fqc-mr9g
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3pm6-9fqc-mr9g
+GHSA-3qrx-gggc-6rv4
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-3qrx-gggc-6rv4
 GHSA-3r6q-99q5-gx6g
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3r6q-99q5-gx6g
@@ -7053,6 +7059,9 @@ GHSA-rv3p-qwvw-cph5
 GHSA-rwhm-h537-hmq6
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rwhm-h537-hmq6
+GHSA-v2jh-p2cm-8vm9
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-v2jh-p2cm-8vm9
 GHSA-v4x5-chgw-vmfr
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v4x5-chgw-vmfr
