@@ -1,8 +1,8 @@
-# AI / LLM (187)
+# AI / LLM (189)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (187)
+### AI / LLM (189)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -193,3 +193,5 @@
 | [CVE-2026-151925](../entries/2026/150000/CVE-2026-151925) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
 | [CVE-2026-152634](../entries/2026/150000/CVE-2026-152634) | Schmitech ORBIT | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 8.2 (GHSA) | Schmitech ORBIT <= 2.23.0 | 2.23.1 |
 | [GHSA-3jf7-33vc-hgf4](../entries/ghsa/GHSA-3jf7-33vc-hgf4) | network-ai (npm) | 3.1 8.6 (GHSA) | network-ai <= 5.13.3 | 5.13.4 |
+| [CVE-2026-152952](../entries/2026/150000/CVE-2026-152952) | mcp-atlassian | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA) | mcp-atlassian < 0.24.1 | 0.24.1 |
+| [CVE-2026-152979](../entries/2026/150000/CVE-2026-152979) | mcp-atlassian | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA) | mcp-atlassian >= 0.22.0, < 0.23.1 | 0.23.1 |
