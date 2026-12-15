@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T10:42:39Z",
+  "generated": "2026-12-15T12:43:51Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2300,
+  "entries": 2305,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -73551,6 +73551,181 @@
       ]
     },
     {
+      "id": "CVE-2026-151622",
+      "product": {
+        "en": "Linksys WRT54GL",
+        "zh-TW": "Linksys WRT54GL"
+      },
+      "score": "3.1 10.0 (VulDB)",
+      "affected": "Linksys WRT54GL 4.30.18",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "limou89-report",
+          "upstream": "https://github.com/limou89/vul/blob/main/Linksys_WRT54GL_apply.cgi_session.cgi_Gozila.cgi_Authentication_Bypass.md",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-151623",
+      "product": {
+        "en": "Linksys E2500",
+        "zh-TW": "Linksys E2500"
+      },
+      "score": "3.1 10.0 (VulDB)",
+      "affected": "Linksys E2500 2.0.00.001",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "limou89-report",
+          "upstream": "https://github.com/limou89/vul/blob/main/Linksys_E2500_tmUnblock.cgi_Authentication_Bypass.md",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-151937",
+      "product": {
+        "en": "DrayTek Vigor2962/3910/3912 series",
+        "zh-TW": "DrayTek Vigor2962/3910/3912 series"
+      },
+      "score": "3.1 10.0 (VulDB)",
+      "affected": "DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912, Vigor3912S up to 4.4.6.3",
+      "fixed": "4.4.6.4",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "yikesoftware-poc",
+          "upstream": "https://github.com/yikesoftware/draytek_drayos_dns_cname_stack_overflow",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-151994",
+      "product": {
+        "en": "D-Link AQUILA PRO AI M32",
+        "zh-TW": "D-Link AQUILA PRO AI M32"
+      },
+      "score": "3.1 9.8 (VulDB)",
+      "affected": "D-Link AQUILA PRO AI M32 1.03.01/1.10B02",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "owlsfallfromtrees-report",
+          "upstream": "https://gist.github.com/ReKon64/a1b778fefc386da5bafe82009ea8ccf5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -107691,6 +107866,50 @@
           "id": "axelioc-cfs-to-lab",
           "upstream": "https://github.com/Axelioc/CVE/tree/main/NASA/cFS/TO_LAB_ProcessGroundCommand",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-58221",
+      "product": {
+        "en": "Samba AD DC",
+        "zh-TW": "Samba AD DC"
+      },
+      "score": "3.1 8.8 (Red Hat)",
+      "affected": "Samba AD DC before 4.22.11 (4.23.x/4.24.x fixed lines)",
+      "fixed": "4.22.11",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "priv-esc",
+        "dos"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "devali00-poc",
+          "upstream": "https://github.com/DevAli00/CVE-2026-58221",
+          "license": "MIT"
         }
       ]
     }

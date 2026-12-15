@@ -1,8 +1,8 @@
-# OS / System / DevOps (220)
+# OS / System / DevOps (221)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (220)
+### OS / System / DevOps (221)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -226,3 +226,4 @@
 | [CVE-2026-86329](../entries/2026/080000/CVE-2026-86329) | NooBaa (Multi-Cloud Object Gateway) | 3.1 9.8 (Red Hat) | NooBaa (Multi-Cloud Object Gateway, OpenShift Data Foundation) — account_api.create_account endpoint |  |
 | [CVE-2026-150514](../entries/2026/150000/CVE-2026-150514) | socket-proxy | 3.1 9.6 (GHSA); 4.0 9.4 (VulnCheck) | socket-proxy >= 1.8.0, <= 1.12.3 | 1.13.0 |
 | [CVE-2026-150454](../entries/2026/150000/CVE-2026-150454) | NASA Core Flight System (cFS) TO_LAB | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | NASA Core Flight System up to 7.0.2-rc2-oss (TO_LAB, all public revisions of nasa/to_lab) | unknown |
+| [CVE-2026-58221](../entries/2026/050000/CVE-2026-58221) | Samba AD DC | 3.1 8.8 (Red Hat) | Samba AD DC before 4.22.11 (4.23.x/4.24.x fixed lines) | 4.22.11 |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2300 entries, 2391 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2305 entries, 2396 sources, 821 with a known license, 119 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4145,6 +4145,12 @@ CVE-2026-151619
 CVE-2026-151621
   sources/limou89-report        license unknown
                                 https://github.com/limou89/vul/blob/main/Belkin_F7D4301_v1_nvramdl.cgi_nvramul.cgi_Unauthenticated_Configuration_Backup_Restore.md
+CVE-2026-151622
+  sources/limou89-report        license unknown
+                                https://github.com/limou89/vul/blob/main/Linksys_WRT54GL_apply.cgi_session.cgi_Gozila.cgi_Authentication_Bypass.md
+CVE-2026-151623
+  sources/limou89-report        license unknown
+                                https://github.com/limou89/vul/blob/main/Linksys_E2500_tmUnblock.cgi_Authentication_Bypass.md
 CVE-2026-15176
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4175,6 +4181,12 @@ CVE-2026-151921
 CVE-2026-151925
   sources/ghsa-53wc-rf5h-fgpx   license unknown
                                 https://github.com/BaaRai/ARTEX/security/advisories/GHSA-53wc-rf5h-fgpx
+CVE-2026-151937
+  sources/yikesoftware-poc      license unknown
+                                https://github.com/yikesoftware/draytek_drayos_dns_cname_stack_overflow
+CVE-2026-151994
+  sources/owlsfallfromtrees-report  license unknown
+                                https://gist.github.com/ReKon64/a1b778fefc386da5bafe82009ea8ccf5
 CVE-2026-15266
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4794,6 +4806,9 @@ CVE-2026-58157
 CVE-2026-58192
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-jwgx-mp9m-jwcr
+CVE-2026-58221
+  sources/devali00-poc          MIT  Copyright (c) 2026 Ali El Boury
+                                https://github.com/DevAli00/CVE-2026-58221
 CVE-2026-58256
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-58256
