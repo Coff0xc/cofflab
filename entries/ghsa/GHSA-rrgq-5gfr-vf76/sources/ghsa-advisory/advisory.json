@@ -1,0 +1,88 @@
+{
+  "ghsa_id": "GHSA-rrgq-5gfr-vf76",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-rrgq-5gfr-vf76",
+  "html_url": "https://github.com/advisories/GHSA-rrgq-5gfr-vf76",
+  "summary": "Malicious code in asyn-scan (PyPI)",
+  "description": "## Source: kam193 (ba5b7fdda536aed72cb0be63943b56ad95c6ec83f98d9f29d9146d6abc56d3fa)\nDuring usage, the package downloads and runs an infostealer. It exfiltrates credential files, can execute commands delivered via a Telegram channel, and establishes persistence.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-asyn-scan\n\n\nReasons (based on the campaign):\n\n\n - infostealer\n\n\n - files-exfiltration\n\n\n - action-hidden-in-lib-usage\n\n\n - Downloads and executes a remote malicious script.\n\n\n - The package contains code to execute remote commands (probably limited to a specific set) on the victim's machine.\n\n\n - exfiltration-credentials\n\n\n - rat\n\n\n - persistence\n\n\n - uses-telegram-bot\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/967126f824970e17c35897215ea578bda19837c0/osv/malicious/pypi/asyn-scan/MAL-2026-21911.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-rrgq-5gfr-vf76",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/campaign/2026-12-asyn-scan",
+    "https://github.com/ossf/malicious-packages/blob/967126f824970e17c35897215ea578bda19837c0/osv/malicious/pypi/asyn-scan/MAL-2026-21911.json",
+    "https://github.com/advisories/GHSA-rrgq-5gfr-vf76"
+  ],
+  "published_at": "2026-12-15T18:32:34Z",
+  "updated_at": "2026-12-15T18:32:36Z",
+  "github_reviewed_at": "2026-12-15T18:32:34Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "asyn-scan"
+      },
+      "vulnerable_version_range": "= 1.4.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "asyn-scan"
+      },
+      "vulnerable_version_range": "= 1.4.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "asyn-scan"
+      },
+      "vulnerable_version_range": "= 1.4.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "asyn-scan"
+      },
+      "vulnerable_version_range": "= 1.4.3",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
