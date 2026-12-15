@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T15:42:17Z",
+  "generated": "2026-12-15T16:45:06Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2309,
+  "entries": 2316,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -44441,6 +44441,105 @@
       ]
     },
     {
+      "id": "CVE-2026-152634",
+      "product": {
+        "en": "Schmitech ORBIT",
+        "zh-TW": "Schmitech ORBIT"
+      },
+      "score": "3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 8.2 (GHSA)",
+      "affected": "Schmitech ORBIT <= 2.23.0",
+      "fixed": "2.23.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-290"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/schmitech/orbit/security/advisories/GHSA-4jqg-h6hg-7wgv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3jf7-33vc-hgf4",
+      "product": {
+        "en": "network-ai (npm)",
+        "zh-TW": "network-ai (npm)"
+      },
+      "score": "3.1 8.6 (GHSA)",
+      "affected": "network-ai <= 5.13.3",
+      "fixed": "5.13.4",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-347"
+      ],
+      "demonstrated": [
+        "lab-repro",
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3jf7-33vc-hgf4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-130151",
       "product": {
         "en": "Okta Privileged Access Gateway",
@@ -73930,6 +74029,215 @@
       ]
     },
     {
+      "id": "CVE-2026-152162",
+      "product": {
+        "en": "TRENDnet TEW-635BRM",
+        "zh-TW": "TRENDnet TEW-635BRM"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 9.4 (VulDB)",
+      "affected": "TRENDnet TEW-635BRM firmware 1.00.1C",
+      "fixed": "無修復版（2012 年已 EOL）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ruanyi101-report",
+          "upstream": "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/tew-635brm/1.00.1c/TEW635BRM-F7",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-152163",
+      "product": {
+        "en": "D-Link DIR-629",
+        "zh-TW": "D-Link DIR-629"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "D-Link DIR-629 Rev A firmware 1.03.B01",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "h3rmesk1t-report",
+          "upstream": "https://gist.github.com/H3rmesk1t/0e01f9c3ceb7e12c4af67a344d284ae2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-152164",
+      "product": {
+        "en": "D-Link AQUILA PRO AI M60",
+        "zh-TW": "D-Link AQUILA PRO AI M60"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "D-Link AQUILA PRO AI M60 firmware 1.20.B02/1.87.01",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "rekon64-report",
+          "upstream": "https://gist.github.com/ReKon64/58eb0043351183cb3c6fc5ca37a5725b",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-152628",
+      "product": {
+        "en": "Pangolin",
+        "zh-TW": "Pangolin"
+      },
+      "score": "3.1 8.5 (VulnCheck); 4.0 8.4 (VulnCheck); 3.1 7.1 (GHSA)",
+      "affected": "Pangolin before 1.27.2",
+      "fixed": "1.27.2",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "ssrf"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/fosrl/pangolin/security/advisories/GHSA-jrw8-9wwj-v598",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -94651,6 +94959,56 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-vv88-9j4f-qm43",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-152638",
+      "product": {
+        "en": "EDM115 unzip-bot",
+        "zh-TW": "EDM115 unzip-bot"
+      },
+      "score": "3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck)",
+      "affected": "EDM115 unzip-bot <= 7.4.0",
+      "fixed": "7.4.1",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "path-traversal"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/EDM115/unzip-bot/security/advisories/GHSA-wvf6-7w7w-mf27",
           "license": "unknown"
         }
       ]

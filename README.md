@@ -20,9 +20,9 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 ## Categories
 
 - [Web / CMS (747)](categories/web.md)
-- [AI / LLM (185)](categories/ai.md)
-- [Network & Security (604)](categories/net.md)
-- [Runtime / Framework / Browser (487)](categories/runtime.md)
+- [AI / LLM (187)](categories/ai.md)
+- [Network & Security (608)](categories/net.md)
+- [Runtime / Framework / Browser (488)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (221)](categories/os.md)
 <!-- categories:end -->
@@ -781,7 +781,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-144346](entries/2026/140000/CVE-2026-144346) | JetAppointment (jet-appointments-booking) | 3.1 9.8 (GHSA) | JetAppointment（jet-appointments-booking）≤ 2.5.3（須 JetEngine 啟用，經 JetFormBuilder 預約表單） | 2.5.4 |
 | [CVE-2026-83529](entries/2026/080000/CVE-2026-83529) | Front End Users (WordPress plugin) | 3.1 9.8 (Wordfence) | Front End Users <= 3.2.35 | 3.2.36 |
 
-### AI / LLM (185)
+### AI / LLM (187)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -970,8 +970,10 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-151920](entries/2026/150000/CVE-2026-151920) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
 | [CVE-2026-151921](entries/2026/150000/CVE-2026-151921) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
 | [CVE-2026-151925](entries/2026/150000/CVE-2026-151925) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-152634](entries/2026/150000/CVE-2026-152634) | Schmitech ORBIT | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 8.2 (GHSA) | Schmitech ORBIT <= 2.23.0 | 2.23.1 |
+| [GHSA-3jf7-33vc-hgf4](entries/ghsa/GHSA-3jf7-33vc-hgf4) | network-ai (npm) | 3.1 8.6 (GHSA) | network-ai <= 5.13.3 | 5.13.4 |
 
-### Network & Security (604)
+### Network & Security (608)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1579,8 +1581,12 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-152159](entries/2026/150000/CVE-2026-152159) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |
 | [CVE-2026-152160](entries/2026/150000/CVE-2026-152160) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |
 | [CVE-2026-152161](entries/2026/150000/CVE-2026-152161) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |
+| [CVE-2026-152162](entries/2026/150000/CVE-2026-152162) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB) | TRENDnet TEW-635BRM firmware 1.00.1C | 無修復版（2012 年已 EOL） |
+| [CVE-2026-152163](entries/2026/150000/CVE-2026-152163) | D-Link DIR-629 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DIR-629 Rev A firmware 1.03.B01 | unknown |
+| [CVE-2026-152164](entries/2026/150000/CVE-2026-152164) | D-Link AQUILA PRO AI M60 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link AQUILA PRO AI M60 firmware 1.20.B02/1.87.01 | unknown |
+| [CVE-2026-152628](entries/2026/150000/CVE-2026-152628) | Pangolin | 3.1 8.5 (VulnCheck); 4.0 8.4 (VulnCheck); 3.1 7.1 (GHSA) | Pangolin before 1.27.2 | 1.27.2 |
 
-### Runtime / Framework / Browser (487)
+### Runtime / Framework / Browser (488)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2071,6 +2077,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [GHSA-9h46-hqqq-wr3x](entries/ghsa/GHSA-9h46-hqqq-wr3x) | @skyzhee-baileys/baileys (= 2.0.5／= 2.0.6) | unknown | @skyzhee-baileys/baileys = 2.0.5／= 2.0.6 | 無修復版 |
 | [GHSA-f6jg-ccqf-4cw3](entries/ghsa/GHSA-f6jg-ccqf-4cw3) | email-template-generator (= 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4) | unknown | email-template-generator = 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4 | 無修復版 |
 | [GHSA-vv88-9j4f-qm43](entries/ghsa/GHSA-vv88-9j4f-qm43) | @realtimex/signals-pp-cli-darwin-arm64 (= 0.2.39) | unknown | @realtimex/signals-pp-cli-darwin-arm64 = 0.2.39 | 無修復版 |
+| [CVE-2026-152638](entries/2026/150000/CVE-2026-152638) | EDM115 unzip-bot | 3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck) | EDM115 unzip-bot <= 7.4.0 | 7.4.1 |
 
 ### Database (65)
 
