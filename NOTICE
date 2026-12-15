@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2295 entries, 2386 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2300 entries, 2391 sources, 820 with a known license, 118 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4130,6 +4130,21 @@ CVE-2026-151308
 CVE-2026-151342
   sources/dujiaode-dlink        license unknown
                                 https://github.com/dujiaode/D-Link
+CVE-2026-151568
+  sources/limou89-report        license unknown
+                                https://github.com/limou89/vul/blob/main/D-Link_DIR-505L_A1_HNAP1_Unauthenticated_Administrative_Actions.md
+CVE-2026-151571
+  sources/limou89-report        license unknown
+                                https://github.com/limou89/vul/blob/main/D-Link_DIR-651_B02_mp_mode.ccp_Unauthenticated_Factory_Reset.md
+CVE-2026-151616
+  sources/limou89-report        license unknown
+                                https://github.com/limou89/vul/blob/main/D-Link_DIR-651_B02_get_set.ccp_Read-Only_User_Admin_Credential_Overwrite.md
+CVE-2026-151619
+  sources/limou89-report        license unknown
+                                https://github.com/limou89/vul/blob/main/D-Link_DIR-651_B02_cfg_op.ccp_Read-Only_User_Configuration_Download_Restore.md
+CVE-2026-151621
+  sources/limou89-report        license unknown
+                                https://github.com/limou89/vul/blob/main/Belkin_F7D4301_v1_nvramdl.cgi_nvramul.cgi_Unauthenticated_Configuration_Backup_Restore.md
 CVE-2026-15176
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

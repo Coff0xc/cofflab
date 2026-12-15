@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T06:44:51Z",
+  "generated": "2026-12-15T10:42:39Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2295,
+  "entries": 2300,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -73328,6 +73328,224 @@
         {
           "id": "dujiaode-dlink",
           "upstream": "https://github.com/dujiaode/D-Link",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-151568",
+      "product": {
+        "en": "D-Link DIR-505L",
+        "zh-TW": "D-Link DIR-505L"
+      },
+      "score": "3.1 10.0 (VulDB)",
+      "affected": "D-Link DIR-505L 1.03.B07 (A1)",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-285"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "limou89-report",
+          "upstream": "https://github.com/limou89/vul/blob/main/D-Link_DIR-505L_A1_HNAP1_Unauthenticated_Administrative_Actions.md",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-151571",
+      "product": {
+        "en": "D-Link DIR-651",
+        "zh-TW": "D-Link DIR-651"
+      },
+      "score": "3.1 10.0 (VulDB)",
+      "affected": "D-Link DIR-651 1.10NA B02",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [
+        "dos"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "limou89-report",
+          "upstream": "https://github.com/limou89/vul/blob/main/D-Link_DIR-651_B02_mp_mode.ccp_Unauthenticated_Factory_Reset.md",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-151616",
+      "product": {
+        "en": "D-Link DIR-651",
+        "zh-TW": "D-Link DIR-651"
+      },
+      "score": "3.1 9.9 (VulDB)",
+      "affected": "D-Link DIR-651 1.10NA B02",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-285"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "limou89-report",
+          "upstream": "https://github.com/limou89/vul/blob/main/D-Link_DIR-651_B02_get_set.ccp_Read-Only_User_Admin_Credential_Overwrite.md",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-151619",
+      "product": {
+        "en": "D-Link DIR-651",
+        "zh-TW": "D-Link DIR-651"
+      },
+      "score": "3.1 9.1 (VulDB)",
+      "affected": "D-Link DIR-651 1.10NA B02",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-285"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "limou89-report",
+          "upstream": "https://github.com/limou89/vul/blob/main/D-Link_DIR-651_B02_cfg_op.ccp_Read-Only_User_Configuration_Download_Restore.md",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-151621",
+      "product": {
+        "en": "Belkin F7D4301",
+        "zh-TW": "Belkin F7D4301"
+      },
+      "score": "3.1 10.0 (VulDB)",
+      "affected": "Belkin F7D4301 1.00.30 (v1)",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "leak",
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "limou89-report",
+          "upstream": "https://github.com/limou89/vul/blob/main/Belkin_F7D4301_v1_nvramdl.cgi_nvramul.cgi_Unauthenticated_Configuration_Backup_Restore.md",
           "license": "unknown"
         }
       ]
