@@ -21,8 +21,8 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 
 - [Web / CMS (747)](categories/web.md)
 - [AI / LLM (187)](categories/ai.md)
-- [Network & Security (608)](categories/net.md)
-- [Runtime / Framework / Browser (488)](categories/runtime.md)
+- [Network & Security (610)](categories/net.md)
+- [Runtime / Framework / Browser (491)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (221)](categories/os.md)
 <!-- categories:end -->
@@ -973,7 +973,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-152634](entries/2026/150000/CVE-2026-152634) | Schmitech ORBIT | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 8.2 (GHSA) | Schmitech ORBIT <= 2.23.0 | 2.23.1 |
 | [GHSA-3jf7-33vc-hgf4](entries/ghsa/GHSA-3jf7-33vc-hgf4) | network-ai (npm) | 3.1 8.6 (GHSA) | network-ai <= 5.13.3 | 5.13.4 |
 
-### Network & Security (608)
+### Network & Security (610)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1585,8 +1585,10 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-152163](entries/2026/150000/CVE-2026-152163) | D-Link DIR-629 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DIR-629 Rev A firmware 1.03.B01 | unknown |
 | [CVE-2026-152164](entries/2026/150000/CVE-2026-152164) | D-Link AQUILA PRO AI M60 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link AQUILA PRO AI M60 firmware 1.20.B02/1.87.01 | unknown |
 | [CVE-2026-152628](entries/2026/150000/CVE-2026-152628) | Pangolin | 3.1 8.5 (VulnCheck); 4.0 8.4 (VulnCheck); 3.1 7.1 (GHSA) | Pangolin before 1.27.2 | 1.27.2 |
+| [CVE-2026-141110](entries/2026/140000/CVE-2026-141110) | Citrix NetScaler SVM (SDX Management Service) | 4.0 9.4 (NVD) | NetScaler SVM before 14.1-73.64 and before 13.1-64.43 | 14.1-73.64 / 13.1-64.43 |
+| [CVE-2026-152603](entries/2026/150000/CVE-2026-152603) | D-Link DIR-629 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-629 Rev A firmware 1.03.B01_CN | unknown |
 
-### Runtime / Framework / Browser (488)
+### Runtime / Framework / Browser (491)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2078,6 +2080,9 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [GHSA-f6jg-ccqf-4cw3](entries/ghsa/GHSA-f6jg-ccqf-4cw3) | email-template-generator (= 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4) | unknown | email-template-generator = 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4 | 無修復版 |
 | [GHSA-vv88-9j4f-qm43](entries/ghsa/GHSA-vv88-9j4f-qm43) | @realtimex/signals-pp-cli-darwin-arm64 (= 0.2.39) | unknown | @realtimex/signals-pp-cli-darwin-arm64 = 0.2.39 | 無修復版 |
 | [CVE-2026-152638](entries/2026/150000/CVE-2026-152638) | EDM115 unzip-bot | 3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck) | EDM115 unzip-bot <= 7.4.0 | 7.4.1 |
+| [GHSA-9hq7-pf57-p2mq](entries/ghsa/GHSA-9hq7-pf57-p2mq) | @onecrew/lite-win32-x64 (npm) | unknown | @onecrew/lite-win32-x64 = 0.9.23 | 無修復版 |
+| [GHSA-rrgq-5gfr-vf76](entries/ghsa/GHSA-rrgq-5gfr-vf76) | asyn-scan (pip) | unknown | asyn-scan = 1.4.0／= 1.4.1／= 1.4.2／= 1.4.3 | 無修復版 |
+| [GHSA-w55g-wmqj-qm4f](entries/ghsa/GHSA-w55g-wmqj-qm4f) | tickmetric (pip) | unknown | tickmetric = 1.0 | 無修復版 |
 
 ### Database (65)
 
