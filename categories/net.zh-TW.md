@@ -1,8 +1,8 @@
-# 網路與安全（604）
+# 網路與安全（608）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (604)
+### 網路與安全 (608)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -610,3 +610,7 @@
 | [CVE-2026-152159](../entries/2026/150000/CVE-2026-152159) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |
 | [CVE-2026-152160](../entries/2026/150000/CVE-2026-152160) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |
 | [CVE-2026-152161](../entries/2026/150000/CVE-2026-152161) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |
+| [CVE-2026-152162](../entries/2026/150000/CVE-2026-152162) | TRENDnet TEW-635BRM | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB) | TRENDnet TEW-635BRM firmware 1.00.1C | 無修復版（2012 年已 EOL） |
+| [CVE-2026-152163](../entries/2026/150000/CVE-2026-152163) | D-Link DIR-629 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DIR-629 Rev A firmware 1.03.B01 | unknown |
+| [CVE-2026-152164](../entries/2026/150000/CVE-2026-152164) | D-Link AQUILA PRO AI M60 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link AQUILA PRO AI M60 firmware 1.20.B02/1.87.01 | unknown |
+| [CVE-2026-152628](../entries/2026/150000/CVE-2026-152628) | Pangolin | 3.1 8.5 (VulnCheck); 4.0 8.4 (VulnCheck); 3.1 7.1 (GHSA) | Pangolin before 1.27.2 | 1.27.2 |
