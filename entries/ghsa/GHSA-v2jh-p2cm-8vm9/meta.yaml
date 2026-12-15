@@ -1,0 +1,21 @@
+id: GHSA-v2jh-p2cm-8vm9
+category: runtime
+aliases: []
+product: '@dead.internet.company/llm-redteam-fuzzer (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@dead.internet.company/llm-redteam-fuzzer >= 0'
+fixed: 無修復版
+advisory:
+- name: GHSA-v2jh-p2cm-8vm9
+  url: https://github.com/advisories/GHSA-v2jh-p2cm-8vm9
+  published: '2026-12-15'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：裝有或運行 @dead.internet.company/llm-redteam-fuzzer 的電腦應視為完全淪陷，機上所有密鑰應自另一台電腦立即輪換並移除此包，移除包不保證清除全部惡意軟體。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-15'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
