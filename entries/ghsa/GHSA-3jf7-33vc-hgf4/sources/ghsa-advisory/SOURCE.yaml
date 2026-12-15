@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-3jf7-33vc-hgf4
+commit: "n/a"
+content_sha256: "764d25ed86db1805845a68610cf7be61dd95f993ab1beac2da5b318135b23ccf"
+collected: '2026-12-15'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：全球 Advisory API 通告全文 JSON 快照（CRLF 已轉 LF 後計算目錄雜湊），正文含 PoC 與重現 artifacts 節；已掃描常見密鑰格式，無命中；本倉未執行任何 PoC。 deps checked: 0 — no dependency files'
+issues: 
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: lab

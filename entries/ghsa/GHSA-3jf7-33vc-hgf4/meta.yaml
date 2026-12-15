@@ -1,0 +1,27 @@
+id: GHSA-3jf7-33vc-hgf4
+category: ai
+aliases: []
+product: network-ai (npm)
+vendor: Jovancoding
+cwe:
+- CWE-347
+affected: network-ai <= 5.13.3
+fixed: 5.13.4
+advisory: 
+- name: GHSA-3jf7-33vc-hgf4
+  url: https://github.com/advisories/GHSA-3jf7-33vc-hgf4
+  published: '2026-12-15'
+cvss:
+- version: '3.1'
+  score: 8.6
+  vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:L
+  source: GHSA
+demonstrated:
+- lab-repro
+- priv-esc
+public_rce: false
+notes: GHSA 通告正文（約 18KB）含 PoC 節與 Reproduction artifacts（Dockerfile／poc.py）：APSAdapter 預設 local 驗證器把任意非空字串當有效簽名，未授權偽造 scope=shell:exec 的 APS 委派即可在 AuthGuardian 註冊 SHELL_EXEC 信任並取得簽名權限權杖。無 CVE 編號，GHSA 3.1 8.6，修復版 5.13.4。以 GHSA 通告作源、PoC 程式碼不另收。本倉未執行任何 PoC。
+collected: '2026-12-15'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
