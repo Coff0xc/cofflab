@@ -1,0 +1,21 @@
+id: GHSA-rrgq-5gfr-vf76
+category: runtime
+aliases: []
+product: asyn-scan (pip)
+vendor: pip
+cwe:
+- CWE-506
+affected: asyn-scan = 1.4.0／= 1.4.1／= 1.4.2／= 1.4.3
+fixed: 無修復版
+advisory:
+- name: GHSA-rrgq-5gfr-vf76
+  url: https://github.com/advisories/GHSA-rrgq-5gfr-vf76
+  published: '2026-12-15'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：asyn-scan 1.4.0–1.4.3 使用時下載並運行 infostealer，外洩憑證檔案、可經 Telegram 通道執行命令並建立持久化；來源 kam193，類別 MALICIOUS。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-15'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
