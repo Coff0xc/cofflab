@@ -1,8 +1,8 @@
-# Network & Security (591)
+# Network & Security (596)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (591)
+### Network & Security (596)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -597,3 +597,8 @@
 | [CVE-2026-151302](../entries/2026/150000/CVE-2026-151302) | Tenda W18E | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Tenda W18E V2.0 16.01.0.23(5258) | 無修復版 |
 | [CVE-2026-151308](../entries/2026/150000/CVE-2026-151308) | D-Link DCS-6501LH | 3.1 9.0 (VulDB); 4.0 9.0 (VulDB) | D-Link DCS-6501LH 3.03.02 | 無修復版 |
 | [CVE-2026-151342](../entries/2026/150000/CVE-2026-151342) | D-Link DIR-600L | 3.1 9.6 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-600L rev B 2.17b02 | 無修復版 |
+| [CVE-2026-151568](../entries/2026/150000/CVE-2026-151568) | D-Link DIR-505L | 3.1 10.0 (VulDB) | D-Link DIR-505L 1.03.B07 (A1) | unknown |
+| [CVE-2026-151571](../entries/2026/150000/CVE-2026-151571) | D-Link DIR-651 | 3.1 10.0 (VulDB) | D-Link DIR-651 1.10NA B02 | unknown |
+| [CVE-2026-151616](../entries/2026/150000/CVE-2026-151616) | D-Link DIR-651 | 3.1 9.9 (VulDB) | D-Link DIR-651 1.10NA B02 | unknown |
+| [CVE-2026-151619](../entries/2026/150000/CVE-2026-151619) | D-Link DIR-651 | 3.1 9.1 (VulDB) | D-Link DIR-651 1.10NA B02 | unknown |
+| [CVE-2026-151621](../entries/2026/150000/CVE-2026-151621) | Belkin F7D4301 | 3.1 10.0 (VulDB) | Belkin F7D4301 1.00.30 (v1) | unknown |
