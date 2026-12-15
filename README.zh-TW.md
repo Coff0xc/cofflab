@@ -21,8 +21,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (747)](categories/web.zh-TW.md)
 - [AI / LLM (189)](categories/ai.zh-TW.md)
-- [網路與安全 (611)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (494)](categories/runtime.zh-TW.md)
+- [網路與安全 (612)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (495)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (221)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -975,7 +975,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-152952](entries/2026/150000/CVE-2026-152952) | mcp-atlassian | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA) | mcp-atlassian < 0.24.1 | 0.24.1 |
 | [CVE-2026-152979](entries/2026/150000/CVE-2026-152979) | mcp-atlassian | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA) | mcp-atlassian >= 0.22.0, < 0.23.1 | 0.23.1 |
 
-### 網路與安全 (611)
+### 網路與安全 (612)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1590,8 +1590,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-141110](entries/2026/140000/CVE-2026-141110) | Citrix NetScaler SVM (SDX Management Service) | 4.0 9.4 (NVD) | NetScaler SVM before 14.1-73.64 and before 13.1-64.43 | 14.1-73.64 / 13.1-64.43 |
 | [CVE-2026-152603](entries/2026/150000/CVE-2026-152603) | D-Link DIR-629 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-629 Rev A firmware 1.03.B01_CN | unknown |
 | [CVE-2026-132152](entries/2026/130000/CVE-2026-132152) | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD) | SmartOS 26.6.7.1 and prior | unknown |
+| [CVE-2026-132191](entries/2026/130000/CVE-2026-132191) | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD); 3.1 7.5 (researcher) | SmartOS 26.6.10.1 and prior | 26.11.4.1 |
 
-### 運行環境 / 框架 / 瀏覽器 (494)
+### 運行環境 / 框架 / 瀏覽器 (495)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2089,6 +2090,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-3qrx-gggc-6rv4](entries/ghsa/GHSA-3qrx-gggc-6rv4) | @dead.internet.company/hal-assistant (npm) | unknown | @dead.internet.company/hal-assistant >= 0 | 無修復版 |
 | [GHSA-v2jh-p2cm-8vm9](entries/ghsa/GHSA-v2jh-p2cm-8vm9) | @dead.internet.company/llm-redteam-fuzzer (npm) | unknown | @dead.internet.company/llm-redteam-fuzzer >= 0 | 無修復版 |
 | [GHSA-3q5j-w2p2-v822](entries/ghsa/GHSA-3q5j-w2p2-v822) | @umage.ai/decks-viewer-win32-x64 (npm) | unknown | @umage.ai/decks-viewer-win32-x64 = 6.11.0 | 無修復版 |
+| [CVE-2026-120506](entries/2026/120000/CVE-2026-120506) | orjson | 3.1 9.8 (NVD) | orjson 3.12.0 and 3.13.0 (OPT_SERIALIZE_NUMPY); CVE List record also lists 3.10.6-3.13.0 and certain 3.8.x wheels for the array-closing bug | unknown (no upstream fix; meteorjson 3.13.0 fork carries the fix) |
 
 ### 資料庫 (65)
 
