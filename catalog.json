@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T22:45:38Z",
+  "generated": "2026-12-15T23:44:36Z",
   "kev_catalog_version": "2026.12.15",
-  "entries": 2327,
+  "entries": 2329,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -74487,6 +74487,59 @@
       ]
     },
     {
+      "id": "CVE-2026-132191",
+      "product": {
+        "en": "Adtran SmartOS (SDG / SmartRG)",
+        "zh-TW": "Adtran SmartOS (SDG / SmartRG)"
+      },
+      "score": "3.1 9.8 (NVD); 3.1 7.5 (researcher)",
+      "affected": "SmartOS 26.6.10.1 and prior",
+      "fixed": "26.11.4.1",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "researcher"
+        }
+      ],
+      "cwe": [
+        "CWE-321",
+        "CWE-328",
+        "CWE-916"
+      ],
+      "demonstrated": [
+        "leak",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "rileytheriault-report",
+          "upstream": "https://github.com/rileytheriault/smartos-vulnerabilities",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -95463,6 +95516,52 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-3q5j-w2p2-v822",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-120506",
+      "product": {
+        "en": "orjson",
+        "zh-TW": "orjson"
+      },
+      "score": "3.1 9.8 (NVD)",
+      "affected": "orjson 3.12.0 and 3.13.0 (OPT_SERIALIZE_NUMPY); CVE List record also lists 3.10.6-3.13.0 and certain 3.8.x wheels for the array-closing bug",
+      "fixed": "unknown (no upstream fix; meteorjson 3.13.0 fork carries the fix)",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-122",
+        "CWE-787"
+      ],
+      "demonstrated": [
+        "crash",
+        "leak",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "al4n4n-report",
+          "upstream": "https://github.com/al4n4n/achilles-heel",
+          "license": "CC-BY-4.0"
         }
       ]
     },

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (494)
+# Runtime / Framework / Browser (495)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (494)
+### Runtime / Framework / Browser (495)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -500,3 +500,4 @@
 | [GHSA-3qrx-gggc-6rv4](../entries/ghsa/GHSA-3qrx-gggc-6rv4) | @dead.internet.company/hal-assistant (npm) | unknown | @dead.internet.company/hal-assistant >= 0 | 無修復版 |
 | [GHSA-v2jh-p2cm-8vm9](../entries/ghsa/GHSA-v2jh-p2cm-8vm9) | @dead.internet.company/llm-redteam-fuzzer (npm) | unknown | @dead.internet.company/llm-redteam-fuzzer >= 0 | 無修復版 |
 | [GHSA-3q5j-w2p2-v822](../entries/ghsa/GHSA-3q5j-w2p2-v822) | @umage.ai/decks-viewer-win32-x64 (npm) | unknown | @umage.ai/decks-viewer-win32-x64 = 6.11.0 | 無修復版 |
+| [CVE-2026-120506](../entries/2026/120000/CVE-2026-120506) | orjson | 3.1 9.8 (NVD) | orjson 3.12.0 and 3.13.0 (OPT_SERIALIZE_NUMPY); CVE List record also lists 3.10.6-3.13.0 and certain 3.8.x wheels for the array-closing bug | unknown (no upstream fix; meteorjson 3.13.0 fork carries the fix) |
