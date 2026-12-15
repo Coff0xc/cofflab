@@ -19,17 +19,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (746)](categories/web.zh-TW.md)
+- [Web / CMS (747)](categories/web.zh-TW.md)
 - [AI / LLM (185)](categories/ai.zh-TW.md)
 - [網路與安全 (591)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (481)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (487)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (746)
+### Web / CMS (747)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -779,6 +779,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150705](entries/2026/150000/CVE-2026-150705) | goshs | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | goshs 2.1.1 through 2.1.9 | v2.2.0 |
 | [CVE-2026-141170](entries/2026/140000/CVE-2026-141170) 🔥 | Magnolia DX Core / CMS Community Edition | 3.1 9.8 (GHSA) | Magnolia 6.2 < 6.2.78-sp1, 6.3 < 6.3.28-sp1, 6.4 < 6.4.11-sp1 | 6.2.78-sp1 / 6.3.28-sp1 / 6.4.11-sp1 |
 | [CVE-2026-144346](entries/2026/140000/CVE-2026-144346) | JetAppointment (jet-appointments-booking) | 3.1 9.8 (GHSA) | JetAppointment（jet-appointments-booking）≤ 2.5.3（須 JetEngine 啟用，經 JetFormBuilder 預約表單） | 2.5.4 |
+| [CVE-2026-83529](entries/2026/080000/CVE-2026-83529) | Front End Users (WordPress plugin) | 3.1 9.8 (Wordfence) | Front End Users <= 3.2.35 | 3.2.36 |
 
 ### AI / LLM (185)
 
@@ -1566,7 +1567,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151308](entries/2026/150000/CVE-2026-151308) | D-Link DCS-6501LH | 3.1 9.0 (VulDB); 4.0 9.0 (VulDB) | D-Link DCS-6501LH 3.03.02 | 無修復版 |
 | [CVE-2026-151342](entries/2026/150000/CVE-2026-151342) | D-Link DIR-600L | 3.1 9.6 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-600L rev B 2.17b02 | 無修復版 |
 
-### 運行環境 / 框架 / 瀏覽器 (481)
+### 運行環境 / 框架 / 瀏覽器 (487)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2051,6 +2052,12 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-vj4r-jvv5-2g25](entries/ghsa/GHSA-vj4r-jvv5-2g25) | @vitest-core/vitest (>= 0) | unknown | @vitest-core/vitest >= 0 | 無修復版 |
 | [GHSA-xm5p-vw85-m5j5](entries/ghsa/GHSA-xm5p-vw85-m5j5) | @exchangedevlab/types (>= 0) | unknown | @exchangedevlab/types >= 0 | 無修復版 |
 | [GHSA-hw4m-vcr5-w3c7](entries/ghsa/GHSA-hw4m-vcr5-w3c7) | stillwatch (= 0.1.0-alpha.3) | unknown | stillwatch = 0.1.0-alpha.3 | 無修復版 |
+| [GHSA-28hj-pcm2-hccq](entries/ghsa/GHSA-28hj-pcm2-hccq) | @skyzdev/baileys (= 2.0.6／= 2.0.7) | unknown | @skyzdev/baileys = 2.0.6／= 2.0.7 | 無修復版 |
+| [GHSA-6363-fc8h-fqcg](entries/ghsa/GHSA-6363-fc8h-fqcg) | socketon (= 0.30.6／= 0.30.7／= 0.31.0／= 1.31.2-rc／= 1.6.4／= 1.6.5／= 1.7.0／= 1.7.1／= 1.7.3／= 1.7.4／= 1.7.5／= 1.7.6／= 1.7.7／= 1.7.8／= 1.7.9／= 1.8.0／= 1.8.1／= 1.8.2／= 1.8.3／= 1.8.4／= 1.8.5／= 1.8.6／= 1.8.7／= 1.8.9／= 1.8.10／= 1.8.11／= 1.8.12／= 1.8.13／= 1.8.14／= 1.8.15／= 1.8.16／= 1.8.17／= 1.8.20／= 1.8.22／= 1.8.23／= 1.8.24／= 1.8.25／= 1.8.26／= 1.8.27／= 1.8.28／= 1.8.29／= 1.8.32) | unknown | socketon = 0.30.6／= 0.30.7／= 0.31.0／= 1.31.2-rc／= 1.6.4／= 1.6.5／= 1.7.0／= 1.7.1／= 1.7.3／= 1.7.4／= 1.7.5／= 1.7.6／= 1.7.7／= 1.7.8／= 1.7.9／= 1.8.0／= 1.8.1／= 1.8.2／= 1.8.3／= 1.8.4／= 1.8.5／= 1.8.6／= 1.8.7／= 1.8.9／= 1.8.10／= 1.8.11／= 1.8.12／= 1.8.13／= 1.8.14／= 1.8.15／= 1.8.16／= 1.8.17／= 1.8.20／= 1.8.22／= 1.8.23／= 1.8.24／= 1.8.25／= 1.8.26／= 1.8.27／= 1.8.28／= 1.8.29／= 1.8.32 | 無修復版 |
+| [GHSA-99fv-942f-2m3q](entries/ghsa/GHSA-99fv-942f-2m3q) | @dekzypedia/baileys (= 7.0.0-dekzy.6／= 7.2.1-dekzy.1) | unknown | @dekzypedia/baileys = 7.0.0-dekzy.6／= 7.2.1-dekzy.1 | 無修復版 |
+| [GHSA-9h46-hqqq-wr3x](entries/ghsa/GHSA-9h46-hqqq-wr3x) | @skyzhee-baileys/baileys (= 2.0.5／= 2.0.6) | unknown | @skyzhee-baileys/baileys = 2.0.5／= 2.0.6 | 無修復版 |
+| [GHSA-f6jg-ccqf-4cw3](entries/ghsa/GHSA-f6jg-ccqf-4cw3) | email-template-generator (= 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4) | unknown | email-template-generator = 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4 | 無修復版 |
+| [GHSA-vv88-9j4f-qm43](entries/ghsa/GHSA-vv88-9j4f-qm43) | @realtimex/signals-pp-cli-darwin-arm64 (= 0.2.39) | unknown | @realtimex/signals-pp-cli-darwin-arm64 = 0.2.39 | 無修復版 |
 
 ### 資料庫 (65)
 
