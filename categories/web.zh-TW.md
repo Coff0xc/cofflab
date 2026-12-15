@@ -1,8 +1,8 @@
-# Web / CMS（746）
+# Web / CMS（747）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (746)
+### Web / CMS (747)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -752,3 +752,4 @@
 | [CVE-2026-150705](../entries/2026/150000/CVE-2026-150705) | goshs | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | goshs 2.1.1 through 2.1.9 | v2.2.0 |
 | [CVE-2026-141170](../entries/2026/140000/CVE-2026-141170) 🔥 | Magnolia DX Core / CMS Community Edition | 3.1 9.8 (GHSA) | Magnolia 6.2 < 6.2.78-sp1, 6.3 < 6.3.28-sp1, 6.4 < 6.4.11-sp1 | 6.2.78-sp1 / 6.3.28-sp1 / 6.4.11-sp1 |
 | [CVE-2026-144346](../entries/2026/140000/CVE-2026-144346) | JetAppointment (jet-appointments-booking) | 3.1 9.8 (GHSA) | JetAppointment（jet-appointments-booking）≤ 2.5.3（須 JetEngine 啟用，經 JetFormBuilder 預約表單） | 2.5.4 |
+| [CVE-2026-83529](../entries/2026/080000/CVE-2026-83529) | Front End Users (WordPress plugin) | 3.1 9.8 (Wordfence) | Front End Users <= 3.2.35 | 3.2.36 |
