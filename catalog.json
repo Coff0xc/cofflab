@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T21:43:46Z",
+  "generated": "2026-12-15T22:45:38Z",
   "kev_catalog_version": "2026.12.15",
-  "entries": 2324,
+  "entries": 2327,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -44536,6 +44536,114 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-3jf7-33vc-hgf4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-152952",
+      "product": {
+        "en": "mcp-atlassian",
+        "zh-TW": "mcp-atlassian"
+      },
+      "score": "3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA)",
+      "affected": "mcp-atlassian < 0.24.1",
+      "fixed": "0.24.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-74"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-cf68-pxw7-c8fr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-152979",
+      "product": {
+        "en": "mcp-atlassian",
+        "zh-TW": "mcp-atlassian"
+      },
+      "score": "3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA)",
+      "affected": "mcp-atlassian >= 0.22.0, < 0.23.1",
+      "fixed": "0.23.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-5j8j-256g-vvp5",
           "license": "unknown"
         }
       ]
@@ -95320,6 +95428,40 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-v2jh-p2cm-8vm9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3q5j-w2p2-v822",
+      "product": {
+        "en": "@umage.ai/decks-viewer-win32-x64 (npm)",
+        "zh-TW": "@umage.ai/decks-viewer-win32-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@umage.ai/decks-viewer-win32-x64 = 6.11.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3q5j-w2p2-v822",
           "license": "unknown"
         }
       ]
