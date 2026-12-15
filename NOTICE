@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2305 entries, 2396 sources, 821 with a known license, 119 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2306 entries, 2397 sources, 822 with a known license, 120 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4187,6 +4187,9 @@ CVE-2026-151937
 CVE-2026-151994
   sources/owlsfallfromtrees-report  license unknown
                                 https://gist.github.com/ReKon64/a1b778fefc386da5bafe82009ea8ccf5
+CVE-2026-152158
+  sources/zhaoyang-haha-report  MIT  Copyright (c) 2026 Zimo-666
+                                https://github.com/Zhaoyang-haha/NC63-cves/tree/main/01-mptoolenable-telnet-backdoor
 CVE-2026-15266
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

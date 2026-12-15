@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T12:43:51Z",
+  "generated": "2026-12-15T14:46:13Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2305,
+  "entries": 2306,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -73722,6 +73722,58 @@
           "id": "owlsfallfromtrees-report",
           "upstream": "https://gist.github.com/ReKon64/a1b778fefc386da5bafe82009ea8ccf5",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-152158",
+      "product": {
+        "en": "Netis NC63",
+        "zh-TW": "Netis NC63"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "Netis NC63 firmware V3.0.0.3327",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306",
+        "CWE-912"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "zhaoyang-haha-report",
+          "upstream": "https://github.com/Zhaoyang-haha/NC63-cves/tree/main/01-mptoolenable-telnet-backdoor",
+          "license": "MIT"
         }
       ]
     },
