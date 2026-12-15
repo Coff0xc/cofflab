@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2316 entries, 2407 sources, 822 with a known license, 120 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2321 entries, 2412 sources, 822 with a known license, 120 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3314,6 +3314,9 @@ CVE-2026-140385
 CVE-2026-140389
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/thorsten/phpMyFAQ/security-advisories/GHSA-c6jj-w8jm-w235
+CVE-2026-141110
+  sources/dinosn-report         license unknown
+                                https://github.com/dinosn/CVE-2026-141110
 CVE-2026-141170
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-fq74-298c-mfgx
@@ -4208,6 +4211,9 @@ CVE-2026-152163
 CVE-2026-152164
   sources/rekon64-report        license unknown
                                 https://gist.github.com/ReKon64/58eb0043351183cb3c6fc5ca37a5725b
+CVE-2026-152603
+  sources/h3rmesk1t-report      license unknown
+                                https://gist.github.com/H3rmesk1t/32e1127afb1d63cca71945c7fe98b853
 CVE-2026-152628
   sources/ghsa-advisory         license unknown
                                 https://github.com/fosrl/pangolin/security/advisories/GHSA-jrw8-9wwj-v598
@@ -6753,6 +6759,9 @@ GHSA-9gjf-gmjg-769p
 GHSA-9h46-hqqq-wr3x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-9h46-hqqq-wr3x
+GHSA-9hq7-pf57-p2mq
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-9hq7-pf57-p2mq
 GHSA-9jm5-6gfj-3wrc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-9jm5-6gfj-3wrc
@@ -7035,6 +7044,9 @@ GHSA-rmfj-8v3r-h2fc
 GHSA-rr7x-2gg5-2g7v
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rr7x-2gg5-2g7v
+GHSA-rrgq-5gfr-vf76
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-rrgq-5gfr-vf76
 GHSA-rv3p-qwvw-cph5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rv3p-qwvw-cph5
@@ -7074,6 +7086,9 @@ GHSA-vx92-2fxx-7p3j
 GHSA-w463-4672-x897
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-w463-4672-x897
+GHSA-w55g-wmqj-qm4f
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-w55g-wmqj-qm4f
 GHSA-w885-95cv-5gh4
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-w885-95cv-5gh4
