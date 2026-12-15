@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（480）
+# 運行環境 / 框架 / 瀏覽器（481）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (480)
+### 運行環境 / 框架 / 瀏覽器 (481)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -486,3 +486,4 @@
 | [GHSA-rgfp-m6j9-gmrm](../entries/ghsa/GHSA-rgfp-m6j9-gmrm) | @exchangedevlab/core (>= 0) | unknown | @exchangedevlab/core >= 0 | 無修復版 |
 | [GHSA-vj4r-jvv5-2g25](../entries/ghsa/GHSA-vj4r-jvv5-2g25) | @vitest-core/vitest (>= 0) | unknown | @vitest-core/vitest >= 0 | 無修復版 |
 | [GHSA-xm5p-vw85-m5j5](../entries/ghsa/GHSA-xm5p-vw85-m5j5) | @exchangedevlab/types (>= 0) | unknown | @exchangedevlab/types >= 0 | 無修復版 |
+| [GHSA-hw4m-vcr5-w3c7](../entries/ghsa/GHSA-hw4m-vcr5-w3c7) | stillwatch (= 0.1.0-alpha.3) | unknown | stillwatch = 0.1.0-alpha.3 | 無修復版 |

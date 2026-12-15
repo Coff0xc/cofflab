@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (480)
+# Runtime / Framework / Browser (481)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (480)
+### Runtime / Framework / Browser (481)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -486,3 +486,4 @@
 | [GHSA-rgfp-m6j9-gmrm](../entries/ghsa/GHSA-rgfp-m6j9-gmrm) | @exchangedevlab/core (>= 0) | unknown | @exchangedevlab/core >= 0 | 無修復版 |
 | [GHSA-vj4r-jvv5-2g25](../entries/ghsa/GHSA-vj4r-jvv5-2g25) | @vitest-core/vitest (>= 0) | unknown | @vitest-core/vitest >= 0 | 無修復版 |
 | [GHSA-xm5p-vw85-m5j5](../entries/ghsa/GHSA-xm5p-vw85-m5j5) | @exchangedevlab/types (>= 0) | unknown | @exchangedevlab/types >= 0 | 無修復版 |
+| [GHSA-hw4m-vcr5-w3c7](../entries/ghsa/GHSA-hw4m-vcr5-w3c7) | stillwatch (= 0.1.0-alpha.3) | unknown | stillwatch = 0.1.0-alpha.3 | 無修復版 |

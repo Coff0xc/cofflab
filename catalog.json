@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-14T23:41:25Z",
+  "generated": "2026-12-15T01:42:45Z",
   "kev_catalog_version": "2026.12.11",
-  "entries": 2287,
+  "entries": 2288,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -93773,6 +93773,40 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-xm5p-vw85-m5j5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-hw4m-vcr5-w3c7",
+      "product": {
+        "en": "stillwatch (= 0.1.0-alpha.3)",
+        "zh-TW": "stillwatch (= 0.1.0-alpha.3)"
+      },
+      "score": "unknown",
+      "affected": "stillwatch = 0.1.0-alpha.3",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-hw4m-vcr5-w3c7",
           "license": "unknown"
         }
       ]
