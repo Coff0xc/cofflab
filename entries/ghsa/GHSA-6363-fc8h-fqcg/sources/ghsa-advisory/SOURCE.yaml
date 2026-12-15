@@ -1,0 +1,19 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-6363-fc8h-fqcg
+commit: n/a
+content_sha256: 002bee9e0ceb60982704f0fa5b501d1cf61f15e502fc2a1dad83ba6879be7b2c
+collected: '2026-12-15'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：全球 Advisory API 通告全文 JSON 快照（CRLF 已轉 LF 後計算目錄雜湊），惡意包通告（無 CVE、無 CVSS 分數、CWE-506），載明影響版本（socketon = 0.30.6／= 0.30.7／= 0.31.0／= 1.31.2-rc／= 1.6.4／= 1.6.5／= 1.7.0／= 1.7.1／= 1.7.3／= 1.7.4／= 1.7.5／= 1.7.6／= 1.7.7／= 1.7.8／= 1.7.9／= 1.8.0／= 1.8.1／= 1.8.2／= 1.8.3／= 1.8.4／= 1.8.5／= 1.8.6／= 1.8.7／= 1.8.9／= 1.8.10／= 1.8.11／= 1.8.12／= 1.8.13／= 1.8.14／= 1.8.15／= 1.8.16／= 1.8.17／= 1.8.20／= 1.8.22／= 1.8.23／= 1.8.24／= 1.8.25／= 1.8.26／= 1.8.27／= 1.8.28／= 1.8.29／= 1.8.32）與修復情形（無修復版）；快照為 JSON 文字，未執行任何包代碼；已掃描常見密鑰格式，無命中。
+
+
+
+    deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
