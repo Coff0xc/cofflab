@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（481）
+# 運行環境 / 框架 / 瀏覽器（487）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (481)
+### 運行環境 / 框架 / 瀏覽器 (487)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -487,3 +487,9 @@
 | [GHSA-vj4r-jvv5-2g25](../entries/ghsa/GHSA-vj4r-jvv5-2g25) | @vitest-core/vitest (>= 0) | unknown | @vitest-core/vitest >= 0 | 無修復版 |
 | [GHSA-xm5p-vw85-m5j5](../entries/ghsa/GHSA-xm5p-vw85-m5j5) | @exchangedevlab/types (>= 0) | unknown | @exchangedevlab/types >= 0 | 無修復版 |
 | [GHSA-hw4m-vcr5-w3c7](../entries/ghsa/GHSA-hw4m-vcr5-w3c7) | stillwatch (= 0.1.0-alpha.3) | unknown | stillwatch = 0.1.0-alpha.3 | 無修復版 |
+| [GHSA-28hj-pcm2-hccq](../entries/ghsa/GHSA-28hj-pcm2-hccq) | @skyzdev/baileys (= 2.0.6／= 2.0.7) | unknown | @skyzdev/baileys = 2.0.6／= 2.0.7 | 無修復版 |
+| [GHSA-6363-fc8h-fqcg](../entries/ghsa/GHSA-6363-fc8h-fqcg) | socketon (= 0.30.6／= 0.30.7／= 0.31.0／= 1.31.2-rc／= 1.6.4／= 1.6.5／= 1.7.0／= 1.7.1／= 1.7.3／= 1.7.4／= 1.7.5／= 1.7.6／= 1.7.7／= 1.7.8／= 1.7.9／= 1.8.0／= 1.8.1／= 1.8.2／= 1.8.3／= 1.8.4／= 1.8.5／= 1.8.6／= 1.8.7／= 1.8.9／= 1.8.10／= 1.8.11／= 1.8.12／= 1.8.13／= 1.8.14／= 1.8.15／= 1.8.16／= 1.8.17／= 1.8.20／= 1.8.22／= 1.8.23／= 1.8.24／= 1.8.25／= 1.8.26／= 1.8.27／= 1.8.28／= 1.8.29／= 1.8.32) | unknown | socketon = 0.30.6／= 0.30.7／= 0.31.0／= 1.31.2-rc／= 1.6.4／= 1.6.5／= 1.7.0／= 1.7.1／= 1.7.3／= 1.7.4／= 1.7.5／= 1.7.6／= 1.7.7／= 1.7.8／= 1.7.9／= 1.8.0／= 1.8.1／= 1.8.2／= 1.8.3／= 1.8.4／= 1.8.5／= 1.8.6／= 1.8.7／= 1.8.9／= 1.8.10／= 1.8.11／= 1.8.12／= 1.8.13／= 1.8.14／= 1.8.15／= 1.8.16／= 1.8.17／= 1.8.20／= 1.8.22／= 1.8.23／= 1.8.24／= 1.8.25／= 1.8.26／= 1.8.27／= 1.8.28／= 1.8.29／= 1.8.32 | 無修復版 |
+| [GHSA-99fv-942f-2m3q](../entries/ghsa/GHSA-99fv-942f-2m3q) | @dekzypedia/baileys (= 7.0.0-dekzy.6／= 7.2.1-dekzy.1) | unknown | @dekzypedia/baileys = 7.0.0-dekzy.6／= 7.2.1-dekzy.1 | 無修復版 |
+| [GHSA-9h46-hqqq-wr3x](../entries/ghsa/GHSA-9h46-hqqq-wr3x) | @skyzhee-baileys/baileys (= 2.0.5／= 2.0.6) | unknown | @skyzhee-baileys/baileys = 2.0.5／= 2.0.6 | 無修復版 |
+| [GHSA-f6jg-ccqf-4cw3](../entries/ghsa/GHSA-f6jg-ccqf-4cw3) | email-template-generator (= 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4) | unknown | email-template-generator = 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4 | 無修復版 |
+| [GHSA-vv88-9j4f-qm43](../entries/ghsa/GHSA-vv88-9j4f-qm43) | @realtimex/signals-pp-cli-darwin-arm64 (= 0.2.39) | unknown | @realtimex/signals-pp-cli-darwin-arm64 = 0.2.39 | 無修復版 |
