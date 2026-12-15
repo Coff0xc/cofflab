@@ -1,8 +1,8 @@
-# 網路與安全（601）
+# 網路與安全（604）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (601)
+### 網路與安全 (604)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -607,3 +607,6 @@
 | [CVE-2026-151937](../entries/2026/150000/CVE-2026-151937) | DrayTek Vigor2962/3910/3912 series | 3.1 10.0 (VulDB) | DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912, Vigor3912S up to 4.4.6.3 | 4.4.6.4 |
 | [CVE-2026-151994](../entries/2026/150000/CVE-2026-151994) | D-Link AQUILA PRO AI M32 | 3.1 9.8 (VulDB) | D-Link AQUILA PRO AI M32 1.03.01/1.10B02 | unknown |
 | [CVE-2026-152158](../entries/2026/150000/CVE-2026-152158) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |
+| [CVE-2026-152159](../entries/2026/150000/CVE-2026-152159) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |
+| [CVE-2026-152160](../entries/2026/150000/CVE-2026-152160) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |
+| [CVE-2026-152161](../entries/2026/150000/CVE-2026-152161) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2306 entries, 2397 sources, 822 with a known license, 120 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-15): 2309 entries, 2400 sources, 822 with a known license, 120 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4190,6 +4190,15 @@ CVE-2026-151994
 CVE-2026-152158
   sources/zhaoyang-haha-report  MIT  Copyright (c) 2026 Zimo-666
                                 https://github.com/Zhaoyang-haha/NC63-cves/tree/main/01-mptoolenable-telnet-backdoor
+CVE-2026-152159
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-cr67-827p-w72w
+CVE-2026-152160
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-wwfp-pw7m-f6hr
+CVE-2026-152161
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-5g8g-2mv3-f5qx
 CVE-2026-15266
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
