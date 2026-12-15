@@ -21,7 +21,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 
 - [Web / CMS (747)](categories/web.md)
 - [AI / LLM (185)](categories/ai.md)
-- [Network & Security (600)](categories/net.md)
+- [Network & Security (601)](categories/net.md)
 - [Runtime / Framework / Browser (487)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (221)](categories/os.md)
@@ -971,7 +971,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-151921](entries/2026/150000/CVE-2026-151921) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
 | [CVE-2026-151925](entries/2026/150000/CVE-2026-151925) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
 
-### Network & Security (600)
+### Network & Security (601)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1575,6 +1575,7 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 | [CVE-2026-151623](entries/2026/150000/CVE-2026-151623) | Linksys E2500 | 3.1 10.0 (VulDB) | Linksys E2500 2.0.00.001 | unknown |
 | [CVE-2026-151937](entries/2026/150000/CVE-2026-151937) | DrayTek Vigor2962/3910/3912 series | 3.1 10.0 (VulDB) | DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912, Vigor3912S up to 4.4.6.3 | 4.4.6.4 |
 | [CVE-2026-151994](entries/2026/150000/CVE-2026-151994) | D-Link AQUILA PRO AI M32 | 3.1 9.8 (VulDB) | D-Link AQUILA PRO AI M32 1.03.01/1.10B02 | unknown |
+| [CVE-2026-152158](entries/2026/150000/CVE-2026-152158) | Netis NC63 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Netis NC63 firmware V3.0.0.3327 | unknown |
 
 ### Runtime / Framework / Browser (487)
 
