@@ -1,8 +1,8 @@
-# Network & Security (611)
+# Network & Security (612)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (611)
+### Network & Security (612)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -617,3 +617,4 @@
 | [CVE-2026-141110](../entries/2026/140000/CVE-2026-141110) | Citrix NetScaler SVM (SDX Management Service) | 4.0 9.4 (NVD) | NetScaler SVM before 14.1-73.64 and before 13.1-64.43 | 14.1-73.64 / 13.1-64.43 |
 | [CVE-2026-152603](../entries/2026/150000/CVE-2026-152603) | D-Link DIR-629 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DIR-629 Rev A firmware 1.03.B01_CN | unknown |
 | [CVE-2026-132152](../entries/2026/130000/CVE-2026-132152) | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD) | SmartOS 26.6.7.1 and prior | unknown |
+| [CVE-2026-132191](../entries/2026/130000/CVE-2026-132191) | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD); 3.1 7.5 (researcher) | SmartOS 26.6.10.1 and prior | 26.11.4.1 |
