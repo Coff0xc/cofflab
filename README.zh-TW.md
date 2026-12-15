@@ -21,10 +21,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (747)](categories/web.zh-TW.md)
 - [AI / LLM (185)](categories/ai.zh-TW.md)
-- [網路與安全 (596)](categories/net.zh-TW.md)
+- [網路與安全 (600)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (487)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (220)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (221)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
@@ -971,7 +971,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151921](entries/2026/150000/CVE-2026-151921) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
 | [CVE-2026-151925](entries/2026/150000/CVE-2026-151925) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
 
-### 網路與安全 (596)
+### 網路與安全 (600)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1571,6 +1571,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151616](entries/2026/150000/CVE-2026-151616) | D-Link DIR-651 | 3.1 9.9 (VulDB) | D-Link DIR-651 1.10NA B02 | unknown |
 | [CVE-2026-151619](entries/2026/150000/CVE-2026-151619) | D-Link DIR-651 | 3.1 9.1 (VulDB) | D-Link DIR-651 1.10NA B02 | unknown |
 | [CVE-2026-151621](entries/2026/150000/CVE-2026-151621) | Belkin F7D4301 | 3.1 10.0 (VulDB) | Belkin F7D4301 1.00.30 (v1) | unknown |
+| [CVE-2026-151622](entries/2026/150000/CVE-2026-151622) | Linksys WRT54GL | 3.1 10.0 (VulDB) | Linksys WRT54GL 4.30.18 | unknown |
+| [CVE-2026-151623](entries/2026/150000/CVE-2026-151623) | Linksys E2500 | 3.1 10.0 (VulDB) | Linksys E2500 2.0.00.001 | unknown |
+| [CVE-2026-151937](entries/2026/150000/CVE-2026-151937) | DrayTek Vigor2962/3910/3912 series | 3.1 10.0 (VulDB) | DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912, Vigor3912S up to 4.4.6.3 | 4.4.6.4 |
+| [CVE-2026-151994](entries/2026/150000/CVE-2026-151994) | D-Link AQUILA PRO AI M32 | 3.1 9.8 (VulDB) | D-Link AQUILA PRO AI M32 1.03.01/1.10B02 | unknown |
 
 ### 運行環境 / 框架 / 瀏覽器 (487)
 
@@ -2134,7 +2138,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 | [CVE-2026-149921](entries/2026/140000/CVE-2026-149921) | PyMongo | 3.1 9.1 (MongoDB); 4.0 8.3 (MongoDB) | PyMongo >= 4.12, < 4.20.2 | 4.20.3 |
 
-### 作業系統 / 系統 / DevOps (220)
+### 作業系統 / 系統 / DevOps (221)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2358,6 +2362,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-86329](entries/2026/080000/CVE-2026-86329) | NooBaa (Multi-Cloud Object Gateway) | 3.1 9.8 (Red Hat) | NooBaa (Multi-Cloud Object Gateway, OpenShift Data Foundation) — account_api.create_account endpoint |  |
 | [CVE-2026-150514](entries/2026/150000/CVE-2026-150514) | socket-proxy | 3.1 9.6 (GHSA); 4.0 9.4 (VulnCheck) | socket-proxy >= 1.8.0, <= 1.12.3 | 1.13.0 |
 | [CVE-2026-150454](entries/2026/150000/CVE-2026-150454) | NASA Core Flight System (cFS) TO_LAB | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | NASA Core Flight System up to 7.0.2-rc2-oss (TO_LAB, all public revisions of nasa/to_lab) | unknown |
+| [CVE-2026-58221](entries/2026/050000/CVE-2026-58221) | Samba AD DC | 3.1 8.8 (Red Hat) | Samba AD DC before 4.22.11 (4.23.x/4.24.x fixed lines) | 4.22.11 |
 
 
 點進 CVE 目錄查看詳細內容與引用。

@@ -1,8 +1,8 @@
-# 網路與安全（596）
+# 網路與安全（600）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (596)
+### 網路與安全 (600)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -602,3 +602,7 @@
 | [CVE-2026-151616](../entries/2026/150000/CVE-2026-151616) | D-Link DIR-651 | 3.1 9.9 (VulDB) | D-Link DIR-651 1.10NA B02 | unknown |
 | [CVE-2026-151619](../entries/2026/150000/CVE-2026-151619) | D-Link DIR-651 | 3.1 9.1 (VulDB) | D-Link DIR-651 1.10NA B02 | unknown |
 | [CVE-2026-151621](../entries/2026/150000/CVE-2026-151621) | Belkin F7D4301 | 3.1 10.0 (VulDB) | Belkin F7D4301 1.00.30 (v1) | unknown |
+| [CVE-2026-151622](../entries/2026/150000/CVE-2026-151622) | Linksys WRT54GL | 3.1 10.0 (VulDB) | Linksys WRT54GL 4.30.18 | unknown |
+| [CVE-2026-151623](../entries/2026/150000/CVE-2026-151623) | Linksys E2500 | 3.1 10.0 (VulDB) | Linksys E2500 2.0.00.001 | unknown |
+| [CVE-2026-151937](../entries/2026/150000/CVE-2026-151937) | DrayTek Vigor2962/3910/3912 series | 3.1 10.0 (VulDB) | DrayTek Vigor2962, Vigor2962P, Vigor3910, Vigor3912, Vigor3912S up to 4.4.6.3 | 4.4.6.4 |
+| [CVE-2026-151994](../entries/2026/150000/CVE-2026-151994) | D-Link AQUILA PRO AI M32 | 3.1 9.8 (VulDB) | D-Link AQUILA PRO AI M32 1.03.01/1.10B02 | unknown |
