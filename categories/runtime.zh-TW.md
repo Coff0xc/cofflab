@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（488）
+# 運行環境 / 框架 / 瀏覽器（491）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (488)
+### 運行環境 / 框架 / 瀏覽器 (491)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -494,3 +494,6 @@
 | [GHSA-f6jg-ccqf-4cw3](../entries/ghsa/GHSA-f6jg-ccqf-4cw3) | email-template-generator (= 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4) | unknown | email-template-generator = 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4 | 無修復版 |
 | [GHSA-vv88-9j4f-qm43](../entries/ghsa/GHSA-vv88-9j4f-qm43) | @realtimex/signals-pp-cli-darwin-arm64 (= 0.2.39) | unknown | @realtimex/signals-pp-cli-darwin-arm64 = 0.2.39 | 無修復版 |
 | [CVE-2026-152638](../entries/2026/150000/CVE-2026-152638) | EDM115 unzip-bot | 3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck) | EDM115 unzip-bot <= 7.4.0 | 7.4.1 |
+| [GHSA-9hq7-pf57-p2mq](../entries/ghsa/GHSA-9hq7-pf57-p2mq) | @onecrew/lite-win32-x64 (npm) | unknown | @onecrew/lite-win32-x64 = 0.9.23 | 無修復版 |
+| [GHSA-rrgq-5gfr-vf76](../entries/ghsa/GHSA-rrgq-5gfr-vf76) | asyn-scan (pip) | unknown | asyn-scan = 1.4.0／= 1.4.1／= 1.4.2／= 1.4.3 | 無修復版 |
+| [GHSA-w55g-wmqj-qm4f](../entries/ghsa/GHSA-w55g-wmqj-qm4f) | tickmetric (pip) | unknown | tickmetric = 1.0 | 無修復版 |

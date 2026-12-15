@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T16:45:06Z",
-  "kev_catalog_version": "2026.12.11",
-  "entries": 2316,
+  "generated": "2026-12-15T19:45:53Z",
+  "kev_catalog_version": "2026.12.15",
+  "entries": 2321,
   "items": [
     {
       "id": "CVE-2026-91618",
@@ -31199,11 +31199,12 @@
       "review_executed": false,
       "repro": "Pending",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": false,
       "epss": null,
       "tags": [
         "web",
+        "kev",
         "deserialization"
       ],
       "collected": "2026-12-08",
@@ -74238,6 +74239,102 @@
       ]
     },
     {
+      "id": "CVE-2026-141110",
+      "product": {
+        "en": "Citrix NetScaler SVM (SDX Management Service)",
+        "zh-TW": "Citrix NetScaler SVM (SDX Management Service)"
+      },
+      "score": "4.0 9.4 (NVD)",
+      "affected": "NetScaler SVM before 14.1-73.64 and before 13.1-64.43",
+      "fixed": "14.1-73.64 / 13.1-64.43",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [
+        "lab-repro",
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "dinosn-report",
+          "upstream": "https://github.com/dinosn/CVE-2026-141110",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-152603",
+      "product": {
+        "en": "D-Link DIR-629",
+        "zh-TW": "D-Link DIR-629"
+      },
+      "score": "3.1 9.9 (VulDB); 4.0 8.6 (VulDB)",
+      "affected": "D-Link DIR-629 Rev A firmware 1.03.B01_CN",
+      "fixed": "unknown",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "h3rmesk1t-report",
+          "upstream": "https://gist.github.com/H3rmesk1t/32e1127afb1d63cca71945c7fe98b853",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -95014,6 +95111,108 @@
       ]
     },
     {
+      "id": "GHSA-9hq7-pf57-p2mq",
+      "product": {
+        "en": "@onecrew/lite-win32-x64 (npm)",
+        "zh-TW": "@onecrew/lite-win32-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@onecrew/lite-win32-x64 = 0.9.23",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-9hq7-pf57-p2mq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-rrgq-5gfr-vf76",
+      "product": {
+        "en": "asyn-scan (pip)",
+        "zh-TW": "asyn-scan (pip)"
+      },
+      "score": "unknown",
+      "affected": "asyn-scan = 1.4.0／= 1.4.1／= 1.4.2／= 1.4.3",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-rrgq-5gfr-vf76",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-w55g-wmqj-qm4f",
+      "product": {
+        "en": "tickmetric (pip)",
+        "zh-TW": "tickmetric (pip)"
+      },
+      "score": "unknown",
+      "affected": "tickmetric = 1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-15",
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-w55g-wmqj-qm4f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -101264,7 +101463,7 @@
       "review_executed": false,
       "repro": "Pending",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": false,
       "epss": {
         "score": 0.09228,
@@ -101272,7 +101471,8 @@
         "date": "2026-11-28"
       },
       "tags": [
-        "os"
+        "os",
+        "kev"
       ],
       "collected": "2026-11-25",
       "sources": [
