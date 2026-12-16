@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cofflab — vulnerability &amp; threat tracking</title>
+<meta name="description" content="Curated public PoCs for high-threat vulnerabilities: filter by category, CVSS, CISA KEV, in-the-wild exploitation, malicious packages, and reproduction status.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0 auto;
+         max-width: 1100px; padding: 1rem; line-height: 1.45; }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  h1 { font-size: 1.4rem; margin: 0.2rem 0; }
+  #sub { opacity: 0.85; margin: 0.2rem 0 1rem; }
+  #langToggle { flex: none; }
+  .filters { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center;
+             padding: 0.8rem; border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+             border-radius: 8px; }
+  .filters input[type="search"] { flex: 1 1 220px; padding: 0.45rem; font-size: 1rem; }
+  .filters input[type="number"] { width: 4.2rem; padding: 0.35rem; }
+  .filters select { padding: 0.4rem; }
+  .filters label { white-space: nowrap; }
+  #count { margin: 0.8rem 0; font-weight: 600; }
+  .tablewrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+  th, td { text-align: left; padding: 0.35rem 0.5rem;
+           border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+           vertical-align: top; }
+  td:first-child { white-space: nowrap; }
+  .kev { font-size: 0.72rem; font-weight: 700; border: 1px solid currentColor;
+         border-radius: 4px; padding: 0 0.25rem; }
+  footer { margin-top: 1.5rem; opacity: 0.8; font-size: 0.88rem; }
+  @media (max-width: 640px) { th:nth-child(4), td:nth-child(4) { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">cofflab — vulnerability &amp; threat tracking</h1>
+  <button id="langToggle" type="button">繁體中文</button>
+</header>
+<p id="sub"></p>
+
+<div class="filters">
+  <input id="q" type="search" autocomplete="off">
+  <select id="category"><option value=""></option></select>
+  <label><span id="minLabel"></span> <input id="minScore" type="number" min="0" max="10" step="0.1"></label>
+  <label><span id="maxLabel"></span> <input id="maxScore" type="number" min="0" max="10" step="0.1"></label>
+  <label><input id="kev" type="checkbox"> <span id="kevLabel"></span></label>
+  <label><input id="wild" type="checkbox"> <span id="wildLabel"></span></label>
+  <label><input id="malware" type="checkbox"> <span id="malwareLabel"></span></label>
+  <select id="repro"><option value=""></option></select>
+  <select id="sort">
+    <option value="score"></option>
+    <option value="collected"></option>
+    <option value="id"></option>
+  </select>
+</div>
+
+<p id="count"></p>
+<div class="tablewrap">
+<table>
+  <thead><tr>
+    <th id="colId"></th><th id="colProduct"></th><th id="colScore"></th>
+    <th id="colCat"></th><th id="colRepro"></th><th id="colDate"></th>
+  </tr></thead>
+  <tbody id="rows"></tbody>
+</table>
+</div>
+
+<footer>
+  <p id="footer"></p>
+  <p><a href="https://github.com/Coff0xc/cofflab">github.com/Coff0xc/cofflab</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
