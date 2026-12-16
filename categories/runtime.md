@@ -168,9 +168,9 @@
 | [CVE-2026-73939](../entries/2026/070000/CVE-2026-73939) | Helidon | 3.1 8.6 (Oracle) | Helidon 3.0.0–3.2.19 |  |
 | [CVE-2026-77087](../entries/2026/070000/CVE-2026-77087) | paperclip | 4.0 9.4 (VulnCheck); 3.1 9.6 (VulnCheck) | paperclip 0.3.1 之前版本（default local_trusted 模式） | 0.3.1 |
 | [CVE-2026-77230](../entries/2026/070000/CVE-2026-77230) | Camunda 8 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Camunda 8.8.0–8.8.47 之前、8.9.0–8.9.29 之前、8.10.0–8.10.10 之前、8.11.0-alpha1 | 8.8.47 / 8.9.29 / 8.10.10 |
-| [CVE-2026-77649](../entries/2026/070000/CVE-2026-77649) | internment | 3.1 9.8 (MITRE) | internment 0.8.7 | unknown |
-| [CVE-2026-77650](../entries/2026/070000/CVE-2026-77650) | append-only-vec (Rust crate) | 3.1 9.8 (MITRE) | append-only-vec 0.1.9 | unknown |
-| [CVE-2026-77651](../entries/2026/070000/CVE-2026-77651) | arrayref (Rust crate) | 3.1 9.8 (MITRE) | arrayref 0.3.10 | unknown |
+| [CVE-2026-77649](../entries/2026/070000/CVE-2026-77649) 🦠 | internment | 3.1 9.8 (MITRE) | internment 0.8.7 | unknown |
+| [CVE-2026-77650](../entries/2026/070000/CVE-2026-77650) 🦠 | append-only-vec (Rust crate) | 3.1 9.8 (MITRE) | append-only-vec 0.1.9 | unknown |
+| [CVE-2026-77651](../entries/2026/070000/CVE-2026-77651) 🦠 | arrayref (Rust crate) | 3.1 9.8 (MITRE) | arrayref 0.3.10 | unknown |
 | [CVE-2026-78376](../entries/2026/070000/CVE-2026-78376) | WebKitGTK | 3.1 8.8 (Red Hat) | WebKitGTK（受影響版本見 Red Hat 通告 RHSA-2026:69098 等） | unknown |
 | [CVE-2026-78675](../entries/2026/070000/CVE-2026-78675) | GitPython | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck); 3.1 7.8 (NVD) | GitPython 3.1.59 之前版本 | 3.1.59 |
 | [CVE-2026-83379](../entries/2026/080000/CVE-2026-83379) | Oracle WebLogic Server Proxy Plug-in | 3.1 8.7 (Oracle) | Oracle WebLogic Server Proxy Plug-in 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0 | unknown |
@@ -320,184 +320,184 @@
 | [CVE-2026-149991](../entries/2026/140000/CVE-2026-149991) | Ocelot | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Ocelot through 25.0.3 | unknown |
 | [CVE-2026-18407](../entries/2026/010000/CVE-2026-18407) | node-wkhtmltopdf | 4.0 9.3 (Fluid Attacks) | node-wkhtmltopdf 0.3.0 through 0.4.0 |  |
 | [CVE-2026-144982](../entries/2026/140000/CVE-2026-144982) | Mint | 4.0 9.1 (EEF) | mint >= 0.1.0, < 1.12.0 (clients whose trust store contains an end-entity certificate) | 1.12.0 |
-| [GHSA-42qq-v8qw-r2xv](../entries/ghsa/GHSA-42qq-v8qw-r2xv) | dsh-blender-hud (npm) | unknown | dsh-blender-hud = 0.1.0、0.1.1 | 無修復版 |
-| [GHSA-4vhx-6c2m-55hv](../entries/ghsa/GHSA-4vhx-6c2m-55hv) | @piezas/mock-win32-x64 (npm) | unknown | @piezas/mock-win32-x64 = 0.1.0 | 無修復版 |
-| [GHSA-j4mf-g8g4-5rjq](../entries/ghsa/GHSA-j4mf-g8g4-5rjq) | argus-fim (PyPI) | unknown | argus-fim = 1.1.0、1.2.0、1.3.0 | 無修復版 |
-| [GHSA-xvpp-4q24-p64r](../entries/ghsa/GHSA-xvpp-4q24-p64r) | @yoonseoklee/lac (npm) | unknown | @yoonseoklee/lac = 1.4.2 | 無修復版 |
-| [GHSA-76h5-c8qf-952r](../entries/ghsa/GHSA-76h5-c8qf-952r) | @undefineds.co/xpod-darwin-arm64 (npm) | unknown | @undefineds.co/xpod-darwin-arm64 = 0.4.38 | 無修復版 |
-| [GHSA-2h6m-rrhg-cvvf](../entries/ghsa/GHSA-2h6m-rrhg-cvvf) | lib-python-v1-1 (PyPI) | unknown | lib-python-v1-1 = 1.1.0 | 無修復版 |
-| [GHSA-74rj-pf8x-frv3](../entries/ghsa/GHSA-74rj-pf8x-frv3) | @ttsc/graph-darwin-arm64 (npm) | unknown | @ttsc/graph-darwin-arm64 = 0.39.8 | 無修復版 |
-| [GHSA-347q-j6h8-g3hw](../entries/ghsa/GHSA-347q-j6h8-g3hw) | liobc-ug-afayafuyig (npm) | unknown | liobc-ug-afayafuyig = 1.1.4 | 無修復版 |
-| [GHSA-39qq-m3wr-j8qv](../entries/ghsa/GHSA-39qq-m3wr-j8qv) | @avi2dg/subquo-darwin-arm64 (npm) | unknown | @avi2dg/subquo-darwin-arm64 = 0.2.1 | 無修復版 |
-| [GHSA-43wm-q9mp-xc73](../entries/ghsa/GHSA-43wm-q9mp-xc73) | ing-feat-itsme-oidc-authentication (npm) | unknown | ing-feat-itsme-oidc-authentication = 0.0.0-stage | 無修復版 |
-| [GHSA-4mgc-wjxw-v5ph](../entries/ghsa/GHSA-4mgc-wjxw-v5ph) | libc-ubg-atag (npm) | unknown | libc-ubg-atag = 1.1.4 | 無修復版 |
-| [GHSA-5chq-6c9c-j7pc](../entries/ghsa/GHSA-5chq-6c9c-j7pc) | thinuzbaileys (npm) | unknown | thinuzbaileys = 0.0.0-stage | 無修復版 |
-| [GHSA-5wpq-gm9f-c4j5](../entries/ghsa/GHSA-5wpq-gm9f-c4j5) | liobc-ug-agfiag (npm) | unknown | liobc-ug-agfiag = 1.1.4 | 無修復版 |
-| [GHSA-7rrw-w9v2-cchh](../entries/ghsa/GHSA-7rrw-w9v2-cchh) | recurring_tasks (rubygems) | unknown | recurring_tasks = 0.1.0 | 無修復版 |
-| [GHSA-8hj4-pp6g-jrj2](../entries/ghsa/GHSA-8hj4-pp6g-jrj2) | @dyyxyzz/baileys-mod (npm) | unknown | @dyyxyzz/baileys-mod >= 0 | 無修復版 |
-| [GHSA-8mqv-6xx9-23jf](../entries/ghsa/GHSA-8mqv-6xx9-23jf) | redmine_custom_workflows (rubygems) | unknown | redmine_custom_workflows = 0.1.0 | 無修復版 |
-| [GHSA-8rvr-83wp-c889](../entries/ghsa/GHSA-8rvr-83wp-c889) | redmine_datetime_field (rubygems) | unknown | redmine_datetime_field = 0.1.0 | 無修復版 |
-| [GHSA-c6v2-r6gf-p6mw](../entries/ghsa/GHSA-c6v2-r6gf-p6mw) | liamwilson (npm) | unknown | liamwilson = 1.0.0 | 無修復版 |
-| [GHSA-fpgq-99rm-fpv2](../entries/ghsa/GHSA-fpgq-99rm-fpv2) | itm-dashboard (npm) | unknown | itm-dashboard = 0.0.0-stage | 無修復版 |
-| [GHSA-fpq2-6p78-rcmg](../entries/ghsa/GHSA-fpq2-6p78-rcmg) | libc-ubg-atafuificafaffaig (npm) | unknown | libc-ubg-atafuificafaffaig = 1.1.4 | 無修復版 |
-| [GHSA-gr4g-6ppf-fw2j](../entries/ghsa/GHSA-gr4g-6ppf-fw2j) | ecto-probe-x7q (npm) | unknown | ecto-probe-x7q = 0.0.0-stage | 無修復版 |
-| [GHSA-h8jp-6348-c85r](../entries/ghsa/GHSA-h8jp-6348-c85r) | @robihostingid/baileys (npm) | unknown | @robihostingid/baileys = 8.0.8 | 無修復版 |
-| [GHSA-hm53-rvc9-5q26](../entries/ghsa/GHSA-hm53-rvc9-5q26) | redmica_s3 (rubygems) | unknown | redmica_s3 = 0.1.0 | 無修復版 |
-| [GHSA-hv67-f55f-3332](../entries/ghsa/GHSA-hv67-f55f-3332) | libc-ubg-atafuaig (npm) | unknown | libc-ubg-atafuaig = 1.1.4 | 無修復版 |
-| [GHSA-jjq4-g8r6-m6cg](../entries/ghsa/GHSA-jjq4-g8r6-m6cg) | redmine_omniauth_google (rubygems) | unknown | redmine_omniauth_google = 0.1.0 | 無修復版 |
-| [GHSA-jpg7-8xc8-4j37](../entries/ghsa/GHSA-jpg7-8xc8-4j37) | reycode-baileys (npm) | unknown | reycode-baileys = 0.0.0-stage | 無修復版 |
-| [GHSA-jq88-3q69-4v6q](../entries/ghsa/GHSA-jq88-3q69-4v6q) | tillo (rubygems) | unknown | tillo = 99.0.0 | 無修復版 |
-| [GHSA-p7hw-whq9-gg28](../entries/ghsa/GHSA-p7hw-whq9-gg28) | imap_authenticate (rubygems) | unknown | imap_authenticate = 0.1.0 | 無修復版 |
-| [GHSA-pmv3-h4p4-3g37](../entries/ghsa/GHSA-pmv3-h4p4-3g37) | bilderlings (rubygems) | unknown | bilderlings = 0.1.0 | 無修復版 |
-| [GHSA-w885-95cv-5gh4](../entries/ghsa/GHSA-w885-95cv-5gh4) | @dyyxyzz/baileys (npm) | unknown | @dyyxyzz/baileys >= 0 | 無修復版 |
-| [GHSA-wjvp-4xc4-2h5w](../entries/ghsa/GHSA-wjvp-4xc4-2h5w) | redmine_slack (rubygems) | unknown | redmine_slack = 0.1.0 | 無修復版 |
-| [GHSA-x47w-pcwp-j3ff](../entries/ghsa/GHSA-x47w-pcwp-j3ff) | @rizzxdc/libsignal (npm) | unknown | @rizzxdc/libsignal >= 0 | 無修復版 |
-| [GHSA-x9cr-x6xr-hvrp](../entries/ghsa/GHSA-x9cr-x6xr-hvrp) | @whatsappbot/baileys (npm) | unknown | @whatsappbot/baileys = 1.0.0 | 無修復版 |
-| [GHSA-xr53-m4f4-3446](../entries/ghsa/GHSA-xr53-m4f4-3446) | @rizzxdc/baileys (npm) | unknown | @rizzxdc/baileys >= 0 | 無修復版 |
-| [GHSA-xrmq-fjjj-phvf](../entries/ghsa/GHSA-xrmq-fjjj-phvf) | @dyyxyzz/libsignal-dyysilence (npm) | unknown | @dyyxyzz/libsignal-dyysilence >= 0 | 無修復版 |
-| [GHSA-xv64-x48r-66cf](../entries/ghsa/GHSA-xv64-x48r-66cf) | bilderlingspay (rubygems) | unknown | bilderlingspay = 0.1.0 | 無修復版 |
-| [GHSA-35x7-6f5p-949f](../entries/ghsa/GHSA-35x7-6f5p-949f) | liamharris (npm) | unknown | liamharris = 1.0.0 | 無修復版 |
-| [GHSA-5x2f-2vr8-542m](../entries/ghsa/GHSA-5x2f-2vr8-542m) | native-hello-plugin (npm) | unknown | native-hello-plugin = 1.0.0, native-hello-plugin = 1.1.0, native-hello-plugin = 1.2.0 | 無修復版 |
-| [GHSA-6h4f-44fc-hwxw](../entries/ghsa/GHSA-6h4f-44fc-hwxw) | liamthomas (npm) | unknown | liamthomas = 1.0.0 | 無修復版 |
-| [GHSA-9jw4-3q5g-h92r](../entries/ghsa/GHSA-9jw4-3q5g-h92r) | lexiokan (npm) | unknown | lexiokan = 1.0.0 | 無修復版 |
-| [GHSA-gmqg-mvmh-m6j3](../entries/ghsa/GHSA-gmqg-mvmh-m6j3) | plasmite (npm) | unknown | plasmite = 2.0.3 | 無修復版 |
-| [GHSA-mv9v-w9vx-g3jg](../entries/ghsa/GHSA-mv9v-w9vx-g3jg) | leticiacosta (npm) | unknown | leticiacosta = 1.0.0 | 無修復版 |
-| [GHSA-rmfj-8v3r-h2fc](../entries/ghsa/GHSA-rmfj-8v3r-h2fc) | panrouter-admin (npm) | unknown | panrouter-admin = 5.0.0 | 無修復版 |
-| [GHSA-rr7x-2gg5-2g7v](../entries/ghsa/GHSA-rr7x-2gg5-2g7v) | @disjukr/execute (npm) | unknown | @disjukr/execute = 0.1.11 | 無修復版 |
-| [GHSA-4rm8-c2c7-2qhv](../entries/ghsa/GHSA-4rm8-c2c7-2qhv) | dsh-pcwork (npm) | unknown | dsh-pcwork = 0.3.0 | 無修復版 |
-| [GHSA-jp6r-x9hv-7fv3](../entries/ghsa/GHSA-jp6r-x9hv-7fv3) | hsight (npm) | unknown | hsight = 0.1.1 | 無修復版 |
-| [GHSA-9cc8-9758-9h2g](../entries/ghsa/GHSA-9cc8-9758-9h2g) | pairtty-darwin-arm64 (npm) | unknown | pairtty-darwin-arm64 = 0.2.1 | 無修復版 |
-| [GHSA-fr4c-g78m-cgf2](../entries/ghsa/GHSA-fr4c-g78m-cgf2) | @threadedstack/wmd-darwin-arm64 (npm) | unknown | @threadedstack/wmd-darwin-arm64 = 0.1.135 / = 0.1.117 / = 0.1.113 | 無修復版 |
-| [GHSA-3vxg-r4wc-jp5x](../entries/ghsa/GHSA-3vxg-r4wc-jp5x) | @deveco-test/deveco-code-darwin-arm64 (npm) | unknown | @deveco-test/deveco-code-darwin-arm64 = 0.0.0-daily-20261214 | 無修復版 |
-| [GHSA-77xg-2hc8-c9pq](../entries/ghsa/GHSA-77xg-2hc8-c9pq) | @acidify/yogurt-darwin-arm64 (npm) | unknown | @acidify/yogurt-darwin-arm64 = 0.1.0-dev.277 | 無修復版 |
-| [GHSA-pq2f-894x-m46c](../entries/ghsa/GHSA-pq2f-894x-m46c) | @mightybot/chief-darwin-arm64 (npm) | unknown | @mightybot/chief-darwin-arm64 = 0.3.9-rc.2 | 無修復版 |
-| [GHSA-w463-4672-x897](../entries/ghsa/GHSA-w463-4672-x897) | @appthreat/parsa-darwin-x64 (npm) | unknown | @appthreat/parsa-darwin-x64 = 2.0.3 | 無修復版 |
-| [GHSA-mcrx-f8qh-m42q](../entries/ghsa/GHSA-mcrx-f8qh-m42q) | lib-python-v1-7 (PyPI) | unknown | lib-python-v1-7 = 1.7.1 | 無修復版 |
-| [GHSA-phf2-q8v7-954q](../entries/ghsa/GHSA-phf2-q8v7-954q) | miloco (PyPI) | unknown | miloco = 99.0.0 | 無修復版 |
-| [GHSA-3g2f-6qvx-69ww](../entries/ghsa/GHSA-3g2f-6qvx-69ww) | ravi.bot (npm) | unknown | ravi.bot = 3.261213.12 | 無修復版 |
-| [GHSA-ff67-9mcm-2ffq](../entries/ghsa/GHSA-ff67-9mcm-2ffq) | @dcl-regenesislabs/bevy-headless-server-darwin-x64 (npm) | unknown | @dcl-regenesislabs/bevy-headless-server-darwin-x64 = 0.1.0-49136094955.commit-93b7eef / = 0.1.0-49156024318.commit-b9e6273 | 無修復版 |
-| [GHSA-mmmc-mf7w-pmrp](../entries/ghsa/GHSA-mmmc-mf7w-pmrp) | @imferno/darwin-x64 (npm) | unknown | @imferno/darwin-x64 = 4.0.0-beta.b1fea0f8 | 無修復版 |
-| [GHSA-4qgc-vfxv-5j39](../entries/ghsa/GHSA-4qgc-vfxv-5j39) | log-input (npm) | unknown | log-input = 1.0.0／= 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7 | 無修復版 |
-| [GHSA-94mp-2mqg-wrmj](../entries/ghsa/GHSA-94mp-2mqg-wrmj) | @rizzkezi/baileys (npm) | unknown | @rizzkezi/baileys = 3.3.10 | 無修復版 |
-| [GHSA-f5h8-8pg7-gh86](../entries/ghsa/GHSA-f5h8-8pg7-gh86) | glow-vaults-sdk (npm) | unknown | glow-vaults-sdk = 0.1.0 | 無修復版 |
-| [GHSA-h3qc-qw2c-23r9](../entries/ghsa/GHSA-h3qc-qw2c-23r9) | @danielparker04051997/glow-tele (npm) | unknown | @danielparker04051997/glow-tele = 0.1.0／= 0.1.1 | 無修復版 |
-| [GHSA-h9xr-qghh-whm8](../entries/ghsa/GHSA-h9xr-qghh-whm8) | @l4sagna/hal-assistant (npm) | unknown | @l4sagna/hal-assistant = 1.0.0／= 1.0.1／= 1.0.2／= 1.0.3 | 無修復版 |
-| [GHSA-jrp3-m4wc-6c2q](../entries/ghsa/GHSA-jrp3-m4wc-6c2q) | @dead.internet.company/hal-assistant (npm) | unknown | @dead.internet.company/hal-assistant = 1.0.0 | 無修復版 |
-| [GHSA-r3p3-4f2p-35h9](../entries/ghsa/GHSA-r3p3-4f2p-35h9) | @gwnshop/zapo (npm) | unknown | @gwnshop/zapo = 1.0.3 | 無修復版 |
-| [GHSA-rjxw-9grg-5jqr](../entries/ghsa/GHSA-rjxw-9grg-5jqr) | @habibicox10/zapo-id (npm) | unknown | @habibicox10/zapo-id = 1.10.0／= 1.10.1 | 無修復版 |
-| [GHSA-vhgg-jx5j-29f2](../entries/ghsa/GHSA-vhgg-jx5j-29f2) | danzvip (npm) | unknown | danzvip = 1.0.0 | 無修復版 |
-| [GHSA-w8rm-44g3-wr5p](../entries/ghsa/GHSA-w8rm-44g3-wr5p) | arslanmd-baileys (npm) | unknown | arslanmd-baileys = 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7／= 1.0.8 | 無修復版 |
-| [GHSA-xppx-qcw2-2rr2](../entries/ghsa/GHSA-xppx-qcw2-2rr2) | github.com/zannbryan-lab/go-sdk (Go) | unknown | github.com/zannbryan-lab/go-sdk < 0.1.0 | 0.1.0 |
-| [GHSA-28cj-36g5-9g4m](../entries/ghsa/GHSA-28cj-36g5-9g4m) | @uniclipboard/cli-linux-x64 (npm) | unknown | @uniclipboard/cli-linux-x64 = 2.4.0-build.2 | 無修復版 |
-| [GHSA-3r6q-99q5-gx6g](../entries/ghsa/GHSA-3r6q-99q5-gx6g) | dsh-qx-purge (npm) | unknown | dsh-qx-purge = 2.2.1, = 3.0.0 | 無修復版 |
-| [GHSA-v8mf-67wq-xq49](../entries/ghsa/GHSA-v8mf-67wq-xq49) | @compmd/lsp-darwin-arm64 (= 0.20.0) | unknown | @compmd/lsp-darwin-arm64 = 0.20.0 | 無修復版 |
-| [GHSA-4242-69wj-g373](../entries/ghsa/GHSA-4242-69wj-g373) | myxl-core (= 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4, = 1.0.5, = 1.0.6, = 1.0.7) | unknown | myxl-core = 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4, = 1.0.5, = 1.0.6, = 1.0.7 | 無修復版 |
-| [GHSA-5cqr-qg4r-v426](../entries/ghsa/GHSA-5cqr-qg4r-v426) | cantarelass (>= 0) | unknown | cantarelass >= 0 | 無修復版 |
-| [GHSA-7qvg-q2g9-46mh](../entries/ghsa/GHSA-7qvg-q2g9-46mh) | @zzqxv1796902590/zzqxv-all_pa-1796905108 (>= 0) | unknown | @zzqxv1796902590/zzqxv-all_pa-1796905108 >= 0 | 無修復版 |
-| [GHSA-g9q2-g2xw-9h5m](../entries/ghsa/GHSA-g9q2-g2xw-9h5m) | @zzqxv1796902590/zzqxv-m1796905010 (>= 0) | unknown | @zzqxv1796902590/zzqxv-m1796905010 >= 0 | 無修復版 |
-| [GHSA-h782-p36q-v9cj](../entries/ghsa/GHSA-h782-p36q-v9cj) | @danielparker04051997/zzqxv-new-pkg-1796884949 (>= 0) | unknown | @danielparker04051997/zzqxv-new-pkg-1796884949 >= 0 | 無修復版 |
-| [GHSA-hxp5-g87g-gww9](../entries/ghsa/GHSA-hxp5-g87g-gww9) | @danielparker04051997/glow-tele (>= 0) | unknown | @danielparker04051997/glow-tele >= 0 | 無修復版 |
-| [GHSA-rv3p-qwvw-cph5](../entries/ghsa/GHSA-rv3p-qwvw-cph5) | @zzqxv1796902590/zzqxv-after_-1796905108 (>= 0) | unknown | @zzqxv1796902590/zzqxv-after_-1796905108 >= 0 | 無修復版 |
-| [GHSA-vvjr-r4gp-qhjm](../entries/ghsa/GHSA-vvjr-r4gp-qhjm) | glow-vaults-sdk (>= 0) | unknown | glow-vaults-sdk >= 0 | 無修復版 |
-| [GHSA-xxph-w3j9-grrr](../entries/ghsa/GHSA-xxph-w3j9-grrr) | @zzqxv1796902590/zzqxv-probe-1796902591 (>= 0) | unknown | @zzqxv1796902590/zzqxv-probe-1796902591 >= 0 | 無修復版 |
-| [GHSA-5459-9jwv-xc3h](../entries/ghsa/GHSA-5459-9jwv-xc3h) | @fcamt/fca (>= 0) | unknown | @fcamt/fca >= 0 | 無修復版 |
-| [GHSA-j4qj-4mmp-j69q](../entries/ghsa/GHSA-j4qj-4mmp-j69q) | fca-mmtat (>= 0) | unknown | fca-mmtat >= 0 | 無修復版 |
-| [GHSA-ppvr-4fxp-562m](../entries/ghsa/GHSA-ppvr-4fxp-562m) | zca-mt (>= 0) | unknown | zca-mt >= 0 | 無修復版 |
-| [GHSA-wcgc-mf3r-26vf](../entries/ghsa/GHSA-wcgc-mf3r-26vf) | fca-mt (>= 0) | unknown | fca-mt >= 0 | 無修復版 |
-| [GHSA-hh8x-9pp5-cpq6](../entries/ghsa/GHSA-hh8x-9pp5-cpq6) | @artzen/uibox (>= 0) | unknown | @artzen/uibox >= 0 | 無修復版 |
-| [GHSA-9x74-jqxc-vx35](../entries/ghsa/GHSA-9x74-jqxc-vx35) | @dongdev/fca-unofficial (>= 0) | unknown | @dongdev/fca-unofficial >= 0 | 無修復版 |
-| [GHSA-f6r2-243v-v9qv](../entries/ghsa/GHSA-f6r2-243v-v9qv) | nakano-baileys (>= 0) | unknown | nakano-baileys >= 0 | 無修復版 |
-| [GHSA-gcv3-6g64-83cc](../entries/ghsa/GHSA-gcv3-6g64-83cc) | @nakanoxd/baileys-test (>= 0) | unknown | @nakanoxd/baileys-test >= 0 | 無修復版 |
-| [GHSA-jh3m-4r5c-c4p8](../entries/ghsa/GHSA-jh3m-4r5c-c4p8) | netvein-mcp (>= 0) | unknown | netvein-mcp >= 0 | 無修復版 |
-| [GHSA-jwg2-86fv-xwx9](../entries/ghsa/GHSA-jwg2-86fv-xwx9) | jexkcode-baileys (>= 0) | unknown | jexkcode-baileys >= 0 | 無修復版 |
-| [GHSA-p4wx-9hmq-59xp](../entries/ghsa/GHSA-p4wx-9hmq-59xp) | @yassinsan/fca (>= 0) | unknown | @yassinsan/fca >= 0 | 無修復版 |
-| [GHSA-pxwj-c7w6-4r3c](../entries/ghsa/GHSA-pxwj-c7w6-4r3c) | @krispedia/baileys (>= 0) | unknown | @krispedia/baileys >= 0 | 無修復版 |
-| [GHSA-5pvj-qmjg-9287](../entries/ghsa/GHSA-5pvj-qmjg-9287) | crypt-validater (>= 0) | unknown | crypt-validater >= 0 | 無修復版 |
-| [GHSA-627f-w35h-g27p](../entries/ghsa/GHSA-627f-w35h-g27p) | node-crypto-validater (>= 0) | unknown | node-crypto-validater >= 0 | 無修復版 |
-| [GHSA-6739-cqh9-33cc](../entries/ghsa/GHSA-6739-cqh9-33cc) | 0zmucx_mtb (>= 0) | unknown | 0zmucx_mtb >= 0 | 無修復版 |
-| [GHSA-7qgw-h5wq-qxhv](../entries/ghsa/GHSA-7qgw-h5wq-qxhv) | grammy-guards (>= 0) | unknown | grammy-guards >= 0 | 無修復版 |
-| [GHSA-87hq-x4w2-348q](../entries/ghsa/GHSA-87hq-x4w2-348q) | native_instruments_strummed_acoustic_crack_cekg4 (>= 0) | unknown | native_instruments_strummed_acoustic_crack_cekg4 >= 0 | 無修復版 |
-| [GHSA-8cc3-grv8-gq4f](../entries/ghsa/GHSA-8cc3-grv8-gq4f) | crypter-validater (>= 0) | unknown | crypter-validater >= 0 | 無修復版 |
-| [GHSA-c3gc-3j29-2fc6](../entries/ghsa/GHSA-c3gc-3j29-2fc6) | motorola_gm360_programming_software_link_2fyu1 (>= 0) | unknown | motorola_gm360_programming_software_link_2fyu1 >= 0 | 無修復版 |
-| [GHSA-ccwv-rj68-g6qq](../entries/ghsa/GHSA-ccwv-rj68-g6qq) | r0h8_cdkzw (>= 0) | unknown | r0h8_cdkzw >= 0 | 無修復版 |
-| [GHSA-g6rw-rh6x-qfc3](../entries/ghsa/GHSA-g6rw-rh6x-qfc3) | @betterleaks/sdk-darwin-arm64 (= 2.0.0-rc.20, = 2.0.0-rc.21) | unknown | @betterleaks/sdk-darwin-arm64 = 2.0.0-rc.20, = 2.0.0-rc.21 | 無修復版 |
-| [GHSA-hf9v-8gp6-q29j](../entries/ghsa/GHSA-hf9v-8gp6-q29j) | grammy-tools (>= 0) | unknown | grammy-tools >= 0 | 無修復版 |
-| [GHSA-jwx2-pc3f-r3r5](../entries/ghsa/GHSA-jwx2-pc3f-r3r5) | motorola_gm360_programming_software_link_3h (>= 0) | unknown | motorola_gm360_programming_software_link_3h >= 0 | 無修復版 |
-| [GHSA-m548-mrgf-h595](../entries/ghsa/GHSA-m548-mrgf-h595) | malwarebytes_4_0_crack_key_full_bb (>= 0) | unknown | malwarebytes_4_0_crack_key_full_bb >= 0 | 無修復版 |
-| [GHSA-p82x-7j5h-fh84](../entries/ghsa/GHSA-p82x-7j5h-fh84) | movie_khuda_gawah_dvdrip_torrent_8a (>= 0) | unknown | movie_khuda_gawah_dvdrip_torrent_8a >= 0 | 無修復版 |
-| [GHSA-pcw7-g2rc-hvjh](../entries/ghsa/GHSA-pcw7-g2rc-hvjh) | @gruntas/cli-darwin-x64 (= 2026.12.15) | unknown | @gruntas/cli-darwin-x64 = 2026.12.15 | 無修復版 |
-| [GHSA-prmg-2rh6-h892](../entries/ghsa/GHSA-prmg-2rh6-h892) | @supercov/cli-darwin-arm64 (= 5.1.0) | unknown | @supercov/cli-darwin-arm64 = 5.1.0 | 無修復版 |
-| [GHSA-qw3q-xmpf-3cwv](../entries/ghsa/GHSA-qw3q-xmpf-3cwv) | solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x (>= 0) | unknown | solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x >= 0 | 無修復版 |
-| [GHSA-vvgh-pjc9-9hrc](../entries/ghsa/GHSA-vvgh-pjc9-9hrc) | tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf (>= 0) | unknown | tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf >= 0 | 無修復版 |
-| [GHSA-2f79-64cw-mcw3](../entries/ghsa/GHSA-2f79-64cw-mcw3) | enfuce-mca-sdk (>= 0) | unknown | enfuce-mca-sdk >= 0 | 無修復版 |
-| [GHSA-34c6-hjrr-p3cw](../entries/ghsa/GHSA-34c6-hjrr-p3cw) | neun-by-neun (>= 0) | unknown | neun-by-neun >= 0 | 無修復版 |
-| [GHSA-3vrg-7qqp-h2cj](../entries/ghsa/GHSA-3vrg-7qqp-h2cj) | @system-inc/cohere-darwin-arm64 (= 0.2.989) | unknown | @system-inc/cohere-darwin-arm64 = 0.2.989 | 無修復版 |
-| [GHSA-449p-jjgr-h25m](../entries/ghsa/GHSA-449p-jjgr-h25m) | @fullstacked/darwin-x64 (= 1.0.2-1946) | unknown | @fullstacked/darwin-x64 = 1.0.2-1946 | 無修復版 |
-| [GHSA-4cpj-9v67-fvh8](../entries/ghsa/GHSA-4cpj-9v67-fvh8) | @imferno/darwin-arm64 (= 4.0.0-feat-scm-signer-asset-map-folder.4c8997c, = 4.0.0-beta.96f12be5) | unknown | @imferno/darwin-arm64 = 4.0.0-feat-scm-signer-asset-map-folder.4c8997c, @imferno/darwin-arm64 = 4.0.0-beta.96f12be5 | 無修復版 |
-| [GHSA-55j5-j2wc-53w3](../entries/ghsa/GHSA-55j5-j2wc-53w3) | demo-pkg-e2e (>= 0) | unknown | demo-pkg-e2e >= 0 | 無修復版 |
-| [GHSA-6pcj-3qhj-gqqh](../entries/ghsa/GHSA-6pcj-3qhj-gqqh) | gate-local-mcp (>= 0) | unknown | gate-local-mcp >= 0 | 無修復版 |
-| [GHSA-7px5-hjh2-pwhh](../entries/ghsa/GHSA-7px5-hjh2-pwhh) | mycore-ledger-sdk (>= 0) | unknown | mycore-ledger-sdk >= 0 | 無修復版 |
-| [GHSA-95w7-9vg2-7fr7](../entries/ghsa/GHSA-95w7-9vg2-7fr7) | mycore-core (>= 0) | unknown | mycore-core >= 0 | 無修復版 |
-| [GHSA-96h6-877q-32wv](../entries/ghsa/GHSA-96h6-877q-32wv) | @qinghuangniao/heron-ai (= 0.0.63-darwin-x64) | unknown | @qinghuangniao/heron-ai = 0.0.63-darwin-x64 | 無修復版 |
-| [GHSA-cc62-qfjh-rqrr](../entries/ghsa/GHSA-cc62-qfjh-rqrr) | dakumangalsingh (= 1.0.0, = 1.0.1, = 1.1.0, = 1.2.0, = 2.0.1) | unknown | dakumangalsingh = 1.0.0, dakumangalsingh = 1.0.1, dakumangalsingh = 1.1.0, dakumangalsingh = 1.2.0, dakumangalsingh = 2.0.1 | 無修復版 |
-| [GHSA-cv8m-9hj3-7qxc](../entries/ghsa/GHSA-cv8m-9hj3-7qxc) | kaspacore-lib (>= 0) | unknown | kaspacore-lib >= 0 | 無修復版 |
-| [GHSA-h6f4-q4wv-hhq5](../entries/ghsa/GHSA-h6f4-q4wv-hhq5) | cargo-hub-ui-internal-api (>= 0) | unknown | cargo-hub-ui-internal-api >= 0 | 無修復版 |
-| [GHSA-mfg3-4hmp-q22h](../entries/ghsa/GHSA-mfg3-4hmp-q22h) | ra-icons-ide (>= 0) | unknown | ra-icons-ide >= 0 | 無修復版 |
-| [GHSA-mx42-mr2h-rhhj](../entries/ghsa/GHSA-mx42-mr2h-rhhj) | nine-by-nine (>= 0) | unknown | nine-by-nine >= 0 | 無修復版 |
-| [GHSA-p8c6-v276-v8x5](../entries/ghsa/GHSA-p8c6-v276-v8x5) | rand-util-sdk (>= 0) | unknown | rand-util-sdk >= 0 | 無修復版 |
-| [GHSA-pr8x-rqwm-rwp3](../entries/ghsa/GHSA-pr8x-rqwm-rwp3) | @helder.build/darwin-x64 (= 0.1.0-nightly.20261211.605930e) | unknown | @helder.build/darwin-x64 = 0.1.0-nightly.20261211.605930e | 無修復版 |
-| [GHSA-r6qq-pvgw-r6q2](../entries/ghsa/GHSA-r6qq-pvgw-r6q2) | mycore-sdk (>= 0) | unknown | mycore-sdk >= 0 | 無修復版 |
-| [GHSA-v4x5-chgw-vmfr](../entries/ghsa/GHSA-v4x5-chgw-vmfr) | aetheria-baileys (>= 0) | unknown | aetheria-baileys >= 0 | 無修復版 |
-| [GHSA-vx92-2fxx-7p3j](../entries/ghsa/GHSA-vx92-2fxx-7p3j) | mycore-common (>= 0) | unknown | mycore-common >= 0 | 無修復版 |
-| [GHSA-x6v4-xgh7-xv9p](../entries/ghsa/GHSA-x6v4-xgh7-xv9p) | mycore-processor-sdk (>= 0) | unknown | mycore-processor-sdk >= 0 | 無修復版 |
-| [GHSA-5cr9-vm24-6jcj](../entries/ghsa/GHSA-5cr9-vm24-6jcj) | @betterleaks/cli-darwin-x64 (= 2.0.0-rc.21) | unknown | @betterleaks/cli-darwin-x64 = 2.0.0-rc.21 | 無修復版 |
-| [GHSA-97ff-p4fw-9xpj](../entries/ghsa/GHSA-97ff-p4fw-9xpj) | @dcloude/baileys (>= 0) | unknown | @dcloude/baileys >= 0 | 無修復版 |
-| [GHSA-9jm5-6gfj-3wrc](../entries/ghsa/GHSA-9jm5-6gfj-3wrc) | @brrrty/darwin-x64 (= 0.2.78) | unknown | @brrrty/darwin-x64 = 0.2.78 | 無修復版 |
-| [GHSA-f8wm-jh3r-5jcj](../entries/ghsa/GHSA-f8wm-jh3r-5jcj) | @exla/rudder (= 5.1.49, = 5.1.57) | unknown | @exla/rudder = 5.1.49, @exla/rudder = 5.1.57 | 無修復版 |
-| [GHSA-grv4-qgx2-9qp7](../entries/ghsa/GHSA-grv4-qgx2-9qp7) | @camera.ui/camera-ui-nvr-darwin-amd64 (= 1.8.5) | unknown | @camera.ui/camera-ui-nvr-darwin-amd64 = 1.8.5 | 無修復版 |
-| [GHSA-hcv6-4mww-7p6r](../entries/ghsa/GHSA-hcv6-4mww-7p6r) | ludus-cli-darwin-x64 (= 0.13.1) | unknown | ludus-cli-darwin-x64 = 0.13.1 | 無修復版 |
-| [GHSA-mjm7-prwf-rx4m](../entries/ghsa/GHSA-mjm7-prwf-rx4m) | @0xff-ai/ael-darwin-arm64 (= 0.2.0) | unknown | @0xff-ai/ael-darwin-arm64 = 0.2.0 | 無修復版 |
-| [GHSA-pgpp-33m2-78rf](../entries/ghsa/GHSA-pgpp-33m2-78rf) | @sedge-hq/sedge-darwin-arm64 (= 0.26.2) | unknown | @sedge-hq/sedge-darwin-arm64 = 0.26.2 | 無修復版 |
-| [GHSA-r2x5-rvqj-h9wr](../entries/ghsa/GHSA-r2x5-rvqj-h9wr) | @keb-org/consol-darwin-x64 (= 0.4.0) | unknown | @keb-org/consol-darwin-x64 = 0.4.0 | 無修復版 |
-| [GHSA-r3g8-pm3x-hm5m](../entries/ghsa/GHSA-r3g8-pm3x-hm5m) | @xuansi/darwin-arm64 (= 0.8.0) | unknown | @xuansi/darwin-arm64 = 0.8.0 | 無修復版 |
-| [GHSA-29m9-j7j4-rvhw](../entries/ghsa/GHSA-29m9-j7j4-rvhw) | @shirokocode/shiroko-baileys (>= 0) | unknown | @shirokocode/shiroko-baileys >= 0 | 無修復版 |
-| [GHSA-3pm6-9fqc-mr9g](../entries/ghsa/GHSA-3pm6-9fqc-mr9g) | vimalitecc (>= 0) | unknown | vimalitecc >= 0 | 無修復版 |
-| [GHSA-4hr4-vfrh-rrfx](../entries/ghsa/GHSA-4hr4-vfrh-rrfx) | @asukaaaa/baileys (>= 0) | unknown | @asukaaaa/baileys >= 0 | 無修復版 |
-| [GHSA-5r3f-vjch-vv2j](../entries/ghsa/GHSA-5r3f-vjch-vv2j) | davexbaileys (>= 0) | unknown | davexbaileys >= 0 | 無修復版 |
-| [GHSA-6f2v-f6gq-8rm9](../entries/ghsa/GHSA-6f2v-f6gq-8rm9) | davebaileys (>= 0) | unknown | davebaileys >= 0 | 無修復版 |
-| [GHSA-7j4h-j9qw-f46f](../entries/ghsa/GHSA-7j4h-j9qw-f46f) | @udmodz0/baileys (>= 0) | unknown | @udmodz0/baileys >= 0 | 無修復版 |
-| [GHSA-88v9-vxpg-3c8x](../entries/ghsa/GHSA-88v9-vxpg-3c8x) | @rennstore/baileys (>= 0) | unknown | @rennstore/baileys >= 0 | 無修復版 |
-| [GHSA-94qg-v9hc-gpvv](../entries/ghsa/GHSA-94qg-v9hc-gpvv) | davex-bot (>= 0) | unknown | davex-bot >= 0 | 無修復版 |
-| [GHSA-9gjf-gmjg-769p](../entries/ghsa/GHSA-9gjf-gmjg-769p) | raza-baileys (>= 0) | unknown | raza-baileys >= 0 | 無修復版 |
-| [GHSA-crfc-frhg-46rx](../entries/ghsa/GHSA-crfc-frhg-46rx) | jsdecryptor (>= 0) | unknown | jsdecryptor >= 0 | 無修復版 |
-| [GHSA-fcrg-qxwj-gvpp](../entries/ghsa/GHSA-fcrg-qxwj-gvpp) | vimalitedd (>= 0) | unknown | vimalitedd >= 0 | 無修復版 |
-| [GHSA-h72f-jjc7-p3q3](../entries/ghsa/GHSA-h72f-jjc7-p3q3) | vimalite2 (>= 0) | unknown | vimalite2 >= 0 | 無修復版 |
-| [GHSA-m3rc-7vxc-rc75](../entries/ghsa/GHSA-m3rc-7vxc-rc75) | vimalite (>= 0) | unknown | vimalite >= 0 | 無修復版 |
-| [GHSA-mc37-8cg5-v29g](../entries/ghsa/GHSA-mc37-8cg5-v29g) | @ferzey/baileys (>= 0) | unknown | @ferzey/baileys >= 0 | 無修復版 |
-| [GHSA-qj27-mqx5-4892](../entries/ghsa/GHSA-qj27-mqx5-4892) | xyooly (>= 0) | unknown | xyooly >= 0 | 無修復版 |
-| [GHSA-r877-c352-r395](../entries/ghsa/GHSA-r877-c352-r395) | vimukthilib (>= 0) | unknown | vimukthilib >= 0 | 無修復版 |
-| [GHSA-rwhm-h537-hmq6](../entries/ghsa/GHSA-rwhm-h537-hmq6) | dgedgyuyb (>= 0) | unknown | dgedgyuyb >= 0 | 無修復版 |
-| [GHSA-vq6q-24jm-xv39](../entries/ghsa/GHSA-vq6q-24jm-xv39) | shirokocode (>= 0) | unknown | shirokocode >= 0 | 無修復版 |
-| [GHSA-3grx-rcfh-hq85](../entries/ghsa/GHSA-3grx-rcfh-hq85) | @exchangedevlab/check (>= 0) | unknown | @exchangedevlab/check >= 0 | 無修復版 |
-| [GHSA-6wpm-6984-5wqg](../entries/ghsa/GHSA-6wpm-6984-5wqg) | claude-code-privacy-guard (= 1.0.4) | unknown | claude-code-privacy-guard = 1.0.4 | 無修復版 |
-| [GHSA-f9ph-j2f5-xqq8](../entries/ghsa/GHSA-f9ph-j2f5-xqq8) | @exchangedevlab/ws (>= 0) | unknown | @exchangedevlab/ws >= 0 | 無修復版 |
-| [GHSA-hp3g-v3mj-qm2j](../entries/ghsa/GHSA-hp3g-v3mj-qm2j) | @exchangedevlab/devserver (>= 0) | unknown | @exchangedevlab/devserver >= 0 | 無修復版 |
-| [GHSA-rcg9-h69w-6rfw](../entries/ghsa/GHSA-rcg9-h69w-6rfw) | @exchangedevlab/ui (>= 0) | unknown | @exchangedevlab/ui >= 0 | 無修復版 |
-| [GHSA-rgfp-m6j9-gmrm](../entries/ghsa/GHSA-rgfp-m6j9-gmrm) | @exchangedevlab/core (>= 0) | unknown | @exchangedevlab/core >= 0 | 無修復版 |
-| [GHSA-vj4r-jvv5-2g25](../entries/ghsa/GHSA-vj4r-jvv5-2g25) | @vitest-core/vitest (>= 0) | unknown | @vitest-core/vitest >= 0 | 無修復版 |
-| [GHSA-xm5p-vw85-m5j5](../entries/ghsa/GHSA-xm5p-vw85-m5j5) | @exchangedevlab/types (>= 0) | unknown | @exchangedevlab/types >= 0 | 無修復版 |
-| [GHSA-hw4m-vcr5-w3c7](../entries/ghsa/GHSA-hw4m-vcr5-w3c7) | stillwatch (= 0.1.0-alpha.3) | unknown | stillwatch = 0.1.0-alpha.3 | 無修復版 |
-| [GHSA-28hj-pcm2-hccq](../entries/ghsa/GHSA-28hj-pcm2-hccq) | @skyzdev/baileys (= 2.0.6／= 2.0.7) | unknown | @skyzdev/baileys = 2.0.6／= 2.0.7 | 無修復版 |
-| [GHSA-6363-fc8h-fqcg](../entries/ghsa/GHSA-6363-fc8h-fqcg) | socketon (= 0.30.6／= 0.30.7／= 0.31.0／= 1.31.2-rc／= 1.6.4／= 1.6.5／= 1.7.0／= 1.7.1／= 1.7.3／= 1.7.4／= 1.7.5／= 1.7.6／= 1.7.7／= 1.7.8／= 1.7.9／= 1.8.0／= 1.8.1／= 1.8.2／= 1.8.3／= 1.8.4／= 1.8.5／= 1.8.6／= 1.8.7／= 1.8.9／= 1.8.10／= 1.8.11／= 1.8.12／= 1.8.13／= 1.8.14／= 1.8.15／= 1.8.16／= 1.8.17／= 1.8.20／= 1.8.22／= 1.8.23／= 1.8.24／= 1.8.25／= 1.8.26／= 1.8.27／= 1.8.28／= 1.8.29／= 1.8.32) | unknown | socketon = 0.30.6／= 0.30.7／= 0.31.0／= 1.31.2-rc／= 1.6.4／= 1.6.5／= 1.7.0／= 1.7.1／= 1.7.3／= 1.7.4／= 1.7.5／= 1.7.6／= 1.7.7／= 1.7.8／= 1.7.9／= 1.8.0／= 1.8.1／= 1.8.2／= 1.8.3／= 1.8.4／= 1.8.5／= 1.8.6／= 1.8.7／= 1.8.9／= 1.8.10／= 1.8.11／= 1.8.12／= 1.8.13／= 1.8.14／= 1.8.15／= 1.8.16／= 1.8.17／= 1.8.20／= 1.8.22／= 1.8.23／= 1.8.24／= 1.8.25／= 1.8.26／= 1.8.27／= 1.8.28／= 1.8.29／= 1.8.32 | 無修復版 |
-| [GHSA-99fv-942f-2m3q](../entries/ghsa/GHSA-99fv-942f-2m3q) | @dekzypedia/baileys (= 7.0.0-dekzy.6／= 7.2.1-dekzy.1) | unknown | @dekzypedia/baileys = 7.0.0-dekzy.6／= 7.2.1-dekzy.1 | 無修復版 |
-| [GHSA-9h46-hqqq-wr3x](../entries/ghsa/GHSA-9h46-hqqq-wr3x) | @skyzhee-baileys/baileys (= 2.0.5／= 2.0.6) | unknown | @skyzhee-baileys/baileys = 2.0.5／= 2.0.6 | 無修復版 |
-| [GHSA-f6jg-ccqf-4cw3](../entries/ghsa/GHSA-f6jg-ccqf-4cw3) | email-template-generator (= 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4) | unknown | email-template-generator = 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4 | 無修復版 |
-| [GHSA-vv88-9j4f-qm43](../entries/ghsa/GHSA-vv88-9j4f-qm43) | @realtimex/signals-pp-cli-darwin-arm64 (= 0.2.39) | unknown | @realtimex/signals-pp-cli-darwin-arm64 = 0.2.39 | 無修復版 |
+| [GHSA-42qq-v8qw-r2xv](../entries/ghsa/GHSA-42qq-v8qw-r2xv) 🦠 | dsh-blender-hud (npm) | unknown | dsh-blender-hud = 0.1.0、0.1.1 | 無修復版 |
+| [GHSA-4vhx-6c2m-55hv](../entries/ghsa/GHSA-4vhx-6c2m-55hv) 🦠 | @piezas/mock-win32-x64 (npm) | unknown | @piezas/mock-win32-x64 = 0.1.0 | 無修復版 |
+| [GHSA-j4mf-g8g4-5rjq](../entries/ghsa/GHSA-j4mf-g8g4-5rjq) 🦠 | argus-fim (PyPI) | unknown | argus-fim = 1.1.0、1.2.0、1.3.0 | 無修復版 |
+| [GHSA-xvpp-4q24-p64r](../entries/ghsa/GHSA-xvpp-4q24-p64r) 🦠 | @yoonseoklee/lac (npm) | unknown | @yoonseoklee/lac = 1.4.2 | 無修復版 |
+| [GHSA-76h5-c8qf-952r](../entries/ghsa/GHSA-76h5-c8qf-952r) 🦠 | @undefineds.co/xpod-darwin-arm64 (npm) | unknown | @undefineds.co/xpod-darwin-arm64 = 0.4.38 | 無修復版 |
+| [GHSA-2h6m-rrhg-cvvf](../entries/ghsa/GHSA-2h6m-rrhg-cvvf) 🦠 | lib-python-v1-1 (PyPI) | unknown | lib-python-v1-1 = 1.1.0 | 無修復版 |
+| [GHSA-74rj-pf8x-frv3](../entries/ghsa/GHSA-74rj-pf8x-frv3) 🦠 | @ttsc/graph-darwin-arm64 (npm) | unknown | @ttsc/graph-darwin-arm64 = 0.39.8 | 無修復版 |
+| [GHSA-347q-j6h8-g3hw](../entries/ghsa/GHSA-347q-j6h8-g3hw) 🦠 | liobc-ug-afayafuyig (npm) | unknown | liobc-ug-afayafuyig = 1.1.4 | 無修復版 |
+| [GHSA-39qq-m3wr-j8qv](../entries/ghsa/GHSA-39qq-m3wr-j8qv) 🦠 | @avi2dg/subquo-darwin-arm64 (npm) | unknown | @avi2dg/subquo-darwin-arm64 = 0.2.1 | 無修復版 |
+| [GHSA-43wm-q9mp-xc73](../entries/ghsa/GHSA-43wm-q9mp-xc73) 🦠 | ing-feat-itsme-oidc-authentication (npm) | unknown | ing-feat-itsme-oidc-authentication = 0.0.0-stage | 無修復版 |
+| [GHSA-4mgc-wjxw-v5ph](../entries/ghsa/GHSA-4mgc-wjxw-v5ph) 🦠 | libc-ubg-atag (npm) | unknown | libc-ubg-atag = 1.1.4 | 無修復版 |
+| [GHSA-5chq-6c9c-j7pc](../entries/ghsa/GHSA-5chq-6c9c-j7pc) 🦠 | thinuzbaileys (npm) | unknown | thinuzbaileys = 0.0.0-stage | 無修復版 |
+| [GHSA-5wpq-gm9f-c4j5](../entries/ghsa/GHSA-5wpq-gm9f-c4j5) 🦠 | liobc-ug-agfiag (npm) | unknown | liobc-ug-agfiag = 1.1.4 | 無修復版 |
+| [GHSA-7rrw-w9v2-cchh](../entries/ghsa/GHSA-7rrw-w9v2-cchh) 🦠 | recurring_tasks (rubygems) | unknown | recurring_tasks = 0.1.0 | 無修復版 |
+| [GHSA-8hj4-pp6g-jrj2](../entries/ghsa/GHSA-8hj4-pp6g-jrj2) 🦠 | @dyyxyzz/baileys-mod (npm) | unknown | @dyyxyzz/baileys-mod >= 0 | 無修復版 |
+| [GHSA-8mqv-6xx9-23jf](../entries/ghsa/GHSA-8mqv-6xx9-23jf) 🦠 | redmine_custom_workflows (rubygems) | unknown | redmine_custom_workflows = 0.1.0 | 無修復版 |
+| [GHSA-8rvr-83wp-c889](../entries/ghsa/GHSA-8rvr-83wp-c889) 🦠 | redmine_datetime_field (rubygems) | unknown | redmine_datetime_field = 0.1.0 | 無修復版 |
+| [GHSA-c6v2-r6gf-p6mw](../entries/ghsa/GHSA-c6v2-r6gf-p6mw) 🦠 | liamwilson (npm) | unknown | liamwilson = 1.0.0 | 無修復版 |
+| [GHSA-fpgq-99rm-fpv2](../entries/ghsa/GHSA-fpgq-99rm-fpv2) 🦠 | itm-dashboard (npm) | unknown | itm-dashboard = 0.0.0-stage | 無修復版 |
+| [GHSA-fpq2-6p78-rcmg](../entries/ghsa/GHSA-fpq2-6p78-rcmg) 🦠 | libc-ubg-atafuificafaffaig (npm) | unknown | libc-ubg-atafuificafaffaig = 1.1.4 | 無修復版 |
+| [GHSA-gr4g-6ppf-fw2j](../entries/ghsa/GHSA-gr4g-6ppf-fw2j) 🦠 | ecto-probe-x7q (npm) | unknown | ecto-probe-x7q = 0.0.0-stage | 無修復版 |
+| [GHSA-h8jp-6348-c85r](../entries/ghsa/GHSA-h8jp-6348-c85r) 🦠 | @robihostingid/baileys (npm) | unknown | @robihostingid/baileys = 8.0.8 | 無修復版 |
+| [GHSA-hm53-rvc9-5q26](../entries/ghsa/GHSA-hm53-rvc9-5q26) 🦠 | redmica_s3 (rubygems) | unknown | redmica_s3 = 0.1.0 | 無修復版 |
+| [GHSA-hv67-f55f-3332](../entries/ghsa/GHSA-hv67-f55f-3332) 🦠 | libc-ubg-atafuaig (npm) | unknown | libc-ubg-atafuaig = 1.1.4 | 無修復版 |
+| [GHSA-jjq4-g8r6-m6cg](../entries/ghsa/GHSA-jjq4-g8r6-m6cg) 🦠 | redmine_omniauth_google (rubygems) | unknown | redmine_omniauth_google = 0.1.0 | 無修復版 |
+| [GHSA-jpg7-8xc8-4j37](../entries/ghsa/GHSA-jpg7-8xc8-4j37) 🦠 | reycode-baileys (npm) | unknown | reycode-baileys = 0.0.0-stage | 無修復版 |
+| [GHSA-jq88-3q69-4v6q](../entries/ghsa/GHSA-jq88-3q69-4v6q) 🦠 | tillo (rubygems) | unknown | tillo = 99.0.0 | 無修復版 |
+| [GHSA-p7hw-whq9-gg28](../entries/ghsa/GHSA-p7hw-whq9-gg28) 🦠 | imap_authenticate (rubygems) | unknown | imap_authenticate = 0.1.0 | 無修復版 |
+| [GHSA-pmv3-h4p4-3g37](../entries/ghsa/GHSA-pmv3-h4p4-3g37) 🦠 | bilderlings (rubygems) | unknown | bilderlings = 0.1.0 | 無修復版 |
+| [GHSA-w885-95cv-5gh4](../entries/ghsa/GHSA-w885-95cv-5gh4) 🦠 | @dyyxyzz/baileys (npm) | unknown | @dyyxyzz/baileys >= 0 | 無修復版 |
+| [GHSA-wjvp-4xc4-2h5w](../entries/ghsa/GHSA-wjvp-4xc4-2h5w) 🦠 | redmine_slack (rubygems) | unknown | redmine_slack = 0.1.0 | 無修復版 |
+| [GHSA-x47w-pcwp-j3ff](../entries/ghsa/GHSA-x47w-pcwp-j3ff) 🦠 | @rizzxdc/libsignal (npm) | unknown | @rizzxdc/libsignal >= 0 | 無修復版 |
+| [GHSA-x9cr-x6xr-hvrp](../entries/ghsa/GHSA-x9cr-x6xr-hvrp) 🦠 | @whatsappbot/baileys (npm) | unknown | @whatsappbot/baileys = 1.0.0 | 無修復版 |
+| [GHSA-xr53-m4f4-3446](../entries/ghsa/GHSA-xr53-m4f4-3446) 🦠 | @rizzxdc/baileys (npm) | unknown | @rizzxdc/baileys >= 0 | 無修復版 |
+| [GHSA-xrmq-fjjj-phvf](../entries/ghsa/GHSA-xrmq-fjjj-phvf) 🦠 | @dyyxyzz/libsignal-dyysilence (npm) | unknown | @dyyxyzz/libsignal-dyysilence >= 0 | 無修復版 |
+| [GHSA-xv64-x48r-66cf](../entries/ghsa/GHSA-xv64-x48r-66cf) 🦠 | bilderlingspay (rubygems) | unknown | bilderlingspay = 0.1.0 | 無修復版 |
+| [GHSA-35x7-6f5p-949f](../entries/ghsa/GHSA-35x7-6f5p-949f) 🦠 | liamharris (npm) | unknown | liamharris = 1.0.0 | 無修復版 |
+| [GHSA-5x2f-2vr8-542m](../entries/ghsa/GHSA-5x2f-2vr8-542m) 🦠 | native-hello-plugin (npm) | unknown | native-hello-plugin = 1.0.0, native-hello-plugin = 1.1.0, native-hello-plugin = 1.2.0 | 無修復版 |
+| [GHSA-6h4f-44fc-hwxw](../entries/ghsa/GHSA-6h4f-44fc-hwxw) 🦠 | liamthomas (npm) | unknown | liamthomas = 1.0.0 | 無修復版 |
+| [GHSA-9jw4-3q5g-h92r](../entries/ghsa/GHSA-9jw4-3q5g-h92r) 🦠 | lexiokan (npm) | unknown | lexiokan = 1.0.0 | 無修復版 |
+| [GHSA-gmqg-mvmh-m6j3](../entries/ghsa/GHSA-gmqg-mvmh-m6j3) 🦠 | plasmite (npm) | unknown | plasmite = 2.0.3 | 無修復版 |
+| [GHSA-mv9v-w9vx-g3jg](../entries/ghsa/GHSA-mv9v-w9vx-g3jg) 🦠 | leticiacosta (npm) | unknown | leticiacosta = 1.0.0 | 無修復版 |
+| [GHSA-rmfj-8v3r-h2fc](../entries/ghsa/GHSA-rmfj-8v3r-h2fc) 🦠 | panrouter-admin (npm) | unknown | panrouter-admin = 5.0.0 | 無修復版 |
+| [GHSA-rr7x-2gg5-2g7v](../entries/ghsa/GHSA-rr7x-2gg5-2g7v) 🦠 | @disjukr/execute (npm) | unknown | @disjukr/execute = 0.1.11 | 無修復版 |
+| [GHSA-4rm8-c2c7-2qhv](../entries/ghsa/GHSA-4rm8-c2c7-2qhv) 🦠 | dsh-pcwork (npm) | unknown | dsh-pcwork = 0.3.0 | 無修復版 |
+| [GHSA-jp6r-x9hv-7fv3](../entries/ghsa/GHSA-jp6r-x9hv-7fv3) 🦠 | hsight (npm) | unknown | hsight = 0.1.1 | 無修復版 |
+| [GHSA-9cc8-9758-9h2g](../entries/ghsa/GHSA-9cc8-9758-9h2g) 🦠 | pairtty-darwin-arm64 (npm) | unknown | pairtty-darwin-arm64 = 0.2.1 | 無修復版 |
+| [GHSA-fr4c-g78m-cgf2](../entries/ghsa/GHSA-fr4c-g78m-cgf2) 🦠 | @threadedstack/wmd-darwin-arm64 (npm) | unknown | @threadedstack/wmd-darwin-arm64 = 0.1.135 / = 0.1.117 / = 0.1.113 | 無修復版 |
+| [GHSA-3vxg-r4wc-jp5x](../entries/ghsa/GHSA-3vxg-r4wc-jp5x) 🦠 | @deveco-test/deveco-code-darwin-arm64 (npm) | unknown | @deveco-test/deveco-code-darwin-arm64 = 0.0.0-daily-20261214 | 無修復版 |
+| [GHSA-77xg-2hc8-c9pq](../entries/ghsa/GHSA-77xg-2hc8-c9pq) 🦠 | @acidify/yogurt-darwin-arm64 (npm) | unknown | @acidify/yogurt-darwin-arm64 = 0.1.0-dev.277 | 無修復版 |
+| [GHSA-pq2f-894x-m46c](../entries/ghsa/GHSA-pq2f-894x-m46c) 🦠 | @mightybot/chief-darwin-arm64 (npm) | unknown | @mightybot/chief-darwin-arm64 = 0.3.9-rc.2 | 無修復版 |
+| [GHSA-w463-4672-x897](../entries/ghsa/GHSA-w463-4672-x897) 🦠 | @appthreat/parsa-darwin-x64 (npm) | unknown | @appthreat/parsa-darwin-x64 = 2.0.3 | 無修復版 |
+| [GHSA-mcrx-f8qh-m42q](../entries/ghsa/GHSA-mcrx-f8qh-m42q) 🦠 | lib-python-v1-7 (PyPI) | unknown | lib-python-v1-7 = 1.7.1 | 無修復版 |
+| [GHSA-phf2-q8v7-954q](../entries/ghsa/GHSA-phf2-q8v7-954q) 🦠 | miloco (PyPI) | unknown | miloco = 99.0.0 | 無修復版 |
+| [GHSA-3g2f-6qvx-69ww](../entries/ghsa/GHSA-3g2f-6qvx-69ww) 🦠 | ravi.bot (npm) | unknown | ravi.bot = 3.261213.12 | 無修復版 |
+| [GHSA-ff67-9mcm-2ffq](../entries/ghsa/GHSA-ff67-9mcm-2ffq) 🦠 | @dcl-regenesislabs/bevy-headless-server-darwin-x64 (npm) | unknown | @dcl-regenesislabs/bevy-headless-server-darwin-x64 = 0.1.0-49136094955.commit-93b7eef / = 0.1.0-49156024318.commit-b9e6273 | 無修復版 |
+| [GHSA-mmmc-mf7w-pmrp](../entries/ghsa/GHSA-mmmc-mf7w-pmrp) 🦠 | @imferno/darwin-x64 (npm) | unknown | @imferno/darwin-x64 = 4.0.0-beta.b1fea0f8 | 無修復版 |
+| [GHSA-4qgc-vfxv-5j39](../entries/ghsa/GHSA-4qgc-vfxv-5j39) 🦠 | log-input (npm) | unknown | log-input = 1.0.0／= 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7 | 無修復版 |
+| [GHSA-94mp-2mqg-wrmj](../entries/ghsa/GHSA-94mp-2mqg-wrmj) 🦠 | @rizzkezi/baileys (npm) | unknown | @rizzkezi/baileys = 3.3.10 | 無修復版 |
+| [GHSA-f5h8-8pg7-gh86](../entries/ghsa/GHSA-f5h8-8pg7-gh86) 🦠 | glow-vaults-sdk (npm) | unknown | glow-vaults-sdk = 0.1.0 | 無修復版 |
+| [GHSA-h3qc-qw2c-23r9](../entries/ghsa/GHSA-h3qc-qw2c-23r9) 🦠 | @danielparker04051997/glow-tele (npm) | unknown | @danielparker04051997/glow-tele = 0.1.0／= 0.1.1 | 無修復版 |
+| [GHSA-h9xr-qghh-whm8](../entries/ghsa/GHSA-h9xr-qghh-whm8) 🦠 | @l4sagna/hal-assistant (npm) | unknown | @l4sagna/hal-assistant = 1.0.0／= 1.0.1／= 1.0.2／= 1.0.3 | 無修復版 |
+| [GHSA-jrp3-m4wc-6c2q](../entries/ghsa/GHSA-jrp3-m4wc-6c2q) 🦠 | @dead.internet.company/hal-assistant (npm) | unknown | @dead.internet.company/hal-assistant = 1.0.0 | 無修復版 |
+| [GHSA-r3p3-4f2p-35h9](../entries/ghsa/GHSA-r3p3-4f2p-35h9) 🦠 | @gwnshop/zapo (npm) | unknown | @gwnshop/zapo = 1.0.3 | 無修復版 |
+| [GHSA-rjxw-9grg-5jqr](../entries/ghsa/GHSA-rjxw-9grg-5jqr) 🦠 | @habibicox10/zapo-id (npm) | unknown | @habibicox10/zapo-id = 1.10.0／= 1.10.1 | 無修復版 |
+| [GHSA-vhgg-jx5j-29f2](../entries/ghsa/GHSA-vhgg-jx5j-29f2) 🦠 | danzvip (npm) | unknown | danzvip = 1.0.0 | 無修復版 |
+| [GHSA-w8rm-44g3-wr5p](../entries/ghsa/GHSA-w8rm-44g3-wr5p) 🦠 | arslanmd-baileys (npm) | unknown | arslanmd-baileys = 1.0.1／= 1.0.2／= 1.0.3／= 1.0.4／= 1.0.5／= 1.0.6／= 1.0.7／= 1.0.8 | 無修復版 |
+| [GHSA-xppx-qcw2-2rr2](../entries/ghsa/GHSA-xppx-qcw2-2rr2) 🦠 | github.com/zannbryan-lab/go-sdk (Go) | unknown | github.com/zannbryan-lab/go-sdk < 0.1.0 | 0.1.0 |
+| [GHSA-28cj-36g5-9g4m](../entries/ghsa/GHSA-28cj-36g5-9g4m) 🦠 | @uniclipboard/cli-linux-x64 (npm) | unknown | @uniclipboard/cli-linux-x64 = 2.4.0-build.2 | 無修復版 |
+| [GHSA-3r6q-99q5-gx6g](../entries/ghsa/GHSA-3r6q-99q5-gx6g) 🦠 | dsh-qx-purge (npm) | unknown | dsh-qx-purge = 2.2.1, = 3.0.0 | 無修復版 |
+| [GHSA-v8mf-67wq-xq49](../entries/ghsa/GHSA-v8mf-67wq-xq49) 🦠 | @compmd/lsp-darwin-arm64 (= 0.20.0) | unknown | @compmd/lsp-darwin-arm64 = 0.20.0 | 無修復版 |
+| [GHSA-4242-69wj-g373](../entries/ghsa/GHSA-4242-69wj-g373) 🦠 | myxl-core (= 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4, = 1.0.5, = 1.0.6, = 1.0.7) | unknown | myxl-core = 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4, = 1.0.5, = 1.0.6, = 1.0.7 | 無修復版 |
+| [GHSA-5cqr-qg4r-v426](../entries/ghsa/GHSA-5cqr-qg4r-v426) 🦠 | cantarelass (>= 0) | unknown | cantarelass >= 0 | 無修復版 |
+| [GHSA-7qvg-q2g9-46mh](../entries/ghsa/GHSA-7qvg-q2g9-46mh) 🦠 | @zzqxv1796902590/zzqxv-all_pa-1796905108 (>= 0) | unknown | @zzqxv1796902590/zzqxv-all_pa-1796905108 >= 0 | 無修復版 |
+| [GHSA-g9q2-g2xw-9h5m](../entries/ghsa/GHSA-g9q2-g2xw-9h5m) 🦠 | @zzqxv1796902590/zzqxv-m1796905010 (>= 0) | unknown | @zzqxv1796902590/zzqxv-m1796905010 >= 0 | 無修復版 |
+| [GHSA-h782-p36q-v9cj](../entries/ghsa/GHSA-h782-p36q-v9cj) 🦠 | @danielparker04051997/zzqxv-new-pkg-1796884949 (>= 0) | unknown | @danielparker04051997/zzqxv-new-pkg-1796884949 >= 0 | 無修復版 |
+| [GHSA-hxp5-g87g-gww9](../entries/ghsa/GHSA-hxp5-g87g-gww9) 🦠 | @danielparker04051997/glow-tele (>= 0) | unknown | @danielparker04051997/glow-tele >= 0 | 無修復版 |
+| [GHSA-rv3p-qwvw-cph5](../entries/ghsa/GHSA-rv3p-qwvw-cph5) 🦠 | @zzqxv1796902590/zzqxv-after_-1796905108 (>= 0) | unknown | @zzqxv1796902590/zzqxv-after_-1796905108 >= 0 | 無修復版 |
+| [GHSA-vvjr-r4gp-qhjm](../entries/ghsa/GHSA-vvjr-r4gp-qhjm) 🦠 | glow-vaults-sdk (>= 0) | unknown | glow-vaults-sdk >= 0 | 無修復版 |
+| [GHSA-xxph-w3j9-grrr](../entries/ghsa/GHSA-xxph-w3j9-grrr) 🦠 | @zzqxv1796902590/zzqxv-probe-1796902591 (>= 0) | unknown | @zzqxv1796902590/zzqxv-probe-1796902591 >= 0 | 無修復版 |
+| [GHSA-5459-9jwv-xc3h](../entries/ghsa/GHSA-5459-9jwv-xc3h) 🦠 | @fcamt/fca (>= 0) | unknown | @fcamt/fca >= 0 | 無修復版 |
+| [GHSA-j4qj-4mmp-j69q](../entries/ghsa/GHSA-j4qj-4mmp-j69q) 🦠 | fca-mmtat (>= 0) | unknown | fca-mmtat >= 0 | 無修復版 |
+| [GHSA-ppvr-4fxp-562m](../entries/ghsa/GHSA-ppvr-4fxp-562m) 🦠 | zca-mt (>= 0) | unknown | zca-mt >= 0 | 無修復版 |
+| [GHSA-wcgc-mf3r-26vf](../entries/ghsa/GHSA-wcgc-mf3r-26vf) 🦠 | fca-mt (>= 0) | unknown | fca-mt >= 0 | 無修復版 |
+| [GHSA-hh8x-9pp5-cpq6](../entries/ghsa/GHSA-hh8x-9pp5-cpq6) 🦠 | @artzen/uibox (>= 0) | unknown | @artzen/uibox >= 0 | 無修復版 |
+| [GHSA-9x74-jqxc-vx35](../entries/ghsa/GHSA-9x74-jqxc-vx35) 🦠 | @dongdev/fca-unofficial (>= 0) | unknown | @dongdev/fca-unofficial >= 0 | 無修復版 |
+| [GHSA-f6r2-243v-v9qv](../entries/ghsa/GHSA-f6r2-243v-v9qv) 🦠 | nakano-baileys (>= 0) | unknown | nakano-baileys >= 0 | 無修復版 |
+| [GHSA-gcv3-6g64-83cc](../entries/ghsa/GHSA-gcv3-6g64-83cc) 🦠 | @nakanoxd/baileys-test (>= 0) | unknown | @nakanoxd/baileys-test >= 0 | 無修復版 |
+| [GHSA-jh3m-4r5c-c4p8](../entries/ghsa/GHSA-jh3m-4r5c-c4p8) 🦠 | netvein-mcp (>= 0) | unknown | netvein-mcp >= 0 | 無修復版 |
+| [GHSA-jwg2-86fv-xwx9](../entries/ghsa/GHSA-jwg2-86fv-xwx9) 🦠 | jexkcode-baileys (>= 0) | unknown | jexkcode-baileys >= 0 | 無修復版 |
+| [GHSA-p4wx-9hmq-59xp](../entries/ghsa/GHSA-p4wx-9hmq-59xp) 🦠 | @yassinsan/fca (>= 0) | unknown | @yassinsan/fca >= 0 | 無修復版 |
+| [GHSA-pxwj-c7w6-4r3c](../entries/ghsa/GHSA-pxwj-c7w6-4r3c) 🦠 | @krispedia/baileys (>= 0) | unknown | @krispedia/baileys >= 0 | 無修復版 |
+| [GHSA-5pvj-qmjg-9287](../entries/ghsa/GHSA-5pvj-qmjg-9287) 🦠 | crypt-validater (>= 0) | unknown | crypt-validater >= 0 | 無修復版 |
+| [GHSA-627f-w35h-g27p](../entries/ghsa/GHSA-627f-w35h-g27p) 🦠 | node-crypto-validater (>= 0) | unknown | node-crypto-validater >= 0 | 無修復版 |
+| [GHSA-6739-cqh9-33cc](../entries/ghsa/GHSA-6739-cqh9-33cc) 🦠 | 0zmucx_mtb (>= 0) | unknown | 0zmucx_mtb >= 0 | 無修復版 |
+| [GHSA-7qgw-h5wq-qxhv](../entries/ghsa/GHSA-7qgw-h5wq-qxhv) 🦠 | grammy-guards (>= 0) | unknown | grammy-guards >= 0 | 無修復版 |
+| [GHSA-87hq-x4w2-348q](../entries/ghsa/GHSA-87hq-x4w2-348q) 🦠 | native_instruments_strummed_acoustic_crack_cekg4 (>= 0) | unknown | native_instruments_strummed_acoustic_crack_cekg4 >= 0 | 無修復版 |
+| [GHSA-8cc3-grv8-gq4f](../entries/ghsa/GHSA-8cc3-grv8-gq4f) 🦠 | crypter-validater (>= 0) | unknown | crypter-validater >= 0 | 無修復版 |
+| [GHSA-c3gc-3j29-2fc6](../entries/ghsa/GHSA-c3gc-3j29-2fc6) 🦠 | motorola_gm360_programming_software_link_2fyu1 (>= 0) | unknown | motorola_gm360_programming_software_link_2fyu1 >= 0 | 無修復版 |
+| [GHSA-ccwv-rj68-g6qq](../entries/ghsa/GHSA-ccwv-rj68-g6qq) 🦠 | r0h8_cdkzw (>= 0) | unknown | r0h8_cdkzw >= 0 | 無修復版 |
+| [GHSA-g6rw-rh6x-qfc3](../entries/ghsa/GHSA-g6rw-rh6x-qfc3) 🦠 | @betterleaks/sdk-darwin-arm64 (= 2.0.0-rc.20, = 2.0.0-rc.21) | unknown | @betterleaks/sdk-darwin-arm64 = 2.0.0-rc.20, = 2.0.0-rc.21 | 無修復版 |
+| [GHSA-hf9v-8gp6-q29j](../entries/ghsa/GHSA-hf9v-8gp6-q29j) 🦠 | grammy-tools (>= 0) | unknown | grammy-tools >= 0 | 無修復版 |
+| [GHSA-jwx2-pc3f-r3r5](../entries/ghsa/GHSA-jwx2-pc3f-r3r5) 🦠 | motorola_gm360_programming_software_link_3h (>= 0) | unknown | motorola_gm360_programming_software_link_3h >= 0 | 無修復版 |
+| [GHSA-m548-mrgf-h595](../entries/ghsa/GHSA-m548-mrgf-h595) 🦠 | malwarebytes_4_0_crack_key_full_bb (>= 0) | unknown | malwarebytes_4_0_crack_key_full_bb >= 0 | 無修復版 |
+| [GHSA-p82x-7j5h-fh84](../entries/ghsa/GHSA-p82x-7j5h-fh84) 🦠 | movie_khuda_gawah_dvdrip_torrent_8a (>= 0) | unknown | movie_khuda_gawah_dvdrip_torrent_8a >= 0 | 無修復版 |
+| [GHSA-pcw7-g2rc-hvjh](../entries/ghsa/GHSA-pcw7-g2rc-hvjh) 🦠 | @gruntas/cli-darwin-x64 (= 2026.12.15) | unknown | @gruntas/cli-darwin-x64 = 2026.12.15 | 無修復版 |
+| [GHSA-prmg-2rh6-h892](../entries/ghsa/GHSA-prmg-2rh6-h892) 🦠 | @supercov/cli-darwin-arm64 (= 5.1.0) | unknown | @supercov/cli-darwin-arm64 = 5.1.0 | 無修復版 |
+| [GHSA-qw3q-xmpf-3cwv](../entries/ghsa/GHSA-qw3q-xmpf-3cwv) 🦠 | solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x (>= 0) | unknown | solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x >= 0 | 無修復版 |
+| [GHSA-vvgh-pjc9-9hrc](../entries/ghsa/GHSA-vvgh-pjc9-9hrc) 🦠 | tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf (>= 0) | unknown | tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf >= 0 | 無修復版 |
+| [GHSA-2f79-64cw-mcw3](../entries/ghsa/GHSA-2f79-64cw-mcw3) 🦠 | enfuce-mca-sdk (>= 0) | unknown | enfuce-mca-sdk >= 0 | 無修復版 |
+| [GHSA-34c6-hjrr-p3cw](../entries/ghsa/GHSA-34c6-hjrr-p3cw) 🦠 | neun-by-neun (>= 0) | unknown | neun-by-neun >= 0 | 無修復版 |
+| [GHSA-3vrg-7qqp-h2cj](../entries/ghsa/GHSA-3vrg-7qqp-h2cj) 🦠 | @system-inc/cohere-darwin-arm64 (= 0.2.989) | unknown | @system-inc/cohere-darwin-arm64 = 0.2.989 | 無修復版 |
+| [GHSA-449p-jjgr-h25m](../entries/ghsa/GHSA-449p-jjgr-h25m) 🦠 | @fullstacked/darwin-x64 (= 1.0.2-1946) | unknown | @fullstacked/darwin-x64 = 1.0.2-1946 | 無修復版 |
+| [GHSA-4cpj-9v67-fvh8](../entries/ghsa/GHSA-4cpj-9v67-fvh8) 🦠 | @imferno/darwin-arm64 (= 4.0.0-feat-scm-signer-asset-map-folder.4c8997c, = 4.0.0-beta.96f12be5) | unknown | @imferno/darwin-arm64 = 4.0.0-feat-scm-signer-asset-map-folder.4c8997c, @imferno/darwin-arm64 = 4.0.0-beta.96f12be5 | 無修復版 |
+| [GHSA-55j5-j2wc-53w3](../entries/ghsa/GHSA-55j5-j2wc-53w3) 🦠 | demo-pkg-e2e (>= 0) | unknown | demo-pkg-e2e >= 0 | 無修復版 |
+| [GHSA-6pcj-3qhj-gqqh](../entries/ghsa/GHSA-6pcj-3qhj-gqqh) 🦠 | gate-local-mcp (>= 0) | unknown | gate-local-mcp >= 0 | 無修復版 |
+| [GHSA-7px5-hjh2-pwhh](../entries/ghsa/GHSA-7px5-hjh2-pwhh) 🦠 | mycore-ledger-sdk (>= 0) | unknown | mycore-ledger-sdk >= 0 | 無修復版 |
+| [GHSA-95w7-9vg2-7fr7](../entries/ghsa/GHSA-95w7-9vg2-7fr7) 🦠 | mycore-core (>= 0) | unknown | mycore-core >= 0 | 無修復版 |
+| [GHSA-96h6-877q-32wv](../entries/ghsa/GHSA-96h6-877q-32wv) 🦠 | @qinghuangniao/heron-ai (= 0.0.63-darwin-x64) | unknown | @qinghuangniao/heron-ai = 0.0.63-darwin-x64 | 無修復版 |
+| [GHSA-cc62-qfjh-rqrr](../entries/ghsa/GHSA-cc62-qfjh-rqrr) 🦠 | dakumangalsingh (= 1.0.0, = 1.0.1, = 1.1.0, = 1.2.0, = 2.0.1) | unknown | dakumangalsingh = 1.0.0, dakumangalsingh = 1.0.1, dakumangalsingh = 1.1.0, dakumangalsingh = 1.2.0, dakumangalsingh = 2.0.1 | 無修復版 |
+| [GHSA-cv8m-9hj3-7qxc](../entries/ghsa/GHSA-cv8m-9hj3-7qxc) 🦠 | kaspacore-lib (>= 0) | unknown | kaspacore-lib >= 0 | 無修復版 |
+| [GHSA-h6f4-q4wv-hhq5](../entries/ghsa/GHSA-h6f4-q4wv-hhq5) 🦠 | cargo-hub-ui-internal-api (>= 0) | unknown | cargo-hub-ui-internal-api >= 0 | 無修復版 |
+| [GHSA-mfg3-4hmp-q22h](../entries/ghsa/GHSA-mfg3-4hmp-q22h) 🦠 | ra-icons-ide (>= 0) | unknown | ra-icons-ide >= 0 | 無修復版 |
+| [GHSA-mx42-mr2h-rhhj](../entries/ghsa/GHSA-mx42-mr2h-rhhj) 🦠 | nine-by-nine (>= 0) | unknown | nine-by-nine >= 0 | 無修復版 |
+| [GHSA-p8c6-v276-v8x5](../entries/ghsa/GHSA-p8c6-v276-v8x5) 🦠 | rand-util-sdk (>= 0) | unknown | rand-util-sdk >= 0 | 無修復版 |
+| [GHSA-pr8x-rqwm-rwp3](../entries/ghsa/GHSA-pr8x-rqwm-rwp3) 🦠 | @helder.build/darwin-x64 (= 0.1.0-nightly.20261211.605930e) | unknown | @helder.build/darwin-x64 = 0.1.0-nightly.20261211.605930e | 無修復版 |
+| [GHSA-r6qq-pvgw-r6q2](../entries/ghsa/GHSA-r6qq-pvgw-r6q2) 🦠 | mycore-sdk (>= 0) | unknown | mycore-sdk >= 0 | 無修復版 |
+| [GHSA-v4x5-chgw-vmfr](../entries/ghsa/GHSA-v4x5-chgw-vmfr) 🦠 | aetheria-baileys (>= 0) | unknown | aetheria-baileys >= 0 | 無修復版 |
+| [GHSA-vx92-2fxx-7p3j](../entries/ghsa/GHSA-vx92-2fxx-7p3j) 🦠 | mycore-common (>= 0) | unknown | mycore-common >= 0 | 無修復版 |
+| [GHSA-x6v4-xgh7-xv9p](../entries/ghsa/GHSA-x6v4-xgh7-xv9p) 🦠 | mycore-processor-sdk (>= 0) | unknown | mycore-processor-sdk >= 0 | 無修復版 |
+| [GHSA-5cr9-vm24-6jcj](../entries/ghsa/GHSA-5cr9-vm24-6jcj) 🦠 | @betterleaks/cli-darwin-x64 (= 2.0.0-rc.21) | unknown | @betterleaks/cli-darwin-x64 = 2.0.0-rc.21 | 無修復版 |
+| [GHSA-97ff-p4fw-9xpj](../entries/ghsa/GHSA-97ff-p4fw-9xpj) 🦠 | @dcloude/baileys (>= 0) | unknown | @dcloude/baileys >= 0 | 無修復版 |
+| [GHSA-9jm5-6gfj-3wrc](../entries/ghsa/GHSA-9jm5-6gfj-3wrc) 🦠 | @brrrty/darwin-x64 (= 0.2.78) | unknown | @brrrty/darwin-x64 = 0.2.78 | 無修復版 |
+| [GHSA-f8wm-jh3r-5jcj](../entries/ghsa/GHSA-f8wm-jh3r-5jcj) 🦠 | @exla/rudder (= 5.1.49, = 5.1.57) | unknown | @exla/rudder = 5.1.49, @exla/rudder = 5.1.57 | 無修復版 |
+| [GHSA-grv4-qgx2-9qp7](../entries/ghsa/GHSA-grv4-qgx2-9qp7) 🦠 | @camera.ui/camera-ui-nvr-darwin-amd64 (= 1.8.5) | unknown | @camera.ui/camera-ui-nvr-darwin-amd64 = 1.8.5 | 無修復版 |
+| [GHSA-hcv6-4mww-7p6r](../entries/ghsa/GHSA-hcv6-4mww-7p6r) 🦠 | ludus-cli-darwin-x64 (= 0.13.1) | unknown | ludus-cli-darwin-x64 = 0.13.1 | 無修復版 |
+| [GHSA-mjm7-prwf-rx4m](../entries/ghsa/GHSA-mjm7-prwf-rx4m) 🦠 | @0xff-ai/ael-darwin-arm64 (= 0.2.0) | unknown | @0xff-ai/ael-darwin-arm64 = 0.2.0 | 無修復版 |
+| [GHSA-pgpp-33m2-78rf](../entries/ghsa/GHSA-pgpp-33m2-78rf) 🦠 | @sedge-hq/sedge-darwin-arm64 (= 0.26.2) | unknown | @sedge-hq/sedge-darwin-arm64 = 0.26.2 | 無修復版 |
+| [GHSA-r2x5-rvqj-h9wr](../entries/ghsa/GHSA-r2x5-rvqj-h9wr) 🦠 | @keb-org/consol-darwin-x64 (= 0.4.0) | unknown | @keb-org/consol-darwin-x64 = 0.4.0 | 無修復版 |
+| [GHSA-r3g8-pm3x-hm5m](../entries/ghsa/GHSA-r3g8-pm3x-hm5m) 🦠 | @xuansi/darwin-arm64 (= 0.8.0) | unknown | @xuansi/darwin-arm64 = 0.8.0 | 無修復版 |
+| [GHSA-29m9-j7j4-rvhw](../entries/ghsa/GHSA-29m9-j7j4-rvhw) 🦠 | @shirokocode/shiroko-baileys (>= 0) | unknown | @shirokocode/shiroko-baileys >= 0 | 無修復版 |
+| [GHSA-3pm6-9fqc-mr9g](../entries/ghsa/GHSA-3pm6-9fqc-mr9g) 🦠 | vimalitecc (>= 0) | unknown | vimalitecc >= 0 | 無修復版 |
+| [GHSA-4hr4-vfrh-rrfx](../entries/ghsa/GHSA-4hr4-vfrh-rrfx) 🦠 | @asukaaaa/baileys (>= 0) | unknown | @asukaaaa/baileys >= 0 | 無修復版 |
+| [GHSA-5r3f-vjch-vv2j](../entries/ghsa/GHSA-5r3f-vjch-vv2j) 🦠 | davexbaileys (>= 0) | unknown | davexbaileys >= 0 | 無修復版 |
+| [GHSA-6f2v-f6gq-8rm9](../entries/ghsa/GHSA-6f2v-f6gq-8rm9) 🦠 | davebaileys (>= 0) | unknown | davebaileys >= 0 | 無修復版 |
+| [GHSA-7j4h-j9qw-f46f](../entries/ghsa/GHSA-7j4h-j9qw-f46f) 🦠 | @udmodz0/baileys (>= 0) | unknown | @udmodz0/baileys >= 0 | 無修復版 |
+| [GHSA-88v9-vxpg-3c8x](../entries/ghsa/GHSA-88v9-vxpg-3c8x) 🦠 | @rennstore/baileys (>= 0) | unknown | @rennstore/baileys >= 0 | 無修復版 |
+| [GHSA-94qg-v9hc-gpvv](../entries/ghsa/GHSA-94qg-v9hc-gpvv) 🦠 | davex-bot (>= 0) | unknown | davex-bot >= 0 | 無修復版 |
+| [GHSA-9gjf-gmjg-769p](../entries/ghsa/GHSA-9gjf-gmjg-769p) 🦠 | raza-baileys (>= 0) | unknown | raza-baileys >= 0 | 無修復版 |
+| [GHSA-crfc-frhg-46rx](../entries/ghsa/GHSA-crfc-frhg-46rx) 🦠 | jsdecryptor (>= 0) | unknown | jsdecryptor >= 0 | 無修復版 |
+| [GHSA-fcrg-qxwj-gvpp](../entries/ghsa/GHSA-fcrg-qxwj-gvpp) 🦠 | vimalitedd (>= 0) | unknown | vimalitedd >= 0 | 無修復版 |
+| [GHSA-h72f-jjc7-p3q3](../entries/ghsa/GHSA-h72f-jjc7-p3q3) 🦠 | vimalite2 (>= 0) | unknown | vimalite2 >= 0 | 無修復版 |
+| [GHSA-m3rc-7vxc-rc75](../entries/ghsa/GHSA-m3rc-7vxc-rc75) 🦠 | vimalite (>= 0) | unknown | vimalite >= 0 | 無修復版 |
+| [GHSA-mc37-8cg5-v29g](../entries/ghsa/GHSA-mc37-8cg5-v29g) 🦠 | @ferzey/baileys (>= 0) | unknown | @ferzey/baileys >= 0 | 無修復版 |
+| [GHSA-qj27-mqx5-4892](../entries/ghsa/GHSA-qj27-mqx5-4892) 🦠 | xyooly (>= 0) | unknown | xyooly >= 0 | 無修復版 |
+| [GHSA-r877-c352-r395](../entries/ghsa/GHSA-r877-c352-r395) 🦠 | vimukthilib (>= 0) | unknown | vimukthilib >= 0 | 無修復版 |
+| [GHSA-rwhm-h537-hmq6](../entries/ghsa/GHSA-rwhm-h537-hmq6) 🦠 | dgedgyuyb (>= 0) | unknown | dgedgyuyb >= 0 | 無修復版 |
+| [GHSA-vq6q-24jm-xv39](../entries/ghsa/GHSA-vq6q-24jm-xv39) 🦠 | shirokocode (>= 0) | unknown | shirokocode >= 0 | 無修復版 |
+| [GHSA-3grx-rcfh-hq85](../entries/ghsa/GHSA-3grx-rcfh-hq85) 🦠 | @exchangedevlab/check (>= 0) | unknown | @exchangedevlab/check >= 0 | 無修復版 |
+| [GHSA-6wpm-6984-5wqg](../entries/ghsa/GHSA-6wpm-6984-5wqg) 🦠 | claude-code-privacy-guard (= 1.0.4) | unknown | claude-code-privacy-guard = 1.0.4 | 無修復版 |
+| [GHSA-f9ph-j2f5-xqq8](../entries/ghsa/GHSA-f9ph-j2f5-xqq8) 🦠 | @exchangedevlab/ws (>= 0) | unknown | @exchangedevlab/ws >= 0 | 無修復版 |
+| [GHSA-hp3g-v3mj-qm2j](../entries/ghsa/GHSA-hp3g-v3mj-qm2j) 🦠 | @exchangedevlab/devserver (>= 0) | unknown | @exchangedevlab/devserver >= 0 | 無修復版 |
+| [GHSA-rcg9-h69w-6rfw](../entries/ghsa/GHSA-rcg9-h69w-6rfw) 🦠 | @exchangedevlab/ui (>= 0) | unknown | @exchangedevlab/ui >= 0 | 無修復版 |
+| [GHSA-rgfp-m6j9-gmrm](../entries/ghsa/GHSA-rgfp-m6j9-gmrm) 🦠 | @exchangedevlab/core (>= 0) | unknown | @exchangedevlab/core >= 0 | 無修復版 |
+| [GHSA-vj4r-jvv5-2g25](../entries/ghsa/GHSA-vj4r-jvv5-2g25) 🦠 | @vitest-core/vitest (>= 0) | unknown | @vitest-core/vitest >= 0 | 無修復版 |
+| [GHSA-xm5p-vw85-m5j5](../entries/ghsa/GHSA-xm5p-vw85-m5j5) 🦠 | @exchangedevlab/types (>= 0) | unknown | @exchangedevlab/types >= 0 | 無修復版 |
+| [GHSA-hw4m-vcr5-w3c7](../entries/ghsa/GHSA-hw4m-vcr5-w3c7) 🦠 | stillwatch (= 0.1.0-alpha.3) | unknown | stillwatch = 0.1.0-alpha.3 | 無修復版 |
+| [GHSA-28hj-pcm2-hccq](../entries/ghsa/GHSA-28hj-pcm2-hccq) 🦠 | @skyzdev/baileys (= 2.0.6／= 2.0.7) | unknown | @skyzdev/baileys = 2.0.6／= 2.0.7 | 無修復版 |
+| [GHSA-6363-fc8h-fqcg](../entries/ghsa/GHSA-6363-fc8h-fqcg) 🦠 | socketon (= 0.30.6／= 0.30.7／= 0.31.0／= 1.31.2-rc／= 1.6.4／= 1.6.5／= 1.7.0／= 1.7.1／= 1.7.3／= 1.7.4／= 1.7.5／= 1.7.6／= 1.7.7／= 1.7.8／= 1.7.9／= 1.8.0／= 1.8.1／= 1.8.2／= 1.8.3／= 1.8.4／= 1.8.5／= 1.8.6／= 1.8.7／= 1.8.9／= 1.8.10／= 1.8.11／= 1.8.12／= 1.8.13／= 1.8.14／= 1.8.15／= 1.8.16／= 1.8.17／= 1.8.20／= 1.8.22／= 1.8.23／= 1.8.24／= 1.8.25／= 1.8.26／= 1.8.27／= 1.8.28／= 1.8.29／= 1.8.32) | unknown | socketon = 0.30.6／= 0.30.7／= 0.31.0／= 1.31.2-rc／= 1.6.4／= 1.6.5／= 1.7.0／= 1.7.1／= 1.7.3／= 1.7.4／= 1.7.5／= 1.7.6／= 1.7.7／= 1.7.8／= 1.7.9／= 1.8.0／= 1.8.1／= 1.8.2／= 1.8.3／= 1.8.4／= 1.8.5／= 1.8.6／= 1.8.7／= 1.8.9／= 1.8.10／= 1.8.11／= 1.8.12／= 1.8.13／= 1.8.14／= 1.8.15／= 1.8.16／= 1.8.17／= 1.8.20／= 1.8.22／= 1.8.23／= 1.8.24／= 1.8.25／= 1.8.26／= 1.8.27／= 1.8.28／= 1.8.29／= 1.8.32 | 無修復版 |
+| [GHSA-99fv-942f-2m3q](../entries/ghsa/GHSA-99fv-942f-2m3q) 🦠 | @dekzypedia/baileys (= 7.0.0-dekzy.6／= 7.2.1-dekzy.1) | unknown | @dekzypedia/baileys = 7.0.0-dekzy.6／= 7.2.1-dekzy.1 | 無修復版 |
+| [GHSA-9h46-hqqq-wr3x](../entries/ghsa/GHSA-9h46-hqqq-wr3x) 🦠 | @skyzhee-baileys/baileys (= 2.0.5／= 2.0.6) | unknown | @skyzhee-baileys/baileys = 2.0.5／= 2.0.6 | 無修復版 |
+| [GHSA-f6jg-ccqf-4cw3](../entries/ghsa/GHSA-f6jg-ccqf-4cw3) 🦠 | email-template-generator (= 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4) | unknown | email-template-generator = 1.1.0／= 1.1.1／= 1.1.2／= 1.1.3／= 1.1.4 | 無修復版 |
+| [GHSA-vv88-9j4f-qm43](../entries/ghsa/GHSA-vv88-9j4f-qm43) 🦠 | @realtimex/signals-pp-cli-darwin-arm64 (= 0.2.39) | unknown | @realtimex/signals-pp-cli-darwin-arm64 = 0.2.39 | 無修復版 |
 | [CVE-2026-152638](../entries/2026/150000/CVE-2026-152638) | EDM115 unzip-bot | 3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck) | EDM115 unzip-bot <= 7.4.0 | 7.4.1 |
-| [GHSA-9hq7-pf57-p2mq](../entries/ghsa/GHSA-9hq7-pf57-p2mq) | @onecrew/lite-win32-x64 (npm) | unknown | @onecrew/lite-win32-x64 = 0.9.23 | 無修復版 |
-| [GHSA-rrgq-5gfr-vf76](../entries/ghsa/GHSA-rrgq-5gfr-vf76) | asyn-scan (pip) | unknown | asyn-scan = 1.4.0／= 1.4.1／= 1.4.2／= 1.4.3 | 無修復版 |
-| [GHSA-w55g-wmqj-qm4f](../entries/ghsa/GHSA-w55g-wmqj-qm4f) | tickmetric (pip) | unknown | tickmetric = 1.0 | 無修復版 |
-| [GHSA-3qrx-gggc-6rv4](../entries/ghsa/GHSA-3qrx-gggc-6rv4) | @dead.internet.company/hal-assistant (npm) | unknown | @dead.internet.company/hal-assistant >= 0 | 無修復版 |
-| [GHSA-v2jh-p2cm-8vm9](../entries/ghsa/GHSA-v2jh-p2cm-8vm9) | @dead.internet.company/llm-redteam-fuzzer (npm) | unknown | @dead.internet.company/llm-redteam-fuzzer >= 0 | 無修復版 |
-| [GHSA-3q5j-w2p2-v822](../entries/ghsa/GHSA-3q5j-w2p2-v822) | @umage.ai/decks-viewer-win32-x64 (npm) | unknown | @umage.ai/decks-viewer-win32-x64 = 6.11.0 | 無修復版 |
+| [GHSA-9hq7-pf57-p2mq](../entries/ghsa/GHSA-9hq7-pf57-p2mq) 🦠 | @onecrew/lite-win32-x64 (npm) | unknown | @onecrew/lite-win32-x64 = 0.9.23 | 無修復版 |
+| [GHSA-rrgq-5gfr-vf76](../entries/ghsa/GHSA-rrgq-5gfr-vf76) 🦠 | asyn-scan (pip) | unknown | asyn-scan = 1.4.0／= 1.4.1／= 1.4.2／= 1.4.3 | 無修復版 |
+| [GHSA-w55g-wmqj-qm4f](../entries/ghsa/GHSA-w55g-wmqj-qm4f) 🦠 | tickmetric (pip) | unknown | tickmetric = 1.0 | 無修復版 |
+| [GHSA-3qrx-gggc-6rv4](../entries/ghsa/GHSA-3qrx-gggc-6rv4) 🦠 | @dead.internet.company/hal-assistant (npm) | unknown | @dead.internet.company/hal-assistant >= 0 | 無修復版 |
+| [GHSA-v2jh-p2cm-8vm9](../entries/ghsa/GHSA-v2jh-p2cm-8vm9) 🦠 | @dead.internet.company/llm-redteam-fuzzer (npm) | unknown | @dead.internet.company/llm-redteam-fuzzer >= 0 | 無修復版 |
+| [GHSA-3q5j-w2p2-v822](../entries/ghsa/GHSA-3q5j-w2p2-v822) 🦠 | @umage.ai/decks-viewer-win32-x64 (npm) | unknown | @umage.ai/decks-viewer-win32-x64 = 6.11.0 | 無修復版 |
 | [CVE-2026-120506](../entries/2026/120000/CVE-2026-120506) | orjson | 3.1 9.8 (NVD) | orjson 3.12.0 and 3.13.0 (OPT_SERIALIZE_NUMPY); CVE List record also lists 3.10.6-3.13.0 and certain 3.8.x wheels for the array-closing bug | unknown (no upstream fix; meteorjson 3.13.0 fork carries the fix) |

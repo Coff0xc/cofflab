@@ -175,10 +175,10 @@
 | [CVE-2026-63631](../entries/2026/060000/CVE-2026-63631) | Kubeflow Model Registry | 3.1 9.9 (GHSA) | Kubeflow Model Registry < 0.3.11 (py) | 0.3.11 |
 | [CVE-2026-96779](../entries/2026/090000/CVE-2026-96779) | NewClaw | 3.1 9.8 (GHSA) | NewClaw < 2.0.1 (dashboard password set via UI without DASHBOARD_PASSWORD env) | 2.0.1 |
 | [CVE-2026-150649](../entries/2026/150000/CVE-2026-150649) | Letta | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Letta <= 0.16.8 (default compose.yaml deployment) | unknown |
-| [GHSA-997x-r2vh-w8r5](../entries/ghsa/GHSA-997x-r2vh-w8r5) | zotero-mcp-server (PyPI) | unknown | zotero-mcp-server = 0.18.1 | 無修復版；乾淨版 0.18.0 已重成 PyPI 最新版 |
-| [GHSA-pwmf-wpm2-3jgm](../entries/ghsa/GHSA-pwmf-wpm2-3jgm) | @zebbern/hacktricks-mcp (npm) | unknown | @zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8 | 無修復版 |
-| [GHSA-qxxf-4692-6m35](../entries/ghsa/GHSA-qxxf-4692-6m35) | anthropic-utils (PyPI) | unknown | anthropic-utils = 0.28.1、0.28.2 | 無修復版 |
-| [GHSA-rgcw-2wxx-4x2f](../entries/ghsa/GHSA-rgcw-2wxx-4x2f) | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
+| [GHSA-997x-r2vh-w8r5](../entries/ghsa/GHSA-997x-r2vh-w8r5) 🦠 | zotero-mcp-server (PyPI) | unknown | zotero-mcp-server = 0.18.1 | 無修復版；乾淨版 0.18.0 已重成 PyPI 最新版 |
+| [GHSA-pwmf-wpm2-3jgm](../entries/ghsa/GHSA-pwmf-wpm2-3jgm) 🦠 | @zebbern/hacktricks-mcp (npm) | unknown | @zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8 | 無修復版 |
+| [GHSA-qxxf-4692-6m35](../entries/ghsa/GHSA-qxxf-4692-6m35) 🦠 | anthropic-utils (PyPI) | unknown | anthropic-utils = 0.28.1、0.28.2 | 無修復版 |
+| [GHSA-rgcw-2wxx-4x2f](../entries/ghsa/GHSA-rgcw-2wxx-4x2f) 🦠 | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
 | [CVE-2026-151063](../entries/2026/150000/CVE-2026-151063) | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07) |  |
 | [CVE-2026-150804](../entries/2026/150000/CVE-2026-150804) | open-gsd gsd-core | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | open-gsd gsd-core ≤ 1.24.0（gsd-mcp-server） | 修復 commit 96844df6e5c5e9adab0d9ebd9605bc73e1c52b97 |
 | [CVE-2026-90898](../entries/2026/090000/CVE-2026-90898) 🔥 | Bifrost AI gateway | 3.1 9.8 (JFrog) | Bifrost transports < 2.1.0（含 1.6.x 全線；管理認證關閉時，governance.auth_config.is_enabled=false 為預設） | transports 2.1.0 |
