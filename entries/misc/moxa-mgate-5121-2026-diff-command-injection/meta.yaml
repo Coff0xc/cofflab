@@ -17,7 +17,7 @@ cvss:
   source: 0day Rubbish
 demonstrated: [lab-repro]
 public_rce: false
-notes: "尚無 CVE 編號與 GHSA；0day Rubbish batch 19 於 2026-12-01 經 Full Disclosure 公開，CVSS 3.1 9.8（0day Rubbish），CWE-78。缺陷在 sysman 的 sys_rest_local_log_clear_post：POST /sys/local_log/clear 的 log_file_path 未經引用與過濾即進 diff %s %s 模板，snprintf 512 位元組緩衝後 system() 執行，分號注入任意命令。未授權可達，無需會話。通告驗證為 sink 層差分重現（注入執行寫入 /tmp/rce_v2_marker.txt，對照組無），無對實體設備的即時 HTTP 請求；通告明言未測工業協定逃逸、持久化與執行身份。通告未印出完整 CVSS 向量字串，vector 留空，分數 9.8 為通告刊載。public_rce=false：公開材料僅證明 sink 層重現，無真實部署利用證據。本倉未運行 PoC，PoC 代碼未收，僅收通告原文快照。"
+notes: "尚無 CVE 編號與 GHSA；0day Rubbish batch 19 於 2026-12-01 經 Full Disclosure 公開，CVSS 3.1 9.8（0day Rubbish），CWE-78。缺陷在 sysman 的 sys_rest_local_log_clear_post：POST /sys/local_log/clear 的 log_file_path 未經引用與過濾即進 diff %s %s 模板，snprintf 512 位元組緩衝後 system() 執行，分號注入任意命令。未授權可達，無需會話。通告驗證為 sink 層差分重現（注入執行寫入 /tmp/rce_v2_marker.txt，對照組無），無對實體設備的即時 HTTP 請求；通告明言未測工業協定逃逸、持久化與執行身份。通告未印出完整 CVSS 向量字串，vector 留空，分數 9.8 為通告刊載。public_rce=false：公開材料僅證明 sink 層重現，無真實部署利用證據。本倉未運行 PoC，PoC 代碼未收，僅收通告原文快照。 Repro 2026-12-16: Partial; Advisory gives exact unauthenticated chain POST /sys/local_log/clear log_file_path injection into snprintf diff template then system(), sink-level differential marker YES vs control NO; no MGate hardware target locally, not executed."
 collected: '2026-12-02'
 sources:
   - id: 0day-rubbish-advisory
