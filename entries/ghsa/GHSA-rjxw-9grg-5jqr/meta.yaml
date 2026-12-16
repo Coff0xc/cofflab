@@ -14,9 +14,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
-notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm @habibicox10/zapo-id = 1.10.0／=
-  1.10.1 為惡意版本，通告載明：zapo-js WhatsApp Web 函式庫的改版複本，WaClient 建構子無條件呼叫 setupHabibiAutoFollow，連線開啟時以使用者帳號追蹤四個指定頻道。本倉未執行任何包代碼，僅收
-  GHSA 通告快照。
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm @habibicox10/zapo-id = 1.10.0／= 1.10.1 為惡意版本，通告載明：zapo-js WhatsApp Web 函式庫的改版複本，WaClient 建構子無條件呼叫 setupHabibiAutoFollow，連線開啟時以使用者帳號追蹤四個指定頻道。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-16: Partial; Advisory snapshot matches the entry: npm package @habibicox10/zapo-id versions 1.10.0 and 1.10.1, CWE-506 malware describing unconditional auto-follow of four channels, no patched version, not withdrawn. Static check only; no package code was installed or executed."
 collected: '2026-12-14'
 sources:
 - id: ghsa-advisory
