@@ -20,7 +20,7 @@ demonstrated:
 - lab-repro
 - priv-esc
 public_rce: false
-notes: GHSA 通告正文（約 18KB）含 PoC 節與 Reproduction artifacts（Dockerfile／poc.py）：APSAdapter 預設 local 驗證器把任意非空字串當有效簽名，未授權偽造 scope=shell:exec 的 APS 委派即可在 AuthGuardian 註冊 SHELL_EXEC 信任並取得簽名權限權杖。無 CVE 編號，GHSA 3.1 8.6，修復版 5.13.4。以 GHSA 通告作源、PoC 程式碼不另收。本倉未執行任何 PoC。
+notes: "GHSA 通告正文（約 18KB）含 PoC 節與 Reproduction artifacts（Dockerfile／poc.py）：APSAdapter 預設 local 驗證器把任意非空字串當有效簽名，未授權偽造 scope=shell:exec 的 APS 委派即可在 AuthGuardian 註冊 SHELL_EXEC 信任並取得簽名權限權杖。無 CVE 編號，GHSA 3.1 8.6，修復版 5.13.4。以 GHSA 通告作源、PoC 程式碼不另收。本倉未執行任何 PoC。 Repro 2026-12-16: Partial; Advisory snapshot (18KB) statically verifies the full chain: aps-adapter.ts:267-269 returns delegation.signature.length > 0, and the embedded Dockerfile/poc.py submits scope=['shell:exec'] with signature='not-a-real-signature' asserting verified=true, allowedResources=['SHELL_EXEC'], grantGranted and hasToken. Not run here: no docker on this host and no network-ai source snapshot in the entry, so no isolated Full reproduction."
 collected: '2026-12-15'
 sources:
 - id: ghsa-advisory
