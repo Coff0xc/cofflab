@@ -22,3 +22,7 @@ collected: '2026-12-05'
 sources:
   - id: ghsa-advisory
     path: sources/ghsa-advisory
+mitigation:
+  patch: "升級 OpenMage LTS 至 20.19.4、20.18.6 或 21.0.0-beta7 或以上（通告 GHSA-qjwx-wccq-qmj5）。"
+  workaround: "未升級前收回所有 API 角色的 Catalog > Product > Media > Update 權限，並在 WAF 阻斷 SOAP、XML-RPC 與 JSON-RPC 的 catalog_product_attribute_media.update 呼叫。"
+  detection: "查 catalog_product_attribute_media.update 呼叫、gallery 檔名指向產品媒體目錄之外、文件根目錄或媒體目錄新增 PHP 檔案與 webshell；同時稽核 gallery 資料列是否遭植入。無公開 IOC。"
