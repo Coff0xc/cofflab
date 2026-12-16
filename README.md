@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (748)](categories/web.md)
 - [AI / LLM (189)](categories/ai.md)
 - [Network & Security (617)](categories/net.md)
-- [Runtime / Framework / Browser (513)](categories/runtime.md)
+- [Runtime / Framework / Browser (514)](categories/runtime.md)
 - [Database (66)](categories/db.md)
 - [OS / System / DevOps (221)](categories/os.md)
 <!-- categories:end -->
@@ -1623,7 +1623,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-107101](entries/2026/100000/CVE-2026-107101) 🔥 📄 | Trellix HX Console | 4.0 9.2 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
 | [CVE-2026-107105](entries/2026/100000/CVE-2026-107105) 🔥 📄 | Trellix HX Console | 4.0 9.2 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
 
-### Runtime / Framework / Browser (513)
+### Runtime / Framework / Browser (514)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2140,6 +2140,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-6rfh-vvgx-vgm9](entries/ghsa/GHSA-6rfh-vvgx-vgm9) 🦠 📄 | @highflame/overwatch-linux-arm64 (npm) | unknown | @highflame/overwatch-linux-arm64 = 2.4.0 / 2.4.1 / 2.4.2 | 無修復版 |
 | [GHSA-7hf4-j55r-44p2](entries/ghsa/GHSA-7hf4-j55r-44p2) 🦠 📄 | keyframes-namespace-kit (npm) | unknown | keyframes-namespace-kit >= 0 | 無修復版 |
 | [GHSA-x9hc-pc7w-4h7v](entries/ghsa/GHSA-x9hc-pc7w-4h7v) 🦠 📄 | @neope/keyframe-sync (npm) | unknown | @neope/keyframe-sync >= 0 | 無修復版 |
+| [GHSA-2423-44gf-6p4r](entries/ghsa/GHSA-2423-44gf-6p4r) 🦠 📄 | @landstrip/landstrip-win32-x64 (npm) | unknown | @landstrip/landstrip-win32-x64 = 0.24.7 / = 0.24.8 | 無修復版 |
 
 ### Database (66)
 

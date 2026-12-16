@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（513）
+# 運行環境 / 框架 / 瀏覽器（514）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (513)
+### 運行環境 / 框架 / 瀏覽器 (514)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -519,3 +519,4 @@
 | [GHSA-6rfh-vvgx-vgm9](../entries/ghsa/GHSA-6rfh-vvgx-vgm9) 🦠 📄 | @highflame/overwatch-linux-arm64 (npm) | unknown | @highflame/overwatch-linux-arm64 = 2.4.0 / 2.4.1 / 2.4.2 | 無修復版 |
 | [GHSA-7hf4-j55r-44p2](../entries/ghsa/GHSA-7hf4-j55r-44p2) 🦠 📄 | keyframes-namespace-kit (npm) | unknown | keyframes-namespace-kit >= 0 | 無修復版 |
 | [GHSA-x9hc-pc7w-4h7v](../entries/ghsa/GHSA-x9hc-pc7w-4h7v) 🦠 📄 | @neope/keyframe-sync (npm) | unknown | @neope/keyframe-sync >= 0 | 無修復版 |
+| [GHSA-2423-44gf-6p4r](../entries/ghsa/GHSA-2423-44gf-6p4r) 🦠 📄 | @landstrip/landstrip-win32-x64 (npm) | unknown | @landstrip/landstrip-win32-x64 = 0.24.7 / = 0.24.8 | 無修復版 |
