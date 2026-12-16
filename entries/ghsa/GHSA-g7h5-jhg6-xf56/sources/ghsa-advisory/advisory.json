@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-g7h5-jhg6-xf56",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-g7h5-jhg6-xf56",
+  "html_url": "https://github.com/advisories/GHSA-g7h5-jhg6-xf56",
+  "summary": "Malicious code in softswiss-core-ui (npm)",
+  "description": "## Source: amazon-inspector (629dea5b13850e3215b61365b66d5e30722cec3c17982656b4a80e530755bf52)\npackage.json line 8 declares a `preinstall` hook that runs `node -e` to perform a DNS lookup of the per-package subdomain w127-softswiss-core-ui-297b.dcfbgpu92p3q84h3sdm089uqmgf6gf9ae.oast.pro, a per-campaign subdomain on the interactsh out-of-band collector infrastructure. The package ships no functional code: index.js exports an empty object, so the beacon is the package's only behavior. The lookup fires automatically on `npm install` and confirms to the operator that the package was installed, disclosing the resolving network's DNS resolver IP. The scoped-looking name and 9.9.9 version are consistent with a dependency-confusion payload targeting an internal package name.\n\n## Source: ossf-package-analysis (f1b40971228586b6c36ee7a73a33b73cfe44818d0d4a320148fb63c0e8d4d200)\nThe OpenSSF Package Analysis project identified 'softswiss-core-ui' @ 9.9.9 (npm) as malicious.\n\nIt is considered malicious because:\n\n- The package communicates with a domain associated with malicious activity.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/825bfa700e04cafd5a859dbafae301edcee4d107/osv/malicious/npm/softswiss-core-ui/MAL-2026-21919.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-g7h5-jhg6-xf56",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/825bfa700e04cafd5a859dbafae301edcee4d107/osv/malicious/npm/softswiss-core-ui/MAL-2026-21919.json",
+    "https://github.com/advisories/GHSA-g7h5-jhg6-xf56"
+  ],
+  "published_at": "2026-12-16T03:31:34Z",
+  "updated_at": "2026-12-16T03:31:42Z",
+  "github_reviewed_at": "2026-12-16T03:31:34Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "softswiss-core-ui"
+      },
+      "vulnerable_version_range": "= 9.9.9",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
