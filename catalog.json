@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-16T14:44:18Z",
+  "generated": "2026-12-16T15:42:03Z",
   "kev_catalog_version": "2026.12.15",
-  "entries": 2354,
+  "entries": 2355,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 5,
     "kev_disclosed_to_added_n": 161,
@@ -117331,6 +117331,51 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-x9hc-pc7w-4h7v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2423-44gf-6p4r",
+      "product": {
+        "en": "@landstrip/landstrip-win32-x64 (npm)",
+        "zh-TW": "@landstrip/landstrip-win32-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@landstrip/landstrip-win32-x64 = 0.24.7 / = 0.24.8",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-16",
+      "timeline": {
+        "disclosed": "2026-12-16",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-16"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-2423-44gf-6p4r",
           "license": "unknown"
         }
       ]
