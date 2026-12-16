@@ -1,8 +1,8 @@
-# Web / CMS (748)
+# Web / CMS (757)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (748)
+### Web / CMS (757)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -754,3 +754,12 @@
 | [CVE-2026-144346](../entries/2026/140000/CVE-2026-144346) 📄 | JetAppointment (jet-appointments-booking) | 3.1 9.8 (GHSA) | JetAppointment（jet-appointments-booking）≤ 2.5.3（須 JetEngine 啟用，經 JetFormBuilder 預約表單） | 2.5.4 |
 | [CVE-2026-83529](../entries/2026/080000/CVE-2026-83529) 📄 | Front End Users (WordPress plugin) | 3.1 9.8 (Wordfence) | Front End Users <= 3.2.35 | 3.2.36 |
 | [CVE-2026-135648](../entries/2026/130000/CVE-2026-135648) 📄 | User Frontend (WP User Frontend) WordPress plugin | 3.1 9.8 (Wordfence) | User Frontend <= 4.3.15 | 未載明（修復 changeset 3869524） |
+| [CVE-2026-120017](../entries/2026/120000/CVE-2026-120017) 🔥 📄 | SAP NetWeaver AS ABAP and ABAP Platform (SAML 2.0 Service Provider) | 3.1 10.0 (SAP) | SAP_BASIS 702, 731, 740, 750-758, 816, 920-922（SAML 2.0 Service Provider 已啟用之組態） | SAP Security Note 3849308（2026-11-10，correction instructions 或 support packages；FAQ 見 Note 3849602） |
+| [CVE-2024-25608](../entries/2024/020000/CVE-2024-25608) 🔥 📄 | Liferay Portal / DXP | 3.1 6.1 (GHSA) | Portal 7.2.0–7.4.3.18、DXP 7.4 update 19 前／7.3 update 4 前／7.2 fix pack 19 前 | Portal 7.4.3.19-ga19、DXP 7.4.13.u19／7.3.10.u4／7.2.10.fp19 |
+| [CVE-2024-38474](../entries/2024/030000/CVE-2024-38474) 🔥 📄 | Apache HTTP Server (mod_rewrite) | 3.1 9.8 (GHSA) | 2.4.59 及更早 | 2.4.60 |
+| [CVE-2025-4123](../entries/2025/000000/CVE-2025-4123) 🔥 📄 | Grafana | 3.1 7.6 (GHSA) | 修復 commit c7a690348df7 前版本 | 廠商修復版（見 Grafana 通告 CVE-2025-4123） |
+| [CVE-2025-4388](../entries/2025/000000/CVE-2025-4388) 🔥 📄 | Liferay Portal / DXP (marketplace-app-manager-web) | unknown | Portal 7.4.0–7.4.3.131、DXP 2024.Q4.0–2024.Q4.5 等（見通告） | com.liferay.marketplace.app.manager.web 5.0.50 |
+| [CVE-2025-4576](../entries/2025/000000/CVE-2025-4576) 🔥 📄 | Liferay Portal / DXP (blogs-web) | unknown | Portal 7.4.0–7.4.3.133、DXP 2025.Q1.0–2025.Q1.4 等（見通告） | com.liferay.blogs.web 6.0.139 |
+| [CVE-2025-29927](../entries/2025/020000/CVE-2025-29927) 🔥 📄 | Next.js (middleware) | 3.1 9.1 (GHSA) | 15.x <15.2.3、14.x <14.2.25、13.x <13.5.9、12.x <12.3.5 | 15.2.3、14.2.25、13.5.9、12.3.5 |
+| [CVE-2025-54249](../entries/2025/050000/CVE-2025-54249) 🔥 📄 | Adobe Experience Manager | 3.1 6.5 (GHSA) | 6.5.23.0 及更早 | 廠商修復版（APSB25-90） |
+| [CVE-2026-86934](../entries/2026/080000/CVE-2026-86934) 🔥 📄 | Claris FileMaker Server (Web Publishing Engine) | 3.1 9.1 (GHSA) | FileMaker Server 26.0.3 前 | 26.0.3 |

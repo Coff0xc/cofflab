@@ -44,17 +44,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (748)](categories/web.zh-TW.md)
+- [Web / CMS (757)](categories/web.zh-TW.md)
 - [AI / LLM (189)](categories/ai.zh-TW.md)
-- [網路與安全 (617)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (514)](categories/runtime.zh-TW.md)
-- [資料庫 (66)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (221)](categories/os.zh-TW.md)
+- [網路與安全 (622)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (517)](categories/runtime.zh-TW.md)
+- [資料庫 (67)](categories/db.zh-TW.md)
+- [作業系統 / 系統 / DevOps (224)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (748)
+### Web / CMS (757)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -806,6 +806,15 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-144346](entries/2026/140000/CVE-2026-144346) 📄 | JetAppointment (jet-appointments-booking) | 3.1 9.8 (GHSA) | JetAppointment（jet-appointments-booking）≤ 2.5.3（須 JetEngine 啟用，經 JetFormBuilder 預約表單） | 2.5.4 |
 | [CVE-2026-83529](entries/2026/080000/CVE-2026-83529) 📄 | Front End Users (WordPress plugin) | 3.1 9.8 (Wordfence) | Front End Users <= 3.2.35 | 3.2.36 |
 | [CVE-2026-135648](entries/2026/130000/CVE-2026-135648) 📄 | User Frontend (WP User Frontend) WordPress plugin | 3.1 9.8 (Wordfence) | User Frontend <= 4.3.15 | 未載明（修復 changeset 3869524） |
+| [CVE-2026-120017](entries/2026/120000/CVE-2026-120017) 🔥 📄 | SAP NetWeaver AS ABAP and ABAP Platform (SAML 2.0 Service Provider) | 3.1 10.0 (SAP) | SAP_BASIS 702, 731, 740, 750-758, 816, 920-922（SAML 2.0 Service Provider 已啟用之組態） | SAP Security Note 3849308（2026-11-10，correction instructions 或 support packages；FAQ 見 Note 3849602） |
+| [CVE-2024-25608](entries/2024/020000/CVE-2024-25608) 🔥 📄 | Liferay Portal / DXP | 3.1 6.1 (GHSA) | Portal 7.2.0–7.4.3.18、DXP 7.4 update 19 前／7.3 update 4 前／7.2 fix pack 19 前 | Portal 7.4.3.19-ga19、DXP 7.4.13.u19／7.3.10.u4／7.2.10.fp19 |
+| [CVE-2024-38474](entries/2024/030000/CVE-2024-38474) 🔥 📄 | Apache HTTP Server (mod_rewrite) | 3.1 9.8 (GHSA) | 2.4.59 及更早 | 2.4.60 |
+| [CVE-2025-4123](entries/2025/000000/CVE-2025-4123) 🔥 📄 | Grafana | 3.1 7.6 (GHSA) | 修復 commit c7a690348df7 前版本 | 廠商修復版（見 Grafana 通告 CVE-2025-4123） |
+| [CVE-2025-4388](entries/2025/000000/CVE-2025-4388) 🔥 📄 | Liferay Portal / DXP (marketplace-app-manager-web) | unknown | Portal 7.4.0–7.4.3.131、DXP 2024.Q4.0–2024.Q4.5 等（見通告） | com.liferay.marketplace.app.manager.web 5.0.50 |
+| [CVE-2025-4576](entries/2025/000000/CVE-2025-4576) 🔥 📄 | Liferay Portal / DXP (blogs-web) | unknown | Portal 7.4.0–7.4.3.133、DXP 2025.Q1.0–2025.Q1.4 等（見通告） | com.liferay.blogs.web 6.0.139 |
+| [CVE-2025-29927](entries/2025/020000/CVE-2025-29927) 🔥 📄 | Next.js (middleware) | 3.1 9.1 (GHSA) | 15.x <15.2.3、14.x <14.2.25、13.x <13.5.9、12.x <12.3.5 | 15.2.3、14.2.25、13.5.9、12.3.5 |
+| [CVE-2025-54249](entries/2025/050000/CVE-2025-54249) 🔥 📄 | Adobe Experience Manager | 3.1 6.5 (GHSA) | 6.5.23.0 及更早 | 廠商修復版（APSB25-90） |
+| [CVE-2026-86934](entries/2026/080000/CVE-2026-86934) 🔥 📄 | Claris FileMaker Server (Web Publishing Engine) | 3.1 9.1 (GHSA) | FileMaker Server 26.0.3 前 | 26.0.3 |
 
 ### AI / LLM (189)
 
@@ -1001,7 +1010,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-152952](entries/2026/150000/CVE-2026-152952) 📄 | mcp-atlassian | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA) | mcp-atlassian < 0.24.1 | 0.24.1 |
 | [CVE-2026-152979](entries/2026/150000/CVE-2026-152979) 📄 | mcp-atlassian | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA) | mcp-atlassian >= 0.22.0, < 0.23.1 | 0.23.1 |
 
-### 網路與安全 (617)
+### 網路與安全 (622)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1622,8 +1631,13 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-13403](entries/2026/010000/CVE-2026-13403) 🔥 📄 | Trellix HX Console | 4.0 10.0 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
 | [CVE-2026-107101](entries/2026/100000/CVE-2026-107101) 🔥 📄 | Trellix HX Console | 4.0 9.2 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
 | [CVE-2026-107105](entries/2026/100000/CVE-2026-107105) 🔥 📄 | Trellix HX Console | 4.0 9.2 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
+| [CVE-2026-131524](entries/2026/130000/CVE-2026-131524) 🔥 📄 | Cisco Secure Firewall ASA / FTD Software (VPN web server) | 3.1 10.0 (Cisco) | ASA 9.16–9.24、FTD 7.0–10.0（啟用 SSL VPN webvpn 或 IKEv2 remote access client services 者；FMC 不受影響） | 2026 年 9 月 hardening releases：ASA 9.16.4.103／9.18.4.94／9.20.4.49／9.22.3.26／9.23.1.47／9.24.1.26，FTD 7.0.10／7.2.12／7.4.8／7.6.6／7.7.13／10.0.2；同時涵蓋同批 SSL VPN 四洞的版本見 cisco-sa-asaftd-authbypass-h79qD82x（ASA 9.20.4.54／9.22.3.50／9.24.10.3，FTD hotfix 7.4.12-HZ-3／7.6.10-ES-1／10.1.1-F-2／10.1.1-E-1） |
+| [CVE-2026-154139](entries/2026/150000/CVE-2026-154139) 📄 | Tenda AC6 router (ATE Service) | 3.1 9.6 (VulDB) | Tenda AC6 15.03.05.16 | 未載明 |
+| [CVE-2026-154140](entries/2026/150000/CVE-2026-154140) 📄 | Tenda AC18 router (httpd formGetPortStatus) | 3.1 9.8 (VulDB) | Tenda AC18 15.03.05.05（PoC 證據韌體為 V15.03.05.19(6318)，版本落差兩邊都留） | 未載明 |
+| [CVE-2022-0342](entries/2022/000000/CVE-2022-0342) 🔥 📄 | Zyxel USG/ZyWALL/USG FLEX/ATP/VPN/NSG firewalls | 3.1 9.8 (GHSA) | USG/ZyWALL 4.20–4.70、USG FLEX 4.50–5.20、ATP 4.32–5.20、VPN 4.30–5.20、NSG V1.20–V1.33 Patch 4 | 廠商修復韌體（見 Zyxel 通告） |
+| [CVE-2026-41225](entries/2026/040000/CVE-2026-41225) 🔥 📄 | F5 BIG-IP (iControl REST) | 3.1 9.1 (GHSA) | 見 F5 通告 K000160916（EoTS 版本未評估） | 廠商修復版（K000160916） |
 
-### 運行環境 / 框架 / 瀏覽器 (514)
+### 運行環境 / 框架 / 瀏覽器 (517)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2141,8 +2155,11 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-7hf4-j55r-44p2](entries/ghsa/GHSA-7hf4-j55r-44p2) 🦠 📄 | keyframes-namespace-kit (npm) | unknown | keyframes-namespace-kit >= 0 | 無修復版 |
 | [GHSA-x9hc-pc7w-4h7v](entries/ghsa/GHSA-x9hc-pc7w-4h7v) 🦠 📄 | @neope/keyframe-sync (npm) | unknown | @neope/keyframe-sync >= 0 | 無修復版 |
 | [GHSA-2423-44gf-6p4r](entries/ghsa/GHSA-2423-44gf-6p4r) 🦠 📄 | @landstrip/landstrip-win32-x64 (npm) | unknown | @landstrip/landstrip-win32-x64 = 0.24.7 / = 0.24.8 | 無修復版 |
+| [GHSA-9j4g-wmv6-8xq8](entries/ghsa/GHSA-9j4g-wmv6-8xq8) 🦠 📄 | port-thread (PyPI) | unknown | port-thread = 1.0 / = 1.1 | 無修復版 |
+| [CVE-2023-45648](entries/2023/040000/CVE-2023-45648) 🔥 📄 | Apache Tomcat | 3.1 5.3 (GHSA) | 11.0.0-M1–11.0.0-M11、10.1.0-M1–10.1.13、9.0.0-M1–9.0.80、8.5.0–8.5.93 | 11.0.0-M12、10.1.14、9.0.81、8.5.94 |
+| [CVE-2024-3157](entries/2024/000000/CVE-2024-3157) 🔥 📄 | Google Chrome (Compositing) | 3.1 8.1 (GHSA) | Chrome 123.0.6312.122 前 | Chrome 123.0.6312.122 |
 
-### 資料庫 (66)
+### 資料庫 (67)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2212,8 +2229,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) 📄 | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 | [CVE-2026-149921](entries/2026/140000/CVE-2026-149921) 📄 | PyMongo | 3.1 9.1 (MongoDB); 4.0 8.3 (MongoDB) | PyMongo >= 4.12, < 4.20.2 | 4.20.3 |
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
+| [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### 作業系統 / 系統 / DevOps (221)
+### 作業系統 / 系統 / DevOps (224)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2438,6 +2456,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-150514](entries/2026/150000/CVE-2026-150514) 📄 | socket-proxy | 3.1 9.6 (GHSA); 4.0 9.4 (VulnCheck) | socket-proxy >= 1.8.0, <= 1.12.3 | 1.13.0 |
 | [CVE-2026-150454](entries/2026/150000/CVE-2026-150454) 📄 | NASA Core Flight System (cFS) TO_LAB | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | NASA Core Flight System up to 7.0.2-rc2-oss (TO_LAB, all public revisions of nasa/to_lab) | unknown |
 | [CVE-2026-58221](entries/2026/050000/CVE-2026-58221) | Samba AD DC | 3.1 8.8 (Red Hat) | Samba AD DC before 4.22.11 (4.23.x/4.24.x fixed lines) | 4.22.11 |
+| [CVE-2022-26771](entries/2022/020000/CVE-2022-26771) 🔥 📄 | Apple iOS/iPadOS/tvOS/watchOS | 3.1 7.8 (GHSA) | iOS/iPadOS 15.5 前、tvOS 15.5 前、watchOS 8.6 前 | iOS/iPadOS 15.5、tvOS 15.5、watchOS 8.6 |
+| [CVE-2022-32793](entries/2022/030000/CVE-2022-32793) 🔥 📄 | Apple macOS/iOS/iPadOS/tvOS/watchOS | 3.1 7.5 (GHSA) | macOS Monterey 12.5 前、iOS/iPadOS 15.6 前、tvOS 15.6 前、watchOS 8.7 前 | macOS Monterey 12.5、iOS/iPadOS 15.6、tvOS 15.6、watchOS 8.7 |
+| [CVE-2024-37152](entries/2024/030000/CVE-2024-37152) 🔥 📄 | Argo CD | 3.1 5.3 (GHSA) | 2.9.3–2.9.16、2.10.0–2.10.11、2.11.0–2.11.2 | 2.9.17、2.10.12、2.11.3 |
 
 
 點進 CVE 目錄查看詳細內容與引用。
