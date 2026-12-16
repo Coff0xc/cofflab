@@ -17,7 +17,7 @@ cvss:
     source: "GHSA"
 demonstrated: [trigger]
 public_rce: false
-notes: "無 CVE 編號。通告正文含完整 PoC：未認證 POST 至 /js/oidc-oauth/token-endpoint/<resource-server-id> 即可鑄造管理員 scope 的 JWT，通告作者以官方 rabbitmq:4.4.0-management 映像驗證（whoami 回 administrator、PUT /api/users 建管理員帳號 201、同一 JWT 可登入 AMQP 做佇列操作）。獨立 PoC 倉 Rubby2001/CVE-POCS 的 poc.py（229 行、標準函式庫）經 GitHub API 唯讀核實為真實，但克隆被執行風險檢查攔截，依自動換源規則改走 GHSA 通告源入庫，PoC 程式碼未收。本倉未運行 PoC。無在野利用確認、未進 KEV（無 CVE 故無法進 KEV）。"
+notes: "無 CVE 編號。通告正文含完整 PoC：未認證 POST 至 /js/oidc-oauth/token-endpoint/<resource-server-id> 即可鑄造管理員 scope 的 JWT，通告作者以官方 rabbitmq:4.4.0-management 映像驗證（whoami 回 administrator、PUT /api/users 建管理員帳號 201、同一 JWT 可登入 AMQP 做佇列操作）。獨立 PoC 倉 Rubby2001/CVE-POCS 的 poc.py（229 行、標準函式庫）經 GitHub API 唯讀核實為真實，但克隆被執行風險檢查攔截，依自動換源規則改走 GHSA 通告源入庫，PoC 程式碼未收。本倉未運行 PoC。無在野利用確認、未進 KEV（無 CVE 故無法進 KEV）。 Repro 2026-12-16: Partial; The GHSA snapshot pinpoints rabbit_mgmt_dispatcher.erl:52-55 registering the token-endpoint route without authentication and rabbit_mgmt_oauth_token_proxy.erl:88-131 injecting management.oauth_client_secret while relaying caller scope, with verified results: unauthenticated minting returned a JWT, /api/whoami showed administrator, and PUT /api/users returned 201. No docker/RabbitMQ target is available here, so it was statically verified only, not run end to end."
 collected: '2026-12-01'
 sources:
   - id: ghsa-advisory
