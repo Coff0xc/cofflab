@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（514）
+# 運行環境 / 框架 / 瀏覽器（517）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (514)
+### 運行環境 / 框架 / 瀏覽器 (517)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -520,3 +520,6 @@
 | [GHSA-7hf4-j55r-44p2](../entries/ghsa/GHSA-7hf4-j55r-44p2) 🦠 📄 | keyframes-namespace-kit (npm) | unknown | keyframes-namespace-kit >= 0 | 無修復版 |
 | [GHSA-x9hc-pc7w-4h7v](../entries/ghsa/GHSA-x9hc-pc7w-4h7v) 🦠 📄 | @neope/keyframe-sync (npm) | unknown | @neope/keyframe-sync >= 0 | 無修復版 |
 | [GHSA-2423-44gf-6p4r](../entries/ghsa/GHSA-2423-44gf-6p4r) 🦠 📄 | @landstrip/landstrip-win32-x64 (npm) | unknown | @landstrip/landstrip-win32-x64 = 0.24.7 / = 0.24.8 | 無修復版 |
+| [GHSA-9j4g-wmv6-8xq8](../entries/ghsa/GHSA-9j4g-wmv6-8xq8) 🦠 📄 | port-thread (PyPI) | unknown | port-thread = 1.0 / = 1.1 | 無修復版 |
+| [CVE-2023-45648](../entries/2023/040000/CVE-2023-45648) 🔥 📄 | Apache Tomcat | 3.1 5.3 (GHSA) | 11.0.0-M1–11.0.0-M11、10.1.0-M1–10.1.13、9.0.0-M1–9.0.80、8.5.0–8.5.93 | 11.0.0-M12、10.1.14、9.0.81、8.5.94 |
+| [CVE-2024-3157](../entries/2024/000000/CVE-2024-3157) 🔥 📄 | Google Chrome (Compositing) | 3.1 8.1 (GHSA) | Chrome 123.0.6312.122 前 | Chrome 123.0.6312.122 |

@@ -1,8 +1,8 @@
-# OS / System / DevOps (221)
+# OS / System / DevOps (224)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (221)
+### OS / System / DevOps (224)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -227,3 +227,6 @@
 | [CVE-2026-150514](../entries/2026/150000/CVE-2026-150514) 📄 | socket-proxy | 3.1 9.6 (GHSA); 4.0 9.4 (VulnCheck) | socket-proxy >= 1.8.0, <= 1.12.3 | 1.13.0 |
 | [CVE-2026-150454](../entries/2026/150000/CVE-2026-150454) 📄 | NASA Core Flight System (cFS) TO_LAB | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | NASA Core Flight System up to 7.0.2-rc2-oss (TO_LAB, all public revisions of nasa/to_lab) | unknown |
 | [CVE-2026-58221](../entries/2026/050000/CVE-2026-58221) | Samba AD DC | 3.1 8.8 (Red Hat) | Samba AD DC before 4.22.11 (4.23.x/4.24.x fixed lines) | 4.22.11 |
+| [CVE-2022-26771](../entries/2022/020000/CVE-2022-26771) 🔥 📄 | Apple iOS/iPadOS/tvOS/watchOS | 3.1 7.8 (GHSA) | iOS/iPadOS 15.5 前、tvOS 15.5 前、watchOS 8.6 前 | iOS/iPadOS 15.5、tvOS 15.5、watchOS 8.6 |
+| [CVE-2022-32793](../entries/2022/030000/CVE-2022-32793) 🔥 📄 | Apple macOS/iOS/iPadOS/tvOS/watchOS | 3.1 7.5 (GHSA) | macOS Monterey 12.5 前、iOS/iPadOS 15.6 前、tvOS 15.6 前、watchOS 8.7 前 | macOS Monterey 12.5、iOS/iPadOS 15.6、tvOS 15.6、watchOS 8.7 |
+| [CVE-2024-37152](../entries/2024/030000/CVE-2024-37152) 🔥 📄 | Argo CD | 3.1 5.3 (GHSA) | 2.9.3–2.9.16、2.10.0–2.10.11、2.11.0–2.11.2 | 2.9.17、2.10.12、2.11.3 |

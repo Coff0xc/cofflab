@@ -1,8 +1,8 @@
-# Network & Security (617)
+# Network & Security (622)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (617)
+### Network & Security (622)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -623,3 +623,8 @@
 | [CVE-2026-13403](../entries/2026/010000/CVE-2026-13403) 🔥 📄 | Trellix HX Console | 4.0 10.0 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
 | [CVE-2026-107101](../entries/2026/100000/CVE-2026-107101) 🔥 📄 | Trellix HX Console | 4.0 9.2 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
 | [CVE-2026-107105](../entries/2026/100000/CVE-2026-107105) 🔥 📄 | Trellix HX Console | 4.0 9.2 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
+| [CVE-2026-131524](../entries/2026/130000/CVE-2026-131524) 🔥 📄 | Cisco Secure Firewall ASA / FTD Software (VPN web server) | 3.1 10.0 (Cisco) | ASA 9.16–9.24、FTD 7.0–10.0（啟用 SSL VPN webvpn 或 IKEv2 remote access client services 者；FMC 不受影響） | 2026 年 9 月 hardening releases：ASA 9.16.4.103／9.18.4.94／9.20.4.49／9.22.3.26／9.23.1.47／9.24.1.26，FTD 7.0.10／7.2.12／7.4.8／7.6.6／7.7.13／10.0.2；同時涵蓋同批 SSL VPN 四洞的版本見 cisco-sa-asaftd-authbypass-h79qD82x（ASA 9.20.4.54／9.22.3.50／9.24.10.3，FTD hotfix 7.4.12-HZ-3／7.6.10-ES-1／10.1.1-F-2／10.1.1-E-1） |
+| [CVE-2026-154139](../entries/2026/150000/CVE-2026-154139) 📄 | Tenda AC6 router (ATE Service) | 3.1 9.6 (VulDB) | Tenda AC6 15.03.05.16 | 未載明 |
+| [CVE-2026-154140](../entries/2026/150000/CVE-2026-154140) 📄 | Tenda AC18 router (httpd formGetPortStatus) | 3.1 9.8 (VulDB) | Tenda AC18 15.03.05.05（PoC 證據韌體為 V15.03.05.19(6318)，版本落差兩邊都留） | 未載明 |
+| [CVE-2022-0342](../entries/2022/000000/CVE-2022-0342) 🔥 📄 | Zyxel USG/ZyWALL/USG FLEX/ATP/VPN/NSG firewalls | 3.1 9.8 (GHSA) | USG/ZyWALL 4.20–4.70、USG FLEX 4.50–5.20、ATP 4.32–5.20、VPN 4.30–5.20、NSG V1.20–V1.33 Patch 4 | 廠商修復韌體（見 Zyxel 通告） |
+| [CVE-2026-41225](../entries/2026/040000/CVE-2026-41225) 🔥 📄 | F5 BIG-IP (iControl REST) | 3.1 9.1 (GHSA) | 見 F5 通告 K000160916（EoTS 版本未評估） | 廠商修復版（K000160916） |
