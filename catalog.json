@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-16T10:05:39Z",
+  "generated": "2026-12-16T11:43:51Z",
   "kev_catalog_version": "2026.12.15",
-  "entries": 2344,
+  "entries": 2346,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 5,
     "kev_disclosed_to_added_n": 161,
@@ -713,7 +713,7 @@
       "kev": true,
       "in_the_wild": true,
       "malware": false,
-      "code_available": false,
+      "code_available": true,
       "epss": {
         "score": 0.02147,
         "percentile": 0.8277,
@@ -90085,6 +90085,117 @@
         {
           "id": "rileytheriault-report",
           "upstream": "https://github.com/rileytheriault/smartos-vulnerabilities",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-153348",
+      "product": {
+        "en": "D-Link DIR-820LW router (HNAP)",
+        "zh-TW": "D-Link DIR-820LW router (HNAP)"
+      },
+      "score": "3.1 8.8 (VulDB)",
+      "affected": "DIR-820LW REVB 2.03.B01",
+      "fixed": "未載明",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-119",
+        "CWE-121"
+      ],
+      "demonstrated": [
+        "crash",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-16",
+      "timeline": {
+        "disclosed": "2026-12-16",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-16"
+      },
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-153348",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-153349",
+      "product": {
+        "en": "Tenda AC6 router (httpd)",
+        "zh-TW": "Tenda AC6 router (httpd)"
+      },
+      "score": "3.1 10.0 (VulDB)",
+      "affected": "AC6 15.03.05.16",
+      "fixed": "未載明",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-16",
+      "timeline": {
+        "disclosed": "2026-12-16",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-16"
+      },
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-153349",
           "license": "unknown"
         }
       ]
