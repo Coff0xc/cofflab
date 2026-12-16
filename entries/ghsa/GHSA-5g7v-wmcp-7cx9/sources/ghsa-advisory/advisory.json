@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-5g7v-wmcp-7cx9",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-5g7v-wmcp-7cx9",
+  "html_url": "https://github.com/advisories/GHSA-5g7v-wmcp-7cx9",
+  "summary": "Malicious code in gs-uitk-function-utils (npm)",
+  "description": "## Source: ossf-package-analysis (5e1d0cda08309ad9c21e1cbead0ef8ca8f311970848aace4e1047acc37ae1474)\nThe OpenSSF Package Analysis project identified 'gs-uitk-function-utils' @ 999.0.1 (npm) as malicious.\n\nIt is considered malicious because:\n\n- The package communicates with a domain associated with malicious activity.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/f3fda0621c502f6256764caa39d1fd3a8269835c/osv/malicious/npm/gs-uitk-function-utils/MAL-2026-21923.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-5g7v-wmcp-7cx9",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/f3fda0621c502f6256764caa39d1fd3a8269835c/osv/malicious/npm/gs-uitk-function-utils/MAL-2026-21923.json",
+    "https://github.com/advisories/GHSA-5g7v-wmcp-7cx9"
+  ],
+  "published_at": "2026-12-16T03:31:29Z",
+  "updated_at": "2026-12-16T03:31:38Z",
+  "github_reviewed_at": "2026-12-16T03:31:29Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "gs-uitk-function-utils"
+      },
+      "vulnerable_version_range": "= 999.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
