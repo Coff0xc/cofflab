@@ -23,6 +23,7 @@ are in `METHODOLOGY.md`; this file defines the data.
 | generated | string (UTC date-time) | when the catalog was generated | generator clock | every regeneration |
 | kev_catalog_version | string | CISA KEV catalog version the `kev` flags were computed against | CISA KEV feed | every regeneration |
 | entries | integer | number of entries; equals `len(items)` | derived | every regeneration |
+| timeline_metrics | object | derived threat-tracking medians with sample sizes (see Timeline) | derived from `timeline` | every regeneration |
 | items | array | one record per entry (fields below) | entry records | every regeneration |
 
 The catalog is regenerated on every ingestion round (hourly hunt
@@ -55,10 +56,45 @@ is collected and changes only when a later round updates the entry
 | epss | object {score, percentile, date} or null | FIRST EPSS score at last writeback; null when none — never an invented score | FIRST EPSS API writeback | manual refresh; no fixed cycle |
 | tags | list of string | category + kev / in-the-wild / malware + CWE-derived type tags (derived, advisory only) | derived | derived |
 | collected | string (date, UTC) | date the entry was collected | meta.yaml `collected` | never |
+| timeline | object | structured threat-tracking dates (see Timeline); every subfield is a date or null | see Timeline | every regeneration |
 | sources | list of {id, upstream, license} | collected sources; each is pinned in the entry directory (40-character commit, or content_sha256 for non-git sources); licenses are listed in NOTICE | SOURCE.yaml | when a source is added |
+
+## Timeline
+
+`timeline` makes "who knew first, by how many days" machine-readable.
+Every subfield is an ISO date (`YYYY-MM-DD`) or null. Null means no
+exact source was found; dates are never estimated, and month-only
+source dates stay null rather than inventing a day.
+
+| Subfield | Meaning | Source |
+| --- | --- | --- |
+| disclosed | earliest public-record date located: in-repo GHSA snapshot `published_at` or NVD snapshot `cve.published` (snapshot id must match the entry), else GitHub Advisory API `published_at` cached for KEV / in-the-wild entries lacking a snapshot date. First public record found, not necessarily the vendor disclosure date | entry source snapshots; GitHub Advisory API |
+| kev_added | date CISA added the entry to the KEV catalog; null when not in KEV | CISA KEV feed `dateAdded` |
+| kev_due | KEV remediation due date; null when not in KEV | CISA KEV feed `dueDate` |
+| wild_first_reported | earliest dated exploitation signal in the curated exploitation report's date line for the entry (segments about patch release, KEV listing, or CVE/NVD publication excluded). The source line mixes exploitation start, observation, and report dates, so read it as "earliest dated signal as stated", not a uniform report-publication date; null when not in the wild or only month-precision dates exist | exploitation-reports record |
+| patch_available | fix-release date only where the exploitation report's date line explicitly labels one; null elsewhere (mitigation prose is not parsed) | exploitation-reports record |
+| ingested | date the entry was collected into cofflab (same value as `collected`) | meta.yaml `collected` |
+
+Top-level `timeline_metrics` derives two medians from these dates:
+`kev_disclosed_to_added_median_days` (KEV entries, disclosed to
+kev_added) and `wild_reported_to_ingested_median_days` (in-the-wild
+entries, wild_first_reported to ingested). Each median ships with
+its sample size (`_n`), population, and missing-date count; entries
+missing either date are excluded from the median and counted as
+missing, never imputed. Because `disclosed` is the first public
+record located, a long disclosed-to-KEV lag can mean late KEV
+listing of an old CVE rather than slow response to a fresh
+disclosure; the median is a tracking signal, not a response-time
+grade. Individual lags can be negative: a GHSA record located for
+`disclosed` may postdate the KEV listing, and an entry collected
+before exploitation was reported has `ingested` before
+`wild_first_reported`. Both are kept as stated, not clamped.
 
 ## CSV notes
 
 Multi-value fields (`cwe`, `demonstrated`, `tags`, `sources`) are
 semicolon-joined. `epss_score` / `epss_percentile` are empty when the
-entry has no EPSS value. Booleans render as True / False.
+entry has no EPSS value. `timeline` flattens to `timeline_disclosed`,
+`timeline_kev_added`, `timeline_kev_due`,
+`timeline_wild_first_reported`, `timeline_patch_available`, and
+`timeline_ingested`; empty means null. Booleans render as True / False.
