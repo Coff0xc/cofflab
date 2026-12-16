@@ -1,0 +1,87 @@
+{
+  "ghsa_id": "GHSA-fqh6-2frf-qhqj",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-fqh6-2frf-qhqj",
+  "html_url": "https://github.com/advisories/GHSA-fqh6-2frf-qhqj",
+  "summary": "Malicious code in @expofp/floorplan (npm)",
+  "description": "## Source: amazon-inspector (be8593164017589e58574edc62f49e27dd35e6823a84b7eb42ff6a079a08cbfa)\npackage.json line 37 declares the runtime dependency `particlesjs` as `git+https://github.com/evgenyt1/particles.js.git` instead of a registry version range. Installing the package clones whatever the default branch of that personal GitHub repository currently holds, with no commit pin, version range or integrity check, and executes any lifecycle scripts contained in it inside the installer's dependency tree; the repository owner is a personal account distinct from both the upstream particles.js project and the publishing scope, so its contents can change for every subsequent install. The package itself declares no lifecycle hooks. The shipped browser bundle also intercepts console output and window error/unhandledrejection events and POSTs batched, length-capped log text along with hostname, user agent, language and SDK version to the publisher's own endpoints at sdk-telemetry.expofp.com (using a bearer token embedded in the bundle), app.expofp.com and msg.expofp.com, gated by an internal tracking-consent check; this runs in pages embedding the SDK rather than on the installer's host, the destinations match the declared homepage, and the embedded ingest token is a publisher-owned credential. The ping/POST keyword co-occurrence in dist/browser/components-BH1vU9aQ.js reflects this first-party telemetry and bundled library code, not an external command-execution path.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/f3fda0621c502f6256764caa39d1fd3a8269835c/osv/malicious/npm/@expofp/floorplan/MAL-2026-21920.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-fqh6-2frf-qhqj",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/f3fda0621c502f6256764caa39d1fd3a8269835c/osv/malicious/npm/@expofp/floorplan/MAL-2026-21920.json",
+    "https://github.com/advisories/GHSA-fqh6-2frf-qhqj"
+  ],
+  "published_at": "2026-12-16T03:31:24Z",
+  "updated_at": "2026-12-16T03:31:32Z",
+  "github_reviewed_at": "2026-12-16T03:31:24Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@expofp/floorplan"
+      },
+      "vulnerable_version_range": "= 3.73.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@expofp/floorplan"
+      },
+      "vulnerable_version_range": "= 3.73.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@expofp/floorplan"
+      },
+      "vulnerable_version_range": "= 3.73.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@expofp/floorplan"
+      },
+      "vulnerable_version_range": "= 3.74.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
