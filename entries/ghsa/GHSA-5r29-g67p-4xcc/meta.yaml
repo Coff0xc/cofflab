@@ -14,7 +14,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
-notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告來源為 amazon-inspector，OpenSSF 記錄 MAL-2026-21927，載明 env-flag-fetch-helper 1.0.0 require 時檢查 CI 環境變量，偵測到 CI 後約 2.5 秒向 interactsh/OAST 子網域發 HTTPS 請求並附主機名，且無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。"
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告來源為 amazon-inspector，OpenSSF 記錄 MAL-2026-21927，載明 env-flag-fetch-helper 1.0.0 require 時檢查 CI 環境變量，偵測到 CI 後約 2.5 秒向 interactsh/OAST 子網域發 HTTPS 請求並附主機名，且無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-16：通告快照核對吻合（type=malware、CWE-506、env-flag-fetch-helper = 1.0.0、無修復版），判 Partial；惡意包未執行。"
 collected: '2026-12-16'
 sources:
 - id: ghsa-advisory
