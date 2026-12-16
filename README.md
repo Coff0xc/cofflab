@@ -14,6 +14,8 @@ Ingestion threshold (2026-11-30): outside CISA KEV and confirmed in-the-wild exp
 
 Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry patch, blocking, and detection guidance.
 
+Entries marked 🦠 are malicious packages (embedded malicious code, CWE-506), tracked separately from vulnerabilities. No package code is collected or executed.
+
 ---
 
 <!-- ai-spotlight:start -->
