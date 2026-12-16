@@ -1556,7 +1556,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-125690](entries/2026/120000/CVE-2026-125690) 📄 | TeamViewer Remote / Tensor / ONE | 3.1 10.0 (TeamViewer) | TeamViewer Remote / Tensor / ONE < 15.84.7 | 15.84.7 |
 | [CVE-2026-129557](entries/2026/120000/CVE-2026-129557) 📄 | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
 | [CVE-2026-133570](entries/2026/130000/CVE-2026-133570) 📄 | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
-| [CVE-2026-142383](entries/2026/140000/CVE-2026-142383) 📄 | FortiWeb | 3.1 9.8 (Fortinet) | FortiWeb 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.12, 7.2.12 | FortiWeb 8.0.6, 7.6.10, 7.4.14, 7.2.13 |
+| [CVE-2026-142383](entries/2026/140000/CVE-2026-142383) 🔥 📄 | FortiWeb | 3.1 9.8 (Fortinet) | FortiWeb 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.12, 7.2.12 | FortiWeb 8.0.6, 7.6.10, 7.4.14, 7.2.13 |
 | [CVE-2026-142388](entries/2026/140000/CVE-2026-142388) 📄 | FortiSIEM | 3.1 8.8 (Fortinet) | FortiSIEM 7.5.0 |  |
 | [CVE-2026-144316](entries/2026/140000/CVE-2026-144316) 📄 | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
 | [CVE-2026-147482](entries/2026/140000/CVE-2026-147482) 📄 | ABUS Secvest | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | ABUS Secvest firmware up to and including 3.01.31 | 3.01.32 |
