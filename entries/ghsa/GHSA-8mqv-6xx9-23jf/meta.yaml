@@ -14,8 +14,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
-notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。rubygems redmine_custom_workflows
-  = 0.1.0 為惡意版本，通告載明裝過或跑過此包的機器應視為完全失陷、所有密鑰須在另一台機器上立即輪換，且無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。rubygems redmine_custom_workflows = 0.1.0 為惡意版本，通告載明裝過或跑過此包的機器應視為完全失陷、所有密鑰須在另一台機器上立即輪換，且無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-16: Partial; Advisory snapshot matches meta: rubygems redmine_custom_workflows = 0.1.0, CWE-506, no patched version, not withdrawn. Static check only; no package code was executed."
 collected: '2026-12-13'
 sources:
 - id: ghsa-advisory
