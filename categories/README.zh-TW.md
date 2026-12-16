@@ -4,6 +4,6 @@
 - [網路與安全 (622)](net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (517)](runtime.zh-TW.md)
 - [資料庫 (67)](db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (224)](os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (225)](os.zh-TW.md)
 
 [回到完整目錄](../README.zh-TW.md)
