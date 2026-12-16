@@ -14,10 +14,10 @@
 | [CVE-2026-90817](../entries/2026/090000/CVE-2026-90817) 🔥 | Vanderbilt REDCap | 3.1 9.8 (Securifera) | REDCap 13.3.0+ before 16.0.49 LTS / 17.3.10 LTS / 17.4.4 | 16.0.49 LTS / 17.3.10 LTS / 17.4.4 |
 | [CVE-2026-123751](../entries/2026/120000/CVE-2026-123751) | WP Duplicate | 3.1 9.8 (CISA-ADP) | WP Duplicate through 1.1.11 | unknown |
 | [CVE-2026-126473](../entries/2026/120000/CVE-2026-126473) | OpenEMR | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | OpenEMR < 8.4.0 (8.3.0 tested) | 8.4.0 |
-| [CVE-2026-111559](../entries/2026/110000/CVE-2026-111559) | Batflat CMS | 4.0 9.3 (CERT.pl) | Batflat CMS 1.2.0–1.3.7 | none (project unmaintained) |
+| [CVE-2026-111559](../entries/2026/110000/CVE-2026-111559) 📄 | Batflat CMS | 4.0 9.3 (CERT.pl) | Batflat CMS 1.2.0–1.3.7 | none (project unmaintained) |
 | [CVE-2026-126173](../entries/2026/120000/CVE-2026-126173) | AutomatorWP Pro Webhooks | 3.1 9.8 (Wordfence) | AutomatorWP Pro Webhooks <= 1.4.4 | 1.4.5 |
 | [CVE-2026-48356](../entries/2026/040000/CVE-2026-48356) | Adobe Commerce / Magento | 3.1 9.3 (Adobe) | Adobe Commerce / Magento Open Source 2.4.4-2.4.9 | 2.4.9-p2 |
-| [CVE-2026-119977](../entries/2026/110000/CVE-2026-119977) 🔥 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
+| [CVE-2026-119977](../entries/2026/110000/CVE-2026-119977) 🔥 📄 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
 | [CVE-2026-110447](../entries/2026/110000/CVE-2026-110447) | Collabora Online CODE Server | 3.1 9.8 (NVD); 4.0 9.2 (MITRE) | Collabora Online Built-in CODE Server (richdocumentscode) before 26.4.303 | 26.4.303 |
 | [CVE-2026-48907](../entries/2026/040000/CVE-2026-48907) | Joomla! JCE | 3.1 9.8 (NVD); 4.0 10.0 (Joomla) | Joomla! JCE extension < 2.9.99.5 | 2.9.99.5 |
 | [CVE-2026-125423](../entries/2026/120000/CVE-2026-125423) | Gitea auto-init | 3.1 8.8 (NVD); 3.1 8.5 (GHSA) | Gitea before 28.4.0 (auto_init=true, Default README template) | 28.4.0 |
@@ -139,7 +139,7 @@
 | [CVE-2026-129043](../entries/2026/120000/CVE-2026-129043) | Newsletters | 3.1 9.3 (Patchstack) | Newsletters <= 4.18.2 | 4.18.3 |
 | [CVE-2026-14914](../entries/2026/010000/CVE-2026-14914) | Tegsoft Contact Center | 3.1 10.0 (USOM) | Tegsoft Contact Center before latest-202611161510 | latest-202611161510 |
 | [CVE-2026-80188](../entries/2026/080000/CVE-2026-80188) | BuddyBoss Addons | 3.1 9.8 (Wordfence) | BuddyBoss Addons <= 1.2.1 | 1.2.2 |
-| [CVE-2025-42884](../entries/2025/040000/CVE-2025-42884) 🔥 | SAP NetWeaver Enterprise Portal | 3.1 6.5 (SAP) | SAP NetWeaver Enterprise Portal EP-BASIS 7.50 / EP-RUNTIME 7.50 | Per SAP Note 3660969 |
+| [CVE-2025-42884](../entries/2025/040000/CVE-2025-42884) 🔥 📄 | SAP NetWeaver Enterprise Portal | 3.1 6.5 (SAP) | SAP NetWeaver Enterprise Portal EP-BASIS 7.50 / EP-RUNTIME 7.50 | Per SAP Note 3660969 |
 | [CVE-2026-128049](../entries/2026/120000/CVE-2026-128049) | OpenMage Magento LTS | 4.0 9.4 (VulnCheck); 3.1 9.0 (VulnCheck) | OpenMage Magento LTS before 20.18.2; 21.0.0-beta1 before 21.0.0-beta3 | 20.18.2 / 21.0.0-beta3 |
 | [CVE-2026-126380](../entries/2026/120000/CVE-2026-126380) | Vvveb CMS | 4.0 9.4 (VulnCheck); 3.1 9.1 (VulnCheck) | Vvveb before 1.0.9.0 | 1.0.9.0 |
 | [CVE-2026-94565](../entries/2026/090000/CVE-2026-94565) | NukeViet CMS | 3.1 9.3 (GHSA) | NukeViet CMS 3.x through 4.6.01 (Contact module) | 4.6.01 |
@@ -196,148 +196,148 @@
 | [CVE-2026-93700](../entries/2026/090000/CVE-2026-93700) | WHMCS | 3.1 9.0 (HackerOne) | WHMCS 8.0.0 and later: 9.1.x before 9.1.2; 9.0.x before 9.0.10; 8.x.x before 8.13.8 | 9.1.2 / 9.0.10 / 8.13.8 |
 | [CVE-2026-83542](../entries/2026/080000/CVE-2026-83542) | Apache OFBiz | 3.1 9.8 (CISA-ADP) | Apache OFBiz 24.09 before 24.09.08 | 24.09.08 |
 | [CVE-2026-131914](../entries/2026/130000/CVE-2026-131914) 🔥 | Idunno.AntiCsrf | 4.0 9.3 (Mandiant) | Idunno.AntiCsrf through 0.9.1 Beta (0.9.1.0) on ASP.NET WebForms | No fix; remove Idunno.AntiCsrf.dll and replace with a supported anti-CSRF mechanism |
-| [CVE-2026-129514](../entries/2026/120000/CVE-2026-129514) 🔥 | hexpm | 4.0 10.0 (EEF) | hexpm/hexpm from ab1bbcef7cc8395d1056d3b1aa6a174353492d59 before 379b0a29bcc95164249f38ad7d772a37a8ff9533 (hex.pm service affected from 2016-02-23) | 379b0a29bcc95164249f38ad7d772a37a8ff9533 (deployed to hex.pm 2026-11-23 18:30-18:31 UTC) |
-| [CVE-2026-87902](../entries/2026/080000/CVE-2026-87902) | WordPress Core | 3.1 8.1 (WordPress) | WordPress 7.1.1 and earlier (all branches) | 7.1.2; fix backported to all branches back to 4.7 |
-| [CVE-2026-132224](../entries/2026/130000/CVE-2026-132224) 🔥 | Web Experimentation | 4.0 7.1 (MITRE) | Optimizely Web Experimentation before 2026-11-17 | 2026-11-17 (vendor-side fix; no customer patch to install) |
-| [CVE-2026-129242](../entries/2026/120000/CVE-2026-129242) 🔥 | GeoServer | 4.0 8.6 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
-| [CVE-2026-109384](../entries/2026/100000/CVE-2026-109384) | IvyForms WordPress plugin | 3.1 8.8 (Wordfence) | IvyForms <= 1.5.1 | 1.5.2 |
-| [CVE-2026-122247](../entries/2026/120000/CVE-2026-122247) | Budibase | 3.1 8.2 (GHSA) | Budibase < 3.50.0 | 3.50.0 (and 4.0.0) |
-| [CVE-2026-107904](../entries/2026/100000/CVE-2026-107904) | Easy File Uploader (Joomla extension) | 3.1 9.8 (CISA-ADP) | Easy File Uploader < 2.9.7 | 2.9.7 |
-| [CVE-2026-128981](../entries/2026/120000/CVE-2026-128981) | Apache SeaTunnel Web | 3.1 9.8 (CISA-ADP) | Apache SeaTunnel Web 1.0.2 | None — component unsupported / unmaintained |
-| [CVE-2026-135175](../entries/2026/130000/CVE-2026-135175) | ZITADEL | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | ZITADEL 4.19.5–4.20.2 | 4.20.3 |
-| [CVE-2026-133335](../entries/2026/130000/CVE-2026-133335) | VirtueMart | 4.0 9.2 (Joomla) | VirtueMart extension 4.0.0-4.8.7 | 4.8.8 |
-| [CVE-2026-129968](../entries/2026/120000/CVE-2026-129968) 🔥 | LiteSpeed Cache Plugin for PrestaShop | 4.0 9.3 (CERT Polska) | LiteSpeed Cache Plugin for PrestaShop (litespeedcache module) before 1.6.2 | 1.6.2 (released 2026-10-30) |
-| [CVE-2026-35273](../entries/2026/030000/CVE-2026-35273) 🔥 | Oracle PeopleSoft Enterprise PeopleTools | 3.1 9.8 (Oracle) | PeopleSoft Enterprise PeopleTools 8.61, 8.62 | Oracle Security Alert 補丁（2026-06-10） |
-| [CVE-2026-123214](../entries/2026/120000/CVE-2026-123214) | Joomla! CMS | 4.0 9.2 (Joomla) | Joomla! CMS 4.0.0–5.4.10, 6.0.0–6.2.0 | 5.4.11 / 6.2.1 |
-| [CVE-2026-134838](../entries/2026/130000/CVE-2026-134838) | Weblate | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Weblate before 2026.11 | 2026.11 |
-| [CVE-2026-135163](../entries/2026/130000/CVE-2026-135163) | Okou | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Okou API before 1.762.0 | 1.762.0 |
-| [CVE-2026-21589](../entries/2026/020000/CVE-2026-21589) | Atlassian Data Center | 4.0 9.3 (Atlassian); 3.1 7.5 (NVD) | All versions of Bitbucket Data Center, Confluence Data Center, Jira Software Data Center, Jira Service Management Data Center, Bamboo Data Center, Crowd Data Center, Crucible, Fisheye (before the fixed versions) | Bitbucket 9.4.26 / 10.2.8 / 10.5.1; Confluence 9.2.26 / 10.2.19; Jira Software 9.12.40 / 10.3.26 / 11.3.12; Jira Service Management 5.12.40 / 10.3.26 / 11.3.12; Bamboo 10.2.24 / 12.1.12; Crowd 6.3.7 / 7.0.3 / 7.1.7 / 7.2.4; Crucible 4.9.15; Fisheye 4.9.15 |
-| [CVE-2026-49952](../entries/2026/040000/CVE-2026-49952) | Discuz! X5.0 | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Discuz! X5.0 >= 20260320, <= 20260501 |  |
-| [CVE-2026-75650](../entries/2026/070000/CVE-2026-75650) | Adobe Commerce / Magento Open Source | 3.1 10.0 (Adobe) | Adobe Commerce 2.4.4-2.4.9 (2026-aug and earlier); Adobe Commerce B2B 1.3.3-1.5.3 (2026-aug and earlier); Magento Open Source 2.4.6-2.4.9 (2026-aug and earlier) | Hotfix VULN-39341 (APSB26-146) |
-| [CVE-2026-136716](../entries/2026/130000/CVE-2026-136716) | Drupal core | 3.1 9.8 (Drupal) | Drupal core <10.6.23, 11.0.0-11.3.22, 11.4.0-11.4.13 | 10.6.23 / 11.3.23 / 11.4.14 |
+| [CVE-2026-129514](../entries/2026/120000/CVE-2026-129514) 🔥 📄 | hexpm | 4.0 10.0 (EEF) | hexpm/hexpm from ab1bbcef7cc8395d1056d3b1aa6a174353492d59 before 379b0a29bcc95164249f38ad7d772a37a8ff9533 (hex.pm service affected from 2016-02-23) | 379b0a29bcc95164249f38ad7d772a37a8ff9533 (deployed to hex.pm 2026-11-23 18:30-18:31 UTC) |
+| [CVE-2026-87902](../entries/2026/080000/CVE-2026-87902) 📄 | WordPress Core | 3.1 8.1 (WordPress) | WordPress 7.1.1 and earlier (all branches) | 7.1.2; fix backported to all branches back to 4.7 |
+| [CVE-2026-132224](../entries/2026/130000/CVE-2026-132224) 🔥 📄 | Web Experimentation | 4.0 7.1 (MITRE) | Optimizely Web Experimentation before 2026-11-17 | 2026-11-17 (vendor-side fix; no customer patch to install) |
+| [CVE-2026-129242](../entries/2026/120000/CVE-2026-129242) 🔥 📄 | GeoServer | 4.0 8.6 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
+| [CVE-2026-109384](../entries/2026/100000/CVE-2026-109384) 📄 | IvyForms WordPress plugin | 3.1 8.8 (Wordfence) | IvyForms <= 1.5.1 | 1.5.2 |
+| [CVE-2026-122247](../entries/2026/120000/CVE-2026-122247) 📄 | Budibase | 3.1 8.2 (GHSA) | Budibase < 3.50.0 | 3.50.0 (and 4.0.0) |
+| [CVE-2026-107904](../entries/2026/100000/CVE-2026-107904) 📄 | Easy File Uploader (Joomla extension) | 3.1 9.8 (CISA-ADP) | Easy File Uploader < 2.9.7 | 2.9.7 |
+| [CVE-2026-128981](../entries/2026/120000/CVE-2026-128981) 📄 | Apache SeaTunnel Web | 3.1 9.8 (CISA-ADP) | Apache SeaTunnel Web 1.0.2 | None — component unsupported / unmaintained |
+| [CVE-2026-135175](../entries/2026/130000/CVE-2026-135175) 📄 | ZITADEL | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | ZITADEL 4.19.5–4.20.2 | 4.20.3 |
+| [CVE-2026-133335](../entries/2026/130000/CVE-2026-133335) 📄 | VirtueMart | 4.0 9.2 (Joomla) | VirtueMart extension 4.0.0-4.8.7 | 4.8.8 |
+| [CVE-2026-129968](../entries/2026/120000/CVE-2026-129968) 🔥 📄 | LiteSpeed Cache Plugin for PrestaShop | 4.0 9.3 (CERT Polska) | LiteSpeed Cache Plugin for PrestaShop (litespeedcache module) before 1.6.2 | 1.6.2 (released 2026-10-30) |
+| [CVE-2026-35273](../entries/2026/030000/CVE-2026-35273) 🔥 📄 | Oracle PeopleSoft Enterprise PeopleTools | 3.1 9.8 (Oracle) | PeopleSoft Enterprise PeopleTools 8.61, 8.62 | Oracle Security Alert 補丁（2026-06-10） |
+| [CVE-2026-123214](../entries/2026/120000/CVE-2026-123214) 📄 | Joomla! CMS | 4.0 9.2 (Joomla) | Joomla! CMS 4.0.0–5.4.10, 6.0.0–6.2.0 | 5.4.11 / 6.2.1 |
+| [CVE-2026-134838](../entries/2026/130000/CVE-2026-134838) 📄 | Weblate | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Weblate before 2026.11 | 2026.11 |
+| [CVE-2026-135163](../entries/2026/130000/CVE-2026-135163) 📄 | Okou | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Okou API before 1.762.0 | 1.762.0 |
+| [CVE-2026-21589](../entries/2026/020000/CVE-2026-21589) 📄 | Atlassian Data Center | 4.0 9.3 (Atlassian); 3.1 7.5 (NVD) | All versions of Bitbucket Data Center, Confluence Data Center, Jira Software Data Center, Jira Service Management Data Center, Bamboo Data Center, Crowd Data Center, Crucible, Fisheye (before the fixed versions) | Bitbucket 9.4.26 / 10.2.8 / 10.5.1; Confluence 9.2.26 / 10.2.19; Jira Software 9.12.40 / 10.3.26 / 11.3.12; Jira Service Management 5.12.40 / 10.3.26 / 11.3.12; Bamboo 10.2.24 / 12.1.12; Crowd 6.3.7 / 7.0.3 / 7.1.7 / 7.2.4; Crucible 4.9.15; Fisheye 4.9.15 |
+| [CVE-2026-49952](../entries/2026/040000/CVE-2026-49952) 📄 | Discuz! X5.0 | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Discuz! X5.0 >= 20260320, <= 20260501 |  |
+| [CVE-2026-75650](../entries/2026/070000/CVE-2026-75650) 📄 | Adobe Commerce / Magento Open Source | 3.1 10.0 (Adobe) | Adobe Commerce 2.4.4-2.4.9 (2026-aug and earlier); Adobe Commerce B2B 1.3.3-1.5.3 (2026-aug and earlier); Magento Open Source 2.4.6-2.4.9 (2026-aug and earlier) | Hotfix VULN-39341 (APSB26-146) |
+| [CVE-2026-136716](../entries/2026/130000/CVE-2026-136716) 📄 | Drupal core | 3.1 9.8 (Drupal) | Drupal core <10.6.23, 11.0.0-11.3.22, 11.4.0-11.4.13 | 10.6.23 / 11.3.23 / 11.4.14 |
 | [CVE-2024-27923](../entries/2024/020000/CVE-2024-27923) | Grav CMS | 3.1 8.8 (GHSA) | Grav < 1.7.43 | 1.7.43 |
-| [CVE-2026-117593](../entries/2026/110000/CVE-2026-117593) | ITG vSRM | 3.1 9.1 (TR-CERT) | vSRM v14.08.3 至 v14.08.5 之前版本 | v14.08.5 |
-| [CVE-2026-119582](../entries/2026/110000/CVE-2026-119582) | ITG vSRM | 3.1 9.8 (TR-CERT) | vSRM v14.08.3 至 v14.08.5 之前版本 | v14.08.5 |
+| [CVE-2026-117593](../entries/2026/110000/CVE-2026-117593) 📄 | ITG vSRM | 3.1 9.1 (TR-CERT) | vSRM v14.08.3 至 v14.08.5 之前版本 | v14.08.5 |
+| [CVE-2026-119582](../entries/2026/110000/CVE-2026-119582) 📄 | ITG vSRM | 3.1 9.8 (TR-CERT) | vSRM v14.08.3 至 v14.08.5 之前版本 | v14.08.5 |
 | [CVE-2026-125812](../entries/2026/120000/CVE-2026-125812) 🔥 | WP Rocket | 3.1 9.8 (Patchstack) | WP Rocket < 3.24.2（LazyLoad CSS 背景圖或 Host Fonts Locally 開啟時） | 3.24.2 |
-| [CVE-2026-73373](../entries/2026/070000/CVE-2026-73373) | Joomla! CMS | 3.1 9.8 (NVD); 4.0 8.9 (Joomla) | Joomla! CMS 1.0.0–5.4.7、6.0.0–6.1.2 | 5.4.8 / 6.1.3 |
-| [CVE-2026-82329](../entries/2026/080000/CVE-2026-82329) 🔥 | JFrog Artifactory | 3.1 9.8 (JFrog) | Artifactory 7.111.4–7.111.20 / 7.117.0–7.117.27 / 7.125.0–7.125.19 / 7.133.0–7.133.28 / 7.146.0–7.146.36 / 7.161.0–7.161.19（自託管；Cloud 不受影響） | 7.111.21 / 7.117.28 / 7.125.20 / 7.133.29 / 7.146.38 / 7.161.20 |
-| [CVE-2016-3081](../entries/2016/000000/CVE-2016-3081) | Apache Struts | 3.1 8.1 (CISA-ADP) | Struts 2.3.19–2.3.20.2、2.3.21–2.3.24.1、2.3.25–2.3.28（啟用 Dynamic Method Invocation 時） | 2.3.20.3 / 2.3.24.3 / 2.3.28.1 |
-| [CVE-2021-3199](../entries/2021/000000/CVE-2021-3199) | ONLYOFFICE Document Server | 3.1 9.8 (CISA-ADP) | ONLYOFFICE Document Server 5.6.3 之前（啟用 JWT 時，/upload 經圖片上傳參數） | 5.6.3 |
-| [CVE-2023-22894](../entries/2023/020000/CVE-2023-22894) | Strapi | 3.1 7.2 (CISA-ADP); 3.1 4.9 (NVD) | Strapi 3.2.1–4.5.5（原始描述；NVD CPE 範圍為 3.2.1 至 4.8.0 之前） | 4.8.0 |
-| [CVE-2026-102489](../entries/2026/100000/CVE-2026-102489) | Zammad | 4.0 9.4 (DIVD); 3.1 9.8 (NVD) | Zammad 6.3.0–6.5.4（7.0.0–7.1.2 含缺陷但因框架變更不可利用；廠商稱 7.0 及以上不受影響） | 無修復版本（6.5 及更早版本已停止支援、不再接收安全更新；7.0 及以上不受影響；7.2.0 含額外加固） |
-| [GHSA-7wwv-x6mc-pxqx](../entries/ghsa/GHSA-7wwv-x6mc-pxqx) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter <= v4.2.4 | v4.3.1 |
-| [CVE-2026-137305](../entries/2026/130000/CVE-2026-137305) | Grav Form plugin | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Grav Form plugin <= 9.2.3 (before 9.2.4) | 9.2.4 |
-| [GHSA-743w-g9pf-8p94](../entries/ghsa/GHSA-743w-g9pf-8p94) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter <= v4.2.4 | v4.3.1 |
-| [CVE-2026-64670](../entries/2026/060000/CVE-2026-64670) | @waline/client | 3.1 9.3 (GHSA) | @waline/client <= 3.15.2 | No fixed release yet |
-| [GHSA-hc35-pcqw-5xjq](../entries/ghsa/GHSA-hc35-pcqw-5xjq) | Gogs | 3.1 9.9 (GHSA) | Gogs <= 0.14.3 | No fixed release yet |
-| [GHSA-rj59-9f77-mvg5](../entries/ghsa/GHSA-rj59-9f77-mvg5) | TastyIgniter | 3.1 7.6 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | v4.3.1 |
-| [CVE-2026-133336](../entries/2026/130000/CVE-2026-133336) | ChronoForms | 4.0 9.5 (Joomla) | ChronoForms 8.0.0–8.0.53 | 8.0.54 |
-| [CVE-2026-63305](../entries/2026/060000/CVE-2026-63305) | AVideo | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | AVideo < 29.1.0 | 29.1.0 |
-| [CVE-2026-64855](../entries/2026/060000/CVE-2026-64855) | soapbar | 3.1 8.2 (GHSA) | soapbar < 0.13.0 | 0.13.0 |
-| [CVE-2026-65971](../entries/2026/060000/CVE-2026-65971) | livewire-powergrid | 3.1 7.6 (GHSA) | power-components/livewire-powergrid >= 6.0.0, < 6.10.4 | 6.10.4 |
-| [CVE-2026-77806](../entries/2026/070000/CVE-2026-77806) 🔥 | SPIP | 3.1 9.8 (NVD) | SPIP < 4.4.21 | 4.4.21 |
-| [CVE-2026-59191](../entries/2026/050000/CVE-2026-59191) | TwigView | 4.0 6.9 (GHSA) | twig-view < 1.3.3；2.0.0–2.1.1 | 1.3.3 / 2.1.2 |
-| [CVE-2026-61500](../entries/2026/060000/CVE-2026-61500) 🔥 | Rejetto HFS | 3.1 9.8 (GHSA) | HFS 3.0.0–3.2.0 | 3.2.1 |
-| [CVE-2026-115770](../entries/2026/110000/CVE-2026-115770) | Pocket ID | 3.1 9.6 (GHSA) | Pocket ID >= 2.2.0, < 2.12.0 | 2.12.0 |
-| [CVE-2026-137306](../entries/2026/130000/CVE-2026-137306) | Grav Admin plugin | 4.0 7.6 (VulnCheck); 3.1 6.8 (VulnCheck) | Grav Admin plugin before 1.10.65 | 1.10.65 |
+| [CVE-2026-73373](../entries/2026/070000/CVE-2026-73373) 📄 | Joomla! CMS | 3.1 9.8 (NVD); 4.0 8.9 (Joomla) | Joomla! CMS 1.0.0–5.4.7、6.0.0–6.1.2 | 5.4.8 / 6.1.3 |
+| [CVE-2026-82329](../entries/2026/080000/CVE-2026-82329) 🔥 📄 | JFrog Artifactory | 3.1 9.8 (JFrog) | Artifactory 7.111.4–7.111.20 / 7.117.0–7.117.27 / 7.125.0–7.125.19 / 7.133.0–7.133.28 / 7.146.0–7.146.36 / 7.161.0–7.161.19（自託管；Cloud 不受影響） | 7.111.21 / 7.117.28 / 7.125.20 / 7.133.29 / 7.146.38 / 7.161.20 |
+| [CVE-2016-3081](../entries/2016/000000/CVE-2016-3081) 📄 | Apache Struts | 3.1 8.1 (CISA-ADP) | Struts 2.3.19–2.3.20.2、2.3.21–2.3.24.1、2.3.25–2.3.28（啟用 Dynamic Method Invocation 時） | 2.3.20.3 / 2.3.24.3 / 2.3.28.1 |
+| [CVE-2021-3199](../entries/2021/000000/CVE-2021-3199) 📄 | ONLYOFFICE Document Server | 3.1 9.8 (CISA-ADP) | ONLYOFFICE Document Server 5.6.3 之前（啟用 JWT 時，/upload 經圖片上傳參數） | 5.6.3 |
+| [CVE-2023-22894](../entries/2023/020000/CVE-2023-22894) 📄 | Strapi | 3.1 7.2 (CISA-ADP); 3.1 4.9 (NVD) | Strapi 3.2.1–4.5.5（原始描述；NVD CPE 範圍為 3.2.1 至 4.8.0 之前） | 4.8.0 |
+| [CVE-2026-102489](../entries/2026/100000/CVE-2026-102489) 📄 | Zammad | 4.0 9.4 (DIVD); 3.1 9.8 (NVD) | Zammad 6.3.0–6.5.4（7.0.0–7.1.2 含缺陷但因框架變更不可利用；廠商稱 7.0 及以上不受影響） | 無修復版本（6.5 及更早版本已停止支援、不再接收安全更新；7.0 及以上不受影響；7.2.0 含額外加固） |
+| [GHSA-7wwv-x6mc-pxqx](../entries/ghsa/GHSA-7wwv-x6mc-pxqx) 📄 | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter <= v4.2.4 | v4.3.1 |
+| [CVE-2026-137305](../entries/2026/130000/CVE-2026-137305) 📄 | Grav Form plugin | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Grav Form plugin <= 9.2.3 (before 9.2.4) | 9.2.4 |
+| [GHSA-743w-g9pf-8p94](../entries/ghsa/GHSA-743w-g9pf-8p94) 📄 | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter <= v4.2.4 | v4.3.1 |
+| [CVE-2026-64670](../entries/2026/060000/CVE-2026-64670) 📄 | @waline/client | 3.1 9.3 (GHSA) | @waline/client <= 3.15.2 | No fixed release yet |
+| [GHSA-hc35-pcqw-5xjq](../entries/ghsa/GHSA-hc35-pcqw-5xjq) 📄 | Gogs | 3.1 9.9 (GHSA) | Gogs <= 0.14.3 | No fixed release yet |
+| [GHSA-rj59-9f77-mvg5](../entries/ghsa/GHSA-rj59-9f77-mvg5) 📄 | TastyIgniter | 3.1 7.6 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | v4.3.1 |
+| [CVE-2026-133336](../entries/2026/130000/CVE-2026-133336) 📄 | ChronoForms | 4.0 9.5 (Joomla) | ChronoForms 8.0.0–8.0.53 | 8.0.54 |
+| [CVE-2026-63305](../entries/2026/060000/CVE-2026-63305) 📄 | AVideo | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | AVideo < 29.1.0 | 29.1.0 |
+| [CVE-2026-64855](../entries/2026/060000/CVE-2026-64855) 📄 | soapbar | 3.1 8.2 (GHSA) | soapbar < 0.13.0 | 0.13.0 |
+| [CVE-2026-65971](../entries/2026/060000/CVE-2026-65971) 📄 | livewire-powergrid | 3.1 7.6 (GHSA) | power-components/livewire-powergrid >= 6.0.0, < 6.10.4 | 6.10.4 |
+| [CVE-2026-77806](../entries/2026/070000/CVE-2026-77806) 🔥 📄 | SPIP | 3.1 9.8 (NVD) | SPIP < 4.4.21 | 4.4.21 |
+| [CVE-2026-59191](../entries/2026/050000/CVE-2026-59191) 📄 | TwigView | 4.0 6.9 (GHSA) | twig-view < 1.3.3；2.0.0–2.1.1 | 1.3.3 / 2.1.2 |
+| [CVE-2026-61500](../entries/2026/060000/CVE-2026-61500) 🔥 📄 | Rejetto HFS | 3.1 9.8 (GHSA) | HFS 3.0.0–3.2.0 | 3.2.1 |
+| [CVE-2026-115770](../entries/2026/110000/CVE-2026-115770) 📄 | Pocket ID | 3.1 9.6 (GHSA) | Pocket ID >= 2.2.0, < 2.12.0 | 2.12.0 |
+| [CVE-2026-137306](../entries/2026/130000/CVE-2026-137306) 📄 | Grav Admin plugin | 4.0 7.6 (VulnCheck); 3.1 6.8 (VulnCheck) | Grav Admin plugin before 1.10.65 | 1.10.65 |
 | [CVE-2026-129110](../entries/2026/120000/CVE-2026-129110) | sysPass | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | sysPass 3.0.1 through 3.2.11 | 未發布（修復 PR #360 已合併，尚未發版） |
-| [CVE-2026-109601](../entries/2026/100000/CVE-2026-109601) | Frappe Framework | 4.0 8.2 (VulnCheck); 3.1 7.5 (VulnCheck) | Frappe Framework < 15.117.0；16.x < 16.30.0 | 15.117.0 / 16.30.0 |
-| [CVE-2026-119145](../entries/2026/110000/CVE-2026-119145) | Frappe Framework | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Frappe < 15.121.0；16.x < 16.34.0 | 15.121.0 / 16.34.0 |
-| [CVE-2026-58443](../entries/2026/050000/CVE-2026-58443) | Gitea | 3.1 9.6 (GHSA); 3.1 9.1 (NVD) | Gitea ≤ 1.26.4 | 1.27.0 |
-| [GHSA-5rq2-4mjm-m7q2](../entries/ghsa/GHSA-5rq2-4mjm-m7q2) | Budibase | 3.1 9.1 (GHSA) | @budibase/server < 4.0.0 | 4.0.0 |
-| [GHSA-g9x9-q7qj-6mv5](../entries/ghsa/GHSA-g9x9-q7qj-6mv5) | AVideo | 3.1 8.1 (GHSA) | AVideo ≤ 29.0 |  |
-| [GHSA-r2q3-7m4h-63qg](../entries/ghsa/GHSA-r2q3-7m4h-63qg) | Budibase | 3.1 7.7 (GHSA) | @budibase/server < 4.0.0 | 3.50.0 / 4.0.0 |
-| [GHSA-vwqr-4mjv-ffrm](../entries/ghsa/GHSA-vwqr-4mjv-ffrm) 🔥 | Frappe Framework | 3.1 8.5 (GHSA) | Frappe Framework < 15.127.1；16.0.0–< 16.60.1 | 15.127.1 / 16.60.1 |
-| [CVE-2026-135279](../entries/2026/130000/CVE-2026-135279) | @fastify/express | 3.1 9.1 (GHSA) | @fastify/express < 4.0.14 | 4.0.14 |
+| [CVE-2026-109601](../entries/2026/100000/CVE-2026-109601) 📄 | Frappe Framework | 4.0 8.2 (VulnCheck); 3.1 7.5 (VulnCheck) | Frappe Framework < 15.117.0；16.x < 16.30.0 | 15.117.0 / 16.30.0 |
+| [CVE-2026-119145](../entries/2026/110000/CVE-2026-119145) 📄 | Frappe Framework | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Frappe < 15.121.0；16.x < 16.34.0 | 15.121.0 / 16.34.0 |
+| [CVE-2026-58443](../entries/2026/050000/CVE-2026-58443) 📄 | Gitea | 3.1 9.6 (GHSA); 3.1 9.1 (NVD) | Gitea ≤ 1.26.4 | 1.27.0 |
+| [GHSA-5rq2-4mjm-m7q2](../entries/ghsa/GHSA-5rq2-4mjm-m7q2) 📄 | Budibase | 3.1 9.1 (GHSA) | @budibase/server < 4.0.0 | 4.0.0 |
+| [GHSA-g9x9-q7qj-6mv5](../entries/ghsa/GHSA-g9x9-q7qj-6mv5) 📄 | AVideo | 3.1 8.1 (GHSA) | AVideo ≤ 29.0 |  |
+| [GHSA-r2q3-7m4h-63qg](../entries/ghsa/GHSA-r2q3-7m4h-63qg) 📄 | Budibase | 3.1 7.7 (GHSA) | @budibase/server < 4.0.0 | 3.50.0 / 4.0.0 |
+| [GHSA-vwqr-4mjv-ffrm](../entries/ghsa/GHSA-vwqr-4mjv-ffrm) 🔥 📄 | Frappe Framework | 3.1 8.5 (GHSA) | Frappe Framework < 15.127.1；16.0.0–< 16.60.1 | 15.127.1 / 16.60.1 |
+| [CVE-2026-135279](../entries/2026/130000/CVE-2026-135279) 📄 | @fastify/express | 3.1 9.1 (GHSA) | @fastify/express < 4.0.14 | 4.0.14 |
 | [CVE-2026-63304](../entries/2026/060000/CVE-2026-63304) | AVideo | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | AVideo < 29.1.0 | 29.1.0 |
-| [CVE-2026-120704](../entries/2026/120000/CVE-2026-120704) | GeoServer | 3.1 7.2 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
-| [CVE-2026-120705](../entries/2026/120000/CVE-2026-120705) 🔥 | GeoServer | 3.1 8.6 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
-| [CVE-2026-129243](../entries/2026/120000/CVE-2026-129243) 🔥 | GeoServer | 4.0 8.8 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
-| [CVE-2026-129244](../entries/2026/120000/CVE-2026-129244) 🔥 | GeoServer | 4.0 6.9 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
-| [CVE-2026-129245](../entries/2026/120000/CVE-2026-129245) 🔥 | GeoServer | 4.0 9.2 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
-| [CVE-2026-76904](../entries/2026/070000/CVE-2026-76904) 🔥 | GeoServer | 3.1 9.8 (NVD) | GeoServer <= 2.27.5, 2.28.0-2.28.4, 3.0.0（PostGIS 12+ 圖層） | 2.27.6, 2.28.5, 3.0.1 |
+| [CVE-2026-120704](../entries/2026/120000/CVE-2026-120704) 📄 | GeoServer | 3.1 7.2 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
+| [CVE-2026-120705](../entries/2026/120000/CVE-2026-120705) 🔥 📄 | GeoServer | 3.1 8.6 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
+| [CVE-2026-129243](../entries/2026/120000/CVE-2026-129243) 🔥 📄 | GeoServer | 4.0 8.8 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
+| [CVE-2026-129244](../entries/2026/120000/CVE-2026-129244) 🔥 📄 | GeoServer | 4.0 6.9 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
+| [CVE-2026-129245](../entries/2026/120000/CVE-2026-129245) 🔥 📄 | GeoServer | 4.0 9.2 (GHSA) | GeoServer <= 2.27.6, 2.28.0-2.28.5, 3.0.0-3.0.1 | 2.27.7, 2.28.6, 3.0.2 |
+| [CVE-2026-76904](../entries/2026/070000/CVE-2026-76904) 🔥 📄 | GeoServer | 3.1 9.8 (NVD) | GeoServer <= 2.27.5, 2.28.0-2.28.4, 3.0.0（PostGIS 12+ 圖層） | 2.27.6, 2.28.5, 3.0.1 |
 | [CVE-2026-134639](../entries/2026/130000/CVE-2026-134639) | Webmin | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Webmin through 2.670 (Windows setup.bat) | 無修復版本（截至 2026-11-26，2.670 仍為最新版） |
-| [CVE-2026-134447](../entries/2026/130000/CVE-2026-134447) 🔥 | Webmin | 4.0 5.3 (VulnCheck); 3.1 6.1 (GHSA) | Webmin through 2.670 | 未發佈（修復提交 b8e0462，僅在 master） |
-| [CVE-2026-134643](../entries/2026/130000/CVE-2026-134643) 🔥 | Webmin | 4.0 8.3 (VulnCheck); 3.1 6.5 (GHSA) | Webmin through 2.670 | 未發佈（修復僅在 master，2.670 仍為最新版） |
-| [CVE-2026-73695](../entries/2026/070000/CVE-2026-73695) 🔥 | Control Web Panel (CWP) | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck); 3.1 9.8 (GHSA) | Control Web Panel < 1.16 | 1.16 |
+| [CVE-2026-134447](../entries/2026/130000/CVE-2026-134447) 🔥 📄 | Webmin | 4.0 5.3 (VulnCheck); 3.1 6.1 (GHSA) | Webmin through 2.670 | 未發佈（修復提交 b8e0462，僅在 master） |
+| [CVE-2026-134643](../entries/2026/130000/CVE-2026-134643) 🔥 📄 | Webmin | 4.0 8.3 (VulnCheck); 3.1 6.5 (GHSA) | Webmin through 2.670 | 未發佈（修復僅在 master，2.670 仍為最新版） |
+| [CVE-2026-73695](../entries/2026/070000/CVE-2026-73695) 🔥 📄 | Control Web Panel (CWP) | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck); 3.1 9.8 (GHSA) | Control Web Panel < 1.16 | 1.16 |
 | [CVE-2026-115867](../entries/2026/110000/CVE-2026-115867) | Database for Contact Form 7 (WPForms, Elementor form plugin) | 3.1 9.8 (Wordfence) | Database for Contact Form 7 ≤ 1.5.5 | 1.5.6 |
 | [CVE-2026-137706](../entries/2026/130000/CVE-2026-137706) | Smart Portal | 4.0 9.4 (TWCERT); 3.1 9.9 (TWCERT) | Smart Portal（Administrative Information Portal），版本未明 | 無修復版本（截至 2026-11-27，TWCERT 僅建議聯繫廠商處理） |
-| [CVE-2026-137491](../entries/2026/130000/CVE-2026-137491) | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 4.0.0 | 4.0.0 |
-| [CVE-2026-137492](../entries/2026/130000/CVE-2026-137492) | Budibase | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Budibase < 4.0.0 | 4.0.0 |
-| [CVE-2026-137493](../entries/2026/130000/CVE-2026-137493) | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase Server 3.0.0 – < 4.0.0 | 4.0.0 |
+| [CVE-2026-137491](../entries/2026/130000/CVE-2026-137491) 📄 | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 4.0.0 | 4.0.0 |
+| [CVE-2026-137492](../entries/2026/130000/CVE-2026-137492) 📄 | Budibase | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Budibase < 4.0.0 | 4.0.0 |
+| [CVE-2026-137493](../entries/2026/130000/CVE-2026-137493) 📄 | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase Server 3.0.0 – < 4.0.0 | 4.0.0 |
 | [CVE-2026-137494](../entries/2026/130000/CVE-2026-137494) | Budibase | 4.0 8.5 (VulnCheck); 3.1 9.9 (VulnCheck) | Budibase < 4.0.0 | 4.0.0 |
-| [CVE-2026-137498](../entries/2026/130000/CVE-2026-137498) | Budibase | 4.0 9.9 (VulnCheck); 3.1 10.0 (VulnCheck) | Budibase Server 3.39.18 – < 4.0.0 | 4.0.0 |
-| [CVE-2026-137499](../entries/2026/130000/CVE-2026-137499) | Budibase | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Budibase 3.41.0 – < 4.0.0 | 4.0.0 |
+| [CVE-2026-137498](../entries/2026/130000/CVE-2026-137498) 📄 | Budibase | 4.0 9.9 (VulnCheck); 3.1 10.0 (VulnCheck) | Budibase Server 3.39.18 – < 4.0.0 | 4.0.0 |
+| [CVE-2026-137499](../entries/2026/130000/CVE-2026-137499) 📄 | Budibase | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Budibase 3.41.0 – < 4.0.0 | 4.0.0 |
 | [CVE-2026-106125](../entries/2026/100000/CVE-2026-106125) | Sneeit Framework | 3.1 9.8 (Wordfence) | Sneeit Framework ≤ 8.7 | 8.8 |
 | [CVE-2026-137544](../entries/2026/130000/CVE-2026-137544) | LaraDashboard | 4.0 9.4 (VulnCheck); 3.1 9.1 (VulnCheck) | LaraDashboard < 1.5.0 | 1.5.0 |
-| [CVE-2026-137536](../entries/2026/130000/CVE-2026-137536) | ToolJet | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | ToolJet < 3.21.94-beta | 3.21.94-beta |
-| [CVE-2026-122244](../entries/2026/120000/CVE-2026-122244) | Budibase | 3.1 7.7 (GHSA) | Budibase < 3.50.0 | 3.50.0 / 4.0.0 |
-| [CVE-2026-77309](../entries/2026/070000/CVE-2026-77309) | AIT-GUI | 3.1 8.8 (GHSA) | AIT-GUI 1.0.0–2.5.0 | 2.5.1 |
-| [CVE-2026-133938](../entries/2026/130000/CVE-2026-133938) | JTL-Shop | 4.0 8.6 (JTL); 3.1 9.3 (JTL) | JTL-Shop 5.2.3–5.8.4（5.2.3–5.4.x 已停更、無修補；5.0.0–5.2.2 不受影響） | 5.8.5；5.7.7；5.6.7；5.5.6 |
-| [CVE-2026-133939](../entries/2026/130000/CVE-2026-133939) | JTL-Shop | 4.0 8.6 (JTL); 3.1 9.3 (JTL) | JTL-Shop 5.0.0–5.8.4（5.0.x–5.4.x 已停更、無修補） | 5.8.5；5.7.7；5.6.7；5.5.6 |
-| [CVE-2026-133941](../entries/2026/130000/CVE-2026-133941) | JTL-Shop | 4.0 8.6 (JTL); 3.1 9.3 (JTL) | JTL-Shop 5.6.0–5.8.4（5.5.x 及更早不受影響） | 5.8.5；5.7.7；5.6.7 |
-| [CVE-2026-59103](../entries/2026/050000/CVE-2026-59103) | MONEO ERP | 4.0 9.3 (OffSeq); 3.1 9.8 (OffSeq) | MONEO ERP ≤ 1.8.45.6（於 1.8.45.6 確認） | 2026-08-03 發布版 |
+| [CVE-2026-137536](../entries/2026/130000/CVE-2026-137536) 📄 | ToolJet | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | ToolJet < 3.21.94-beta | 3.21.94-beta |
+| [CVE-2026-122244](../entries/2026/120000/CVE-2026-122244) 📄 | Budibase | 3.1 7.7 (GHSA) | Budibase < 3.50.0 | 3.50.0 / 4.0.0 |
+| [CVE-2026-77309](../entries/2026/070000/CVE-2026-77309) 📄 | AIT-GUI | 3.1 8.8 (GHSA) | AIT-GUI 1.0.0–2.5.0 | 2.5.1 |
+| [CVE-2026-133938](../entries/2026/130000/CVE-2026-133938) 📄 | JTL-Shop | 4.0 8.6 (JTL); 3.1 9.3 (JTL) | JTL-Shop 5.2.3–5.8.4（5.2.3–5.4.x 已停更、無修補；5.0.0–5.2.2 不受影響） | 5.8.5；5.7.7；5.6.7；5.5.6 |
+| [CVE-2026-133939](../entries/2026/130000/CVE-2026-133939) 📄 | JTL-Shop | 4.0 8.6 (JTL); 3.1 9.3 (JTL) | JTL-Shop 5.0.0–5.8.4（5.0.x–5.4.x 已停更、無修補） | 5.8.5；5.7.7；5.6.7；5.5.6 |
+| [CVE-2026-133941](../entries/2026/130000/CVE-2026-133941) 📄 | JTL-Shop | 4.0 8.6 (JTL); 3.1 9.3 (JTL) | JTL-Shop 5.6.0–5.8.4（5.5.x 及更早不受影響） | 5.8.5；5.7.7；5.6.7 |
+| [CVE-2026-59103](../entries/2026/050000/CVE-2026-59103) 📄 | MONEO ERP | 4.0 9.3 (OffSeq); 3.1 9.8 (OffSeq) | MONEO ERP ≤ 1.8.45.6（於 1.8.45.6 確認） | 2026-08-03 發布版 |
 | [CVE-2026-126984](../entries/2026/120000/CVE-2026-126984) | pulp_python | 3.1 10.0 (GHSA) | pulp_python 啟用 pull-through caching 的 Python distribution（有 remote 者） |  |
-| [cacti-core-2026-unauthenticated-rce](../entries/misc/cacti-core-2026-unauthenticated-rce) 🔥 | Cacti | 3.1 8.8 (GHSA) | Cacti Core 1.2.31（guest 帳號啟用時） | 1.2.32（未發佈；修復已合入 1.2.31 分支，commit 8910e2a，2026-11-28） |
-| [CVE-2026-114607](../entries/2026/110000/CVE-2026-114607) | better-auth | 3.1 9.1 (GHSA) | better-auth 1.4.0-beta.18 起，1.7.7 之前（須啟用 Magic Link 與 social 或 Generic OAuth 登入） | 1.7.7 |
-| [CVE-2026-134963](../entries/2026/130000/CVE-2026-134963) | WPMasterToolKit | 3.1 9.9 (Patchstack) | WPMasterToolKit through 2.26.1 | 2.26.2 |
+| [cacti-core-2026-unauthenticated-rce](../entries/misc/cacti-core-2026-unauthenticated-rce) 🔥 📄 | Cacti | 3.1 8.8 (GHSA) | Cacti Core 1.2.31（guest 帳號啟用時） | 1.2.32（未發佈；修復已合入 1.2.31 分支，commit 8910e2a，2026-11-28） |
+| [CVE-2026-114607](../entries/2026/110000/CVE-2026-114607) 📄 | better-auth | 3.1 9.1 (GHSA) | better-auth 1.4.0-beta.18 起，1.7.7 之前（須啟用 Magic Link 與 social 或 Generic OAuth 登入） | 1.7.7 |
+| [CVE-2026-134963](../entries/2026/130000/CVE-2026-134963) 📄 | WPMasterToolKit | 3.1 9.9 (Patchstack) | WPMasterToolKit through 2.26.1 | 2.26.2 |
 | [CVE-2026-135930](../entries/2026/130000/CVE-2026-135930) | Amelia | 3.1 9.1 (Patchstack) | Amelia through 2.4.14 | 2.4.15 |
 | [CVE-2026-135933](../entries/2026/130000/CVE-2026-135933) | WebinarIgnition | 3.1 9.8 (Patchstack) | WebinarIgnition through 4.28.1 | 4.28.10 |
-| [CVE-2026-134987](../entries/2026/130000/CVE-2026-134987) | WordPress File Upload | 3.1 8.6 (Patchstack) | WordPress File Upload ≤ 5.3.1 | 5.3.2 |
+| [CVE-2026-134987](../entries/2026/130000/CVE-2026-134987) 📄 | WordPress File Upload | 3.1 8.6 (Patchstack) | WordPress File Upload ≤ 5.3.1 | 5.3.2 |
 | [CVE-2026-134994](../entries/2026/130000/CVE-2026-134994) | Revertix | 3.1 9.8 (Patchstack) | Revertix ≤ 1.0.3 | 1.0.4 |
 | [CVE-2026-135009](../entries/2026/130000/CVE-2026-135009) | Media Library Assistant | 3.1 9.3 (Patchstack) | Media Library Assistant ≤ 3.43 | 3.44 |
-| [CVE-2026-135048](../entries/2026/130000/CVE-2026-135048) | WP ERP | 3.1 8.8 (Patchstack) | WP ERP ≤ 2.0.0 | 2.0.1 |
-| [CVE-2026-124981](../entries/2026/120000/CVE-2026-124981) | Mendix OIDC Provider | 4.0 9.4 (Siemens); 3.1 8.7 (Siemens) | Mendix OIDC Provider < V4.3.0 (Mendix 9) / < V6.0.0 (Mendix 10/11) | V4.3.0 (Mendix 9) / V6.0.0 (Mendix 10/11) |
-| [CVE-2026-137957](../entries/2026/130000/CVE-2026-137957) | n8n | 4.0 5.3 (VulnCheck); 3.1 8.2 (VulnCheck) | n8n < 1.123.96 / < 2.47.6 / < 2.48.3 / < 3.2.2 | 1.123.96 / 2.47.6 / 2.48.3 / 3.2.2 |
-| [CVE-2026-137959](../entries/2026/130000/CVE-2026-137959) | n8n | 4.0 5.3 (VulnCheck); 3.1 8.2 (VulnCheck) | n8n < 1.123.96 / < 2.47.6 / < 2.48.3 / < 3.2.2 | 1.123.96 / 2.47.6 / 2.48.3 / 3.2.2 |
-| [CVE-2026-137964](../entries/2026/130000/CVE-2026-137964) | ToolJet | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | ToolJet < 3.21.96-LTS | 3.21.96-LTS |
+| [CVE-2026-135048](../entries/2026/130000/CVE-2026-135048) 📄 | WP ERP | 3.1 8.8 (Patchstack) | WP ERP ≤ 2.0.0 | 2.0.1 |
+| [CVE-2026-124981](../entries/2026/120000/CVE-2026-124981) 📄 | Mendix OIDC Provider | 4.0 9.4 (Siemens); 3.1 8.7 (Siemens) | Mendix OIDC Provider < V4.3.0 (Mendix 9) / < V6.0.0 (Mendix 10/11) | V4.3.0 (Mendix 9) / V6.0.0 (Mendix 10/11) |
+| [CVE-2026-137957](../entries/2026/130000/CVE-2026-137957) 📄 | n8n | 4.0 5.3 (VulnCheck); 3.1 8.2 (VulnCheck) | n8n < 1.123.96 / < 2.47.6 / < 2.48.3 / < 3.2.2 | 1.123.96 / 2.47.6 / 2.48.3 / 3.2.2 |
+| [CVE-2026-137959](../entries/2026/130000/CVE-2026-137959) 📄 | n8n | 4.0 5.3 (VulnCheck); 3.1 8.2 (VulnCheck) | n8n < 1.123.96 / < 2.47.6 / < 2.48.3 / < 3.2.2 | 1.123.96 / 2.47.6 / 2.48.3 / 3.2.2 |
+| [CVE-2026-137964](../entries/2026/130000/CVE-2026-137964) 📄 | ToolJet | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | ToolJet < 3.21.96-LTS | 3.21.96-LTS |
 | [CVE-2026-135968](../entries/2026/130000/CVE-2026-135968) | theMarketer | 3.1 8.6 (Patchstack) | theMarketer <= 1.5.9 | 1.6.0 |
 | [CVE-2026-136113](../entries/2026/130000/CVE-2026-136113) | Hello Clever Gateway for WooCommerce | 3.1 9.3 (Patchstack) | Hello Clever Gateway for WooCommerce ≤ 1.8.4 |  |
 | [CVE-2026-136115](../entries/2026/130000/CVE-2026-136115) | MemberPress Discord Addon | 3.1 9.8 (Patchstack) | MemberPress Discord Addon ≤ 1.1.5 |  |
-| [CVE-2026-136692](../entries/2026/130000/CVE-2026-136692) | XunRuiCMS | 3.1 7.3 (VulDB); 4.0 5.5 (VulDB) | XunRuiCMS ≤ 4.7.4 |  |
+| [CVE-2026-136692](../entries/2026/130000/CVE-2026-136692) 📄 | XunRuiCMS | 3.1 7.3 (VulDB); 4.0 5.5 (VulDB) | XunRuiCMS ≤ 4.7.4 |  |
 | [CVE-2026-113774](../entries/2026/110000/CVE-2026-113774) | Schema & Structured Data for WP & AMP | 3.1 8.8 (Wordfence) | Schema & Structured Data for WP & AMP ≤ 1.68 | 1.69 |
 | [CVE-2026-119071](../entries/2026/110000/CVE-2026-119071) | W3 Total Cache | 3.1 8.1 (Wordfence) | W3 Total Cache ≤ 2.11.0 | 2.11.1 |
-| [CVE-2026-101499](../entries/2026/100000/CVE-2026-101499) | WebCenter Sites | 3.1 9.8 (Oracle) | Oracle WebCenter Sites 12.2.1.4.0、14.1.2.0.0 | October 2026 Critical Patch Update |
-| [CVE-2026-101521](../entries/2026/100000/CVE-2026-101521) | APEX | 3.1 9.8 (Oracle) | Oracle APEX 24.1.0–24.1.21、24.2.0–24.2.20、26.1.0–26.1.4 | October 2026 Critical Patch Update |
-| [CVE-2026-101767](../entries/2026/100000/CVE-2026-101767) | Application Object Library | 3.1 9.8 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Application Object Library，Core 元件） | October 2026 Critical Patch Update |
-| [CVE-2026-101808](../entries/2026/100000/CVE-2026-101808) | Product Workbench | 3.1 9.1 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Product Workbench，WebUI 元件） | October 2026 Critical Patch Update |
-| [CVE-2026-102435](../entries/2026/100000/CVE-2026-102435) | Ultra Addons for Contact Form 7 | 3.1 9.8 (Wordfence) | Ultra Addons for Contact Form 7 ≤3.5.54（需啟用 PDF Generator 附加元件與 Contact Form 7 表單） | 廠商已發佈修復（3.5.54 之後版本） |
-| [CVE-2026-103039](../entries/2026/100000/CVE-2026-103039) | Gravity Forms | 3.1 9.8 (Wordfence) | Gravity Forms ≤3.1.2 | 廠商已發佈修復（3.1.2 之後版本） |
-| [CVE-2026-104014](../entries/2026/100000/CVE-2026-104014) | Naimur Email OTP Verification for WooCommerce | 3.1 9.8 (Wordfence) | Naimur Email OTP Verification for WooCommerce ≤2.1.0 | 廠商已發佈修復（2.1.0 之後版本） |
-| [CVE-2026-104351](../entries/2026/100000/CVE-2026-104351) | Adobe Campaign Classic | 3.1 9.9 (Adobe) | Adobe Campaign Classic ≤7.4.4 build 9402 | 7.4.4 build 9403 |
-| [CVE-2026-104467](../entries/2026/100000/CVE-2026-104467) | YesWiki | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | YesWiki <4.6.7（啟用公開 API 模式時） | 4.6.7 |
-| [CVE-2026-104798](../entries/2026/100000/CVE-2026-104798) | My Calendar | 3.1 9.8 (Wordfence) | My Calendar ≤3.8.7 | 廠商已發佈修復（3.8.7 之後版本） |
-| [CVE-2026-105780](../entries/2026/100000/CVE-2026-105780) | Adobe Campaign Classic | 3.1 9.9 (Adobe) | Adobe Campaign Classic ≤7.4.4 build 9402 | 7.4.4 build 9403 |
-| [CVE-2026-105859](../entries/2026/100000/CVE-2026-105859) | Payload CMS | 3.1 9.8 (GHSA) | Payload CMS <3.90.0、canary ≥4.0.0-canary.0 且 <4.0.0-canary.34 | 3.90.0、4.0.0-canary.34 |
-| [CVE-2026-106013](../entries/2026/100000/CVE-2026-106013) | Jupiter X Core | 3.1 9.8 (Wordfence) | Jupiter X Core ≤4.61.0 | 4.62.0（WordPress.org changelog 核實，v4.62.0 記「Fixed Security issue」） |
-| [CVE-2026-109220](../entries/2026/100000/CVE-2026-109220) | PDF Invoice for WooCommerce + Drag and Drop Template Builder | 3.1 9.8 (Wordfence) | PDF Invoice for WooCommerce ≤ 7.1.1 | 7.2.0 |
-| [CVE-2026-109516](../entries/2026/100000/CVE-2026-109516) | Bot for Telegram on WooCommerce | 3.1 9.8 (Wordfence) | Bot for Telegram on WooCommerce ≤ 1.3.0 | unknown |
-| [CVE-2026-110863](../entries/2026/110000/CVE-2026-110863) | Better Auth @better-auth/sso | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @better-auth/sso 1.7.0-rc.2 to <1.7.3 | 1.7.3 |
-| [CVE-2026-113580](../entries/2026/110000/CVE-2026-113580) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager Cloud Service ≤ 2026.10.29023、AEM 6.5 Service Pack 25 及更早版本、AEM 6.5 LTS Service Pack 3 及更早版本 | Cloud Service 2026.10.29251；AEM 6.5 / 6.5 LTS：Cumulative Hotfix for GRANITE-75052 |
-| [CVE-2026-114371](../entries/2026/110000/CVE-2026-114371) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager Cloud Service ≤ 2026.10.29023、AEM 6.5 Service Pack 25 及更早版本、AEM 6.5 LTS Service Pack 3 及更早版本 | Cloud Service 2026.10.29251；AEM 6.5 / 6.5 LTS：Cumulative Hotfix for GRANITE-75052 |
-| [CVE-2026-119017](../entries/2026/110000/CVE-2026-119017) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager 6.5 Service Pack 25 及更早版本（Cloud Service 與 6.5 LTS 不受影響） | AEM 6.5：Cumulative Hotfix for GRANITE-75052 |
-| [CVE-2026-116386](../entries/2026/110000/CVE-2026-116386) | SMS Alert Order Notifications | 3.1 9.8 (GHSA) | SMS Alert Order Notifications <= 4.0.2 | 4.0.3 |
-| [CVE-2026-116852](../entries/2026/110000/CVE-2026-116852) | Widget Options | 3.1 9.1 (Patchstack) | Widget Options ≤ 4.2.5 | 4.2.6 |
-| [CVE-2026-118235](../entries/2026/110000/CVE-2026-118235) | SimpleForm | 3.1 9.8 (Wordfence) | SimpleForm ≤ 3.10.2 | unknown |
-| [CVE-2026-118762](../entries/2026/110000/CVE-2026-118762) | Monkeytype | 3.1 9.3 (GHSA) | Monkeytype < 26.43.0 | 26.43.0 |
-| [CVE-2026-119075](../entries/2026/110000/CVE-2026-119075) | Registration Form for WooCommerce | 3.1 9.8 (Wordfence) | Registration Form for WooCommerce ≤ 1.1.4 | 1.1.5 |
-| [CVE-2026-119506](../entries/2026/110000/CVE-2026-119506) | Frontend Admin by DynamiApps | 3.1 9.1 (Patchstack) | Frontend Admin by DynamiApps ≤ 3.30.1 | 3.30.2 |
-| [CVE-2026-120844](../entries/2026/120000/CVE-2026-120844) | miniOrange OAuth Single Sign On – SSO (OAuth Client) | 3.1 9.8 (Patchstack) | miniOrange OAuth Single Sign On – SSO (OAuth Client) ≤ 7.1.3 | unknown |
+| [CVE-2026-101499](../entries/2026/100000/CVE-2026-101499) 📄 | WebCenter Sites | 3.1 9.8 (Oracle) | Oracle WebCenter Sites 12.2.1.4.0、14.1.2.0.0 | October 2026 Critical Patch Update |
+| [CVE-2026-101521](../entries/2026/100000/CVE-2026-101521) 📄 | APEX | 3.1 9.8 (Oracle) | Oracle APEX 24.1.0–24.1.21、24.2.0–24.2.20、26.1.0–26.1.4 | October 2026 Critical Patch Update |
+| [CVE-2026-101767](../entries/2026/100000/CVE-2026-101767) 📄 | Application Object Library | 3.1 9.8 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Application Object Library，Core 元件） | October 2026 Critical Patch Update |
+| [CVE-2026-101808](../entries/2026/100000/CVE-2026-101808) 📄 | Product Workbench | 3.1 9.1 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Product Workbench，WebUI 元件） | October 2026 Critical Patch Update |
+| [CVE-2026-102435](../entries/2026/100000/CVE-2026-102435) 📄 | Ultra Addons for Contact Form 7 | 3.1 9.8 (Wordfence) | Ultra Addons for Contact Form 7 ≤3.5.54（需啟用 PDF Generator 附加元件與 Contact Form 7 表單） | 廠商已發佈修復（3.5.54 之後版本） |
+| [CVE-2026-103039](../entries/2026/100000/CVE-2026-103039) 📄 | Gravity Forms | 3.1 9.8 (Wordfence) | Gravity Forms ≤3.1.2 | 廠商已發佈修復（3.1.2 之後版本） |
+| [CVE-2026-104014](../entries/2026/100000/CVE-2026-104014) 📄 | Naimur Email OTP Verification for WooCommerce | 3.1 9.8 (Wordfence) | Naimur Email OTP Verification for WooCommerce ≤2.1.0 | 廠商已發佈修復（2.1.0 之後版本） |
+| [CVE-2026-104351](../entries/2026/100000/CVE-2026-104351) 📄 | Adobe Campaign Classic | 3.1 9.9 (Adobe) | Adobe Campaign Classic ≤7.4.4 build 9402 | 7.4.4 build 9403 |
+| [CVE-2026-104467](../entries/2026/100000/CVE-2026-104467) 📄 | YesWiki | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | YesWiki <4.6.7（啟用公開 API 模式時） | 4.6.7 |
+| [CVE-2026-104798](../entries/2026/100000/CVE-2026-104798) 📄 | My Calendar | 3.1 9.8 (Wordfence) | My Calendar ≤3.8.7 | 廠商已發佈修復（3.8.7 之後版本） |
+| [CVE-2026-105780](../entries/2026/100000/CVE-2026-105780) 📄 | Adobe Campaign Classic | 3.1 9.9 (Adobe) | Adobe Campaign Classic ≤7.4.4 build 9402 | 7.4.4 build 9403 |
+| [CVE-2026-105859](../entries/2026/100000/CVE-2026-105859) 📄 | Payload CMS | 3.1 9.8 (GHSA) | Payload CMS <3.90.0、canary ≥4.0.0-canary.0 且 <4.0.0-canary.34 | 3.90.0、4.0.0-canary.34 |
+| [CVE-2026-106013](../entries/2026/100000/CVE-2026-106013) 📄 | Jupiter X Core | 3.1 9.8 (Wordfence) | Jupiter X Core ≤4.61.0 | 4.62.0（WordPress.org changelog 核實，v4.62.0 記「Fixed Security issue」） |
+| [CVE-2026-109220](../entries/2026/100000/CVE-2026-109220) 📄 | PDF Invoice for WooCommerce + Drag and Drop Template Builder | 3.1 9.8 (Wordfence) | PDF Invoice for WooCommerce ≤ 7.1.1 | 7.2.0 |
+| [CVE-2026-109516](../entries/2026/100000/CVE-2026-109516) 📄 | Bot for Telegram on WooCommerce | 3.1 9.8 (Wordfence) | Bot for Telegram on WooCommerce ≤ 1.3.0 | unknown |
+| [CVE-2026-110863](../entries/2026/110000/CVE-2026-110863) 📄 | Better Auth @better-auth/sso | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @better-auth/sso 1.7.0-rc.2 to <1.7.3 | 1.7.3 |
+| [CVE-2026-113580](../entries/2026/110000/CVE-2026-113580) 📄 | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager Cloud Service ≤ 2026.10.29023、AEM 6.5 Service Pack 25 及更早版本、AEM 6.5 LTS Service Pack 3 及更早版本 | Cloud Service 2026.10.29251；AEM 6.5 / 6.5 LTS：Cumulative Hotfix for GRANITE-75052 |
+| [CVE-2026-114371](../entries/2026/110000/CVE-2026-114371) 📄 | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager Cloud Service ≤ 2026.10.29023、AEM 6.5 Service Pack 25 及更早版本、AEM 6.5 LTS Service Pack 3 及更早版本 | Cloud Service 2026.10.29251；AEM 6.5 / 6.5 LTS：Cumulative Hotfix for GRANITE-75052 |
+| [CVE-2026-119017](../entries/2026/110000/CVE-2026-119017) 📄 | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager 6.5 Service Pack 25 及更早版本（Cloud Service 與 6.5 LTS 不受影響） | AEM 6.5：Cumulative Hotfix for GRANITE-75052 |
+| [CVE-2026-116386](../entries/2026/110000/CVE-2026-116386) 📄 | SMS Alert Order Notifications | 3.1 9.8 (GHSA) | SMS Alert Order Notifications <= 4.0.2 | 4.0.3 |
+| [CVE-2026-116852](../entries/2026/110000/CVE-2026-116852) 📄 | Widget Options | 3.1 9.1 (Patchstack) | Widget Options ≤ 4.2.5 | 4.2.6 |
+| [CVE-2026-118235](../entries/2026/110000/CVE-2026-118235) 📄 | SimpleForm | 3.1 9.8 (Wordfence) | SimpleForm ≤ 3.10.2 | unknown |
+| [CVE-2026-118762](../entries/2026/110000/CVE-2026-118762) 📄 | Monkeytype | 3.1 9.3 (GHSA) | Monkeytype < 26.43.0 | 26.43.0 |
+| [CVE-2026-119075](../entries/2026/110000/CVE-2026-119075) 📄 | Registration Form for WooCommerce | 3.1 9.8 (Wordfence) | Registration Form for WooCommerce ≤ 1.1.4 | 1.1.5 |
+| [CVE-2026-119506](../entries/2026/110000/CVE-2026-119506) 📄 | Frontend Admin by DynamiApps | 3.1 9.1 (Patchstack) | Frontend Admin by DynamiApps ≤ 3.30.1 | 3.30.2 |
+| [CVE-2026-120844](../entries/2026/120000/CVE-2026-120844) 📄 | miniOrange OAuth Single Sign On – SSO (OAuth Client) | 3.1 9.8 (Patchstack) | miniOrange OAuth Single Sign On – SSO (OAuth Client) ≤ 7.1.3 | unknown |
 | [CVE-2026-121889](../entries/2026/120000/CVE-2026-121889) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及更早版本（Windows） | 12.12.a / 12.11.i / 12.10.f / 12.9.a / 12.8.a |
 | [CVE-2026-121892](../entries/2026/120000/CVE-2026-121892) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及更早版本（Windows） | 12.12.a / 12.11.i / 12.10.f / 12.9.a / 12.8.a |
 | [CVE-2026-123280](../entries/2026/120000/CVE-2026-123280) | JetBrains Datalore | 3.1 9.8 (NVD); 3.1 8.1 (JetBrains) | JetBrains Datalore 2026.2.4 之前版本 | 2026.2.4 |
 | [CVE-2026-123340](../entries/2026/120000/CVE-2026-123340) | XWEB Pro | 4.0 8.5 (CISA-ADP); 3.1 9.6 (CISA-ADP) | Copeland XWEB Pro 1.16.1 之前版本 | 1.16.1 |
 | [CVE-2026-123800](../entries/2026/120000/CVE-2026-123800) | SuperTokens Core | 3.1 9.9 (GHSA) | SuperTokens Core 6.0.0 至 12.3.1（多租戶部署，各分支修復版之前） | 6.0.24 / 7.0.23 / 8.0.7 / 9.0.6 / 9.1.6 / 9.2.7 / 9.3.5 / 10.0.8 / 10.1.9 / 11.0.9 / 11.1.4 / 11.2.4 / 11.3.8 / 11.4.8 / 12.0.11 / 12.1.2 / 12.2.1 / 12.3.1 |
 | [CVE-2026-124284](../entries/2026/120000/CVE-2026-124284) | Genetec Security Center | 3.1 9.8 (Genetec) | Genetec Security Center 5.10–5.14（特定認證方式：OIDC / SAML 2.0 / AD FS WS-Trust / WS-Federation） | 5.12.2 / 5.13.3 / 5.14.1（各分支修復版） |
-| [CVE-2026-138119](../entries/2026/130000/CVE-2026-138119) | Kestra | 3.1 8.8 (GHSA); 4.0 8.7 (NVD) | Kestra before 1.3.36 | 1.3.36 |
-| [CVE-2026-12591](../entries/2026/010000/CVE-2026-12591) | ManageEngine M365 Manager Plus | 3.1 9.9 (GHSA) | M365 Manager Plus below 4818 | 4818 |
-| [CVE-2026-125160](../entries/2026/120000/CVE-2026-125160) 🔥 | TYPO3 CMS | 4.0 6.3 (TYPO3) | TYPO3 CMS 10.0.0-10.4.62, 11.0.0-11.5.56, 12.0.0-12.4.51, 13.0.0-13.4.39, 14.0.0-14.3.11 | 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, 14.3.12 LTS |
-| [CVE-2026-135402](../entries/2026/130000/CVE-2026-135402) | Ever Gauzy | 3.1 8.6 (GHSA) | Ever Gauzy < 111.42.13（GitHub 整合 webhook 未驗證 x-hub-signature-256） | 111.42.13 |
+| [CVE-2026-138119](../entries/2026/130000/CVE-2026-138119) 📄 | Kestra | 3.1 8.8 (GHSA); 4.0 8.7 (NVD) | Kestra before 1.3.36 | 1.3.36 |
+| [CVE-2026-12591](../entries/2026/010000/CVE-2026-12591) 📄 | ManageEngine M365 Manager Plus | 3.1 9.9 (GHSA) | M365 Manager Plus below 4818 | 4818 |
+| [CVE-2026-125160](../entries/2026/120000/CVE-2026-125160) 🔥 📄 | TYPO3 CMS | 4.0 6.3 (TYPO3) | TYPO3 CMS 10.0.0-10.4.62, 11.0.0-11.5.56, 12.0.0-12.4.51, 13.0.0-13.4.39, 14.0.0-14.3.11 | 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, 14.3.12 LTS |
+| [CVE-2026-135402](../entries/2026/130000/CVE-2026-135402) 📄 | Ever Gauzy | 3.1 8.6 (GHSA) | Ever Gauzy < 111.42.13（GitHub 整合 webhook 未驗證 x-hub-signature-256） | 111.42.13 |
 | [CVE-2026-15266](../entries/2026/010000/CVE-2026-15266) | IBM Concert | 3.1 9.8 (IBM) | IBM Concert 1.0–3.0.1.1 | IBM Concert Software 3.1.0 |
-| [CVE-2026-17032](../entries/2026/010000/CVE-2026-17032) | Supsystic Pro plugins | 3.1 9.8 (WPScan) | Supsystic Pro 外掛（經受損更新伺服器散佈的含惡意代碼版本） | unknown |
-| [CVE-2026-18438](../entries/2026/010000/CVE-2026-18438) | Templately (WordPress plugin) | 3.1 8.8 (Wordfence) | Templately WordPress 外掛 3.7.1 及之前版本 | 3.7.2 |
-| [CVE-2026-18452](../entries/2026/010000/CVE-2026-18452) | DMS+ (Non-Mobile) | 3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT) | DMS+（Non-Mobile），版本未註明 | unknown |
-| [CVE-2026-18949](../entries/2026/010000/CVE-2026-18949) | odh-dashboard (Open Data Hub) | 3.1 8.8 (Red Hat) | odh-dashboard（Open Data Hub） | unknown |
+| [CVE-2026-17032](../entries/2026/010000/CVE-2026-17032) 📄 | Supsystic Pro plugins | 3.1 9.8 (WPScan) | Supsystic Pro 外掛（經受損更新伺服器散佈的含惡意代碼版本） | unknown |
+| [CVE-2026-18438](../entries/2026/010000/CVE-2026-18438) 📄 | Templately (WordPress plugin) | 3.1 8.8 (Wordfence) | Templately WordPress 外掛 3.7.1 及之前版本 | 3.7.2 |
+| [CVE-2026-18452](../entries/2026/010000/CVE-2026-18452) 📄 | DMS+ (Non-Mobile) | 3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT) | DMS+（Non-Mobile），版本未註明 | unknown |
+| [CVE-2026-18949](../entries/2026/010000/CVE-2026-18949) 📄 | odh-dashboard (Open Data Hub) | 3.1 8.8 (Red Hat) | odh-dashboard（Open Data Hub） | unknown |
 | [CVE-2018-11776](../entries/2018/010000/CVE-2018-11776) | Apache Struts | 3.1 8.1 (NVD) | Apache Struts 2.3–2.3.34、2.5–2.5.16 | Struts 2.3.35、2.5.17 |
 | [CVE-2018-15133](../entries/2018/010000/CVE-2018-15133) | Laravel Framework | 3.1 8.1 (NVD) | Laravel Framework 5.5.40 之前、5.6.x–5.6.29 | Laravel 5.5.41、5.6.30 |
 | [CVE-2019-11581](../entries/2019/010000/CVE-2019-11581) | Jira Server and Data Center | 3.1 9.8 (NVD) | Jira Server／Data Center 4.4.0–7.6.13、7.7.0–7.13.4、8.0.0–8.0.2、8.1.0–8.1.1、8.2.0–8.2.2 | 7.6.14、7.13.5、8.0.3、8.1.2、8.2.3 |
@@ -353,25 +353,25 @@
 | [CVE-2026-15014](../entries/2026/010000/CVE-2026-15014) | SMS Alert | 3.1 9.8 (Wordfence) | SMS Alert ≤3.9.7 |  |
 | [CVE-2026-27544](../entries/2026/020000/CVE-2026-27544) | QA Analytics | 3.1 10.0 (Patchstack) | QA Analytics ≤5.2.0.0 | 5.2.0.1 |
 | [CVE-2026-44986](../entries/2026/040000/CVE-2026-44986) | Penpot | 3.1 9.9 (GHSA) | Penpot 2.14.5 之前 | 2.14.5 |
-| [CVE-2026-108390](../entries/2026/100000/CVE-2026-108390) | Hestia Control Panel | 3.1 9.9 (GitHub_M) | Hestia Control Panel 1.9.7 至 1.10.4 |  |
-| [CVE-2026-109218](../entries/2026/100000/CVE-2026-109218) | Contact Manager | 3.1 9.8 (Wordfence) | Contact Manager ≤ 9.1.2 | 9.1.3 |
-| [CVE-2026-110002](../entries/2026/110000/CVE-2026-110002) | Snazzy Social Media Feed | 3.1 9.8 (Wordfence) | Snazzy Social Media Feed ≤ 2.5 |  |
-| [CVE-2026-110392](../entries/2026/110000/CVE-2026-110392) | QA-Board | 3.1 9.8 (samsung.tv_appliance) | QA-Board（影響版本見通告） |  |
-| [CVE-2026-121349](../entries/2026/120000/CVE-2026-121349) | Adobe Connect | 3.1 9.6 (adobe) | Adobe Connect 12.8 / 12.9 / 12.10 / 12.11 / 12.12（各分支上限見通告） | 12.8.a / 12.9.a / 12.10.f / 12.11.i / 12.12.a |
-| [CVE-2026-124490](../entries/2026/120000/CVE-2026-124490) 🔥 | OpenEMR | 4.0 9.4 (VulnCheck); 3.1 9.1 (VulnCheck) | OpenEMR < 8.3.0 | 8.3.0 |
-| [CVE-2026-126800](../entries/2026/120000/CVE-2026-126800) | @hydrooj/ui-default | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | @hydrooj/ui-default < 4.59.1 | 4.59.1 |
-| [CVE-2026-32558](../entries/2026/030000/CVE-2026-32558) | Affiliate Pro - Affiliate Program for WooCommerce & WordPress | 3.1 9.8 (Patchstack) | Affiliate Pro ≤ 8.9.1 |  |
-| [CVE-2026-32563](../entries/2026/030000/CVE-2026-32563) | ACPT (Pro) - Custom Post Types Plugin for WordPress | 3.1 9.8 (Patchstack) | ACPT (Pro) ≤ 2.0.63 |  |
-| [CVE-2026-41939](../entries/2026/040000/CVE-2026-41939) | Care Everywhere Gateway | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Care Everywhere Gateway 14.3.10 |  |
-| [CVE-2026-54384](../entries/2026/050000/CVE-2026-54384) | VitaFit | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | VitaFit 雲端 API（2026-10-30 之前） | 2026-10-30 之後已修復（雲端） |
-| [CVE-2026-54856](../entries/2026/050000/CVE-2026-54856) | RexCoin | 3.1 9.8 (Patchstack) | RexCoin ≤ 1.2.6 |  |
-| [CVE-2026-106621](../entries/2026/100000/CVE-2026-106621) | Adobe ColdFusion | 3.1 9.1 (Adobe) | Adobe ColdFusion（APSB26-144） | unknown |
-| [CVE-2026-13716](../entries/2026/010000/CVE-2026-13716) | Crafty Controller | 3.1 9.1 (GitLab) | Crafty Controller | unknown |
+| [CVE-2026-108390](../entries/2026/100000/CVE-2026-108390) 📄 | Hestia Control Panel | 3.1 9.9 (GitHub_M) | Hestia Control Panel 1.9.7 至 1.10.4 |  |
+| [CVE-2026-109218](../entries/2026/100000/CVE-2026-109218) 📄 | Contact Manager | 3.1 9.8 (Wordfence) | Contact Manager ≤ 9.1.2 | 9.1.3 |
+| [CVE-2026-110002](../entries/2026/110000/CVE-2026-110002) 📄 | Snazzy Social Media Feed | 3.1 9.8 (Wordfence) | Snazzy Social Media Feed ≤ 2.5 |  |
+| [CVE-2026-110392](../entries/2026/110000/CVE-2026-110392) 📄 | QA-Board | 3.1 9.8 (samsung.tv_appliance) | QA-Board（影響版本見通告） |  |
+| [CVE-2026-121349](../entries/2026/120000/CVE-2026-121349) 📄 | Adobe Connect | 3.1 9.6 (adobe) | Adobe Connect 12.8 / 12.9 / 12.10 / 12.11 / 12.12（各分支上限見通告） | 12.8.a / 12.9.a / 12.10.f / 12.11.i / 12.12.a |
+| [CVE-2026-124490](../entries/2026/120000/CVE-2026-124490) 🔥 📄 | OpenEMR | 4.0 9.4 (VulnCheck); 3.1 9.1 (VulnCheck) | OpenEMR < 8.3.0 | 8.3.0 |
+| [CVE-2026-126800](../entries/2026/120000/CVE-2026-126800) 📄 | @hydrooj/ui-default | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | @hydrooj/ui-default < 4.59.1 | 4.59.1 |
+| [CVE-2026-32558](../entries/2026/030000/CVE-2026-32558) 📄 | Affiliate Pro - Affiliate Program for WooCommerce & WordPress | 3.1 9.8 (Patchstack) | Affiliate Pro ≤ 8.9.1 |  |
+| [CVE-2026-32563](../entries/2026/030000/CVE-2026-32563) 📄 | ACPT (Pro) - Custom Post Types Plugin for WordPress | 3.1 9.8 (Patchstack) | ACPT (Pro) ≤ 2.0.63 |  |
+| [CVE-2026-41939](../entries/2026/040000/CVE-2026-41939) 📄 | Care Everywhere Gateway | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Care Everywhere Gateway 14.3.10 |  |
+| [CVE-2026-54384](../entries/2026/050000/CVE-2026-54384) 📄 | VitaFit | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | VitaFit 雲端 API（2026-10-30 之前） | 2026-10-30 之後已修復（雲端） |
+| [CVE-2026-54856](../entries/2026/050000/CVE-2026-54856) 📄 | RexCoin | 3.1 9.8 (Patchstack) | RexCoin ≤ 1.2.6 |  |
+| [CVE-2026-106621](../entries/2026/100000/CVE-2026-106621) 📄 | Adobe ColdFusion | 3.1 9.1 (Adobe) | Adobe ColdFusion（APSB26-144） | unknown |
+| [CVE-2026-13716](../entries/2026/010000/CVE-2026-13716) 📄 | Crafty Controller | 3.1 9.1 (GitLab) | Crafty Controller | unknown |
 | [CVE-2026-129167](../entries/2026/120000/CVE-2026-129167) | SeaDoc converter | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | SeaDoc converter 2.0.4 before 2.0.11, 3.0.0 before 3.0.8 | 2.0.11 / 3.0.8 |
 | [CVE-2026-130747](../entries/2026/130000/CVE-2026-130747) | Grav | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | Grav before 1.7.53.7, 2.x before 2.2.18 | 1.7.53.7 / 2.2.18 |
 | [CVE-2026-134173](../entries/2026/130000/CVE-2026-134173) | File Upload plugin | 3.1 9.1 (Wordfence) | WordPress File Upload plugin up to 5.3.1 | unknown |
 | [CVE-2023-51409](../entries/2023/050000/CVE-2023-51409) | AI Engine: ChatGPT Chatbot | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | AI Engine ≤ 1.9.98 | unknown |
-| [CVE-2024-50498](../entries/2024/050000/CVE-2024-50498) | WP Query Console | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | WP Query Console ≤ 1.0 | unknown |
+| [CVE-2024-50498](../entries/2024/050000/CVE-2024-50498) 📄 | WP Query Console | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | WP Query Console ≤ 1.0 | unknown |
 | [CVE-2024-50526](../entries/2024/050000/CVE-2024-50526) | Multi Purpose Mail Form | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | Multi Purpose Mail Form ≤ 1.0.2 | unknown |
 | [CVE-2024-51791](../entries/2024/050000/CVE-2024-51791) | Forms | 3.1 10.0 (Patchstack) | Forms ≤ 2.8.0 | unknown |
 | [CVE-2024-51793](../entries/2024/050000/CVE-2024-51793) | RepairBuddy | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | RepairBuddy ≤ 3.8115 | unknown |
@@ -396,91 +396,91 @@
 | [CVE-2026-67351](../entries/2026/060000/CVE-2026-67351) | Serendipity | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Serendipity < 2.6.1 | 2.6.1 |
 | [CVE-2026-67595](../entries/2026/060000/CVE-2026-67595) 🦠 | VaahCMS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | VaahCMS 2.0.0–2.3.4 | unknown |
 | [CVE-2026-67611](../entries/2026/060000/CVE-2026-67611) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR ≤ 8.2.0 | unknown |
-| [CVE-2026-68587](../entries/2026/060000/CVE-2026-68587) | SiYuan | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | SiYuan < v3.7.3 | v3.7.3 |
-| [CVE-2026-69102](../entries/2026/060000/CVE-2026-69102) | MaxKey | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | MaxKey | commit 6cda394 |
-| [CVE-2026-71067](../entries/2026/070000/CVE-2026-71067) | Oracle Agile PLM MCAD Connector | 3.1 8.8 (Oracle) | Oracle Agile PLM MCAD Connector 3.6 | unknown |
-| [CVE-2026-71150](../entries/2026/070000/CVE-2026-71150) | Oracle Hyperion Financial Management | 3.1 8.8 (Oracle) | Oracle Hyperion Financial Management 11.2.25.0.000 | unknown |
-| [CVE-2026-71271](../entries/2026/070000/CVE-2026-71271) | memos | 3.1 8.5 (TuranSec) | usememos memos | unknown |
-| [CVE-2026-72856](../entries/2026/070000/CVE-2026-72856) | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 3.40.0（自託管實例） | 3.40.0 |
-| [CVE-2026-73532](../entries/2026/070000/CVE-2026-73532) 🔥 🦠 | Fluent Forms Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Fluent Forms Pro 6.2.7（受篡改構建） | 6.2.8+ |
-| [CVE-2026-73533](../entries/2026/070000/CVE-2026-73533) 🔥 🦠 | Ninja Tables Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ninja Tables Pro 5.2.11（受篡改構建） | 5.2.13+ |
+| [CVE-2026-68587](../entries/2026/060000/CVE-2026-68587) 📄 | SiYuan | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | SiYuan < v3.7.3 | v3.7.3 |
+| [CVE-2026-69102](../entries/2026/060000/CVE-2026-69102) 📄 | MaxKey | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | MaxKey | commit 6cda394 |
+| [CVE-2026-71067](../entries/2026/070000/CVE-2026-71067) 📄 | Oracle Agile PLM MCAD Connector | 3.1 8.8 (Oracle) | Oracle Agile PLM MCAD Connector 3.6 | unknown |
+| [CVE-2026-71150](../entries/2026/070000/CVE-2026-71150) 📄 | Oracle Hyperion Financial Management | 3.1 8.8 (Oracle) | Oracle Hyperion Financial Management 11.2.25.0.000 | unknown |
+| [CVE-2026-71271](../entries/2026/070000/CVE-2026-71271) 📄 | memos | 3.1 8.5 (TuranSec) | usememos memos | unknown |
+| [CVE-2026-72856](../entries/2026/070000/CVE-2026-72856) 📄 | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 3.40.0（自託管實例） | 3.40.0 |
+| [CVE-2026-73532](../entries/2026/070000/CVE-2026-73532) 🔥 🦠 📄 | Fluent Forms Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Fluent Forms Pro 6.2.7（受篡改構建） | 6.2.8+ |
+| [CVE-2026-73533](../entries/2026/070000/CVE-2026-73533) 🔥 🦠 📄 | Ninja Tables Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ninja Tables Pro 5.2.11（受篡改構建） | 5.2.13+ |
 | [CVE-2026-73680](../entries/2026/070000/CVE-2026-73680) | Cockpit CMS | 3.1 8.8 (NVD) | Cockpit CMS ≤ 2.14.0 |  |
-| [CVE-2026-76010](../entries/2026/070000/CVE-2026-76010) | NextGEN Gallery | 3.1 8.8 (Wordfence) | NextGEN Gallery ≤ 4.4.1 | 4.5.0 |
-| [CVE-2026-76913](../entries/2026/070000/CVE-2026-76913) | NotrinosERP | 3.1 8.8 (GitHub_M) | NotrinosERP 1.0.0 至 1.1.0 之前版本 | 1.1.0 |
-| [CVE-2026-76981](../entries/2026/070000/CVE-2026-76981) | ManageEngine ADAudit Plus | 3.1 8.8 (Zohocorp) | ADAudit Plus 8711 之前版本 | 8711 |
-| [CVE-2026-77931](../entries/2026/070000/CVE-2026-77931) | MoviePilot | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | MoviePilot 至 3.1.5 | unknown |
-| [CVE-2026-78262](../entries/2026/070000/CVE-2026-78262) | WP Project Manager (WordPress plugin) | 3.1 9.8 (Patchstack) | WP Project Manager ≤ 4.0.6 | unknown |
-| [CVE-2026-79774](../entries/2026/070000/CVE-2026-79774) | Winter CMS | 4.0 9.3 (VulnCheck); 3.1 8.4 (VulnCheck) | Winter CMS 1.2.13 之前版本 | 1.2.13 |
-| [CVE-2026-81534](../entries/2026/080000/CVE-2026-81534) | Email Customizer for WooCommerce (Pro) | 3.1 8.8 (Wordfence) | Email Customizer for WooCommerce (Pro) ≤ 3.9.5 | unknown |
-| [CVE-2026-82026](../entries/2026/080000/CVE-2026-82026) | Radar | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Radar 1.12.2 之前版本 | 1.12.2 |
-| [CVE-2026-83363](../entries/2026/080000/CVE-2026-83363) | Oracle Contract Lifecycle Management for Public Sector | 3.1 8.8 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Award/PO 元件） | unknown |
-| [CVE-2026-83393](../entries/2026/080000/CVE-2026-83393) | Oracle Product Hub | 3.1 8.5 (Oracle) | Oracle Product Hub 12.2.3–12.2.15（Internal Operations 元件） | unknown |
-| [CVE-2026-83402](../entries/2026/080000/CVE-2026-83402) | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件） | unknown |
-| [CVE-2026-85295](../entries/2026/080000/CVE-2026-85295) | Chartbrew | 3.1 9.8 (GitHub) | Chartbrew 5.2.3 之前版本 | 5.2.3 |
-| [CVE-2026-85632](../entries/2026/080000/CVE-2026-85632) | WooCommerce Virtual POS Module | 3.1 9.1 (USOM) | Sipay WooCommerce Virtual POS Module 26.8.3 至 26.9.1 之前版本 | 26.9.1 |
-| [CVE-2026-85659](../entries/2026/080000/CVE-2026-85659) | PilotPress (WordPress plugin) | 3.1 8.8 (Wordfence) | PilotPress WordPress 外掛 2.0.43 及之前版本 | unknown |
-| [CVE-2026-85714](../entries/2026/080000/CVE-2026-85714) | Stirling-PDF | 3.1 9.1 (GitHub) | Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式） | 2.13.2 |
-| [CVE-2026-87251](../entries/2026/080000/CVE-2026-87251) | Oracle Access Manager | 3.1 9.8 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine） | unknown |
-| [CVE-2026-87263](../entries/2026/080000/CVE-2026-87263) | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、26.01.0.0.0（Analytics Server） | unknown |
-| [CVE-2023-54424](../entries/2023/050000/CVE-2023-54424) | JIESHUN JieLink+ Intelligent Terminal Operation Platform | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | JieLink+ Intelligent Terminal Operation Platform（影響版本未註明） | unknown |
-| [CVE-2023-54425](../entries/2023/050000/CVE-2023-54425) 🔥 | Kedacom Phoenix Surveillance Platform | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L | unknown |
-| [CVE-2026-69178](../entries/2026/060000/CVE-2026-69178) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
-| [CVE-2026-69179](../entries/2026/060000/CVE-2026-69179) | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
-| [CVE-2026-91241](../entries/2026/090000/CVE-2026-91241) | Oracle Business Intelligence Enterprise Edition | 3.1 9.1 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web Administration） | unknown |
-| [CVE-2026-139990](../entries/2026/130000/CVE-2026-139990) | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |
-| [CVE-2026-89435](../entries/2026/080000/CVE-2026-89435) | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
-| [CVE-2026-9273](../entries/2026/000000/CVE-2026-9273) | Kadence Memberships | 3.1 9.3 (Wordfence) | Kadence Memberships（WordPress）4.0.0 及之前版本 | 4.0.1 |
-| [CVE-2026-93584](../entries/2026/090000/CVE-2026-93584) | OTRS | 3.1 8.6 (OTRS) | OTRS 2024.3.1–2026.8.1（Survey 元件） | unknown |
-| [CVE-2026-96408](../entries/2026/090000/CVE-2026-96408) | Movable Type | 4.0 9.3 (JPCERT); 3.0 9.4 (JPCERT) | Movable Type（升級腳本） | unknown |
+| [CVE-2026-76010](../entries/2026/070000/CVE-2026-76010) 📄 | NextGEN Gallery | 3.1 8.8 (Wordfence) | NextGEN Gallery ≤ 4.4.1 | 4.5.0 |
+| [CVE-2026-76913](../entries/2026/070000/CVE-2026-76913) 📄 | NotrinosERP | 3.1 8.8 (GitHub_M) | NotrinosERP 1.0.0 至 1.1.0 之前版本 | 1.1.0 |
+| [CVE-2026-76981](../entries/2026/070000/CVE-2026-76981) 📄 | ManageEngine ADAudit Plus | 3.1 8.8 (Zohocorp) | ADAudit Plus 8711 之前版本 | 8711 |
+| [CVE-2026-77931](../entries/2026/070000/CVE-2026-77931) 📄 | MoviePilot | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | MoviePilot 至 3.1.5 | unknown |
+| [CVE-2026-78262](../entries/2026/070000/CVE-2026-78262) 📄 | WP Project Manager (WordPress plugin) | 3.1 9.8 (Patchstack) | WP Project Manager ≤ 4.0.6 | unknown |
+| [CVE-2026-79774](../entries/2026/070000/CVE-2026-79774) 📄 | Winter CMS | 4.0 9.3 (VulnCheck); 3.1 8.4 (VulnCheck) | Winter CMS 1.2.13 之前版本 | 1.2.13 |
+| [CVE-2026-81534](../entries/2026/080000/CVE-2026-81534) 📄 | Email Customizer for WooCommerce (Pro) | 3.1 8.8 (Wordfence) | Email Customizer for WooCommerce (Pro) ≤ 3.9.5 | unknown |
+| [CVE-2026-82026](../entries/2026/080000/CVE-2026-82026) 📄 | Radar | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Radar 1.12.2 之前版本 | 1.12.2 |
+| [CVE-2026-83363](../entries/2026/080000/CVE-2026-83363) 📄 | Oracle Contract Lifecycle Management for Public Sector | 3.1 8.8 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Award/PO 元件） | unknown |
+| [CVE-2026-83393](../entries/2026/080000/CVE-2026-83393) 📄 | Oracle Product Hub | 3.1 8.5 (Oracle) | Oracle Product Hub 12.2.3–12.2.15（Internal Operations 元件） | unknown |
+| [CVE-2026-83402](../entries/2026/080000/CVE-2026-83402) 📄 | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件） | unknown |
+| [CVE-2026-85295](../entries/2026/080000/CVE-2026-85295) 📄 | Chartbrew | 3.1 9.8 (GitHub) | Chartbrew 5.2.3 之前版本 | 5.2.3 |
+| [CVE-2026-85632](../entries/2026/080000/CVE-2026-85632) 📄 | WooCommerce Virtual POS Module | 3.1 9.1 (USOM) | Sipay WooCommerce Virtual POS Module 26.8.3 至 26.9.1 之前版本 | 26.9.1 |
+| [CVE-2026-85659](../entries/2026/080000/CVE-2026-85659) 📄 | PilotPress (WordPress plugin) | 3.1 8.8 (Wordfence) | PilotPress WordPress 外掛 2.0.43 及之前版本 | unknown |
+| [CVE-2026-85714](../entries/2026/080000/CVE-2026-85714) 📄 | Stirling-PDF | 3.1 9.1 (GitHub) | Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式） | 2.13.2 |
+| [CVE-2026-87251](../entries/2026/080000/CVE-2026-87251) 📄 | Oracle Access Manager | 3.1 9.8 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine） | unknown |
+| [CVE-2026-87263](../entries/2026/080000/CVE-2026-87263) 📄 | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、26.01.0.0.0（Analytics Server） | unknown |
+| [CVE-2023-54424](../entries/2023/050000/CVE-2023-54424) 📄 | JIESHUN JieLink+ Intelligent Terminal Operation Platform | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | JieLink+ Intelligent Terminal Operation Platform（影響版本未註明） | unknown |
+| [CVE-2023-54425](../entries/2023/050000/CVE-2023-54425) 🔥 📄 | Kedacom Phoenix Surveillance Platform | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L | unknown |
+| [CVE-2026-69178](../entries/2026/060000/CVE-2026-69178) 📄 | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
+| [CVE-2026-69179](../entries/2026/060000/CVE-2026-69179) 📄 | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
+| [CVE-2026-91241](../entries/2026/090000/CVE-2026-91241) 📄 | Oracle Business Intelligence Enterprise Edition | 3.1 9.1 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web Administration） | unknown |
+| [CVE-2026-139990](../entries/2026/130000/CVE-2026-139990) 📄 | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |
+| [CVE-2026-89435](../entries/2026/080000/CVE-2026-89435) 📄 | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
+| [CVE-2026-9273](../entries/2026/000000/CVE-2026-9273) 📄 | Kadence Memberships | 3.1 9.3 (Wordfence) | Kadence Memberships（WordPress）4.0.0 及之前版本 | 4.0.1 |
+| [CVE-2026-93584](../entries/2026/090000/CVE-2026-93584) 📄 | OTRS | 3.1 8.6 (OTRS) | OTRS 2024.3.1–2026.8.1（Survey 元件） | unknown |
+| [CVE-2026-96408](../entries/2026/090000/CVE-2026-96408) 📄 | Movable Type | 4.0 9.3 (JPCERT); 3.0 9.4 (JPCERT) | Movable Type（升級腳本） | unknown |
 | [CVE-2026-97291](../entries/2026/090000/CVE-2026-97291) | Schema & Structured Data for WP & AMP | 3.1 8.8 (Patchstack) | Schema & Structured Data for WP & AMP ≤ 1.66 | unknown |
 | [CVE-2026-97657](../entries/2026/090000/CVE-2026-97657) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (Wordfence) | Abandoned Cart Pro for WooCommerce ≤ 10.8.0 | unknown |
-| [CVE-2026-30956](../entries/2026/030000/CVE-2026-30956) | OneUptime | 3.1 9.9 (GHSA) | OneUptime 10.0.21 之前版本 | 10.0.21 |
-| [CVE-2026-125855](../entries/2026/120000/CVE-2026-125855) | ELEX WordPress HelpDesk & Customer Ticketing System | 3.1 9.8 (Patchstack) | ELEX WordPress HelpDesk & Customer Ticketing System ≤ 3.3.9 | 3.4.0 |
-| [CVE-2026-125615](../entries/2026/120000/CVE-2026-125615) 🔥 | Movable Type | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | Movable Type / Movable Type Advanced 9.3.1 及之前（9.3 系）、9.0.11 及之前（9.0 系）、8.8.7 及之前（8.8 系）；Movable Type Premium / Premium Advanced Edition 同系版本；EOL 版本 3.3 起全部 | 9.3.2、9.0.12、8.8.8；Movable Type Premium 9.3.2、9.0.12、2.20 |
-| [CVE-2026-133349](../entries/2026/130000/CVE-2026-133349) 🔥 | EDocman | 4.0 8.7 (Joomla) | EDocman 4.3 之前版本（Joomla 擴充套件 com_edocman） | 4.3 |
-| [CVE-2026-91622](../entries/2026/090000/CVE-2026-91622) | Oracle Agile Product Lifecycle Management for Process | 3.1 9.3 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
-| [CVE-2026-101594](../entries/2026/100000/CVE-2026-101594) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
-| [CVE-2026-101596](../entries/2026/100000/CVE-2026-101596) | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
-| [CVE-2026-121351](../entries/2026/120000/CVE-2026-121351) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121352](../entries/2026/120000/CVE-2026-121352) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121353](../entries/2026/120000/CVE-2026-121353) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121354](../entries/2026/120000/CVE-2026-121354) | Adobe Connect | 3.1 9.9 (Adobe); 3.1 7.7 (NVD) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121355](../entries/2026/120000/CVE-2026-121355) | Adobe Connect | 3.1 9.1 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121356](../entries/2026/120000/CVE-2026-121356) | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121887](../entries/2026/120000/CVE-2026-121887) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121894](../entries/2026/120000/CVE-2026-121894) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121896](../entries/2026/120000/CVE-2026-121896) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121898](../entries/2026/120000/CVE-2026-121898) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121902](../entries/2026/120000/CVE-2026-121902) | Adobe Connect | 3.1 9.4 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121904](../entries/2026/120000/CVE-2026-121904) | Adobe Connect | 3.1 9.6 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121906](../entries/2026/120000/CVE-2026-121906) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121908](../entries/2026/120000/CVE-2026-121908) | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121913](../entries/2026/120000/CVE-2026-121913) | Adobe Connect | 3.1 8.8 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-122102](../entries/2026/120000/CVE-2026-122102) | Adobe Connect | 3.1 8.7 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-135399](../entries/2026/130000/CVE-2026-135399) | Ever Gauzy | 3.1 8.8 (GHSA) | Ever Gauzy 111.42.10 之前版本 | 111.42.10 |
-| [CVE-2026-76075](../entries/2026/070000/CVE-2026-76075) | Warehouse Cargo | 3.1 8.8 (Wordfence) | Warehouse Cargo ≤2.7.4 | 2.7.5 |
-| [CVE-2026-82490](../entries/2026/080000/CVE-2026-82490) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
-| [CVE-2026-82491](../entries/2026/080000/CVE-2026-82491) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
-| [CVE-2026-82492](../entries/2026/080000/CVE-2026-82492) | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
-| [CVE-2026-137467](../entries/2026/130000/CVE-2026-137467) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SiYuan <3.8.11 | 3.8.11 |
-| [CVE-2026-91579](../entries/2026/090000/CVE-2026-91579) | Oracle BI Publisher | 3.1 8.8 (Oracle) | Oracle BI Publisher 8.2.0.0.0, 12.2.1.4.0, 26.01.0.0.0 |  |
-| [CVE-2026-137585](../entries/2026/130000/CVE-2026-137585) | Bazarr | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Bazarr 1.4.4–<1.6.1-beta.29 (Windows) | v1.6.1-beta.29 |
-| [CVE-2026-115935](../entries/2026/110000/CVE-2026-115935) | Craft CMS | 4.0 8.7 (GHSA); 3.1 8.8 (GHSA) | Craft CMS 4.0.0–4.18.8、5.0.0–5.11.1 | 4.18.9 / 5.11.2 |
-| [CVE-2026-133525](../entries/2026/130000/CVE-2026-133525) | Fusion Builder | 3.1 8.8 (Patchstack) | Fusion Builder <3.17.1 | 3.17.1 |
+| [CVE-2026-30956](../entries/2026/030000/CVE-2026-30956) 📄 | OneUptime | 3.1 9.9 (GHSA) | OneUptime 10.0.21 之前版本 | 10.0.21 |
+| [CVE-2026-125855](../entries/2026/120000/CVE-2026-125855) 📄 | ELEX WordPress HelpDesk & Customer Ticketing System | 3.1 9.8 (Patchstack) | ELEX WordPress HelpDesk & Customer Ticketing System ≤ 3.3.9 | 3.4.0 |
+| [CVE-2026-125615](../entries/2026/120000/CVE-2026-125615) 🔥 📄 | Movable Type | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | Movable Type / Movable Type Advanced 9.3.1 及之前（9.3 系）、9.0.11 及之前（9.0 系）、8.8.7 及之前（8.8 系）；Movable Type Premium / Premium Advanced Edition 同系版本；EOL 版本 3.3 起全部 | 9.3.2、9.0.12、8.8.8；Movable Type Premium 9.3.2、9.0.12、2.20 |
+| [CVE-2026-133349](../entries/2026/130000/CVE-2026-133349) 🔥 📄 | EDocman | 4.0 8.7 (Joomla) | EDocman 4.3 之前版本（Joomla 擴充套件 com_edocman） | 4.3 |
+| [CVE-2026-91622](../entries/2026/090000/CVE-2026-91622) 📄 | Oracle Agile Product Lifecycle Management for Process | 3.1 9.3 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
+| [CVE-2026-101594](../entries/2026/100000/CVE-2026-101594) 📄 | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
+| [CVE-2026-101596](../entries/2026/100000/CVE-2026-101596) 📄 | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
+| [CVE-2026-121351](../entries/2026/120000/CVE-2026-121351) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121352](../entries/2026/120000/CVE-2026-121352) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121353](../entries/2026/120000/CVE-2026-121353) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121354](../entries/2026/120000/CVE-2026-121354) 📄 | Adobe Connect | 3.1 9.9 (Adobe); 3.1 7.7 (NVD) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121355](../entries/2026/120000/CVE-2026-121355) 📄 | Adobe Connect | 3.1 9.1 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121356](../entries/2026/120000/CVE-2026-121356) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121887](../entries/2026/120000/CVE-2026-121887) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121894](../entries/2026/120000/CVE-2026-121894) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121896](../entries/2026/120000/CVE-2026-121896) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121898](../entries/2026/120000/CVE-2026-121898) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121902](../entries/2026/120000/CVE-2026-121902) 📄 | Adobe Connect | 3.1 9.4 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121904](../entries/2026/120000/CVE-2026-121904) 📄 | Adobe Connect | 3.1 9.6 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121906](../entries/2026/120000/CVE-2026-121906) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121908](../entries/2026/120000/CVE-2026-121908) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-121913](../entries/2026/120000/CVE-2026-121913) 📄 | Adobe Connect | 3.1 8.8 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-122102](../entries/2026/120000/CVE-2026-122102) 📄 | Adobe Connect | 3.1 8.7 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-135399](../entries/2026/130000/CVE-2026-135399) 📄 | Ever Gauzy | 3.1 8.8 (GHSA) | Ever Gauzy 111.42.10 之前版本 | 111.42.10 |
+| [CVE-2026-76075](../entries/2026/070000/CVE-2026-76075) 📄 | Warehouse Cargo | 3.1 8.8 (Wordfence) | Warehouse Cargo ≤2.7.4 | 2.7.5 |
+| [CVE-2026-82490](../entries/2026/080000/CVE-2026-82490) 📄 | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
+| [CVE-2026-82491](../entries/2026/080000/CVE-2026-82491) 📄 | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
+| [CVE-2026-82492](../entries/2026/080000/CVE-2026-82492) 📄 | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
+| [CVE-2026-137467](../entries/2026/130000/CVE-2026-137467) 📄 | SiYuan | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SiYuan <3.8.11 | 3.8.11 |
+| [CVE-2026-91579](../entries/2026/090000/CVE-2026-91579) 📄 | Oracle BI Publisher | 3.1 8.8 (Oracle) | Oracle BI Publisher 8.2.0.0.0, 12.2.1.4.0, 26.01.0.0.0 |  |
+| [CVE-2026-137585](../entries/2026/130000/CVE-2026-137585) 📄 | Bazarr | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Bazarr 1.4.4–<1.6.1-beta.29 (Windows) | v1.6.1-beta.29 |
+| [CVE-2026-115935](../entries/2026/110000/CVE-2026-115935) 📄 | Craft CMS | 4.0 8.7 (GHSA); 3.1 8.8 (GHSA) | Craft CMS 4.0.0–4.18.8、5.0.0–5.11.1 | 4.18.9 / 5.11.2 |
+| [CVE-2026-133525](../entries/2026/130000/CVE-2026-133525) 📄 | Fusion Builder | 3.1 8.8 (Patchstack) | Fusion Builder <3.17.1 | 3.17.1 |
 | [CVE-2026-134705](../entries/2026/130000/CVE-2026-134705) | miniOrange OTP Verification | 3.1 8.8 (Patchstack) | miniorange-otp-verification ≤5.6.2 |  |
 | [CVE-2026-134708](../entries/2026/130000/CVE-2026-134708) | Video Share VOD | 3.1 8.6 (Patchstack) | Video Share VOD ≤3.15.1 |  |
 | [CVE-2026-134716](../entries/2026/130000/CVE-2026-134716) | Ninja Charts | 3.1 8.8 (Patchstack) | Ninja Charts ≤3.5.0 |  |
 | [CVE-2026-134986](../entries/2026/130000/CVE-2026-134986) | SureCart | 3.1 8.8 (Patchstack) | SureCart ≤4.13.1 |  |
 | [CVE-2026-136240](../entries/2026/130000/CVE-2026-136240) | PDF Invoice for WooCommerce + Drag and Drop Template Builder | 3.1 9.1 (Wordfence) | PDF Invoice for WooCommerce ≤7.2.0 | 7.2.1 |
 | [CVE-2026-137526](../entries/2026/130000/CVE-2026-137526) | ToolJet | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | ToolJet <3.21.96-LTS | 3.21.96-LTS |
-| [moxa-mgate-5121-2026-arping-command-injection](../entries/misc/moxa-mgate-5121-2026-arping-command-injection) | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
-| [moxa-mgate-5121-2026-diff-command-injection](../entries/misc/moxa-mgate-5121-2026-diff-command-injection) | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
-| [CVE-2026-140385](../entries/2026/140000/CVE-2026-140385) | phpMyFAQ | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | phpMyFAQ 4.1.7 before 4.1.12 | 4.1.12 |
-| [CVE-2026-124997](../entries/2026/120000/CVE-2026-124997) | WP Remote Users Sync | 3.1 9.8 (Wordfence) | WP Remote Users Sync ≤ 2.3.0 | 2.4.0 |
-| [CVE-2026-141599](../entries/2026/140000/CVE-2026-141599) | Trigger.dev | 4.0 8.7 (VulnCheck); 3.1 8.3 (GHSA) | Trigger.dev 4.5.1–4.8.9 | 4.8.10 |
-| [CVE-2026-119067](../entries/2026/110000/CVE-2026-119067) | Uploadcare File Uploader and Adaptive Delivery | 3.1 8.8 (Wordfence) | Uploadcare File Uploader and Adaptive Delivery <=3.1.0 | unknown |
-| [CVE-2026-119231](../entries/2026/110000/CVE-2026-119231) | 3D Print Pricing Calculator | 3.1 9.1 (Wordfence) | 3D Print Pricing Calculator <=1.4.8.9 | 1.4.9.0 |
-| [CVE-2026-141590](../entries/2026/140000/CVE-2026-141590) | LimeSurvey | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | LimeSurvey 6.16.0 至 7.10.0 之前版本 | 7.10.0 |
+| [moxa-mgate-5121-2026-arping-command-injection](../entries/misc/moxa-mgate-5121-2026-arping-command-injection) 📄 | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
+| [moxa-mgate-5121-2026-diff-command-injection](../entries/misc/moxa-mgate-5121-2026-diff-command-injection) 📄 | Moxa MGate 5121 | 3.1 9.8 (0day Rubbish) | Moxa MGate 5121 series，firmware MGate-5121-series-firmware-v2.0（MGate 5123 同一 sysman、MGate 5192 同根因亦受影響） | 無修復 |
+| [CVE-2026-140385](../entries/2026/140000/CVE-2026-140385) 📄 | phpMyFAQ | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | phpMyFAQ 4.1.7 before 4.1.12 | 4.1.12 |
+| [CVE-2026-124997](../entries/2026/120000/CVE-2026-124997) 📄 | WP Remote Users Sync | 3.1 9.8 (Wordfence) | WP Remote Users Sync ≤ 2.3.0 | 2.4.0 |
+| [CVE-2026-141599](../entries/2026/140000/CVE-2026-141599) 📄 | Trigger.dev | 4.0 8.7 (VulnCheck); 3.1 8.3 (GHSA) | Trigger.dev 4.5.1–4.8.9 | 4.8.10 |
+| [CVE-2026-119067](../entries/2026/110000/CVE-2026-119067) 📄 | Uploadcare File Uploader and Adaptive Delivery | 3.1 8.8 (Wordfence) | Uploadcare File Uploader and Adaptive Delivery <=3.1.0 | unknown |
+| [CVE-2026-119231](../entries/2026/110000/CVE-2026-119231) 📄 | 3D Print Pricing Calculator | 3.1 9.1 (Wordfence) | 3D Print Pricing Calculator <=1.4.8.9 | 1.4.9.0 |
+| [CVE-2026-141590](../entries/2026/140000/CVE-2026-141590) 📄 | LimeSurvey | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | LimeSurvey 6.16.0 至 7.10.0 之前版本 | 7.10.0 |
 | [CVE-2026-125670](../entries/2026/120000/CVE-2026-125670) | ManageEngine ADManager Plus | 3.1 8.8 (Zohocorp) | ADManager Plus 8050 之前版本 | 8050 |
 | [CVE-2026-125682](../entries/2026/120000/CVE-2026-125682) | ManageEngine ADManager Plus | 3.1 8.8 (Zohocorp) | ADManager Plus 8043 之前版本 | 8043 |
 | [CVE-2026-125684](../entries/2026/120000/CVE-2026-125684) | ManageEngine ADManager Plus | 3.1 8.8 (Zohocorp) | ADManager Plus 8043 之前版本 | 8043 |
@@ -488,27 +488,27 @@
 | [CVE-2026-142005](../entries/2026/140000/CVE-2026-142005) | Wren:AM | 3.1 9.8 (GHSA) | Wren:AM 15.3.0 及之前版本 | 15.3.1 |
 | [CVE-2026-136043](../entries/2026/130000/CVE-2026-136043) | ShopApper Mobile App for WooCommerce | 3.1 9.8 (Patchstack) | Mobile App for WooCommerce ≤ 0.5.1 | 0.5.2 |
 | [CVE-2026-142098](../entries/2026/140000/CVE-2026-142098) | Datenstrom Yellow | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Datenstrom Yellow 0.8.6 至 1.0.7 之前版本 | 1.0.7 |
-| [CVE-2026-77612](../entries/2026/070000/CVE-2026-77612) | TastyIgniter | 3.1 9.1 (GHSA) | TastyIgniter 4.0.0–<4.3.1 | 4.3.1 |
+| [CVE-2026-77612](../entries/2026/070000/CVE-2026-77612) 📄 | TastyIgniter | 3.1 9.1 (GHSA) | TastyIgniter 4.0.0–<4.3.1 | 4.3.1 |
 | [CVE-2026-104695](../entries/2026/100000/CVE-2026-104695) | Smart Mite Web Konsol | 3.1 9.8 (USOM) | Smart Mite Web Konsol < v1.1.0 | v1.1.0 |
-| [CVE-2026-140389](../entries/2026/140000/CVE-2026-140389) | phpMyFAQ | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | phpMyFAQ 4.1.11 | 4.1.12 |
+| [CVE-2026-140389](../entries/2026/140000/CVE-2026-140389) 📄 | phpMyFAQ | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | phpMyFAQ 4.1.11 | 4.1.12 |
 | [CVE-2026-69180](../entries/2026/060000/CVE-2026-69180) | TastyIgniter | 3.1 8.6 (GHSA) | TastyIgniter 4.0.0 to < 4.3.1 | 4.3.1 |
 | [CVE-2026-85253](../entries/2026/080000/CVE-2026-85253) | SailPoint IdentityIQ | 3.1 8.8 (SailPoint) | IdentityIQ all versions |  |
 | [CVE-2026-137330](../entries/2026/130000/CVE-2026-137330) 🔥 | vBulletin | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | vBulletin 6.2.2 / 6.2.3 / 6.2.4 之前（未打 Patch Level 1） | 6.2.2 Patch Level 1、6.2.3 Patch Level 1、6.2.4 Patch Level 1 |
-| [CVE-2026-142239](../entries/2026/140000/CVE-2026-142239) | SimpleSAMLphp SAML2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | SimpleSAMLphp SAML2 library before 5.0.14, 6.1.11, 6.2.9, 6.3.5, 7.0.0-rc6 | 5.0.14 / 6.1.11 / 6.2.9 / 6.3.5 / 7.0.0-rc6 |
-| [CVE-2026-142241](../entries/2026/140000/CVE-2026-142241) | Mljar Mercury | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Mercury 3.0.1 before 3.2.12（> 3.0, <= 3.2.11） | 3.2.12 |
+| [CVE-2026-142239](../entries/2026/140000/CVE-2026-142239) 📄 | SimpleSAMLphp SAML2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | SimpleSAMLphp SAML2 library before 5.0.14, 6.1.11, 6.2.9, 6.3.5, 7.0.0-rc6 | 5.0.14 / 6.1.11 / 6.2.9 / 6.3.5 / 7.0.0-rc6 |
+| [CVE-2026-142241](../entries/2026/140000/CVE-2026-142241) 📄 | Mljar Mercury | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Mercury 3.0.1 before 3.2.12（> 3.0, <= 3.2.11） | 3.2.12 |
 | [CVE-2026-142489](../entries/2026/140000/CVE-2026-142489) | Weborf | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Weborf < 1.8 | 1.8 |
-| [CVE-2026-122067](../entries/2026/120000/CVE-2026-122067) | Drupal REST & JSON API Authentication | 3.1 8.6 (Drupal) | REST & JSON API Authentication through 3.2.1 | unknown |
-| [CVE-2026-133342](../entries/2026/130000/CVE-2026-133342) 🔥 | Events Booking (Joomla extension) | 4.0 8.7 (Joomla) | Events Booking < 5.12.0（5.x）；< 4.9.7（Joomla 3，4.x） | 5.12.0 / 4.9.7 |
+| [CVE-2026-122067](../entries/2026/120000/CVE-2026-122067) 📄 | Drupal REST & JSON API Authentication | 3.1 8.6 (Drupal) | REST & JSON API Authentication through 3.2.1 | unknown |
+| [CVE-2026-133342](../entries/2026/130000/CVE-2026-133342) 🔥 📄 | Events Booking (Joomla extension) | 4.0 8.7 (Joomla) | Events Booking < 5.12.0（5.x）；< 4.9.7（Joomla 3，4.x） | 5.12.0 / 4.9.7 |
 | [CVE-2026-142275](../entries/2026/140000/CVE-2026-142275) | Filestash | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Filestash before commit a634722 | commit a634722 |
 | [CVE-2026-142278](../entries/2026/140000/CVE-2026-142278) | Papermerge Core | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Papermerge Core 3.6.0a5 through 3.6.0a16 | unknown |
 | [CVE-2026-142319](../entries/2026/140000/CVE-2026-142319) | Palmr | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Palmr through 3.3.2-beta | unknown |
 | [CVE-2026-142488](../entries/2026/140000/CVE-2026-142488) | Weborf | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Weborf before 1.8 | 1.8 |
-| [CVE-2026-48738](../entries/2026/040000/CVE-2026-48738) | Coolify | 3.1 8.5 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
-| [CVE-2026-48739](../entries/2026/040000/CVE-2026-48739) | Coolify | 3.1 9.9 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
-| [CVE-2026-48742](../entries/2026/040000/CVE-2026-48742) | Coolify | 3.1 8.8 (GHSA); 3.1 9.9 (NVD) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
-| [CVE-2026-59737](../entries/2026/050000/CVE-2026-59737) | Coolify | 3.1 9.9 (GHSA) | Coolify >= 4.0.0-beta.436, < 4.2.0 | 4.2.0 |
-| [CVE-2026-123210](../entries/2026/120000/CVE-2026-123210) | Joomla | 4.0 8.9 (Joomla) | Joomla 4.0.0–5.4.10 / 6.0.0–6.2.0 | 5.4.11 / 6.2.1 |
-| [CVE-2026-133339](../entries/2026/130000/CVE-2026-133339) | Joomla Visforms | 4.0 8.6 (Joomla) | Visforms 1.0.0–5.6.5 / 6.0.0–6.2.2 | 5.6.6 / 6.2.3 |
+| [CVE-2026-48738](../entries/2026/040000/CVE-2026-48738) 📄 | Coolify | 3.1 8.5 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
+| [CVE-2026-48739](../entries/2026/040000/CVE-2026-48739) 📄 | Coolify | 3.1 9.9 (GHSA) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
+| [CVE-2026-48742](../entries/2026/040000/CVE-2026-48742) 📄 | Coolify | 3.1 8.8 (GHSA); 3.1 9.9 (NVD) | Coolify >= 4.0.0, < 4.1.1 | 4.1.1 |
+| [CVE-2026-59737](../entries/2026/050000/CVE-2026-59737) 📄 | Coolify | 3.1 9.9 (GHSA) | Coolify >= 4.0.0-beta.436, < 4.2.0 | 4.2.0 |
+| [CVE-2026-123210](../entries/2026/120000/CVE-2026-123210) 📄 | Joomla | 4.0 8.9 (Joomla) | Joomla 4.0.0–5.4.10 / 6.0.0–6.2.0 | 5.4.11 / 6.2.1 |
+| [CVE-2026-133339](../entries/2026/130000/CVE-2026-133339) 📄 | Joomla Visforms | 4.0 8.6 (Joomla) | Visforms 1.0.0–5.6.5 / 6.0.0–6.2.2 | 5.6.6 / 6.2.3 |
 | [CVE-2026-142150](../entries/2026/140000/CVE-2026-142150) | CodeIgniter4 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | CodeIgniter4 before 4.7.6 | 4.7.6 |
 | [CVE-2026-142209](../entries/2026/140000/CVE-2026-142209) | sabre/dav | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | sabre/dav through 4.7.1 |  |
 | [CVE-2026-32760](../entries/2026/030000/CVE-2026-32760) | File Browser | 4.0 10.0 (security-advisories@github.com); 3.1 9.8 (nvd@nist.gov) | File Browser <= 2.61.2（signup = true 且預設 perm.admin = true） | 2.62.0 |
@@ -535,45 +535,45 @@
 | [CVE-2026-62017](../entries/2026/060000/CVE-2026-62017) | Good Homes | 3.1 9.8 (audit@patchstack.com) | Good Homes ≤1.3.13 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-65548](../entries/2026/060000/CVE-2026-65548) | Betheme | 3.1 9.9 (audit@patchstack.com) | Betheme ≤28.4.2 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-71550](../entries/2026/070000/CVE-2026-71550) | SuiteCRM | 3.1 9.9 (security-advisories@github.com) | SuiteCRM 7.15.2 之前、8.10.2 之前版本 | 7.15.2、8.10.2 |
-| [CVE-2026-18543](../entries/2026/010000/CVE-2026-18543) | GoAnywhere MFT | 3.1 9.3 (df4dee71-de3a-4139-9588-11b62fe6c0ff) | GoAnywhere MFT（未載明版本範圍，見 Fortra FI-2026-021） | 未載明（見 Fortra FI-2026-021） |
-| [CVE-2026-56660](../entries/2026/050000/CVE-2026-56660) | GetSimple CMS CE | 3.1 9.1 (security-advisories@github.com) | GetSimple CMS CE 1.5 之前版本 | 1.5 |
-| [CVE-2026-56828](../entries/2026/050000/CVE-2026-56828) | Shopper | 3.1 8.8 (security-advisories@github.com) | Shopper 2.8.0–2.8.1 | 未載明（見 GHSA-j328-xmgp-j4q3） |
-| [CVE-2026-58256](../entries/2026/050000/CVE-2026-58256) | GRR | 3.1 9.1 (security-advisories@github.com) | GRR 4.5.0 之前版本 | 4.5.0 |
-| [CVE-2026-59177](../entries/2026/050000/CVE-2026-59177) | ESPHome Device Builder | 3.1 8.8 (security-advisories@github.com) | ESPHome Device Builder 1.0.10 之前版本 | 1.0.10 |
-| [CVE-2026-62018](../entries/2026/060000/CVE-2026-62018) | Gunslinger | 3.1 9.8 (audit@patchstack.com) | Gunslinger ≤1.11 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-63229](../entries/2026/060000/CVE-2026-63229) | Koollab LMS | 3.1 9.1 (5f57b9bf-260d-4433-bf07-b6a79e9bb7d4) | Koollab LMS（未載明版本範圍，見 CSA AL-2026-094） | 未載明（見 CSA AL-2026-094） |
-| [CVE-2026-65571](../entries/2026/060000/CVE-2026-65571) | 69 Clothing | 3.1 9.8 (audit@patchstack.com) | 69 Clothing ≤1.2.11.1 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-65578](../entries/2026/060000/CVE-2026-65578) | Agora | 3.1 9.8 (audit@patchstack.com) | Agora ≤1.9 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-65581](../entries/2026/060000/CVE-2026-65581) | AI ANN | 3.1 9.8 (audit@patchstack.com) | AI ANN ≤1.29.0 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-66052](../entries/2026/060000/CVE-2026-66052) | Comviva Revenue Plus | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | Comviva Revenue Plus 3.0.0 | 未載明（產品已終止支援，見 Comviva 終止支援通知） |
-| [CVE-2026-66613](../entries/2026/060000/CVE-2026-66613) | JetEngine | 3.1 9.8 (audit@patchstack.com) | JetEngine ≤3.8.14 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-66682](../entries/2026/060000/CVE-2026-66682) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (audit@patchstack.com) | Abandoned Cart Pro for WooCommerce ≤10.4.0 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-71965](../entries/2026/070000/CVE-2026-71965) | CyberPanel | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | CyberPanel 2.4.3 | 修復提交 eca0c3c |
-| [CVE-2026-58072](../entries/2026/050000/CVE-2026-58072) 🔥 | Veeam Service Provider Console | 4.0 9.0 (support@hackerone.com) | Veeam Service Provider Console 9.2.1.33875 及之前全部 v9 構建 | 9.3.0.35057 |
-| [CVE-2026-58073](../entries/2026/050000/CVE-2026-58073) 🔥 | Veeam Service Provider Console | 4.0 9.5 (support@hackerone.com) | Veeam Service Provider Console 9.2.1.33875 及之前全部 v9 構建 | 9.3.0.35057 |
-| [CVE-2026-59185](../entries/2026/050000/CVE-2026-59185) | identrail | 3.1 8.5 (security-advisories@github.com) | identrail 1.0.2 之前版本 | 1.0.2 |
-| [CVE-2026-65895](../entries/2026/060000/CVE-2026-65895) | Grav API Plugin | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.2 (disclosure@vulncheck.com) | Grav API Plugin 1.0.10 之前版本 | 1.0.10 |
+| [CVE-2026-18543](../entries/2026/010000/CVE-2026-18543) 📄 | GoAnywhere MFT | 3.1 9.3 (df4dee71-de3a-4139-9588-11b62fe6c0ff) | GoAnywhere MFT（未載明版本範圍，見 Fortra FI-2026-021） | 未載明（見 Fortra FI-2026-021） |
+| [CVE-2026-56660](../entries/2026/050000/CVE-2026-56660) 📄 | GetSimple CMS CE | 3.1 9.1 (security-advisories@github.com) | GetSimple CMS CE 1.5 之前版本 | 1.5 |
+| [CVE-2026-56828](../entries/2026/050000/CVE-2026-56828) 📄 | Shopper | 3.1 8.8 (security-advisories@github.com) | Shopper 2.8.0–2.8.1 | 未載明（見 GHSA-j328-xmgp-j4q3） |
+| [CVE-2026-58256](../entries/2026/050000/CVE-2026-58256) 📄 | GRR | 3.1 9.1 (security-advisories@github.com) | GRR 4.5.0 之前版本 | 4.5.0 |
+| [CVE-2026-59177](../entries/2026/050000/CVE-2026-59177) 📄 | ESPHome Device Builder | 3.1 8.8 (security-advisories@github.com) | ESPHome Device Builder 1.0.10 之前版本 | 1.0.10 |
+| [CVE-2026-62018](../entries/2026/060000/CVE-2026-62018) 📄 | Gunslinger | 3.1 9.8 (audit@patchstack.com) | Gunslinger ≤1.11 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-63229](../entries/2026/060000/CVE-2026-63229) 📄 | Koollab LMS | 3.1 9.1 (5f57b9bf-260d-4433-bf07-b6a79e9bb7d4) | Koollab LMS（未載明版本範圍，見 CSA AL-2026-094） | 未載明（見 CSA AL-2026-094） |
+| [CVE-2026-65571](../entries/2026/060000/CVE-2026-65571) 📄 | 69 Clothing | 3.1 9.8 (audit@patchstack.com) | 69 Clothing ≤1.2.11.1 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-65578](../entries/2026/060000/CVE-2026-65578) 📄 | Agora | 3.1 9.8 (audit@patchstack.com) | Agora ≤1.9 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-65581](../entries/2026/060000/CVE-2026-65581) 📄 | AI ANN | 3.1 9.8 (audit@patchstack.com) | AI ANN ≤1.29.0 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-66052](../entries/2026/060000/CVE-2026-66052) 📄 | Comviva Revenue Plus | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | Comviva Revenue Plus 3.0.0 | 未載明（產品已終止支援，見 Comviva 終止支援通知） |
+| [CVE-2026-66613](../entries/2026/060000/CVE-2026-66613) 📄 | JetEngine | 3.1 9.8 (audit@patchstack.com) | JetEngine ≤3.8.14 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-66682](../entries/2026/060000/CVE-2026-66682) 📄 | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (audit@patchstack.com) | Abandoned Cart Pro for WooCommerce ≤10.4.0 | 未載明（見 Patchstack 通告） |
+| [CVE-2026-71965](../entries/2026/070000/CVE-2026-71965) 📄 | CyberPanel | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | CyberPanel 2.4.3 | 修復提交 eca0c3c |
+| [CVE-2026-58072](../entries/2026/050000/CVE-2026-58072) 🔥 📄 | Veeam Service Provider Console | 4.0 9.0 (support@hackerone.com) | Veeam Service Provider Console 9.2.1.33875 及之前全部 v9 構建 | 9.3.0.35057 |
+| [CVE-2026-58073](../entries/2026/050000/CVE-2026-58073) 🔥 📄 | Veeam Service Provider Console | 4.0 9.5 (support@hackerone.com) | Veeam Service Provider Console 9.2.1.33875 及之前全部 v9 構建 | 9.3.0.35057 |
+| [CVE-2026-59185](../entries/2026/050000/CVE-2026-59185) 📄 | identrail | 3.1 8.5 (security-advisories@github.com) | identrail 1.0.2 之前版本 | 1.0.2 |
+| [CVE-2026-65895](../entries/2026/060000/CVE-2026-65895) 📄 | Grav API Plugin | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.2 (disclosure@vulncheck.com) | Grav API Plugin 1.0.10 之前版本 | 1.0.10 |
 | [CVE-2026-141455](../entries/2026/140000/CVE-2026-141455) | WP Event Aggregator | 3.1 9.8 (security@wordfence.com) | WP Event Aggregator ≤ 1.9.5 | 1.9.6 |
-| [CVE-2026-93644](../entries/2026/090000/CVE-2026-93644) | Zimbra Collaboration Suite | 3.1 8.6 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.22 |  |
-| [CVE-2026-93646](../entries/2026/090000/CVE-2026-93646) | Zimbra Collaboration Suite | 3.1 9.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.20（OnlyOffice／Document Editing 啟用） | 10.1.21（僅封堵公開 DocBuilder 路徑，未改底層授權邏輯） |
-| [CVE-2026-93648](../entries/2026/090000/CVE-2026-93648) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
-| [CVE-2026-137834](../entries/2026/130000/CVE-2026-137834) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client） |  |
-| [CVE-2026-137835](../entries/2026/130000/CVE-2026-137835) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Attach Mail Zimlet 啟用） |  |
-| [CVE-2026-137836](../entries/2026/130000/CVE-2026-137836) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
+| [CVE-2026-93644](../entries/2026/090000/CVE-2026-93644) 📄 | Zimbra Collaboration Suite | 3.1 8.6 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.22 |  |
+| [CVE-2026-93646](../entries/2026/090000/CVE-2026-93646) 📄 | Zimbra Collaboration Suite | 3.1 9.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.20（OnlyOffice／Document Editing 啟用） | 10.1.21（僅封堵公開 DocBuilder 路徑，未改底層授權邏輯） |
+| [CVE-2026-93648](../entries/2026/090000/CVE-2026-93648) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
+| [CVE-2026-137834](../entries/2026/130000/CVE-2026-137834) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client） |  |
+| [CVE-2026-137835](../entries/2026/130000/CVE-2026-137835) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Attach Mail Zimlet 啟用） |  |
+| [CVE-2026-137836](../entries/2026/130000/CVE-2026-137836) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
 | [CVE-2026-137837](../entries/2026/130000/CVE-2026-137837) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
-| [CVE-2026-137838](../entries/2026/130000/CVE-2026-137838) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client） |  |
+| [CVE-2026-137838](../entries/2026/130000/CVE-2026-137838) 📄 | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client） |  |
 | [CVE-2026-137839](../entries/2026/130000/CVE-2026-137839) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client） |  |
 | [CVE-2026-137840](../entries/2026/130000/CVE-2026-137840) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
 | [CVE-2026-137841](../entries/2026/130000/CVE-2026-137841) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client） |  |
-| [CVE-2026-10632](../entries/2026/010000/CVE-2026-10632) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16 已確認 | 10.1.17 |
-| [CVE-2026-93639](../entries/2026/090000/CVE-2026-93639) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0、10.1.16 已確認；10.1.20–10.1.22 仍有缺陷 | 無公開修復 |
-| [CVE-2026-93641](../entries/2026/090000/CVE-2026-93641) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.21 之前版本 | 10.1.21 |
-| [CVE-2026-93642](../entries/2026/090000/CVE-2026-93642) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.21 之前版本 | 10.1.21 |
-| [CVE-2026-93643](../entries/2026/090000/CVE-2026-93643) | Zimbra Collaboration Suite | 3.1 9.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.22（OnlyOffice／Document Editing 啟用） | 無完整確認修復 |
-| [CVE-2026-93647](../entries/2026/090000/CVE-2026-93647) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.21 之前版本 | 10.1.21 |
-| [CVE-2026-137848](../entries/2026/130000/CVE-2026-137848) | Zimbra Collaboration Suite | 3.1 8.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Archiving and Discovery 啟用） | 無確認修復 |
-| [CVE-2026-10054](../entries/2026/010000/CVE-2026-10054) | Eclipse Theia | 3.1 8.8 (emo@eclipse.org) | @theia/core / @theia/terminal 1.8.1–1.72.x | 1.73.0 |
-| [CVE-2026-10055](../entries/2026/010000/CVE-2026-10055) | Eclipse Theia | 3.1 8.5 (emo@eclipse.org) | @theia/core / @theia/request 1.26.0–1.72.x | 1.73.0 |
+| [CVE-2026-10632](../entries/2026/010000/CVE-2026-10632) 📄 | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16 已確認 | 10.1.17 |
+| [CVE-2026-93639](../entries/2026/090000/CVE-2026-93639) 📄 | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0、10.1.16 已確認；10.1.20–10.1.22 仍有缺陷 | 無公開修復 |
+| [CVE-2026-93641](../entries/2026/090000/CVE-2026-93641) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.21 之前版本 | 10.1.21 |
+| [CVE-2026-93642](../entries/2026/090000/CVE-2026-93642) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.21 之前版本 | 10.1.21 |
+| [CVE-2026-93643](../entries/2026/090000/CVE-2026-93643) 📄 | Zimbra Collaboration Suite | 3.1 9.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.22（OnlyOffice／Document Editing 啟用） | 無完整確認修復 |
+| [CVE-2026-93647](../entries/2026/090000/CVE-2026-93647) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.21 之前版本 | 10.1.21 |
+| [CVE-2026-137848](../entries/2026/130000/CVE-2026-137848) 📄 | Zimbra Collaboration Suite | 3.1 8.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Archiving and Discovery 啟用） | 無確認修復 |
+| [CVE-2026-10054](../entries/2026/010000/CVE-2026-10054) 📄 | Eclipse Theia | 3.1 8.8 (emo@eclipse.org) | @theia/core / @theia/terminal 1.8.1–1.72.x | 1.73.0 |
+| [CVE-2026-10055](../entries/2026/010000/CVE-2026-10055) 📄 | Eclipse Theia | 3.1 8.5 (emo@eclipse.org) | @theia/core / @theia/request 1.26.0–1.72.x | 1.73.0 |
 | [CVE-2026-57862](../entries/2026/050000/CVE-2026-57862) | Kanboard | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.4 (disclosure@vulncheck.com) | Kanboard 1.2.52 and prior |  |
 | [CVE-2026-143966](../entries/2026/140000/CVE-2026-143966) | Nik Voice Ticketing AI (WordPress plugin) | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | Nik Voice Ticketing AI before 1.2.5 | 1.2.5 |
 | [CVE-2026-77291](../entries/2026/070000/CVE-2026-77291) | Janssen Project | 3.1 9.3 (security-advisories@github.com) | Janssen Project < 2.2.0 | 2.2.0 |
@@ -581,176 +581,176 @@
 | [CVE-2026-144268](../entries/2026/140000/CVE-2026-144268) | Zealot | 4.0 8.7 (disclosure@vulncheck.com); 3.1 8.8 (disclosure@vulncheck.com) | Zealot 5.3.0 - 6.2.2 | 未發版（修復提交 07d3bf5d，已合併 2026-12-02） |
 | [CVE-2026-18155](../entries/2026/010000/CVE-2026-18155) | Financial Transaction Manager (FTM) | 3.1 9.6 (psirt@us.ibm.com) | IBM FTM 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, 4.0.11.0 - 4.0.11.1 | 未公佈 |
 | [CVE-2026-18168](../entries/2026/010000/CVE-2026-18168) | Financial Transaction Manager (FTM) | 3.1 9.8 (psirt@us.ibm.com) | IBM FTM 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, 4.0.11.0 - 4.0.11.1 | 未公佈 |
-| [CVE-2026-101863](../entries/2026/100000/CVE-2026-101863) | EUSurvey | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | EUSurvey 1.5.5–1.6 | commit d5295d5 |
-| [CVE-2026-102092](../entries/2026/100000/CVE-2026-102092) | Kiteworks Core | 3.1 8.7 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
-| [CVE-2026-102100](../entries/2026/100000/CVE-2026-102100) | Kiteworks Core | 3.1 8.7 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
-| [CVE-2026-102115](../entries/2026/100000/CVE-2026-102115) | Kiteworks Core | 3.1 9.8 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
-| [CVE-2026-102120](../entries/2026/100000/CVE-2026-102120) | Kiteworks Core | 3.1 8.8 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
-| [CVE-2026-102121](../entries/2026/100000/CVE-2026-102121) | Kiteworks Secure Data Forms | 3.1 8.6 (GHSA) | Kiteworks Secure Data Forms < 9.5.1 | 9.5.1 |
-| [CVE-2026-102125](../entries/2026/100000/CVE-2026-102125) | Kiteworks Core | 3.1 8.8 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
-| [CVE-2026-102147](../entries/2026/100000/CVE-2026-102147) | Kiteworks Core | 3.1 9.3 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
-| [CVE-2026-143961](../entries/2026/140000/CVE-2026-143961) | Foodle Add-on for Democracy Poll | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Foodle Add-on for Democracy Poll < 2.6.1.3 | 2.6.1.3 |
-| [CVE-2026-144501](../entries/2026/140000/CVE-2026-144501) | Hermine | 3.1 8.8 (GitLab) | Hermine < 0.7.1 | 0.7.1 |
-| [CVE-2026-133300](../entries/2026/130000/CVE-2026-133300) | Azure Center for SAP Solutions | 3.1 10.0 (Microsoft) | Azure Center for SAP Solutions | 服務端修復（見 MSRC） |
-| [CVE-2026-3854](../entries/2026/000000/CVE-2026-3854) | GitHub Enterprise Server | 4.0 8.7 (GitHub); 3.1 8.8 (NVD) | GitHub Enterprise Server ≤ 3.19.1 | 3.14.24、3.15.19、3.16.15、3.17.12、3.18.6、3.19.3 |
-| [CVE-2026-82384](../entries/2026/080000/CVE-2026-82384) | Apache Roller | 3.1 9.8 (Apache) | Apache Roller 6.1.5 | 6.1.6+（PR #171） |
-| [CVE-2026-101864](../entries/2026/100000/CVE-2026-101864) | EUSurvey | 4.0 9.2 (VulnCheck); 3.1 7.7 (VulnCheck) | EUSurvey 1.6 及之前版本 | commit a4161a9 |
-| [CVE-2026-123266](../entries/2026/120000/CVE-2026-123266) | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager | 見 APSB26-104 |
-| [CVE-2026-137556](../entries/2026/130000/CVE-2026-137556) | Dockhand | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Dockhand 1.0.57 之前版本 | 1.0.57 |
-| [CVE-2026-144598](../entries/2026/140000/CVE-2026-144598) | Homebox | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Homebox 0.22.0-rc.2–0.27.1 | 見 VulnCheck 通告 |
+| [CVE-2026-101863](../entries/2026/100000/CVE-2026-101863) 📄 | EUSurvey | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | EUSurvey 1.5.5–1.6 | commit d5295d5 |
+| [CVE-2026-102092](../entries/2026/100000/CVE-2026-102092) 📄 | Kiteworks Core | 3.1 8.7 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102100](../entries/2026/100000/CVE-2026-102100) 📄 | Kiteworks Core | 3.1 8.7 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102115](../entries/2026/100000/CVE-2026-102115) 📄 | Kiteworks Core | 3.1 9.8 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102120](../entries/2026/100000/CVE-2026-102120) 📄 | Kiteworks Core | 3.1 8.8 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
+| [CVE-2026-102121](../entries/2026/100000/CVE-2026-102121) 📄 | Kiteworks Secure Data Forms | 3.1 8.6 (GHSA) | Kiteworks Secure Data Forms < 9.5.1 | 9.5.1 |
+| [CVE-2026-102125](../entries/2026/100000/CVE-2026-102125) 📄 | Kiteworks Core | 3.1 8.8 (GHSA) | Kiteworks Core < 9.5.0 | 9.5.0 |
+| [CVE-2026-102147](../entries/2026/100000/CVE-2026-102147) 📄 | Kiteworks Core | 3.1 9.3 (GHSA) | Kiteworks Core < 9.5.1 | 9.5.1 |
+| [CVE-2026-143961](../entries/2026/140000/CVE-2026-143961) 📄 | Foodle Add-on for Democracy Poll | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Foodle Add-on for Democracy Poll < 2.6.1.3 | 2.6.1.3 |
+| [CVE-2026-144501](../entries/2026/140000/CVE-2026-144501) 📄 | Hermine | 3.1 8.8 (GitLab) | Hermine < 0.7.1 | 0.7.1 |
+| [CVE-2026-133300](../entries/2026/130000/CVE-2026-133300) 📄 | Azure Center for SAP Solutions | 3.1 10.0 (Microsoft) | Azure Center for SAP Solutions | 服務端修復（見 MSRC） |
+| [CVE-2026-3854](../entries/2026/000000/CVE-2026-3854) 📄 | GitHub Enterprise Server | 4.0 8.7 (GitHub); 3.1 8.8 (NVD) | GitHub Enterprise Server ≤ 3.19.1 | 3.14.24、3.15.19、3.16.15、3.17.12、3.18.6、3.19.3 |
+| [CVE-2026-82384](../entries/2026/080000/CVE-2026-82384) 📄 | Apache Roller | 3.1 9.8 (Apache) | Apache Roller 6.1.5 | 6.1.6+（PR #171） |
+| [CVE-2026-101864](../entries/2026/100000/CVE-2026-101864) 📄 | EUSurvey | 4.0 9.2 (VulnCheck); 3.1 7.7 (VulnCheck) | EUSurvey 1.6 及之前版本 | commit a4161a9 |
+| [CVE-2026-123266](../entries/2026/120000/CVE-2026-123266) 📄 | Adobe Experience Manager | 3.1 9.9 (Adobe) | Adobe Experience Manager | 見 APSB26-104 |
+| [CVE-2026-137556](../entries/2026/130000/CVE-2026-137556) 📄 | Dockhand | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Dockhand 1.0.57 之前版本 | 1.0.57 |
+| [CVE-2026-144598](../entries/2026/140000/CVE-2026-144598) 📄 | Homebox | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Homebox 0.22.0-rc.2–0.27.1 | 見 VulnCheck 通告 |
 | [CVE-2026-121827](../entries/2026/120000/CVE-2026-121827) | ManageEngine Applications Manager | 3.1 9.8 (GHSA) | ≤ 182800 | 182900 及以上（另見 182006–182009） |
 | [CVE-2026-130609](../entries/2026/130000/CVE-2026-130609) | DİA ERP | 3.1 9.8 (GHSA) | DİA ERP e300928f495bdcd09298d641f008d713584a024a 之前 | e300928f495bdcd09298d641f008d713584a024a（commit） |
 | [CVE-2026-144467](../entries/2026/140000/CVE-2026-144467) | Dolibarr ERP CRM | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Dolibarr ERP CRM 6.0.0–24.0.0 之前 | 24.0.0 |
-| [CVE-2026-24849](../entries/2026/020000/CVE-2026-24849) 🔥 | OpenEMR | 3.1 9.9 (GHSA) | OpenEMR 7.0.4 之前 | 7.0.4 |
-| [CVE-2026-32238](../entries/2026/030000/CVE-2026-32238) 🔥 | OpenEMR | 3.1 9.1 (GHSA) | OpenEMR 8.0.0.2 之前 | 8.0.0.2 |
-| [CVE-2026-124446](../entries/2026/120000/CVE-2026-124446) 🔥 | OpenEMR | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
-| [CVE-2026-124469](../entries/2026/120000/CVE-2026-124469) 🔥 | OpenEMR | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
-| [CVE-2026-124488](../entries/2026/120000/CVE-2026-124488) 🔥 | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
-| [CVE-2026-126443](../entries/2026/120000/CVE-2026-126443) 🔥 | OpenEMR | 4.0 7.1 (VulnCheck); 3.1 6.5 (VulnCheck) | OpenEMR 8.5.0 之前 | 8.5.0 |
-| [CVE-2026-45262](../entries/2026/040000/CVE-2026-45262) | FacturaScripts | 3.1 9.9 (GHSA) | 2026.2 之前 | 2026.2 |
-| [CVE-2026-47677](../entries/2026/040000/CVE-2026-47677) | FacturaScripts | 4.0 9.3 (GHSA) | 2026.3 之前 | 2026.3 |
-| [CVE-2026-77432](../entries/2026/070000/CVE-2026-77432) | activity_notification | 4.0 9.3 (GHSA) | 2.7.0 之前 | 2.7.0 |
-| [CVE-2026-145039](../entries/2026/140000/CVE-2026-145039) | SiYuan | 4.0 9.4 (VulnCheck); 3.1 9.0 (VulnCheck) | 3.8.11 之前 | 3.8.11 |
-| [CVE-2026-145051](../entries/2026/140000/CVE-2026-145051) | AVideo | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 29.9.0 之前 | 29.9.0 |
-| [CVE-2026-145061](../entries/2026/140000/CVE-2026-145061) 🔥 | Frappe | 4.0 8.4 (VulnCheck); 3.1 8.5 (VulnCheck) | 15.127.1 之前；16.0.0 至 16.60.1 之前 | 15.127.1；16.60.1 |
-| [CVE-2026-145062](../entries/2026/140000/CVE-2026-145062) | SiYuan | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 3.8.10 | 3.8.11 |
-| [CVE-2026-77526](../entries/2026/070000/CVE-2026-77526) | FacturaScripts | 3.1 9.9 (GHSA) | 2025 至 2026.3 之前 | 2026.3 |
-| [CVE-2026-144410](../entries/2026/140000/CVE-2026-144410) | Emby Server | 3.1 8.8 (GHSA) | 4.10.2.0 之前；beta 4.11.0.9 之前 | 4.10.2.0；4.11.0.9（beta） |
-| [CVE-2026-68548](../entries/2026/060000/CVE-2026-68548) | Algernon | 3.1 9.4 (GHSA) | Algernon v1.17.9 及之前 | v1.17.10 |
-| [GHSA-qjwx-wccq-qmj5](../entries/ghsa/GHSA-qjwx-wccq-qmj5) 🔥 | OpenMage LTS | 3.1 6.6 (GHSA) | OpenMage LTS ≤ 20.18.5、20.19.0–20.19.3、21.0.0-beta1–21.0.0-beta6 | 20.19.4 / 20.18.6 / 21.0.0-beta7 |
+| [CVE-2026-24849](../entries/2026/020000/CVE-2026-24849) 🔥 📄 | OpenEMR | 3.1 9.9 (GHSA) | OpenEMR 7.0.4 之前 | 7.0.4 |
+| [CVE-2026-32238](../entries/2026/030000/CVE-2026-32238) 🔥 📄 | OpenEMR | 3.1 9.1 (GHSA) | OpenEMR 8.0.0.2 之前 | 8.0.0.2 |
+| [CVE-2026-124446](../entries/2026/120000/CVE-2026-124446) 🔥 📄 | OpenEMR | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
+| [CVE-2026-124469](../entries/2026/120000/CVE-2026-124469) 🔥 📄 | OpenEMR | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
+| [CVE-2026-124488](../entries/2026/120000/CVE-2026-124488) 🔥 📄 | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
+| [CVE-2026-126443](../entries/2026/120000/CVE-2026-126443) 🔥 📄 | OpenEMR | 4.0 7.1 (VulnCheck); 3.1 6.5 (VulnCheck) | OpenEMR 8.5.0 之前 | 8.5.0 |
+| [CVE-2026-45262](../entries/2026/040000/CVE-2026-45262) 📄 | FacturaScripts | 3.1 9.9 (GHSA) | 2026.2 之前 | 2026.2 |
+| [CVE-2026-47677](../entries/2026/040000/CVE-2026-47677) 📄 | FacturaScripts | 4.0 9.3 (GHSA) | 2026.3 之前 | 2026.3 |
+| [CVE-2026-77432](../entries/2026/070000/CVE-2026-77432) 📄 | activity_notification | 4.0 9.3 (GHSA) | 2.7.0 之前 | 2.7.0 |
+| [CVE-2026-145039](../entries/2026/140000/CVE-2026-145039) 📄 | SiYuan | 4.0 9.4 (VulnCheck); 3.1 9.0 (VulnCheck) | 3.8.11 之前 | 3.8.11 |
+| [CVE-2026-145051](../entries/2026/140000/CVE-2026-145051) 📄 | AVideo | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | 29.9.0 之前 | 29.9.0 |
+| [CVE-2026-145061](../entries/2026/140000/CVE-2026-145061) 🔥 📄 | Frappe | 4.0 8.4 (VulnCheck); 3.1 8.5 (VulnCheck) | 15.127.1 之前；16.0.0 至 16.60.1 之前 | 15.127.1；16.60.1 |
+| [CVE-2026-145062](../entries/2026/140000/CVE-2026-145062) 📄 | SiYuan | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 3.8.10 | 3.8.11 |
+| [CVE-2026-77526](../entries/2026/070000/CVE-2026-77526) 📄 | FacturaScripts | 3.1 9.9 (GHSA) | 2025 至 2026.3 之前 | 2026.3 |
+| [CVE-2026-144410](../entries/2026/140000/CVE-2026-144410) 📄 | Emby Server | 3.1 8.8 (GHSA) | 4.10.2.0 之前；beta 4.11.0.9 之前 | 4.10.2.0；4.11.0.9（beta） |
+| [CVE-2026-68548](../entries/2026/060000/CVE-2026-68548) 📄 | Algernon | 3.1 9.4 (GHSA) | Algernon v1.17.9 及之前 | v1.17.10 |
+| [GHSA-qjwx-wccq-qmj5](../entries/ghsa/GHSA-qjwx-wccq-qmj5) 🔥 📄 | OpenMage LTS | 3.1 6.6 (GHSA) | OpenMage LTS ≤ 20.18.5、20.19.0–20.19.3、21.0.0-beta1–21.0.0-beta6 | 20.19.4 / 20.18.6 / 21.0.0-beta7 |
 | [CVE-2026-119427](../entries/2026/110000/CVE-2026-119427) | phpMyAdmin | 3.1 8.8 (NVD); 4.0 6.0 (VulnCheck); 3.1 5.9 (VulnCheck) | phpMyAdmin through 5.2.3 (RELEASE_5_2_3) | 6.x |
-| [GHSA-86w8-pwv3-4vph](../entries/ghsa/GHSA-86w8-pwv3-4vph) 🔥 | CubeCart | unknown | CubeCart 6.6.0–6.8.6 | 6.8.7 |
+| [GHSA-86w8-pwv3-4vph](../entries/ghsa/GHSA-86w8-pwv3-4vph) 🔥 📄 | CubeCart | unknown | CubeCart 6.6.0–6.8.6 | 6.8.7 |
 | [CVE-2026-142640](../entries/2026/140000/CVE-2026-142640) | FireBox – WooCommerce Popup Builder | 3.1 9.8 (Wordfence) | FireBox ≤ 3.1.17 | 3.1.18 |
 | [CVE-2026-142685](../entries/2026/140000/CVE-2026-142685) | Essential Widgets | 3.1 9.8 (Wordfence) | Essential Widgets ≤ 3.2.1 | 3.2.2 |
-| [CVE-2026-138540](../entries/2026/130000/CVE-2026-138540) 🔥 | GP Populate Anything | 3.1 9.8 (Patchstack) | GP Populate Anything 2.1.40–2.1.83 | 2.1.84 |
-| [CVE-2026-145556](../entries/2026/140000/CVE-2026-145556) | SiYuan | 3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck) | 3.9.0-alpha.14 之前 | 3.9.0-alpha.14 |
-| [CVE-2026-145572](../entries/2026/140000/CVE-2026-145572) | Verbb Formie | 3.1 8.2 (VulnCheck); 4.0 8.8 (VulnCheck) | 1.4.22 before 1.7.0、2.x before 2.2.34、3.x before 3.1.37 | 1.7.0、2.2.34、3.1.37（依分支） |
-| [CVE-2022-3180](../entries/2022/000000/CVE-2022-3180) 🔥 | WPGateway | 3.1 9.8 (Wordfence) | 3.5 及之前 | 無修復版本（Wordfence 建議立即移除插件） |
-| [CVE-2026-144337](../entries/2026/140000/CVE-2026-144337) | osTicket | 3.1 9.3 (VulnCheck); 4.0 8.6 (VulnCheck) | 1.17.9 之前、1.18.0–1.18.4 | 1.17.9 / 1.18.5 |
-| [CVE-2026-144944](../entries/2026/140000/CVE-2026-144944) | Dolibarr ERP CRM | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.0.0–24.0.3 | 24.0.4 |
-| [CVE-2026-145581](../entries/2026/140000/CVE-2026-145581) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.0.43 之前 | 1.0.43 |
-| [CVE-2026-145600](../entries/2026/140000/CVE-2026-145600) | SiYuan | 3.1 8.0 (VulnCheck); 4.0 8.8 (VulnCheck) | 3.8.12 之前 | 3.8.12 |
-| [CVE-2026-145620](../entries/2026/140000/CVE-2026-145620) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.8.0 之前 | 8.8.0 |
-| [CVE-2026-145627](../entries/2026/140000/CVE-2026-145627) | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.7.0–8.7.x | 8.8.0 |
-| [CVE-2026-145831](../entries/2026/140000/CVE-2026-145831) | Tbed | 3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck) | 20240319 及之前 |  |
+| [CVE-2026-138540](../entries/2026/130000/CVE-2026-138540) 🔥 📄 | GP Populate Anything | 3.1 9.8 (Patchstack) | GP Populate Anything 2.1.40–2.1.83 | 2.1.84 |
+| [CVE-2026-145556](../entries/2026/140000/CVE-2026-145556) 📄 | SiYuan | 3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck) | 3.9.0-alpha.14 之前 | 3.9.0-alpha.14 |
+| [CVE-2026-145572](../entries/2026/140000/CVE-2026-145572) 📄 | Verbb Formie | 3.1 8.2 (VulnCheck); 4.0 8.8 (VulnCheck) | 1.4.22 before 1.7.0、2.x before 2.2.34、3.x before 3.1.37 | 1.7.0、2.2.34、3.1.37（依分支） |
+| [CVE-2022-3180](../entries/2022/000000/CVE-2022-3180) 🔥 📄 | WPGateway | 3.1 9.8 (Wordfence) | 3.5 及之前 | 無修復版本（Wordfence 建議立即移除插件） |
+| [CVE-2026-144337](../entries/2026/140000/CVE-2026-144337) 📄 | osTicket | 3.1 9.3 (VulnCheck); 4.0 8.6 (VulnCheck) | 1.17.9 之前、1.18.0–1.18.4 | 1.17.9 / 1.18.5 |
+| [CVE-2026-144944](../entries/2026/140000/CVE-2026-144944) 📄 | Dolibarr ERP CRM | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.0.0–24.0.3 | 24.0.4 |
+| [CVE-2026-145581](../entries/2026/140000/CVE-2026-145581) 📄 | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.0.43 之前 | 1.0.43 |
+| [CVE-2026-145600](../entries/2026/140000/CVE-2026-145600) 📄 | SiYuan | 3.1 8.0 (VulnCheck); 4.0 8.8 (VulnCheck) | 3.8.12 之前 | 3.8.12 |
+| [CVE-2026-145620](../entries/2026/140000/CVE-2026-145620) 📄 | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.8.0 之前 | 8.8.0 |
+| [CVE-2026-145627](../entries/2026/140000/CVE-2026-145627) 📄 | Snipe-IT | 3.1 8.7 (VulnCheck); 4.0 9.3 (VulnCheck) | 8.7.0–8.7.x | 8.8.0 |
+| [CVE-2026-145831](../entries/2026/140000/CVE-2026-145831) 📄 | Tbed | 3.1 9.1 (VulnCheck); 4.0 8.8 (VulnCheck) | 20240319 及之前 |  |
 | [CVE-2026-145814](../entries/2026/140000/CVE-2026-145814) | MeterSphere | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.6.4-lts 至 3.6.10-lts | 無已發佈修復版；修復提交 aa51942b 僅在 v3.x 分支 |
-| [CVE-2026-145693](../entries/2026/140000/CVE-2026-145693) 🔥 | Microsoft Exchange Server | 3.1 9.3 (Microsoft) | Subscription Edition (SE), all update levels; Exchange Server 2016 and 2019 permanently vulnerable; Exchange Online not affected | 尚無修復版，僅緊急緩解（EM Service／EOMT，沿用 CVE-2026-42897 CSP 緩解） |
-| [CVE-2026-116512](../entries/2026/110000/CVE-2026-116512) | Project Manager – AI Powered Project Management, Task Management, Kanban Board & Time Tracker | 3.1 9.8 (security@wordfence.com) | ≤ 4.1.1 | 4.1.2 |
-| [CVE-2026-142118](../entries/2026/140000/CVE-2026-142118) | ONLYOFFICE Workspace | 3.1 9.8 (Airbus CERT) | 12.8.0 及之前 | 12.9 |
-| [CVE-2026-145669](../entries/2026/140000/CVE-2026-145669) | JeecgBoot | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.9.6 之前 | 3.9.6 |
-| [CVE-2026-146610](../entries/2026/140000/CVE-2026-146610) | DooTask | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | 0.25.39 through 1.11.0 |  |
-| [CVE-2026-146602](../entries/2026/140000/CVE-2026-146602) | CRMEB | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | 5.2.0 through 6.0.0 |  |
-| [CVE-2026-146603](../entries/2026/140000/CVE-2026-146603) | CRMEB | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | 4.4.2 through 6.0.0 |  |
-| [CVE-2026-146608](../entries/2026/140000/CVE-2026-146608) | DooTask | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 0.4.0 through 1.11.0 |  |
-| [CVE-2026-146655](../entries/2026/140000/CVE-2026-146655) | Gramps Web API | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | from 0.3.0 before 3.21.1 | 3.21.1 |
-| [CVE-2026-146658](../entries/2026/140000/CVE-2026-146658) | Banana Slides | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | through 0.4.0 |  |
-| [CVE-2026-146750](../entries/2026/140000/CVE-2026-146750) | GuppY | 3.1 9.4 (VulnCheck); 4.0 8.8 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
-| [CVE-2026-146751](../entries/2026/140000/CVE-2026-146751) | GuppY | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
-| [CVE-2026-88991](../entries/2026/080000/CVE-2026-88991) | Silverstripe UserForms | 3.1 8.8 (GHSA) | Silverstripe UserForms before 6.4.10 and before 7.1.4 | 6.4.10 / 7.1.4 |
-| [CVE-2026-97388](../entries/2026/090000/CVE-2026-97388) | Sylius PayPal Plugin | 3.1 10.0 (GHSA) | Sylius PayPal Plugin before 1.7.9 and before 2.0.11 | 1.7.9 / 2.0.11 |
-| [CVE-2026-82401](../entries/2026/080000/CVE-2026-82401) | Gogs | 3.1 9.6 (GHSA) | Gogs 0.14.4-rc.1 之前 | 0.14.4 |
-| [CVE-2026-104883](../entries/2026/100000/CVE-2026-104883) | Contao | 3.1 8.8 (NVD) | Contao 5.0.0 至 5.3.49、5.7.0 至 5.7.11 | 5.3.50、5.7.12 |
-| [CVE-2026-146634](../entries/2026/140000/CVE-2026-146634) | supertokens-node | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.1.2、23.1.1 及 24.0.4 之前版本 | 22.1.2 / 23.1.1 / 24.0.4 |
-| [CVE-2026-146635](../entries/2026/140000/CVE-2026-146635) | supertokens-python | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.29.3、0.30.4 及 0.31.4 之前版本 | 0.29.3 / 0.30.4 / 0.31.4 |
-| [CVE-2026-146636](../entries/2026/140000/CVE-2026-146636) | supertokens-golang | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.26.1 之前版本 | 0.26.1 |
-| [CVE-2026-144465](../entries/2026/140000/CVE-2026-144465) | Payload CMS | 3.1 8.3 (GHSA); 4.0 8.7 (GHSA) | 3.0.0 至 3.89.0 之前；4.0.0-canary.0 至 4.0.0-canary.29 之前 | 3.89.0、4.0.0-canary.29 |
-| [CVE-2026-118423](../entries/2026/110000/CVE-2026-118423) | WP Libre Form | 3.1 10.0 (contact@wpscan.com) | ≤ 1.5.0.1 |  |
-| [CVE-2026-120171](../entries/2026/120000/CVE-2026-120171) | SAP Commerce Cloud | 3.1 10.0 (SAP) | SAP Commerce Cloud（受影響部署；配置問題致 HAC 元件未授權外部可達，影響版本見 SAP Note 3847861） | unknown |
-| [CVE-2026-142119](../entries/2026/140000/CVE-2026-142119) | ONLYOFFICE Workspace | 3.1 9.8 (cert@airbus.com) | Workspace 1.0–12.8.0（Mono／Linux） | 12.9.0 |
-| [CVE-2026-137167](../entries/2026/130000/CVE-2026-137167) | JMA Standard Receipt Software WebORCA On-Premises Edition | 4.0 8.7 (JPCERT/CC); 3.0 8.8 (JPCERT/CC) | JMA Standard Receipt Software WebORCA On-Premises Edition |  |
-| [CVE-2026-144158](../entries/2026/140000/CVE-2026-144158) | Seriously Simple Podcasting | 3.1 8.8 (Patchstack) | Seriously Simple Podcasting: n/a 至 3.18.0 之前 | 3.18.0 |
-| [CVE-2026-144487](../entries/2026/140000/CVE-2026-144487) | Vendure | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Vendure < 3.7.3 | 3.7.3（Admin API 不再返回 token；3.8.0 停止寫入 job data） |
-| [CVE-2026-144014](../entries/2026/140000/CVE-2026-144014) | Breeze | 3.1 8.8 (Patchstack) | Breeze < 2.6.6 | 2.6.6 |
-| [CVE-2026-147017](../entries/2026/140000/CVE-2026-147017) | MISP | 4.0 9.2 (NVD) | MISP < 2.5.54 | 2.5.54 |
-| [CVE-2026-48282](../entries/2026/040000/CVE-2026-48282) 🔥 | ColdFusion | 3.1 10.0 (Adobe) | ColdFusion 2025 Update 9 and earlier, ColdFusion 2023 Update 20 and earlier | 2025 Update 10 / 2023 Update 21 (APSB26-68) |
-| [GHSA-783c-g97w-mq7q](../entries/ghsa/GHSA-783c-g97w-mq7q) | d9 | 3.1 8.6 (GHSA) | @wbce-d9/api < 12.5.11 | 12.5.11 |
+| [CVE-2026-145693](../entries/2026/140000/CVE-2026-145693) 🔥 📄 | Microsoft Exchange Server | 3.1 9.3 (Microsoft) | Subscription Edition (SE), all update levels; Exchange Server 2016 and 2019 permanently vulnerable; Exchange Online not affected | 尚無修復版，僅緊急緩解（EM Service／EOMT，沿用 CVE-2026-42897 CSP 緩解） |
+| [CVE-2026-116512](../entries/2026/110000/CVE-2026-116512) 📄 | Project Manager – AI Powered Project Management, Task Management, Kanban Board & Time Tracker | 3.1 9.8 (security@wordfence.com) | ≤ 4.1.1 | 4.1.2 |
+| [CVE-2026-142118](../entries/2026/140000/CVE-2026-142118) 📄 | ONLYOFFICE Workspace | 3.1 9.8 (Airbus CERT) | 12.8.0 及之前 | 12.9 |
+| [CVE-2026-145669](../entries/2026/140000/CVE-2026-145669) 📄 | JeecgBoot | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 3.9.6 之前 | 3.9.6 |
+| [CVE-2026-146610](../entries/2026/140000/CVE-2026-146610) 📄 | DooTask | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | 0.25.39 through 1.11.0 |  |
+| [CVE-2026-146602](../entries/2026/140000/CVE-2026-146602) 📄 | CRMEB | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | 5.2.0 through 6.0.0 |  |
+| [CVE-2026-146603](../entries/2026/140000/CVE-2026-146603) 📄 | CRMEB | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | 4.4.2 through 6.0.0 |  |
+| [CVE-2026-146608](../entries/2026/140000/CVE-2026-146608) 📄 | DooTask | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 0.4.0 through 1.11.0 |  |
+| [CVE-2026-146655](../entries/2026/140000/CVE-2026-146655) 📄 | Gramps Web API | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | from 0.3.0 before 3.21.1 | 3.21.1 |
+| [CVE-2026-146658](../entries/2026/140000/CVE-2026-146658) 📄 | Banana Slides | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | through 0.4.0 |  |
+| [CVE-2026-146750](../entries/2026/140000/CVE-2026-146750) 📄 | GuppY | 3.1 9.4 (VulnCheck); 4.0 8.8 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
+| [CVE-2026-146751](../entries/2026/140000/CVE-2026-146751) 📄 | GuppY | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GuppY before 6.00.23 | 6.00.23 |
+| [CVE-2026-88991](../entries/2026/080000/CVE-2026-88991) 📄 | Silverstripe UserForms | 3.1 8.8 (GHSA) | Silverstripe UserForms before 6.4.10 and before 7.1.4 | 6.4.10 / 7.1.4 |
+| [CVE-2026-97388](../entries/2026/090000/CVE-2026-97388) 📄 | Sylius PayPal Plugin | 3.1 10.0 (GHSA) | Sylius PayPal Plugin before 1.7.9 and before 2.0.11 | 1.7.9 / 2.0.11 |
+| [CVE-2026-82401](../entries/2026/080000/CVE-2026-82401) 📄 | Gogs | 3.1 9.6 (GHSA) | Gogs 0.14.4-rc.1 之前 | 0.14.4 |
+| [CVE-2026-104883](../entries/2026/100000/CVE-2026-104883) 📄 | Contao | 3.1 8.8 (NVD) | Contao 5.0.0 至 5.3.49、5.7.0 至 5.7.11 | 5.3.50、5.7.12 |
+| [CVE-2026-146634](../entries/2026/140000/CVE-2026-146634) 📄 | supertokens-node | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 22.1.2、23.1.1 及 24.0.4 之前版本 | 22.1.2 / 23.1.1 / 24.0.4 |
+| [CVE-2026-146635](../entries/2026/140000/CVE-2026-146635) 📄 | supertokens-python | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.29.3、0.30.4 及 0.31.4 之前版本 | 0.29.3 / 0.30.4 / 0.31.4 |
+| [CVE-2026-146636](../entries/2026/140000/CVE-2026-146636) 📄 | supertokens-golang | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.26.1 之前版本 | 0.26.1 |
+| [CVE-2026-144465](../entries/2026/140000/CVE-2026-144465) 📄 | Payload CMS | 3.1 8.3 (GHSA); 4.0 8.7 (GHSA) | 3.0.0 至 3.89.0 之前；4.0.0-canary.0 至 4.0.0-canary.29 之前 | 3.89.0、4.0.0-canary.29 |
+| [CVE-2026-118423](../entries/2026/110000/CVE-2026-118423) 📄 | WP Libre Form | 3.1 10.0 (contact@wpscan.com) | ≤ 1.5.0.1 |  |
+| [CVE-2026-120171](../entries/2026/120000/CVE-2026-120171) 📄 | SAP Commerce Cloud | 3.1 10.0 (SAP) | SAP Commerce Cloud（受影響部署；配置問題致 HAC 元件未授權外部可達，影響版本見 SAP Note 3847861） | unknown |
+| [CVE-2026-142119](../entries/2026/140000/CVE-2026-142119) 📄 | ONLYOFFICE Workspace | 3.1 9.8 (cert@airbus.com) | Workspace 1.0–12.8.0（Mono／Linux） | 12.9.0 |
+| [CVE-2026-137167](../entries/2026/130000/CVE-2026-137167) 📄 | JMA Standard Receipt Software WebORCA On-Premises Edition | 4.0 8.7 (JPCERT/CC); 3.0 8.8 (JPCERT/CC) | JMA Standard Receipt Software WebORCA On-Premises Edition |  |
+| [CVE-2026-144158](../entries/2026/140000/CVE-2026-144158) 📄 | Seriously Simple Podcasting | 3.1 8.8 (Patchstack) | Seriously Simple Podcasting: n/a 至 3.18.0 之前 | 3.18.0 |
+| [CVE-2026-144487](../entries/2026/140000/CVE-2026-144487) 📄 | Vendure | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Vendure < 3.7.3 | 3.7.3（Admin API 不再返回 token；3.8.0 停止寫入 job data） |
+| [CVE-2026-144014](../entries/2026/140000/CVE-2026-144014) 📄 | Breeze | 3.1 8.8 (Patchstack) | Breeze < 2.6.6 | 2.6.6 |
+| [CVE-2026-147017](../entries/2026/140000/CVE-2026-147017) 📄 | MISP | 4.0 9.2 (NVD) | MISP < 2.5.54 | 2.5.54 |
+| [CVE-2026-48282](../entries/2026/040000/CVE-2026-48282) 🔥 📄 | ColdFusion | 3.1 10.0 (Adobe) | ColdFusion 2025 Update 9 and earlier, ColdFusion 2023 Update 20 and earlier | 2025 Update 10 / 2023 Update 21 (APSB26-68) |
+| [GHSA-783c-g97w-mq7q](../entries/ghsa/GHSA-783c-g97w-mq7q) 📄 | d9 | 3.1 8.6 (GHSA) | @wbce-d9/api < 12.5.11 | 12.5.11 |
 | [CVE-2024-36401](../entries/2024/030000/CVE-2024-36401) | GeoServer | 3.1 9.8 (GHSA) | GeoServer < 2.22.6、2.23.0–2.23.5、2.24.0–2.24.3、2.25.0–2.25.1 | 2.22.6 / 2.23.6 / 2.24.4 / 2.25.2 |
 | [CVE-2026-32475](../entries/2026/030000/CVE-2026-32475) | Elementor Pro | 3.1 9.0 (GHSA) | Elementor Pro ≤ 4.2.1 | 4.2.2 |
-| [CVE-2026-33032](../entries/2026/030000/CVE-2026-33032) 🔥 | nginx-ui | 3.1 9.8 (GHSA) | nginx-ui ≤ 2.3.3（GHSA；NVD 記至 2.3.5） | 2.3.4 |
+| [CVE-2026-33032](../entries/2026/030000/CVE-2026-33032) 🔥 📄 | nginx-ui | 3.1 9.8 (GHSA) | nginx-ui ≤ 2.3.3（GHSA；NVD 記至 2.3.5） | 2.3.4 |
 | [CVE-2026-34156](../entries/2026/030000/CVE-2026-34156) | NocoBase | 3.1 9.9 (GHSA) | NocoBase < 2.0.28 | 2.0.28 |
-| [CVE-2024-35233](../entries/2024/030000/CVE-2024-35233) | GeoServer | 3.1 9.1 (NVD); 3.1 7.2 (GHSA) | < 2.27.6、< 2.28.5 | 2.27.6、2.28.5、3.0.0 |
-| [CVE-2026-130526](../entries/2026/130000/CVE-2026-130526) | Adobe ColdFusion | 3.1 10.0 (NVD) | ColdFusion 2025 ≤2025.14、ColdFusion 2023 ≤2023.26 | ColdFusion 2025 2025.15、ColdFusion 2023 2023.27 |
-| [CVE-2026-77513](../entries/2026/070000/CVE-2026-77513) | Taskosaur | 4.0 8.7 (GHSA) | Taskosaur <= 0.1.0 | 0.1.1 |
-| [CVE-2026-92148](../entries/2026/090000/CVE-2026-92148) | SkillTree | 3.1 8.8 (GHSA) | skills-service <= 4.6.0 | 4.6.1 |
-| [CVE-2026-147484](../entries/2026/140000/CVE-2026-147484) | Finsys Dockhand | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | Finsys Dockhand <= 1.0.54 | 1.0.55 |
-| [CVE-2026-147791](../entries/2026/140000/CVE-2026-147791) | OpenL Studio | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | OpenL Studio 5.25.0 before 7.0.0 | 7.0.0 |
-| [CVE-2026-147792](../entries/2026/140000/CVE-2026-147792) | OpenL Studio | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | OpenL Studio 5.26.0 before 7.0.0 | 7.0.0 |
-| [CVE-2026-147801](../entries/2026/140000/CVE-2026-147801) | JumpServer | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | JumpServer >= 3.0.0, < 5.1.0 | 5.1.0 |
-| [CVE-2026-147802](../entries/2026/140000/CVE-2026-147802) | borg-ui | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | borg-ui < 2.3.4 | 2.3.4 |
-| [CVE-2026-149139](../entries/2026/140000/CVE-2026-149139) | AlchemyCMS | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | AlchemyCMS >= 8.4.0, < 8.4.8 | 8.4.8 |
-| [CVE-2026-83804](../entries/2026/080000/CVE-2026-83804) | MagnusBilling | 3.1 9.8 (GHSA) | MagnusBilling 7 through 7.3.0 and later source builds |  |
-| [CVE-2026-83824](../entries/2026/080000/CVE-2026-83824) | IXP Manager | 3.1 9.9 (GHSA) | IXP Manager 4.7.1–7.3.0 | 7.3.1 |
-| [CVE-2026-84454](../entries/2026/080000/CVE-2026-84454) | PicPeak | 3.1 9.9 (GHSA) | PicPeak prior to 3.45.1 and 3.89.0-beta.0 | 3.45.1 / 3.89.0-beta.0 |
-| [CVE-2026-84468](../entries/2026/080000/CVE-2026-84468) | PicPeak | 3.1 8.8 (GHSA) | PicPeak prior to 3.45.2 and 3.90.1-beta.0 | 3.45.2 / 3.90.1-beta.0 |
-| [CVE-2026-21606](../entries/2026/020000/CVE-2026-21606) 🔥 | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
-| [CVE-2026-21607](../entries/2026/020000/CVE-2026-21607) 🔥 | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
-| [CVE-2026-19496](../entries/2026/010000/CVE-2026-19496) | sources-api-go | 3.1 8.8 (Red Hat) | sources-api-go |  |
-| [CVE-2026-77509](../entries/2026/070000/CVE-2026-77509) | Taskosaur | 3.1 9.6 (GHSA) | Taskosaur 0.1.0 and earlier | 0.1.1 |
-| [CVE-2026-149098](../entries/2026/140000/CVE-2026-149098) | ButterBase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | ButterBase through 0.2.0 |  |
-| [CVE-2026-149203](../entries/2026/140000/CVE-2026-149203) | Vendure | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Vendure 3.6.0 before 3.7.4 | 3.7.4 |
-| [CVE-2026-149204](../entries/2026/140000/CVE-2026-149204) | LaraPaper | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LaraPaper before 0.46.0 | 0.46.0 |
-| [CVE-2026-149212](../entries/2026/140000/CVE-2026-149212) | Taskview Community | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Taskview Community before 1.57.0 | 1.57.0 |
-| [CVE-2026-149064](../entries/2026/140000/CVE-2026-149064) | Trudesk | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Trudesk through 1.2.11 |  |
-| [CVE-2026-149068](../entries/2026/140000/CVE-2026-149068) | Algernon | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | Algernon before 1.19.0 | 1.19.0 |
-| [CVE-2025-71481](../entries/2025/070000/CVE-2025-71481) | Shinobi | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Shinobi before commit faf94ed6 | commit faf94ed6 |
-| [CVE-2026-142540](../entries/2026/140000/CVE-2026-142540) | WP Database Backup | 3.1 9.1 (Wordfence) | WP Database Backup <= 7.16 (WordPress Multisite) | 7.17 |
-| [CVE-2026-148925](../entries/2026/140000/CVE-2026-148925) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
-| [CVE-2026-148929](../entries/2026/140000/CVE-2026-148929) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
-| [CVE-2026-148923](../entries/2026/140000/CVE-2026-148923) | OpenEMR | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
-| [CVE-2026-148873](../entries/2026/140000/CVE-2026-148873) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
-| [CVE-2026-130636](../entries/2026/130000/CVE-2026-130636) | Infocob CRM Forms | 3.1 9.8 (Wordfence) | Infocob CRM Forms <= 2.7.0 | unknown |
-| [CVE-2026-137278](../entries/2026/130000/CVE-2026-137278) | Ultimate Classified Listings – Classifieds, Directory & Marketplace | 3.1 8.8 (Wordfence) | Ultimate Classified Listings <= 2.5 | 2.6 |
-| [CVE-2026-116625](../entries/2026/110000/CVE-2026-116625) | LocateAndFilter | 3.1 9.8 (Wordfence) | LocateAndFilter <= 1.7.1 | unknown |
-| [CVE-2026-130175](../entries/2026/130000/CVE-2026-130175) | Snipe-IT | 3.1 8.5 (GHSA) | Snipe-IT 8.7.0 to 8.8.0 (strict FMCS deployments with null_company_is_floater set to false) | 8.8.0 |
-| [CVE-2026-144060](../entries/2026/140000/CVE-2026-144060) | Save as PDF | 3.1 9.9 (GHSA) | Save as PDF < 5.0.1 | 5.0.1 |
+| [CVE-2024-35233](../entries/2024/030000/CVE-2024-35233) 📄 | GeoServer | 3.1 9.1 (NVD); 3.1 7.2 (GHSA) | < 2.27.6、< 2.28.5 | 2.27.6、2.28.5、3.0.0 |
+| [CVE-2026-130526](../entries/2026/130000/CVE-2026-130526) 📄 | Adobe ColdFusion | 3.1 10.0 (NVD) | ColdFusion 2025 ≤2025.14、ColdFusion 2023 ≤2023.26 | ColdFusion 2025 2025.15、ColdFusion 2023 2023.27 |
+| [CVE-2026-77513](../entries/2026/070000/CVE-2026-77513) 📄 | Taskosaur | 4.0 8.7 (GHSA) | Taskosaur <= 0.1.0 | 0.1.1 |
+| [CVE-2026-92148](../entries/2026/090000/CVE-2026-92148) 📄 | SkillTree | 3.1 8.8 (GHSA) | skills-service <= 4.6.0 | 4.6.1 |
+| [CVE-2026-147484](../entries/2026/140000/CVE-2026-147484) 📄 | Finsys Dockhand | 3.1 9.9 (VulnDB); 4.0 8.6 (VulnDB) | Finsys Dockhand <= 1.0.54 | 1.0.55 |
+| [CVE-2026-147791](../entries/2026/140000/CVE-2026-147791) 📄 | OpenL Studio | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | OpenL Studio 5.25.0 before 7.0.0 | 7.0.0 |
+| [CVE-2026-147792](../entries/2026/140000/CVE-2026-147792) 📄 | OpenL Studio | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | OpenL Studio 5.26.0 before 7.0.0 | 7.0.0 |
+| [CVE-2026-147801](../entries/2026/140000/CVE-2026-147801) 📄 | JumpServer | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | JumpServer >= 3.0.0, < 5.1.0 | 5.1.0 |
+| [CVE-2026-147802](../entries/2026/140000/CVE-2026-147802) 📄 | borg-ui | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | borg-ui < 2.3.4 | 2.3.4 |
+| [CVE-2026-149139](../entries/2026/140000/CVE-2026-149139) 📄 | AlchemyCMS | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | AlchemyCMS >= 8.4.0, < 8.4.8 | 8.4.8 |
+| [CVE-2026-83804](../entries/2026/080000/CVE-2026-83804) 📄 | MagnusBilling | 3.1 9.8 (GHSA) | MagnusBilling 7 through 7.3.0 and later source builds |  |
+| [CVE-2026-83824](../entries/2026/080000/CVE-2026-83824) 📄 | IXP Manager | 3.1 9.9 (GHSA) | IXP Manager 4.7.1–7.3.0 | 7.3.1 |
+| [CVE-2026-84454](../entries/2026/080000/CVE-2026-84454) 📄 | PicPeak | 3.1 9.9 (GHSA) | PicPeak prior to 3.45.1 and 3.89.0-beta.0 | 3.45.1 / 3.89.0-beta.0 |
+| [CVE-2026-84468](../entries/2026/080000/CVE-2026-84468) 📄 | PicPeak | 3.1 8.8 (GHSA) | PicPeak prior to 3.45.2 and 3.90.1-beta.0 | 3.45.2 / 3.90.1-beta.0 |
+| [CVE-2026-21606](../entries/2026/020000/CVE-2026-21606) 🔥 📄 | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
+| [CVE-2026-21607](../entries/2026/020000/CVE-2026-21607) 🔥 📄 | Jira Software Data Center / Jira Service Management Data Center | 4.0 8.7 (Atlassian) | Jira Software Data Center 10.3.26 / 11.3.12; Jira Service Management Data Center 10.3.26 / 11.3.12 | 10.3.27 / 11.3.13 |
+| [CVE-2026-19496](../entries/2026/010000/CVE-2026-19496) 📄 | sources-api-go | 3.1 8.8 (Red Hat) | sources-api-go |  |
+| [CVE-2026-77509](../entries/2026/070000/CVE-2026-77509) 📄 | Taskosaur | 3.1 9.6 (GHSA) | Taskosaur 0.1.0 and earlier | 0.1.1 |
+| [CVE-2026-149098](../entries/2026/140000/CVE-2026-149098) 📄 | ButterBase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | ButterBase through 0.2.0 |  |
+| [CVE-2026-149203](../entries/2026/140000/CVE-2026-149203) 📄 | Vendure | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Vendure 3.6.0 before 3.7.4 | 3.7.4 |
+| [CVE-2026-149204](../entries/2026/140000/CVE-2026-149204) 📄 | LaraPaper | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LaraPaper before 0.46.0 | 0.46.0 |
+| [CVE-2026-149212](../entries/2026/140000/CVE-2026-149212) 📄 | Taskview Community | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Taskview Community before 1.57.0 | 1.57.0 |
+| [CVE-2026-149064](../entries/2026/140000/CVE-2026-149064) 📄 | Trudesk | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Trudesk through 1.2.11 |  |
+| [CVE-2026-149068](../entries/2026/140000/CVE-2026-149068) 📄 | Algernon | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | Algernon before 1.19.0 | 1.19.0 |
+| [CVE-2025-71481](../entries/2025/070000/CVE-2025-71481) 📄 | Shinobi | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Shinobi before commit faf94ed6 | commit faf94ed6 |
+| [CVE-2026-142540](../entries/2026/140000/CVE-2026-142540) 📄 | WP Database Backup | 3.1 9.1 (Wordfence) | WP Database Backup <= 7.16 (WordPress Multisite) | 7.17 |
+| [CVE-2026-148925](../entries/2026/140000/CVE-2026-148925) 📄 | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
+| [CVE-2026-148929](../entries/2026/140000/CVE-2026-148929) 📄 | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
+| [CVE-2026-148923](../entries/2026/140000/CVE-2026-148923) 📄 | OpenEMR | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
+| [CVE-2026-148873](../entries/2026/140000/CVE-2026-148873) 📄 | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR before 8.6.0 | 8.6.0 |
+| [CVE-2026-130636](../entries/2026/130000/CVE-2026-130636) 📄 | Infocob CRM Forms | 3.1 9.8 (Wordfence) | Infocob CRM Forms <= 2.7.0 | unknown |
+| [CVE-2026-137278](../entries/2026/130000/CVE-2026-137278) 📄 | Ultimate Classified Listings – Classifieds, Directory & Marketplace | 3.1 8.8 (Wordfence) | Ultimate Classified Listings <= 2.5 | 2.6 |
+| [CVE-2026-116625](../entries/2026/110000/CVE-2026-116625) 📄 | LocateAndFilter | 3.1 9.8 (Wordfence) | LocateAndFilter <= 1.7.1 | unknown |
+| [CVE-2026-130175](../entries/2026/130000/CVE-2026-130175) 📄 | Snipe-IT | 3.1 8.5 (GHSA) | Snipe-IT 8.7.0 to 8.8.0 (strict FMCS deployments with null_company_is_floater set to false) | 8.8.0 |
+| [CVE-2026-144060](../entries/2026/140000/CVE-2026-144060) 📄 | Save as PDF | 3.1 9.9 (GHSA) | Save as PDF < 5.0.1 | 5.0.1 |
 | [CVE-2026-104071](../entries/2026/100000/CVE-2026-104071) | ACS plugin for SPIP | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ACS plugin for SPIP < 4.3.7, and 5.1.0 development release | 4.3.7 |
-| [CVE-2026-146629](../entries/2026/140000/CVE-2026-146629) | Nav Menu Manager | 3.1 9.8 (Wordfence) | Nav Menu Manager <= 3.2.7.1 (WordPress) | 3.2.7.2 |
-| [CVE-2026-137827](../entries/2026/130000/CVE-2026-137827) | Apache HTTP Server | 3.1 9.8 (GHSA) | Apache HTTP Server 2.4.17–2.4.71 with HTTP/2 enabled and a configuration that resolves the client's name (Require host / Allow from <host> / HostnameLookups On with a reader of the name / UseCanonicalName DNS) | 2.4.72 |
-| [CVE-2026-149408](../entries/2026/140000/CVE-2026-149408) | Dockhand | 3.1 8.5 (VulnCheck); 4.0 9.0 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
-| [CVE-2026-149409](../entries/2026/140000/CVE-2026-149409) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
-| [CVE-2026-149410](../entries/2026/140000/CVE-2026-149410) | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
-| [CVE-2026-149473](../entries/2026/140000/CVE-2026-149473) | Admidio | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Admidio before 5.0.19 | 5.0.19 |
-| [CVE-2026-149483](../entries/2026/140000/CVE-2026-149483) | Reposilite | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Reposilite 3.0.0 - 3.6.6 | 3.6.7 |
-| [CVE-2026-149491](../entries/2026/140000/CVE-2026-149491) | OpenRemote | 3.1 9.0 (VulnCheck); 4.0 9.4 (VulnCheck) | OpenRemote core before 1.35.0 | 1.35.0 |
-| [CVE-2026-149428](../entries/2026/140000/CVE-2026-149428) | SiYuan | 3.1 8.1 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com) | SiYuan < 3.9.0 | 3.9.0 |
-| [CVE-2026-105519](../entries/2026/100000/CVE-2026-105519) 🔥 | Microsoft Internet Information Services (IIS) | 3.1 8.1 (Microsoft) | IIS on supported Windows and Windows Server; exploitation requires an affected application using ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint | 帶外更新 2026-12-10（依 Windows／.NET Framework 版本安裝對應更新，見 MSRC 通告） |
-| [microsoft-power-bi-report-server-2026-viewstate-rce](../entries/misc/microsoft-power-bi-report-server-2026-viewstate-rce) 🔥 | Microsoft Power BI Report Server | unknown | Power BI Report Server（受影響版本未公開；Zscaler 未披露目標組織與版本） | 無修復（截至 Zscaler 2026-12-10 更新，未見 Microsoft 通告或修補程式） |
-| [CVE-2026-86004](../entries/2026/080000/CVE-2026-86004) | ILDIS | 3.1 9.6 (GHSA) | ILDIS prior to 4.17.1 | 4.17.1 |
-| [CVE-2026-96796](../entries/2026/090000/CVE-2026-96796) | Horilla | 3.1 8.8 (GHSA) | Horilla 1.2.1 – 1.6.0 | 1.6.1 |
-| [CVE-2026-149798](../entries/2026/140000/CVE-2026-149798) | Sharry | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Sharry 1.9.0 through 1.17.0 |  |
-| [CVE-2026-145783](../entries/2026/140000/CVE-2026-145783) | pgAdmin 4 | 3.1 9.1 (GHSA); 4.0 9.3 (GHSA) | pgAdmin 4 server mode with Kerberos authentication enabled, 4.30 to before 9.20 | 9.20 |
-| [CVE-2026-145785](../entries/2026/140000/CVE-2026-145785) | pgAdmin 4 | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | pgAdmin 4 server mode with MFA enabled, 6.3 to before 9.20 | 9.20 |
-| [CVE-2026-149920](../entries/2026/140000/CVE-2026-149920) | Craft CMS | 3.1 9.8 (Hackrate); 4.0 9.3 (Hackrate) | Craft CMS < 4.18.10, < 5.12.6, < 6.0.0-beta.4 with public GraphQL endpoint allowing anonymous queries | 4.18.10 / 5.12.6 / 6.0.0-beta.4 |
-| [CVE-2026-63480](../entries/2026/060000/CVE-2026-63480) | DevGuard | 3.1 8.8 (GHSA) | DevGuard < 1.8.0 | 1.8.0 |
-| [CVE-2026-96785](../entries/2026/090000/CVE-2026-96785) | MaxKey | 4.0 10.0 (GHSA) | MaxKey < 4.2.0 with LOGIN_MFA_ENABLED=false | 4.2.0 |
-| [CVE-2026-127238](../entries/2026/120000/CVE-2026-127238) | Web Help Desk | 3.1 9.8 (GHSA) | Web Help Desk ≤ 2026.2.1 | 2026.4 |
-| [CVE-2026-149411](../entries/2026/140000/CVE-2026-149411) | AVideo | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | AVideo 29.1.0–< 29.10.0 | 29.10.0 |
-| [CVE-2026-3296](../entries/2026/000000/CVE-2026-3296) | Everest Forms | 3.1 9.8 (Wordfence) | Everest Forms ≤ 3.4.3 | 3.4.4 |
-| [CVE-2026-149399](../entries/2026/140000/CVE-2026-149399) | PictShare | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | PictShare < 3.8.0 | 3.8.0 |
-| [CVE-2026-149959](../entries/2026/140000/CVE-2026-149959) | Kite | 4.0 9.0 (VulnCheck); 3.1 8.3 (VulnCheck) | Kite < 0.19.0 | 0.19.0 |
-| [CVE-2026-149412](../entries/2026/140000/CVE-2026-149412) | AVideo | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | AVideo before 29.10.0 | 29.10.0 |
-| [CVE-2026-150304](../entries/2026/150000/CVE-2026-150304) | AzuraCast | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | AzuraCast <= 0.24.1 | unknown |
-| [CVE-2026-84979](../entries/2026/080000/CVE-2026-84979) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.4 | 1.9.5 |
-| [CVE-2026-84981](../entries/2026/080000/CVE-2026-84981) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.4 | 1.9.5 |
-| [CVE-2026-84984](../entries/2026/080000/CVE-2026-84984) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.6 | 1.9.7 |
-| [CVE-2026-137009](../entries/2026/130000/CVE-2026-137009) | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP >= 1.9.0, <= 1.9.7 | 1.9.8 |
-| [GHSA-g5c8-w9fp-h5vm](../entries/ghsa/GHSA-g5c8-w9fp-h5vm) | convex-helpers | 4.0 8.8 (GHSA) | convex-helpers >= 0.1.64, < 0.1.127 | 0.1.127 |
-| [CVE-2026-102348](../entries/2026/100000/CVE-2026-102348) | NextCRM | 3.1 9.1 (GHSA) | NextCRM < 0.18.0 | 0.18.0 |
-| [CVE-2026-45659](../entries/2026/040000/CVE-2026-45659) | Microsoft SharePoint Server | 3.1 8.8 (GHSA) | Microsoft SharePoint Server (on-premises, pre-2026-05 security update) | 2026-05 Microsoft security update |
-| [CVE-2026-56164](../entries/2026/050000/CVE-2026-56164) 🔥 | Microsoft SharePoint Server | 3.1 5.3 (GHSA) | Microsoft SharePoint Server Subscription Edition < 16.0.19725.20434; SharePoint Server 2016; SharePoint Server 2019 | 2026-07 Microsoft security update |
-| [CVE-2026-150504](../entries/2026/150000/CVE-2026-150504) | Wizarr | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | Wizarr >= 2025.7.5, < 2026.12.0 | 2026.12.0 |
-| [CVE-2026-150511](../entries/2026/150000/CVE-2026-150511) | Wiki.js | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Wiki.js 3.0.0 - 3.3.0 | 3.3.1 |
-| [CVE-2026-150515](../entries/2026/150000/CVE-2026-150515) | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV < 5.14.2 | 5.14.2 |
-| [CVE-2026-150516](../entries/2026/150000/CVE-2026-150516) | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV >= 5.14.2, <= 5.15.0 | 5.15.1 |
-| [CVE-2026-147652](../entries/2026/140000/CVE-2026-147652) | Froxlor | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | Froxlor >= 2.2.0, <= 2.3.16 | 2.3.17 |
-| [CVE-2026-147671](../entries/2026/140000/CVE-2026-147671) | Kerberos.io Agent | 4.0 8.7 (VulnCheck); 3.1 7.5 (GHSA) | Kerberos.io Agent <= 3.14.3 | 3.14.4 |
-| [GHSA-p8mc-r577-q897](../entries/ghsa/GHSA-p8mc-r577-q897) | convex | 4.0 8.7 (GHSA) | convex >= 1.22.0, < 1.41.0 | 1.41.0 |
-| [CVE-2026-150505](../entries/2026/150000/CVE-2026-150505) | Cockpit CMS | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | Cockpit CMS < 2.14.2 | 2.14.2 |
-| [CVE-2026-9020](../entries/2026/000000/CVE-2026-9020) | Simple User Registration | 3.1 8.8 (Wordfence) | Simple User Registration <= 6.8 |  |
-| [CVE-2026-150640](../entries/2026/150000/CVE-2026-150640) | Soul | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | soul-cli <= 0.14.2 | 0.14.3 |
-| [CVE-2026-150644](../entries/2026/150000/CVE-2026-150644) | Hanko | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Hanko backend <= 3.2.1 (deployments without secret_keys configured) | 3.2.2 |
-| [CVE-2026-150705](../entries/2026/150000/CVE-2026-150705) | goshs | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | goshs 2.1.1 through 2.1.9 | v2.2.0 |
-| [CVE-2026-141170](../entries/2026/140000/CVE-2026-141170) 🔥 | Magnolia DX Core / CMS Community Edition | 3.1 9.8 (GHSA) | Magnolia 6.2 < 6.2.78-sp1, 6.3 < 6.3.28-sp1, 6.4 < 6.4.11-sp1 | 6.2.78-sp1 / 6.3.28-sp1 / 6.4.11-sp1 |
-| [CVE-2026-144346](../entries/2026/140000/CVE-2026-144346) | JetAppointment (jet-appointments-booking) | 3.1 9.8 (GHSA) | JetAppointment（jet-appointments-booking）≤ 2.5.3（須 JetEngine 啟用，經 JetFormBuilder 預約表單） | 2.5.4 |
-| [CVE-2026-83529](../entries/2026/080000/CVE-2026-83529) | Front End Users (WordPress plugin) | 3.1 9.8 (Wordfence) | Front End Users <= 3.2.35 | 3.2.36 |
-| [CVE-2026-135648](../entries/2026/130000/CVE-2026-135648) | User Frontend (WP User Frontend) WordPress plugin | 3.1 9.8 (Wordfence) | User Frontend <= 4.3.15 | 未載明（修復 changeset 3869524） |
+| [CVE-2026-146629](../entries/2026/140000/CVE-2026-146629) 📄 | Nav Menu Manager | 3.1 9.8 (Wordfence) | Nav Menu Manager <= 3.2.7.1 (WordPress) | 3.2.7.2 |
+| [CVE-2026-137827](../entries/2026/130000/CVE-2026-137827) 📄 | Apache HTTP Server | 3.1 9.8 (GHSA) | Apache HTTP Server 2.4.17–2.4.71 with HTTP/2 enabled and a configuration that resolves the client's name (Require host / Allow from <host> / HostnameLookups On with a reader of the name / UseCanonicalName DNS) | 2.4.72 |
+| [CVE-2026-149408](../entries/2026/140000/CVE-2026-149408) 📄 | Dockhand | 3.1 8.5 (VulnCheck); 4.0 9.0 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
+| [CVE-2026-149409](../entries/2026/140000/CVE-2026-149409) 📄 | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
+| [CVE-2026-149410](../entries/2026/140000/CVE-2026-149410) 📄 | Dockhand | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Dockhand through 1.0.58 | No fixed release yet |
+| [CVE-2026-149473](../entries/2026/140000/CVE-2026-149473) 📄 | Admidio | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Admidio before 5.0.19 | 5.0.19 |
+| [CVE-2026-149483](../entries/2026/140000/CVE-2026-149483) 📄 | Reposilite | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Reposilite 3.0.0 - 3.6.6 | 3.6.7 |
+| [CVE-2026-149491](../entries/2026/140000/CVE-2026-149491) 📄 | OpenRemote | 3.1 9.0 (VulnCheck); 4.0 9.4 (VulnCheck) | OpenRemote core before 1.35.0 | 1.35.0 |
+| [CVE-2026-149428](../entries/2026/140000/CVE-2026-149428) 📄 | SiYuan | 3.1 8.1 (disclosure@vulncheck.com); 4.0 8.6 (disclosure@vulncheck.com) | SiYuan < 3.9.0 | 3.9.0 |
+| [CVE-2026-105519](../entries/2026/100000/CVE-2026-105519) 🔥 📄 | Microsoft Internet Information Services (IIS) | 3.1 8.1 (Microsoft) | IIS on supported Windows and Windows Server; exploitation requires an affected application using ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint | 帶外更新 2026-12-10（依 Windows／.NET Framework 版本安裝對應更新，見 MSRC 通告） |
+| [microsoft-power-bi-report-server-2026-viewstate-rce](../entries/misc/microsoft-power-bi-report-server-2026-viewstate-rce) 🔥 📄 | Microsoft Power BI Report Server | unknown | Power BI Report Server（受影響版本未公開；Zscaler 未披露目標組織與版本） | 無修復（截至 Zscaler 2026-12-10 更新，未見 Microsoft 通告或修補程式） |
+| [CVE-2026-86004](../entries/2026/080000/CVE-2026-86004) 📄 | ILDIS | 3.1 9.6 (GHSA) | ILDIS prior to 4.17.1 | 4.17.1 |
+| [CVE-2026-96796](../entries/2026/090000/CVE-2026-96796) 📄 | Horilla | 3.1 8.8 (GHSA) | Horilla 1.2.1 – 1.6.0 | 1.6.1 |
+| [CVE-2026-149798](../entries/2026/140000/CVE-2026-149798) 📄 | Sharry | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Sharry 1.9.0 through 1.17.0 |  |
+| [CVE-2026-145783](../entries/2026/140000/CVE-2026-145783) 📄 | pgAdmin 4 | 3.1 9.1 (GHSA); 4.0 9.3 (GHSA) | pgAdmin 4 server mode with Kerberos authentication enabled, 4.30 to before 9.20 | 9.20 |
+| [CVE-2026-145785](../entries/2026/140000/CVE-2026-145785) 📄 | pgAdmin 4 | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | pgAdmin 4 server mode with MFA enabled, 6.3 to before 9.20 | 9.20 |
+| [CVE-2026-149920](../entries/2026/140000/CVE-2026-149920) 📄 | Craft CMS | 3.1 9.8 (Hackrate); 4.0 9.3 (Hackrate) | Craft CMS < 4.18.10, < 5.12.6, < 6.0.0-beta.4 with public GraphQL endpoint allowing anonymous queries | 4.18.10 / 5.12.6 / 6.0.0-beta.4 |
+| [CVE-2026-63480](../entries/2026/060000/CVE-2026-63480) 📄 | DevGuard | 3.1 8.8 (GHSA) | DevGuard < 1.8.0 | 1.8.0 |
+| [CVE-2026-96785](../entries/2026/090000/CVE-2026-96785) 📄 | MaxKey | 4.0 10.0 (GHSA) | MaxKey < 4.2.0 with LOGIN_MFA_ENABLED=false | 4.2.0 |
+| [CVE-2026-127238](../entries/2026/120000/CVE-2026-127238) 📄 | Web Help Desk | 3.1 9.8 (GHSA) | Web Help Desk ≤ 2026.2.1 | 2026.4 |
+| [CVE-2026-149411](../entries/2026/140000/CVE-2026-149411) 📄 | AVideo | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | AVideo 29.1.0–< 29.10.0 | 29.10.0 |
+| [CVE-2026-3296](../entries/2026/000000/CVE-2026-3296) 📄 | Everest Forms | 3.1 9.8 (Wordfence) | Everest Forms ≤ 3.4.3 | 3.4.4 |
+| [CVE-2026-149399](../entries/2026/140000/CVE-2026-149399) 📄 | PictShare | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | PictShare < 3.8.0 | 3.8.0 |
+| [CVE-2026-149959](../entries/2026/140000/CVE-2026-149959) 📄 | Kite | 4.0 9.0 (VulnCheck); 3.1 8.3 (VulnCheck) | Kite < 0.19.0 | 0.19.0 |
+| [CVE-2026-149412](../entries/2026/140000/CVE-2026-149412) 📄 | AVideo | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | AVideo before 29.10.0 | 29.10.0 |
+| [CVE-2026-150304](../entries/2026/150000/CVE-2026-150304) 📄 | AzuraCast | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | AzuraCast <= 0.24.1 | unknown |
+| [CVE-2026-84979](../entries/2026/080000/CVE-2026-84979) 📄 | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.4 | 1.9.5 |
+| [CVE-2026-84981](../entries/2026/080000/CVE-2026-84981) 📄 | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.4 | 1.9.5 |
+| [CVE-2026-84984](../entries/2026/080000/CVE-2026-84984) 📄 | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP <= 1.9.6 | 1.9.7 |
+| [CVE-2026-137009](../entries/2026/130000/CVE-2026-137009) 📄 | HestiaCP | 3.1 9.9 (GHSA) | HestiaCP >= 1.9.0, <= 1.9.7 | 1.9.8 |
+| [GHSA-g5c8-w9fp-h5vm](../entries/ghsa/GHSA-g5c8-w9fp-h5vm) 📄 | convex-helpers | 4.0 8.8 (GHSA) | convex-helpers >= 0.1.64, < 0.1.127 | 0.1.127 |
+| [CVE-2026-102348](../entries/2026/100000/CVE-2026-102348) 📄 | NextCRM | 3.1 9.1 (GHSA) | NextCRM < 0.18.0 | 0.18.0 |
+| [CVE-2026-45659](../entries/2026/040000/CVE-2026-45659) 📄 | Microsoft SharePoint Server | 3.1 8.8 (GHSA) | Microsoft SharePoint Server (on-premises, pre-2026-05 security update) | 2026-05 Microsoft security update |
+| [CVE-2026-56164](../entries/2026/050000/CVE-2026-56164) 🔥 📄 | Microsoft SharePoint Server | 3.1 5.3 (GHSA) | Microsoft SharePoint Server Subscription Edition < 16.0.19725.20434; SharePoint Server 2016; SharePoint Server 2019 | 2026-07 Microsoft security update |
+| [CVE-2026-150504](../entries/2026/150000/CVE-2026-150504) 📄 | Wizarr | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | Wizarr >= 2025.7.5, < 2026.12.0 | 2026.12.0 |
+| [CVE-2026-150511](../entries/2026/150000/CVE-2026-150511) 📄 | Wiki.js | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Wiki.js 3.0.0 - 3.3.0 | 3.3.1 |
+| [CVE-2026-150515](../entries/2026/150000/CVE-2026-150515) 📄 | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV < 5.14.2 | 5.14.2 |
+| [CVE-2026-150516](../entries/2026/150000/CVE-2026-150516) 📄 | hacdias WebDAV | 4.0 8.6 (VulnCheck); 3.1 8.1 (GHSA) | hacdias WebDAV >= 5.14.2, <= 5.15.0 | 5.15.1 |
+| [CVE-2026-147652](../entries/2026/140000/CVE-2026-147652) 📄 | Froxlor | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | Froxlor >= 2.2.0, <= 2.3.16 | 2.3.17 |
+| [CVE-2026-147671](../entries/2026/140000/CVE-2026-147671) 📄 | Kerberos.io Agent | 4.0 8.7 (VulnCheck); 3.1 7.5 (GHSA) | Kerberos.io Agent <= 3.14.3 | 3.14.4 |
+| [GHSA-p8mc-r577-q897](../entries/ghsa/GHSA-p8mc-r577-q897) 📄 | convex | 4.0 8.7 (GHSA) | convex >= 1.22.0, < 1.41.0 | 1.41.0 |
+| [CVE-2026-150505](../entries/2026/150000/CVE-2026-150505) 📄 | Cockpit CMS | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | Cockpit CMS < 2.14.2 | 2.14.2 |
+| [CVE-2026-9020](../entries/2026/000000/CVE-2026-9020) 📄 | Simple User Registration | 3.1 8.8 (Wordfence) | Simple User Registration <= 6.8 |  |
+| [CVE-2026-150640](../entries/2026/150000/CVE-2026-150640) 📄 | Soul | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | soul-cli <= 0.14.2 | 0.14.3 |
+| [CVE-2026-150644](../entries/2026/150000/CVE-2026-150644) 📄 | Hanko | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Hanko backend <= 3.2.1 (deployments without secret_keys configured) | 3.2.2 |
+| [CVE-2026-150705](../entries/2026/150000/CVE-2026-150705) 📄 | goshs | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | goshs 2.1.1 through 2.1.9 | v2.2.0 |
+| [CVE-2026-141170](../entries/2026/140000/CVE-2026-141170) 🔥 📄 | Magnolia DX Core / CMS Community Edition | 3.1 9.8 (GHSA) | Magnolia 6.2 < 6.2.78-sp1, 6.3 < 6.3.28-sp1, 6.4 < 6.4.11-sp1 | 6.2.78-sp1 / 6.3.28-sp1 / 6.4.11-sp1 |
+| [CVE-2026-144346](../entries/2026/140000/CVE-2026-144346) 📄 | JetAppointment (jet-appointments-booking) | 3.1 9.8 (GHSA) | JetAppointment（jet-appointments-booking）≤ 2.5.3（須 JetEngine 啟用，經 JetFormBuilder 預約表單） | 2.5.4 |
+| [CVE-2026-83529](../entries/2026/080000/CVE-2026-83529) 📄 | Front End Users (WordPress plugin) | 3.1 9.8 (Wordfence) | Front End Users <= 3.2.35 | 3.2.36 |
+| [CVE-2026-135648](../entries/2026/130000/CVE-2026-135648) 📄 | User Frontend (WP User Frontend) WordPress plugin | 3.1 9.8 (Wordfence) | User Frontend <= 4.3.15 | 未載明（修復 changeset 3869524） |

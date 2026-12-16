@@ -26,48 +26,48 @@
 | [CVE-2026-134803](../entries/2026/130000/CVE-2026-134803) | DBHub | 3.1 8.1 (VulnCheck); 4.0 7.2 (VulnCheck) | DBHub before 1.7.0 | 1.7.0 |
 | [CVE-2026-134841](../entries/2026/130000/CVE-2026-134841) | pgjdbc (PostgreSQL JDBC Driver) | 3.1 8.1 (pgjdbc) | pgjdbc < 42.7.15 | 42.7.15 |
 | [CVE-2026-134842](../entries/2026/130000/CVE-2026-134842) | pgjdbc (PostgreSQL JDBC Driver) | 3.1 8.1 (pgjdbc) | pgjdbc < 42.7.15 (preferQueryMode=simple and standard_conforming_strings=off) | 42.7.15 |
-| [CVE-2026-132660](../entries/2026/130000/CVE-2026-132660) | Postgres Enterprise Manager (PEM) | 4.0 9.4 (EDB) | PEM 7.6.0–10.6.1 (before 10.6.1) | 10.6.1 |
-| [CVE-2026-25243](../entries/2026/020000/CVE-2026-25243) | Redis | 4.0 7.7 (GHSA); 3.1 8.8 (NVD) | All Redis OSS/CE releases (Redis Software up to and including 8.0.6) | 6.2.22, 7.2.14, 7.4.9, 8.2.6, 8.4.3, 8.6.3 |
-| [CVE-2026-101501](../entries/2026/100000/CVE-2026-101501) | Trusted Answer Search | 3.1 9.9 (Oracle) | Oracle Trusted Answer Search 26.1 | October 2026 Critical Patch Update |
-| [CVE-2026-101503](../entries/2026/100000/CVE-2026-101503) | Trusted Answer Search | 3.1 9.9 (Oracle) | Oracle Trusted Answer Search 26.1 | October 2026 Critical Patch Update |
-| [CVE-2026-101528](../entries/2026/100000/CVE-2026-101528) | Enterprise Manager for Oracle Database | 3.1 9.9 (Oracle) | Oracle Enterprise Manager for Oracle Database 13.5、24.1 | October 2026 Critical Patch Update |
-| [CVE-2026-116238](../entries/2026/110000/CVE-2026-116238) | pgAdmin 4 | 3.1 8.1 (pgAdmin); 4.0 9.2 (pgAdmin) | pgAdmin 4 < 9.19（伺服器模式；桌面模式不受影響） | 9.19 |
-| [CVE-2026-119923](../entries/2026/110000/CVE-2026-119923) | Babelfish for PostgreSQL | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | Babelfish for PostgreSQL 1.0–1.5、2.1–2.15、3.1–3.12、4.0–4.8、5.1–5.4；Amazon Aurora PostgreSQL 含 Babelfish | Babelfish 4.10 / 5.6 / 6.1 或更新版本 |
-| [CVE-2026-133464](../entries/2026/130000/CVE-2026-133464) | SeaweedFS | 3.1 9.1 (GHSA) | SeaweedFS < 4.46（SFTP 伺服器 FileStore.ValidatePassword） | 4.46 |
-| [CVE-2026-135145](../entries/2026/130000/CVE-2026-135145) | MongoDB Laravel integration | 3.1 8.1 (MongoDB); 4.0 7.6 (MongoDB) | MongoDB Laravel 整合中使用 morphMap 或 getMorphClass() 覆寫的應用（morphToMany 關聯查詢輔助 handleMorphToMany） |  |
-| [CVE-2026-135147](../entries/2026/130000/CVE-2026-135147) | MongoDB PHP integration | 3.1 8.2 (MongoDB); 4.0 8.3 (MongoDB) | MongoDB PHP 整合查詢建構器的 bulk counter-update 輔助（外部輸入可被解讀為查詢運算式） |  |
-| [CVE-2026-18408](../entries/2026/010000/CVE-2026-18408) | PostgreSQL | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6、17.11、16.15、15.19、14.24 之前版本 | 18.6 / 17.11 / 16.15 / 15.19 / 14.24 |
-| [CVE-2026-18692](../entries/2026/010000/CVE-2026-18692) | MongoDB Server | 3.1 8.8 (MongoDB); 4.0 7.7 (MongoDB) | MongoDB Server（具 timeseries 集合者） | unknown |
-| [CVE-2026-19385](../entries/2026/010000/CVE-2026-19385) | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
+| [CVE-2026-132660](../entries/2026/130000/CVE-2026-132660) 📄 | Postgres Enterprise Manager (PEM) | 4.0 9.4 (EDB) | PEM 7.6.0–10.6.1 (before 10.6.1) | 10.6.1 |
+| [CVE-2026-25243](../entries/2026/020000/CVE-2026-25243) 📄 | Redis | 4.0 7.7 (GHSA); 3.1 8.8 (NVD) | All Redis OSS/CE releases (Redis Software up to and including 8.0.6) | 6.2.22, 7.2.14, 7.4.9, 8.2.6, 8.4.3, 8.6.3 |
+| [CVE-2026-101501](../entries/2026/100000/CVE-2026-101501) 📄 | Trusted Answer Search | 3.1 9.9 (Oracle) | Oracle Trusted Answer Search 26.1 | October 2026 Critical Patch Update |
+| [CVE-2026-101503](../entries/2026/100000/CVE-2026-101503) 📄 | Trusted Answer Search | 3.1 9.9 (Oracle) | Oracle Trusted Answer Search 26.1 | October 2026 Critical Patch Update |
+| [CVE-2026-101528](../entries/2026/100000/CVE-2026-101528) 📄 | Enterprise Manager for Oracle Database | 3.1 9.9 (Oracle) | Oracle Enterprise Manager for Oracle Database 13.5、24.1 | October 2026 Critical Patch Update |
+| [CVE-2026-116238](../entries/2026/110000/CVE-2026-116238) 📄 | pgAdmin 4 | 3.1 8.1 (pgAdmin); 4.0 9.2 (pgAdmin) | pgAdmin 4 < 9.19（伺服器模式；桌面模式不受影響） | 9.19 |
+| [CVE-2026-119923](../entries/2026/110000/CVE-2026-119923) 📄 | Babelfish for PostgreSQL | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | Babelfish for PostgreSQL 1.0–1.5、2.1–2.15、3.1–3.12、4.0–4.8、5.1–5.4；Amazon Aurora PostgreSQL 含 Babelfish | Babelfish 4.10 / 5.6 / 6.1 或更新版本 |
+| [CVE-2026-133464](../entries/2026/130000/CVE-2026-133464) 📄 | SeaweedFS | 3.1 9.1 (GHSA) | SeaweedFS < 4.46（SFTP 伺服器 FileStore.ValidatePassword） | 4.46 |
+| [CVE-2026-135145](../entries/2026/130000/CVE-2026-135145) 📄 | MongoDB Laravel integration | 3.1 8.1 (MongoDB); 4.0 7.6 (MongoDB) | MongoDB Laravel 整合中使用 morphMap 或 getMorphClass() 覆寫的應用（morphToMany 關聯查詢輔助 handleMorphToMany） |  |
+| [CVE-2026-135147](../entries/2026/130000/CVE-2026-135147) 📄 | MongoDB PHP integration | 3.1 8.2 (MongoDB); 4.0 8.3 (MongoDB) | MongoDB PHP 整合查詢建構器的 bulk counter-update 輔助（外部輸入可被解讀為查詢運算式） |  |
+| [CVE-2026-18408](../entries/2026/010000/CVE-2026-18408) 📄 | PostgreSQL | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6、17.11、16.15、15.19、14.24 之前版本 | 18.6 / 17.11 / 16.15 / 15.19 / 14.24 |
+| [CVE-2026-18692](../entries/2026/010000/CVE-2026-18692) 📄 | MongoDB Server | 3.1 8.8 (MongoDB); 4.0 7.7 (MongoDB) | MongoDB Server（具 timeseries 集合者） | unknown |
+| [CVE-2026-19385](../entries/2026/010000/CVE-2026-19385) 📄 | PostgreSQL pg_dump | 3.1 8.8 (PostgreSQL) | PostgreSQL 18.6 之前、17.11 之前、16.15 之前、15.19 之前、14.24 之前 | 18.6、17.11、16.15、15.19、14.24 |
 | [CVE-2014-3120](../entries/2014/000000/CVE-2014-3120) | Elasticsearch | 3.1 8.1 (NVD) | Elasticsearch 1.2 之前版本（預設組態開啟動態腳本） | Elasticsearch 1.2 |
 | [CVE-2026-66803](../entries/2026/060000/CVE-2026-66803) | Azure Cosmos DB | 3.1 10.0 (Microsoft) | Azure Cosmos DB | unknown |
-| [CVE-2026-71057](../entries/2026/070000/CVE-2026-71057) | Oracle BI Publisher | 3.1 8.5 (Oracle) | Oracle BI Publisher 8.2.0.0.0、12.2.1.4.0、26.1.0.0.0 | unknown |
-| [CVE-2026-71059](../entries/2026/070000/CVE-2026-71059) | Oracle BI Publisher | 3.1 9.9 (Oracle) | Oracle BI Publisher 8.2.0.0.0、26.1.0.0.0 | unknown |
-| [CVE-2026-71062](../entries/2026/070000/CVE-2026-71062) | Oracle Database Server | 3.1 8.5 (Oracle) | Oracle Database Server RDBMS 23.4.0–23.26.3 | unknown |
-| [CVE-2026-138223](../entries/2026/130000/CVE-2026-138223) | Databasement | 4.0 10.0 (VulnDB); 3.1 10.0 (VulnDB) | David-Crty Databasement ≤ 1.7.12 | 1.7.13 |
-| [CVE-2026-72642](../entries/2026/070000/CVE-2026-72642) | Elasticsearch | 3.1 8.8 (Elastic) | Elasticsearch 8.x < 8.19.20、9.x < 9.4.5 | 8.19.20 / 9.4.5 / 9.5.1 |
-| [CVE-2026-83397](../entries/2026/080000/CVE-2026-83397) | Oracle Data Integrator | 3.1 9.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Console / Repository Explorer 元件） | unknown |
-| [CVE-2026-85886](../entries/2026/080000/CVE-2026-85886) | Microsoft SQL Server | 3.1 8.5 (Microsoft) | SQL Server 2017、2019、2022（受影響組建見 CPE 範圍） | 14.0.2140.2、14.0.3560.2、15.0.2200.2、15.0.4500.2、16.0.1210.3、16.0.4305.5（依版本分支） |
-| [CVE-2026-91499](../entries/2026/090000/CVE-2026-91499) | Oracle Database Server | 3.1 8.8 (Oracle) | Oracle Database Server 23.4.0–23.26.3（RDBMS 元件） | unknown |
-| [CVE-2026-91563](../entries/2026/090000/CVE-2026-91563) | Oracle OLAP | 3.1 8.8 (Oracle) | Oracle Database Server 19.3–19.32、21.3–21.23、23.4.0–23.26.3（OLAP 元件） | unknown |
-| [CVE-2026-91637](../entries/2026/090000/CVE-2026-91637) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
-| [CVE-2026-91638](../entries/2026/090000/CVE-2026-91638) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
-| [CVE-2026-134019](../entries/2026/130000/CVE-2026-134019) | PyTables | 3.1 9.8 (GHSA) | PyTables（tables）3.11.1 及之前版本（tables/attributeset.py 自動 unpickle） | 3.12（新增 allow_pickle=False 選項，但預設仍自動 unpickle；預計 3.13 預設關閉） |
-| [CVE-2026-9203](../entries/2026/000000/CVE-2026-9203) | Progress MarkLogic Server | 3.1 8.5 (Progress) | Progress MarkLogic Server 11.3.6 之前、12.0.3 之前版本 | 11.3.6、12.0.3 |
-| [CVE-2026-91651](../entries/2026/090000/CVE-2026-91651) | Oracle Essbase | 3.1 8.5 (Oracle) | Oracle Essbase 21.8.3.0.0（Essbase Web Platform 元件） | unknown |
-| [CVE-2026-91658](../entries/2026/090000/CVE-2026-91658) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
-| [CVE-2026-91663](../entries/2026/090000/CVE-2026-91663) | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件，T3／IIOP） | unknown |
-| [CVE-2026-91665](../entries/2026/090000/CVE-2026-91665) | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
-| [CVE-2026-91668](../entries/2026/090000/CVE-2026-91668) | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
-| [CVE-2026-139877](../entries/2026/130000/CVE-2026-139877) | mysql2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | mysql2 3.25.0 之前 | 3.25.0 |
+| [CVE-2026-71057](../entries/2026/070000/CVE-2026-71057) 📄 | Oracle BI Publisher | 3.1 8.5 (Oracle) | Oracle BI Publisher 8.2.0.0.0、12.2.1.4.0、26.1.0.0.0 | unknown |
+| [CVE-2026-71059](../entries/2026/070000/CVE-2026-71059) 📄 | Oracle BI Publisher | 3.1 9.9 (Oracle) | Oracle BI Publisher 8.2.0.0.0、26.1.0.0.0 | unknown |
+| [CVE-2026-71062](../entries/2026/070000/CVE-2026-71062) 📄 | Oracle Database Server | 3.1 8.5 (Oracle) | Oracle Database Server RDBMS 23.4.0–23.26.3 | unknown |
+| [CVE-2026-138223](../entries/2026/130000/CVE-2026-138223) 📄 | Databasement | 4.0 10.0 (VulnDB); 3.1 10.0 (VulnDB) | David-Crty Databasement ≤ 1.7.12 | 1.7.13 |
+| [CVE-2026-72642](../entries/2026/070000/CVE-2026-72642) 📄 | Elasticsearch | 3.1 8.8 (Elastic) | Elasticsearch 8.x < 8.19.20、9.x < 9.4.5 | 8.19.20 / 9.4.5 / 9.5.1 |
+| [CVE-2026-83397](../entries/2026/080000/CVE-2026-83397) 📄 | Oracle Data Integrator | 3.1 9.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Console / Repository Explorer 元件） | unknown |
+| [CVE-2026-85886](../entries/2026/080000/CVE-2026-85886) 📄 | Microsoft SQL Server | 3.1 8.5 (Microsoft) | SQL Server 2017、2019、2022（受影響組建見 CPE 範圍） | 14.0.2140.2、14.0.3560.2、15.0.2200.2、15.0.4500.2、16.0.1210.3、16.0.4305.5（依版本分支） |
+| [CVE-2026-91499](../entries/2026/090000/CVE-2026-91499) 📄 | Oracle Database Server | 3.1 8.8 (Oracle) | Oracle Database Server 23.4.0–23.26.3（RDBMS 元件） | unknown |
+| [CVE-2026-91563](../entries/2026/090000/CVE-2026-91563) 📄 | Oracle OLAP | 3.1 8.8 (Oracle) | Oracle Database Server 19.3–19.32、21.3–21.23、23.4.0–23.26.3（OLAP 元件） | unknown |
+| [CVE-2026-91637](../entries/2026/090000/CVE-2026-91637) 📄 | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-91638](../entries/2026/090000/CVE-2026-91638) 📄 | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-134019](../entries/2026/130000/CVE-2026-134019) 📄 | PyTables | 3.1 9.8 (GHSA) | PyTables（tables）3.11.1 及之前版本（tables/attributeset.py 自動 unpickle） | 3.12（新增 allow_pickle=False 選項，但預設仍自動 unpickle；預計 3.13 預設關閉） |
+| [CVE-2026-9203](../entries/2026/000000/CVE-2026-9203) 📄 | Progress MarkLogic Server | 3.1 8.5 (Progress) | Progress MarkLogic Server 11.3.6 之前、12.0.3 之前版本 | 11.3.6、12.0.3 |
+| [CVE-2026-91651](../entries/2026/090000/CVE-2026-91651) 📄 | Oracle Essbase | 3.1 8.5 (Oracle) | Oracle Essbase 21.8.3.0.0（Essbase Web Platform 元件） | unknown |
+| [CVE-2026-91658](../entries/2026/090000/CVE-2026-91658) 📄 | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-91663](../entries/2026/090000/CVE-2026-91663) 📄 | Oracle Essbase | 3.1 9.9 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件，T3／IIOP） | unknown |
+| [CVE-2026-91665](../entries/2026/090000/CVE-2026-91665) 📄 | Oracle Essbase | 3.1 9.8 (Oracle) | Oracle Essbase 21.8.3.0.0（Security 元件） | unknown |
+| [CVE-2026-91668](../entries/2026/090000/CVE-2026-91668) 📄 | Oracle Data Integrator | 3.1 8.8 (Oracle) | Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件） | unknown |
+| [CVE-2026-139877](../entries/2026/130000/CVE-2026-139877) 📄 | mysql2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | mysql2 3.25.0 之前 | 3.25.0 |
 | [CVE-2026-136155](../entries/2026/130000/CVE-2026-136155) | Valkey | 3.1 8.8 (Valkey) | Valkey 9.1.0–9.1.1 |  |
 | [CVE-2026-136156](../entries/2026/130000/CVE-2026-136156) | Valkey | 3.1 8.8 (Valkey) | Valkey <7.2.15、8.0.x <8.0.12、8.1.x <8.1.11、9.0.x <9.0.7、9.1.x <9.1.3、9.2.0-rc1（叢集模式） | 7.2.15、8.0.12、8.1.11、9.0.7、9.1.3 |
 | [CVE-2026-136158](../entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
 | [CVE-2026-142181](../entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
 | [CVE-2026-75119](../entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 | [CVE-2026-142651](../entries/2026/140000/CVE-2026-142651) | WhoDB | 3.1 8.6 (security-advisories@github.com) | WhoDB 0.47.0 - 0.133.x | 0.134.0 |
-| [CVE-2026-144665](../entries/2026/140000/CVE-2026-144665) | Supabase Studio | 3.1 8.8 (NVD) | Supabase Studio commit 0433eeb5f5cc 之前（supabase/studio Docker image 2026.06.01-sha-a4334a2 之前） | commit 0433eeb5f5cc（supabase/studio Docker image 2026.06.01-sha-a4334a2） |
-| [CVE-2026-145157](../entries/2026/140000/CVE-2026-145157) | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |
-| [CVE-2026-145810](../entries/2026/140000/CVE-2026-145810) | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
-| [CVE-2026-23479](../entries/2026/020000/CVE-2026-23479) | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
-| [CVE-2026-149921](../entries/2026/140000/CVE-2026-149921) | PyMongo | 3.1 9.1 (MongoDB); 4.0 8.3 (MongoDB) | PyMongo >= 4.12, < 4.20.2 | 4.20.3 |
+| [CVE-2026-144665](../entries/2026/140000/CVE-2026-144665) 📄 | Supabase Studio | 3.1 8.8 (NVD) | Supabase Studio commit 0433eeb5f5cc 之前（supabase/studio Docker image 2026.06.01-sha-a4334a2 之前） | commit 0433eeb5f5cc（supabase/studio Docker image 2026.06.01-sha-a4334a2） |
+| [CVE-2026-145157](../entries/2026/140000/CVE-2026-145157) 📄 | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |
+| [CVE-2026-145810](../entries/2026/140000/CVE-2026-145810) 📄 | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
+| [CVE-2026-23479](../entries/2026/020000/CVE-2026-23479) 📄 | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
+| [CVE-2026-149921](../entries/2026/140000/CVE-2026-149921) 📄 | PyMongo | 3.1 9.1 (MongoDB); 4.0 8.3 (MongoDB) | PyMongo >= 4.12, < 4.20.2 | 4.20.3 |

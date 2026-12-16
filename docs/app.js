@@ -30,7 +30,7 @@ function productName(item, lang) {
   return item.product[lang] || item.product.en || "";
 }
 
-/* criteria: {q, category, minScore, maxScore, kev, wild, malware, repro, lang} */
+/* criteria: {q, category, minScore, maxScore, kev, wild, malware, code, repro, lang} */
 function filterItems(items, criteria) {
   var q = (criteria.q || "").trim().toLowerCase();
   return items.filter(function (item) {
@@ -38,6 +38,7 @@ function filterItems(items, criteria) {
     if (criteria.kev && !item.kev) return false;
     if (criteria.wild && !item.in_the_wild) return false;
     if (criteria.malware && !item.malware) return false;
+    if (criteria.code && !item.code_available) return false;
     if (criteria.repro && item.repro !== criteria.repro) return false;
     var s = cvss31(item);
     if (criteria.minScore !== null && criteria.minScore !== undefined) {
@@ -98,7 +99,7 @@ if (typeof document !== "undefined") {
       search: "Search ID, product, vendor…",
       allCategories: "All categories",
       min: "CVSS 3.1 ≥", max: "≤",
-      kev: "CISA KEV", wild: "🔥 In the wild", malware: "🦠 Malicious package",
+      kev: "CISA KEV", wild: "🔥 In the wild", malware: "🦠 Malicious package", code: "Has PoC code",
       allRepro: "Any repro status",
       sortScore: "Sort: CVSS score", sortDate: "Sort: collected date", sortId: "Sort: ID",
       showing: function (n, total) { return n + " of " + total + " entries"; },
@@ -115,7 +116,7 @@ if (typeof document !== "undefined") {
       search: "搜尋編號、產品、廠商…",
       allCategories: "全部分類",
       min: "CVSS 3.1 ≥", max: "≤",
-      kev: "CISA KEV", wild: "🔥 在野利用", malware: "🦠 惡意包",
+      kev: "CISA KEV", wild: "🔥 在野利用", malware: "🦠 惡意包", code: "有 PoC 代碼",
       allRepro: "全部復現狀態",
       sortScore: "排序：CVSS 分數", sortDate: "排序：收錄日期", sortId: "排序：編號",
       showing: function (n, total) { return total + " 條中顯示 " + n + " 條"; },
@@ -151,6 +152,7 @@ if (typeof document !== "undefined") {
       kev: el("kev").checked,
       wild: el("wild").checked,
       malware: el("malware").checked,
+      code: el("code").checked,
       repro: el("repro").value || null
     };
   }
@@ -164,6 +166,7 @@ if (typeof document !== "undefined") {
     rows.slice(0, RENDER_CAP).forEach(function (item) {
       var s = cvss31(item);
       var marks = (item.in_the_wild ? " 🔥" : "") + (item.malware ? " 🦠" : "") +
+        (item.code_available === false ? " 📄" : "") +
         (item.kev ? ' <span class="kev">KEV</span>' : "");
       html += "<tr><td><a href=\"" + REPO + "/tree/main/" + entryRelpath(item.id) +
         "\">" + esc(item.id) + "</a>" + marks + "</td><td>" +
@@ -186,6 +189,7 @@ if (typeof document !== "undefined") {
     el("kevLabel").textContent = t.kev;
     el("wildLabel").textContent = t.wild;
     el("malwareLabel").textContent = t.malware;
+    el("codeLabel").textContent = t.code;
     el("footer").textContent = t.footer;
     el("colId").textContent = t.colId;
     el("colProduct").textContent = t.colProduct;
@@ -216,7 +220,7 @@ if (typeof document !== "undefined") {
       var o = document.createElement("option"); o.value = r; o.textContent = r;
       repro.appendChild(o);
     });
-    ["q", "category", "minScore", "maxScore", "kev", "wild", "malware", "repro", "sort"]
+    ["q", "category", "minScore", "maxScore", "kev", "wild", "malware", "code", "repro", "sort"]
       .forEach(function (id) {
         el(id).addEventListener("input", render);
         el(id).addEventListener("change", render);
