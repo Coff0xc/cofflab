@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-16T12:44:05Z",
+  "generated": "2026-12-16T14:44:18Z",
   "kev_catalog_version": "2026.12.15",
-  "entries": 2350,
+  "entries": 2354,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 5,
     "kev_disclosed_to_added_n": 161,
     "kev_population": 169,
     "kev_missing_dates": 8,
-    "wild_reported_to_ingested_median_days": 8,
-    "wild_reported_to_ingested_n": 99,
-    "wild_population": 103,
+    "wild_reported_to_ingested_median_days": 7.5,
+    "wild_reported_to_ingested_n": 102,
+    "wild_population": 106,
     "wild_missing_dates": 4
   },
   "items": [
@@ -90201,6 +90201,163 @@
       ]
     },
     {
+      "id": "CVE-2026-13403",
+      "product": {
+        "en": "Trellix HX Console",
+        "zh-TW": "Trellix HX Console"
+      },
+      "score": "4.0 10.0 (Trellix)",
+      "affected": "10.0.5 and all prior versions",
+      "fixed": "hotfix（Trellix support article 000015975，無公開固定版號）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "Trellix"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-16",
+      "timeline": {
+        "disclosed": "2026-12-14",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-15",
+        "patch_available": null,
+        "ingested": "2026-12-16"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-9mrc-fp4p-23ph",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-107101",
+      "product": {
+        "en": "Trellix HX Console",
+        "zh-TW": "Trellix HX Console"
+      },
+      "score": "4.0 9.2 (Trellix)",
+      "affected": "10.0.5 and all prior versions",
+      "fixed": "hotfix（Trellix support article 000015975，無公開固定版號）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+          "source": "Trellix"
+        }
+      ],
+      "cwe": [
+        "CWE-290"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-16",
+      "timeline": {
+        "disclosed": "2026-12-14",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-15",
+        "patch_available": null,
+        "ingested": "2026-12-16"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-vcqv-6jg5-2f3m",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-107105",
+      "product": {
+        "en": "Trellix HX Console",
+        "zh-TW": "Trellix HX Console"
+      },
+      "score": "4.0 9.2 (Trellix)",
+      "affected": "10.0.5 and all prior versions",
+      "fixed": "hotfix（Trellix support article 000015975，無公開固定版號）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+          "source": "Trellix"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-16",
+      "timeline": {
+        "disclosed": "2026-12-14",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-15",
+        "patch_available": null,
+        "ingested": "2026-12-16"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-85hf-xp26-4m8x",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -120918,6 +121075,60 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/mongodb/mongo-python-driver/security-advisories/GHSA-h32m-hh92-jhj8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-127507",
+      "product": {
+        "en": "Oracle Database XML DB (XDB)",
+        "zh-TW": "Oracle Database XML DB (XDB)"
+      },
+      "score": "3.1 9.8 (Oracle)",
+      "affected": "19.3–19.32、21.3–21.24、23.4.0–23.26.3",
+      "fixed": "19.33 / 23.26.4（21.x 隨 2026-12 CSPU）",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [
+        "lab-repro",
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-12-16",
+      "timeline": {
+        "disclosed": "2026-12-16",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-16"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-vq44-xm2j-h6g2",
           "license": "unknown"
         }
       ]

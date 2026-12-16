@@ -46,9 +46,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [Web / CMS (748)](categories/web.md)
 - [AI / LLM (189)](categories/ai.md)
-- [Network & Security (614)](categories/net.md)
+- [Network & Security (617)](categories/net.md)
 - [Runtime / Framework / Browser (513)](categories/runtime.md)
-- [Database (65)](categories/db.md)
+- [Database (66)](categories/db.md)
 - [OS / System / DevOps (221)](categories/os.md)
 <!-- categories:end -->
 
@@ -1001,7 +1001,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-152952](entries/2026/150000/CVE-2026-152952) 📄 | mcp-atlassian | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA) | mcp-atlassian < 0.24.1 | 0.24.1 |
 | [CVE-2026-152979](entries/2026/150000/CVE-2026-152979) 📄 | mcp-atlassian | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA) | mcp-atlassian >= 0.22.0, < 0.23.1 | 0.23.1 |
 
-### Network & Security (614)
+### Network & Security (617)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1619,6 +1619,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-132191](entries/2026/130000/CVE-2026-132191) 📄 | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD); 3.1 7.5 (researcher) | SmartOS 26.6.10.1 and prior | 26.11.4.1 |
 | [CVE-2026-153348](entries/2026/150000/CVE-2026-153348) 📄 | D-Link DIR-820LW router (HNAP) | 3.1 8.8 (VulDB) | DIR-820LW REVB 2.03.B01 | 未載明 |
 | [CVE-2026-153349](entries/2026/150000/CVE-2026-153349) 📄 | Tenda AC6 router (httpd) | 3.1 10.0 (VulDB) | AC6 15.03.05.16 | 未載明 |
+| [CVE-2026-13403](entries/2026/010000/CVE-2026-13403) 🔥 📄 | Trellix HX Console | 4.0 10.0 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
+| [CVE-2026-107101](entries/2026/100000/CVE-2026-107101) 🔥 📄 | Trellix HX Console | 4.0 9.2 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
+| [CVE-2026-107105](entries/2026/100000/CVE-2026-107105) 🔥 📄 | Trellix HX Console | 4.0 9.2 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
 
 ### Runtime / Framework / Browser (513)
 
@@ -2138,7 +2141,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-7hf4-j55r-44p2](entries/ghsa/GHSA-7hf4-j55r-44p2) 🦠 📄 | keyframes-namespace-kit (npm) | unknown | keyframes-namespace-kit >= 0 | 無修復版 |
 | [GHSA-x9hc-pc7w-4h7v](entries/ghsa/GHSA-x9hc-pc7w-4h7v) 🦠 📄 | @neope/keyframe-sync (npm) | unknown | @neope/keyframe-sync >= 0 | 無修復版 |
 
-### Database (65)
+### Database (66)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2207,6 +2210,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-145810](entries/2026/140000/CVE-2026-145810) 📄 | NebulaGraph | 3.1 9.8 (GHSA); 4.0 9.3 (NVD) | through 3.8.0 | 上游未發佈修復版 |
 | [CVE-2026-23479](entries/2026/020000/CVE-2026-23479) 📄 | Redis | 3.1 8.8 (NVD); 4.0 7.7 (GHSA) | redis-server 7.2.0 至 8.6.3 之前版本 | 8.6.3 |
 | [CVE-2026-149921](entries/2026/140000/CVE-2026-149921) 📄 | PyMongo | 3.1 9.1 (MongoDB); 4.0 8.3 (MongoDB) | PyMongo >= 4.12, < 4.20.2 | 4.20.3 |
+| [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 
 ### OS / System / DevOps (221)
 
