@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-16): 2341 entries, 2432 sources, 823 with a known license, 120 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-16): 2344 entries, 2435 sources, 823 with a known license, 120 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -6636,6 +6636,9 @@ GHSA-43wm-q9mp-xc73
 GHSA-449p-jjgr-h25m
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-449p-jjgr-h25m
+GHSA-44r2-5f68-wv22
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-44r2-5f68-wv22
 GHSA-4cpj-9v67-fvh8
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4cpj-9v67-fvh8
@@ -6678,6 +6681,9 @@ GHSA-5g7v-wmcp-7cx9
 GHSA-5pvj-qmjg-9287
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5pvj-qmjg-9287
+GHSA-5r29-g67p-4xcc
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-5r29-g67p-4xcc
 GHSA-5r3f-vjch-vv2j
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5r3f-vjch-vv2j
@@ -6855,6 +6861,9 @@ GHSA-fcrg-qxwj-gvpp
 GHSA-ff67-9mcm-2ffq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-ff67-9mcm-2ffq
+GHSA-fhw8-r52m-2hj4
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-fhw8-r52m-2hj4
 GHSA-fpgq-99rm-fpv2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fpgq-99rm-fpv2

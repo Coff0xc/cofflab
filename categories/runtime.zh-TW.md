@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（506）
+# 運行環境 / 框架 / 瀏覽器（509）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (506)
+### 運行環境 / 框架 / 瀏覽器 (509)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -512,3 +512,6 @@
 | [GHSA-gc9m-c2gq-xhg2](../entries/ghsa/GHSA-gc9m-c2gq-xhg2) 🦠 | betspace-core-ui (npm) | unknown | betspace-core-ui = 9.9.9 | 無修復版 |
 | [GHSA-jq46-2cmg-m95j](../entries/ghsa/GHSA-jq46-2cmg-m95j) 🦠 | gs-uitk-string-utils (npm) | unknown | gs-uitk-string-utils = 999.0.1 | 無修復版 |
 | [GHSA-v72j-8f5v-rm2q](../entries/ghsa/GHSA-v72j-8f5v-rm2q) 🦠 | softswiss (npm) | unknown | softswiss = 9.9.9／= 9.9.10 | 無修復版 |
+| [GHSA-44r2-5f68-wv22](../entries/ghsa/GHSA-44r2-5f68-wv22) 🦠 | banner-debounce-utils (npm) | unknown | banner-debounce-utils = 1.0.0 | 無修復版 |
+| [GHSA-5r29-g67p-4xcc](../entries/ghsa/GHSA-5r29-g67p-4xcc) 🦠 | env-flag-fetch-helper (npm) | unknown | env-flag-fetch-helper = 1.0.0 | 無修復版 |
+| [GHSA-fhw8-r52m-2hj4](../entries/ghsa/GHSA-fhw8-r52m-2hj4) 🦠 | tiny-pixel-beacon-helper (npm) | unknown | tiny-pixel-beacon-helper = 1.0.0 | 無修復版 |

@@ -45,7 +45,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (748)](categories/web.md)
 - [AI / LLM (189)](categories/ai.md)
 - [Network & Security (612)](categories/net.md)
-- [Runtime / Framework / Browser (506)](categories/runtime.md)
+- [Runtime / Framework / Browser (509)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (221)](categories/os.md)
 <!-- categories:end -->
@@ -1616,7 +1616,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-132152](entries/2026/130000/CVE-2026-132152) | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD) | SmartOS 26.6.7.1 and prior | unknown |
 | [CVE-2026-132191](entries/2026/130000/CVE-2026-132191) | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD); 3.1 7.5 (researcher) | SmartOS 26.6.10.1 and prior | 26.11.4.1 |
 
-### Runtime / Framework / Browser (506)
+### Runtime / Framework / Browser (509)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2126,6 +2126,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-gc9m-c2gq-xhg2](entries/ghsa/GHSA-gc9m-c2gq-xhg2) 🦠 | betspace-core-ui (npm) | unknown | betspace-core-ui = 9.9.9 | 無修復版 |
 | [GHSA-jq46-2cmg-m95j](entries/ghsa/GHSA-jq46-2cmg-m95j) 🦠 | gs-uitk-string-utils (npm) | unknown | gs-uitk-string-utils = 999.0.1 | 無修復版 |
 | [GHSA-v72j-8f5v-rm2q](entries/ghsa/GHSA-v72j-8f5v-rm2q) 🦠 | softswiss (npm) | unknown | softswiss = 9.9.9／= 9.9.10 | 無修復版 |
+| [GHSA-44r2-5f68-wv22](entries/ghsa/GHSA-44r2-5f68-wv22) 🦠 | banner-debounce-utils (npm) | unknown | banner-debounce-utils = 1.0.0 | 無修復版 |
+| [GHSA-5r29-g67p-4xcc](entries/ghsa/GHSA-5r29-g67p-4xcc) 🦠 | env-flag-fetch-helper (npm) | unknown | env-flag-fetch-helper = 1.0.0 | 無修復版 |
+| [GHSA-fhw8-r52m-2hj4](entries/ghsa/GHSA-fhw8-r52m-2hj4) 🦠 | tiny-pixel-beacon-helper (npm) | unknown | tiny-pixel-beacon-helper = 1.0.0 | 無修復版 |
 
 ### Database (65)
 
