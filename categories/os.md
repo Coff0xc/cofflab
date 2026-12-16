@@ -1,8 +1,8 @@
-# OS / System / DevOps (224)
+# OS / System / DevOps (225)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (224)
+### OS / System / DevOps (225)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -230,3 +230,4 @@
 | [CVE-2022-26771](../entries/2022/020000/CVE-2022-26771) 🔥 📄 | Apple iOS/iPadOS/tvOS/watchOS | 3.1 7.8 (GHSA) | iOS/iPadOS 15.5 前、tvOS 15.5 前、watchOS 8.6 前 | iOS/iPadOS 15.5、tvOS 15.5、watchOS 8.6 |
 | [CVE-2022-32793](../entries/2022/030000/CVE-2022-32793) 🔥 📄 | Apple macOS/iOS/iPadOS/tvOS/watchOS | 3.1 7.5 (GHSA) | macOS Monterey 12.5 前、iOS/iPadOS 15.6 前、tvOS 15.6 前、watchOS 8.7 前 | macOS Monterey 12.5、iOS/iPadOS 15.6、tvOS 15.6、watchOS 8.7 |
 | [CVE-2024-37152](../entries/2024/030000/CVE-2024-37152) 🔥 📄 | Argo CD | 3.1 5.3 (GHSA) | 2.9.3–2.9.16、2.10.0–2.10.11、2.11.0–2.11.2 | 2.9.17、2.10.12、2.11.3 |
+| [CVE-2026-123910](../entries/2026/120000/CVE-2026-123910) 🔥 📄 | VMware ESX (I/O filter service) | 3.1 9.8 (Broadcom) | VMware ESX 9.1.x.x、9.0.x.x、8.0（VCF／VVF／Telco Cloud Platform 所含 ESX 同受影響）；ESX 7.0 僅 extended support | ESXi-9.1.2.0-25946735（9.1.x.x）、ESXi-9.0.2.0200-25953133（9.0.x.x）、ESXi80U3m-25926933（8.0）、VMware Cloud Foundation 5.2.5（5.x）、KB463501（Telco Cloud Platform 5.0.x／5.1.x）；ESX 7.0 聯繫 Broadcom（extended support）。通告 VMSA-2026-0011（2026-11-24） |
