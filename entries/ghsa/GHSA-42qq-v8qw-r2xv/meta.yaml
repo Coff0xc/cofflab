@@ -13,7 +13,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
-notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 決定入庫，PoC 程式碼不收。npm dsh-blender-hud 0.1.0、0.1.1 為惡意版本，通告未載明具體竊取手法，僅載明裝過或運行過的電腦應視為整機失陷、全部密鑰須從另一台機器輪換、移除包不保證清除全部惡意軟體，且無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。"
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 決定入庫，PoC 程式碼不收。npm dsh-blender-hud 0.1.0、0.1.1 為惡意版本，通告未載明具體竊取手法，僅載明裝過或運行過的電腦應視為整機失陷、全部密鑰須從另一台機器輪換、移除包不保證清除全部惡意軟體，且無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-16: Partial; Advisory snapshot matches meta/README: npm dsh-blender-hud = 0.1.0 and = 0.1.1, type malware, severity critical, CWE-506, no patched version. Static review only; no package code was installed or executed."
 collected: '2026-12-13'
 sources:
 - id: ghsa-advisory
