@@ -13,7 +13,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
-notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 決定入庫，PoC 程式碼不收。PyPI zotero-mcp-server 0.18.1 為被入侵版本：惡意代碼嵌入 MCP 伺服器啟動流程，啟動時下載並執行遠端可執行檔（OpenSSF MAL-2026-21771，戰役 2026-12-compr-zotero-mcp-server）。乾淨版 0.18.0 已重成 PyPI 最新版；裝過 0.18.1 者應視為整機失陷並從另一台機器輪換密鑰。本倉未執行任何包代碼，僅收 GHSA 通告快照。"
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 決定入庫，PoC 程式碼不收。PyPI zotero-mcp-server 0.18.1 為被入侵版本：惡意代碼嵌入 MCP 伺服器啟動流程，啟動時下載並執行遠端可執行檔（OpenSSF MAL-2026-21771，戰役 2026-12-compr-zotero-mcp-server）。乾淨版 0.18.0 已重成 PyPI 最新版；裝過 0.18.1 者應視為整機失陷並從另一台機器輪換密鑰。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-16: Partial; GHSA advisory snapshot matches meta.yaml and README: pip/PyPI package zotero-mcp-server version = 0.18.1, type malware, CWE-506, no patched version, describing remote payload execution at MCP server startup. Static verification only; no package code was installed or executed."
 collected: '2026-12-13'
 sources:
 - id: ghsa-advisory

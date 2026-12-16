@@ -14,8 +14,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
-notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm @rizzkezi/baileys = 3.3.10 為惡意版本，通告載明：Baileys
-  WhatsApp Web 函式庫的改版複本，建立 socket 後 150 秒以使用者已認證工作階段追蹤作者指定的兩個頻道。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm @rizzkezi/baileys = 3.3.10 為惡意版本，通告載明：Baileys WhatsApp Web 函式庫的改版複本，建立 socket 後 150 秒以使用者已認證工作階段追蹤作者指定的兩個頻道。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-16: Partial; Advisory snapshot matches meta: npm @rizzkezi/baileys = 3.3.10, CWE-506, no patched version, not withdrawn. Static check only; no package code was executed."
 collected: '2026-12-14'
 sources:
 - id: ghsa-advisory
