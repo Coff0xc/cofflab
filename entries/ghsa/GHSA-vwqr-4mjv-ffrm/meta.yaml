@@ -22,3 +22,7 @@ collected: '2026-11-26'
 sources:
   - id: ghsa-advisory
     path: sources/ghsa-advisory
+mitigation:
+  patch: 升級 Frappe Framework 至 15.127.1／16.60.1（GHSA-vwqr-4mjv-ffrm，2026-11-19）；通告明言無變通辦法。
+  workaround: 無廠商變通辦法（無公開資料）；升級前暫時停用網站配置的對外郵件帳號，或收緊低權限帳號（含 Website User）的註冊與存取，僅為圍堵、不修復授權檢查缺失。
+  detection: 查郵件紀錄中低權限帳號經網站郵件帳號冒名寄出的郵件與未授權檔案附件、垃圾郵件／釣魚投訴；通告僅稱已在野利用，未公布 IOC（無公開資料）。
