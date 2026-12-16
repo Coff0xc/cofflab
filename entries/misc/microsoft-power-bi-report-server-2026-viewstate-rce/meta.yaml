@@ -14,12 +14,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: true
-notes: Zscaler ThreatLabz 2026-12-09 報告：未具名中文行為體於 2026 年 9–11 月以開源 agentic 攻擊框架
-  Cairn（Claude Code 作 harness、DeepSeek-Flash-Cyber 模型）攻擊 50 多家組織（主要台灣與東南亞）；其中一起 Power
-  BI Report Server 入侵中，Cairn 發現零日漏洞、可洩漏 ASP.NET machine key，隨後偽造 __VIEWSTATE 載荷取得 RCE。無
-  CVE 編號、無修補程式；Zscaler 未披露受影響版本、洩漏途徑與目標組織。public_rce true：公開材料表明對真實部署取得程式碼執行（非實驗室）。暫無公開
-  PoC，本倉僅收研究員文章快照，PoC 程式碼未收。本倉未運行 PoC。IOC：170.205.30.211、170.205.31.53、asdqwe.faoiai68.xyz（見文章
-  IOC 節，本文快照未含該節）。
+notes: "Zscaler ThreatLabz 2026-12-09 報告：未具名中文行為體於 2026 年 9–11 月以開源 agentic 攻擊框架Cairn（Claude Code 作 harness、DeepSeek-Flash-Cyber 模型）攻擊 50 多家組織（主要台灣與東南亞）；其中一起 PowerBI Report Server 入侵中，Cairn 發現零日漏洞、可洩漏 ASP.NET machine key，隨後偽造 __VIEWSTATE 載荷取得 RCE。無CVE 編號、無修補程式；Zscaler 未披露受影響版本、洩漏途徑與目標組織。public_rce true：公開材料表明對真實部署取得程式碼執行（非實驗室）。暫無公開PoC，本倉僅收研究員文章快照，PoC 程式碼未收。本倉未運行 PoC。IOC：170.205.30.211、170.205.31.53、asdqwe.faoiai68.xyz（見文章IOC 節，本文快照未含該節）。 Repro 2026-12-16: No target — Zscaler article snapshot only, with no CVE, no affected version, no machine-key leak path and no PoC code, and no Power BI Report Server target available."
 collected: '2026-12-10'
 sources:
 - id: zscaler-threatlabz
