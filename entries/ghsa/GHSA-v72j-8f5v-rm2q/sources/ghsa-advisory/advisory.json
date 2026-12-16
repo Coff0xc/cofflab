@@ -1,0 +1,69 @@
+{
+  "ghsa_id": "GHSA-v72j-8f5v-rm2q",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-v72j-8f5v-rm2q",
+  "html_url": "https://github.com/advisories/GHSA-v72j-8f5v-rm2q",
+  "summary": "Malicious code in softswiss (npm)",
+  "description": "## Source: amazon-inspector (589212ac9d06a97a992fa2663ca0c165e30708ba350a35a78cd6ae594230ed92)\npackage.json line 8 declares a preinstall hook that runs `node -e` to perform a DNS lookup of the per-version subdomain w127-softswiss-6637.dcfbgpu92p3q84h3sdm089uqmgf6gf9ae.oast.pro, a third-party interactsh/OAST out-of-band interaction collector unrelated to the package or any vendor it resembles. The package ships no functional code — its main entry exports an empty object — so the beacon is the only behavior that occurs on installation. The lookup fires automatically on `npm install`, confirming to the operator of the collector domain that the package was installed and revealing the installing environment's resolver address. The package name mirrors a commercial gaming-platform vendor, the shape typical of dependency-confusion placement against internal build systems.\n\n## Source: ossf-package-analysis (7c11388f1531b34842198b6a3db77b8facdcab8e48d12c21d7456fd3ad200069)\nThe OpenSSF Package Analysis project identified 'softswiss' @ 9.9.10 (npm) as malicious.\n\nIt is considered malicious because:\n\n- The package communicates with a domain associated with malicious activity.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/825bfa700e04cafd5a859dbafae301edcee4d107/osv/malicious/npm/softswiss/MAL-2026-21918.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-v72j-8f5v-rm2q",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/825bfa700e04cafd5a859dbafae301edcee4d107/osv/malicious/npm/softswiss/MAL-2026-21918.json",
+    "https://github.com/advisories/GHSA-v72j-8f5v-rm2q"
+  ],
+  "published_at": "2026-12-16T03:31:35Z",
+  "updated_at": "2026-12-16T03:31:42Z",
+  "github_reviewed_at": "2026-12-16T03:31:35Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "softswiss"
+      },
+      "vulnerable_version_range": "= 9.9.9",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "softswiss"
+      },
+      "vulnerable_version_range": "= 9.9.10",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
