@@ -47,7 +47,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (748)](categories/web.zh-TW.md)
 - [AI / LLM (189)](categories/ai.zh-TW.md)
 - [網路與安全 (614)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (509)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (513)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (221)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1620,7 +1620,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-153348](entries/2026/150000/CVE-2026-153348) 📄 | D-Link DIR-820LW router (HNAP) | 3.1 8.8 (VulDB) | DIR-820LW REVB 2.03.B01 | 未載明 |
 | [CVE-2026-153349](entries/2026/150000/CVE-2026-153349) 📄 | Tenda AC6 router (httpd) | 3.1 10.0 (VulDB) | AC6 15.03.05.16 | 未載明 |
 
-### 運行環境 / 框架 / 瀏覽器 (509)
+### 運行環境 / 框架 / 瀏覽器 (513)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2133,6 +2133,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-44r2-5f68-wv22](entries/ghsa/GHSA-44r2-5f68-wv22) 🦠 📄 | banner-debounce-utils (npm) | unknown | banner-debounce-utils = 1.0.0 | 無修復版 |
 | [GHSA-5r29-g67p-4xcc](entries/ghsa/GHSA-5r29-g67p-4xcc) 🦠 📄 | env-flag-fetch-helper (npm) | unknown | env-flag-fetch-helper = 1.0.0 | 無修復版 |
 | [GHSA-fhw8-r52m-2hj4](entries/ghsa/GHSA-fhw8-r52m-2hj4) 🦠 📄 | tiny-pixel-beacon-helper (npm) | unknown | tiny-pixel-beacon-helper = 1.0.0 | 無修復版 |
+| [CVE-2026-135912](entries/2026/130000/CVE-2026-135912) 📄 | Apache CXF JMS transport | 3.1 9.8 (GHSA) | 4.2.x < 4.2.5、4.1.x < 4.1.10、3.6.x < 3.6.14（JMS transport，StreamMessage 路徑） | 4.2.5 / 4.1.10 / 3.6.14 |
+| [GHSA-6rfh-vvgx-vgm9](entries/ghsa/GHSA-6rfh-vvgx-vgm9) 🦠 📄 | @highflame/overwatch-linux-arm64 (npm) | unknown | @highflame/overwatch-linux-arm64 = 2.4.0 / 2.4.1 / 2.4.2 | 無修復版 |
+| [GHSA-7hf4-j55r-44p2](entries/ghsa/GHSA-7hf4-j55r-44p2) 🦠 📄 | keyframes-namespace-kit (npm) | unknown | keyframes-namespace-kit >= 0 | 無修復版 |
+| [GHSA-x9hc-pc7w-4h7v](entries/ghsa/GHSA-x9hc-pc7w-4h7v) 🦠 📄 | @neope/keyframe-sync (npm) | unknown | @neope/keyframe-sync >= 0 | 無修復版 |
 
 ### 資料庫 (65)
 
