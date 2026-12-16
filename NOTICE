@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-16): 2344 entries, 2435 sources, 823 with a known license, 120 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-16): 2346 entries, 2437 sources, 823 with a known license, 120 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4244,6 +4244,12 @@ CVE-2026-152952
 CVE-2026-152979
   sources/ghsa-advisory         license unknown
                                 https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-5j8j-256g-vvp5
+CVE-2026-153348
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-153348
+CVE-2026-153349
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-153349
 CVE-2026-15409
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
