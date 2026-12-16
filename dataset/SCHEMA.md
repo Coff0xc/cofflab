@@ -53,6 +53,7 @@ is collected and changes only when a later round updates the entry
 | kev | bool | in the CISA Known Exploited Vulnerabilities catalog | CISA KEV feed | every regeneration |
 | in_the_wild | bool | confirmed exploited in the wild per the curated exploitation-reports record | exploitation-reports record | when a new exploitation report is curated |
 | malware | bool | malicious package (embedded malicious code), tracked separately from vulnerabilities | meta.yaml `cwe` contains CWE-506 | at intake |
+| code_available | bool | the entry's `sources/` tree contains collected executable PoC code (a file with a code extension: py, sh, ps1, js, ts, rb, go, c, java, cs, php, and similar); false means advisory/report material only — snapshots (.json/.html/.txt), reports, and lab scaffolding (Dockerfile, compose files) do not count. Catalog tables mark false entries 📄 | derived from entry directory file names | every regeneration |
 | epss | object {score, percentile, date} or null | FIRST EPSS score at last writeback; null when none — never an invented score | FIRST EPSS API writeback | manual refresh; no fixed cycle |
 | tags | list of string | category + kev / in-the-wild / malware + CWE-derived type tags (derived, advisory only) | derived | derived |
 | collected | string (date, UTC) | date the entry was collected | meta.yaml `collected` | never |

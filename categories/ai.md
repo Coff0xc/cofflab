@@ -31,34 +31,34 @@
 | [CVE-2026-118285](../entries/2026/110000/CVE-2026-118285) | Azure Machine Learning | 3.1 9.6 (Microsoft) | Azure Machine Learning |  |
 | [CVE-2026-50691](../entries/2026/050000/CVE-2026-50691) | Microsoft 365 Copilot | 3.1 9.9 (Microsoft) | Microsoft 365 Copilot |  |
 | [CVE-2026-64849](../entries/2026/060000/CVE-2026-64849) | MLflow | 3.1 9.3 (GitHub) | MLflow < 3.15.0 | 3.15.0 |
-| [CVE-2026-63766](../entries/2026/060000/CVE-2026-63766) | GPT-SoVITS | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | GPT-SoVITS through 20250606v2pro | No known patch |
-| [CVE-2026-59415](../entries/2026/050000/CVE-2026-59415) | Spring AI TypesenseVectorStore | 3.1 10.0 (Spring) | Spring AI 1.0.0–1.0.10, 1.1.0–1.1.9, 2.0.0–2.0.2 | 2.0.3 (OSS); 2.0.2.1 / 1.1.10 / 1.0.11 (Enterprise Support Only) |
+| [CVE-2026-63766](../entries/2026/060000/CVE-2026-63766) 📄 | GPT-SoVITS | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | GPT-SoVITS through 20250606v2pro | No known patch |
+| [CVE-2026-59415](../entries/2026/050000/CVE-2026-59415) 📄 | Spring AI TypesenseVectorStore | 3.1 10.0 (Spring) | Spring AI 1.0.0–1.0.10, 1.1.0–1.1.9, 2.0.0–2.0.2 | 2.0.3 (OSS); 2.0.2.1 / 1.1.10 / 1.0.11 (Enterprise Support Only) |
 | [CVE-2026-33017](../entries/2026/030000/CVE-2026-33017) | Langflow | 4.0 9.3 (GHSA); 3.1 9.8 (NVD) | Langflow before 1.9.0 | 1.9.0 |
-| [CVE-2026-59822](../entries/2026/050000/CVE-2026-59822) | LiteLLM | 4.0 8.8 (GHSA); 3.1 8.2 (NVD) | LiteLLM before 1.84.0 | 1.84.0 |
-| [CVE-2026-137308](../entries/2026/130000/CVE-2026-137308) | markdownify-mcp | 4.0 8.3 (VulnCheck); 3.1 7.4 (VulnCheck) | markdownify-mcp before 1.2.0 | 1.2.0 |
-| [CVE-2026-114612](../entries/2026/110000/CVE-2026-114612) | LiteLLM | 3.1 9.9 (GHSA) | LiteLLM 1.91.0 起，1.100.4 之前；另 1.101.x < 1.101.3、1.102.x < 1.102.2、1.103.x < 1.103.1 | 1.100.4；1.101.3；1.102.2；1.103.1；1.104.0-rc.2 |
-| [CVE-2026-137953](../entries/2026/130000/CVE-2026-137953) | Pydantic Deep | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Pydantic Deep 0.2.18–< 0.4.0 | 0.4.0 |
-| [CVE-2026-136441](../entries/2026/130000/CVE-2026-136441) | DBHub | 3.0 9.8 (ZDI) | Bytebase DBHub（MCP server） |  |
-| [CVE-2026-101882](../entries/2026/100000/CVE-2026-101882) | OpenClaw Windows Node | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 2026.7.1 之前版本 | 2026.7.1 |
-| [CVE-2026-102667](../entries/2026/100000/CVE-2026-102667) | Joyland.ai | 3.1 8.3 (CISA); 4.0 9.0 (CISA) | Joyland.ai（全部版本，CNA 記錄） | 未公佈修復版本 |
-| [CVE-2026-103764](../entries/2026/100000/CVE-2026-103764) | Mooncake transfer engine | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Mooncake transfer engine <0.3.13 | 0.3.13 |
-| [CVE-2026-104334](../entries/2026/100000/CVE-2026-104334) | Langflow OSS | 3.1 9.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
-| [CVE-2026-110616](../entries/2026/110000/CVE-2026-110616) | NullHub | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | NullHub through 2026.5.29 | unknown |
-| [CVE-2026-110769](../entries/2026/110000/CVE-2026-110769) | holaOS | 4.0 8.3 (VulnCheck); 3.1 8.6 (VulnCheck) | holaOS through 2026.822.1 | unknown |
-| [CVE-2026-116692](../entries/2026/110000/CVE-2026-116692) | MLflow | 3.1 9.8 (GHSA) | MLflow 3.12.0rc0–3.17.0 之前版本（第三方評分器反序列化） | 3.17.0 |
-| [CVE-2026-117574](../entries/2026/110000/CVE-2026-117574) | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
-| [CVE-2026-138286](../entries/2026/130000/CVE-2026-138286) | ComputerUseAgent AutoCua | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | AutoCua 0.1.9 之前版本 | 0.2.0 |
+| [CVE-2026-59822](../entries/2026/050000/CVE-2026-59822) 📄 | LiteLLM | 4.0 8.8 (GHSA); 3.1 8.2 (NVD) | LiteLLM before 1.84.0 | 1.84.0 |
+| [CVE-2026-137308](../entries/2026/130000/CVE-2026-137308) 📄 | markdownify-mcp | 4.0 8.3 (VulnCheck); 3.1 7.4 (VulnCheck) | markdownify-mcp before 1.2.0 | 1.2.0 |
+| [CVE-2026-114612](../entries/2026/110000/CVE-2026-114612) 📄 | LiteLLM | 3.1 9.9 (GHSA) | LiteLLM 1.91.0 起，1.100.4 之前；另 1.101.x < 1.101.3、1.102.x < 1.102.2、1.103.x < 1.103.1 | 1.100.4；1.101.3；1.102.2；1.103.1；1.104.0-rc.2 |
+| [CVE-2026-137953](../entries/2026/130000/CVE-2026-137953) 📄 | Pydantic Deep | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Pydantic Deep 0.2.18–< 0.4.0 | 0.4.0 |
+| [CVE-2026-136441](../entries/2026/130000/CVE-2026-136441) 📄 | DBHub | 3.0 9.8 (ZDI) | Bytebase DBHub（MCP server） |  |
+| [CVE-2026-101882](../entries/2026/100000/CVE-2026-101882) 📄 | OpenClaw Windows Node | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 2026.7.1 之前版本 | 2026.7.1 |
+| [CVE-2026-102667](../entries/2026/100000/CVE-2026-102667) 📄 | Joyland.ai | 3.1 8.3 (CISA); 4.0 9.0 (CISA) | Joyland.ai（全部版本，CNA 記錄） | 未公佈修復版本 |
+| [CVE-2026-103764](../entries/2026/100000/CVE-2026-103764) 📄 | Mooncake transfer engine | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Mooncake transfer engine <0.3.13 | 0.3.13 |
+| [CVE-2026-104334](../entries/2026/100000/CVE-2026-104334) 📄 | Langflow OSS | 3.1 9.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-110616](../entries/2026/110000/CVE-2026-110616) 📄 | NullHub | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | NullHub through 2026.5.29 | unknown |
+| [CVE-2026-110769](../entries/2026/110000/CVE-2026-110769) 📄 | holaOS | 4.0 8.3 (VulnCheck); 3.1 8.6 (VulnCheck) | holaOS through 2026.822.1 | unknown |
+| [CVE-2026-116692](../entries/2026/110000/CVE-2026-116692) 📄 | MLflow | 3.1 9.8 (GHSA) | MLflow 3.12.0rc0–3.17.0 之前版本（第三方評分器反序列化） | 3.17.0 |
+| [CVE-2026-117574](../entries/2026/110000/CVE-2026-117574) 📄 | AI Gateway payload processing | 3.1 9.1 (Red Hat) | ai-gateway-payload-processing（Red Hat AI Gateway） | unknown |
+| [CVE-2026-138286](../entries/2026/130000/CVE-2026-138286) 📄 | ComputerUseAgent AutoCua | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | AutoCua 0.1.9 之前版本 | 0.2.0 |
 | [CVE-2026-137567](../entries/2026/130000/CVE-2026-137567) | llama.cpp | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | llama.cpp b11450 to before b12658 | b12658 |
-| [CVE-2026-19807](../entries/2026/010000/CVE-2026-19807) | ByteCoreStack – MCP Connector for AI Tools | 3.1 8.8 (Wordfence) | ByteCoreStack – MCP Connector for AI Tools 1.2.3 及之前 | 1.2.4 |
-| [CVE-2026-32917](../entries/2026/030000/CVE-2026-32917) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
-| [CVE-2026-32918](../entries/2026/030000/CVE-2026-32918) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 8.4 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
-| [CVE-2026-32922](../entries/2026/030000/CVE-2026-32922) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
-| [CVE-2026-32924](../entries/2026/030000/CVE-2026-32924) | OpenClaw | 4.0 6.9 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
-| [CVE-2026-32973](../entries/2026/030000/CVE-2026-32973) | OpenClaw | 4.0 8.8 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
-| [CVE-2026-32975](../entries/2026/030000/CVE-2026-32975) | OpenClaw | 4.0 6.9 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
-| [CVE-2026-32978](../entries/2026/030000/CVE-2026-32978) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 8.0 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
-| [CVE-2026-32987](../entries/2026/030000/CVE-2026-32987) | OpenClaw | 4.0 9.3 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
-| [CVE-2026-105192](../entries/2026/100000/CVE-2026-105192) | LMCache | 3.1 9.8 (JFrog) | LMCache 0.3.9 至 0.5.6 之前 | 0.5.6 |
+| [CVE-2026-19807](../entries/2026/010000/CVE-2026-19807) 📄 | ByteCoreStack – MCP Connector for AI Tools | 3.1 8.8 (Wordfence) | ByteCoreStack – MCP Connector for AI Tools 1.2.3 及之前 | 1.2.4 |
+| [CVE-2026-32917](../entries/2026/030000/CVE-2026-32917) 📄 | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
+| [CVE-2026-32918](../entries/2026/030000/CVE-2026-32918) 📄 | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 8.4 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32922](../entries/2026/030000/CVE-2026-32922) 📄 | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32924](../entries/2026/030000/CVE-2026-32924) 📄 | OpenClaw | 4.0 6.9 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
+| [CVE-2026-32973](../entries/2026/030000/CVE-2026-32973) 📄 | OpenClaw | 4.0 8.8 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32975](../entries/2026/030000/CVE-2026-32975) 📄 | OpenClaw | 4.0 6.9 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
+| [CVE-2026-32978](../entries/2026/030000/CVE-2026-32978) 📄 | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 8.0 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-32987](../entries/2026/030000/CVE-2026-32987) 📄 | OpenClaw | 4.0 9.3 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
+| [CVE-2026-105192](../entries/2026/100000/CVE-2026-105192) 📄 | LMCache | 3.1 9.8 (JFrog) | LMCache 0.3.9 至 0.5.6 之前 | 0.5.6 |
 | [CVE-2026-120307](../entries/2026/120000/CVE-2026-120307) | Beta9 worker | 3.1 9.9 (JFrog) | Beta9 worker 0.1.756 之前 | worker 0.1.756 |
 | [CVE-2026-22172](../entries/2026/020000/CVE-2026-22172) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
 | [CVE-2026-28391](../entries/2026/020000/CVE-2026-28391) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.8 (VulnCheck) | OpenClaw 2026.2.2 之前 | 2026.2.2 |
@@ -67,12 +67,12 @@
 | [CVE-2026-28474](../entries/2026/020000/CVE-2026-28474) | OpenClaw Nextcloud Talk | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | OpenClaw Nextcloud Talk 2026.2.6 之前 | 2026.2.6 |
 | [CVE-2026-30741](../entries/2026/030000/CVE-2026-30741) | OpenClaw Agent Platform | 3.1 9.8 (NVD) | OpenClaw Agent Platform ≤2026.2.6 | v2026.2.7（第三方加固指南所稱，未經廠商通告確認） |
 | [CVE-2026-33579](../entries/2026/030000/CVE-2026-33579) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenClaw 2026.3.28 之前 | 2026.3.28 |
-| [CVE-2026-7700](../entries/2026/000000/CVE-2026-7700) | Langflow | 3.1 8.8 (GHSA); 3.1 6.3 (VulDB) | Langflow 1.3.0 至 1.10.3 之前 | 1.10.3 |
-| [CVE-2026-110186](../entries/2026/110000/CVE-2026-110186) | Langflow OSS | 3.1 9.8 (ibm) | Langflow OSS 1.0.0 至 1.12.8 |  |
-| [CVE-2026-28446](../entries/2026/020000/CVE-2026-28446) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw < 2026.2.1（須啟用語音通話擴充） | 2026.2.2 |
-| [CVE-2026-32916](../entries/2026/030000/CVE-2026-32916) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw 2026.3.7 至 2026.3.11 之前 | 2026.3.11 |
-| [CVE-2026-45018](../entries/2026/040000/CVE-2026-45018) | Chainlit | 3.1 9.8 (GitHub_M) | Chainlit 2.4.0rc0 至 2.12.0 之前（須啟用 MCP） | 2.12.0 |
-| [CVE-2026-54143](../entries/2026/050000/CVE-2026-54143) | OpenHuman | 3.1 9.8 (GitHub_M) | OpenHuman < 0.57.13 | 0.57.13 |
+| [CVE-2026-7700](../entries/2026/000000/CVE-2026-7700) 📄 | Langflow | 3.1 8.8 (GHSA); 3.1 6.3 (VulDB) | Langflow 1.3.0 至 1.10.3 之前 | 1.10.3 |
+| [CVE-2026-110186](../entries/2026/110000/CVE-2026-110186) 📄 | Langflow OSS | 3.1 9.8 (ibm) | Langflow OSS 1.0.0 至 1.12.8 |  |
+| [CVE-2026-28446](../entries/2026/020000/CVE-2026-28446) 📄 | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw < 2026.2.1（須啟用語音通話擴充） | 2026.2.2 |
+| [CVE-2026-32916](../entries/2026/030000/CVE-2026-32916) 📄 | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw 2026.3.7 至 2026.3.11 之前 | 2026.3.11 |
+| [CVE-2026-45018](../entries/2026/040000/CVE-2026-45018) 📄 | Chainlit | 3.1 9.8 (GitHub_M) | Chainlit 2.4.0rc0 至 2.12.0 之前（須啟用 MCP） | 2.12.0 |
+| [CVE-2026-54143](../entries/2026/050000/CVE-2026-54143) 📄 | OpenHuman | 3.1 9.8 (GitHub_M) | OpenHuman < 0.57.13 | 0.57.13 |
 | [CVE-2026-32913](../entries/2026/030000/CVE-2026-32913) | OpenClaw | 3.1 9.3 (VulnCheck); 4.0 8.8 (VulnCheck) | OpenClaw 2026.3.7 之前版本 | 2026.3.7 |
 | [CVE-2026-43631](../entries/2026/040000/CVE-2026-43631) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp builds b7492 through b9060（llama-server，--sleep-idle-seconds） | unknown |
 | [CVE-2026-43632](../entries/2026/040000/CVE-2026-43632) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp builds b7492 through b9060（llama-server 權杖化端點） | unknown |
@@ -82,42 +82,42 @@
 | [CVE-2026-54145](../entries/2026/050000/CVE-2026-54145) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman < 0.57.5 | 0.57.5 |
 | [CVE-2026-54146](../entries/2026/050000/CVE-2026-54146) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman 0.53.15 至 0.57.5 之前（macOS） | 0.57.5 |
 | [CVE-2026-67547](../entries/2026/060000/CVE-2026-67547) | taOS | 3.1 8.8 (GitHub_M) | taOS < 1.0.0-beta.23 | 1.0.0-beta.23 |
-| [CVE-2026-67623](../entries/2026/060000/CVE-2026-67623) | Mistral Vibe | 4.0 8.6 (VulnCheck); 3.1 8.8 (VulnCheck) | Mistral Vibe < 2.23.3 | 2.23.3 |
-| [CVE-2026-70482](../entries/2026/070000/CVE-2026-70482) | Open WebUI | 3.1 8.1 (GitHub_M); 3.1 8.8 (NVD) | Open WebUI 0.8.0–< 0.11.0（ENABLE_OAUTH_TOKEN_EXCHANGE=True） | 0.11.0 |
-| [CVE-2026-72776](../entries/2026/070000/CVE-2026-72776) | AgenticSeek | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | AgenticSeek commit fc242c7 及之前 | commit f1eb2cfc（PR #534） |
-| [CVE-2026-75149](../entries/2026/070000/CVE-2026-75149) | marimo | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | marimo < 0.23.15 | 0.23.15 |
-| [CVE-2026-8182](../entries/2026/000000/CVE-2026-8182) | Langflow OSS | 3.1 8.8 (IBM) | Langflow OSS 1.0.0 至 1.10.3 | 1.11.0 |
-| [CVE-2026-82033](../entries/2026/080000/CVE-2026-82033) | DeepSeek Harness | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck) | DeepSeek Harness 0.1.2-alpha.2 之前版本（commit 3e24087） | 0.1.2-alpha.2 |
-| [CVE-2026-82418](../entries/2026/080000/CVE-2026-82418) | IBM Watson Speech Services Cartridge | 3.1 9.8 (IBM) | IBM Watson Speech Services Cartridge 4.0.0 至 5.4.0 | unknown |
-| [CVE-2026-139989](../entries/2026/130000/CVE-2026-139989) | languagemodels | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | languagemodels <= 1.0.0 | 1.0.1 |
-| [CVE-2026-129995](../entries/2026/120000/CVE-2026-129995) | mcp-ssh-manager | 3.1 8.8 (GitHub) | mcp-ssh-manager 3.8.5 之前版本 | 3.8.5 |
-| [CVE-2026-137189](../entries/2026/130000/CVE-2026-137189) | Jupyter MCP Server | 4.0 9.3 (GHSA) | Jupyter MCP Server 2.1.3 之前版本 | 2.1.3 |
-| [CVE-2026-9198](../entries/2026/000000/CVE-2026-9198) | IBM Langflow | 3.1 9.8 (IBM) | IBM Langflow OSS 1.0.0–1.10.0 | 1.10.1 |
-| [CVE-2026-93449](../entries/2026/090000/CVE-2026-93449) | IBM Langflow | 3.1 8.5 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
-| [CVE-2026-93675](../entries/2026/090000/CVE-2026-93675) | IBM Langflow | 3.1 8.8 (IBM); 3.1 9.8 (NVD) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
-| [CVE-2026-140281](../entries/2026/140000/CVE-2026-140281) | GPT-SoVITS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GPT-SoVITS 20250606v2pro 及之前版本 | unknown |
-| [CVE-2026-9764](../entries/2026/000000/CVE-2026-9764) | IBM Bob | 3.1 8.8 (IBM) | IBM Bob 1.0.4–2.0.1 | unknown |
+| [CVE-2026-67623](../entries/2026/060000/CVE-2026-67623) 📄 | Mistral Vibe | 4.0 8.6 (VulnCheck); 3.1 8.8 (VulnCheck) | Mistral Vibe < 2.23.3 | 2.23.3 |
+| [CVE-2026-70482](../entries/2026/070000/CVE-2026-70482) 📄 | Open WebUI | 3.1 8.1 (GitHub_M); 3.1 8.8 (NVD) | Open WebUI 0.8.0–< 0.11.0（ENABLE_OAUTH_TOKEN_EXCHANGE=True） | 0.11.0 |
+| [CVE-2026-72776](../entries/2026/070000/CVE-2026-72776) 📄 | AgenticSeek | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | AgenticSeek commit fc242c7 及之前 | commit f1eb2cfc（PR #534） |
+| [CVE-2026-75149](../entries/2026/070000/CVE-2026-75149) 📄 | marimo | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | marimo < 0.23.15 | 0.23.15 |
+| [CVE-2026-8182](../entries/2026/000000/CVE-2026-8182) 📄 | Langflow OSS | 3.1 8.8 (IBM) | Langflow OSS 1.0.0 至 1.10.3 | 1.11.0 |
+| [CVE-2026-82033](../entries/2026/080000/CVE-2026-82033) 📄 | DeepSeek Harness | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck) | DeepSeek Harness 0.1.2-alpha.2 之前版本（commit 3e24087） | 0.1.2-alpha.2 |
+| [CVE-2026-82418](../entries/2026/080000/CVE-2026-82418) 📄 | IBM Watson Speech Services Cartridge | 3.1 9.8 (IBM) | IBM Watson Speech Services Cartridge 4.0.0 至 5.4.0 | unknown |
+| [CVE-2026-139989](../entries/2026/130000/CVE-2026-139989) 📄 | languagemodels | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | languagemodels <= 1.0.0 | 1.0.1 |
+| [CVE-2026-129995](../entries/2026/120000/CVE-2026-129995) 📄 | mcp-ssh-manager | 3.1 8.8 (GitHub) | mcp-ssh-manager 3.8.5 之前版本 | 3.8.5 |
+| [CVE-2026-137189](../entries/2026/130000/CVE-2026-137189) 📄 | Jupyter MCP Server | 4.0 9.3 (GHSA) | Jupyter MCP Server 2.1.3 之前版本 | 2.1.3 |
+| [CVE-2026-9198](../entries/2026/000000/CVE-2026-9198) 📄 | IBM Langflow | 3.1 9.8 (IBM) | IBM Langflow OSS 1.0.0–1.10.0 | 1.10.1 |
+| [CVE-2026-93449](../entries/2026/090000/CVE-2026-93449) 📄 | IBM Langflow | 3.1 8.5 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-93675](../entries/2026/090000/CVE-2026-93675) 📄 | IBM Langflow | 3.1 8.8 (IBM); 3.1 9.8 (NVD) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
+| [CVE-2026-140281](../entries/2026/140000/CVE-2026-140281) 📄 | GPT-SoVITS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | GPT-SoVITS 20250606v2pro 及之前版本 | unknown |
+| [CVE-2026-9764](../entries/2026/000000/CVE-2026-9764) 📄 | IBM Bob | 3.1 8.8 (IBM) | IBM Bob 1.0.4–2.0.1 | unknown |
 | [CVE-2026-97655](../entries/2026/090000/CVE-2026-97655) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-97673](../entries/2026/090000/CVE-2026-97673) | IBM Langflow | 3.1 8.8 (IBM) | IBM Langflow OSS 1.0.0–1.12.2 | 1.12.3 |
 | [CVE-2026-97693](../entries/2026/090000/CVE-2026-97693) | Yuxi | 3.1 9.9 (GHSA) | Yuxi 知識庫平臺 0.6.0.beta1 至 0.7.1 之前版本 | 0.7.1 |
-| [CVE-2026-125926](../entries/2026/120000/CVE-2026-125926) | mcp-gateway-registry | 3.1 8.5 (GHSA); 4.0 6.3 (GHSA) | Amazon mcp-gateway-registry < 1.35.0 | 1.35.0 |
-| [CVE-2026-137186](../entries/2026/130000/CVE-2026-137186) | pluggedin-app | 4.0 8.7 (GHSA) | pluggedin-app 4.0.0 之前 | 4.0.0 |
-| [CVE-2026-127222](../entries/2026/120000/CVE-2026-127222) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang 0.5.8–0.5.21 | 0.5.22 (commit 3fb7219) |
+| [CVE-2026-125926](../entries/2026/120000/CVE-2026-125926) 📄 | mcp-gateway-registry | 3.1 8.5 (GHSA); 4.0 6.3 (GHSA) | Amazon mcp-gateway-registry < 1.35.0 | 1.35.0 |
+| [CVE-2026-137186](../entries/2026/130000/CVE-2026-137186) 📄 | pluggedin-app | 4.0 8.7 (GHSA) | pluggedin-app 4.0.0 之前 | 4.0.0 |
+| [CVE-2026-127222](../entries/2026/120000/CVE-2026-127222) 📄 | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang 0.5.8–0.5.21 | 0.5.22 (commit 3fb7219) |
 | [CVE-2026-77383](../entries/2026/070000/CVE-2026-77383) | mcp-ssh-manager | 4.0 8.7 (GHSA) | mcp-ssh-manager before 3.6.7 | 3.6.7 |
-| [CVE-2026-141339](../entries/2026/140000/CVE-2026-141339) | dgenerate | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | dgenerate 6.0.0 development builds | commit b64fe08 |
-| [CVE-2026-141343](../entries/2026/140000/CVE-2026-141343) | DLOmix | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | DLOmix 0.2.8 before 0.4.1 | 0.4.1 |
-| [CVE-2026-59417](../entries/2026/050000/CVE-2026-59417) | Spring AI (spring-ai-redis-semantic-cache) | 3.1 9.1 (VMware) | Spring AI 2.0.0–2.0.2、1.1.0–1.1.9、1.0.0–1.0.10 | 2.0.3、1.1.10、1.0.11 |
-| [CVE-2026-85259](../entries/2026/080000/CVE-2026-85259) | Gemini CLI / run-gemini-cli | 4.0 10.0 (Google) | Gemini CLI 與 run-gemini-cli GitHub Action 2026-05-12 之前版本 | 0.39.1 / 0.40.0-preview.3（Gemini CLI），0.1.22（run-gemini-cli） |
-| [CVE-2026-141591](../entries/2026/140000/CVE-2026-141591) | mcp-fetch-server | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | mcp-fetch-server <1.2.0 | 1.2.0 |
-| [CVE-2026-140348](../entries/2026/140000/CVE-2026-140348) | PraisonAI aiui | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | aiui < 0.3.155 | 0.3.155 |
-| [CVE-2026-76092](../entries/2026/070000/CVE-2026-76092) | Docker MCP Gateway | 4.0 9.2 (GHSA) | MCP Gateway >= 0.25.0, < 0.43.1 | 0.43.1 |
-| [CVE-2026-76099](../entries/2026/070000/CVE-2026-76099) | Docker MCP Gateway | 4.0 9.0 (GHSA) | MCP Gateway 0.9.3 to < 0.43.1 | 0.43.1 |
+| [CVE-2026-141339](../entries/2026/140000/CVE-2026-141339) 📄 | dgenerate | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | dgenerate 6.0.0 development builds | commit b64fe08 |
+| [CVE-2026-141343](../entries/2026/140000/CVE-2026-141343) 📄 | DLOmix | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | DLOmix 0.2.8 before 0.4.1 | 0.4.1 |
+| [CVE-2026-59417](../entries/2026/050000/CVE-2026-59417) 📄 | Spring AI (spring-ai-redis-semantic-cache) | 3.1 9.1 (VMware) | Spring AI 2.0.0–2.0.2、1.1.0–1.1.9、1.0.0–1.0.10 | 2.0.3、1.1.10、1.0.11 |
+| [CVE-2026-85259](../entries/2026/080000/CVE-2026-85259) 📄 | Gemini CLI / run-gemini-cli | 4.0 10.0 (Google) | Gemini CLI 與 run-gemini-cli GitHub Action 2026-05-12 之前版本 | 0.39.1 / 0.40.0-preview.3（Gemini CLI），0.1.22（run-gemini-cli） |
+| [CVE-2026-141591](../entries/2026/140000/CVE-2026-141591) 📄 | mcp-fetch-server | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | mcp-fetch-server <1.2.0 | 1.2.0 |
+| [CVE-2026-140348](../entries/2026/140000/CVE-2026-140348) 📄 | PraisonAI aiui | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | aiui < 0.3.155 | 0.3.155 |
+| [CVE-2026-76092](../entries/2026/070000/CVE-2026-76092) 📄 | Docker MCP Gateway | 4.0 9.2 (GHSA) | MCP Gateway >= 0.25.0, < 0.43.1 | 0.43.1 |
+| [CVE-2026-76099](../entries/2026/070000/CVE-2026-76099) 📄 | Docker MCP Gateway | 4.0 9.0 (GHSA) | MCP Gateway 0.9.3 to < 0.43.1 | 0.43.1 |
 | [CVE-2026-76812](../entries/2026/070000/CVE-2026-76812) | CKAN MCP Server | 3.1 9.3 (GHSA) | CKAN MCP Server < 0.4.110（隨附 HTTP 部署） | 0.4.110 |
 | [CVE-2026-142487](../entries/2026/140000/CVE-2026-142487) | Joinly | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Joinly 0.3.2 before 0.5.4 | 0.5.4 |
 | [CVE-2026-133453](../entries/2026/130000/CVE-2026-133453) | AutoGPT | 3.1 9.1 (security-advisories@github.com) | AutoGPT 0.7.1–0.10.0 | 0.11.0 |
 | [CVE-2026-133462](../entries/2026/130000/CVE-2026-133462) | AutoGPT | 3.1 8.7 (security-advisories@github.com) | AutoGPT 0.6.49–< 0.11.0 | 0.11.0 |
-| [CVE-2026-14534](../entries/2026/010000/CVE-2026-14534) | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082) | fickling ≤ 0.1.10 | 0.1.11 |
-| [CVE-2026-14535](../entries/2026/010000/CVE-2026-14535) | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082); 3.1 9.8 (nvd@nist.gov) | fickling ≤ 0.1.11 | 0.1.12 |
+| [CVE-2026-14534](../entries/2026/010000/CVE-2026-14534) 📄 | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082) | fickling ≤ 0.1.10 | 0.1.11 |
+| [CVE-2026-14535](../entries/2026/010000/CVE-2026-14535) 📄 | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082); 3.1 9.8 (nvd@nist.gov) | fickling ≤ 0.1.11 | 0.1.12 |
 | [CVE-2026-120069](../entries/2026/120000/CVE-2026-120069) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-120601](../entries/2026/120000/CVE-2026-120601) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-122088](../entries/2026/120000/CVE-2026-122088) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
@@ -130,68 +130,68 @@
 | [CVE-2026-115555](../entries/2026/110000/CVE-2026-115555) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
 | [CVE-2026-61539](../entries/2026/060000/CVE-2026-61539) | Xinference | 3.1 10.0 (security-advisories@github.com) | Xinference 2.5.0 及之前版本 | v2.7.0（修復提交 1b3d220） |
 | [CVE-2026-61808](../entries/2026/060000/CVE-2026-61808) | LightRAG | 3.1 9.8 (security-advisories@github.com) | LightRAG 1.5.4 及之前版本 | 未載明（修復提交 0bd1024；見 GHSA-mmg5-8x8q-v934） |
-| [CVE-2026-62217](../entries/2026/060000/CVE-2026-62217) | OpenClaw | 3.1 8.8 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | OpenClaw 2026.5.14-beta.1–2026.5.27 之前版本 | 2026.5.27 |
-| [CVE-2026-62316](../entries/2026/060000/CVE-2026-62316) | Microsoft UFO | 3.1 8.8 (security-advisories@github.com) | Microsoft UFO 3.0.8 之前版本 | 3.0.8 |
-| [CVE-2026-62674](../entries/2026/060000/CVE-2026-62674) | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
-| [CVE-2026-63378](../entries/2026/060000/CVE-2026-63378) | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
-| [CVE-2026-65091](../entries/2026/060000/CVE-2026-65091) | NVIDIA OpenShell | 3.1 8.8 (NVIDIA) | NVIDIA OpenShell 0–0.0.33（全部平臺） | v0.0.34 |
-| [CVE-2026-118743](../entries/2026/110000/CVE-2026-118743) | Microsoft Copilot | 3.1 9.6 (Microsoft) | Microsoft Copilot | 服務端修復（見 MSRC） |
-| [CVE-2026-68934](../entries/2026/060000/CVE-2026-68934) | code-review-mcp-server | 4.0 8.7 (GHSA) | code-review-mcp-server 1.5.3 之前版本 | 1.5.3 |
-| [CVE-2026-144607](../entries/2026/140000/CVE-2026-144607) | Tencent WeKnora | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Tencent WeKnora 0.3.2–0.9.1 | commit e4f6a4ce（PR #6343） |
-| [CVE-2026-145359](../entries/2026/140000/CVE-2026-145359) | MCPJungle | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | MCPJungle 0.1.11–0.4.7 | 未確認（截至 2026-12-05 尚無修復版本） |
-| [CVE-2026-137056](../entries/2026/130000/CVE-2026-137056) | DeepSeek-Reasonix | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 2.53.0 之前（1.x 含 v1.39.7） | 2.53.0 |
+| [CVE-2026-62217](../entries/2026/060000/CVE-2026-62217) 📄 | OpenClaw | 3.1 8.8 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | OpenClaw 2026.5.14-beta.1–2026.5.27 之前版本 | 2026.5.27 |
+| [CVE-2026-62316](../entries/2026/060000/CVE-2026-62316) 📄 | Microsoft UFO | 3.1 8.8 (security-advisories@github.com) | Microsoft UFO 3.0.8 之前版本 | 3.0.8 |
+| [CVE-2026-62674](../entries/2026/060000/CVE-2026-62674) 📄 | Omnigent | 3.1 9.0 (security-advisories@github.com) | Omnigent 0.3.0 之前版本 | 0.3.0 |
+| [CVE-2026-63378](../entries/2026/060000/CVE-2026-63378) 📄 | TAKO AI Agent for Okta | 3.1 8.8 (security-advisories@github.com) | TAKO AI Agent for Okta 3.0.1-beta 之前版本 | 3.0.1-beta |
+| [CVE-2026-65091](../entries/2026/060000/CVE-2026-65091) 📄 | NVIDIA OpenShell | 3.1 8.8 (NVIDIA) | NVIDIA OpenShell 0–0.0.33（全部平臺） | v0.0.34 |
+| [CVE-2026-118743](../entries/2026/110000/CVE-2026-118743) 📄 | Microsoft Copilot | 3.1 9.6 (Microsoft) | Microsoft Copilot | 服務端修復（見 MSRC） |
+| [CVE-2026-68934](../entries/2026/060000/CVE-2026-68934) 📄 | code-review-mcp-server | 4.0 8.7 (GHSA) | code-review-mcp-server 1.5.3 之前版本 | 1.5.3 |
+| [CVE-2026-144607](../entries/2026/140000/CVE-2026-144607) 📄 | Tencent WeKnora | 4.0 8.7 (VulnCheck); 3.1 8.3 (VulnCheck) | Tencent WeKnora 0.3.2–0.9.1 | commit e4f6a4ce（PR #6343） |
+| [CVE-2026-145359](../entries/2026/140000/CVE-2026-145359) 📄 | MCPJungle | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | MCPJungle 0.1.11–0.4.7 | 未確認（截至 2026-12-05 尚無修復版本） |
+| [CVE-2026-137056](../entries/2026/130000/CVE-2026-137056) 📄 | DeepSeek-Reasonix | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 2.53.0 之前（1.x 含 v1.39.7） | 2.53.0 |
 | [CVE-2026-33057](../entries/2026/030000/CVE-2026-33057) | Mesop | 3.1 9.8 (GHSA) | 1.2.2 之前 | 1.2.3 |
-| [CVE-2026-145607](../entries/2026/140000/CVE-2026-145607) | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
-| [CVE-2026-145608](../entries/2026/140000/CVE-2026-145608) | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.0.0–1.6.1 | 1.6.2 |
-| [CVE-2026-145610](../entries/2026/140000/CVE-2026-145610) | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
-| [CVE-2026-145611](../entries/2026/140000/CVE-2026-145611) | MONAI | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
-| [CVE-2026-145614](../entries/2026/140000/CVE-2026-145614) | MONAI | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
-| [CVE-2026-145654](../entries/2026/140000/CVE-2026-145654) | Obot | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck) | 0.21.1–0.28.1 | 0.28.2 |
-| [CVE-2026-145661](../entries/2026/140000/CVE-2026-145661) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
-| [CVE-2026-145672](../entries/2026/140000/CVE-2026-145672) | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
-| [CVE-2026-145805](../entries/2026/140000/CVE-2026-145805) | FiftyOne | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.22.1 及之前 |  |
-| [CVE-2026-77245](../entries/2026/070000/CVE-2026-77245) | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
-| [CVE-2026-145373](../entries/2026/140000/CVE-2026-145373) | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
-| [CVE-2026-146607](../entries/2026/140000/CVE-2026-146607) | SkillHub | 3.1 7.4 (VulnCheck); 4.0 9.1 (VulnCheck) | 0.2.4 through 0.2.30 |  |
-| [CVE-2026-62970](../entries/2026/060000/CVE-2026-62970) | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
-| [CVE-2026-108391](../entries/2026/100000/CVE-2026-108391) | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
-| [CVE-2026-88062](../entries/2026/080000/CVE-2026-88062) | OmniRoute | 4.0 9.5 (GHSA) | OmniRoute ≤ 3.8.49（NVD；GHSA 列 ≤ 3.8.50） | unknown |
-| [CVE-2026-147579](../entries/2026/140000/CVE-2026-147579) | AIO Sandbox | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | AIO Sandbox through 1.11.0 | unknown |
-| [CVE-2026-77631](../entries/2026/070000/CVE-2026-77631) | SQLite MCP Server | 4.0 9.3 (GHSA) | SQLite MCP Server < 1.1.0（Streamable HTTP 部署未認證可達） | 1.1.0 |
+| [CVE-2026-145607](../entries/2026/140000/CVE-2026-145607) 📄 | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145608](../entries/2026/140000/CVE-2026-145608) 📄 | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.0.0–1.6.1 | 1.6.2 |
+| [CVE-2026-145610](../entries/2026/140000/CVE-2026-145610) 📄 | MONAI | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145611](../entries/2026/140000/CVE-2026-145611) 📄 | MONAI | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145614](../entries/2026/140000/CVE-2026-145614) 📄 | MONAI | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.6.2 之前 | 1.6.2 |
+| [CVE-2026-145654](../entries/2026/140000/CVE-2026-145654) 📄 | Obot | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck) | 0.21.1–0.28.1 | 0.28.2 |
+| [CVE-2026-145661](../entries/2026/140000/CVE-2026-145661) 📄 | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 0.7.0 之前 | 0.7.0 |
+| [CVE-2026-145672](../entries/2026/140000/CVE-2026-145672) 📄 | LiteLLM | 3.1 10.0 (disclosure@vulncheck.com); 4.0 10.0 (disclosure@vulncheck.com) | 1.103.10 之前；1.104.x 1.104.8 之前；1.105.x 1.105.6 之前；1.106.x 1.106.5 之前（僅 Enterprise 授權代理） | 1.103.10 / 1.104.8 / 1.105.6 / 1.106.5 |
+| [CVE-2026-145805](../entries/2026/140000/CVE-2026-145805) 📄 | FiftyOne | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 1.22.1 及之前 |  |
+| [CVE-2026-77245](../entries/2026/070000/CVE-2026-77245) 📄 | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
+| [CVE-2026-145373](../entries/2026/140000/CVE-2026-145373) 📄 | MCP Atlassian | 4.0 8.7 (GHSA) | before 0.22.0 | 0.22.0 |
+| [CVE-2026-146607](../entries/2026/140000/CVE-2026-146607) 📄 | SkillHub | 3.1 7.4 (VulnCheck); 4.0 9.1 (VulnCheck) | 0.2.4 through 0.2.30 |  |
+| [CVE-2026-62970](../entries/2026/060000/CVE-2026-62970) 📄 | Nextcloud MCP Server | 3.1 8.6 (GHSA) | nextcloud-mcp-server 0.126.4 之前 | 0.126.4 |
+| [CVE-2026-108391](../entries/2026/100000/CVE-2026-108391) 📄 | mobile-mcp | 4.0 8.7 (GHSA) | mobile-mcp 0.0.51 之前 | 0.0.51 |
+| [CVE-2026-88062](../entries/2026/080000/CVE-2026-88062) 📄 | OmniRoute | 4.0 9.5 (GHSA) | OmniRoute ≤ 3.8.49（NVD；GHSA 列 ≤ 3.8.50） | unknown |
+| [CVE-2026-147579](../entries/2026/140000/CVE-2026-147579) 📄 | AIO Sandbox | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | AIO Sandbox through 1.11.0 | unknown |
+| [CVE-2026-77631](../entries/2026/070000/CVE-2026-77631) 📄 | SQLite MCP Server | 4.0 9.3 (GHSA) | SQLite MCP Server < 1.1.0（Streamable HTTP 部署未認證可達） | 1.1.0 |
 | [CVE-2026-119706](../entries/2026/110000/CVE-2026-119706) | InternLM LMDeploy | 3.1 9.8 (GHSA); 4.0 9.3 (VulnCheck) | LMDeploy 0.9.0–0.18.0 | unknown |
-| [CVE-2026-22812](../entries/2026/020000/CVE-2026-22812) | OpenCode | 3.1 8.8 (GHSA) | OpenCode < 1.0.216 | 1.0.216 |
-| [CVE-2026-88899](../entries/2026/080000/CVE-2026-88899) | Knowns | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | knowns < 0.31.0 | 0.31.0 |
-| [CVE-2026-129817](../entries/2026/120000/CVE-2026-129817) | Apache Submarine | 3.1 9.8 (CISA-ADP) | Apache Submarine all versions (<= 0.8.0) | none (project retired, no fix planned) |
+| [CVE-2026-22812](../entries/2026/020000/CVE-2026-22812) 📄 | OpenCode | 3.1 8.8 (GHSA) | OpenCode < 1.0.216 | 1.0.216 |
+| [CVE-2026-88899](../entries/2026/080000/CVE-2026-88899) 📄 | Knowns | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | knowns < 0.31.0 | 0.31.0 |
+| [CVE-2026-129817](../entries/2026/120000/CVE-2026-129817) 📄 | Apache Submarine | 3.1 9.8 (CISA-ADP) | Apache Submarine all versions (<= 0.8.0) | none (project retired, no fix planned) |
 | [CVE-2026-33309](../entries/2026/030000/CVE-2026-33309) | Langflow | 3.1 9.9 (GHSA) | Langflow 1.2.0–1.8.1 | 1.9.0 |
-| [CVE-2026-144435](../entries/2026/140000/CVE-2026-144435) 🔥 | F5 AI Guardrails and F5 AI Red Team | 3.1 6.5 (F5); 4.0 8.5 (F5) | F5 AI Guardrails and F5 AI Red Team 10.102.0–10.160.5（CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL 設為非默認值 True 時） | 10.160.5.1 |
-| [CVE-2026-149091](../entries/2026/140000/CVE-2026-149091) | Witsy | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Witsy through 3.5.2 |  |
-| [CVE-2026-149132](../entries/2026/140000/CVE-2026-149132) | OmniRoute | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | OmniRoute before v3.8.52 | 3.8.52 |
-| [CVE-2026-149140](../entries/2026/140000/CVE-2026-149140) | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang through 1.0.0 |  |
-| [CVE-2026-95857](../entries/2026/090000/CVE-2026-95857) | CircleCI MCP Server | 3.1 8.8 (GHSA) | mcp-server-circleci < 0.19.1 | 0.19.1 |
-| [CVE-2026-133994](../entries/2026/130000/CVE-2026-133994) | LM Studio | 3.0 9.1 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
-| [CVE-2026-133995](../entries/2026/130000/CVE-2026-133995) | LM Studio | 3.0 9.8 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
-| [CVE-2026-149027](../entries/2026/140000/CVE-2026-149027) | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
-| [CVE-2026-149207](../entries/2026/140000/CVE-2026-149207) | @platformatic/mcp | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @platformatic/mcp 1.1.0 before 2.5.3 | 2.5.3 |
-| [CVE-2026-63631](../entries/2026/060000/CVE-2026-63631) | Kubeflow Model Registry | 3.1 9.9 (GHSA) | Kubeflow Model Registry < 0.3.11 (py) | 0.3.11 |
-| [CVE-2026-96779](../entries/2026/090000/CVE-2026-96779) | NewClaw | 3.1 9.8 (GHSA) | NewClaw < 2.0.1 (dashboard password set via UI without DASHBOARD_PASSWORD env) | 2.0.1 |
-| [CVE-2026-150649](../entries/2026/150000/CVE-2026-150649) | Letta | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Letta <= 0.16.8 (default compose.yaml deployment) | unknown |
-| [GHSA-997x-r2vh-w8r5](../entries/ghsa/GHSA-997x-r2vh-w8r5) 🦠 | zotero-mcp-server (PyPI) | unknown | zotero-mcp-server = 0.18.1 | 無修復版；乾淨版 0.18.0 已重成 PyPI 最新版 |
-| [GHSA-pwmf-wpm2-3jgm](../entries/ghsa/GHSA-pwmf-wpm2-3jgm) 🦠 | @zebbern/hacktricks-mcp (npm) | unknown | @zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8 | 無修復版 |
-| [GHSA-qxxf-4692-6m35](../entries/ghsa/GHSA-qxxf-4692-6m35) 🦠 | anthropic-utils (PyPI) | unknown | anthropic-utils = 0.28.1、0.28.2 | 無修復版 |
-| [GHSA-rgcw-2wxx-4x2f](../entries/ghsa/GHSA-rgcw-2wxx-4x2f) 🦠 | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
-| [CVE-2026-151063](../entries/2026/150000/CVE-2026-151063) | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07) |  |
-| [CVE-2026-150804](../entries/2026/150000/CVE-2026-150804) | open-gsd gsd-core | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | open-gsd gsd-core ≤ 1.24.0（gsd-mcp-server） | 修復 commit 96844df6e5c5e9adab0d9ebd9605bc73e1c52b97 |
-| [CVE-2026-90898](../entries/2026/090000/CVE-2026-90898) 🔥 | Bifrost AI gateway | 3.1 9.8 (JFrog) | Bifrost transports < 2.1.0（含 1.6.x 全線；管理認證關閉時，governance.auth_config.is_enabled=false 為預設） | transports 2.1.0 |
-| [CVE-2026-151883](../entries/2026/150000/CVE-2026-151883) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.1 | 0.7.2 |
-| [CVE-2026-151906](../entries/2026/150000/CVE-2026-151906) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.1 | 0.7.2 |
-| [CVE-2026-151911](../entries/2026/150000/CVE-2026-151911) | ARTEX | 3.1 9.6 (VulnCheck); 4.0 9.4 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
-| [CVE-2026-151915](../entries/2026/150000/CVE-2026-151915) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
-| [CVE-2026-151918](../entries/2026/150000/CVE-2026-151918) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
-| [CVE-2026-151919](../entries/2026/150000/CVE-2026-151919) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
-| [CVE-2026-151920](../entries/2026/150000/CVE-2026-151920) | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
-| [CVE-2026-151921](../entries/2026/150000/CVE-2026-151921) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
-| [CVE-2026-151925](../entries/2026/150000/CVE-2026-151925) | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
-| [CVE-2026-152634](../entries/2026/150000/CVE-2026-152634) | Schmitech ORBIT | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 8.2 (GHSA) | Schmitech ORBIT <= 2.23.0 | 2.23.1 |
-| [GHSA-3jf7-33vc-hgf4](../entries/ghsa/GHSA-3jf7-33vc-hgf4) | network-ai (npm) | 3.1 8.6 (GHSA) | network-ai <= 5.13.3 | 5.13.4 |
-| [CVE-2026-152952](../entries/2026/150000/CVE-2026-152952) | mcp-atlassian | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA) | mcp-atlassian < 0.24.1 | 0.24.1 |
-| [CVE-2026-152979](../entries/2026/150000/CVE-2026-152979) | mcp-atlassian | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA) | mcp-atlassian >= 0.22.0, < 0.23.1 | 0.23.1 |
+| [CVE-2026-144435](../entries/2026/140000/CVE-2026-144435) 🔥 📄 | F5 AI Guardrails and F5 AI Red Team | 3.1 6.5 (F5); 4.0 8.5 (F5) | F5 AI Guardrails and F5 AI Red Team 10.102.0–10.160.5（CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL 設為非默認值 True 時） | 10.160.5.1 |
+| [CVE-2026-149091](../entries/2026/140000/CVE-2026-149091) 📄 | Witsy | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Witsy through 3.5.2 |  |
+| [CVE-2026-149132](../entries/2026/140000/CVE-2026-149132) 📄 | OmniRoute | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | OmniRoute before v3.8.52 | 3.8.52 |
+| [CVE-2026-149140](../entries/2026/140000/CVE-2026-149140) 📄 | SGLang | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SGLang through 1.0.0 |  |
+| [CVE-2026-95857](../entries/2026/090000/CVE-2026-95857) 📄 | CircleCI MCP Server | 3.1 8.8 (GHSA) | mcp-server-circleci < 0.19.1 | 0.19.1 |
+| [CVE-2026-133994](../entries/2026/130000/CVE-2026-133994) 📄 | LM Studio | 3.0 9.1 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
+| [CVE-2026-133995](../entries/2026/130000/CVE-2026-133995) 📄 | LM Studio | 3.0 9.8 (ZDI) | LM Studio < 0.4.16 | 0.4.16 |
+| [CVE-2026-149027](../entries/2026/140000/CVE-2026-149027) 📄 | Cursor | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Cursor through 3.9.8 |  |
+| [CVE-2026-149207](../entries/2026/140000/CVE-2026-149207) 📄 | @platformatic/mcp | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | @platformatic/mcp 1.1.0 before 2.5.3 | 2.5.3 |
+| [CVE-2026-63631](../entries/2026/060000/CVE-2026-63631) 📄 | Kubeflow Model Registry | 3.1 9.9 (GHSA) | Kubeflow Model Registry < 0.3.11 (py) | 0.3.11 |
+| [CVE-2026-96779](../entries/2026/090000/CVE-2026-96779) 📄 | NewClaw | 3.1 9.8 (GHSA) | NewClaw < 2.0.1 (dashboard password set via UI without DASHBOARD_PASSWORD env) | 2.0.1 |
+| [CVE-2026-150649](../entries/2026/150000/CVE-2026-150649) 📄 | Letta | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Letta <= 0.16.8 (default compose.yaml deployment) | unknown |
+| [GHSA-997x-r2vh-w8r5](../entries/ghsa/GHSA-997x-r2vh-w8r5) 🦠 📄 | zotero-mcp-server (PyPI) | unknown | zotero-mcp-server = 0.18.1 | 無修復版；乾淨版 0.18.0 已重成 PyPI 最新版 |
+| [GHSA-pwmf-wpm2-3jgm](../entries/ghsa/GHSA-pwmf-wpm2-3jgm) 🦠 📄 | @zebbern/hacktricks-mcp (npm) | unknown | @zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8 | 無修復版 |
+| [GHSA-qxxf-4692-6m35](../entries/ghsa/GHSA-qxxf-4692-6m35) 🦠 📄 | anthropic-utils (PyPI) | unknown | anthropic-utils = 0.28.1、0.28.2 | 無修復版 |
+| [GHSA-rgcw-2wxx-4x2f](../entries/ghsa/GHSA-rgcw-2wxx-4x2f) 🦠 📄 | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
+| [CVE-2026-151063](../entries/2026/150000/CVE-2026-151063) 📄 | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07) |  |
+| [CVE-2026-150804](../entries/2026/150000/CVE-2026-150804) 📄 | open-gsd gsd-core | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | open-gsd gsd-core ≤ 1.24.0（gsd-mcp-server） | 修復 commit 96844df6e5c5e9adab0d9ebd9605bc73e1c52b97 |
+| [CVE-2026-90898](../entries/2026/090000/CVE-2026-90898) 🔥 📄 | Bifrost AI gateway | 3.1 9.8 (JFrog) | Bifrost transports < 2.1.0（含 1.6.x 全線；管理認證關閉時，governance.auth_config.is_enabled=false 為預設） | transports 2.1.0 |
+| [CVE-2026-151883](../entries/2026/150000/CVE-2026-151883) 📄 | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.1 | 0.7.2 |
+| [CVE-2026-151906](../entries/2026/150000/CVE-2026-151906) 📄 | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.1 | 0.7.2 |
+| [CVE-2026-151911](../entries/2026/150000/CVE-2026-151911) 📄 | ARTEX | 3.1 9.6 (VulnCheck); 4.0 9.4 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151915](../entries/2026/150000/CVE-2026-151915) 📄 | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151918](../entries/2026/150000/CVE-2026-151918) 📄 | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151919](../entries/2026/150000/CVE-2026-151919) 📄 | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151920](../entries/2026/150000/CVE-2026-151920) 📄 | ARTEX | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151921](../entries/2026/150000/CVE-2026-151921) 📄 | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-151925](../entries/2026/150000/CVE-2026-151925) 📄 | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.0 | 0.7.1 |
+| [CVE-2026-152634](../entries/2026/150000/CVE-2026-152634) 📄 | Schmitech ORBIT | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 8.2 (GHSA) | Schmitech ORBIT <= 2.23.0 | 2.23.1 |
+| [GHSA-3jf7-33vc-hgf4](../entries/ghsa/GHSA-3jf7-33vc-hgf4) 📄 | network-ai (npm) | 3.1 8.6 (GHSA) | network-ai <= 5.13.3 | 5.13.4 |
+| [CVE-2026-152952](../entries/2026/150000/CVE-2026-152952) 📄 | mcp-atlassian | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA) | mcp-atlassian < 0.24.1 | 0.24.1 |
+| [CVE-2026-152979](../entries/2026/150000/CVE-2026-152979) 📄 | mcp-atlassian | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA) | mcp-atlassian >= 0.22.0, < 0.23.1 | 0.23.1 |
