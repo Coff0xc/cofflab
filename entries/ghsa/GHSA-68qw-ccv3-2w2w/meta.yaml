@@ -1,0 +1,21 @@
+id: GHSA-68qw-ccv3-2w2w
+category: runtime
+aliases: []
+product: 'codegoblin-darwin-arm64 (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: 'codegoblin-darwin-arm64 = 0.4.1'
+fixed: 無修復版
+advisory:
+- name: GHSA-68qw-ccv3-2w2w
+  url: https://github.com/advisories/GHSA-68qw-ccv3-2w2w
+  published: '2026-12-16'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明已安裝或執行此包的電腦應視為完全淪陷、須自另一台電腦輪換全部密鑰，且無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-16：通告快照核對吻合（type=malware、CWE-506、codegoblin-darwin-arm64 = 0.4.1、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-16'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
