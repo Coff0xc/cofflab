@@ -18,3 +18,7 @@ collected: '2026-12-05'
 sources:
   - id: ghsa-advisory
     path: sources/ghsa-advisory
+mitigation:
+  patch: "升級 CubeCart 至 6.8.7 或以上（通告 GHSA-86w8-pwv3-4vph，2026-12-02 發布）。"
+  workaround: "未能立即升級時套用廠商 hotfix：將 Session::_decodePhpSession() 的 allowed_classes 由 true 改為 false；另在 WAF 阻斷 Referer 或 User-Agent 含序列化物件標記的請求（廠商稱為權宜之計）。"
+  detection: "查 config.store_copyright 被改寫或還原、images/ 目錄新增 webshell、Referer 或 User-Agent 含序列化物件標記的請求與異常命令執行。無公開 IOC。"

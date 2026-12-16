@@ -24,3 +24,7 @@ collected: '2026-12-10'
 sources:
 - id: zscaler-threatlabz
   path: sources/zscaler-threatlabz
+mitigation:
+  patch: "無修復版、無 CVE 編號；截至 Zscaler ThreatLabz 2026-12-10 更新，未見 Microsoft 通告或修補程式。"
+  workaround: "Power BI Report Server 不對公網開放，限制管理員帳號與來源 IP；疑似 machine key 外洩時輪換 ASP.NET machine key 並清查伺服器。"
+  detection: "戰役 IOC 為 170.205.30.211、170.205.31.53 與 asdqwe.faoiai68.xyz（Zscaler 報告，屬戰役層級）；查異常 __VIEWSTATE 請求與 Power BI Report Server 行程異常子程序。"
