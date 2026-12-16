@@ -14,7 +14,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
-notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：裝有或運行此包的電腦應視為完全淪陷，機上所有密鑰應自另一台電腦立即輪換並移除此包。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：裝有或運行此包的電腦應視為完全淪陷，機上所有密鑰應自另一台電腦立即輪換並移除此包。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-16: Partial; Advisory snapshot matches meta and README: npm package motorola_gm360_programming_software_link_2fyu1, range >= 0, CWE-506 malware with no patched version. Package code was not executed; verdict rests on static advisory verification only."
 collected: '2026-12-14'
 sources:
 - id: ghsa-advisory
