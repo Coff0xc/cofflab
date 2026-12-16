@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-16): 2350 entries, 2441 sources, 823 with a known license, 120 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-16): 2354 entries, 2445 sources, 823 with a known license, 120 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -627,6 +627,12 @@ CVE-2026-106624
 CVE-2026-106931
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-106931
+CVE-2026-107101
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-vcqv-6jg5-2f3m
+CVE-2026-107105
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-85hf-xp26-4m8x
 CVE-2026-107360
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-107360
@@ -1727,6 +1733,9 @@ CVE-2026-127238
 CVE-2026-127277
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-127507
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-vq44-xm2j-h6g2
 CVE-2026-128014
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-128014
@@ -2539,6 +2548,9 @@ CVE-2026-133995
 CVE-2026-134019
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3r7g-mq96-7hhc
+CVE-2026-13403
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-9mrc-fp4p-23ph
 CVE-2026-134173
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
