@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (509)
+# Runtime / Framework / Browser (513)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (509)
+### Runtime / Framework / Browser (513)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -515,3 +515,7 @@
 | [GHSA-44r2-5f68-wv22](../entries/ghsa/GHSA-44r2-5f68-wv22) 🦠 📄 | banner-debounce-utils (npm) | unknown | banner-debounce-utils = 1.0.0 | 無修復版 |
 | [GHSA-5r29-g67p-4xcc](../entries/ghsa/GHSA-5r29-g67p-4xcc) 🦠 📄 | env-flag-fetch-helper (npm) | unknown | env-flag-fetch-helper = 1.0.0 | 無修復版 |
 | [GHSA-fhw8-r52m-2hj4](../entries/ghsa/GHSA-fhw8-r52m-2hj4) 🦠 📄 | tiny-pixel-beacon-helper (npm) | unknown | tiny-pixel-beacon-helper = 1.0.0 | 無修復版 |
+| [CVE-2026-135912](../entries/2026/130000/CVE-2026-135912) 📄 | Apache CXF JMS transport | 3.1 9.8 (GHSA) | 4.2.x < 4.2.5、4.1.x < 4.1.10、3.6.x < 3.6.14（JMS transport，StreamMessage 路徑） | 4.2.5 / 4.1.10 / 3.6.14 |
+| [GHSA-6rfh-vvgx-vgm9](../entries/ghsa/GHSA-6rfh-vvgx-vgm9) 🦠 📄 | @highflame/overwatch-linux-arm64 (npm) | unknown | @highflame/overwatch-linux-arm64 = 2.4.0 / 2.4.1 / 2.4.2 | 無修復版 |
+| [GHSA-7hf4-j55r-44p2](../entries/ghsa/GHSA-7hf4-j55r-44p2) 🦠 📄 | keyframes-namespace-kit (npm) | unknown | keyframes-namespace-kit >= 0 | 無修復版 |
+| [GHSA-x9hc-pc7w-4h7v](../entries/ghsa/GHSA-x9hc-pc7w-4h7v) 🦠 📄 | @neope/keyframe-sync (npm) | unknown | @neope/keyframe-sync >= 0 | 無修復版 |
