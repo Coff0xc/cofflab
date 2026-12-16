@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-16): 2376 entries, 2467 sources, 823 with a known license, 120 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-16): 2377 entries, 2468 sources, 823 with a known license, 120 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1485,6 +1485,9 @@ CVE-2026-123903
                                 https://github.com/dinosn/CVE-2026-123903
   sources/rapid7-123903-analysis  license unknown
                                 https://www.rapid7.com/blog/post/etr-cve-2026-123903-critical-vmware-directory-service-authentication-bypass-affects-vcenter/
+CVE-2026-123910
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-286q-92g9-q2rv
 CVE-2026-123957
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
