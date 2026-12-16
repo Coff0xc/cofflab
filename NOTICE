@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-16): 2377 entries, 2468 sources, 823 with a known license, 120 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-16): 2380 entries, 2471 sources, 823 with a known license, 120 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4325,6 +4325,9 @@ CVE-2026-154139
 CVE-2026-154140
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-59wf-8p4j-jjpm
+CVE-2026-154160
+  sources/nvd-record            license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-154160
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -6651,6 +6654,9 @@ CVE-2026-99491
 GHSA-2423-44gf-6p4r
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2423-44gf-6p4r
+GHSA-26w2-f4rr-5w8m
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-26w2-f4rr-5w8m
 GHSA-28cj-36g5-9g4m
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-28cj-36g5-9g4m
@@ -6792,6 +6798,9 @@ GHSA-6363-fc8h-fqcg
 GHSA-6739-cqh9-33cc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6739-cqh9-33cc
+GHSA-68qw-ccv3-2w2w
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-68qw-ccv3-2w2w
 GHSA-6f2v-f6gq-8rm9
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6f2v-f6gq-8rm9

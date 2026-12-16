@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（517）
+# 運行環境 / 框架 / 瀏覽器（518）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (517)
+### 運行環境 / 框架 / 瀏覽器 (518)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -523,3 +523,4 @@
 | [GHSA-9j4g-wmv6-8xq8](../entries/ghsa/GHSA-9j4g-wmv6-8xq8) 🦠 📄 | port-thread (PyPI) | unknown | port-thread = 1.0 / = 1.1 | 無修復版 |
 | [CVE-2023-45648](../entries/2023/040000/CVE-2023-45648) 🔥 📄 | Apache Tomcat | 3.1 5.3 (GHSA) | 11.0.0-M1–11.0.0-M11、10.1.0-M1–10.1.13、9.0.0-M1–9.0.80、8.5.0–8.5.93 | 11.0.0-M12、10.1.14、9.0.81、8.5.94 |
 | [CVE-2024-3157](../entries/2024/000000/CVE-2024-3157) 🔥 📄 | Google Chrome (Compositing) | 3.1 8.1 (GHSA) | Chrome 123.0.6312.122 前 | Chrome 123.0.6312.122 |
+| [GHSA-68qw-ccv3-2w2w](../entries/ghsa/GHSA-68qw-ccv3-2w2w) 🦠 📄 | codegoblin-darwin-arm64 (npm) | unknown | codegoblin-darwin-arm64 = 0.4.1 | 無修復版 |

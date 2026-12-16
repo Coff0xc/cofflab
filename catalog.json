@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-16T22:45:02Z",
+  "generated": "2026-12-16T23:45:48Z",
   "kev_catalog_version": "2026.12.16",
-  "entries": 2377,
+  "entries": 2380,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7,
     "kev_disclosed_to_added_n": 183,
@@ -54550,6 +54550,51 @@
       ]
     },
     {
+      "id": "GHSA-26w2-f4rr-5w8m",
+      "product": {
+        "en": "@reachdog/mcp (npm)",
+        "zh-TW": "@reachdog/mcp (npm)"
+      },
+      "score": "unknown",
+      "affected": "@reachdog/mcp = 0.1.1",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "malware"
+      ],
+      "collected": "2026-12-16",
+      "timeline": {
+        "disclosed": "2026-12-16",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-16"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-26w2-f4rr-5w8m",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-130151",
       "product": {
         "en": "Okta Privileged Access Gateway",
@@ -91100,6 +91145,61 @@
       ]
     },
     {
+      "id": "CVE-2026-154160",
+      "product": {
+        "en": "D-Link DIR-615 router (HTTP Request Handler)",
+        "zh-TW": "D-Link DIR-615 router (HTTP Request Handler)"
+      },
+      "score": "3.1 10.0 (VulDB)",
+      "affected": "DIR-615 RevE 5.11RU",
+      "fixed": "未載明（產品已 EOL）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-122",
+        "CWE-119"
+      ],
+      "demonstrated": [
+        "crash",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-16",
+      "timeline": {
+        "disclosed": "2026-12-16",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-16"
+      },
+      "sources": [
+        {
+          "id": "nvd-record",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-154160",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -118269,6 +118369,51 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-4m4g-p795-cmq7",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-68qw-ccv3-2w2w",
+      "product": {
+        "en": "codegoblin-darwin-arm64 (npm)",
+        "zh-TW": "codegoblin-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "codegoblin-darwin-arm64 = 0.4.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-16",
+      "timeline": {
+        "disclosed": "2026-12-16",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-16"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-68qw-ccv3-2w2w",
           "license": "unknown"
         }
       ]
