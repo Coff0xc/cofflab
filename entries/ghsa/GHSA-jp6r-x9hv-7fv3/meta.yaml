@@ -13,7 +13,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
-notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm hsight = 0.1.1 為惡意版本，通告載明裝過或跑過此包的機器應視為完全失陷、所有密鑰須在另一台機器上立即輪換，且無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。"
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。npm hsight = 0.1.1 為惡意版本，通告載明裝過或跑過此包的機器應視為完全失陷、所有密鑰須在另一台機器上立即輪換，且無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-16: Partial; The GHSA advisory snapshot matches meta.yaml on package hsight, ecosystem npm, affected version = 0.1.1, CWE-506, and no patched version, with the standard full-compromise warning. The malicious package code was not executed or installed, so verification is static only."
 collected: '2026-12-13'
 sources:
 - id: ghsa-advisory
