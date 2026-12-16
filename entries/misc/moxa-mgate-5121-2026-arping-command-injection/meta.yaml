@@ -17,7 +17,7 @@ cvss:
   source: 0day Rubbish
 demonstrated: [lab-repro]
 public_rce: false
-notes: "尚無 CVE 編號與 GHSA；0day Rubbish batch 19 於 2026-12-01 經 Full Disclosure 公開，CVSS 3.1 9.8（0day Rubbish），CWE-78。缺陷在 sysman 的 sys_rest_network_patch 經 send_arp_probe_pkt：PATCH /sys/network 的 ip_address 未經驗證即進 arping -D -w 1 -c 1 -I %s %s; echo $? > %s 模板，system() 執行，$( ) 命令替換注入任意命令。未授權可達，無需會話。通告驗證為 sink 層差分重現（注入執行寫入 /tmp/rce_v3_marker.txt，對照組無），無對實體設備的即時 HTTP 請求、無設備回應擷取；通告明言記錄的 Cookie 參數與未授權分類存在未解矛盾（未見請求因缺會話被拒），分類仍按未授權。public_rce=false：公開材料僅證明 sink 層重現，無真實部署利用證據。本倉未運行 PoC，PoC 代碼未收，僅收通告原文快照。"
+notes: "尚無 CVE 編號與 GHSA；0day Rubbish batch 19 於 2026-12-01 經 Full Disclosure 公開，CVSS 3.1 9.8（0day Rubbish），CWE-78。缺陷在 sysman 的 sys_rest_network_patch 經 send_arp_probe_pkt：PATCH /sys/network 的 ip_address 未經驗證即進 arping -D -w 1 -c 1 -I %s %s; echo $? > %s 模板，system() 執行，$( ) 命令替換注入任意命令。未授權可達，無需會話。通告驗證為 sink 層差分重現（注入執行寫入 /tmp/rce_v3_marker.txt，對照組無），無對實體設備的即時 HTTP 請求、無設備回應擷取；通告明言記錄的 Cookie 參數與未授權分類存在未解矛盾（未見請求因缺會話被拒），分類仍按未授權。public_rce=false：公開材料僅證明 sink 層重現，無真實部署利用證據。本倉未運行 PoC，PoC 代碼未收，僅收通告原文快照。 Repro 2026-12-16: Partial; Advisory gives exact chain: PATCH /sys/network ip_address flows via sys_rest_network_patch into send_arp_probe_pkt (0x6498), snprintf into unquoted template 'arping -D -w 1 -c 1 -I %s %s; echo $? > %s' (.rodata 0x10e00) executed by system() PLT 0x2898; payload 1.2.3.4$(echo VULN3_RCE > /tmp/rce_v3_marker.txt) with sink-level differential marker evidence and control. No live MGate device and unauthenticated class has an unresolved Cookie contradiction, so not full execution."
 collected: '2026-12-02'
 sources:
   - id: 0day-rubbish-advisory
