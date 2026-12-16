@@ -25,7 +25,7 @@ Browse and filter the full catalog (category, CVSS, KEV, in-the-wild, malicious 
 <!-- ai-spotlight:start -->
 ## AI / Agent Security
 
-189 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (189)](categories/ai.md).
+190 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (190)](categories/ai.md).
 
 Representative entries (confirmed in-the-wild and CISA KEV first):
 
@@ -45,9 +45,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 ## Categories
 
 - [Web / CMS (757)](categories/web.md)
-- [AI / LLM (189)](categories/ai.md)
-- [Network & Security (622)](categories/net.md)
-- [Runtime / Framework / Browser (517)](categories/runtime.md)
+- [AI / LLM (190)](categories/ai.md)
+- [Network & Security (623)](categories/net.md)
+- [Runtime / Framework / Browser (518)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (225)](categories/os.md)
 <!-- categories:end -->
@@ -816,7 +816,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2025-54249](entries/2025/050000/CVE-2025-54249) 🔥 📄 | Adobe Experience Manager | 3.1 6.5 (GHSA) | 6.5.23.0 及更早 | 廠商修復版（APSB25-90） |
 | [CVE-2026-86934](entries/2026/080000/CVE-2026-86934) 🔥 📄 | Claris FileMaker Server (Web Publishing Engine) | 3.1 9.1 (GHSA) | FileMaker Server 26.0.3 前 | 26.0.3 |
 
-### AI / LLM (189)
+### AI / LLM (190)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1009,8 +1009,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-3jf7-33vc-hgf4](entries/ghsa/GHSA-3jf7-33vc-hgf4) 📄 | network-ai (npm) | 3.1 8.6 (GHSA) | network-ai <= 5.13.3 | 5.13.4 |
 | [CVE-2026-152952](entries/2026/150000/CVE-2026-152952) 📄 | mcp-atlassian | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA) | mcp-atlassian < 0.24.1 | 0.24.1 |
 | [CVE-2026-152979](entries/2026/150000/CVE-2026-152979) 📄 | mcp-atlassian | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA) | mcp-atlassian >= 0.22.0, < 0.23.1 | 0.23.1 |
+| [GHSA-26w2-f4rr-5w8m](entries/ghsa/GHSA-26w2-f4rr-5w8m) 🦠 📄 | @reachdog/mcp (npm) | unknown | @reachdog/mcp = 0.1.1 | 無修復版 |
 
-### Network & Security (622)
+### Network & Security (623)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1636,8 +1637,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-154140](entries/2026/150000/CVE-2026-154140) 📄 | Tenda AC18 router (httpd formGetPortStatus) | 3.1 9.8 (VulDB) | Tenda AC18 15.03.05.05（PoC 證據韌體為 V15.03.05.19(6318)，版本落差兩邊都留） | 未載明 |
 | [CVE-2022-0342](entries/2022/000000/CVE-2022-0342) 🔥 📄 | Zyxel USG/ZyWALL/USG FLEX/ATP/VPN/NSG firewalls | 3.1 9.8 (GHSA) | USG/ZyWALL 4.20–4.70、USG FLEX 4.50–5.20、ATP 4.32–5.20、VPN 4.30–5.20、NSG V1.20–V1.33 Patch 4 | 廠商修復韌體（見 Zyxel 通告） |
 | [CVE-2026-41225](entries/2026/040000/CVE-2026-41225) 🔥 📄 | F5 BIG-IP (iControl REST) | 3.1 9.1 (GHSA) | 見 F5 通告 K000160916（EoTS 版本未評估） | 廠商修復版（K000160916） |
+| [CVE-2026-154160](entries/2026/150000/CVE-2026-154160) 📄 | D-Link DIR-615 router (HTTP Request Handler) | 3.1 10.0 (VulDB) | DIR-615 RevE 5.11RU | 未載明（產品已 EOL） |
 
-### Runtime / Framework / Browser (517)
+### Runtime / Framework / Browser (518)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2158,6 +2160,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-9j4g-wmv6-8xq8](entries/ghsa/GHSA-9j4g-wmv6-8xq8) 🦠 📄 | port-thread (PyPI) | unknown | port-thread = 1.0 / = 1.1 | 無修復版 |
 | [CVE-2023-45648](entries/2023/040000/CVE-2023-45648) 🔥 📄 | Apache Tomcat | 3.1 5.3 (GHSA) | 11.0.0-M1–11.0.0-M11、10.1.0-M1–10.1.13、9.0.0-M1–9.0.80、8.5.0–8.5.93 | 11.0.0-M12、10.1.14、9.0.81、8.5.94 |
 | [CVE-2024-3157](entries/2024/000000/CVE-2024-3157) 🔥 📄 | Google Chrome (Compositing) | 3.1 8.1 (GHSA) | Chrome 123.0.6312.122 前 | Chrome 123.0.6312.122 |
+| [GHSA-68qw-ccv3-2w2w](entries/ghsa/GHSA-68qw-ccv3-2w2w) 🦠 📄 | codegoblin-darwin-arm64 (npm) | unknown | codegoblin-darwin-arm64 = 0.4.1 | 無修復版 |
 
 ### Database (67)
 
