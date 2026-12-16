@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (495)
+# Runtime / Framework / Browser (506)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (495)
+### Runtime / Framework / Browser (506)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -501,3 +501,14 @@
 | [GHSA-v2jh-p2cm-8vm9](../entries/ghsa/GHSA-v2jh-p2cm-8vm9) 🦠 | @dead.internet.company/llm-redteam-fuzzer (npm) | unknown | @dead.internet.company/llm-redteam-fuzzer >= 0 | 無修復版 |
 | [GHSA-3q5j-w2p2-v822](../entries/ghsa/GHSA-3q5j-w2p2-v822) 🦠 | @umage.ai/decks-viewer-win32-x64 (npm) | unknown | @umage.ai/decks-viewer-win32-x64 = 6.11.0 | 無修復版 |
 | [CVE-2026-120506](../entries/2026/120000/CVE-2026-120506) | orjson | 3.1 9.8 (NVD) | orjson 3.12.0 and 3.13.0 (OPT_SERIALIZE_NUMPY); CVE List record also lists 3.10.6-3.13.0 and certain 3.8.x wheels for the array-closing bug | unknown (no upstream fix; meteorjson 3.13.0 fork carries the fix) |
+| [GHSA-2h5q-p3gc-6g5h](../entries/ghsa/GHSA-2h5q-p3gc-6g5h) 🦠 | tiny-metrics-helper (npm) | unknown | tiny-metrics-helper = 1.0.0 | 無修復版 |
+| [GHSA-2xmh-897w-5c9h](../entries/ghsa/GHSA-2xmh-897w-5c9h) 🦠 | gs-uitk-array-utils (npm) | unknown | gs-uitk-array-utils = 999.0.1 | 無修復版 |
+| [GHSA-4pvw-42h6-6f74](../entries/ghsa/GHSA-4pvw-42h6-6f74) 🦠 | @betterleaks/cli-darwin-arm64 (npm) | unknown | @betterleaks/cli-darwin-arm64 = 2.0.0-rc.21 | 無修復版 |
+| [GHSA-5g7v-wmcp-7cx9](../entries/ghsa/GHSA-5g7v-wmcp-7cx9) 🦠 | gs-uitk-function-utils (npm) | unknown | gs-uitk-function-utils = 999.0.1 | 無修復版 |
+| [GHSA-7pfx-j36p-4p6v](../entries/ghsa/GHSA-7pfx-j36p-4p6v) 🦠 | 7bitsoft (npm) | unknown | 7bitsoft = 9.9.9 | 無修復版 |
+| [GHSA-986p-r333-92hr](../entries/ghsa/GHSA-986p-r333-92hr) 🦠 | @senpi/runtime (npm) | unknown | @senpi/runtime = 3.0.537／= 3.0.526／= 3.0.527／= 3.0.523／= 3.0.520／= 3.0.530／= 3.0.510／= 3.0.539／= 3.0.516／= 3.0.540／= 3.0.528／= 3.0.525／= 3.0.536／= 3.0.532／= 3.0.521／= 3.0.538 | 無修復版 |
+| [GHSA-fqh6-2frf-qhqj](../entries/ghsa/GHSA-fqh6-2frf-qhqj) 🦠 | @expofp/floorplan (npm) | unknown | @expofp/floorplan = 3.73.0／= 3.73.2／= 3.73.1／= 3.74.0 | 無修復版 |
+| [GHSA-g7h5-jhg6-xf56](../entries/ghsa/GHSA-g7h5-jhg6-xf56) 🦠 | softswiss-core-ui (npm) | unknown | softswiss-core-ui = 9.9.9 | 無修復版 |
+| [GHSA-gc9m-c2gq-xhg2](../entries/ghsa/GHSA-gc9m-c2gq-xhg2) 🦠 | betspace-core-ui (npm) | unknown | betspace-core-ui = 9.9.9 | 無修復版 |
+| [GHSA-jq46-2cmg-m95j](../entries/ghsa/GHSA-jq46-2cmg-m95j) 🦠 | gs-uitk-string-utils (npm) | unknown | gs-uitk-string-utils = 999.0.1 | 無修復版 |
+| [GHSA-v72j-8f5v-rm2q](../entries/ghsa/GHSA-v72j-8f5v-rm2q) 🦠 | softswiss (npm) | unknown | softswiss = 9.9.9／= 9.9.10 | 無修復版 |
