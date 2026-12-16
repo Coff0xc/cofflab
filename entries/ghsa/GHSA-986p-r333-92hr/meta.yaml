@@ -1,0 +1,21 @@
+id: GHSA-986p-r333-92hr
+category: runtime
+aliases: []
+product: '@senpi/runtime (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@senpi/runtime = 3.0.537／= 3.0.526／= 3.0.527／= 3.0.523／= 3.0.520／= 3.0.530／= 3.0.510／= 3.0.539／= 3.0.516／= 3.0.540／= 3.0.528／= 3.0.525／= 3.0.536／= 3.0.532／= 3.0.521／= 3.0.538'
+fixed: 無修復版
+advisory:
+- name: GHSA-986p-r333-92hr
+  url: https://github.com/advisories/GHSA-986p-r333-92hr
+  published: '2026-12-16'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告來源為 amazon-inspector，OpenSSF 記錄 MAL-2026-21921，載明 @senpi/runtime 上列版本含惡意行為且無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+collected: '2026-12-16'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
