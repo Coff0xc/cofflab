@@ -1,13 +1,13 @@
 {
   "schema_version": "1.1",
-  "generated": "2026-12-16T01:30:05Z",
+  "generated": "2026-12-16T01:30:58Z",
   "kev_catalog_version": "2026.12.15",
   "entries": 2329,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 5,
-    "kev_disclosed_to_added_n": 45,
+    "kev_disclosed_to_added_n": 161,
     "kev_population": 169,
-    "kev_missing_dates": 124,
+    "kev_missing_dates": 8,
     "wild_reported_to_ingested_median_days": 8,
     "wild_reported_to_ingested_n": 99,
     "wild_population": 103,
@@ -293,7 +293,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-17",
         "kev_added": "2026-11-20",
         "kev_due": "2026-11-23",
         "wild_first_reported": "2026-11-17",
@@ -355,7 +355,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-09-20",
         "kev_added": "2026-11-18",
         "kev_due": "2026-11-21",
         "wild_first_reported": null,
@@ -656,7 +656,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-07-14",
         "kev_added": "2026-10-27",
         "kev_due": "2026-11-10",
         "wild_first_reported": null,
@@ -714,7 +714,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-31",
         "kev_added": "2026-11-03",
         "kev_due": "2026-11-06",
         "wild_first_reported": "2026-10-31",
@@ -778,7 +778,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-14",
         "kev_added": "2026-10-23",
         "kev_due": "2026-10-26",
         "wild_first_reported": null,
@@ -841,7 +841,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-06-05",
         "kev_added": "2026-06-16",
         "kev_due": "2026-06-19",
         "wild_first_reported": null,
@@ -4017,7 +4017,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-01-21",
         "kev_added": "2026-08-24",
         "kev_due": "2026-08-27",
         "wild_first_reported": null,
@@ -7869,7 +7869,7 @@
       ],
       "collected": "2026-11-20",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2025-11-11",
         "kev_added": "2026-11-20",
         "kev_due": "2026-11-23",
         "wild_first_reported": "2026-11-20",
@@ -8803,7 +8803,7 @@
       ],
       "collected": "2026-11-23",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-26",
         "kev_added": "2026-11-24",
         "kev_due": "2026-11-27",
         "wild_first_reported": "2026-11-18",
@@ -10391,7 +10391,7 @@
       ],
       "collected": "2026-11-23",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-23",
         "kev_added": "2026-11-25",
         "kev_due": "2026-11-28",
         "wild_first_reported": null,
@@ -10635,7 +10635,7 @@
       ],
       "collected": "2026-11-24",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-04-29",
         "kev_added": "2026-04-30",
         "kev_due": "2026-05-03",
         "wild_first_reported": null,
@@ -11208,7 +11208,7 @@
       ],
       "collected": "2026-11-24",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-19",
         "kev_added": "2026-11-24",
         "kev_due": "2026-11-27",
         "wild_first_reported": "2026-11-18",
@@ -11386,7 +11386,7 @@
       ],
       "collected": "2026-11-24",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-18",
         "kev_added": "2026-11-24",
         "kev_due": "2026-11-27",
         "wild_first_reported": "2026-11-16",
@@ -11440,7 +11440,7 @@
       ],
       "collected": "2026-11-24",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-09",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-08-02",
@@ -11842,7 +11842,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-25",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-10-28",
@@ -11906,7 +11906,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-06-11",
         "kev_added": "2026-06-12",
         "kev_due": "2026-06-15",
         "wild_first_reported": "2026-05-27",
@@ -12156,7 +12156,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-06",
         "kev_added": "2026-10-15",
         "kev_due": "2026-10-18",
         "wild_first_reported": null,
@@ -12275,7 +12275,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-09-07",
         "kev_added": "2026-09-08",
         "kev_due": "2026-09-11",
         "wild_first_reported": null,
@@ -12332,7 +12332,7 @@
       ],
       "collected": "2026-11-26",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-26",
         "kev_added": "2026-11-27",
         "kev_due": "2026-11-30",
         "wild_first_reported": null,
@@ -12694,7 +12694,7 @@
       ],
       "collected": "2026-11-26",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-08-28",
         "kev_added": "2026-09-02",
         "kev_due": "2026-09-05",
         "wild_first_reported": "2026-08-31",
@@ -19606,7 +19606,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2018-10-18",
         "kev_added": "2021-11-03",
         "kev_due": "2022-05-03",
         "wild_first_reported": null,
@@ -19660,7 +19660,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-14",
         "kev_added": "2024-01-16",
         "kev_due": "2024-02-06",
         "wild_first_reported": null,
@@ -19713,7 +19713,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-24",
         "kev_added": "2022-03-07",
         "kev_due": "2022-09-07",
         "wild_first_reported": null,
@@ -19767,7 +19767,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-10-04",
         "kev_added": "2022-09-30",
         "kev_due": "2022-10-21",
         "wild_first_reported": null,
@@ -19827,7 +19827,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2024-12-18",
         "kev_added": "2025-06-02",
         "kev_due": "2025-06-23",
         "wild_first_reported": null,
@@ -19881,7 +19881,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2025-01-21",
         "kev_added": "2025-02-20",
         "kev_due": "2025-03-13",
         "wild_first_reported": null,
@@ -19935,7 +19935,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2025-12-29",
         "kev_added": "2026-01-26",
         "kev_due": "2026-02-16",
         "wild_first_reported": null,
@@ -19988,7 +19988,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2025-09-09",
         "kev_added": "2025-10-24",
         "kev_due": "2025-11-14",
         "wild_first_reported": null,
@@ -20047,7 +20047,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-08",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-11-09",
@@ -24991,7 +24991,7 @@
       ],
       "collected": "2026-12-01",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-01",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-12-01",
@@ -28080,7 +28080,7 @@
       ],
       "collected": "2026-12-03",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-02",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-12-02",
@@ -31158,7 +31158,7 @@
       ],
       "collected": "2026-12-03",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-08-04",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-12-02",
@@ -31214,7 +31214,7 @@
       ],
       "collected": "2026-12-03",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-08-04",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-12-02",
@@ -34591,7 +34591,7 @@
       ],
       "collected": "2026-12-04",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-04",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-11-19",
@@ -35306,7 +35306,7 @@
       ],
       "collected": "2026-12-05",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2025-02-12",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2022-09-08",
@@ -35831,7 +35831,7 @@
       ],
       "collected": "2026-12-07",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-07",
         "kev_added": "2026-12-07",
         "kev_due": "2026-12-10",
         "wild_first_reported": "2026-12-06",
@@ -37511,7 +37511,7 @@
       ],
       "collected": "2026-12-09",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2024-07-01",
         "kev_added": "2024-07-15",
         "kev_due": "2024-08-05",
         "wild_first_reported": null,
@@ -37618,7 +37618,7 @@
       ],
       "collected": "2026-12-09",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-03-30",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": null,
@@ -38496,7 +38496,7 @@
       ],
       "collected": "2026-12-10",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-17",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-11-17",
@@ -38548,7 +38548,7 @@
       ],
       "collected": "2026-12-10",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-17",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-11-17",
@@ -40202,7 +40202,7 @@
       ],
       "collected": "2026-12-10",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-10",
         "kev_added": "2026-12-10",
         "kev_due": "2026-12-13",
         "wild_first_reported": "2026-12-10",
@@ -42485,7 +42485,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-05-11",
         "kev_added": "2026-11-18",
         "kev_due": "2026-12-02",
         "wild_first_reported": "2026-11-03",
@@ -42608,7 +42608,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-09",
         "kev_added": "2026-11-09",
         "kev_due": "2026-11-12",
         "wild_first_reported": "2026-07-31",
@@ -43358,7 +43358,7 @@
       ],
       "collected": "2026-11-20",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-20",
         "kev_added": "2026-11-23",
         "kev_due": "2026-11-26",
         "wild_first_reported": "2026-09-08",
@@ -43824,7 +43824,7 @@
       ],
       "collected": "2026-11-24",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-08-17",
         "kev_added": "2026-08-19",
         "kev_due": "2026-09-02",
         "wild_first_reported": null,
@@ -44007,7 +44007,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-03-17",
         "kev_added": "2026-03-25",
         "kev_due": "2026-04-08",
         "wild_first_reported": null,
@@ -44076,7 +44076,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-07-22",
         "kev_added": "2026-09-02",
         "kev_due": "2026-09-16",
         "wild_first_reported": null,
@@ -51355,7 +51355,7 @@
       ],
       "collected": "2026-12-09",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-09",
         "kev_added": "2026-12-09",
         "kev_due": "2026-12-23",
         "wild_first_reported": "2026-12-09",
@@ -53302,7 +53302,7 @@
       ],
       "collected": "2026-11-20",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-13",
         "kev_added": "2026-10-13",
         "kev_due": "2026-10-16",
         "wild_first_reported": null,
@@ -53363,7 +53363,7 @@
       ],
       "collected": "2026-11-20",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-15",
         "kev_added": "2026-10-30",
         "kev_due": "2026-11-02",
         "wild_first_reported": null,
@@ -53418,7 +53418,7 @@
       ],
       "collected": "2026-11-20",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-03",
         "kev_added": "2026-10-30",
         "kev_due": "2026-11-13",
         "wild_first_reported": null,
@@ -53483,7 +53483,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-18",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-11-26",
@@ -53669,7 +53669,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-12",
         "kev_added": "2026-11-13",
         "kev_due": "2026-11-16",
         "wild_first_reported": null,
@@ -53733,7 +53733,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-05",
         "kev_added": "2026-11-09",
         "kev_due": "2026-11-12",
         "wild_first_reported": "2026-11-07",
@@ -53801,7 +53801,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-07",
         "kev_added": "2026-11-09",
         "kev_due": "2026-11-12",
         "wild_first_reported": null,
@@ -53866,7 +53866,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-02",
         "kev_added": "2026-11-10",
         "kev_due": "2026-11-13",
         "wild_first_reported": "2026-11-09",
@@ -53931,7 +53931,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-02",
         "kev_added": "2026-11-10",
         "kev_due": "2026-11-13",
         "wild_first_reported": "2026-11-09",
@@ -53995,7 +53995,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-06",
         "kev_added": "2026-11-06",
         "kev_due": "2026-11-20",
         "wild_first_reported": "2026-11-06",
@@ -54166,7 +54166,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-08",
         "kev_added": "2026-11-13",
         "kev_due": "2026-11-16",
         "wild_first_reported": null,
@@ -54594,7 +54594,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-09-02",
         "kev_added": "2026-09-02",
         "kev_due": "2026-09-05",
         "wild_first_reported": null,
@@ -54652,7 +54652,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-09-02",
         "kev_added": "2026-09-02",
         "kev_due": "2026-09-05",
         "wild_first_reported": null,
@@ -56373,7 +56373,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-21",
         "kev_added": "2026-11-20",
         "kev_due": "2026-11-23",
         "wild_first_reported": "2026-11-19",
@@ -57137,7 +57137,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-19",
         "kev_added": "2026-11-25",
         "kev_due": "2026-11-28",
         "wild_first_reported": null,
@@ -57194,7 +57194,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-19",
         "kev_added": "2026-11-25",
         "kev_due": "2026-11-28",
         "wild_first_reported": null,
@@ -57427,7 +57427,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-09-16",
         "kev_added": "2026-09-16",
         "kev_due": "2026-09-19",
         "wild_first_reported": null,
@@ -57822,7 +57822,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-07-14",
         "kev_added": "2026-07-14",
         "kev_due": "2026-07-17",
         "wild_first_reported": null,
@@ -61220,7 +61220,7 @@
       ],
       "collected": "2026-11-20",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-08-19",
         "kev_added": "2026-11-10",
         "kev_due": "2026-11-24",
         "wild_first_reported": "2026-11-08",
@@ -61280,7 +61280,7 @@
       ],
       "collected": "2026-11-20",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-16",
         "kev_added": "2026-11-10",
         "kev_due": "2026-11-24",
         "wild_first_reported": null,
@@ -62281,7 +62281,7 @@
       ],
       "collected": "2026-11-23",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-15",
         "kev_added": "2026-10-16",
         "kev_due": "2026-10-19",
         "wild_first_reported": null,
@@ -62896,7 +62896,7 @@
       ],
       "collected": "2026-11-23",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-22",
         "kev_added": "2026-11-23",
         "kev_due": "2026-11-26",
         "wild_first_reported": "2026-11-16",
@@ -63841,7 +63841,7 @@
       ],
       "collected": "2026-11-24",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-09-05",
         "kev_added": "2026-09-10",
         "kev_due": "2026-09-13",
         "wild_first_reported": null,
@@ -63904,7 +63904,7 @@
       ],
       "collected": "2026-11-24",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-09-27",
         "kev_added": "2026-09-27",
         "kev_due": "2026-09-30",
         "wild_first_reported": null,
@@ -63967,7 +63967,7 @@
       ],
       "collected": "2026-11-24",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-09-27",
         "kev_added": "2026-09-27",
         "kev_due": "2026-09-30",
         "wild_first_reported": null,
@@ -64155,7 +64155,7 @@
       ],
       "collected": "2026-11-24",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-01-21",
         "kev_added": "2026-01-26",
         "kev_due": "2026-02-16",
         "wild_first_reported": "2026-01-21",
@@ -64213,7 +64213,7 @@
       ],
       "collected": "2026-11-24",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-09-08",
         "kev_added": "2026-09-11",
         "kev_due": "2026-09-14",
         "wild_first_reported": "2026-10-20",
@@ -64529,7 +64529,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-28",
         "kev_added": "2026-11-25",
         "kev_due": "2026-11-28",
         "wild_first_reported": null,
@@ -64770,7 +64770,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-04-07",
         "kev_added": "2026-04-16",
         "kev_due": "2026-04-30",
         "wild_first_reported": null,
@@ -64894,7 +64894,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2023-08-21",
         "kev_added": "2026-11-25",
         "kev_due": "2026-11-28",
         "wild_first_reported": null,
@@ -64955,7 +64955,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2023-08-21",
         "kev_added": "2026-11-25",
         "kev_due": "2026-11-28",
         "wild_first_reported": null,
@@ -65016,7 +65016,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2025-05-08",
         "kev_added": "2026-11-25",
         "kev_due": "2026-12-09",
         "wild_first_reported": null,
@@ -65072,7 +65072,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-19",
         "kev_added": "2026-11-25",
         "kev_due": "2026-11-28",
         "wild_first_reported": null,
@@ -65127,7 +65127,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-19",
         "kev_added": "2026-11-25",
         "kev_due": "2026-12-09",
         "wild_first_reported": null,
@@ -65182,7 +65182,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-19",
         "kev_added": "2026-11-25",
         "kev_due": "2026-11-28",
         "wild_first_reported": null,
@@ -72525,7 +72525,7 @@
       ],
       "collected": "2026-11-29",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-02-25",
         "kev_added": "2026-02-25",
         "kev_due": "2026-02-27",
         "wild_first_reported": null,
@@ -72576,7 +72576,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-14",
         "kev_added": "2021-11-03",
         "kev_due": "2022-05-03",
         "wild_first_reported": null,
@@ -72683,7 +72683,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-24",
         "kev_added": "2022-04-15",
         "kev_due": "2022-05-06",
         "wild_first_reported": null,
@@ -72734,7 +72734,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-24",
         "kev_added": "2023-04-07",
         "kev_due": "2023-04-28",
         "wild_first_reported": null,
@@ -72787,7 +72787,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2024-01-17",
         "kev_added": "2024-01-17",
         "kev_due": "2024-02-07",
         "wild_first_reported": null,
@@ -72841,7 +72841,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2024-12-17",
         "kev_added": "2024-12-19",
         "kev_due": "2024-12-27",
         "wild_first_reported": null,
@@ -72908,7 +72908,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2024-12-27",
         "kev_added": "2025-05-15",
         "kev_due": "2025-06-05",
         "wild_first_reported": null,
@@ -72968,7 +72968,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2024-01-12",
         "kev_added": "2024-01-10",
         "kev_due": "2024-01-22",
         "wild_first_reported": null,
@@ -73028,7 +73028,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-01-21",
         "kev_added": "2026-01-21",
         "kev_due": "2026-02-11",
         "wild_first_reported": null,
@@ -81717,7 +81717,7 @@
       ],
       "collected": "2026-12-04",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-03-04",
         "kev_added": "2026-03-19",
         "kev_due": "2026-03-22",
         "wild_first_reported": "2026-01-26",
@@ -84570,7 +84570,7 @@
       ],
       "collected": "2026-12-09",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-09",
         "kev_added": "2026-12-09",
         "kev_due": "2026-12-12",
         "wild_first_reported": "2026-12-09",
@@ -84629,7 +84629,7 @@
       ],
       "collected": "2026-12-09",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-09",
         "kev_added": "2026-12-09",
         "kev_due": "2026-12-12",
         "wild_first_reported": "2026-12-09",
@@ -84681,7 +84681,7 @@
       ],
       "collected": "2026-12-09",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-20",
         "kev_added": "2026-12-09",
         "kev_due": "2026-12-23",
         "wild_first_reported": null,
@@ -88695,7 +88695,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-06",
         "kev_added": "2026-11-18",
         "kev_due": "2026-11-21",
         "wild_first_reported": "2026-11-13",
@@ -88756,7 +88756,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2024-05-14",
         "kev_added": "2026-11-04",
         "kev_due": "2026-11-18",
         "wild_first_reported": null,
@@ -88871,7 +88871,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-10",
         "kev_added": "2026-11-10",
         "kev_due": "2026-11-24",
         "wild_first_reported": "2026-11-09",
@@ -88941,7 +88941,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-22",
         "kev_added": "2026-10-27",
         "kev_due": "2026-11-10",
         "wild_first_reported": "2026-10-26",
@@ -89586,7 +89586,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-08-27",
         "kev_added": null,
         "kev_due": null,
         "wild_first_reported": "2026-11-25",
@@ -94506,7 +94506,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-04-09",
         "kev_added": "2026-08-04",
         "kev_due": "2026-08-07",
         "wild_first_reported": null,
@@ -95743,7 +95743,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-13",
         "kev_added": "2025-10-06",
         "kev_due": "2025-10-27",
         "wild_first_reported": null,
@@ -95797,7 +95797,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-17",
         "kev_added": "2022-06-08",
         "kev_due": "2022-06-22",
         "wild_first_reported": "2012-09-21",
@@ -95851,7 +95851,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-24",
         "kev_added": "2021-11-03",
         "kev_due": "2022-05-03",
         "wild_first_reported": "2020-04-08",
@@ -95905,7 +95905,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-24",
         "kev_added": "2021-11-03",
         "kev_due": "2022-05-03",
         "wild_first_reported": "2020-04-08",
@@ -95959,7 +95959,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-12-22",
         "kev_added": "2022-03-07",
         "kev_due": "2022-03-21",
         "wild_first_reported": "2022-03-05",
@@ -96012,7 +96012,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2025-03-04",
         "kev_added": "2025-03-04",
         "kev_due": "2025-03-25",
         "wild_first_reported": null,
@@ -96065,7 +96065,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2025-07-01",
         "kev_added": "2025-07-02",
         "kev_due": "2025-07-23",
         "wild_first_reported": null,
@@ -105546,7 +105546,7 @@
       ],
       "collected": "2026-12-09",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-08",
         "kev_added": "2026-12-09",
         "kev_due": "2026-12-12",
         "wild_first_reported": "2026-12-09",
@@ -116149,7 +116149,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-17",
         "kev_added": "2022-03-25",
         "kev_due": "2022-04-15",
         "wild_first_reported": null,
@@ -117987,7 +117987,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2025-03-19",
         "kev_added": "2026-11-18",
         "kev_due": "2026-11-21",
         "wild_first_reported": null,
@@ -118045,7 +118045,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-10",
         "kev_added": "2026-11-10",
         "kev_due": "2026-11-24",
         "wild_first_reported": "2026-11-10",
@@ -118121,7 +118121,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-03",
         "kev_added": "2026-11-17",
         "kev_due": "2026-12-01",
         "wild_first_reported": null,
@@ -118468,7 +118468,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-07-04",
         "kev_added": "2026-08-27",
         "kev_due": "2026-08-30",
         "wild_first_reported": null,
@@ -118525,7 +118525,7 @@
       ],
       "collected": "2026-11-19",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-10-13",
         "kev_added": "2026-10-29",
         "kev_due": "2026-11-01",
         "wild_first_reported": null,
@@ -119690,7 +119690,7 @@
       ],
       "collected": "2026-11-20",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-19",
         "kev_added": "2026-11-20",
         "kev_due": "2026-11-23",
         "wild_first_reported": "2026-11-19",
@@ -121570,7 +121570,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-11-26",
         "kev_added": "2026-12-15",
         "kev_due": "2026-12-18",
         "wild_first_reported": null,
@@ -121638,7 +121638,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-04-22",
         "kev_added": "2026-05-01",
         "kev_due": "2026-05-15",
         "wild_first_reported": null,
@@ -121752,7 +121752,7 @@
       ],
       "collected": "2026-11-25",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-07-30",
         "kev_added": "2026-08-18",
         "kev_due": "2026-08-21",
         "wild_first_reported": null,
@@ -124174,7 +124174,7 @@
       ],
       "collected": "2026-11-29",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2025-04-22",
         "kev_added": "2025-05-02",
         "kev_due": "2025-05-23",
         "wild_first_reported": null,
@@ -124279,7 +124279,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-17",
         "kev_added": "2022-09-15",
         "kev_due": "2022-10-06",
         "wild_first_reported": null,
@@ -124330,7 +124330,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-24",
         "kev_added": "2022-03-03",
         "kev_due": "2022-03-17",
         "wild_first_reported": null,
@@ -124384,7 +124384,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2022-05-11",
         "kev_added": "2022-07-01",
         "kev_due": "2022-07-22",
         "wild_first_reported": null,
@@ -124437,7 +124437,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2024-12-24",
         "kev_added": "2025-04-09",
         "kev_due": "2025-04-30",
         "wild_first_reported": null,
@@ -124490,7 +124490,7 @@
       ],
       "collected": "2026-11-30",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2024-12-27",
         "kev_added": "2025-04-09",
         "kev_due": "2025-04-30",
         "wild_first_reported": null,
@@ -127314,7 +127314,7 @@
       ],
       "collected": "2026-12-02",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-03",
         "kev_added": "2026-12-10",
         "kev_due": "2026-12-13",
         "wild_first_reported": "2026-12-02",
@@ -127908,7 +127908,7 @@
       ],
       "collected": "2026-12-03",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-07-27",
         "kev_added": "2026-08-05",
         "kev_due": "2026-08-08",
         "wild_first_reported": null,
@@ -128816,7 +128816,7 @@
       ],
       "collected": "2026-12-04",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-12-03",
         "kev_added": "2026-12-03",
         "kev_due": "2026-12-17",
         "wild_first_reported": "2026-12-03",
@@ -129640,7 +129640,7 @@
       ],
       "collected": "2026-12-09",
       "timeline": {
-        "disclosed": null,
+        "disclosed": "2026-06-19",
         "kev_added": "2026-12-09",
         "kev_due": "2026-12-12",
         "wild_first_reported": null,
