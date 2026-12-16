@@ -42,17 +42,17 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (747)](categories/web.md)
+- [Web / CMS (748)](categories/web.md)
 - [AI / LLM (189)](categories/ai.md)
 - [Network & Security (612)](categories/net.md)
-- [Runtime / Framework / Browser (495)](categories/runtime.md)
+- [Runtime / Framework / Browser (506)](categories/runtime.md)
 - [Database (65)](categories/db.md)
 - [OS / System / DevOps (221)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (747)
+### Web / CMS (748)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -803,6 +803,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-141170](entries/2026/140000/CVE-2026-141170) 🔥 | Magnolia DX Core / CMS Community Edition | 3.1 9.8 (GHSA) | Magnolia 6.2 < 6.2.78-sp1, 6.3 < 6.3.28-sp1, 6.4 < 6.4.11-sp1 | 6.2.78-sp1 / 6.3.28-sp1 / 6.4.11-sp1 |
 | [CVE-2026-144346](entries/2026/140000/CVE-2026-144346) | JetAppointment (jet-appointments-booking) | 3.1 9.8 (GHSA) | JetAppointment（jet-appointments-booking）≤ 2.5.3（須 JetEngine 啟用，經 JetFormBuilder 預約表單） | 2.5.4 |
 | [CVE-2026-83529](entries/2026/080000/CVE-2026-83529) | Front End Users (WordPress plugin) | 3.1 9.8 (Wordfence) | Front End Users <= 3.2.35 | 3.2.36 |
+| [CVE-2026-135648](entries/2026/130000/CVE-2026-135648) | User Frontend (WP User Frontend) WordPress plugin | 3.1 9.8 (Wordfence) | User Frontend <= 4.3.15 | 未載明（修復 changeset 3869524） |
 
 ### AI / LLM (189)
 
@@ -1615,7 +1616,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-132152](entries/2026/130000/CVE-2026-132152) | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD) | SmartOS 26.6.7.1 and prior | unknown |
 | [CVE-2026-132191](entries/2026/130000/CVE-2026-132191) | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD); 3.1 7.5 (researcher) | SmartOS 26.6.10.1 and prior | 26.11.4.1 |
 
-### Runtime / Framework / Browser (495)
+### Runtime / Framework / Browser (506)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2114,6 +2115,17 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-v2jh-p2cm-8vm9](entries/ghsa/GHSA-v2jh-p2cm-8vm9) 🦠 | @dead.internet.company/llm-redteam-fuzzer (npm) | unknown | @dead.internet.company/llm-redteam-fuzzer >= 0 | 無修復版 |
 | [GHSA-3q5j-w2p2-v822](entries/ghsa/GHSA-3q5j-w2p2-v822) 🦠 | @umage.ai/decks-viewer-win32-x64 (npm) | unknown | @umage.ai/decks-viewer-win32-x64 = 6.11.0 | 無修復版 |
 | [CVE-2026-120506](entries/2026/120000/CVE-2026-120506) | orjson | 3.1 9.8 (NVD) | orjson 3.12.0 and 3.13.0 (OPT_SERIALIZE_NUMPY); CVE List record also lists 3.10.6-3.13.0 and certain 3.8.x wheels for the array-closing bug | unknown (no upstream fix; meteorjson 3.13.0 fork carries the fix) |
+| [GHSA-2h5q-p3gc-6g5h](entries/ghsa/GHSA-2h5q-p3gc-6g5h) 🦠 | tiny-metrics-helper (npm) | unknown | tiny-metrics-helper = 1.0.0 | 無修復版 |
+| [GHSA-2xmh-897w-5c9h](entries/ghsa/GHSA-2xmh-897w-5c9h) 🦠 | gs-uitk-array-utils (npm) | unknown | gs-uitk-array-utils = 999.0.1 | 無修復版 |
+| [GHSA-4pvw-42h6-6f74](entries/ghsa/GHSA-4pvw-42h6-6f74) 🦠 | @betterleaks/cli-darwin-arm64 (npm) | unknown | @betterleaks/cli-darwin-arm64 = 2.0.0-rc.21 | 無修復版 |
+| [GHSA-5g7v-wmcp-7cx9](entries/ghsa/GHSA-5g7v-wmcp-7cx9) 🦠 | gs-uitk-function-utils (npm) | unknown | gs-uitk-function-utils = 999.0.1 | 無修復版 |
+| [GHSA-7pfx-j36p-4p6v](entries/ghsa/GHSA-7pfx-j36p-4p6v) 🦠 | 7bitsoft (npm) | unknown | 7bitsoft = 9.9.9 | 無修復版 |
+| [GHSA-986p-r333-92hr](entries/ghsa/GHSA-986p-r333-92hr) 🦠 | @senpi/runtime (npm) | unknown | @senpi/runtime = 3.0.537／= 3.0.526／= 3.0.527／= 3.0.523／= 3.0.520／= 3.0.530／= 3.0.510／= 3.0.539／= 3.0.516／= 3.0.540／= 3.0.528／= 3.0.525／= 3.0.536／= 3.0.532／= 3.0.521／= 3.0.538 | 無修復版 |
+| [GHSA-fqh6-2frf-qhqj](entries/ghsa/GHSA-fqh6-2frf-qhqj) 🦠 | @expofp/floorplan (npm) | unknown | @expofp/floorplan = 3.73.0／= 3.73.2／= 3.73.1／= 3.74.0 | 無修復版 |
+| [GHSA-g7h5-jhg6-xf56](entries/ghsa/GHSA-g7h5-jhg6-xf56) 🦠 | softswiss-core-ui (npm) | unknown | softswiss-core-ui = 9.9.9 | 無修復版 |
+| [GHSA-gc9m-c2gq-xhg2](entries/ghsa/GHSA-gc9m-c2gq-xhg2) 🦠 | betspace-core-ui (npm) | unknown | betspace-core-ui = 9.9.9 | 無修復版 |
+| [GHSA-jq46-2cmg-m95j](entries/ghsa/GHSA-jq46-2cmg-m95j) 🦠 | gs-uitk-string-utils (npm) | unknown | gs-uitk-string-utils = 999.0.1 | 無修復版 |
+| [GHSA-v72j-8f5v-rm2q](entries/ghsa/GHSA-v72j-8f5v-rm2q) 🦠 | softswiss (npm) | unknown | softswiss = 9.9.9／= 9.9.10 | 無修復版 |
 
 ### Database (65)
 
