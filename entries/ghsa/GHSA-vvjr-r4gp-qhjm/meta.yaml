@@ -14,7 +14,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
-notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：裝有或運行此包的電腦應視為完全淪陷，機上所有密鑰應自另一台電腦立即輪換並移除此包。本倉未執行任何包代碼，僅收 GHSA 通告快照。同包先前已有 GHSA-f5h8-8pg7-gh86（=0.1.0）在庫，本通告範圍擴為 >= 0。
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：裝有或運行此包的電腦應視為完全淪陷，機上所有密鑰應自另一台電腦立即輪換並移除此包。本倉未執行任何包代碼，僅收 GHSA 通告快照。同包先前已有 GHSA-f5h8-8pg7-gh86（=0.1.0）在庫，本通告範圍擴為 >= 0。 Repro 2026-12-16: Partial; The GHSA advisory snapshot matches the entry: npm package glow-vaults-sdk, vulnerable range >= 0, no patched version, type malware with CWE-506. Static verification only; no package code was installed or executed."
 collected: '2026-12-14'
 sources:
 - id: ghsa-advisory
