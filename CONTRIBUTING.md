@@ -1,10 +1,27 @@
 # Contributing to cofflab
 
-cofflab is a curated collection of public proof-of-concept records for CVE and
-non-CVE vulnerabilities, maintained by Coff0xc. External submissions are
-welcome through the templates in this repository. Every submission is reviewed
-and curated by the maintainer; submitting a pull request does not guarantee
-that the entry is accepted.
+cofflab is a curated library for vulnerability tracking and threat tracking:
+high-threat CVE and GHSA entries with public proof-of-concept records, CISA
+KEV and in-the-wild exploitation flags, and mitigation guidance, maintained
+by Coff0xc. The curation rules are in `METHODOLOGY.md`; read the inclusion
+rules there before submitting. External submissions are welcome through the
+templates in this repository. Every submission is reviewed and curated by
+the maintainer; submitting a pull request does not guarantee that the entry
+is accepted.
+
+## Reporting a new vulnerability or a correction
+
+- **New vulnerability not in the catalog**: open an issue with the
+  new-entry template. Include the CVE or GHSA identifier, the advisory
+  link, CVSS scores with their scoring sources, and links to the public
+  PoC material. Entries below CVSS 8.5 are accepted only when the CVE is
+  in CISA KEV or confirmed exploited in the wild; malicious-package
+  advisories are collected from the GHSA record.
+- **Correction to an existing entry**: open an issue with the
+  correction/update template, naming the entry ID, the field that is
+  wrong, and the public source that establishes the correct value.
+- **Bad entry** (backdoored source, wrong PoC, claim mismatch): report
+  it as an issue per `SECURITY.md`. Do not fix it silently.
 
 ## What can be submitted
 
@@ -33,7 +50,8 @@ a pull request with the pull request template when the material is ready.
 - Each source is pinned to its exact 40-character commit in `SOURCE.yaml`,
   or carries a `content_sha256` for a non-git source. Do not submit a source
   without either.
-- Repository files are written in English or Traditional Chinese. Do not write
+- Repository files are written in English or Traditional Chinese; Simplified
+  Chinese is not accepted (CI checks `meta.yaml` text fields). Do not write
   first-person curatorial narration in entry text (no "I collected this" and
   no similar phrasing). Entry text states facts and sources.
 - Do not execute any proof-of-concept code. Verification is read-only:
@@ -44,6 +62,22 @@ a pull request with the pull request template when the material is ready.
   material, credentials, or anything that requires unauthorized access.
 - Do not submit a new entry for a vulnerability that is already in the
   catalog; submit the new source against the existing entry instead.
+
+## What is not accepted
+
+- PoC material with no public source: no upstream link, no advisory, no
+  verifiable origin. Private material and credentials are never collected.
+- Detection templates: scripts that infer vulnerability from a status
+  code, timing, a crash, or a reflected marker without delivering the
+  payload the advisory describes and confirming its effect.
+- Simulators: labs that re-implement the vulnerable logic instead of
+  running the real product or library.
+- Claim mismatches: material for a different CVE than the entry claims,
+  or an exploitability label presented as a public PoC.
+- Malicious code itself: malicious-package entries cite the GHSA
+  advisory record only; package code is not collected or executed.
+- Invented data: CVSS scores, affected ranges, or exploitation claims
+  without a named public source.
 
 ## Checks that must pass before a pull request is opened
 

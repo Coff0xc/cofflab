@@ -1,19 +1,30 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
-title: "cofflab: a curated CVE proof-of-concept library"
+title: "cofflab: a curated vulnerability and threat-tracking library"
+abstract: >-
+  A curated library for vulnerability tracking and threat tracking:
+  high-threat CVE and GHSA entries with public proof-of-concept material,
+  CISA KEV and confirmed in-the-wild exploitation flags, reproduction
+  verdicts, and mitigation guidance (patch, workaround, detection) for
+  in-the-wild entries. Malicious-package entries are tracked separately.
+  Machine-readable catalog with a published JSON Schema and data
+  dictionary; curation rules in METHODOLOGY.md.
 authors:
   - family-names: Coff0xc
 repository-code: "https://github.com/Coff0xc/cofflab"
 url: "https://github.com/Coff0xc/cofflab"
 license: MIT
-doi: 10.5281/zenodo.24673940
-version: 2026.11.30
-date-released: 2026-11-30
+doi: 10.5281/zenodo.24580908
+version: 2026.12.16
+date-released: 2026-12-16
 keywords:
   - CVE
   - proof-of-concept
-  - vulnerability
+  - vulnerability-tracking
+  - threat-tracking
+  - CISA-KEV
+  - exploited-in-the-wild
   - exploit
   - cybersecurity
   - threat-intelligence

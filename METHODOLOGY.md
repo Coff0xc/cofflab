@@ -1,131 +1,205 @@
-# cofflab — methods
+# cofflab methodology
 
-A curated library of public CVE proof-of-concept records. Every entry is a
-directory named after its CVE or GHSA identifier, holding a `meta.yaml`,
-a `README.md`, and one `sources/` subdirectory per source. Entries live
-under `entries/`, sharded two levels deep by year and 10k CVE-number
-bucket (`entries/2026/130000/CVE-2026-138355/`); GHSA-only entries live
-under `entries/ghsa/`, descriptive ids under `entries/misc/`. GitHub
-shows only 1,000 items per directory, so the root no longer holds entry
-directories directly (two-level shard, 2026-11-30). This note
-describes how entries get in, how they are verified, and what the
-dataset does not claim. It is the methods note for the dataset; the
-enforceable ingestion rules live in the local `ingest-spec.md`, and the
-machine-readable field definitions live in `dataset/SCHEMA.md`.
+cofflab is a curated library for **vulnerability tracking and threat
+tracking**, open to everyone: security researchers, defenders,
+detection engineers, and anyone who needs to know which high-threat
+vulnerabilities have public proof-of-concept (PoC) material, which are
+being exploited in the wild, and what to do about them. It is a
+curated library, not a mirror: entries are collected against the
+rules below, verified before they enter, and rejected when they do
+not meet them.
 
-## Scale (snapshot 2026-11-29)
+Every entry is a directory named after its CVE or GHSA identifier
+(descriptive slug when it has neither), holding a `meta.yaml`, a
+`README.md`, and one `sources/` subdirectory per collected source.
+Entries live under `entries/`, sharded two levels deep by year and
+10k CVE-number bucket (`entries/2026/130000/CVE-2026-138355/`);
+GHSA-only entries live under `entries/ghsa/`, descriptive ids under
+`entries/misc/`. The machine-readable catalog is `catalog.json`
+(schema: `catalog.schema.json`, data dictionary:
+`dataset/SCHEMA.md`); the human-readable catalog tables are
+`README.md` (English) and `README.zh-TW.md` (Traditional Chinese).
 
-893 entries. 106 in CISA KEV. 49 flagged as exploited in the wild.
-871 with EPSS scores. 11 with a fully reproduced exploit (`repro: Full`).
-Categories: web 325, network & security 292, runtime / framework /
-browser 119, OS / system / DevOps 89, AI / LLM 41, database 27.
-The library grows hourly; the numbers above are a snapshot, not a
-promise. `catalog.json` always carries the current counts.
+Snapshot 2026-12-16: 2,329 entries, 2,420 sources; 169 in CISA KEV;
+103 confirmed exploited in the wild; 190 malicious-package entries
+tracked separately. Categories: web 747, net 612, runtime 495,
+os 221, ai 189, db 65. The library grows in hourly hunt rounds; the
+numbers above are a snapshot, and `catalog.json` always carries the
+current counts.
 
-## Where entries come from
+## Inclusion rules
 
-Sources, in the order they are preferred: vendor advisory, GHSA
-advisory, ZDI advisory, VulnCheck, VulDB, NVD record, researcher
-article. PoC repositories (GitHub, Exploit-DB, Packet Storm) are used
-when their code can be read and verified. The hunt priority is:
-CISA KEV entries with a public PoC first, then confirmed in-the-wild
-exploitation with a public PoC, then CVSS 9.0 and above with a public
-PoC, then other recent high-severity vulnerabilities with a public
-PoC and CVSS 8.5 or above (threshold set 2026-11-30).
+An entry enters the library under one of these rules:
 
-Confirmed in-the-wild exploitation is ingestible with no CVSS floor
-and no public PoC: the entry then cites the vendor advisory,
-researcher article, or threat-intelligence report, and its `meta.yaml`
-states that no public exploit PoC exists yet.
+1. **CISA KEV listed** — no CVSS floor. A public PoC is preferred;
+   without one, the entry cites the vendor advisory or threat report
+   and states that no public exploit PoC exists yet.
+2. **Confirmed exploited in the wild** — no CVSS floor and no public
+   PoC required, on the same terms as KEV entries. In-the-wild
+   entries are marked 🔥 in the catalog tables and carry mitigation
+   guidance (below).
+3. **High severity with a public PoC** — CVSS 8.5 or above (any
+   authoritative CVSS 3.1 or 4.0 score) and a public PoC or exploit
+   that passes verification. Hunt priority within this rule: CVSS
+   9.0 and above first.
+4. **Malicious packages** — GHSA malicious-package advisories are
+   collected in full, from the advisory record only. No package code
+   is collected or executed. These entries carry CWE-506, are marked
+   🦠 in the catalog tables, have `malware: true` in `catalog.json`,
+   and are tracked separately from vulnerabilities.
+
+Below-threshold candidates with no KEV listing and no confirmed
+exploitation are recorded on a watchlist, not ingested, and are
+revisited only when a public PoC, exploitation report, or KEV
+listing appears.
+
+## Sources and hunt cadence
+
+Hunt rounds run hourly. Each round sweeps: the CISA KEV feed (new
+listings first, ordered by remediation due date), recently published
+GHSA advisories, the NVD new/modified window, public PoC repositories
+and exploit archives (GitHub, Exploit-DB, Packet Storm), vendor
+advisories, and researcher write-ups. When an entry already in the
+library gains a new PoC, a changed description, or a changed impact
+assessment, the entry is updated in the same round rather than left
+stale.
+
+Advisory-source preference order when PoC code is not taken: vendor
+advisory, GHSA advisory, ZDI, VulnCheck, VulDB, NVD record,
+researcher article. Every source is pinned: git sources to their
+exact 40-character commit, non-git sources by a `content_sha256`
+directory hash, both recorded in the source's `SOURCE.yaml` with its
+upstream URL and license (collected in `NOTICE`). One commit per
+source.
 
 ## Verification
 
-No PoC code is executed during ingestion. Verification is read-only:
-the PoC is fetched and read, checked against the NVD / CVE record
-(description, affected versions, CWE, CVSS), and rejected when it is
-an empty skeleton, a placeholder, a pure mirror, a duplicate, or a
-claim mismatch (a PoC that tests a different flaw than the CVE
-describes). Each source is pinned to its exact 40-character commit in
-`SOURCE.yaml`; non-git sources carry a `content_sha256` instead.
-One commit per source. No force-push.
+Verification is read-only at intake: the PoC material is fetched and
+read, and checked against the CVE/NVD record and the vendor or GHSA
+advisory — description, affected versions, CWE, CVSS. No PoC code is
+executed to decide ingestion. A candidate is rejected when it is an
+empty skeleton, a placeholder, a pure mirror, a duplicate of an
+existing entry, or a claim mismatch (material that tests a different
+flaw than the CVE describes).
 
-When a PoC is verified real but its clone is blocked by the
-execution-risk check, the entry is ingested from an advisory source
-instead and the PoC code is not taken. This is the auto-switch rule;
-entries ingested this way say so in their notes.
+When a PoC is verified real but fetching its code is blocked, the
+entry is ingested from an advisory source instead and the PoC code is
+not taken; the entry notes say so. The same applies when the only
+public code is a detection template (below) but the advisory itself
+carries a complete, reproducible account.
 
-Reproduction is a separate step, done only in an isolated environment.
-`review.executed` records whether a PoC was actually executed, and
-`repro` records the outcome (`Full`, `Partial`, `No target`,
-`Pending`). Full-reproduction material lives in `repro/`.
+### Rejection standards
 
-## What the dataset does not claim
+Three recurring failure modes are rejected on principle, whoever
+published the material:
 
-- A PoC being in the library does not mean it was executed here.
-  Most entries are verified by reading only. `verified` in
-  `catalog.json` is derived, never stored in `meta.yaml`: it is true
-  when `review_executed` is true or `repro` is `Full`
-  (`verified = review_executed OR repro == "Full"`).
-  `review_executed` is true when any of the entry's `SOURCE.yaml`
-  files has `review.executed: true`, meaning a PoC was executed in an
-  isolated environment; `repro` comes from `repro-status.json` and
-  defaults to `Pending`. `verified` therefore means the entry has
-  either an executed verification or a fully reproduced exploit; it
-  does not mean the PoC was executed for every source.
-- CVSS scores come from several authorities (CNA, NVD, CISA-ADP) and
-  can disagree for one CVE. Every score in `meta.yaml` carries its
-  version, value, and source; the catalog table shows them all.
-- EPSS scores lag for the newest CVEs: entries the FIRST model has
-  not scored yet have no EPSS value. EPSS scores are backfilled from
-  the FIRST EPSS API at intake time; there is no scheduled refresh
-  (no cron or workflow does it) and no refresh is promised at release
-  time — entries without an `epss` field are picked up when the
-  maintainer runs a manual refresh, not on a fixed cycle. CVEs not yet
-  present in the FIRST dataset are left without an `epss` field and
-  picked up on the next refresh rather than assigned an invented score.
-- Source concentration: a large share of the PoC sources point at a
-  single upstream PoC monorepo. Every such source carries a
-  `content_sha256` seal and a local mirror exists for byte-level
-  verification, but the concentration itself is a limitation, not a
-  feature.
-- In-the-wild flags come from the curated exploitation-reports file,
-  not from `meta.yaml` notes. An entry is flagged only when a report
-  names it; absence of a flag is absence of a report, not proof of
-  no exploitation.
+- **Detection templates**: scripts that probe an endpoint and infer
+  vulnerability from a status code, a timing difference, a crash, a
+  reflected marker, or an unverified callback — without delivering
+  the payload the advisory describes and reading back its effect.
+  A script that sends the real payload and confirms the result from
+  the response is a PoC; one that guesses endpoints the advisory
+  never named is not.
+- **Simulators**: labs that re-implement the vulnerable logic in
+  miniature instead of running the real product or library. A
+  differential reproduction against the real code qualifies; a model
+  of it does not.
+- **Claim mismatches**: material renamed or repackaged from a
+  different CVE, or an exploitability label (an SSVC `poc` marker, a
+  reference tagged "exploit") presented as if a public PoC existed.
+  Labels are not PoCs.
 
-## Files
+Rejected candidates are recorded with the reason, so the same
+material is not re-litigated every round. A rejection is revisited
+only on new evidence: a real PoC, confirmed exploitation, or a KEV
+listing.
 
-- `README.md` (English, primary) and `README.zh-TW.md` (Traditional
-  Chinese): the catalog tables, one per category, five columns
-  (ID, Product, Score, Affected, Fixed). Affected / Fixed reproduce
-  `meta.yaml` verbatim in both tables, so the English table carries
-  Traditional Chinese in those two columns whenever the curator wrote
-  the range that way; Product is curated per language (English in
-  `README.md`, Traditional Chinese in `README.zh-TW.md`).
-- `categories/`: one page per category, same five columns.
-- `catalog.json`: the machine-readable catalog (five table columns
-  plus repro, review_executed, kev, in_the_wild, verified, tags,
-  epss).
-- `dataset/cofflab.jsonl` and `dataset/cofflab.csv`: one row per
-  entry, same records as `catalog.json`, for direct loading.
-- `dataset/SCHEMA.md`: the field dictionary for the machine-readable
-  files.
-- `repro/`: reproduction material for the `Full` entries.
-- `CITATION.cff`: citation metadata. Releases are versioned by date
-  (for example `2026.11.27`); a Zenodo DOI is issued per release
-  once the GitHub–Zenodo integration is enabled.
+### Reproduction
 
-## Contributing
+Reproduction is a separate step after ingestion, done only in an
+isolated environment, never against real targets, and never with
+payloads that call out, persist, or exfiltrate — those are judged
+statically and the limitation is recorded. Each entry carries a
+reproduction verdict in `catalog.json`:
 
-The library is curated by its maintainer, and external submissions are
-welcome through the contribution templates: open an issue with the
-new-entry or correction/update template, or open a pull request with
-the pull request template. Every submission is reviewed and curated by
-the maintainer, and submitting does not guarantee acceptance. A
-submission adds one commit per source, follows the entry layout in the
-ingestion specification, and is checked by the CI workflow on every
-push and pull request; the maintainer runs the full local gates
-(check_layout, check_deps) before merging. See CONTRIBUTING.md for the full
-rules and SECURITY.md for reporting a bad entry (a backdoored source,
-a wrong PoC, a claim mismatch): report it, do not fix it silently,
-and do not ingest from the reported source.
+- **Full** — the exploit chain was reproduced end to end in
+  isolation, with the evidence recorded in the entry.
+- **Partial** — partially verified: a crash, a differential result
+  against the real code, or static confirmation of a real PoC,
+  short of the full chain. The limitation is stated in the entry.
+- **No target** — no buildable target exists (commercial appliance,
+  end-of-life product, advisory-only source) or the source cannot be
+  verified. The reason is recorded in the entry.
+- **Pending** — reproduction not yet attempted.
+
+`review_executed` records honestly whether any source was actually
+executed in isolation; it is never set for read-only verification.
+`verified` is derived (`review_executed` OR `repro == Full`) and
+never stored. Reproduction proceeds in threat order: KEV ∩
+in-the-wild first, then the remaining in-the-wild and KEV entries,
+then CVSS 9.0 and above, then the long tail. Malicious-package code
+is never executed; those entries are judged statically.
+
+## In-the-wild marking and mitigation
+
+An entry is flagged `in_the_wild` only when a curated exploitation
+report names it; absence of the flag is absence of a report, not
+proof of no exploitation. Flagged entries are marked 🔥 in the
+catalog tables, and each carries mitigation guidance in its
+`meta.yaml` and README, in three parts:
+
+- **patch** — fixed versions and the vendor advisory identifier; when
+  no fix exists, that fact and the vendor's interim guidance.
+- **workaround** — a concrete blocking step usable before patching.
+- **detection** — indicators of compromise, log-query keywords, and
+  anomalous-behavior signatures, taken from vendor advisories and
+  threat-intelligence reporting.
+
+Where no public material exists for a part, the entry says so
+explicitly instead of filling the gap. Mitigation guidance covers
+the defensive side only; it does not include exploitation steps.
+
+## Known limitations
+
+- **Reproduction coverage is incomplete.** At the snapshot above,
+  1,894 of 2,329 entries (81%) are still `Pending`; 113 are `Full`,
+  186 `Partial`, 136 `No target`. Ingestion outpaces reproduction,
+  and the verdict distribution in `catalog.json` is the honest
+  state, updated as batches complete. An entry's presence means its
+  material passed intake verification, not that it was executed.
+- **No target is common for the highest-threat entries.** KEV and
+  in-the-wild entries are often commercial appliances or
+  advisory-only records with no public code and no buildable target;
+  their verdict records that rather than claiming a reproduction.
+- **Scores disagree.** CVSS scores come from several authorities
+  (CNA, NVD, CISA-ADP, vendor) and can differ for one CVE. Every
+  score carries its version, value, and source; none is invented,
+  and entries without a scored source show `unknown`.
+- **EPSS lags.** Entries the FIRST model has not scored yet carry
+  `epss: null`. EPSS is refreshed manually, on no fixed cycle.
+- **Source concentration.** A large share of PoC sources point at a
+  small number of upstream PoC collections. Every such source is
+  hash-sealed, but the concentration is a limitation, not a feature.
+- **Single-curator judgment.** Inclusion, rejection, and verdicts
+  are one maintainer's calls against the rules above. The rules and
+  the recorded reasons are public so the calls can be checked;
+  corrections are welcome through CONTRIBUTING.md.
+
+## Contributing and citation
+
+Corrections, new sources, and new entries are welcome; see
+`CONTRIBUTING.md` for the submission rules and `SECURITY.md` for
+reporting a bad entry. To cite the dataset, use `CITATION.cff`
+(Zenodo concept DOI 10.5281/zenodo.24580908; releases are versioned
+by date, for example `2026.12.16`).
+
+---
+
+繁體摘要：cofflab 是面向所有人的漏洞追蹤與威脅追蹤策展庫。收錄門檻為
+CVSS ≥8.5 且有公開 PoC；CISA KEV 在列與已確認在野利用者免分數門檻，
+無公開 PoC 亦可由通告源入庫並註明；惡意包以 GHSA 通告源全收、獨立標記、
+不收不跑程式碼。入庫驗證為唯讀核對，檢測模板、模擬器與 claim-mismatch
+一律拒收並記錄理由。復現只在隔離環境進行，裁定分為 Full／Partial／
+No target／Pending，`review_executed` 如實記錄。在野條目以 🔥 標記並附
+patch／workaround／detection 三項緩解方案，無公開資料處明言缺項。
+已知局限：復現 Pending 占比仍高、EPSS 滯後、單人策展，詳見上文英文版。
