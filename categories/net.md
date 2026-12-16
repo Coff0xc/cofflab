@@ -1,8 +1,8 @@
-# Network & Security (622)
+# Network & Security (623)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (622)
+### Network & Security (623)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -628,3 +628,4 @@
 | [CVE-2026-154140](../entries/2026/150000/CVE-2026-154140) 📄 | Tenda AC18 router (httpd formGetPortStatus) | 3.1 9.8 (VulDB) | Tenda AC18 15.03.05.05（PoC 證據韌體為 V15.03.05.19(6318)，版本落差兩邊都留） | 未載明 |
 | [CVE-2022-0342](../entries/2022/000000/CVE-2022-0342) 🔥 📄 | Zyxel USG/ZyWALL/USG FLEX/ATP/VPN/NSG firewalls | 3.1 9.8 (GHSA) | USG/ZyWALL 4.20–4.70、USG FLEX 4.50–5.20、ATP 4.32–5.20、VPN 4.30–5.20、NSG V1.20–V1.33 Patch 4 | 廠商修復韌體（見 Zyxel 通告） |
 | [CVE-2026-41225](../entries/2026/040000/CVE-2026-41225) 🔥 📄 | F5 BIG-IP (iControl REST) | 3.1 9.1 (GHSA) | 見 F5 通告 K000160916（EoTS 版本未評估） | 廠商修復版（K000160916） |
+| [CVE-2026-154160](../entries/2026/150000/CVE-2026-154160) 📄 | D-Link DIR-615 router (HTTP Request Handler) | 3.1 10.0 (VulDB) | DIR-615 RevE 5.11RU | 未載明（產品已 EOL） |

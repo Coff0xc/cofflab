@@ -1,8 +1,8 @@
-# AI / LLM（189）
+# AI / LLM（190）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (189)
+### AI / LLM (190)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -195,3 +195,4 @@
 | [GHSA-3jf7-33vc-hgf4](../entries/ghsa/GHSA-3jf7-33vc-hgf4) 📄 | network-ai (npm) | 3.1 8.6 (GHSA) | network-ai <= 5.13.3 | 5.13.4 |
 | [CVE-2026-152952](../entries/2026/150000/CVE-2026-152952) 📄 | mcp-atlassian | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA) | mcp-atlassian < 0.24.1 | 0.24.1 |
 | [CVE-2026-152979](../entries/2026/150000/CVE-2026-152979) 📄 | mcp-atlassian | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA) | mcp-atlassian >= 0.22.0, < 0.23.1 | 0.23.1 |
+| [GHSA-26w2-f4rr-5w8m](../entries/ghsa/GHSA-26w2-f4rr-5w8m) 🦠 📄 | @reachdog/mcp (npm) | unknown | @reachdog/mcp = 0.1.1 | 無修復版 |
