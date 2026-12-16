@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-7pfx-j36p-4p6v",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-7pfx-j36p-4p6v",
+  "html_url": "https://github.com/advisories/GHSA-7pfx-j36p-4p6v",
+  "summary": "Malicious code in 7bitsoft (npm)",
+  "description": "## Source: amazon-inspector (13527cb65b0458ebc774f6ce82c2fe6226a8faa01b95b032d4143d7e8adb3134)\npackage.json line 8 declares a `preinstall` hook that runs `node -e \"require('dns').lookup('w127-7bitsoft-4fa0.<token>.oast.pro',...)\"`, resolving a per-package subdomain under the oast.pro interactsh out-of-band collector. The hook fires automatically on `npm install` with no user action. The shipped module is an empty stub (`module.exports = {}`) with no advertised functionality, so the DNS callback is the package's only behavior. The lookup confirms to the collector operator that the package was installed and discloses the installing environment's resolving DNS server address; the unique subdomain token allows correlation of each install with a specific campaign target.\n\n## Source: ossf-package-analysis (662b81ae4924eea885d7e6307089cda130ec02d284f452888873c1ddd2c93e1f)\nThe OpenSSF Package Analysis project identified '7bitsoft' @ 9.9.9 (npm) as malicious.\n\nIt is considered malicious because:\n\n- The package communicates with a domain associated with malicious activity.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/825bfa700e04cafd5a859dbafae301edcee4d107/osv/malicious/npm/7bitsoft/MAL-2026-21916.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-7pfx-j36p-4p6v",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/825bfa700e04cafd5a859dbafae301edcee4d107/osv/malicious/npm/7bitsoft/MAL-2026-21916.json",
+    "https://github.com/advisories/GHSA-7pfx-j36p-4p6v"
+  ],
+  "published_at": "2026-12-16T03:31:35Z",
+  "updated_at": "2026-12-16T03:31:42Z",
+  "github_reviewed_at": "2026-12-16T03:31:35Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "7bitsoft"
+      },
+      "vulnerable_version_range": "= 9.9.9",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
