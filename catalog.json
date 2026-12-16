@@ -1,12 +1,12 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-16T18:54:27Z",
+  "generated": "2026-12-16T21:43:34Z",
   "kev_catalog_version": "2026.12.16",
   "entries": 2376,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 7.0,
-    "kev_disclosed_to_added_n": 182,
-    "kev_population": 190,
+    "kev_disclosed_to_added_median_days": 7,
+    "kev_disclosed_to_added_n": 183,
+    "kev_population": 191,
     "kev_missing_dates": 8,
     "wild_reported_to_ingested_median_days": 7,
     "wild_reported_to_ingested_n": 105,
@@ -134398,20 +134398,21 @@
       "review_executed": false,
       "repro": "No target",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "malware": false,
       "code_available": false,
       "epss": null,
       "tags": [
         "os",
+        "kev",
         "in-the-wild"
       ],
       "collected": "2026-12-10",
       "timeline": {
         "disclosed": "2026-12-08",
-        "kev_added": null,
-        "kev_due": null,
+        "kev_added": "2026-12-16",
+        "kev_due": "2026-12-19",
         "wild_first_reported": "2026-12-08",
         "patch_available": null,
         "ingested": "2026-12-10"
