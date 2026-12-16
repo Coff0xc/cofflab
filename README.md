@@ -16,6 +16,8 @@ Entries marked 🔥 are confirmed exploited in the wild. Their entry pages carry
 
 Entries marked 🦠 are malicious packages (embedded malicious code, CWE-506), tracked separately from vulnerabilities. No package code is collected or executed.
 
+Browse and filter the full catalog (category, CVSS, KEV, in-the-wild, malicious packages, reproduction status): [coff0xc.github.io/cofflab](https://coff0xc.github.io/cofflab/)
+
 ---
 
 <!-- ai-spotlight:start -->
