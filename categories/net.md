@@ -1,8 +1,8 @@
-# Network & Security (614)
+# Network & Security (617)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (614)
+### Network & Security (617)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -620,3 +620,6 @@
 | [CVE-2026-132191](../entries/2026/130000/CVE-2026-132191) 📄 | Adtran SmartOS (SDG / SmartRG) | 3.1 9.8 (NVD); 3.1 7.5 (researcher) | SmartOS 26.6.10.1 and prior | 26.11.4.1 |
 | [CVE-2026-153348](../entries/2026/150000/CVE-2026-153348) 📄 | D-Link DIR-820LW router (HNAP) | 3.1 8.8 (VulDB) | DIR-820LW REVB 2.03.B01 | 未載明 |
 | [CVE-2026-153349](../entries/2026/150000/CVE-2026-153349) 📄 | Tenda AC6 router (httpd) | 3.1 10.0 (VulDB) | AC6 15.03.05.16 | 未載明 |
+| [CVE-2026-13403](../entries/2026/010000/CVE-2026-13403) 🔥 📄 | Trellix HX Console | 4.0 10.0 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
+| [CVE-2026-107101](../entries/2026/100000/CVE-2026-107101) 🔥 📄 | Trellix HX Console | 4.0 9.2 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
+| [CVE-2026-107105](../entries/2026/100000/CVE-2026-107105) 🔥 📄 | Trellix HX Console | 4.0 9.2 (Trellix) | 10.0.5 and all prior versions | hotfix（Trellix support article 000015975，無公開固定版號） |
