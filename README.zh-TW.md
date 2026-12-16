@@ -16,6 +16,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 標記 🦠 的條目為惡意包（內嵌惡意程式碼，CWE-506），與漏洞條目區隔追蹤；本庫不收、不執行任何包代碼。
 
+瀏覽與篩選完整目錄（分類、CVSS、KEV、在野利用、惡意包、復現狀態）：[coff0xc.github.io/cofflab](https://coff0xc.github.io/cofflab/)
+
 ---
 
 <!-- ai-spotlight:start -->
