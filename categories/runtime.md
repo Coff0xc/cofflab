@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (564)
+# Runtime / Framework / Browser (568)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (564)
+### Runtime / Framework / Browser (568)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -570,3 +570,7 @@
 | [GHSA-rwvx-m6pq-9hhq](../entries/ghsa/GHSA-rwvx-m6pq-9hhq) 🦠 📄 | boevtracker-backend (npm) | unknown | boevtracker-backend >= 0 | 無修復版 |
 | [GHSA-9x75-j8rc-73pg](../entries/ghsa/GHSA-9x75-j8rc-73pg) 🦠 📄 | @etherprojects/logger (npm) | unknown | @etherprojects/logger >= 0 | 無修復版 |
 | [GHSA-wfmp-hq6m-rvfr](../entries/ghsa/GHSA-wfmp-hq6m-rvfr) 🦠 📄 | @logforge/pino-pretty-logger (npm) | unknown | @logforge/pino-pretty-logger >= 0 | 無修復版 |
+| [GHSA-23p7-qhqw-5v6x](../entries/ghsa/GHSA-23p7-qhqw-5v6x) 🦠 📄 | @bnjs/bs58 (npm) | unknown | @bnjs/bs58 >= 0 | 無修復版 |
+| [GHSA-4f5r-mwcj-r7h4](../entries/ghsa/GHSA-4f5r-mwcj-r7h4) 🦠 📄 | @tsjunk/chalk (npm) | unknown | @tsjunk/chalk >= 0 | 無修復版 |
+| [GHSA-8m76-5v43-xrmr](../entries/ghsa/GHSA-8m76-5v43-xrmr) 🦠 📄 | @winstonts/winston2 (npm) | unknown | @winstonts/winston2 >= 0 | 無修復版 |
+| [GHSA-9hgm-2p3p-636c](../entries/ghsa/GHSA-9hgm-2p3p-636c) 🦠 📄 | @slackgram/logger (npm) | unknown | @slackgram/logger >= 0 | 無修復版 |
