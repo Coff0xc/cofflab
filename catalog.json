@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-17T01:26:26Z",
+  "generated": "2026-12-17T03:01:20Z",
   "kev_catalog_version": "2026.12.16",
-  "entries": 2402,
+  "entries": 2403,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7,
     "kev_disclosed_to_added_n": 183,
@@ -43644,6 +43644,60 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-wwj7-3493-4j3w",
           "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-120523",
+      "product": {
+        "en": "UserPro - Community and User Profile WordPress Plugin",
+        "zh-TW": "UserPro - Community and User Profile WordPress Plugin"
+      },
+      "score": "3.1 9.8 (Wordfence)",
+      "affected": "UserPro <= 5.1.17（Facebook Connect 啟用時）",
+      "fixed": "5.1.18（PoC README 載；GHSA/NVD 未載修復版）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Wordfence"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [
+        "priv-esc",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": true,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "im0xfay-poc",
+          "upstream": "https://github.com/im0xfay/CVE-2026-120523",
+          "license": "MIT"
         }
       ]
     },
