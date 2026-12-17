@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (571)
+# Runtime / Framework / Browser (576)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (571)
+### Runtime / Framework / Browser (576)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -577,3 +577,8 @@
 | [GHSA-253g-xm2p-f65x](../entries/ghsa/GHSA-253g-xm2p-f65x) 🦠 📄 | pyhrev200 (PyPI) | unknown | pyhrev200 = 1.0.0 | 無修復版 |
 | [GHSA-8r33-8vmg-g3c8](../entries/ghsa/GHSA-8r33-8vmg-g3c8) 🦠 📄 | pyhrev201 (PyPI) | unknown | pyhrev201 = 1.0.0 | 無修復版 |
 | [GHSA-944x-43mc-7ww5](../entries/ghsa/GHSA-944x-43mc-7ww5) 🦠 📄 | pysyshelper201 (PyPI) | unknown | pysyshelper201 = 1.0.4 | 無修復版 |
+| [CVE-2026-143945](../entries/2026/140000/CVE-2026-143945) 📄 | Node.js (V8 JSON parser) | 3.0 9.8 (GHSA) | Node.js 26.x（公開 PoC 載 26.0.0–26.15.0） | Node.js 26.15.1（公開 PoC README 載；GHSA 未載修復版） |
+| [GHSA-324g-qwcj-m5gm](../entries/ghsa/GHSA-324g-qwcj-m5gm) 🦠 📄 | @dexwilt/mf-node (npm) | unknown | @dexwilt/mf-node >= 0 | 無修復版 |
+| [GHSA-5pqr-qqj5-53w4](../entries/ghsa/GHSA-5pqr-qqj5-53w4) 🦠 📄 | @tabrex/bs58 (npm) | unknown | @tabrex/bs58 >= 0 | 無修復版 |
+| [GHSA-gx23-hfcw-wwgf](../entries/ghsa/GHSA-gx23-hfcw-wwgf) 🦠 📄 | @tabrex/helius-sdk (npm) | unknown | @tabrex/helius-sdk >= 0 | 無修復版 |
+| [GHSA-wgv7-q96m-9rjm](../entries/ghsa/GHSA-wgv7-q96m-9rjm) 🦠 📄 | @dexwilt/node-fetch (npm) | unknown | @dexwilt/node-fetch >= 0 | 無修復版 |
