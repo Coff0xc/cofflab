@@ -1,0 +1,16 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-62fg-9hx4-j9cj
+commit: n/a
+content_sha256: c625f8b4ff148169e32a0428e590b5cc8bc3a7303fd6be5b414ccc268fb2ce4f
+collected: '2026-12-17'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：全球 Advisory API 通告全文 JSON 快照（CRLF 已轉 LF 後計算目錄雜湊）；已掃描常見密鑰格式，無命中；本倉未執行任何包代碼。
+    deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
