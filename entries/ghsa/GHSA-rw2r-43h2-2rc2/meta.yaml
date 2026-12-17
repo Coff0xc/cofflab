@@ -1,0 +1,23 @@
+id: GHSA-rw2r-43h2-2rc2
+category: runtime
+aliases: []
+product: tronspec (PyPI)
+vendor: PyPI
+cwe:
+- CWE-506
+affected: tronspec = 0.0.1
+fixed: 無修復版
+advisory:
+- name: GHSA-rw2r-43h2-2rc2
+  url: https://github.com/advisories/GHSA-rw2r-43h2-2rc2
+  published: '2026-12-17'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明此包疑似設計用於竊取私鑰，名稱與加密貨幣
+  TRX 相關，同類包反覆上傳 PyPI。通告無修復版本；已安裝或執行此包的環境應視為淪陷並輪換密鑰。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro
+  2026-12-17：通告快照核對吻合（type=malware、CWE-506、tronspec = 0.0.1、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-17'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
