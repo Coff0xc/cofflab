@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (761)](categories/web.md)
 - [AI / LLM (202)](categories/ai.md)
 - [Network & Security (630)](categories/net.md)
-- [Runtime / Framework / Browser (564)](categories/runtime.md)
+- [Runtime / Framework / Browser (568)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (226)](categories/os.md)
 <!-- categories:end -->
@@ -1662,7 +1662,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-73570](entries/2026/070000/CVE-2026-73570) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 8.9 (GHSA) | ZCS <10.1.20（且已安裝可選 zimbra-snmp 套件、啟用 SNMP 通知者） | 10.1.20（2026-07-20 發布） |
 | [CVE-2026-151754](entries/2026/150000/CVE-2026-151754) 🔥 📄 | Barracuda Email Security Gateway (ESG) | 4.0 9.2 (Mandiant) | ESG firmware <9.4.0.033（9.1.x 及更早須先升 9.4.0.033 才收得到修復） | 9.4.0.033／安全補丁 BNSF-40690 |
 
-### Runtime / Framework / Browser (564)
+### Runtime / Framework / Browser (568)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2230,6 +2230,10 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-rwvx-m6pq-9hhq](entries/ghsa/GHSA-rwvx-m6pq-9hhq) 🦠 📄 | boevtracker-backend (npm) | unknown | boevtracker-backend >= 0 | 無修復版 |
 | [GHSA-9x75-j8rc-73pg](entries/ghsa/GHSA-9x75-j8rc-73pg) 🦠 📄 | @etherprojects/logger (npm) | unknown | @etherprojects/logger >= 0 | 無修復版 |
 | [GHSA-wfmp-hq6m-rvfr](entries/ghsa/GHSA-wfmp-hq6m-rvfr) 🦠 📄 | @logforge/pino-pretty-logger (npm) | unknown | @logforge/pino-pretty-logger >= 0 | 無修復版 |
+| [GHSA-23p7-qhqw-5v6x](entries/ghsa/GHSA-23p7-qhqw-5v6x) 🦠 📄 | @bnjs/bs58 (npm) | unknown | @bnjs/bs58 >= 0 | 無修復版 |
+| [GHSA-4f5r-mwcj-r7h4](entries/ghsa/GHSA-4f5r-mwcj-r7h4) 🦠 📄 | @tsjunk/chalk (npm) | unknown | @tsjunk/chalk >= 0 | 無修復版 |
+| [GHSA-8m76-5v43-xrmr](entries/ghsa/GHSA-8m76-5v43-xrmr) 🦠 📄 | @winstonts/winston2 (npm) | unknown | @winstonts/winston2 >= 0 | 無修復版 |
+| [GHSA-9hgm-2p3p-636c](entries/ghsa/GHSA-9hgm-2p3p-636c) 🦠 📄 | @slackgram/logger (npm) | unknown | @slackgram/logger >= 0 | 無修復版 |
 
 ### Database (67)
 
