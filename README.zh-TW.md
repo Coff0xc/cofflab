@@ -47,7 +47,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (761)](categories/web.zh-TW.md)
 - [AI / LLM (202)](categories/ai.zh-TW.md)
 - [網路與安全 (628)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (557)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (562)](categories/runtime.zh-TW.md)
 - [資料庫 (67)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (226)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1660,7 +1660,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2022-23944](entries/2022/020000/CVE-2022-23944) 🔥 📄 | Apache ShenYu | 3.1 9.1 (NVD) | Apache ShenYu 2.4.0、2.4.1（>= 2.4.0, < 2.4.2） | 2.4.2 |
 | [CVE-2026-123807](entries/2026/120000/CVE-2026-123807) 🔥 📄 | Signal K Server | 3.1 9.8 (GHSA) | signalk-server >= 2.0.0, < 2.34.0；@signalk/resources-provider >= 1.0.0, < 1.5.3 | signalk-server 2.34.0；@signalk/resources-provider 1.5.3 |
 
-### 運行環境 / 框架 / 瀏覽器 (557)
+### 運行環境 / 框架 / 瀏覽器 (562)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2221,6 +2221,11 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-vmj7-6p36-m9gv](entries/ghsa/GHSA-vmj7-6p36-m9gv) 🦠 📄 | taviren (npm) | unknown | taviren = 1.0.0 | 無修復版 |
 | [GHSA-w255-xfx8-f3hr](entries/ghsa/GHSA-w255-xfx8-f3hr) 🦠 📄 | norvella-cove (npm) | unknown | norvella-cove = 1.0.0 | 無修復版 |
 | [GHSA-qw4q-vmfr-32h2](entries/ghsa/GHSA-qw4q-vmfr-32h2) 🦠 📄 | @manbaout-08/dsh-virtual-desktop (npm) | unknown | @manbaout-08/dsh-virtual-desktop = 0.5.36 | 無修復版 |
+| [GHSA-3p27-qm8r-qh64](entries/ghsa/GHSA-3p27-qm8r-qh64) 🦠 📄 | boevtracker-frontend (npm) | unknown | boevtracker-frontend >= 0 | 無修復版 |
+| [GHSA-3wfc-4h6j-3r2f](entries/ghsa/GHSA-3wfc-4h6j-3r2f) 🦠 📄 | @asuly/check-logger (npm) | unknown | @asuly/check-logger >= 0 | 無修復版 |
+| [GHSA-76xx-88x9-9qp8](entries/ghsa/GHSA-76xx-88x9-9qp8) 🦠 📄 | wyverent (npm) | unknown | wyverent >= 0 | 無修復版 |
+| [GHSA-83pf-r3jc-hp3m](entries/ghsa/GHSA-83pf-r3jc-hp3m) 🦠 📄 | store-topstraching-by (npm) | unknown | store-topstraching-by >= 0 | 無修復版 |
+| [GHSA-rwvx-m6pq-9hhq](entries/ghsa/GHSA-rwvx-m6pq-9hhq) 🦠 📄 | boevtracker-backend (npm) | unknown | boevtracker-backend >= 0 | 無修復版 |
 
 ### 資料庫 (67)
 
