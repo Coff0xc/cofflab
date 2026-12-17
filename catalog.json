@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-17T03:01:20Z",
+  "generated": "2026-12-17T06:51:50Z",
   "kev_catalog_version": "2026.12.16",
-  "entries": 2403,
+  "entries": 2418,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7,
     "kev_disclosed_to_added_n": 183,
     "kev_population": 191,
     "kev_missing_dates": 8,
-    "wild_reported_to_ingested_median_days": 7.0,
-    "wild_reported_to_ingested_n": 106,
-    "wild_population": 126,
+    "wild_reported_to_ingested_median_days": 11.0,
+    "wild_reported_to_ingested_n": 120,
+    "wild_population": 140,
     "wild_missing_dates": 20
   },
   "items": [
@@ -43702,6 +43702,65 @@
       ]
     },
     {
+      "id": "CVE-2026-25856",
+      "product": {
+        "en": "OpenBullet2",
+        "zh-TW": "OpenBullet2"
+      },
+      "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
+      "affected": "OpenBullet2 <= 0.3.2",
+      "fixed": "無修復版公開資料（GHSA 未載 first_patched_version）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-06-08",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-06-08",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-w8vj-qcv3-4w36",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -55088,6 +55147,221 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-6c2x-4694-jcfw",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2023-43472",
+      "product": {
+        "en": "MLflow",
+        "zh-TW": "MLflow"
+      },
+      "score": "3.1 7.5 (NVD)",
+      "affected": "mlflow <= 2.8.1（GHSA 範圍 < 2.9.0）",
+      "fixed": "2.9.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2023-12-05",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2023-12-05",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wqxf-447m-6f5f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-2928",
+      "product": {
+        "en": "MLflow",
+        "zh-TW": "MLflow"
+      },
+      "score": "3.1 7.5 (NVD)",
+      "affected": "mlflow < 2.11.3",
+      "fixed": "2.11.3",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-29"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2024-06-06",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2024-06-06",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-j46q-5pxx-8vmw",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-41268",
+      "product": {
+        "en": "Flowise",
+        "zh-TW": "Flowise"
+      },
+      "score": "3.1 9.8 (NVD); 3.0 7.7 (GHSA)",
+      "affected": "flowise／flowise-components <= 3.0.13",
+      "fixed": "3.1.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 7.7,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-04-16",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-04-16",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-cvrr-qhgw-2mm6",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-77244",
+      "product": {
+        "en": "mcp-atlassian (HTTP transport)",
+        "zh-TW": "mcp-atlassian (HTTP transport)"
+      },
+      "score": "3.1 10.0 (GHSA)",
+      "affected": "mcp-atlassian < 0.22.0（HTTP transport）",
+      "fixed": "0.22.0",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-09-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-09-22",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wrhw-j3f9-8vc6",
           "license": "unknown"
         }
       ]
@@ -91698,6 +91972,272 @@
       ]
     },
     {
+      "id": "CVE-2019-11409",
+      "product": {
+        "en": "FusionPBX Operator Panel",
+        "zh-TW": "FusionPBX Operator Panel"
+      },
+      "score": "3.1 8.8 (NVD)",
+      "affected": "FusionPBX 4.4.3（Operator Panel）",
+      "fixed": "上游 commit e43ca27（2019-04 修復，首個含修復的發行版未確認）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2022-05-24",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-gfg4-38v6-p8x8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2019-19207",
+      "product": {
+        "en": "rConfig",
+        "zh-TW": "rConfig"
+      },
+      "score": "3.1 8.8 (NVD)",
+      "affected": "rConfig 3.9.2",
+      "fixed": "上游後續版本（GHSA 未載 first_patched_version）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2022-05-24",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-c9mw-j2hr-q3qj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-10547",
+      "product": {
+        "en": "rConfig",
+        "zh-TW": "rConfig"
+      },
+      "score": "3.1 9.8 (NVD)",
+      "affected": "rConfig <= 3.9.4",
+      "fixed": "上游後續版本（GHSA 未載 first_patched_version）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2022-05-24",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-m2x2-97x9-744w",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2022-23944",
+      "product": {
+        "en": "Apache ShenYu",
+        "zh-TW": "Apache ShenYu"
+      },
+      "score": "3.1 9.1 (NVD)",
+      "affected": "Apache ShenYu 2.4.0、2.4.1（>= 2.4.0, < 2.4.2）",
+      "fixed": "2.4.2",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-862",
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2022-01-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2022-01-28",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6v39-p2xq-g5c3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-123807",
+      "product": {
+        "en": "Signal K Server",
+        "zh-TW": "Signal K Server"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "signalk-server >= 2.0.0, < 2.34.0；@signalk/resources-provider >= 1.0.0, < 1.5.3",
+      "fixed": "signalk-server 2.34.0；@signalk/resources-provider 1.5.3",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-10-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-10-30",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4xm8-rg9h-jhq2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -119547,6 +120087,215 @@
       ]
     },
     {
+      "id": "CVE-2017-5982",
+      "product": {
+        "en": "Kodi Chorus2 add-on",
+        "zh-TW": "Kodi Chorus2 add-on"
+      },
+      "score": "3.0 7.5 (NVD)",
+      "affected": "Chorus2 2.4.2 add-on for Kodi",
+      "fixed": "無修復版公開資料（GHSA 未載 first_patched_version）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2022-05-17",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4x55-4hhv-gr9v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2019-0221",
+      "product": {
+        "en": "Apache Tomcat SSI",
+        "zh-TW": "Apache Tomcat SSI"
+      },
+      "score": "3.0 6.1 (NVD)",
+      "affected": "Apache Tomcat 9.0.0.M1–9.0.0.17、8.5.0–8.5.39、7.0.0–7.0.93（SSI 啟用時）",
+      "fixed": "9.0.17／8.5.40／7.0.94",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 6.1,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2019-05-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2019-05-30",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-jjpq-gp5q-8q6w",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-66516",
+      "product": {
+        "en": "Apache Tika",
+        "zh-TW": "Apache Tika"
+      },
+      "score": "3.1 9.8 (NVD); 3.1 8.4 (Apache)",
+      "affected": "tika-core 1.13–3.2.1、tika-pdf-module 2.0.0–3.2.1、tika-parsers 1.13–1.28.5",
+      "fixed": "tika-core／tika-parser-pdf-module 3.2.2；tika-parsers 2.0.0",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Apache"
+        }
+      ],
+      "cwe": [
+        "CWE-611"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2025-12-04",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2025-12-04",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-f58c-gq56-vjjf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-33wr-27gg-5fjc",
+      "product": {
+        "en": "moontasks-lite (npm)",
+        "zh-TW": "moontasks-lite (npm)"
+      },
+      "score": "unknown",
+      "affected": "moontasks-lite = 0.1.6",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-33wr-27gg-5fjc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -136190,6 +136939,56 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-286q-92g9-q2rv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-17526",
+      "product": {
+        "en": "Apache Airflow Webserver",
+        "zh-TW": "Apache Airflow Webserver"
+      },
+      "score": "3.1 7.7 (NVD)",
+      "affected": "Apache Airflow < 1.10.14（預設配置）",
+      "fixed": "1.10.14",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2021-04-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2021-04-20",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7mx5-x372-xh87",
           "license": "unknown"
         }
       ]

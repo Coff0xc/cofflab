@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (532)
+# Runtime / Framework / Browser (536)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (532)
+### Runtime / Framework / Browser (536)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -538,3 +538,7 @@
 | [GHSA-r3f9-mhm5-cpf6](../entries/ghsa/GHSA-r3f9-mhm5-cpf6) 🦠 📄 | zephyr-kit-hs62 (npm) | unknown | zephyr-kit-hs62 = 2.19.8 / = 2.19.9 / = 2.19.10 / = 2.19.11 / = 2.19.12 / = 2.19.13 / = 2.19.14 / = 2.19.15 / = 2.19.16 / = 2.19.19 / = 2.19.20 | 無修復版 |
 | [GHSA-r458-9r7g-5qq3](../entries/ghsa/GHSA-r458-9r7g-5qq3) 🦠 📄 | harbor-mist-web (npm) | unknown | harbor-mist-web = 1.0.0 / = 1.0.1 / = 1.0.2 / = 1.0.3 / = 1.0.4 | 無修復版 |
 | [GHSA-x5h2-36v3-jhqv](../entries/ghsa/GHSA-x5h2-36v3-jhqv) 🦠 📄 | eslint-plugin-intelligent-network (npm) | unknown | eslint-plugin-intelligent-network = 1.0.0 | 無修復版 |
+| [CVE-2017-5982](../entries/2017/000000/CVE-2017-5982) 🔥 📄 | Kodi Chorus2 add-on | 3.0 7.5 (NVD) | Chorus2 2.4.2 add-on for Kodi | 無修復版公開資料（GHSA 未載 first_patched_version） |
+| [CVE-2019-0221](../entries/2019/000000/CVE-2019-0221) 🔥 📄 | Apache Tomcat SSI | 3.0 6.1 (NVD) | Apache Tomcat 9.0.0.M1–9.0.0.17、8.5.0–8.5.39、7.0.0–7.0.93（SSI 啟用時） | 9.0.17／8.5.40／7.0.94 |
+| [CVE-2025-66516](../entries/2025/060000/CVE-2025-66516) 🔥 📄 | Apache Tika | 3.1 9.8 (NVD); 3.1 8.4 (Apache) | tika-core 1.13–3.2.1、tika-pdf-module 2.0.0–3.2.1、tika-parsers 1.13–1.28.5 | tika-core／tika-parser-pdf-module 3.2.2；tika-parsers 2.0.0 |
+| [GHSA-33wr-27gg-5fjc](../entries/ghsa/GHSA-33wr-27gg-5fjc) 🦠 📄 | moontasks-lite (npm) | unknown | moontasks-lite = 0.1.6 | 無修復版 |

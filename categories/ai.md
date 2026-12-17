@@ -1,8 +1,8 @@
-# AI / LLM (198)
+# AI / LLM (202)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (198)
+### AI / LLM (202)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -204,3 +204,7 @@
 | [CVE-2026-15978](../entries/2026/010000/CVE-2026-15978) 📄 | SGLang | 3.1 9.1 (GHSA); 3.1 7.5 (GHSA-global) | sglang >= 0.4.0, < 1.0.0 | 1.0.0 |
 | [CVE-2026-93088](../entries/2026/090000/CVE-2026-93088) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.11, < 1.0.0 | 1.0.0 |
 | [CVE-2026-126021](../entries/2026/120000/CVE-2026-126021) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.10rc0, < 0.5.23 | 0.5.23 |
+| [CVE-2023-43472](../entries/2023/040000/CVE-2023-43472) 🔥 📄 | MLflow | 3.1 7.5 (NVD) | mlflow <= 2.8.1（GHSA 範圍 < 2.9.0） | 2.9.0 |
+| [CVE-2024-2928](../entries/2024/000000/CVE-2024-2928) 🔥 📄 | MLflow | 3.1 7.5 (NVD) | mlflow < 2.11.3 | 2.11.3 |
+| [CVE-2026-41268](../entries/2026/040000/CVE-2026-41268) 🔥 📄 | Flowise | 3.1 9.8 (NVD); 3.0 7.7 (GHSA) | flowise／flowise-components <= 3.0.13 | 3.1.0 |
+| [CVE-2026-77244](../entries/2026/070000/CVE-2026-77244) 🔥 📄 | mcp-atlassian (HTTP transport) | 3.1 10.0 (GHSA) | mcp-atlassian < 0.22.0（HTTP transport） | 0.22.0 |
