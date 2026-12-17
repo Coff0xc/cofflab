@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (760)](categories/web.md)
 - [AI / LLM (202)](categories/ai.md)
 - [Network & Security (628)](categories/net.md)
-- [Runtime / Framework / Browser (556)](categories/runtime.md)
+- [Runtime / Framework / Browser (557)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (226)](categories/os.md)
 <!-- categories:end -->
@@ -1659,7 +1659,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2022-23944](entries/2022/020000/CVE-2022-23944) 🔥 📄 | Apache ShenYu | 3.1 9.1 (NVD) | Apache ShenYu 2.4.0、2.4.1（>= 2.4.0, < 2.4.2） | 2.4.2 |
 | [CVE-2026-123807](entries/2026/120000/CVE-2026-123807) 🔥 📄 | Signal K Server | 3.1 9.8 (GHSA) | signalk-server >= 2.0.0, < 2.34.0；@signalk/resources-provider >= 1.0.0, < 1.5.3 | signalk-server 2.34.0；@signalk/resources-provider 1.5.3 |
 
-### Runtime / Framework / Browser (556)
+### Runtime / Framework / Browser (557)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2219,6 +2219,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-rw2r-43h2-2rc2](entries/ghsa/GHSA-rw2r-43h2-2rc2) 🦠 📄 | tronspec (PyPI) | unknown | tronspec = 0.0.1 | 無修復版 |
 | [GHSA-vmj7-6p36-m9gv](entries/ghsa/GHSA-vmj7-6p36-m9gv) 🦠 📄 | taviren (npm) | unknown | taviren = 1.0.0 | 無修復版 |
 | [GHSA-w255-xfx8-f3hr](entries/ghsa/GHSA-w255-xfx8-f3hr) 🦠 📄 | norvella-cove (npm) | unknown | norvella-cove = 1.0.0 | 無修復版 |
+| [GHSA-qw4q-vmfr-32h2](entries/ghsa/GHSA-qw4q-vmfr-32h2) 🦠 📄 | @manbaout-08/dsh-virtual-desktop (npm) | unknown | @manbaout-08/dsh-virtual-desktop = 0.5.36 | 無修復版 |
 
 ### Database (67)
 
