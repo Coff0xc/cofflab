@@ -44,7 +44,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (757)](categories/web.zh-TW.md)
+- [Web / CMS (758)](categories/web.zh-TW.md)
 - [AI / LLM (198)](categories/ai.zh-TW.md)
 - [網路與安全 (623)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (532)](categories/runtime.zh-TW.md)
@@ -54,7 +54,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 ## 目錄
 
-### Web / CMS (757)
+### Web / CMS (758)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -815,6 +815,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2025-29927](entries/2025/020000/CVE-2025-29927) 🔥 📄 | Next.js (middleware) | 3.1 9.1 (GHSA) | 15.x <15.2.3、14.x <14.2.25、13.x <13.5.9、12.x <12.3.5 | 15.2.3、14.2.25、13.5.9、12.3.5 |
 | [CVE-2025-54249](entries/2025/050000/CVE-2025-54249) 🔥 📄 | Adobe Experience Manager | 3.1 6.5 (GHSA) | 6.5.23.0 及更早 | 廠商修復版（APSB25-90） |
 | [CVE-2026-86934](entries/2026/080000/CVE-2026-86934) 🔥 📄 | Claris FileMaker Server (Web Publishing Engine) | 3.1 9.1 (GHSA) | FileMaker Server 26.0.3 前 | 26.0.3 |
+| [CVE-2026-120523](entries/2026/120000/CVE-2026-120523) | UserPro - Community and User Profile WordPress Plugin | 3.1 9.8 (Wordfence) | UserPro <= 5.1.17（Facebook Connect 啟用時） | 5.1.18（PoC README 載；GHSA/NVD 未載修復版） |
 
 ### AI / LLM (198)
 
