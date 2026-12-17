@@ -25,7 +25,7 @@ Browse and filter the full catalog (category, CVSS, KEV, in-the-wild, malicious 
 <!-- ai-spotlight:start -->
 ## AI / Agent Security
 
-190 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (190)](categories/ai.md).
+198 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (198)](categories/ai.md).
 
 Representative entries (confirmed in-the-wild and CISA KEV first):
 
@@ -45,9 +45,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 ## Categories
 
 - [Web / CMS (757)](categories/web.md)
-- [AI / LLM (190)](categories/ai.md)
+- [AI / LLM (198)](categories/ai.md)
 - [Network & Security (623)](categories/net.md)
-- [Runtime / Framework / Browser (518)](categories/runtime.md)
+- [Runtime / Framework / Browser (532)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (225)](categories/os.md)
 <!-- categories:end -->
@@ -816,7 +816,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2025-54249](entries/2025/050000/CVE-2025-54249) 🔥 📄 | Adobe Experience Manager | 3.1 6.5 (GHSA) | 6.5.23.0 及更早 | 廠商修復版（APSB25-90） |
 | [CVE-2026-86934](entries/2026/080000/CVE-2026-86934) 🔥 📄 | Claris FileMaker Server (Web Publishing Engine) | 3.1 9.1 (GHSA) | FileMaker Server 26.0.3 前 | 26.0.3 |
 
-### AI / LLM (190)
+### AI / LLM (198)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1010,6 +1010,14 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-152952](entries/2026/150000/CVE-2026-152952) 📄 | mcp-atlassian | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA) | mcp-atlassian < 0.24.1 | 0.24.1 |
 | [CVE-2026-152979](entries/2026/150000/CVE-2026-152979) 📄 | mcp-atlassian | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA) | mcp-atlassian >= 0.22.0, < 0.23.1 | 0.23.1 |
 | [GHSA-26w2-f4rr-5w8m](entries/ghsa/GHSA-26w2-f4rr-5w8m) 🦠 📄 | @reachdog/mcp (npm) | unknown | @reachdog/mcp = 0.1.1 | 無修復版 |
+| [CVE-2026-3059](entries/2026/000000/CVE-2026-3059) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.5, < 0.5.10 | 0.5.10 |
+| [CVE-2026-3060](entries/2026/000000/CVE-2026-3060) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.7, < 0.5.21 | 0.5.21 |
+| [CVE-2026-7301](entries/2026/000000/CVE-2026-7301) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.5, < 0.5.22 | 0.5.22 |
+| [CVE-2026-15969](entries/2026/010000/CVE-2026-15969) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.4.post1, < 0.5.21 | 0.5.21 |
+| [CVE-2026-15976](entries/2026/010000/CVE-2026-15976) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.8, < 0.5.23 | 0.5.23 |
+| [CVE-2026-15978](entries/2026/010000/CVE-2026-15978) 📄 | SGLang | 3.1 9.1 (GHSA); 3.1 7.5 (GHSA-global) | sglang >= 0.4.0, < 1.0.0 | 1.0.0 |
+| [CVE-2026-93088](entries/2026/090000/CVE-2026-93088) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.11, < 1.0.0 | 1.0.0 |
+| [CVE-2026-126021](entries/2026/120000/CVE-2026-126021) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.10rc0, < 0.5.23 | 0.5.23 |
 
 ### Network & Security (623)
 
@@ -1639,7 +1647,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-41225](entries/2026/040000/CVE-2026-41225) 🔥 📄 | F5 BIG-IP (iControl REST) | 3.1 9.1 (GHSA) | 見 F5 通告 K000160916（EoTS 版本未評估） | 廠商修復版（K000160916） |
 | [CVE-2026-154160](entries/2026/150000/CVE-2026-154160) 📄 | D-Link DIR-615 router (HTTP Request Handler) | 3.1 10.0 (VulDB) | DIR-615 RevE 5.11RU | 未載明（產品已 EOL） |
 
-### Runtime / Framework / Browser (518)
+### Runtime / Framework / Browser (532)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2161,6 +2169,20 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2023-45648](entries/2023/040000/CVE-2023-45648) 🔥 📄 | Apache Tomcat | 3.1 5.3 (GHSA) | 11.0.0-M1–11.0.0-M11、10.1.0-M1–10.1.13、9.0.0-M1–9.0.80、8.5.0–8.5.93 | 11.0.0-M12、10.1.14、9.0.81、8.5.94 |
 | [CVE-2024-3157](entries/2024/000000/CVE-2024-3157) 🔥 📄 | Google Chrome (Compositing) | 3.1 8.1 (GHSA) | Chrome 123.0.6312.122 前 | Chrome 123.0.6312.122 |
 | [GHSA-68qw-ccv3-2w2w](entries/ghsa/GHSA-68qw-ccv3-2w2w) 🦠 📄 | codegoblin-darwin-arm64 (npm) | unknown | codegoblin-darwin-arm64 = 0.4.1 | 無修復版 |
+| [GHSA-4x57-wr63-fcrq](entries/ghsa/GHSA-4x57-wr63-fcrq) 🦠 📄 | pyhrev101 (PyPI) | unknown | pyhrev101 = 0.0.1 / = 0.0.2 / = 0.0.3 / = 0.0.4 / = 0.0.5 / = 0.0.6 / = 0.0.7 / = 0.0.8 | 無修復版 |
+| [GHSA-62fg-9hx4-j9cj](entries/ghsa/GHSA-62fg-9hx4-j9cj) 🦠 📄 | velvet-iris-web (npm) | unknown | velvet-iris-web = 1.0.0 / = 1.0.1 | 無修復版 |
+| [GHSA-6859-7v9m-rr26](entries/ghsa/GHSA-6859-7v9m-rr26) 🦠 📄 | pyhrev100 (PyPI) | unknown | pyhrev100 = 0.0.1 | 無修復版 |
+| [GHSA-6xq9-4wqj-jc25](entries/ghsa/GHSA-6xq9-4wqj-jc25) 🦠 📄 | willow-fern-web (npm) | unknown | willow-fern-web = 1.0.0 / = 1.0.1 | 無修復版 |
+| [GHSA-77j7-5m86-pvw9](entries/ghsa/GHSA-77j7-5m86-pvw9) 🦠 📄 | pyhrev99 (PyPI) | unknown | pyhrev99 = 0.0.1 | 無修復版 |
+| [GHSA-8qxf-9pw6-hhvc](entries/ghsa/GHSA-8qxf-9pw6-hhvc) 🦠 📄 | amber-drift-web (npm) | unknown | amber-drift-web = 1.0.0 | 無修復版 |
+| [GHSA-9h8m-f3vh-hwf9](entries/ghsa/GHSA-9h8m-f3vh-hwf9) 🦠 📄 | cobalt-loop-ueuse2 (npm) | unknown | cobalt-loop-ueuse2 = 1.12.5 / = 1.12.6 / = 1.12.7 / = 1.12.8 / = 1.12.9 / = 1.12.10 / = 1.12.11 / = 1.12.12 / = 1.12.13 | 無修復版 |
+| [GHSA-9r68-hhmx-8hvv](entries/ghsa/GHSA-9r68-hhmx-8hvv) 🦠 📄 | kindle-path-e9b8 (npm) | unknown | kindle-path-e9b8 = 5.17.29 / = 5.17.30 / = 5.17.31 / = 5.17.32 / = 5.17.33 / = 5.17.34 / = 5.17.35 / = 5.17.36 / = 5.17.37 / = 5.17.40 / = 5.17.41 | 無修復版 |
+| [GHSA-cj7j-87g6-9h4w](entries/ghsa/GHSA-cj7j-87g6-9h4w) 🦠 📄 | cedar-lumen-web (npm) | unknown | cedar-lumen-web = 1.0.0 / = 1.0.1 | 無修復版 |
+| [GHSA-g3x6-2fcp-g2wv](entries/ghsa/GHSA-g3x6-2fcp-g2wv) 🦠 📄 | pyhrev102 (PyPI) | unknown | pyhrev102 = 0.0.1 | 無修復版 |
+| [GHSA-gh8f-gpqm-pg97](entries/ghsa/GHSA-gh8f-gpqm-pg97) 🦠 📄 | bootstrapper-takata (npm) | unknown | bootstrapper-takata = 2.55.55 | 無修復版 |
+| [GHSA-r3f9-mhm5-cpf6](entries/ghsa/GHSA-r3f9-mhm5-cpf6) 🦠 📄 | zephyr-kit-hs62 (npm) | unknown | zephyr-kit-hs62 = 2.19.8 / = 2.19.9 / = 2.19.10 / = 2.19.11 / = 2.19.12 / = 2.19.13 / = 2.19.14 / = 2.19.15 / = 2.19.16 / = 2.19.19 / = 2.19.20 | 無修復版 |
+| [GHSA-r458-9r7g-5qq3](entries/ghsa/GHSA-r458-9r7g-5qq3) 🦠 📄 | harbor-mist-web (npm) | unknown | harbor-mist-web = 1.0.0 / = 1.0.1 / = 1.0.2 / = 1.0.3 / = 1.0.4 | 無修復版 |
+| [GHSA-x5h2-36v3-jhqv](entries/ghsa/GHSA-x5h2-36v3-jhqv) 🦠 📄 | eslint-plugin-intelligent-network (npm) | unknown | eslint-plugin-intelligent-network = 1.0.0 | 無修復版 |
 
 ### Database (67)
 
