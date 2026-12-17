@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-17): 2455 entries, 2546 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-17): 2458 entries, 2549 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -6741,6 +6741,9 @@ GHSA-23p7-qhqw-5v6x
 GHSA-2423-44gf-6p4r
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2423-44gf-6p4r
+GHSA-253g-xm2p-f65x
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-253g-xm2p-f65x
 GHSA-26w2-f4rr-5w8m
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-26w2-f4rr-5w8m
@@ -7026,12 +7029,18 @@ GHSA-8qr8-jvf5-xgq3
 GHSA-8qxf-9pw6-hhvc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8qxf-9pw6-hhvc
+GHSA-8r33-8vmg-g3c8
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-8r33-8vmg-g3c8
 GHSA-8rvr-83wp-c889
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8rvr-83wp-c889
 GHSA-8rxw-rjj5-9gff
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8rxw-rjj5-9gff
+GHSA-944x-43mc-7ww5
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-944x-43mc-7ww5
 GHSA-94mp-2mqg-wrmj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-94mp-2mqg-wrmj

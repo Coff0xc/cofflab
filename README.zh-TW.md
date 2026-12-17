@@ -47,7 +47,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (761)](categories/web.zh-TW.md)
 - [AI / LLM (202)](categories/ai.zh-TW.md)
 - [網路與安全 (631)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (568)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (571)](categories/runtime.zh-TW.md)
 - [資料庫 (67)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (226)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1663,7 +1663,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-151754](entries/2026/150000/CVE-2026-151754) 🔥 📄 | Barracuda Email Security Gateway (ESG) | 4.0 9.2 (Mandiant) | ESG firmware <9.4.0.033（9.1.x 及更早須先升 9.4.0.033 才收得到修復） | 9.4.0.033／安全補丁 BNSF-40690 |
 | [CVE-2026-133146](entries/2026/130000/CVE-2026-133146) 🔥 📄 | Ping Identity PingAM | 4.0 9.5 (Ping Identity (CNA)) | PingAM 7.0.0–7.0.2、7.1.0–7.1.4、7.2.0–7.2.2、7.3.0–7.3.3、7.4.0–7.4.2、7.5.0–7.5.3、8.0.0–8.0.2、8.1.0–8.1.1（預設未強化自架部署且 top-level realm 暴露自助註冊 journey 者） | 依廠商通告 SECADV202609 升級（CVE 記錄未載修復版號，廠商通告頁需登入） |
 
-### 運行環境 / 框架 / 瀏覽器 (568)
+### 運行環境 / 框架 / 瀏覽器 (571)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2235,6 +2235,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-4f5r-mwcj-r7h4](entries/ghsa/GHSA-4f5r-mwcj-r7h4) 🦠 📄 | @tsjunk/chalk (npm) | unknown | @tsjunk/chalk >= 0 | 無修復版 |
 | [GHSA-8m76-5v43-xrmr](entries/ghsa/GHSA-8m76-5v43-xrmr) 🦠 📄 | @winstonts/winston2 (npm) | unknown | @winstonts/winston2 >= 0 | 無修復版 |
 | [GHSA-9hgm-2p3p-636c](entries/ghsa/GHSA-9hgm-2p3p-636c) 🦠 📄 | @slackgram/logger (npm) | unknown | @slackgram/logger >= 0 | 無修復版 |
+| [GHSA-253g-xm2p-f65x](entries/ghsa/GHSA-253g-xm2p-f65x) 🦠 📄 | pyhrev200 (PyPI) | unknown | pyhrev200 = 1.0.0 | 無修復版 |
+| [GHSA-8r33-8vmg-g3c8](entries/ghsa/GHSA-8r33-8vmg-g3c8) 🦠 📄 | pyhrev201 (PyPI) | unknown | pyhrev201 = 1.0.0 | 無修復版 |
+| [GHSA-944x-43mc-7ww5](entries/ghsa/GHSA-944x-43mc-7ww5) 🦠 📄 | pysyshelper201 (PyPI) | unknown | pysyshelper201 = 1.0.4 | 無修復版 |
 
 ### 資料庫 (67)
 

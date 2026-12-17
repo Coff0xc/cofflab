@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (568)
+# Runtime / Framework / Browser (571)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (568)
+### Runtime / Framework / Browser (571)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -574,3 +574,6 @@
 | [GHSA-4f5r-mwcj-r7h4](../entries/ghsa/GHSA-4f5r-mwcj-r7h4) 🦠 📄 | @tsjunk/chalk (npm) | unknown | @tsjunk/chalk >= 0 | 無修復版 |
 | [GHSA-8m76-5v43-xrmr](../entries/ghsa/GHSA-8m76-5v43-xrmr) 🦠 📄 | @winstonts/winston2 (npm) | unknown | @winstonts/winston2 >= 0 | 無修復版 |
 | [GHSA-9hgm-2p3p-636c](../entries/ghsa/GHSA-9hgm-2p3p-636c) 🦠 📄 | @slackgram/logger (npm) | unknown | @slackgram/logger >= 0 | 無修復版 |
+| [GHSA-253g-xm2p-f65x](../entries/ghsa/GHSA-253g-xm2p-f65x) 🦠 📄 | pyhrev200 (PyPI) | unknown | pyhrev200 = 1.0.0 | 無修復版 |
+| [GHSA-8r33-8vmg-g3c8](../entries/ghsa/GHSA-8r33-8vmg-g3c8) 🦠 📄 | pyhrev201 (PyPI) | unknown | pyhrev201 = 1.0.0 | 無修復版 |
+| [GHSA-944x-43mc-7ww5](../entries/ghsa/GHSA-944x-43mc-7ww5) 🦠 📄 | pysyshelper201 (PyPI) | unknown | pysyshelper201 = 1.0.4 | 無修復版 |
