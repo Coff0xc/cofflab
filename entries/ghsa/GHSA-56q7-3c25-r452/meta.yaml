@@ -1,0 +1,24 @@
+id: GHSA-56q7-3c25-r452
+category: runtime
+aliases: []
+product: willowmere-flint (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: willowmere-flint = 1.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-56q7-3c25-r452
+  url: https://github.com/advisories/GHSA-56q7-3c25-r452
+  published: '2026-12-17'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明此包為僅針對行動裝置的流量重導器、無函式庫功能，為
+  npm 帳號 setarekadivar1 自 2026-11-18 起發布的 36 個包之一；載入頁面在窄視口下將訪客重導至外部站點，桌面寬度訪客不受影響。通告無修復版本；已安裝或執行此包的環境應視為淪陷並輪換密鑰。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。Repro 2026-12-17：通告快照核對吻合（type=malware、CWE-506、willowmere-flint = 1.0.0、無修復版），判
+  Partial；惡意包未執行。
+collected: '2026-12-17'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
