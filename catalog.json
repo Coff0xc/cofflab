@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-17T18:45:11Z",
+  "generated": "2026-12-17T19:42:52Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2450,
+  "entries": 2454,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7,
     "kev_disclosed_to_added_n": 185,
@@ -121773,6 +121773,186 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-wfmp-hq6m-rvfr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-23p7-qhqw-5v6x",
+      "product": {
+        "en": "@bnjs/bs58 (npm)",
+        "zh-TW": "@bnjs/bs58 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@bnjs/bs58 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-23p7-qhqw-5v6x",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4f5r-mwcj-r7h4",
+      "product": {
+        "en": "@tsjunk/chalk (npm)",
+        "zh-TW": "@tsjunk/chalk (npm)"
+      },
+      "score": "unknown",
+      "affected": "@tsjunk/chalk >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4f5r-mwcj-r7h4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8m76-5v43-xrmr",
+      "product": {
+        "en": "@winstonts/winston2 (npm)",
+        "zh-TW": "@winstonts/winston2 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@winstonts/winston2 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-8m76-5v43-xrmr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9hgm-2p3p-636c",
+      "product": {
+        "en": "@slackgram/logger (npm)",
+        "zh-TW": "@slackgram/logger (npm)"
+      },
+      "score": "unknown",
+      "affected": "@slackgram/logger >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-9hgm-2p3p-636c",
           "license": "unknown"
         }
       ]
