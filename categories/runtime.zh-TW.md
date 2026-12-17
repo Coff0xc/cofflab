@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（562）
+# 運行環境 / 框架 / 瀏覽器（564）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (562)
+### 運行環境 / 框架 / 瀏覽器 (564)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -568,3 +568,5 @@
 | [GHSA-76xx-88x9-9qp8](../entries/ghsa/GHSA-76xx-88x9-9qp8) 🦠 📄 | wyverent (npm) | unknown | wyverent >= 0 | 無修復版 |
 | [GHSA-83pf-r3jc-hp3m](../entries/ghsa/GHSA-83pf-r3jc-hp3m) 🦠 📄 | store-topstraching-by (npm) | unknown | store-topstraching-by >= 0 | 無修復版 |
 | [GHSA-rwvx-m6pq-9hhq](../entries/ghsa/GHSA-rwvx-m6pq-9hhq) 🦠 📄 | boevtracker-backend (npm) | unknown | boevtracker-backend >= 0 | 無修復版 |
+| [GHSA-9x75-j8rc-73pg](../entries/ghsa/GHSA-9x75-j8rc-73pg) 🦠 📄 | @etherprojects/logger (npm) | unknown | @etherprojects/logger >= 0 | 無修復版 |
+| [GHSA-wfmp-hq6m-rvfr](../entries/ghsa/GHSA-wfmp-hq6m-rvfr) 🦠 📄 | @logforge/pino-pretty-logger (npm) | unknown | @logforge/pino-pretty-logger >= 0 | 無修復版 |
