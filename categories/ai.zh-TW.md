@@ -1,8 +1,8 @@
-# AI / LLM（190）
+# AI / LLM（198）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (190)
+### AI / LLM (198)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -196,3 +196,11 @@
 | [CVE-2026-152952](../entries/2026/150000/CVE-2026-152952) 📄 | mcp-atlassian | 3.1 9.6 (VulnCheck); 4.0 9.3 (VulnCheck); 3.1 9.6 (GHSA) | mcp-atlassian < 0.24.1 | 0.24.1 |
 | [CVE-2026-152979](../entries/2026/150000/CVE-2026-152979) 📄 | mcp-atlassian | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA) | mcp-atlassian >= 0.22.0, < 0.23.1 | 0.23.1 |
 | [GHSA-26w2-f4rr-5w8m](../entries/ghsa/GHSA-26w2-f4rr-5w8m) 🦠 📄 | @reachdog/mcp (npm) | unknown | @reachdog/mcp = 0.1.1 | 無修復版 |
+| [CVE-2026-3059](../entries/2026/000000/CVE-2026-3059) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.5, < 0.5.10 | 0.5.10 |
+| [CVE-2026-3060](../entries/2026/000000/CVE-2026-3060) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.7, < 0.5.21 | 0.5.21 |
+| [CVE-2026-7301](../entries/2026/000000/CVE-2026-7301) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.5, < 0.5.22 | 0.5.22 |
+| [CVE-2026-15969](../entries/2026/010000/CVE-2026-15969) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.4.post1, < 0.5.21 | 0.5.21 |
+| [CVE-2026-15976](../entries/2026/010000/CVE-2026-15976) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.8, < 0.5.23 | 0.5.23 |
+| [CVE-2026-15978](../entries/2026/010000/CVE-2026-15978) 📄 | SGLang | 3.1 9.1 (GHSA); 3.1 7.5 (GHSA-global) | sglang >= 0.4.0, < 1.0.0 | 1.0.0 |
+| [CVE-2026-93088](../entries/2026/090000/CVE-2026-93088) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.11, < 1.0.0 | 1.0.0 |
+| [CVE-2026-126021](../entries/2026/120000/CVE-2026-126021) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.10rc0, < 0.5.23 | 0.5.23 |
