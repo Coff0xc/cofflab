@@ -1,0 +1,24 @@
+id: GHSA-833g-c385-g53x
+category: runtime
+aliases: []
+product: github.com/etherdev12/go-rpc (Go)
+vendor: Go
+cwe:
+- CWE-506
+affected: github.com/etherdev12/go-rpc >= 0.1.3
+fixed: 無修復版
+advisory:
+- name: GHSA-833g-c385-g53x
+  url: https://github.com/advisories/GHSA-833g-c385-g53x
+  published: '2026-12-17'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明此 Go 模組為 Windows
+  dropper：解密後寫入 DLL、加 HKCU Run 鍵並以 rundll32 啟動，查詢端關閉 TLS 驗證。通告無修復版本；已安裝或執行此包的環境應視為淪陷並輪換密鑰。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。Repro 2026-12-17：通告快照核對吻合（type=malware、CWE-506、github.com/etherdev12/go-rpc
+  >= 0.1.3、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-17'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
