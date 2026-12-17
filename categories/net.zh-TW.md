@@ -1,8 +1,8 @@
-# 網路與安全（623）
+# 網路與安全（628）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (623)
+### 網路與安全 (628)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -629,3 +629,8 @@
 | [CVE-2022-0342](../entries/2022/000000/CVE-2022-0342) 🔥 📄 | Zyxel USG/ZyWALL/USG FLEX/ATP/VPN/NSG firewalls | 3.1 9.8 (GHSA) | USG/ZyWALL 4.20–4.70、USG FLEX 4.50–5.20、ATP 4.32–5.20、VPN 4.30–5.20、NSG V1.20–V1.33 Patch 4 | 廠商修復韌體（見 Zyxel 通告） |
 | [CVE-2026-41225](../entries/2026/040000/CVE-2026-41225) 🔥 📄 | F5 BIG-IP (iControl REST) | 3.1 9.1 (GHSA) | 見 F5 通告 K000160916（EoTS 版本未評估） | 廠商修復版（K000160916） |
 | [CVE-2026-154160](../entries/2026/150000/CVE-2026-154160) 📄 | D-Link DIR-615 router (HTTP Request Handler) | 3.1 10.0 (VulDB) | DIR-615 RevE 5.11RU | 未載明（產品已 EOL） |
+| [CVE-2019-11409](../entries/2019/010000/CVE-2019-11409) 🔥 📄 | FusionPBX Operator Panel | 3.1 8.8 (NVD) | FusionPBX 4.4.3（Operator Panel） | 上游 commit e43ca27（2019-04 修復，首個含修復的發行版未確認） |
+| [CVE-2019-19207](../entries/2019/010000/CVE-2019-19207) 🔥 📄 | rConfig | 3.1 8.8 (NVD) | rConfig 3.9.2 | 上游後續版本（GHSA 未載 first_patched_version） |
+| [CVE-2020-10547](../entries/2020/010000/CVE-2020-10547) 🔥 📄 | rConfig | 3.1 9.8 (NVD) | rConfig <= 3.9.4 | 上游後續版本（GHSA 未載 first_patched_version） |
+| [CVE-2022-23944](../entries/2022/020000/CVE-2022-23944) 🔥 📄 | Apache ShenYu | 3.1 9.1 (NVD) | Apache ShenYu 2.4.0、2.4.1（>= 2.4.0, < 2.4.2） | 2.4.2 |
+| [CVE-2026-123807](../entries/2026/120000/CVE-2026-123807) 🔥 📄 | Signal K Server | 3.1 9.8 (GHSA) | signalk-server >= 2.0.0, < 2.34.0；@signalk/resources-provider >= 1.0.0, < 1.5.3 | signalk-server 2.34.0；@signalk/resources-provider 1.5.3 |

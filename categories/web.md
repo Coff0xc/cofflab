@@ -1,8 +1,8 @@
-# Web / CMS (758)
+# Web / CMS (759)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (758)
+### Web / CMS (759)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -764,3 +764,4 @@
 | [CVE-2025-54249](../entries/2025/050000/CVE-2025-54249) 🔥 📄 | Adobe Experience Manager | 3.1 6.5 (GHSA) | 6.5.23.0 及更早 | 廠商修復版（APSB25-90） |
 | [CVE-2026-86934](../entries/2026/080000/CVE-2026-86934) 🔥 📄 | Claris FileMaker Server (Web Publishing Engine) | 3.1 9.1 (GHSA) | FileMaker Server 26.0.3 前 | 26.0.3 |
 | [CVE-2026-120523](../entries/2026/120000/CVE-2026-120523) | UserPro - Community and User Profile WordPress Plugin | 3.1 9.8 (Wordfence) | UserPro <= 5.1.17（Facebook Connect 啟用時） | 5.1.18（PoC README 載；GHSA/NVD 未載修復版） |
+| [CVE-2026-25856](../entries/2026/020000/CVE-2026-25856) 🔥 📄 | OpenBullet2 | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | OpenBullet2 <= 0.3.2 | 無修復版公開資料（GHSA 未載 first_patched_version） |

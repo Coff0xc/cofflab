@@ -25,7 +25,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- ai-spotlight:start -->
 ## AI / Agent 安全專區
 
-198 條策展條目涵蓋 LLM 應用、MCP 伺服器與 agent 框架：提示詞注入、工具投毒與 agent 利用面，作為漏洞與威脅獨立追蹤。完整清單：[AI / LLM（198）](categories/ai.zh-TW.md)。
+202 條策展條目涵蓋 LLM 應用、MCP 伺服器與 agent 框架：提示詞注入、工具投毒與 agent 利用面，作為漏洞與威脅獨立追蹤。完整清單：[AI / LLM（202）](categories/ai.zh-TW.md)。
 
 代表性條目（已確認在野利用與 CISA KEV 在列者優先）：
 
@@ -33,28 +33,28 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [CVE-2026-102895](entries/2026/100000/CVE-2026-102895) 🔥 — GPUStack, 3.1 9.8 (GHSA)
 - [CVE-2026-40217](entries/2026/040000/CVE-2026-40217) 🔥 — BerriAI LiteLLM, 3.1 8.8 (upstream PoC README)
 - [CVE-2026-144435](entries/2026/140000/CVE-2026-144435) 🔥 📄 — F5 AI Guardrails and F5 AI Red Team, 3.1 6.5 (F5); 4.0 8.5 (F5)
+- [CVE-2026-77244](entries/2026/070000/CVE-2026-77244) 🔥 📄 — mcp-atlassian (HTTP transport), 3.1 10.0 (GHSA)
+- [CVE-2026-41268](entries/2026/040000/CVE-2026-41268) 🔥 📄 — Flowise, 3.1 9.8 (NVD); 3.0 7.7 (GHSA)
 - [CVE-2026-90898](entries/2026/090000/CVE-2026-90898) 🔥 📄 — Bifrost AI gateway, 3.1 9.8 (JFrog)
+- [CVE-2023-43472](entries/2023/040000/CVE-2023-43472) 🔥 📄 — MLflow, 3.1 7.5 (NVD)
+- [CVE-2024-2928](entries/2024/000000/CVE-2024-2928) 🔥 📄 — MLflow, 3.1 7.5 (NVD)
 - [CVE-2026-9198](entries/2026/000000/CVE-2026-9198) 📄 — IBM Langflow, 3.1 9.8 (IBM)
-- [CVE-2026-33017](entries/2026/030000/CVE-2026-33017) — Langflow, 4.0 9.3 (GHSA); 3.1 9.8 (NVD)
-- [CVE-2026-64849](entries/2026/060000/CVE-2026-64849) — MLflow, 3.1 9.3 (GitHub)
-- [CVE-2026-59822](entries/2026/050000/CVE-2026-59822) 📄 — LiteLLM, 4.0 8.8 (GHSA); 3.1 8.2 (NVD)
-- [CVE-2026-152979](entries/2026/150000/CVE-2026-152979) 📄 — mcp-atlassian, 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck); 3.1 10.0 (GHSA)
 <!-- ai-spotlight:end -->
 
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (758)](categories/web.zh-TW.md)
-- [AI / LLM (198)](categories/ai.zh-TW.md)
-- [網路與安全 (623)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (532)](categories/runtime.zh-TW.md)
+- [Web / CMS (759)](categories/web.zh-TW.md)
+- [AI / LLM (202)](categories/ai.zh-TW.md)
+- [網路與安全 (628)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (536)](categories/runtime.zh-TW.md)
 - [資料庫 (67)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (225)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (226)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (758)
+### Web / CMS (759)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -816,8 +816,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2025-54249](entries/2025/050000/CVE-2025-54249) 🔥 📄 | Adobe Experience Manager | 3.1 6.5 (GHSA) | 6.5.23.0 及更早 | 廠商修復版（APSB25-90） |
 | [CVE-2026-86934](entries/2026/080000/CVE-2026-86934) 🔥 📄 | Claris FileMaker Server (Web Publishing Engine) | 3.1 9.1 (GHSA) | FileMaker Server 26.0.3 前 | 26.0.3 |
 | [CVE-2026-120523](entries/2026/120000/CVE-2026-120523) | UserPro - Community and User Profile WordPress Plugin | 3.1 9.8 (Wordfence) | UserPro <= 5.1.17（Facebook Connect 啟用時） | 5.1.18（PoC README 載；GHSA/NVD 未載修復版） |
+| [CVE-2026-25856](entries/2026/020000/CVE-2026-25856) 🔥 📄 | OpenBullet2 | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | OpenBullet2 <= 0.3.2 | 無修復版公開資料（GHSA 未載 first_patched_version） |
 
-### AI / LLM (198)
+### AI / LLM (202)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1019,8 +1020,12 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-15978](entries/2026/010000/CVE-2026-15978) 📄 | SGLang | 3.1 9.1 (GHSA); 3.1 7.5 (GHSA-global) | sglang >= 0.4.0, < 1.0.0 | 1.0.0 |
 | [CVE-2026-93088](entries/2026/090000/CVE-2026-93088) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.11, < 1.0.0 | 1.0.0 |
 | [CVE-2026-126021](entries/2026/120000/CVE-2026-126021) 📄 | SGLang | 3.1 9.8 (GHSA) | sglang >= 0.5.10rc0, < 0.5.23 | 0.5.23 |
+| [CVE-2023-43472](entries/2023/040000/CVE-2023-43472) 🔥 📄 | MLflow | 3.1 7.5 (NVD) | mlflow <= 2.8.1（GHSA 範圍 < 2.9.0） | 2.9.0 |
+| [CVE-2024-2928](entries/2024/000000/CVE-2024-2928) 🔥 📄 | MLflow | 3.1 7.5 (NVD) | mlflow < 2.11.3 | 2.11.3 |
+| [CVE-2026-41268](entries/2026/040000/CVE-2026-41268) 🔥 📄 | Flowise | 3.1 9.8 (NVD); 3.0 7.7 (GHSA) | flowise／flowise-components <= 3.0.13 | 3.1.0 |
+| [CVE-2026-77244](entries/2026/070000/CVE-2026-77244) 🔥 📄 | mcp-atlassian (HTTP transport) | 3.1 10.0 (GHSA) | mcp-atlassian < 0.22.0（HTTP transport） | 0.22.0 |
 
-### 網路與安全 (623)
+### 網路與安全 (628)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1647,8 +1652,13 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2022-0342](entries/2022/000000/CVE-2022-0342) 🔥 📄 | Zyxel USG/ZyWALL/USG FLEX/ATP/VPN/NSG firewalls | 3.1 9.8 (GHSA) | USG/ZyWALL 4.20–4.70、USG FLEX 4.50–5.20、ATP 4.32–5.20、VPN 4.30–5.20、NSG V1.20–V1.33 Patch 4 | 廠商修復韌體（見 Zyxel 通告） |
 | [CVE-2026-41225](entries/2026/040000/CVE-2026-41225) 🔥 📄 | F5 BIG-IP (iControl REST) | 3.1 9.1 (GHSA) | 見 F5 通告 K000160916（EoTS 版本未評估） | 廠商修復版（K000160916） |
 | [CVE-2026-154160](entries/2026/150000/CVE-2026-154160) 📄 | D-Link DIR-615 router (HTTP Request Handler) | 3.1 10.0 (VulDB) | DIR-615 RevE 5.11RU | 未載明（產品已 EOL） |
+| [CVE-2019-11409](entries/2019/010000/CVE-2019-11409) 🔥 📄 | FusionPBX Operator Panel | 3.1 8.8 (NVD) | FusionPBX 4.4.3（Operator Panel） | 上游 commit e43ca27（2019-04 修復，首個含修復的發行版未確認） |
+| [CVE-2019-19207](entries/2019/010000/CVE-2019-19207) 🔥 📄 | rConfig | 3.1 8.8 (NVD) | rConfig 3.9.2 | 上游後續版本（GHSA 未載 first_patched_version） |
+| [CVE-2020-10547](entries/2020/010000/CVE-2020-10547) 🔥 📄 | rConfig | 3.1 9.8 (NVD) | rConfig <= 3.9.4 | 上游後續版本（GHSA 未載 first_patched_version） |
+| [CVE-2022-23944](entries/2022/020000/CVE-2022-23944) 🔥 📄 | Apache ShenYu | 3.1 9.1 (NVD) | Apache ShenYu 2.4.0、2.4.1（>= 2.4.0, < 2.4.2） | 2.4.2 |
+| [CVE-2026-123807](entries/2026/120000/CVE-2026-123807) 🔥 📄 | Signal K Server | 3.1 9.8 (GHSA) | signalk-server >= 2.0.0, < 2.34.0；@signalk/resources-provider >= 1.0.0, < 1.5.3 | signalk-server 2.34.0；@signalk/resources-provider 1.5.3 |
 
-### 運行環境 / 框架 / 瀏覽器 (532)
+### 運行環境 / 框架 / 瀏覽器 (536)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2184,6 +2194,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-r3f9-mhm5-cpf6](entries/ghsa/GHSA-r3f9-mhm5-cpf6) 🦠 📄 | zephyr-kit-hs62 (npm) | unknown | zephyr-kit-hs62 = 2.19.8 / = 2.19.9 / = 2.19.10 / = 2.19.11 / = 2.19.12 / = 2.19.13 / = 2.19.14 / = 2.19.15 / = 2.19.16 / = 2.19.19 / = 2.19.20 | 無修復版 |
 | [GHSA-r458-9r7g-5qq3](entries/ghsa/GHSA-r458-9r7g-5qq3) 🦠 📄 | harbor-mist-web (npm) | unknown | harbor-mist-web = 1.0.0 / = 1.0.1 / = 1.0.2 / = 1.0.3 / = 1.0.4 | 無修復版 |
 | [GHSA-x5h2-36v3-jhqv](entries/ghsa/GHSA-x5h2-36v3-jhqv) 🦠 📄 | eslint-plugin-intelligent-network (npm) | unknown | eslint-plugin-intelligent-network = 1.0.0 | 無修復版 |
+| [CVE-2017-5982](entries/2017/000000/CVE-2017-5982) 🔥 📄 | Kodi Chorus2 add-on | 3.0 7.5 (NVD) | Chorus2 2.4.2 add-on for Kodi | 無修復版公開資料（GHSA 未載 first_patched_version） |
+| [CVE-2019-0221](entries/2019/000000/CVE-2019-0221) 🔥 📄 | Apache Tomcat SSI | 3.0 6.1 (NVD) | Apache Tomcat 9.0.0.M1–9.0.0.17、8.5.0–8.5.39、7.0.0–7.0.93（SSI 啟用時） | 9.0.17／8.5.40／7.0.94 |
+| [CVE-2025-66516](entries/2025/060000/CVE-2025-66516) 🔥 📄 | Apache Tika | 3.1 9.8 (NVD); 3.1 8.4 (Apache) | tika-core 1.13–3.2.1、tika-pdf-module 2.0.0–3.2.1、tika-parsers 1.13–1.28.5 | tika-core／tika-parser-pdf-module 3.2.2；tika-parsers 2.0.0 |
+| [GHSA-33wr-27gg-5fjc](entries/ghsa/GHSA-33wr-27gg-5fjc) 🦠 📄 | moontasks-lite (npm) | unknown | moontasks-lite = 0.1.6 | 無修復版 |
 
 ### 資料庫 (67)
 
@@ -2257,7 +2271,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### 作業系統 / 系統 / DevOps (225)
+### 作業系統 / 系統 / DevOps (226)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2486,6 +2500,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2022-32793](entries/2022/030000/CVE-2022-32793) 🔥 📄 | Apple macOS/iOS/iPadOS/tvOS/watchOS | 3.1 7.5 (GHSA) | macOS Monterey 12.5 前、iOS/iPadOS 15.6 前、tvOS 15.6 前、watchOS 8.7 前 | macOS Monterey 12.5、iOS/iPadOS 15.6、tvOS 15.6、watchOS 8.7 |
 | [CVE-2024-37152](entries/2024/030000/CVE-2024-37152) 🔥 📄 | Argo CD | 3.1 5.3 (GHSA) | 2.9.3–2.9.16、2.10.0–2.10.11、2.11.0–2.11.2 | 2.9.17、2.10.12、2.11.3 |
 | [CVE-2026-123910](entries/2026/120000/CVE-2026-123910) 🔥 📄 | VMware ESX (I/O filter service) | 3.1 9.8 (Broadcom) | VMware ESX 9.1.x.x、9.0.x.x、8.0（VCF／VVF／Telco Cloud Platform 所含 ESX 同受影響）；ESX 7.0 僅 extended support | ESXi-9.1.2.0-25946735（9.1.x.x）、ESXi-9.0.2.0200-25953133（9.0.x.x）、ESXi80U3m-25926933（8.0）、VMware Cloud Foundation 5.2.5（5.x）、KB463501（Telco Cloud Platform 5.0.x／5.1.x）；ESX 7.0 聯繫 Broadcom（extended support）。通告 VMSA-2026-0011（2026-11-24） |
+| [CVE-2020-17526](entries/2020/010000/CVE-2020-17526) 🔥 📄 | Apache Airflow Webserver | 3.1 7.7 (NVD) | Apache Airflow < 1.10.14（預設配置） | 1.10.14 |
 
 
 點進 CVE 目錄查看詳細內容與引用。
