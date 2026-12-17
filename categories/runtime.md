@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (536)
+# Runtime / Framework / Browser (556)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (536)
+### Runtime / Framework / Browser (556)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -542,3 +542,23 @@
 | [CVE-2019-0221](../entries/2019/000000/CVE-2019-0221) 🔥 📄 | Apache Tomcat SSI | 3.0 6.1 (NVD) | Apache Tomcat 9.0.0.M1–9.0.0.17、8.5.0–8.5.39、7.0.0–7.0.93（SSI 啟用時） | 9.0.17／8.5.40／7.0.94 |
 | [CVE-2025-66516](../entries/2025/060000/CVE-2025-66516) 🔥 📄 | Apache Tika | 3.1 9.8 (NVD); 3.1 8.4 (Apache) | tika-core 1.13–3.2.1、tika-pdf-module 2.0.0–3.2.1、tika-parsers 1.13–1.28.5 | tika-core／tika-parser-pdf-module 3.2.2；tika-parsers 2.0.0 |
 | [GHSA-33wr-27gg-5fjc](../entries/ghsa/GHSA-33wr-27gg-5fjc) 🦠 📄 | moontasks-lite (npm) | unknown | moontasks-lite = 0.1.6 | 無修復版 |
+| [GHSA-2w9w-2g9v-8w3q](../entries/ghsa/GHSA-2w9w-2g9v-8w3q) 🦠 📄 | solaveni (npm) | unknown | solaveni = 1.0.0 | 無修復版 |
+| [GHSA-37qx-gpfc-wh82](../entries/ghsa/GHSA-37qx-gpfc-wh82) 🦠 📄 | request-id-logging (PyPI) | unknown | request-id-logging = 1.6.0 | 無修復版 |
+| [GHSA-4wjx-328p-vgjv](../entries/ghsa/GHSA-4wjx-328p-vgjv) 🦠 📄 | github.com/dimetro-only/slv (Go) | unknown | github.com/dimetro-only/slv > 0 | 無修復版 |
+| [GHSA-56q7-3c25-r452](../entries/ghsa/GHSA-56q7-3c25-r452) 🦠 📄 | willowmere-flint (npm) | unknown | willowmere-flint = 1.0.0 | 無修復版 |
+| [GHSA-6vg7-v3rm-p47r](../entries/ghsa/GHSA-6vg7-v3rm-p47r) 🦠 📄 | github.com/jack8960/guuidx (Go) | unknown | github.com/jack8960/guuidx > 0 | 無修復版 |
+| [GHSA-833g-c385-g53x](../entries/ghsa/GHSA-833g-c385-g53x) 🦠 📄 | github.com/etherdev12/go-rpc (Go) | unknown | github.com/etherdev12/go-rpc >= 0.1.3 | 無修復版 |
+| [GHSA-8357-cx2g-qvq9](../entries/ghsa/GHSA-8357-cx2g-qvq9) 🦠 📄 | noraveli (npm) | unknown | noraveli = 1.0.0 | 無修復版 |
+| [GHSA-85cv-v3rh-hvj4](../entries/ghsa/GHSA-85cv-v3rh-hvj4) 🦠 📄 | stonebrook-amber (npm) | unknown | stonebrook-amber = 1.0.0 | 無修復版 |
+| [GHSA-8qr8-jvf5-xgq3](../entries/ghsa/GHSA-8qr8-jvf5-xgq3) 🦠 📄 | httpx-retry-kit (PyPI) | unknown | httpx-retry-kit = 1.6.0 | 無修復版 |
+| [GHSA-8rxw-rjj5-9gff](../entries/ghsa/GHSA-8rxw-rjj5-9gff) 🦠 📄 | selvoro (npm) | unknown | selvoro = 1.0.0 | 無修復版 |
+| [GHSA-c868-r8q9-g695](../entries/ghsa/GHSA-c868-r8q9-g695) 🦠 📄 | dynamoveto (npm) | unknown | dynamoveto = 1.0.0、dynamoveto = 1.0.1 | 無修復版 |
+| [GHSA-g59f-wrhj-gxg9](../entries/ghsa/GHSA-g59f-wrhj-gxg9) 🦠 📄 | sorrelbank-quartz (npm) | unknown | sorrelbank-quartz = 1.0.0 | 無修復版 |
+| [GHSA-gjrm-264j-m64x](../entries/ghsa/GHSA-gjrm-264j-m64x) 🦠 📄 | neravelo (npm) | unknown | neravelo = 1.0.0 | 無修復版 |
+| [GHSA-h4wg-7598-h92j](../entries/ghsa/GHSA-h4wg-7598-h92j) 🦠 📄 | marshvale-lichen (npm) | unknown | marshvale-lichen = 1.0.0 | 無修復版 |
+| [GHSA-jgwh-pw96-9w8c](../entries/ghsa/GHSA-jgwh-pw96-9w8c) 🦠 📄 | velnori (npm) | unknown | velnori = 1.0.0 | 無修復版 |
+| [GHSA-r3wh-m755-45gq](../entries/ghsa/GHSA-r3wh-m755-45gq) 🦠 📄 | ttl-cache-py (PyPI) | unknown | ttl-cache-py = 1.6.0 | 無修復版 |
+| [GHSA-r74c-fw8r-gpv8](../entries/ghsa/GHSA-r74c-fw8r-gpv8) 🦠 📄 | @dead.internet/hal-ai (npm) | unknown | @dead.internet/hal-ai = 1.0.0 | 無修復版 |
+| [GHSA-rw2r-43h2-2rc2](../entries/ghsa/GHSA-rw2r-43h2-2rc2) 🦠 📄 | tronspec (PyPI) | unknown | tronspec = 0.0.1 | 無修復版 |
+| [GHSA-vmj7-6p36-m9gv](../entries/ghsa/GHSA-vmj7-6p36-m9gv) 🦠 📄 | taviren (npm) | unknown | taviren = 1.0.0 | 無修復版 |
+| [GHSA-w255-xfx8-f3hr](../entries/ghsa/GHSA-w255-xfx8-f3hr) 🦠 📄 | norvella-cove (npm) | unknown | norvella-cove = 1.0.0 | 無修復版 |
