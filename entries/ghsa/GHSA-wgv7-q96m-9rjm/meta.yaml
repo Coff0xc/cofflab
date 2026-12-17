@@ -1,0 +1,23 @@
+id: GHSA-wgv7-q96m-9rjm
+category: runtime
+aliases: []
+product: '@dexwilt/node-fetch (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@dexwilt/node-fetch >= 0'
+fixed: 無修復版
+advisory:
+- name: GHSA-wgv7-q96m-9rjm
+  url: https://github.com/advisories/GHSA-wgv7-q96m-9rjm
+  published: '2026-12-17'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware）：@dexwilt/node-fetch
+  >= 0（npm）為惡意包，通告正文為 npm 通用處置說明（已安裝或執行該包的電腦應視為完全淪陷、立即自另一台電腦輪換全部密鑰並移除該包），未載具體惡意行為。通告無修復版本。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。Repro 2026-12-17：通告快照核對吻合（type=malware、CWE-506、@dexwilt/node-fetch >= 0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-17'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
