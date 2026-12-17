@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-17): 2448 entries, 2539 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-17): 2450 entries, 2541 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4271,6 +4271,9 @@ CVE-2026-151622
 CVE-2026-151623
   sources/limou89-report        license unknown
                                 https://github.com/limou89/vul/blob/main/Linksys_E2500_tmUnblock.cgi_Authentication_Bypass.md
+CVE-2026-151754
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-8xmx-7x96-g4qg
 CVE-2026-15176
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5522,6 +5525,9 @@ CVE-2026-73532
 CVE-2026-73533
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-73533
+CVE-2026-73570
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-jqh7-pchh-v74j
 CVE-2026-73653
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-73653
