@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-r3wh-m755-45gq",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-r3wh-m755-45gq",
+  "html_url": "https://github.com/advisories/GHSA-r3wh-m755-45gq",
+  "summary": "Malicious code in ttl-cache-py (PyPI)",
+  "description": "## Source: kam193 (5648a87c2803273cca61a203f5b19ee6cb2cf5e495a830b627eb4f0ddf5f5a77)\nDuring import the package fingerprints the environment and exfiltrates sensitive files based on the list from C2. Eventually it can also execute code downloaded from C2 server.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-ttl-cache-py\n\n\nReasons (based on the campaign):\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - The package contains code to detect if it is running in a sandbox environment.\n\n\n - Downloads and executes a remote malicious script.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/3c58b95d2519df787966ada5c7447a5b807abe1d/osv/malicious/pypi/ttl-cache-py/MAL-2026-21953.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-r3wh-m755-45gq",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/ttl-cache-py",
+    "https://github.com/ossf/malicious-packages/blob/3c58b95d2519df787966ada5c7447a5b807abe1d/osv/malicious/pypi/ttl-cache-py/MAL-2026-21953.json",
+    "https://github.com/advisories/GHSA-r3wh-m755-45gq"
+  ],
+  "published_at": "2026-12-17T09:30:39Z",
+  "updated_at": "2026-12-17T09:30:42Z",
+  "github_reviewed_at": "2026-12-17T09:30:39Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "ttl-cache-py"
+      },
+      "vulnerable_version_range": "= 1.6.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
