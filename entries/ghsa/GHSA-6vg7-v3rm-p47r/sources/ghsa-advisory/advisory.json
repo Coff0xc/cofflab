@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-6vg7-v3rm-p47r",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-6vg7-v3rm-p47r",
+  "html_url": "https://github.com/advisories/GHSA-6vg7-v3rm-p47r",
+  "summary": "Malicious code in github.com/jack8960/guuidx (Go)",
+  "description": "The module declares package uuid, the name github.com/google/uuid uses. startup.go adds an init() that waits 15 seconds, downloads hxxp://prd.biya[.]eu:18000/uuid to /tmp/uuid, makes the file executable and runs it. This happens at the start of any program that imports the package. The only version is v1.6.0.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/e8b373c269f177b0eec309b15271109f37dfeda8/osv/malicious/go/github.com/jack8960/guuidx/MAL-2026-21956.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-6vg7-v3rm-p47r",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/e8b373c269f177b0eec309b15271109f37dfeda8/osv/malicious/go/github.com/jack8960/guuidx/MAL-2026-21956.json",
+    "https://github.com/advisories/GHSA-6vg7-v3rm-p47r"
+  ],
+  "published_at": "2026-12-17T09:30:39Z",
+  "updated_at": "2026-12-17T09:30:49Z",
+  "github_reviewed_at": "2026-12-17T09:30:39Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "go",
+        "name": "github.com/jack8960/guuidx"
+      },
+      "vulnerable_version_range": "> 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
