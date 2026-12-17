@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-17T09:51:51Z",
+  "generated": "2026-12-17T10:41:58Z",
   "kev_catalog_version": "2026.12.16",
-  "entries": 2439,
+  "entries": 2440,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7,
     "kev_disclosed_to_added_n": 183,
@@ -121240,6 +121240,51 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-w255-xfx8-f3hr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-qw4q-vmfr-32h2",
+      "product": {
+        "en": "@manbaout-08/dsh-virtual-desktop (npm)",
+        "zh-TW": "@manbaout-08/dsh-virtual-desktop (npm)"
+      },
+      "score": "unknown",
+      "affected": "@manbaout-08/dsh-virtual-desktop = 0.5.36",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-qw4q-vmfr-32h2",
           "license": "unknown"
         }
       ]

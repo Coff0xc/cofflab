@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (556)
+# Runtime / Framework / Browser (557)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (556)
+### Runtime / Framework / Browser (557)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -562,3 +562,4 @@
 | [GHSA-rw2r-43h2-2rc2](../entries/ghsa/GHSA-rw2r-43h2-2rc2) 🦠 📄 | tronspec (PyPI) | unknown | tronspec = 0.0.1 | 無修復版 |
 | [GHSA-vmj7-6p36-m9gv](../entries/ghsa/GHSA-vmj7-6p36-m9gv) 🦠 📄 | taviren (npm) | unknown | taviren = 1.0.0 | 無修復版 |
 | [GHSA-w255-xfx8-f3hr](../entries/ghsa/GHSA-w255-xfx8-f3hr) 🦠 📄 | norvella-cove (npm) | unknown | norvella-cove = 1.0.0 | 無修復版 |
+| [GHSA-qw4q-vmfr-32h2](../entries/ghsa/GHSA-qw4q-vmfr-32h2) 🦠 📄 | @manbaout-08/dsh-virtual-desktop (npm) | unknown | @manbaout-08/dsh-virtual-desktop = 0.5.36 | 無修復版 |
