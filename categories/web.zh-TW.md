@@ -1,8 +1,8 @@
-# Web / CMS（759）
+# Web / CMS（760）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (759)
+### Web / CMS (760)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -765,3 +765,4 @@
 | [CVE-2026-86934](../entries/2026/080000/CVE-2026-86934) 🔥 📄 | Claris FileMaker Server (Web Publishing Engine) | 3.1 9.1 (GHSA) | FileMaker Server 26.0.3 前 | 26.0.3 |
 | [CVE-2026-120523](../entries/2026/120000/CVE-2026-120523) | UserPro - Community and User Profile WordPress Plugin | 3.1 9.8 (Wordfence) | UserPro <= 5.1.17（Facebook Connect 啟用時） | 5.1.18（PoC README 載；GHSA/NVD 未載修復版） |
 | [CVE-2026-25856](../entries/2026/020000/CVE-2026-25856) 🔥 📄 | OpenBullet2 | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | OpenBullet2 <= 0.3.2 | 無修復版公開資料（GHSA 未載 first_patched_version） |
+| [CVE-2026-154269](../entries/2026/150000/CVE-2026-154269) 🔥 | Drupal core JSON:API module | unknown | Drupal core（JSON:API 模組啟用時）<10.6.24、>=11.0.0 <11.4.15、>=11.5.0 <11.5.1、>=12.0.0 <12.0.1 | 10.6.24／11.4.15／11.5.1／12.0.1（SA-CORE-2026-020） |
