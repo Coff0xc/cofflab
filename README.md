@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (761)](categories/web.md)
 - [AI / LLM (202)](categories/ai.md)
 - [Network & Security (631)](categories/net.md)
-- [Runtime / Framework / Browser (571)](categories/runtime.md)
+- [Runtime / Framework / Browser (576)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (226)](categories/os.md)
 <!-- categories:end -->
@@ -1663,7 +1663,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-151754](entries/2026/150000/CVE-2026-151754) 🔥 📄 | Barracuda Email Security Gateway (ESG) | 4.0 9.2 (Mandiant) | ESG firmware <9.4.0.033（9.1.x 及更早須先升 9.4.0.033 才收得到修復） | 9.4.0.033／安全補丁 BNSF-40690 |
 | [CVE-2026-133146](entries/2026/130000/CVE-2026-133146) 🔥 📄 | Ping Identity PingAM | 4.0 9.5 (Ping Identity (CNA)) | PingAM 7.0.0–7.0.2、7.1.0–7.1.4、7.2.0–7.2.2、7.3.0–7.3.3、7.4.0–7.4.2、7.5.0–7.5.3、8.0.0–8.0.2、8.1.0–8.1.1（預設未強化自架部署且 top-level realm 暴露自助註冊 journey 者） | 依廠商通告 SECADV202609 升級（CVE 記錄未載修復版號，廠商通告頁需登入） |
 
-### Runtime / Framework / Browser (571)
+### Runtime / Framework / Browser (576)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2238,6 +2238,11 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-253g-xm2p-f65x](entries/ghsa/GHSA-253g-xm2p-f65x) 🦠 📄 | pyhrev200 (PyPI) | unknown | pyhrev200 = 1.0.0 | 無修復版 |
 | [GHSA-8r33-8vmg-g3c8](entries/ghsa/GHSA-8r33-8vmg-g3c8) 🦠 📄 | pyhrev201 (PyPI) | unknown | pyhrev201 = 1.0.0 | 無修復版 |
 | [GHSA-944x-43mc-7ww5](entries/ghsa/GHSA-944x-43mc-7ww5) 🦠 📄 | pysyshelper201 (PyPI) | unknown | pysyshelper201 = 1.0.4 | 無修復版 |
+| [CVE-2026-143945](entries/2026/140000/CVE-2026-143945) 📄 | Node.js (V8 JSON parser) | 3.0 9.8 (GHSA) | Node.js 26.x（公開 PoC 載 26.0.0–26.15.0） | Node.js 26.15.1（公開 PoC README 載；GHSA 未載修復版） |
+| [GHSA-324g-qwcj-m5gm](entries/ghsa/GHSA-324g-qwcj-m5gm) 🦠 📄 | @dexwilt/mf-node (npm) | unknown | @dexwilt/mf-node >= 0 | 無修復版 |
+| [GHSA-5pqr-qqj5-53w4](entries/ghsa/GHSA-5pqr-qqj5-53w4) 🦠 📄 | @tabrex/bs58 (npm) | unknown | @tabrex/bs58 >= 0 | 無修復版 |
+| [GHSA-gx23-hfcw-wwgf](entries/ghsa/GHSA-gx23-hfcw-wwgf) 🦠 📄 | @tabrex/helius-sdk (npm) | unknown | @tabrex/helius-sdk >= 0 | 無修復版 |
+| [GHSA-wgv7-q96m-9rjm](entries/ghsa/GHSA-wgv7-q96m-9rjm) 🦠 📄 | @dexwilt/node-fetch (npm) | unknown | @dexwilt/node-fetch >= 0 | 無修復版 |
 
 ### Database (67)
 

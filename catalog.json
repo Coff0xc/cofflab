@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-17T21:43:37Z",
+  "generated": "2026-12-17T23:42:58Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2458,
+  "entries": 2463,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
     "kev_disclosed_to_added_n": 186,
@@ -122141,6 +122141,241 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-944x-43mc-7ww5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-143945",
+      "product": {
+        "en": "Node.js (V8 JSON parser)",
+        "zh-TW": "Node.js (V8 JSON parser)"
+      },
+      "score": "3.0 9.8 (GHSA)",
+      "affected": "Node.js 26.x（公開 PoC 載 26.0.0–26.15.0）",
+      "fixed": "Node.js 26.15.1（公開 PoC README 載；GHSA 未載修復版）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [
+        "crash",
+        "dos",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-x786-6gw9-p85p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-324g-qwcj-m5gm",
+      "product": {
+        "en": "@dexwilt/mf-node (npm)",
+        "zh-TW": "@dexwilt/mf-node (npm)"
+      },
+      "score": "unknown",
+      "affected": "@dexwilt/mf-node >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-324g-qwcj-m5gm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-5pqr-qqj5-53w4",
+      "product": {
+        "en": "@tabrex/bs58 (npm)",
+        "zh-TW": "@tabrex/bs58 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@tabrex/bs58 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-5pqr-qqj5-53w4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-gx23-hfcw-wwgf",
+      "product": {
+        "en": "@tabrex/helius-sdk (npm)",
+        "zh-TW": "@tabrex/helius-sdk (npm)"
+      },
+      "score": "unknown",
+      "affected": "@tabrex/helius-sdk >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-gx23-hfcw-wwgf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-wgv7-q96m-9rjm",
+      "product": {
+        "en": "@dexwilt/node-fetch (npm)",
+        "zh-TW": "@dexwilt/node-fetch (npm)"
+      },
+      "score": "unknown",
+      "affected": "@dexwilt/node-fetch >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wgv7-q96m-9rjm",
           "license": "unknown"
         }
       ]
