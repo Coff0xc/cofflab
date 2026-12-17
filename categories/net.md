@@ -1,8 +1,8 @@
-# Network & Security (630)
+# Network & Security (631)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (630)
+### Network & Security (631)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -636,3 +636,4 @@
 | [CVE-2026-123807](../entries/2026/120000/CVE-2026-123807) 🔥 📄 | Signal K Server | 3.1 9.8 (GHSA) | signalk-server >= 2.0.0, < 2.34.0；@signalk/resources-provider >= 1.0.0, < 1.5.3 | signalk-server 2.34.0；@signalk/resources-provider 1.5.3 |
 | [CVE-2026-73570](../entries/2026/070000/CVE-2026-73570) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 8.9 (GHSA) | ZCS <10.1.20（且已安裝可選 zimbra-snmp 套件、啟用 SNMP 通知者） | 10.1.20（2026-07-20 發布） |
 | [CVE-2026-151754](../entries/2026/150000/CVE-2026-151754) 🔥 📄 | Barracuda Email Security Gateway (ESG) | 4.0 9.2 (Mandiant) | ESG firmware <9.4.0.033（9.1.x 及更早須先升 9.4.0.033 才收得到修復） | 9.4.0.033／安全補丁 BNSF-40690 |
+| [CVE-2026-133146](../entries/2026/130000/CVE-2026-133146) 🔥 📄 | Ping Identity PingAM | 4.0 9.5 (Ping Identity (CNA)) | PingAM 7.0.0–7.0.2、7.1.0–7.1.4、7.2.0–7.2.2、7.3.0–7.3.3、7.4.0–7.4.2、7.5.0–7.5.3、8.0.0–8.0.2、8.1.0–8.1.1（預設未強化自架部署且 top-level realm 暴露自助註冊 journey 者） | 依廠商通告 SECADV202609 升級（CVE 記錄未載修復版號，廠商通告頁需登入） |
