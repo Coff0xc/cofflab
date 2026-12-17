@@ -1,0 +1,25 @@
+id: GHSA-253g-xm2p-f65x
+category: runtime
+aliases: []
+product: pyhrev200 (PyPI)
+vendor: PyPI
+cwe:
+- CWE-506
+affected: pyhrev200 = 1.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-253g-xm2p-f65x
+  url: https://github.com/advisories/GHSA-253g-xm2p-f65x
+  published: '2026-12-17'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。OpenSSF malicious-packages
+  通告（MAL-2026-22004，來源 kam193，戰役 2026-12-pyhrev99）：pyhrev200 = 1.0.0（PyPI）使用特製 build
+  backend，安裝期間在本地系統植入後門或外洩敏感資料（環境變數、Telegram Bot token 與選定檔案），經 Telegram Bot 外連。通告無修復版本。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。Repro 2026-12-17：通告快照核對吻合（type=malware、CWE-506、pyhrev200 = 1.0.0、無修復版），判
+  Partial；惡意包未執行。
+collected: '2026-12-17'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
