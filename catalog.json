@@ -1,8 +1,8 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-17T16:42:44Z",
+  "generated": "2026-12-17T17:41:25Z",
   "kev_catalog_version": "2026.12.16",
-  "entries": 2446,
+  "entries": 2448,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7,
     "kev_disclosed_to_added_n": 183,
@@ -121572,6 +121572,96 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-rwvx-m6pq-9hhq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9x75-j8rc-73pg",
+      "product": {
+        "en": "@etherprojects/logger (npm)",
+        "zh-TW": "@etherprojects/logger (npm)"
+      },
+      "score": "unknown",
+      "affected": "@etherprojects/logger >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-9x75-j8rc-73pg",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-wfmp-hq6m-rvfr",
+      "product": {
+        "en": "@logforge/pino-pretty-logger (npm)",
+        "zh-TW": "@logforge/pino-pretty-logger (npm)"
+      },
+      "score": "unknown",
+      "affected": "@logforge/pino-pretty-logger >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wfmp-hq6m-rvfr",
           "license": "unknown"
         }
       ]
