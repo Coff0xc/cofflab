@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（557）
+# 運行環境 / 框架 / 瀏覽器（562）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (557)
+### 運行環境 / 框架 / 瀏覽器 (562)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -563,3 +563,8 @@
 | [GHSA-vmj7-6p36-m9gv](../entries/ghsa/GHSA-vmj7-6p36-m9gv) 🦠 📄 | taviren (npm) | unknown | taviren = 1.0.0 | 無修復版 |
 | [GHSA-w255-xfx8-f3hr](../entries/ghsa/GHSA-w255-xfx8-f3hr) 🦠 📄 | norvella-cove (npm) | unknown | norvella-cove = 1.0.0 | 無修復版 |
 | [GHSA-qw4q-vmfr-32h2](../entries/ghsa/GHSA-qw4q-vmfr-32h2) 🦠 📄 | @manbaout-08/dsh-virtual-desktop (npm) | unknown | @manbaout-08/dsh-virtual-desktop = 0.5.36 | 無修復版 |
+| [GHSA-3p27-qm8r-qh64](../entries/ghsa/GHSA-3p27-qm8r-qh64) 🦠 📄 | boevtracker-frontend (npm) | unknown | boevtracker-frontend >= 0 | 無修復版 |
+| [GHSA-3wfc-4h6j-3r2f](../entries/ghsa/GHSA-3wfc-4h6j-3r2f) 🦠 📄 | @asuly/check-logger (npm) | unknown | @asuly/check-logger >= 0 | 無修復版 |
+| [GHSA-76xx-88x9-9qp8](../entries/ghsa/GHSA-76xx-88x9-9qp8) 🦠 📄 | wyverent (npm) | unknown | wyverent >= 0 | 無修復版 |
+| [GHSA-83pf-r3jc-hp3m](../entries/ghsa/GHSA-83pf-r3jc-hp3m) 🦠 📄 | store-topstraching-by (npm) | unknown | store-topstraching-by >= 0 | 無修復版 |
+| [GHSA-rwvx-m6pq-9hhq](../entries/ghsa/GHSA-rwvx-m6pq-9hhq) 🦠 📄 | boevtracker-backend (npm) | unknown | boevtracker-backend >= 0 | 無修復版 |
