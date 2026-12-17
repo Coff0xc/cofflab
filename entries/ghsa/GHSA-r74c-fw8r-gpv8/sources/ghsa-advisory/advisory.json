@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-r74c-fw8r-gpv8",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-r74c-fw8r-gpv8",
+  "html_url": "https://github.com/advisories/GHSA-r74c-fw8r-gpv8",
+  "summary": "Malicious code in @dead.internet/hal-ai (npm)",
+  "description": "Malicious package. `@dead.internet/hal-ai` is a third republish of the HAL \"personal AI assistant\" already reported as @l4sagna/hal-assistant (MAL-2026-21830) and @dead.internet.company/hal-assistant (MAL-2026-21828), under a new npm account (dead.internet) and scope. The hal command starts a local web server on port 7777 and opens a browser page. As in the earlier packages, the page hard-codes the backend le5t6sle[.]basicdeploy[.]com and passes the user's session token to the local server's /local/auth route. dist/server.js is the same server again obfuscated with javascript-obfuscator (string array with RC4 string encoding). The README now names the backend-driven operations admin_listdir, admin_readfile and admin_download, which in the earlier packages let the backend list any directory, read any file and download any file from the user's machine with no path restriction or confirmation. bin/hal.js is byte-identical to the one in @dead.internet.company/hal-assistant; dist/public/index.html differs only in styling and keeps the same backend and auth flow. package.json names no source repository and declares a dependency on the package itself. There is no install script; the behaviour starts when the user runs the hal command and signs in. Version 1.0.0 was published on 2026-12-16 at about 00:00 UTC. The 0.0.0-stage entry is npm's publish placeholder and does not contain the code. The tarball was read statically and matches the registry shasum; nothing was executed and the backend was not contacted.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/0a5aef34cded6b078d4fcc912a992a59e8a89089/osv/malicious/npm/@dead.internet/hal-ai/MAL-2026-21958.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-r74c-fw8r-gpv8",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/0a5aef34cded6b078d4fcc912a992a59e8a89089/osv/malicious/npm/@dead.internet/hal-ai/MAL-2026-21958.json",
+    "https://github.com/advisories/GHSA-r74c-fw8r-gpv8"
+  ],
+  "published_at": "2026-12-17T09:30:38Z",
+  "updated_at": "2026-12-17T09:30:49Z",
+  "github_reviewed_at": "2026-12-17T09:30:38Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@dead.internet/hal-ai"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
