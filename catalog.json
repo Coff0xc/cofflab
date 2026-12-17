@@ -1,16 +1,16 @@
 {
   "schema_version": "1.2",
-  "generated": "2026-12-17T06:51:50Z",
+  "generated": "2026-12-17T07:43:32Z",
   "kev_catalog_version": "2026.12.16",
-  "entries": 2418,
+  "entries": 2419,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7,
     "kev_disclosed_to_added_n": 183,
     "kev_population": 191,
     "kev_missing_dates": 8,
-    "wild_reported_to_ingested_median_days": 11.0,
-    "wild_reported_to_ingested_n": 120,
-    "wild_population": 140,
+    "wild_reported_to_ingested_median_days": 10,
+    "wild_reported_to_ingested_n": 121,
+    "wild_population": 141,
     "wild_missing_dates": 20
   },
   "items": [
@@ -43756,6 +43756,55 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-w8vj-qcv3-4w36",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-154269",
+      "product": {
+        "en": "Drupal core JSON:API module",
+        "zh-TW": "Drupal core JSON:API module"
+      },
+      "score": "unknown",
+      "affected": "Drupal core（JSON:API 模組啟用時）<10.6.24、>=11.0.0 <11.4.15、>=11.5.0 <11.5.1、>=12.0.0 <12.0.1",
+      "fixed": "10.6.24／11.4.15／11.5.1／12.0.1（SA-CORE-2026-020）",
+      "category": "web",
+      "cvss": [],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "leak",
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": true,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-17",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-16",
+        "patch_available": null,
+        "ingested": "2026-12-17"
+      },
+      "sources": [
+        {
+          "id": "dinosn-poc",
+          "upstream": "https://github.com/dinosn/CVE-2026-154269",
           "license": "unknown"
         }
       ]
