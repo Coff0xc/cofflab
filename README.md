@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (761)](categories/web.md)
 - [AI / LLM (203)](categories/ai.md)
 - [Network & Security (631)](categories/net.md)
-- [Runtime / Framework / Browser (585)](categories/runtime.md)
+- [Runtime / Framework / Browser (586)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (226)](categories/os.md)
 <!-- categories:end -->
@@ -1664,7 +1664,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-151754](entries/2026/150000/CVE-2026-151754) 🔥 📄 | Barracuda Email Security Gateway (ESG) | 4.0 9.2 (Mandiant) | ESG firmware <9.4.0.033（9.1.x 及更早須先升 9.4.0.033 才收得到修復） | 9.4.0.033／安全補丁 BNSF-40690 |
 | [CVE-2026-133146](entries/2026/130000/CVE-2026-133146) 🔥 📄 | Ping Identity PingAM | 4.0 9.5 (Ping Identity (CNA)) | PingAM 7.0.0–7.0.2、7.1.0–7.1.4、7.2.0–7.2.2、7.3.0–7.3.3、7.4.0–7.4.2、7.5.0–7.5.3、8.0.0–8.0.2、8.1.0–8.1.1（預設未強化自架部署且 top-level realm 暴露自助註冊 journey 者） | 依廠商通告 SECADV202609 升級（CVE 記錄未載修復版號，廠商通告頁需登入） |
 
-### Runtime / Framework / Browser (585)
+### Runtime / Framework / Browser (586)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2253,6 +2253,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-q72c-ww2g-7f34](entries/ghsa/GHSA-q72c-ww2g-7f34) 🦠 📄 | tailwind-animated-css-plugin (npm) | unknown | tailwind-animated-css-plugin >= 0 | 無修復版 |
 | [GHSA-3j8q-377f-8vwg](entries/ghsa/GHSA-3j8q-377f-8vwg) 🦠 📄 | flexi-r9x (npm) | unknown | flexi-r9x >= 0 | 無修復版 |
 | [GHSA-g292-fpj8-9cxj](entries/ghsa/GHSA-g292-fpj8-9cxj) 🦠 📄 | @aronnaxlin/hop-darwin-arm64 (npm) | unknown | @aronnaxlin/hop-darwin-arm64 = 0.1.0-preview.3 | 無修復版 |
+| [GHSA-3phj-75fw-f6r8](entries/ghsa/GHSA-3phj-75fw-f6r8) 🦠 📄 | @aronnaxlin/hop-darwin-x64 (npm) | unknown | @aronnaxlin/hop-darwin-x64 = 0.1.0-preview.3 | 無修復版 |
 
 ### Database (67)
 
