@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T06:42:15Z",
+  "generated": "2026-12-18T07:43:32Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2479,
+  "entries": 2480,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
     "kev_disclosed_to_added_n": 186,
@@ -97917,6 +97917,73 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-rhfc-r2wr-85hh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155217",
+      "product": {
+        "en": "Tenda HG9/HG10",
+        "zh-TW": "Tenda HG9/HG10"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 9.3 (VulDB)",
+      "affected": "Tenda HG9/HG10 3.3.0-250113（HG7_HG9_HG10 家族）",
+      "fixed": "無公開修復版本（截至 2026-12-18）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-306",
+        "CWE-798"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce",
+        "auth-bypass",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-155217",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "vuln-1-report",
+          "upstream": "https://github.com/vuln-1/vuln/blob/main/Tenda/HG10_HG9_V3.3.0-250113/report-1.md",
           "license": "unknown"
         }
       ]
