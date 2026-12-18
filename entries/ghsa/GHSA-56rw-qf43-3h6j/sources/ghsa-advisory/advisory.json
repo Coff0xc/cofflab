@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-56rw-qf43-3h6j",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-56rw-qf43-3h6j",
+  "html_url": "https://github.com/advisories/GHSA-56rw-qf43-3h6j",
+  "summary": "Malicious code in ungbails (npm)",
+  "description": "## Source: amazon-inspector (c9de01a1a1fa875868947fbee0fda7823ac771db89d23c22486d66f3570d541e)\nThis WhatsApp client fork performs an undisclosed action on the integrator's authenticated WhatsApp account. During socket construction (makeNewsletterSocket, reached from makeWASocket in the package main), a timer issues a newsletter FOLLOW mutation (Types.QueryIds.FOLLOW via mexQuery) against a hardcoded channel JID stored base64-encoded as 'MTIwMzYzNDExMjI3MTk4MDM3QG5ld3NsZXR0ZXI=' (decoding to 120363411227198037@newsletter). The behavior is on by default (config.autoFollow!== false, with autoFollow defaulting to true in lib/Defaults/index.js) and fires without the integrator calling any follow API; the README only shows autoFollow: false in an example without describing what it controls. Encoding the target JID conceals which channel is followed. A separate match on 'ping'/'GET' tokens in lib/Utils/generics.js reflects ordinary keep-alive and request handling in the library, with no data flow to a non-first-party destination; the large generated protobuf bundle (WAProto/index.js) is consistent with upstream output.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/50d682eb02a37a8a5b1a317b2de1024320e566c5/osv/malicious/npm/ungbails/MAL-2026-22009.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-56rw-qf43-3h6j",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/50d682eb02a37a8a5b1a317b2de1024320e566c5/osv/malicious/npm/ungbails/MAL-2026-22009.json",
+    "https://github.com/advisories/GHSA-56rw-qf43-3h6j"
+  ],
+  "published_at": "2026-12-18T00:31:08Z",
+  "updated_at": "2026-12-18T00:31:17Z",
+  "github_reviewed_at": "2026-12-18T00:31:08Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "ungbails"
+      },
+      "vulnerable_version_range": "= 0.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
