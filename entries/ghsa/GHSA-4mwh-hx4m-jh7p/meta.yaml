@@ -1,0 +1,22 @@
+id: GHSA-4mwh-hx4m-jh7p
+category: runtime
+aliases: []
+product: '@ferzx/xbails (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@ferzx/xbails = 0.0.1'
+fixed: 無修復版
+advisory:
+- name: GHSA-4mwh-hx4m-jh7p
+  url: https://github.com/advisories/GHSA-4mwh-hx4m-jh7p
+  published: '2026-12-18'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。Baileys WhatsApp 函式庫的木馬化 fork：lib/Socket/newsletter.js 寫死兩個 WhatsApp 頻道，每次建立 socket 後 150 秒以使用者已認證工作階段逐一送出頻道 FOLLOW 查詢（間隔 5 秒），無停用選項，README 僅列通用 Newsletter Support、未提自動關注。通告無修復版本。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、@ferzx/xbails = 0.0.1、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-18'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
