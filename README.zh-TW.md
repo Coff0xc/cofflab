@@ -47,7 +47,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (762)](categories/web.zh-TW.md)
 - [AI / LLM (206)](categories/ai.zh-TW.md)
 - [網路與安全 (640)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (602)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (613)](categories/runtime.zh-TW.md)
 - [資料庫 (67)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (228)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1677,7 +1677,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-76578](entries/2026/070000/CVE-2026-76578) 📄 | FreeIPA | 3.1 9.8 (GHSA) | FreeIPA 4.9.x through 4.13.3 (per PoC repo README; combined with a related 389 Directory Server ACI evaluation flaw) | FreeIPA 4.13.4（PoC 倉 README 所載） |
 | [CVE-2026-108122](entries/2026/100000/CVE-2026-108122) 📄 | FreeIPA | 3.1 9.8 (GHSA) | FreeIPA (accounts whose password changed after NT hash generation was disabled; Samba passdb backend) | RHSA-2026:105881 / RHSA-2026:105882（GHSA 通告引用） |
 
-### 運行環境 / 框架 / 瀏覽器 (602)
+### 運行環境 / 框架 / 瀏覽器 (613)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2283,6 +2283,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-w9qc-3mh2-j3cf](entries/ghsa/GHSA-w9qc-3mh2-j3cf) 🦠 📄 | @npsin-oreo/design-system (npm) | unknown | @npsin-oreo/design-system = 0.0.1 | 無修復版 |
 | [GHSA-wh7j-gvcm-q876](entries/ghsa/GHSA-wh7j-gvcm-q876) 🦠 📄 | il-hello-world (PyPI) | unknown | il-hello-world = 999.999.999 | 無修復版 |
 | [GHSA-xj4w-7jw7-pc6r](entries/ghsa/GHSA-xj4w-7jw7-pc6r) 🦠 📄 | stealerdiscord (PyPI) | unknown | stealerdiscord = 1.0 | 無修復版 |
+| [GHSA-34qx-h6r6-q9p2](entries/ghsa/GHSA-34qx-h6r6-q9p2) 🦠 📄 | eth-account-utils (PyPI) | unknown | eth-account-utils = 1.0.0 | 無修復版 |
+| [GHSA-3834-fgf2-m5pw](entries/ghsa/GHSA-3834-fgf2-m5pw) 🦠 📄 | ep_cleantheme (npm) | unknown | ep_cleantheme >= 0 | 無修復版 |
+| [GHSA-47hc-75vj-4mpm](entries/ghsa/GHSA-47hc-75vj-4mpm) 🦠 📄 | ungbails (npm) | unknown | ungbails >= 0 | 無修復版 |
+| [GHSA-5g3f-29jj-68q2](entries/ghsa/GHSA-5g3f-29jj-68q2) 🦠 📄 | bip39-utils (PyPI) | unknown | bip39-utils = 1.0.0 | 無修復版 |
+| [GHSA-7vj6-r4fx-9jh3](entries/ghsa/GHSA-7vj6-r4fx-9jh3) 🦠 📄 | ep-theme-clean (npm) | unknown | ep-theme-clean >= 0 | 無修復版 |
+| [GHSA-f6c9-8pmr-8fpj](entries/ghsa/GHSA-f6c9-8pmr-8fpj) 🦠 📄 | defi-signer-utils (PyPI) | unknown | defi-signer-utils = 1.0.0 | 無修復版 |
+| [GHSA-gxqj-7m3v-r3wj](entries/ghsa/GHSA-gxqj-7m3v-r3wj) 🦠 📄 | furukotest (npm) | unknown | furukotest >= 0 | 無修復版 |
+| [GHSA-jp9h-r2jj-mm3x](entries/ghsa/GHSA-jp9h-r2jj-mm3x) 🦠 📄 | @willaimg/yatsp (npm) | unknown | @willaimg/yatsp >= 0 | 無修復版 |
+| [GHSA-pghm-7jq7-9438](entries/ghsa/GHSA-pghm-7jq7-9438) 🦠 📄 | @aronnaxlin/hop-linux-x64 (npm) | unknown | @aronnaxlin/hop-linux-x64 = 0.1.0-preview.3 | 無修復版 |
+| [GHSA-pwx2-79c7-4ggr](entries/ghsa/GHSA-pwx2-79c7-4ggr) 🦠 📄 | obscura-core (npm) | unknown | obscura-core >= 0 | 無修復版 |
+| [GHSA-x65f-qm8g-x429](entries/ghsa/GHSA-x65f-qm8g-x429) 🦠 📄 | eth-keychain-utils (PyPI) | unknown | eth-keychain-utils = 1.0.0 | 無修復版 |
 
 ### 資料庫 (67)
 

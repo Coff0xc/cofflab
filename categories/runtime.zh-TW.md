@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（602）
+# 運行環境 / 框架 / 瀏覽器（613）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (602)
+### 運行環境 / 框架 / 瀏覽器 (613)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -608,3 +608,14 @@
 | [GHSA-w9qc-3mh2-j3cf](../entries/ghsa/GHSA-w9qc-3mh2-j3cf) 🦠 📄 | @npsin-oreo/design-system (npm) | unknown | @npsin-oreo/design-system = 0.0.1 | 無修復版 |
 | [GHSA-wh7j-gvcm-q876](../entries/ghsa/GHSA-wh7j-gvcm-q876) 🦠 📄 | il-hello-world (PyPI) | unknown | il-hello-world = 999.999.999 | 無修復版 |
 | [GHSA-xj4w-7jw7-pc6r](../entries/ghsa/GHSA-xj4w-7jw7-pc6r) 🦠 📄 | stealerdiscord (PyPI) | unknown | stealerdiscord = 1.0 | 無修復版 |
+| [GHSA-34qx-h6r6-q9p2](../entries/ghsa/GHSA-34qx-h6r6-q9p2) 🦠 📄 | eth-account-utils (PyPI) | unknown | eth-account-utils = 1.0.0 | 無修復版 |
+| [GHSA-3834-fgf2-m5pw](../entries/ghsa/GHSA-3834-fgf2-m5pw) 🦠 📄 | ep_cleantheme (npm) | unknown | ep_cleantheme >= 0 | 無修復版 |
+| [GHSA-47hc-75vj-4mpm](../entries/ghsa/GHSA-47hc-75vj-4mpm) 🦠 📄 | ungbails (npm) | unknown | ungbails >= 0 | 無修復版 |
+| [GHSA-5g3f-29jj-68q2](../entries/ghsa/GHSA-5g3f-29jj-68q2) 🦠 📄 | bip39-utils (PyPI) | unknown | bip39-utils = 1.0.0 | 無修復版 |
+| [GHSA-7vj6-r4fx-9jh3](../entries/ghsa/GHSA-7vj6-r4fx-9jh3) 🦠 📄 | ep-theme-clean (npm) | unknown | ep-theme-clean >= 0 | 無修復版 |
+| [GHSA-f6c9-8pmr-8fpj](../entries/ghsa/GHSA-f6c9-8pmr-8fpj) 🦠 📄 | defi-signer-utils (PyPI) | unknown | defi-signer-utils = 1.0.0 | 無修復版 |
+| [GHSA-gxqj-7m3v-r3wj](../entries/ghsa/GHSA-gxqj-7m3v-r3wj) 🦠 📄 | furukotest (npm) | unknown | furukotest >= 0 | 無修復版 |
+| [GHSA-jp9h-r2jj-mm3x](../entries/ghsa/GHSA-jp9h-r2jj-mm3x) 🦠 📄 | @willaimg/yatsp (npm) | unknown | @willaimg/yatsp >= 0 | 無修復版 |
+| [GHSA-pghm-7jq7-9438](../entries/ghsa/GHSA-pghm-7jq7-9438) 🦠 📄 | @aronnaxlin/hop-linux-x64 (npm) | unknown | @aronnaxlin/hop-linux-x64 = 0.1.0-preview.3 | 無修復版 |
+| [GHSA-pwx2-79c7-4ggr](../entries/ghsa/GHSA-pwx2-79c7-4ggr) 🦠 📄 | obscura-core (npm) | unknown | obscura-core >= 0 | 無修復版 |
+| [GHSA-x65f-qm8g-x429](../entries/ghsa/GHSA-x65f-qm8g-x429) 🦠 📄 | eth-keychain-utils (PyPI) | unknown | eth-keychain-utils = 1.0.0 | 無修復版 |
