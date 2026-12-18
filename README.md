@@ -46,7 +46,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [Web / CMS (762)](categories/web.md)
 - [AI / LLM (206)](categories/ai.md)
-- [Network & Security (648)](categories/net.md)
+- [Network & Security (649)](categories/net.md)
 - [Runtime / Framework / Browser (613)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (228)](categories/os.md)
@@ -69,7 +69,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-111559](entries/2026/110000/CVE-2026-111559) 📄 | Batflat CMS | 4.0 9.3 (CERT.pl) | Batflat CMS 1.2.0–1.3.7 | none (project unmaintained) |
 | [CVE-2026-126173](entries/2026/120000/CVE-2026-126173) | AutomatorWP Pro Webhooks | 3.1 9.8 (Wordfence) | AutomatorWP Pro Webhooks <= 1.4.4 | 1.4.5 |
 | [CVE-2026-48356](entries/2026/040000/CVE-2026-48356) | Adobe Commerce / Magento | 3.1 9.3 (Adobe) | Adobe Commerce / Magento Open Source 2.4.4-2.4.9 | 2.4.9-p2 |
-| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
+| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 📄 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
 | [CVE-2026-110447](entries/2026/110000/CVE-2026-110447) | Collabora Online CODE Server | 3.1 9.8 (NVD); 4.0 9.2 (MITRE) | Collabora Online Built-in CODE Server (richdocumentscode) before 26.4.303 | 26.4.303 |
 | [CVE-2026-48907](entries/2026/040000/CVE-2026-48907) | Joomla! JCE | 3.1 9.8 (NVD); 4.0 10.0 (Joomla) | Joomla! JCE extension < 2.9.99.5 | 2.9.99.5 |
 | [CVE-2026-125423](entries/2026/120000/CVE-2026-125423) | Gitea auto-init | 3.1 8.8 (NVD); 3.1 8.5 (GHSA) | Gitea before 28.4.0 (auto_init=true, Default README template) | 28.4.0 |
@@ -1032,7 +1032,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-7x2r-9frc-mwc6](entries/ghsa/GHSA-7x2r-9frc-mwc6) 🦠 📄 | tencent-pcmgr-mcp (npm) | unknown | tencent-pcmgr-mcp = 1.0.9 | 無修復版 |
 | [CVE-2026-42271](entries/2026/040000/CVE-2026-42271) 🔥 📄 | LiteLLM | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | litellm >= 1.74.2, < 1.83.7 | 1.83.7 |
 
-### Network & Security (648)
+### Network & Security (649)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1684,6 +1684,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-155111](entries/2026/150000/CVE-2026-155111) 🔥 📄 | Mitel MiCollab — Audio, Web and Video Conferencing (AWV) | 3.1 8.1 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 | [CVE-2026-155112](entries/2026/150000/CVE-2026-155112) 🔥 📄 | Mitel MiCollab — Audio, Web and Video Conferencing (AWV) | 3.1 8.8 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 | [CVE-2026-155117](entries/2026/150000/CVE-2026-155117) 🔥 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 7.8 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
+| [CVE-2026-54121](entries/2026/050000/CVE-2026-54121) 📄 | Microsoft Active Directory Certificate Services (AD CS) | 3.1 8.8 (GHSA) | Active Directory Certificate Services (AD CS)（GHSA 通告未載版本範圍） | 見 Microsoft MSRC 更新指南 CVE-2026-54121（GHSA 通告未載修復版本） |
 
 ### Runtime / Framework / Browser (613)
 
