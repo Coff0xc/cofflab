@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-x8h3-hqjj-246x",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-x8h3-hqjj-246x",
+  "html_url": "https://github.com/advisories/GHSA-x8h3-hqjj-246x",
+  "summary": "Malicious code in accelerateeinops (PyPI)",
+  "description": "## Source: kam193 (67f181bb79cc2033ea3eb5151a64ad4400983644a43be8ac2e58d1d928f9264c)\nInstalling the package or importing the module exfiltrates basic information about the host, and the package has no other purpose.\n\n\n---\n\nCategory: PROBABLY_PENTEST - Packages looking like typical pentest packages, but also anything that looks like testing, exploring pre-prepared kits, research & co, with clearly low-harm possibilities.\n\n\nCampaign: GENERIC-standard-pypi-install-pentest\n\n\nReasons (based on the campaign):\n\n\n - The package contains code to exfiltrate basic data from the system, like IP or username. It has a limited risk.\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/8d6fc856ad969dbdf3ec0634a201c493fd4a50ed/osv/malicious/pypi/accelerateeinops/MAL-2026-22064.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-x8h3-hqjj-246x",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/accelerateeinops",
+    "https://github.com/ossf/malicious-packages/blob/8d6fc856ad969dbdf3ec0634a201c493fd4a50ed/osv/malicious/pypi/accelerateeinops/MAL-2026-22064.json",
+    "https://github.com/advisories/GHSA-x8h3-hqjj-246x"
+  ],
+  "published_at": "2026-12-18T21:31:38Z",
+  "updated_at": "2026-12-18T21:32:04Z",
+  "github_reviewed_at": "2026-12-18T21:31:38Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "accelerateeinops"
+      },
+      "vulnerable_version_range": "= 0.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
