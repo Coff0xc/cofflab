@@ -1,16 +1,16 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T03:48:37Z",
+  "generated": "2026-12-18T04:42:04Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2475,
+  "entries": 2476,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
     "kev_disclosed_to_added_n": 186,
     "kev_population": 195,
     "kev_missing_dates": 9,
-    "wild_reported_to_ingested_median_days": 10,
-    "wild_reported_to_ingested_n": 123,
-    "wild_population": 145,
+    "wild_reported_to_ingested_median_days": 10.0,
+    "wild_reported_to_ingested_n": 124,
+    "wild_population": 146,
     "wild_missing_dates": 22
   },
   "items": [
@@ -754,7 +754,7 @@
       "kev": true,
       "in_the_wild": true,
       "malware": false,
-      "code_available": true,
+      "code_available": false,
       "epss": {
         "score": 0.02147,
         "percentile": 0.8277,
@@ -2757,8 +2757,8 @@
         "zh-TW": "Meta Box AIO"
       },
       "score": "3.1 9.8 (Wordfence)",
-      "affected": "Meta Box AIO <= 3.11.0; MB Frontend Submission <= 4.5.6; MB User Profile <= 3.11.0",
-      "fixed": "3.12.0",
+      "affected": "Meta Box AIO <= 3.11.0; MB Frontend Submission <= 4.6.0; MB User Profile <= 2.6.0（須同時運行後兩者，含經 Meta Box AIO 捆綁）",
+      "fixed": "Meta Box AIO 3.12.0; MB Frontend Submission 4.6.1; MB User Profile 2.7.0",
       "category": "web",
       "cvss": [
         {
@@ -2779,7 +2779,7 @@
       "repro": "Partial",
       "verified": true,
       "kev": false,
-      "in_the_wild": false,
+      "in_the_wild": true,
       "malware": false,
       "code_available": true,
       "epss": {
@@ -2788,17 +2788,22 @@
         "date": "2026-11-26"
       },
       "tags": [
-        "web"
+        "web",
+        "in-the-wild"
       ],
       "collected": "2026-11-19",
       "path": "entries/2026/010000/CVE-2026-13355",
-      "mitigation": null,
-      "updated": "2026-11-30",
+      "mitigation": {
+        "patch": "升級 Meta Box AIO 至 3.12.0；獨立運行擴充者升級 MB Frontend Submission 至 4.6.1、MB User Profile 至 2.7.0。免費版 Meta Box 與 Meta Box Lite 不含此二擴充、不受影響。",
+        "workaround": "未升級前停用 MB Frontend Submission 或 MB User Profile 任一擴充以斷開利用鏈（鏈須兩者同時運行）；Patchstack 已發緩解規則，啟用其虛擬修補可攔截未認證提交改向與註冊短碼角色注入。",
+        "detection": "Patchstack 遙測 2026-12-17 04:11 UTC 首見利用嘗試：對 /wp-admin/admin-ajax.php 與 /?rwmb_frontend_field_object_id=2 的 POST（action=mbfs_submit），載荷注入 administrator 角色的註冊短碼，含 canary 字串 MARKER389TEST、佔位 nonce 與表單鍵、目標頁 ID 2；來源 IP 8.213.222.253。稽核存取日誌中此類未認證 mbfs_submit 請求與新建管理員帳號。"
+      },
+      "updated": "2026-12-18",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
         "kev_due": null,
-        "wild_first_reported": null,
+        "wild_first_reported": "2026-12-17",
         "patch_available": null,
         "ingested": "2026-11-19"
       },
@@ -58730,6 +58735,63 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-26g2-vxj6-5fh6",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-154786",
+      "product": {
+        "en": "Open WebUI",
+        "zh-TW": "Open WebUI"
+      },
+      "score": "3.1 9.6 (GHSA)",
+      "affected": "Open WebUI >= 0.13.0, < 0.13.5（僅限已設定 terminal server 連線的部署；預設安裝無此連線、不受影響）",
+      "fixed": "Open WebUI 0.13.5",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [
+        "lab-repro"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "path-traversal"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-154786",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/open-webui/open-webui/security/advisories/GHSA-p369-m483-pcw7",
           "license": "unknown"
         }
       ]
