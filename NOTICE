@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-18): 2524 entries, 2615 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-18): 2525 entries, 2616 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5006,6 +5006,9 @@ CVE-2026-54065
 CVE-2026-54120
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-p4xg-f7pp-3rcc
+CVE-2026-54121
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-64qv-2ffq-h4w6
 CVE-2026-54143
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-f46p-6vf9-64mm
