@@ -1,0 +1,17 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-v4gw-c97x-h5pm
+commit: n/a
+content_sha256: 1c765a1a0c487701c072010988742abff794033e57bb67513f1ca361b2a347db
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-v4gw-c97x-h5pm 通告快照（type=malware、CWE-506、eth-wallet-utils
+    = 1.0.0、= 1.0.1、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency
+    files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
