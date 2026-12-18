@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-r29g-g54g-gpc9",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-r29g-g54g-gpc9",
+  "html_url": "https://github.com/advisories/GHSA-r29g-g54g-gpc9",
+  "summary": "Malicious code in ivydale-citrine (npm)",
+  "description": "Malicious package. `ivydale-citrine` is a mobile-only traffic redirector with no library functionality, one of 36 packages published by the npm account setarekadivar1 since 2026-11-18. Its only code, `index.js`, runs in the browser of any page that loads it: when the viewport is narrower than 450 px it waits 100 ms and calls window.location.replace() to send the visitor to hi[.]miniatorism[.]us/zo/ with a utm_campaign tag. Desktop-width visitors are left on the page, so a reviewer checking the embedding page on a desktop sees nothing. The destination host cloaks a second time on the server: mobile browsers are forwarded to cloned payday-loan lead-generation sites (for example thefundingfriend[.]com, mellowloan[.]com, mycashbud[.]com), while desktop browsers and scripted clients get a placeholder email sign-up form. Each package in the set uses a different throwaway redirect domain (hi.<name> on .us, .site, .email and .com domains, many loan-themed) and a random two-word or invented package name. The utm_campaign values name Podia, which indicates the script is loaded from a public npm CDN into Podia-hosted pages. There is no install script. The 0.0.0-stage entry is npm's publish placeholder and does not contain the code.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/d4ca5e509b25cf780693b235f646fb0ae6ce385e/osv/malicious/npm/ivydale-citrine/MAL-2026-21978.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-r29g-g54g-gpc9",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/d4ca5e509b25cf780693b235f646fb0ae6ce385e/osv/malicious/npm/ivydale-citrine/MAL-2026-21978.json",
+    "https://github.com/advisories/GHSA-r29g-g54g-gpc9"
+  ],
+  "published_at": "2026-12-17T09:30:35Z",
+  "updated_at": "2026-12-17T09:30:37Z",
+  "github_reviewed_at": "2026-12-17T09:30:35Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "ivydale-citrine"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
