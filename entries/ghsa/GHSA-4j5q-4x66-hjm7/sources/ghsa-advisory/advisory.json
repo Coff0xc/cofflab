@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-4j5q-4x66-hjm7",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-4j5q-4x66-hjm7",
+  "html_url": "https://github.com/advisories/GHSA-4j5q-4x66-hjm7",
+  "summary": "Malicious code in cli-anything-adguardhome (PyPI)",
+  "description": "## Source: kam193 (7754f2330cda01108804dcdadd47450798fd13ffa791652d738f404ebd02ac7b)\nInstalling the package or importing the module exfiltrates basic information about the host, and the package has no other purpose.\n\n\n---\n\nCategory: PROBABLY_PENTEST - Packages looking like typical pentest packages, but also anything that looks like testing, exploring pre-prepared kits, research & co, with clearly low-harm possibilities.\n\n\nCampaign: GENERIC-standard-pypi-install-pentest\n\n\nReasons (based on the campaign):\n\n\n - The package contains code to exfiltrate basic data from the system, like IP or username. It has a limited risk.\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/822479a3717fd190179a4c217ba3e3d5fb29ca3c/osv/malicious/pypi/cli-anything-adguardhome/MAL-2026-22068.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-4j5q-4x66-hjm7",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/cli-anything-adguardhome",
+    "https://github.com/ossf/malicious-packages/blob/822479a3717fd190179a4c217ba3e3d5fb29ca3c/osv/malicious/pypi/cli-anything-adguardhome/MAL-2026-22068.json",
+    "https://github.com/advisories/GHSA-4j5q-4x66-hjm7"
+  ],
+  "published_at": "2026-12-18T21:31:35Z",
+  "updated_at": "2026-12-18T21:32:02Z",
+  "github_reviewed_at": "2026-12-18T21:31:35Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "cli-anything-adguardhome"
+      },
+      "vulnerable_version_range": "= 0.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
