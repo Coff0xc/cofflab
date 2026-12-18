@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-9vrq-63g7-64jf",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-9vrq-63g7-64jf",
+  "html_url": "https://github.com/advisories/GHSA-9vrq-63g7-64jf",
+  "summary": "Malicious code in referrer-policy-lab (npm)",
+  "description": "---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/18d7ef1dc1bd65652cb2865f3e73ca2f47c3498e/osv/malicious/npm/referrer-policy-lab/MAL-2026-22028.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-9vrq-63g7-64jf",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/18d7ef1dc1bd65652cb2865f3e73ca2f47c3498e/osv/malicious/npm/referrer-policy-lab/MAL-2026-22028.json",
+    "https://github.com/advisories/GHSA-9vrq-63g7-64jf"
+  ],
+  "published_at": "2026-12-18T09:31:22Z",
+  "updated_at": "2026-12-18T09:31:24Z",
+  "github_reviewed_at": "2026-12-18T09:31:22Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "referrer-policy-lab"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
