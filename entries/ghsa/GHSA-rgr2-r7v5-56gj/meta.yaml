@@ -1,0 +1,24 @@
+id: GHSA-rgr2-r7v5-56gj
+category: runtime
+aliases: []
+product: azlin (pip)
+vendor: pip
+cwe:
+- CWE-506
+affected: azlin = 0.1.0
+fixed: 無修復版
+advisory:
+- name: GHSA-rgr2-r7v5-56gj
+  url: https://github.com/advisories/GHSA-rgr2-r7v5-56gj
+  published: '2026-12-18'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（kam193 經 OpenSSF
+  malicious-packages）載明此包安裝或匯入模組時即外泄主機基本資訊（如 IP、使用者名稱），除此之外無其他功能；分類 PROBABLY_PENTEST、戰役
+  GENERIC-standard-pypi-install-pentest，形似滲透測試/研究用探測包、低危害可能性。通告無修復版本。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、azlin = 0.1.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-18'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
