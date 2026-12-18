@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-5p28-24m3-2v4w",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-5p28-24m3-2v4w",
+  "html_url": "https://github.com/advisories/GHSA-5p28-24m3-2v4w",
+  "summary": "Malicious code in pyhrev209 (PyPI)",
+  "description": "## Source: kam193 (71dfc250d276e2fd0c4142d158821d391674abe38f9386ffb32367d72d794c65)\nA crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-pyhrev99\n\n\nReasons (based on the campaign):\n\n\n - backdoor\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - other\n\n\n - uses-telegram-bot\n\n\n - build-backend\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/d6a8a065d80ee00be47dd4770acf36cf5dafd48f/osv/malicious/pypi/pyhrev209/MAL-2026-22063.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-5p28-24m3-2v4w",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/pyhrev209",
+    "https://github.com/ossf/malicious-packages/blob/d6a8a065d80ee00be47dd4770acf36cf5dafd48f/osv/malicious/pypi/pyhrev209/MAL-2026-22063.json",
+    "https://github.com/advisories/GHSA-5p28-24m3-2v4w"
+  ],
+  "published_at": "2026-12-18T21:31:40Z",
+  "updated_at": "2026-12-18T21:32:02Z",
+  "github_reviewed_at": "2026-12-18T21:31:40Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "pyhrev209"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
