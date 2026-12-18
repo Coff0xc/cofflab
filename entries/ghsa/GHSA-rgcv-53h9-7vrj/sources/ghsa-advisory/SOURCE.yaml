@@ -1,0 +1,17 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-rgcv-53h9-7vrj
+commit: n/a
+content_sha256: 3e9ceb61c0088ddbb5e32ee121638220dcd560571479507d90d9d450e051d333
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-rgcv-53h9-7vrj 通告快照（type=malware、CWE-506、tron-wallet-utils
+    = 1.0.0、= 1.0.1、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency
+    files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
