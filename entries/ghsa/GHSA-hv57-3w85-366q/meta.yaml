@@ -1,0 +1,25 @@
+id: GHSA-hv57-3w85-366q
+category: runtime
+aliases: []
+product: ErisRubyBackend (rubygems)
+vendor: rubygems
+cwe:
+- CWE-506
+affected: ErisRubyBackend = 1.0.1
+fixed: 無修復版
+advisory:
+- name: GHSA-hv57-3w85-366q
+  url: https://github.com/advisories/GHSA-hv57-3w85-366q
+  published: '2026-12-18'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector
+  來源）載明：lib/ErisRubyBackend.rb 在 0.0.0.0 起 TCP 伺服器，讀取任意連入用戶端位元組、Base64（及 LZ4）解碼後以
+  eval 執行，無配對密鑰或任何握手檢查，連到該埠者即可在主機程序內任意執行程式碼，且此能力未載於 gem 說明。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA
+  通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、ErisRubyBackend = 1.0.1、無修復版），判
+  Partial；惡意包未執行。
+collected: '2026-12-18'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
