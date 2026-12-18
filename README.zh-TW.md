@@ -47,7 +47,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (762)](categories/web.zh-TW.md)
 - [AI / LLM (206)](categories/ai.zh-TW.md)
 - [網路與安全 (653)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (624)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (649)](categories/runtime.zh-TW.md)
 - [資料庫 (67)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (228)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1690,7 +1690,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-155182](entries/2026/150000/CVE-2026-155182) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 | [CVE-2026-155183](entries/2026/150000/CVE-2026-155183) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 
-### 運行環境 / 框架 / 瀏覽器 (624)
+### 運行環境 / 框架 / 瀏覽器 (649)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2318,6 +2318,31 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-v4gw-c97x-h5pm](entries/ghsa/GHSA-v4gw-c97x-h5pm) 🦠 📄 | eth-wallet-utils (PyPI) | unknown | eth-wallet-utils = 1.0.0、= 1.0.1 | 無修復版 |
 | [GHSA-v4xv-jqh7-hmrc](entries/ghsa/GHSA-v4xv-jqh7-hmrc) 🦠 📄 | eth-keystore-utils (PyPI) | unknown | eth-keystore-utils = 1.0.0、= 1.0.1 | 無修復版 |
 | [GHSA-w2xm-c8g6-f7ww](entries/ghsa/GHSA-w2xm-c8g6-f7ww) 🦠 📄 | py-solana-wallet (PyPI) | unknown | py-solana-wallet = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-3m46-4hpq-p2pj](entries/ghsa/GHSA-3m46-4hpq-p2pj) 🦠 📄 | rowanvale-mica (npm) | unknown | rowanvale-mica = 1.0.0 | 無修復版 |
+| [GHSA-3qcj-g3vx-c6hh](entries/ghsa/GHSA-3qcj-g3vx-c6hh) 🦠 📄 | birchmere-dune (npm) | unknown | birchmere-dune = 1.0.0 | 無修復版 |
+| [GHSA-4f89-p7cx-r9x8](entries/ghsa/GHSA-4f89-p7cx-r9x8) 🦠 📄 | avelmori (npm) | unknown | avelmori = 1.0.0 | 無修復版 |
+| [GHSA-4wfv-j39c-m2mg](entries/ghsa/GHSA-4wfv-j39c-m2mg) 🦠 📄 | heathford-zircon (npm) | unknown | heathford-zircon = 1.0.0 | 無修復版 |
+| [GHSA-57w8-mw9h-3hgw](entries/ghsa/GHSA-57w8-mw9h-3hgw) 🦠 📄 | fernwick-opal (npm) | unknown | fernwick-opal = 1.0.0 | 無修復版 |
+| [GHSA-73qh-h2gr-gpvf](entries/ghsa/GHSA-73qh-h2gr-gpvf) 🦠 📄 | brackenford-opal (npm) | unknown | brackenford-opal = 1.0.0 | 無修復版 |
+| [GHSA-89qp-88x4-cpfx](entries/ghsa/GHSA-89qp-88x4-cpfx) 🦠 📄 | cedarwyn-stone (npm) | unknown | cedarwyn-stone = 1.0.0 | 無修復版 |
+| [GHSA-8hf7-4246-ggxg](entries/ghsa/GHSA-8hf7-4246-ggxg) 🦠 📄 | cedarbrook-jasper (npm) | unknown | cedarbrook-jasper = 1.0.0 | 無修復版 |
+| [GHSA-8wp8-ff42-r3rh](entries/ghsa/GHSA-8wp8-ff42-r3rh) 🦠 📄 | briarford-calcite (npm) | unknown | briarford-calcite = 1.0.0 | 無修復版 |
+| [GHSA-cx58-w74r-xjfw](entries/ghsa/GHSA-cx58-w74r-xjfw) 🦠 📄 | fernmere-quartz (npm) | unknown | fernmere-quartz = 1.0.0 | 無修復版 |
+| [GHSA-gcf7-f292-5f4g](entries/ghsa/GHSA-gcf7-f292-5f4g) 🦠 📄 | lumeravi (npm) | unknown | lumeravi = 1.0.0 | 無修復版 |
+| [GHSA-h89w-2wv3-jr5c](entries/ghsa/GHSA-h89w-2wv3-jr5c) 🦠 📄 | ashvale-garnet (npm) | unknown | ashvale-garnet = 1.0.0 | 無修復版 |
+| [GHSA-hfpr-784h-93jm](entries/ghsa/GHSA-hfpr-784h-93jm) 🦠 📄 | larchwick-jasper (npm) | unknown | larchwick-jasper = 1.0.0 | 無修復版 |
+| [GHSA-j7m9-px47-cvjv](entries/ghsa/GHSA-j7m9-px47-cvjv) 🦠 📄 | meravilo (npm) | unknown | meravilo = 1.0.0 | 無修復版 |
+| [GHSA-j7wv-hvc3-3r9w](entries/ghsa/GHSA-j7wv-hvc3-3r9w) 🦠 📄 | copperwick-jade (npm) | unknown | copperwick-jade = 1.0.0 | 無修復版 |
+| [GHSA-jg79-7g6p-w777](entries/ghsa/GHSA-jg79-7g6p-w777) 🦠 📄 | alderquay-mist (npm) | unknown | alderquay-mist = 1.0.0 | 無修復版 |
+| [GHSA-jgwg-9563-62vj](entries/ghsa/GHSA-jgwg-9563-62vj) 🦠 📄 | hazelreach-slate (npm) | unknown | hazelreach-slate = 1.0.0 | 無修復版 |
+| [GHSA-pwrg-pw9p-mvrw](entries/ghsa/GHSA-pwrg-pw9p-mvrw) 🦠 📄 | mapleford-onyx (npm) | unknown | mapleford-onyx = 1.0.0 | 無修復版 |
+| [GHSA-q3j6-vrcj-8599](entries/ghsa/GHSA-q3j6-vrcj-8599) 🦠 📄 | foxmere-alabaster (npm) | unknown | foxmere-alabaster = 1.0.0 | 無修復版 |
+| [GHSA-r29g-g54g-gpc9](entries/ghsa/GHSA-r29g-g54g-gpc9) 🦠 📄 | ivydale-citrine (npm) | unknown | ivydale-citrine = 1.0.0 | 無修復版 |
+| [GHSA-w5qv-h3pv-qj77](entries/ghsa/GHSA-w5qv-h3pv-qj77) 🦠 📄 | alderfen-opal (npm) | unknown | alderfen-opal = 1.0.0 | 無修復版 |
+| [GHSA-w983-rxrm-9j5h](entries/ghsa/GHSA-w983-rxrm-9j5h) 🦠 📄 | elmstead-beryl (npm) | unknown | elmstead-beryl = 1.0.0 | 無修復版 |
+| [GHSA-wvxv-j9rq-f837](entries/ghsa/GHSA-wvxv-j9rq-f837) 🦠 📄 | hawthornbank-beryl (npm) | unknown | hawthornbank-beryl = 1.0.0 | 無修復版 |
+| [GHSA-x5p8-8q24-hf3v](entries/ghsa/GHSA-x5p8-8q24-hf3v) 🦠 📄 | meadowquay-flint (npm) | unknown | meadowquay-flint = 1.0.0 | 無修復版 |
+| [GHSA-xvv8-g2x3-322h](entries/ghsa/GHSA-xvv8-g2x3-322h) 🦠 📄 | birchmere-agate (npm) | unknown | birchmere-agate = 1.0.0 | 無修復版 |
 
 ### 資料庫 (67)
 
