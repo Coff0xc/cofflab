@@ -1,0 +1,25 @@
+id: GHSA-9jvf-45xc-hp5p
+category: runtime
+aliases: []
+product: '@jetavie404/baileys (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@jetavie404/baileys = 2.0.12'
+fixed: 無修復版
+advisory:
+- name: GHSA-9jvf-45xc-hp5p
+  url: https://github.com/advisories/GHSA-9jvf-45xc-hp5p
+  published: '2026-12-18'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector
+  來源）載明：此 WhatsApp 函式庫 fork 在連線開啟後以計時器呼叫 newsletterFollow 追蹤作者選定的頻道 JID（預設 120363413583847296@newsletter，備援
+  120363433405105703@newsletter），使用安裝者已認證的 WhatsApp 工作階段，預設開啟且整合者未呼叫任何追蹤 API。通告無修復版本。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、@jetavie404/baileys = 2.0.12、無修復版），判
+  Partial；惡意包未執行。
+collected: '2026-12-18'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
