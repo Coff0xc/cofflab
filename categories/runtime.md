@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (613)
+# Runtime / Framework / Browser (624)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (613)
+### Runtime / Framework / Browser (624)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -619,3 +619,14 @@
 | [GHSA-pghm-7jq7-9438](../entries/ghsa/GHSA-pghm-7jq7-9438) 🦠 📄 | @aronnaxlin/hop-linux-x64 (npm) | unknown | @aronnaxlin/hop-linux-x64 = 0.1.0-preview.3 | 無修復版 |
 | [GHSA-pwx2-79c7-4ggr](../entries/ghsa/GHSA-pwx2-79c7-4ggr) 🦠 📄 | obscura-core (npm) | unknown | obscura-core >= 0 | 無修復版 |
 | [GHSA-x65f-qm8g-x429](../entries/ghsa/GHSA-x65f-qm8g-x429) 🦠 📄 | eth-keychain-utils (PyPI) | unknown | eth-keychain-utils = 1.0.0 | 無修復版 |
+| [GHSA-4hcp-53vx-xh2v](../entries/ghsa/GHSA-4hcp-53vx-xh2v) 🦠 📄 | udclient (npm) | unknown | udclient = 7.0.5、= 7.0.6 | 無修復版 |
+| [GHSA-76x3-644f-7427](../entries/ghsa/GHSA-76x3-644f-7427) 🦠 📄 | web3-wallet-utils (PyPI) | unknown | web3-wallet-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-8vcc-8h3w-hhwm](../entries/ghsa/GHSA-8vcc-8h3w-hhwm) 🦠 📄 | walletconnect-utils (PyPI) | unknown | walletconnect-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-f43r-7rxj-728v](../entries/ghsa/GHSA-f43r-7rxj-728v) 🦠 📄 | eth-signer-utils (PyPI) | unknown | eth-signer-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-h925-w894-xq27](../entries/ghsa/GHSA-h925-w894-xq27) 🦠 📄 | py-eth-keystore (PyPI) | unknown | py-eth-keystore = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-h96r-qp2f-fwr2](../entries/ghsa/GHSA-h96r-qp2f-fwr2) 🦠 📄 | py-eth-wallet (PyPI) | unknown | py-eth-wallet = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-mrhw-w77c-ggm2](../entries/ghsa/GHSA-mrhw-w77c-ggm2) 🦠 📄 | eth-seed-utils (PyPI) | unknown | eth-seed-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-rgcv-53h9-7vrj](../entries/ghsa/GHSA-rgcv-53h9-7vrj) 🦠 📄 | tron-wallet-utils (PyPI) | unknown | tron-wallet-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-v4gw-c97x-h5pm](../entries/ghsa/GHSA-v4gw-c97x-h5pm) 🦠 📄 | eth-wallet-utils (PyPI) | unknown | eth-wallet-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-v4xv-jqh7-hmrc](../entries/ghsa/GHSA-v4xv-jqh7-hmrc) 🦠 📄 | eth-keystore-utils (PyPI) | unknown | eth-keystore-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-w2xm-c8g6-f7ww](../entries/ghsa/GHSA-w2xm-c8g6-f7ww) 🦠 📄 | py-solana-wallet (PyPI) | unknown | py-solana-wallet = 1.0.0、= 1.0.1 | 無修復版 |

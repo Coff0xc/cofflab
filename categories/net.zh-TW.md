@@ -1,8 +1,8 @@
-# 網路與安全（649）
+# 網路與安全（653）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (649)
+### 網路與安全 (653)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -655,3 +655,7 @@
 | [CVE-2026-155112](../entries/2026/150000/CVE-2026-155112) 🔥 📄 | Mitel MiCollab — Audio, Web and Video Conferencing (AWV) | 3.1 8.8 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 | [CVE-2026-155117](../entries/2026/150000/CVE-2026-155117) 🔥 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 7.8 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 | [CVE-2026-54121](../entries/2026/050000/CVE-2026-54121) 📄 | Microsoft Active Directory Certificate Services (AD CS) | 3.1 8.8 (GHSA) | Active Directory Certificate Services (AD CS)（GHSA 通告未載版本範圍） | 見 Microsoft MSRC 更新指南 CVE-2026-54121（GHSA 通告未載修復版本） |
+| [CVE-2026-155178](../entries/2026/150000/CVE-2026-155178) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
+| [CVE-2026-155181](../entries/2026/150000/CVE-2026-155181) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
+| [CVE-2026-155182](../entries/2026/150000/CVE-2026-155182) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
+| [CVE-2026-155183](../entries/2026/150000/CVE-2026-155183) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |

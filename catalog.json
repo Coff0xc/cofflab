@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T17:45:47Z",
+  "generated": "2026-12-18T18:46:45Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2525,
+  "entries": 2540,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7,
     "kev_disclosed_to_added_n": 187,
@@ -754,7 +754,7 @@
       "kev": true,
       "in_the_wild": true,
       "malware": false,
-      "code_available": false,
+      "code_available": true,
       "epss": {
         "score": 0.02147,
         "percentile": 0.8277,
@@ -99089,6 +99089,223 @@
       ]
     },
     {
+      "id": "CVE-2026-155178",
+      "product": {
+        "en": "DrayTek Vigor2960",
+        "zh-TW": "DrayTek Vigor2960"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "DrayTek Vigor2960 1.5.1.6（GHSA 通告原文）",
+      "fixed": "DrayTek Vigor2960 1.5.1.7（GHSA 通告原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-155178",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-24c7-24xq-j7v2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155181",
+      "product": {
+        "en": "DrayTek Vigor2960",
+        "zh-TW": "DrayTek Vigor2960"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "DrayTek Vigor2960 1.5.1.6（GHSA 通告原文）",
+      "fixed": "DrayTek Vigor2960 1.5.1.7（GHSA 通告原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-74"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-155181",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-56mm-q3m8-8vmq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155182",
+      "product": {
+        "en": "DrayTek Vigor2960",
+        "zh-TW": "DrayTek Vigor2960"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "DrayTek Vigor2960 1.5.1.6（GHSA 通告原文）",
+      "fixed": "DrayTek Vigor2960 1.5.1.7（GHSA 通告原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-155182",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mcr4-8q7p-m9pq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155183",
+      "product": {
+        "en": "DrayTek Vigor2960",
+        "zh-TW": "DrayTek Vigor2960"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "DrayTek Vigor2960 1.5.1.6（GHSA 通告原文）",
+      "fixed": "DrayTek Vigor2960 1.5.1.7（GHSA 通告原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-74"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-155183",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7qhm-x5xg-9c2j",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -132536,6 +132753,534 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-x65f-qm8g-x429",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4hcp-53vx-xh2v",
+      "product": {
+        "en": "udclient (npm)",
+        "zh-TW": "udclient (npm)"
+      },
+      "score": "unknown",
+      "affected": "udclient = 7.0.5、= 7.0.6",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-4hcp-53vx-xh2v",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4hcp-53vx-xh2v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-76x3-644f-7427",
+      "product": {
+        "en": "web3-wallet-utils (PyPI)",
+        "zh-TW": "web3-wallet-utils (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "web3-wallet-utils = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-76x3-644f-7427",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-76x3-644f-7427",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8vcc-8h3w-hhwm",
+      "product": {
+        "en": "walletconnect-utils (PyPI)",
+        "zh-TW": "walletconnect-utils (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "walletconnect-utils = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-8vcc-8h3w-hhwm",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-8vcc-8h3w-hhwm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-f43r-7rxj-728v",
+      "product": {
+        "en": "eth-signer-utils (PyPI)",
+        "zh-TW": "eth-signer-utils (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "eth-signer-utils = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-f43r-7rxj-728v",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-f43r-7rxj-728v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-h925-w894-xq27",
+      "product": {
+        "en": "py-eth-keystore (PyPI)",
+        "zh-TW": "py-eth-keystore (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "py-eth-keystore = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-h925-w894-xq27",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-h925-w894-xq27",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-h96r-qp2f-fwr2",
+      "product": {
+        "en": "py-eth-wallet (PyPI)",
+        "zh-TW": "py-eth-wallet (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "py-eth-wallet = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-h96r-qp2f-fwr2",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-h96r-qp2f-fwr2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mrhw-w77c-ggm2",
+      "product": {
+        "en": "eth-seed-utils (PyPI)",
+        "zh-TW": "eth-seed-utils (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "eth-seed-utils = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-mrhw-w77c-ggm2",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mrhw-w77c-ggm2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-rgcv-53h9-7vrj",
+      "product": {
+        "en": "tron-wallet-utils (PyPI)",
+        "zh-TW": "tron-wallet-utils (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tron-wallet-utils = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-rgcv-53h9-7vrj",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-rgcv-53h9-7vrj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v4gw-c97x-h5pm",
+      "product": {
+        "en": "eth-wallet-utils (PyPI)",
+        "zh-TW": "eth-wallet-utils (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "eth-wallet-utils = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-v4gw-c97x-h5pm",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-v4gw-c97x-h5pm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v4xv-jqh7-hmrc",
+      "product": {
+        "en": "eth-keystore-utils (PyPI)",
+        "zh-TW": "eth-keystore-utils (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "eth-keystore-utils = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-v4xv-jqh7-hmrc",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-v4xv-jqh7-hmrc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-w2xm-c8g6-f7ww",
+      "product": {
+        "en": "py-solana-wallet (PyPI)",
+        "zh-TW": "py-solana-wallet (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "py-solana-wallet = 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-w2xm-c8g6-f7ww",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-w2xm-c8g6-f7ww",
           "license": "unknown"
         }
       ]

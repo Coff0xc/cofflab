@@ -46,8 +46,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (762)](categories/web.zh-TW.md)
 - [AI / LLM (206)](categories/ai.zh-TW.md)
-- [網路與安全 (649)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (613)](categories/runtime.zh-TW.md)
+- [網路與安全 (653)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (624)](categories/runtime.zh-TW.md)
 - [資料庫 (67)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (228)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -69,7 +69,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-111559](entries/2026/110000/CVE-2026-111559) 📄 | Batflat CMS | 4.0 9.3 (CERT.pl) | Batflat CMS 1.2.0–1.3.7 | none (project unmaintained) |
 | [CVE-2026-126173](entries/2026/120000/CVE-2026-126173) | AutomatorWP Pro Webhooks | 3.1 9.8 (Wordfence) | AutomatorWP Pro Webhooks <= 1.4.4 | 1.4.5 |
 | [CVE-2026-48356](entries/2026/040000/CVE-2026-48356) | Adobe Commerce / Magento | 3.1 9.3 (Adobe) | Adobe Commerce / Magento Open Source 2.4.4-2.4.9 | 2.4.9-p2 |
-| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 📄 | WordPress 核心 | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
+| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 | WordPress 核心 | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
 | [CVE-2026-110447](entries/2026/110000/CVE-2026-110447) | Collabora Online 內置 CODE Server | 3.1 9.8 (NVD); 4.0 9.2 (MITRE) | Collabora Online Built-in CODE Server (richdocumentscode) before 26.4.303 | 26.4.303 |
 | [CVE-2026-48907](entries/2026/040000/CVE-2026-48907) | Joomla! JCE | 3.1 9.8 (NVD); 4.0 10.0 (Joomla) | Joomla! JCE extension < 2.9.99.5 | 2.9.99.5 |
 | [CVE-2026-125423](entries/2026/120000/CVE-2026-125423) | Gitea 自動初始化 | 3.1 8.8 (NVD); 3.1 8.5 (GHSA) | Gitea before 28.4.0 (auto_init=true, Default README template) | 28.4.0 |
@@ -1032,7 +1032,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-7x2r-9frc-mwc6](entries/ghsa/GHSA-7x2r-9frc-mwc6) 🦠 📄 | tencent-pcmgr-mcp (npm) | unknown | tencent-pcmgr-mcp = 1.0.9 | 無修復版 |
 | [CVE-2026-42271](entries/2026/040000/CVE-2026-42271) 🔥 📄 | LiteLLM | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | litellm >= 1.74.2, < 1.83.7 | 1.83.7 |
 
-### 網路與安全 (649)
+### 網路與安全 (653)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1685,8 +1685,12 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-155112](entries/2026/150000/CVE-2026-155112) 🔥 📄 | Mitel MiCollab — Audio, Web and Video Conferencing (AWV) | 3.1 8.8 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 | [CVE-2026-155117](entries/2026/150000/CVE-2026-155117) 🔥 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 7.8 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 | [CVE-2026-54121](entries/2026/050000/CVE-2026-54121) 📄 | Microsoft Active Directory Certificate Services (AD CS) | 3.1 8.8 (GHSA) | Active Directory Certificate Services (AD CS)（GHSA 通告未載版本範圍） | 見 Microsoft MSRC 更新指南 CVE-2026-54121（GHSA 通告未載修復版本） |
+| [CVE-2026-155178](entries/2026/150000/CVE-2026-155178) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
+| [CVE-2026-155181](entries/2026/150000/CVE-2026-155181) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
+| [CVE-2026-155182](entries/2026/150000/CVE-2026-155182) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
+| [CVE-2026-155183](entries/2026/150000/CVE-2026-155183) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 
-### 運行環境 / 框架 / 瀏覽器 (613)
+### 運行環境 / 框架 / 瀏覽器 (624)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2303,6 +2307,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-pghm-7jq7-9438](entries/ghsa/GHSA-pghm-7jq7-9438) 🦠 📄 | @aronnaxlin/hop-linux-x64 (npm) | unknown | @aronnaxlin/hop-linux-x64 = 0.1.0-preview.3 | 無修復版 |
 | [GHSA-pwx2-79c7-4ggr](entries/ghsa/GHSA-pwx2-79c7-4ggr) 🦠 📄 | obscura-core (npm) | unknown | obscura-core >= 0 | 無修復版 |
 | [GHSA-x65f-qm8g-x429](entries/ghsa/GHSA-x65f-qm8g-x429) 🦠 📄 | eth-keychain-utils (PyPI) | unknown | eth-keychain-utils = 1.0.0 | 無修復版 |
+| [GHSA-4hcp-53vx-xh2v](entries/ghsa/GHSA-4hcp-53vx-xh2v) 🦠 📄 | udclient (npm) | unknown | udclient = 7.0.5、= 7.0.6 | 無修復版 |
+| [GHSA-76x3-644f-7427](entries/ghsa/GHSA-76x3-644f-7427) 🦠 📄 | web3-wallet-utils (PyPI) | unknown | web3-wallet-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-8vcc-8h3w-hhwm](entries/ghsa/GHSA-8vcc-8h3w-hhwm) 🦠 📄 | walletconnect-utils (PyPI) | unknown | walletconnect-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-f43r-7rxj-728v](entries/ghsa/GHSA-f43r-7rxj-728v) 🦠 📄 | eth-signer-utils (PyPI) | unknown | eth-signer-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-h925-w894-xq27](entries/ghsa/GHSA-h925-w894-xq27) 🦠 📄 | py-eth-keystore (PyPI) | unknown | py-eth-keystore = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-h96r-qp2f-fwr2](entries/ghsa/GHSA-h96r-qp2f-fwr2) 🦠 📄 | py-eth-wallet (PyPI) | unknown | py-eth-wallet = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-mrhw-w77c-ggm2](entries/ghsa/GHSA-mrhw-w77c-ggm2) 🦠 📄 | eth-seed-utils (PyPI) | unknown | eth-seed-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-rgcv-53h9-7vrj](entries/ghsa/GHSA-rgcv-53h9-7vrj) 🦠 📄 | tron-wallet-utils (PyPI) | unknown | tron-wallet-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-v4gw-c97x-h5pm](entries/ghsa/GHSA-v4gw-c97x-h5pm) 🦠 📄 | eth-wallet-utils (PyPI) | unknown | eth-wallet-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-v4xv-jqh7-hmrc](entries/ghsa/GHSA-v4xv-jqh7-hmrc) 🦠 📄 | eth-keystore-utils (PyPI) | unknown | eth-keystore-utils = 1.0.0、= 1.0.1 | 無修復版 |
+| [GHSA-w2xm-c8g6-f7ww](entries/ghsa/GHSA-w2xm-c8g6-f7ww) 🦠 📄 | py-solana-wallet (PyPI) | unknown | py-solana-wallet = 1.0.0、= 1.0.1 | 無修復版 |
 
 ### 資料庫 (67)
 
