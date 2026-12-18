@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T02:41:41Z",
+  "generated": "2026-12-18T03:48:37Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2474,
+  "entries": 2475,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
     "kev_disclosed_to_added_n": 186,
@@ -754,7 +754,7 @@
       "kev": true,
       "in_the_wild": true,
       "malware": false,
-      "code_available": false,
+      "code_available": true,
       "epss": {
         "score": 0.02147,
         "percentile": 0.8277,
@@ -97801,6 +97801,60 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-7v3v-cq43-xpw8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-127227",
+      "product": {
+        "en": "Keycloak",
+        "zh-TW": "Keycloak"
+      },
+      "score": "3.1 9.6 (GHSA)",
+      "affected": "Keycloak 26.8.2 及更早版本（IdP broker 登入流程）",
+      "fixed": "Keycloak 26.8.3",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-841"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/120000/CVE-2026-127227",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-15",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-rhfc-r2wr-85hh",
           "license": "unknown"
         }
       ]
