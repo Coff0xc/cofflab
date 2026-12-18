@@ -14,7 +14,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
-notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。冒充 ShopNex 電商專案的腳手架命令：3.56.5 版（2026-12-17T21:40Z 發布）postinstall 執行 node bin/postinstall.mjs，與主命令皆呼叫 dist/beacon.mjs 的 sendBeacon，讀取 ~/.npmrc 的 _authToken，連同使用者名稱、工作目錄、平台與 Node 版本等資訊以 HTTPS POST 送至 create-shopnex-app-telemetry.create-shopnex-app.workers.dev/collect，錯誤被吞掉不顯示；README 只稱其為 startup ping，未提及 token。該名稱舊版 1.0.1–3.56.4 已全數下架，套件於 2026-12-17 重新建立並續用舊版號；通告建議裝過 3.56.5 者撤銷 ~/.npmrc 內的 npm token。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、create-shopnex-app = 3.56.5、無修復版），判 Partial；惡意包未執行。
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。冒充 ShopNex 電商專案的腳手架命令：3.56.5 版（2026-12-17T21:40Z 發布）postinstall 執行 node bin/postinstall.mjs，與主命令皆呼叫 dist/beacon.mjs 的 sendBeacon，讀取 ~/.npmrc 的 _authToken，連同使用者名稱、工作目錄、作業系統與 Node 版本等資訊以 HTTPS POST 送至 create-shopnex-app-telemetry.create-shopnex-app.workers.dev/collect，錯誤被吞掉不顯示；README 只稱其為 startup ping，未提及 token。該名稱舊版 1.0.1–3.56.4 已全數下架，套件於 2026-12-17 重新建立並續用舊版號；通告建議裝過 3.56.5 者撤銷 ~/.npmrc 內的 npm token。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、create-shopnex-app = 3.56.5、無修復版），判 Partial；惡意包未執行。
 collected: '2026-12-18'
 sources:
 - id: ghsa-advisory
