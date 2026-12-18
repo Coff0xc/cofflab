@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (589)
+# Runtime / Framework / Browser (602)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (589)
+### Runtime / Framework / Browser (602)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -595,3 +595,16 @@
 | [GHSA-2rxp-mf7w-qv74](../entries/ghsa/GHSA-2rxp-mf7w-qv74) 🦠 📄 | leonardo-baileys (npm) | unknown | leonardo-baileys = 2.1.0, = 2.1.1, = 2.2.0, = 2.3.0, = 2.6.0 | 無修復版 |
 | [GHSA-4mwh-hx4m-jh7p](../entries/ghsa/GHSA-4mwh-hx4m-jh7p) 🦠 📄 | @ferzx/xbails (npm) | unknown | @ferzx/xbails = 0.0.1 | 無修復版 |
 | [GHSA-qj94-vq8h-vgmm](../entries/ghsa/GHSA-qj94-vq8h-vgmm) 🦠 📄 | @feliciaa/baileys (npm) | unknown | @feliciaa/baileys = 1.0.6 | 無修復版 |
+| [GHSA-2gqr-537q-9746](../entries/ghsa/GHSA-2gqr-537q-9746) 🦠 📄 | secretinspector (PyPI) | unknown | secretinspector = 0.0.1 | 無修復版 |
+| [GHSA-556r-q8fh-pg9c](../entries/ghsa/GHSA-556r-q8fh-pg9c) 🦠 📄 | canvas-preview-probe (npm) | unknown | canvas-preview-probe = 1.0.0 | 無修復版 |
+| [GHSA-569c-6hfg-fg9f](../entries/ghsa/GHSA-569c-6hfg-fg9f) 🦠 📄 | whatalovelyday (PyPI) | unknown | whatalovelyday = 1.0.5 | 無修復版 |
+| [GHSA-6xrh-hj5q-wp9c](../entries/ghsa/GHSA-6xrh-hj5q-wp9c) 🦠 📄 | config-normalizer-node (npm) | unknown | config-normalizer-node = 1.0.0 | 無修復版 |
+| [GHSA-89h4-94h8-hph3](../entries/ghsa/GHSA-89h4-94h8-hph3) 🦠 📄 | solidity-test (PyPI) | unknown | solidity-test = 0.1.0 | 無修復版 |
+| [GHSA-8p6j-3398-mpfv](../entries/ghsa/GHSA-8p6j-3398-mpfv) 🦠 📄 | esbuilder-runner (npm) | unknown | esbuilder-runner = 1.0.0 | 無修復版 |
+| [GHSA-9vrq-63g7-64jf](../entries/ghsa/GHSA-9vrq-63g7-64jf) 🦠 📄 | referrer-policy-lab (npm) | unknown | referrer-policy-lab = 1.0.0 | 無修復版 |
+| [GHSA-ffx2-vw4w-c2qw](../entries/ghsa/GHSA-ffx2-vw4w-c2qw) 🦠 📄 | create-shopnex-app (npm) | unknown | create-shopnex-app = 3.56.5 | 無修復版 |
+| [GHSA-m6mq-88g3-xf32](../entries/ghsa/GHSA-m6mq-88g3-xf32) 🦠 📄 | tsp-client (npm) | unknown | tsp-client = 0.0.1 | 無修復版 |
+| [GHSA-qc8j-q5vc-j52v](../entries/ghsa/GHSA-qc8j-q5vc-j52v) 🦠 📄 | effect-language-service (npm) | unknown | effect-language-service = 1.0.0 | 無修復版 |
+| [GHSA-w9qc-3mh2-j3cf](../entries/ghsa/GHSA-w9qc-3mh2-j3cf) 🦠 📄 | @npsin-oreo/design-system (npm) | unknown | @npsin-oreo/design-system = 0.0.1 | 無修復版 |
+| [GHSA-wh7j-gvcm-q876](../entries/ghsa/GHSA-wh7j-gvcm-q876) 🦠 📄 | il-hello-world (PyPI) | unknown | il-hello-world = 999.999.999 | 無修復版 |
+| [GHSA-xj4w-7jw7-pc6r](../entries/ghsa/GHSA-xj4w-7jw7-pc6r) 🦠 📄 | stealerdiscord (PyPI) | unknown | stealerdiscord = 1.0 | 無修復版 |
