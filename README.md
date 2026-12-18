@@ -46,7 +46,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [Web / CMS (762)](categories/web.md)
 - [AI / LLM (206)](categories/ai.md)
-- [Network & Security (640)](categories/net.md)
+- [Network & Security (648)](categories/net.md)
 - [Runtime / Framework / Browser (613)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (228)](categories/os.md)
@@ -69,7 +69,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-111559](entries/2026/110000/CVE-2026-111559) 📄 | Batflat CMS | 4.0 9.3 (CERT.pl) | Batflat CMS 1.2.0–1.3.7 | none (project unmaintained) |
 | [CVE-2026-126173](entries/2026/120000/CVE-2026-126173) | AutomatorWP Pro Webhooks | 3.1 9.8 (Wordfence) | AutomatorWP Pro Webhooks <= 1.4.4 | 1.4.5 |
 | [CVE-2026-48356](entries/2026/040000/CVE-2026-48356) | Adobe Commerce / Magento | 3.1 9.3 (Adobe) | Adobe Commerce / Magento Open Source 2.4.4-2.4.9 | 2.4.9-p2 |
-| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 📄 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
+| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
 | [CVE-2026-110447](entries/2026/110000/CVE-2026-110447) | Collabora Online CODE Server | 3.1 9.8 (NVD); 4.0 9.2 (MITRE) | Collabora Online Built-in CODE Server (richdocumentscode) before 26.4.303 | 26.4.303 |
 | [CVE-2026-48907](entries/2026/040000/CVE-2026-48907) | Joomla! JCE | 3.1 9.8 (NVD); 4.0 10.0 (Joomla) | Joomla! JCE extension < 2.9.99.5 | 2.9.99.5 |
 | [CVE-2026-125423](entries/2026/120000/CVE-2026-125423) | Gitea auto-init | 3.1 8.8 (NVD); 3.1 8.5 (GHSA) | Gitea before 28.4.0 (auto_init=true, Default README template) | 28.4.0 |
@@ -1032,7 +1032,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-7x2r-9frc-mwc6](entries/ghsa/GHSA-7x2r-9frc-mwc6) 🦠 📄 | tencent-pcmgr-mcp (npm) | unknown | tencent-pcmgr-mcp = 1.0.9 | 無修復版 |
 | [CVE-2026-42271](entries/2026/040000/CVE-2026-42271) 🔥 📄 | LiteLLM | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | litellm >= 1.74.2, < 1.83.7 | 1.83.7 |
 
-### Network & Security (640)
+### Network & Security (648)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1531,7 +1531,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-20131](entries/2026/020000/CVE-2026-20131) 🔥 | Cisco Secure Firewall Management Center (FMC) Software | 3.1 10.0 (psirt@cisco.com) | Cisco Secure FMC Software（各版本修復版見 Cisco Software Checker）；Cisco Security Cloud Control (SCC) Firewall Management（SaaS，已由 Cisco 部署修復） | 依 Cisco Software Checker 查詢最早修復版；SCC 已由 Cisco 修復，無需用戶操作 |
 | [CVE-2026-80325](entries/2026/080000/CVE-2026-80325) 📄 | PingIDM | 4.0 9.3 (Ping Identity) | 8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3 | 8.1.2、8.0.3、7.5.4（全新安裝預設不受影響，升級須另做設定更新）；7.4／7.3 分支 CNA 未給修復版 |
 | [CVE-2026-80326](entries/2026/080000/CVE-2026-80326) 📄 | PingIDM | 4.0 9.3 (Ping Identity) | 8.1.0–8.1.1、8.0.0–8.0.2、7.5.0–7.5.3、7.4.0–7.4.3、7.3.0–7.3.3、7.2.0–7.2.2、7.1.0–7.1.6、7.0.0–7.0.4 | CNA 未給修復版 |
-| [mitel-micollab-mivb-svi-2026-actively-exploited](entries/misc/mitel-micollab-mivb-svi-2026-actively-exploited) 🔥 📄 | Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) | unknown | MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-2 及更早版本 | 無修復（安全更新開發中，僅提供加固指引與腳本） |
+| [mitel-micollab-mivb-svi-2026-actively-exploited](entries/misc/mitel-micollab-mivb-svi-2026-actively-exploited) 🔥 📄 | Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) | unknown | MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-5 及更早版本 | MiCollab 10.3 HF1（10.3.0.105）；MiVB SVI R2.1.0.9-6（MISA-2026-0015 修訂 3.0，2026-12-17） |
 | [CVE-2026-144884](entries/2026/140000/CVE-2026-144884) 📄 | D-Link DIR-505 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-505 1.10B02 | 無修復（已停產，建議汰換設備） |
 | [CVE-2026-145558](entries/2026/140000/CVE-2026-145558) 📄 | WuKongIM | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | 2.0.8-20241129 through 2.2.5-20260422 | 尚無修復版本；v3 分支 PR #1167（2026-12-05 合併）僅在使用已知預設密鑰時發出啟動警告，未更改預設值 |
 | [CVE-2026-144988](entries/2026/140000/CVE-2026-144988) 📄 | TOTOLINK CA1200-PoE | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | 5.9c.3994_B20190326 | 尚無修復版本 |
@@ -1676,6 +1676,14 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-58222](entries/2026/050000/CVE-2026-58222) 📄 | Samba | 3.1 8.8 (GHSA) | Samba AD DC 4.0.0 and later (before security releases) | 4.24.5（4.22.x / 4.23.x 安全修復版） |
 | [CVE-2026-76578](entries/2026/070000/CVE-2026-76578) 📄 | FreeIPA | 3.1 9.8 (GHSA) | FreeIPA 4.9.x through 4.13.3 (per PoC repo README; combined with a related 389 Directory Server ACI evaluation flaw) | FreeIPA 4.13.4（PoC 倉 README 所載） |
 | [CVE-2026-108122](entries/2026/100000/CVE-2026-108122) 📄 | FreeIPA | 3.1 9.8 (GHSA) | FreeIPA (accounts whose password changed after NT hash generation was disabled; Samba passdb backend) | RHSA-2026:105881 / RHSA-2026:105882（GHSA 通告引用） |
+| [CVE-2026-146857](entries/2026/140000/CVE-2026-146857) 🔥 📄 | Mitel MiCollab — Audio, Web and Video Conferencing (AWV) | 3.1 7.2 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
+| [CVE-2026-146859](entries/2026/140000/CVE-2026-146859) 🔥 📄 | Mitel MiCollab — Audio, Web and Video Conferencing (AWV) | 3.1 7.2 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
+| [CVE-2026-146868](entries/2026/140000/CVE-2026-146868) 🔥 📄 | Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) — MiCollab Client Service | 3.1 9.9 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier; MiVB SVI R2.1.0.9-5 and earlier | MiCollab 10.3 HF1 (10.3.0.105)；MiVB SVI R2.1.0.9-6 |
+| [CVE-2026-146879](entries/2026/140000/CVE-2026-146879) 🔥 📄 | Mitel MiCollab — Audio, Web and Video Conferencing (AWV) | 3.1 6.5 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
+| [CVE-2026-146888](entries/2026/140000/CVE-2026-146888) 🔥 📄 | Mitel MiCollab — Audio, Web and Video Conferencing (AWV) | 3.1 9.0 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
+| [CVE-2026-155111](entries/2026/150000/CVE-2026-155111) 🔥 📄 | Mitel MiCollab — Audio, Web and Video Conferencing (AWV) | 3.1 8.1 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
+| [CVE-2026-155112](entries/2026/150000/CVE-2026-155112) 🔥 📄 | Mitel MiCollab — Audio, Web and Video Conferencing (AWV) | 3.1 8.8 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
+| [CVE-2026-155117](entries/2026/150000/CVE-2026-155117) 🔥 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 7.8 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 
 ### Runtime / Framework / Browser (613)
 

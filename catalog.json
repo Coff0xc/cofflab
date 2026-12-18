@@ -1,16 +1,16 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T15:42:23Z",
+  "generated": "2026-12-18T16:45:45Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2516,
+  "entries": 2524,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7,
     "kev_disclosed_to_added_n": 187,
     "kev_population": 196,
     "kev_missing_dates": 9,
-    "wild_reported_to_ingested_median_days": 10,
-    "wild_reported_to_ingested_n": 125,
-    "wild_population": 149,
+    "wild_reported_to_ingested_median_days": 12,
+    "wild_reported_to_ingested_n": 133,
+    "wild_population": 157,
     "wild_missing_dates": 24
   },
   "items": [
@@ -754,7 +754,7 @@
       "kev": true,
       "in_the_wild": true,
       "malware": false,
-      "code_available": false,
+      "code_available": true,
       "epss": {
         "score": 0.02147,
         "percentile": 0.8277,
@@ -89746,8 +89746,8 @@
         "zh-TW": "Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI)"
       },
       "score": "unknown",
-      "affected": "MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-2 及更早版本",
-      "fixed": "無修復（安全更新開發中，僅提供加固指引與腳本）",
+      "affected": "MiCollab 10.3（10.3.0.18）及更早版本；MiVB SVI R2.1.0.9-5 及更早版本",
+      "fixed": "MiCollab 10.3 HF1（10.3.0.105）；MiVB SVI R2.1.0.9-6（MISA-2026-0015 修訂 3.0，2026-12-17）",
       "category": "net",
       "cvss": [],
       "cwe": [],
@@ -89768,7 +89768,7 @@
       "collected": "2026-12-04",
       "path": "entries/misc/mitel-micollab-mivb-svi-2026-actively-exploited",
       "mitigation": {
-        "patch": "無修復版，安全更新開發中（Mitel 通告 MISA-2026-0015，2026-12-02）；先更新至 MiCollab 10.3.0.18／MiVB SVI R2.1.0.9-2 再套用廠商加固指引與腳本（KB000129466）。",
+        "patch": "升級至 MiCollab 10.3 HF1（10.3.0.105）／MiVB SVI R2.1.0.9-6（Mitel 通告 MISA-2026-0015 修訂 3.0，2026-12-17），並依 KB000129466 套用加固指引與腳本。",
         "workaround": "依 KB000129466 套用配置加固與腳本限制受影響服務存取（會影響功能，須評估營運衝擊）；系統不對不可信網路開放，網際網路可達者優先處理。",
         "detection": "Mitel 未公布 IOC、弱點類型與受影響組件，無公開資料；查系統異常登入與配置變更，並留意廠商通告與 KB000129466 更新。"
       },
@@ -98552,6 +98552,484 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-3pcv-fhfc-52gf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-146857",
+      "product": {
+        "en": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)",
+        "zh-TW": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)"
+      },
+      "score": "3.1 7.2 (Mitel)",
+      "affected": "MiCollab 10.3 (10.3.0.18) and earlier",
+      "fixed": "MiCollab 10.3 HF1 (10.3.0.105)",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Mitel"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/140000/CVE-2026-146857",
+      "mitigation": {
+        "patch": "升級至 MiCollab 10.3 HF1 (10.3.0.105)（Mitel 通告 MISA-2026-0015 修訂 3.0，2026-12-17）；MiCollab 10.3 HF1 另含 MISA-2026-0012 已披露漏洞的修復。",
+        "workaround": "未能即時升級者依 Mitel KB000129466 套用配置加固指引與腳本，限制受影響介面自不可信網路存取（會影響 MiCollab 功能，須評估營運衝擊）；系統不對不可信網路開放，網際網路可達者優先處理。",
+        "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-02",
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "mitel-misa-2026-0015",
+          "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-146859",
+      "product": {
+        "en": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)",
+        "zh-TW": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)"
+      },
+      "score": "3.1 7.2 (Mitel)",
+      "affected": "MiCollab 10.3 (10.3.0.18) and earlier",
+      "fixed": "MiCollab 10.3 HF1 (10.3.0.105)",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Mitel"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/140000/CVE-2026-146859",
+      "mitigation": {
+        "patch": "升級至 MiCollab 10.3 HF1 (10.3.0.105)（Mitel 通告 MISA-2026-0015 修訂 3.0，2026-12-17）；MiCollab 10.3 HF1 另含 MISA-2026-0012 已披露漏洞的修復。",
+        "workaround": "未能即時升級者依 Mitel KB000129466 套用配置加固指引與腳本，限制受影響介面自不可信網路存取（會影響 MiCollab 功能，須評估營運衝擊）；系統不對不可信網路開放，網際網路可達者優先處理。",
+        "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-02",
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "mitel-misa-2026-0015",
+          "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-146868",
+      "product": {
+        "en": "Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) — MiCollab Client Service",
+        "zh-TW": "Mitel MiCollab / MiVoice Business Solution Virtual Instance (MiVB SVI) — MiCollab Client Service"
+      },
+      "score": "3.1 9.9 (Mitel)",
+      "affected": "MiCollab 10.3 (10.3.0.18) and earlier; MiVB SVI R2.1.0.9-5 and earlier",
+      "fixed": "MiCollab 10.3 HF1 (10.3.0.105)；MiVB SVI R2.1.0.9-6",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Mitel"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/140000/CVE-2026-146868",
+      "mitigation": {
+        "patch": "升級至 MiCollab 10.3 HF1 (10.3.0.105)；MiVB SVI R2.1.0.9-6（Mitel 通告 MISA-2026-0015 修訂 3.0，2026-12-17）；MiCollab 10.3 HF1 另含 MISA-2026-0012 已披露漏洞的修復。",
+        "workaround": "未能即時升級者依 Mitel KB000129466 套用配置加固指引與腳本，限制受影響介面自不可信網路存取（會影響 MiCollab 功能，須評估營運衝擊）；系統不對不可信網路開放，網際網路可達者優先處理。",
+        "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-02",
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "mitel-misa-2026-0015",
+          "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-146879",
+      "product": {
+        "en": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)",
+        "zh-TW": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)"
+      },
+      "score": "3.1 6.5 (Mitel)",
+      "affected": "MiCollab 10.3 (10.3.0.18) and earlier",
+      "fixed": "MiCollab 10.3 HF1 (10.3.0.105)",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+          "source": "Mitel"
+        }
+      ],
+      "cwe": [
+        "CWE-798"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/140000/CVE-2026-146879",
+      "mitigation": {
+        "patch": "升級至 MiCollab 10.3 HF1 (10.3.0.105)（Mitel 通告 MISA-2026-0015 修訂 3.0，2026-12-17）；MiCollab 10.3 HF1 另含 MISA-2026-0012 已披露漏洞的修復。",
+        "workaround": "未能即時升級者依 Mitel KB000129466 套用配置加固指引與腳本，限制受影響介面自不可信網路存取（會影響 MiCollab 功能，須評估營運衝擊）；系統不對不可信網路開放，網際網路可達者優先處理。",
+        "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-02",
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "mitel-misa-2026-0015",
+          "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-146888",
+      "product": {
+        "en": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)",
+        "zh-TW": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)"
+      },
+      "score": "3.1 9.0 (Mitel)",
+      "affected": "MiCollab 10.3 (10.3.0.18) and earlier",
+      "fixed": "MiCollab 10.3 HF1 (10.3.0.105)",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Mitel"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/140000/CVE-2026-146888",
+      "mitigation": {
+        "patch": "升級至 MiCollab 10.3 HF1 (10.3.0.105)（Mitel 通告 MISA-2026-0015 修訂 3.0，2026-12-17）；MiCollab 10.3 HF1 另含 MISA-2026-0012 已披露漏洞的修復。",
+        "workaround": "未能即時升級者依 Mitel KB000129466 套用配置加固指引與腳本，限制受影響介面自不可信網路存取（會影響 MiCollab 功能，須評估營運衝擊）；系統不對不可信網路開放，網際網路可達者優先處理。",
+        "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-02",
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "mitel-misa-2026-0015",
+          "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155111",
+      "product": {
+        "en": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)",
+        "zh-TW": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)"
+      },
+      "score": "3.1 8.1 (Mitel)",
+      "affected": "MiCollab 10.3 (10.3.0.18) and earlier",
+      "fixed": "MiCollab 10.3 HF1 (10.3.0.105)",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Mitel"
+        }
+      ],
+      "cwe": [
+        "CWE-1188"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-155111",
+      "mitigation": {
+        "patch": "升級至 MiCollab 10.3 HF1 (10.3.0.105)（Mitel 通告 MISA-2026-0015 修訂 3.0，2026-12-17）；MiCollab 10.3 HF1 另含 MISA-2026-0012 已披露漏洞的修復。",
+        "workaround": "未能即時升級者依 Mitel KB000129466 套用配置加固指引與腳本，限制受影響介面自不可信網路存取（會影響 MiCollab 功能，須評估營運衝擊）；系統不對不可信網路開放，網際網路可達者優先處理。",
+        "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-02",
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "mitel-misa-2026-0015",
+          "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155112",
+      "product": {
+        "en": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)",
+        "zh-TW": "Mitel MiCollab — Audio, Web and Video Conferencing (AWV)"
+      },
+      "score": "3.1 8.8 (Mitel)",
+      "affected": "MiCollab 10.3 (10.3.0.18) and earlier",
+      "fixed": "MiCollab 10.3 HF1 (10.3.0.105)",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Mitel"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-155112",
+      "mitigation": {
+        "patch": "升級至 MiCollab 10.3 HF1 (10.3.0.105)（Mitel 通告 MISA-2026-0015 修訂 3.0，2026-12-17）；MiCollab 10.3 HF1 另含 MISA-2026-0012 已披露漏洞的修復。",
+        "workaround": "未能即時升級者依 Mitel KB000129466 套用配置加固指引與腳本，限制受影響介面自不可信網路存取（會影響 MiCollab 功能，須評估營運衝擊）；系統不對不可信網路開放，網際網路可達者優先處理。",
+        "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-02",
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "mitel-misa-2026-0015",
+          "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155117",
+      "product": {
+        "en": "Mitel MiCollab — NuPoint Unified Messaging (NPM)",
+        "zh-TW": "Mitel MiCollab — NuPoint Unified Messaging (NPM)"
+      },
+      "score": "3.1 7.8 (Mitel)",
+      "affected": "MiCollab 10.3 (10.3.0.18) and earlier",
+      "fixed": "MiCollab 10.3 HF1 (10.3.0.105)",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Mitel"
+        }
+      ],
+      "cwe": [
+        "CWE-426"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-155117",
+      "mitigation": {
+        "patch": "升級至 MiCollab 10.3 HF1 (10.3.0.105)（Mitel 通告 MISA-2026-0015 修訂 3.0，2026-12-17）；MiCollab 10.3 HF1 另含 MISA-2026-0012 已披露漏洞的修復。",
+        "workaround": "未能即時升級者依 Mitel KB000129466 套用配置加固指引與腳本，限制受影響介面自不可信網路存取（會影響 MiCollab 功能，須評估營運衝擊）；系統不對不可信網路開放，網際網路可達者優先處理。",
+        "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-02",
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "mitel-misa-2026-0015",
+          "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
           "license": "unknown"
         }
       ]
