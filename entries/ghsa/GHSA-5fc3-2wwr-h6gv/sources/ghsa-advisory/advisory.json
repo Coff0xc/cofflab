@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-5fc3-2wwr-h6gv",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-5fc3-2wwr-h6gv",
+  "html_url": "https://github.com/advisories/GHSA-5fc3-2wwr-h6gv",
+  "summary": "Malicious code in rgsectest22285path (RubyGems)",
+  "description": "## Source: amazon-inspector (fff7a55dc63cb05d7613117601348b9250e0a4626c4c3e28d1ce36283b52ae1d)\nThe gem's data.tar.gz contains two entries whose stored paths resolve outside the extraction root: '../../../../PWNED_CONTENTS_KEY.txt' and '/abs/PWNED_ABS.txt'. Build tooling does not produce such paths, so the entries are deliberate; any mirror, scanner, CI job or script that unpacks the archive without validating entry paths will write these files at the locations the paths point to. The stored copies hold only inert marker text ('traversal-key-test', 'absolute-key-test') and no code, and they land where nothing is executed. The remainder of the gem is non-functional: metadata.yaml declares the name 'rgsectest22285path' while carrying the description, homepage (github.com/fazibear/colorize), email and files list of the unrelated 'colorize' gem, the extensions list is empty, and the only shipped source file, lib/foo.rb, is a comment. There is no install- or require-time execution path, no network I/O and no credential access.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/50d682eb02a37a8a5b1a317b2de1024320e566c5/osv/malicious/rubygems/rgsectest22285path/MAL-2026-22011.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-5fc3-2wwr-h6gv",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/50d682eb02a37a8a5b1a317b2de1024320e566c5/osv/malicious/rubygems/rgsectest22285path/MAL-2026-22011.json",
+    "https://github.com/advisories/GHSA-5fc3-2wwr-h6gv"
+  ],
+  "published_at": "2026-12-18T00:31:08Z",
+  "updated_at": "2026-12-18T00:31:17Z",
+  "github_reviewed_at": "2026-12-18T00:31:08Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "rubygems",
+        "name": "rgsectest22285path"
+      },
+      "vulnerable_version_range": "= 0.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
