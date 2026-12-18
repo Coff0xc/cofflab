@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-gxqj-7m3v-r3wj
+commit: n/a
+content_sha256: ccc7c25ec1d7f736b6b551aaab4c529e56b98532839cf299eef2ba00773d6573
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-gxqj-7m3v-r3wj 通告快照（type=malware、CWE-506、furukotest >= 0、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
