@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-hv57-3w85-366q",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-hv57-3w85-366q",
+  "html_url": "https://github.com/advisories/GHSA-hv57-3w85-366q",
+  "summary": "Malicious code in ErisRubyBackend (RubyGems)",
+  "description": "## Source: amazon-inspector (941e2ee16cd4c3168de0c6ac41af964c69c22b7c0d7709882772026838df88cb)\nlib/ErisRubyBackend.rb implements a TCP server created with TCPServer.new(\"0.0.0.0\", port) that reads bytes from any connecting client, decodes them in self.unpod via Base64 (and LZ4) and ends that method with `eval poddat`. The decoded client-supplied string is therefore executed by the Ruby interpreter in the host process, giving arbitrary code execution to any party able to reach the chosen port. No pairing secret, token, password or other handshake check exists on the client read path, and the bind address covers all interfaces rather than loopback. The capability is not described in the gem's summary or README, which present the package as a chat backend. The server starts only when an application explicitly calls new_server(port) - there is no install-time or import-time hook that opens the port, and no reads of installer credentials, outbound author-controlled endpoints, or persistence mechanisms are present. Separately, lib/ErisRubyBackend.rb requires 'extlz4' while the gemspec declares no dependencies, so the load path resolves that third-party library from whatever happens to be installed locally.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/50d682eb02a37a8a5b1a317b2de1024320e566c5/osv/malicious/rubygems/erisrubybackend/MAL-2026-22010.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-hv57-3w85-366q",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/50d682eb02a37a8a5b1a317b2de1024320e566c5/osv/malicious/rubygems/erisrubybackend/MAL-2026-22010.json",
+    "https://github.com/advisories/GHSA-hv57-3w85-366q"
+  ],
+  "published_at": "2026-12-18T00:31:08Z",
+  "updated_at": "2026-12-18T00:31:18Z",
+  "github_reviewed_at": "2026-12-18T00:31:08Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "rubygems",
+        "name": "ErisRubyBackend"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
