@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T00:46:34Z",
+  "generated": "2026-12-18T01:42:57Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2471,
+  "entries": 2473,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
     "kev_disclosed_to_added_n": 186,
@@ -129813,6 +129813,102 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-q72c-ww2g-7f34",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3j8q-377f-8vwg",
+      "product": {
+        "en": "flexi-r9x (npm)",
+        "zh-TW": "flexi-r9x (npm)"
+      },
+      "score": "unknown",
+      "affected": "flexi-r9x >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-3j8q-377f-8vwg",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3j8q-377f-8vwg",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-g292-fpj8-9cxj",
+      "product": {
+        "en": "@aronnaxlin/hop-darwin-arm64 (npm)",
+        "zh-TW": "@aronnaxlin/hop-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@aronnaxlin/hop-darwin-arm64 = 0.1.0-preview.3",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-g292-fpj8-9cxj",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-g292-fpj8-9cxj",
           "license": "unknown"
         }
       ]
