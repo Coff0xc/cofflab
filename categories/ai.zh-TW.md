@@ -1,8 +1,8 @@
-# AI / LLM（203）
+# AI / LLM（204）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (203)
+### AI / LLM (204)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -209,3 +209,4 @@
 | [CVE-2026-41268](../entries/2026/040000/CVE-2026-41268) 🔥 📄 | Flowise | 3.1 9.8 (NVD); 3.0 7.7 (GHSA) | flowise／flowise-components <= 3.0.13 | 3.1.0 |
 | [CVE-2026-77244](../entries/2026/070000/CVE-2026-77244) 🔥 📄 | mcp-atlassian (HTTP transport) | 3.1 10.0 (GHSA) | mcp-atlassian < 0.22.0（HTTP transport） | 0.22.0 |
 | [CVE-2026-138442](../entries/2026/130000/CVE-2026-138442) 🔥 📄 | ServiceNow AI Platform | 4.0 9.3 (ServiceNow PSIRT (CNA)) | ServiceNow AI Platform（廠商未公開受影響版本號；託管實例已部署更新，合作夥伴與自架客戶已獲提供更新） | 依廠商 KB3241765 套用更新或升級至修復版（修復版號未公開） |
+| [CVE-2026-154786](../entries/2026/150000/CVE-2026-154786) 📄 | Open WebUI | 3.1 9.6 (GHSA) | Open WebUI >= 0.13.0, < 0.13.5（僅限已設定 terminal server 連線的部署；預設安裝無此連線、不受影響） | Open WebUI 0.13.5 |

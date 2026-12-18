@@ -25,7 +25,7 @@ Browse and filter the full catalog (category, CVSS, KEV, in-the-wild, malicious 
 <!-- ai-spotlight:start -->
 ## AI / Agent Security
 
-203 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (203)](categories/ai.md).
+204 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (204)](categories/ai.md).
 
 Representative entries (confirmed in-the-wild and CISA KEV first):
 
@@ -45,7 +45,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 ## Categories
 
 - [Web / CMS (761)](categories/web.md)
-- [AI / LLM (203)](categories/ai.md)
+- [AI / LLM (204)](categories/ai.md)
 - [Network & Security (632)](categories/net.md)
 - [Runtime / Framework / Browser (586)](categories/runtime.md)
 - [Database (67)](categories/db.md)
@@ -69,7 +69,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-111559](entries/2026/110000/CVE-2026-111559) 📄 | Batflat CMS | 4.0 9.3 (CERT.pl) | Batflat CMS 1.2.0–1.3.7 | none (project unmaintained) |
 | [CVE-2026-126173](entries/2026/120000/CVE-2026-126173) | AutomatorWP Pro Webhooks | 3.1 9.8 (Wordfence) | AutomatorWP Pro Webhooks <= 1.4.4 | 1.4.5 |
 | [CVE-2026-48356](entries/2026/040000/CVE-2026-48356) | Adobe Commerce / Magento | 3.1 9.3 (Adobe) | Adobe Commerce / Magento Open Source 2.4.4-2.4.9 | 2.4.9-p2 |
-| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
+| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 📄 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
 | [CVE-2026-110447](entries/2026/110000/CVE-2026-110447) | Collabora Online CODE Server | 3.1 9.8 (NVD); 4.0 9.2 (MITRE) | Collabora Online Built-in CODE Server (richdocumentscode) before 26.4.303 | 26.4.303 |
 | [CVE-2026-48907](entries/2026/040000/CVE-2026-48907) | Joomla! JCE | 3.1 9.8 (NVD); 4.0 10.0 (Joomla) | Joomla! JCE extension < 2.9.99.5 | 2.9.99.5 |
 | [CVE-2026-125423](entries/2026/120000/CVE-2026-125423) | Gitea auto-init | 3.1 8.8 (NVD); 3.1 8.5 (GHSA) | Gitea before 28.4.0 (auto_init=true, Default README template) | 28.4.0 |
@@ -101,7 +101,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-129357](entries/2026/120000/CVE-2026-129357) | Magma NMS | 4.0 2.1 (VulnDB); 3.1 6.3 (VulnDB) | Magma <= 1.9.0 | no upstream fix (synthetic remediation in lab) |
 | [CVE-2026-131850](entries/2026/130000/CVE-2026-131850) | ILIAS | 4.0 8.6 (VulnCheck) | ILIAS 11.0 - 11.5.x | 11.6 |
 | [CVE-2026-13447](entries/2026/010000/CVE-2026-13447) | MStore API | 3.1 9.8 (Wordfence) | MStore API <= 4.20.0 (lab 4.18.4) | 4.21.1 |
-| [CVE-2026-13355](entries/2026/010000/CVE-2026-13355) | Meta Box AIO | 3.1 9.8 (Wordfence) | Meta Box AIO <= 3.11.0; MB Frontend Submission <= 4.5.6; MB User Profile <= 3.11.0 | 3.12.0 |
+| [CVE-2026-13355](entries/2026/010000/CVE-2026-13355) 🔥 | Meta Box AIO | 3.1 9.8 (Wordfence) | Meta Box AIO <= 3.11.0; MB Frontend Submission <= 4.6.0; MB User Profile <= 2.6.0（須同時運行後兩者，含經 Meta Box AIO 捆綁） | Meta Box AIO 3.12.0; MB Frontend Submission 4.6.1; MB User Profile 2.7.0 |
 | [CVE-2026-1357](entries/2026/000000/CVE-2026-1357) | WPvivid Backup & Migration | 3.1 9.8 (Wordfence) | WPvivid Backup & Migration <= 0.9.123 | 0.9.124 |
 | [CVE-2026-133117](entries/2026/130000/CVE-2026-133117) | Product Feed for WooCommerce | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | WebToffee Product Feed before 2.4.4 | 2.4.4 |
 | [CVE-2026-133092](entries/2026/130000/CVE-2026-133092) | TeamCity | 3.1 8.8 (JetBrains) | JetBrains TeamCity before 2026.2.2, 2026.1.6 | 2026.2.2 / 2026.1.6 |
@@ -820,7 +820,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-154269](entries/2026/150000/CVE-2026-154269) 🔥 | Drupal core JSON:API module | unknown | Drupal core（JSON:API 模組啟用時）<10.6.24、>=11.0.0 <11.4.15、>=11.5.0 <11.5.1、>=12.0.0 <12.0.1 | 10.6.24／11.4.15／11.5.1／12.0.1（SA-CORE-2026-020） |
 | [CVE-2026-154860](entries/2026/150000/CVE-2026-154860) 📄 | BiJetSoft BIOS Report | 3.1 10.0 (GHSA); 3.1 9.8 (researcher advisory BIJIE-C01-2026) | BIOS Report 6.1 B20240815 / 7.0 B20260212 | unknown（廠商未回應，無修復版本公開） |
 
-### AI / LLM (203)
+### AI / LLM (204)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1027,6 +1027,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-41268](entries/2026/040000/CVE-2026-41268) 🔥 📄 | Flowise | 3.1 9.8 (NVD); 3.0 7.7 (GHSA) | flowise／flowise-components <= 3.0.13 | 3.1.0 |
 | [CVE-2026-77244](entries/2026/070000/CVE-2026-77244) 🔥 📄 | mcp-atlassian (HTTP transport) | 3.1 10.0 (GHSA) | mcp-atlassian < 0.22.0（HTTP transport） | 0.22.0 |
 | [CVE-2026-138442](entries/2026/130000/CVE-2026-138442) 🔥 📄 | ServiceNow AI Platform | 4.0 9.3 (ServiceNow PSIRT (CNA)) | ServiceNow AI Platform（廠商未公開受影響版本號；託管實例已部署更新，合作夥伴與自架客戶已獲提供更新） | 依廠商 KB3241765 套用更新或升級至修復版（修復版號未公開） |
+| [CVE-2026-154786](entries/2026/150000/CVE-2026-154786) 📄 | Open WebUI | 3.1 9.6 (GHSA) | Open WebUI >= 0.13.0, < 0.13.5（僅限已設定 terminal server 連線的部署；預設安裝無此連線、不受影響） | Open WebUI 0.13.5 |
 
 ### Network & Security (632)
 
