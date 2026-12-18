@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-x65f-qm8g-x429
+commit: n/a
+content_sha256: b2b93a85d304c479c44b297c901c82fb7398c20ae25458479592da453ab63d41
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-x65f-qm8g-x429 通告快照（type=malware、CWE-506、eth-keychain-utils = 1.0.0、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
