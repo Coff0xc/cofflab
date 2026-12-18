@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（576）
+# 運行環境 / 框架 / 瀏覽器（583）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (576)
+### 運行環境 / 框架 / 瀏覽器 (583)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -582,3 +582,10 @@
 | [GHSA-5pqr-qqj5-53w4](../entries/ghsa/GHSA-5pqr-qqj5-53w4) 🦠 📄 | @tabrex/bs58 (npm) | unknown | @tabrex/bs58 >= 0 | 無修復版 |
 | [GHSA-gx23-hfcw-wwgf](../entries/ghsa/GHSA-gx23-hfcw-wwgf) 🦠 📄 | @tabrex/helius-sdk (npm) | unknown | @tabrex/helius-sdk >= 0 | 無修復版 |
 | [GHSA-wgv7-q96m-9rjm](../entries/ghsa/GHSA-wgv7-q96m-9rjm) 🦠 📄 | @dexwilt/node-fetch (npm) | unknown | @dexwilt/node-fetch >= 0 | 無修復版 |
+| [GHSA-56rw-qf43-3h6j](../entries/ghsa/GHSA-56rw-qf43-3h6j) 🦠 📄 | ungbails (npm) | unknown | ungbails = 0.0.1 | 無修復版 |
+| [GHSA-5fc3-2wwr-h6gv](../entries/ghsa/GHSA-5fc3-2wwr-h6gv) 🦠 📄 | rgsectest22285path (rubygems) | unknown | rgsectest22285path = 0.1.0 | 無修復版 |
+| [GHSA-9jvf-45xc-hp5p](../entries/ghsa/GHSA-9jvf-45xc-hp5p) 🦠 📄 | @jetavie404/baileys (npm) | unknown | @jetavie404/baileys = 2.0.12 | 無修復版 |
+| [GHSA-ccw8-92xh-6qhv](../entries/ghsa/GHSA-ccw8-92xh-6qhv) 🦠 📄 | postcss-animated-css-plugin (npm) | unknown | postcss-animated-css-plugin >= 0 | 無修復版 |
+| [GHSA-hv57-3w85-366q](../entries/ghsa/GHSA-hv57-3w85-366q) 🦠 📄 | ErisRubyBackend (rubygems) | unknown | ErisRubyBackend = 1.0.1 | 無修復版 |
+| [GHSA-m2jp-9pv8-wf6f](../entries/ghsa/GHSA-m2jp-9pv8-wf6f) 🦠 📄 | @itsliam/cielle (npm) | unknown | @itsliam/cielle = 1.0.1 | 無修復版 |
+| [GHSA-q72c-ww2g-7f34](../entries/ghsa/GHSA-q72c-ww2g-7f34) 🦠 📄 | tailwind-animated-css-plugin (npm) | unknown | tailwind-animated-css-plugin >= 0 | 無修復版 |
