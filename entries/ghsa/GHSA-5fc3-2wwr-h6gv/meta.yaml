@@ -1,0 +1,24 @@
+id: GHSA-5fc3-2wwr-h6gv
+category: runtime
+aliases: []
+product: rgsectest22285path (rubygems)
+vendor: rubygems
+cwe:
+- CWE-506
+affected: rgsectest22285path = 0.1.0
+fixed: 無修復版
+advisory:
+- name: GHSA-5fc3-2wwr-h6gv
+  url: https://github.com/advisories/GHSA-5fc3-2wwr-h6gv
+  published: '2026-12-18'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector
+  來源）載明：gem 的 data.tar.gz 含兩個解析後落在解壓根目錄之外的路徑條目（目錄穿越與絕對路徑），不驗證條目路徑就解包的鏡像、掃描器、CI 或腳本會把檔案寫到該路徑指向的位置；條目內容僅為惰性標記文字、無程式碼，gem
+  其餘部分不具功能。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、rgsectest22285path
+  = 0.1.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-18'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
