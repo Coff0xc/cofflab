@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-f6c9-8pmr-8fpj
+commit: n/a
+content_sha256: c29d9c6a3d4596acfe16ea8b628c4a6720c0364919eb99fa95dc3f8a6c0b3e11
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-f6c9-8pmr-8fpj 通告快照（type=malware、CWE-506、defi-signer-utils = 1.0.0、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
