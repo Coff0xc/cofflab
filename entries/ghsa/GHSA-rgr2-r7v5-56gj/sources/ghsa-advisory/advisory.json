@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-rgr2-r7v5-56gj",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-rgr2-r7v5-56gj",
+  "html_url": "https://github.com/advisories/GHSA-rgr2-r7v5-56gj",
+  "summary": "Malicious code in azlin (PyPI)",
+  "description": "## Source: kam193 (3c5ef4d6b51d353d0a7e040aecf9a81d23e261aa42fc55b3525a4f7c1280578d)\nInstalling the package or importing the module exfiltrates basic information about the host, and the package has no other purpose.\n\n\n---\n\nCategory: PROBABLY_PENTEST - Packages looking like typical pentest packages, but also anything that looks like testing, exploring pre-prepared kits, research & co, with clearly low-harm possibilities.\n\n\nCampaign: GENERIC-standard-pypi-install-pentest\n\n\nReasons (based on the campaign):\n\n\n - The package contains code to exfiltrate basic data from the system, like IP or username. It has a limited risk.\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/8d6fc856ad969dbdf3ec0634a201c493fd4a50ed/osv/malicious/pypi/azlin/MAL-2026-22067.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-rgr2-r7v5-56gj",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/azlin",
+    "https://github.com/ossf/malicious-packages/blob/8d6fc856ad969dbdf3ec0634a201c493fd4a50ed/osv/malicious/pypi/azlin/MAL-2026-22067.json",
+    "https://github.com/advisories/GHSA-rgr2-r7v5-56gj"
+  ],
+  "published_at": "2026-12-18T21:31:39Z",
+  "updated_at": "2026-12-18T21:32:03Z",
+  "github_reviewed_at": "2026-12-18T21:31:39Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "azlin"
+      },
+      "vulnerable_version_range": "= 0.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
