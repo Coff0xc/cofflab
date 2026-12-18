@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-47hc-75vj-4mpm
+commit: n/a
+content_sha256: 0904ab6d5f7351adec19e741748a34aad98f4976fd3e085e1056fb05e16f9da8
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-47hc-75vj-4mpm 通告快照（type=malware、CWE-506、ungbails >= 0、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
