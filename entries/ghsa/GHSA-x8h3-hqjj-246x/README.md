@@ -8,7 +8,7 @@
 | 修復版本 | 無修復版 |
 | CVSS | unknown |
 
-惡意 pip 包 accelerateeinops（= 0.1.0），安裝或匯入時外泄主機基本資訊，除此之外無其他功能，通告分類 PROBABLY_PENTEST。無修復版本。
+惡意 pip 包 accelerateeinops（= 0.1.0），安裝或匯入時外洩主機基本資訊，除此之外無其他功能，通告分類 PROBABLY_PENTEST。無修復版本。
 
 ## 來源
 
