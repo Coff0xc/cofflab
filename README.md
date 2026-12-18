@@ -25,7 +25,7 @@ Browse and filter the full catalog (category, CVSS, KEV, in-the-wild, malicious 
 <!-- ai-spotlight:start -->
 ## AI / Agent Security
 
-204 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (204)](categories/ai.md).
+205 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (205)](categories/ai.md).
 
 Representative entries (confirmed in-the-wild and CISA KEV first):
 
@@ -45,7 +45,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 ## Categories
 
 - [Web / CMS (761)](categories/web.md)
-- [AI / LLM (204)](categories/ai.md)
+- [AI / LLM (205)](categories/ai.md)
 - [Network & Security (635)](categories/net.md)
 - [Runtime / Framework / Browser (602)](categories/runtime.md)
 - [Database (67)](categories/db.md)
@@ -820,7 +820,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-154269](entries/2026/150000/CVE-2026-154269) 🔥 | Drupal core JSON:API module | unknown | Drupal core（JSON:API 模組啟用時）<10.6.24、>=11.0.0 <11.4.15、>=11.5.0 <11.5.1、>=12.0.0 <12.0.1 | 10.6.24／11.4.15／11.5.1／12.0.1（SA-CORE-2026-020） |
 | [CVE-2026-154860](entries/2026/150000/CVE-2026-154860) 📄 | BiJetSoft BIOS Report | 3.1 10.0 (GHSA); 3.1 9.8 (researcher advisory BIJIE-C01-2026) | BIOS Report 6.1 B20240815 / 7.0 B20260212 | unknown（廠商未回應，無修復版本公開） |
 
-### AI / LLM (204)
+### AI / LLM (205)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1028,6 +1028,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-77244](entries/2026/070000/CVE-2026-77244) 🔥 📄 | mcp-atlassian (HTTP transport) | 3.1 10.0 (GHSA) | mcp-atlassian < 0.22.0（HTTP transport） | 0.22.0 |
 | [CVE-2026-138442](entries/2026/130000/CVE-2026-138442) 🔥 📄 | ServiceNow AI Platform | 4.0 9.3 (ServiceNow PSIRT (CNA)) | ServiceNow AI Platform（廠商未公開受影響版本號；託管實例已部署更新，合作夥伴與自架客戶已獲提供更新） | 依廠商 KB3241765 套用更新或升級至修復版（修復版號未公開） |
 | [CVE-2026-154786](entries/2026/150000/CVE-2026-154786) 📄 | Open WebUI | 3.1 9.6 (GHSA) | Open WebUI >= 0.13.0, < 0.13.5（僅限已設定 terminal server 連線的部署；預設安裝無此連線、不受影響） | Open WebUI 0.13.5 |
+| [GHSA-7x2r-9frc-mwc6](entries/ghsa/GHSA-7x2r-9frc-mwc6) 🦠 📄 | tencent-pcmgr-mcp (npm) | unknown | tencent-pcmgr-mcp = 1.0.9 | 無修復版 |
 
 ### Network & Security (635)
 

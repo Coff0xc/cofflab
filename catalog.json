@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T10:46:53Z",
+  "generated": "2026-12-18T11:41:30Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2497,
+  "entries": 2498,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
     "kev_disclosed_to_added_n": 186,
@@ -58792,6 +58792,54 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/open-webui/open-webui/security/advisories/GHSA-p369-m483-pcw7",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-7x2r-9frc-mwc6",
+      "product": {
+        "en": "tencent-pcmgr-mcp (npm)",
+        "zh-TW": "tencent-pcmgr-mcp (npm)"
+      },
+      "score": "unknown",
+      "affected": "tencent-pcmgr-mcp = 1.0.9",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-7x2r-9frc-mwc6",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7x2r-9frc-mwc6",
           "license": "unknown"
         }
       ]
