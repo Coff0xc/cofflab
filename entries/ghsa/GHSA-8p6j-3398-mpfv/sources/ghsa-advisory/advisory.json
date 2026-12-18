@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-8p6j-3398-mpfv",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-8p6j-3398-mpfv",
+  "html_url": "https://github.com/advisories/GHSA-8p6j-3398-mpfv",
+  "summary": "Malicious code in esbuilder-runner (npm)",
+  "description": "---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/18d7ef1dc1bd65652cb2865f3e73ca2f47c3498e/osv/malicious/npm/esbuilder-runner/MAL-2026-22027.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-8p6j-3398-mpfv",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/18d7ef1dc1bd65652cb2865f3e73ca2f47c3498e/osv/malicious/npm/esbuilder-runner/MAL-2026-22027.json",
+    "https://github.com/advisories/GHSA-8p6j-3398-mpfv"
+  ],
+  "published_at": "2026-12-18T09:31:21Z",
+  "updated_at": "2026-12-18T09:31:29Z",
+  "github_reviewed_at": "2026-12-18T09:31:21Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "esbuilder-runner"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
