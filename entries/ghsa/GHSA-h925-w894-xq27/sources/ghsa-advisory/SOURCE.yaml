@@ -1,0 +1,17 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-h925-w894-xq27
+commit: n/a
+content_sha256: 729f6fb3bc2b0707ef4f96d6ea1cf83b215d81207aa6484352606d8bef62a1e2
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-h925-w894-xq27 通告快照（type=malware、CWE-506、py-eth-keystore
+    = 1.0.0、= 1.0.1、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency
+    files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
