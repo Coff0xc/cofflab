@@ -25,12 +25,13 @@ Browse and filter the full catalog (category, CVSS, KEV, in-the-wild, malicious 
 <!-- ai-spotlight:start -->
 ## AI / Agent Security
 
-205 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (205)](categories/ai.md).
+206 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (206)](categories/ai.md).
 
 Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [CVE-2026-133968](entries/2026/130000/CVE-2026-133968) 🔥 — MONAI Label, 3.1 9.8 (MITRE)
 - [CVE-2026-102895](entries/2026/100000/CVE-2026-102895) 🔥 — GPUStack, 3.1 9.8 (GHSA)
+- [CVE-2026-42271](entries/2026/040000/CVE-2026-42271) 🔥 📄 — LiteLLM, 3.1 8.8 (GHSA); 4.0 8.7 (GHSA)
 - [CVE-2026-40217](entries/2026/040000/CVE-2026-40217) 🔥 — BerriAI LiteLLM, 3.1 8.8 (upstream PoC README)
 - [CVE-2026-144435](entries/2026/140000/CVE-2026-144435) 🔥 📄 — F5 AI Guardrails and F5 AI Red Team, 3.1 6.5 (F5); 4.0 8.5 (F5)
 - [CVE-2026-77244](entries/2026/070000/CVE-2026-77244) 🔥 📄 — mcp-atlassian (HTTP transport), 3.1 10.0 (GHSA)
@@ -38,15 +39,14 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [CVE-2026-90898](entries/2026/090000/CVE-2026-90898) 🔥 📄 — Bifrost AI gateway, 3.1 9.8 (JFrog)
 - [CVE-2023-43472](entries/2023/040000/CVE-2023-43472) 🔥 📄 — MLflow, 3.1 7.5 (NVD)
 - [CVE-2024-2928](entries/2024/000000/CVE-2024-2928) 🔥 📄 — MLflow, 3.1 7.5 (NVD)
-- [CVE-2026-138442](entries/2026/130000/CVE-2026-138442) 🔥 📄 — ServiceNow AI Platform, 4.0 9.3 (ServiceNow PSIRT (CNA))
 <!-- ai-spotlight:end -->
 
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (761)](categories/web.md)
-- [AI / LLM (205)](categories/ai.md)
-- [Network & Security (635)](categories/net.md)
+- [Web / CMS (762)](categories/web.md)
+- [AI / LLM (206)](categories/ai.md)
+- [Network & Security (638)](categories/net.md)
 - [Runtime / Framework / Browser (602)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (228)](categories/os.md)
@@ -54,7 +54,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 ## Catalog
 
-### Web / CMS (761)
+### Web / CMS (762)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -819,8 +819,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-25856](entries/2026/020000/CVE-2026-25856) 🔥 📄 | OpenBullet2 | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | OpenBullet2 <= 0.3.2 | 無修復版公開資料（GHSA 未載 first_patched_version） |
 | [CVE-2026-154269](entries/2026/150000/CVE-2026-154269) 🔥 | Drupal core JSON:API module | unknown | Drupal core（JSON:API 模組啟用時）<10.6.24、>=11.0.0 <11.4.15、>=11.5.0 <11.5.1、>=12.0.0 <12.0.1 | 10.6.24／11.4.15／11.5.1／12.0.1（SA-CORE-2026-020） |
 | [CVE-2026-154860](entries/2026/150000/CVE-2026-154860) 📄 | BiJetSoft BIOS Report | 3.1 10.0 (GHSA); 3.1 9.8 (researcher advisory BIJIE-C01-2026) | BIOS Report 6.1 B20240815 / 7.0 B20260212 | unknown（廠商未回應，無修復版本公開） |
+| [GHSA-7375-c48v-92mx](entries/ghsa/GHSA-7375-c48v-92mx) 🦠 📄 | f0-content-parser (npm) | unknown | f0-content-parser >= 0 | 無修復版 |
 
-### AI / LLM (205)
+### AI / LLM (206)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1029,8 +1030,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-138442](entries/2026/130000/CVE-2026-138442) 🔥 📄 | ServiceNow AI Platform | 4.0 9.3 (ServiceNow PSIRT (CNA)) | ServiceNow AI Platform（廠商未公開受影響版本號；託管實例已部署更新，合作夥伴與自架客戶已獲提供更新） | 依廠商 KB3241765 套用更新或升級至修復版（修復版號未公開） |
 | [CVE-2026-154786](entries/2026/150000/CVE-2026-154786) 📄 | Open WebUI | 3.1 9.6 (GHSA) | Open WebUI >= 0.13.0, < 0.13.5（僅限已設定 terminal server 連線的部署；預設安裝無此連線、不受影響） | Open WebUI 0.13.5 |
 | [GHSA-7x2r-9frc-mwc6](entries/ghsa/GHSA-7x2r-9frc-mwc6) 🦠 📄 | tencent-pcmgr-mcp (npm) | unknown | tencent-pcmgr-mcp = 1.0.9 | 無修復版 |
+| [CVE-2026-42271](entries/2026/040000/CVE-2026-42271) 🔥 📄 | LiteLLM | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | litellm >= 1.74.2, < 1.83.7 | 1.83.7 |
 
-### Network & Security (635)
+### Network & Security (638)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1669,6 +1671,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-155217](entries/2026/150000/CVE-2026-155217) 📄 | Tenda HG9/HG10 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Tenda HG9/HG10 3.3.0-250113（HG7_HG9_HG10 家族） | 無公開修復版本（截至 2026-12-18） |
 | [CVE-2026-155218](entries/2026/150000/CVE-2026-155218) 📄 | Tenda HG9/HG10/V12 | 3.1 9.0 (VulDB); 4.0 8.5 (VulDB) | Tenda HG9/HG10 56.1.1.11（V12 V56.1.1.11 同處理器） | 無公開修復版本（截至 2026-12-18） |
 | [CVE-2026-155219](entries/2026/150000/CVE-2026-155219) 📄 | Linksys LN1400/MBE7000/MX6200 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Linksys LN1400/MBE7000/MX6200 1.0.14 | 無公開修復版本（截至 2026-12-18） |
+| [CVE-2026-4408](entries/2026/000000/CVE-2026-4408) 📄 | Samba | 3.1 9.0 (GHSA) | Samba file servers and classic (non-AD) DCs using check password script with %u and samba-dcerpcd as a system service | 4.22.10 / 4.23.8 / 4.24.3 |
+| [CVE-2026-4480](entries/2026/000000/CVE-2026-4480) 📄 | Samba | 3.1 8.5 (GHSA) | Samba print server with printing != cups/iprint and %J in print command | 4.22.10 / 4.23.8 / 4.24.3 |
+| [CVE-2026-58222](entries/2026/050000/CVE-2026-58222) 📄 | Samba | 3.1 8.8 (GHSA) | Samba AD DC 4.0.0 and later (before security releases) | 4.24.5（4.22.x / 4.23.x 安全修復版） |
 
 ### Runtime / Framework / Browser (602)
 

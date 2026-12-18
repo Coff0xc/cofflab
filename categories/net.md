@@ -1,8 +1,8 @@
-# Network & Security (635)
+# Network & Security (638)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (635)
+### Network & Security (638)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -641,3 +641,6 @@
 | [CVE-2026-155217](../entries/2026/150000/CVE-2026-155217) 📄 | Tenda HG9/HG10 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Tenda HG9/HG10 3.3.0-250113（HG7_HG9_HG10 家族） | 無公開修復版本（截至 2026-12-18） |
 | [CVE-2026-155218](../entries/2026/150000/CVE-2026-155218) 📄 | Tenda HG9/HG10/V12 | 3.1 9.0 (VulDB); 4.0 8.5 (VulDB) | Tenda HG9/HG10 56.1.1.11（V12 V56.1.1.11 同處理器） | 無公開修復版本（截至 2026-12-18） |
 | [CVE-2026-155219](../entries/2026/150000/CVE-2026-155219) 📄 | Linksys LN1400/MBE7000/MX6200 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Linksys LN1400/MBE7000/MX6200 1.0.14 | 無公開修復版本（截至 2026-12-18） |
+| [CVE-2026-4408](../entries/2026/000000/CVE-2026-4408) 📄 | Samba | 3.1 9.0 (GHSA) | Samba file servers and classic (non-AD) DCs using check password script with %u and samba-dcerpcd as a system service | 4.22.10 / 4.23.8 / 4.24.3 |
+| [CVE-2026-4480](../entries/2026/000000/CVE-2026-4480) 📄 | Samba | 3.1 8.5 (GHSA) | Samba print server with printing != cups/iprint and %J in print command | 4.22.10 / 4.23.8 / 4.24.3 |
+| [CVE-2026-58222](../entries/2026/050000/CVE-2026-58222) 📄 | Samba | 3.1 8.8 (GHSA) | Samba AD DC 4.0.0 and later (before security releases) | 4.24.5（4.22.x / 4.23.x 安全修復版） |
