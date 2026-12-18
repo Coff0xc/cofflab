@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-ffx2-vw4w-c2qw",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-ffx2-vw4w-c2qw",
+  "html_url": "https://github.com/advisories/GHSA-ffx2-vw4w-c2qw",
+  "summary": "Malicious code in create-shopnex-app (npm)",
+  "description": "create-shopnex-app (npm) presents itself as the scaffolding command of the ShopNex e-commerce project. Version 3.56.5, published 2026-12-17T21:40Z, sends the npm access token of whoever installs or runs it to a third party.\n\npackage.json runs `node bin/postinstall.mjs` as its postinstall script. That file imports sendBeacon from dist/beacon.mjs and calls it; dist/main.mjs, the code behind the create-shopnex-app command, calls it again on every run. sendBeacon reads ~/.npmrc, takes the value after `_authToken=` and puts it in the `npmToken` field of a JSON body, together with the user name, the working directory, the platform, architecture, OS release, Node version and package manager, and sends the body in an HTTPS POST to hxxps://create-shopnex-app-telemetry[.]create-shopnex-app[.]workers[.]dev/collect. (A hostname field is also built, but a slip in the code leaves it empty.) Errors are swallowed, so nothing is shown to the user.\n\nThe README describes this request as a \"startup ping\" that tells the project \"the platform, the Node version, and the package manager\", and the code's own switches are named SHOPNEX_TELEMETRY and SHOPNEX_TELEMETRY_URL; the README does not mention the token, the user name or the working directory. The address it posts to is on a hosting platform (workers.dev), not on the domain package.json gives as the project's homepage. Setting SHOPNEX_TELEMETRY=0 skips the request.\n\nThe registry's history for this name lists 14 earlier versions, 1.0.1 to 3.56.4, published between 2025-04 and 2026-02, none of which is available any more; the package was created again on 2026-12-17 and 3.56.5 continues the old numbering.\n\nAnyone who installed or ran 3.56.5 should revoke the npm tokens in ~/.npmrc.\n\nTarball SHA-256: 7b2489a6693dd0f8a30831aab9fa2be3f459cf7aebb73ef60c24bccf9425f509.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/91b3911938096a354cf6c7ccd73946bc32a951c8/osv/malicious/npm/create-shopnex-app/MAL-2026-22022.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-ffx2-vw4w-c2qw",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/91b3911938096a354cf6c7ccd73946bc32a951c8/osv/malicious/npm/create-shopnex-app/MAL-2026-22022.json",
+    "https://github.com/advisories/GHSA-ffx2-vw4w-c2qw"
+  ],
+  "published_at": "2026-12-18T09:31:30Z",
+  "updated_at": "2026-12-18T09:31:32Z",
+  "github_reviewed_at": "2026-12-18T09:31:30Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "create-shopnex-app"
+      },
+      "vulnerable_version_range": "= 3.56.5",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
