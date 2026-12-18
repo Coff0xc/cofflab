@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (586)
+# Runtime / Framework / Browser (589)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (586)
+### Runtime / Framework / Browser (589)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -592,3 +592,6 @@
 | [GHSA-3j8q-377f-8vwg](../entries/ghsa/GHSA-3j8q-377f-8vwg) 🦠 📄 | flexi-r9x (npm) | unknown | flexi-r9x >= 0 | 無修復版 |
 | [GHSA-g292-fpj8-9cxj](../entries/ghsa/GHSA-g292-fpj8-9cxj) 🦠 📄 | @aronnaxlin/hop-darwin-arm64 (npm) | unknown | @aronnaxlin/hop-darwin-arm64 = 0.1.0-preview.3 | 無修復版 |
 | [GHSA-3phj-75fw-f6r8](../entries/ghsa/GHSA-3phj-75fw-f6r8) 🦠 📄 | @aronnaxlin/hop-darwin-x64 (npm) | unknown | @aronnaxlin/hop-darwin-x64 = 0.1.0-preview.3 | 無修復版 |
+| [GHSA-2rxp-mf7w-qv74](../entries/ghsa/GHSA-2rxp-mf7w-qv74) 🦠 📄 | leonardo-baileys (npm) | unknown | leonardo-baileys = 2.1.0, = 2.1.1, = 2.2.0, = 2.3.0, = 2.6.0 | 無修復版 |
+| [GHSA-4mwh-hx4m-jh7p](../entries/ghsa/GHSA-4mwh-hx4m-jh7p) 🦠 📄 | @ferzx/xbails (npm) | unknown | @ferzx/xbails = 0.0.1 | 無修復版 |
+| [GHSA-qj94-vq8h-vgmm](../entries/ghsa/GHSA-qj94-vq8h-vgmm) 🦠 📄 | @feliciaa/baileys (npm) | unknown | @feliciaa/baileys = 1.0.6 | 無修復版 |
