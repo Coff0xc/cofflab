@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（585）
+# 運行環境 / 框架 / 瀏覽器（586）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (585)
+### 運行環境 / 框架 / 瀏覽器 (586)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -591,3 +591,4 @@
 | [GHSA-q72c-ww2g-7f34](../entries/ghsa/GHSA-q72c-ww2g-7f34) 🦠 📄 | tailwind-animated-css-plugin (npm) | unknown | tailwind-animated-css-plugin >= 0 | 無修復版 |
 | [GHSA-3j8q-377f-8vwg](../entries/ghsa/GHSA-3j8q-377f-8vwg) 🦠 📄 | flexi-r9x (npm) | unknown | flexi-r9x >= 0 | 無修復版 |
 | [GHSA-g292-fpj8-9cxj](../entries/ghsa/GHSA-g292-fpj8-9cxj) 🦠 📄 | @aronnaxlin/hop-darwin-arm64 (npm) | unknown | @aronnaxlin/hop-darwin-arm64 = 0.1.0-preview.3 | 無修復版 |
+| [GHSA-3phj-75fw-f6r8](../entries/ghsa/GHSA-3phj-75fw-f6r8) 🦠 📄 | @aronnaxlin/hop-darwin-x64 (npm) | unknown | @aronnaxlin/hop-darwin-x64 = 0.1.0-preview.3 | 無修復版 |

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T01:42:57Z",
+  "generated": "2026-12-18T02:41:41Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2473,
+  "entries": 2474,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
     "kev_disclosed_to_added_n": 186,
@@ -129909,6 +129909,54 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-g292-fpj8-9cxj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3phj-75fw-f6r8",
+      "product": {
+        "en": "@aronnaxlin/hop-darwin-x64 (npm)",
+        "zh-TW": "@aronnaxlin/hop-darwin-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@aronnaxlin/hop-darwin-x64 = 0.1.0-preview.3",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-3phj-75fw-f6r8",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3phj-75fw-f6r8",
           "license": "unknown"
         }
       ]
