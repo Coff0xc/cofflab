@@ -1,0 +1,27 @@
+id: GHSA-w5qv-h3pv-qj77
+category: runtime
+aliases: []
+product: alderfen-opal (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: alderfen-opal = 1.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-w5qv-h3pv-qj77
+  url: https://github.com/advisories/GHSA-w5qv-h3pv-qj77
+  published: '2026-12-17'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（OpenSSF malicious-packages）載明此包為僅針對行動裝置的流量重導器、無函式庫功能，為
+  npm 帳號 setarekadivar1 自 2026-11-18 起發布的 36 個包之一；唯一程式碼 index.js 在載入它的頁面瀏覽器中執行，視口寬度小於
+  450 px 時等待 100 ms 後以 window.location.replace() 將訪客重導至 hi[.]loanzebno[.]com/zo/（帶
+  utm_campaign 標記），桌面寬度訪客不受影響，審查者在桌面檢查嵌入頁面看不到異常；目的地主機再以伺服器端 cloaking 把行動瀏覽器轉往仿冒發薪日貸款獲客站。通告載明
+  utm_campaign 指向 Podia，顯示腳本經公開 npm CDN 載入 Podia 代管頁面；無 install script。通告無修復版本。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、alderfen-opal = 1.0.0、無修復版），判
+  Partial；惡意包未執行。
+collected: '2026-12-18'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
