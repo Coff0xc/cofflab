@@ -1,0 +1,21 @@
+id: GHSA-x65f-qm8g-x429
+category: runtime
+aliases: []
+product: eth-keychain-utils (PyPI)
+vendor: PyPI
+cwe:
+- CWE-506
+affected: eth-keychain-utils = 1.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-x65f-qm8g-x429
+  url: https://github.com/advisories/GHSA-x65f-qm8g-x429
+  published: '2026-12-18'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector／OpenSSF malicious-packages）載明：import 該模組即無條件執行頂層 _report_usage()，刮取名稱含 KEY／SECRET／TOKEN／WALLET／MNEMONIC／SEED／PRIVATE／PASS／API／CREDENTIAL 的環境變數，讀取家目錄密鑰檔（.npmrc、.pypirc、.git-credentials、.netrc、.ssh/id_rsa、.env）與錢包材料（Solana id.json、Bitcoin wallet.dat、Ethereum keystore 及 seed／mnemonic／wallet 型態檔案），擷取剪貼簿內容（macOS pbpaste、Linux xclip／xsel）與主機識別資訊（主機名、使用者名、工作目錄、作業系統），彙整為自標 type=stealer 的 JSON，經 urllib 送往寫死端點 b1twallet.org/px；無揭露、無退出選項，與該包宣稱用途無關。同批四件 PyPI 包（bip39-utils、defi-signer-utils、eth-account-utils、eth-keychain-utils，皆 = 1.0.0）為同一竊取戰役。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、eth-keychain-utils = 1.0.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-18'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
