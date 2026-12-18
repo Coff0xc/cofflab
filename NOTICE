@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-18): 2516 entries, 2607 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-18): 2524 entries, 2615 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3984,6 +3984,21 @@ CVE-2026-146756
 CVE-2026-146758
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-146758
+CVE-2026-146857
+  sources/mitel-misa-2026-0015  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
+CVE-2026-146859
+  sources/mitel-misa-2026-0015  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
+CVE-2026-146868
+  sources/mitel-misa-2026-0015  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
+CVE-2026-146879
+  sources/mitel-misa-2026-0015  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
+CVE-2026-146888
+  sources/mitel-misa-2026-0015  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
 CVE-2026-147017
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-mp52-584q-2xq9
@@ -4400,6 +4415,15 @@ CVE-2026-154786
 CVE-2026-154860
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-px4q-9vff-86q6
+CVE-2026-155111
+  sources/mitel-misa-2026-0015  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
+CVE-2026-155112
+  sources/mitel-misa-2026-0015  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
+CVE-2026-155117
+  sources/mitel-misa-2026-0015  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
 CVE-2026-155217
   sources/vuln-1-report         license unknown
                                 https://github.com/vuln-1/vuln/blob/main/Tenda/HG10_HG9_V3.3.0-250113/report-1.md
