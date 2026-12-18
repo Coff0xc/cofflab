@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (762)](categories/web.md)
 - [AI / LLM (206)](categories/ai.md)
 - [Network & Security (653)](categories/net.md)
-- [Runtime / Framework / Browser (649)](categories/runtime.md)
+- [Runtime / Framework / Browser (663)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (228)](categories/os.md)
 <!-- categories:end -->
@@ -1690,7 +1690,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-155182](entries/2026/150000/CVE-2026-155182) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 | [CVE-2026-155183](entries/2026/150000/CVE-2026-155183) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 
-### Runtime / Framework / Browser (649)
+### Runtime / Framework / Browser (663)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2343,6 +2343,20 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-wvxv-j9rq-f837](entries/ghsa/GHSA-wvxv-j9rq-f837) 🦠 📄 | hawthornbank-beryl (npm) | unknown | hawthornbank-beryl = 1.0.0 | 無修復版 |
 | [GHSA-x5p8-8q24-hf3v](entries/ghsa/GHSA-x5p8-8q24-hf3v) 🦠 📄 | meadowquay-flint (npm) | unknown | meadowquay-flint = 1.0.0 | 無修復版 |
 | [GHSA-xvv8-g2x3-322h](entries/ghsa/GHSA-xvv8-g2x3-322h) 🦠 📄 | birchmere-agate (npm) | unknown | birchmere-agate = 1.0.0 | 無修復版 |
+| [GHSA-4j5q-4x66-hjm7](entries/ghsa/GHSA-4j5q-4x66-hjm7) 🦠 📄 | cli-anything-adguardhome (pip) | unknown | cli-anything-adguardhome = 0.1.0 | 無修復版 |
+| [GHSA-5g3g-m2qw-g892](entries/ghsa/GHSA-5g3g-m2qw-g892) 🦠 📄 | pyhrev202 (pip) | unknown | pyhrev202 = 1.0.0 | 無修復版 |
+| [GHSA-5p28-24m3-2v4w](entries/ghsa/GHSA-5p28-24m3-2v4w) 🦠 📄 | pyhrev209 (pip) | unknown | pyhrev209 = 1.0.0 | 無修復版 |
+| [GHSA-894w-p6f5-8948](entries/ghsa/GHSA-894w-p6f5-8948) 🦠 📄 | pyhrev204 (pip) | unknown | pyhrev204 = 1.0.0 | 無修復版 |
+| [GHSA-8hv7-rfr7-wr5c](entries/ghsa/GHSA-8hv7-rfr7-wr5c) 🦠 📄 | pyhrev210 (pip) | unknown | pyhrev210 = 1.0.0 | 無修復版 |
+| [GHSA-992m-8w26-2mxp](entries/ghsa/GHSA-992m-8w26-2mxp) 🦠 📄 | alphaevo (pip) | unknown | alphaevo = 0.1.0 | 無修復版 |
+| [GHSA-9p5g-r3cr-294q](entries/ghsa/GHSA-9p5g-r3cr-294q) 🦠 📄 | pyhrev207 (pip) | unknown | pyhrev207 = 1.0.0 | 無修復版 |
+| [GHSA-gvhf-wh52-f7cw](entries/ghsa/GHSA-gvhf-wh52-f7cw) 🦠 📄 | pyhrev205 (pip) | unknown | pyhrev205 = 1.0.0 | 無修復版 |
+| [GHSA-j2v4-x6xx-hx7g](entries/ghsa/GHSA-j2v4-x6xx-hx7g) 🦠 📄 | pyhrev211 (pip) | unknown | pyhrev211 = 1.0.0 | 無修復版 |
+| [GHSA-j4c6-5x77-5366](entries/ghsa/GHSA-j4c6-5x77-5366) 🦠 📄 | auto-edit-video (pip) | unknown | auto-edit-video = 0.1.0 | 無修復版 |
+| [GHSA-p455-4vr2-7333](entries/ghsa/GHSA-p455-4vr2-7333) 🦠 📄 | pyhrev206 (pip) | unknown | pyhrev206 = 1.0.0 | 無修復版 |
+| [GHSA-q5w2-4p88-fmhx](entries/ghsa/GHSA-q5w2-4p88-fmhx) 🦠 📄 | pyhrev208 (pip) | unknown | pyhrev208 = 1.0.0 | 無修復版 |
+| [GHSA-rgr2-r7v5-56gj](entries/ghsa/GHSA-rgr2-r7v5-56gj) 🦠 📄 | azlin (pip) | unknown | azlin = 0.1.0 | 無修復版 |
+| [GHSA-x8h3-hqjj-246x](entries/ghsa/GHSA-x8h3-hqjj-246x) 🦠 📄 | accelerateeinops (pip) | unknown | accelerateeinops = 0.1.0 | 無修復版 |
 
 ### Database (67)
 
