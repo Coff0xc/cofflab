@@ -46,7 +46,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (761)](categories/web.zh-TW.md)
 - [AI / LLM (204)](categories/ai.zh-TW.md)
-- [網路與安全 (633)](categories/net.zh-TW.md)
+- [網路與安全 (635)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (589)](categories/runtime.zh-TW.md)
 - [資料庫 (67)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (226)](categories/os.zh-TW.md)
@@ -1029,7 +1029,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-138442](entries/2026/130000/CVE-2026-138442) 🔥 📄 | ServiceNow AI Platform | 4.0 9.3 (ServiceNow PSIRT (CNA)) | ServiceNow AI Platform（廠商未公開受影響版本號；託管實例已部署更新，合作夥伴與自架客戶已獲提供更新） | 依廠商 KB3241765 套用更新或升級至修復版（修復版號未公開） |
 | [CVE-2026-154786](entries/2026/150000/CVE-2026-154786) 📄 | Open WebUI | 3.1 9.6 (GHSA) | Open WebUI >= 0.13.0, < 0.13.5（僅限已設定 terminal server 連線的部署；預設安裝無此連線、不受影響） | Open WebUI 0.13.5 |
 
-### 網路與安全 (633)
+### 網路與安全 (635)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1666,6 +1666,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-133146](entries/2026/130000/CVE-2026-133146) 🔥 📄 | Ping Identity PingAM | 4.0 9.5 (Ping Identity (CNA)) | PingAM 7.0.0–7.0.2、7.1.0–7.1.4、7.2.0–7.2.2、7.3.0–7.3.3、7.4.0–7.4.2、7.5.0–7.5.3、8.0.0–8.0.2、8.1.0–8.1.1（預設未強化自架部署且 top-level realm 暴露自助註冊 journey 者） | 依廠商通告 SECADV202609 升級（CVE 記錄未載修復版號，廠商通告頁需登入） |
 | [CVE-2026-127227](entries/2026/120000/CVE-2026-127227) 📄 | Keycloak | 3.1 9.6 (GHSA) | Keycloak 26.8.2 及更早版本（IdP broker 登入流程） | Keycloak 26.8.3 |
 | [CVE-2026-155217](entries/2026/150000/CVE-2026-155217) 📄 | Tenda HG9/HG10 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Tenda HG9/HG10 3.3.0-250113（HG7_HG9_HG10 家族） | 無公開修復版本（截至 2026-12-18） |
+| [CVE-2026-155218](entries/2026/150000/CVE-2026-155218) 📄 | Tenda HG9/HG10/V12 | 3.1 9.0 (VulDB); 4.0 8.5 (VulDB) | Tenda HG9/HG10 56.1.1.11（V12 V56.1.1.11 同處理器） | 無公開修復版本（截至 2026-12-18） |
+| [CVE-2026-155219](entries/2026/150000/CVE-2026-155219) 📄 | Linksys LN1400/MBE7000/MX6200 | 3.1 9.1 (VulDB); 4.0 8.5 (VulDB) | Linksys LN1400/MBE7000/MX6200 1.0.14 | 無公開修復版本（截至 2026-12-18） |
 
 ### 運行環境 / 框架 / 瀏覽器 (589)
 
