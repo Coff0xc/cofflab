@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-18): 2476 entries, 2567 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-18): 2479 entries, 2570 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -6777,6 +6777,9 @@ GHSA-2h5q-p3gc-6g5h
 GHSA-2h6m-rrhg-cvvf
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2h6m-rrhg-cvvf
+GHSA-2rxp-mf7w-qv74
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-2rxp-mf7w-qv74
 GHSA-2w9w-2g9v-8w3q
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2w9w-2g9v-8w3q
@@ -6870,6 +6873,9 @@ GHSA-4hr4-vfrh-rrfx
 GHSA-4mgc-wjxw-v5ph
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4mgc-wjxw-v5ph
+GHSA-4mwh-hx4m-jh7p
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-4mwh-hx4m-jh7p
 GHSA-4pvw-42h6-6f74
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4pvw-42h6-6f74
@@ -7416,6 +7422,9 @@ GHSA-q72c-ww2g-7f34
 GHSA-qj27-mqx5-4892
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-qj27-mqx5-4892
+GHSA-qj94-vq8h-vgmm
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-qj94-vq8h-vgmm
 GHSA-qjwx-wccq-qmj5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/OpenMage/magento-lts/security-advisories/GHSA-qjwx-wccq-qmj5

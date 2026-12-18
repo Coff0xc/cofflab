@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T04:42:04Z",
+  "generated": "2026-12-18T06:42:15Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2476,
+  "entries": 2479,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
     "kev_disclosed_to_added_n": 186,
@@ -130073,6 +130073,150 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-3phj-75fw-f6r8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2rxp-mf7w-qv74",
+      "product": {
+        "en": "leonardo-baileys (npm)",
+        "zh-TW": "leonardo-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "leonardo-baileys = 2.1.0, = 2.1.1, = 2.2.0, = 2.3.0, = 2.6.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-2rxp-mf7w-qv74",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-2rxp-mf7w-qv74",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4mwh-hx4m-jh7p",
+      "product": {
+        "en": "@ferzx/xbails (npm)",
+        "zh-TW": "@ferzx/xbails (npm)"
+      },
+      "score": "unknown",
+      "affected": "@ferzx/xbails = 0.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-4mwh-hx4m-jh7p",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4mwh-hx4m-jh7p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-qj94-vq8h-vgmm",
+      "product": {
+        "en": "@feliciaa/baileys (npm)",
+        "zh-TW": "@feliciaa/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@feliciaa/baileys = 1.0.6",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-qj94-vq8h-vgmm",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-qj94-vq8h-vgmm",
           "license": "unknown"
         }
       ]
