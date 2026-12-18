@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-pwx2-79c7-4ggr
+commit: n/a
+content_sha256: 34500b8d2f773c85e51e34d96f56c42254349e62091964c48e202e2f027d20f2
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-pwx2-79c7-4ggr 通告快照（type=malware、CWE-506、obscura-core >= 0、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
