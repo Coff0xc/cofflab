@@ -46,7 +46,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (762)](categories/web.zh-TW.md)
 - [AI / LLM (206)](categories/ai.zh-TW.md)
-- [網路與安全 (638)](categories/net.zh-TW.md)
+- [網路與安全 (640)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (602)](categories/runtime.zh-TW.md)
 - [資料庫 (67)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (228)](categories/os.zh-TW.md)
@@ -1032,7 +1032,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-7x2r-9frc-mwc6](entries/ghsa/GHSA-7x2r-9frc-mwc6) 🦠 📄 | tencent-pcmgr-mcp (npm) | unknown | tencent-pcmgr-mcp = 1.0.9 | 無修復版 |
 | [CVE-2026-42271](entries/2026/040000/CVE-2026-42271) 🔥 📄 | LiteLLM | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | litellm >= 1.74.2, < 1.83.7 | 1.83.7 |
 
-### 網路與安全 (638)
+### 網路與安全 (640)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1674,6 +1674,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-4408](entries/2026/000000/CVE-2026-4408) 📄 | Samba | 3.1 9.0 (GHSA) | Samba file servers and classic (non-AD) DCs using check password script with %u and samba-dcerpcd as a system service | 4.22.10 / 4.23.8 / 4.24.3 |
 | [CVE-2026-4480](entries/2026/000000/CVE-2026-4480) 📄 | Samba | 3.1 8.5 (GHSA) | Samba print server with printing != cups/iprint and %J in print command | 4.22.10 / 4.23.8 / 4.24.3 |
 | [CVE-2026-58222](entries/2026/050000/CVE-2026-58222) 📄 | Samba | 3.1 8.8 (GHSA) | Samba AD DC 4.0.0 and later (before security releases) | 4.24.5（4.22.x / 4.23.x 安全修復版） |
+| [CVE-2026-76578](entries/2026/070000/CVE-2026-76578) 📄 | FreeIPA | 3.1 9.8 (GHSA) | FreeIPA 4.9.x through 4.13.3 (per PoC repo README; combined with a related 389 Directory Server ACI evaluation flaw) | FreeIPA 4.13.4（PoC 倉 README 所載） |
+| [CVE-2026-108122](entries/2026/100000/CVE-2026-108122) 📄 | FreeIPA | 3.1 9.8 (GHSA) | FreeIPA (accounts whose password changed after NT hash generation was disabled; Samba passdb backend) | RHSA-2026:105881 / RHSA-2026:105882（GHSA 通告引用） |
 
 ### 運行環境 / 框架 / 瀏覽器 (602)
 

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T12:46:14Z",
+  "generated": "2026-12-18T13:44:56Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2503,
+  "entries": 2505,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7,
     "kev_disclosed_to_added_n": 187,
@@ -98442,6 +98442,116 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-fcqv-6jgj-4xxc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-76578",
+      "product": {
+        "en": "FreeIPA",
+        "zh-TW": "FreeIPA"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "FreeIPA 4.9.x through 4.13.3 (per PoC repo README; combined with a related 389 Directory Server ACI evaluation flaw)",
+      "fixed": "FreeIPA 4.13.4（PoC 倉 README 所載）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/070000/CVE-2026-76578",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-09-07",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-cgrx-2q4j-9f37",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-108122",
+      "product": {
+        "en": "FreeIPA",
+        "zh-TW": "FreeIPA"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "FreeIPA (accounts whose password changed after NT hash generation was disabled; Samba passdb backend)",
+      "fixed": "RHSA-2026:105881 / RHSA-2026:105882（GHSA 通告引用）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-798"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/100000/CVE-2026-108122",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3pcv-fhfc-52gf",
           "license": "unknown"
         }
       ]
