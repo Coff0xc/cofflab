@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-18): 2480 entries, 2571 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-18): 2482 entries, 2573 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4394,6 +4394,12 @@ CVE-2026-154860
 CVE-2026-155217
   sources/vuln-1-report         license unknown
                                 https://github.com/vuln-1/vuln/blob/main/Tenda/HG10_HG9_V3.3.0-250113/report-1.md
+CVE-2026-155218
+  sources/vuln-1-report         license unknown
+                                https://github.com/vuln-1/vuln/blob/main/Tenda/V12_V56.1.1.11/report-1.md
+CVE-2026-155219
+  sources/vuln-1-report         license unknown
+                                https://github.com/vuln-1/vuln/blob/main/Linksys/MX6200_V1.0.14.216738/report-1.md
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
