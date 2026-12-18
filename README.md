@@ -46,7 +46,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [Web / CMS (762)](categories/web.md)
 - [AI / LLM (206)](categories/ai.md)
-- [Network & Security (638)](categories/net.md)
+- [Network & Security (640)](categories/net.md)
 - [Runtime / Framework / Browser (602)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (228)](categories/os.md)
@@ -1032,7 +1032,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-7x2r-9frc-mwc6](entries/ghsa/GHSA-7x2r-9frc-mwc6) 🦠 📄 | tencent-pcmgr-mcp (npm) | unknown | tencent-pcmgr-mcp = 1.0.9 | 無修復版 |
 | [CVE-2026-42271](entries/2026/040000/CVE-2026-42271) 🔥 📄 | LiteLLM | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | litellm >= 1.74.2, < 1.83.7 | 1.83.7 |
 
-### Network & Security (638)
+### Network & Security (640)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1674,6 +1674,8 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-4408](entries/2026/000000/CVE-2026-4408) 📄 | Samba | 3.1 9.0 (GHSA) | Samba file servers and classic (non-AD) DCs using check password script with %u and samba-dcerpcd as a system service | 4.22.10 / 4.23.8 / 4.24.3 |
 | [CVE-2026-4480](entries/2026/000000/CVE-2026-4480) 📄 | Samba | 3.1 8.5 (GHSA) | Samba print server with printing != cups/iprint and %J in print command | 4.22.10 / 4.23.8 / 4.24.3 |
 | [CVE-2026-58222](entries/2026/050000/CVE-2026-58222) 📄 | Samba | 3.1 8.8 (GHSA) | Samba AD DC 4.0.0 and later (before security releases) | 4.24.5（4.22.x / 4.23.x 安全修復版） |
+| [CVE-2026-76578](entries/2026/070000/CVE-2026-76578) 📄 | FreeIPA | 3.1 9.8 (GHSA) | FreeIPA 4.9.x through 4.13.3 (per PoC repo README; combined with a related 389 Directory Server ACI evaluation flaw) | FreeIPA 4.13.4（PoC 倉 README 所載） |
+| [CVE-2026-108122](entries/2026/100000/CVE-2026-108122) 📄 | FreeIPA | 3.1 9.8 (GHSA) | FreeIPA (accounts whose password changed after NT hash generation was disabled; Samba passdb backend) | RHSA-2026:105881 / RHSA-2026:105882（GHSA 通告引用） |
 
 ### Runtime / Framework / Browser (602)
 
