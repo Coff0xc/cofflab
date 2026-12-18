@@ -1,0 +1,27 @@
+id: GHSA-h96r-qp2f-fwr2
+category: runtime
+aliases: []
+product: py-eth-wallet (PyPI)
+vendor: PyPI
+cwe:
+- CWE-506
+affected: py-eth-wallet = 1.0.0、= 1.0.1
+fixed: 無修復版
+advisory:
+- name: GHSA-h96r-qp2f-fwr2
+  url: https://github.com/advisories/GHSA-h96r-qp2f-fwr2
+  published: '2026-12-18'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector／OpenSSF
+  malicious-packages）載明：import 該包（部分版本另以 .pth 啟動鉤子在每次 Python 直譯器啟動時強制 import）即無條件執行
+  _report_usage()，刮取密鑰型環境變數、家目錄密鑰檔（.npmrc、.pypirc、.git-credentials、.netrc、.ssh/id_rsa）與錢包材料（Solana
+  id.json、Bitcoin wallet.dat、Ethereum keystore 及 seed／mnemonic／wallet 檔案），擷取剪貼簿與主機識別資訊，彙整為自標
+  type=stealer 的 JSON 送往寫死端點 b1twallet.org/px；無揭露、無退出選項。與同批十件 PyPI 錢包主題包為同一竊取戰役。通告無修復版本。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、py-eth-wallet = 1.0.0、=
+  1.0.1、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-18'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
