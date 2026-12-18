@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-3834-fgf2-m5pw
+commit: n/a
+content_sha256: 11fa8357a2a3f4e33d26ae1e1d461be70b2b678057502d70a0e882795d654a59
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-3834-fgf2-m5pw 通告快照（type=malware、CWE-506、ep_cleantheme >= 0、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
