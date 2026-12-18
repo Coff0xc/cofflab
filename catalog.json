@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T09:42:01Z",
+  "generated": "2026-12-18T10:46:53Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2495,
+  "entries": 2497,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
     "kev_disclosed_to_added_n": 186,
@@ -10,8 +10,8 @@
     "kev_missing_dates": 9,
     "wild_reported_to_ingested_median_days": 10.0,
     "wild_reported_to_ingested_n": 124,
-    "wild_population": 146,
-    "wild_missing_dates": 22
+    "wild_population": 148,
+    "wild_missing_dates": 24
   },
   "items": [
     {
@@ -148663,6 +148663,126 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-7mx5-x372-xh87",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-152070",
+      "product": {
+        "en": "Acronis Backup plugin for cPanel & WHM",
+        "zh-TW": "Acronis Backup plugin for cPanel & WHM"
+      },
+      "score": "3.0 8.8 (Acronis)",
+      "affected": "Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039; version 1.9.4 (fixed build pending)",
+      "fixed": "1.9.3.1039（HF5；1.9.4 修復版待發布，先降級至 1.9.3）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Acronis"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-152070",
+      "mitigation": {
+        "patch": "升級 Acronis Backup plugin for cPanel & WHM 至 build 1.9.3.1039（HF5，Acronis SEC-12765／UPD-2612-a721-d5bc，2026-12-17）；1.9.4 修復版待發布，先降級至 1.9.3。",
+        "workaround": "未升級前將 cPanel／WHM 管理介面限制為只允許可信來源存取，並收緊本地低權限帳號（共享主機客戶帳號）；1.9.4 部署依更新公告先降級至 1.9.3。",
+        "detection": "依更新公告查保護計畫的異常變更與 Backup Options 中未知的 pre／post commands；疑似入侵時刪除本地 API client 並以新 client ID／secret 重新註冊。Acronis 確認有限針對性在野攻擊，公開材料未列出 IOC（無公開資料）。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "acronis-sec-12765",
+          "upstream": "https://security-advisory.acronis.com/advisories/SEC-12765",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-152079",
+      "product": {
+        "en": "Acronis Backup plugin for cPanel & WHM",
+        "zh-TW": "Acronis Backup plugin for cPanel & WHM"
+      },
+      "score": "3.0 8.8 (Acronis)",
+      "affected": "Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039; version 1.9.4 (fixed build pending)",
+      "fixed": "1.9.3.1039（HF5；1.9.4 修復版待發布，先降級至 1.9.3）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Acronis"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/150000/CVE-2026-152079",
+      "mitigation": {
+        "patch": "升級 Acronis Backup plugin for cPanel & WHM 至 build 1.9.3.1039（HF5，Acronis SEC-12778／UPD-2612-a721-d5bc，2026-12-17）；1.9.4 修復版待發布，先降級至 1.9.3。",
+        "workaround": "未升級前將 cPanel／WHM 管理介面限制為只允許可信來源存取，並收緊本地低權限帳號（共享主機客戶帳號）；1.9.4 部署依更新公告先降級至 1.9.3。",
+        "detection": "依更新公告查保護計畫的異常變更與 Backup Options 中未知的 pre／post commands；疑似入侵時刪除本地 API client 並以新 client ID／secret 重新註冊。Acronis 確認有限針對性在野攻擊，公開材料未列出 IOC（無公開資料）。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "acronis-sec-12778",
+          "upstream": "https://security-advisory.acronis.com/advisories/SEC-12778",
           "license": "unknown"
         }
       ]
