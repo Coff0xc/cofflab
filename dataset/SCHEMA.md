@@ -11,6 +11,16 @@ are in `METHODOLOGY.md`; this file defines the data.
   catalog. Validates against `catalog.schema.json` (repository root,
   JSON Schema draft 2020-12); the document's `schema_version` field
   names the schema version it conforms to.
+- `catalog.slim.json` (repository root): query-only slim index, one
+  record per entry with only the filter/locate fields (`id`,
+  `product` (English), `score_max`, `cvss_version`, `category`,
+  `kev`, `in_the_wild`, `malware`, `code_available`, `repro`,
+  `path`, `collected`), same order as `catalog.json`. Derived from
+  the same records on every run; the full catalog stays canonical.
+  `score_max` / `cvss_version` name the highest CVSS score on the
+  entry (ties break toward the newer CVSS version) and are null when
+  no authority has scored the entry. AI agents should start here
+  (see `llms.txt` / `AGENTS.md` at the repository root).
 - `cofflab.jsonl`: one JSON object per line, same records as
   `catalog.json` `items` (same fields, same order).
 - `cofflab.csv`: the same records as flat columns (see CSV notes).
@@ -57,6 +67,9 @@ is collected and changes only when a later round updates the entry
 | epss | object {score, percentile, date} or null | FIRST EPSS score at last writeback; null when none — never an invented score | FIRST EPSS API writeback | manual refresh; no fixed cycle |
 | tags | list of string | category + kev / in-the-wild / malware + CWE-derived type tags (derived, advisory only) | derived | derived |
 | collected | string (date, UTC) | date the entry was collected | meta.yaml `collected` | never |
+| path | string | repository-relative entry directory (for example `entries/2026/150000/CVE-2026-154269`); consumers must use this instead of reconstructing the shard layout | derived from `id` | never |
+| mitigation | object {patch, workaround, detection} or null | curated mitigation guidance, passed through verbatim from meta.yaml; each subfield is a string or null; null when the entry carries no mitigation block — never synthesized | meta.yaml `mitigation` | when mitigation is curated or revised |
+| updated | string (date, UTC) or null | date of the last git commit touching the entry directory; catalog-only sync commits do not move it. Falls back to `collected` when git history has no commit for the directory (for example a shallow clone) | git history; meta.yaml `collected` fallback | every regeneration |
 | timeline | object | structured threat-tracking dates (see Timeline); every subfield is a date or null | see Timeline | every regeneration |
 | sources | list of {id, upstream, license} | collected sources; each is pinned in the entry directory (40-character commit, or content_sha256 for non-git sources); licenses are listed in NOTICE | SOURCE.yaml | when a source is added |
 
@@ -94,7 +107,9 @@ before exploitation was reported has `ingested` before
 ## CSV notes
 
 Multi-value fields (`cwe`, `demonstrated`, `tags`, `sources`) are
-semicolon-joined. `epss_score` / `epss_percentile` are empty when the
+semicolon-joined. `mitigation` flattens to `mitigation_patch`,
+`mitigation_workaround`, and `mitigation_detection`; empty means the
+entry has no mitigation block. `epss_score` / `epss_percentile` are empty when the
 entry has no EPSS value. `timeline` flattens to `timeline_disclosed`,
 `timeline_kev_added`, `timeline_kev_due`,
 `timeline_wild_first_reported`, `timeline_patch_available`, and
