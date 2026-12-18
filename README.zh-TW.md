@@ -49,7 +49,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [網路與安全 (635)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (602)](categories/runtime.zh-TW.md)
 - [資料庫 (67)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (226)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (228)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
@@ -2348,7 +2348,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### 作業系統 / 系統 / DevOps (226)
+### 作業系統 / 系統 / DevOps (228)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2578,6 +2578,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2024-37152](entries/2024/030000/CVE-2024-37152) 🔥 📄 | Argo CD | 3.1 5.3 (GHSA) | 2.9.3–2.9.16、2.10.0–2.10.11、2.11.0–2.11.2 | 2.9.17、2.10.12、2.11.3 |
 | [CVE-2026-123910](entries/2026/120000/CVE-2026-123910) 🔥 📄 | VMware ESX (I/O filter service) | 3.1 9.8 (Broadcom) | VMware ESX 9.1.x.x、9.0.x.x、8.0（VCF／VVF／Telco Cloud Platform 所含 ESX 同受影響）；ESX 7.0 僅 extended support | ESXi-9.1.2.0-25946735（9.1.x.x）、ESXi-9.0.2.0200-25953133（9.0.x.x）、ESXi80U3m-25926933（8.0）、VMware Cloud Foundation 5.2.5（5.x）、KB463501（Telco Cloud Platform 5.0.x／5.1.x）；ESX 7.0 聯繫 Broadcom（extended support）。通告 VMSA-2026-0011（2026-11-24） |
 | [CVE-2020-17526](entries/2020/010000/CVE-2020-17526) 🔥 📄 | Apache Airflow Webserver | 3.1 7.7 (NVD) | Apache Airflow < 1.10.14（預設配置） | 1.10.14 |
+| [CVE-2026-152070](entries/2026/150000/CVE-2026-152070) 🔥 📄 | Acronis Backup plugin for cPanel & WHM | 3.0 8.8 (Acronis) | Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039; version 1.9.4 (fixed build pending) | 1.9.3.1039（HF5；1.9.4 修復版待發布，先降級至 1.9.3） |
+| [CVE-2026-152079](entries/2026/150000/CVE-2026-152079) 🔥 📄 | Acronis Backup plugin for cPanel & WHM | 3.0 8.8 (Acronis) | Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039; version 1.9.4 (fixed build pending) | 1.9.3.1039（HF5；1.9.4 修復版待發布，先降級至 1.9.3） |
 
 
 點進 CVE 目錄查看詳細內容與引用。
