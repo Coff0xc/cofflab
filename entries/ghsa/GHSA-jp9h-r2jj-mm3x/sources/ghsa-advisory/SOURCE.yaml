@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-jp9h-r2jj-mm3x
+commit: n/a
+content_sha256: 56d8e056d8c305aa32091127d238aae57df35777ef0fb19e5a480aa0057457fb
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-jp9h-r2jj-mm3x 通告快照（type=malware、CWE-506、@willaimg/yatsp >= 0、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
