@@ -46,7 +46,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [Web / CMS (761)](categories/web.md)
 - [AI / LLM (204)](categories/ai.md)
-- [Network & Security (632)](categories/net.md)
+- [Network & Security (633)](categories/net.md)
 - [Runtime / Framework / Browser (589)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (226)](categories/os.md)
@@ -1029,7 +1029,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-138442](entries/2026/130000/CVE-2026-138442) 🔥 📄 | ServiceNow AI Platform | 4.0 9.3 (ServiceNow PSIRT (CNA)) | ServiceNow AI Platform（廠商未公開受影響版本號；託管實例已部署更新，合作夥伴與自架客戶已獲提供更新） | 依廠商 KB3241765 套用更新或升級至修復版（修復版號未公開） |
 | [CVE-2026-154786](entries/2026/150000/CVE-2026-154786) 📄 | Open WebUI | 3.1 9.6 (GHSA) | Open WebUI >= 0.13.0, < 0.13.5（僅限已設定 terminal server 連線的部署；預設安裝無此連線、不受影響） | Open WebUI 0.13.5 |
 
-### Network & Security (632)
+### Network & Security (633)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1665,6 +1665,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-151754](entries/2026/150000/CVE-2026-151754) 🔥 📄 | Barracuda Email Security Gateway (ESG) | 4.0 9.2 (Mandiant) | ESG firmware <9.4.0.033（9.1.x 及更早須先升 9.4.0.033 才收得到修復） | 9.4.0.033／安全補丁 BNSF-40690 |
 | [CVE-2026-133146](entries/2026/130000/CVE-2026-133146) 🔥 📄 | Ping Identity PingAM | 4.0 9.5 (Ping Identity (CNA)) | PingAM 7.0.0–7.0.2、7.1.0–7.1.4、7.2.0–7.2.2、7.3.0–7.3.3、7.4.0–7.4.2、7.5.0–7.5.3、8.0.0–8.0.2、8.1.0–8.1.1（預設未強化自架部署且 top-level realm 暴露自助註冊 journey 者） | 依廠商通告 SECADV202609 升級（CVE 記錄未載修復版號，廠商通告頁需登入） |
 | [CVE-2026-127227](entries/2026/120000/CVE-2026-127227) 📄 | Keycloak | 3.1 9.6 (GHSA) | Keycloak 26.8.2 及更早版本（IdP broker 登入流程） | Keycloak 26.8.3 |
+| [CVE-2026-155217](entries/2026/150000/CVE-2026-155217) 📄 | Tenda HG9/HG10 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | Tenda HG9/HG10 3.3.0-250113（HG7_HG9_HG10 家族） | 無公開修復版本（截至 2026-12-18） |
 
 ### Runtime / Framework / Browser (589)
 
