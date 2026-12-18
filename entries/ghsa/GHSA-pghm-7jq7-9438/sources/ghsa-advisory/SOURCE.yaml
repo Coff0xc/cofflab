@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-pghm-7jq7-9438
+commit: n/a
+content_sha256: 5e238d287ca0187576065e34d89de9e967541e94a7abd23af76b1fc2aadd0664
+collected: '2026-12-18'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：advisory.json 為 GHSA-pghm-7jq7-9438 通告快照（type=malware、CWE-506、@aronnaxlin/hop-linux-x64 = 0.1.0-preview.3、無修復版）；已掃描常見密鑰格式，無命中；惡意包未執行任何代碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; upstream code not included'
+dropped: []
+maturity: trigger
