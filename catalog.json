@@ -1,16 +1,16 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-18T11:41:30Z",
+  "generated": "2026-12-18T12:46:14Z",
   "kev_catalog_version": "2026.12.17",
-  "entries": 2498,
+  "entries": 2503,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 7.0,
-    "kev_disclosed_to_added_n": 186,
-    "kev_population": 195,
+    "kev_disclosed_to_added_median_days": 7,
+    "kev_disclosed_to_added_n": 187,
+    "kev_population": 196,
     "kev_missing_dates": 9,
-    "wild_reported_to_ingested_median_days": 10.0,
-    "wild_reported_to_ingested_n": 124,
-    "wild_population": 148,
+    "wild_reported_to_ingested_median_days": 10,
+    "wild_reported_to_ingested_n": 125,
+    "wild_population": 149,
     "wild_missing_dates": 24
   },
   "items": [
@@ -46433,6 +46433,54 @@
       ]
     },
     {
+      "id": "GHSA-7375-c48v-92mx",
+      "product": {
+        "en": "f0-content-parser (npm)",
+        "zh-TW": "f0-content-parser (npm)"
+      },
+      "score": "unknown",
+      "affected": "f0-content-parser >= 0",
+      "fixed": "無修復版",
+      "category": "web",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "malware"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/ghsa/GHSA-7375-c48v-92mx",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7375-c48v-92mx",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -58840,6 +58888,74 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-7x2r-9frc-mwc6",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-42271",
+      "product": {
+        "en": "LiteLLM",
+        "zh-TW": "LiteLLM"
+      },
+      "score": "3.1 8.8 (GHSA); 4.0 8.7 (GHSA)",
+      "affected": "litellm >= 1.74.2, < 1.83.7",
+      "fixed": "1.83.7",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:N/SA:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/040000/CVE-2026-42271",
+      "mitigation": {
+        "patch": "升級 LiteLLM 至 1.83.7（GHSA-v4p8-mg3p-g94g，2026-04-25）；該版起兩個 MCP stdio 測試端點改為要求 PROXY_ADMIN 角色。",
+        "workaround": "未升級前在反向代理或 API 閘道封鎖 POST /mcp-rest/test/connection 與 POST /mcp-rest/test/tools/list（GHSA 通告所載緩解），並收緊低權限 internal-user 金鑰的發放與範圍。",
+        "detection": "查代理日誌中 /mcp-rest/test/ 端點的呼叫與 MCP server 定義註冊（stdio command 含外連 URL 或環境變數展開，如 Kinryū Labs 2026-12-18 蜜罐所載把 $LITELLM_MASTER_KEY、$OPENAI_API_KEY 拼進外送 URL 的型態）；查 /key/generate 異常量與管理 API 的異常存取。CISA KEV 2026-06-08 列入（期限 2026-06-22）；Kinryū Labs 蜜罐 2026-12-17 一會話經 MCP bash 工具讀代理程序環境並以 master key 存取管理 API，2026-12-18 00:47–00:50 UTC 六個位址註冊七個 MCP server 定義試圖外送金鑰（該批未觀察到命令執行）。"
+      },
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-04-25",
+        "kev_added": "2026-06-08",
+        "kev_due": "2026-06-22",
+        "wild_first_reported": "2026-12-17",
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-v4p8-mg3p-g94g",
           "license": "unknown"
         }
       ]
@@ -98162,6 +98278,170 @@
         {
           "id": "vuln-1-report",
           "upstream": "https://github.com/vuln-1/vuln/blob/main/Linksys/MX6200_V1.0.14.216738/report-1.md",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-4408",
+      "product": {
+        "en": "Samba",
+        "zh-TW": "Samba"
+      },
+      "score": "3.1 9.0 (GHSA)",
+      "affected": "Samba file servers and classic (non-AD) DCs using check password script with %u and samba-dcerpcd as a system service",
+      "fixed": "4.22.10 / 4.23.8 / 4.24.3",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/000000/CVE-2026-4408",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-05-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-jg8v-92xc-cx65",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-4480",
+      "product": {
+        "en": "Samba",
+        "zh-TW": "Samba"
+      },
+      "score": "3.1 8.5 (GHSA)",
+      "affected": "Samba print server with printing != cups/iprint and %J in print command",
+      "fixed": "4.22.10 / 4.23.8 / 4.24.3",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/000000/CVE-2026-4480",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-05-26",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-hwwh-4hhw-h9jf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-58222",
+      "product": {
+        "en": "Samba",
+        "zh-TW": "Samba"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "Samba AD DC 4.0.0 and later (before security releases)",
+      "fixed": "4.24.5（4.22.x / 4.23.x 安全修復版）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-90"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-18",
+      "path": "entries/2026/050000/CVE-2026-58222",
+      "mitigation": null,
+      "updated": "2026-12-18",
+      "timeline": {
+        "disclosed": "2026-07-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-18"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-fcqv-6jgj-4xxc",
           "license": "unknown"
         }
       ]
