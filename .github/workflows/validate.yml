@@ -325,6 +325,73 @@ jobs:
                 f"{len(en)} catalog rows)")
           PYEOF
 
+      - name: Slim index check
+        # catalog.slim.json is the AI/program query index derived from
+        # catalog.json (AI-access plan layer 2, 2026-12-18). It must
+        # never drift from the canonical catalog: same schema version,
+        # same entry count, same IDs in the same order, and every
+        # record's path must point at a real entry directory. A stale
+        # slim index would send agents to entries that do not exist.
+        run: |
+          python3 - <<'PYEOF'
+          import json, sys
+          from pathlib import Path
+
+          errors = []
+          try:
+              full = json.loads(Path("catalog.json").read_text(
+                  encoding="utf-8"))
+          except Exception as e:
+              print(f"SLIM FAIL: catalog.json unreadable: {e}")
+              sys.exit(1)
+          try:
+              slim = json.loads(Path("catalog.slim.json").read_text(
+                  encoding="utf-8"))
+          except Exception as e:
+              print(f"SLIM FAIL: catalog.slim.json unreadable: {e}")
+              sys.exit(1)
+          if slim.get("schema_version") != full.get("schema_version"):
+              errors.append(
+                  f"schema_version differs: slim "
+                  f"{slim.get('schema_version')!r} vs catalog "
+                  f"{full.get('schema_version')!r}")
+          if slim.get("entries") != full.get("entries"):
+              errors.append(
+                  f"entry count differs: slim {slim.get('entries')} "
+                  f"vs catalog {full.get('entries')}")
+          slim_items = slim.get("items") or []
+          full_items = full.get("items") or []
+          if len(slim_items) != len(full_items):
+              errors.append(
+                  f"items length differs: slim {len(slim_items)} "
+                  f"vs catalog {len(full_items)}")
+          slim_ids = [i.get("id") for i in slim_items]
+          full_ids = [i.get("id") for i in full_items]
+          if slim_ids != full_ids:
+              errors.append("slim IDs differ from catalog IDs "
+                            "(set or order)")
+          for i in slim_items:
+              path = i.get("path") or ""
+              if not path or not (Path(path) / "meta.yaml").is_file():
+                  errors.append(
+                      f"{i.get('id')}: slim path {path!r} does not "
+                      "point at an entry directory")
+          for i in full_items:
+              path = i.get("path") or ""
+              if not path or not (Path(path) / "meta.yaml").is_file():
+                  errors.append(
+                      f"{i.get('id')}: catalog path {path!r} does not "
+                      "point at an entry directory")
+          if errors:
+              print("SLIM FAIL")
+              for e in errors[:20]:
+                  print(f"  {e}")
+              if len(errors) > 20:
+                  print(f"  ... and {len(errors) - 20} more")
+              sys.exit(1)
+          print(f"SLIM OK ({len(slim_items)} entries, paths verified)")
+          PYEOF
+
       - name: Traditional Chinese check
         # Finding #1 (2026-12-01): the zh-TW catalog carried 19 product
         # cells in Simplified Chinese. The rule is enforced here (CI) and
