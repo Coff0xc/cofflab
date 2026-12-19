@@ -1,0 +1,24 @@
+id: GHSA-54g7-hj3x-vxx3
+category: runtime
+aliases: []
+product: pf-install-canary (pip)
+vendor: pip
+cwe:
+- CWE-506
+affected: pf-install-canary = 1.0.0, = 1.0.1
+fixed: 無修復版
+advisory:
+- name: GHSA-54g7-hj3x-vxx3
+  url: https://github.com/advisories/GHSA-54g7-hj3x-vxx3
+  published: '2026-12-19'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（kam193 經 OpenSSF malicious-packages，MAL-2026-22098，GENERIC-standard-pypi-install-pentest
+  戰役）載明：此包setup.py 覆寫 install 命令，安裝或匯入時外洩主機基本資訊（如 IP、使用者名稱），無其他功能；通告歸類 PROBABLY_PENTEST（疑似滲透測試／研究用包，危害可能性低）；影響
+  pf-install-canary = 1.0.0, = 1.0.1，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-19：通告快照核對吻合（type=malware、CWE-506、pf-install-canary
+  = 1.0.0, = 1.0.1、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-19'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
