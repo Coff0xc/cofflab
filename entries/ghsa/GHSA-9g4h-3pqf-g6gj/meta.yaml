@@ -1,0 +1,25 @@
+id: GHSA-9g4h-3pqf-g6gj
+category: runtime
+aliases: []
+product: raster-run (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: raster-run > 0
+fixed: 無修復版
+advisory:
+- name: GHSA-9g4h-3pqf-g6gj
+  url: https://github.com/advisories/GHSA-9g4h-3pqf-g6gj
+  published: '2026-12-19'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（OpenSSF malicious-packages，MAL-2026-22072；SafeDep
+  報告）載明此包是 raster-svg／raster-decode 供應鏈攻擊的啟動器，處於 npm staged publishing，發布者一旦核准 staged
+  release 即執行 raster-svg 與 raster-decode 落地的惡意 Windows 安裝鏈，部署偽簽章 Electron 更新程式、加密
+  V8 bytecode injector 與 C++ 遠端存取木馬。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-19：通告快照核對吻合（type=malware、CWE-506、raster-run
+  > 0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-19'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
