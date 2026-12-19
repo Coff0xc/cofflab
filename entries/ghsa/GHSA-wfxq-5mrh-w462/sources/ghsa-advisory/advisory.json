@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-wfxq-5mrh-w462",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-wfxq-5mrh-w462",
+  "html_url": "https://github.com/advisories/GHSA-wfxq-5mrh-w462",
+  "summary": "Malicious code in raster-decode (npm)",
+  "description": "The raster-decode npm package contains the key and decoder logic used by raster-svg to turn the encrypted SVG payload back into a Windows installer. It writes the decrypted, Brotli-compressed PE installer to disk and triggers execution. The resulting NSIS Electron installer (“System Update Utility”, fake Microsoft Authenticode signature) runs an Electron loader, an encrypted V8-bytecode injector (cry.bin) and a C++ RAT that contacts attacker-controlled servers for commands, exfiltration and remote access.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/aec7f665832308bc10389e0552a561ed6330aba2/osv/malicious/npm/raster-decode/MAL-2026-22071.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-wfxq-5mrh-w462",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/aec7f665832308bc10389e0552a561ed6330aba2/osv/malicious/npm/raster-decode/MAL-2026-22071.json",
+    "https://safedep.io/blog/raster-svg-npm-svg-dropper",
+    "https://github.com/advisories/GHSA-wfxq-5mrh-w462"
+  ],
+  "published_at": "2026-12-19T00:30:29Z",
+  "updated_at": "2026-12-19T00:30:31Z",
+  "github_reviewed_at": "2026-12-19T00:30:29Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "raster-decode"
+      },
+      "vulnerable_version_range": "> 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
