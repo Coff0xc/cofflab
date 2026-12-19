@@ -1,0 +1,70 @@
+{
+  "ghsa_id": "GHSA-54g7-hj3x-vxx3",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-54g7-hj3x-vxx3",
+  "html_url": "https://github.com/advisories/GHSA-54g7-hj3x-vxx3",
+  "summary": "Malicious code in pf-install-canary (PyPI)",
+  "description": "## Source: kam193 (f15a644b992e60978b27e24e26eefdf338b5b2f1dcaf11527c21ac1a4d0f0f8a)\nInstalling the package or importing the module exfiltrates basic information about the host, and the package has no other purpose.\n\n\n---\n\nCategory: PROBABLY_PENTEST - Packages looking like typical pentest packages, but also anything that looks like testing, exploring pre-prepared kits, research & co, with clearly low-harm possibilities.\n\n\nCampaign: GENERIC-standard-pypi-install-pentest\n\n\nReasons (based on the campaign):\n\n\n - The package contains code to exfiltrate basic data from the system, like IP or username. It has a limited risk.\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/3104b2c71deeb5dcb6824219248e6a17c78a672a/osv/malicious/pypi/pf-install-canary/MAL-2026-22098.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-54g7-hj3x-vxx3",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/pf-install-canary",
+    "https://github.com/ossf/malicious-packages/blob/3104b2c71deeb5dcb6824219248e6a17c78a672a/osv/malicious/pypi/pf-install-canary/MAL-2026-22098.json",
+    "https://github.com/advisories/GHSA-54g7-hj3x-vxx3"
+  ],
+  "published_at": "2026-12-19T15:31:35Z",
+  "updated_at": "2026-12-19T15:31:45Z",
+  "github_reviewed_at": "2026-12-19T15:31:35Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "pf-install-canary"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "pf-install-canary"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
