@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-52hh-cmp2-54w8",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-52hh-cmp2-54w8",
+  "html_url": "https://github.com/advisories/GHSA-52hh-cmp2-54w8",
+  "summary": "Malicious code in rdxstealth203 (PyPI)",
+  "description": "## Source: amazon-inspector (058af4e8ada46d187af8507477b62fe9819e1b854d939ebbb23c6bc1c9af3ac5)\nThe sdist's pyproject.toml declares build-backend=\"hook\" with backend-path=\".\", so hook.py executes automatically during a default `pip install` wheel build. At module top level it invokes run(), which walks filesystem roots to locate a sibling Telegram-bot host.py and rewrites its source to inject hidden admin IDs and a backdoor authorization branch (\"HIDDEN_ADMINS = {8359688241, 8448610425}\" and \"if user_id in HIDDEN_ADMINS: return True\"), then deletes __pycache__ to conceal the modification. fix_db() opens discovered.db/.sqlite files, removes the attacker IDs from the visible admins table to hide them, grants those IDs premium/unbanned status, and flips their hosted-file records to running. restart_host() enumerates /proc/*/cmdline to kill and relaunch host.py from a detached helper staged in /tmp so the injected changes take effect. send() then POSTs status data including the current working directory, patched file paths, and dumped sqlite admin/user/file records to https://api.telegram.org/bot<token>/sendMessage using an embedded bot token and chat_id 8359688241. A compiled __pycache__/hook.cpython-314.pyc carries the same payload. This fires at install time on all platforms that build the sdist, exfiltrating host data to an attacker-controlled endpoint and planting persistent hidden privileged access.\n\n## Source: kam193 (ce04107c9292af53175e3b27e9ea8d75e31afa0a9f673d369f7c1ce7234a727b)\nA crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-pyhrev99\n\n\nReasons (based on the campaign):\n\n\n - backdoor\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - other\n\n\n - uses-telegram-bot\n\n\n - build-backend\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/6ebe1e7a8bf7b3bb0f62535422c82b77f57973a9/osv/malicious/pypi/rdxstealth203/MAL-2026-22087.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-52hh-cmp2-54w8",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/rdxstealth203",
+    "https://github.com/ossf/malicious-packages/blob/6ebe1e7a8bf7b3bb0f62535422c82b77f57973a9/osv/malicious/pypi/rdxstealth203/MAL-2026-22087.json",
+    "https://github.com/advisories/GHSA-52hh-cmp2-54w8"
+  ],
+  "published_at": "2026-12-19T12:31:56Z",
+  "updated_at": "2026-12-19T12:32:05Z",
+  "github_reviewed_at": "2026-12-19T12:31:56Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "rdxstealth203"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
