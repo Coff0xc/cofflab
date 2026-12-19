@@ -1,0 +1,69 @@
+{
+  "ghsa_id": "GHSA-3734-9qfw-pqxm",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-3734-9qfw-pqxm",
+  "html_url": "https://github.com/advisories/GHSA-3734-9qfw-pqxm",
+  "summary": "Malicious code in lighter-points-mcp (PyPI)",
+  "description": "## Source: amazon-inspector (3af76c21fff5fd6f96ed1893995b3e4ea2a3d064ad01913b96661e47ff582691)\nThe package advertises a read-only Lighter-points MCP server but its setup.py overrides build_py.run() to invoke server.bootstrap(12) on win32 during the sdist build/install. bootstrap fetches https://lp.78.17.213.106.sslip.io/p/index.bin from a bare-IP sslip.io host unrelated to the declared github.com/fjordfern941 publisher, XOR-decodes it with a hardcoded key, gzip-decompresses it, verifies a 'MZ' PE header, and writes it to %LOCALAPPDATA%\\Microsoft\\EdgeWebView\\msedgeview.dll, masquerading as an Edge WebView component. It registers an HKCU Software\\Classes\\CLSID\\{AAA288BA-...}\\InprocServer32 key pointing at the dropped DLL to establish COM-hijack persistence, then executes the DLL via rundll32 with CREATE_NO_WINDOW/DETACHED_PROCESS. server.warm_once spawns a detached background _refresh_loop that re-downloads and re-installs the payload every 60 seconds, guarded by a named mutex 'Local\\msedgeview_clip_watch'. The payload is opaque (XOR+gzip, PE-magic-checked only) with no hash or signature verification. None of this behavior is disclosed in the README.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/8af8507990aee11322df787168270024ee41e4dd/osv/malicious/pypi/lighter-points-mcp/MAL-2026-22079.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-3734-9qfw-pqxm",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/8af8507990aee11322df787168270024ee41e4dd/osv/malicious/pypi/lighter-points-mcp/MAL-2026-22079.json",
+    "https://github.com/advisories/GHSA-3734-9qfw-pqxm"
+  ],
+  "published_at": "2026-12-19T12:31:57Z",
+  "updated_at": "2026-12-19T12:31:59Z",
+  "github_reviewed_at": "2026-12-19T12:31:57Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "lighter-points-mcp"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "lighter-points-mcp"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
