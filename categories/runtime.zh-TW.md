@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（630）
+# 運行環境 / 框架 / 瀏覽器（648）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (630)
+### 運行環境 / 框架 / 瀏覽器 (648)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -636,3 +636,21 @@
 | [GHSA-v669-wf9w-hvqc](../entries/ghsa/GHSA-v669-wf9w-hvqc) 🦠 📄 | @jetavie404/why (npm) | unknown | @jetavie404/why = 0.0.2 | 無修復版 |
 | [GHSA-wfxq-5mrh-w462](../entries/ghsa/GHSA-wfxq-5mrh-w462) 🦠 📄 | raster-decode (npm) | unknown | raster-decode > 0 | 無修復版 |
 | [GHSA-vj5r-6xwf-rqrm](../entries/ghsa/GHSA-vj5r-6xwf-rqrm) 🦠 📄 | rdxheal202 (pip) | unknown | rdxheal202 = 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4 | 無修復版 |
+| [GHSA-2pq3-6jvx-fx25](../entries/ghsa/GHSA-2pq3-6jvx-fx25) 🦠 📄 | memfix212 (pip) | unknown | memfix212 = 1.0.0 | 無修復版 |
+| [GHSA-2w33-79c2-qpqf](../entries/ghsa/GHSA-2w33-79c2-qpqf) 🦠 📄 | quartz-tools (pip) | unknown | quartz-tools = 1.0.0 | 無修復版 |
+| [GHSA-3jcc-rj84-3qm4](../entries/ghsa/GHSA-3jcc-rj84-3qm4) 🦠 📄 | rdxhelper209 (pip) | unknown | rdxhelper209 = 1.0.0 | 無修復版 |
+| [GHSA-3mrv-695v-23m9](../entries/ghsa/GHSA-3mrv-695v-23m9) 🦠 📄 | qorin-widgets (pip) | unknown | qorin-widgets = 1.0.0 | 無修復版 |
+| [GHSA-47hg-cf9v-c8wx](../entries/ghsa/GHSA-47hg-cf9v-c8wx) 🦠 📄 | cobalt-sync (pip) | unknown | cobalt-sync = 1.0.0 | 無修復版 |
+| [GHSA-52hh-cmp2-54w8](../entries/ghsa/GHSA-52hh-cmp2-54w8) 🦠 📄 | rdxstealth203 (pip) | unknown | rdxstealth203 = 1.0.0 | 無修復版 |
+| [GHSA-66vm-7r33-682c](../entries/ghsa/GHSA-66vm-7r33-682c) 🦠 📄 | veltra-tools (pip) | unknown | veltra-tools = 1.0.0, = 1.1.0 | 無修復版 |
+| [GHSA-697p-9p7h-rq6f](../entries/ghsa/GHSA-697p-9p7h-rq6f) 🦠 📄 | rdxstealth211 (pip) | unknown | rdxstealth211 = 1.0.0 | 無修復版 |
+| [GHSA-6ffr-wg22-398f](../entries/ghsa/GHSA-6ffr-wg22-398f) 🦠 📄 | driftlink (pip) | unknown | driftlink = 1.0.0 | 無修復版 |
+| [GHSA-8554-wm92-m9hf](../entries/ghsa/GHSA-8554-wm92-m9hf) 🦠 📄 | nexo-utils (pip) | unknown | nexo-utils = 0.0.1, = 0.0.2, = 0.0.4, = 0.0.5, = 0.0.10, = 0.0.30, = 0.0.40, = 0.0.50, = 1.0.0 | 無修復版 |
+| [GHSA-8wp7-3hx8-hh95](../entries/ghsa/GHSA-8wp7-3hx8-hh95) 🦠 📄 | rdxheal204 (pip) | unknown | rdxheal204 = 1.0.0 | 無修復版 |
+| [GHSA-cxq7-g8vg-287x](../entries/ghsa/GHSA-cxq7-g8vg-287x) 🦠 📄 | orbit-sync (pip) | unknown | orbit-sync = 1.0.0 | 無修復版 |
+| [GHSA-g34x-vpcf-qr8j](../entries/ghsa/GHSA-g34x-vpcf-qr8j) 🦠 📄 | pexalink (pip) | unknown | pexalink = 1.0.0 | 無修復版 |
+| [GHSA-hxc3-mcmh-p72p](../entries/ghsa/GHSA-hxc3-mcmh-p72p) 🦠 📄 | nimbus-link (pip) | unknown | nimbus-link = 1.0.0 | 無修復版 |
+| [GHSA-jqjr-jg57-fhp5](../entries/ghsa/GHSA-jqjr-jg57-fhp5) 🦠 📄 | hexrelay (pip) | unknown | hexrelay = 1.0.0 | 無修復版 |
+| [GHSA-m94q-x772-96q3](../entries/ghsa/GHSA-m94q-x772-96q3) 🦠 📄 | qorin-ui (pip) | unknown | qorin-ui = 1.0.0, = 1.2.3 | 無修復版 |
+| [GHSA-v8v7-hj9p-p5vr](../entries/ghsa/GHSA-v8v7-hj9p-p5vr) 🦠 📄 | rdxheal201 (pip) | unknown | rdxheal201 = 1.0.0 | 無修復版 |
+| [GHSA-vx4r-53qq-7whm](../entries/ghsa/GHSA-vx4r-53qq-7whm) 🦠 📄 | fixall211 (pip) | unknown | fixall211 = 1.0.0 | 無修復版 |

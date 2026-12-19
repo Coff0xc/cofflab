@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-19T09:41:32Z",
+  "generated": "2026-12-19T12:43:25Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2334,
+  "entries": 2354,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -696,7 +696,7 @@
       "kev": true,
       "in_the_wild": true,
       "malware": false,
-      "code_available": true,
+      "code_available": false,
       "epss": {
         "score": 0.02147,
         "percentile": 0.8277,
@@ -52365,6 +52365,111 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-v4p8-mg3p-g94g",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3734-9qfw-pqxm",
+      "product": {
+        "en": "lighter-points-mcp (pip)",
+        "zh-TW": "lighter-points-mcp (pip)"
+      },
+      "score": "unknown",
+      "affected": "lighter-points-mcp = 1.0.0, = 1.0.1",
+      "fixed": "無修復版",
+      "category": "ai",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-3734-9qfw-pqxm",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3734-9qfw-pqxm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6g5v-v6mm-qqfv",
+      "product": {
+        "en": "LiteLLM",
+        "zh-TW": "LiteLLM"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "litellm < 1.108.33; >= 1.109.0, < 1.112.9; >= 1.113.0, < 1.113.7; >= 1.114.0, < 1.114.1",
+      "fixed": "1.108.33 / 1.112.9 / 1.113.7 / 1.114.1",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-436"
+      ],
+      "demonstrated": [
+        "leak",
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-6g5v-v6mm-qqfv",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "vero-litellm",
+          "upstream": "https://www.vero.security/blog/litellm-api-key-to-rce-on-every-coding-agent",
           "license": "unknown"
         }
       ]
@@ -122042,6 +122147,870 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-vj5r-6xwf-rqrm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2pq3-6jvx-fx25",
+      "product": {
+        "en": "memfix212 (pip)",
+        "zh-TW": "memfix212 (pip)"
+      },
+      "score": "unknown",
+      "affected": "memfix212 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-2pq3-6jvx-fx25",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-2pq3-6jvx-fx25",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2w33-79c2-qpqf",
+      "product": {
+        "en": "quartz-tools (pip)",
+        "zh-TW": "quartz-tools (pip)"
+      },
+      "score": "unknown",
+      "affected": "quartz-tools = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-2w33-79c2-qpqf",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-2w33-79c2-qpqf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3jcc-rj84-3qm4",
+      "product": {
+        "en": "rdxhelper209 (pip)",
+        "zh-TW": "rdxhelper209 (pip)"
+      },
+      "score": "unknown",
+      "affected": "rdxhelper209 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-3jcc-rj84-3qm4",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3jcc-rj84-3qm4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3mrv-695v-23m9",
+      "product": {
+        "en": "qorin-widgets (pip)",
+        "zh-TW": "qorin-widgets (pip)"
+      },
+      "score": "unknown",
+      "affected": "qorin-widgets = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-3mrv-695v-23m9",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3mrv-695v-23m9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-47hg-cf9v-c8wx",
+      "product": {
+        "en": "cobalt-sync (pip)",
+        "zh-TW": "cobalt-sync (pip)"
+      },
+      "score": "unknown",
+      "affected": "cobalt-sync = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-47hg-cf9v-c8wx",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-47hg-cf9v-c8wx",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-52hh-cmp2-54w8",
+      "product": {
+        "en": "rdxstealth203 (pip)",
+        "zh-TW": "rdxstealth203 (pip)"
+      },
+      "score": "unknown",
+      "affected": "rdxstealth203 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-52hh-cmp2-54w8",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-52hh-cmp2-54w8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-66vm-7r33-682c",
+      "product": {
+        "en": "veltra-tools (pip)",
+        "zh-TW": "veltra-tools (pip)"
+      },
+      "score": "unknown",
+      "affected": "veltra-tools = 1.0.0, = 1.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-66vm-7r33-682c",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-66vm-7r33-682c",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-697p-9p7h-rq6f",
+      "product": {
+        "en": "rdxstealth211 (pip)",
+        "zh-TW": "rdxstealth211 (pip)"
+      },
+      "score": "unknown",
+      "affected": "rdxstealth211 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-697p-9p7h-rq6f",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-697p-9p7h-rq6f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6ffr-wg22-398f",
+      "product": {
+        "en": "driftlink (pip)",
+        "zh-TW": "driftlink (pip)"
+      },
+      "score": "unknown",
+      "affected": "driftlink = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-6ffr-wg22-398f",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6ffr-wg22-398f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8554-wm92-m9hf",
+      "product": {
+        "en": "nexo-utils (pip)",
+        "zh-TW": "nexo-utils (pip)"
+      },
+      "score": "unknown",
+      "affected": "nexo-utils = 0.0.1, = 0.0.2, = 0.0.4, = 0.0.5, = 0.0.10, = 0.0.30, = 0.0.40, = 0.0.50, = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-8554-wm92-m9hf",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-8554-wm92-m9hf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8wp7-3hx8-hh95",
+      "product": {
+        "en": "rdxheal204 (pip)",
+        "zh-TW": "rdxheal204 (pip)"
+      },
+      "score": "unknown",
+      "affected": "rdxheal204 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-8wp7-3hx8-hh95",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-8wp7-3hx8-hh95",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-cxq7-g8vg-287x",
+      "product": {
+        "en": "orbit-sync (pip)",
+        "zh-TW": "orbit-sync (pip)"
+      },
+      "score": "unknown",
+      "affected": "orbit-sync = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-cxq7-g8vg-287x",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-cxq7-g8vg-287x",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-g34x-vpcf-qr8j",
+      "product": {
+        "en": "pexalink (pip)",
+        "zh-TW": "pexalink (pip)"
+      },
+      "score": "unknown",
+      "affected": "pexalink = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-g34x-vpcf-qr8j",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-g34x-vpcf-qr8j",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-hxc3-mcmh-p72p",
+      "product": {
+        "en": "nimbus-link (pip)",
+        "zh-TW": "nimbus-link (pip)"
+      },
+      "score": "unknown",
+      "affected": "nimbus-link = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-hxc3-mcmh-p72p",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-hxc3-mcmh-p72p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-jqjr-jg57-fhp5",
+      "product": {
+        "en": "hexrelay (pip)",
+        "zh-TW": "hexrelay (pip)"
+      },
+      "score": "unknown",
+      "affected": "hexrelay = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-jqjr-jg57-fhp5",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-jqjr-jg57-fhp5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-m94q-x772-96q3",
+      "product": {
+        "en": "qorin-ui (pip)",
+        "zh-TW": "qorin-ui (pip)"
+      },
+      "score": "unknown",
+      "affected": "qorin-ui = 1.0.0, = 1.2.3",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-m94q-x772-96q3",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-m94q-x772-96q3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v8v7-hj9p-p5vr",
+      "product": {
+        "en": "rdxheal201 (pip)",
+        "zh-TW": "rdxheal201 (pip)"
+      },
+      "score": "unknown",
+      "affected": "rdxheal201 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-v8v7-hj9p-p5vr",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-v8v7-hj9p-p5vr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-vx4r-53qq-7whm",
+      "product": {
+        "en": "fixall211 (pip)",
+        "zh-TW": "fixall211 (pip)"
+      },
+      "score": "unknown",
+      "affected": "fixall211 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/ghsa/GHSA-vx4r-53qq-7whm",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-vx4r-53qq-7whm",
           "license": "unknown"
         }
       ]

@@ -25,7 +25,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- ai-spotlight:start -->
 ## AI / Agent 安全專區
 
-188 條策展條目涵蓋 LLM 應用、MCP 伺服器與 agent 框架：提示詞注入、工具投毒與 agent 利用面，作為漏洞與威脅獨立追蹤。完整清單：[AI / LLM（188）](categories/ai.zh-TW.md)。
+190 條策展條目涵蓋 LLM 應用、MCP 伺服器與 agent 框架：提示詞注入、工具投毒與 agent 利用面，作為漏洞與威脅獨立追蹤。完整清單：[AI / LLM（190）](categories/ai.zh-TW.md)。
 
 代表性條目（已確認在野利用與 CISA KEV 在列者優先）：
 
@@ -45,9 +45,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 ## 分類
 
 - [Web / CMS (670)](categories/web.zh-TW.md)
-- [AI / LLM (188)](categories/ai.zh-TW.md)
+- [AI / LLM (190)](categories/ai.zh-TW.md)
 - [網路與安全 (579)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (630)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (648)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (203)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -68,7 +68,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-111559](entries/2026/110000/CVE-2026-111559) 📄 | Batflat CMS | 4.0 9.3 (CERT.pl) | Batflat CMS 1.2.0–1.3.7 | none (project unmaintained) |
 | [CVE-2026-126173](entries/2026/120000/CVE-2026-126173) | AutomatorWP Pro Webhooks | 3.1 9.8 (Wordfence) | AutomatorWP Pro Webhooks <= 1.4.4 | 1.4.5 |
 | [CVE-2026-48356](entries/2026/040000/CVE-2026-48356) | Adobe Commerce / Magento | 3.1 9.3 (Adobe) | Adobe Commerce / Magento Open Source 2.4.4-2.4.9 | 2.4.9-p2 |
-| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 | WordPress 核心 | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
+| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 📄 | WordPress 核心 | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
 | [CVE-2026-110447](entries/2026/110000/CVE-2026-110447) | Collabora Online 內置 CODE Server | 3.1 9.8 (NVD); 4.0 9.2 (MITRE) | Collabora Online Built-in CODE Server (richdocumentscode) before 26.4.303 | 26.4.303 |
 | [CVE-2026-48907](entries/2026/040000/CVE-2026-48907) | Joomla! JCE | 3.1 9.8 (NVD); 4.0 10.0 (Joomla) | Joomla! JCE extension < 2.9.99.5 | 2.9.99.5 |
 | [CVE-2026-125423](entries/2026/120000/CVE-2026-125423) | Gitea 自動初始化 | 3.1 8.8 (NVD); 3.1 8.5 (GHSA) | Gitea before 28.4.0 (auto_init=true, Default README template) | 28.4.0 |
@@ -729,7 +729,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-154860](entries/2026/150000/CVE-2026-154860) 📄 | BiJetSoft BIOS Report | 3.1 10.0 (GHSA); 3.1 9.8 (researcher advisory BIJIE-C01-2026) | BIOS Report 6.1 B20240815 / 7.0 B20260212 | unknown（廠商未回應，無修復版本公開） |
 | [GHSA-7375-c48v-92mx](entries/ghsa/GHSA-7375-c48v-92mx) 🦠 📄 | f0-content-parser (npm) | unknown | f0-content-parser >= 0 | 無修復版 |
 
-### AI / LLM (188)
+### AI / LLM (190)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -921,6 +921,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-154786](entries/2026/150000/CVE-2026-154786) 📄 | Open WebUI | 3.1 9.6 (GHSA) | Open WebUI >= 0.13.0, < 0.13.5（僅限已設定 terminal server 連線的部署；預設安裝無此連線、不受影響） | Open WebUI 0.13.5 |
 | [GHSA-7x2r-9frc-mwc6](entries/ghsa/GHSA-7x2r-9frc-mwc6) 🦠 📄 | tencent-pcmgr-mcp (npm) | unknown | tencent-pcmgr-mcp = 1.0.9 | 無修復版 |
 | [CVE-2026-42271](entries/2026/040000/CVE-2026-42271) 🔥 📄 | LiteLLM | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | litellm >= 1.74.2, < 1.83.7 | 1.83.7 |
+| [GHSA-3734-9qfw-pqxm](entries/ghsa/GHSA-3734-9qfw-pqxm) 🦠 📄 | lighter-points-mcp (pip) | unknown | lighter-points-mcp = 1.0.0, = 1.0.1 | 無修復版 |
+| [GHSA-6g5v-v6mm-qqfv](entries/ghsa/GHSA-6g5v-v6mm-qqfv) 📄 | LiteLLM | 3.1 9.9 (GHSA) | litellm < 1.108.33; >= 1.109.0, < 1.112.9; >= 1.113.0, < 1.113.7; >= 1.114.0, < 1.114.1 | 1.108.33 / 1.112.9 / 1.113.7 / 1.114.1 |
 
 ### 網路與安全 (579)
 
@@ -1506,7 +1508,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-155911](entries/2026/150000/CVE-2026-155911) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 builds 20231130 through 20260930; ENC1v2/ENC1v3 build 20240531 tested |  |
 | [CVE-2026-155912](entries/2026/150000/CVE-2026-155912) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 firmware builds 20260731 through 20260930 |  |
 
-### 運行環境 / 框架 / 瀏覽器 (630)
+### 運行環境 / 框架 / 瀏覽器 (648)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2140,6 +2142,24 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-v669-wf9w-hvqc](entries/ghsa/GHSA-v669-wf9w-hvqc) 🦠 📄 | @jetavie404/why (npm) | unknown | @jetavie404/why = 0.0.2 | 無修復版 |
 | [GHSA-wfxq-5mrh-w462](entries/ghsa/GHSA-wfxq-5mrh-w462) 🦠 📄 | raster-decode (npm) | unknown | raster-decode > 0 | 無修復版 |
 | [GHSA-vj5r-6xwf-rqrm](entries/ghsa/GHSA-vj5r-6xwf-rqrm) 🦠 📄 | rdxheal202 (pip) | unknown | rdxheal202 = 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4 | 無修復版 |
+| [GHSA-2pq3-6jvx-fx25](entries/ghsa/GHSA-2pq3-6jvx-fx25) 🦠 📄 | memfix212 (pip) | unknown | memfix212 = 1.0.0 | 無修復版 |
+| [GHSA-2w33-79c2-qpqf](entries/ghsa/GHSA-2w33-79c2-qpqf) 🦠 📄 | quartz-tools (pip) | unknown | quartz-tools = 1.0.0 | 無修復版 |
+| [GHSA-3jcc-rj84-3qm4](entries/ghsa/GHSA-3jcc-rj84-3qm4) 🦠 📄 | rdxhelper209 (pip) | unknown | rdxhelper209 = 1.0.0 | 無修復版 |
+| [GHSA-3mrv-695v-23m9](entries/ghsa/GHSA-3mrv-695v-23m9) 🦠 📄 | qorin-widgets (pip) | unknown | qorin-widgets = 1.0.0 | 無修復版 |
+| [GHSA-47hg-cf9v-c8wx](entries/ghsa/GHSA-47hg-cf9v-c8wx) 🦠 📄 | cobalt-sync (pip) | unknown | cobalt-sync = 1.0.0 | 無修復版 |
+| [GHSA-52hh-cmp2-54w8](entries/ghsa/GHSA-52hh-cmp2-54w8) 🦠 📄 | rdxstealth203 (pip) | unknown | rdxstealth203 = 1.0.0 | 無修復版 |
+| [GHSA-66vm-7r33-682c](entries/ghsa/GHSA-66vm-7r33-682c) 🦠 📄 | veltra-tools (pip) | unknown | veltra-tools = 1.0.0, = 1.1.0 | 無修復版 |
+| [GHSA-697p-9p7h-rq6f](entries/ghsa/GHSA-697p-9p7h-rq6f) 🦠 📄 | rdxstealth211 (pip) | unknown | rdxstealth211 = 1.0.0 | 無修復版 |
+| [GHSA-6ffr-wg22-398f](entries/ghsa/GHSA-6ffr-wg22-398f) 🦠 📄 | driftlink (pip) | unknown | driftlink = 1.0.0 | 無修復版 |
+| [GHSA-8554-wm92-m9hf](entries/ghsa/GHSA-8554-wm92-m9hf) 🦠 📄 | nexo-utils (pip) | unknown | nexo-utils = 0.0.1, = 0.0.2, = 0.0.4, = 0.0.5, = 0.0.10, = 0.0.30, = 0.0.40, = 0.0.50, = 1.0.0 | 無修復版 |
+| [GHSA-8wp7-3hx8-hh95](entries/ghsa/GHSA-8wp7-3hx8-hh95) 🦠 📄 | rdxheal204 (pip) | unknown | rdxheal204 = 1.0.0 | 無修復版 |
+| [GHSA-cxq7-g8vg-287x](entries/ghsa/GHSA-cxq7-g8vg-287x) 🦠 📄 | orbit-sync (pip) | unknown | orbit-sync = 1.0.0 | 無修復版 |
+| [GHSA-g34x-vpcf-qr8j](entries/ghsa/GHSA-g34x-vpcf-qr8j) 🦠 📄 | pexalink (pip) | unknown | pexalink = 1.0.0 | 無修復版 |
+| [GHSA-hxc3-mcmh-p72p](entries/ghsa/GHSA-hxc3-mcmh-p72p) 🦠 📄 | nimbus-link (pip) | unknown | nimbus-link = 1.0.0 | 無修復版 |
+| [GHSA-jqjr-jg57-fhp5](entries/ghsa/GHSA-jqjr-jg57-fhp5) 🦠 📄 | hexrelay (pip) | unknown | hexrelay = 1.0.0 | 無修復版 |
+| [GHSA-m94q-x772-96q3](entries/ghsa/GHSA-m94q-x772-96q3) 🦠 📄 | qorin-ui (pip) | unknown | qorin-ui = 1.0.0, = 1.2.3 | 無修復版 |
+| [GHSA-v8v7-hj9p-p5vr](entries/ghsa/GHSA-v8v7-hj9p-p5vr) 🦠 📄 | rdxheal201 (pip) | unknown | rdxheal201 = 1.0.0 | 無修復版 |
+| [GHSA-vx4r-53qq-7whm](entries/ghsa/GHSA-vx4r-53qq-7whm) 🦠 📄 | fixall211 (pip) | unknown | fixall211 = 1.0.0 | 無修復版 |
 
 ### 資料庫 (64)
 
