@@ -1,8 +1,8 @@
-# Network & Security (606)
+# Network & Security (587)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (606)
+### Network & Security (587)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -137,7 +137,6 @@
 | [CVE-2026-124010](../entries/2026/120000/CVE-2026-124010) 📄 | XWEB EVO | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | XWEB EVO before 5.6.2 | 5.6.2 |
 | [CVE-2026-124014](../entries/2026/120000/CVE-2026-124014) 📄 | XWEB EVO | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | XWEB EVO 4.3.0 through 5.8.8 |  |
 | [CVE-2026-102764](../entries/2026/100000/CVE-2026-102764) | BeyondTrust Remote Support | 4.0 9.3 (NVD) | BeyondTrust Remote Support <= 26.2.3 (self-hosted); Privileged Remote Access shares the affected code | BT26-05-RS patch (supported builds 24.3.1-26.2.3); BeyondTrust-hosted SaaS auto-patched 2026-10-08/09 |
-| [CVE-2026-135171](../entries/2026/130000/CVE-2026-135171) | Wing FTP Server | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Wing FTP Server before 8.2.8 | 8.2.8 |
 | [CVE-2026-115873](../entries/2026/110000/CVE-2026-115873) | Cribl Stream | 4.0 8.7 (Cribl); 3.1 9.9 (Cribl) | Cribl Stream 4.20.4 and earlier | 4.21.0 |
 | [CVE-2026-115899](../entries/2026/110000/CVE-2026-115899) | Cribl Stream | 4.0 9.3 (Cribl); 3.1 9.8 (Cribl) | Cribl Stream 4.20.4 and earlier | 4.21.0 |
 | [CVE-2026-134882](../entries/2026/130000/CVE-2026-134882) | TOTOLINK A7100RU | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | TOTOLINK A7100RU 7.4cu.2313_B20191024 |  |
@@ -221,7 +220,6 @@
 | [CVE-2026-133972](../entries/2026/130000/CVE-2026-133972) 📄 | HPE Networking Management Software (AirWave) | 3.1 9.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 and above |
 | [CVE-2026-66784](../entries/2026/060000/CVE-2026-66784) 📄 | Submariner | 3.1 8.7 (Red Hat) | Submariner (default Pre-Shared Key mode) | unknown |
 | [CVE-2026-137077](../entries/2026/130000/CVE-2026-137077) 📄 | FreeRDP | 4.0 8.3 (VulnCheck); 3.1 8.2 (GHSA) | FreeRDP <= 3.32.2 | 3.33.0 |
-| [CVE-2026-137704](../entries/2026/130000/CVE-2026-137704) | DWM-222W | 4.0 8.6 (TWCERT); 3.1 8.8 (TWCERT) | DWM-222W（hardware revision B1）firmware v1.02.00 及更早版本 | v1.02.04 |
 | [CVE-2026-137481](../entries/2026/130000/CVE-2026-137481) 📄 | Traefik | 4.0 7.8 (VulnCheck); 3.1 9.3 (VulnCheck) | Traefik < 2.11.62；3.x < 3.7.18；3.8.0-rc.1（3.0–3.6 已 EOL，不修補） | 2.11.62；3.7.18；3.8.0-rc.2 |
 | [CVE-2026-137721](../entries/2026/130000/CVE-2026-137721) 📄 | OpenScape 4000 and OpenScape 4000 Manager | 3.1 10.0 (Mitel) | OpenScape 4000 V11 R0.22–V11 R2.11，V10 R1.68 及更早版本；OpenScape 4000 Manager V11 R0.22–V11 R2.11，V10 R1.34–V10 R1.68 | V11 R2.14 或更新版本；V11 R1.26 有 PLT HF5；V10 R0.28–V11 R0.22（OpenScape 4000）／V10 R1.34–V11 R0.22（Manager）有修補程式 |
 | [CVE-2026-137723](../entries/2026/130000/CVE-2026-137723) 📄 | OpenScape 4000 and OpenScape 4000 Manager | 3.1 9.6 (Mitel) | OpenScape 4000 V11 R0.22–V11 R2.11，V10 R1.68 及更早版本；OpenScape 4000 Manager V11 R0.22–V11 R2.11，V10 R1.34–V10 R1.68 | V11 R2.14 或更新版本；V11 R1.26 有 PLT HF5；V10 R0.28–V11 R0.22（OpenScape 4000）／V10 R1.34–V11 R0.22（Manager）有修補程式 |
@@ -312,10 +310,6 @@
 | [CVE-2026-121597](../entries/2026/120000/CVE-2026-121597) | TOTOLINK A950RG | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | A950RG 4.1.2cu.5268_B20221104 |  |
 | [CVE-2026-123957](../entries/2026/120000/CVE-2026-123957) | TOTOLINK CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | CA300-PoE 6.2c.884 |  |
 | [CVE-2026-123958](../entries/2026/120000/CVE-2026-123958) | TOTOLINK CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | CA300-PoE 6.2c.884 |  |
-| [CVE-2026-20093](../entries/2026/020000/CVE-2026-20093) | Cisco Integrated Management Controller | 3.1 9.8 (Cisco) | NFVIS 承載的 IMC 及 UCS C／E 系列 IMC | NFVIS 4.15.5／4.18.3；IMC 4.3(2.260007)（M5）、4.3(6.260017)（M6）、6.0(1.250174)；E 系列 3.2.17／4.15.3 |
-| [CVE-2026-20160](../entries/2026/020000/CVE-2026-20160) | Cisco Smart Software Manager On-Prem | 3.1 9.8 (Cisco) | SSM On-Prem 9-202502、9-202504、9-202507、9-202510 | 9-202601 |
-| [CVE-2026-20272](../entries/2026/020000/CVE-2026-20272) | Cisco IOS XE Software | 3.1 9.8 (Cisco) | Cisco IOS XE 多訓練版（16.6.x、16.12.x、17.2.x、17.3.x 等） | 依訓練的安全加固版（無單一版號） |
-| [CVE-2026-20303](../entries/2026/020000/CVE-2026-20303) | Cisco Catalyst SD-WAN | 3.1 9.9 (Cisco) | Catalyst SD-WAN Controller／Manager 多分支（20.3–20.9、17.2–17.6、20.12–20.13） | 依分支首個修復版（20.9→20.9.10、20.10／20.11→20.12.8.1） |
 | [CVE-2026-102159](../entries/2026/100000/CVE-2026-102159) 📄 | CloudVision CUE | 3.1 9.8 (Arista); 4.0 9.3 (Arista) | CloudVision CUE 2022.3.0 至 2026.2.0 |  |
 | [CVE-2026-123959](../entries/2026/120000/CVE-2026-123959) 📄 | CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB); 3.0 9.1 (VulDB) | TOTOLINK CA300-PoE 6.2c.884 |  |
 | [CVE-2026-124058](../entries/2026/120000/CVE-2026-124058) 📄 | CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB); 3.0 9.1 (VulDB) | TOTOLINK CA300-PoE 6.2c.884 |  |
@@ -331,7 +325,6 @@
 | [CVE-2026-138358](../entries/2026/130000/CVE-2026-138358) 📄 | D-Link DMS-3130 / DXS-3130 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DMS-3130 and DXS-3130 1.20.P006（464_Nuclias_Manager_Settings.lua，Nuclias Manager 設定檔匯入，http_import_nuclias_manager_profile 函式，nuclias_manager_profile_src_file_name 參數） | unknown |
 | [CVE-2026-138365](../entries/2026/130000/CVE-2026-138365) 📄 | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，is_session_valid 函式） | unknown |
 | [CVE-2026-138366](../entries/2026/130000/CVE-2026-138366) 📄 | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，GetDeviceSettings_put 函式，Target 參數） | unknown |
-| [CVE-2026-15176](../entries/2026/010000/CVE-2026-15176) | NGINX | 3.1 8.1 (F5); 4.0 9.2 (F5) | NGINX Plus and NGINX Open Source（location 同時用 alias＋rewrite，參照 $request_filename） | unknown |
 | [CVE-2026-124001](../entries/2026/120000/CVE-2026-124001) | ION-DTN | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | ION-DTN 2.2.1b through 4.2.0（Datagram Retransmission convergence layer） | unknown |
 | [CVE-2026-124007](../entries/2026/120000/CVE-2026-124007) | XWEB EVO | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | XWEB EVO before 5.6.2 | 5.6.2 |
 | [CVE-2026-124012](../entries/2026/120000/CVE-2026-124012) | XWEB EVO | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | XWEB EVO 5.6.2 through 5.8.8 | unknown |
@@ -398,21 +391,9 @@
 | [CVE-2026-141471](../entries/2026/140000/CVE-2026-141471) 📄 | Mongoose | 4.0 9.1 (GHSA) | Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client) | 7.24 |
 | [CVE-2026-141472](../entries/2026/140000/CVE-2026-141472) 📄 | Mongoose | 4.0 8.7 (GHSA) | Mongoose before 7.24 (MG_TLS_BUILTIN server) | 7.24 |
 | [CVE-2026-136666](../entries/2026/130000/CVE-2026-136666) 📄 | WTW-NEKO | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | WTW-NEKO 4.9.63.0 及之前版本 | 4.9.67.1 |
-| [CVE-2026-137290](../entries/2026/130000/CVE-2026-137290) | HPE Networking Central On-Premises (COP) | 3.1 9.6 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
-| [CVE-2026-137292](../entries/2026/130000/CVE-2026-137292) | HPE Networking Central On-Premises (COP) | 3.1 9.3 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
-| [CVE-2026-137293](../entries/2026/130000/CVE-2026-137293) | HPE Networking Central On-Premises (COP) | 3.1 9.3 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
-| [CVE-2026-137294](../entries/2026/130000/CVE-2026-137294) | HPE Networking Central On-Premises (COP) | 3.1 9.1 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
-| [CVE-2026-137295](../entries/2026/130000/CVE-2026-137295) | HPE Networking Central On-Premises (COP) | 3.1 9.1 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
-| [CVE-2026-137296](../entries/2026/130000/CVE-2026-137296) | HPE Networking Central On-Premises (COP) | 3.1 9.0 (HPE) | Central On-Premises (COP) 2.5.8.12 及之前版本 | 2.5.8.13 |
 | [CVE-2026-93356](../entries/2026/090000/CVE-2026-93356) | WISE-6610 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | WISE-6610 firmware < 1.2.6 | 1.2.6 |
 | [CVE-2026-93361](../entries/2026/090000/CVE-2026-93361) | WISE-6610 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | WISE-6610 firmware < 1.2.6 | 1.2.6 |
-| [CVE-2026-137285](../entries/2026/130000/CVE-2026-137285) | Central On-Premises (COP) | 3.1 10.0 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
-| [CVE-2026-137286](../entries/2026/130000/CVE-2026-137286) | Central On-Premises (COP) | 3.1 10.0 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
 | [CVE-2026-142243](../entries/2026/140000/CVE-2026-142243) | webhookd | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | webhookd 1.21.0 before 1.22.1 | 1.22.1 |
-| [CVE-2026-137287](../entries/2026/130000/CVE-2026-137287) | Central On-Premises (COP) | 3.1 9.9 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
-| [CVE-2026-137288](../entries/2026/130000/CVE-2026-137288) | Central On-Premises (COP) | 3.1 9.9 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
-| [CVE-2026-137289](../entries/2026/130000/CVE-2026-137289) | Central On-Premises (COP) | 3.1 9.8 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
-| [CVE-2026-137291](../entries/2026/130000/CVE-2026-137291) | Central On-Premises (COP) | 3.1 9.3 (HPE) | Central On-Premises (COP) 2.5.8.12 and below | 2.5.8.13 and above |
 | [CVE-2017-20291](../entries/2017/020000/CVE-2017-20291) 📄 | Broadcom SiteMinder | 4.0 8.7 (Symantec) | Broadcom SiteMinder R12.52 SP1 before CR6 | R12.52 SP1 CR6 |
 | [CVE-2026-104204](../entries/2026/100000/CVE-2026-104204) 📄 | BACnet Stack | 4.0 8.7 (GHSA); 3.1 7.5 (NVD) | BACnet Stack prior to 1.6.1 | 1.6.1 |
 | [CVE-2026-142296](../entries/2026/140000/CVE-2026-142296) | Zoraxy | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Zoraxy through 3.3.5 | unknown |
