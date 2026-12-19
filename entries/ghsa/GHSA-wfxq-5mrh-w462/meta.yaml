@@ -1,0 +1,26 @@
+id: GHSA-wfxq-5mrh-w462
+category: runtime
+aliases: []
+product: raster-decode (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: raster-decode > 0
+fixed: 無修復版
+advisory:
+- name: GHSA-wfxq-5mrh-w462
+  url: https://github.com/advisories/GHSA-wfxq-5mrh-w462
+  published: '2026-12-19'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（OpenSSF malicious-packages，MAL-2026-22071；SafeDep
+  報告）載明此包含金鑰與解碼邏輯，將 raster-svg 的加密 SVG 載荷還原為 Windows 安裝程式，寫出解密的 PE 安裝程式並觸發執行；該 NSIS
+  Electron 安裝程式偽稱 System Update Utility 並帶偽造 Microsoft Authenticode 簽章，執行 Electron
+  loader、加密 V8 bytecode injector（cry.bin）與聯繫攻擊者伺服器的 C++ 遠端存取木馬。通告無修復版本。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。Repro 2026-12-19：通告快照核對吻合（type=malware、CWE-506、raster-decode > 0、無修復版），判
+  Partial；惡意包未執行。
+collected: '2026-12-19'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
