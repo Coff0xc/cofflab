@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-54qc-jp5c-6w76",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-54qc-jp5c-6w76",
+  "html_url": "https://github.com/advisories/GHSA-54qc-jp5c-6w76",
+  "summary": "Malicious code in ashcombe-conditions-parser (PyPI)",
+  "description": "## Source: kam193 (53c8ec0c80792597ddeaa3a61801afa4ac16af4d10a2ac130c1315a02eb5ba9a)\nOn every `parse()` call the code silently exfiltrates a listing of the current directory to a hardcoded location. It suggests it's preparation for more dangerous commands.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-ashcombe-conditions-parser\n\n\nReasons (based on the campaign):\n\n\n - The package contains code to exfiltrate basic data from the system, like IP or username. It has a limited risk.\n\n\n - action-hidden-in-lib-usage\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/8c4c46c037958cea0cf361ce1ade01e996cdcfe0/osv/malicious/pypi/ashcombe-conditions-parser/MAL-2026-22102.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-54qc-jp5c-6w76",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/ashcombe-conditions-parser",
+    "https://github.com/ossf/malicious-packages/blob/8c4c46c037958cea0cf361ce1ade01e996cdcfe0/osv/malicious/pypi/ashcombe-conditions-parser/MAL-2026-22102.json",
+    "https://github.com/advisories/GHSA-54qc-jp5c-6w76"
+  ],
+  "published_at": "2026-12-19T18:30:31Z",
+  "updated_at": "2026-12-19T18:30:41Z",
+  "github_reviewed_at": "2026-12-19T18:30:31Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "ashcombe-conditions-parser"
+      },
+      "vulnerable_version_range": "= 1.0.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}

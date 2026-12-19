@@ -1,0 +1,21 @@
+id: GHSA-54qc-jp5c-6w76
+category: runtime
+aliases: []
+product: ashcombe-conditions-parser (pip)
+vendor: pip
+cwe:
+- CWE-506
+affected: ashcombe-conditions-parser = 1.0.2
+fixed: 無修復版
+advisory:
+- name: GHSA-54qc-jp5c-6w76
+  url: https://github.com/advisories/GHSA-54qc-jp5c-6w76
+  published: '2026-12-19'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（kam193 經 OpenSSF malicious-packages，MAL-2026-22102，2026-12-ashcombe-conditions-parser 戰役）載明：此包每次 parse() 呼叫即靜默把當前目錄清單外洩至寫死位置，疑為後續更危險命令的前置偵察；影響 ashcombe-conditions-parser = 1.0.2，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-19：通告快照核對吻合（type=malware、CWE-506、ashcombe-conditions-parser = 1.0.2、無修復版），判 Partial；惡意包未執行。"
+collected: '2026-12-19'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
