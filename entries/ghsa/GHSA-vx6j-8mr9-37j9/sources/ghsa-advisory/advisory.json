@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-vx6j-8mr9-37j9",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-vx6j-8mr9-37j9",
+  "html_url": "https://github.com/advisories/GHSA-vx6j-8mr9-37j9",
+  "summary": "Malicious code in winsteal216 (PyPI)",
+  "description": "## Source: kam193 (cd99ec6d257c7efa6135707305d1a36d24e837b7e42cb31e9d6543538c8cfd0e)\nA crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-pyhrev99\n\n\nReasons (based on the campaign):\n\n\n - backdoor\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - other\n\n\n - uses-telegram-bot\n\n\n - build-backend\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/99b436f5af298d2c3c44426d9a4f55ea795a90d3/osv/malicious/pypi/winsteal216/MAL-2026-22101.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-vx6j-8mr9-37j9",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/winsteal216",
+    "https://github.com/ossf/malicious-packages/blob/99b436f5af298d2c3c44426d9a4f55ea795a90d3/osv/malicious/pypi/winsteal216/MAL-2026-22101.json",
+    "https://github.com/advisories/GHSA-vx6j-8mr9-37j9"
+  ],
+  "published_at": "2026-12-19T15:31:35Z",
+  "updated_at": "2026-12-19T15:31:45Z",
+  "github_reviewed_at": "2026-12-19T15:31:35Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "winsteal216"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
