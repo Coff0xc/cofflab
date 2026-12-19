@@ -1,0 +1,25 @@
+id: GHSA-vj5r-6xwf-rqrm
+category: runtime
+aliases: []
+product: rdxheal202 (pip)
+vendor: pip
+cwe:
+- CWE-506
+affected: rdxheal202 = 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4
+fixed: 無修復版
+advisory:
+- name: GHSA-vj5r-6xwf-rqrm
+  url: https://github.com/advisories/GHSA-vj5r-6xwf-rqrm
+  published: '2026-12-19'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（kam193 經 OpenSSF
+  malicious-packages，MAL-2026-22077）載明此包屬 2026-12-pyhrev99 戰役（MALICIOUS，明確惡意意圖）：以特製 build backend
+  在安裝期間於本機植入後門，或外洩環境變數、Telegram Bot token 與選定檔案；標記含 backdoor、files-exfiltration、exfiltration-env-variables、uses-telegram-bot、build-backend。影響
+  rdxheal202 = 1.0.0 至 = 1.0.4 五個版本，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-19：通告快照核對吻合（type=malware、CWE-506、rdxheal202
+  = 1.0.0 至 = 1.0.4、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-19'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
