@@ -47,7 +47,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (670)](categories/web.zh-TW.md)
 - [AI / LLM (190)](categories/ai.zh-TW.md)
 - [網路與安全 (579)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (648)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (649)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (203)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1508,7 +1508,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-155911](entries/2026/150000/CVE-2026-155911) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 builds 20231130 through 20260930; ENC1v2/ENC1v3 build 20240531 tested |  |
 | [CVE-2026-155912](entries/2026/150000/CVE-2026-155912) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 firmware builds 20260731 through 20260930 |  |
 
-### 運行環境 / 框架 / 瀏覽器 (648)
+### 運行環境 / 框架 / 瀏覽器 (649)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2160,6 +2160,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-m94q-x772-96q3](entries/ghsa/GHSA-m94q-x772-96q3) 🦠 📄 | qorin-ui (pip) | unknown | qorin-ui = 1.0.0, = 1.2.3 | 無修復版 |
 | [GHSA-v8v7-hj9p-p5vr](entries/ghsa/GHSA-v8v7-hj9p-p5vr) 🦠 📄 | rdxheal201 (pip) | unknown | rdxheal201 = 1.0.0 | 無修復版 |
 | [GHSA-vx4r-53qq-7whm](entries/ghsa/GHSA-vx4r-53qq-7whm) 🦠 📄 | fixall211 (pip) | unknown | fixall211 = 1.0.0 | 無修復版 |
+| [CVE-2026-149818](entries/2026/140000/CVE-2026-149818) | gRPC Python (grpcio) AsyncIO server | 4.0 9.2 (GHSA) | grpcio >= 1.84.0, < 1.84.5; >= 1.85.0, < 1.85.5; = 1.86.0 | 1.84.5 / 1.85.5 / 1.86.1 |
 
 ### 資料庫 (64)
 

@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (670)](categories/web.md)
 - [AI / LLM (190)](categories/ai.md)
 - [Network & Security (579)](categories/net.md)
-- [Runtime / Framework / Browser (648)](categories/runtime.md)
+- [Runtime / Framework / Browser (649)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (203)](categories/os.md)
 <!-- categories:end -->
@@ -1508,7 +1508,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-155911](entries/2026/150000/CVE-2026-155911) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 builds 20231130 through 20260930; ENC1v2/ENC1v3 build 20240531 tested |  |
 | [CVE-2026-155912](entries/2026/150000/CVE-2026-155912) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 firmware builds 20260731 through 20260930 |  |
 
-### Runtime / Framework / Browser (648)
+### Runtime / Framework / Browser (649)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2160,6 +2160,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-m94q-x772-96q3](entries/ghsa/GHSA-m94q-x772-96q3) 🦠 📄 | qorin-ui (pip) | unknown | qorin-ui = 1.0.0, = 1.2.3 | 無修復版 |
 | [GHSA-v8v7-hj9p-p5vr](entries/ghsa/GHSA-v8v7-hj9p-p5vr) 🦠 📄 | rdxheal201 (pip) | unknown | rdxheal201 = 1.0.0 | 無修復版 |
 | [GHSA-vx4r-53qq-7whm](entries/ghsa/GHSA-vx4r-53qq-7whm) 🦠 📄 | fixall211 (pip) | unknown | fixall211 = 1.0.0 | 無修復版 |
+| [CVE-2026-149818](entries/2026/140000/CVE-2026-149818) | gRPC Python (grpcio) AsyncIO server | 4.0 9.2 (GHSA) | grpcio >= 1.84.0, < 1.84.5; >= 1.85.0, < 1.85.5; = 1.86.0 | 1.84.5 / 1.85.5 / 1.86.1 |
 
 ### Database (64)
 
