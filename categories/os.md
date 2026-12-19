@@ -1,12 +1,11 @@
-# OS / System / DevOps (209)
+# OS / System / DevOps (202)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (209)
+### OS / System / DevOps (202)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
-| [CVE-2026-65094](../entries/2026/060000/CVE-2026-65094) | NVIDIA VIRTIO-Net for BlueField | 3.1 9.0 (NVIDIA) | NVIDIA VIRTIO-Net GA <25.10.6; LTS25 <25.10.2; LTS24 <24.10.50; LTS23 1.7.21 and older (BlueField-3) | 25.10.6 (GA) / 25.10.2 (LTS25) / 24.10.50 (LTS24) / 23.10.23 (LTS23) |
 | [CVE-2026-74127](../entries/2026/070000/CVE-2026-74127) | AMD Platform Security Processor (PSP) boot ROM | 4.0 9.4 (AMD) | AMD Zen 1 / Zen+ processors (PSP boot ROM) | No fix planned (AMD: boot ROM immutable) |
 | [CVE-2024-10441](../entries/2024/010000/CVE-2024-10441) 🔥 | Synology DSM/BSM synoplugind | 3.1 9.8 (Synology) | DSM 6.2.4–7.2.2 and BSM/DSMUC branches before the 2024-11 smallfix | DSM 7.2.2-72806-1 / 7.2.1-69057-6 / 7.2-64570-4 / 7.1.1-42962-7 / 6.2.4-25556-8; BeeStation OS 1.1-65374; DSMUC 3.1.4-23079 |
 | [CVE-2026-124194](../entries/2026/120000/CVE-2026-124194) 🔥 | Microsoft Outlook | 3.1 6.5 (Microsoft) | Microsoft 365 Apps 版經典 Outlook、Office LTSC 2021/2024（2026-11-10 前構建） | 2026 年 11 月 10 日 Patch Tuesday Office 更新 |
@@ -63,7 +62,6 @@
 | [CVE-2026-99491](../entries/2026/090000/CVE-2026-99491) | Linux kernel (wacom HID driver) | unknown | Linux kernel with wacom HID driver (Android 5.15.178, Redmi K70 vermeer) | 上游修復提交 ef32877368a7（6.12 backport 1178927ffa54） |
 | [CVE-2026-41709](../entries/2026/040000/CVE-2026-41709) 📄 | VMware ESX | 3.1 2.7 (Broadcom) | VMware ESX 9.1.x.x / 9.0.x.x / 8.0; VMware Cloud Foundation 9.1.x.x / 9.0.x.x / 5.x; VMware Telco Cloud Platform 5.0.x / 5.1.x | ESXi-9.1.0.0-25370933 / ESXi-9.0.2.0100-25595025 / ESXi80U3j-25429389; VCF 5.x 5.2.4; TCP KB449886 (VMSA-2026-0006) |
 | [CVE-2026-46300](../entries/2026/040000/CVE-2026-46300) 📄 | Linux kernel (net: skbuff) | 3.1 7.8 (NVD) | Linux kernel：skb_try_coalesce() 合併含共享 frag 的 skb 時丟失 SKBFL_SHARED_FRAG 標記的版本（修復前） | 上游修復提交 2f2b16022a2e（net: skbuff: preserve shared-frag marker during coalescing，stable 各分支另有 backport，見 NVD 補丁鏈接） |
-| [CVE-2026-93585](../entries/2026/090000/CVE-2026-93585) | EasyVista EV Reach Client Agent | 3.1 8.8 (OTRS) | EV Reach Console < 11.0.14.1127 / Agent < 11.0.16 / Server < 11.0.14.1274 | 11.0.14.1127 / 11.0.16 / 11.0.14.1274 |
 | [CVE-2026-59309](../entries/2026/050000/CVE-2026-59309) | VMware vCenter Server | 3.1 9.8 (VMware) | vCenter 8.0 prior to 8.0 U3k；9.0.x prior to 9.0.2.0100；9.1.x prior to 9.1.0.0200；6.x/7.x 亦受影響且無補丁 | 8.0 U3k；9.0.2.0100；9.1.0.0200 |
 | [CVE-2026-88235](../entries/2026/080000/CVE-2026-88235) | Windows TrustedInstaller (CBS) | 3.1 7.8 (Microsoft) | Windows (TrustedInstaller.exe / CBS Session COM) |  |
 | [CVE-2026-98260](../entries/2026/090000/CVE-2026-98260) | Linux kernel (posix-cpu-timers) | 3.1 7.8 (NVD) | Linux kernel 6.12.38 / 6.12.58 (Android 16, Honor MagicPad3 Pro) |  |
@@ -125,9 +123,6 @@
 | [CVE-2026-25289](../entries/2026/020000/CVE-2026-25289) 📄 | Snapdragon | 3.1 9.6 (qualcomm) | Snapdragon 多款平臺（見通告） |  |
 | [CVE-2026-54120](../entries/2026/050000/CVE-2026-54120) 📄 | Surface Management Services | 3.1 9.9 (microsoft) | Surface Management Services（影響版本見通告） |  |
 | [CVE-2026-130770](../entries/2026/130000/CVE-2026-130770) | Incus | 3.1 8.4 (VulnCheck); 4.0 9.2 (VulnCheck) | Incus before 7.6.0（NBD 伺服器，虛擬機器遷移與磁碟匯出） | 7.6.0 |
-| [CVE-2026-67074](../entries/2026/060000/CVE-2026-67074) | BigFix AEX | 3.1 9.1 (HCL) | HCL BigFix AEX | unknown |
-| [CVE-2026-67269](../entries/2026/060000/CVE-2026-67269) | Container Storage Modules Operator | 3.1 9.9 (Dell) | Dell Container Storage Modules Operator < 1.18.0 | 1.18.0 |
-| [CVE-2026-67273](../entries/2026/060000/CVE-2026-67273) | Container Storage Modules | 3.1 9.6 (Dell); 3.1 9.6 (NVD) | Dell Container Storage Modules < 1.18.0 | 1.18.0 |
 | [CVE-2026-67567](../entries/2026/060000/CVE-2026-67567) | multicloud-operators-subscription | 3.1 9.9 (Red Hat) | multicloud-operators-subscription | unknown |
 | [CVE-2026-70458](../entries/2026/070000/CVE-2026-70458) 📄 | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync < 3.5.0 | 3.5.0 |
 | [CVE-2026-70461](../entries/2026/070000/CVE-2026-70461) 📄 | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync 3.2.5–< 3.5.0 | 3.5.0 |
@@ -167,9 +162,7 @@
 | [CVE-2020-16846](../entries/2020/010000/CVE-2020-16846) 📄 | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（Salt API 啟用 SSH client） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2020-25592](../entries/2020/020000/CVE-2020-25592) 📄 | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（salt-netapi） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2021-21975](../entries/2021/020000/CVE-2021-21975) 📄 | VMware vRealize Operations Manager | 3.1 9.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0); 3.1 7.5 (nvd@nist.gov) | vROps 7.0.0–8.3.0（8.4.0 修復不完全，殘留風險 CVSS 4.3） | 8.5.0；8.4.0 需 VMSA-2021-0018 hotfix（KB85383） |
-| [CVE-2026-56165](../entries/2026/050000/CVE-2026-56165) | Microsoft Account | 3.1 9.8 (secure@microsoft.com) | Microsoft Account（未載明版本範圍） | 未載明（見 MSRC 通告） |
 | [CVE-2026-63077](../entries/2026/060000/CVE-2026-63077) | JetBrains TeamCity | 3.1 9.8 (cve@jetbrains.com) | TeamCity 2026.1.3 之前、2025.11.7 之前版本 | 2026.1.3、2025.11.7 |
-| [CVE-2026-63688](../entries/2026/060000/CVE-2026-63688) | Dell Container Storage Modules | 3.1 10.0 (security_alert@emc.com) | Dell Container Storage Modules v1.18.0 之前版本 | v1.18.0 |
 | [CVE-2026-19689](../entries/2026/010000/CVE-2026-19689) 📄 | Synology DSM Central Management System | 3.1 8.7 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
 | [CVE-2026-63017](../entries/2026/060000/CVE-2026-63017) 📄 | PowerSYSTEM Center | 3.1 9.0 (ics-cert@hq.dhs.gov); 4.0 9.4 (ics-cert@hq.dhs.gov) | PowerSYSTEM Center 4.0（未載明版本範圍，見 CISA ICSA-26-307-01） | 未載明（見 CISA ICSA-26-307-01） |
 | [CVE-2026-65907](../entries/2026/060000/CVE-2026-65907) 📄 | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity 2026.1.2 之前、2025.11.6 之前版本 | 2026.1.2、2025.11.6 |

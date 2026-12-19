@@ -1,8 +1,8 @@
-# 資料庫（66）
+# 資料庫（64）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (66)
+### 資料庫 (64)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,6 @@
 | [CVE-2026-115290](../entries/2026/110000/CVE-2026-115290) | Elasticsearch | 3.1 7.5 (GHSA) | Elasticsearch 8.10.0–8.19.23, 9.0.0–9.4.8, 9.5.0–9.5.5 (remote_cluster_server enabled) | 8.19.24 / 9.4.9 / 9.5.6 |
 | [CVE-2026-126755](../entries/2026/120000/CVE-2026-126755) | ArangoDB | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | ArangoDB <3.12.11 | 3.12.11 |
 | [CVE-2026-116331](../entries/2026/110000/CVE-2026-116331) | PostgreSQL | 3.1 8.8 (PostgreSQL) | PostgreSQL < 18.7, 17.12, 16.16, 15.20, 14.25 | 18.7 / 17.12 / 16.16 / 15.20 / 14.25 |
-| [CVE-2026-6460](../entries/2026/000000/CVE-2026-6460) | PostgreSQL | 3.1 8.8 (PostgreSQL) | PostgreSQL < 18.7, 17.12, 16.16, 15.20, 14.25 | 18.7 / 17.12 / 16.16 / 15.20 / 14.25 |
 | [CVE-2026-134292](../entries/2026/130000/CVE-2026-134292) | SurrealDB | 4.0 9.3 (NVD); 3.1 9.8 (NVD) | < 4.0.0 | 4.0.0 |
 | [CVE-2026-134337](../entries/2026/130000/CVE-2026-134337) | ArcadeDB | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | ArcadeDB native-image server builds 26.8.1 before 26.11.1 | 26.11.1 |
 | [CVE-2026-134293](../entries/2026/130000/CVE-2026-134293) | SurrealDB | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | SurrealDB 3.1.0 before 4.0.0 | 4.0.0 |
@@ -63,7 +62,6 @@
 | [CVE-2026-136156](../entries/2026/130000/CVE-2026-136156) | Valkey | 3.1 8.8 (Valkey) | Valkey <7.2.15、8.0.x <8.0.12、8.1.x <8.1.11、9.0.x <9.0.7、9.1.x <9.1.3、9.2.0-rc1（叢集模式） | 7.2.15、8.0.12、8.1.11、9.0.7、9.1.3 |
 | [CVE-2026-136158](../entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
 | [CVE-2026-142181](../entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
-| [CVE-2026-75119](../entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 | [CVE-2026-142651](../entries/2026/140000/CVE-2026-142651) | WhoDB | 3.1 8.6 (security-advisories@github.com) | WhoDB 0.47.0 - 0.133.x | 0.134.0 |
 | [CVE-2026-144665](../entries/2026/140000/CVE-2026-144665) 📄 | Supabase Studio | 3.1 8.8 (NVD) | Supabase Studio commit 0433eeb5f5cc 之前（supabase/studio Docker image 2026.06.01-sha-a4334a2 之前） | commit 0433eeb5f5cc（supabase/studio Docker image 2026.06.01-sha-a4334a2） |
 | [CVE-2026-145157](../entries/2026/140000/CVE-2026-145157) 📄 | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |

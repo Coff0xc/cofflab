@@ -44,21 +44,20 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (690)](categories/web.zh-TW.md)
+- [Web / CMS (670)](categories/web.zh-TW.md)
 - [AI / LLM (188)](categories/ai.zh-TW.md)
-- [網路與安全 (587)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (653)](categories/runtime.zh-TW.md)
-- [資料庫 (66)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (209)](categories/os.zh-TW.md)
+- [網路與安全 (577)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (629)](categories/runtime.zh-TW.md)
+- [資料庫 (64)](categories/db.zh-TW.md)
+- [作業系統 / 系統 / DevOps (202)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (690)
+### Web / CMS (670)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
-| [CVE-2026-91618](entries/2026/090000/CVE-2026-91618) | Oracle Application Development Framework (ADF) | 3.1 9.1 (Oracle) | Oracle Application Development Framework (ADF) 12.2.1.4.0 | November 2026 Critical Patch Update |
 | [CVE-2026-40128](entries/2026/040000/CVE-2026-40128) | SAP NetWeaver Application Server Java | 3.1 9.0 (SAP) | SAP NetWeaver Application Server Java (Web Container) | SAP Note 3727078 |
 | [CVE-2026-61532](entries/2026/060000/CVE-2026-61532) | Chamilo LMS | 3.1 9.0 (GHSA) | Chamilo LMS <1.11.40 and <2.0.3 | 1.11.40 / 2.0.3 |
 | [CVE-2026-123488](entries/2026/120000/CVE-2026-123488) | Craft CMS 元素搜索 | 3.1 9.8 (GHSA / VulnCheck); 4.0 9.3 (GitHub Advisory Database) | 4.0.0–4.18.8 and 5.0.0–5.11.1 (MySQL/MariaDB, emulated PDO prepares) | 4.18.9 / 5.11.2 |
@@ -133,7 +132,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2018-25443](entries/2018/020000/CVE-2018-25443) | Baidu UEditor | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Baidu UEditor 1.4.0-1.4.3.3 | No known patch |
 | [CVE-2026-114516](entries/2026/110000/CVE-2026-114516) | Etherpad | 3.1 9.8 (GHSA) | Etherpad 1.8.14-3.3.2 | 3.3.3 |
 | [CVE-2026-77369](entries/2026/070000/CVE-2026-77369) | Daptin | 3.1 9.6 (GHSA) | Daptin 0.11.4-0.12.29 | 0.12.30 |
-| [CVE-2026-71499](entries/2026/070000/CVE-2026-71499) | cf-manager | 3.1 10 (GHSA) | cf-manager <1.1.2 | 1.1.2 |
 | [CVE-2026-77367](entries/2026/070000/CVE-2026-77367) | Daptin | 3.1 9.4 (GHSA) | Daptin <0.12.30 | 0.12.30 |
 | [CVE-2026-123058](entries/2026/120000/CVE-2026-123058) | JTL-Shop | 4.0 9.2 (ENISA); 3.1 9 (ENISA) | JTL-Shop 5.5.0-5.5.4 / 5.6.0-5.6.5 / 5.7.0-5.7.5 / 5.8.0-5.8.3 | 5.5.5 / 5.6.6 / 5.7.6 / 5.8.4 |
 | [CVE-2026-110009](entries/2026/110000/CVE-2026-110009) | Unzer Payments | 3.1 9.8 (Wordfence) | Unzer Payments <=2.2.1 | 無已知補丁（Wordfence 2026-11-18：Patched? No） |
@@ -168,7 +166,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-126716](entries/2026/120000/CVE-2026-126716) | Mega Forms | 3.1 8.1 (Wordfence) | Mega Forms <=1.7.9 | 1.8.0 |
 | [CVE-2026-15826](entries/2026/010000/CVE-2026-15826) | User Profile Builder | 3.1 9.8 (Wordfence) | User Profile Builder <=3.16.4 | 3.16.5 |
 | [CVE-2026-129043](entries/2026/120000/CVE-2026-129043) | Newsletters | 3.1 9.3 (Patchstack) | Newsletters <= 4.18.2 | 4.18.3 |
-| [CVE-2026-80188](entries/2026/080000/CVE-2026-80188) | BuddyBoss Addons | 3.1 9.8 (Wordfence) | BuddyBoss Addons <= 1.2.1 | 1.2.2 |
 | [CVE-2025-42884](entries/2025/040000/CVE-2025-42884) 🔥 📄 | SAP NetWeaver Enterprise Portal | 3.1 6.5 (SAP) | SAP NetWeaver Enterprise Portal EP-BASIS 7.50 / EP-RUNTIME 7.50 | Per SAP Note 3660969 |
 | [CVE-2026-128049](entries/2026/120000/CVE-2026-128049) | OpenMage Magento LTS | 4.0 9.4 (VulnCheck); 3.1 9.0 (VulnCheck) | OpenMage Magento LTS before 20.18.2; 21.0.0-beta1 before 21.0.0-beta3 | 20.18.2 / 21.0.0-beta3 |
 | [CVE-2026-126380](entries/2026/120000/CVE-2026-126380) | Vvveb CMS | 4.0 9.4 (VulnCheck); 3.1 9.1 (VulnCheck) | Vvveb before 1.0.9.0 | 1.0.9.0 |
@@ -208,13 +205,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-133469](entries/2026/130000/CVE-2026-133469) | Xen Orchestra | 3.1 9.8 (GHSA) | Xen Orchestra before 6.9.2 / 6.10.1 | 6.9.2 / 6.10.1 |
 | [CVE-2026-135429](entries/2026/130000/CVE-2026-135429) | Tabbycat | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Tabbycat 2.9.0 through 2.12.1 |  |
 | [CVE-2026-135436](entries/2026/130000/CVE-2026-135436) | KindleEar | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | KindleEar 3.0.0 through 3.5.3 |  |
-| [CVE-2026-95793](entries/2026/090000/CVE-2026-95793) | HPE Morpheus Manager | 3.1 8.8 (HPE) | HPE Morpheus Software 9.1.0-2 and earlier, 9.0.2-3 and earlier, 8.1.2-2 and earlier | 9.1.0-3 / 9.0.2-4 / 8.1.2-3 |
 | [CVE-2026-41940](entries/2026/040000/CVE-2026-41940) | cPanel & WHM | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | cPanel & WHM < 11.136.0.5 | 11.136.0.5 |
 | [CVE-2026-60137](entries/2026/060000/CVE-2026-60137) | WordPress | 3.1 5.9 (WPScan) | WordPress 6.8.0-6.8.5 (SQL injection); 6.9.x / 7.0.x reachable unauthenticated only via CVE-2026-63030 | 6.8.6 / 6.9.5 / 7.0.2 |
 | [CVE-2026-63030](entries/2026/060000/CVE-2026-63030) | WordPress | 3.1 9.8 (WPScan) | WordPress 6.9.0-6.9.4 and 7.0.0-7.0.1 | 6.9.5 / 7.0.2 |
-| [CVE-2026-70193](entries/2026/070000/CVE-2026-70193) | Microsoft Office SharePoint | 3.1 9.9 (Microsoft) | Microsoft Office SharePoint |  |
-| [CVE-2026-70305](entries/2026/070000/CVE-2026-70305) | Azure Portal | 3.1 9.6 (Microsoft) | Azure Portal |  |
-| [CVE-2026-93700](entries/2026/090000/CVE-2026-93700) | WHMCS | 3.1 9.0 (HackerOne) | WHMCS 8.0.0 and later: 9.1.x before 9.1.2; 9.0.x before 9.0.10; 8.x.x before 8.13.8 | 9.1.2 / 9.0.10 / 8.13.8 |
 | [CVE-2026-83542](entries/2026/080000/CVE-2026-83542) | Apache OFBiz | 3.1 9.8 (CISA-ADP) | Apache OFBiz 24.09 before 24.09.08 | 24.09.08 |
 | [CVE-2026-131914](entries/2026/130000/CVE-2026-131914) 🔥 | Idunno.AntiCsrf | 4.0 9.3 (Mandiant) | Idunno.AntiCsrf through 0.9.1 Beta (0.9.1.0) on ASP.NET WebForms | No fix; remove Idunno.AntiCsrf.dll and replace with a supported anti-CSRF mechanism |
 | [CVE-2026-129514](entries/2026/120000/CVE-2026-129514) 🔥 📄 | hexpm | 4.0 10.0 (EEF) | hexpm/hexpm from ab1bbcef7cc8395d1056d3b1aa6a174353492d59 before 379b0a29bcc95164249f38ad7d772a37a8ff9533 (hex.pm service affected from 2016-02-23) | 379b0a29bcc95164249f38ad7d772a37a8ff9533 (deployed to hex.pm 2026-11-23 18:30-18:31 UTC) |
@@ -388,7 +381,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2025-69828](entries/2025/060000/CVE-2025-69828) | TMS Management Console | 3.1 10.0 (NVD) | TMS Management Console v6.3.7.27386.20250818 | unknown |
 | [CVE-2026-67206](entries/2026/060000/CVE-2026-67206) | Wolf CMS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Wolf CMS ≤ 0.8.3.1 | unknown |
 | [CVE-2026-67208](entries/2026/060000/CVE-2026-67208) | Juggle | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Juggle ≤ 1.6.0 | unknown |
-| [CVE-2026-67351](entries/2026/060000/CVE-2026-67351) | Serendipity | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Serendipity < 2.6.1 | 2.6.1 |
 | [CVE-2026-67595](entries/2026/060000/CVE-2026-67595) 🦠 | VaahCMS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | VaahCMS 2.0.0–2.3.4 | unknown |
 | [CVE-2026-67611](entries/2026/060000/CVE-2026-67611) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR ≤ 8.2.0 | unknown |
 | [CVE-2026-68587](entries/2026/060000/CVE-2026-68587) 📄 | SiYuan | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | SiYuan < v3.7.3 | v3.7.3 |
@@ -478,8 +470,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-77612](entries/2026/070000/CVE-2026-77612) 📄 | TastyIgniter | 3.1 9.1 (GHSA) | TastyIgniter 4.0.0–<4.3.1 | 4.3.1 |
 | [CVE-2026-104695](entries/2026/100000/CVE-2026-104695) | Smart Mite Web Konsol | 3.1 9.8 (USOM) | Smart Mite Web Konsol < v1.1.0 | v1.1.0 |
 | [CVE-2026-140389](entries/2026/140000/CVE-2026-140389) 📄 | phpMyFAQ | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | phpMyFAQ 4.1.11 | 4.1.12 |
-| [CVE-2026-69180](entries/2026/060000/CVE-2026-69180) | TastyIgniter | 3.1 8.6 (GHSA) | TastyIgniter 4.0.0 to < 4.3.1 | 4.3.1 |
-| [CVE-2026-85253](entries/2026/080000/CVE-2026-85253) | SailPoint IdentityIQ | 3.1 8.8 (SailPoint) | IdentityIQ all versions |  |
 | [CVE-2026-137330](entries/2026/130000/CVE-2026-137330) 🔥 | vBulletin | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | vBulletin 6.2.2 / 6.2.3 / 6.2.4 之前（未打 Patch Level 1） | 6.2.2 Patch Level 1、6.2.3 Patch Level 1、6.2.4 Patch Level 1 |
 | [CVE-2026-142239](entries/2026/140000/CVE-2026-142239) 📄 | SimpleSAMLphp SAML2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | SimpleSAMLphp SAML2 library before 5.0.14, 6.1.11, 6.2.9, 6.3.5, 7.0.0-rc6 | 5.0.14 / 6.1.11 / 6.2.9 / 6.3.5 / 7.0.0-rc6 |
 | [CVE-2026-142241](entries/2026/140000/CVE-2026-142241) 📄 | Mljar Mercury | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Mercury 3.0.1 before 3.2.12（> 3.0, <= 3.2.11） | 3.2.12 |
@@ -504,20 +494,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-136612](entries/2026/130000/CVE-2026-136612) | Kiali | 3.1 8.8 (secalert@redhat.com) | Kiali（NVD／GHSA 未載明受影響版本範圍） | 修復版見 RHSA-2026:107028–107033（本輪未直讀核實） |
 | [CVE-2026-142693](entries/2026/140000/CVE-2026-142693) | walt.id Wallet API | 3.1 8.6 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | walt.id Wallet API v2 < 1.2.1 | 1.2.1 |
 | [CVE-2026-142691](entries/2026/140000/CVE-2026-142691) | Dolibarr ERP CRM | 4.0 9.2 (disclosure@vulncheck.com); 3.1 8.1 (disclosure@vulncheck.com) | Dolibarr ERP CRM 8.0.0–24.0.4 | PR |
-| [CVE-2026-85027](entries/2026/080000/CVE-2026-85027) | IBM InfoSphere Information Server | 3.1 8.8 (psirt@us.ibm.com) | 11.7.0.0–11.7.1.6 | 11.7.1.6 Service Pack 4（IBM 通告 node/7297549） |
 | [CVE-2026-119356](entries/2026/110000/CVE-2026-119356) | IBM Concert | 3.1 9.1 (psirt@us.ibm.com) | IBM Concert 1.0–3.0.1.1 | 未載明（IBM 通告 node/7297667） |
-| [CVE-2026-59543](entries/2026/050000/CVE-2026-59543) | Advanced Views | 3.1 9.9 (audit@patchstack.com) | Advanced Views ≤3.8.11 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-60112](entries/2026/060000/CVE-2026-60112) | AMMOS Instrument Toolkit (AIT) GUI | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | AMMOS Instrument Toolkit (AIT) GUI 2.5.1 之前版本 | 2.5.1 |
 | [CVE-2026-61511](entries/2026/060000/CVE-2026-61511) | vBulletin | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | vBulletin 5.x–5.7.5、6.x–6.2.1 | 6.2.2（5.x 見 vBulletin 安全補丁通告） |
 | [CVE-2026-61564](entries/2026/060000/CVE-2026-61564) | AVideo | 3.1 10.0 (security-advisories@github.com) | AVideo 8.1.0 之前版本 | v8.1.0 |
 | [CVE-2026-61567](entries/2026/060000/CVE-2026-61567) | AVideo | 3.1 10.0 (security-advisories@github.com) | AVideo 8.1.0 之前版本 | v8.1.0 |
-| [CVE-2026-61991](entries/2026/060000/CVE-2026-61991) | AjaxLoadMore Cache | 3.1 10.0 (audit@patchstack.com) | AjaxLoadMore Cache ≤3.1.1 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-61998](entries/2026/060000/CVE-2026-61998) | Le Truffe | 3.1 9.8 (audit@patchstack.com) | Le Truffe ≤1.1.7 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-62011](entries/2026/060000/CVE-2026-62011) | Bonbon | 3.1 9.8 (audit@patchstack.com) | Bonbon ≤1.11 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-62013](entries/2026/060000/CVE-2026-62013) | Edge Decor | 3.1 9.8 (audit@patchstack.com) | Edge Decor ≤2.9 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-62014](entries/2026/060000/CVE-2026-62014) | EmojiNation | 3.1 9.8 (audit@patchstack.com) | EmojiNation ≤1.0.12 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-62017](entries/2026/060000/CVE-2026-62017) | Good Homes | 3.1 9.8 (audit@patchstack.com) | Good Homes ≤1.3.13 | 未載明（見 Patchstack 通告） |
-| [CVE-2026-65548](entries/2026/060000/CVE-2026-65548) | Betheme | 3.1 9.9 (audit@patchstack.com) | Betheme ≤28.4.2 | 未載明（見 Patchstack 通告） |
 | [CVE-2026-71550](entries/2026/070000/CVE-2026-71550) | SuiteCRM | 3.1 9.9 (security-advisories@github.com) | SuiteCRM 7.15.2 之前、8.10.2 之前版本 | 7.15.2、8.10.2 |
 | [CVE-2026-18543](entries/2026/010000/CVE-2026-18543) 📄 | GoAnywhere MFT | 3.1 9.3 (df4dee71-de3a-4139-9588-11b62fe6c0ff) | GoAnywhere MFT（未載明版本範圍，見 Fortra FI-2026-021） | 未載明（見 Fortra FI-2026-021） |
 | [CVE-2026-56660](entries/2026/050000/CVE-2026-56660) 📄 | GetSimple CMS CE | 3.1 9.1 (security-advisories@github.com) | GetSimple CMS CE 1.5 之前版本 | 1.5 |
@@ -942,11 +922,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-7x2r-9frc-mwc6](entries/ghsa/GHSA-7x2r-9frc-mwc6) 🦠 📄 | tencent-pcmgr-mcp (npm) | unknown | tencent-pcmgr-mcp = 1.0.9 | 無修復版 |
 | [CVE-2026-42271](entries/2026/040000/CVE-2026-42271) 🔥 📄 | LiteLLM | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | litellm >= 1.74.2, < 1.83.7 | 1.83.7 |
 
-### 網路與安全 (587)
+### 網路與安全 (577)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
-| [CVE-2026-95643](entries/2026/090000/CVE-2026-95643) | ManageEngine DDI Central | 3.1 9.1 (Zohocorp) | Zohocorp ManageEngine DDI Central build <6500 | 6500 |
 | [CVE-2026-95645](entries/2026/090000/CVE-2026-95645) | ManageEngine DDI Central | 3.1 9.1 (Zohocorp) | Zohocorp ManageEngine DDI Central build <6500 | 6500 |
 | [CVE-2026-104935](entries/2026/100000/CVE-2026-104935) 📄 | Ivanti Connect Secure | 3.1 8.6 (Ivanti) | Ivanti Connect Secure 25.1.1.2 and prior; 25.1.2.2 and prior; 22.8R2.5 and prior | 25.1.1.3 / 22.8R2.6 |
 | [CVE-2026-111357](entries/2026/110000/CVE-2026-111357) 📄 | Ivanti Connect Secure | 3.1 7.0 (NVD); 3.1 8.8 (Ivanti) | Ivanti Connect Secure 25.1.1.2 and prior; 25.1.2.2 and prior; 22.8R2.5 and prior | 25.1.1.3 / 22.8R2.6 |
@@ -1010,7 +989,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-133303](entries/2026/130000/CVE-2026-133303) | MiCollab | 3.1 9.0 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | Patch for 10.3 (10.3.0.18) (MISA-2026-0012) |
 | [CVE-2026-133310](entries/2026/130000/CVE-2026-133310) | Wing FTP Server | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Wing FTP Server before 8.2.8 | 8.2.8 |
 | [CVE-2026-76460](entries/2026/070000/CVE-2026-76460) | Identity Services Engine | 3.1 10.0 (Cisco) | Cisco ISE 3.1-3.5 and ISE-PIC 3.4-3.5 | 3.1 Patch 12 / 3.2 Patch 11 / 3.3 Patch 12 / 3.4 Patch 7 / 3.5 Patch 4 (2026-09-16) |
-| [CVE-2026-84295](entries/2026/080000/CVE-2026-84295) | WS_FTP Server | 3.1 10.0 (Progress) | Progress WS_FTP Server before 2024.0.6 / 2025.0.3 | 2024.0.6 / 2025.0.3 |
 | [CVE-2026-77537](entries/2026/070000/CVE-2026-77537) | UniFi Protect | 3.1 10.0 (UI) | UniFi Protect Application before 7.2.105 | 7.2.105 |
 | [CVE-2026-95787](entries/2026/090000/CVE-2026-95787) | ArubaOS (AOS-10) | 3.1 10.0 (HPE) | ArubaOS AOS-10 10.8.1.1 and below, 10.7.2.6 and below, 10.4.1.13 and below | 10.8.1.2 / 10.7.2.7 / 10.4.1.14 and above (HPE SBNW05162) |
 | [CVE-2026-111507](entries/2026/110000/CVE-2026-111507) | PowerStore | 3.1 8.1 (Dell) | Dell PowerStore versions before 5.1.0.0-2798105 | 5.1.0.0-2798105 (DSA-2026-479) |
@@ -1019,7 +997,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-15409](entries/2026/010000/CVE-2026-15409) | SMA1000 | 3.1 10.0 (SonicWall) | SonicWall SMA1000 12.4.3-03245/03387/03434, 12.5.0-02283/02624/02800 (platform-hotfix) and earlier | 12.4.3-03453 / 12.5.0-02835 and higher (SNWLID-2026-0008) |
 | [CVE-2026-109469](entries/2026/100000/CVE-2026-109469) | Entra Device Registration | 3.1 10.0 (Microsoft) | Microsoft Entra Device Registration (hosted service) | Official fix available (Microsoft service-side remediation, MSRC 2026-11-05) |
 | [CVE-2026-102255](entries/2026/100000/CVE-2026-102255) | SMA1000 | 3.1 10.0 (SonicWall) | SonicWall SMA1000 12.4.3-03526 and older, 12.5.0-02952 and older (platform-hotfix) | 12.4.3-03670 / 12.5.0-03082 and higher (SNWLID-2026-0017) |
-| [CVE-2026-77550](entries/2026/070000/CVE-2026-77550) | UniFi OS Server | 3.1 10.0 (UI) | UniFi OS Server 5.1.21 and earlier; UniFi OS devices 5.1.26 and earlier; Express 4.0.16 and earlier | UniFi OS Server 5.1.37+; devices 5.1.31+; NAS 5.1.32+; Express 4.0.17+ (Bulletin 067) |
 | [CVE-2026-77554](entries/2026/070000/CVE-2026-77554) | UniFi Talk Application | 3.1 10.0 (UI) | UniFi Talk Application 5.2.7 and earlier | 5.3.2 or later (Bulletin 067) |
 | [CVE-2026-84236](entries/2026/080000/CVE-2026-84236) | Guardium Data Protection | 3.1 9.8 (IBM) | IBM Guardium Data Protection 12.2 | 12.2.4 |
 | [CVE-2026-87977](entries/2026/080000/CVE-2026-87977) | Guardium Data Protection | 3.1 9.8 (IBM) | IBM Guardium Data Protection 12.2 | 12.2.4 |
@@ -1027,7 +1004,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-76535](entries/2026/070000/CVE-2026-76535) | Splunk Enterprise | 3.1 9.1 (Splunk) | Splunk Enterprise 10.6.0.5, 10.4-10.4.4, 10.2-10.2.8, 10.0-10.0.11, 9.4-9.4.16 | 10.6.1 / 10.4.5 / 10.2.9 / 10.0.12 / 9.4.17 (SVD-2026-1103) |
 | [CVE-2026-82339](entries/2026/080000/CVE-2026-82339) | Guardium Data Protection | 3.1 9.1 (IBM) | IBM Guardium Data Protection 12.2 | 12.2.4 |
 | [CVE-2026-76538](entries/2026/070000/CVE-2026-76538) | Splunk Enterprise | 3.1 8.8 (Splunk) | Splunk Enterprise 10.4-10.4.4, 10.2-10.2.8, 10.0-10.0.11, 9.4-9.4.15 | 10.4.5 / 10.2.9 / 10.0.12 / 9.4.16 (SVD-2026-1103) |
-| [CVE-2026-76540](entries/2026/070000/CVE-2026-76540) | Splunk Enterprise | 3.1 8.8 (Splunk) | Splunk Enterprise 10.4-10.4.4, 10.2-10.2.8, 10.0-10.0.11, 9.4-9.4.16 | 10.4.5 / 10.2.9 / 10.0.12 / 9.4.17 (SVD-2026-1103) |
 | [CVE-2026-84273](entries/2026/080000/CVE-2026-84273) | Guardium Data Protection | 3.1 8.1 (IBM) | IBM Guardium Data Protection 12.2 | 12.2.4 |
 | [CVE-2026-85018](entries/2026/080000/CVE-2026-85018) | Guardium Data Protection | 3.1 8.1 (IBM) | IBM Guardium Data Protection 12.2 | 12.2.4 |
 | [CVE-2026-82342](entries/2026/080000/CVE-2026-82342) | Guardium Data Protection | 3.1 8.1 (IBM) | IBM Guardium Data Protection 12.2 | 12.2.4 |
@@ -1087,10 +1063,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-114203](entries/2026/110000/CVE-2026-114203) 📄 | ASUS GPU Tweak III | 4.0 9.3 (ASUS) | ASUS GPU Tweak III V.1.6.9.4 to v2.2.1.1 (Mobile Module service installed) | v2.2.2.3 |
 | [CVE-2026-70229](entries/2026/070000/CVE-2026-70229) | Active Directory Domain Services | 3.1 8.1 (Microsoft) | Windows Server with Active Directory Domain Services | 2026 年 10 月安全更新 |
 | [CVE-2026-62841](entries/2026/060000/CVE-2026-62841) | Azure Event Grid | 3.1 10.0 (Microsoft) | Azure Event Grid |  |
-| [CVE-2026-69899](entries/2026/060000/CVE-2026-69899) | Azure DevTest Labs | 3.1 9.1 (Microsoft) | Azure DevTest Labs |  |
 | [CVE-2026-76418](entries/2026/070000/CVE-2026-76418) 📄 | Cisco Secure Firewall ASA / FTD (Remote Access SSL VPN) | 3.1 8.6 (Cisco) | Cisco Secure Firewall ASA Software and Cisco Secure Firewall Threat Defense (FTD) Software with SSL remote access VPN enabled and secondary authentication configured on a tunnel group | ASA 9.16.4.104 / 9.18.4.96 / 9.20.4.50 / 9.22.3.200 / 9.23.1.48 / 9.24.1.27 / 9.24.10.1; FTD 7.0.11 / 7.2.13 / 7.4.9 / 7.6.7 / 7.7.14 / 10.0.3 / 10.1.1 |
 | [CVE-2026-105304](entries/2026/100000/CVE-2026-105304) | Zoraxy | 4.0 7.7 (JPCERT); 3.0 8.6 (JPCERT) | Zoraxy <= v3.3.5-rc1 | v3.3.5-rc2 |
-| [CVE-2026-80466](entries/2026/080000/CVE-2026-80466) | WAGO Web-Based Management | 4.0 8.7 (CERT VDE); 3.1 8.8 (CERT VDE) | WAGO CC100 / PFC100 G2 / PFC200 G2 / TP600 / Edge Controller / WP400（wago_os_linux < 4.10.0） | 4.10.0 |
 | [CVE-2026-86312](entries/2026/080000/CVE-2026-86312) | Apache Solr | 3.1 8.8 (Apache) | Apache Solr 9.0.0 through before 9.11.0 (9.x) and before 10.1.0 (10.x) | 9.11.0 / 10.1.0 |
 | [CVE-2026-134753](entries/2026/130000/CVE-2026-134753) | dsniff | 4.0 8.3 (VulnCheck) | dsniff (hackerschoice/dsniff fork), decode_sniffer.c decode_sniffer() |  |
 | [CVE-2024-6387](entries/2024/000000/CVE-2024-6387) | OpenSSH | 3.1 8.1 (NVD) | OpenSSH 8.5p1–9.7p1 | 9.8p1 |
@@ -1275,7 +1249,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-68960](entries/2026/060000/CVE-2026-68960) 📄 | SKYSEA Client View / SKYMEC IT Manager | 4.0 5.8 (JPCERT); 3.0 8.5 (JPCERT) | SKYSEA Client View ≤ Ver.21.210.01f；SKYMEC IT Manager 2023.225.03a、2024.005.10a | unknown |
 | [CVE-2026-71255](entries/2026/070000/CVE-2026-71255) 📄 | nanoMODBUS | 3.1 8.6 (TuranSec) | debevv nanoMODBUS ≤ 1.23.0 | unknown |
 | [CVE-2026-138407](entries/2026/130000/CVE-2026-138407) 📄 | Beetel 777VR1 | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | Beetel 777VR1 01.00.09 / 01.00.09_55 | unknown |
-| [CVE-2026-73702](entries/2026/070000/CVE-2026-73702) | Fabric Composer | 3.1 8.8 (NVD) | Fabric Composer 7.0.0–7.3.3 |  |
 | [CVE-2026-138416](entries/2026/130000/CVE-2026-138416) 📄 | D-Link R15 | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB); 4.0 8.6 (NVD) | R15 韌體 1.22.01 |  |
 | [CVE-2026-138417](entries/2026/130000/CVE-2026-138417) 📄 | Tenda AX9 | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB); 4.0 9.3 (NVD) | AX9 V1.0 / AX12 V1.0，韌體 V22.03.01.46 |  |
 | [CVE-2026-75491](entries/2026/070000/CVE-2026-75491) 📄 | Cudy TR3000 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Cudy TR3000 < 2.5.42 | 2.5.42 |
@@ -1331,8 +1304,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-141471](entries/2026/140000/CVE-2026-141471) 📄 | Mongoose | 4.0 9.1 (GHSA) | Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client) | 7.24 |
 | [CVE-2026-141472](entries/2026/140000/CVE-2026-141472) 📄 | Mongoose | 4.0 8.7 (GHSA) | Mongoose before 7.24 (MG_TLS_BUILTIN server) | 7.24 |
 | [CVE-2026-136666](entries/2026/130000/CVE-2026-136666) 📄 | WTW-NEKO | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | WTW-NEKO 4.9.63.0 及之前版本 | 4.9.67.1 |
-| [CVE-2026-93356](entries/2026/090000/CVE-2026-93356) | WISE-6610 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | WISE-6610 firmware < 1.2.6 | 1.2.6 |
-| [CVE-2026-93361](entries/2026/090000/CVE-2026-93361) | WISE-6610 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | WISE-6610 firmware < 1.2.6 | 1.2.6 |
 | [CVE-2026-142243](entries/2026/140000/CVE-2026-142243) | webhookd | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | webhookd 1.21.0 before 1.22.1 | 1.22.1 |
 | [CVE-2017-20291](entries/2017/020000/CVE-2017-20291) 📄 | Broadcom SiteMinder | 4.0 8.7 (Symantec) | Broadcom SiteMinder R12.52 SP1 before CR6 | R12.52 SP1 CR6 |
 | [CVE-2026-104204](entries/2026/100000/CVE-2026-104204) 📄 | BACnet Stack | 4.0 8.7 (GHSA); 3.1 7.5 (NVD) | BACnet Stack prior to 1.6.1 | 1.6.1 |
@@ -1342,7 +1313,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-142692](entries/2026/140000/CVE-2026-142692) 📄 | pound | 4.0 8.7 (disclosure@vulncheck.com); 3.1 7.5 (disclosure@vulncheck.com) | pound 4.17–4.23 | 4.24 |
 | [CVE-2026-135392](entries/2026/130000/CVE-2026-135392) | Pion DTLS | 4.0 8.7 (security-advisories@github.com) | Pion DTLS < v3.1.13 | v3.1.13 |
 | [CVE-2026-58150](entries/2026/050000/CVE-2026-58150) | Apache Traffic Server | 3.1 10.0 (security@apache.org); 4.0 7.8 (security@apache.org) | Apache Traffic Server 8.0.0–8.1.11、9.0.0–9.2.14、10.0.0–10.1.3 | 9.2.15、10.1.4 |
-| [CVE-2026-58275](entries/2026/050000/CVE-2026-58275) | Microsoft Azure DNS | 3.1 10.0 (secure@microsoft.com) | Microsoft Azure DNS（未載明版本範圍） | 未載明（見 MSRC 通告） |
 | [CVE-2026-62825](entries/2026/060000/CVE-2026-62825) | Microsoft Azure Key Vault | 3.1 10.0 (secure@microsoft.com) | Microsoft Azure Key Vault（未載明版本範圍） | 未載明（見 MSRC 通告） |
 | [CVE-2026-58157](entries/2026/050000/CVE-2026-58157) 📄 | Apache Traffic Server | 3.1 8.7 (security@apache.org); 4.0 6.9 (security@apache.org) | Apache Traffic Server 8.0.0–8.1.11、9.0.0–9.2.14、10.0.0–10.1.3 | 9.2.15、10.1.4 |
 | [CVE-2026-61730](entries/2026/060000/CVE-2026-61730) 📄 | SOCFortress CoPilot | 3.1 9.3 (security-advisories@github.com) | SOCFortress CoPilot 0.1.77 之前版本 | 0.1.77 |
@@ -1534,7 +1504,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-155182](entries/2026/150000/CVE-2026-155182) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 | [CVE-2026-155183](entries/2026/150000/CVE-2026-155183) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 
-### 運行環境 / 框架 / 瀏覽器 (653)
+### 運行環境 / 框架 / 瀏覽器 (629)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1566,7 +1536,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-132825](entries/2026/130000/CVE-2026-132825) | Ruby | 3.1 7.4 (MITRE) | Ruby < 3.3.14; 3.4.0-< 3.4.13; 4.0.0-< 4.0.10 | 3.3.14 / 3.4.13 / 4.0.10 |
 | [CVE-2026-133168](entries/2026/130000/CVE-2026-133168) | DCMTK | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | DCMTK 3.7.1 | 3.7.2 (patch pending; fix commit c22836c, no release tagged) |
 | [CVE-2026-133243](entries/2026/130000/CVE-2026-133243) | node-soap | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | node-soap before 1.14.1 | 1.14.1 |
-| [CVE-2026-71164](entries/2026/070000/CVE-2026-71164) | Helidon | 3.1 9.8 (Oracle) | Helidon 3.0.0-3.2.17 (Imperative Web Server) | 3.2.18 (Oracle CSPU Aug 2026) |
 | [CVE-2026-133307](entries/2026/130000/CVE-2026-133307) | ClassiCube | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | ClassiCube before 1.4.0 | 1.4.0 |
 | [CVE-2026-116499](entries/2026/110000/CVE-2026-116499) | Qiskit SDK | 3.1 8.4 (IBM) | Qiskit SDK v1.4.2-v2.6.2 | 2.6.2 (IBM patched release) |
 | [CVE-2026-133254](entries/2026/130000/CVE-2026-133254) | IntelliJ IDEA | 3.1 8.3 (JetBrains) | IntelliJ IDEA before 2026.3, 2026.2.4 | 2026.3 / 2026.2.4 |
@@ -1576,13 +1545,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-92941](entries/2026/090000/CVE-2026-92941) | vm2 | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | vm2 3.11.3-<3.11.7 | 3.11.7 |
 | [CVE-2026-92946](entries/2026/090000/CVE-2026-92946) | vm2 | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | vm2 before 3.11.7 | 3.11.7 |
 | [CVE-2026-92947](entries/2026/090000/CVE-2026-92947) | vm2 | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | vm2 before 3.11.7 | 3.11.7 |
-| [CVE-2026-92955](entries/2026/090000/CVE-2026-92955) | vm2 | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | vm2 before 3.11.8 | 3.11.8 |
-| [CVE-2026-92956](entries/2026/090000/CVE-2026-92956) | vm2 | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | vm2 3.10.1-3.11.6 | 3.11.7 |
-| [CVE-2026-92960](entries/2026/090000/CVE-2026-92960) | vm2 | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | vm2 before 3.11.6 | 3.11.6 |
-| [CVE-2026-92953](entries/2026/090000/CVE-2026-92953) | vm2 | 3.1 10.0 (VulnCheck); 4.0 9.3 (VulnCheck) | vm2 3.11.0-3.11.7 | 3.11.8 |
 | [CVE-2026-92948](entries/2026/090000/CVE-2026-92948) | vm2 | 3.1 9.9 (VulnCheck); 4.0 9.4 (VulnCheck) | vm2 3.9.6-3.11.6 | 3.11.7 |
 | [CVE-2026-92951](entries/2026/090000/CVE-2026-92951) | vm2 | 3.1 9.9 (VulnCheck); 4.0 9.4 (VulnCheck) | vm2 before 3.11.7 | 3.11.7 |
-| [CVE-2026-92957](entries/2026/090000/CVE-2026-92957) | vm2 | 3.1 9.9 (VulnCheck); 4.0 9.4 (VulnCheck) | vm2 through 3.11.6 | 3.11.7 |
 | [CVE-2026-92944](entries/2026/090000/CVE-2026-92944) | vm2 | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | vm2 3.10.2-3.11.6 | 3.11.7 |
 | [CVE-2026-128138](entries/2026/120000/CVE-2026-128138) | NLTK | 3.1 9.8 (GitHub) | NLTK 3.10.3-<3.10.4 | 3.10.4 |
 | [CVE-2026-92950](entries/2026/090000/CVE-2026-92950) | vm2 | 3.1 8.6 (VulnCheck); 4.0 9.3 (VulnCheck) | vm2 before 3.11.7 | 3.11.7 |
@@ -1595,12 +1559,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-130234](entries/2026/130000/CVE-2026-130234) | Okta Swift Management SDK | 3.1 8.0 (Okta) | Okta Swift Management SDK <0.1.1 | 0.1.1 |
 | [CVE-2019-25782](entries/2019/020000/CVE-2019-25782) | ThinkPHP | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | ThinkPHP 5.0.0-5.0.23 | 5.0.24 |
 | [CVE-2012-20007](entries/2012/020000/CVE-2012-20007) | ThinkPHP | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | ThinkPHP 2.0-2.2 / 3.0 Lite | No known patch |
-| [CVE-2026-83020](entries/2026/080000/CVE-2026-83020) | Oracle Platform Security for Java | 3.1 10 (Oracle) | Oracle Platform Security for Java 12.2.1.4.0 / 14.1.2.0.0 | September 2026 Critical Security Patch Update |
 | [CVE-2026-82994](entries/2026/080000/CVE-2026-82994) | Oracle Platform Security for Java | 3.1 9.8 (Oracle) | Oracle Platform Security for Java 12.2.1.4.0 / 14.1.2.0.0 | September 2026 Critical Security Patch Update |
-| [CVE-2026-82995](entries/2026/080000/CVE-2026-82995) | Oracle Platform Security for Java | 3.1 9.8 (Oracle) | Oracle Platform Security for Java 12.2.1.4.0 / 14.1.2.0.0 | September 2026 Critical Security Patch Update |
-| [CVE-2026-91570](entries/2026/090000/CVE-2026-91570) | Oracle WebLogic Server | 3.1 9.8 (Oracle) | Oracle WebLogic Server 12.2.1.4.0 / 14.1.1.0.0 / 14.1.2.0.0 / 15.1.1.0.0 | November 2026 Critical Patch Update |
-| [CVE-2026-91583](entries/2026/090000/CVE-2026-91583) | Oracle WebLogic Server | 3.1 9.8 (Oracle) | Oracle WebLogic Server 12.2.1.4.0 / 14.1.1.0.0 / 14.1.2.0.0 / 15.1.1.0.0 | November 2026 Critical Patch Update |
-| [CVE-2026-91585](entries/2026/090000/CVE-2026-91585) | Oracle WebLogic Server | 3.1 9.8 (Oracle) | Oracle WebLogic Server 12.2.1.4.0 / 14.1.1.0.0 / 14.1.2.0.0 / 15.1.1.0.0 | November 2026 Critical Patch Update |
 | [CVE-2026-103119](entries/2026/100000/CVE-2026-103119) | Apache Tomcat | 3.1 9.1 (NVD) | Apache Tomcat 11.0.0-M25 to 11.0.26 | 11.0.27 |
 | [CVE-2026-133528](entries/2026/130000/CVE-2026-133528) | BeamNG.drive | 4.0 9.3 (VulnCheck); 3.1 8.6 (VulnCheck) | BeamNG.drive <0.40.6 | 0.40.6 |
 | [CVE-2026-127064](entries/2026/120000/CVE-2026-127064) | @fastify/reply-from | 3.1 8.2 (OpenJSF) | @fastify/reply-from <12.8.4 | 12.8.4 |
@@ -1609,7 +1568,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-126714](entries/2026/120000/CVE-2026-126714) | PHP | 4.0 9.2 (PHP Group) | PHP 8.2 <8.2.36 / 8.3 <8.3.37 / 8.4 <8.4.28 / 8.5 <8.5.13 | 8.2.36 / 8.3.37 / 8.4.28 / 8.5.13 |
 | [CVE-2026-129289](entries/2026/120000/CVE-2026-129289) | PHP | 4.0 9.2 (PHP Group) | PHP 8.2 <=8.2.35 / 8.3 <=8.3.36 / 8.4 <=8.4.27 / 8.5 <=8.5.12 | 8.2.36 / 8.3.37 / 8.4.28 / 8.5.13 |
 | [CVE-2026-133212](entries/2026/130000/CVE-2026-133212) | @fastify/reply-from | 3.1 9.0 (OpenJSF) | @fastify/reply-from before 12.9.1 | 12.9.1 |
-| [CVE-2026-77355](entries/2026/070000/CVE-2026-77355) | isomorphic-git | 3.1 8.8 (GHSA) | isomorphic-git before 1.38.7 (Windows NTFS) | 1.38.7 |
 | [CVE-2026-86017](entries/2026/080000/CVE-2026-86017) | isomorphic-git | 3.1 8.0 (GHSA) | isomorphic-git before 1.38.8 (cherry-pick symlink) | 1.38.8 |
 | [CVE-2026-104711](entries/2026/100000/CVE-2026-104711) | Apache Struts | 3.1 9.8 (NVD); 3.1 8.1 (Apache) | 2.0.0-2.3.37, 2.5.0-2.5.33, 6.0.0-6.11.0, 7.0.0-7.3.0 | 6.12.0 (6.x), 7.4.0 (7.x) |
 | [CVE-2026-133325](entries/2026/130000/CVE-2026-133325) | Apache Tomcat | 3.1 9.8 (NVD) | 11.0.28-11.0.29, 10.1.62, 9.0.124 |  |
@@ -1677,17 +1635,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-73653](entries/2026/070000/CVE-2026-73653) 📄 | Vitest | 3.1 9.4 (GitHub_M) | Vitest Browser Mode < 3.2.7 / < 4.1.10 / < 5.0.0-beta.6 | 3.2.7 / 4.1.10 / 5.0.0-beta.6 |
 | [CVE-2026-73841](entries/2026/070000/CVE-2026-73841) | openchoreo | 3.1 8.8 (NVD) | openchoreo < 1.1.6；1.2.0-m.1–< 1.2.3 | 1.1.6、1.2.3 |
 | [CVE-2026-73842](entries/2026/070000/CVE-2026-73842) | openchoreo | 3.1 9.0 (NVD) | openchoreo < 1.0.3；1.1.0–< 1.1.3；1.2.0-rc.1–< 1.2.0-rc.2 | 1.0.3、1.1.3、1.2.0-rc.2 |
-| [CVE-2026-73865](entries/2026/070000/CVE-2026-73865) | Helidon | 3.1 9.1 (NVD) | Helidon 3.0.0–3.2.17 |  |
-| [CVE-2026-73866](entries/2026/070000/CVE-2026-73866) | Helidon | 3.1 9.1 (NVD) | Helidon 4.0.0–4.4.1 |  |
-| [CVE-2026-73905](entries/2026/070000/CVE-2026-73905) | Helidon | 3.1 9.8 (NVD) | Helidon 4.0.0–4.4.1 |  |
-| [CVE-2026-73912](entries/2026/070000/CVE-2026-73912) | Helidon | 3.1 9.8 (NVD) | Helidon 4.0.0–4.4.1 |  |
-| [CVE-2026-73916](entries/2026/070000/CVE-2026-73916) | Helidon | 3.1 9.1 (NVD) | Helidon 3.0.0–3.2.17 |  |
-| [CVE-2026-73917](entries/2026/070000/CVE-2026-73917) | Helidon | 3.1 9.1 (NVD) | Helidon 4.0.0–4.4.1 |  |
-| [CVE-2026-73920](entries/2026/070000/CVE-2026-73920) | Helidon | 3.1 9.4 (NVD) | Helidon 4.0.0–4.4.1 |  |
-| [CVE-2026-73921](entries/2026/070000/CVE-2026-73921) | Helidon | 3.1 9.8 (NVD) | Helidon 1.0.0–1.4.19 |  |
-| [CVE-2026-73922](entries/2026/070000/CVE-2026-73922) | Helidon | 3.1 9.1 (NVD) | Helidon 1.0.0–1.4.18 |  |
-| [CVE-2026-73924](entries/2026/070000/CVE-2026-73924) | Helidon | 3.1 9.1 (NVD) | Helidon 1.0.0–1.4.18 |  |
-| [CVE-2026-73930](entries/2026/070000/CVE-2026-73930) | Helidon | 3.1 9.9 (NVD) | Helidon 3.0.0–3.2.19；4.0.0–4.5.2 |  |
 | [CVE-2026-73939](entries/2026/070000/CVE-2026-73939) 📄 | Helidon | 3.1 8.6 (Oracle) | Helidon 3.0.0–3.2.19 |  |
 | [CVE-2026-77087](entries/2026/070000/CVE-2026-77087) 📄 | paperclip | 4.0 9.4 (VulnCheck); 3.1 9.6 (VulnCheck) | paperclip 0.3.1 之前版本（default local_trusted 模式） | 0.3.1 |
 | [CVE-2026-77230](entries/2026/070000/CVE-2026-77230) 📄 | Camunda 8 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Camunda 8.8.0–8.8.47 之前、8.9.0–8.9.29 之前、8.10.0–8.10.10 之前、8.11.0-alpha1 | 8.8.47 / 8.9.29 / 8.10.10 |
@@ -1792,7 +1739,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-103383](entries/2026/100000/CVE-2026-103383) 📄 | Eclipse MWE | 3.1 9.1 (134c704f-9b21-4f2e-91b3-4a467353bcc0) | Eclipse MWE through 2.27.0 | 2.28.0 |
 | [CVE-2026-140008](entries/2026/140000/CVE-2026-140008) 📄 | minimatch | 4.0 8.7 (GHSA) | minimatch >= 11.0.0, <= 11.0.6 | 11.0.7 |
 | [CVE-2026-141353](entries/2026/140000/CVE-2026-141353) | NASA Trick Simulation Environment | 4.0 10.0 (security-advisories@github.com); 3.1 10.0 (security-advisories@github.com) | Trick Simulation Environment < 25.1.0 | 25.1.0 |
-| [CVE-2026-65093](entries/2026/060000/CVE-2026-65093) | NVIDIA OpenShell | 3.1 9.9 (psirt@nvidia.com) | NVIDIA OpenShell for Linux（未載明版本範圍） | 未載明（見 NVIDIA 通告 5872） |
 | [CVE-2026-57510](entries/2026/050000/CVE-2026-57510) 📄 | SuperPlane | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | SuperPlane 0.27.0 之前版本 | 0.27.0 |
 | [CVE-2026-59335](entries/2026/050000/CVE-2026-59335) 📄 | VMware Identity Zone (UAA) | 3.1 8.7 (security@vmware.com) | VMware Identity Zone（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
 | [CVE-2026-59387](entries/2026/050000/CVE-2026-59387) 📄 | VMware Cloud Controller | 3.1 8.8 (security@vmware.com) | VMware Cloud Controller（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
@@ -2192,7 +2138,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-v669-wf9w-hvqc](entries/ghsa/GHSA-v669-wf9w-hvqc) 🦠 📄 | @jetavie404/why (npm) | unknown | @jetavie404/why = 0.0.2 | 無修復版 |
 | [GHSA-wfxq-5mrh-w462](entries/ghsa/GHSA-wfxq-5mrh-w462) 🦠 📄 | raster-decode (npm) | unknown | raster-decode > 0 | 無修復版 |
 
-### 資料庫 (66)
+### 資料庫 (64)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2206,7 +2152,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-115290](entries/2026/110000/CVE-2026-115290) | Elasticsearch | 3.1 7.5 (GHSA) | Elasticsearch 8.10.0–8.19.23, 9.0.0–9.4.8, 9.5.0–9.5.5 (remote_cluster_server enabled) | 8.19.24 / 9.4.9 / 9.5.6 |
 | [CVE-2026-126755](entries/2026/120000/CVE-2026-126755) | ArangoDB | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | ArangoDB <3.12.11 | 3.12.11 |
 | [CVE-2026-116331](entries/2026/110000/CVE-2026-116331) | PostgreSQL | 3.1 8.8 (PostgreSQL) | PostgreSQL < 18.7, 17.12, 16.16, 15.20, 14.25 | 18.7 / 17.12 / 16.16 / 15.20 / 14.25 |
-| [CVE-2026-6460](entries/2026/000000/CVE-2026-6460) | PostgreSQL | 3.1 8.8 (PostgreSQL) | PostgreSQL < 18.7, 17.12, 16.16, 15.20, 14.25 | 18.7 / 17.12 / 16.16 / 15.20 / 14.25 |
 | [CVE-2026-134292](entries/2026/130000/CVE-2026-134292) | SurrealDB | 4.0 9.3 (NVD); 3.1 9.8 (NVD) | < 4.0.0 | 4.0.0 |
 | [CVE-2026-134337](entries/2026/130000/CVE-2026-134337) | ArcadeDB | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | ArcadeDB native-image server builds 26.8.1 before 26.11.1 | 26.11.1 |
 | [CVE-2026-134293](entries/2026/130000/CVE-2026-134293) | SurrealDB | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | SurrealDB 3.1.0 before 4.0.0 | 4.0.0 |
@@ -2253,7 +2198,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-136156](entries/2026/130000/CVE-2026-136156) | Valkey | 3.1 8.8 (Valkey) | Valkey <7.2.15、8.0.x <8.0.12、8.1.x <8.1.11、9.0.x <9.0.7、9.1.x <9.1.3、9.2.0-rc1（叢集模式） | 7.2.15、8.0.12、8.1.11、9.0.7、9.1.3 |
 | [CVE-2026-136158](entries/2026/130000/CVE-2026-136158) | Valkey JSON | 3.1 8.8 (Valkey) | Valkey JSON 1.0.0–1.0.2 |  |
 | [CVE-2026-142181](entries/2026/140000/CVE-2026-142181) | Dgraph | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Dgraph 25.4.0 through 25.5.1 |  |
-| [CVE-2026-75119](entries/2026/070000/CVE-2026-75119) | IBM iDb2 Mirror for i | 3.1 9.8 (psirt@us.ibm.com) | IBM iDb2 Mirror for i 7.4、7.5、7.6 | 未載明（IBM 通告 node/7298833） |
 | [CVE-2026-142651](entries/2026/140000/CVE-2026-142651) | WhoDB | 3.1 8.6 (security-advisories@github.com) | WhoDB 0.47.0 - 0.133.x | 0.134.0 |
 | [CVE-2026-144665](entries/2026/140000/CVE-2026-144665) 📄 | Supabase Studio | 3.1 8.8 (NVD) | Supabase Studio commit 0433eeb5f5cc 之前（supabase/studio Docker image 2026.06.01-sha-a4334a2 之前） | commit 0433eeb5f5cc（supabase/studio Docker image 2026.06.01-sha-a4334a2） |
 | [CVE-2026-145157](entries/2026/140000/CVE-2026-145157) 📄 | orange-orm | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | 5.6.1 之前 | 5.6.1 |
@@ -2263,11 +2207,10 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### 作業系統 / 系統 / DevOps (209)
+### 作業系統 / 系統 / DevOps (202)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
-| [CVE-2026-65094](entries/2026/060000/CVE-2026-65094) | NVIDIA VIRTIO-Net for BlueField | 3.1 9.0 (NVIDIA) | NVIDIA VIRTIO-Net GA <25.10.6; LTS25 <25.10.2; LTS24 <24.10.50; LTS23 1.7.21 and older (BlueField-3) | 25.10.6 (GA) / 25.10.2 (LTS25) / 24.10.50 (LTS24) / 23.10.23 (LTS23) |
 | [CVE-2026-74127](entries/2026/070000/CVE-2026-74127) | AMD Platform Security Processor (PSP) boot ROM | 4.0 9.4 (AMD) | AMD Zen 1 / Zen+ processors (PSP boot ROM) | No fix planned (AMD: boot ROM immutable) |
 | [CVE-2024-10441](entries/2024/010000/CVE-2024-10441) 🔥 | Synology DSM/BSM synoplugind | 3.1 9.8 (Synology) | DSM 6.2.4–7.2.2 and BSM/DSMUC branches before the 2024-11 smallfix | DSM 7.2.2-72806-1 / 7.2.1-69057-6 / 7.2-64570-4 / 7.1.1-42962-7 / 6.2.4-25556-8; BeeStation OS 1.1-65374; DSMUC 3.1.4-23079 |
 | [CVE-2026-124194](entries/2026/120000/CVE-2026-124194) 🔥 | Microsoft Outlook | 3.1 6.5 (Microsoft) | Microsoft 365 Apps 版經典 Outlook、Office LTSC 2021/2024（2026-11-10 前構建） | 2026 年 11 月 10 日 Patch Tuesday Office 更新 |
@@ -2324,7 +2267,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-99491](entries/2026/090000/CVE-2026-99491) | Linux kernel (wacom HID driver) | unknown | Linux kernel with wacom HID driver (Android 5.15.178, Redmi K70 vermeer) | 上游修復提交 ef32877368a7（6.12 backport 1178927ffa54） |
 | [CVE-2026-41709](entries/2026/040000/CVE-2026-41709) 📄 | VMware ESX | 3.1 2.7 (Broadcom) | VMware ESX 9.1.x.x / 9.0.x.x / 8.0; VMware Cloud Foundation 9.1.x.x / 9.0.x.x / 5.x; VMware Telco Cloud Platform 5.0.x / 5.1.x | ESXi-9.1.0.0-25370933 / ESXi-9.0.2.0100-25595025 / ESXi80U3j-25429389; VCF 5.x 5.2.4; TCP KB449886 (VMSA-2026-0006) |
 | [CVE-2026-46300](entries/2026/040000/CVE-2026-46300) 📄 | Linux kernel (net: skbuff) | 3.1 7.8 (NVD) | Linux kernel：skb_try_coalesce() 合併含共享 frag 的 skb 時丟失 SKBFL_SHARED_FRAG 標記的版本（修復前） | 上游修復提交 2f2b16022a2e（net: skbuff: preserve shared-frag marker during coalescing，stable 各分支另有 backport，見 NVD 補丁鏈接） |
-| [CVE-2026-93585](entries/2026/090000/CVE-2026-93585) | EasyVista EV Reach Client Agent | 3.1 8.8 (OTRS) | EV Reach Console < 11.0.14.1127 / Agent < 11.0.16 / Server < 11.0.14.1274 | 11.0.14.1127 / 11.0.16 / 11.0.14.1274 |
 | [CVE-2026-59309](entries/2026/050000/CVE-2026-59309) | VMware vCenter Server | 3.1 9.8 (VMware) | vCenter 8.0 prior to 8.0 U3k；9.0.x prior to 9.0.2.0100；9.1.x prior to 9.1.0.0200；6.x/7.x 亦受影響且無補丁 | 8.0 U3k；9.0.2.0100；9.1.0.0200 |
 | [CVE-2026-88235](entries/2026/080000/CVE-2026-88235) | Windows TrustedInstaller (CBS) | 3.1 7.8 (Microsoft) | Windows (TrustedInstaller.exe / CBS Session COM) |  |
 | [CVE-2026-98260](entries/2026/090000/CVE-2026-98260) | Linux kernel (posix-cpu-timers) | 3.1 7.8 (NVD) | Linux kernel 6.12.38 / 6.12.58 (Android 16, Honor MagicPad3 Pro) |  |
@@ -2386,9 +2328,6 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-25289](entries/2026/020000/CVE-2026-25289) 📄 | Snapdragon | 3.1 9.6 (qualcomm) | Snapdragon 多款平臺（見通告） |  |
 | [CVE-2026-54120](entries/2026/050000/CVE-2026-54120) 📄 | Surface Management Services | 3.1 9.9 (microsoft) | Surface Management Services（影響版本見通告） |  |
 | [CVE-2026-130770](entries/2026/130000/CVE-2026-130770) | Incus | 3.1 8.4 (VulnCheck); 4.0 9.2 (VulnCheck) | Incus before 7.6.0（NBD 伺服器，虛擬機器遷移與磁碟匯出） | 7.6.0 |
-| [CVE-2026-67074](entries/2026/060000/CVE-2026-67074) | BigFix AEX | 3.1 9.1 (HCL) | HCL BigFix AEX | unknown |
-| [CVE-2026-67269](entries/2026/060000/CVE-2026-67269) | Container Storage Modules Operator | 3.1 9.9 (Dell) | Dell Container Storage Modules Operator < 1.18.0 | 1.18.0 |
-| [CVE-2026-67273](entries/2026/060000/CVE-2026-67273) | Container Storage Modules | 3.1 9.6 (Dell); 3.1 9.6 (NVD) | Dell Container Storage Modules < 1.18.0 | 1.18.0 |
 | [CVE-2026-67567](entries/2026/060000/CVE-2026-67567) | multicloud-operators-subscription | 3.1 9.9 (Red Hat) | multicloud-operators-subscription | unknown |
 | [CVE-2026-70458](entries/2026/070000/CVE-2026-70458) 📄 | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync < 3.5.0 | 3.5.0 |
 | [CVE-2026-70461](entries/2026/070000/CVE-2026-70461) 📄 | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync 3.2.5–< 3.5.0 | 3.5.0 |
@@ -2428,9 +2367,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2020-16846](entries/2020/010000/CVE-2020-16846) 📄 | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（Salt API 啟用 SSH client） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2020-25592](entries/2020/020000/CVE-2020-25592) 📄 | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（salt-netapi） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2021-21975](entries/2021/020000/CVE-2021-21975) 📄 | VMware vRealize Operations Manager | 3.1 9.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0); 3.1 7.5 (nvd@nist.gov) | vROps 7.0.0–8.3.0（8.4.0 修復不完全，殘留風險 CVSS 4.3） | 8.5.0；8.4.0 需 VMSA-2021-0018 hotfix（KB85383） |
-| [CVE-2026-56165](entries/2026/050000/CVE-2026-56165) | Microsoft Account | 3.1 9.8 (secure@microsoft.com) | Microsoft Account（未載明版本範圍） | 未載明（見 MSRC 通告） |
 | [CVE-2026-63077](entries/2026/060000/CVE-2026-63077) | JetBrains TeamCity | 3.1 9.8 (cve@jetbrains.com) | TeamCity 2026.1.3 之前、2025.11.7 之前版本 | 2026.1.3、2025.11.7 |
-| [CVE-2026-63688](entries/2026/060000/CVE-2026-63688) | Dell Container Storage Modules | 3.1 10.0 (security_alert@emc.com) | Dell Container Storage Modules v1.18.0 之前版本 | v1.18.0 |
 | [CVE-2026-19689](entries/2026/010000/CVE-2026-19689) 📄 | Synology DSM Central Management System | 3.1 8.7 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
 | [CVE-2026-63017](entries/2026/060000/CVE-2026-63017) 📄 | PowerSYSTEM Center | 3.1 9.0 (ics-cert@hq.dhs.gov); 4.0 9.4 (ics-cert@hq.dhs.gov) | PowerSYSTEM Center 4.0（未載明版本範圍，見 CISA ICSA-26-307-01） | 未載明（見 CISA ICSA-26-307-01） |
 | [CVE-2026-65907](entries/2026/060000/CVE-2026-65907) 📄 | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity 2026.1.2 之前、2025.11.6 之前版本 | 2026.1.2、2025.11.6 |
