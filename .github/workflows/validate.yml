@@ -97,6 +97,14 @@ jobs:
       - name: Install PyYAML
         run: pip install 'pyyaml==6.0.2'
 
+      # Full-tree content_sha256 verification (every push, not just the
+      # diff): a hash computed over CRLF working-tree bytes, or snapshot
+      # files swallowed by .gitignore, only shows up in a fresh checkout.
+      # 2026-12-18 audit found 41 such sources; this step keeps the count
+      # at zero. Script: .github/scripts/verify_content_hash.py.
+      - name: Verify content_sha256 seals
+        run: python3 .github/scripts/verify_content_hash.py
+
       - name: Find changed entries
         env:
           PUSH_BEFORE: ${{ github.event.before }}
