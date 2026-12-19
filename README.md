@@ -44,7 +44,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (671)](categories/web.md)
+- [Web / CMS (672)](categories/web.md)
 - [AI / LLM (190)](categories/ai.md)
 - [Network & Security (579)](categories/net.md)
 - [Runtime / Framework / Browser (657)](categories/runtime.md)
@@ -54,7 +54,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 ## Catalog
 
-### Web / CMS (671)
+### Web / CMS (672)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -729,6 +729,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-154860](entries/2026/150000/CVE-2026-154860) 📄 | BiJetSoft BIOS Report | 3.1 10.0 (GHSA); 3.1 9.8 (researcher advisory BIJIE-C01-2026) | BIOS Report 6.1 B20240815 / 7.0 B20260212 | unknown（廠商未回應，無修復版本公開） |
 | [GHSA-7375-c48v-92mx](entries/ghsa/GHSA-7375-c48v-92mx) 🦠 📄 | f0-content-parser (npm) | unknown | f0-content-parser >= 0 | 無修復版 |
 | [CVE-2026-156015](entries/2026/150000/CVE-2026-156015) 📄 | Wallos | 4.0 9.3 (VulnCheck); 3.1 9.1 (GHSA) | Wallos < 5.11.3（Apache／PHP 內建伺服器等非 nginx 裸機部署） | 5.11.3 |
+| [CVE-2026-66748](entries/2026/060000/CVE-2026-66748) | Camaleon CMS | 3.1 8.8 (GHSA) | Camaleon CMS 2.1.1 - 2.9.1 | 2.9.2 |
 
 ### AI / LLM (190)
 
