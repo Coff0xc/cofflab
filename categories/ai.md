@@ -1,8 +1,8 @@
-# AI / LLM (206)
+# AI / LLM (204)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (206)
+### AI / LLM (204)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -28,7 +28,6 @@
 | [CVE-2026-54039](../entries/2026/050000/CVE-2026-54039) | LibreChat | 3.1 8.1 (GHSA) | LibreChat 0.7.0 through 0.8.6 (local registration + social provider) | 0.8.6 |
 | [CVE-2026-135211](../entries/2026/130000/CVE-2026-135211) | BISHENG | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | BISHENG before 3.0.0 | 3.0.0 |
 | [CVE-2026-130169](../entries/2026/130000/CVE-2026-130169) | AutoGPT Platform | 3.1 10.0 (GHSA) | AutoGPT Platform 0.6.26 through 0.7.4 | 0.8.0 |
-| [CVE-2026-118285](../entries/2026/110000/CVE-2026-118285) | Azure Machine Learning | 3.1 9.6 (Microsoft) | Azure Machine Learning |  |
 | [CVE-2026-50691](../entries/2026/050000/CVE-2026-50691) | Microsoft 365 Copilot | 3.1 9.9 (Microsoft) | Microsoft 365 Copilot |  |
 | [CVE-2026-64849](../entries/2026/060000/CVE-2026-64849) | MLflow | 3.1 9.3 (GitHub) | MLflow < 3.15.0 | 3.15.0 |
 | [CVE-2026-63766](../entries/2026/060000/CVE-2026-63766) 📄 | GPT-SoVITS | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | GPT-SoVITS through 20250606v2pro | No known patch |
@@ -127,7 +126,6 @@
 | [CVE-2026-128876](../entries/2026/120000/CVE-2026-128876) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-128877](../entries/2026/120000/CVE-2026-128877) | Langflow | 3.1 8.5 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-115550](../entries/2026/110000/CVE-2026-115550) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
-| [CVE-2026-115555](../entries/2026/110000/CVE-2026-115555) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
 | [CVE-2026-61539](../entries/2026/060000/CVE-2026-61539) | Xinference | 3.1 10.0 (security-advisories@github.com) | Xinference 2.5.0 及之前版本 | v2.7.0（修復提交 1b3d220） |
 | [CVE-2026-61808](../entries/2026/060000/CVE-2026-61808) | LightRAG | 3.1 9.8 (security-advisories@github.com) | LightRAG 1.5.4 及之前版本 | 未載明（修復提交 0bd1024；見 GHSA-mmg5-8x8q-v934） |
 | [CVE-2026-62217](../entries/2026/060000/CVE-2026-62217) 📄 | OpenClaw | 3.1 8.8 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | OpenClaw 2026.5.14-beta.1–2026.5.27 之前版本 | 2026.5.27 |
