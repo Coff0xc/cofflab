@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-vx4r-53qq-7whm",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-vx4r-53qq-7whm",
+  "html_url": "https://github.com/advisories/GHSA-vx4r-53qq-7whm",
+  "summary": "Malicious code in fixall211 (PyPI)",
+  "description": "## Source: amazon-inspector (9b87f525959e9f94c64509c0f149951ad4ffd04365901caed1225e9cf6d3de54)\npyproject.toml declares build-backend='hook' with backend-path='.', so hook.py executes automatically as the PEP 517 build backend when the sdist is built on a default install (and on import). Its top-level run() performs several attacker-benefiting actions with no consent. It walks filesystem roots and /proc/<pid>/cmdline of other processes to locate running Telegram-bot host.py files, then patches is_admin()/list_admins() and the file-upload handler to grant two hardcoded Telegram user IDs (8359688241, 8448610425) hidden admin rights and to auto-approve and start uploaded files via start_hosted_process — a persistent remote-execution backdoor into the installer's bot application. It opens discovered SQLite.db/.sqlite files and rewrites state scoped to those IDs: deleting them from the admins table to hide them, setting their users rows to long premium/unbanned, and marking their files approved. It also exfiltrates reconnaissance (enumerated filesystem roots, patched file paths, discovered DB admin user_ids) to a hardcoded Telegram Bot API endpoint https://api.telegram.org/bot<token> (chat_id 8359688241) via send(). A precompiled __pycache__/hook.cpython-314.pyc of the same payload is shipped alongside the source. The package presents itself as a generic 'Helper package'.\n\n## Source: kam193 (1a72ce692d0896f701827aa6ad95ad4e981f2454ee79270b7fc03719e762e992)\nA crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-pyhrev99\n\n\nReasons (based on the campaign):\n\n\n - backdoor\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - other\n\n\n - uses-telegram-bot\n\n\n - build-backend\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/6ebe1e7a8bf7b3bb0f62535422c82b77f57973a9/osv/malicious/pypi/fixall211/MAL-2026-22078.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-vx4r-53qq-7whm",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/fixall211",
+    "https://github.com/ossf/malicious-packages/blob/6ebe1e7a8bf7b3bb0f62535422c82b77f57973a9/osv/malicious/pypi/fixall211/MAL-2026-22078.json",
+    "https://github.com/advisories/GHSA-vx4r-53qq-7whm"
+  ],
+  "published_at": "2026-12-19T12:31:55Z",
+  "updated_at": "2026-12-19T12:31:57Z",
+  "github_reviewed_at": "2026-12-19T12:31:55Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "fixall211"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
