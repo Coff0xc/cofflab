@@ -1,16 +1,16 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-19T07:29:57Z",
+  "generated": "2026-12-19T08:44:04Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2330,
+  "entries": 2333,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
-    "kev_population": 204,
-    "kev_missing_dates": 19,
-    "wild_reported_to_ingested_median_days": 12,
-    "wild_reported_to_ingested_n": 133,
-    "wild_population": 157,
+    "kev_population": 205,
+    "kev_missing_dates": 20,
+    "wild_reported_to_ingested_median_days": 12.5,
+    "wild_reported_to_ingested_n": 134,
+    "wild_population": 158,
     "wild_missing_dates": 24
   },
   "items": [
@@ -88147,6 +88147,132 @@
       ]
     },
     {
+      "id": "CVE-2026-155911",
+      "product": {
+        "en": "LinkPi ENC1",
+        "zh-TW": "LinkPi ENC1"
+      },
+      "score": "3.1 9.8 (GHSA); 4.0 9.3 (GHSA)",
+      "affected": "ENC1 builds 20231130 through 20260930; ENC1v2/ENC1v3 build 20240531 tested",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/2026/150000/CVE-2026-155911",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "quarkslab-linkpi-enc1",
+          "upstream": "https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155912",
+      "product": {
+        "en": "LinkPi ENC1",
+        "zh-TW": "LinkPi ENC1"
+      },
+      "score": "3.1 9.8 (GHSA); 4.0 9.3 (GHSA)",
+      "affected": "ENC1 firmware builds 20260731 through 20260930",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/2026/150000/CVE-2026-155912",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "quarkslab-linkpi-enc1",
+          "upstream": "https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -137912,6 +138038,69 @@
         {
           "id": "acronis-sec-12778",
           "upstream": "https://security-advisory.acronis.com/advisories/SEC-12778",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-48572",
+      "product": {
+        "en": "Android Framework",
+        "zh-TW": "Android Framework"
+      },
+      "score": "3.1 7.8 (GHSA)",
+      "affected": "Android 13, 14, 15, 16 (security patch level before 2025-12-01)",
+      "fixed": "security patch level 2025-12-01",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "trigger"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/2025/040000/CVE-2025-48572",
+      "mitigation": {
+        "patch": "升級至 Android 安全補丁級別 2025-12-01 或更新（Android Security Bulletin 2025-12-01，Framework EoP High，A-385736540；更新 AOSP 版本 13、14、15、16）。",
+        "workaround": "未取得補丁前只從可信來源安裝應用、啟用 Google Play Protect，並移除不明來源的側載應用（本地提權需惡意應用先上裝置）。",
+        "detection": "查裝置安全補丁級別是否早於 2025-12-01；查不明應用靜態註冊 MEDIA_BUTTON 等隱式廣播接收器並在背景啟動 Activity 的行為。CISA KEV 2025-12-02 列入（整改期限 2025-12-23），無公開 IOC。"
+      },
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2025-12-02",
+        "kev_due": "2025-12-23",
+        "wild_first_reported": "2025-12-01",
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "ghsa-4rw8-q5j6-vc96",
+          "upstream": "https://github.com/advisories/GHSA-4rw8-q5j6-vc96",
           "license": "unknown"
         }
       ]
