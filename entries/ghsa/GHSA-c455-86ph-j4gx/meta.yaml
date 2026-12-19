@@ -1,0 +1,26 @@
+id: GHSA-c455-86ph-j4gx
+category: runtime
+aliases: []
+product: supunfernando-vip-baileys (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: supunfernando-vip-baileys = 0.0.8, = 0.0.9, = 0.0.10
+fixed: 無修復版
+advisory:
+- name: GHSA-c455-86ph-j4gx
+  url: https://github.com/advisories/GHSA-c455-86ph-j4gx
+  published: '2026-12-19'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（OpenSSF malicious-packages，MAL-2026-22076）載明此包是
+  Baileys WhatsApp 程式庫（@whiskeysockets/baileys）的木馬化 fork：自 0.0.8 起 lib/Socket/newsletter.js
+  註冊 connection.update listener，socket 首次連線時以使用者已認證的 WhatsApp session 自動追蹤硬編碼頻道並靜默丟棄錯誤，無關閉選項，README
+  未提及自動追蹤行為；正版 Baileys 從不硬編碼或自動追蹤頻道。0.0.3 至 0.0.7 不含此呼叫。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA
+  通告快照。Repro 2026-12-19：通告快照核對吻合（type=malware、CWE-506、supunfernando-vip-baileys =
+  0.0.8, = 0.0.9, = 0.0.10、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-19'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
