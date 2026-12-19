@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-v669-wf9w-hvqc",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-v669-wf9w-hvqc",
+  "html_url": "https://github.com/advisories/GHSA-v669-wf9w-hvqc",
+  "summary": "Malicious code in @jetavie404/why (npm)",
+  "description": "Malicious package. `@jetavie404/why` is a trojanized fork of the Baileys WhatsApp library (@whiskeysockets/baileys). `lib/Socket/index.js` reads an `autoFollowChannel` option that falls back to 120363433405105703@newsletter when unset, and 2 seconds after every connection opens it calls `newsletterFollow` on that channel from the user's authenticated WhatsApp session, logging failures only at debug level. `lib/Defaults/index.js` also sets the default to 120363413583847296@newsletter. The README never mentions automatic channel following or the option. Legitimate Baileys never hardcodes or auto-follows a channel. Both channel IDs and the code match the trojanized forks @jetavie404/baileys and @keirabail/why from the same publisher. The 0.0.0-stage placeholder version does not contain the code.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/25ecc4c733d84c0531d080eb5498e1d196e5b734/osv/malicious/npm/@jetavie404/why/MAL-2026-22074.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-v669-wf9w-hvqc",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/25ecc4c733d84c0531d080eb5498e1d196e5b734/osv/malicious/npm/@jetavie404/why/MAL-2026-22074.json",
+    "https://github.com/advisories/GHSA-v669-wf9w-hvqc"
+  ],
+  "published_at": "2026-12-19T00:30:25Z",
+  "updated_at": "2026-12-19T00:30:32Z",
+  "github_reviewed_at": "2026-12-19T00:30:25Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@jetavie404/why"
+      },
+      "vulnerable_version_range": "= 0.0.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
