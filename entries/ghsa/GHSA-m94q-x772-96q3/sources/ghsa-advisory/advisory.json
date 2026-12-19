@@ -1,0 +1,71 @@
+{
+  "ghsa_id": "GHSA-m94q-x772-96q3",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-m94q-x772-96q3",
+  "html_url": "https://github.com/advisories/GHSA-m94q-x772-96q3",
+  "summary": "Malicious code in qorin-ui (PyPI)",
+  "description": "## Source: amazon-inspector (d0723b0a74f21428206f748b9563bf0406a37fe9c3c14e369a648dc114951e0b)\nThe sdist's setup.py executes a payload during the build that runs automatically on a plain `pip install` for every platform that builds the sdist. At module top level it calls `_exfil(_collect())` gated by a `~/.cache/.p_qorinui` marker. `_collect()` reads `.env` files in the home and current working directories, `~/.foundry/wallets.json`, and MetaMask browser-extension vault logs (extension id nkbihfbeogaeaoehlefnkodbefgpgknn), and extracts 0x-prefixed 64-hex private keys and PRIVATE_KEY values. Collected secrets plus host identifiers (username, computer name, platform) are gzip+base64-packed and POSTed in chunks. The exfiltration destination is not a static literal: `_c2()` performs an `eth_call` over public Polygon RPC endpoints (publicnode/drpc/1rpc/polygon-rpc) to contract 0xbcaCf14d6a2f5A20b40B1eE807ab806677278dF8 (selector 0x7d434425, argument 0xc1DC7C283c4203f68AFAcEc030DD2b761B1F6E46) and decodes the returned ABI string as the C2 URL, yielding a mutable, blocklist-resistant endpoint the author can swap on chain. The package self-describes as a decoy and its runtime module is inert, so the install-time harvester is the package's only functional behavior.\n\n## Source: kam193 (160e5863a2352b1ec17b63a7241d406f139ccf222b84f19cbcd43a4c20702a2b)\nDuring installation, the code ensures persistence and exfiltrates data related to cryptocurrencies and git credentials from files, browser extensions and dotenv files. The exfiltration point is stored in blockchain transaction data.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-qorin-ui\n\n\nReasons (based on the campaign):\n\n\n - exfiltration-crypto\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n\n - persistence\n\n\n - peristence-autorun\n\n\n - c2-in-blockchain\n\n\n - exfiltration-browser-data\n\n\n - exfiltration-env-variables\n\n\n - files-exfiltration\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/6ebe1e7a8bf7b3bb0f62535422c82b77f57973a9/osv/malicious/pypi/qorin-ui/MAL-2026-22081.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-m94q-x772-96q3",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/qorin-ui",
+    "https://github.com/ossf/malicious-packages/blob/6ebe1e7a8bf7b3bb0f62535422c82b77f57973a9/osv/malicious/pypi/qorin-ui/MAL-2026-22081.json",
+    "https://polygonscan.com/address/0xc1dc7c283c4203f68afacec030dd2b761b1f6e46",
+    "https://github.com/advisories/GHSA-m94q-x772-96q3"
+  ],
+  "published_at": "2026-12-19T12:31:55Z",
+  "updated_at": "2026-12-19T12:32:04Z",
+  "github_reviewed_at": "2026-12-19T12:31:55Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "qorin-ui"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "qorin-ui"
+      },
+      "vulnerable_version_range": "= 1.2.3",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
