@@ -1,8 +1,8 @@
-# AI / LLM (188)
+# AI / LLM (190)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (188)
+### AI / LLM (190)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -194,3 +194,5 @@
 | [CVE-2026-154786](../entries/2026/150000/CVE-2026-154786) 📄 | Open WebUI | 3.1 9.6 (GHSA) | Open WebUI >= 0.13.0, < 0.13.5（僅限已設定 terminal server 連線的部署；預設安裝無此連線、不受影響） | Open WebUI 0.13.5 |
 | [GHSA-7x2r-9frc-mwc6](../entries/ghsa/GHSA-7x2r-9frc-mwc6) 🦠 📄 | tencent-pcmgr-mcp (npm) | unknown | tencent-pcmgr-mcp = 1.0.9 | 無修復版 |
 | [CVE-2026-42271](../entries/2026/040000/CVE-2026-42271) 🔥 📄 | LiteLLM | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | litellm >= 1.74.2, < 1.83.7 | 1.83.7 |
+| [GHSA-3734-9qfw-pqxm](../entries/ghsa/GHSA-3734-9qfw-pqxm) 🦠 📄 | lighter-points-mcp (pip) | unknown | lighter-points-mcp = 1.0.0, = 1.0.1 | 無修復版 |
+| [GHSA-6g5v-v6mm-qqfv](../entries/ghsa/GHSA-6g5v-v6mm-qqfv) 📄 | LiteLLM | 3.1 9.9 (GHSA) | litellm < 1.108.33; >= 1.109.0, < 1.112.9; >= 1.113.0, < 1.113.7; >= 1.114.0, < 1.114.1 | 1.108.33 / 1.112.9 / 1.113.7 / 1.114.1 |
