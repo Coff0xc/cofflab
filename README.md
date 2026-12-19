@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (670)](categories/web.md)
 - [AI / LLM (188)](categories/ai.md)
 - [Network & Security (579)](categories/net.md)
-- [Runtime / Framework / Browser (629)](categories/runtime.md)
+- [Runtime / Framework / Browser (630)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (203)](categories/os.md)
 <!-- categories:end -->
@@ -1506,7 +1506,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-155911](entries/2026/150000/CVE-2026-155911) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 builds 20231130 through 20260930; ENC1v2/ENC1v3 build 20240531 tested |  |
 | [CVE-2026-155912](entries/2026/150000/CVE-2026-155912) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 firmware builds 20260731 through 20260930 |  |
 
-### Runtime / Framework / Browser (629)
+### Runtime / Framework / Browser (630)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2139,6 +2139,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-c455-86ph-j4gx](entries/ghsa/GHSA-c455-86ph-j4gx) 🦠 📄 | supunfernando-vip-baileys (npm) | unknown | supunfernando-vip-baileys = 0.0.8, = 0.0.9, = 0.0.10 | 無修復版 |
 | [GHSA-v669-wf9w-hvqc](entries/ghsa/GHSA-v669-wf9w-hvqc) 🦠 📄 | @jetavie404/why (npm) | unknown | @jetavie404/why = 0.0.2 | 無修復版 |
 | [GHSA-wfxq-5mrh-w462](entries/ghsa/GHSA-wfxq-5mrh-w462) 🦠 📄 | raster-decode (npm) | unknown | raster-decode > 0 | 無修復版 |
+| [GHSA-vj5r-6xwf-rqrm](entries/ghsa/GHSA-vj5r-6xwf-rqrm) 🦠 📄 | rdxheal202 (pip) | unknown | rdxheal202 = 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4 | 無修復版 |
 
 ### Database (64)
 
