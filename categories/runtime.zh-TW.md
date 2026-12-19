@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（654）
+# 運行環境 / 框架 / 瀏覽器（657）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (654)
+### 運行環境 / 框架 / 瀏覽器 (657)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -660,3 +660,6 @@
 | [GHSA-gp84-6q97-55xm](../entries/ghsa/GHSA-gp84-6q97-55xm) 🦠 📄 | fixlayer215 (pip) | unknown | fixlayer215 = 1.0.0 | 無修復版 |
 | [GHSA-q56g-5w9r-gx6x](../entries/ghsa/GHSA-q56g-5w9r-gx6x) 🦠 📄 | pf-install-canary-parent (pip) | unknown | pf-install-canary-parent = 1.0.0 | 無修復版 |
 | [GHSA-vx6j-8mr9-37j9](../entries/ghsa/GHSA-vx6j-8mr9-37j9) 🦠 📄 | winsteal216 (pip) | unknown | winsteal216 = 1.0.0 | 無修復版 |
+| [GHSA-2458-7gqw-9p7x](../entries/ghsa/GHSA-2458-7gqw-9p7x) 🦠 📄 | terafactory (npm) | unknown | terafactory = 0.1.0-alpha.5, = 0.1.0-alpha.6, = 0.1.0-alpha.7 | 無修復版 |
+| [GHSA-54qc-jp5c-6w76](../entries/ghsa/GHSA-54qc-jp5c-6w76) 🦠 📄 | ashcombe-conditions-parser (pip) | unknown | ashcombe-conditions-parser = 1.0.2 | 無修復版 |
+| [GHSA-7hvq-hqhp-3ccr](../entries/ghsa/GHSA-7hvq-hqhp-3ccr) 🦠 📄 | @clanxdev2027/baileys (npm) | unknown | @clanxdev2027/baileys = 2.0.5, = 2.0.6 | 無修復版 |

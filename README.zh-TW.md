@@ -44,17 +44,17 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (670)](categories/web.zh-TW.md)
+- [Web / CMS (671)](categories/web.zh-TW.md)
 - [AI / LLM (190)](categories/ai.zh-TW.md)
 - [網路與安全 (579)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (654)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (657)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (203)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (670)
+### Web / CMS (671)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -728,6 +728,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-154269](entries/2026/150000/CVE-2026-154269) 🔥 | Drupal core JSON:API module | unknown | Drupal core（JSON:API 模組啟用時）<10.6.24、>=11.0.0 <11.4.15、>=11.5.0 <11.5.1、>=12.0.0 <12.0.1 | 10.6.24／11.4.15／11.5.1／12.0.1（SA-CORE-2026-020） |
 | [CVE-2026-154860](entries/2026/150000/CVE-2026-154860) 📄 | BiJetSoft BIOS Report | 3.1 10.0 (GHSA); 3.1 9.8 (researcher advisory BIJIE-C01-2026) | BIOS Report 6.1 B20240815 / 7.0 B20260212 | unknown（廠商未回應，無修復版本公開） |
 | [GHSA-7375-c48v-92mx](entries/ghsa/GHSA-7375-c48v-92mx) 🦠 📄 | f0-content-parser (npm) | unknown | f0-content-parser >= 0 | 無修復版 |
+| [CVE-2026-156015](entries/2026/150000/CVE-2026-156015) 📄 | Wallos | 4.0 9.3 (VulnCheck); 3.1 9.1 (GHSA) | Wallos < 5.11.3（Apache／PHP 內建伺服器等非 nginx 裸機部署） | 5.11.3 |
 
 ### AI / LLM (190)
 
@@ -1061,7 +1062,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-101218](entries/2026/100000/CVE-2026-101218) | Dell Enterprise Sonic Distribution | 3.1 8.2 (Dell) | Dell Enterprise Sonic Distribution before 4.6.1 | 4.6.1 |
 | [CVE-2026-103783](entries/2026/100000/CVE-2026-103783) | Dell Enterprise Sonic Distribution | 3.1 8.2 (Dell) | Dell Enterprise Sonic Distribution before 4.6.1 | 4.6.1 |
 | [CVE-2026-134624](entries/2026/130000/CVE-2026-134624) 🔥 📄 | N-able MailAssure (SpamExperts) | 4.0 9.3 (N-able) | N-able MailAssure (SpamExperts) before 20261121.1943 | 20261121.1943 |
-| [CVE-2026-110631](entries/2026/110000/CVE-2026-110631) | Komodo Periphery | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Komodo through 2.3.3 (default install: no core_public_keys / passkeys configured) |  |
+| [CVE-2026-110631](entries/2026/110000/CVE-2026-110631) 🔥 | Komodo Periphery | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Komodo through 2.3.3 (default install: no core_public_keys / passkeys configured) |  |
 | [CVE-2026-114203](entries/2026/110000/CVE-2026-114203) 📄 | ASUS GPU Tweak III | 4.0 9.3 (ASUS) | ASUS GPU Tweak III V.1.6.9.4 to v2.2.1.1 (Mobile Module service installed) | v2.2.2.3 |
 | [CVE-2026-70229](entries/2026/070000/CVE-2026-70229) | Active Directory Domain Services | 3.1 8.1 (Microsoft) | Windows Server with Active Directory Domain Services | 2026 年 10 月安全更新 |
 | [CVE-2026-62841](entries/2026/060000/CVE-2026-62841) | Azure Event Grid | 3.1 10.0 (Microsoft) | Azure Event Grid |  |
@@ -1508,7 +1509,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-155911](entries/2026/150000/CVE-2026-155911) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 builds 20231130 through 20260930; ENC1v2/ENC1v3 build 20240531 tested |  |
 | [CVE-2026-155912](entries/2026/150000/CVE-2026-155912) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 firmware builds 20260731 through 20260930 |  |
 
-### 運行環境 / 框架 / 瀏覽器 (654)
+### 運行環境 / 框架 / 瀏覽器 (657)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2166,6 +2167,9 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-gp84-6q97-55xm](entries/ghsa/GHSA-gp84-6q97-55xm) 🦠 📄 | fixlayer215 (pip) | unknown | fixlayer215 = 1.0.0 | 無修復版 |
 | [GHSA-q56g-5w9r-gx6x](entries/ghsa/GHSA-q56g-5w9r-gx6x) 🦠 📄 | pf-install-canary-parent (pip) | unknown | pf-install-canary-parent = 1.0.0 | 無修復版 |
 | [GHSA-vx6j-8mr9-37j9](entries/ghsa/GHSA-vx6j-8mr9-37j9) 🦠 📄 | winsteal216 (pip) | unknown | winsteal216 = 1.0.0 | 無修復版 |
+| [GHSA-2458-7gqw-9p7x](entries/ghsa/GHSA-2458-7gqw-9p7x) 🦠 📄 | terafactory (npm) | unknown | terafactory = 0.1.0-alpha.5, = 0.1.0-alpha.6, = 0.1.0-alpha.7 | 無修復版 |
+| [GHSA-54qc-jp5c-6w76](entries/ghsa/GHSA-54qc-jp5c-6w76) 🦠 📄 | ashcombe-conditions-parser (pip) | unknown | ashcombe-conditions-parser = 1.0.2 | 無修復版 |
+| [GHSA-7hvq-hqhp-3ccr](entries/ghsa/GHSA-7hvq-hqhp-3ccr) 🦠 📄 | @clanxdev2027/baileys (npm) | unknown | @clanxdev2027/baileys = 2.0.5, = 2.0.6 | 無修復版 |
 
 ### 資料庫 (64)
 

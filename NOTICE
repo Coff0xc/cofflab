@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-19): 2360 entries, 2451 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-19): 2364 entries, 2455 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3959,6 +3959,9 @@ CVE-2026-155911
 CVE-2026-155912
   sources/quarkslab-linkpi-enc1  license unknown
                                 https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html
+CVE-2026-156015
+  sources/ghsa-845c-f6h3-w5mp   license unknown
+                                https://github.com/ellite/Wallos/security/advisories/GHSA-845c-f6h3-w5mp
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -6072,6 +6075,9 @@ GHSA-23p7-qhqw-5v6x
 GHSA-2423-44gf-6p4r
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2423-44gf-6p4r
+GHSA-2458-7gqw-9p7x
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-2458-7gqw-9p7x
 GHSA-253g-xm2p-f65x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-253g-xm2p-f65x
@@ -6270,6 +6276,9 @@ GHSA-5459-9jwv-xc3h
 GHSA-54g7-hj3x-vxx3
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-54g7-hj3x-vxx3
+GHSA-54qc-jp5c-6w76
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-54qc-jp5c-6w76
 GHSA-556r-q8fh-pg9c
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-556r-q8fh-pg9c
@@ -6426,6 +6435,9 @@ GHSA-783c-g97w-mq7q
 GHSA-7hf4-j55r-44p2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7hf4-j55r-44p2
+GHSA-7hvq-hqhp-3ccr
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-7hvq-hqhp-3ccr
 GHSA-7j4h-j9qw-f46f
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7j4h-j9qw-f46f
