@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (762)](categories/web.md)
 - [AI / LLM (206)](categories/ai.md)
 - [Network & Security (653)](categories/net.md)
-- [Runtime / Framework / Browser (663)](categories/runtime.md)
+- [Runtime / Framework / Browser (669)](categories/runtime.md)
 - [Database (67)](categories/db.md)
 - [OS / System / DevOps (228)](categories/os.md)
 <!-- categories:end -->
@@ -69,7 +69,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-111559](entries/2026/110000/CVE-2026-111559) 📄 | Batflat CMS | 4.0 9.3 (CERT.pl) | Batflat CMS 1.2.0–1.3.7 | none (project unmaintained) |
 | [CVE-2026-126173](entries/2026/120000/CVE-2026-126173) | AutomatorWP Pro Webhooks | 3.1 9.8 (Wordfence) | AutomatorWP Pro Webhooks <= 1.4.4 | 1.4.5 |
 | [CVE-2026-48356](entries/2026/040000/CVE-2026-48356) | Adobe Commerce / Magento | 3.1 9.3 (Adobe) | Adobe Commerce / Magento Open Source 2.4.4-2.4.9 | 2.4.9-p2 |
-| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
+| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 📄 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
 | [CVE-2026-110447](entries/2026/110000/CVE-2026-110447) | Collabora Online CODE Server | 3.1 9.8 (NVD); 4.0 9.2 (MITRE) | Collabora Online Built-in CODE Server (richdocumentscode) before 26.4.303 | 26.4.303 |
 | [CVE-2026-48907](entries/2026/040000/CVE-2026-48907) | Joomla! JCE | 3.1 9.8 (NVD); 4.0 10.0 (Joomla) | Joomla! JCE extension < 2.9.99.5 | 2.9.99.5 |
 | [CVE-2026-125423](entries/2026/120000/CVE-2026-125423) | Gitea auto-init | 3.1 8.8 (NVD); 3.1 8.5 (GHSA) | Gitea before 28.4.0 (auto_init=true, Default README template) | 28.4.0 |
@@ -1690,7 +1690,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-155182](entries/2026/150000/CVE-2026-155182) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 | [CVE-2026-155183](entries/2026/150000/CVE-2026-155183) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 
-### Runtime / Framework / Browser (663)
+### Runtime / Framework / Browser (669)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2357,6 +2357,12 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-q5w2-4p88-fmhx](entries/ghsa/GHSA-q5w2-4p88-fmhx) 🦠 📄 | pyhrev208 (pip) | unknown | pyhrev208 = 1.0.0 | 無修復版 |
 | [GHSA-rgr2-r7v5-56gj](entries/ghsa/GHSA-rgr2-r7v5-56gj) 🦠 📄 | azlin (pip) | unknown | azlin = 0.1.0 | 無修復版 |
 | [GHSA-x8h3-hqjj-246x](entries/ghsa/GHSA-x8h3-hqjj-246x) 🦠 📄 | accelerateeinops (pip) | unknown | accelerateeinops = 0.1.0 | 無修復版 |
+| [GHSA-5vq3-8wpv-45x2](entries/ghsa/GHSA-5vq3-8wpv-45x2) 🦠 📄 | raster-svg (npm) | unknown | raster-svg > 0 | 無修復版 |
+| [GHSA-64mr-p4mj-7j7x](entries/ghsa/GHSA-64mr-p4mj-7j7x) 🦠 📄 | @keirabail/why (npm) | unknown | @keirabail/why = 1.0.1 | 無修復版 |
+| [GHSA-9g4h-3pqf-g6gj](entries/ghsa/GHSA-9g4h-3pqf-g6gj) 🦠 📄 | raster-run (npm) | unknown | raster-run > 0 | 無修復版 |
+| [GHSA-c455-86ph-j4gx](entries/ghsa/GHSA-c455-86ph-j4gx) 🦠 📄 | supunfernando-vip-baileys (npm) | unknown | supunfernando-vip-baileys = 0.0.8, = 0.0.9, = 0.0.10 | 無修復版 |
+| [GHSA-v669-wf9w-hvqc](entries/ghsa/GHSA-v669-wf9w-hvqc) 🦠 📄 | @jetavie404/why (npm) | unknown | @jetavie404/why = 0.0.2 | 無修復版 |
+| [GHSA-wfxq-5mrh-w462](entries/ghsa/GHSA-wfxq-5mrh-w462) 🦠 📄 | raster-decode (npm) | unknown | raster-decode > 0 | 無修復版 |
 
 ### Database (67)
 
