@@ -1,0 +1,16 @@
+id: vero-litellm
+upstream: https://www.vero.security/blog/litellm-api-key-to-rce-on-every-coding-agent
+commit: n/a
+content_sha256: a07ca1d2aa7c64a330cf01528496d2296915282db121303bef905beb0ca2b3c9
+collected: '2026-12-19'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：article.md 為 Vero Security 研究文章的策展摘錄快照（機制、影響版本、演示結果與緩解，原文以 upstream 連結為準）；已掃描常見密鑰格式，無命中；未執行任何程式碼。
+    deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: curated excerpt of researcher article; full text at upstream'
+dropped: []
+maturity: rce-local
