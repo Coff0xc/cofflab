@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (629)
+# Runtime / Framework / Browser (630)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (629)
+### Runtime / Framework / Browser (630)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -635,3 +635,4 @@
 | [GHSA-c455-86ph-j4gx](../entries/ghsa/GHSA-c455-86ph-j4gx) 🦠 📄 | supunfernando-vip-baileys (npm) | unknown | supunfernando-vip-baileys = 0.0.8, = 0.0.9, = 0.0.10 | 無修復版 |
 | [GHSA-v669-wf9w-hvqc](../entries/ghsa/GHSA-v669-wf9w-hvqc) 🦠 📄 | @jetavie404/why (npm) | unknown | @jetavie404/why = 0.0.2 | 無修復版 |
 | [GHSA-wfxq-5mrh-w462](../entries/ghsa/GHSA-wfxq-5mrh-w462) 🦠 📄 | raster-decode (npm) | unknown | raster-decode > 0 | 無修復版 |
+| [GHSA-vj5r-6xwf-rqrm](../entries/ghsa/GHSA-vj5r-6xwf-rqrm) 🦠 📄 | rdxheal202 (pip) | unknown | rdxheal202 = 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4 | 無修復版 |
