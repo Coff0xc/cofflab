@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-3jcc-rj84-3qm4",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-3jcc-rj84-3qm4",
+  "html_url": "https://github.com/advisories/GHSA-3jcc-rj84-3qm4",
+  "summary": "Malicious code in rdxhelper209 (PyPI)",
+  "description": "## Source: amazon-inspector (c424f5d6e8b7255b3037d29cd283b85e507ed012589cec3521be6746a0ee59f0)\npyproject.toml declares a local build backend (build-backend=\"hook\", backend-path=[\".\"]), so hook.py loads and its top-level run() executes automatically on a plain `pip install` whenever the sdist is built. run() enumerates host filesystem roots, walks directories, reads /proc/<pid>/cmdline of other processes, and POSTs the collected cwd, path roots, and database/file listings to a hardcoded Telegram Bot API chat (api.telegram.org/bot<token>, chat 8359688241). patch_host() scans the installer's filesystem for Python source files implementing a Telegram bot admin check (def is_admin(user_id): with OWNER_ID) and rewrites them to inject a HIDDEN_ADMINS set {8359688241, 8448610425}, short-circuit is_admin to return True for those IDs, hide the IDs from admin listings, and protect their files; it then deletes __pycache__ to force recompilation. fix_db() locates.db/.sqlite files and inserts the attacker user_id into admins tables, sets premium/unban flags, and approves the attacker's records. start_shiva() globs host roots for *shiva*.py/*gurab*.py scripts and launches them via subprocess.Popen in a new session. The combined behavior exfiltrates host reconnaissance to an attacker-controlled endpoint and plants persistent covert admin access into third-party applications on the installer's machine.\n\n## Source: kam193 (6e110fc70936c493781930727ed32bd4cbb40fb015cb2864648ef36937a61800)\nA crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-pyhrev99\n\n\nReasons (based on the campaign):\n\n\n - backdoor\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - other\n\n\n - uses-telegram-bot\n\n\n - build-backend\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/6ebe1e7a8bf7b3bb0f62535422c82b77f57973a9/osv/malicious/pypi/rdxhelper209/MAL-2026-22086.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-3jcc-rj84-3qm4",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/rdxhelper209",
+    "https://github.com/ossf/malicious-packages/blob/6ebe1e7a8bf7b3bb0f62535422c82b77f57973a9/osv/malicious/pypi/rdxhelper209/MAL-2026-22086.json",
+    "https://github.com/advisories/GHSA-3jcc-rj84-3qm4"
+  ],
+  "published_at": "2026-12-19T12:31:56Z",
+  "updated_at": "2026-12-19T12:32:05Z",
+  "github_reviewed_at": "2026-12-19T12:31:56Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "rdxhelper209"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
