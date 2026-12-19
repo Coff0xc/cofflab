@@ -1,0 +1,78 @@
+{
+  "ghsa_id": "GHSA-c455-86ph-j4gx",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-c455-86ph-j4gx",
+  "html_url": "https://github.com/advisories/GHSA-c455-86ph-j4gx",
+  "summary": "Malicious code in supunfernando-vip-baileys (npm)",
+  "description": "Malicious package. `supunfernando-vip-baileys` is a trojanized fork of the Baileys WhatsApp library (@whiskeysockets/baileys). Starting with version 0.0.8, `lib/Socket/newsletter.js` registers a `connection.update` listener that, the first time the socket connects, follows the channel 120363406449866977@newsletter from the user's authenticated WhatsApp session and silently discards any error. There is no option to turn it off, and the README never mentions automatic channel following; its newsletter examples use the placeholder 120363000000000000@newsletter. Legitimate Baileys never hardcodes or auto-follows a channel. Versions 0.0.3 through 0.0.7 do not contain the auto-follow call.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/25ecc4c733d84c0531d080eb5498e1d196e5b734/osv/malicious/npm/supunfernando-vip-baileys/MAL-2026-22076.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-c455-86ph-j4gx",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/25ecc4c733d84c0531d080eb5498e1d196e5b734/osv/malicious/npm/supunfernando-vip-baileys/MAL-2026-22076.json",
+    "https://github.com/advisories/GHSA-c455-86ph-j4gx"
+  ],
+  "published_at": "2026-12-19T00:30:26Z",
+  "updated_at": "2026-12-19T00:30:38Z",
+  "github_reviewed_at": "2026-12-19T00:30:26Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "supunfernando-vip-baileys"
+      },
+      "vulnerable_version_range": "= 0.0.8",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "supunfernando-vip-baileys"
+      },
+      "vulnerable_version_range": "= 0.0.9",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "supunfernando-vip-baileys"
+      },
+      "vulnerable_version_range": "= 0.0.10",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
