@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-19): 2585 entries, 2676 sources, 824 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-19): 2333 entries, 2424 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -132,9 +132,6 @@ CVE-2022-32793
 CVE-2022-41082
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2022-51027
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2023-22894
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-22894
@@ -150,9 +147,6 @@ CVE-2023-43472
 CVE-2023-45648
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r6j3-px5g-cq3x
-CVE-2023-4617
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2023-51409
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -219,13 +213,7 @@ CVE-2024-38474
 CVE-2024-50498
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-36p8-9jxx-p4v9
-CVE-2024-50526
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2024-51791
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2024-51793
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2024-53150
@@ -237,28 +225,16 @@ CVE-2024-53197
 CVE-2024-53822
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2024-54261
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2024-56145
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2024-56799
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2024-6387
   sources/zgzhang-regresshion   license unknown
                                 https://github.com/zgzhang/cve-2024-6387-poc
-CVE-2025-15660
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2025-22224
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2025-23209
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2025-27807
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2025-29927
@@ -288,19 +264,10 @@ CVE-2025-4576
 CVE-2025-46337
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8x27-jwjr-8545
-CVE-2025-48106
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2025-49060
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2025-49372
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
+CVE-2025-48572
+  sources/ghsa-4rw8-q5j6-vc96   license unknown
+                                https://github.com/advisories/GHSA-4rw8-q5j6-vc96
 CVE-2025-52691
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2025-53283
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2025-54236
@@ -312,24 +279,12 @@ CVE-2025-54249
 CVE-2025-55182
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fv66-9v8q-g76r
-CVE-2025-60206
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2025-60207
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2025-60235
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2025-61624
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2025-61624
-CVE-2025-61937
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2025-6327
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2025-63314
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -351,9 +306,6 @@ CVE-2026-0322
 CVE-2026-0342
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-p6w6-23f4-735x
-CVE-2026-0881
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-100105
   sources/googlesky-poc         license unknown
                                 https://github.com/googlesky/CVE-2026-100105
@@ -414,9 +366,6 @@ CVE-2026-101767
 CVE-2026-101808
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-101808
-CVE-2026-101813
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-101863
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/eusurvey-1.5.5-1.6-missing-authorization-via-bulkchange-endpoint
@@ -549,13 +498,7 @@ CVE-2026-103764
 CVE-2026-103780
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-103780
-CVE-2026-103782
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-103783
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-103788
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-103934
@@ -672,9 +615,6 @@ CVE-2026-105859
 CVE-2026-105899
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-105917
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-106013
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-106013
@@ -691,9 +631,6 @@ CVE-2026-106621
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-fg7m-h434-wj6q
 CVE-2026-106622
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-106624
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-106931
@@ -717,9 +654,6 @@ CVE-2026-107904
 CVE-2026-108122
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3pcv-fhfc-52gf
-CVE-2026-108183
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-108390
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-r9q4-pmcm-5qqf
@@ -742,12 +676,6 @@ CVE-2026-109445
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-p5rf-8gq7-44jf
 CVE-2026-109469
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-109480
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-109490
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-109516
@@ -852,16 +780,7 @@ CVE-2026-111357
 CVE-2026-111497
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-111497
-CVE-2026-111505
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-111506
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-111507
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-111545
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-111547
@@ -899,9 +818,6 @@ CVE-2026-112816
 CVE-2026-113425
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-113425
-CVE-2026-113497
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-113580
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8fg5-vfp7-7h9g
@@ -911,9 +827,6 @@ CVE-2026-113774
 CVE-2026-113780
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-113780
-CVE-2026-113824
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-114202
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-114202
@@ -965,16 +878,10 @@ CVE-2026-114938
                                 https://github.com/ikow/java4shell-poc
   sources/r3dvei1-kit           MIT  Copyright (c) 2026 java4shell contributors
                                 https://github.com/r3dvei1/java4shell
-CVE-2026-115283
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-115290
   sources/googlesky-poc         license unknown
                                 https://github.com/googlesky/CVE-2026-115290
 CVE-2026-115550
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-115555
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-115560
@@ -994,9 +901,6 @@ CVE-2026-115731
 CVE-2026-115770
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/pocket-id/pocket-id/security-advisories/GHSA-rm8c-2cv8-jwf6
-CVE-2026-115867
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-115873
   sources/cveforge-poc          license unknown
                                 https://github.com/cveForge/CVE-2026-115873
@@ -1008,12 +912,6 @@ CVE-2026-115893
 CVE-2026-115899
   sources/cveforge-poc          license unknown
                                 https://github.com/cveForge/CVE-2026-115899
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-115900
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-115901
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-115935
@@ -1034,28 +932,13 @@ CVE-2026-116366
 CVE-2026-116386
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-33r3-mmgj-jpmc
-CVE-2026-116411
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-116417
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-116440
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-116441
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-116442
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-116442
 CVE-2026-116443
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-116446
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-116447
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-116448
@@ -1087,18 +970,12 @@ CVE-2026-116779
 CVE-2026-116852
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-pqqr-8pmv-5qrf
-CVE-2026-116953
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-117574
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4c29-j43w-vg8g
 CVE-2026-117593
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-117593
-CVE-2026-117659
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-117691
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c85j-3hq2-q6wj
@@ -1111,12 +988,6 @@ CVE-2026-118235
 CVE-2026-118264
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/labstack/echo/security-advisories/GHSA-cxf3-9h37-7rr8
-CVE-2026-118285
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-118286
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-118375
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1165,9 +1036,6 @@ CVE-2026-119071
 CVE-2026-119075
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f92p-rvh5-3x75
-CVE-2026-119106
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-119145
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/frappe/frappe/security-advisories/GHSA-9pp9-wgp9-3p3j
@@ -1230,16 +1098,7 @@ CVE-2026-120232
 CVE-2026-120281
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-120285
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-120292
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-120307
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-120382
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-120506
@@ -1257,18 +1116,12 @@ CVE-2026-120556
 CVE-2026-120601
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-120681
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-120704
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/geoserver/geoserver/security-advisories/GHSA-wc3v-48j7-xf57
 CVE-2026-120705
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/geoserver/geoserver/security-advisories/GHSA-39mw-5chv-jh47
-CVE-2026-120722
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-120844
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7mfr-2gjx-xqcx
@@ -1281,15 +1134,6 @@ CVE-2026-120967
 CVE-2026-120993
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-120993
-CVE-2026-121016
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-121017
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-121018
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-121265
   sources/googlesky-poc         license unknown
                                 https://github.com/googlesky/CVE-2026-121265
@@ -1326,18 +1170,9 @@ CVE-2026-121606
 CVE-2026-121607
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-121609
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-121613
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-121653
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-121653
-CVE-2026-121805
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-121810
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-121810
@@ -1346,18 +1181,9 @@ CVE-2026-121827
                                 https://github.com/fankh/vulnerability-poc
   sources/ostorlab-article      license unknown
                                 https://blog.ostorlab.co/manageengine-applications-manager-rce-cve-2026-121827.html
-CVE-2026-121835
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-121887
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121887
-CVE-2026-121889
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-121892
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-121894
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121894
@@ -1385,9 +1211,6 @@ CVE-2026-121913
 CVE-2026-121952
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-121953
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-121966
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-121966
@@ -1407,9 +1230,6 @@ CVE-2026-122247
   sources/ghsa-advisory         license unknown
                                 https://github.com/Budibase/budibase/security/advisories/GHSA-25qc-m4pw-2w8r
 CVE-2026-122304
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-122311
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-122313
@@ -1458,12 +1278,6 @@ CVE-2026-123266
 CVE-2026-123270
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-123270
-CVE-2026-123280
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-123340
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-123488
   sources/fixedbyreboot         MIT  Copyright (c) 2026 fixedbyreboot
                                 https://github.com/fixedbyreboot/CVE-2026-123488-POC
@@ -1473,9 +1287,6 @@ CVE-2026-123633
 CVE-2026-123634
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-123634
-CVE-2026-123637
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-123640
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-123640
@@ -1500,12 +1311,6 @@ CVE-2026-123800
 CVE-2026-123807
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4xm8-rg9h-jhq2
-CVE-2026-123831
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-123832
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-123886
   sources/googlesky-spel        MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-123886
@@ -1573,9 +1378,6 @@ CVE-2026-124194
                                 https://github.com/ghost-bx1/cve-2026-124194-outlook-ntlm-hash-leak
   sources/llcforge-poc          license unknown
                                 https://github.com/llcforge/CVE-2026-124194
-CVE-2026-124284
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-124286
   sources/cna-erlef             license unknown
                                 https://cna.erlef.org/cves/CVE-2026-124286.html
@@ -1620,9 +1422,6 @@ CVE-2026-125060
 CVE-2026-125061
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-125085
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-125160
   sources/typo3-advisory        license unknown
                                 https://typo3.org/security/advisory/typo3-core-sa-2026-029
@@ -1649,24 +1448,12 @@ CVE-2026-125423
 CVE-2026-125615
   sources/sixapart-advisory     license unknown
                                 https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html
-CVE-2026-125618
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-125670
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-125682
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-125684
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-125690
   sources/teamviewer-advisory   license unknown
                                 https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
-CVE-2026-125692
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-125742
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/7-zip-before-26.06-heap-out-of-bounds-write-via-lzx-decoder-in-cab-extraction
@@ -1776,9 +1563,6 @@ CVE-2026-126837
 CVE-2026-126910
   sources/abraxas-maglev-stale  AGPL-3.0
                                 https://github.com/abraxas/chrome-v8-maglev-literal-stale
-CVE-2026-126924
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-126937
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-126937
@@ -1823,9 +1607,6 @@ CVE-2026-127227
 CVE-2026-127238
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mc88-35h7-55mx
-CVE-2026-127277
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-127507
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vq44-xm2j-h6g2
@@ -1856,9 +1637,6 @@ CVE-2026-128875
 CVE-2026-128876
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-128877
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-128915
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1868,19 +1646,10 @@ CVE-2026-128981
 CVE-2026-129024
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-129039
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-129043
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-129048
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-129056
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-129073
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-129110
@@ -1997,12 +1766,6 @@ CVE-2026-129519
 CVE-2026-129557
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r2mw-hw5r-fr72
-CVE-2026-129784
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-129794
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-129796
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2019,9 +1782,6 @@ CVE-2026-129968
                                 https://cert.pl/en/posts/2026/11/CVE-2026-129968
   sources/prestashield-psv-2026-0001  license unknown
                                 https://www.prestashield.com/en/vulnerabilities/psv-2026-0001/
-CVE-2026-129975
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-129986
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2041,9 +1801,6 @@ CVE-2026-130001
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-130001
 CVE-2026-130010
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-130151
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-130154
@@ -2100,25 +1857,13 @@ CVE-2026-130526
 CVE-2026-130587
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-130587
-CVE-2026-130609
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-130636
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-130636
 CVE-2026-130648
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-130648
-CVE-2026-130735
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-130747
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-130754
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-130756
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-130759
@@ -2166,9 +1911,6 @@ CVE-2026-130886
 CVE-2026-130900
   sources/lenovo-advisory       license unknown
                                 https://iknow.lenovo.com.cn/detail/443377
-CVE-2026-131199
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-131200
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2179,9 +1921,6 @@ CVE-2026-131203
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-131209
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-131210
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-131215
@@ -2208,25 +1947,10 @@ CVE-2026-131258
 CVE-2026-131260
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-131261
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-131263
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-131269
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-131270
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-131271
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-131282
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-131287
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-131293
@@ -2244,9 +1968,6 @@ CVE-2026-131304
 CVE-2026-131305
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-13136
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-131524
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8hh4-j897-p7qc
@@ -2259,22 +1980,10 @@ CVE-2026-131701
 CVE-2026-131705
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-131707
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-131750
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-131754
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-131782
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-131795
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-131817
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-131827
@@ -2330,9 +2039,6 @@ CVE-2026-132231
 CVE-2026-132232
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-132233
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-132234
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2345,19 +2051,10 @@ CVE-2026-132622
 CVE-2026-132660
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-3p3c-5pxp-xrr7
-CVE-2026-132802
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-132803
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-132804
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-132807
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-132808
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-132825
@@ -2365,9 +2062,6 @@ CVE-2026-132825
                                 https://github.com/evenomn/CVE-2026-132825
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-132825
-CVE-2026-132877
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-132891
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2377,13 +2071,7 @@ CVE-2026-132892
 CVE-2026-132903
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-132906
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-132907
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-132909
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-132913
@@ -2392,46 +2080,16 @@ CVE-2026-132913
 CVE-2026-132914
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-132917
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133015
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133016
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-133017
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-133018
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133019
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133027
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133080
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-133083
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133086
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133087
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-133089
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-133091
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133092
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-133095
@@ -2535,15 +2193,6 @@ CVE-2026-133349
                                 https://api.github.com/advisories/GHSA-q4hw-97mq-px54
   sources/mysites-guru-edocman  license unknown
                                 https://mysites.guru/blog/edocman-unauthenticated-vulnerabilities-disclosure/
-CVE-2026-133442
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133453
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133462
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-133464
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-133464
@@ -2594,9 +2243,6 @@ CVE-2026-133680
 CVE-2026-133842
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/flatpak/flatpak/security-advisories/GHSA-p4mw-6jfq-r82r
-CVE-2026-133867
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-133874
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2620,18 +2266,6 @@ CVE-2026-133971
 CVE-2026-133972
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-133972
-CVE-2026-133973
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133974
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133975
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-133976
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-133985
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2662,9 +2296,6 @@ CVE-2026-134253
 CVE-2026-134258
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-134262
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-134282
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2675,9 +2306,6 @@ CVE-2026-134292
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-134293
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-134295
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-134300
@@ -2713,9 +2341,6 @@ CVE-2026-134448
 CVE-2026-134451
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-134452
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-13447
   sources/abraxas-poc           AGPL-3.0
                                 https://github.com/abraxas/CVE-2026-13447
@@ -2731,28 +2356,10 @@ CVE-2026-134643
 CVE-2026-134654
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-134705
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-134708
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-134716
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-134753
   sources/vulnsvnc-dsniff       license unknown
                                 https://github.com/VulnSVNC/CVE-2026-134753
 CVE-2026-134803
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-134804
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-134814
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-134815
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-134824
@@ -2778,9 +2385,6 @@ CVE-2026-134882
 CVE-2026-134963
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/wpmastertoolkit/vulnerability/wordpress-wpmastertoolkit-plugin-2-26-1-arbitrary-code-execution-vulnerability-2?_s_id=cve
-CVE-2026-134986
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-134987
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/wp-file-upload/vulnerability/wordpress-wordpress-file-upload-plugin-5-3-1-arbitrary-file-deletion-vulnerability?_s_id=cve
@@ -2818,22 +2422,13 @@ CVE-2026-135163
 CVE-2026-135164
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-135171
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-135174
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-135175
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/zitadel-4.19.5-before-4.20.3-account-takeover-via-x-zitadel-public-host-header
-CVE-2026-135202
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-135208
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-135211
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-135279
@@ -2926,15 +2521,6 @@ CVE-2026-135968
                                 https://github.com/fankh/vulnerability-poc
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/themarketer/vulnerability/wordpress-themarketer-plugin-1-5-9-arbitrary-file-upload-vulnerability
-CVE-2026-136043
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-136113
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-136115
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-136126
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-7xqf-pp5p-rf5w
@@ -2967,9 +2553,6 @@ CVE-2026-136411
 CVE-2026-136412
   sources/ghsa-advisory         license unknown
                                 https://github.com/openresty/stream-lua-nginx-module/security/advisories/GHSA-q6cp-77cr-6x4f
-CVE-2026-136434
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-136441
   sources/zdi-advisory          license unknown
                                 https://www.zerodayinitiative.com/advisories/ZDI-26-1067/
@@ -3051,42 +2634,6 @@ CVE-2026-137199
 CVE-2026-137278
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-137278
-CVE-2026-137285
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137286
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137287
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137288
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137289
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137290
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137291
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137292
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137293
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137294
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137295
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137296
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-137305
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-137305
@@ -3147,9 +2694,6 @@ CVE-2026-137526
 CVE-2026-137536
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/ToolJet/ToolJet/security-advisories/GHSA-7g4q-wmw6-7r36
-CVE-2026-137544
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-137550
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3165,12 +2709,6 @@ CVE-2026-137585
 CVE-2026-13768
   sources/j4ck-poc              license unknown
                                 https://github.com/J4ck3LSyN-Gen2/CVE-2026-13768
-CVE-2026-137704
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-137706
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-137721
   sources/mitel-misa-2026-0013  license unknown
                                 https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0013
@@ -3464,9 +3002,6 @@ CVE-2026-141343
 CVE-2026-141353
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-141455
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-141471
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/cesanta/mongoose/security-advisories/GHSA-wv74-vfp5-x4cp
@@ -3503,15 +3038,6 @@ CVE-2026-142118
 CVE-2026-142119
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-142119
-CVE-2026-142150
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-142154
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-142155
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-142181
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3550,13 +3076,7 @@ CVE-2026-142383
 CVE-2026-142388
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mr83-hpf2-mq2c
-CVE-2026-142475
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-142487
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-142488
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-142489
@@ -3745,9 +3265,6 @@ CVE-2026-145061
 CVE-2026-145062
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-hg84-q73q-5p33
-CVE-2026-14512
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-145157
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-j5gg-hxv4-74gm
@@ -4032,9 +3549,6 @@ CVE-2026-147801
 CVE-2026-147802
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/karanhudia/borg-ui/security-advisories/GHSA-5gq9-m24g-rxw5
-CVE-2026-14804
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-148488
   sources/launchpad-repro       license unknown
                                 https://launchpadlibrarian.net/883729339/F-135-repro.sh
@@ -4101,9 +3615,6 @@ CVE-2026-149138
 CVE-2026-149139
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/AlchemyCMS/alchemy_cms/security-advisories/GHSA-7m4x-9j76-7pcp
-CVE-2026-14914
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-149140
   sources/sglang-issue-54626    license unknown
                                 https://github.com/sgl-project/sglang/issues/54626
@@ -4304,9 +3815,6 @@ CVE-2026-151623
 CVE-2026-151754
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8xmx-7x96-g4qg
-CVE-2026-15176
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-151883
   sources/ghsa-hcmg-76vw-8c4v   license unknown
                                 https://github.com/BaaRai/ARTEX/security/advisories/GHSA-hcmg-76vw-8c4v
@@ -4379,9 +3887,6 @@ CVE-2026-152634
 CVE-2026-152638
   sources/ghsa-advisory         license unknown
                                 https://github.com/EDM115/unzip-bot/security/advisories/GHSA-wvf6-7w7w-mf27
-CVE-2026-15266
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-152952
   sources/ghsa-advisory         license unknown
                                 https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-cf68-pxw7-c8fr
@@ -4445,6 +3950,12 @@ CVE-2026-155218
 CVE-2026-155219
   sources/vuln-1-report         license unknown
                                 https://github.com/vuln-1/vuln/blob/main/Linksys/MX6200_V1.0.14.216738/report-1.md
+CVE-2026-155911
+  sources/quarkslab-linkpi-enc1  license unknown
+                                https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html
+CVE-2026-155912
+  sources/quarkslab-linkpi-enc1  license unknown
+                                https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4475,9 +3986,6 @@ CVE-2026-16872
 CVE-2026-16903
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-c6cw-cvvr-xq54
-CVE-2026-16913
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-16943
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-16943
@@ -4538,12 +4046,6 @@ CVE-2026-17502
 CVE-2026-17561
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-17561
-CVE-2026-18155
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-18168
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-18199
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-18199
@@ -4577,24 +4079,12 @@ CVE-2026-18692
 CVE-2026-18832
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-18832
-CVE-2026-18919
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-18949
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-18949
 CVE-2026-18963
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/CVE-2026-18963
-CVE-2026-19214
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-19215
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-19216
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-19291
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-19291
@@ -4634,24 +4124,12 @@ CVE-2026-19868
 CVE-2026-20045
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-20093
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-20127
   sources/cisco-sa-sdwan-rpa    license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk
 CVE-2026-20131
   sources/sak110-poc            license unknown
                                 https://github.com/sak110/CVE-2026-20131
-CVE-2026-20160
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-20272
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-20303
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-20320
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-bworks-xxe-uwUd7CEt
@@ -4667,9 +4145,6 @@ CVE-2026-21607
   sources/atlassian-advisory    license unknown
                                 https://confluence.atlassian.com/pages/viewpage.action?pageId=1874690748
 CVE-2026-21962
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-22172
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-22308
@@ -4711,24 +4186,9 @@ CVE-2026-25289
 CVE-2026-25856
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-w8vj-qcv3-4w36
-CVE-2026-27544
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-28391
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-28446
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-4rj2-gpmh-qq5x
-CVE-2026-28466
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-28470
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-28474
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-29059
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-29059
@@ -4738,9 +4198,6 @@ CVE-2026-3059
 CVE-2026-3060
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-xmq5-469h-5mwf
-CVE-2026-30741
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-30956
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r5v6-2599-9g3m
@@ -4762,9 +4219,6 @@ CVE-2026-32563
 CVE-2026-32760
   sources/kittysploit-filebrowser-privesc  MIT
                                 https://github.com/SIA-IOTechnology/Kittysploit-framework
-CVE-2026-32913
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-32916
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-xw77-45gv-p728
@@ -4820,9 +4274,6 @@ CVE-2026-33309
 CVE-2026-33453
   sources/jonathan1010-poc      license unknown
                                 https://github.com/Jonathan1010/CVE-2026-33453
-CVE-2026-33579
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-33789
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-6wm5-v698-ppc6
@@ -4899,9 +4350,6 @@ CVE-2026-43284
 CVE-2026-43499
   sources/rubnet-ghostlock      license unknown
                                 https://github.com/rubnet/ghostlock-RMX3031
-CVE-2026-43631
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-43632
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4997,9 +4445,6 @@ CVE-2026-49990
 CVE-2026-50240
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-xgwg-gwg9-92cx
-CVE-2026-50691
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-52910
   sources/kernel-reuseport-fix  license unknown
                                 https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb
@@ -5024,24 +4469,12 @@ CVE-2026-54121
 CVE-2026-54143
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-f46p-6vf9-64mm
-CVE-2026-54145
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-54146
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-54384
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-gx2r-4x57-mvww
-CVE-2026-54525
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-54856
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rxfj-66h4-qpp6
-CVE-2026-5490
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-55107
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-7pwq-q9jf-539h
@@ -5057,9 +4490,6 @@ CVE-2026-55681
 CVE-2026-56164
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-hc2f-r46j-4w6x
-CVE-2026-56165
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-56660
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-56660
@@ -5103,9 +4533,6 @@ CVE-2026-58222
 CVE-2026-58256
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-58256
-CVE-2026-58275
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-58400
   sources/cyberuser-hash-geonetwork-rce  license unknown
                                 https://github.com/Cyberuser-hash/CVE-2026-63219
@@ -5160,9 +4587,6 @@ CVE-2026-59415
 CVE-2026-59417
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mqpw-fvvg-55qf
-CVE-2026-59543
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-59567
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-59567
@@ -5182,9 +4606,6 @@ CVE-2026-59831
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8cg3-r6g9-fpg2
 CVE-2026-59988
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-60112
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-60137
@@ -5215,24 +4636,6 @@ CVE-2026-61798
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-61808
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-61991
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-61998
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-62011
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-62013
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-62014
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-62017
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-62018
@@ -5324,15 +4727,9 @@ CVE-2026-63626
 CVE-2026-63631
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r7g8-78wq-m666
-CVE-2026-63688
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-63766
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/gpt-sovits-20250606v2pro-os-command-injection-via-webui-py
-CVE-2026-6460
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-64670
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/walinejs/waline/security-advisories/GHSA-crj3-q72p-ggqm
@@ -5351,21 +4748,12 @@ CVE-2026-64855
 CVE-2026-65091
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65091
-CVE-2026-65093
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-65094
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-65136
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65136
 CVE-2026-65320
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-f27m-m9m6-cf77
-CVE-2026-65548
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-65571
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65571
@@ -5411,9 +4799,6 @@ CVE-2026-66784
 CVE-2026-66803
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-67074
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-67191
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5421,15 +4806,6 @@ CVE-2026-67206
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-67208
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-67269
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-67273
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-67351
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-67547
@@ -5480,21 +4856,9 @@ CVE-2026-69178
 CVE-2026-69179
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7wwv-x6mc-pxqx
-CVE-2026-69180
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-69899
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-70193
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-70229
   sources/oosh4rpzoo-cve-2026-70229  license unknown
                                 https://github.com/oOSH4rpZOo/CVE-2026-70229
-CVE-2026-70305
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-70458
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-70458
@@ -5537,9 +4901,6 @@ CVE-2026-71152
 CVE-2026-71155
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71155
-CVE-2026-71164
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-71166
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71166
@@ -5555,9 +4916,6 @@ CVE-2026-71470
 CVE-2026-71481
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-71481
-CVE-2026-71499
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-71550
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5624,46 +4982,10 @@ CVE-2026-73680
 CVE-2026-73695
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2m4-55x5-x967
-CVE-2026-73702
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-73841
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-73842
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73865
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73866
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73905
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73912
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73916
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73917
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73920
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73921
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73922
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73924
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-73930
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-73939
@@ -5675,9 +4997,6 @@ CVE-2026-73969
 CVE-2026-74127
   sources/google-ghsa-74127     license unknown
                                 https://github.com/google/security-research/security/advisories/GHSA-7g3h-59cw-27vf
-CVE-2026-75119
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-75149
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-75149
@@ -5759,9 +5078,6 @@ CVE-2026-76536
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-76538
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-76540
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-76544
@@ -5848,9 +5164,6 @@ CVE-2026-77315
 CVE-2026-77326
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-77355
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-77359
   sources/ghsa-77359            license unknown
                                 https://github.com/datalayer/jupyter-mcp-server/security/advisories/GHSA-9x8x-crjq-g64h
@@ -5890,9 +5203,6 @@ CVE-2026-77526
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-hgjx-r89m-m7v4
 CVE-2026-77537
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-77550
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-77554
@@ -5952,9 +5262,6 @@ CVE-2026-79800
 CVE-2026-79954
   sources/starsec-article       license unknown
                                 https://starsec.io/en/blog/cve-2026-79954-cryptolib-sdls-downgrade
-CVE-2026-80188
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-80325
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-80325
@@ -5964,9 +5271,6 @@ CVE-2026-80326
 CVE-2026-80453
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-80453
-CVE-2026-80466
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-80472
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-80472
@@ -6029,12 +5333,6 @@ CVE-2026-82952
 CVE-2026-82994
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-82995
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-83020
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-83363
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83363
@@ -6080,9 +5378,6 @@ CVE-2026-84236
 CVE-2026-84273
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-84295
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-84454
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/PicPeak/picpeak/security-advisories/GHSA-qxfx-4493-4v8f
@@ -6107,9 +5402,6 @@ CVE-2026-84984
 CVE-2026-85018
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-85027
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-85035
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85035
@@ -6117,9 +5409,6 @@ CVE-2026-85101
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85101
 CVE-2026-85228
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-85253
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-85259
@@ -6467,24 +5756,12 @@ CVE-2026-91550
 CVE-2026-91563
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91563
-CVE-2026-91570
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-91579
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-w2w2-v578-fc43
-CVE-2026-91583
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-91585
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-91610
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91610
-CVE-2026-91618
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-91622
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91622
@@ -6584,25 +5861,10 @@ CVE-2026-92950
 CVE-2026-92951
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-92953
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-92954
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
-CVE-2026-92955
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-92956
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-92957
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-92958
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-92960
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-92982
@@ -6614,12 +5876,6 @@ CVE-2026-93088
 CVE-2026-93328
   sources/sustilliano-gate      MIT OR Apache-2.0
                                 https://github.com/sustilliano/cve-2026-93328-gate
-CVE-2026-93356
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-93361
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-93449
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-93449
@@ -6629,9 +5885,6 @@ CVE-2026-93479
 CVE-2026-93584
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-93584
-CVE-2026-93585
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-93639
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-93639
@@ -6662,9 +5915,6 @@ CVE-2026-93675
 CVE-2026-93698
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-93698
-CVE-2026-93700
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-94290
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-94290
@@ -6689,9 +5939,6 @@ CVE-2026-94598
 CVE-2026-95517
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-95517
-CVE-2026-95643
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
 CVE-2026-95645
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -6699,9 +5946,6 @@ CVE-2026-95778
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-95778
 CVE-2026-95787
-  sources/fankh-poc             Apache-2.0
-                                https://github.com/fankh/vulnerability-poc
-CVE-2026-95793
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-95857
