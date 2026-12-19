@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（669）
+# 運行環境 / 框架 / 瀏覽器（663）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (669)
+### 運行環境 / 框架 / 瀏覽器 (663)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,6 @@
 | [CVE-2026-133254](../entries/2026/130000/CVE-2026-133254) | IntelliJ IDEA | 3.1 8.3 (JetBrains) | IntelliJ IDEA before 2026.3, 2026.2.4 | 2026.3 / 2026.2.4 |
 | [CVE-2026-130886](../entries/2026/130000/CVE-2026-130886) | @fastify/reply-from | 3.1 8.2 (GHSA) | @fastify/reply-from 12.8.1-12.8.3 | 12.8.4 |
 | [CVE-2026-92937](../entries/2026/090000/CVE-2026-92937) | vm2 | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | vm2 3.11.6 | 3.11.7 |
-| [CVE-2026-0881](../entries/2026/000000/CVE-2026-0881) | Firefox | 3.1 10.0 (Mozilla) | Firefox <147, Thunderbird <147 | Firefox 147 / Thunderbird 147 (MFSA2026-01) |
 | [CVE-2026-92940](../entries/2026/090000/CVE-2026-92940) | vm2 | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | vm2 3.11.3-3.11.6 | 3.11.7 |
 | [CVE-2026-92941](../entries/2026/090000/CVE-2026-92941) | vm2 | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | vm2 3.11.3-<3.11.7 | 3.11.7 |
 | [CVE-2026-92946](../entries/2026/090000/CVE-2026-92946) | vm2 | 3.1 10.0 (VulnCheck); 4.0 10.0 (VulnCheck) | vm2 before 3.11.7 | 3.11.7 |
@@ -74,7 +73,6 @@
 | [CVE-2026-103119](../entries/2026/100000/CVE-2026-103119) | Apache Tomcat | 3.1 9.1 (NVD) | Apache Tomcat 11.0.0-M25 to 11.0.26 | 11.0.27 |
 | [CVE-2026-133528](../entries/2026/130000/CVE-2026-133528) | BeamNG.drive | 4.0 9.3 (VulnCheck); 3.1 8.6 (VulnCheck) | BeamNG.drive <0.40.6 | 0.40.6 |
 | [CVE-2026-127064](../entries/2026/120000/CVE-2026-127064) | @fastify/reply-from | 3.1 8.2 (OpenJSF) | @fastify/reply-from <12.8.4 | 12.8.4 |
-| [CVE-2026-117659](../entries/2026/110000/CVE-2026-117659) | InfoScan | 4.0 8.5 (CISA); 3.1 8.1 (CISA) | Dorsett Controls InfoScan <=1.45.0 | 1.46 |
 | [CVE-2026-129496](../entries/2026/120000/CVE-2026-129496) | PHP | 4.0 9.2 (PHP Group) | PHP 8.2 <8.2.36 / 8.3 <8.3.37 / 8.4 <8.4.28 / 8.5 <8.5.13 | 8.2.36 / 8.3.37 / 8.4.28 / 8.5.13 |
 | [CVE-2026-129474](../entries/2026/120000/CVE-2026-129474) | PHP | 4.0 9.2 (PHP Group) | PHP 8.5.0–<8.5.13 | 8.5.13 |
 | [CVE-2026-126714](../entries/2026/120000/CVE-2026-126714) | PHP | 4.0 9.2 (PHP Group) | PHP 8.2 <8.2.36 / 8.3 <8.3.37 / 8.4 <8.4.28 / 8.5 <8.5.13 | 8.2.36 / 8.3.37 / 8.4.28 / 8.5.13 |
@@ -143,7 +141,6 @@
 | [CVE-2026-105802](../entries/2026/100000/CVE-2026-105802) 📄 | Git LFS | 4.0 8.6 (GitHub_M) | Git LFS 0.6.0–3.8.0 | 3.8.1 |
 | [CVE-2026-129125](../entries/2026/120000/CVE-2026-129125) | C-Kermit | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | C-Kermit 6.0.192 before 11.1.515 | 11.1.515 |
 | [CVE-2026-54525](../entries/2026/050000/CVE-2026-54525) | Markdown Preview Enhanced | 3.1 8.8 (GitHub_M) | Markdown Preview Enhanced < 0.8.28 | 0.8.28 |
-| [CVE-2024-56799](../entries/2024/050000/CVE-2024-56799) | simofa | 3.1 10.0 (GitHub_M) | simofa < 0.2.7 | 0.2.7 |
 | [CVE-2026-69100](../entries/2026/060000/CVE-2026-69100) 📄 | LAMP | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LAMP ≤ 5.6.2 | commit 84b0c27 |
 | [CVE-2026-71074](../entries/2026/070000/CVE-2026-71074) 📄 | Oracle Helidon | 3.1 9.8 (Oracle) | Oracle Helidon 1.0.0–1.4.19、3.0.0–3.2.17 | unknown |
 | [CVE-2026-137907](../entries/2026/130000/CVE-2026-137907) | FFmpeg | 4.0 8.5 (AISLE); 3.1 7.8 (AISLE) | FFmpeg 3.0–< 8.1.3 | 8.1.3 |
@@ -270,9 +267,6 @@
 | [CVE-2026-103383](../entries/2026/100000/CVE-2026-103383) 📄 | Eclipse MWE | 3.1 9.1 (134c704f-9b21-4f2e-91b3-4a467353bcc0) | Eclipse MWE through 2.27.0 | 2.28.0 |
 | [CVE-2026-129784](../entries/2026/120000/CVE-2026-129784) | httpx | 3.1 8.5 (JFrog) | httpx 1.9.0 | 1.9.1 |
 | [CVE-2026-140008](../entries/2026/140000/CVE-2026-140008) 📄 | minimatch | 4.0 8.7 (GHSA) | minimatch >= 11.0.0, <= 11.0.6 | 11.0.7 |
-| [CVE-2026-121016](../entries/2026/120000/CVE-2026-121016) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
-| [CVE-2026-121017](../entries/2026/120000/CVE-2026-121017) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
-| [CVE-2026-121018](../entries/2026/120000/CVE-2026-121018) | CODESYS Visualization | 4.0 8.6 (info@cert.vde.com); 3.1 8.8 (info@cert.vde.com) | CODESYS Visualization >= 3.0.0.0, < 4.11.0.0 | 4.11.0.0 |
 | [CVE-2026-141353](../entries/2026/140000/CVE-2026-141353) | NASA Trick Simulation Environment | 4.0 10.0 (security-advisories@github.com); 3.1 10.0 (security-advisories@github.com) | Trick Simulation Environment < 25.1.0 | 25.1.0 |
 | [CVE-2026-133442](../entries/2026/130000/CVE-2026-133442) | Hibernate ORM | 3.1 8.8 (psirt@us.ibm.com) | Hibernate ORM 7.0.0.Beta2–7.2.25.Final、7.3.0.CR1–7.4.16.Final、8.0.0.Alpha1–8.0.0.CR1 | 未載明（IBM 通告 node/7297919；緩解：升級，或在 7.x 關 hibernate.query.hql.json_functions_enabled，預設即 false） |
 | [CVE-2026-65093](../entries/2026/060000/CVE-2026-65093) | NVIDIA OpenShell | 3.1 9.9 (psirt@nvidia.com) | NVIDIA OpenShell for Linux（未載明版本範圍） | 未載明（見 NVIDIA 通告 5872） |

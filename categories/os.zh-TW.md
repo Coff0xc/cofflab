@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（228）
+# 作業系統 / 系統 / DevOps（220）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (228)
+### 作業系統 / 系統 / DevOps (220)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,6 @@
 | [CVE-2026-126088](../entries/2026/120000/CVE-2026-126088) | OpenPLC Runtime | 4.0 9.2 (CISA); 3.1 8.1 (CISA) | OpenPLC Runtime <=4.2.4 | 4.3.0 |
 | [CVE-2026-111760](../entries/2026/110000/CVE-2026-111760) | Git | 3.1 8.0 (GHSA) | Git 2.50.2、2.51.3、2.52.1、2.53.1、2.54.1、2.55.1、2.56.1 之前版本 | 2.50.2、2.51.3、2.52.1、2.53.1、2.54.1、2.55.1、2.56.1 |
 | [CVE-2026-97631](../entries/2026/090000/CVE-2026-97631) | EDK II | 4.0 9.5 (TianoCore); 3.1 8.8 (Red Hat) | TianoCore EDK II NetworkPkg UefiPxeBcDxe（edk2-stable202608 及更早） | 上游主線 PR #13200/#13302（2026-10-15 合併）；Red Hat RHSA-2026:96240 |
-| [CVE-2026-120382](../entries/2026/120000/CVE-2026-120382) | Synology DiskStation Manager | 3.1 9.8 (Synology) | DSM before 7.1.1-42962-10 / 7.2.1-69057-14 / 7.2.2-72806-11 / 7.3.2-86009-6 / 7.4.1-90080-2 | 7.4.1-90080-2 / 7.3.2-86009-6 |
 | [CVE-2026-77873](../entries/2026/070000/CVE-2026-77873) | Lenovo System Update | 4.0 7.0 (Lenovo); 3.1 7.3 (Lenovo) | Lenovo System Update for Windows, tested on 5.08.04.85 | Lenovo System Update 修復版本（LEN-232748） |
 | [CVE-2026-77882](../entries/2026/070000/CVE-2026-77882) | Lenovo System Update | 4.0 8.5 (Lenovo); 3.1 7.8 (Lenovo) | Lenovo System Update for Windows, tested on 5.08.04.85 | Lenovo System Update 修復版本（LEN-232748） |
 | [CVE-2026-99320](../entries/2026/090000/CVE-2026-99320) | Linux kernel (IPv6 raw sockets) | 3.1 7.0 (Linux kernel) | Linux kernel with VRF IPv6 output (exploit tuned to kernel 6.1.0-staleroute config) | 上游修復提交 66dfb2cacda7 |
@@ -91,7 +90,6 @@
 | [CVE-2026-111094](../entries/2026/110000/CVE-2026-111094) 📄 | JetBrains TeamCity | 3.1 9.8 (NVD); 3.1 8.1 (JetBrains) | TeamCity before 2026.2 / 2026.1.4 / 2025.11.8 | 2026.2 / 2026.1.4 / 2025.11.8 |
 | [CVE-2026-113780](../entries/2026/110000/CVE-2026-113780) 📄 | ESP-IDF | 3.1 9.3 (GHSA) | ESP-IDF 5.5.5、6.0.0–6.0.3、6.1.0（ESP32-C5、ESP32-C6、ESP32-C61、ESP32-H2） | 5.5.6；6.0.4、6.1.1（已排定） |
 | [CVE-2026-122304](../entries/2026/120000/CVE-2026-122304) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.17.0 至 1.19.2 之前版本 | 1.19.2 |
-| [CVE-2026-122311](../entries/2026/120000/CVE-2026-122311) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.16.0 至 1.19.2 之前版本 | 1.19.2 |
 | [CVE-2026-122313](../entries/2026/120000/CVE-2026-122313) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.17.0 至 1.19.2 之前版本 | 1.19.2 |
 | [CVE-2026-123831](../entries/2026/120000/CVE-2026-123831) | JetBrains CLion | 3.1 9.6 (JetBrains) | JetBrains CLion 2026.2 之前版本、2026.1.4 之前版本 | 2026.2 / 2026.1.4 |
 | [CVE-2026-123832](../entries/2026/120000/CVE-2026-123832) | JetBrains CLion | 3.1 9.6 (JetBrains) | JetBrains CLion 2026.2 之前版本 | 2026.2 |
@@ -131,7 +129,6 @@
 | [CVE-2026-25289](../entries/2026/020000/CVE-2026-25289) 📄 | Snapdragon | 3.1 9.6 (qualcomm) | Snapdragon 多款平臺（見通告） |  |
 | [CVE-2026-54120](../entries/2026/050000/CVE-2026-54120) 📄 | Surface Management Services | 3.1 9.9 (microsoft) | Surface Management Services（影響版本見通告） |  |
 | [CVE-2026-130770](../entries/2026/130000/CVE-2026-130770) | Incus | 3.1 8.4 (VulnCheck); 4.0 9.2 (VulnCheck) | Incus before 7.6.0（NBD 伺服器，虛擬機器遷移與磁碟匯出） | 7.6.0 |
-| [CVE-2025-27807](../entries/2025/020000/CVE-2025-27807) | Samsung Exynos | 3.1 9.1 (NVD) | Samsung Exynos 980／990／850／1080／2100／1280／2200／1330／1380／1480／2400／1580／9110、W920／W930／W1000、Modem 5123／5300／5400 | unknown |
 | [CVE-2026-5490](../entries/2026/000000/CVE-2026-5490) | DriveLock | 3.0 8.8 (ZDI) | DriveLock 25.2.2.61370 | unknown |
 | [CVE-2026-67074](../entries/2026/060000/CVE-2026-67074) | BigFix AEX | 3.1 9.1 (HCL) | HCL BigFix AEX | unknown |
 | [CVE-2026-67269](../entries/2026/060000/CVE-2026-67269) | Container Storage Modules Operator | 3.1 9.9 (Dell) | Dell Container Storage Modules Operator < 1.18.0 | 1.18.0 |
@@ -166,8 +163,6 @@
 | [CVE-2026-124002](../entries/2026/120000/CVE-2026-124002) 📄 | XWEB EVO | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Copeland/Dixell XWEB EVO 5.2.3–5.7.0 之前版本 | 無修復版本（EOL 設備） |
 | [CVE-2026-92982](../entries/2026/090000/CVE-2026-92982) 📄 | Ansible Operator Plugins | 3.1 8.5 (Red Hat) | Ansible-based operators（Go/Helm operators 不受影響） | unknown |
 | [CVE-2026-140044](../entries/2026/140000/CVE-2026-140044) 📄 | busybox-extras-openrc | 4.0 8.7 (Fluid Attacks) | busybox-extras-openrc 1.38.0-r8 | 1.38.0-r9 |
-| [CVE-2026-105917](../entries/2026/100000/CVE-2026-105917) | RV3000 Log Monitor for VMware | 3.1 8.8 (Hitachi) | RV3000 Log Monitor for VMware (CIM) <98-09、RV3000 Log Monitor for VMware <97-05 | 98-09 / 97-05 |
-| [CVE-2026-115283](../entries/2026/110000/CVE-2026-115283) | BladeSymphony BS2500／BS500 Virtage | 3.1 8.8 (Hitachi) | BladeSymphony BS2500 02-02–02-76、BS500 01-01–02-76 |  |
 | [CVE-2026-50240](../entries/2026/050000/CVE-2026-50240) 📄 | OpenShift Pipelines-as-Code | 3.1 8.8 (Red Hat) | OpenShift Pipelines-as-Code ≤ v0.50.0 | 0.51.0、0.50.1、0.48.2、0.42.4 |
 | [CVE-2026-130319](../entries/2026/130000/CVE-2026-130319) 📄 | Velociraptor | 3.1 8.8 (Rapid7) | Velociraptor（具 NOTEBOOK_EDIT 權限者可呼叫未授權 VQL 外掛；修復提交 4040d81c，2026-11-18） |  |
 | [CVE-2026-142065](../entries/2026/140000/CVE-2026-142065) | FOG Project | 3.1 8.8 (GHSA) | FOG Project 1.5.10.2149 之前版本；1.6.0-alpha.980 至 1.6.0-beta.2765 之前版本 | 1.5.10.2149 / 1.6.0-beta.2765 |
@@ -175,7 +170,6 @@
 | [CVE-2026-13637](../entries/2026/010000/CVE-2026-13637) | Synology DSM Secure SignIn | 3.1 8.5 (Synology) | Secure SignIn Service before 1.1.7-0455 | 1.1.7-0455 |
 | [CVE-2026-136858](../entries/2026/130000/CVE-2026-136858) 🔥 | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity < 2026.3（2026.2.x < 2026.2.3；2026.1.x < 2026.1.7） | 2026.3／2026.2.3／2026.1.7 |
 | [CVE-2026-126924](../entries/2026/120000/CVE-2026-126924) | IBM AIX NIM | 3.1 8.8 (psirt@us.ibm.com) | IBM AIX 7.2、7.3 與 VIOS 4.1 | 未載明（IBM 通告 node/7298611） |
-| [CVE-2026-121835](../entries/2026/120000/CVE-2026-121835) | IBM AIX NIM | 3.1 9.8 (psirt@us.ibm.com) | IBM AIX 7.2、7.3 與 VIOS 4.1 | 未載明（IBM 通告 node/7298611） |
 | [CVE-2020-16846](../entries/2020/010000/CVE-2020-16846) 📄 | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（Salt API 啟用 SSH client） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2020-25592](../entries/2020/020000/CVE-2020-25592) 📄 | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（salt-netapi） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2021-21975](../entries/2021/020000/CVE-2021-21975) 📄 | VMware vRealize Operations Manager | 3.1 9.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0); 3.1 7.5 (nvd@nist.gov) | vROps 7.0.0–8.3.0（8.4.0 修復不完全，殘留風險 CVSS 4.3） | 8.5.0；8.4.0 需 VMSA-2021-0018 hotfix（KB85383） |
@@ -186,7 +180,6 @@
 | [CVE-2026-56165](../entries/2026/050000/CVE-2026-56165) | Microsoft Account | 3.1 9.8 (secure@microsoft.com) | Microsoft Account（未載明版本範圍） | 未載明（見 MSRC 通告） |
 | [CVE-2026-63077](../entries/2026/060000/CVE-2026-63077) | JetBrains TeamCity | 3.1 9.8 (cve@jetbrains.com) | TeamCity 2026.1.3 之前、2025.11.7 之前版本 | 2026.1.3、2025.11.7 |
 | [CVE-2026-63688](../entries/2026/060000/CVE-2026-63688) | Dell Container Storage Modules | 3.1 10.0 (security_alert@emc.com) | Dell Container Storage Modules v1.18.0 之前版本 | v1.18.0 |
-| [CVE-2026-119106](../entries/2026/110000/CVE-2026-119106) | IBM AIX / VIOS | 3.1 9.8 (psirt@us.ibm.com) | IBM AIX 7.2、7.3、VIOS 4.1 | 未載明（見 IBM node/7298611） |
 | [CVE-2026-142475](../entries/2026/140000/CVE-2026-142475) | Shenzhen Hugsun HS86Pro14 | 3.1 9.9 (cna@vuldb.com); 4.0 8.6 (cna@vuldb.com) | Shenzhen Hugsun HS86Pro14 E1010.667.FE | 未載明 |
 | [CVE-2026-19689](../entries/2026/010000/CVE-2026-19689) 📄 | Synology DSM Central Management System | 3.1 8.7 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
 | [CVE-2026-63017](../entries/2026/060000/CVE-2026-63017) 📄 | PowerSYSTEM Center | 3.1 9.0 (ics-cert@hq.dhs.gov); 4.0 9.4 (ics-cert@hq.dhs.gov) | PowerSYSTEM Center 4.0（未載明版本範圍，見 CISA ICSA-26-307-01） | 未載明（見 CISA ICSA-26-307-01） |
@@ -204,7 +197,6 @@
 | [CVE-2026-87887](../entries/2026/080000/CVE-2026-87887) 🔥 📄 | Acronis Backup plugin for cPanel & WHM / Acronis Backup extension for Plesk | 3.0 7.5 (Acronis) | Acronis Backup plugin for cPanel & WHM (Linux) before 1.9.3.1031 and version 1.9.4; Acronis Backup extension for Plesk (Linux) before 1.8.12.659 | 1.9.3.1031 / 1.8.12.659（1.9.4 修復版待發布，先降級至 1.9.3） |
 | [CVE-2026-143825](../entries/2026/140000/CVE-2026-143825) | AcFilter64 | 3.1 8.8 (cna@vuldb.com); 4.0 8.5 (cna@vuldb.com) | NetEase AcFilter64 2.0.1.7 |  |
 | [CVE-2026-118148](../entries/2026/110000/CVE-2026-118148) | Active Directory Domain Services | 3.1 8.8 (secure@microsoft.com) | Windows Server（AD DS；2026 年 11 月累積更新之前） | Windows Server 2025 build 26100.33822（KB5131080，2026 年 11 月累積更新） |
-| [CVE-2026-108183](../entries/2026/100000/CVE-2026-108183) | Advanced Job Scheduler for i | 3.1 9.8 (psirt@us.ibm.com) | IBM i 7.3, 7.4, 7.5, 7.6（Advanced Job Scheduler） | 未公佈 |
 | [CVE-2026-77308](../entries/2026/070000/CVE-2026-77308) 📄 | Witness | 4.0 9.3 (GHSA) | Witness < 0.11.0 | 0.11.0 |
 | [CVE-2026-77417](../entries/2026/070000/CVE-2026-77417) 📄 | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.3.0–<0.17.0 | 0.17.0 |
 | [CVE-2026-77418](../entries/2026/070000/CVE-2026-77418) 📄 | Local CI | 3.1 8.8 (GHSA) | Local CI dtu-github-actions 0.8.1–<0.17.0 | 0.17.0 |
