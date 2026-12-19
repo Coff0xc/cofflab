@@ -1,0 +1,31 @@
+id: GHSA-6g5v-v6mm-qqfv
+category: ai
+aliases: []
+product: LiteLLM
+vendor: BerriAI
+cwe:
+- CWE-436
+affected: litellm < 1.108.33; >= 1.109.0, < 1.112.9; >= 1.113.0, < 1.113.7; >= 1.114.0, < 1.114.1
+fixed: 1.108.33 / 1.112.9 / 1.113.7 / 1.114.1
+advisory:
+- name: GHSA-6g5v-v6mm-qqfv
+  url: https://github.com/BerriAI/litellm/security/advisories/GHSA-6g5v-v6mm-qqfv
+  published: '2026-12-18'
+cvss:
+- version: '3.1'
+  score: 9.9
+  vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
+  source: GHSA
+demonstrated:
+- leak
+- rce-local
+public_rce: false
+notes: 無 CVE 編號的倉庫級通告，CVSS 3.1 9.9（GHSA）。Vero Security 研究文章為真公開 PoC：混合大小寫 form Content-Type 使認證層與 handler
+  看到不同請求體，任意低權限 virtual key 可夾帶 api_base／user_config 讀取 proxy 憑證（含 master key、資料庫 URL、雲憑證），再以 admin 功能對經
+  gateway 的 coding agent 達成命令執行；作者於自有測試環境演示，無可下載利用程式碼。通告署名 jakored1 與 Vero 自述報告人之對應關係未在通告中明示。未進 CISA KEV（2026.12.18
+  版、1861 條），無在野利用報告。同批四條（pr9m 9.8、w3rf 8.8 無證實可打通公開 PoC；9wxp 8.2、p8hg 7.5 低於門檻）不入庫、續記追蹤。本倉未運行 PoC。Repro
+  2026-12-19：Partial；靜態核實 Vero 文章完整鏈與通告影響描述逐項吻合，dinosn lab 認證層繞過實測一致、公開鏡像端到端未復現（Starlette 版本差異），未執行。
+collected: '2026-12-19'
+sources:
+- id: vero-litellm
+  path: sources/vero-litellm
