@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（658）
+# 運行環境 / 框架 / 瀏覽器（653）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (658)
+### 運行環境 / 框架 / 瀏覽器 (653)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -86,8 +86,6 @@
 | [CVE-2026-129504](../entries/2026/120000/CVE-2026-129504) | @fastify/express | 3.1 9.1 (NVD) | 4.0.0-4.0.9 | 4.0.10 |
 | [CVE-2026-133120](../entries/2026/130000/CVE-2026-133120) | @fastify/express | 3.1 9.1 (NVD) | < 4.0.10 | 4.0.10 |
 | [CVE-2026-133250](../entries/2026/130000/CVE-2026-133250) | @fastify/middie | 3.1 9.1 (NVD) | <= 9.3.7 | 9.3.8 |
-| [CVE-2026-134814](../entries/2026/130000/CVE-2026-134814) | binary-parser | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | binary-parser before 2.3.1 | 2.3.1 |
-| [CVE-2026-134815](../entries/2026/130000/CVE-2026-134815) | simple-git | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | simple-git before 4.1.0 | 4.1.0 |
 | [CVE-2026-125396](../entries/2026/120000/CVE-2026-125396) 📄 | Ghostscript | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Ghostscript before 10.08.0 | 10.08.0 |
 | [CVE-2026-119348](../entries/2026/110000/CVE-2026-119348) | Next.js | 4.0 6.3 (GitHub) | Next.js <= 15.5.28 and 16.0.0-16.4.4 (self-hosted) | 15.5.29 / 16.4.5 |
 | [CVE-2026-135736](../entries/2026/130000/CVE-2026-135736) | FFmpeg | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | FFmpeg 4.4 before 9.1 | 9.1 |
@@ -137,7 +135,6 @@
 | [CVE-2026-63346](../entries/2026/060000/CVE-2026-63346) 📄 | Refitter | 4.0 8.6 (GitHub_M) | Refitter 2.1.2 之前 | 2.1.2 |
 | [CVE-2026-105802](../entries/2026/100000/CVE-2026-105802) 📄 | Git LFS | 4.0 8.6 (GitHub_M) | Git LFS 0.6.0–3.8.0 | 3.8.1 |
 | [CVE-2026-129125](../entries/2026/120000/CVE-2026-129125) | C-Kermit | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | C-Kermit 6.0.192 before 11.1.515 | 11.1.515 |
-| [CVE-2026-54525](../entries/2026/050000/CVE-2026-54525) | Markdown Preview Enhanced | 3.1 8.8 (GitHub_M) | Markdown Preview Enhanced < 0.8.28 | 0.8.28 |
 | [CVE-2026-69100](../entries/2026/060000/CVE-2026-69100) 📄 | LAMP | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | LAMP ≤ 5.6.2 | commit 84b0c27 |
 | [CVE-2026-71074](../entries/2026/070000/CVE-2026-71074) 📄 | Oracle Helidon | 3.1 9.8 (Oracle) | Oracle Helidon 1.0.0–1.4.19、3.0.0–3.2.17 | unknown |
 | [CVE-2026-137907](../entries/2026/130000/CVE-2026-137907) | FFmpeg | 4.0 8.5 (AISLE); 3.1 7.8 (AISLE) | FFmpeg 3.0–< 8.1.3 | 8.1.3 |
@@ -259,13 +256,11 @@
 | [CVE-2026-142097](../entries/2026/140000/CVE-2026-142097) | Swoole | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | Swoole < 6.1.14；6.2.x < 6.2.7 | 6.1.14 / 6.2.7 |
 | [CVE-2026-124827](../entries/2026/120000/CVE-2026-124827) 📄 | Django | 4.0 8.7 (Django); 3.1 8.8 (Django) | Django 6.1 < 6.1.4；6.0 < 6.0.11；5.2 < 5.2.20 | 6.1.4 / 6.0.11 / 5.2.20 |
 | [CVE-2026-132092](../entries/2026/130000/CVE-2026-132092) 📄 | Django | 4.0 9.3 (Django); 3.1 9.8 (Django) | Django 6.1 < 6.1.4；6.0 < 6.0.11；5.2 < 5.2.20 | 6.1.4 / 6.0.11 / 5.2.20 |
-| [CVE-2026-142154](../entries/2026/140000/CVE-2026-142154) | CodeIgniter4 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | CodeIgniter4 < 4.7.5 | 4.7.5 |
 | [CVE-2026-129959](../entries/2026/120000/CVE-2026-129959) | Apache Karaf | 3.1 8.8 (Apache) | Apache Karaf < 4.4.13 / < 4.5.0（sftpEnabled=true，預設開啟） | 4.4.13 / 4.5.0 |
 | [CVE-2026-103383](../entries/2026/100000/CVE-2026-103383) 📄 | Eclipse MWE | 3.1 9.1 (134c704f-9b21-4f2e-91b3-4a467353bcc0) | Eclipse MWE through 2.27.0 | 2.28.0 |
 | [CVE-2026-140008](../entries/2026/140000/CVE-2026-140008) 📄 | minimatch | 4.0 8.7 (GHSA) | minimatch >= 11.0.0, <= 11.0.6 | 11.0.7 |
 | [CVE-2026-141353](../entries/2026/140000/CVE-2026-141353) | NASA Trick Simulation Environment | 4.0 10.0 (security-advisories@github.com); 3.1 10.0 (security-advisories@github.com) | Trick Simulation Environment < 25.1.0 | 25.1.0 |
 | [CVE-2026-65093](../entries/2026/060000/CVE-2026-65093) | NVIDIA OpenShell | 3.1 9.9 (psirt@nvidia.com) | NVIDIA OpenShell for Linux（未載明版本範圍） | 未載明（見 NVIDIA 通告 5872） |
-| [CVE-2026-142155](../entries/2026/140000/CVE-2026-142155) | CodeIgniter4 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | CodeIgniter4 4.7.5 之前版本 | 4.7.5 |
 | [CVE-2026-57510](../entries/2026/050000/CVE-2026-57510) 📄 | SuperPlane | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | SuperPlane 0.27.0 之前版本 | 0.27.0 |
 | [CVE-2026-59335](../entries/2026/050000/CVE-2026-59335) 📄 | VMware Identity Zone (UAA) | 3.1 8.7 (security@vmware.com) | VMware Identity Zone（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
 | [CVE-2026-59387](../entries/2026/050000/CVE-2026-59387) 📄 | VMware Cloud Controller | 3.1 8.8 (security@vmware.com) | VMware Cloud Controller（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
