@@ -1,0 +1,97 @@
+{
+  "ghsa_id": "GHSA-vj5r-6xwf-rqrm",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-vj5r-6xwf-rqrm",
+  "html_url": "https://github.com/advisories/GHSA-vj5r-6xwf-rqrm",
+  "summary": "Malicious code in rdxheal202 (PyPI)",
+  "description": "## Source: kam193 (213433617802d535363dbc6fb0193c20dd59020b8c457eefb4cfbad64cbf0ce4)\nA crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-pyhrev99\n\n\nReasons (based on the campaign):\n\n\n - backdoor\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - other\n\n\n - uses-telegram-bot\n\n\n - build-backend\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/d0d4a0526852beaba3ed35370622041bf670c0a4/osv/malicious/pypi/rdxheal202/MAL-2026-22077.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-vj5r-6xwf-rqrm",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/rdxheal202",
+    "https://github.com/ossf/malicious-packages/blob/d0d4a0526852beaba3ed35370622041bf670c0a4/osv/malicious/pypi/rdxheal202/MAL-2026-22077.json",
+    "https://github.com/advisories/GHSA-vj5r-6xwf-rqrm"
+  ],
+  "published_at": "2026-12-19T09:31:25Z",
+  "updated_at": "2026-12-19T09:31:28Z",
+  "github_reviewed_at": "2026-12-19T09:31:25Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "rdxheal202"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "rdxheal202"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "rdxheal202"
+      },
+      "vulnerable_version_range": "= 1.0.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "rdxheal202"
+      },
+      "vulnerable_version_range": "= 1.0.3",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "rdxheal202"
+      },
+      "vulnerable_version_range": "= 1.0.4",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
