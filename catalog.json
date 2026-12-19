@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-19T18:44:21Z",
+  "generated": "2026-12-19T21:41:00Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2364,
+  "entries": 2365,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -41042,6 +41042,63 @@
       ]
     },
     {
+      "id": "CVE-2026-66748",
+      "product": {
+        "en": "Camaleon CMS",
+        "zh-TW": "Camaleon CMS"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "Camaleon CMS 2.1.1 - 2.9.1",
+      "fixed": "2.9.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "rce"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": true,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-19",
+      "path": "entries/2026/060000/CVE-2026-66748",
+      "mitigation": null,
+      "updated": "2026-12-19",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-19"
+      },
+      "sources": [
+        {
+          "id": "arielmazor-poc",
+          "upstream": "https://github.com/arielmazor/CVE-2026-66748",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-85228",
       "product": {
         "en": "Amazon Deep Java Library (DJL)",
@@ -61009,7 +61066,7 @@
         "workaround": "在每台 Periphery agent 的 periphery.config.toml 填入 core_public_keys 與／或 passkeys，使其不再 fail-open；防火牆限制 8120 埠只允許 Komodo Core 連入，勿暴露公網。",
         "detection": "查 periphery.config.toml 的 core_public_keys 與 passkeys 是否皆空、8120 埠是否對外開放；查 agent 日誌中未知 keypair 以 Core 身分連入並下達 terminal／container 操作的記錄。VulnCheck canary 2026-12-19 記錄到利用嘗試並列入其 known-exploited 目錄，無公開 IOC。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-19",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
