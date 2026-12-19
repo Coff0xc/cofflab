@@ -1,8 +1,8 @@
-# AI / LLM (204)
+# AI / LLM (201)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (204)
+### AI / LLM (201)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -113,8 +113,6 @@
 | [CVE-2026-76099](../entries/2026/070000/CVE-2026-76099) 📄 | Docker MCP Gateway | 4.0 9.0 (GHSA) | MCP Gateway 0.9.3 to < 0.43.1 | 0.43.1 |
 | [CVE-2026-76812](../entries/2026/070000/CVE-2026-76812) | CKAN MCP Server | 3.1 9.3 (GHSA) | CKAN MCP Server < 0.4.110（隨附 HTTP 部署） | 0.4.110 |
 | [CVE-2026-142487](../entries/2026/140000/CVE-2026-142487) | Joinly | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Joinly 0.3.2 before 0.5.4 | 0.5.4 |
-| [CVE-2026-133453](../entries/2026/130000/CVE-2026-133453) | AutoGPT | 3.1 9.1 (security-advisories@github.com) | AutoGPT 0.7.1–0.10.0 | 0.11.0 |
-| [CVE-2026-133462](../entries/2026/130000/CVE-2026-133462) | AutoGPT | 3.1 8.7 (security-advisories@github.com) | AutoGPT 0.6.49–< 0.11.0 | 0.11.0 |
 | [CVE-2026-14534](../entries/2026/010000/CVE-2026-14534) 📄 | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082) | fickling ≤ 0.1.10 | 0.1.11 |
 | [CVE-2026-14535](../entries/2026/010000/CVE-2026-14535) 📄 | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082); 3.1 9.8 (nvd@nist.gov) | fickling ≤ 0.1.11 | 0.1.12 |
 | [CVE-2026-120069](../entries/2026/120000/CVE-2026-120069) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
@@ -124,7 +122,6 @@
 | [CVE-2026-127067](../entries/2026/120000/CVE-2026-127067) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-128867](../entries/2026/120000/CVE-2026-128867) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-128876](../entries/2026/120000/CVE-2026-128876) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
-| [CVE-2026-128877](../entries/2026/120000/CVE-2026-128877) | Langflow | 3.1 8.5 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-115550](../entries/2026/110000/CVE-2026-115550) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
 | [CVE-2026-61539](../entries/2026/060000/CVE-2026-61539) | Xinference | 3.1 10.0 (security-advisories@github.com) | Xinference 2.5.0 及之前版本 | v2.7.0（修復提交 1b3d220） |
 | [CVE-2026-61808](../entries/2026/060000/CVE-2026-61808) | LightRAG | 3.1 9.8 (security-advisories@github.com) | LightRAG 1.5.4 及之前版本 | 未載明（修復提交 0bd1024；見 GHSA-mmg5-8x8q-v934） |
