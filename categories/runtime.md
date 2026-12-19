@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (663)
+# Runtime / Framework / Browser (658)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (663)
+### Runtime / Framework / Browser (658)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -61,7 +61,6 @@
 | [CVE-2026-130179](../entries/2026/130000/CVE-2026-130179) | Okta .NET SDK Abstractions | 3.1 8.5 (Okta) | Okta .NET SDK Abstractions 3.0.0-4.0.7 | 4.0.8 |
 | [CVE-2026-61798](../entries/2026/060000/CVE-2026-61798) | netty-incubator-codec-ohttp | 3.1 8.1 (GitHub) | netty-incubator-codec-ohttp <0.0.23.Final | 0.0.23.Final |
 | [CVE-2026-130234](../entries/2026/130000/CVE-2026-130234) | Okta Swift Management SDK | 3.1 8.0 (Okta) | Okta Swift Management SDK <0.1.1 | 0.1.1 |
-| [CVE-2026-130756](../entries/2026/130000/CVE-2026-130756) | pnpm exe | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | pnpm exe <10.34.8, 11.x <11.28.8 | 10.34.8 / 11.28.8 |
 | [CVE-2019-25782](../entries/2019/020000/CVE-2019-25782) | ThinkPHP | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | ThinkPHP 5.0.0-5.0.23 | 5.0.24 |
 | [CVE-2012-20007](../entries/2012/020000/CVE-2012-20007) | ThinkPHP | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | ThinkPHP 2.0-2.2 / 3.0 Lite | No known patch |
 | [CVE-2026-83020](../entries/2026/080000/CVE-2026-83020) | Oracle Platform Security for Java | 3.1 10 (Oracle) | Oracle Platform Security for Java 12.2.1.4.0 / 14.1.2.0.0 | September 2026 Critical Security Patch Update |
@@ -87,11 +86,9 @@
 | [CVE-2026-129504](../entries/2026/120000/CVE-2026-129504) | @fastify/express | 3.1 9.1 (NVD) | 4.0.0-4.0.9 | 4.0.10 |
 | [CVE-2026-133120](../entries/2026/130000/CVE-2026-133120) | @fastify/express | 3.1 9.1 (NVD) | < 4.0.10 | 4.0.10 |
 | [CVE-2026-133250](../entries/2026/130000/CVE-2026-133250) | @fastify/middie | 3.1 9.1 (NVD) | <= 9.3.7 | 9.3.8 |
-| [CVE-2026-133867](../entries/2026/130000/CVE-2026-133867) | @fastify/express | 3.1 9.1 (NVD) | 4.0.7-4.0.9 | 4.0.10 |
 | [CVE-2026-134814](../entries/2026/130000/CVE-2026-134814) | binary-parser | 4.0 9.2 (VulnCheck); 3.1 8.1 (GHSA) | binary-parser before 2.3.1 | 2.3.1 |
 | [CVE-2026-134815](../entries/2026/130000/CVE-2026-134815) | simple-git | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | simple-git before 4.1.0 | 4.1.0 |
 | [CVE-2026-125396](../entries/2026/120000/CVE-2026-125396) 📄 | Ghostscript | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Ghostscript before 10.08.0 | 10.08.0 |
-| [CVE-2026-129975](../entries/2026/120000/CVE-2026-129975) | gpgme | 3.1 8.1 (Red Hat) | gpgme |  |
 | [CVE-2026-119348](../entries/2026/110000/CVE-2026-119348) | Next.js | 4.0 6.3 (GitHub) | Next.js <= 15.5.28 and 16.0.0-16.4.4 (self-hosted) | 15.5.29 / 16.4.5 |
 | [CVE-2026-135736](../entries/2026/130000/CVE-2026-135736) | FFmpeg | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | FFmpeg 4.4 before 9.1 | 9.1 |
 | [CVE-2026-135743](../entries/2026/130000/CVE-2026-135743) | FFmpeg | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | FFmpeg 4.3 before 9.1 | 9.1 |
@@ -265,10 +262,8 @@
 | [CVE-2026-142154](../entries/2026/140000/CVE-2026-142154) | CodeIgniter4 | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | CodeIgniter4 < 4.7.5 | 4.7.5 |
 | [CVE-2026-129959](../entries/2026/120000/CVE-2026-129959) | Apache Karaf | 3.1 8.8 (Apache) | Apache Karaf < 4.4.13 / < 4.5.0（sftpEnabled=true，預設開啟） | 4.4.13 / 4.5.0 |
 | [CVE-2026-103383](../entries/2026/100000/CVE-2026-103383) 📄 | Eclipse MWE | 3.1 9.1 (134c704f-9b21-4f2e-91b3-4a467353bcc0) | Eclipse MWE through 2.27.0 | 2.28.0 |
-| [CVE-2026-129784](../entries/2026/120000/CVE-2026-129784) | httpx | 3.1 8.5 (JFrog) | httpx 1.9.0 | 1.9.1 |
 | [CVE-2026-140008](../entries/2026/140000/CVE-2026-140008) 📄 | minimatch | 4.0 8.7 (GHSA) | minimatch >= 11.0.0, <= 11.0.6 | 11.0.7 |
 | [CVE-2026-141353](../entries/2026/140000/CVE-2026-141353) | NASA Trick Simulation Environment | 4.0 10.0 (security-advisories@github.com); 3.1 10.0 (security-advisories@github.com) | Trick Simulation Environment < 25.1.0 | 25.1.0 |
-| [CVE-2026-133442](../entries/2026/130000/CVE-2026-133442) | Hibernate ORM | 3.1 8.8 (psirt@us.ibm.com) | Hibernate ORM 7.0.0.Beta2–7.2.25.Final、7.3.0.CR1–7.4.16.Final、8.0.0.Alpha1–8.0.0.CR1 | 未載明（IBM 通告 node/7297919；緩解：升級，或在 7.x 關 hibernate.query.hql.json_functions_enabled，預設即 false） |
 | [CVE-2026-65093](../entries/2026/060000/CVE-2026-65093) | NVIDIA OpenShell | 3.1 9.9 (psirt@nvidia.com) | NVIDIA OpenShell for Linux（未載明版本範圍） | 未載明（見 NVIDIA 通告 5872） |
 | [CVE-2026-142155](../entries/2026/140000/CVE-2026-142155) | CodeIgniter4 | 3.1 9.8 (disclosure@vulncheck.com); 4.0 9.3 (disclosure@vulncheck.com) | CodeIgniter4 4.7.5 之前版本 | 4.7.5 |
 | [CVE-2026-57510](../entries/2026/050000/CVE-2026-57510) 📄 | SuperPlane | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | SuperPlane 0.27.0 之前版本 | 0.27.0 |
