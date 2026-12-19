@@ -47,7 +47,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (670)](categories/web.zh-TW.md)
 - [AI / LLM (188)](categories/ai.zh-TW.md)
 - [網路與安全 (579)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (629)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (630)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (203)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1506,7 +1506,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-155911](entries/2026/150000/CVE-2026-155911) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 builds 20231130 through 20260930; ENC1v2/ENC1v3 build 20240531 tested |  |
 | [CVE-2026-155912](entries/2026/150000/CVE-2026-155912) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 firmware builds 20260731 through 20260930 |  |
 
-### 運行環境 / 框架 / 瀏覽器 (629)
+### 運行環境 / 框架 / 瀏覽器 (630)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2139,6 +2139,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-c455-86ph-j4gx](entries/ghsa/GHSA-c455-86ph-j4gx) 🦠 📄 | supunfernando-vip-baileys (npm) | unknown | supunfernando-vip-baileys = 0.0.8, = 0.0.9, = 0.0.10 | 無修復版 |
 | [GHSA-v669-wf9w-hvqc](entries/ghsa/GHSA-v669-wf9w-hvqc) 🦠 📄 | @jetavie404/why (npm) | unknown | @jetavie404/why = 0.0.2 | 無修復版 |
 | [GHSA-wfxq-5mrh-w462](entries/ghsa/GHSA-wfxq-5mrh-w462) 🦠 📄 | raster-decode (npm) | unknown | raster-decode > 0 | 無修復版 |
+| [GHSA-vj5r-6xwf-rqrm](entries/ghsa/GHSA-vj5r-6xwf-rqrm) 🦠 📄 | rdxheal202 (pip) | unknown | rdxheal202 = 1.0.0, = 1.0.1, = 1.0.2, = 1.0.3, = 1.0.4 | 無修復版 |
 
 ### 資料庫 (64)
 
