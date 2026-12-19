@@ -1,8 +1,8 @@
-# AI / LLM（201）
+# AI / LLM（188）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (201)
+### AI / LLM (188)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -26,9 +26,7 @@
 | [CVE-2026-48705](../entries/2026/040000/CVE-2026-48705) | MONAI | 3.1 9.3 (GHSA) | MONAI before 1.6.1 (PydicomReader); MONAILabel deployments using it | MONAI 1.6.1 |
 | [CVE-2026-118683](../entries/2026/110000/CVE-2026-118683) | MONAI | 4.0 8.6 (VulnCheck) | MONAI 1.2.0 before 1.6.1 | MONAI 1.6.1 |
 | [CVE-2026-54039](../entries/2026/050000/CVE-2026-54039) | LibreChat | 3.1 8.1 (GHSA) | LibreChat 0.7.0 through 0.8.6 (local registration + social provider) | 0.8.6 |
-| [CVE-2026-135211](../entries/2026/130000/CVE-2026-135211) | BISHENG | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | BISHENG before 3.0.0 | 3.0.0 |
 | [CVE-2026-130169](../entries/2026/130000/CVE-2026-130169) | AutoGPT Platform | 3.1 10.0 (GHSA) | AutoGPT Platform 0.6.26 through 0.7.4 | 0.8.0 |
-| [CVE-2026-50691](../entries/2026/050000/CVE-2026-50691) | Microsoft 365 Copilot | 3.1 9.9 (Microsoft) | Microsoft 365 Copilot |  |
 | [CVE-2026-64849](../entries/2026/060000/CVE-2026-64849) | MLflow | 3.1 9.3 (GitHub) | MLflow < 3.15.0 | 3.15.0 |
 | [CVE-2026-63766](../entries/2026/060000/CVE-2026-63766) 📄 | GPT-SoVITS | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | GPT-SoVITS through 20250606v2pro | No known patch |
 | [CVE-2026-59415](../entries/2026/050000/CVE-2026-59415) 📄 | Spring AI TypesenseVectorStore | 3.1 10.0 (Spring) | Spring AI 1.0.0–1.0.10, 1.1.0–1.1.9, 2.0.0–2.0.2 | 2.0.3 (OSS); 2.0.2.1 / 1.1.10 / 1.0.11 (Enterprise Support Only) |
@@ -59,27 +57,16 @@
 | [CVE-2026-32987](../entries/2026/030000/CVE-2026-32987) 📄 | OpenClaw | 4.0 9.3 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
 | [CVE-2026-105192](../entries/2026/100000/CVE-2026-105192) 📄 | LMCache | 3.1 9.8 (JFrog) | LMCache 0.3.9 至 0.5.6 之前 | 0.5.6 |
 | [CVE-2026-120307](../entries/2026/120000/CVE-2026-120307) | Beta9 worker | 3.1 9.9 (JFrog) | Beta9 worker 0.1.756 之前 | worker 0.1.756 |
-| [CVE-2026-22172](../entries/2026/020000/CVE-2026-22172) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenClaw 2026.3.12 之前 | 2026.3.12 |
-| [CVE-2026-28391](../entries/2026/020000/CVE-2026-28391) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.8 (VulnCheck) | OpenClaw 2026.2.2 之前 | 2026.2.2 |
-| [CVE-2026-28466](../entries/2026/020000/CVE-2026-28466) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenClaw 2026.2.14 之前 | 2026.2.14 |
-| [CVE-2026-28470](../entries/2026/020000/CVE-2026-28470) | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.8 (VulnCheck) | OpenClaw 2026.2.2 之前 | 2026.2.2 |
-| [CVE-2026-28474](../entries/2026/020000/CVE-2026-28474) | OpenClaw Nextcloud Talk | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | OpenClaw Nextcloud Talk 2026.2.6 之前 | 2026.2.6 |
-| [CVE-2026-30741](../entries/2026/030000/CVE-2026-30741) | OpenClaw Agent Platform | 3.1 9.8 (NVD) | OpenClaw Agent Platform ≤2026.2.6 | v2026.2.7（第三方加固指南所稱，未經廠商通告確認） |
-| [CVE-2026-33579](../entries/2026/030000/CVE-2026-33579) | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenClaw 2026.3.28 之前 | 2026.3.28 |
 | [CVE-2026-7700](../entries/2026/000000/CVE-2026-7700) 📄 | Langflow | 3.1 8.8 (GHSA); 3.1 6.3 (VulDB) | Langflow 1.3.0 至 1.10.3 之前 | 1.10.3 |
 | [CVE-2026-110186](../entries/2026/110000/CVE-2026-110186) 📄 | Langflow OSS | 3.1 9.8 (ibm) | Langflow OSS 1.0.0 至 1.12.8 |  |
 | [CVE-2026-28446](../entries/2026/020000/CVE-2026-28446) 📄 | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw < 2026.2.1（須啟用語音通話擴充） | 2026.2.2 |
 | [CVE-2026-32916](../entries/2026/030000/CVE-2026-32916) 📄 | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw 2026.3.7 至 2026.3.11 之前 | 2026.3.11 |
 | [CVE-2026-45018](../entries/2026/040000/CVE-2026-45018) 📄 | Chainlit | 3.1 9.8 (GitHub_M) | Chainlit 2.4.0rc0 至 2.12.0 之前（須啟用 MCP） | 2.12.0 |
 | [CVE-2026-54143](../entries/2026/050000/CVE-2026-54143) 📄 | OpenHuman | 3.1 9.8 (GitHub_M) | OpenHuman < 0.57.13 | 0.57.13 |
-| [CVE-2026-32913](../entries/2026/030000/CVE-2026-32913) | OpenClaw | 3.1 9.3 (VulnCheck); 4.0 8.8 (VulnCheck) | OpenClaw 2026.3.7 之前版本 | 2026.3.7 |
-| [CVE-2026-43631](../entries/2026/040000/CVE-2026-43631) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp builds b7492 through b9060（llama-server，--sleep-idle-seconds） | unknown |
 | [CVE-2026-43632](../entries/2026/040000/CVE-2026-43632) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp builds b7492 through b9060（llama-server 權杖化端點） | unknown |
 | [CVE-2026-118375](../entries/2026/110000/CVE-2026-118375) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp b8841 before b11865（ggml-rpc RDMA transport，rdma_recv() 函式） | b11865 |
 | [CVE-2024-21576](../entries/2024/020000/CVE-2024-21576) | ComfyUI-Bmad-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Bmad-Nodes（BuildColorRangeHSVAdvanced、FilterContour、FindContour 節點） | unknown |
 | [CVE-2024-21577](../entries/2024/020000/CVE-2024-21577) | ComfyUI-Ace-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Ace-Nodes（ACE_ExpressionEval 節點） | unknown |
-| [CVE-2026-54145](../entries/2026/050000/CVE-2026-54145) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman < 0.57.5 | 0.57.5 |
-| [CVE-2026-54146](../entries/2026/050000/CVE-2026-54146) | OpenHuman | 3.1 8.8 (GitHub_M) | OpenHuman 0.53.15 至 0.57.5 之前（macOS） | 0.57.5 |
 | [CVE-2026-67547](../entries/2026/060000/CVE-2026-67547) | taOS | 3.1 8.8 (GitHub_M) | taOS < 1.0.0-beta.23 | 1.0.0-beta.23 |
 | [CVE-2026-67623](../entries/2026/060000/CVE-2026-67623) 📄 | Mistral Vibe | 4.0 8.6 (VulnCheck); 3.1 8.8 (VulnCheck) | Mistral Vibe < 2.23.3 | 2.23.3 |
 | [CVE-2026-70482](../entries/2026/070000/CVE-2026-70482) 📄 | Open WebUI | 3.1 8.1 (GitHub_M); 3.1 8.8 (NVD) | Open WebUI 0.8.0–< 0.11.0（ENABLE_OAUTH_TOKEN_EXCHANGE=True） | 0.11.0 |

@@ -1,8 +1,8 @@
-# OS / System / DevOps (216)
+# OS / System / DevOps (209)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (216)
+### OS / System / DevOps (209)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -118,7 +118,6 @@
 | [CVE-2024-53150](../entries/2024/050000/CVE-2024-53150) | Linux kernel ALSA usb-audio | 3.1 7.1 (NVD) | Linux 核心（含 usb-audio 驅動） |  |
 | [CVE-2024-53197](../entries/2024/050000/CVE-2024-53197) | Linux kernel ALSA usb-audio | 3.1 7.8 (NVD) | Linux 核心（含 usb-audio 驅動，Extigy／Mbox 裝置） |  |
 | [CVE-2026-12627](../entries/2026/010000/CVE-2026-12627) | Fortra Core Privileged Access Manager (BoKS) | 3.1 9.8 (Fortra) | BoKS 8.1.0.0–8.1.0.23、9.0.0.0–9.0.0.6 |  |
-| [CVE-2026-16913](../entries/2026/010000/CVE-2026-16913) | IBM AIX / PowerVM VIOS | 3.1 9.8 (IBM) | IBM AIX 7.2、7.3、PowerVM VIOS 4.1 | VIOS 4.1.0.50／4.1.1.30／4.1.2.20（AIX 修復級別見 IBM 通告） |
 | [CVE-2026-120232](../entries/2026/120000/CVE-2026-120232) 📄 | Reboot Restore Standard | 4.0 9.3 (VulDB); 3.1 8.8 (VulDB); 3.0 8.8 (VulDB) | Reboot Restore Standard 13.0 / 13.1 / 13.2 |  |
 | [CVE-2026-129261](../entries/2026/120000/CVE-2026-129261) 📄 | FURY CTRL RGB Control Software | 4.0 9.3 (VulDB); 3.1 8.2 (VulDB); 3.0 8.2 (VulDB) | FURY CTRL RGB Control Software ≤ 2.0.66.0 |  |
 | [CVE-2026-130774](../entries/2026/130000/CVE-2026-130774) 📄 | Incus | 4.0 9.3 (VulnCheck); 3.1 8.8 (VulnCheck) | Incus < 7.6.0 | 7.6.0 |
@@ -126,7 +125,6 @@
 | [CVE-2026-25289](../entries/2026/020000/CVE-2026-25289) 📄 | Snapdragon | 3.1 9.6 (qualcomm) | Snapdragon 多款平臺（見通告） |  |
 | [CVE-2026-54120](../entries/2026/050000/CVE-2026-54120) 📄 | Surface Management Services | 3.1 9.9 (microsoft) | Surface Management Services（影響版本見通告） |  |
 | [CVE-2026-130770](../entries/2026/130000/CVE-2026-130770) | Incus | 3.1 8.4 (VulnCheck); 4.0 9.2 (VulnCheck) | Incus before 7.6.0（NBD 伺服器，虛擬機器遷移與磁碟匯出） | 7.6.0 |
-| [CVE-2026-5490](../entries/2026/000000/CVE-2026-5490) | DriveLock | 3.0 8.8 (ZDI) | DriveLock 25.2.2.61370 | unknown |
 | [CVE-2026-67074](../entries/2026/060000/CVE-2026-67074) | BigFix AEX | 3.1 9.1 (HCL) | HCL BigFix AEX | unknown |
 | [CVE-2026-67269](../entries/2026/060000/CVE-2026-67269) | Container Storage Modules Operator | 3.1 9.9 (Dell) | Dell Container Storage Modules Operator < 1.18.0 | 1.18.0 |
 | [CVE-2026-67273](../entries/2026/060000/CVE-2026-67273) | Container Storage Modules | 3.1 9.6 (Dell); 3.1 9.6 (NVD) | Dell Container Storage Modules < 1.18.0 | 1.18.0 |
@@ -169,14 +167,9 @@
 | [CVE-2020-16846](../entries/2020/010000/CVE-2020-16846) 📄 | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（Salt API 啟用 SSH client） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2020-25592](../entries/2020/020000/CVE-2020-25592) 📄 | Salt | 3.1 9.8 (nvd@nist.gov) | Salt ≤3002（salt-netapi） | 3002、3001.1、3001.2、3000.3、3000.4、2019.2.5、2019.2.6 及更早分支對應修補版 |
 | [CVE-2021-21975](../entries/2021/020000/CVE-2021-21975) 📄 | VMware vRealize Operations Manager | 3.1 9.8 (134c704f-9b21-4f2e-91b3-4a467353bcc0); 3.1 7.5 (nvd@nist.gov) | vROps 7.0.0–8.3.0（8.4.0 修復不完全，殘留風險 CVSS 4.3） | 8.5.0；8.4.0 需 VMSA-2021-0018 hotfix（KB85383） |
-| [CVE-2026-18919](../entries/2026/010000/CVE-2026-18919) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
-| [CVE-2026-19214](../entries/2026/010000/CVE-2026-19214) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
-| [CVE-2026-19215](../entries/2026/010000/CVE-2026-19215) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
-| [CVE-2026-19216](../entries/2026/010000/CVE-2026-19216) | Synology DSM Central Management System | 3.1 9.9 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
 | [CVE-2026-56165](../entries/2026/050000/CVE-2026-56165) | Microsoft Account | 3.1 9.8 (secure@microsoft.com) | Microsoft Account（未載明版本範圍） | 未載明（見 MSRC 通告） |
 | [CVE-2026-63077](../entries/2026/060000/CVE-2026-63077) | JetBrains TeamCity | 3.1 9.8 (cve@jetbrains.com) | TeamCity 2026.1.3 之前、2025.11.7 之前版本 | 2026.1.3、2025.11.7 |
 | [CVE-2026-63688](../entries/2026/060000/CVE-2026-63688) | Dell Container Storage Modules | 3.1 10.0 (security_alert@emc.com) | Dell Container Storage Modules v1.18.0 之前版本 | v1.18.0 |
-| [CVE-2026-142475](../entries/2026/140000/CVE-2026-142475) | Shenzhen Hugsun HS86Pro14 | 3.1 9.9 (cna@vuldb.com); 4.0 8.6 (cna@vuldb.com) | Shenzhen Hugsun HS86Pro14 E1010.667.FE | 未載明 |
 | [CVE-2026-19689](../entries/2026/010000/CVE-2026-19689) 📄 | Synology DSM Central Management System | 3.1 8.7 (security@synology.com) | DSM Central Management System 2.1.5-0744、3.1.2-1025、3.2.1-1259 之前版本 | 2.1.5-0744、3.1.2-1025、3.2.1-1259 |
 | [CVE-2026-63017](../entries/2026/060000/CVE-2026-63017) 📄 | PowerSYSTEM Center | 3.1 9.0 (ics-cert@hq.dhs.gov); 4.0 9.4 (ics-cert@hq.dhs.gov) | PowerSYSTEM Center 4.0（未載明版本範圍，見 CISA ICSA-26-307-01） | 未載明（見 CISA ICSA-26-307-01） |
 | [CVE-2026-65907](../entries/2026/060000/CVE-2026-65907) 📄 | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity 2026.1.2 之前、2025.11.6 之前版本 | 2026.1.2、2025.11.6 |
