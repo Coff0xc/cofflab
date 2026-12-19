@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (649)
+# Runtime / Framework / Browser (654)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (649)
+### Runtime / Framework / Browser (654)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -655,3 +655,8 @@
 | [GHSA-v8v7-hj9p-p5vr](../entries/ghsa/GHSA-v8v7-hj9p-p5vr) 🦠 📄 | rdxheal201 (pip) | unknown | rdxheal201 = 1.0.0 | 無修復版 |
 | [GHSA-vx4r-53qq-7whm](../entries/ghsa/GHSA-vx4r-53qq-7whm) 🦠 📄 | fixall211 (pip) | unknown | fixall211 = 1.0.0 | 無修復版 |
 | [CVE-2026-149818](../entries/2026/140000/CVE-2026-149818) | gRPC Python (grpcio) AsyncIO server | 4.0 9.2 (GHSA) | grpcio >= 1.84.0, < 1.84.5; >= 1.85.0, < 1.85.5; = 1.86.0 | 1.84.5 / 1.85.5 / 1.86.1 |
+| [GHSA-54g7-hj3x-vxx3](../entries/ghsa/GHSA-54g7-hj3x-vxx3) 🦠 📄 | pf-install-canary (pip) | unknown | pf-install-canary = 1.0.0, = 1.0.1 | 無修復版 |
+| [GHSA-7x8q-vcq7-67cq](../entries/ghsa/GHSA-7x8q-vcq7-67cq) 🦠 📄 | fixlayer213 (pip) | unknown | fixlayer213 = 1.0.0 | 無修復版 |
+| [GHSA-gp84-6q97-55xm](../entries/ghsa/GHSA-gp84-6q97-55xm) 🦠 📄 | fixlayer215 (pip) | unknown | fixlayer215 = 1.0.0 | 無修復版 |
+| [GHSA-q56g-5w9r-gx6x](../entries/ghsa/GHSA-q56g-5w9r-gx6x) 🦠 📄 | pf-install-canary-parent (pip) | unknown | pf-install-canary-parent = 1.0.0 | 無修復版 |
+| [GHSA-vx6j-8mr9-37j9](../entries/ghsa/GHSA-vx6j-8mr9-37j9) 🦠 📄 | winsteal216 (pip) | unknown | winsteal216 = 1.0.0 | 無修復版 |
