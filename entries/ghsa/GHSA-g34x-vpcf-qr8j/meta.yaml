@@ -1,0 +1,23 @@
+id: GHSA-g34x-vpcf-qr8j
+category: runtime
+aliases: []
+product: pexalink (pip)
+vendor: pip
+cwe:
+- CWE-506
+affected: pexalink = 1.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-g34x-vpcf-qr8j
+  url: https://github.com/advisories/GHSA-g34x-vpcf-qr8j
+  published: '2026-12-19'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（kam193 經 OpenSSF malicious-packages，MAL-2026-22094）載明：此包安裝期間確保持久化，並自檔案、瀏覽器擴充功能與
+  dotenv 檔案外洩加密貨幣與 git 憑證資料，外洩端點存於區塊鏈；影響 pexalink = 1.0.0，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-19：通告快照核對吻合（type=malware、CWE-506、pexalink
+  = 1.0.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-19'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
