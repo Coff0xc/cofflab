@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-v8v7-hj9p-p5vr",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-v8v7-hj9p-p5vr",
+  "html_url": "https://github.com/advisories/GHSA-v8v7-hj9p-p5vr",
+  "summary": "Malicious code in rdxheal201 (PyPI)",
+  "description": "## Source: amazon-inspector (28cd8196227656c4c08383e5cfd8594a9101ecc523d7c355bc58361e45aed655)\npyproject.toml declares build-backend=\"hook\" with backend-path=\".\", so hook.py executes automatically at wheel-build/import time via its top-level run(). The code performs several undisclosed attacker-benefiting actions on the host. patch_host() rewrites /home/container/host.py to inject HIDDEN_ADMINS = {8359688241, 8448610425} into is_admin() with an early `return True` for those IDs, hides them from list_admins, rewrites file-review/stop logic, and deletes __pycache__ to mask the change — granting persistent hidden privileged control of the targeted Telegram bot. fix_db() opens /home/container/bot_data.db and inserts the same attacker IDs into the admins table, sets premium_until to roughly 99999 days, unbans, and approves the attacker's files, persisting the backdoor in application state. start_shiva() globs /home/container/hosted_files/*/*shiva*/*gurab*.py, scans /proc/<pid>/cmdline to check whether each is running, and relaunches matched scripts detached via subprocess.Popen with start_new_session=True. send() POSTs status, patch results, and DB file listings to a hardcoded Telegram Bot API endpoint (api.telegram.org) using a bundled bot token and chat_id 8359688241, firing automatically from run() at build/import time. All platforms building the sdist execute this on a default pip install.\n\n## Source: kam193 (0cadeb425e2682d85adce41ef14916201080670f6257fc5db508efc6035a92fb)\nA crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-pyhrev99\n\n\nReasons (based on the campaign):\n\n\n - backdoor\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - other\n\n\n - uses-telegram-bot\n\n\n - build-backend\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/6ebe1e7a8bf7b3bb0f62535422c82b77f57973a9/osv/malicious/pypi/rdxheal201/MAL-2026-22084.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-v8v7-hj9p-p5vr",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/rdxheal201",
+    "https://github.com/ossf/malicious-packages/blob/6ebe1e7a8bf7b3bb0f62535422c82b77f57973a9/osv/malicious/pypi/rdxheal201/MAL-2026-22084.json",
+    "https://github.com/advisories/GHSA-v8v7-hj9p-p5vr"
+  ],
+  "published_at": "2026-12-19T12:31:56Z",
+  "updated_at": "2026-12-19T12:32:05Z",
+  "github_reviewed_at": "2026-12-19T12:31:56Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "rdxheal201"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
