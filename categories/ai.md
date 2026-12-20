@@ -1,8 +1,8 @@
-# AI / LLM (192)
+# AI / LLM (187)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (192)
+### AI / LLM (187)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -56,7 +56,6 @@
 | [CVE-2026-32978](../entries/2026/030000/CVE-2026-32978) 📄 | OpenClaw | 4.0 9.4 (VulnCheck); 3.1 8.0 (GHSA) | OpenClaw 2026.3.11 之前 | 2026.3.11 |
 | [CVE-2026-32987](../entries/2026/030000/CVE-2026-32987) 📄 | OpenClaw | 4.0 9.3 (VulnCheck); 3.1 9.8 (NVD) | OpenClaw 2026.3.13 之前 | 2026.3.13 |
 | [CVE-2026-105192](../entries/2026/100000/CVE-2026-105192) 📄 | LMCache | 3.1 9.8 (JFrog) | LMCache 0.3.9 至 0.5.6 之前 | 0.5.6 |
-| [CVE-2026-120307](../entries/2026/120000/CVE-2026-120307) | Beta9 worker | 3.1 9.9 (JFrog) | Beta9 worker 0.1.756 之前 | worker 0.1.756 |
 | [CVE-2026-7700](../entries/2026/000000/CVE-2026-7700) 📄 | Langflow | 3.1 8.8 (GHSA); 3.1 6.3 (VulDB) | Langflow 1.3.0 至 1.10.3 之前 | 1.10.3 |
 | [CVE-2026-110186](../entries/2026/110000/CVE-2026-110186) 📄 | Langflow OSS | 3.1 9.8 (ibm) | Langflow OSS 1.0.0 至 1.12.8 |  |
 | [CVE-2026-28446](../entries/2026/020000/CVE-2026-28446) 📄 | OpenClaw | 4.0 9.2 (VulnCheck); 3.1 9.4 (VulnCheck) | OpenClaw < 2026.2.1（須啟用語音通話擴充） | 2026.2.2 |
@@ -104,12 +103,8 @@
 | [CVE-2026-14535](../entries/2026/010000/CVE-2026-14535) 📄 | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082); 3.1 9.8 (nvd@nist.gov) | fickling ≤ 0.1.11 | 0.1.12 |
 | [CVE-2026-120069](../entries/2026/120000/CVE-2026-120069) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-120601](../entries/2026/120000/CVE-2026-120601) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
-| [CVE-2026-122088](../entries/2026/120000/CVE-2026-122088) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-127065](../entries/2026/120000/CVE-2026-127065) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
 | [CVE-2026-127067](../entries/2026/120000/CVE-2026-127067) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
-| [CVE-2026-128867](../entries/2026/120000/CVE-2026-128867) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
-| [CVE-2026-128876](../entries/2026/120000/CVE-2026-128876) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
-| [CVE-2026-115550](../entries/2026/110000/CVE-2026-115550) | Langflow OSS | 3.1 9.9 (psirt@us.ibm.com) | Langflow OSS 1.0.0–1.13.0 | 1.13.1 |
 | [CVE-2026-61539](../entries/2026/060000/CVE-2026-61539) | Xinference | 3.1 10.0 (security-advisories@github.com) | Xinference 2.5.0 及之前版本 | v2.7.0（修復提交 1b3d220） |
 | [CVE-2026-61808](../entries/2026/060000/CVE-2026-61808) | LightRAG | 3.1 9.8 (security-advisories@github.com) | LightRAG 1.5.4 及之前版本 | 未載明（修復提交 0bd1024；見 GHSA-mmg5-8x8q-v934） |
 | [CVE-2026-62217](../entries/2026/060000/CVE-2026-62217) 📄 | OpenClaw | 3.1 8.8 (disclosure@vulncheck.com); 4.0 7.7 (disclosure@vulncheck.com) | OpenClaw 2026.5.14-beta.1–2026.5.27 之前版本 | 2026.5.27 |
