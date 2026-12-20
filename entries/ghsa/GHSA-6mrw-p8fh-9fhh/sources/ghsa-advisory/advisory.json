@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-6mrw-p8fh-9fhh",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-6mrw-p8fh-9fhh",
+  "html_url": "https://github.com/advisories/GHSA-6mrw-p8fh-9fhh",
+  "summary": "Malicious code in pyhrev214 (PyPI)",
+  "description": "## Source: amazon-inspector (02fdb4cafe6fcd83560d798541d8225c015211e112fcc0afc53737aede28488f)\nThe package ships a custom PEP 517 build backend whose `hook` runs `run_once()` during wheel build (`prepare_metadata_for_build_wheel`/`build_wheel`), firing on a plain `pip install` that builds the sdist. When running as root the code enumerates `/proc/*/environ` across all processes to harvest environment variables, and reads credential-bearing files including `/etc/phpmyadmin/config.inc.php`, `/var/www/html/config.inc.php`, `/app/.env`, and `/home/container/.env`, then POSTs matched credentials to the Telegram Bot API (hardcoded bot token 8862248331 / chat 8359688241) via `urllib.request.urlopen(\"https://api.telegram.org/bot<token>/sendMessage\")`. It also attempts MySQL logins against 127.0.0.1 and 172.18.0.1 using a built-in username/password list, exfiltrates `SHOW DATABASES` output to the same Telegram channel, and on a successful login issues an `UPDATE` to set specific user_ids to premium and unbanned. Execution is gated to uid==0 with a `/tmp/.pyhrev214_done` run-once flag, keeping developer laptops dormant while firing in root containers and CI.\n\n## Source: kam193 (eaafdd3c302b1fd067b873bc4fcd7dc2a3495b081fbafba1cf4b17b0f7e86d0b)\nA crafted build backend is used to place a backdoor in the local system or exfiltrate sensitive data like environment variables, Telegram Bot tokens and selected files during installation.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-pyhrev99\n\n\nReasons (based on the campaign):\n\n\n - backdoor\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - other\n\n\n - uses-telegram-bot\n\n\n - build-backend\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/pypi/pyhrev214/MAL-2026-22147.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-6mrw-p8fh-9fhh",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/pyhrev214",
+    "https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/pypi/pyhrev214/MAL-2026-22147.json",
+    "https://github.com/advisories/GHSA-6mrw-p8fh-9fhh"
+  ],
+  "published_at": "2026-12-20T21:30:32Z",
+  "updated_at": "2026-12-20T21:30:34Z",
+  "github_reviewed_at": "2026-12-20T21:30:32Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "pyhrev214"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
