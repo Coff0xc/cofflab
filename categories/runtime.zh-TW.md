@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（675）
+# 運行環境 / 框架 / 瀏覽器（676）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (675)
+### 運行環境 / 框架 / 瀏覽器 (676)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -681,3 +681,4 @@
 | [GHSA-7x64-8mmv-g2wq](../entries/ghsa/GHSA-7x64-8mmv-g2wq) 🦠 📄 | pyhrev213 (PyPI) | unknown | pyhrev213 = 1.0.0 | 無修復版 |
 | [GHSA-wq6g-hg93-jv76](../entries/ghsa/GHSA-wq6g-hg93-jv76) 🦠 📄 | magpie-privacy-cn (npm) | unknown | magpie-privacy-cn = 0.2.2 | 無修復版 |
 | [GHSA-mvj9-v8wm-6grv](../entries/ghsa/GHSA-mvj9-v8wm-6grv) 🦠 📄 | github.com/asyncapi/spec-json-schemas/v6 (Go) | unknown | github.com/asyncapi/spec-json-schemas/v6 = 6.11.2 | 無修復版 |
+| [GHSA-xrw5-49f6-cpqq](../entries/ghsa/GHSA-xrw5-49f6-cpqq) 🦠 📄 | memphia (npm) | unknown | memphia = 1.1.0-rc.6 | 無修復版 |
