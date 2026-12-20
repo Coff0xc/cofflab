@@ -1,8 +1,8 @@
-# AI / LLM (190)
+# AI / LLM (192)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (190)
+### AI / LLM (192)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -196,3 +196,5 @@
 | [CVE-2026-42271](../entries/2026/040000/CVE-2026-42271) 🔥 📄 | LiteLLM | 3.1 8.8 (GHSA); 4.0 8.7 (GHSA) | litellm >= 1.74.2, < 1.83.7 | 1.83.7 |
 | [GHSA-3734-9qfw-pqxm](../entries/ghsa/GHSA-3734-9qfw-pqxm) 🦠 📄 | lighter-points-mcp (pip) | unknown | lighter-points-mcp = 1.0.0, = 1.0.1 | 無修復版 |
 | [GHSA-6g5v-v6mm-qqfv](../entries/ghsa/GHSA-6g5v-v6mm-qqfv) 📄 | LiteLLM | 3.1 9.9 (GHSA) | litellm < 1.108.33; >= 1.109.0, < 1.112.9; >= 1.113.0, < 1.113.7; >= 1.114.0, < 1.114.1 | 1.108.33 / 1.112.9 / 1.113.7 / 1.114.1 |
+| [CVE-2026-23744](../entries/2026/020000/CVE-2026-23744) 🔥 | MCPJam inspector | 3.1 9.8 (GHSA) | @mcpjam/inspector <= 1.4.2 | 1.4.3 |
+| [CVE-2026-79724](../entries/2026/070000/CVE-2026-79724) 📄 | IBM Langflow OSS | 3.1 9.8 (IBM) | Langflow OSS 1.0.0 through 1.11.5 | 1.11.6 |
