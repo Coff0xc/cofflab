@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（675）
+# 運行環境 / 框架 / 瀏覽器（672）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (675)
+### 運行環境 / 框架 / 瀏覽器 (672)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,6 @@
 | [CVE-2026-132825](../entries/2026/130000/CVE-2026-132825) | Ruby | 3.1 7.4 (MITRE) | Ruby < 3.3.14; 3.4.0-< 3.4.13; 4.0.0-< 4.0.10 | 3.3.14 / 3.4.13 / 4.0.10 |
 | [CVE-2026-133168](../entries/2026/130000/CVE-2026-133168) | DCMTK | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | DCMTK 3.7.1 | 3.7.2 (patch pending; fix commit c22836c, no release tagged) |
 | [CVE-2026-133243](../entries/2026/130000/CVE-2026-133243) | node-soap | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | node-soap before 1.14.1 | 1.14.1 |
-| [CVE-2026-133307](../entries/2026/130000/CVE-2026-133307) | ClassiCube | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | ClassiCube before 1.4.0 | 1.4.0 |
 | [CVE-2026-116499](../entries/2026/110000/CVE-2026-116499) | Qiskit SDK | 3.1 8.4 (IBM) | Qiskit SDK v1.4.2-v2.6.2 | 2.6.2 (IBM patched release) |
 | [CVE-2026-133254](../entries/2026/130000/CVE-2026-133254) | IntelliJ IDEA | 3.1 8.3 (JetBrains) | IntelliJ IDEA before 2026.3, 2026.2.4 | 2026.3 / 2026.2.4 |
 | [CVE-2026-130886](../entries/2026/130000/CVE-2026-130886) | @fastify/reply-from | 3.1 8.2 (GHSA) | @fastify/reply-from 12.8.1-12.8.3 | 12.8.4 |
@@ -130,7 +129,6 @@
 | [CVE-2026-71166](../entries/2026/070000/CVE-2026-71166) 📄 | Oracle Helidon | 3.1 9.4 (Oracle) | Oracle Helidon 3.0.0–3.2.17 | unknown |
 | [CVE-2026-73256](../entries/2026/070000/CVE-2026-73256) 📄 | Mongoose | 3.1 9.1 (GitHub_M) | Mongoose < 7.22 | 7.22 |
 | [CVE-2026-73653](../entries/2026/070000/CVE-2026-73653) 📄 | Vitest | 3.1 9.4 (GitHub_M) | Vitest Browser Mode < 3.2.7 / < 4.1.10 / < 5.0.0-beta.6 | 3.2.7 / 4.1.10 / 5.0.0-beta.6 |
-| [CVE-2026-73841](../entries/2026/070000/CVE-2026-73841) | openchoreo | 3.1 8.8 (NVD) | openchoreo < 1.1.6；1.2.0-m.1–< 1.2.3 | 1.1.6、1.2.3 |
 | [CVE-2026-73842](../entries/2026/070000/CVE-2026-73842) | openchoreo | 3.1 9.0 (NVD) | openchoreo < 1.0.3；1.1.0–< 1.1.3；1.2.0-rc.1–< 1.2.0-rc.2 | 1.0.3、1.1.3、1.2.0-rc.2 |
 | [CVE-2026-73939](../entries/2026/070000/CVE-2026-73939) 📄 | Helidon | 3.1 8.6 (Oracle) | Helidon 3.0.0–3.2.19 |  |
 | [CVE-2026-77087](../entries/2026/070000/CVE-2026-77087) 📄 | paperclip | 4.0 9.4 (VulnCheck); 3.1 9.6 (VulnCheck) | paperclip 0.3.1 之前版本（default local_trusted 模式） | 0.3.1 |
@@ -235,7 +233,6 @@
 | [CVE-2026-129959](../entries/2026/120000/CVE-2026-129959) | Apache Karaf | 3.1 8.8 (Apache) | Apache Karaf < 4.4.13 / < 4.5.0（sftpEnabled=true，預設開啟） | 4.4.13 / 4.5.0 |
 | [CVE-2026-103383](../entries/2026/100000/CVE-2026-103383) 📄 | Eclipse MWE | 3.1 9.1 (134c704f-9b21-4f2e-91b3-4a467353bcc0) | Eclipse MWE through 2.27.0 | 2.28.0 |
 | [CVE-2026-140008](../entries/2026/140000/CVE-2026-140008) 📄 | minimatch | 4.0 8.7 (GHSA) | minimatch >= 11.0.0, <= 11.0.6 | 11.0.7 |
-| [CVE-2026-141353](../entries/2026/140000/CVE-2026-141353) | NASA Trick Simulation Environment | 4.0 10.0 (security-advisories@github.com); 3.1 10.0 (security-advisories@github.com) | Trick Simulation Environment < 25.1.0 | 25.1.0 |
 | [CVE-2026-57510](../entries/2026/050000/CVE-2026-57510) 📄 | SuperPlane | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | SuperPlane 0.27.0 之前版本 | 0.27.0 |
 | [CVE-2026-59335](../entries/2026/050000/CVE-2026-59335) 📄 | VMware Identity Zone (UAA) | 3.1 8.7 (security@vmware.com) | VMware Identity Zone（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |
 | [CVE-2026-59387](../entries/2026/050000/CVE-2026-59387) 📄 | VMware Cloud Controller | 3.1 8.8 (security@vmware.com) | VMware Cloud Controller（未載明版本範圍，見 Cloud Foundry 通告） | 未載明（見 Cloud Foundry 通告） |

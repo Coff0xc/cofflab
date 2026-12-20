@@ -1,8 +1,8 @@
-# 網路與安全（579）
+# 網路與安全（573）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (579)
+### 網路與安全 (573)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -87,7 +87,6 @@
 | [CVE-2026-84273](../entries/2026/080000/CVE-2026-84273) | Guardium Data Protection | 3.1 8.1 (IBM) | IBM Guardium Data Protection 12.2 | 12.2.4 |
 | [CVE-2026-85018](../entries/2026/080000/CVE-2026-85018) | Guardium Data Protection | 3.1 8.1 (IBM) | IBM Guardium Data Protection 12.2 | 12.2.4 |
 | [CVE-2026-82342](../entries/2026/080000/CVE-2026-82342) | Guardium Data Protection | 3.1 8.1 (IBM) | IBM Guardium Data Protection 12.2 | 12.2.4 |
-| [CVE-2026-76544](../entries/2026/070000/CVE-2026-76544) | Splunk Enterprise | 3.1 8.1 (Splunk) | Splunk Enterprise 10.4-10.4.4, 10.2-10.2.8, 10.0-10.0.11, 9.4-9.4.15 | 10.4.5 / 10.2.9 / 10.0.12 / 9.4.16 (SVD-2026-1103) |
 | [CVE-2026-132804](../entries/2026/130000/CVE-2026-132804) | UniFi Access Application | 3.1 9.9 (Ubiquiti) | UniFi Access Application <4.3.24 | 4.3.24 |
 | [CVE-2026-132803](../entries/2026/130000/CVE-2026-132803) | UniFi Access Application | 3.1 9.9 (Ubiquiti) | UniFi Access Application <4.3.24 | 4.3.24 |
 | [CVE-2026-132139](../entries/2026/130000/CVE-2026-132139) | DrayTek Vigor2960 | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | Vigor2960 1.5.1.0-1.5.1.6 | 1.5.1.7 |
@@ -97,9 +96,6 @@
 | [CVE-2026-131253](../entries/2026/130000/CVE-2026-131253) | Splunk SOAR | 3.1 9.9 (Splunk) | Splunk SOAR <8.8.0 | 8.8.0 |
 | [CVE-2026-104099](../entries/2026/100000/CVE-2026-104099) | Fabio | 3.1 9.1 (GHSA) | Fabio <1.7.3 | 1.7.3 |
 | [CVE-2026-131202](../entries/2026/130000/CVE-2026-131202) | Splunk Enterprise Security | 3.1 9.1 (Splunk) | Splunk Enterprise Security <8.7.0 | 8.7.0 |
-| [CVE-2026-131236](../entries/2026/130000/CVE-2026-131236) | Splunk Enterprise Security | 3.1 8.8 (Splunk) | Splunk Enterprise Security <8.7.0 | 8.7.0 |
-| [CVE-2026-131246](../entries/2026/130000/CVE-2026-131246) | Splunk SOAR | 3.1 8.8 (Splunk) | Splunk SOAR <8.8.0 | 8.8.0 |
-| [CVE-2026-131252](../entries/2026/130000/CVE-2026-131252) | Splunk SOAR | 3.1 8.8 (Splunk) | Splunk SOAR <8.8.0 | 8.8.0 |
 | [CVE-2026-131263](../entries/2026/130000/CVE-2026-131263) | Splunk SOAR | 3.1 8.8 (Splunk) | Splunk SOAR <8.8.0 | 8.8.0 |
 | [CVE-2026-131295](../entries/2026/130000/CVE-2026-131295) | Splunk SOAR | 3.1 8.8 (Splunk) | Splunk SOAR <8.8.0 | 8.8.0 |
 | [CVE-2026-131258](../entries/2026/130000/CVE-2026-131258) | Splunk SOAR | 3.1 8.7 (Splunk) | Splunk SOAR <8.8.0 | 8.8.0 |
@@ -255,7 +251,6 @@
 | [CVE-2026-138090](../entries/2026/130000/CVE-2026-138090) | Tenda AC10U | 3.1 10.0 (NVD); 4.0 9.3 (NVD) | Tenda AC10U 15.03.06.48 | unknown |
 | [CVE-2026-138091](../entries/2026/130000/CVE-2026-138091) | Tenda AC10U | 3.1 10.0 (NVD); 4.0 9.3 (NVD) | Tenda AC10U 15.03.06.48 | unknown |
 | [CVE-2026-121952](../entries/2026/120000/CVE-2026-121952) | FreeRDP | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | FreeRDP 3.32.2 之前版本（Proxy） | 3.32.2 |
-| [CVE-2026-138102](../entries/2026/130000/CVE-2026-138102) | D-Link DIR-620S | 3.1 9.9 (GHSA) | D-Link DIR-620S 4.0.2 | unknown |
 | [CVE-2026-138165](../entries/2026/130000/CVE-2026-138165) | D-Link R15 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link R15 ≤1.22 | unknown |
 | [CVE-2026-138199](../entries/2026/130000/CVE-2026-138199) 📄 | D-Link DIR-629 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | D-Link DIR-629 (Rev A) firmware v1.03.B01 CN |  |
 | [CVE-2026-138200](../entries/2026/130000/CVE-2026-138200) 📄 | D-Link DIR-629 | 4.0 5.5 (VulDB); 3.1 7.3 (VulDB) | D-Link DIR-629 (Rev A) firmware v1.03.B01 CN |  |
@@ -382,7 +377,6 @@
 | [CVE-2026-142243](../entries/2026/140000/CVE-2026-142243) | webhookd | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | webhookd 1.21.0 before 1.22.1 | 1.22.1 |
 | [CVE-2017-20291](../entries/2017/020000/CVE-2017-20291) 📄 | Broadcom SiteMinder | 4.0 8.7 (Symantec) | Broadcom SiteMinder R12.52 SP1 before CR6 | R12.52 SP1 CR6 |
 | [CVE-2026-104204](../entries/2026/100000/CVE-2026-104204) 📄 | BACnet Stack | 4.0 8.7 (GHSA); 3.1 7.5 (NVD) | BACnet Stack prior to 1.6.1 | 1.6.1 |
-| [CVE-2026-142296](../entries/2026/140000/CVE-2026-142296) | Zoraxy | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Zoraxy through 3.3.5 | unknown |
 | [CVE-2026-41176](../entries/2026/040000/CVE-2026-41176) | rclone | 4.0 9.2 (security-advisories@github.com); 3.1 9.8 (nvd@nist.gov) | rclone 1.45.0–< 1.73.5（未開全域 HTTP 認證的 RC 伺服器） | 1.73.5 |
 | [CVE-2026-58498](../entries/2026/050000/CVE-2026-58498) 📄 | BACnet Stack | 3.1 8.6 (security-advisories@github.com); 3.1 8.2 (nvd@nist.gov) | BACnet Stack router-ipv6 ≤ 1.6.0-rc1 | PR |
 | [CVE-2026-142692](../entries/2026/140000/CVE-2026-142692) 📄 | pound | 4.0 8.7 (disclosure@vulncheck.com); 3.1 7.5 (disclosure@vulncheck.com) | pound 4.17–4.23 | 4.24 |
