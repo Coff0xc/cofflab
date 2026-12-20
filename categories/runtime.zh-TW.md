@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（667）
+# 運行環境 / 框架 / 瀏覽器（672）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (667)
+### 運行環境 / 框架 / 瀏覽器 (672)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -673,3 +673,8 @@
 | [GHSA-qjc8-q6qg-rf58](../entries/ghsa/GHSA-qjc8-q6qg-rf58) 🦠 📄 | @randev350/baileys (npm) | unknown | @randev350/baileys = 1.0.0 | 無修復版 |
 | [GHSA-whxx-fw5g-hrmh](../entries/ghsa/GHSA-whxx-fw5g-hrmh) 🦠 📄 | @mellychan/baileys (npm) | unknown | @mellychan/baileys = 8.0.0 | 無修復版 |
 | [GHSA-wmcf-jr6j-m26v](../entries/ghsa/GHSA-wmcf-jr6j-m26v) 🦠 📄 | @zervonexx/baileys (npm) | unknown | @zervonexx/baileys = 6.0.2 | 無修復版 |
+| [GHSA-4fpv-pphj-4c89](../entries/ghsa/GHSA-4fpv-pphj-4c89) 🦠 📄 | @alexa-ai/cli (npm) | unknown | @alexa-ai/cli = 99.0.0、99.0.1 | 無修復版 |
+| [GHSA-gvgw-j5c2-j3p3](../entries/ghsa/GHSA-gvgw-j5c2-j3p3) 🦠 📄 | kage-baileys (npm) | unknown | kage-baileys = 26.12.81、26.12.83、26.12.84 | 無修復版 |
+| [GHSA-h89w-rpw4-8v33](../entries/ghsa/GHSA-h89w-rpw4-8v33) 🦠 📄 | @awangxcode/qiro-baileys (npm) | unknown | @awangxcode/qiro-baileys = 1.1.1、1.1.2 | 無修復版 |
+| [GHSA-jmh5-424q-f893](../entries/ghsa/GHSA-jmh5-424q-f893) 🦠 📄 | @itsliam/ciellevip01 (npm) | unknown | @itsliam/ciellevip01 = 1.0.3 | 無修復版 |
+| [GHSA-w95w-7pgp-8g98](../entries/ghsa/GHSA-w95w-7pgp-8g98) 🦠 📄 | @zeusync/baileys (npm) | unknown | @zeusync/baileys = 0.0.4 | 無修復版 |
