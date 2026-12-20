@@ -19,6 +19,8 @@ notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12
   其餘部分不具功能。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、rgsectest22285path
   = 0.1.0、無修復版），判 Partial；惡意包未執行。
 collected: '2026-12-18'
+purl:
+- pkg:gem/rgsectest22285path@0.1.0
 sources:
 - id: ghsa-advisory
   path: sources/ghsa-advisory

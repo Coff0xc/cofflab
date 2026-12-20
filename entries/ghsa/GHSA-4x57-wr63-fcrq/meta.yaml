@@ -19,6 +19,15 @@ notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12
   GHSA 通告快照。Repro 2026-12-17：通告快照核對吻合（type=malware、CWE-506、pyhrev101 = 0.0.1 / = 0.0.2
   / = 0.0.3 / = 0.0.4 / = 0.0.5 / = 0.0.6 / = 0.0.7 / = 0.0.8、無修復版），判 Partial；惡意包未執行。
 collected: '2026-12-17'
+purl:
+- pkg:pypi/pyhrev101@0.0.1
+- pkg:pypi/pyhrev101@0.0.2
+- pkg:pypi/pyhrev101@0.0.3
+- pkg:pypi/pyhrev101@0.0.4
+- pkg:pypi/pyhrev101@0.0.5
+- pkg:pypi/pyhrev101@0.0.6
+- pkg:pypi/pyhrev101@0.0.7
+- pkg:pypi/pyhrev101@0.0.8
 sources:
 - id: ghsa-advisory
   path: sources/ghsa-advisory

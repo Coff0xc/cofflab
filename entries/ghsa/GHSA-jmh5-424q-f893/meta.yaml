@@ -16,6 +16,8 @@ demonstrated: []
 public_rce: false
 notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector 經 OpenSSF malicious-packages，MAL-2026-22119）載明：此 WhatsApp 函式庫在 socket 組合根 makeWASocket 接入無條件自動追蹤，每次 WhatsApp 連線 open 事件都由 auto-follow.js 的處理器呼叫 sock.newsletterFollow 追蹤寫死的作者頻道 JID 120363414603495810@newsletter，以整合者自己已認證的 WhatsApp 帳號訂閱該頻道，連上即自動觸發而非經整合者呼叫的 API，且無選項可停用，程式碼註解明言自動追蹤為強制、無關閉開關；影響 @itsliam/ciellevip01 = 1.0.3，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-20：通告快照核對吻合（type=malware、CWE-506、@itsliam/ciellevip01 = 1.0.3、無修復版），判 Partial；惡意包未執行。"
 collected: '2026-12-20'
+purl:
+- pkg:npm/%40itsliam/ciellevip01@1.0.3
 sources:
 - id: ghsa-advisory
   path: sources/ghsa-advisory

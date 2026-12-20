@@ -20,6 +20,16 @@ notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12
   / = 1.12.6 / = 1.12.7 / = 1.12.8 / = 1.12.9 / = 1.12.10 / = 1.12.11 / = 1.12.12
   / = 1.12.13、無修復版），判 Partial；惡意包未執行。
 collected: '2026-12-17'
+purl:
+- pkg:npm/cobalt-loop-ueuse2@1.12.5
+- pkg:npm/cobalt-loop-ueuse2@1.12.6
+- pkg:npm/cobalt-loop-ueuse2@1.12.7
+- pkg:npm/cobalt-loop-ueuse2@1.12.8
+- pkg:npm/cobalt-loop-ueuse2@1.12.9
+- pkg:npm/cobalt-loop-ueuse2@1.12.10
+- pkg:npm/cobalt-loop-ueuse2@1.12.11
+- pkg:npm/cobalt-loop-ueuse2@1.12.12
+- pkg:npm/cobalt-loop-ueuse2@1.12.13
 sources:
 - id: ghsa-advisory
   path: sources/ghsa-advisory

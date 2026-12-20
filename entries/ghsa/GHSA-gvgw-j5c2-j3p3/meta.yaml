@@ -16,6 +16,8 @@ demonstrated: []
 public_rce: false
 notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector 經 OpenSSF malicious-packages，MAL-2026-22118）載明：socket 組合根註冊 connection.update 處理器，連線達 open 狀態時以整合者已認證的 WhatsApp 工作階段呼叫 sock.newsletterFollow 追蹤寫死的頻道 JID 120363315470483375@newsletter，登入即自動執行而非經整合者呼叫的 API，無設定旗標可停用，且 README 明言不會自動追蹤頻道，與實際出貨行為直接矛盾；通告稱無憑證讀取、遠端程式碼抓取或持久化機制；影響 kage-baileys = 26.12.81、26.12.83、26.12.84，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-20：通告快照核對吻合（type=malware、CWE-506、kage-baileys = 26.12.81、26.12.83、26.12.84、無修復版），判 Partial；惡意包未執行。"
 collected: '2026-12-20'
+purl:
+- pkg:npm/kage-baileys@26.12.81
 sources:
 - id: ghsa-advisory
   path: sources/ghsa-advisory

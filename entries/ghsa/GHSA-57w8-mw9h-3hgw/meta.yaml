@@ -22,6 +22,8 @@ notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12
   通告快照。Repro 2026-12-18：通告快照核對吻合（type=malware、CWE-506、fernwick-opal = 1.0.0、無修復版），判
   Partial；惡意包未執行。
 collected: '2026-12-18'
+purl:
+- pkg:npm/fernwick-opal@1.0.0
 sources:
 - id: ghsa-advisory
   path: sources/ghsa-advisory

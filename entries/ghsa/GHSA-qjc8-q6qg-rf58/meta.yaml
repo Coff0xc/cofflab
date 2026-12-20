@@ -16,6 +16,8 @@ demonstrated: []
 public_rce: false
 notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector 經 OpenSSF malicious-packages，MAL-2026-22113）載明：此 WhatsApp Baileys 函式庫分支在 socket 回報連線開啟時呼叫 autoFollowChannels，以安裝者已認證的 WhatsApp 帳號追蹤寫死的 newsletter 頻道（120363424153860594@newsletter）；此行為預設啟用，停用方式是未載明於文件的原始碼旗標，README 未說明連線即追蹤作者指定頻道；package.json 另宣告 preinstall 執行發布產物中不存在的 ./engine-requirements.js；影響 @randev350/baileys = 1.0.0，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-20：通告快照核對吻合（type=malware、CWE-506、@randev350/baileys = 1.0.0、無修復版），判 Partial；惡意包未執行。"
 collected: '2026-12-20'
+purl:
+- pkg:npm/%40randev350/baileys@1.0.0
 sources:
 - id: ghsa-advisory
   path: sources/ghsa-advisory
