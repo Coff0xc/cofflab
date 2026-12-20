@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-r886-wp6v-625r",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-r886-wp6v-625r",
+  "html_url": "https://github.com/advisories/GHSA-r886-wp6v-625r",
+  "summary": "Malicious code in tmobile-web-components (npm)",
+  "description": "## Source: amazon-inspector (889013126b1777f814625b332e8263f4bb9acf2154d2c825a46dec0bb967fd99)\npackage.json line 7 declares the sole dependency `f9d6-inner` as the bare URL https://paste.rs/O4fYb instead of a registry version range. On `npm install`, npm fetches and installs whatever bytes that mutable, anonymous paste returns, running any lifecycle scripts contained in it, with no version pin and no integrity check. The shipped package is otherwise a stub: index.js consists of `module.exports = require(\"f9d6-inner\")`, so the entire runtime behavior is whatever the paste currently serves. The paste host is unrelated to the package's declared name or any publisher distribution channel, and its contents can be changed at any time without republishing the package.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/tmobile-web-components/MAL-2026-22145.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-r886-wp6v-625r",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/tmobile-web-components/MAL-2026-22145.json",
+    "https://github.com/advisories/GHSA-r886-wp6v-625r"
+  ],
+  "published_at": "2026-12-20T21:30:32Z",
+  "updated_at": "2026-12-20T21:30:37Z",
+  "github_reviewed_at": "2026-12-20T21:30:32Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "tmobile-web-components"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
