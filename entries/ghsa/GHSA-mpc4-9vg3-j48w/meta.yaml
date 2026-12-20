@@ -1,0 +1,24 @@
+id: GHSA-mpc4-9vg3-j48w
+category: runtime
+aliases: []
+product: '@corca-org/ceal-win32-x64 (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@corca-org/ceal-win32-x64 = 1.1.3'
+fixed: 無修復版
+advisory:
+- name: GHSA-mpc4-9vg3-j48w
+  url: https://github.com/advisories/GHSA-mpc4-9vg3-j48w
+  published: '2026-12-20'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：裝有或執行此包的電腦應視為完全淪陷，全部密鑰須自另一台電腦立即輪換，移除此包不保證清除全部惡意軟體；影響
+  @corca-org/ceal-win32-x64 = 1.1.3，通告無修復版本、無 MAL 編號與戰役歸屬。本倉未執行任何包代碼，僅收 GHSA 通告快照。
+  Repro 2026-12-20：通告快照核對吻合（type=malware、CWE-506、@corca-org/ceal-win32-x64 = 1.1.3、無修復版），判
+  Partial；惡意包未執行。
+collected: '2026-12-20'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
