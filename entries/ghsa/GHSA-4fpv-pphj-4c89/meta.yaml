@@ -1,0 +1,21 @@
+id: GHSA-4fpv-pphj-4c89
+category: runtime
+aliases: []
+product: '@alexa-ai/cli (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@alexa-ai/cli = 99.0.0、99.0.1'
+fixed: 無修復版
+advisory:
+- name: GHSA-4fpv-pphj-4c89
+  url: https://github.com/advisories/GHSA-4fpv-pphj-4c89
+  published: '2026-12-20'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector 經 OpenSSF malicious-packages，MAL-2026-22115）載明：此包無實際功能，cli.js 只印訊息便結束；package.json 的 preinstall 生命週期腳本在 npm install 時自動執行，先探測 Amazon bug bounty 驗證主機 bugbounty-sheriff.aka.amazon.com，再向個人 Tailscale 節點 pve14-1.tailc4dc52.ts.net 發送 HTTPS GET，帶包名、版本、研究者別名與前一請求的 curl 結束碼及 HTTP 狀態，未經同意即回報安裝事實與內部主機是否可解析；高版本號與作用域名稱符合依賴混淆樁的特徵；影響 @alexa-ai/cli = 99.0.0、99.0.1，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-20：通告快照核對吻合（type=malware、CWE-506、@alexa-ai/cli = 99.0.0、99.0.1、無修復版），判 Partial；惡意包未執行。"
+collected: '2026-12-20'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
