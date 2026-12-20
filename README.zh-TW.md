@@ -56,10 +56,10 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 
 - [Web / CMS (658)](categories/web.zh-TW.md)
 - [AI / LLM (185)](categories/ai.zh-TW.md)
-- [網路與安全 (581)](categories/net.zh-TW.md)
+- [網路與安全 (582)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (704)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (198)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (200)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
@@ -917,7 +917,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 | MCPJam inspector | 3.1 9.8 (GHSA) | @mcpjam/inspector <= 1.4.2 | 1.4.3 |
 | [CVE-2026-79724](entries/2026/070000/CVE-2026-79724) 📄 | IBM Langflow OSS | 3.1 9.8 (IBM) | Langflow OSS 1.0.0 through 1.11.5 | 1.11.6 |
 
-### 網路與安全 (581)
+### 網路與安全 (582)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1502,6 +1502,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156215](entries/2026/150000/CVE-2026-156215) 📄 | D-Link DIR-1260 | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | DIR-1260 firmware 4.5.0 / 4.5.1 / 4.5.2 |  |
 | [CVE-2026-156216](entries/2026/150000/CVE-2026-156216) 📄 | D-Link DAP-2310 | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | DAP-2310 firmware 1.00_o772 |  |
 | [CVE-2026-156232](entries/2026/150000/CVE-2026-156232) 📄 | TOTOLINK A3700R | 4.0 9.3 (VulDB); 3.1 9.8 (VulDB) | A3700R firmware 6322 (V9.1.2u.6322) |  |
+| [CVE-2026-86036](entries/2026/080000/CVE-2026-86036) 📄 | WeeChat relay | 3.1 10.0 (GHSA) | WeeChat 4.3.0 - 4.9.3 | 4.9.4 |
 
 ### 運行環境 / 框架 / 瀏覽器 (704)
 
@@ -2279,7 +2280,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### 作業系統 / 系統 / DevOps (198)
+### 作業系統 / 系統 / DevOps (200)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2481,6 +2482,8 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-152070](entries/2026/150000/CVE-2026-152070) 🔥 📄 | Acronis Backup plugin for cPanel & WHM | 3.0 8.8 (Acronis) | Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039; version 1.9.4 (fixed build pending) | 1.9.3.1039（HF5；1.9.4 修復版待發布，先降級至 1.9.3） |
 | [CVE-2026-152079](entries/2026/150000/CVE-2026-152079) 🔥 📄 | Acronis Backup plugin for cPanel & WHM | 3.0 8.8 (Acronis) | Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039; version 1.9.4 (fixed build pending) | 1.9.3.1039（HF5；1.9.4 修復版待發布，先降級至 1.9.3） |
 | [CVE-2025-48572](entries/2025/040000/CVE-2025-48572) 🔥 📄 | Android Framework | 3.1 7.8 (GHSA) | Android 13, 14, 15, 16 (security patch level before 2025-12-01) | security patch level 2025-12-01 |
+| [CVE-2026-91975](entries/2026/090000/CVE-2026-91975) 📄 | Xen Orchestra Appliance xoa-updater | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | xoa-updater before 0.53.0 (Xen Orchestra Appliance before 6.10.0) | 0.53.0 |
+| [CVE-2026-91976](entries/2026/090000/CVE-2026-91976) 📄 | Xen Orchestra xo-server-auth-ldap | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | xo-server-auth-ldap <= 0.10.12 | 0.10.14 |
 
 
 點進 CVE 目錄查看詳細內容與引用。

@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（198）
+# 作業系統 / 系統 / DevOps（200）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (198)
+### 作業系統 / 系統 / DevOps (200)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -204,3 +204,5 @@
 | [CVE-2026-152070](../entries/2026/150000/CVE-2026-152070) 🔥 📄 | Acronis Backup plugin for cPanel & WHM | 3.0 8.8 (Acronis) | Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039; version 1.9.4 (fixed build pending) | 1.9.3.1039（HF5；1.9.4 修復版待發布，先降級至 1.9.3） |
 | [CVE-2026-152079](../entries/2026/150000/CVE-2026-152079) 🔥 📄 | Acronis Backup plugin for cPanel & WHM | 3.0 8.8 (Acronis) | Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039; version 1.9.4 (fixed build pending) | 1.9.3.1039（HF5；1.9.4 修復版待發布，先降級至 1.9.3） |
 | [CVE-2025-48572](../entries/2025/040000/CVE-2025-48572) 🔥 📄 | Android Framework | 3.1 7.8 (GHSA) | Android 13, 14, 15, 16 (security patch level before 2025-12-01) | security patch level 2025-12-01 |
+| [CVE-2026-91975](../entries/2026/090000/CVE-2026-91975) 📄 | Xen Orchestra Appliance xoa-updater | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | xoa-updater before 0.53.0 (Xen Orchestra Appliance before 6.10.0) | 0.53.0 |
+| [CVE-2026-91976](../entries/2026/090000/CVE-2026-91976) 📄 | Xen Orchestra xo-server-auth-ldap | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | xo-server-auth-ldap <= 0.10.12 | 0.10.14 |

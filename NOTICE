@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2388 entries, 2479 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2391 entries, 2482 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5378,6 +5378,9 @@ CVE-2026-86004
 CVE-2026-86017
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-86036
+  sources/ghsa-advisory         license unknown
+                                https://github.com/weechat/weechat/security/advisories/GHSA-68ff-gq39-pqjm
 CVE-2026-86060
   sources/mikrotik-september-2026  license unknown
                                 https://mikrotik.com/supportsec/september-2026-vulnerability/
@@ -5723,6 +5726,12 @@ CVE-2026-91881
 CVE-2026-91882
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-91882
+CVE-2026-91975
+  sources/ghsa-advisory         license unknown
+                                https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-2rm4-7pjj-q4gq
+CVE-2026-91976
+  sources/ghsa-advisory         license unknown
+                                https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-639q-f4mp-w69f
 CVE-2026-9198
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-9198

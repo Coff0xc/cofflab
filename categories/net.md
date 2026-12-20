@@ -1,8 +1,8 @@
-# Network & Security (581)
+# Network & Security (582)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (581)
+### Network & Security (582)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -587,3 +587,4 @@
 | [CVE-2026-156215](../entries/2026/150000/CVE-2026-156215) 📄 | D-Link DIR-1260 | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | DIR-1260 firmware 4.5.0 / 4.5.1 / 4.5.2 |  |
 | [CVE-2026-156216](../entries/2026/150000/CVE-2026-156216) 📄 | D-Link DAP-2310 | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | DAP-2310 firmware 1.00_o772 |  |
 | [CVE-2026-156232](../entries/2026/150000/CVE-2026-156232) 📄 | TOTOLINK A3700R | 4.0 9.3 (VulDB); 3.1 9.8 (VulDB) | A3700R firmware 6322 (V9.1.2u.6322) |  |
+| [CVE-2026-86036](../entries/2026/080000/CVE-2026-86036) 📄 | WeeChat relay | 3.1 10.0 (GHSA) | WeeChat 4.3.0 - 4.9.3 | 4.9.4 |
