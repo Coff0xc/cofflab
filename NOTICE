@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2373 entries, 2464 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2377 entries, 2468 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -6648,6 +6648,9 @@ GHSA-c3gc-3j29-2fc6
 GHSA-c455-86ph-j4gx
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c455-86ph-j4gx
+GHSA-c6p4-x964-76c4
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-c6p4-x964-76c4
 GHSA-c6v2-r6gf-p6mw
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c6v2-r6gf-p6mw
@@ -7038,6 +7041,9 @@ GHSA-qj27-mqx5-4892
 GHSA-qj94-vq8h-vgmm
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-qj94-vq8h-vgmm
+GHSA-qjc8-q6qg-rf58
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-qjc8-q6qg-rf58
 GHSA-qjwx-wccq-qmj5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/OpenMage/magento-lts/security-advisories/GHSA-qjwx-wccq-qmj5
@@ -7230,9 +7236,15 @@ GHSA-wgv7-q96m-9rjm
 GHSA-wh7j-gvcm-q876
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wh7j-gvcm-q876
+GHSA-whxx-fw5g-hrmh
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-whxx-fw5g-hrmh
 GHSA-wjvp-4xc4-2h5w
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wjvp-4xc4-2h5w
+GHSA-wmcf-jr6j-m26v
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-wmcf-jr6j-m26v
 GHSA-wvxv-j9rq-f837
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wvxv-j9rq-f837
