@@ -46,7 +46,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 
 - [Web / CMS (672)](categories/web.zh-TW.md)
 - [AI / LLM (190)](categories/ai.zh-TW.md)
-- [網路與安全 (579)](categories/net.zh-TW.md)
+- [網路與安全 (581)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (663)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (203)](categories/os.zh-TW.md)
@@ -926,7 +926,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-3734-9qfw-pqxm](entries/ghsa/GHSA-3734-9qfw-pqxm) 🦠 📄 | lighter-points-mcp (pip) | unknown | lighter-points-mcp = 1.0.0, = 1.0.1 | 無修復版 |
 | [GHSA-6g5v-v6mm-qqfv](entries/ghsa/GHSA-6g5v-v6mm-qqfv) 📄 | LiteLLM | 3.1 9.9 (GHSA) | litellm < 1.108.33; >= 1.109.0, < 1.112.9; >= 1.113.0, < 1.113.7; >= 1.114.0, < 1.114.1 | 1.108.33 / 1.112.9 / 1.113.7 / 1.114.1 |
 
-### 網路與安全 (579)
+### 網路與安全 (581)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1509,6 +1509,8 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-155183](entries/2026/150000/CVE-2026-155183) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 | [CVE-2026-155911](entries/2026/150000/CVE-2026-155911) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 builds 20231130 through 20260930; ENC1v2/ENC1v3 build 20240531 tested |  |
 | [CVE-2026-155912](entries/2026/150000/CVE-2026-155912) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 firmware builds 20260731 through 20260930 |  |
+| [CVE-2026-153059](entries/2026/150000/CVE-2026-153059) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.6 (GHSA) | 1.18.0–1.26.2、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
+| [CVE-2026-153060](entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 
 ### 運行環境 / 框架 / 瀏覽器 (663)
 
