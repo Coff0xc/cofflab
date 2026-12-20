@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-hq48-jg8x-c5rg",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-hq48-jg8x-c5rg",
+  "html_url": "https://github.com/advisories/GHSA-hq48-jg8x-c5rg",
+  "summary": "Malicious code in tmous-design-system (npm)",
+  "description": "## Source: amazon-inspector (69d65b40ff86cd784eabdbf889cd93f5c10d457f6b2230c9e7ce54b4a822870c)\npackage.json line 7 declares the package's only dependency, `f9d6-inner`, as the bare URL https://paste.rs/O4fYb instead of a registry version range. Installing the package causes npm to fetch and install whatever bytes that mutable, anonymous paste-site URL returns at that moment, executing any lifecycle scripts contained in them, with no version pin, no publisher association and no integrity check. The shipped code is a stub: index.js consists of `module.exports = require(\"f9d6-inner\")`, so the manifest entry is effectively the package's entire functionality. The paste host is unrelated to the package's declared identity as a shared design-system helper library, and whoever controls that paste controls the code placed on every installing machine.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/tmous-design-system/MAL-2026-22146.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-hq48-jg8x-c5rg",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/tmous-design-system/MAL-2026-22146.json",
+    "https://github.com/advisories/GHSA-hq48-jg8x-c5rg"
+  ],
+  "published_at": "2026-12-20T21:30:32Z",
+  "updated_at": "2026-12-20T21:30:37Z",
+  "github_reviewed_at": "2026-12-20T21:30:32Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "tmous-design-system"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
