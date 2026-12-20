@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2384 entries, 2475 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2386 entries, 2477 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3938,6 +3938,9 @@ CVE-2026-155112
 CVE-2026-155117
   sources/mitel-misa-2026-0015  license unknown
                                 https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
+CVE-2026-155121
+  sources/mitel-misa-2026-0015  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015
 CVE-2026-155178
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-24c7-24xq-j7v2
@@ -6975,6 +6978,9 @@ GHSA-mrhw-w77c-ggm2
 GHSA-mv9v-w9vx-g3jg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mv9v-w9vx-g3jg
+GHSA-mvj9-v8wm-6grv
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-mvj9-v8wm-6grv
 GHSA-mx42-mr2h-rhhj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mx42-mr2h-rhhj

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-20T11:40:35Z",
+  "generated": "2026-12-20T12:41:42Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2384,
+  "entries": 2386,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -87907,7 +87907,7 @@
         "workaround": "未能即時升級者依 Mitel KB000129466 套用配置加固指引與腳本，限制受影響介面自不可信網路存取（會影響 MiCollab 功能，須評估營運衝擊）；系統不對不可信網路開放，網際網路可達者優先處理。",
         "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
       },
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": null,
         "kev_added": "2026-12-18",
@@ -88614,6 +88614,61 @@
         {
           "id": "ghsa-hxf7-fh84-qwmh",
           "upstream": "https://github.com/kubernetes-sigs/cluster-api-provider-azure/security/advisories/GHSA-hxf7-fh84-qwmh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155121",
+      "product": {
+        "en": "Mitel MiCollab — NuPoint Unified Messaging (NPM)",
+        "zh-TW": "Mitel MiCollab — NuPoint Unified Messaging (NPM)"
+      },
+      "score": "3.1 10.0 (Mitel)",
+      "affected": "MiCollab 10.3 (10.3.0.18) and earlier",
+      "fixed": "MiCollab 10.3 HF1 (10.3.0.105)",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Mitel"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-155121",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "mitel-misa-2026-0015",
+          "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
           "license": "unknown"
         }
       ]
@@ -124510,6 +124565,54 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-wq6g-hg93-jv76",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mvj9-v8wm-6grv",
+      "product": {
+        "en": "github.com/asyncapi/spec-json-schemas/v6 (Go)",
+        "zh-TW": "github.com/asyncapi/spec-json-schemas/v6 (Go)"
+      },
+      "score": "unknown",
+      "affected": "github.com/asyncapi/spec-json-schemas/v6 = 6.11.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-mvj9-v8wm-6grv",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mvj9-v8wm-6grv",
           "license": "unknown"
         }
       ]
