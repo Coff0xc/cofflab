@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (676)
+# Runtime / Framework / Browser (675)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (676)
+### Runtime / Framework / Browser (675)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -71,7 +71,6 @@
 | [CVE-2026-133325](../entries/2026/130000/CVE-2026-133325) | Apache Tomcat | 3.1 9.8 (NVD) | 11.0.28-11.0.29, 10.1.62, 9.0.124 |  |
 | [CVE-2026-95517](../entries/2026/090000/CVE-2026-95517) | Apache Tomcat | 3.1 9.1 (NVD) | 11.0.0-M1-11.0.27, 10.1.0-M1-10.1.61, 9.0.13-9.0.123 | 11.0.29, 10.1.62, 9.0.124 |
 | [CVE-2026-124626](../entries/2026/120000/CVE-2026-124626) | @fastify/express | 3.1 9.1 (NVD) | 4.0.5-4.0.9 | 4.0.10 |
-| [CVE-2026-129504](../entries/2026/120000/CVE-2026-129504) | @fastify/express | 3.1 9.1 (NVD) | 4.0.0-4.0.9 | 4.0.10 |
 | [CVE-2026-133120](../entries/2026/130000/CVE-2026-133120) | @fastify/express | 3.1 9.1 (NVD) | < 4.0.10 | 4.0.10 |
 | [CVE-2026-133250](../entries/2026/130000/CVE-2026-133250) | @fastify/middie | 3.1 9.1 (NVD) | <= 9.3.7 | 9.3.8 |
 | [CVE-2026-125396](../entries/2026/120000/CVE-2026-125396) 📄 | Ghostscript | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Ghostscript before 10.08.0 | 10.08.0 |

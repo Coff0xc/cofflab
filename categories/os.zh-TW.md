@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（203）
+# 作業系統 / 系統 / DevOps（200）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (203)
+### 作業系統 / 系統 / DevOps (200)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,6 @@
 | [CVE-2026-130784](../entries/2026/130000/CVE-2026-130784) | Incus | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Incus <7.6.0 | 7.6.0 |
 | [CVE-2026-130780](../entries/2026/130000/CVE-2026-130780) | Incus | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Incus <7.6.0 | 7.6.0 |
 | [CVE-2026-129991](../entries/2026/120000/CVE-2026-129991) | Dokploy | 3.1 9.9 (GHSA) | Dokploy <0.31.1 | 0.31.1 |
-| [CVE-2026-129316](../entries/2026/120000/CVE-2026-129316) | Dokploy | 3.1 9.9 (GHSA) | Dokploy 0.29.13 to <0.31.0 | 0.31.0 |
 | [CVE-2026-129986](../entries/2026/120000/CVE-2026-129986) | Dokploy | 3.1 9.9 (GHSA) | Dokploy <0.31.1 | 0.31.1 |
 | [CVE-2026-129989](../entries/2026/120000/CVE-2026-129989) | Dokploy | 3.1 9.9 (GHSA) | Dokploy <0.31.1 | 0.31.1 |
 | [CVE-2026-130759](../entries/2026/130000/CVE-2026-130759) | Fleet | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Fleet 4.71.0 to <4.88.2 | 4.88.2 |
@@ -86,8 +85,6 @@
 | [CVE-2026-110867](../entries/2026/110000/CVE-2026-110867) 📄 | Renovate | 4.0 9.0 (VulnCheck); 3.1 8.5 (VulnCheck) | Renovate before 44.60.1 | 44.60.1 |
 | [CVE-2026-111094](../entries/2026/110000/CVE-2026-111094) 📄 | JetBrains TeamCity | 3.1 9.8 (NVD); 3.1 8.1 (JetBrains) | TeamCity before 2026.2 / 2026.1.4 / 2025.11.8 | 2026.2 / 2026.1.4 / 2025.11.8 |
 | [CVE-2026-113780](../entries/2026/110000/CVE-2026-113780) 📄 | ESP-IDF | 3.1 9.3 (GHSA) | ESP-IDF 5.5.5、6.0.0–6.0.3、6.1.0（ESP32-C5、ESP32-C6、ESP32-C61、ESP32-H2） | 5.5.6；6.0.4、6.1.1（已排定） |
-| [CVE-2026-122304](../entries/2026/120000/CVE-2026-122304) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.17.0 至 1.19.2 之前版本 | 1.19.2 |
-| [CVE-2026-122313](../entries/2026/120000/CVE-2026-122313) | Kyverno | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Kyverno 1.17.0 至 1.19.2 之前版本 | 1.19.2 |
 | [CVE-2026-125370](../entries/2026/120000/CVE-2026-125370) 📄 | Kubero | 3.1 9.8 (GHSA); 4.0 9.3 (VulnCheck) | Kubero 3.0.0 through 3.1.1 | unknown |
 | [CVE-2026-16687](../entries/2026/010000/CVE-2026-16687) 📄 | IBM Power Systems Firmware | 3.1 9.6 (IBM) | IBM Power Systems Firmware FW1120.00、FW1110.00–FW1110.30、FW1060.00–FW1060.80、FW950.00–FW950.H2（ASMI Web 介面） | FW1120.01（1120_167）、FW1110.31（1110_134）或更新版本 |
 | [CVE-2026-16862](../entries/2026/010000/CVE-2026-16862) 📄 | IBM AIX / PowerVM VIOS | 3.1 9.8 (IBM) | IBM AIX 7.2、7.3，IBM PowerVM VIOS 4.1 | AIX 7.2.5 SP13、7.3.2 SP05、7.3.3 SP03、7.3.4 SP02（APAR IJ59566、IJ59565、IJ59564、IJ59563）；VIOS 4.1.0.50、4.1.1.30、4.1.2.20 |

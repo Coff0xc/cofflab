@@ -1,8 +1,8 @@
-# 網路與安全（584）
+# 網路與安全（579）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (584)
+### 網路與安全 (579)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -303,7 +303,6 @@
 | [CVE-2026-120281](../entries/2026/120000/CVE-2026-120281) | WAVLINK WN536AX6-A | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | WN536AX6-A V260507 |  |
 | [CVE-2026-121597](../entries/2026/120000/CVE-2026-121597) | TOTOLINK A950RG | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | A950RG 4.1.2cu.5268_B20221104 |  |
 | [CVE-2026-123957](../entries/2026/120000/CVE-2026-123957) | TOTOLINK CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | CA300-PoE 6.2c.884 |  |
-| [CVE-2026-123958](../entries/2026/120000/CVE-2026-123958) | TOTOLINK CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | CA300-PoE 6.2c.884 |  |
 | [CVE-2026-102159](../entries/2026/100000/CVE-2026-102159) 📄 | CloudVision CUE | 3.1 9.8 (Arista); 4.0 9.3 (Arista) | CloudVision CUE 2022.3.0 至 2026.2.0 |  |
 | [CVE-2026-123959](../entries/2026/120000/CVE-2026-123959) 📄 | CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB); 3.0 9.1 (VulDB) | TOTOLINK CA300-PoE 6.2c.884 |  |
 | [CVE-2026-124058](../entries/2026/120000/CVE-2026-124058) 📄 | CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB); 3.0 9.1 (VulDB) | TOTOLINK CA300-PoE 6.2c.884 |  |
@@ -319,9 +318,7 @@
 | [CVE-2026-138358](../entries/2026/130000/CVE-2026-138358) 📄 | D-Link DMS-3130 / DXS-3130 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DMS-3130 and DXS-3130 1.20.P006（464_Nuclias_Manager_Settings.lua，Nuclias Manager 設定檔匯入，http_import_nuclias_manager_profile 函式，nuclias_manager_profile_src_file_name 參數） | unknown |
 | [CVE-2026-138365](../entries/2026/130000/CVE-2026-138365) 📄 | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，is_session_valid 函式） | unknown |
 | [CVE-2026-138366](../entries/2026/130000/CVE-2026-138366) 📄 | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，GetDeviceSettings_put 函式，Target 參數） | unknown |
-| [CVE-2026-124001](../entries/2026/120000/CVE-2026-124001) | ION-DTN | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | ION-DTN 2.2.1b through 4.2.0（Datagram Retransmission convergence layer） | unknown |
 | [CVE-2026-124007](../entries/2026/120000/CVE-2026-124007) | XWEB EVO | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | XWEB EVO before 5.6.2 | 5.6.2 |
-| [CVE-2026-124012](../entries/2026/120000/CVE-2026-124012) | XWEB EVO | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | XWEB EVO 5.6.2 through 5.8.8 | unknown |
 | [CVE-2026-126251](../entries/2026/120000/CVE-2026-126251) | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0 through 8.0.3, 6.6.0 through 6.6.10 | unknown |
 | [CVE-2026-138391](../entries/2026/130000/CVE-2026-138391) 📄 | DI-8100 | 4.0 9.3 (cna@vuldb.com); 3.1 10.0 (cna@vuldb.com) | D-Link DI-8100 16.07.26A1 | unknown |
 | [CVE-2026-67191](../entries/2026/060000/CVE-2026-67191) | Xlight FTP Server | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Xlight FTP Server < 3.9.5 | 3.9.5 |
@@ -379,8 +376,6 @@
 | [CVE-2026-140263](../entries/2026/140000/CVE-2026-140263) 📄 | TOTOLINK X6000R | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK X6000R 9.4.0cu.1640_B20260528 | unknown |
 | [CVE-2026-49990](../entries/2026/040000/CVE-2026-49990) 📄 | BACnet Stack | 3.1 8.6 (GHSA) | 1.4.2–<1.4.5, 1.5.0–<1.5.1 | 1.4.5, 1.5.1 |
 | [CVE-2026-137480](../entries/2026/130000/CVE-2026-137480) 📄 | Traefik | 4.0 7.0 (VulnCheck); 3.1 8.7 (VulnCheck) | Traefik 3.7.15–<3.7.18, 3.8.0-rc.1–<3.8.0-rc.2 | 3.7.18, 3.8.0-rc.2 |
-| [CVE-2026-127182](../entries/2026/120000/CVE-2026-127182) | NeuVector | 3.1 8.8 (SUSE) | NeuVector <5.5.6（5.5 線）、5.6.0–<5.6.5 | 5.5.6 / 5.6.5 |
-| [CVE-2026-121607](../entries/2026/120000/CVE-2026-121607) | Qihoo 360 D603-2 / D600-2 / D606-6 / D706 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 D603-2、D600-2、D606-6、D706 up to 6.4.9 | unknown |
 | [CVE-2026-141471](../entries/2026/140000/CVE-2026-141471) 📄 | Mongoose | 4.0 9.1 (GHSA) | Mongoose 7.17 to 7.24 (MG_TLS_BUILTIN client) | 7.24 |
 | [CVE-2026-141472](../entries/2026/140000/CVE-2026-141472) 📄 | Mongoose | 4.0 8.7 (GHSA) | Mongoose before 7.24 (MG_TLS_BUILTIN server) | 7.24 |
 | [CVE-2026-136666](../entries/2026/130000/CVE-2026-136666) 📄 | WTW-NEKO | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | WTW-NEKO 4.9.63.0 及之前版本 | 4.9.67.1 |

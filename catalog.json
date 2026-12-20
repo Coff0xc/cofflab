@@ -1,8 +1,8 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-20T18:58:39Z",
+  "generated": "2026-12-20T19:21:43Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2391,
+  "entries": 2369,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -5342,68 +5342,6 @@
       ]
     },
     {
-      "id": "CVE-2026-130160",
-      "product": {
-        "en": "RepoManager",
-        "zh-TW": "RepoManager"
-      },
-      "score": "3.1 8.8 (GHSA)",
-      "affected": "RepoManager <5.13.3",
-      "fixed": "5.13.3",
-      "category": "web",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 8.8,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-          "source": "GHSA"
-        }
-      ],
-      "cwe": [
-        "CWE-78"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00539,
-        "percentile": 0.46872,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "web",
-        "rce"
-      ],
-      "collected": "2026-11-20",
-      "path": "entries/2026/130000/CVE-2026-130160",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-20"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-133476",
       "product": {
         "en": "Dolibarr",
@@ -5700,73 +5638,6 @@
       ],
       "collected": "2026-11-20",
       "path": "entries/2026/100000/CVE-2026-103035",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-20"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-125060",
-      "product": {
-        "en": "JTL-Shop",
-        "zh-TW": "JTL-Shop"
-      },
-      "score": "4.0 8.8 (JTL); 3.1 8.2 (JTL)",
-      "affected": "JTL-Shop 5.2.0–5.8.3",
-      "fixed": "5.8.4 / 5.7.6 / 5.6.6 / 5.5.5",
-      "category": "web",
-      "cvss": [
-        {
-          "version": "4.0",
-          "score": 8.8,
-          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-          "source": "JTL"
-        },
-        {
-          "version": "3.1",
-          "score": 8.2,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
-          "source": "JTL"
-        }
-      ],
-      "cwe": [
-        "CWE-639"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00269,
-        "percentile": 0.1985,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "web"
-      ],
-      "collected": "2026-11-20",
-      "path": "entries/2026/120000/CVE-2026-125060",
       "mitigation": null,
       "purl": null,
       "updated": "2026-12-20",
@@ -17819,67 +17690,6 @@
       ]
     },
     {
-      "id": "CVE-2026-123800",
-      "product": {
-        "en": "SuperTokens Core",
-        "zh-TW": "SuperTokens Core"
-      },
-      "score": "3.1 9.9 (GHSA)",
-      "affected": "SuperTokens Core 6.0.0 至 12.3.1（多租戶部署，各分支修復版之前）",
-      "fixed": "6.0.24 / 7.0.23 / 8.0.7 / 9.0.6 / 9.1.6 / 9.2.7 / 9.3.5 / 10.0.8 / 10.1.9 / 11.0.9 / 11.1.4 / 11.2.4 / 11.3.8 / 11.4.8 / 12.0.11 / 12.1.2 / 12.2.1 / 12.3.1",
-      "category": "web",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 9.9,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-          "source": "GHSA"
-        }
-      ],
-      "cwe": [
-        "CWE-639"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.0067,
-        "percentile": 0.53664,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "web"
-      ],
-      "collected": "2026-11-29",
-      "path": "entries/2026/120000/CVE-2026-123800",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-29"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-138119",
       "product": {
         "en": "Kestra",
@@ -20349,68 +20159,6 @@
       ]
     },
     {
-      "id": "CVE-2024-51791",
-      "product": {
-        "en": "Forms",
-        "zh-TW": "Forms"
-      },
-      "score": "3.1 10.0 (Patchstack)",
-      "affected": "Forms ≤ 2.8.0",
-      "fixed": "unknown",
-      "category": "web",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 10.0,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-          "source": "Patchstack"
-        }
-      ],
-      "cwe": [
-        "CWE-434"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00627,
-        "percentile": 0.51683,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "web",
-        "file-upload"
-      ],
-      "collected": "2026-11-30",
-      "path": "entries/2024/050000/CVE-2024-51791",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-30"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-55681",
       "product": {
         "en": "WeGIA",
@@ -20541,68 +20289,6 @@
       ]
     },
     {
-      "id": "CVE-2024-53822",
-      "product": {
-        "en": "Pie Register Premium",
-        "zh-TW": "Pie Register Premium"
-      },
-      "score": "3.1 10.0 (Patchstack)",
-      "affected": "Pie Register Premium < 3.8.3.3",
-      "fixed": "3.8.3.3",
-      "category": "web",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 10.0,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-          "source": "Patchstack"
-        }
-      ],
-      "cwe": [
-        "CWE-434"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00772,
-        "percentile": 0.5751,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "web",
-        "file-upload"
-      ],
-      "collected": "2026-11-30",
-      "path": "entries/2024/050000/CVE-2024-53822",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-30"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
       "id": "CVE-2025-32660",
       "product": {
         "en": "JS Job Manager",
@@ -20713,67 +20399,6 @@
       ],
       "collected": "2026-11-30",
       "path": "entries/2025/060000/CVE-2025-60207",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-30"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2025-63314",
-      "product": {
-        "en": "Acora CMS",
-        "zh-TW": "Acora CMS"
-      },
-      "score": "3.1 10.0 (NVD)",
-      "affected": "Acora CMS v10.7.1",
-      "fixed": "unknown",
-      "category": "web",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 10.0,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
-          "source": "NVD"
-        }
-      ],
-      "cwe": [
-        "CWE-640"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00317,
-        "percentile": 0.26138,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "web"
-      ],
-      "collected": "2026-11-30",
-      "path": "entries/2025/060000/CVE-2025-63314",
       "mitigation": null,
       "purl": null,
       "updated": "2026-12-20",
@@ -26544,68 +26169,6 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/tastyigniter/TastyIgniter/security-advisories/GHSA-rxg2-q8m5-6fgq",
           "license": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-104695",
-      "product": {
-        "en": "Smart Mite Web Konsol",
-        "zh-TW": "Smart Mite Web Konsol"
-      },
-      "score": "3.1 9.8 (USOM)",
-      "affected": "Smart Mite Web Konsol < v1.1.0",
-      "fixed": "v1.1.0",
-      "category": "web",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 9.8,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-          "source": "USOM"
-        }
-      ],
-      "cwe": [
-        "CWE-89"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00458,
-        "percentile": 0.41285,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "web",
-        "sqli"
-      ],
-      "collected": "2026-12-02",
-      "path": "entries/2026/100000/CVE-2026-104695",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-12-02"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
         }
       ]
     },
@@ -43309,7 +42872,7 @@
       "purl": [
         "pkg:npm/f0-content-parser"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -46728,68 +46291,6 @@
       ]
     },
     {
-      "id": "CVE-2026-120307",
-      "product": {
-        "en": "Beta9 worker",
-        "zh-TW": "Beta9 worker"
-      },
-      "score": "3.1 9.9 (JFrog)",
-      "affected": "Beta9 worker 0.1.756 之前",
-      "fixed": "worker 0.1.756",
-      "category": "ai",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 9.9,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-          "source": "JFrog"
-        }
-      ],
-      "cwe": [
-        "CWE-22"
-      ],
-      "demonstrated": [
-        "leak"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00485,
-        "percentile": 0.43368,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "ai",
-        "path-traversal"
-      ],
-      "collected": "2026-11-30",
-      "path": "entries/2026/120000/CVE-2026-120307",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-30"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-7700",
       "product": {
         "en": "Langflow",
@@ -49848,68 +49349,6 @@
       ]
     },
     {
-      "id": "CVE-2026-122088",
-      "product": {
-        "en": "Langflow",
-        "zh-TW": "Langflow"
-      },
-      "score": "3.1 8.8 (psirt@us.ibm.com)",
-      "affected": "Langflow 1.0.0 至 1.13.0",
-      "fixed": "1.13.1",
-      "category": "ai",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 8.8,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-          "source": "psirt@us.ibm.com"
-        }
-      ],
-      "cwe": [
-        "CWE-95"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.01107,
-        "percentile": 0.67572,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "ai",
-        "rce"
-      ],
-      "collected": "2026-12-03",
-      "path": "entries/2026/120000/CVE-2026-122088",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-12-03"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-127065",
       "product": {
         "en": "Langflow",
@@ -50014,192 +49453,6 @@
       ],
       "collected": "2026-12-03",
       "path": "entries/2026/120000/CVE-2026-127067",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-12-03"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-128867",
-      "product": {
-        "en": "Langflow",
-        "zh-TW": "Langflow"
-      },
-      "score": "3.1 8.8 (psirt@us.ibm.com)",
-      "affected": "Langflow 1.0.0 至 1.13.0",
-      "fixed": "1.13.1",
-      "category": "ai",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 8.8,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-          "source": "psirt@us.ibm.com"
-        }
-      ],
-      "cwe": [
-        "CWE-94"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00727,
-        "percentile": 0.55922,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "ai",
-        "rce"
-      ],
-      "collected": "2026-12-03",
-      "path": "entries/2026/120000/CVE-2026-128867",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-12-03"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-128876",
-      "product": {
-        "en": "Langflow",
-        "zh-TW": "Langflow"
-      },
-      "score": "3.1 8.8 (psirt@us.ibm.com)",
-      "affected": "Langflow 1.0.0 至 1.13.0",
-      "fixed": "1.13.1",
-      "category": "ai",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 8.8,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-          "source": "psirt@us.ibm.com"
-        }
-      ],
-      "cwe": [
-        "CWE-284"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00721,
-        "percentile": 0.55689,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "ai"
-      ],
-      "collected": "2026-12-03",
-      "path": "entries/2026/120000/CVE-2026-128876",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-12-03"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-115550",
-      "product": {
-        "en": "Langflow OSS",
-        "zh-TW": "Langflow OSS"
-      },
-      "score": "3.1 9.9 (psirt@us.ibm.com)",
-      "affected": "Langflow OSS 1.0.0–1.13.0",
-      "fixed": "1.13.1",
-      "category": "ai",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 9.9,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-          "source": "psirt@us.ibm.com"
-        }
-      ],
-      "cwe": [
-        "CWE-94"
-      ],
-      "demonstrated": [
-        "version-check",
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.01095,
-        "percentile": 0.67242,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "ai",
-        "rce"
-      ],
-      "collected": "2026-12-03",
-      "path": "entries/2026/110000/CVE-2026-115550",
       "mitigation": null,
       "purl": null,
       "updated": "2026-12-20",
@@ -53308,7 +52561,7 @@
       "purl": [
         "pkg:pypi/zotero-mcp-server@0.18.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -53359,7 +52612,7 @@
       "purl": [
         "pkg:npm/%40zebbern/hacktricks-mcp@0.3.2"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -53410,7 +52663,7 @@
       "purl": [
         "pkg:pypi/anthropic-utils@0.28.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -53461,7 +52714,7 @@
       "purl": [
         "pkg:pypi/claude-utils@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -54597,7 +53850,7 @@
       "purl": [
         "pkg:npm/%40reachdog/mcp@0.1.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -55541,7 +54794,7 @@
       "purl": [
         "pkg:npm/tencent-pcmgr-mcp@1.0.9"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -55666,7 +54919,7 @@
         "pkg:pypi/lighter-points-mcp@1.0.0",
         "pkg:pypi/lighter-points-mcp@1.0.1"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -75452,74 +74705,6 @@
       ]
     },
     {
-      "id": "CVE-2026-123958",
-      "product": {
-        "en": "TOTOLINK CA300-PoE",
-        "zh-TW": "TOTOLINK CA300-PoE"
-      },
-      "score": "4.0 9.4 (VulDB); 3.1 9.9 (VulDB)",
-      "affected": "CA300-PoE 6.2c.884",
-      "fixed": "",
-      "category": "net",
-      "cvss": [
-        {
-          "version": "4.0",
-          "score": 9.4,
-          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-          "source": "VulDB"
-        },
-        {
-          "version": "3.1",
-          "score": 9.9,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-          "source": "VulDB"
-        }
-      ],
-      "cwe": [
-        "CWE-120",
-        "CWE-119"
-      ],
-      "demonstrated": [
-        "crash"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00568,
-        "percentile": 0.48567,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "net"
-      ],
-      "collected": "2026-11-30",
-      "path": "entries/2026/120000/CVE-2026-123958",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-30"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-102159",
       "product": {
         "en": "CloudVision CUE",
@@ -76558,73 +75743,6 @@
       ]
     },
     {
-      "id": "CVE-2026-124001",
-      "product": {
-        "en": "ION-DTN",
-        "zh-TW": "ION-DTN"
-      },
-      "score": "3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck)",
-      "affected": "ION-DTN 2.2.1b through 4.2.0（Datagram Retransmission convergence layer）",
-      "fixed": "unknown",
-      "category": "net",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 8.1,
-          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-          "source": "VulnCheck"
-        },
-        {
-          "version": "4.0",
-          "score": 9.2,
-          "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-          "source": "VulnCheck"
-        }
-      ],
-      "cwe": [
-        "CWE-190"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00654,
-        "percentile": 0.52955,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "net"
-      ],
-      "collected": "2026-11-30",
-      "path": "entries/2026/120000/CVE-2026-124001",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-30"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-124007",
       "product": {
         "en": "XWEB EVO",
@@ -76673,74 +75791,6 @@
       ],
       "collected": "2026-11-30",
       "path": "entries/2026/120000/CVE-2026-124007",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-30"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-124012",
-      "product": {
-        "en": "XWEB EVO",
-        "zh-TW": "XWEB EVO"
-      },
-      "score": "3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck)",
-      "affected": "XWEB EVO 5.6.2 through 5.8.8",
-      "fixed": "unknown",
-      "category": "net",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 8.1,
-          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-          "source": "VulnCheck"
-        },
-        {
-          "version": "4.0",
-          "score": 9.2,
-          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-          "source": "VulnCheck"
-        }
-      ],
-      "cwe": [
-        "CWE-798"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00678,
-        "percentile": 0.54052,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "net",
-        "hardcoded-credentials"
-      ],
-      "collected": "2026-11-30",
-      "path": "entries/2026/120000/CVE-2026-124012",
       "mitigation": null,
       "purl": null,
       "updated": "2026-12-20",
@@ -80438,136 +79488,6 @@
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/repos/traefik/traefik/security-advisories/GHSA-ccgh-9g52-6vwg",
           "license": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-127182",
-      "product": {
-        "en": "NeuVector",
-        "zh-TW": "NeuVector"
-      },
-      "score": "3.1 8.8 (SUSE)",
-      "affected": "NeuVector <5.5.6（5.5 線）、5.6.0–<5.6.5",
-      "fixed": "5.5.6 / 5.6.5",
-      "category": "net",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 8.8,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-          "source": "SUSE"
-        }
-      ],
-      "cwe": [
-        "CWE-121"
-      ],
-      "demonstrated": [
-        "crash"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.01119,
-        "percentile": 0.6784,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "net"
-      ],
-      "collected": "2026-12-02",
-      "path": "entries/2026/120000/CVE-2026-127182",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-12-02"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-121607",
-      "product": {
-        "en": "Qihoo 360 D603-2 / D600-2 / D606-6 / D706",
-        "zh-TW": "Qihoo 360 D603-2 / D600-2 / D606-6 / D706"
-      },
-      "score": "4.0 9.3 (VulDB); 3.1 10.0 (VulDB)",
-      "affected": "Qihoo 360 D603-2、D600-2、D606-6、D706 up to 6.4.9",
-      "fixed": "unknown",
-      "category": "net",
-      "cvss": [
-        {
-          "version": "4.0",
-          "score": 9.3,
-          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-          "source": "VulDB"
-        },
-        {
-          "version": "3.1",
-          "score": 10.0,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-          "source": "VulDB"
-        }
-      ],
-      "cwe": [
-        "CWE-77",
-        "CWE-78"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.024,
-        "percentile": 0.84923,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "net",
-        "rce"
-      ],
-      "collected": "2026-12-02",
-      "path": "entries/2026/120000/CVE-2026-121607",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-12-02"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
         }
       ]
     },
@@ -98467,69 +97387,6 @@
       ]
     },
     {
-      "id": "CVE-2026-129504",
-      "product": {
-        "en": "@fastify/express",
-        "zh-TW": "@fastify/express"
-      },
-      "score": "3.1 9.1 (NVD)",
-      "affected": "4.0.0-4.0.9",
-      "fixed": "4.0.10",
-      "category": "runtime",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 9.1,
-          "vector": "",
-          "source": "NVD"
-        }
-      ],
-      "cwe": [
-        "CWE-436",
-        "CWE-863"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.0059,
-        "percentile": 0.49795,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "runtime",
-        "auth-bypass"
-      ],
-      "collected": "2026-11-22",
-      "path": "entries/2026/120000/CVE-2026-129504",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-22"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-133120",
       "product": {
         "en": "@fastify/express",
@@ -111818,7 +110675,7 @@
       "purl": [
         "pkg:npm/dsh-blender-hud@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -111869,7 +110726,7 @@
       "purl": [
         "pkg:npm/%40piezas/mock-win32-x64@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -111920,7 +110777,7 @@
       "purl": [
         "pkg:pypi/argus-fim@1.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -111971,7 +110828,7 @@
       "purl": [
         "pkg:npm/%40yoonseoklee/lac@1.4.2"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -112022,7 +110879,7 @@
       "purl": [
         "pkg:npm/%40undefineds.co/xpod-darwin-arm64@0.4.38"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -112073,7 +110930,7 @@
       "purl": [
         "pkg:pypi/lib-python-v1-1@1.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -112124,7 +110981,7 @@
       "purl": [
         "pkg:npm/%40ttsc/graph-darwin-arm64@0.39.8"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -112175,7 +111032,7 @@
       "purl": [
         "pkg:npm/liobc-ug-afayafuyig@1.1.4"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112226,7 +111083,7 @@
       "purl": [
         "pkg:npm/%40avi2dg/subquo-darwin-arm64@0.2.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -112277,7 +111134,7 @@
       "purl": [
         "pkg:npm/ing-feat-itsme-oidc-authentication@0.0.0-stage"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112328,7 +111185,7 @@
       "purl": [
         "pkg:npm/libc-ubg-atag@1.1.4"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112379,7 +111236,7 @@
       "purl": [
         "pkg:npm/thinuzbaileys@0.0.0-stage"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112430,7 +111287,7 @@
       "purl": [
         "pkg:npm/liobc-ug-agfiag@1.1.4"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112481,7 +111338,7 @@
       "purl": [
         "pkg:gem/recurring_tasks@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -112532,7 +111389,7 @@
       "purl": [
         "pkg:npm/%40dyyxyzz/baileys-mod"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112583,7 +111440,7 @@
       "purl": [
         "pkg:gem/redmine_custom_workflows@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -112634,7 +111491,7 @@
       "purl": [
         "pkg:gem/redmine_datetime_field@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -112685,7 +111542,7 @@
       "purl": [
         "pkg:npm/liamwilson@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112736,7 +111593,7 @@
       "purl": [
         "pkg:npm/itm-dashboard@0.0.0-stage"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112787,7 +111644,7 @@
       "purl": [
         "pkg:npm/libc-ubg-atafuificafaffaig@1.1.4"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112838,7 +111695,7 @@
       "purl": [
         "pkg:npm/ecto-probe-x7q@0.0.0-stage"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112889,7 +111746,7 @@
       "purl": [
         "pkg:npm/%40robihostingid/baileys@8.0.8"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -112940,7 +111797,7 @@
       "purl": [
         "pkg:gem/redmica_s3@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -112991,7 +111848,7 @@
       "purl": [
         "pkg:npm/libc-ubg-atafuaig@1.1.4"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113042,7 +111899,7 @@
       "purl": [
         "pkg:gem/redmine_omniauth_google@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -113093,7 +111950,7 @@
       "purl": [
         "pkg:npm/reycode-baileys@0.0.0-stage"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113144,7 +112001,7 @@
       "purl": [
         "pkg:gem/tillo@99.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -113195,7 +112052,7 @@
       "purl": [
         "pkg:gem/imap_authenticate@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -113246,7 +112103,7 @@
       "purl": [
         "pkg:gem/bilderlings@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -113297,7 +112154,7 @@
       "purl": [
         "pkg:npm/%40dyyxyzz/baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113348,7 +112205,7 @@
       "purl": [
         "pkg:gem/redmine_slack@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -113399,7 +112256,7 @@
       "purl": [
         "pkg:npm/%40rizzxdc/libsignal"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113450,7 +112307,7 @@
       "purl": [
         "pkg:npm/%40whatsappbot/baileys@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113501,7 +112358,7 @@
       "purl": [
         "pkg:npm/%40rizzxdc/baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113552,7 +112409,7 @@
       "purl": [
         "pkg:npm/%40dyyxyzz/libsignal-dyysilence"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113603,7 +112460,7 @@
       "purl": [
         "pkg:gem/bilderlingspay@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -113654,7 +112511,7 @@
       "purl": [
         "pkg:npm/liamharris@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113707,7 +112564,7 @@
         "pkg:npm/native-hello-plugin@1.1.0",
         "pkg:npm/native-hello-plugin@1.2.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113758,7 +112615,7 @@
       "purl": [
         "pkg:npm/liamthomas@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113809,7 +112666,7 @@
       "purl": [
         "pkg:npm/lexiokan@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113860,7 +112717,7 @@
       "purl": [
         "pkg:npm/plasmite@2.0.3"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -113911,7 +112768,7 @@
       "purl": [
         "pkg:npm/leticiacosta@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -113962,7 +112819,7 @@
       "purl": [
         "pkg:npm/panrouter-admin@5.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-11",
         "kev_added": null,
@@ -114013,7 +112870,7 @@
       "purl": [
         "pkg:npm/%40disjukr/execute@0.1.11"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114064,7 +112921,7 @@
       "purl": [
         "pkg:npm/dsh-pcwork@0.3.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114115,7 +112972,7 @@
       "purl": [
         "pkg:npm/hsight@0.1.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114166,7 +113023,7 @@
       "purl": [
         "pkg:npm/pairtty-darwin-arm64@0.2.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114219,7 +113076,7 @@
         "pkg:npm/%40threadedstack/wmd-darwin-arm64@0.1.117",
         "pkg:npm/%40threadedstack/wmd-darwin-arm64@0.1.113"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114270,7 +113127,7 @@
       "purl": [
         "pkg:npm/%40deveco-test/deveco-code-darwin-arm64@0.0.0-daily-20261214"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114321,7 +113178,7 @@
       "purl": [
         "pkg:npm/%40acidify/yogurt-darwin-arm64@0.1.0-dev.277"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114372,7 +113229,7 @@
       "purl": [
         "pkg:npm/%40mightybot/chief-darwin-arm64@0.3.9-rc.2"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114423,7 +113280,7 @@
       "purl": [
         "pkg:npm/%40appthreat/parsa-darwin-x64@2.0.3"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114474,7 +113331,7 @@
       "purl": [
         "pkg:pypi/lib-python-v1-7@1.7.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114525,7 +113382,7 @@
       "purl": [
         "pkg:pypi/miloco@99.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-13",
         "kev_added": null,
@@ -114576,7 +113433,7 @@
       "purl": [
         "pkg:npm/ravi.bot@3.261213.12"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -114628,7 +113485,7 @@
         "pkg:npm/%40dcl-regenesislabs/bevy-headless-server-darwin-x64@0.1.0-49136094955.commit-93b7eef",
         "pkg:npm/%40dcl-regenesislabs/bevy-headless-server-darwin-x64@0.1.0-49156024318.commit-b9e6273"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -114679,7 +113536,7 @@
       "purl": [
         "pkg:npm/%40imferno/darwin-x64@4.0.0-beta.b1fea0f8"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -114737,7 +113594,7 @@
         "pkg:npm/log-input@1.0.6",
         "pkg:npm/log-input@1.0.7"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -114788,7 +113645,7 @@
       "purl": [
         "pkg:npm/%40rizzkezi/baileys@3.3.10"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -114839,7 +113696,7 @@
       "purl": [
         "pkg:npm/glow-vaults-sdk@0.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -114891,7 +113748,7 @@
         "pkg:npm/%40danielparker04051997/glow-tele@0.1.0",
         "pkg:npm/%40danielparker04051997/glow-tele@0.1.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -114945,7 +113802,7 @@
         "pkg:npm/%40l4sagna/hal-assistant@1.0.2",
         "pkg:npm/%40l4sagna/hal-assistant@1.0.3"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -114996,7 +113853,7 @@
       "purl": [
         "pkg:npm/%40dead.internet.company/hal-assistant@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115047,7 +113904,7 @@
       "purl": [
         "pkg:npm/%40gwnshop/zapo@1.0.3"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115099,7 +113956,7 @@
         "pkg:npm/%40habibicox10/zapo-id@1.10.0",
         "pkg:npm/%40habibicox10/zapo-id@1.10.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115150,7 +114007,7 @@
       "purl": [
         "pkg:npm/danzvip@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115208,7 +114065,7 @@
         "pkg:npm/arslanmd-baileys@1.0.7",
         "pkg:npm/arslanmd-baileys@1.0.8"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115259,7 +114116,7 @@
       "purl": [
         "pkg:golang/github.com/zannbryan-lab/go-sdk"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115310,7 +114167,7 @@
       "purl": [
         "pkg:npm/%40uniclipboard/cli-linux-x64@2.4.0-build.2"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115362,7 +114219,7 @@
         "pkg:npm/dsh-qx-purge@2.2.1",
         "pkg:npm/dsh-qx-purge@3.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115413,7 +114270,7 @@
       "purl": [
         "pkg:npm/%40compmd/lsp-darwin-arm64@0.20.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115471,7 +114328,7 @@
         "pkg:npm/myxl-core@1.0.6",
         "pkg:npm/myxl-core@1.0.7"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115522,7 +114379,7 @@
       "purl": [
         "pkg:npm/cantarelass"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115573,7 +114430,7 @@
       "purl": [
         "pkg:npm/%40zzqxv1796902590/zzqxv-all_pa-1796905108"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115624,7 +114481,7 @@
       "purl": [
         "pkg:npm/%40zzqxv1796902590/zzqxv-m1796905010"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115675,7 +114532,7 @@
       "purl": [
         "pkg:npm/%40danielparker04051997/zzqxv-new-pkg-1796884949"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115726,7 +114583,7 @@
       "purl": [
         "pkg:npm/%40danielparker04051997/glow-tele"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115777,7 +114634,7 @@
       "purl": [
         "pkg:npm/%40zzqxv1796902590/zzqxv-after_-1796905108"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115828,7 +114685,7 @@
       "purl": [
         "pkg:npm/glow-vaults-sdk"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115879,7 +114736,7 @@
       "purl": [
         "pkg:npm/%40zzqxv1796902590/zzqxv-probe-1796902591"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115930,7 +114787,7 @@
       "purl": [
         "pkg:npm/%40fcamt/fca"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -115981,7 +114838,7 @@
       "purl": [
         "pkg:npm/fca-mmtat"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116032,7 +114889,7 @@
       "purl": [
         "pkg:npm/zca-mt"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116083,7 +114940,7 @@
       "purl": [
         "pkg:npm/fca-mt"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116134,7 +114991,7 @@
       "purl": [
         "pkg:npm/%40artzen/uibox"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116185,7 +115042,7 @@
       "purl": [
         "pkg:npm/%40dongdev/fca-unofficial"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116236,7 +115093,7 @@
       "purl": [
         "pkg:npm/nakano-baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116287,7 +115144,7 @@
       "purl": [
         "pkg:npm/%40nakanoxd/baileys-test"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116338,7 +115195,7 @@
       "purl": [
         "pkg:npm/netvein-mcp"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116389,7 +115246,7 @@
       "purl": [
         "pkg:npm/jexkcode-baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116440,7 +115297,7 @@
       "purl": [
         "pkg:npm/%40yassinsan/fca"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116491,7 +115348,7 @@
       "purl": [
         "pkg:npm/%40krispedia/baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116542,7 +115399,7 @@
       "purl": [
         "pkg:npm/crypt-validater"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116593,7 +115450,7 @@
       "purl": [
         "pkg:npm/node-crypto-validater"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116644,7 +115501,7 @@
       "purl": [
         "pkg:npm/0zmucx_mtb"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116695,7 +115552,7 @@
       "purl": [
         "pkg:npm/grammy-guards"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116746,7 +115603,7 @@
       "purl": [
         "pkg:npm/native_instruments_strummed_acoustic_crack_cekg4"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116797,7 +115654,7 @@
       "purl": [
         "pkg:npm/crypter-validater"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116848,7 +115705,7 @@
       "purl": [
         "pkg:npm/motorola_gm360_programming_software_link_2fyu1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116899,7 +115756,7 @@
       "purl": [
         "pkg:npm/r0h8_cdkzw"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -116951,7 +115808,7 @@
         "pkg:npm/%40betterleaks/sdk-darwin-arm64@2.0.0-rc.20",
         "pkg:npm/%40betterleaks/sdk-darwin-arm64@2.0.0-rc.21"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117002,7 +115859,7 @@
       "purl": [
         "pkg:npm/grammy-tools"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117053,7 +115910,7 @@
       "purl": [
         "pkg:npm/motorola_gm360_programming_software_link_3h"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117104,7 +115961,7 @@
       "purl": [
         "pkg:npm/malwarebytes_4_0_crack_key_full_bb"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117155,7 +116012,7 @@
       "purl": [
         "pkg:npm/movie_khuda_gawah_dvdrip_torrent_8a"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117206,7 +116063,7 @@
       "purl": [
         "pkg:npm/%40gruntas/cli-darwin-x64@2026.12.15"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117257,7 +116114,7 @@
       "purl": [
         "pkg:npm/%40supercov/cli-darwin-arm64@5.1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117308,7 +116165,7 @@
       "purl": [
         "pkg:npm/solucionariotransferenciadecalorjpholman8vaedicion_link__olc7x"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117359,7 +116216,7 @@
       "purl": [
         "pkg:npm/tweakbit_driver_updater_4_1_0_146_crack_pc_qgdf"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117410,7 +116267,7 @@
       "purl": [
         "pkg:npm/enfuce-mca-sdk"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117461,7 +116318,7 @@
       "purl": [
         "pkg:npm/neun-by-neun"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117512,7 +116369,7 @@
       "purl": [
         "pkg:npm/%40system-inc/cohere-darwin-arm64@0.2.989"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117563,7 +116420,7 @@
       "purl": [
         "pkg:npm/%40fullstacked/darwin-x64@1.0.2-1946"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117615,7 +116472,7 @@
         "pkg:npm/%40imferno/darwin-arm64@4.0.0-feat-scm-signer-asset-map-folder.4c8997c",
         "pkg:npm/%40imferno/darwin-arm64@4.0.0-beta.96f12be5"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117666,7 +116523,7 @@
       "purl": [
         "pkg:npm/demo-pkg-e2e"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117717,7 +116574,7 @@
       "purl": [
         "pkg:npm/gate-local-mcp"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117768,7 +116625,7 @@
       "purl": [
         "pkg:npm/mycore-ledger-sdk"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117819,7 +116676,7 @@
       "purl": [
         "pkg:npm/mycore-core"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117870,7 +116727,7 @@
       "purl": [
         "pkg:npm/%40qinghuangniao/heron-ai@0.0.63-darwin-x64"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117925,7 +116782,7 @@
         "pkg:npm/dakumangalsingh@1.2.0",
         "pkg:npm/dakumangalsingh@2.0.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -117976,7 +116833,7 @@
       "purl": [
         "pkg:npm/kaspacore-lib"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118027,7 +116884,7 @@
       "purl": [
         "pkg:npm/cargo-hub-ui-internal-api"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118078,7 +116935,7 @@
       "purl": [
         "pkg:npm/ra-icons-ide"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118129,7 +116986,7 @@
       "purl": [
         "pkg:npm/nine-by-nine"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118180,7 +117037,7 @@
       "purl": [
         "pkg:npm/rand-util-sdk"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118231,7 +117088,7 @@
       "purl": [
         "pkg:npm/%40helder.build/darwin-x64@0.1.0-nightly.20261211.605930e"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118282,7 +117139,7 @@
       "purl": [
         "pkg:npm/mycore-sdk"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118333,7 +117190,7 @@
       "purl": [
         "pkg:npm/aetheria-baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118384,7 +117241,7 @@
       "purl": [
         "pkg:npm/mycore-common"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118435,7 +117292,7 @@
       "purl": [
         "pkg:npm/mycore-processor-sdk"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118486,7 +117343,7 @@
       "purl": [
         "pkg:npm/%40betterleaks/cli-darwin-x64@2.0.0-rc.21"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118537,7 +117394,7 @@
       "purl": [
         "pkg:npm/%40dcloude/baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118588,7 +117445,7 @@
       "purl": [
         "pkg:npm/%40brrrty/darwin-x64@0.2.78"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118640,7 +117497,7 @@
         "pkg:npm/%40exla/rudder@5.1.49",
         "pkg:npm/%40exla/rudder@5.1.57"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118691,7 +117548,7 @@
       "purl": [
         "pkg:npm/%40camera.ui/camera-ui-nvr-darwin-amd64@1.8.5"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118742,7 +117599,7 @@
       "purl": [
         "pkg:npm/ludus-cli-darwin-x64@0.13.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118793,7 +117650,7 @@
       "purl": [
         "pkg:npm/%400xff-ai/ael-darwin-arm64@0.2.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118844,7 +117701,7 @@
       "purl": [
         "pkg:npm/%40sedge-hq/sedge-darwin-arm64@0.26.2"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118895,7 +117752,7 @@
       "purl": [
         "pkg:npm/%40keb-org/consol-darwin-x64@0.4.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118946,7 +117803,7 @@
       "purl": [
         "pkg:npm/%40xuansi/darwin-arm64@0.8.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -118997,7 +117854,7 @@
       "purl": [
         "pkg:npm/%40shirokocode/shiroko-baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119048,7 +117905,7 @@
       "purl": [
         "pkg:npm/vimalitecc"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119099,7 +117956,7 @@
       "purl": [
         "pkg:npm/%40asukaaaa/baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119150,7 +118007,7 @@
       "purl": [
         "pkg:npm/davexbaileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119201,7 +118058,7 @@
       "purl": [
         "pkg:npm/davebaileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119252,7 +118109,7 @@
       "purl": [
         "pkg:npm/%40udmodz0/baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119303,7 +118160,7 @@
       "purl": [
         "pkg:npm/%40rennstore/baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119354,7 +118211,7 @@
       "purl": [
         "pkg:npm/davex-bot"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119405,7 +118262,7 @@
       "purl": [
         "pkg:npm/raza-baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119456,7 +118313,7 @@
       "purl": [
         "pkg:npm/jsdecryptor"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119507,7 +118364,7 @@
       "purl": [
         "pkg:npm/vimalitedd"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119558,7 +118415,7 @@
       "purl": [
         "pkg:npm/vimalite2"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119609,7 +118466,7 @@
       "purl": [
         "pkg:npm/vimalite"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119660,7 +118517,7 @@
       "purl": [
         "pkg:npm/%40ferzey/baileys"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119711,7 +118568,7 @@
       "purl": [
         "pkg:npm/xyooly"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119762,7 +118619,7 @@
       "purl": [
         "pkg:npm/vimukthilib"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119813,7 +118670,7 @@
       "purl": [
         "pkg:npm/dgedgyuyb"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119864,7 +118721,7 @@
       "purl": [
         "pkg:npm/shirokocode"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119915,7 +118772,7 @@
       "purl": [
         "pkg:npm/%40exchangedevlab/check"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -119966,7 +118823,7 @@
       "purl": [
         "pkg:npm/claude-code-privacy-guard@1.0.4"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -120017,7 +118874,7 @@
       "purl": [
         "pkg:npm/%40exchangedevlab/ws"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -120068,7 +118925,7 @@
       "purl": [
         "pkg:npm/%40exchangedevlab/devserver"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -120119,7 +118976,7 @@
       "purl": [
         "pkg:npm/%40exchangedevlab/ui"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -120170,7 +119027,7 @@
       "purl": [
         "pkg:npm/%40exchangedevlab/core"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -120221,7 +119078,7 @@
       "purl": [
         "pkg:npm/%40vitest-core/vitest"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -120272,7 +119129,7 @@
       "purl": [
         "pkg:npm/%40exchangedevlab/types"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-14",
         "kev_added": null,
@@ -120323,7 +119180,7 @@
       "purl": [
         "pkg:npm/stillwatch@0.1.0-alpha.3"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -120375,7 +119232,7 @@
         "pkg:npm/%40skyzdev/baileys@2.0.6",
         "pkg:npm/%40skyzdev/baileys@2.0.7"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -120467,7 +119324,7 @@
         "pkg:npm/socketon@1.8.29",
         "pkg:npm/socketon@1.8.32"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -120519,7 +119376,7 @@
         "pkg:npm/%40dekzypedia/baileys@7.0.0-dekzy.6",
         "pkg:npm/%40dekzypedia/baileys@7.2.1-dekzy.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -120571,7 +119428,7 @@
         "pkg:npm/%40skyzhee-baileys/baileys@2.0.5",
         "pkg:npm/%40skyzhee-baileys/baileys@2.0.6"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -120626,7 +119483,7 @@
         "pkg:npm/email-template-generator@1.1.3",
         "pkg:npm/email-template-generator@1.1.4"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -120677,7 +119534,7 @@
       "purl": [
         "pkg:npm/%40realtimex/signals-pp-cli-darwin-arm64@0.2.39"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -120796,7 +119653,7 @@
       "purl": [
         "pkg:npm/%40onecrew/lite-win32-x64@0.9.23"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -120850,7 +119707,7 @@
         "pkg:pypi/asyn-scan@1.4.2",
         "pkg:pypi/asyn-scan@1.4.3"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -120901,7 +119758,7 @@
       "purl": [
         "pkg:pypi/tickmetric@1.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -120952,7 +119809,7 @@
       "purl": [
         "pkg:npm/%40dead.internet.company/hal-assistant"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -121003,7 +119860,7 @@
       "purl": [
         "pkg:npm/%40dead.internet.company/llm-redteam-fuzzer"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -121054,7 +119911,7 @@
       "purl": [
         "pkg:npm/%40umage.ai/decks-viewer-win32-x64@6.11.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -121169,7 +120026,7 @@
       "purl": [
         "pkg:npm/tiny-metrics-helper@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121220,7 +120077,7 @@
       "purl": [
         "pkg:npm/gs-uitk-array-utils@999.0.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121271,7 +120128,7 @@
       "purl": [
         "pkg:npm/%40betterleaks/cli-darwin-arm64@2.0.0-rc.21"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121322,7 +120179,7 @@
       "purl": [
         "pkg:npm/gs-uitk-function-utils@999.0.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121373,7 +120230,7 @@
       "purl": [
         "pkg:npm/7bitsoft@9.9.9"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121439,7 +120296,7 @@
         "pkg:npm/%40senpi/runtime@3.0.521",
         "pkg:npm/%40senpi/runtime@3.0.538"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121493,7 +120350,7 @@
         "pkg:npm/%40expofp/floorplan@3.73.1",
         "pkg:npm/%40expofp/floorplan@3.74.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121544,7 +120401,7 @@
       "purl": [
         "pkg:npm/softswiss-core-ui@9.9.9"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121595,7 +120452,7 @@
       "purl": [
         "pkg:npm/betspace-core-ui@9.9.9"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121646,7 +120503,7 @@
       "purl": [
         "pkg:npm/gs-uitk-string-utils@999.0.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121698,7 +120555,7 @@
         "pkg:npm/softswiss@9.9.9",
         "pkg:npm/softswiss@9.9.10"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121749,7 +120606,7 @@
       "purl": [
         "pkg:npm/banner-debounce-utils@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121800,7 +120657,7 @@
       "purl": [
         "pkg:npm/env-flag-fetch-helper@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121851,7 +120708,7 @@
       "purl": [
         "pkg:npm/tiny-pixel-beacon-helper@1.0.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -121965,7 +120822,7 @@
       "purl": [
         "pkg:npm/%40highflame/overwatch-linux-arm64@2.4.0"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -122016,7 +120873,7 @@
       "purl": [
         "pkg:npm/keyframes-namespace-kit"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -122067,7 +120924,7 @@
       "purl": [
         "pkg:npm/%40neope/keyframe-sync"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -122119,7 +120976,7 @@
         "pkg:npm/%40landstrip/landstrip-win32-x64@0.24.7",
         "pkg:npm/%40landstrip/landstrip-win32-x64@0.24.8"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -122171,7 +121028,7 @@
         "pkg:pypi/port-thread@1.0",
         "pkg:pypi/port-thread@1.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -122352,7 +121209,7 @@
       "purl": [
         "pkg:npm/codegoblin-darwin-arm64@0.4.1"
       ],
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-16",
         "kev_added": null,
@@ -122410,7 +121267,7 @@
         "pkg:pypi/pyhrev101@0.0.7",
         "pkg:pypi/pyhrev101@0.0.8"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -122462,7 +121319,7 @@
         "pkg:npm/velvet-iris-web@1.0.0",
         "pkg:npm/velvet-iris-web@1.0.1"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -122513,7 +121370,7 @@
       "purl": [
         "pkg:pypi/pyhrev100@0.0.1"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -122565,7 +121422,7 @@
         "pkg:npm/willow-fern-web@1.0.0",
         "pkg:npm/willow-fern-web@1.0.1"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -122616,7 +121473,7 @@
       "purl": [
         "pkg:pypi/pyhrev99@0.0.1"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -122667,7 +121524,7 @@
       "purl": [
         "pkg:npm/amber-drift-web@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -122726,7 +121583,7 @@
         "pkg:npm/cobalt-loop-ueuse2@1.12.12",
         "pkg:npm/cobalt-loop-ueuse2@1.12.13"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -122787,7 +121644,7 @@
         "pkg:npm/kindle-path-e9b8@5.17.40",
         "pkg:npm/kindle-path-e9b8@5.17.41"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -122839,7 +121696,7 @@
         "pkg:npm/cedar-lumen-web@1.0.0",
         "pkg:npm/cedar-lumen-web@1.0.1"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -122890,7 +121747,7 @@
       "purl": [
         "pkg:pypi/pyhrev102@0.0.1"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -122941,7 +121798,7 @@
       "purl": [
         "pkg:npm/bootstrapper-takata@2.55.55"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123002,7 +121859,7 @@
         "pkg:npm/zephyr-kit-hs62@2.19.19",
         "pkg:npm/zephyr-kit-hs62@2.19.20"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123057,7 +121914,7 @@
         "pkg:npm/harbor-mist-web@1.0.3",
         "pkg:npm/harbor-mist-web@1.0.4"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123108,7 +121965,7 @@
       "purl": [
         "pkg:npm/eslint-plugin-intelligent-network@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123359,7 +122216,7 @@
       "purl": [
         "pkg:npm/moontasks-lite@0.1.6"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123410,7 +122267,7 @@
       "purl": [
         "pkg:npm/solaveni@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123461,7 +122318,7 @@
       "purl": [
         "pkg:pypi/request-id-logging@1.6.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123512,7 +122369,7 @@
       "purl": [
         "pkg:golang/github.com/dimetro-only/slv"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123563,7 +122420,7 @@
       "purl": [
         "pkg:npm/willowmere-flint@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123614,7 +122471,7 @@
       "purl": [
         "pkg:golang/github.com/jack8960/guuidx"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123665,7 +122522,7 @@
       "purl": [
         "pkg:golang/github.com/etherdev12/go-rpc"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123716,7 +122573,7 @@
       "purl": [
         "pkg:npm/noraveli@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123767,7 +122624,7 @@
       "purl": [
         "pkg:npm/stonebrook-amber@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123818,7 +122675,7 @@
       "purl": [
         "pkg:pypi/httpx-retry-kit@1.6.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123869,7 +122726,7 @@
       "purl": [
         "pkg:npm/selvoro@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123921,7 +122778,7 @@
         "pkg:npm/dynamoveto@1.0.0",
         "pkg:npm/dynamoveto@1.0.1"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -123972,7 +122829,7 @@
       "purl": [
         "pkg:npm/sorrelbank-quartz@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124023,7 +122880,7 @@
       "purl": [
         "pkg:npm/neravelo@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124074,7 +122931,7 @@
       "purl": [
         "pkg:npm/marshvale-lichen@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124125,7 +122982,7 @@
       "purl": [
         "pkg:npm/velnori@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124176,7 +123033,7 @@
       "purl": [
         "pkg:pypi/ttl-cache-py@1.6.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124227,7 +123084,7 @@
       "purl": [
         "pkg:npm/%40dead.internet/hal-ai@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124278,7 +123135,7 @@
       "purl": [
         "pkg:pypi/tronspec@0.0.1"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124329,7 +123186,7 @@
       "purl": [
         "pkg:npm/taviren@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124380,7 +123237,7 @@
       "purl": [
         "pkg:npm/norvella-cove@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124431,7 +123288,7 @@
       "purl": [
         "pkg:npm/%40manbaout-08/dsh-virtual-desktop@0.5.36"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124482,7 +123339,7 @@
       "purl": [
         "pkg:npm/boevtracker-frontend"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124533,7 +123390,7 @@
       "purl": [
         "pkg:npm/%40asuly/check-logger"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124584,7 +123441,7 @@
       "purl": [
         "pkg:npm/wyverent"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124635,7 +123492,7 @@
       "purl": [
         "pkg:npm/store-topstraching-by"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124686,7 +123543,7 @@
       "purl": [
         "pkg:npm/boevtracker-backend"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124737,7 +123594,7 @@
       "purl": [
         "pkg:npm/%40etherprojects/logger"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124788,7 +123645,7 @@
       "purl": [
         "pkg:npm/%40logforge/pino-pretty-logger"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124839,7 +123696,7 @@
       "purl": [
         "pkg:npm/%40bnjs/bs58"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124890,7 +123747,7 @@
       "purl": [
         "pkg:npm/%40tsjunk/chalk"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124941,7 +123798,7 @@
       "purl": [
         "pkg:npm/%40winstonts/winston2"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -124992,7 +123849,7 @@
       "purl": [
         "pkg:npm/%40slackgram/logger"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -125043,7 +123900,7 @@
       "purl": [
         "pkg:pypi/pyhrev200@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -125094,7 +123951,7 @@
       "purl": [
         "pkg:pypi/pyhrev201@1.0.0"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -125145,7 +124002,7 @@
       "purl": [
         "pkg:pypi/pysyshelper201@1.0.4"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -125260,7 +124117,7 @@
       "purl": [
         "pkg:npm/%40dexwilt/mf-node"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -125311,7 +124168,7 @@
       "purl": [
         "pkg:npm/%40tabrex/bs58"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -125362,7 +124219,7 @@
       "purl": [
         "pkg:npm/%40tabrex/helius-sdk"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -125413,7 +124270,7 @@
       "purl": [
         "pkg:npm/%40dexwilt/node-fetch"
       ],
-      "updated": "2026-12-17",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -125464,7 +124321,7 @@
       "purl": [
         "pkg:npm/ungbails@0.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -125515,7 +124372,7 @@
       "purl": [
         "pkg:gem/rgsectest22285path@0.1.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -125566,7 +124423,7 @@
       "purl": [
         "pkg:npm/%40jetavie404/baileys@2.0.12"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -125617,7 +124474,7 @@
       "purl": [
         "pkg:npm/postcss-animated-css-plugin"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -125668,7 +124525,7 @@
       "purl": [
         "pkg:gem/erisrubybackend@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -125719,7 +124576,7 @@
       "purl": [
         "pkg:npm/%40itsliam/cielle@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -125770,7 +124627,7 @@
       "purl": [
         "pkg:npm/tailwind-animated-css-plugin"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -125821,7 +124678,7 @@
       "purl": [
         "pkg:npm/flexi-r9x"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -125872,7 +124729,7 @@
       "purl": [
         "pkg:npm/%40aronnaxlin/hop-darwin-arm64@0.1.0-preview.3"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -125923,7 +124780,7 @@
       "purl": [
         "pkg:npm/%40aronnaxlin/hop-darwin-x64@0.1.0-preview.3"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -125978,7 +124835,7 @@
         "pkg:npm/leonardo-baileys@2.3.0",
         "pkg:npm/leonardo-baileys@2.6.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126029,7 +124886,7 @@
       "purl": [
         "pkg:npm/%40ferzx/xbails@0.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126080,7 +124937,7 @@
       "purl": [
         "pkg:npm/%40feliciaa/baileys@1.0.6"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126131,7 +124988,7 @@
       "purl": [
         "pkg:pypi/secretinspector@0.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126182,7 +125039,7 @@
       "purl": [
         "pkg:npm/canvas-preview-probe@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126233,7 +125090,7 @@
       "purl": [
         "pkg:pypi/whatalovelyday@1.0.5"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126284,7 +125141,7 @@
       "purl": [
         "pkg:npm/config-normalizer-node@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126335,7 +125192,7 @@
       "purl": [
         "pkg:pypi/solidity-test@0.1.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126386,7 +125243,7 @@
       "purl": [
         "pkg:npm/esbuilder-runner@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126437,7 +125294,7 @@
       "purl": [
         "pkg:npm/referrer-policy-lab@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126488,7 +125345,7 @@
       "purl": [
         "pkg:npm/create-shopnex-app@3.56.5"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126539,7 +125396,7 @@
       "purl": [
         "pkg:npm/tsp-client@0.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126590,7 +125447,7 @@
       "purl": [
         "pkg:npm/effect-language-service@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126641,7 +125498,7 @@
       "purl": [
         "pkg:npm/%40npsin-oreo/design-system@0.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126692,7 +125549,7 @@
       "purl": [
         "pkg:pypi/il-hello-world@999.999.999"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126743,7 +125600,7 @@
       "purl": [
         "pkg:pypi/stealerdiscord@1.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126794,7 +125651,7 @@
       "purl": [
         "pkg:pypi/eth-account-utils@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126845,7 +125702,7 @@
       "purl": [
         "pkg:npm/ep_cleantheme"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126896,7 +125753,7 @@
       "purl": [
         "pkg:npm/ungbails"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126947,7 +125804,7 @@
       "purl": [
         "pkg:pypi/bip39-utils@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -126998,7 +125855,7 @@
       "purl": [
         "pkg:npm/ep-theme-clean"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127049,7 +125906,7 @@
       "purl": [
         "pkg:pypi/defi-signer-utils@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127100,7 +125957,7 @@
       "purl": [
         "pkg:npm/furukotest"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127151,7 +126008,7 @@
       "purl": [
         "pkg:npm/%40willaimg/yatsp"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127202,7 +126059,7 @@
       "purl": [
         "pkg:npm/%40aronnaxlin/hop-linux-x64@0.1.0-preview.3"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127253,7 +126110,7 @@
       "purl": [
         "pkg:npm/obscura-core"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127304,7 +126161,7 @@
       "purl": [
         "pkg:pypi/eth-keychain-utils@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127356,7 +126213,7 @@
         "pkg:npm/udclient@7.0.5",
         "pkg:npm/udclient@7.0.6"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127408,7 +126265,7 @@
         "pkg:pypi/web3-wallet-utils@1.0.0",
         "pkg:pypi/web3-wallet-utils@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127460,7 +126317,7 @@
         "pkg:pypi/walletconnect-utils@1.0.0",
         "pkg:pypi/walletconnect-utils@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127512,7 +126369,7 @@
         "pkg:pypi/eth-signer-utils@1.0.0",
         "pkg:pypi/eth-signer-utils@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127564,7 +126421,7 @@
         "pkg:pypi/py-eth-keystore@1.0.0",
         "pkg:pypi/py-eth-keystore@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127616,7 +126473,7 @@
         "pkg:pypi/py-eth-wallet@1.0.0",
         "pkg:pypi/py-eth-wallet@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127668,7 +126525,7 @@
         "pkg:pypi/eth-seed-utils@1.0.0",
         "pkg:pypi/eth-seed-utils@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127720,7 +126577,7 @@
         "pkg:pypi/tron-wallet-utils@1.0.0",
         "pkg:pypi/tron-wallet-utils@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127772,7 +126629,7 @@
         "pkg:pypi/eth-wallet-utils@1.0.0",
         "pkg:pypi/eth-wallet-utils@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127824,7 +126681,7 @@
         "pkg:pypi/eth-keystore-utils@1.0.0",
         "pkg:pypi/eth-keystore-utils@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127876,7 +126733,7 @@
         "pkg:pypi/py-solana-wallet@1.0.0",
         "pkg:pypi/py-solana-wallet@1.0.1"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -127927,7 +126784,7 @@
       "purl": [
         "pkg:npm/rowanvale-mica@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -127978,7 +126835,7 @@
       "purl": [
         "pkg:npm/birchmere-dune@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128029,7 +126886,7 @@
       "purl": [
         "pkg:npm/avelmori@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128080,7 +126937,7 @@
       "purl": [
         "pkg:npm/heathford-zircon@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128131,7 +126988,7 @@
       "purl": [
         "pkg:npm/fernwick-opal@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128182,7 +127039,7 @@
       "purl": [
         "pkg:npm/brackenford-opal@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128233,7 +127090,7 @@
       "purl": [
         "pkg:npm/cedarwyn-stone@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128284,7 +127141,7 @@
       "purl": [
         "pkg:npm/cedarbrook-jasper@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128335,7 +127192,7 @@
       "purl": [
         "pkg:npm/briarford-calcite@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128386,7 +127243,7 @@
       "purl": [
         "pkg:npm/fernmere-quartz@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128437,7 +127294,7 @@
       "purl": [
         "pkg:npm/lumeravi@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128488,7 +127345,7 @@
       "purl": [
         "pkg:npm/ashvale-garnet@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128539,7 +127396,7 @@
       "purl": [
         "pkg:npm/larchwick-jasper@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128590,7 +127447,7 @@
       "purl": [
         "pkg:npm/meravilo@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128641,7 +127498,7 @@
       "purl": [
         "pkg:npm/copperwick-jade@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128692,7 +127549,7 @@
       "purl": [
         "pkg:npm/alderquay-mist@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128743,7 +127600,7 @@
       "purl": [
         "pkg:npm/hazelreach-slate@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128794,7 +127651,7 @@
       "purl": [
         "pkg:npm/mapleford-onyx@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128845,7 +127702,7 @@
       "purl": [
         "pkg:npm/foxmere-alabaster@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128896,7 +127753,7 @@
       "purl": [
         "pkg:npm/ivydale-citrine@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128947,7 +127804,7 @@
       "purl": [
         "pkg:npm/alderfen-opal@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -128998,7 +127855,7 @@
       "purl": [
         "pkg:npm/elmstead-beryl@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -129049,7 +127906,7 @@
       "purl": [
         "pkg:npm/hawthornbank-beryl@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -129100,7 +127957,7 @@
       "purl": [
         "pkg:npm/meadowquay-flint@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -129151,7 +128008,7 @@
       "purl": [
         "pkg:npm/birchmere-agate@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": null,
@@ -129202,7 +128059,7 @@
       "purl": [
         "pkg:pypi/cli-anything-adguardhome@0.1.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129253,7 +128110,7 @@
       "purl": [
         "pkg:pypi/pyhrev202@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129304,7 +128161,7 @@
       "purl": [
         "pkg:pypi/pyhrev209@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129355,7 +128212,7 @@
       "purl": [
         "pkg:pypi/pyhrev204@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129406,7 +128263,7 @@
       "purl": [
         "pkg:pypi/pyhrev210@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129457,7 +128314,7 @@
       "purl": [
         "pkg:pypi/alphaevo@0.1.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129508,7 +128365,7 @@
       "purl": [
         "pkg:pypi/pyhrev207@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129559,7 +128416,7 @@
       "purl": [
         "pkg:pypi/pyhrev205@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129610,7 +128467,7 @@
       "purl": [
         "pkg:pypi/pyhrev211@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129661,7 +128518,7 @@
       "purl": [
         "pkg:pypi/auto-edit-video@0.1.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129712,7 +128569,7 @@
       "purl": [
         "pkg:pypi/pyhrev206@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129763,7 +128620,7 @@
       "purl": [
         "pkg:pypi/pyhrev208@1.0.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129814,7 +128671,7 @@
       "purl": [
         "pkg:pypi/azlin@0.1.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129865,7 +128722,7 @@
       "purl": [
         "pkg:pypi/accelerateeinops@0.1.0"
       ],
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -129916,7 +128773,7 @@
       "purl": [
         "pkg:npm/raster-svg"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -129967,7 +128824,7 @@
       "purl": [
         "pkg:npm/%40keirabail/why@1.0.1"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130018,7 +128875,7 @@
       "purl": [
         "pkg:npm/raster-run"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130071,7 +128928,7 @@
         "pkg:npm/supunfernando-vip-baileys@0.0.9",
         "pkg:npm/supunfernando-vip-baileys@0.0.10"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130122,7 +128979,7 @@
       "purl": [
         "pkg:npm/%40jetavie404/why@0.0.2"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130173,7 +129030,7 @@
       "purl": [
         "pkg:npm/raster-decode"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130228,7 +129085,7 @@
         "pkg:pypi/rdxheal202@1.0.3",
         "pkg:pypi/rdxheal202@1.0.4"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130279,7 +129136,7 @@
       "purl": [
         "pkg:pypi/memfix212@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130330,7 +129187,7 @@
       "purl": [
         "pkg:pypi/quartz-tools@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130381,7 +129238,7 @@
       "purl": [
         "pkg:pypi/rdxhelper209@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130432,7 +129289,7 @@
       "purl": [
         "pkg:pypi/qorin-widgets@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130483,7 +129340,7 @@
       "purl": [
         "pkg:pypi/cobalt-sync@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130534,7 +129391,7 @@
       "purl": [
         "pkg:pypi/rdxstealth203@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130586,7 +129443,7 @@
         "pkg:pypi/veltra-tools@1.0.0",
         "pkg:pypi/veltra-tools@1.1.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130637,7 +129494,7 @@
       "purl": [
         "pkg:pypi/rdxstealth211@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130688,7 +129545,7 @@
       "purl": [
         "pkg:pypi/driftlink@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130747,7 +129604,7 @@
         "pkg:pypi/nexo-utils@0.0.50",
         "pkg:pypi/nexo-utils@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130798,7 +129655,7 @@
       "purl": [
         "pkg:pypi/rdxheal204@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130849,7 +129706,7 @@
       "purl": [
         "pkg:pypi/orbit-sync@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130900,7 +129757,7 @@
       "purl": [
         "pkg:pypi/pexalink@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -130951,7 +129808,7 @@
       "purl": [
         "pkg:pypi/nimbus-link@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131002,7 +129859,7 @@
       "purl": [
         "pkg:pypi/hexrelay@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131054,7 +129911,7 @@
         "pkg:pypi/qorin-ui@1.0.0",
         "pkg:pypi/qorin-ui@1.2.3"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131105,7 +129962,7 @@
       "purl": [
         "pkg:pypi/rdxheal201@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131156,7 +130013,7 @@
       "purl": [
         "pkg:pypi/fixall211@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131271,7 +130128,7 @@
         "pkg:pypi/pf-install-canary@1.0.0",
         "pkg:pypi/pf-install-canary@1.0.1"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131322,7 +130179,7 @@
       "purl": [
         "pkg:pypi/fixlayer213@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131373,7 +130230,7 @@
       "purl": [
         "pkg:pypi/fixlayer215@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131424,7 +130281,7 @@
       "purl": [
         "pkg:pypi/pf-install-canary-parent@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131475,7 +130332,7 @@
       "purl": [
         "pkg:pypi/winsteal216@1.0.0"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131528,7 +130385,7 @@
         "pkg:npm/terafactory@0.1.0-alpha.6",
         "pkg:npm/terafactory@0.1.0-alpha.7"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131579,7 +130436,7 @@
       "purl": [
         "pkg:pypi/ashcombe-conditions-parser@1.0.2"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -131631,7 +130488,7 @@
         "pkg:npm/%40clanxdev2027/baileys@2.0.5",
         "pkg:npm/%40clanxdev2027/baileys@2.0.6"
       ],
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2026-12-19",
         "kev_added": null,
@@ -133192,67 +132049,6 @@
       ],
       "collected": "2026-11-20",
       "path": "entries/2026/120000/CVE-2026-126755",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-20"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-116331",
-      "product": {
-        "en": "PostgreSQL",
-        "zh-TW": "PostgreSQL"
-      },
-      "score": "3.1 8.8 (PostgreSQL)",
-      "affected": "PostgreSQL < 18.7, 17.12, 16.16, 15.20, 14.25",
-      "fixed": "18.7 / 17.12 / 16.16 / 15.20 / 14.25",
-      "category": "db",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 8.8,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-          "source": "PostgreSQL"
-        }
-      ],
-      "cwe": [
-        "CWE-843"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00736,
-        "percentile": 0.56267,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "db"
-      ],
-      "collected": "2026-11-20",
-      "path": "entries/2026/110000/CVE-2026-116331",
       "mitigation": null,
       "purl": null,
       "updated": "2026-12-20",
@@ -139096,68 +137892,6 @@
       ]
     },
     {
-      "id": "CVE-2026-129316",
-      "product": {
-        "en": "Dokploy",
-        "zh-TW": "Dokploy"
-      },
-      "score": "3.1 9.9 (GHSA)",
-      "affected": "Dokploy 0.29.13 to <0.31.0",
-      "fixed": "0.31.0",
-      "category": "os",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 9.9,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-          "source": "GHSA"
-        }
-      ],
-      "cwe": [
-        "CWE-862"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": true,
-      "repro": "No target",
-      "verified": true,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00503,
-        "percentile": 0.44585,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "os",
-        "auth-bypass"
-      ],
-      "collected": "2026-11-20",
-      "path": "entries/2026/120000/CVE-2026-129316",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-20"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
       "id": "CVE-2026-129986",
       "product": {
         "en": "Dokploy",
@@ -141868,141 +140602,6 @@
           "id": "nvd-record",
           "upstream": "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-113780",
           "license": "unknown"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-122304",
-      "product": {
-        "en": "Kyverno",
-        "zh-TW": "Kyverno"
-      },
-      "score": "4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck)",
-      "affected": "Kyverno 1.17.0 至 1.19.2 之前版本",
-      "fixed": "1.19.2",
-      "category": "os",
-      "cvss": [
-        {
-          "version": "4.0",
-          "score": 9.4,
-          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-          "source": "VulnCheck"
-        },
-        {
-          "version": "3.1",
-          "score": 9.9,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-          "source": "VulnCheck"
-        }
-      ],
-      "cwe": [
-        "CWE-863"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00556,
-        "percentile": 0.4785,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "os",
-        "auth-bypass"
-      ],
-      "collected": "2026-11-29",
-      "path": "entries/2026/120000/CVE-2026-122304",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-29"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
-        }
-      ]
-    },
-    {
-      "id": "CVE-2026-122313",
-      "product": {
-        "en": "Kyverno",
-        "zh-TW": "Kyverno"
-      },
-      "score": "4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck)",
-      "affected": "Kyverno 1.17.0 至 1.19.2 之前版本",
-      "fixed": "1.19.2",
-      "category": "os",
-      "cvss": [
-        {
-          "version": "4.0",
-          "score": 9.4,
-          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
-          "source": "VulnCheck"
-        },
-        {
-          "version": "3.1",
-          "score": 9.9,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-          "source": "VulnCheck"
-        }
-      ],
-      "cwe": [
-        "CWE-269"
-      ],
-      "demonstrated": [
-        "trigger"
-      ],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "No target",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": false,
-      "malware": false,
-      "code_available": true,
-      "epss": {
-        "score": 0.00379,
-        "percentile": 0.33758,
-        "date": "2026-12-20"
-      },
-      "tags": [
-        "os"
-      ],
-      "collected": "2026-11-29",
-      "path": "entries/2026/120000/CVE-2026-122313",
-      "mitigation": null,
-      "purl": null,
-      "updated": "2026-12-20",
-      "timeline": {
-        "disclosed": null,
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": null,
-        "patch_available": null,
-        "ingested": "2026-11-29"
-      },
-      "sources": [
-        {
-          "id": "fankh-poc",
-          "upstream": "https://github.com/fankh/vulnerability-poc",
-          "license": "Apache-2.0"
         }
       ]
     },
