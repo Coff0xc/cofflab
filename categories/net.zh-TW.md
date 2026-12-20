@@ -1,8 +1,8 @@
-# 網路與安全（581）
+# 網路與安全（582）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (581)
+### 網路與安全 (582)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -587,3 +587,4 @@
 | [CVE-2026-155912](../entries/2026/150000/CVE-2026-155912) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 firmware builds 20260731 through 20260930 |  |
 | [CVE-2026-153059](../entries/2026/150000/CVE-2026-153059) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.6 (GHSA) | 1.18.0–1.26.2、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 | [CVE-2026-153060](../entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
+| [CVE-2026-155121](../entries/2026/150000/CVE-2026-155121) 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 10.0 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |

@@ -46,8 +46,8 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [Web / CMS (672)](categories/web.md)
 - [AI / LLM (190)](categories/ai.md)
-- [Network & Security (581)](categories/net.md)
-- [Runtime / Framework / Browser (674)](categories/runtime.md)
+- [Network & Security (582)](categories/net.md)
+- [Runtime / Framework / Browser (675)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (203)](categories/os.md)
 <!-- categories:end -->
@@ -926,7 +926,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-3734-9qfw-pqxm](entries/ghsa/GHSA-3734-9qfw-pqxm) 🦠 📄 | lighter-points-mcp (pip) | unknown | lighter-points-mcp = 1.0.0, = 1.0.1 | 無修復版 |
 | [GHSA-6g5v-v6mm-qqfv](entries/ghsa/GHSA-6g5v-v6mm-qqfv) 📄 | LiteLLM | 3.1 9.9 (GHSA) | litellm < 1.108.33; >= 1.109.0, < 1.112.9; >= 1.113.0, < 1.113.7; >= 1.114.0, < 1.114.1 | 1.108.33 / 1.112.9 / 1.113.7 / 1.114.1 |
 
-### Network & Security (581)
+### Network & Security (582)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1511,8 +1511,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-155912](entries/2026/150000/CVE-2026-155912) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 firmware builds 20260731 through 20260930 |  |
 | [CVE-2026-153059](entries/2026/150000/CVE-2026-153059) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.6 (GHSA) | 1.18.0–1.26.2、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 | [CVE-2026-153060](entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
+| [CVE-2026-155121](entries/2026/150000/CVE-2026-155121) 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 10.0 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 
-### Runtime / Framework / Browser (674)
+### Runtime / Framework / Browser (675)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2190,6 +2191,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-w95w-7pgp-8g98](entries/ghsa/GHSA-w95w-7pgp-8g98) 🦠 📄 | @zeusync/baileys (npm) | unknown | @zeusync/baileys = 0.0.4 | 無修復版 |
 | [GHSA-7x64-8mmv-g2wq](entries/ghsa/GHSA-7x64-8mmv-g2wq) 🦠 📄 | pyhrev213 (PyPI) | unknown | pyhrev213 = 1.0.0 | 無修復版 |
 | [GHSA-wq6g-hg93-jv76](entries/ghsa/GHSA-wq6g-hg93-jv76) 🦠 📄 | magpie-privacy-cn (npm) | unknown | magpie-privacy-cn = 0.2.2 | 無修復版 |
+| [GHSA-mvj9-v8wm-6grv](entries/ghsa/GHSA-mvj9-v8wm-6grv) 🦠 📄 | github.com/asyncapi/spec-json-schemas/v6 (Go) | unknown | github.com/asyncapi/spec-json-schemas/v6 = 6.11.2 | 無修復版 |
 
 ### Database (64)
 
