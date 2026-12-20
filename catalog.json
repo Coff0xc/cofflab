@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-20T09:39:49Z",
+  "generated": "2026-12-20T11:40:35Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2383,
+  "entries": 2384,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -124462,6 +124462,54 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-7x64-8mmv-g2wq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-wq6g-hg93-jv76",
+      "product": {
+        "en": "magpie-privacy-cn (npm)",
+        "zh-TW": "magpie-privacy-cn (npm)"
+      },
+      "score": "unknown",
+      "affected": "magpie-privacy-cn = 0.2.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-wq6g-hg93-jv76",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wq6g-hg93-jv76",
           "license": "unknown"
         }
       ]
