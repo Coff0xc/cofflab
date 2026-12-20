@@ -47,7 +47,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (672)](categories/web.zh-TW.md)
 - [AI / LLM (190)](categories/ai.zh-TW.md)
 - [網路與安全 (582)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (675)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (676)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (203)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1513,7 +1513,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-153060](entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 | [CVE-2026-155121](entries/2026/150000/CVE-2026-155121) 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 10.0 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 
-### 運行環境 / 框架 / 瀏覽器 (675)
+### 運行環境 / 框架 / 瀏覽器 (676)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2192,6 +2192,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-7x64-8mmv-g2wq](entries/ghsa/GHSA-7x64-8mmv-g2wq) 🦠 📄 | pyhrev213 (PyPI) | unknown | pyhrev213 = 1.0.0 | 無修復版 |
 | [GHSA-wq6g-hg93-jv76](entries/ghsa/GHSA-wq6g-hg93-jv76) 🦠 📄 | magpie-privacy-cn (npm) | unknown | magpie-privacy-cn = 0.2.2 | 無修復版 |
 | [GHSA-mvj9-v8wm-6grv](entries/ghsa/GHSA-mvj9-v8wm-6grv) 🦠 📄 | github.com/asyncapi/spec-json-schemas/v6 (Go) | unknown | github.com/asyncapi/spec-json-schemas/v6 = 6.11.2 | 無修復版 |
+| [GHSA-xrw5-49f6-cpqq](entries/ghsa/GHSA-xrw5-49f6-cpqq) 🦠 📄 | memphia (npm) | unknown | memphia = 1.1.0-rc.6 | 無修復版 |
 
 ### 資料庫 (64)
 

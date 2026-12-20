@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (672)](categories/web.md)
 - [AI / LLM (190)](categories/ai.md)
 - [Network & Security (582)](categories/net.md)
-- [Runtime / Framework / Browser (675)](categories/runtime.md)
+- [Runtime / Framework / Browser (676)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (203)](categories/os.md)
 <!-- categories:end -->
@@ -1513,7 +1513,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-153060](entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 | [CVE-2026-155121](entries/2026/150000/CVE-2026-155121) 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 10.0 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 
-### Runtime / Framework / Browser (675)
+### Runtime / Framework / Browser (676)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2192,6 +2192,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-7x64-8mmv-g2wq](entries/ghsa/GHSA-7x64-8mmv-g2wq) 🦠 📄 | pyhrev213 (PyPI) | unknown | pyhrev213 = 1.0.0 | 無修復版 |
 | [GHSA-wq6g-hg93-jv76](entries/ghsa/GHSA-wq6g-hg93-jv76) 🦠 📄 | magpie-privacy-cn (npm) | unknown | magpie-privacy-cn = 0.2.2 | 無修復版 |
 | [GHSA-mvj9-v8wm-6grv](entries/ghsa/GHSA-mvj9-v8wm-6grv) 🦠 📄 | github.com/asyncapi/spec-json-schemas/v6 (Go) | unknown | github.com/asyncapi/spec-json-schemas/v6 = 6.11.2 | 無修復版 |
+| [GHSA-xrw5-49f6-cpqq](entries/ghsa/GHSA-xrw5-49f6-cpqq) 🦠 📄 | memphia (npm) | unknown | memphia = 1.1.0-rc.6 | 無修復版 |
 
 ### Database (64)
 

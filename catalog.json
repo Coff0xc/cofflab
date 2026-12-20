@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-20T12:41:42Z",
+  "generated": "2026-12-20T13:40:50Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2386,
+  "entries": 2387,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -124613,6 +124613,54 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-mvj9-v8wm-6grv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-xrw5-49f6-cpqq",
+      "product": {
+        "en": "memphia (npm)",
+        "zh-TW": "memphia (npm)"
+      },
+      "score": "unknown",
+      "affected": "memphia = 1.1.0-rc.6",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-xrw5-49f6-cpqq",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-xrw5-49f6-cpqq",
           "license": "unknown"
         }
       ]
