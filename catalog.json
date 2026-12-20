@@ -1,16 +1,16 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-20T16:41:22Z",
+  "generated": "2026-12-20T17:48:35Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2388,
+  "entries": 2391,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
     "kev_population": 205,
     "kev_missing_dates": 20,
-    "wild_reported_to_ingested_median_days": 13,
-    "wild_reported_to_ingested_n": 135,
-    "wild_population": 159,
+    "wild_reported_to_ingested_median_days": 14.0,
+    "wild_reported_to_ingested_n": 136,
+    "wild_population": 160,
     "wild_missing_dates": 24
   },
   "items": [
@@ -52595,6 +52595,125 @@
       ]
     },
     {
+      "id": "CVE-2026-23744",
+      "product": {
+        "en": "MCPJam inspector",
+        "zh-TW": "MCPJam inspector"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "@mcpjam/inspector <= 1.4.2",
+      "fixed": "1.4.3",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": true,
+      "epss": null,
+      "tags": [
+        "ai",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/020000/CVE-2026-23744",
+      "mitigation": {
+        "patch": "升級 @mcpjam/inspector 至 1.4.3（GHSA-232v-j27c-5pp6，2026-01-16）。",
+        "workaround": "未升級前勿將 inspector 暴露於不可信網路：預設綁定 0.0.0.0，改綁 127.0.0.1 或以防火牆限制其 HTTP 埠只允許本機／可信來源連入。",
+        "detection": "查 inspector 存取日誌中來自外部位址的 POST /api/mcp/connect 請求與異常 MCP server 子程序；CrowdSec Live Exploit Tracker 記錄 2026-02-18 首次攻擊、現為 limited exploitation，無公開 IOC（攻擊 IP 須 API key）。"
+      },
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-01-16",
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "dua2z3rr-poc",
+          "upstream": "https://github.com/dua2z3rr/CVE-2026-23744-PoC",
+          "license": "MIT"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-79724",
+      "product": {
+        "en": "IBM Langflow OSS",
+        "zh-TW": "IBM Langflow OSS"
+      },
+      "score": "3.1 9.8 (IBM)",
+      "affected": "Langflow OSS 1.0.0 through 1.11.5",
+      "fixed": "1.11.6",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "IBM"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [
+        "rce-local"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/070000/CVE-2026-79724",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-09-11",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-x3hp-6r77-cxgw",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-95645",
       "product": {
         "en": "ManageEngine DDI Central",
@@ -88730,6 +88849,62 @@
         {
           "id": "vuldb-461979",
           "upstream": "https://vuldb.com/vuln/461979",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155441",
+      "product": {
+        "en": "MIT krb5 kadmind",
+        "zh-TW": "MIT krb5 kadmind"
+      },
+      "score": "3.1 9.9 (MITRE)",
+      "affected": "MIT krb5 1.22.4 only",
+      "fixed": "1.22.5",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "MITRE"
+        }
+      ],
+      "cwe": [
+        "CWE-590"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-155441",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "mit-krb5-advisory",
+          "upstream": "https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.5.html",
           "license": "unknown"
         }
       ]
@@ -140669,10 +140844,12 @@
       "cwe": [
         "CWE-863"
       ],
-      "demonstrated": [],
+      "demonstrated": [
+        "priv-esc"
+      ],
       "public_rce": false,
       "review_executed": false,
-      "repro": "No target",
+      "repro": "Partial",
       "verified": false,
       "kev": true,
       "in_the_wild": true,
@@ -140730,10 +140907,12 @@
       "cwe": [
         "CWE-78"
       ],
-      "demonstrated": [],
+      "demonstrated": [
+        "priv-esc"
+      ],
       "public_rce": false,
       "review_executed": false,
-      "repro": "No target",
+      "repro": "Partial",
       "verified": false,
       "kev": true,
       "in_the_wild": true,

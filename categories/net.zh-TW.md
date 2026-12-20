@@ -1,8 +1,8 @@
-# 網路與安全（583）
+# 網路與安全（584）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (583)
+### 網路與安全 (584)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -589,3 +589,4 @@
 | [CVE-2026-153060](../entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 | [CVE-2026-155121](../entries/2026/150000/CVE-2026-155121) 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 10.0 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 | [CVE-2026-156211](../entries/2026/150000/CVE-2026-156211) 📄 | TOTOLINK X5000R | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | X5000R firmware 9.1.0cu.2350_B20230313 / 9.1.0cu.2415_B20250515 |  |
+| [CVE-2026-155441](../entries/2026/150000/CVE-2026-155441) 📄 | MIT krb5 kadmind | 3.1 9.9 (MITRE) | MIT krb5 1.22.4 only | 1.22.5 |

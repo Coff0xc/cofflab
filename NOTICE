@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2388 entries, 2479 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2391 entries, 2482 sources, 570 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3962,6 +3962,9 @@ CVE-2026-155218
 CVE-2026-155219
   sources/vuln-1-report         license unknown
                                 https://github.com/vuln-1/vuln/blob/main/Linksys/MX6200_V1.0.14.216738/report-1.md
+CVE-2026-155441
+  sources/mit-krb5-advisory     license unknown
+                                https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.5.html
 CVE-2026-155911
   sources/quarkslab-linkpi-enc1  license unknown
                                 https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html
@@ -4186,6 +4189,9 @@ CVE-2026-23479
 CVE-2026-23696
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/windmill-labs/windmill/security-advisories/GHSA-34m2-qrpf-6v7q
+CVE-2026-23744
+  sources/dua2z3rr-poc          MIT  Copyright (c) 2026 dua2z3rr
+                                https://github.com/dua2z3rr/CVE-2026-23744-PoC
 CVE-2026-23871
   sources/meta-advisory         license unknown
                                 https://www.facebook.com/security/advisories/cve-2026-23871
@@ -5274,6 +5280,9 @@ CVE-2026-78675
 CVE-2026-79614
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-79614
+CVE-2026-79724
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-x3hp-6r77-cxgw
 CVE-2026-79774
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-79774
