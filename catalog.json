@@ -1,8 +1,8 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-20T19:25:13Z",
+  "generated": "2026-12-20T21:51:32Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2347,
+  "entries": 2377,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -42495,6 +42495,61 @@
         {
           "id": "arielmazor-poc",
           "upstream": "https://github.com/arielmazor/CVE-2026-66748",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156112",
+      "product": {
+        "en": "ToolJet",
+        "zh-TW": "ToolJet"
+      },
+      "score": "3.1 9.3 (GHSA)",
+      "affected": "ToolJet before 4.0.6-LTS",
+      "fixed": "4.0.6-LTS",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-184"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-156112",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4c3q-26pm-c28f",
           "license": "unknown"
         }
       ]
@@ -92093,6 +92148,285 @@
       ]
     },
     {
+      "id": "CVE-2026-155966",
+      "product": {
+        "en": "DrayTek Vigor2960",
+        "zh-TW": "DrayTek Vigor2960"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "Vigor2960 up to 1.5.1.6",
+      "fixed": "1.5.1.7",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-155966",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-v79h-gp2g-8878",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155967",
+      "product": {
+        "en": "DrayTek Vigor2960",
+        "zh-TW": "DrayTek Vigor2960"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "Vigor2960 1.5.1.6",
+      "fixed": "1.5.1.7",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-155967",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-j74w-j4cx-3vjf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155968",
+      "product": {
+        "en": "DrayTek Vigor2960",
+        "zh-TW": "DrayTek Vigor2960"
+      },
+      "score": "3.1 9.1 (GHSA)",
+      "affected": "Vigor2960 1.5.1.6",
+      "fixed": "1.5.1.7",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-155968",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-hc3f-c6mr-fq8r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155969",
+      "product": {
+        "en": "DrayTek Vigor2960",
+        "zh-TW": "DrayTek Vigor2960"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "Vigor2960 1.5.1.6",
+      "fixed": "1.5.1.7",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-74"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-155969",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-694g-c8v2-8hxf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155970",
+      "product": {
+        "en": "MitraStar GPT-2741GNAC",
+        "zh-TW": "MitraStar GPT-2741GNAC"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "GPT-2741GNAC ES_g8.10_110WVI0b47",
+      "fixed": "無修復版",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-155970",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3hj4-q93v-44vv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -130241,6 +130575,1230 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-xrw5-49f6-cpqq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2m9q-g76m-4457",
+      "product": {
+        "en": "tlife-react-components (npm)",
+        "zh-TW": "tlife-react-components (npm)"
+      },
+      "score": "unknown",
+      "affected": "tlife-react-components = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-2m9q-g76m-4457",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/tlife-react-components@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-2m9q-g76m-4457",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-35f8-8737-cmq4",
+      "product": {
+        "en": "phoenix-commerce (npm)",
+        "zh-TW": "phoenix-commerce (npm)"
+      },
+      "score": "unknown",
+      "affected": "phoenix-commerce = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-35f8-8737-cmq4",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/phoenix-commerce@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-35f8-8737-cmq4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3ffw-jgww-crx2",
+      "product": {
+        "en": "electron-mac-core-location (npm)",
+        "zh-TW": "electron-mac-core-location (npm)"
+      },
+      "score": "unknown",
+      "affected": "electron-mac-core-location = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-3ffw-jgww-crx2",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/electron-mac-core-location@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3ffw-jgww-crx2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-3j2g-474j-hmrf",
+      "product": {
+        "en": "tmobile-mfe (npm)",
+        "zh-TW": "tmobile-mfe (npm)"
+      },
+      "score": "unknown",
+      "affected": "tmobile-mfe = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-3j2g-474j-hmrf",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/tmobile-mfe@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3j2g-474j-hmrf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4289-mhgv-59jh",
+      "product": {
+        "en": "tmobile-js-utils (npm)",
+        "zh-TW": "tmobile-js-utils (npm)"
+      },
+      "score": "unknown",
+      "affected": "tmobile-js-utils = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-4289-mhgv-59jh",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/tmobile-js-utils@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4289-mhgv-59jh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-55gc-m337-jg7q",
+      "product": {
+        "en": "pyhrev219 (PyPI)",
+        "zh-TW": "pyhrev219 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "pyhrev219 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-55gc-m337-jg7q",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/pyhrev219@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-55gc-m337-jg7q",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-5q3g-c39w-753g",
+      "product": {
+        "en": "tdds-tmobile-base (npm)",
+        "zh-TW": "tdds-tmobile-base (npm)"
+      },
+      "score": "unknown",
+      "affected": "tdds-tmobile-base = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-5q3g-c39w-753g",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/tdds-tmobile-base@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-5q3g-c39w-753g",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6mrc-6mx7-xj9x",
+      "product": {
+        "en": "pyhrev217 (PyPI)",
+        "zh-TW": "pyhrev217 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "pyhrev217 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-6mrc-6mx7-xj9x",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/pyhrev217@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6mrc-6mx7-xj9x",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6mrw-p8fh-9fhh",
+      "product": {
+        "en": "pyhrev214 (PyPI)",
+        "zh-TW": "pyhrev214 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "pyhrev214 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-6mrw-p8fh-9fhh",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/pyhrev214@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6mrw-p8fh-9fhh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-gwq6-fjf8-768v",
+      "product": {
+        "en": "tmobile-design-tokens (npm)",
+        "zh-TW": "tmobile-design-tokens (npm)"
+      },
+      "score": "unknown",
+      "affected": "tmobile-design-tokens = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-gwq6-fjf8-768v",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/tmobile-design-tokens@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-gwq6-fjf8-768v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-h57g-8rqf-mh3x",
+      "product": {
+        "en": "pyhrev218 (PyPI)",
+        "zh-TW": "pyhrev218 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "pyhrev218 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-h57g-8rqf-mh3x",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/pyhrev218@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-h57g-8rqf-mh3x",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-hq48-jg8x-c5rg",
+      "product": {
+        "en": "tmous-design-system (npm)",
+        "zh-TW": "tmous-design-system (npm)"
+      },
+      "score": "unknown",
+      "affected": "tmous-design-system = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-hq48-jg8x-c5rg",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/tmous-design-system@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-hq48-jg8x-c5rg",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-jfp9-f429-5v65",
+      "product": {
+        "en": "pyhrev216 (PyPI)",
+        "zh-TW": "pyhrev216 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "pyhrev216 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-jfp9-f429-5v65",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/pyhrev216@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-jfp9-f429-5v65",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-jmmm-fx95-h642",
+      "product": {
+        "en": "digx-design-tokens (npm)",
+        "zh-TW": "digx-design-tokens (npm)"
+      },
+      "score": "unknown",
+      "affected": "digx-design-tokens = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-jmmm-fx95-h642",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/digx-design-tokens@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-jmmm-fx95-h642",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-m4gq-v3rf-cf4m",
+      "product": {
+        "en": "pyhrev222 (PyPI)",
+        "zh-TW": "pyhrev222 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "pyhrev222 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-m4gq-v3rf-cf4m",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/pyhrev222@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-m4gq-v3rf-cf4m",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mpph-xmrr-6ff9",
+      "product": {
+        "en": "f9d6-probe-depurl3 (npm)",
+        "zh-TW": "f9d6-probe-depurl3 (npm)"
+      },
+      "score": "unknown",
+      "affected": "f9d6-probe-depurl3 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-mpph-xmrr-6ff9",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/f9d6-probe-depurl3@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mpph-xmrr-6ff9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mw67-cwjc-2qq5",
+      "product": {
+        "en": "pyhrev215 (PyPI)",
+        "zh-TW": "pyhrev215 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "pyhrev215 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-mw67-cwjc-2qq5",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/pyhrev215@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mw67-cwjc-2qq5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-r7jc-4vrw-rj3g",
+      "product": {
+        "en": "tmobile-employee-ui (npm)",
+        "zh-TW": "tmobile-employee-ui (npm)"
+      },
+      "score": "unknown",
+      "affected": "tmobile-employee-ui = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-r7jc-4vrw-rj3g",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/tmobile-employee-ui@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-r7jc-4vrw-rj3g",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-r85w-r35h-r7xg",
+      "product": {
+        "en": "ngp-api-client (npm)",
+        "zh-TW": "ngp-api-client (npm)"
+      },
+      "score": "unknown",
+      "affected": "ngp-api-client = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-r85w-r35h-r7xg",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/ngp-api-client@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-r85w-r35h-r7xg",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-r886-wp6v-625r",
+      "product": {
+        "en": "tmobile-web-components (npm)",
+        "zh-TW": "tmobile-web-components (npm)"
+      },
+      "score": "unknown",
+      "affected": "tmobile-web-components = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-r886-wp6v-625r",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/tmobile-web-components@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-r886-wp6v-625r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v555-j6q3-xm62",
+      "product": {
+        "en": "digits-logging (npm)",
+        "zh-TW": "digits-logging (npm)"
+      },
+      "score": "unknown",
+      "affected": "digits-logging = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-v555-j6q3-xm62",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/digits-logging@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-v555-j6q3-xm62",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-w44c-94mp-p7m6",
+      "product": {
+        "en": "cdigits (npm)",
+        "zh-TW": "cdigits (npm)"
+      },
+      "score": "unknown",
+      "affected": "cdigits = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-w44c-94mp-p7m6",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/cdigits@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-w44c-94mp-p7m6",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-wvx9-rmrr-7vm4",
+      "product": {
+        "en": "phoenix-webpack-aemsync (npm)",
+        "zh-TW": "phoenix-webpack-aemsync (npm)"
+      },
+      "score": "unknown",
+      "affected": "phoenix-webpack-aemsync = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-wvx9-rmrr-7vm4",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/phoenix-webpack-aemsync@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wvx9-rmrr-7vm4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-xgp9-hw76-2m3p",
+      "product": {
+        "en": "tlife-ui-components (npm)",
+        "zh-TW": "tlife-ui-components (npm)"
+      },
+      "score": "unknown",
+      "affected": "tlife-ui-components = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-xgp9-hw76-2m3p",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/tlife-ui-components@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-xgp9-hw76-2m3p",
           "license": "unknown"
         }
       ]

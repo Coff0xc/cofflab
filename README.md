@@ -54,17 +54,17 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (657)](categories/web.md)
+- [Web / CMS (658)](categories/web.md)
 - [AI / LLM (185)](categories/ai.md)
-- [Network & Security (573)](categories/net.md)
-- [Runtime / Framework / Browser (672)](categories/runtime.md)
+- [Network & Security (578)](categories/net.md)
+- [Runtime / Framework / Browser (696)](categories/runtime.md)
 - [Database (62)](categories/db.md)
 - [OS / System / DevOps (198)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (657)
+### Web / CMS (658)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -725,6 +725,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-7375-c48v-92mx](entries/ghsa/GHSA-7375-c48v-92mx) 🦠 📄 | f0-content-parser (npm) | unknown | f0-content-parser >= 0 | 無修復版 |
 | [CVE-2026-156015](entries/2026/150000/CVE-2026-156015) 📄 | Wallos | 4.0 9.3 (VulnCheck); 3.1 9.1 (GHSA) | Wallos < 5.11.3（Apache／PHP 內建伺服器等非 nginx 裸機部署） | 5.11.3 |
 | [CVE-2026-66748](entries/2026/060000/CVE-2026-66748) | Camaleon CMS | 3.1 8.8 (GHSA) | Camaleon CMS 2.1.1 - 2.9.1 | 2.9.2 |
+| [CVE-2026-156112](entries/2026/150000/CVE-2026-156112) 📄 | ToolJet | 3.1 9.3 (GHSA) | ToolJet before 4.0.6-LTS | 4.0.6-LTS |
 
 ### AI / LLM (185)
 
@@ -916,7 +917,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 | MCPJam inspector | 3.1 9.8 (GHSA) | @mcpjam/inspector <= 1.4.2 | 1.4.3 |
 | [CVE-2026-79724](entries/2026/070000/CVE-2026-79724) 📄 | IBM Langflow OSS | 3.1 9.8 (IBM) | Langflow OSS 1.0.0 through 1.11.5 | 1.11.6 |
 
-### Network & Security (573)
+### Network & Security (578)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1493,8 +1494,13 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-155121](entries/2026/150000/CVE-2026-155121) 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 10.0 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 | [CVE-2026-156211](entries/2026/150000/CVE-2026-156211) 📄 | TOTOLINK X5000R | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | X5000R firmware 9.1.0cu.2350_B20230313 / 9.1.0cu.2415_B20250515 |  |
 | [CVE-2026-155441](entries/2026/150000/CVE-2026-155441) 📄 | MIT krb5 kadmind | 3.1 9.9 (MITRE) | MIT krb5 1.22.4 only | 1.22.5 |
+| [CVE-2026-155966](entries/2026/150000/CVE-2026-155966) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | Vigor2960 up to 1.5.1.6 | 1.5.1.7 |
+| [CVE-2026-155967](entries/2026/150000/CVE-2026-155967) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | Vigor2960 1.5.1.6 | 1.5.1.7 |
+| [CVE-2026-155968](entries/2026/150000/CVE-2026-155968) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | Vigor2960 1.5.1.6 | 1.5.1.7 |
+| [CVE-2026-155969](entries/2026/150000/CVE-2026-155969) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | Vigor2960 1.5.1.6 | 1.5.1.7 |
+| [CVE-2026-155970](entries/2026/150000/CVE-2026-155970) 📄 | MitraStar GPT-2741GNAC | 3.1 9.9 (GHSA) | GPT-2741GNAC ES_g8.10_110WVI0b47 | 無修復版 |
 
-### Runtime / Framework / Browser (672)
+### Runtime / Framework / Browser (696)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2170,6 +2176,30 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-wq6g-hg93-jv76](entries/ghsa/GHSA-wq6g-hg93-jv76) 🦠 📄 | magpie-privacy-cn (npm) | unknown | magpie-privacy-cn = 0.2.2 | 無修復版 |
 | [GHSA-mvj9-v8wm-6grv](entries/ghsa/GHSA-mvj9-v8wm-6grv) 🦠 📄 | github.com/asyncapi/spec-json-schemas/v6 (Go) | unknown | github.com/asyncapi/spec-json-schemas/v6 = 6.11.2 | 無修復版 |
 | [GHSA-xrw5-49f6-cpqq](entries/ghsa/GHSA-xrw5-49f6-cpqq) 🦠 📄 | memphia (npm) | unknown | memphia = 1.1.0-rc.6 | 無修復版 |
+| [GHSA-2m9q-g76m-4457](entries/ghsa/GHSA-2m9q-g76m-4457) 🦠 📄 | tlife-react-components (npm) | unknown | tlife-react-components = 1.0.0 | 無修復版 |
+| [GHSA-35f8-8737-cmq4](entries/ghsa/GHSA-35f8-8737-cmq4) 🦠 📄 | phoenix-commerce (npm) | unknown | phoenix-commerce = 1.0.0 | 無修復版 |
+| [GHSA-3ffw-jgww-crx2](entries/ghsa/GHSA-3ffw-jgww-crx2) 🦠 📄 | electron-mac-core-location (npm) | unknown | electron-mac-core-location = 1.0.0 | 無修復版 |
+| [GHSA-3j2g-474j-hmrf](entries/ghsa/GHSA-3j2g-474j-hmrf) 🦠 📄 | tmobile-mfe (npm) | unknown | tmobile-mfe = 1.0.0 | 無修復版 |
+| [GHSA-4289-mhgv-59jh](entries/ghsa/GHSA-4289-mhgv-59jh) 🦠 📄 | tmobile-js-utils (npm) | unknown | tmobile-js-utils = 1.0.0 | 無修復版 |
+| [GHSA-55gc-m337-jg7q](entries/ghsa/GHSA-55gc-m337-jg7q) 🦠 📄 | pyhrev219 (PyPI) | unknown | pyhrev219 = 1.0.0 | 無修復版 |
+| [GHSA-5q3g-c39w-753g](entries/ghsa/GHSA-5q3g-c39w-753g) 🦠 📄 | tdds-tmobile-base (npm) | unknown | tdds-tmobile-base = 1.0.0 | 無修復版 |
+| [GHSA-6mrc-6mx7-xj9x](entries/ghsa/GHSA-6mrc-6mx7-xj9x) 🦠 📄 | pyhrev217 (PyPI) | unknown | pyhrev217 = 1.0.0 | 無修復版 |
+| [GHSA-6mrw-p8fh-9fhh](entries/ghsa/GHSA-6mrw-p8fh-9fhh) 🦠 📄 | pyhrev214 (PyPI) | unknown | pyhrev214 = 1.0.0 | 無修復版 |
+| [GHSA-gwq6-fjf8-768v](entries/ghsa/GHSA-gwq6-fjf8-768v) 🦠 📄 | tmobile-design-tokens (npm) | unknown | tmobile-design-tokens = 1.0.0 | 無修復版 |
+| [GHSA-h57g-8rqf-mh3x](entries/ghsa/GHSA-h57g-8rqf-mh3x) 🦠 📄 | pyhrev218 (PyPI) | unknown | pyhrev218 = 1.0.0 | 無修復版 |
+| [GHSA-hq48-jg8x-c5rg](entries/ghsa/GHSA-hq48-jg8x-c5rg) 🦠 📄 | tmous-design-system (npm) | unknown | tmous-design-system = 1.0.0 | 無修復版 |
+| [GHSA-jfp9-f429-5v65](entries/ghsa/GHSA-jfp9-f429-5v65) 🦠 📄 | pyhrev216 (PyPI) | unknown | pyhrev216 = 1.0.0 | 無修復版 |
+| [GHSA-jmmm-fx95-h642](entries/ghsa/GHSA-jmmm-fx95-h642) 🦠 📄 | digx-design-tokens (npm) | unknown | digx-design-tokens = 1.0.0 | 無修復版 |
+| [GHSA-m4gq-v3rf-cf4m](entries/ghsa/GHSA-m4gq-v3rf-cf4m) 🦠 📄 | pyhrev222 (PyPI) | unknown | pyhrev222 = 1.0.0 | 無修復版 |
+| [GHSA-mpph-xmrr-6ff9](entries/ghsa/GHSA-mpph-xmrr-6ff9) 🦠 📄 | f9d6-probe-depurl3 (npm) | unknown | f9d6-probe-depurl3 = 1.0.0 | 無修復版 |
+| [GHSA-mw67-cwjc-2qq5](entries/ghsa/GHSA-mw67-cwjc-2qq5) 🦠 📄 | pyhrev215 (PyPI) | unknown | pyhrev215 = 1.0.0 | 無修復版 |
+| [GHSA-r7jc-4vrw-rj3g](entries/ghsa/GHSA-r7jc-4vrw-rj3g) 🦠 📄 | tmobile-employee-ui (npm) | unknown | tmobile-employee-ui = 1.0.0 | 無修復版 |
+| [GHSA-r85w-r35h-r7xg](entries/ghsa/GHSA-r85w-r35h-r7xg) 🦠 📄 | ngp-api-client (npm) | unknown | ngp-api-client = 1.0.0 | 無修復版 |
+| [GHSA-r886-wp6v-625r](entries/ghsa/GHSA-r886-wp6v-625r) 🦠 📄 | tmobile-web-components (npm) | unknown | tmobile-web-components = 1.0.0 | 無修復版 |
+| [GHSA-v555-j6q3-xm62](entries/ghsa/GHSA-v555-j6q3-xm62) 🦠 📄 | digits-logging (npm) | unknown | digits-logging = 1.0.0 | 無修復版 |
+| [GHSA-w44c-94mp-p7m6](entries/ghsa/GHSA-w44c-94mp-p7m6) 🦠 📄 | cdigits (npm) | unknown | cdigits = 1.0.0 | 無修復版 |
+| [GHSA-wvx9-rmrr-7vm4](entries/ghsa/GHSA-wvx9-rmrr-7vm4) 🦠 📄 | phoenix-webpack-aemsync (npm) | unknown | phoenix-webpack-aemsync = 1.0.0 | 無修復版 |
+| [GHSA-xgp9-hw76-2m3p](entries/ghsa/GHSA-xgp9-hw76-2m3p) 🦠 📄 | tlife-ui-components (npm) | unknown | tlife-ui-components = 1.0.0 | 無修復版 |
 
 ### Database (62)
 

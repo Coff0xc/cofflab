@@ -1,8 +1,8 @@
-# Network & Security (573)
+# Network & Security (578)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (573)
+### Network & Security (578)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -579,3 +579,8 @@
 | [CVE-2026-155121](../entries/2026/150000/CVE-2026-155121) 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 10.0 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
 | [CVE-2026-156211](../entries/2026/150000/CVE-2026-156211) 📄 | TOTOLINK X5000R | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | X5000R firmware 9.1.0cu.2350_B20230313 / 9.1.0cu.2415_B20250515 |  |
 | [CVE-2026-155441](../entries/2026/150000/CVE-2026-155441) 📄 | MIT krb5 kadmind | 3.1 9.9 (MITRE) | MIT krb5 1.22.4 only | 1.22.5 |
+| [CVE-2026-155966](../entries/2026/150000/CVE-2026-155966) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | Vigor2960 up to 1.5.1.6 | 1.5.1.7 |
+| [CVE-2026-155967](../entries/2026/150000/CVE-2026-155967) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | Vigor2960 1.5.1.6 | 1.5.1.7 |
+| [CVE-2026-155968](../entries/2026/150000/CVE-2026-155968) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | Vigor2960 1.5.1.6 | 1.5.1.7 |
+| [CVE-2026-155969](../entries/2026/150000/CVE-2026-155969) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | Vigor2960 1.5.1.6 | 1.5.1.7 |
+| [CVE-2026-155970](../entries/2026/150000/CVE-2026-155970) 📄 | MitraStar GPT-2741GNAC | 3.1 9.9 (GHSA) | GPT-2741GNAC ES_g8.10_110WVI0b47 | 無修復版 |

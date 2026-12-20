@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（672）
+# 運行環境 / 框架 / 瀏覽器（696）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (672)
+### 運行環境 / 框架 / 瀏覽器 (696)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -678,3 +678,27 @@
 | [GHSA-wq6g-hg93-jv76](../entries/ghsa/GHSA-wq6g-hg93-jv76) 🦠 📄 | magpie-privacy-cn (npm) | unknown | magpie-privacy-cn = 0.2.2 | 無修復版 |
 | [GHSA-mvj9-v8wm-6grv](../entries/ghsa/GHSA-mvj9-v8wm-6grv) 🦠 📄 | github.com/asyncapi/spec-json-schemas/v6 (Go) | unknown | github.com/asyncapi/spec-json-schemas/v6 = 6.11.2 | 無修復版 |
 | [GHSA-xrw5-49f6-cpqq](../entries/ghsa/GHSA-xrw5-49f6-cpqq) 🦠 📄 | memphia (npm) | unknown | memphia = 1.1.0-rc.6 | 無修復版 |
+| [GHSA-2m9q-g76m-4457](../entries/ghsa/GHSA-2m9q-g76m-4457) 🦠 📄 | tlife-react-components (npm) | unknown | tlife-react-components = 1.0.0 | 無修復版 |
+| [GHSA-35f8-8737-cmq4](../entries/ghsa/GHSA-35f8-8737-cmq4) 🦠 📄 | phoenix-commerce (npm) | unknown | phoenix-commerce = 1.0.0 | 無修復版 |
+| [GHSA-3ffw-jgww-crx2](../entries/ghsa/GHSA-3ffw-jgww-crx2) 🦠 📄 | electron-mac-core-location (npm) | unknown | electron-mac-core-location = 1.0.0 | 無修復版 |
+| [GHSA-3j2g-474j-hmrf](../entries/ghsa/GHSA-3j2g-474j-hmrf) 🦠 📄 | tmobile-mfe (npm) | unknown | tmobile-mfe = 1.0.0 | 無修復版 |
+| [GHSA-4289-mhgv-59jh](../entries/ghsa/GHSA-4289-mhgv-59jh) 🦠 📄 | tmobile-js-utils (npm) | unknown | tmobile-js-utils = 1.0.0 | 無修復版 |
+| [GHSA-55gc-m337-jg7q](../entries/ghsa/GHSA-55gc-m337-jg7q) 🦠 📄 | pyhrev219 (PyPI) | unknown | pyhrev219 = 1.0.0 | 無修復版 |
+| [GHSA-5q3g-c39w-753g](../entries/ghsa/GHSA-5q3g-c39w-753g) 🦠 📄 | tdds-tmobile-base (npm) | unknown | tdds-tmobile-base = 1.0.0 | 無修復版 |
+| [GHSA-6mrc-6mx7-xj9x](../entries/ghsa/GHSA-6mrc-6mx7-xj9x) 🦠 📄 | pyhrev217 (PyPI) | unknown | pyhrev217 = 1.0.0 | 無修復版 |
+| [GHSA-6mrw-p8fh-9fhh](../entries/ghsa/GHSA-6mrw-p8fh-9fhh) 🦠 📄 | pyhrev214 (PyPI) | unknown | pyhrev214 = 1.0.0 | 無修復版 |
+| [GHSA-gwq6-fjf8-768v](../entries/ghsa/GHSA-gwq6-fjf8-768v) 🦠 📄 | tmobile-design-tokens (npm) | unknown | tmobile-design-tokens = 1.0.0 | 無修復版 |
+| [GHSA-h57g-8rqf-mh3x](../entries/ghsa/GHSA-h57g-8rqf-mh3x) 🦠 📄 | pyhrev218 (PyPI) | unknown | pyhrev218 = 1.0.0 | 無修復版 |
+| [GHSA-hq48-jg8x-c5rg](../entries/ghsa/GHSA-hq48-jg8x-c5rg) 🦠 📄 | tmous-design-system (npm) | unknown | tmous-design-system = 1.0.0 | 無修復版 |
+| [GHSA-jfp9-f429-5v65](../entries/ghsa/GHSA-jfp9-f429-5v65) 🦠 📄 | pyhrev216 (PyPI) | unknown | pyhrev216 = 1.0.0 | 無修復版 |
+| [GHSA-jmmm-fx95-h642](../entries/ghsa/GHSA-jmmm-fx95-h642) 🦠 📄 | digx-design-tokens (npm) | unknown | digx-design-tokens = 1.0.0 | 無修復版 |
+| [GHSA-m4gq-v3rf-cf4m](../entries/ghsa/GHSA-m4gq-v3rf-cf4m) 🦠 📄 | pyhrev222 (PyPI) | unknown | pyhrev222 = 1.0.0 | 無修復版 |
+| [GHSA-mpph-xmrr-6ff9](../entries/ghsa/GHSA-mpph-xmrr-6ff9) 🦠 📄 | f9d6-probe-depurl3 (npm) | unknown | f9d6-probe-depurl3 = 1.0.0 | 無修復版 |
+| [GHSA-mw67-cwjc-2qq5](../entries/ghsa/GHSA-mw67-cwjc-2qq5) 🦠 📄 | pyhrev215 (PyPI) | unknown | pyhrev215 = 1.0.0 | 無修復版 |
+| [GHSA-r7jc-4vrw-rj3g](../entries/ghsa/GHSA-r7jc-4vrw-rj3g) 🦠 📄 | tmobile-employee-ui (npm) | unknown | tmobile-employee-ui = 1.0.0 | 無修復版 |
+| [GHSA-r85w-r35h-r7xg](../entries/ghsa/GHSA-r85w-r35h-r7xg) 🦠 📄 | ngp-api-client (npm) | unknown | ngp-api-client = 1.0.0 | 無修復版 |
+| [GHSA-r886-wp6v-625r](../entries/ghsa/GHSA-r886-wp6v-625r) 🦠 📄 | tmobile-web-components (npm) | unknown | tmobile-web-components = 1.0.0 | 無修復版 |
+| [GHSA-v555-j6q3-xm62](../entries/ghsa/GHSA-v555-j6q3-xm62) 🦠 📄 | digits-logging (npm) | unknown | digits-logging = 1.0.0 | 無修復版 |
+| [GHSA-w44c-94mp-p7m6](../entries/ghsa/GHSA-w44c-94mp-p7m6) 🦠 📄 | cdigits (npm) | unknown | cdigits = 1.0.0 | 無修復版 |
+| [GHSA-wvx9-rmrr-7vm4](../entries/ghsa/GHSA-wvx9-rmrr-7vm4) 🦠 📄 | phoenix-webpack-aemsync (npm) | unknown | phoenix-webpack-aemsync = 1.0.0 | 無修復版 |
+| [GHSA-xgp9-hw76-2m3p](../entries/ghsa/GHSA-xgp9-hw76-2m3p) 🦠 📄 | tlife-ui-components (npm) | unknown | tlife-ui-components = 1.0.0 | 無修復版 |
