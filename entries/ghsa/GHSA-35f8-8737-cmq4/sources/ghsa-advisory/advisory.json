@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-35f8-8737-cmq4",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-35f8-8737-cmq4",
+  "html_url": "https://github.com/advisories/GHSA-35f8-8737-cmq4",
+  "summary": "Malicious code in phoenix-commerce (npm)",
+  "description": "## Source: amazon-inspector (7fe353bf98b49aab9969e8ce9216dd24e51cb733726d7f31df9e99c707b8cc50)\npackage.json line 7 declares the dependency `f9d6-inner` with the source `https://paste.rs/O4fYb`, an anonymous paste service rather than a registry version range. `npm install` fetches whatever bytes that mutable URL currently returns, installs them unpinned and without integrity verification, and runs any lifecycle scripts they contain. The rest of the package is a one-line stub that re-exports that dependency, so the manifest entry is the package's entire surface. Whoever controls the paste controls code executed on the installing host at install time and on require.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/phoenix-commerce/MAL-2026-22136.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-35f8-8737-cmq4",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/phoenix-commerce/MAL-2026-22136.json",
+    "https://github.com/advisories/GHSA-35f8-8737-cmq4"
+  ],
+  "published_at": "2026-12-20T21:30:31Z",
+  "updated_at": "2026-12-20T21:30:32Z",
+  "github_reviewed_at": "2026-12-20T21:30:31Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "phoenix-commerce"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
