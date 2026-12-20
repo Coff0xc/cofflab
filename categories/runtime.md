@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (657)
+# Runtime / Framework / Browser (663)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (657)
+### Runtime / Framework / Browser (663)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -663,3 +663,9 @@
 | [GHSA-2458-7gqw-9p7x](../entries/ghsa/GHSA-2458-7gqw-9p7x) 🦠 📄 | terafactory (npm) | unknown | terafactory = 0.1.0-alpha.5, = 0.1.0-alpha.6, = 0.1.0-alpha.7 | 無修復版 |
 | [GHSA-54qc-jp5c-6w76](../entries/ghsa/GHSA-54qc-jp5c-6w76) 🦠 📄 | ashcombe-conditions-parser (pip) | unknown | ashcombe-conditions-parser = 1.0.2 | 無修復版 |
 | [GHSA-7hvq-hqhp-3ccr](../entries/ghsa/GHSA-7hvq-hqhp-3ccr) 🦠 📄 | @clanxdev2027/baileys (npm) | unknown | @clanxdev2027/baileys = 2.0.5, = 2.0.6 | 無修復版 |
+| [GHSA-29gv-r3pq-xr2c](../entries/ghsa/GHSA-29gv-r3pq-xr2c) 🦠 📄 | numkeys_cli (crates.io) | unknown | numkeys_cli = 1.1.0 | 無修復版 |
+| [GHSA-4rf9-hwmm-8m28](../entries/ghsa/GHSA-4rf9-hwmm-8m28) 🦠 📄 | py-frame-helper (pip) | unknown | py-frame-helper = 0.0.1 | 無修復版 |
+| [GHSA-8j9x-3jqr-pw25](../entries/ghsa/GHSA-8j9x-3jqr-pw25) 🦠 📄 | textmint (pip) | unknown | textmint = 1.0.0 | 無修復版 |
+| [GHSA-ch47-2wp5-593x](../entries/ghsa/GHSA-ch47-2wp5-593x) 🦠 📄 | issuer_node (crates.io) | unknown | issuer_node = 1.1.0 | 無修復版 |
+| [GHSA-mpc4-9vg3-j48w](../entries/ghsa/GHSA-mpc4-9vg3-j48w) 🦠 📄 | @corca-org/ceal-win32-x64 (npm) | unknown | @corca-org/ceal-win32-x64 = 1.1.3 | 無修復版 |
+| [GHSA-rqp3-4vgq-f49q](../entries/ghsa/GHSA-rqp3-4vgq-f49q) 🦠 📄 | numkeys_node (crates.io) | unknown | numkeys_node = 1.1.0 | 無修復版 |

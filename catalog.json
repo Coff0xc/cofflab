@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-19T21:41:00Z",
+  "generated": "2026-12-20T00:41:19Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2365,
+  "entries": 2371,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -41063,7 +41063,7 @@
         "CWE-94"
       ],
       "demonstrated": [
-        "rce"
+        "trigger"
       ],
       "public_rce": false,
       "review_executed": false,
@@ -123578,6 +123578,294 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-7hvq-hqhp-3ccr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-29gv-r3pq-xr2c",
+      "product": {
+        "en": "numkeys_cli (crates.io)",
+        "zh-TW": "numkeys_cli (crates.io)"
+      },
+      "score": "unknown",
+      "affected": "numkeys_cli = 1.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-29gv-r3pq-xr2c",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-29gv-r3pq-xr2c",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4rf9-hwmm-8m28",
+      "product": {
+        "en": "py-frame-helper (pip)",
+        "zh-TW": "py-frame-helper (pip)"
+      },
+      "score": "unknown",
+      "affected": "py-frame-helper = 0.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-4rf9-hwmm-8m28",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4rf9-hwmm-8m28",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-8j9x-3jqr-pw25",
+      "product": {
+        "en": "textmint (pip)",
+        "zh-TW": "textmint (pip)"
+      },
+      "score": "unknown",
+      "affected": "textmint = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-8j9x-3jqr-pw25",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-8j9x-3jqr-pw25",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-ch47-2wp5-593x",
+      "product": {
+        "en": "issuer_node (crates.io)",
+        "zh-TW": "issuer_node (crates.io)"
+      },
+      "score": "unknown",
+      "affected": "issuer_node = 1.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-ch47-2wp5-593x",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-ch47-2wp5-593x",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mpc4-9vg3-j48w",
+      "product": {
+        "en": "@corca-org/ceal-win32-x64 (npm)",
+        "zh-TW": "@corca-org/ceal-win32-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@corca-org/ceal-win32-x64 = 1.1.3",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-mpc4-9vg3-j48w",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mpc4-9vg3-j48w",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-rqp3-4vgq-f49q",
+      "product": {
+        "en": "numkeys_node (crates.io)",
+        "zh-TW": "numkeys_node (crates.io)"
+      },
+      "score": "unknown",
+      "affected": "numkeys_node = 1.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-rqp3-4vgq-f49q",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-rqp3-4vgq-f49q",
           "license": "unknown"
         }
       ]
