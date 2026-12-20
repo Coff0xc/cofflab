@@ -1,0 +1,25 @@
+id: GHSA-ch47-2wp5-593x
+category: runtime
+aliases: []
+product: issuer_node (crates.io)
+vendor: crates.io
+cwe:
+- CWE-506
+affected: issuer_node = 1.1.0
+fixed: 無修復版
+advisory:
+- name: GHSA-ch47-2wp5-593x
+  url: https://github.com/advisories/GHSA-ch47-2wp5-593x
+  published: '2026-12-20'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（MAL-2026-22106，amazon-inspector
+  經 OpenSSF malicious-packages）載明：此 crate 無功能代碼（僅 noop 樁），build.rs 在 cargo build／check
+  與 IDE 載入時自動解析寫死的 OAST 回連子網域，把建置事實與解析端 IP 洩給收集端，屬樁加信標模式；影響 issuer_node = 1.1.0（通告
+  package 欄作 issuer-node），無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-20：通告快照核對吻合（type=malware、CWE-506、issuer_node
+  = 1.1.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-20'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
