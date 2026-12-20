@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2371 entries, 2462 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2373 entries, 2464 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3896,6 +3896,12 @@ CVE-2026-152952
 CVE-2026-152979
   sources/ghsa-advisory         license unknown
                                 https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-5j8j-256g-vvp5
+CVE-2026-153059
+  sources/ghsa-qwpp-jxj9-mmg2   license unknown
+                                https://github.com/kubernetes-sigs/cluster-api-provider-azure/security/advisories/GHSA-qwpp-jxj9-mmg2
+CVE-2026-153060
+  sources/ghsa-hxf7-fh84-qwmh   license unknown
+                                https://github.com/kubernetes-sigs/cluster-api-provider-azure/security/advisories/GHSA-hxf7-fh84-qwmh
 CVE-2026-153348
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-153348

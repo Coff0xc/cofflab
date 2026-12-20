@@ -46,7 +46,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [Web / CMS (672)](categories/web.md)
 - [AI / LLM (190)](categories/ai.md)
-- [Network & Security (579)](categories/net.md)
+- [Network & Security (581)](categories/net.md)
 - [Runtime / Framework / Browser (663)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (203)](categories/os.md)
@@ -926,7 +926,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-3734-9qfw-pqxm](entries/ghsa/GHSA-3734-9qfw-pqxm) 🦠 📄 | lighter-points-mcp (pip) | unknown | lighter-points-mcp = 1.0.0, = 1.0.1 | 無修復版 |
 | [GHSA-6g5v-v6mm-qqfv](entries/ghsa/GHSA-6g5v-v6mm-qqfv) 📄 | LiteLLM | 3.1 9.9 (GHSA) | litellm < 1.108.33; >= 1.109.0, < 1.112.9; >= 1.113.0, < 1.113.7; >= 1.114.0, < 1.114.1 | 1.108.33 / 1.112.9 / 1.113.7 / 1.114.1 |
 
-### Network & Security (579)
+### Network & Security (581)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1509,6 +1509,8 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-155183](entries/2026/150000/CVE-2026-155183) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | DrayTek Vigor2960 1.5.1.6（GHSA 通告原文） | DrayTek Vigor2960 1.5.1.7（GHSA 通告原文） |
 | [CVE-2026-155911](entries/2026/150000/CVE-2026-155911) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 builds 20231130 through 20260930; ENC1v2/ENC1v3 build 20240531 tested |  |
 | [CVE-2026-155912](entries/2026/150000/CVE-2026-155912) 📄 | LinkPi ENC1 | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | ENC1 firmware builds 20260731 through 20260930 |  |
+| [CVE-2026-153059](entries/2026/150000/CVE-2026-153059) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.6 (GHSA) | 1.18.0–1.26.2、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
+| [CVE-2026-153060](entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 
 ### Runtime / Framework / Browser (663)
 

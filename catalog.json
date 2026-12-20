@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-20T00:41:19Z",
+  "generated": "2026-12-20T02:44:37Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2371,
+  "entries": 2373,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -88498,6 +88498,122 @@
         {
           "id": "quarkslab-linkpi-enc1",
           "upstream": "https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-153059",
+      "product": {
+        "en": "Cluster API Provider Azure (CAPZ)",
+        "zh-TW": "Cluster API Provider Azure (CAPZ)"
+      },
+      "score": "3.1 9.6 (GHSA)",
+      "affected": "1.18.0–1.26.2、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ）",
+      "fixed": "1.26.3 / 1.27.2 / 1.28.2 / 1.29.0",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-73",
+        "CWE-200"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-153059",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-qwpp-jxj9-mmg2",
+          "upstream": "https://github.com/kubernetes-sigs/cluster-api-provider-azure/security/advisories/GHSA-qwpp-jxj9-mmg2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-153060",
+      "product": {
+        "en": "Cluster API Provider Azure (CAPZ)",
+        "zh-TW": "Cluster API Provider Azure (CAPZ)"
+      },
+      "score": "3.1 9.9 (GHSA)",
+      "affected": "< 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ）",
+      "fixed": "1.26.3 / 1.27.2 / 1.28.2 / 1.29.0",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-639",
+        "CWE-863"
+      ],
+      "demonstrated": [
+        "leak"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-153060",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-hxf7-fh84-qwmh",
+          "upstream": "https://github.com/kubernetes-sigs/cluster-api-provider-azure/security/advisories/GHSA-hxf7-fh84-qwmh",
           "license": "unknown"
         }
       ]
