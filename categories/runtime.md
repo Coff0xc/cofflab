@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (672)
+# Runtime / Framework / Browser (673)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (672)
+### Runtime / Framework / Browser (673)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -678,3 +678,4 @@
 | [GHSA-h89w-rpw4-8v33](../entries/ghsa/GHSA-h89w-rpw4-8v33) 🦠 📄 | @awangxcode/qiro-baileys (npm) | unknown | @awangxcode/qiro-baileys = 1.1.1、1.1.2 | 無修復版 |
 | [GHSA-jmh5-424q-f893](../entries/ghsa/GHSA-jmh5-424q-f893) 🦠 📄 | @itsliam/ciellevip01 (npm) | unknown | @itsliam/ciellevip01 = 1.0.3 | 無修復版 |
 | [GHSA-w95w-7pgp-8g98](../entries/ghsa/GHSA-w95w-7pgp-8g98) 🦠 📄 | @zeusync/baileys (npm) | unknown | @zeusync/baileys = 0.0.4 | 無修復版 |
+| [GHSA-7x64-8mmv-g2wq](../entries/ghsa/GHSA-7x64-8mmv-g2wq) 🦠 📄 | pyhrev213 (PyPI) | unknown | pyhrev213 = 1.0.0 | 無修復版 |
