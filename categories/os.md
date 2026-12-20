@@ -1,8 +1,8 @@
-# OS / System / DevOps (200)
+# OS / System / DevOps (198)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (200)
+### OS / System / DevOps (198)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -45,7 +45,6 @@
 | [CVE-2026-129991](../entries/2026/120000/CVE-2026-129991) | Dokploy | 3.1 9.9 (GHSA) | Dokploy <0.31.1 | 0.31.1 |
 | [CVE-2026-129986](../entries/2026/120000/CVE-2026-129986) | Dokploy | 3.1 9.9 (GHSA) | Dokploy <0.31.1 | 0.31.1 |
 | [CVE-2026-129989](../entries/2026/120000/CVE-2026-129989) | Dokploy | 3.1 9.9 (GHSA) | Dokploy <0.31.1 | 0.31.1 |
-| [CVE-2026-130759](../entries/2026/130000/CVE-2026-130759) | Fleet | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Fleet 4.71.0 to <4.88.2 | 4.88.2 |
 | [CVE-2026-130771](../entries/2026/130000/CVE-2026-130771) | Incus | 4.0 8.5 (VulnCheck); 3.1 9.9 (VulnCheck) | Incus <7.6.0 | 7.6.0 |
 | [CVE-2026-130773](../entries/2026/130000/CVE-2026-130773) | Incus | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Incus <7.6.0 | 7.6.0 |
 | [CVE-2026-126752](../entries/2026/120000/CVE-2026-126752) | Dagu | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Dagu 1.23.0 to <2.0.0 | 2.0.0 |
@@ -152,7 +151,6 @@
 | [CVE-2026-140044](../entries/2026/140000/CVE-2026-140044) 📄 | busybox-extras-openrc | 4.0 8.7 (Fluid Attacks) | busybox-extras-openrc 1.38.0-r8 | 1.38.0-r9 |
 | [CVE-2026-50240](../entries/2026/050000/CVE-2026-50240) 📄 | OpenShift Pipelines-as-Code | 3.1 8.8 (Red Hat) | OpenShift Pipelines-as-Code ≤ v0.50.0 | 0.51.0、0.50.1、0.48.2、0.42.4 |
 | [CVE-2026-130319](../entries/2026/130000/CVE-2026-130319) 📄 | Velociraptor | 3.1 8.8 (Rapid7) | Velociraptor（具 NOTEBOOK_EDIT 權限者可呼叫未授權 VQL 外掛；修復提交 4040d81c，2026-11-18） |  |
-| [CVE-2026-142065](../entries/2026/140000/CVE-2026-142065) | FOG Project | 3.1 8.8 (GHSA) | FOG Project 1.5.10.2149 之前版本；1.6.0-alpha.980 至 1.6.0-beta.2765 之前版本 | 1.5.10.2149 / 1.6.0-beta.2765 |
 | [CVE-2026-109921](../entries/2026/100000/CVE-2026-109921) | Uyuni | 3.1 8.8 (SUSE) | Uyuni before 5.1.35；5.2.0 before 5.2.25；5.3.0 before 5.3.5 | 5.1.35 / 5.2.25 / 5.3.5 |
 | [CVE-2026-13637](../entries/2026/010000/CVE-2026-13637) | Synology DSM Secure SignIn | 3.1 8.5 (Synology) | Secure SignIn Service before 1.1.7-0455 | 1.1.7-0455 |
 | [CVE-2026-136858](../entries/2026/130000/CVE-2026-136858) 🔥 | JetBrains TeamCity | 3.1 9.1 (cve@jetbrains.com) | TeamCity < 2026.3（2026.2.x < 2026.2.3；2026.1.x < 2026.1.7） | 2026.3／2026.2.3／2026.1.7 |

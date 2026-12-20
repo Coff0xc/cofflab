@@ -1,12 +1,11 @@
-# AI / LLM (187)
+# AI / LLM (185)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### AI / LLM (187)
+### AI / LLM (185)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
-| [CVE-2026-85228](../entries/2026/080000/CVE-2026-85228) | Amazon Deep Java Library (DJL) | 3.1 9.1 (AMZN); 4.0 8.8 (AMZN) | Amazon Deep Java Library (DJL) 0.13.0–0.36.0 | 0.37.0 |
 | [CVE-2026-40217](../entries/2026/040000/CVE-2026-40217) 🔥 | BerriAI LiteLLM | 3.1 8.8 (upstream PoC README) | LiteLLM before v1.83.11 (image digest pinning required; some rebuilt tags are not vulnerable) | v1.83.11+ (RestrictedPython) |
 | [CVE-2026-130796](../entries/2026/130000/CVE-2026-130796) | Flowise | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | 3.1.3-3.1.4 |  |
 | [CVE-2026-102895](../entries/2026/100000/CVE-2026-102895) 🔥 | GPUStack | 3.1 9.8 (GHSA) | < 2.2.0 | 2.2.0 |
@@ -98,7 +97,6 @@
 | [CVE-2026-76092](../entries/2026/070000/CVE-2026-76092) 📄 | Docker MCP Gateway | 4.0 9.2 (GHSA) | MCP Gateway >= 0.25.0, < 0.43.1 | 0.43.1 |
 | [CVE-2026-76099](../entries/2026/070000/CVE-2026-76099) 📄 | Docker MCP Gateway | 4.0 9.0 (GHSA) | MCP Gateway 0.9.3 to < 0.43.1 | 0.43.1 |
 | [CVE-2026-76812](../entries/2026/070000/CVE-2026-76812) | CKAN MCP Server | 3.1 9.3 (GHSA) | CKAN MCP Server < 0.4.110（隨附 HTTP 部署） | 0.4.110 |
-| [CVE-2026-142487](../entries/2026/140000/CVE-2026-142487) | Joinly | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Joinly 0.3.2 before 0.5.4 | 0.5.4 |
 | [CVE-2026-14534](../entries/2026/010000/CVE-2026-14534) 📄 | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082) | fickling ≤ 0.1.10 | 0.1.11 |
 | [CVE-2026-14535](../entries/2026/010000/CVE-2026-14535) 📄 | Fickling | 3.1 8.8 (aa17e1a1-c329-4d6e-a1ed-8d0188aea082); 3.1 9.8 (nvd@nist.gov) | fickling ≤ 0.1.11 | 0.1.12 |
 | [CVE-2026-120069](../entries/2026/120000/CVE-2026-120069) | Langflow | 3.1 8.8 (psirt@us.ibm.com) | Langflow 1.0.0 至 1.13.0 | 1.13.1 |
