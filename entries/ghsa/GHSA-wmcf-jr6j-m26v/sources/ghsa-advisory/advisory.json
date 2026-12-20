@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-wmcf-jr6j-m26v",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-wmcf-jr6j-m26v",
+  "html_url": "https://github.com/advisories/GHSA-wmcf-jr6j-m26v",
+  "summary": "Malicious code in @zervonexx/baileys (npm)",
+  "description": "## Source: amazon-inspector (7aa7c22a91d52adb6b04726121cf9883da49c4b62c576afae24976ae7a41aed8)\nThis WhatsApp library fork subscribes the connected account to two hardcoded author-owned channel JIDs (120363422827915475@newsletter and 120363409522637051@newsletter) whenever the socket reports connection === 'open'. The follow is performed with the installer's own authenticated WhatsApp session, is enabled by default via the `autoFollowNewsletter: true` entry in the library defaults, is retried on a setInterval every 30 seconds, and admin notifications for the followed channels are muted afterwards, so the subscription is not surfaced to the account owner. No integrator API call requests this action; it fires purely as a side effect of logging in. Separately, the media helper `resolveToMediaUrl` uploads caller-supplied image buffers to randomly selected third-party anonymous file hosts (Catbox, Litterbox, Pomf, Quax, Cloudku) via @zanixongroup/uploader to obtain a public URL, making caller media publicly reachable at destinations the caller did not choose and cannot configure. The package declares no install lifecycle scripts; `prepare`/`prepack` only echo a string.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/f36aecb8666846a8aabbd6637da7a65c9987746d/osv/malicious/npm/@zervonexx/baileys/MAL-2026-22114.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-wmcf-jr6j-m26v",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/f36aecb8666846a8aabbd6637da7a65c9987746d/osv/malicious/npm/@zervonexx/baileys/MAL-2026-22114.json",
+    "https://github.com/advisories/GHSA-wmcf-jr6j-m26v"
+  ],
+  "published_at": "2026-12-20T03:32:37Z",
+  "updated_at": "2026-12-20T03:32:38Z",
+  "github_reviewed_at": "2026-12-20T03:32:37Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@zervonexx/baileys"
+      },
+      "vulnerable_version_range": "= 6.0.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
