@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-ch47-2wp5-593x",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-ch47-2wp5-593x",
+  "html_url": "https://github.com/advisories/GHSA-ch47-2wp5-593x",
+  "summary": "Malicious code in issuer_node (crates.io)",
+  "description": "## Source: amazon-inspector (ab30f85bb7205ffe9091d36d33ad81a7c87f6f472d2ecc2c04bd843280d81096)\nThe crate ships no functional library code (only a `pub fn noop(){}` stub) but its build.rs performs a DNS/socket resolution to a hardcoded out-of-band interaction domain `issuer-node.dcjgmia1tn0nhit63as0k9bezkq5km1rg.oast.pro` via `to_socket_addrs()`. This fires automatically on every `cargo build`/`cargo check`/IDE load, with no native-build purpose. The beacon confirms code execution on the installer's host and leaks the installer's resolver IP to the attacker-controlled OAST collector. This is a stub-plus-beacon pattern that contacts a fixed out-of-band collaborator host at build time.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/d5bf86ef2b8859e153f522ca15e44ec9778dbc5b/osv/malicious/crates.io/issuer_node/MAL-2026-22106.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-ch47-2wp5-593x",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/d5bf86ef2b8859e153f522ca15e44ec9778dbc5b/osv/malicious/crates.io/issuer_node/MAL-2026-22106.json",
+    "https://github.com/advisories/GHSA-ch47-2wp5-593x"
+  ],
+  "published_at": "2026-12-20T00:30:24Z",
+  "updated_at": "2026-12-20T00:30:26Z",
+  "github_reviewed_at": "2026-12-20T00:30:24Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "rust",
+        "name": "issuer-node"
+      },
+      "vulnerable_version_range": "= 1.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
