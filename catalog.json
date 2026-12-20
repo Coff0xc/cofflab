@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-20T18:30:37Z",
+  "generated": "2026-12-20T18:33:43Z",
   "kev_catalog_version": "2026.12.18",
   "entries": 2391,
   "timeline_metrics": {
@@ -781,7 +781,11 @@
       ],
       "collected": "2026-11-19",
       "path": "entries/2026/110000/CVE-2026-110447",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Nextcloud app richdocumentscode（Collabora Online 內置 CODE Server）至 26.4.303 以上（Collabora 通告 GHSA-g3vx-3m76-fghh）；修復版需 Nextcloud 30 以上，Nextcloud 29 及更早應升級 Nextcloud 或移除該 app；獨立部署的 Collabora Online 伺服器不受影響。",
+        "workaround": "Collabora 明言僅停用 app 不足，必須升級至 26.4.303 以上或移除 app（proxy.php 停用後仍可經 Web 伺服器直接存取）；未升級前以 occ app:remove richdocumentscode 移除並確認 apps/richdocumentscode 目錄已刪除。",
+        "detection": "查 apps/richdocumentscode 目錄及全站出現的 shx*.php 等不明 PHP 檔案並刪除，查存取日誌中對 proxy.php 的異常請求（路徑含編碼字元者），並執行 Nextcloud 完整性檢查；已升級者仍須檢查，植入的 shell 不會因升級消失。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2026-10-14",
@@ -11343,7 +11347,7 @@
         "workaround": "未升級前停用 Dynamic Method Invocation（影響條件即啟用該功能），並將應用程式置於 WAF 之後限縮異常 action 方法呼叫；停用後須驗證既有功能不受影響。",
         "detection": "無公開 IOC 資料；查 Web 日誌中異常的 action 方法呼叫請求，以及應用程式伺服器出現不明子程序或對外連線。"
       },
-      "updated": "2026-11-30",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2016-04-26",
         "kev_added": "2026-10-08",
@@ -11409,7 +11413,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未升級前在反向代理將 /upload 端點限縮為受信任應用程式伺服器來源，並以 WAF 封鎖上傳參數含目錄遍歷序列的請求。",
         "detection": "無公開 IOC 資料；查存取日誌中對 /upload 帶目錄遍歷序列的異常請求，以及伺服器出現不明新檔案或子程序。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2021-01-26",
         "kev_added": "2026-10-08",
@@ -11480,7 +11484,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未升級前將 Strapi 管理面板限縮為受信任管理來源存取，移除不必要的 super admin 與管理面板權限。",
         "detection": "無公開 IOC 資料；查管理 API 日誌中對使用者敏感欄位進行查詢過濾的異常請求與管理帳號異常活動。"
       },
-      "updated": "2026-11-30",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2023-04-19",
         "kev_added": "2026-10-08",
@@ -11546,7 +11550,11 @@
       ],
       "collected": "2026-11-26",
       "path": "entries/2026/100000/CVE-2026-102489",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "無修復版本：Zammad 6.5 及更早版本已停止支援、不再接收安全更新，廠商通告要求升級至 7.0 以上（7.0 及以上不受影響，7.2.0 含額外加固）；仍在 6.3.0–6.5.4 的系統應立即升級至受支援版本。",
+        "workaround": "無廠商公開 workaround 資料；通用建議：升級前將 Zammad 限於受信任網路、勿暴露於網際網路，並強制管理員與代理帳號使用強密碼與雙因素認證，以降低工作階段劫持面。",
+        "detection": "無公開 IOC 資料；查 Zammad 日誌中異常工作階段使用、同一工作階段來源 IP 突變、zammad 使用者身分出現異常子程序或不明新檔案。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2026-09-30",
@@ -18040,7 +18048,7 @@
         "workaround": "Apache 的臨時弱 workaround：確認所有 package 均設定 namespace，或所有 result 均設定 namespace 且 JSP 中所有 url 標籤均設定 value 或 action（上層 package 無 namespace 或為萬用字元時）；仍須儘速升級。",
         "detection": "無公開 IOC 資料；查 Web 日誌中請求路徑含 OGNL 語法字元（如 ${、%{、(#）的異常請求，以及應用程式伺服器不明子程序。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2018-10-18",
         "kev_added": "2021-11-03",
@@ -18102,7 +18110,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未升級前以 WAF 與存取控制限縮應用程式暴露面，確認 APP_KEY 未外洩，若曾外洩須輪換 APP_KEY 並使既有工作階段失效。",
         "detection": "無公開 IOC 資料；查應用程式日誌中反序列化錯誤、異常 cookie 長度請求，以及 Web 伺服器不明子程序。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-14",
         "kev_added": "2024-01-16",
@@ -18163,7 +18171,7 @@
         "workaround": "Atlassian 臨時 workaround：停用 Contact Administrators Form，並在反向代理或負載平衡器封鎖 /secure/ContactAdministrators、/secure/admin/SendBulkMail!default.jspa、/admin/SendBulkMail!default.jspa 與 /SendBulkMail!default.jspa；封鎖 SendBulkMail 會使管理員無法寄送大量郵件。",
         "detection": "無公開 IOC 資料；查存取日誌中對 ContactAdministrators 與 SendBulkMail 端點的異常請求，以及 Jira 伺服器不明子程序與異常外寄郵件。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2022-03-07",
@@ -18225,7 +18233,7 @@
         "workaround": "未修補前啟用 Exchange Emergency Mitigation Service（EEMS），或以 IIS URL Rewrite Request Blocking 規則封鎖同時含 autodiscover 與 powershell 的請求（改進字串 (?=.*autodiscover)(?=.*powershell)，條件輸入用 {UrlDecode:{REQUEST_URI}}），並停用非管理員的遠端 PowerShell 存取。",
         "detection": "無公開 IOC 資料；查 IIS 日誌中同時含 autodiscover 與 powershell 的異常請求，以及 Exchange 伺服器出現不明 Web 檔案或 w3wp 子程序。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-10-04",
         "kev_added": "2022-09-30",
@@ -18288,7 +18296,11 @@
       ],
       "collected": "2026-11-30",
       "path": "entries/2024/050000/CVE-2024-56145",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Craft CMS 至 3.9.14、4.13.2 或 5.5.2 以上（GHSA-2p6p-9rc9-62j9）；無法升級的舊安裝可評估廠商 craftcms/security-patches 擴充套件，但其明言不能取代更新。",
+        "workaround": "未升級前在 php.ini 設定 register_argc_argv = Off 並重載 PHP-FPM／Web 伺服器，再以 php -i 確認已關閉；此為廠商通告載明的 workaround，可移除利用所需輸入路徑。",
+        "detection": "無公開 IOC 資料；查 Web 存取日誌中查詢字串帶 --templatesPath、--configPath 等命令列選項的異常請求，以及 Web 伺服器程序出現不明子程序或對外連線。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2024-12-18",
@@ -18346,7 +18358,11 @@
       ],
       "collected": "2026-11-30",
       "path": "entries/2025/020000/CVE-2025-23209",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Craft CMS 至 4.13.8 或 5.5.8 以上（GHSA-x684-96hh-833x／NVD 載明修復版為 5.5.8 與 4.13.8）；注意口徑衝突：本倉 meta.yaml 記 fixed 為 4.13.8、5.5.5，兩邊並存，升級目標以廠商通告的 5.5.8 為準較安全。",
+        "workaround": "未升級前立即輪換 Craft 安全金鑰並確保其保密（廠商通告載明：無法更新者應輪換安全金鑰）；本漏洞以安全金鑰已外洩為前提，輪換後舊金鑰即失效，同時追查金鑰外洩管道。",
+        "detection": "無公開 IOC 資料；查 Craft 日誌與 Web 存取日誌中異常的更新／備份相關請求、網站根目錄不明新檔案，以及 Web 伺服器程序異常子程序；另盤點安全金鑰曾出現在公開倉庫或備份外洩的安裝。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2025-01-21",
@@ -18404,7 +18420,11 @@
       ],
       "collected": "2026-11-30",
       "path": "entries/2025/050000/CVE-2025-52691",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 SmarterMail 至 Build 9413（100.0.9413）或更新版本；CSA AL-2025-124 載明 Build 9406 及更早受影響、9413 修復，建議直接升至最新受支援版而非停在 9413。",
+        "workaround": "無廠商公開 workaround 資料；通用建議：未升級前以防火牆或反向代理限制 SmarterMail Web 介面與 /api/upload 上傳端點僅供受信任來源存取，勿直接暴露於網際網路。",
+        "detection": "無公開 IOC 資料；查 SmarterMail 日誌中未認證的上傳請求、伺服器上不明新檔案（特別是 Web 可執行副檔名）與異常子程序，並盤點 Build 低於 9413 的安裝。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2025-12-29",
@@ -18461,7 +18481,11 @@
       ],
       "collected": "2026-11-30",
       "path": "entries/2025/050000/CVE-2025-54236",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "依 Adobe APSB25-88 套用 Hotfix VULN-32437（相容 Adobe Commerce／Magento Open Source 2.4.4–2.4.7），或升級至含修復的安全版 2.4.8-p3、2.4.7-p8、2.4.6-p13、2.4.5-p15、2.4.4-p16 以上；裝有 magento/out-of-process-custom-attributes 模組者一併更新至 0.4.0 以上。Adobe 明言已獲知在野利用。",
+        "workaround": "無廠商公開 workaround 資料（Adobe 只給 hotfix 與升級）；通用建議：未修補前以 WAF 攔截 REST API 請求中帶 sessionConfig、savePath、urlBuilder 等巢狀物件的異常請求，並移除 pub/media/customer_address 目錄的寫入權限或停用客戶地址檔案上傳功能；晚修補者應做惡意程式掃描、輪換加密金鑰與管理員密碼、刪除不明 API 整合。",
+        "detection": "無公開 IOC 資料；查 Web 日誌中對 REST API 帶上述巢狀物件關鍵字的未認證請求、pub/media/customer_address 下不明新檔案、管理員帳號與 API 整合的異常新增紀錄。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2025-09-09",
@@ -34882,7 +34906,7 @@
         "workaround": "無法立即升級時，依廠商 workaround 停止應用程式伺服器並移除部署目錄 WEB-INF/lib/gt-complex-x.y.jar（x.y 為 GeoTools 版本）；此舉可能使依賴該模組的擴充功能失效或無法部署，屬緩解而非修復。",
         "detection": "無公開 IOC 資料；查存取日誌中 WFS GetFeature、WFS GetPropertyValue、WMS、WPS 請求參數含 XPath 表達式或 exec 關鍵字的異常請求，以及伺服器不明子程序。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2024-07-01",
         "kev_added": "2024-07-15",
@@ -52847,7 +52871,11 @@
       ],
       "collected": "2026-11-20",
       "path": "entries/2026/100000/CVE-2026-104935",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Ivanti Connect Secure 至 25.1.1.3 或 22.8R2.6 以上（25.1.2 線另有 25.1.3.1）；注意 2026-10-13 的 25.1.1.2／22.8R2.5 只修本條，仍受同鏈 CVE-2026-111357 與 CVE-2026-118527 影響，須升至 25.1.1.3／22.8R2.6 才完整。",
+        "workaround": "Ivanti 未提供 workaround，升級是唯一修復；通用建議：未升級前將管理介面限於管理網路，並以 WAF／反向代理監控或攔截 URL 路徑與 X-DSCGI-PATH 標頭不一致的請求。",
+        "detection": "Volexity 報告的偵測要點：查邊界日誌中對 /dana-na/auth/url_default/welcome.cgi 等公開路徑、卻帶 X-DSCGI-PATH 指向受保護指令稿（如 /home/httpd/dana-server/htdocs/dana/fb/smb/wu.cgi）的請求，URL 與 X-DSCGI-PATH 不一致即為跡象；另查 /tmp 目錄的入侵後活動。Ivanti Integrity Checker Tool 因利用僅在記憶體中執行而可能檢不出，疑似入侵應依 CISA／Ivanti 復原程序備份設定、回復原廠設定並升級、還原設定、重設所有帳號密碼並撤銷重發憑證與 API 金鑰。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2026-10-13",
@@ -52912,7 +52940,11 @@
       ],
       "collected": "2026-11-20",
       "path": "entries/2026/110000/CVE-2026-111357",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Ivanti Connect Secure 至 25.1.1.3 或 22.8R2.6 以上（25.1.2 線另有 25.1.3.1）；2026-10-13 的 25.1.1.2／22.8R2.5 仍受本條影響，須再升一版才完整修復同鏈三條。",
+        "workaround": "Ivanti 未提供 workaround，升級是唯一修復；通用建議：未升級前將管理介面限於管理網路，並監控邊界日誌中 URL 路徑與 X-DSCGI-PATH 標頭不一致的請求。",
+        "detection": "Volexity 報告指出本條提權僅在記憶體中修改 libdsplibs.so 並還原設定，Ivanti Integrity Checker Tool 檢不出，證據多在邊界日誌與設備記憶體；查對 welcome.cgi 等公開路徑帶 X-DSCGI-PATH 指向 wu.cgi 的請求、/tmp 目錄入侵後活動，以及設備發起的異常橫向移動。疑似入侵應先保全記憶體證據，再依 CISA／Ivanti 復原程序回復原廠設定並升級、重設所有帳號密碼、撤銷重發憑證與 API 金鑰。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2026-10-15",
@@ -53787,7 +53819,11 @@
       ],
       "collected": "2026-11-19",
       "path": "entries/2026/110000/CVE-2026-114713",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 UnrealIRCd 至 6.2.7.1，或在 6.x 每台伺服器執行 ./unrealircd hot-patch bundle-20261107（免重啟）並以 ./unrealircd module-status 確認 labeled-response 已修補（GHSA-237f-p9h6-wq4r）；5.x 已停止支援、無修復版，須遷移至 6.2.7.1。",
+        "workaround": "未修補前依廠商建議先部署官方 SPAMFILTER workaround 規則拒絕非法 label 標籤（需全網伺服器皆為 6.0.4 以上，規則原文見廠商公告，修補完成後移除）；5.x 在遷移前於設定加入 blacklist-module \"labeled-response\"; 並完整重啟（僅 rehash 不足）。",
+        "detection": "無公開 IOC 資料；查伺服器日誌中 [by: ...] 欄位為伺服器名稱的 KILL_COMMAND 紀錄（一般使用者無法產生此種 KILL）、異常 GLINE／SVS 命令與伺服器連結異常斷線，並回查修補前日誌。"
+      },
       "updated": "2026-12-19",
       "timeline": {
         "disclosed": "2026-11-08",
@@ -59729,7 +59765,11 @@
       ],
       "collected": "2026-11-20",
       "path": "entries/2026/110000/CVE-2026-111793",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Openwave Webtop Media Transcoder 至 1.1.22.0 以上，廠商通告 CAN-2026-2032674 建議升級至最新 Media Server 2.0 受支援版。",
+        "workaround": "無廠商公開 workaround 資料；通用建議：未升級前限制可存取 Media Transcoder 的已認證使用者範圍、將服務限於受信任網路，並稽核管理員定義的檔案類型限制設定是否被繞過。",
+        "detection": "無公開 IOC 資料；查 Transcoder 日誌中已認證使用者轉換非允許檔案類型的紀錄與異常檔案處理請求。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2026-10-16",
@@ -60738,7 +60778,11 @@
       ],
       "collected": "2026-11-23",
       "path": "entries/2026/100000/CVE-2026-102764",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "自架 BeyondTrust Remote Support（24.3.1–26.2.3）套用 BT26-05-RS 修補（廠商通告 BT26-05，經 /appliance 介面安裝或確認自動更新已套用）；低於 24.3.1 者先升級至受支援版再套修補；Privileged Remote Access 套用其對應修補；BeyondTrust 託管 SaaS 已於 2026-10-08/09 自動修補。",
+        "workaround": "未套修補前以防火牆封鎖對設備公開位址的入站流量，或將設備限於受信任網路，勿暴露於網際網路。",
+        "detection": "Google Threat Intelligence／Mandiant 報告的入侵跡象：Web 根目錄出現 SAWFLY Web shell（檔名 mangoapi.php）、/usr/bin/dbus-authd 為 root 擁有且帶 SUID 的異常檔案、sudoers 範本被寫入免密碼 sudo 行、HAProxy 設定出現 /uidchanarge 轉發、管理員帳號的 Jump Item 與 Team 角色被異常提升；曾暴露於網際網路的設備應視為可能已入侵並做鑑識，單靠修補不能清除已植入者。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2026-10-15",
@@ -62516,7 +62560,11 @@
       ],
       "collected": "2026-11-25",
       "path": "entries/2026/100000/CVE-2026-103406",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Juniper Session Smart Conductor 與 Session Smart Router 至 7.0.5、7.1.7 或 7.2.3 以上（Juniper JSA112183）；Juniper 明言已收到至少一起惡意利用通報，應儘速升級。",
+        "workaround": "Juniper 通告明言無已知 workaround（There are no known workarounds）；通用建議：未升級前將 Conductor 管理介面限於受信任管理網路、勿暴露於網際網路，並限制可達金鑰管理功能的來源。",
+        "detection": "無公開 IOC 資料；查 Conductor 日誌中未認證的金鑰管理相關異常請求、root 身分異常子程序與不明新檔案，並盤點低於修復版的 Conductor／Router。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2026-10-28",
@@ -62910,7 +62958,7 @@
         "workaround": "未修補前將 AK-SM 800A Web 介面與網際網路及不受信任網路隔離，僅允許受信任管理來源存取檔案管理與管理功能。",
         "detection": "無公開 IOC 資料；查設備 Web 存取日誌中檔案管理功能異常存取、路徑遍歷 相關異常請求、密碼重設與設定變更紀錄。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2023-08-21",
         "kev_added": "2026-11-25",
@@ -62979,7 +63027,7 @@
         "workaround": "未修補前將 AK-SM 800A Web 介面與網際網路及不受信任網路隔離，僅允許受信任管理來源存取檔案管理與管理功能。",
         "detection": "無公開 IOC 資料；查設備 Web 存取日誌中檔案管理功能異常存取、命令注入 相關異常請求、密碼重設與設定變更紀錄。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2023-08-21",
         "kev_added": "2026-11-25",
@@ -63043,7 +63091,11 @@
       ],
       "collected": "2026-11-25",
       "path": "entries/2025/040000/CVE-2025-41450",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "安裝 Danfoss AK-SM 8xxA Series 4.2 版修補（廠商通告 DSA-2025-03-01，Remediation 明言安裝 4.2）。",
+        "workaround": "廠商通告 Mitigations 明言 N/A，無廠商 workaround；通用建議：未修補前將 AK-SM 8xxA 的 Web 介面限於受信任管理網路、勿暴露於網際網路，並限制可達該介面的來源位址。",
+        "detection": "無公開 IOC 資料；查裝置 Web 存取紀錄中未認證產生報表、大量下載含內部 IP／使用者名稱／門市名稱等敏感資訊的異常存取。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2025-05-08",
@@ -64144,7 +64196,11 @@
       ],
       "collected": "2026-11-26",
       "path": "entries/2026/000000/CVE-2026-0322",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "依 Palo Alto Networks 通告升級 PAN-OS 至各分支修復版 12.2.4、12.1.10-h2、11.2.16、11.1.16-h3 或 10.2.18-h12 以上（另有中期 hotfix，見廠商通告）；Cloud NGFW 與 Prisma Access 不受影響。",
+        "workaround": "未升級前依廠商最佳實務將管理介面存取限於受信任內部 IP，勿暴露於網際網路；廠商通告明言此舉可大幅降低風險，因利用需高權限管理員登入且管理介面可達。",
+        "detection": "威脅情報報告列出與利用嘗試相關的來源 IP 66.42.72.14、208.83.239.114、149.248.47.234（見 meta.yaml notes），應封鎖並回查管理介面日誌；另查異常管理員登入與 root 權限異常程序。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2026-10-14",
@@ -64212,7 +64268,11 @@
       ],
       "collected": "2026-11-26",
       "path": "entries/2026/100000/CVE-2026-105133",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 AhsayCBS 至 9.15.2.70（v7–v9）或 10.3.4.45（v10）hotfix（廠商通告 patch-cve-105133-105134-update）；初版修補（v9.15.2.59、v10.3.4.0）未徹底修復，停在初版修補者仍須再升級。",
+        "workaround": "無廠商公開 workaround 資料；通用建議：未升級前將 AhsayCBS 管理介面限於受信任網路、勿暴露於網際網路，因攻擊經由可外部存取的 Web 服務進入。",
+        "detection": "Huntress 報告自 2026-10-07 起觀測到本條與 CVE-2026-105134 鏈式利用：查管理介面日誌中異常認證請求、應用程式目錄出現 JSP Web shell（如 nsmind.jsp、AhsayCBS.jsp）、偽裝成 Microsoft Edge 的 XMRig 礦機與以 SYSTEM 執行的異常服務；命中者應自可信備份重建。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2026-10-04",
@@ -64280,7 +64340,11 @@
       ],
       "collected": "2026-11-26",
       "path": "entries/2026/100000/CVE-2026-105134",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 AhsayCBS 至 9.15.2.70（v7–v9）或 10.3.4.45（v10）hotfix（廠商通告 patch-cve-105133-105134-update）；初版修補未徹底修復，停在初版修補者仍須再升級；Huntress 已驗證 10.3.4.45 可阻斷觀測到的入侵入口。",
+        "workaround": "無廠商公開 workaround 資料；通用建議：未升級前將 AhsayCBS 管理介面與 Replication Receiver 端點限於受信任網路、勿暴露於網際網路。",
+        "detection": "Huntress 報告的跡象：/rps/api/json/UpdateReceivers.do 的異常請求、被設定的惡意 receiver、應用程式目錄出現 JSP Web shell、curl／certutil 自雲端儲存下載酬載、偽裝成 Microsoft Edge 更新服務以 SYSTEM 執行且位於 Temp 目錄的礦機程序；查 AhsayCBS 服務子程序下載檔案至 Temp 的行為。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2026-10-04",
@@ -64348,7 +64412,11 @@
       ],
       "collected": "2026-11-26",
       "path": "entries/2026/100000/CVE-2026-106931",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 SiteGuard Server Edition 至 Ver8.00 Update 5（Apache httpd、Nginx、IIS）或 FreeBSD 版 Ver7.00 Update 6（JVN#88474777／廠商通告 alert-202610-1）；無法升級或已停止支援的版本，依廠商提供之統計處理檔案替換修補包處理。修補前先自管理介面下載診斷資訊並移出主機保全證據，廠商警告修補可能覆寫鑑識痕跡。",
+        "workaround": "未修補前停用統計功能（預設啟用，停用可移除暴露的程式路徑），並將 SiteGuard 管理介面限於管理網路。",
+        "detection": "無公開 IOC 資料；查 Web 伺服器存取與錯誤日誌、SiteGuard 日誌的缺口或竄改、認證與 sudo 日誌，以及新建立帳號、SUID 二進位檔、cron 或排程工作等異常；曾運行受影響版本者應視為可能已入侵。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2026-10-14",
@@ -64416,7 +64484,11 @@
       ],
       "collected": "2026-11-26",
       "path": "entries/2026/110000/CVE-2026-114625",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Arista VeloCloud Orchestrator（on-prem）至 5.2.3.18、6.1.3.10 或 6.4.2.12 以上（Arista Security Advisory 0199，BUG2043622）；託管版（含 Dedicated）已修補，客戶無須動作；已停止支援的分支 Arista 未評估，應聯繫 TAC 取得升級路徑。",
+        "workaround": "Arista 明言無設定可防止暴露；未升級前依通告將 VCO Web 介面存取限於受信任管理網路、封鎖不必要的對外連接埠，並監控 VCO 對外異常流量。",
+        "detection": "Arista 通告公布攻擊來源 IP 74.82.197.86、38.54.50.151，應封鎖並回查 VCO Web 存取日誌；另查帶異常 URL 路徑元件、編碼字元、指向本機或內部服務參照或高請求率的請求，VCO 主機上的後門 daemon 與 Web shell，以及管理員活動的異常變更；疑似入侵先保全 Web、後端、系統與資料庫日誌再修復。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2026-10-22",
@@ -65079,7 +65151,7 @@
         "workaround": "未修補前停用或卸載 mod_copy 模組，或以 Limit 規則明確拒絕 SITE_CPFR 與 SITE_CPTO 並重啟服務；FTP 僅允許受信任來源存取，且服務帳號不得寫入網站根目錄。",
         "detection": "無公開 IOC 資料；查 FTP 日誌中未認證或異常工作階段的 SITE CPFR、SITE CPTO 指令，以及網站根目錄等可寫目錄出現不明新檔案。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2015-05-18",
         "kev_added": "2026-10-08",
@@ -65144,7 +65216,7 @@
         "workaround": "ISC 明言無 workaround，且 ACL 或限制服務的設定無法阻止，因脆弱程式碼在封包處理早期執行；通用建議僅能以防火牆限縮非公開解析器 53 埠來源並設定 named 自動重啟以縮短停機，不能取代修補。",
         "detection": "查 named 日誌中 REQUIRE assertion failure（Red Hat 記錄為 message.c:2311）後程序退出，以及崩潰前來自外部的 TKEY 類型查詢；無公開 IOC 資料。"
       },
-      "updated": "2026-11-30",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2015-07-29",
         "kev_added": "2026-10-08",
@@ -65211,7 +65283,11 @@
       ],
       "collected": "2026-11-26",
       "path": "entries/2025/060000/CVE-2025-61624",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "依 Fortinet FG-IR-26-122 升級：FortiOS 7.6.5／7.4.10、FortiPAM 1.7.1（1.8 不受影響）、FortiProxy 7.6.5／7.4.12、FortiSwitchManager 7.2.8／7.0.7 以上；FortiOS 7.2／7.0／6.4、FortiProxy 7.2／7.0、FortiPAM 1.6 及更早無分支修復版，須遷移至修復版本。",
+        "workaround": "未升級前套用 Fortinet 虛擬修補 FG-VD-59270.0day（FMWP 資料庫更新 25.120）；同時因利用需具讀寫權限的管理員帳號，應削減此類帳號數量、將管理介面限於管理網路或 trusted-host 清單並啟用 MFA，勿暴露於網際網路。",
+        "detection": "廠商通告未載公開 IOC；查設備管理日誌中異常管理員登入與 CLI 檔案寫入／刪除操作、設定檔與憑證的異常變更，並盤點仍在受影響版本的設備；疑似入侵者應以已知良好修復映像重開並輪換設備上保存的憑證。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2026-04-14",
@@ -65273,7 +65349,11 @@
       ],
       "collected": "2026-11-26",
       "path": "entries/2026/100000/CVE-2026-104286",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "依 Fortinet FG-IR-26-175 升級 FortiMail：8.0.2、7.6.7、7.4.9 以上；7.2 分支口徑衝突，兩邊並存——本倉 meta.yaml 記 7.2.10（通告發布時尚未發布）、7.0 需遷移，Fortinet 後續更新則稱 7.2 無分支修復版、須遷移至 7.4 以上，升級目標以廠商最新通告為準；FortiMail Cloud 已於 2026-10-05 由廠商修復，客戶無須動作。",
+        "workaround": "依廠商通告立即停用 IBE 功能：GUI 至 Encryption → IBE 將 IBE Service 設為 off，或 CLI 執行 config system encryption ibe、set status disable、end；替代做法是停用自網際網路存取 FortiMail webmail 介面或限於受信任私人網路，或在 WAF 攔截對 /ibe 且含 ../ 的 POST 請求。",
+        "detection": "Fortinet 通告載有 IOC：/data 與 /bin 下被置放或竄改的二進位檔、惡意 ld.so.preload、被竄改的 httpd.conf，以及攻擊來源 IP 79.141.169.187、45.129.0.192，並查名為 archive234、將封存資料送往 79.141.169.187 的異常封存帳號；應封鎖該等 IP 並回查設備日誌，命中跡象者視為完全入侵，修補不能清除植入物。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2026-10-01",
@@ -70880,7 +70960,7 @@
         "workaround": "未修補前停用 SMBv1 伺服器功能，並以防火牆封鎖來自不受信任網路的 445 埠入站連線。",
         "detection": "無公開 IOC 資料；查網路流量中異常 SMBv1 工作階段、445 埠掃描與 Windows 主機異常崩潰或不明服務建立紀錄。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-14",
         "kev_added": "2021-11-03",
@@ -70941,7 +71021,7 @@
         "workaround": "未修補前停用 SMBv1 伺服器功能，並以防火牆封鎖來自不受信任網路的 445 埠入站連線。",
         "detection": "無公開 IOC 資料；查網路流量中異常 SMBv1 工作階段、445 埠掃描與 Windows 主機異常崩潰或不明服務建立紀錄。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2017-03-17",
         "kev_added": "2022-04-06",
@@ -71003,7 +71083,7 @@
         "workaround": "Tenable 建議：設備勿暴露於網際網路，並將無線投影設備置於獨立網路區段，僅允許會議室受信任來源存取其 Web 介面。",
         "detection": "無公開 IOC 資料；查設備與網路日誌中對 file_transfer.cgi 的異常請求，以及設備出現不明對外連線或設定變更。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2022-04-15",
@@ -71062,7 +71142,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未升級前以防火牆將 Backup Exec agent 限縮為僅備份伺服器可連線，勿暴露於不受信任網路。",
         "detection": "無公開 IOC 資料；查 Backup Exec agent 服務異常連線來源、認證失敗紀錄與主機不明子程序。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2023-04-07",
@@ -71123,7 +71203,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未升級前以流量清洗與速率限制降低 Gateway／AAA 虛擬伺服器的阻斷服務衝擊，並將管理介面與不受信任網路隔離，不能取代修補。",
         "detection": "無公開 IOC 資料；查 NetScaler 設備異常重啟、Gateway／AAA 服務中斷與流量異常尖峰紀錄。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2024-01-17",
         "kev_added": "2024-01-17",
@@ -71185,7 +71265,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未套用補丁前將自建設備 Web 介面限縮為受信任來源存取或暫時下線，勿直接暴露於網際網路。",
         "detection": "無公開 IOC 資料；查設備日誌中未認證異常請求、site 使用者身分出現不明子程序與設定變更。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2024-12-17",
         "kev_added": "2024-12-19",
@@ -71260,7 +71340,7 @@
         "workaround": "未升級前停用遠端 Web 管理或將 Web 管理介面限縮為受信任管理來源存取，勿暴露於網際網路。",
         "detection": "無公開 IOC 資料；查設備與網路日誌中對 /cgi-bin/mainfunction.cgi/apmcfgupload 的異常請求，以及路由器設定與帳號變更。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2024-12-27",
         "kev_added": "2025-05-15",
@@ -71328,7 +71408,7 @@
         "workaround": "修補前可匯入 Ivanti 臨時 mitigation XML 封鎖脆弱端點，但屬臨時措施；同時執行 Ivanti Integrity Checker Tool（ICT）檢查入侵跡象，若疑似遭利用，修補前先做 factory reset，修補後輪換設備儲存與傳輸的憑證並重新簽發憑證。",
         "detection": "以 Ivanti ICT 檢查設備完整性異常；另查設備日誌中管理 API 異常請求與不明設定、帳號變更。無公開 IOC 清單資料於本條材料。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2024-01-12",
         "kev_added": "2024-01-10",
@@ -89277,7 +89357,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未更新前勿以受影響 WebKit 瀏覽器開啟不受信任網站與內容，優先更新仍在使用的裝置。",
         "detection": "無公開 IOC 資料；盤點未達修復版的 Apple 裝置，查 WebKit／Safari 崩潰與開啟特製內容後異常程序行為。"
       },
-      "updated": "2026-11-30",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2024-05-14",
         "kev_added": "2026-11-04",
@@ -89858,7 +89938,11 @@
       ],
       "collected": "2026-11-19",
       "path": "entries/2026/100000/CVE-2026-109618",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 PHP 至 8.2.35、8.3.36、8.4.27 或 8.5.12 以上（GHSA-w8hw-w9fx-j79w，PHP 專案 2026-10-21 安全通告）；PHP 明言只有更新是完整修復。",
+        "workaround": "未升級前依 PHP 通告降低 OOM 路徑暴露：在 php.ini 或 PHP-FPM pool 設定 memory_limit = -1（以 php_admin_value 鎖定）、調低 post_max_size（不需上傳者 8M、需上傳者 32M）並使 upload_max_filesize 低於 post_max_size，同時在 Web 伺服器或代理層限制請求大小；勿以 RLIMIT_AS／RLIMIT_DATA 代替，PHP 警告其可能觸發同一缺陷。",
+        "detection": "無廠商公開 IOC 資料；研究員 ikow 偵測規則（sources/ikow-php2shell-poc/detection/README.md）列出的日誌關鍵字可供查詢：multipart POST 帶 PHP_SESSION_UPLOAD_PROGRESS、PHPSESSID 作為表單欄位、超大上傳檔名、回應出現 memory exhausted 或 Session object destruction failed、PHPSESSID cookie 長度異常；另查 PHP worker 異常子程序。"
+      },
       "updated": "2026-12-19",
       "timeline": {
         "disclosed": null,
@@ -89930,7 +90014,11 @@
       ],
       "collected": "2026-11-19",
       "path": "entries/2026/100000/CVE-2026-109619",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 PHP 至 8.2.35、8.3.36、8.4.27 或 8.5.12 以上（GHSA-6wmf-4rv5-p3rp，PHP 專案 2026-10-21 安全通告）；PHP 明言只有更新是完整修復。",
+        "workaround": "未升級前依 PHP 通告在 php.ini 或 PHP-FPM pool 設定 session.upload_progress.enabled = 0（須在請求解析前生效，勿靠 ini_set 或 .user.ini），PHP 8.5 另設 fatal_error_backtraces = 0，設定後重啟所有 PHP worker；不需要該功能者修補後亦可保留關閉。",
+        "detection": "無廠商公開 IOC 資料；查 Web 日誌中帶 PHP_SESSION_UPLOAD_PROGRESS 欄位的 multipart POST、PHPSESSID 作為表單欄位、回應出現 Session object destruction failed 或 PHPSESSID cookie 長度異常（研究員 ikow 偵測規則，sources/ikow-php2shell-poc/detection/README.md），以及 PHP worker 異常子程序。"
+      },
       "updated": "2026-12-19",
       "timeline": {
         "disclosed": null,
@@ -95566,7 +95654,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未修補前停用或移除 Internet Explorer 6、7、8，改用受支援的瀏覽器，且勿以受影響版本開啟不受信任網站。",
         "detection": "無公開 IOC 資料；盤點仍在使用的 Internet Explorer 6、7、8 端點，查瀏覽器崩潰與開啟特製網站後出現異常子程序的端點紀錄。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-13",
         "kev_added": "2025-10-06",
@@ -95870,7 +95958,11 @@
       ],
       "collected": "2026-11-30",
       "path": "entries/2025/020000/CVE-2025-22224",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "依 Broadcom VMSA-2025-0004 升級：ESXi 8.0 至 ESXi80U3d-24585383 或 ESXi80U2d-24585300、ESXi 7.0 至 ESXi70U3s-24585291、Workstation 17 至 17.6.3、Fusion 13 至 13.6.3；Cloud Foundation 隨 ESXi 修復版更新。",
+        "workaround": "無廠商公開 workaround 資料；通用建議：未修補前嚴格限制虛擬機管理權限的授予、勿在受影響主機上執行不受信任的客體虛擬機，並將 ESXi 管理介面限於受信任管理網路。",
+        "detection": "無公開 IOC 資料；盤點 ESXi／Workstation 版本低於上述修復版的主機，查主機日誌中 VMX 程序異常崩潰、虛擬機異常逃逸跡象與管理介面異常登入紀錄。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2025-03-04",
@@ -95927,7 +96019,11 @@
       ],
       "collected": "2026-11-30",
       "path": "entries/2025/000000/CVE-2025-6554",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Google Chrome 至 138.0.7204.96 或更新的穩定版（Google Chrome Stable Channel Update，2025-06-30）；企業環境以集中管理政策強制更新並重啟瀏覽器使更新生效。",
+        "workaround": "無廠商公開 workaround 資料；通用建議：未更新前勿以受影響版本開啟不受信任網站，並在端點管理中盤點仍低於 138.0.7204.96 的 Chrome 安裝。",
+        "detection": "無公開 IOC 資料；查端點上 Chrome 渲染程序異常崩潰、開啟特製網站後出現異常子程序的紀錄，並盤點未更新的瀏覽器版本。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2025-07-01",
@@ -126996,7 +127092,7 @@
         "workaround": "未升級前在每個節點的 elasticsearch.yml 設定 script.disable_dynamic: true 並重啟節點；同時將 Elasticsearch 置於應用程式或反向代理之後，勿直接暴露於網際網路。",
         "detection": "無公開 IOC 資料；查 Elasticsearch 存取日誌中對 /_search 帶 script_fields、mvel 等動態腳本欄位的異常請求，以及節點異常子程序。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-17",
         "kev_added": "2022-03-25",
@@ -129119,7 +129215,11 @@
       ],
       "collected": "2026-11-19",
       "path": "entries/2026/110000/CVE-2026-115731",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Puppet Enterprise 至 2023.8.13、2025.12.1 或 2026.0.1，Puppet Core 至 9.1.3 或 8.22.2，OpenVox Server 至 9.2.0 或 8.18.0、OpenVox Agent 至 9.3.0 或 8.32.0（Perforce 通告／GHSA-ffr6-rwpm-p5wq）；開源 Puppet 不再發修復，應遷移至 OpenVox 或受支援版；僅升級 agent 套件的伺服器須手動重啟 puppetserver 使修復載入。",
+        "workaround": "未升級前依 Perforce 通告關閉或嚴格驗證 autosign：在 CA 主伺服器 puppet.conf 的 [server] 設定 autosign = false 並重載 pe-puppetserver，或以強驗證的 autosign 指令稿僅核發受信任節點憑證；同時限制 Puppet agent 主機上憑證與私鑰的存取，並以防火牆限制 8140 埠僅供已知 agent 網段。",
+        "detection": "無公開 IOC 資料；查 CA 核發紀錄中不明節點的憑證申請與簽發、Puppet Server 日誌中異常 report 提交、puppetserver 服務使用者出現異常子程序或 shell 呼叫。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2026-11-03",
@@ -133069,7 +133169,11 @@
       ],
       "collected": "2026-11-26",
       "path": "entries/2026/100000/CVE-2026-102490",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "修復版本口徑未對上，兩邊並存：廠商通告（2026-10-05 讀取時）未給修復版本號、稱仍在制定解決方案；NVD CPE 列 packager.io 打包安裝 7.2.2 之前受影響。以廠商通告為準暫記尚未發布，待廠商發布修復版後立即升級；來源安裝與官方容器映像不受影響。",
+        "workaround": "依廠商通告建議：限制底層伺服器存取僅限受信任管理員，並立即升級仍在用 6.5 或更早版本的系統；同時勿讓 zammad 服務帳號對服務會以 root 執行的檔案具寫入權限，並盤點 DEB/RPM 打包安裝。",
+        "detection": "無公開 IOC 資料；查主機上 zammad 帳號擁有且可寫、卻被 root 程序執行的檔案、服務異常重啟紀錄，以及 root 身分的異常程序與新帳號。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2026-09-30",
@@ -133136,7 +133240,11 @@
       ],
       "collected": "2026-11-26",
       "path": "entries/2026/110000/CVE-2026-110936",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Siemens Software Center 至 V4.0.9.8 以上（Siemens SSA-580366）；既有合法安裝會在下次啟動時自動更新，應實際開啟應用程式或以軟體部署工具推送，勿只等使用者自行啟動。",
+        "workaround": "無廠商公開 workaround 資料；通用建議：未升級前限制應用程式搜尋 DLL 的目錄寫入權限僅供管理員，並稽核該等目錄有無不明 DLL；使用者勿執行網頁指示貼上的命令，軟體只自官方入口安裝。",
+        "detection": "Siemens ProductCERT 2026-10-19 公布在野利用指標：攻擊者散布正版簽署的 SiemensSoftwareCenter.exe（觀測版 V3.5.8.7）並置放惡意 archive.dll，經 AllMyBasic.msi 安裝至使用者設定檔（如 AppData\\Local\\Programs）；散布來源 IP 2.27.248.127，酬載／C2 為 96.62.218.59 與 wizardexpensive.com。查未曾安裝 Siemens 軟體卻出現 SiemensSoftwareCenter.exe 的端點、msiexec 啟動 AllMyBasic.msi 的紀錄，並封鎖上述 IP 與網域。"
+      },
       "updated": "2026-11-30",
       "timeline": {
         "disclosed": "2026-10-15",
@@ -135227,7 +135335,11 @@
       ],
       "collected": "2026-11-29",
       "path": "entries/2025/030000/CVE-2025-34028",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級 Commvault Command Center（Innovation Release 11.38）至 11.38.20 以上並套用附加更新 SP38-CU20-433、SP38-CU20-436，或 11.38.25 附加更新 SP38-CU25-434、SP38-CU25-438（廠商通告 CV_2025_04_1）；Commvault SaaS 由廠商自動修補，客戶無須動作。升級後在 Command Center Server 清單逐台確認附加更新已列出。",
+        "workaround": "無法立即安裝更新時，依廠商通告將 Command Center 安裝與外部網路隔離，勿暴露於網際網路。",
+        "detection": "無公開 IOC 資料；查 Command Center 存取日誌中未認證的異常請求、主機上不明新檔案與異常子程序，並盤點仍在 11.38.0–11.38.19 的安裝。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2025-04-22",
@@ -135345,7 +135457,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：限制受影響裝置安裝不受信任應用程式，以 MDM 管控應用來源，並將無法更新的裝置移出存取敏感資源的範圍。",
         "detection": "無公開 IOC 資料；盤點 Linux 核心 2.6.x、3.x 的 Qualcomm MSM 裝置，查異常應用程式存取音訊驅動裝置節點與核心崩潰紀錄。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-17",
         "kev_added": "2022-09-15",
@@ -135404,7 +135516,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未修補前強制對來自網際網路與郵件的檔案啟用 Protected View，郵件閘道封鎖或沙箱檢測不受信任來源的 Excel 附件，並限制 Office 建立子程序。",
         "detection": "無公開 IOC 資料；查端點紀錄中 Excel 開啟檔案後崩潰或建立不明子程序、對外連線的異常行為。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2022-03-03",
@@ -135466,7 +135578,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未修補前停用不必要的 NTLM 認證、封鎖工作站與伺服器對不受信任網路的 SMB 出站連線，並限縮 EFS 服務暴露面。",
         "detection": "無公開 IOC 資料；查網域控制站與伺服器日誌中異常來源的 NTLM 認證、認證中繼跡象與 EFS 相關異常請求。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-11",
         "kev_added": "2022-07-01",
@@ -135527,7 +135639,7 @@
         "workaround": "未修補前停用 snd-usb-audio 模組載入（會同時停用 USB 音訊裝置），並限制不受信任 USB 裝置實體接入受影響主機與裝置。",
         "detection": "無公開 IOC 資料；查核心日誌中 usb-audio 相關 oops／崩潰，以及不明 USB 音訊裝置插入紀錄。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2024-12-24",
         "kev_added": "2025-04-09",
@@ -135583,7 +135695,11 @@
       ],
       "collected": "2026-11-30",
       "path": "entries/2024/050000/CVE-2024-53197",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "升級至含修復的 Linux 核心：上游 stable 4.19.325、5.4.287、5.10.231、5.15.174、6.1.120、6.6.64、6.11.11、6.12.2 或主線 6.13 以上（修復 commit b909df18ce2a；meta.yaml 通告連結為 stable commit 0b4ea4bfe16566b84645ded1403756a2dc4e0f19）；發行版使用者安裝發行版核心安全更新並重啟，例如 Debian 11 linux 5.10.234-1、Debian 12 6.1.123-1。",
+        "workaround": "未升級前停用 snd-usb-audio 模組載入（Red Hat 緩解方式），代價是 USB 音訊裝置不可用；同時勿將不受信任的 USB 裝置插入受影響主機，並以 USB 裝置授權政策限制新裝置接入。",
+        "detection": "無公開 IOC 資料；盤點核心版本低於上述修復版且載入 snd-usb-audio 的主機，查核心日誌中插入 USB 音訊裝置後出現的 snd-usb-audio 越界存取、核心 oops 或崩潰紀錄。"
+      },
       "updated": "2026-12-16",
       "timeline": {
         "disclosed": "2024-12-27",
@@ -138225,7 +138341,7 @@
         "workaround": "未升級前停用 Salt API 的 SSH client 功能或停用 salt-api 服務，並以防火牆將 Salt API /run 端點限縮為受信任管理來源存取。",
         "detection": "無公開 IOC 資料；查 Salt API 日誌中對 /run 帶 ssh_priv、eauth 參數的異常請求，以及 Salt master 出現不明子程序。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2021-11-03",
@@ -138351,7 +138467,7 @@
         "workaround": "無廠商公開 workaround 資料；通用建議：未修補前以防火牆將 vROps API 限縮為受信任管理網路存取，勿暴露於網際網路；若曾暴露，修補後輪換管理員憑證。",
         "detection": "無公開 IOC 資料；查 vROps 日誌中對 /casa/nodes/thumbprints 的異常請求、管理員帳號異常登入，以及設備不明檔案變更。"
       },
-      "updated": "2026-12-16",
+      "updated": "2026-12-20",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2022-01-18",
