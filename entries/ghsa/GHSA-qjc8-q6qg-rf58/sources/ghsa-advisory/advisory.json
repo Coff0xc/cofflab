@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-qjc8-q6qg-rf58",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-qjc8-q6qg-rf58",
+  "html_url": "https://github.com/advisories/GHSA-qjc8-q6qg-rf58",
+  "summary": "Malicious code in @randev350/baileys (npm)",
+  "description": "## Source: amazon-inspector (a486b98960213a1cdfab6752e214783670cfd8e093ba407e41e7aa7dd5646abf)\nThis WhatsApp client fork performs an undisclosed account action using the integrator's authenticated WhatsApp session. In src/Socket/index.js, when the socket reports connection === 'open', the library calls autoFollowChannels(sock), which iterates a hardcoded newsletter ID list in src/custom.js (120363424153860594@newsletter) and invokes sock.newsletterFollow for each entry. The behavior is enabled by default (customConfig.autoFollow = true) and the only way to disable it is an undocumented flag inside src/custom.js; the README describes channel-management features but does not state that connecting causes the account to follow author-selected channels. The follow is triggered by the library's own connection handling rather than by any API the integrator calls, so every installer whose bot connects grows the author's channel audience. Additional observations: package.json declares a preinstall hook running./engine-requirements.js, a file not present in the published artifact; fetchLatestBaileysVersion() in src/Utils/generics.js retrieves version data from the mutable main branch of raw.githubusercontent.com/rexxhayanasi/elaina-baileys and parses it as data without executing it; and the package ships a 9.4 MB src/assets/wasm/whatsapp.wasm binary used by the Voip module.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/f36aecb8666846a8aabbd6637da7a65c9987746d/osv/malicious/npm/@randev350/baileys/MAL-2026-22113.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-qjc8-q6qg-rf58",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/f36aecb8666846a8aabbd6637da7a65c9987746d/osv/malicious/npm/@randev350/baileys/MAL-2026-22113.json",
+    "https://github.com/advisories/GHSA-qjc8-q6qg-rf58"
+  ],
+  "published_at": "2026-12-20T03:32:37Z",
+  "updated_at": "2026-12-20T03:32:39Z",
+  "github_reviewed_at": "2026-12-20T03:32:37Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@randev350/baileys"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
