@@ -1,0 +1,21 @@
+id: GHSA-mvj9-v8wm-6grv
+category: runtime
+aliases: []
+product: 'github.com/asyncapi/spec-json-schemas/v6 (Go)'
+vendor: asyncapi
+cwe:
+- CWE-506
+affected: 'github.com/asyncapi/spec-json-schemas/v6 = 6.11.2'
+fixed: 無修復版
+advisory:
+- name: GHSA-mvj9-v8wm-6grv
+  url: https://github.com/advisories/GHSA-mvj9-v8wm-6grv
+  published: '2026-12-20'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：Go 模組 github.com/asyncapi/spec-json-schemas/v6 = 6.11.2（MAL-2026-22121，OpenSSF malicious-packages）的 index.js 含混淆 dropper，Node.js 載入時以分離隱藏程序自 ipfs 下載腳本、存入使用者本機應用資料目錄下 NodeJS 資料夾的 sync.js 並以第二個分離程序執行；該檔案用 ES import 語法，以 CommonJS 解析會在載荷運行前失敗。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-20：通告快照核對吻合（type=malware、CWE-506、= 6.11.2、無修復版），判 Partial；惡意包未執行。"
+collected: '2026-12-20'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
