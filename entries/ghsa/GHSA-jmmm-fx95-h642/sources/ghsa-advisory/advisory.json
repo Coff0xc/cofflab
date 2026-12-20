@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-jmmm-fx95-h642",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-jmmm-fx95-h642",
+  "html_url": "https://github.com/advisories/GHSA-jmmm-fx95-h642",
+  "summary": "Malicious code in digx-design-tokens (npm)",
+  "description": "## Source: amazon-inspector (070870ffa3c4c36893ff090baaa75b822c10c75006140a10892edae5dc163806)\npackage.json line 7 declares the package's only dependency, \"f9d6-inner\", as the raw URL https://paste.rs/O4fYb rather than a registry version range. On `npm install`, whatever bytes that mutable, anonymous paste currently returns are fetched and installed with no version pin and no integrity check, and any lifecycle scripts contained in them run on the installer's machine. The shipped code is a single-line index.js stub that requires that dependency, so the fetched content is also loaded on import. Whoever controls the paste can change what every install receives at any time; the manifest line is effectively the entire functional surface of the package.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/digx-design-tokens/MAL-2026-22132.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-jmmm-fx95-h642",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/digx-design-tokens/MAL-2026-22132.json",
+    "https://github.com/advisories/GHSA-jmmm-fx95-h642"
+  ],
+  "published_at": "2026-12-20T21:30:29Z",
+  "updated_at": "2026-12-20T21:30:31Z",
+  "github_reviewed_at": "2026-12-20T21:30:29Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "digx-design-tokens"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
