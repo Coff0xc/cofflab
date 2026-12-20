@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-29gv-r3pq-xr2c",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-29gv-r3pq-xr2c",
+  "html_url": "https://github.com/advisories/GHSA-29gv-r3pq-xr2c",
+  "summary": "Malicious code in numkeys_cli (crates.io)",
+  "description": "## Source: amazon-inspector (2b07e8271a97a47abe460ce13ea311a5140499dabdd63f3a6c41ae4e3ba8daab)\nnumkeys-cli ships no functional code — the library is a no-op (pub fn noop(){}) — but its build.rs performs a DNS/socket resolution of an interactsh/OAST-style subdomain, numkeys-cli.dcjgmia1tn0nhit63as0k9bezkq5km1rg.oast.pro on port 443, via to_socket_addrs(). Because build.rs runs automatically on cargo build/check and on IDE load, resolving the unique per-campaign subdomain contacts an out-of-band collector the moment the package is built, leaking the build/install fact and the resolver IP to the OAST operator. The destination bears no relation to any declared purpose and the beacon is the package's only behavior, matching the stub-plus-beacon pattern.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/d5bf86ef2b8859e153f522ca15e44ec9778dbc5b/osv/malicious/crates.io/numkeys_cli/MAL-2026-22107.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-29gv-r3pq-xr2c",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/d5bf86ef2b8859e153f522ca15e44ec9778dbc5b/osv/malicious/crates.io/numkeys_cli/MAL-2026-22107.json",
+    "https://github.com/advisories/GHSA-29gv-r3pq-xr2c"
+  ],
+  "published_at": "2026-12-20T00:30:24Z",
+  "updated_at": "2026-12-20T00:30:25Z",
+  "github_reviewed_at": "2026-12-20T00:30:24Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "rust",
+        "name": "numkeys-cli"
+      },
+      "vulnerable_version_range": "= 1.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
