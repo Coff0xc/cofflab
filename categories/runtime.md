@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (663)
+# Runtime / Framework / Browser (667)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (663)
+### Runtime / Framework / Browser (667)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -669,3 +669,7 @@
 | [GHSA-ch47-2wp5-593x](../entries/ghsa/GHSA-ch47-2wp5-593x) 🦠 📄 | issuer_node (crates.io) | unknown | issuer_node = 1.1.0 | 無修復版 |
 | [GHSA-mpc4-9vg3-j48w](../entries/ghsa/GHSA-mpc4-9vg3-j48w) 🦠 📄 | @corca-org/ceal-win32-x64 (npm) | unknown | @corca-org/ceal-win32-x64 = 1.1.3 | 無修復版 |
 | [GHSA-rqp3-4vgq-f49q](../entries/ghsa/GHSA-rqp3-4vgq-f49q) 🦠 📄 | numkeys_node (crates.io) | unknown | numkeys_node = 1.1.0 | 無修復版 |
+| [GHSA-c6p4-x964-76c4](../entries/ghsa/GHSA-c6p4-x964-76c4) 🦠 📄 | @glady/glady-rn-uikit-lib (npm) | unknown | @glady/glady-rn-uikit-lib = 999.0.0 | 無修復版 |
+| [GHSA-qjc8-q6qg-rf58](../entries/ghsa/GHSA-qjc8-q6qg-rf58) 🦠 📄 | @randev350/baileys (npm) | unknown | @randev350/baileys = 1.0.0 | 無修復版 |
+| [GHSA-whxx-fw5g-hrmh](../entries/ghsa/GHSA-whxx-fw5g-hrmh) 🦠 📄 | @mellychan/baileys (npm) | unknown | @mellychan/baileys = 8.0.0 | 無修復版 |
+| [GHSA-wmcf-jr6j-m26v](../entries/ghsa/GHSA-wmcf-jr6j-m26v) 🦠 📄 | @zervonexx/baileys (npm) | unknown | @zervonexx/baileys = 6.0.2 | 無修復版 |

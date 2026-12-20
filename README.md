@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (672)](categories/web.md)
 - [AI / LLM (190)](categories/ai.md)
 - [Network & Security (581)](categories/net.md)
-- [Runtime / Framework / Browser (663)](categories/runtime.md)
+- [Runtime / Framework / Browser (667)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (203)](categories/os.md)
 <!-- categories:end -->
@@ -68,7 +68,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-111559](entries/2026/110000/CVE-2026-111559) 📄 | Batflat CMS | 4.0 9.3 (CERT.pl) | Batflat CMS 1.2.0–1.3.7 | none (project unmaintained) |
 | [CVE-2026-126173](entries/2026/120000/CVE-2026-126173) | AutomatorWP Pro Webhooks | 3.1 9.8 (Wordfence) | AutomatorWP Pro Webhooks <= 1.4.4 | 1.4.5 |
 | [CVE-2026-48356](entries/2026/040000/CVE-2026-48356) | Adobe Commerce / Magento | 3.1 9.3 (Adobe) | Adobe Commerce / Magento Open Source 2.4.4-2.4.9 | 2.4.9-p2 |
-| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 📄 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
+| [CVE-2026-119977](entries/2026/110000/CVE-2026-119977) 🔥 | WordPress Core | 3.1 8.1 (Wordfence) | WordPress Core 4.7.0-7.1.3 | 7.1.4 |
 | [CVE-2026-110447](entries/2026/110000/CVE-2026-110447) | Collabora Online CODE Server | 3.1 9.8 (NVD); 4.0 9.2 (MITRE) | Collabora Online Built-in CODE Server (richdocumentscode) before 26.4.303 | 26.4.303 |
 | [CVE-2026-48907](entries/2026/040000/CVE-2026-48907) | Joomla! JCE | 3.1 9.8 (NVD); 4.0 10.0 (Joomla) | Joomla! JCE extension < 2.9.99.5 | 2.9.99.5 |
 | [CVE-2026-125423](entries/2026/120000/CVE-2026-125423) | Gitea auto-init | 3.1 8.8 (NVD); 3.1 8.5 (GHSA) | Gitea before 28.4.0 (auto_init=true, Default README template) | 28.4.0 |
@@ -1512,7 +1512,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-153059](entries/2026/150000/CVE-2026-153059) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.6 (GHSA) | 1.18.0–1.26.2、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 | [CVE-2026-153060](entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 
-### Runtime / Framework / Browser (663)
+### Runtime / Framework / Browser (667)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2179,6 +2179,10 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-ch47-2wp5-593x](entries/ghsa/GHSA-ch47-2wp5-593x) 🦠 📄 | issuer_node (crates.io) | unknown | issuer_node = 1.1.0 | 無修復版 |
 | [GHSA-mpc4-9vg3-j48w](entries/ghsa/GHSA-mpc4-9vg3-j48w) 🦠 📄 | @corca-org/ceal-win32-x64 (npm) | unknown | @corca-org/ceal-win32-x64 = 1.1.3 | 無修復版 |
 | [GHSA-rqp3-4vgq-f49q](entries/ghsa/GHSA-rqp3-4vgq-f49q) 🦠 📄 | numkeys_node (crates.io) | unknown | numkeys_node = 1.1.0 | 無修復版 |
+| [GHSA-c6p4-x964-76c4](entries/ghsa/GHSA-c6p4-x964-76c4) 🦠 📄 | @glady/glady-rn-uikit-lib (npm) | unknown | @glady/glady-rn-uikit-lib = 999.0.0 | 無修復版 |
+| [GHSA-qjc8-q6qg-rf58](entries/ghsa/GHSA-qjc8-q6qg-rf58) 🦠 📄 | @randev350/baileys (npm) | unknown | @randev350/baileys = 1.0.0 | 無修復版 |
+| [GHSA-whxx-fw5g-hrmh](entries/ghsa/GHSA-whxx-fw5g-hrmh) 🦠 📄 | @mellychan/baileys (npm) | unknown | @mellychan/baileys = 8.0.0 | 無修復版 |
+| [GHSA-wmcf-jr6j-m26v](entries/ghsa/GHSA-wmcf-jr6j-m26v) 🦠 📄 | @zervonexx/baileys (npm) | unknown | @zervonexx/baileys = 6.0.2 | 無修復版 |
 
 ### Database (64)
 
