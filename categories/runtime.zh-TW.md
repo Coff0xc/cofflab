@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（672）
+# 運行環境 / 框架 / 瀏覽器（673）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (672)
+### 運行環境 / 框架 / 瀏覽器 (673)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -678,3 +678,4 @@
 | [GHSA-h89w-rpw4-8v33](../entries/ghsa/GHSA-h89w-rpw4-8v33) 🦠 📄 | @awangxcode/qiro-baileys (npm) | unknown | @awangxcode/qiro-baileys = 1.1.1、1.1.2 | 無修復版 |
 | [GHSA-jmh5-424q-f893](../entries/ghsa/GHSA-jmh5-424q-f893) 🦠 📄 | @itsliam/ciellevip01 (npm) | unknown | @itsliam/ciellevip01 = 1.0.3 | 無修復版 |
 | [GHSA-w95w-7pgp-8g98](../entries/ghsa/GHSA-w95w-7pgp-8g98) 🦠 📄 | @zeusync/baileys (npm) | unknown | @zeusync/baileys = 0.0.4 | 無修復版 |
+| [GHSA-7x64-8mmv-g2wq](../entries/ghsa/GHSA-7x64-8mmv-g2wq) 🦠 📄 | pyhrev213 (PyPI) | unknown | pyhrev213 = 1.0.0 | 無修復版 |

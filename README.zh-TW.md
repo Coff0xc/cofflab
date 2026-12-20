@@ -47,7 +47,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 - [Web / CMS (672)](categories/web.zh-TW.md)
 - [AI / LLM (190)](categories/ai.zh-TW.md)
 - [網路與安全 (581)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (672)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (673)](categories/runtime.zh-TW.md)
 - [資料庫 (64)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (203)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1512,7 +1512,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [CVE-2026-153059](entries/2026/150000/CVE-2026-153059) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.6 (GHSA) | 1.18.0–1.26.2、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 | [CVE-2026-153060](entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 
-### 運行環境 / 框架 / 瀏覽器 (672)
+### 運行環境 / 框架 / 瀏覽器 (673)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2188,6 +2188,7 @@ MIT 許可覆蓋本庫原創的策展說明、元資料、模板與工具。第�
 | [GHSA-h89w-rpw4-8v33](entries/ghsa/GHSA-h89w-rpw4-8v33) 🦠 📄 | @awangxcode/qiro-baileys (npm) | unknown | @awangxcode/qiro-baileys = 1.1.1、1.1.2 | 無修復版 |
 | [GHSA-jmh5-424q-f893](entries/ghsa/GHSA-jmh5-424q-f893) 🦠 📄 | @itsliam/ciellevip01 (npm) | unknown | @itsliam/ciellevip01 = 1.0.3 | 無修復版 |
 | [GHSA-w95w-7pgp-8g98](entries/ghsa/GHSA-w95w-7pgp-8g98) 🦠 📄 | @zeusync/baileys (npm) | unknown | @zeusync/baileys = 0.0.4 | 無修復版 |
+| [GHSA-7x64-8mmv-g2wq](entries/ghsa/GHSA-7x64-8mmv-g2wq) 🦠 📄 | pyhrev213 (PyPI) | unknown | pyhrev213 = 1.0.0 | 無修復版 |
 
 ### 資料庫 (64)
 
