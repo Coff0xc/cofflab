@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-4289-mhgv-59jh",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-4289-mhgv-59jh",
+  "html_url": "https://github.com/advisories/GHSA-4289-mhgv-59jh",
+  "summary": "Malicious code in tmobile-js-utils (npm)",
+  "description": "## Source: amazon-inspector (4d138dacf4f4573cdc61cc7b34829284f57b73458ab6292333ca3ca6b9cba4fe)\npackage.json line 7 declares the package's sole dependency `f9d6-inner` with a non-registry source: the HTTPS URL https://paste.rs/O4fYb, an anonymous paste host unrelated to the package's name, publisher or any declared project. `npm install` fetches whatever bytes that URL returns and installs them, running any lifecycle scripts they contain, with no version pin and no integrity check; the paste content is mutable by whoever controls it, so each install can receive different code. The shipped package is otherwise an inert stub - index.js is a single line, `module.exports = require(\"f9d6-inner\")` - so the fetched content is also the module body returned on require, and the manifest line is effectively the entire surface of the package.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/tmobile-js-utils/MAL-2026-22143.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-4289-mhgv-59jh",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/tmobile-js-utils/MAL-2026-22143.json",
+    "https://github.com/advisories/GHSA-4289-mhgv-59jh"
+  ],
+  "published_at": "2026-12-20T21:30:31Z",
+  "updated_at": "2026-12-20T21:30:33Z",
+  "github_reviewed_at": "2026-12-20T21:30:31Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "tmobile-js-utils"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
