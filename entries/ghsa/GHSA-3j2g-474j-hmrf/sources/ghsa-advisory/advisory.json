@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-3j2g-474j-hmrf",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-3j2g-474j-hmrf",
+  "html_url": "https://github.com/advisories/GHSA-3j2g-474j-hmrf",
+  "summary": "Malicious code in tmobile-mfe (npm)",
+  "description": "## Source: amazon-inspector (ac01e70eeed93c64f4380aff1cf20919b7518c3be9a5fb827ae051f4cb35bbea)\npackage.json line 7 declares the dependency \"f9d6-inner\" as the bare URL https://paste.rs/O4fYb instead of a registry version range. On `npm install`, npm fetches whatever that paste currently returns, installs it as a package, and runs any lifecycle scripts it contains. paste.rs is an anonymous paste host unrelated to this package's name, declared repository or any dependency distribution channel, and the content is mutable and integrity-unchecked, so every install can receive different code chosen by whoever controls the paste. The distribution itself contains only two files and no functional implementation, so dependency resolution is effectively its only install-time effect.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/tmobile-mfe/MAL-2026-22144.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-3j2g-474j-hmrf",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/tmobile-mfe/MAL-2026-22144.json",
+    "https://github.com/advisories/GHSA-3j2g-474j-hmrf"
+  ],
+  "published_at": "2026-12-20T21:30:32Z",
+  "updated_at": "2026-12-20T21:30:33Z",
+  "github_reviewed_at": "2026-12-20T21:30:32Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "tmobile-mfe"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
