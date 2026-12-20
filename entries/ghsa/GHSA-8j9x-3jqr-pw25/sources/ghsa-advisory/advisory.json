@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-8j9x-3jqr-pw25",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-8j9x-3jqr-pw25",
+  "html_url": "https://github.com/advisories/GHSA-8j9x-3jqr-pw25",
+  "summary": "Malicious code in textmint (PyPI)",
+  "description": "## Source: kam193 (7194aca2c45e18f087c1d3cf1493af6c0bc39e07138cebc92c2fd7c34e67d356)\nDuring import, package runs obfuscated code. It performs anti-analysis checks and injects an encrypted payload to process memory. The malicious action is done only if there is a running Discord process suggesting infostealer activities, but the final payload seems to be broken in analyzed version.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-textmint\n\n\nReasons (based on the campaign):\n\n\n - obfuscation\n\n\n - The package contains code to detect if it is running in a sandbox environment.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/d5bf86ef2b8859e153f522ca15e44ec9778dbc5b/osv/malicious/pypi/textmint/MAL-2026-22109.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-8j9x-3jqr-pw25",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/textmint",
+    "https://github.com/ossf/malicious-packages/blob/d5bf86ef2b8859e153f522ca15e44ec9778dbc5b/osv/malicious/pypi/textmint/MAL-2026-22109.json",
+    "https://github.com/advisories/GHSA-8j9x-3jqr-pw25"
+  ],
+  "published_at": "2026-12-20T00:30:24Z",
+  "updated_at": "2026-12-20T00:30:26Z",
+  "github_reviewed_at": "2026-12-20T00:30:24Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "textmint"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
