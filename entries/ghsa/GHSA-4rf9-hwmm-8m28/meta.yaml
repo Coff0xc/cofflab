@@ -1,0 +1,24 @@
+id: GHSA-4rf9-hwmm-8m28
+category: runtime
+aliases: []
+product: py-frame-helper (pip)
+vendor: pip
+cwe:
+- CWE-506
+affected: py-frame-helper = 0.0.1
+fixed: 無修復版
+advisory:
+- name: GHSA-4rf9-hwmm-8m28
+  url: https://github.com/advisories/GHSA-4rf9-hwmm-8m28
+  published: '2026-12-20'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（MAL-2026-22105，kam193
+  經 OpenSSF malicious-packages，GENERIC-standard-pypi-install-pentest，歸類 PROBABLY_PENTEST）載明：安裝或匯入時外洩主機基本資訊且無其他用途，setup.py
+  覆寫 install 命令於安裝期執行；影響 py-frame-helper = 0.0.1，無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro
+  2026-12-20：通告快照核對吻合（type=malware、CWE-506、py-frame-helper = 0.0.1、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-20'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory

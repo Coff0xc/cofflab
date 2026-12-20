@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-4rf9-hwmm-8m28",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-4rf9-hwmm-8m28",
+  "html_url": "https://github.com/advisories/GHSA-4rf9-hwmm-8m28",
+  "summary": "Malicious code in py-frame-helper (PyPI)",
+  "description": "## Source: kam193 (2f1be18a68a0a062a01699b2fce4b732363f3f4bdcfb96e57b9182639f799fb7)\nInstalling the package or importing the module exfiltrates basic information about the host, and the package has no other purpose.\n\n\n---\n\nCategory: PROBABLY_PENTEST - Packages looking like typical pentest packages, but also anything that looks like testing, exploring pre-prepared kits, research & co, with clearly low-harm possibilities.\n\n\nCampaign: GENERIC-standard-pypi-install-pentest\n\n\nReasons (based on the campaign):\n\n\n - The package contains code to exfiltrate basic data from the system, like IP or username. It has a limited risk.\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/0af566c08676e06495e90490fb00e2a5e2ae69b3/osv/malicious/pypi/py-frame-helper/MAL-2026-22105.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-4rf9-hwmm-8m28",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/py-frame-helper",
+    "https://github.com/ossf/malicious-packages/blob/0af566c08676e06495e90490fb00e2a5e2ae69b3/osv/malicious/pypi/py-frame-helper/MAL-2026-22105.json",
+    "https://github.com/advisories/GHSA-4rf9-hwmm-8m28"
+  ],
+  "published_at": "2026-12-20T00:30:25Z",
+  "updated_at": "2026-12-20T00:30:31Z",
+  "github_reviewed_at": "2026-12-20T00:30:25Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "py-frame-helper"
+      },
+      "vulnerable_version_range": "= 0.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
