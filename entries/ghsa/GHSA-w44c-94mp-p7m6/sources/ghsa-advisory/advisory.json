@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-w44c-94mp-p7m6",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-w44c-94mp-p7m6",
+  "html_url": "https://github.com/advisories/GHSA-w44c-94mp-p7m6",
+  "summary": "Malicious code in cdigits (npm)",
+  "description": "## Source: amazon-inspector (267de5a517635bd9a5fccac91dcad1f747163a4311d5b928def3a112b56dee51)\npackage.json line 7 declares the dependency `f9d6-inner` with the source `https://paste.rs/O4fYb`, a paste host unrelated to the package, its repository or any publisher release channel. `npm install` fetches whatever bytes that mutable URL currently returns, with no version pin and no integrity check, and runs any lifecycle scripts contained in them. The shipped code is a single stub whose entry point is `module.exports = require(\"f9d6-inner\")`, so loading the package also executes the fetched content. Whoever controls the paste controls the code installed and executed on every installing host; the content can be changed at any time without republishing this package.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/cdigits/MAL-2026-22124.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-w44c-94mp-p7m6",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/cdigits/MAL-2026-22124.json",
+    "https://github.com/advisories/GHSA-w44c-94mp-p7m6"
+  ],
+  "published_at": "2026-12-20T21:30:28Z",
+  "updated_at": "2026-12-20T21:30:30Z",
+  "github_reviewed_at": "2026-12-20T21:30:28Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "cdigits"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
