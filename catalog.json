@@ -1,8 +1,8 @@
 {
   "schema_version": "1.3",
-  "generated": "2026-12-20T13:40:50Z",
+  "generated": "2026-12-20T16:41:22Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2387,
+  "entries": 2388,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -88669,6 +88669,67 @@
         {
           "id": "mitel-misa-2026-0015",
           "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156211",
+      "product": {
+        "en": "TOTOLINK X5000R",
+        "zh-TW": "TOTOLINK X5000R"
+      },
+      "score": "4.0 10.0 (VulDB); 3.1 10.0 (VulDB)",
+      "affected": "X5000R firmware 9.1.0cu.2350_B20230313 / 9.1.0cu.2415_B20250515",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-156211",
+      "mitigation": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "vuldb-461979",
+          "upstream": "https://vuldb.com/vuln/461979",
           "license": "unknown"
         }
       ]

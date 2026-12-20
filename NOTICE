@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2387 entries, 2478 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-20): 2388 entries, 2479 sources, 569 with a known license, 121 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3971,6 +3971,9 @@ CVE-2026-155912
 CVE-2026-156015
   sources/ghsa-845c-f6h3-w5mp   license unknown
                                 https://github.com/ellite/Wallos/security/advisories/GHSA-845c-f6h3-w5mp
+CVE-2026-156211
+  sources/vuldb-461979          license unknown
+                                https://vuldb.com/vuln/461979
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

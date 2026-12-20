@@ -1,8 +1,8 @@
-# Network & Security (582)
+# Network & Security (583)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (582)
+### Network & Security (583)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -588,3 +588,4 @@
 | [CVE-2026-153059](../entries/2026/150000/CVE-2026-153059) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.6 (GHSA) | 1.18.0–1.26.2、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 | [CVE-2026-153060](../entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 | [CVE-2026-155121](../entries/2026/150000/CVE-2026-155121) 📄 | Mitel MiCollab — NuPoint Unified Messaging (NPM) | 3.1 10.0 (Mitel) | MiCollab 10.3 (10.3.0.18) and earlier | MiCollab 10.3 HF1 (10.3.0.105) |
+| [CVE-2026-156211](../entries/2026/150000/CVE-2026-156211) 📄 | TOTOLINK X5000R | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | X5000R firmware 9.1.0cu.2350_B20230313 / 9.1.0cu.2415_B20250515 |  |
