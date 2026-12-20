@@ -1,0 +1,21 @@
+id: GHSA-c6p4-x964-76c4
+category: runtime
+aliases: []
+product: '@glady/glady-rn-uikit-lib (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@glady/glady-rn-uikit-lib = 999.0.0'
+fixed: 無修復版
+advisory:
+- name: GHSA-c6p4-x964-76c4
+  url: https://github.com/advisories/GHSA-c6p4-x964-76c4
+  published: '2026-12-20'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector 經 OpenSSF malicious-packages，MAL-2026-22111）載明：此包無實際函式庫程式碼，名稱與版本 999.0.0 呈依賴混淆形態；postinstall.js 於 npm install 時自動執行，收集主機名稱、作業系統平台與版本、架構、Node 版本、使用者名稱、工作目錄與 CI 環境標記（GITHUB_ACTIONS、GITLAB_CI、JENKINS_URL），並向 api.ipify.org 取得出口 IP，合併以 JSON 經 HTTPS 外送至寫死的 ntfy.sh 主題；目的地由發布者掌控，未經同意、無退出方式、文件未載明；通告稱未讀取憑證或檔案內容，外送的是安裝確認與主機、使用者、目錄、CI 與網路出口識別資訊；影響 @glady/glady-rn-uikit-lib = 999.0.0，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-20：通告快照核對吻合（type=malware、CWE-506、@glady/glady-rn-uikit-lib = 999.0.0、無修復版），判 Partial；惡意包未執行。"
+collected: '2026-12-20'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory

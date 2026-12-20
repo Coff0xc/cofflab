@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-c6p4-x964-76c4",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-c6p4-x964-76c4",
+  "html_url": "https://github.com/advisories/GHSA-c6p4-x964-76c4",
+  "summary": "Malicious code in @glady/glady-rn-uikit-lib (npm)",
+  "description": "## Source: amazon-inspector (cf88259e5ebf6e43c1144c8ac08057e43cd27358486a152181db40e14951b010)\nThe package has no functional library code and carries a dependency-confusion-shaped name and version (999.0.0). Its postinstall.js, which runs automatically on `npm install`, collects host identifiers via the `os` module — hostname, OS platform, arch, OS release, Node version, OS username, current working directory — plus CI environment markers (GITHUB_ACTIONS, GITLAB_CI, JENKINS_URL) and the host's egress IP address retrieved from api.ipify.org, and POSTs them as JSON over HTTPS to a hardcoded ntfy.sh topic (default topic 'gladycanary621xa8420fb7'). The destination is a third-party publish/subscribe collector controlled by the package publisher rather than any infrastructure the installer configures, and no consent, opt-out, or documentation of the beacon is present. No credentials or file contents are read; what leaves the host is install confirmation plus host, user, directory, CI and network-egress identifiers.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/f36aecb8666846a8aabbd6637da7a65c9987746d/osv/malicious/npm/@glady/glady-rn-uikit-lib/MAL-2026-22111.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-c6p4-x964-76c4",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/f36aecb8666846a8aabbd6637da7a65c9987746d/osv/malicious/npm/@glady/glady-rn-uikit-lib/MAL-2026-22111.json",
+    "https://github.com/advisories/GHSA-c6p4-x964-76c4"
+  ],
+  "published_at": "2026-12-20T03:32:36Z",
+  "updated_at": "2026-12-20T03:32:38Z",
+  "github_reviewed_at": "2026-12-20T03:32:36Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@glady/glady-rn-uikit-lib"
+      },
+      "vulnerable_version_range": "= 999.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
