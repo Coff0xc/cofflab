@@ -47,7 +47,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (672)](categories/web.md)
 - [AI / LLM (190)](categories/ai.md)
 - [Network & Security (581)](categories/net.md)
-- [Runtime / Framework / Browser (667)](categories/runtime.md)
+- [Runtime / Framework / Browser (672)](categories/runtime.md)
 - [Database (64)](categories/db.md)
 - [OS / System / DevOps (203)](categories/os.md)
 <!-- categories:end -->
@@ -1512,7 +1512,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-153059](entries/2026/150000/CVE-2026-153059) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.6 (GHSA) | 1.18.0–1.26.2、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 | [CVE-2026-153060](entries/2026/150000/CVE-2026-153060) 📄 | Cluster API Provider Azure (CAPZ) | 3.1 9.9 (GHSA) | < 1.26.3、1.27.0–1.27.1、1.28.0–1.28.1（僅管理叢集上的 CAPZ） | 1.26.3 / 1.27.2 / 1.28.2 / 1.29.0 |
 
-### Runtime / Framework / Browser (667)
+### Runtime / Framework / Browser (672)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2183,6 +2183,11 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-qjc8-q6qg-rf58](entries/ghsa/GHSA-qjc8-q6qg-rf58) 🦠 📄 | @randev350/baileys (npm) | unknown | @randev350/baileys = 1.0.0 | 無修復版 |
 | [GHSA-whxx-fw5g-hrmh](entries/ghsa/GHSA-whxx-fw5g-hrmh) 🦠 📄 | @mellychan/baileys (npm) | unknown | @mellychan/baileys = 8.0.0 | 無修復版 |
 | [GHSA-wmcf-jr6j-m26v](entries/ghsa/GHSA-wmcf-jr6j-m26v) 🦠 📄 | @zervonexx/baileys (npm) | unknown | @zervonexx/baileys = 6.0.2 | 無修復版 |
+| [GHSA-4fpv-pphj-4c89](entries/ghsa/GHSA-4fpv-pphj-4c89) 🦠 📄 | @alexa-ai/cli (npm) | unknown | @alexa-ai/cli = 99.0.0、99.0.1 | 無修復版 |
+| [GHSA-gvgw-j5c2-j3p3](entries/ghsa/GHSA-gvgw-j5c2-j3p3) 🦠 📄 | kage-baileys (npm) | unknown | kage-baileys = 26.12.81、26.12.83、26.12.84 | 無修復版 |
+| [GHSA-h89w-rpw4-8v33](entries/ghsa/GHSA-h89w-rpw4-8v33) 🦠 📄 | @awangxcode/qiro-baileys (npm) | unknown | @awangxcode/qiro-baileys = 1.1.1、1.1.2 | 無修復版 |
+| [GHSA-jmh5-424q-f893](entries/ghsa/GHSA-jmh5-424q-f893) 🦠 📄 | @itsliam/ciellevip01 (npm) | unknown | @itsliam/ciellevip01 = 1.0.3 | 無修復版 |
+| [GHSA-w95w-7pgp-8g98](entries/ghsa/GHSA-w95w-7pgp-8g98) 🦠 📄 | @zeusync/baileys (npm) | unknown | @zeusync/baileys = 0.0.4 | 無修復版 |
 
 ### Database (64)
 
