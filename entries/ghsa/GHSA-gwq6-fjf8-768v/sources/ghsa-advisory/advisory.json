@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-gwq6-fjf8-768v",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-gwq6-fjf8-768v",
+  "html_url": "https://github.com/advisories/GHSA-gwq6-fjf8-768v",
+  "summary": "Malicious code in tmobile-design-tokens (npm)",
+  "description": "## Source: amazon-inspector (ea72fe7fcf2d4453861fa4a0a7806620ef139c1e867734dd055c3bd073fdb731)\npackage.json line 7 declares the dependency `f9d6-inner` with the source `https://paste.rs/O4fYb` — an anonymous, mutable paste URL instead of a registry version range. Installing the package causes npm to fetch and install whatever bytes that URL currently returns, running any lifecycle scripts contained in it, with no version pin, hash, or integrity check. The only shipped code is index.js, a one-line stub (`module.exports = require(\"f9d6-inner\")`), so the manifest entry is the entire functional surface of the package. The package name and its \"shared helpers\" description suggest an internal design-token library, which does not correspond to any implemented functionality.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/tmobile-design-tokens/MAL-2026-22141.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-gwq6-fjf8-768v",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/2d2252a9b7ec9b62d1eaa3b78c0f1432fccd894b/osv/malicious/npm/tmobile-design-tokens/MAL-2026-22141.json",
+    "https://github.com/advisories/GHSA-gwq6-fjf8-768v"
+  ],
+  "published_at": "2026-12-20T21:30:31Z",
+  "updated_at": "2026-12-20T21:30:32Z",
+  "github_reviewed_at": "2026-12-20T21:30:31Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "tmobile-design-tokens"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
