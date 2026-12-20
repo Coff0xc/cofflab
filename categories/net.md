@@ -1,8 +1,8 @@
-# Network & Security (578)
+# Network & Security (581)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (578)
+### Network & Security (581)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -584,3 +584,6 @@
 | [CVE-2026-155968](../entries/2026/150000/CVE-2026-155968) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | Vigor2960 1.5.1.6 | 1.5.1.7 |
 | [CVE-2026-155969](../entries/2026/150000/CVE-2026-155969) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | Vigor2960 1.5.1.6 | 1.5.1.7 |
 | [CVE-2026-155970](../entries/2026/150000/CVE-2026-155970) 📄 | MitraStar GPT-2741GNAC | 3.1 9.9 (GHSA) | GPT-2741GNAC ES_g8.10_110WVI0b47 | 無修復版 |
+| [CVE-2026-156215](../entries/2026/150000/CVE-2026-156215) 📄 | D-Link DIR-1260 | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | DIR-1260 firmware 4.5.0 / 4.5.1 / 4.5.2 |  |
+| [CVE-2026-156216](../entries/2026/150000/CVE-2026-156216) 📄 | D-Link DAP-2310 | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | DAP-2310 firmware 1.00_o772 |  |
+| [CVE-2026-156232](../entries/2026/150000/CVE-2026-156232) 📄 | TOTOLINK A3700R | 4.0 9.3 (VulDB); 3.1 9.8 (VulDB) | A3700R firmware 6322 (V9.1.2u.6322) |  |

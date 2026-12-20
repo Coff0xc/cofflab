@@ -1,8 +1,8 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-20T21:51:32Z",
+  "generated": "2026-12-20T22:45:51Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2377,
+  "entries": 2388,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8,
     "kev_disclosed_to_added_n": 185,
@@ -92427,6 +92427,195 @@
       ]
     },
     {
+      "id": "CVE-2026-156215",
+      "product": {
+        "en": "D-Link DIR-1260",
+        "zh-TW": "D-Link DIR-1260"
+      },
+      "score": "4.0 9.4 (VulDB); 3.1 9.9 (VulDB)",
+      "affected": "DIR-1260 firmware 4.5.0 / 4.5.1 / 4.5.2",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-156215",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "vuldb-461983",
+          "upstream": "https://vuldb.com/vuln/461983",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156216",
+      "product": {
+        "en": "D-Link DAP-2310",
+        "zh-TW": "D-Link DAP-2310"
+      },
+      "score": "4.0 9.4 (VulDB); 3.1 9.9 (VulDB)",
+      "affected": "DAP-2310 firmware 1.00_o772",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-156216",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "vuldb-461984",
+          "upstream": "https://vuldb.com/vuln/461984",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156232",
+      "product": {
+        "en": "TOTOLINK A3700R",
+        "zh-TW": "TOTOLINK A3700R"
+      },
+      "score": "4.0 9.3 (VulDB); 3.1 9.8 (VulDB)",
+      "affected": "A3700R firmware 6322 (V9.1.2u.6322)",
+      "fixed": "",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:P",
+          "source": "VulDB"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:X/RC:C",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-434",
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "file-upload"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/2026/150000/CVE-2026-156232",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "vuldb-462002",
+          "upstream": "https://vuldb.com/vuln/462002",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -131799,6 +131988,414 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-xgp9-hw76-2m3p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-5fww-93r8-xw8f",
+      "product": {
+        "en": "digits-common-lib (npm)",
+        "zh-TW": "digits-common-lib (npm)"
+      },
+      "score": "unknown",
+      "affected": "digits-common-lib = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-5fww-93r8-xw8f",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/digits-common-lib@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-5fww-93r8-xw8f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-5x3f-wfm5-m2cq",
+      "product": {
+        "en": "pyhrev220 (PyPI)",
+        "zh-TW": "pyhrev220 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "pyhrev220 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-5x3f-wfm5-m2cq",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/pyhrev220@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-5x3f-wfm5-m2cq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-63fw-23v4-2v53",
+      "product": {
+        "en": "daas-common (npm)",
+        "zh-TW": "daas-common (npm)"
+      },
+      "score": "unknown",
+      "affected": "daas-common = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-63fw-23v4-2v53",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/daas-common@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-63fw-23v4-2v53",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-94rh-75v2-v24h",
+      "product": {
+        "en": "digits-desktop (npm)",
+        "zh-TW": "digits-desktop (npm)"
+      },
+      "score": "unknown",
+      "affected": "digits-desktop = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-94rh-75v2-v24h",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/digits-desktop@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-94rh-75v2-v24h",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-c2wq-582m-v2q5",
+      "product": {
+        "en": "digits-telemetry (npm)",
+        "zh-TW": "digits-telemetry (npm)"
+      },
+      "score": "unknown",
+      "affected": "digits-telemetry = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-c2wq-582m-v2q5",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/digits-telemetry@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-c2wq-582m-v2q5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-g9jx-33g8-rc55",
+      "product": {
+        "en": "pyhrev221 (PyPI)",
+        "zh-TW": "pyhrev221 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "pyhrev221 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-g9jx-33g8-rc55",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/pyhrev221@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-g9jx-33g8-rc55",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-v2jp-j5vr-vwgf",
+      "product": {
+        "en": "digits-shared (npm)",
+        "zh-TW": "digits-shared (npm)"
+      },
+      "score": "unknown",
+      "affected": "digits-shared = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-v2jp-j5vr-vwgf",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/digits-shared@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-v2jp-j5vr-vwgf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-x3mc-9227-4x65",
+      "product": {
+        "en": "digits-electron-common (npm)",
+        "zh-TW": "digits-electron-common (npm)"
+      },
+      "score": "unknown",
+      "affected": "digits-electron-common = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-20",
+      "path": "entries/ghsa/GHSA-x3mc-9227-4x65",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/digits-electron-common@1.0.0"
+      ],
+      "updated": "2026-12-20",
+      "timeline": {
+        "disclosed": "2026-12-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-20"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-x3mc-9227-4x65",
           "license": "unknown"
         }
       ]

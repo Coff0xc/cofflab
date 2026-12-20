@@ -56,8 +56,8 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [Web / CMS (658)](categories/web.md)
 - [AI / LLM (185)](categories/ai.md)
-- [Network & Security (578)](categories/net.md)
-- [Runtime / Framework / Browser (696)](categories/runtime.md)
+- [Network & Security (581)](categories/net.md)
+- [Runtime / Framework / Browser (704)](categories/runtime.md)
 - [Database (62)](categories/db.md)
 - [OS / System / DevOps (198)](categories/os.md)
 <!-- categories:end -->
@@ -917,7 +917,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 | MCPJam inspector | 3.1 9.8 (GHSA) | @mcpjam/inspector <= 1.4.2 | 1.4.3 |
 | [CVE-2026-79724](entries/2026/070000/CVE-2026-79724) 📄 | IBM Langflow OSS | 3.1 9.8 (IBM) | Langflow OSS 1.0.0 through 1.11.5 | 1.11.6 |
 
-### Network & Security (578)
+### Network & Security (581)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1499,8 +1499,11 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-155968](entries/2026/150000/CVE-2026-155968) 📄 | DrayTek Vigor2960 | 3.1 9.1 (GHSA) | Vigor2960 1.5.1.6 | 1.5.1.7 |
 | [CVE-2026-155969](entries/2026/150000/CVE-2026-155969) 📄 | DrayTek Vigor2960 | 3.1 9.9 (GHSA) | Vigor2960 1.5.1.6 | 1.5.1.7 |
 | [CVE-2026-155970](entries/2026/150000/CVE-2026-155970) 📄 | MitraStar GPT-2741GNAC | 3.1 9.9 (GHSA) | GPT-2741GNAC ES_g8.10_110WVI0b47 | 無修復版 |
+| [CVE-2026-156215](entries/2026/150000/CVE-2026-156215) 📄 | D-Link DIR-1260 | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | DIR-1260 firmware 4.5.0 / 4.5.1 / 4.5.2 |  |
+| [CVE-2026-156216](entries/2026/150000/CVE-2026-156216) 📄 | D-Link DAP-2310 | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | DAP-2310 firmware 1.00_o772 |  |
+| [CVE-2026-156232](entries/2026/150000/CVE-2026-156232) 📄 | TOTOLINK A3700R | 4.0 9.3 (VulDB); 3.1 9.8 (VulDB) | A3700R firmware 6322 (V9.1.2u.6322) |  |
 
-### Runtime / Framework / Browser (696)
+### Runtime / Framework / Browser (704)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2200,6 +2203,14 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-w44c-94mp-p7m6](entries/ghsa/GHSA-w44c-94mp-p7m6) 🦠 📄 | cdigits (npm) | unknown | cdigits = 1.0.0 | 無修復版 |
 | [GHSA-wvx9-rmrr-7vm4](entries/ghsa/GHSA-wvx9-rmrr-7vm4) 🦠 📄 | phoenix-webpack-aemsync (npm) | unknown | phoenix-webpack-aemsync = 1.0.0 | 無修復版 |
 | [GHSA-xgp9-hw76-2m3p](entries/ghsa/GHSA-xgp9-hw76-2m3p) 🦠 📄 | tlife-ui-components (npm) | unknown | tlife-ui-components = 1.0.0 | 無修復版 |
+| [GHSA-5fww-93r8-xw8f](entries/ghsa/GHSA-5fww-93r8-xw8f) 🦠 📄 | digits-common-lib (npm) | unknown | digits-common-lib = 1.0.0 | 無修復版 |
+| [GHSA-5x3f-wfm5-m2cq](entries/ghsa/GHSA-5x3f-wfm5-m2cq) 🦠 📄 | pyhrev220 (PyPI) | unknown | pyhrev220 = 1.0.0 | 無修復版 |
+| [GHSA-63fw-23v4-2v53](entries/ghsa/GHSA-63fw-23v4-2v53) 🦠 📄 | daas-common (npm) | unknown | daas-common = 1.0.0 | 無修復版 |
+| [GHSA-94rh-75v2-v24h](entries/ghsa/GHSA-94rh-75v2-v24h) 🦠 📄 | digits-desktop (npm) | unknown | digits-desktop = 1.0.0 | 無修復版 |
+| [GHSA-c2wq-582m-v2q5](entries/ghsa/GHSA-c2wq-582m-v2q5) 🦠 📄 | digits-telemetry (npm) | unknown | digits-telemetry = 1.0.0 | 無修復版 |
+| [GHSA-g9jx-33g8-rc55](entries/ghsa/GHSA-g9jx-33g8-rc55) 🦠 📄 | pyhrev221 (PyPI) | unknown | pyhrev221 = 1.0.0 | 無修復版 |
+| [GHSA-v2jp-j5vr-vwgf](entries/ghsa/GHSA-v2jp-j5vr-vwgf) 🦠 📄 | digits-shared (npm) | unknown | digits-shared = 1.0.0 | 無修復版 |
+| [GHSA-x3mc-9227-4x65](entries/ghsa/GHSA-x3mc-9227-4x65) 🦠 📄 | digits-electron-common (npm) | unknown | digits-electron-common = 1.0.0 | 無修復版 |
 
 ### Database (62)
 

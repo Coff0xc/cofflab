@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（696）
+# 運行環境 / 框架 / 瀏覽器（704）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (696)
+### 運行環境 / 框架 / 瀏覽器 (704)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -702,3 +702,11 @@
 | [GHSA-w44c-94mp-p7m6](../entries/ghsa/GHSA-w44c-94mp-p7m6) 🦠 📄 | cdigits (npm) | unknown | cdigits = 1.0.0 | 無修復版 |
 | [GHSA-wvx9-rmrr-7vm4](../entries/ghsa/GHSA-wvx9-rmrr-7vm4) 🦠 📄 | phoenix-webpack-aemsync (npm) | unknown | phoenix-webpack-aemsync = 1.0.0 | 無修復版 |
 | [GHSA-xgp9-hw76-2m3p](../entries/ghsa/GHSA-xgp9-hw76-2m3p) 🦠 📄 | tlife-ui-components (npm) | unknown | tlife-ui-components = 1.0.0 | 無修復版 |
+| [GHSA-5fww-93r8-xw8f](../entries/ghsa/GHSA-5fww-93r8-xw8f) 🦠 📄 | digits-common-lib (npm) | unknown | digits-common-lib = 1.0.0 | 無修復版 |
+| [GHSA-5x3f-wfm5-m2cq](../entries/ghsa/GHSA-5x3f-wfm5-m2cq) 🦠 📄 | pyhrev220 (PyPI) | unknown | pyhrev220 = 1.0.0 | 無修復版 |
+| [GHSA-63fw-23v4-2v53](../entries/ghsa/GHSA-63fw-23v4-2v53) 🦠 📄 | daas-common (npm) | unknown | daas-common = 1.0.0 | 無修復版 |
+| [GHSA-94rh-75v2-v24h](../entries/ghsa/GHSA-94rh-75v2-v24h) 🦠 📄 | digits-desktop (npm) | unknown | digits-desktop = 1.0.0 | 無修復版 |
+| [GHSA-c2wq-582m-v2q5](../entries/ghsa/GHSA-c2wq-582m-v2q5) 🦠 📄 | digits-telemetry (npm) | unknown | digits-telemetry = 1.0.0 | 無修復版 |
+| [GHSA-g9jx-33g8-rc55](../entries/ghsa/GHSA-g9jx-33g8-rc55) 🦠 📄 | pyhrev221 (PyPI) | unknown | pyhrev221 = 1.0.0 | 無修復版 |
+| [GHSA-v2jp-j5vr-vwgf](../entries/ghsa/GHSA-v2jp-j5vr-vwgf) 🦠 📄 | digits-shared (npm) | unknown | digits-shared = 1.0.0 | 無修復版 |
+| [GHSA-x3mc-9227-4x65](../entries/ghsa/GHSA-x3mc-9227-4x65) 🦠 📄 | digits-electron-common (npm) | unknown | digits-electron-common = 1.0.0 | 無修復版 |
