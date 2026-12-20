@@ -16,6 +16,49 @@ demonstrated: []
 public_rce: false
 notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：裝有或運行此包的電腦應視為完全淪陷，機上所有密鑰應自另一台電腦立即輪換並移除此包。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-16: Partial; Advisory snapshot matches meta/README: npm socketon with all 42 listed versions identical and in the same order, CWE-506, no patched version. Static check only; no package code was executed."
 collected: '2026-12-15'
+purl:
+- pkg:npm/socketon@0.30.6
+- pkg:npm/socketon@0.30.7
+- pkg:npm/socketon@0.31.0
+- pkg:npm/socketon@1.31.2-rc
+- pkg:npm/socketon@1.6.4
+- pkg:npm/socketon@1.6.5
+- pkg:npm/socketon@1.7.0
+- pkg:npm/socketon@1.7.1
+- pkg:npm/socketon@1.7.3
+- pkg:npm/socketon@1.7.4
+- pkg:npm/socketon@1.7.5
+- pkg:npm/socketon@1.7.6
+- pkg:npm/socketon@1.7.7
+- pkg:npm/socketon@1.7.8
+- pkg:npm/socketon@1.7.9
+- pkg:npm/socketon@1.8.0
+- pkg:npm/socketon@1.8.1
+- pkg:npm/socketon@1.8.2
+- pkg:npm/socketon@1.8.3
+- pkg:npm/socketon@1.8.4
+- pkg:npm/socketon@1.8.5
+- pkg:npm/socketon@1.8.6
+- pkg:npm/socketon@1.8.7
+- pkg:npm/socketon@1.8.9
+- pkg:npm/socketon@1.8.10
+- pkg:npm/socketon@1.8.11
+- pkg:npm/socketon@1.8.12
+- pkg:npm/socketon@1.8.13
+- pkg:npm/socketon@1.8.14
+- pkg:npm/socketon@1.8.15
+- pkg:npm/socketon@1.8.16
+- pkg:npm/socketon@1.8.17
+- pkg:npm/socketon@1.8.20
+- pkg:npm/socketon@1.8.22
+- pkg:npm/socketon@1.8.23
+- pkg:npm/socketon@1.8.24
+- pkg:npm/socketon@1.8.25
+- pkg:npm/socketon@1.8.26
+- pkg:npm/socketon@1.8.27
+- pkg:npm/socketon@1.8.28
+- pkg:npm/socketon@1.8.29
+- pkg:npm/socketon@1.8.32
 sources:
 - id: ghsa-advisory
   path: sources/ghsa-advisory

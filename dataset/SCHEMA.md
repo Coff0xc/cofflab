@@ -14,8 +14,8 @@ are in `METHODOLOGY.md`; this file defines the data.
 - `catalog.slim.json` (repository root): query-only slim index, one
   record per entry with only the filter/locate fields (`id`,
   `product` (English), `score_max`, `cvss_version`, `category`,
-  `kev`, `in_the_wild`, `malware`, `code_available`, `repro`,
-  `path`, `collected`), same order as `catalog.json`. Derived from
+  `kev`, `in_the_wild`, `malware`, `purl`, `code_available`,
+  `repro`, `path`, `collected`), same order as `catalog.json`. Derived from
   the same records on every run; the full catalog stays canonical.
   `score_max` / `cvss_version` name the highest CVSS score on the
   entry (ties break toward the newer CVSS version) and are null when
@@ -69,6 +69,7 @@ is collected and changes only when a later round updates the entry
 | collected | string (date, UTC) | date the entry was collected | meta.yaml `collected` | never |
 | path | string | repository-relative entry directory (for example `entries/2026/150000/CVE-2026-154269`); consumers must use this instead of reconstructing the shard layout | derived from `id` | never |
 | mitigation | object {patch, workaround, detection} or null | curated mitigation guidance, passed through verbatim from meta.yaml; each subfield is a string or null; null when the entry carries no mitigation block — never synthesized | meta.yaml `mitigation` | when mitigation is curated or revised |
+| purl | list of string or null | package-url identifiers for malicious-package entries, one per recorded malicious version (a single versionless purl when `affected` records a range); null when none — never guessed | meta.yaml `purl` | at intake; backfilled 2026-12-21 |
 | updated | string (date, UTC) or null | date of the last git commit touching the entry directory; catalog-only sync commits do not move it. Falls back to `collected` when git history has no commit for the directory (for example a shallow clone) | git history; meta.yaml `collected` fallback | every regeneration |
 | timeline | object | structured threat-tracking dates (see Timeline); every subfield is a date or null | see Timeline | every regeneration |
 | sources | list of {id, upstream, license} | collected sources; each is pinned in the entry directory (40-character commit, or content_sha256 for non-git sources); licenses are listed in NOTICE | SOURCE.yaml | when a source is added |

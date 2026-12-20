@@ -16,6 +16,8 @@ demonstrated: []
 public_rce: false
 notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector 經 OpenSSF malicious-packages，MAL-2026-22117）載明：此 WhatsApp 用戶端函式庫分支改動 prepareWAMessageMedia，呼叫者未傳 annotations 時自動附加預設註解區塊，內含寫死的 WhatsApp 頻道 JID 120363409319048629@newsletter、嵌入音樂識別碼與指向 swiper.my.id 的 artistAttribution 連結，預設啟用並隨每則媒體訊息以安裝者已認證工作階段送出，收件者會收到作者選定的推廣內容且歸於安裝者帳號，README 未載明此行為，須傳入自訂 annotations 才能抑制；通告稱未讀取憑證、環境變數或檔案系統內容，亦未向作者控制的端點送資料；影響 @zeusync/baileys = 0.0.4，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-20：通告快照核對吻合（type=malware、CWE-506、@zeusync/baileys = 0.0.4、無修復版），判 Partial；惡意包未執行。"
 collected: '2026-12-20'
+purl:
+- pkg:npm/%40zeusync/baileys@0.0.4
 sources:
 - id: ghsa-advisory
   path: sources/ghsa-advisory

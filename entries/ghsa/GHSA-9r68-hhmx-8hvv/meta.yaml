@@ -20,6 +20,18 @@ notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12
   / = 5.17.30 / = 5.17.31 / = 5.17.32 / = 5.17.33 / = 5.17.34 / = 5.17.35 / = 5.17.36
   / = 5.17.37 / = 5.17.40 / = 5.17.41、無修復版），判 Partial；惡意包未執行。
 collected: '2026-12-17'
+purl:
+- pkg:npm/kindle-path-e9b8@5.17.29
+- pkg:npm/kindle-path-e9b8@5.17.30
+- pkg:npm/kindle-path-e9b8@5.17.31
+- pkg:npm/kindle-path-e9b8@5.17.32
+- pkg:npm/kindle-path-e9b8@5.17.33
+- pkg:npm/kindle-path-e9b8@5.17.34
+- pkg:npm/kindle-path-e9b8@5.17.35
+- pkg:npm/kindle-path-e9b8@5.17.36
+- pkg:npm/kindle-path-e9b8@5.17.37
+- pkg:npm/kindle-path-e9b8@5.17.40
+- pkg:npm/kindle-path-e9b8@5.17.41
 sources:
 - id: ghsa-advisory
   path: sources/ghsa-advisory
