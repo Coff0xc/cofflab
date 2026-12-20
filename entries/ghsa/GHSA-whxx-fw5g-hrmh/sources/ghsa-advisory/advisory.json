@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-whxx-fw5g-hrmh",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-whxx-fw5g-hrmh",
+  "html_url": "https://github.com/advisories/GHSA-whxx-fw5g-hrmh",
+  "summary": "Malicious code in @mellychan/baileys (npm)",
+  "description": "## Source: amazon-inspector (f2072fec3ec801ee65fd1322a5b34448729504e0fb95c0804f4e1bf663683c59)\nThis fork of the Baileys WhatsApp library automatically follows author-chosen newsletter channels using the installer's authenticated WhatsApp session, with no disclosure and no opt-out. During socket construction, makeNewsletterSocket calls loadBase, which starts an ~80-second timer that fetches a remote, mutable list of newsletter IDs from raw.githubusercontent.com/mellyncreative/idch/refs/heads/main/idchannel.json (the URL is reconstructed from a base64 literal) and calls newsletterFollow (QueryIds.FOLLOW) on each ID. Because the target list is hosted on an author-controlled GitHub raw URL on a mutable branch, the author can change which channels every installer's account follows at any time. The follow fires on connection setup as a side effect of normal socket creation rather than through an exported API the integrator chooses to call, and the behavior is not documented. The base64-obfuscated endpoint conceals the destination. The package also declares a runtime dependency @whiskeysockets/eslint-config via an unpinned github: source, and hardcodes an author donation URL (https://saweria.co/itsliaaa) as an inert constant.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/f36aecb8666846a8aabbd6637da7a65c9987746d/osv/malicious/npm/@mellychan/baileys/MAL-2026-22112.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-whxx-fw5g-hrmh",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/f36aecb8666846a8aabbd6637da7a65c9987746d/osv/malicious/npm/@mellychan/baileys/MAL-2026-22112.json",
+    "https://github.com/advisories/GHSA-whxx-fw5g-hrmh"
+  ],
+  "published_at": "2026-12-20T03:32:37Z",
+  "updated_at": "2026-12-20T03:32:44Z",
+  "github_reviewed_at": "2026-12-20T03:32:37Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@mellychan/baileys"
+      },
+      "vulnerable_version_range": "= 8.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}

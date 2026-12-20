@@ -1,0 +1,21 @@
+id: GHSA-whxx-fw5g-hrmh
+category: runtime
+aliases: []
+product: '@mellychan/baileys (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@mellychan/baileys = 8.0.0'
+fixed: 無修復版
+advisory:
+- name: GHSA-whxx-fw5g-hrmh
+  url: https://github.com/advisories/GHSA-whxx-fw5g-hrmh
+  published: '2026-12-20'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: "惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector 經 OpenSSF malicious-packages，MAL-2026-22112）載明：此 WhatsApp Baileys 函式庫分支在 socket 建立時啟動約 80 秒計時器，向作者掌控且可變的 GitHub raw 位址取得 newsletter 頻道清單（位址以 base64 字面值重組混淆），再以安裝者已認證的 WhatsApp 帳號逐一追蹤清單中的頻道，作者可隨時更改清單；此行為是正常建立 socket 的副作用而非整合者主動呼叫的 API，文件未載明、無退出方式；package 另以未釘 commit 的 github: 來源宣告 @whiskeysockets/eslint-config 執行期依賴；影響 @mellychan/baileys = 8.0.0，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-20：通告快照核對吻合（type=malware、CWE-506、@mellychan/baileys = 8.0.0、無修復版），判 Partial；惡意包未執行。"
+collected: '2026-12-20'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
