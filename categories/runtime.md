@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (704)
+# Runtime / Framework / Browser (720)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (704)
+### Runtime / Framework / Browser (720)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -710,3 +710,19 @@
 | [GHSA-g9jx-33g8-rc55](../entries/ghsa/GHSA-g9jx-33g8-rc55) 🦠 📄 | pyhrev221 (PyPI) | unknown | pyhrev221 = 1.0.0 | 無修復版 |
 | [GHSA-v2jp-j5vr-vwgf](../entries/ghsa/GHSA-v2jp-j5vr-vwgf) 🦠 📄 | digits-shared (npm) | unknown | digits-shared = 1.0.0 | 無修復版 |
 | [GHSA-x3mc-9227-4x65](../entries/ghsa/GHSA-x3mc-9227-4x65) 🦠 📄 | digits-electron-common (npm) | unknown | digits-electron-common = 1.0.0 | 無修復版 |
+| [GHSA-4qfc-vw8p-m759](../entries/ghsa/GHSA-4qfc-vw8p-m759) 🦠 📄 | daaswebclient-common (npm) | unknown | daaswebclient-common = 1.0.0 | 無修復版 |
+| [GHSA-67p2-hxq7-7g4j](../entries/ghsa/GHSA-67p2-hxq7-7g4j) 🦠 📄 | tmo-ui (npm) | unknown | tmo-ui = 1.0.0 | 無修復版 |
+| [GHSA-67px-xqg7-7v84](../entries/ghsa/GHSA-67px-xqg7-7v84) 🦠 📄 | digits-ui (npm) | unknown | digits-ui = 1.0.0 | 無修復版 |
+| [GHSA-6r74-8jf3-hc6r](../entries/ghsa/GHSA-6r74-8jf3-hc6r) 🦠 📄 | phoenix-commons (npm) | unknown | phoenix-commons = 1.0.0 | 無修復版 |
+| [GHSA-7574-8w8q-54q2](../entries/ghsa/GHSA-7574-8w8q-54q2) 🦠 📄 | digits-store (npm) | unknown | digits-store = 1.0.0 | 無修復版 |
+| [GHSA-7qwm-f4fq-vw59](../entries/ghsa/GHSA-7qwm-f4fq-vw59) 🦠 📄 | ngp-ui-components (npm) | unknown | ngp-ui-components = 1.0.0 | 無修復版 |
+| [GHSA-825j-3r8x-h65v](../entries/ghsa/GHSA-825j-3r8x-h65v) 🦠 📄 | digits-types (npm) | unknown | digits-types = 1.0.0 | 無修復版 |
+| [GHSA-837v-qmhq-c88q](../entries/ghsa/GHSA-837v-qmhq-c88q) 🦠 📄 | tmobile-shared-ui (npm) | unknown | tmobile-shared-ui = 1.0.0 | 無修復版 |
+| [GHSA-897c-34gc-xvhp](../entries/ghsa/GHSA-897c-34gc-xvhp) 🦠 📄 | digits-ipc (npm) | unknown | digits-ipc = 1.0.0 | 無修復版 |
+| [GHSA-99cp-7ghc-g9mv](../entries/ghsa/GHSA-99cp-7ghc-g9mv) 🦠 📄 | cdigits-common (npm) | unknown | cdigits-common = 1.0.0 | 無修復版 |
+| [GHSA-m2ch-wxqw-jh4x](../entries/ghsa/GHSA-m2ch-wxqw-jh4x) 🦠 📄 | phoenix-metro-upper-funnel (npm) | unknown | phoenix-metro-upper-funnel = 1.0.0 | 無修復版 |
+| [GHSA-m6j7-9pww-6fc9](../entries/ghsa/GHSA-m6j7-9pww-6fc9) 🦠 📄 | digits-auth (npm) | unknown | digits-auth = 1.0.0 | 無修復版 |
+| [GHSA-prxq-8xrv-m944](../entries/ghsa/GHSA-prxq-8xrv-m944) 🦠 📄 | digits-api (npm) | unknown | digits-api = 1.0.0 | 無修復版 |
+| [GHSA-v63x-v996-q473](../entries/ghsa/GHSA-v63x-v996-q473) 🦠 📄 | ngp-auth-client (npm) | unknown | ngp-auth-client = 1.0.0 | 無修復版 |
+| [GHSA-w565-vcmp-jc66](../entries/ghsa/GHSA-w565-vcmp-jc66) 🦠 📄 | f9d6-probe-depurl2 (npm) | unknown | f9d6-probe-depurl2 = 1.0.0 | 無修復版 |
+| [GHSA-x2f8-2fvp-pff8](../entries/ghsa/GHSA-x2f8-2fvp-pff8) 🦠 📄 | f9d6-probe-depurl (npm) | unknown | f9d6-probe-depurl = 1.0.0 | 無修復版 |
