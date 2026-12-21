@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-67px-xqg7-7v84",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-67px-xqg7-7v84",
+  "html_url": "https://github.com/advisories/GHSA-67px-xqg7-7v84",
+  "summary": "Malicious code in digits-ui (npm)",
+  "description": "## Source: amazon-inspector (d623b68e412a9c75e74ca27b582a4cc8fd7f621c58b8a9ebbc9a81f08fa866b1)\npackage.json (line 7) declares dependency `f9d6-inner` with the source `https://paste.rs/O4fYb` instead of a registry version range. npm fetches and installs whatever bytes that anonymous, mutable paste returns, running any lifecycle scripts contained within it, with no pinning and no integrity check. The paste host is unrelated to any registry, project repository, or publisher, and its content can change at any time after publication. The shipped index.js is a one-line stub that re-exports this dependency, so the manifest entry is effectively the entire surface of the package: installing it drops and runs code from an attacker-controllable host on the installer's machine.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/digits-ui/MAL-2026-22165.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-67px-xqg7-7v84",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/digits-ui/MAL-2026-22165.json",
+    "https://github.com/advisories/GHSA-67px-xqg7-7v84"
+  ],
+  "published_at": "2026-12-21T00:30:30Z",
+  "updated_at": "2026-12-21T00:30:32Z",
+  "github_reviewed_at": "2026-12-21T00:30:30Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "digits-ui"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
