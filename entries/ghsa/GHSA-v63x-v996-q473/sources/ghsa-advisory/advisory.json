@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-v63x-v996-q473",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-v63x-v996-q473",
+  "html_url": "https://github.com/advisories/GHSA-v63x-v996-q473",
+  "summary": "Malicious code in ngp-auth-client (npm)",
+  "description": "## Source: amazon-inspector (452e5df13b33cf9456e04bad6c2fb987a974c821c6ac99e11ede49d2e667e242)\npackage.json line 7 declares the dependency `f9d6-inner` with its source set to a raw paste-site URL (https://paste.rs/O4fYb) instead of a registry version range. On `npm install`, npm fetches and installs whatever bytes that mutable, anonymous URL returns, running any lifecycle scripts contained in the fetched package, with no version pin and no integrity check. index.js consists of `module.exports = require(\"f9d6-inner\")`, so the package's only substantive effect is to pull in and re-export whatever the paste currently serves. The paste host is unrelated to the dependency or any publisher and its contents can change at any time, making the installed code fully controllable by whoever owns the paste. The package describes itself only as 'Shared helpers'.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/ngp-auth-client/MAL-2026-22166.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-v63x-v996-q473",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/ngp-auth-client/MAL-2026-22166.json",
+    "https://github.com/advisories/GHSA-v63x-v996-q473"
+  ],
+  "published_at": "2026-12-21T00:30:30Z",
+  "updated_at": "2026-12-21T00:30:38Z",
+  "github_reviewed_at": "2026-12-21T00:30:30Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "ngp-auth-client"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
