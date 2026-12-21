@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-7qwm-f4fq-vw59",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-7qwm-f4fq-vw59",
+  "html_url": "https://github.com/advisories/GHSA-7qwm-f4fq-vw59",
+  "summary": "Malicious code in ngp-ui-components (npm)",
+  "description": "## Source: amazon-inspector (61208b78ddc355dee27193bd9bff43efeed904e05cb1561aeffa2110b55ce3fb)\npackage.json line 7 declares the package's sole dependency as \"f9d6-inner\": \"https://paste.rs/O4fYb\" — a raw paste-site URL rather than a registry version range. On `npm install`, npm fetches and installs whatever bytes that mutable, unpinned, integrity-unchecked URL returns, including any lifecycle scripts contained in it. The shipped code is a single-line stub, index.js containing only `module.exports = require(\"f9d6-inner\")`, which loads that remotely sourced content at require time. The package provides no functionality matching its declared purpose of shared UI helpers; the manifest entry is effectively its entire surface, and the content served from the paste URL can be changed at any time without republishing the package.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/ngp-ui-components/MAL-2026-22167.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-7qwm-f4fq-vw59",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/ngp-ui-components/MAL-2026-22167.json",
+    "https://github.com/advisories/GHSA-7qwm-f4fq-vw59"
+  ],
+  "published_at": "2026-12-21T00:30:31Z",
+  "updated_at": "2026-12-21T00:30:33Z",
+  "github_reviewed_at": "2026-12-21T00:30:31Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "ngp-ui-components"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
