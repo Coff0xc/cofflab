@@ -1,0 +1,39 @@
+id: GHSA-mq87-mqhw-432c
+category: runtime
+aliases: []
+product: '@silonxx/velo-dep-test (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@silonxx/velo-dep-test = 1.0.0/1.0.1/1.0.2/1.0.3/1.0.4/1.0.5/1.0.9/1.0.10/1.0.11/1.0.12/1.0.13/1.0.15/1.0.16'
+fixed: 無修復版
+advisory:
+- name: GHSA-mq87-mqhw-432c
+  url: https://github.com/advisories/GHSA-mq87-mqhw-432c
+  published: '2026-12-21'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告載明：package.json
+  唯一依賴 s82sym 指向匿名 Cloudflare Workers 主機的 HTTP tarball URL，npm install 會抓取該主機回傳的任意內容並執行其中生命週期腳本，無版本釘選、無完整性校驗；套件本體僅為
+  require 該遠端內容的 stub。來源 amazon-inspector 經 OpenSSF，MAL-2026-22172；通告無修復版本。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。 Repro 2026-12-21：通告快照核對吻合（type=malware、CWE-506、@silonxx/velo-dep-test
+  13 個版本、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-21'
+purl:
+- pkg:npm/%40silonxx/velo-dep-test@1.0.0
+- pkg:npm/%40silonxx/velo-dep-test@1.0.1
+- pkg:npm/%40silonxx/velo-dep-test@1.0.2
+- pkg:npm/%40silonxx/velo-dep-test@1.0.3
+- pkg:npm/%40silonxx/velo-dep-test@1.0.4
+- pkg:npm/%40silonxx/velo-dep-test@1.0.5
+- pkg:npm/%40silonxx/velo-dep-test@1.0.9
+- pkg:npm/%40silonxx/velo-dep-test@1.0.10
+- pkg:npm/%40silonxx/velo-dep-test@1.0.11
+- pkg:npm/%40silonxx/velo-dep-test@1.0.12
+- pkg:npm/%40silonxx/velo-dep-test@1.0.13
+- pkg:npm/%40silonxx/velo-dep-test@1.0.15
+- pkg:npm/%40silonxx/velo-dep-test@1.0.16
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
