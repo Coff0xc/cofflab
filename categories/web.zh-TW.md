@@ -1,8 +1,8 @@
-# Web / CMS（661）
+# Web / CMS（664）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (661)
+### Web / CMS (664)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -667,3 +667,6 @@
 | [CVE-2025-32432](../entries/2025/030000/CVE-2025-32432) 🔥 📄 | Craft CMS | 3.1 10.0 (GHSA) | craftcms/cms >= 3.0.0-RC1, <= 3.9.14; >= 4.0.0-RC1, <= 4.14.14; >= 5.0.0-RC1, <= 5.6.16 | 3.9.15 / 4.14.15 / 5.6.17 |
 | [CVE-2026-156441](../entries/2026/150000/CVE-2026-156441) 🔥 📄 | Quantum CatDV Server | 3.1 9.1 (MITRE CNA) | Quantum CatDV Server < 10.8.1 | 10.8.1 |
 | [CVE-2026-156442](../entries/2026/150000/CVE-2026-156442) 🔥 📄 | Quantum CatDV Server | 3.1 7.7 (MITRE CNA) | Quantum CatDV Server < 10.8.1 | 10.8.1 |
+| [CVE-2026-5430](../entries/2026/000000/CVE-2026-5430) 🔥 📄 | WSO2 API Manager and related products | 3.1 10.0 (WSO2) | WSO2 API Manager 4.1.0–<4.1.0.257、4.2.0–<4.2.0.197、4.3.0–<4.3.0.108、4.4.0–<4.4.0.72、4.5.0–<4.5.0.57、4.6.0–<4.6.0.21；API Control Plane／Traffic Manager／Universal Gateway 同期版本（見通告） | 依產品與分支之 WSO2-2026-5328 修復更新層級（如 API Manager 4.5.0.57／4.6.0.21） |
+| [CVE-2026-65660](../entries/2026/060000/CVE-2026-65660) 🔥 📄 | Microsoft SharePoint Server | 3.1 8.8 (Microsoft) | SharePoint Enterprise Server 2016 < 16.0.5565.1001、SharePoint Server 2019 < 16.0.10417.20198、SharePoint Server Subscription Edition < 16.0.19725.20522 | 16.0.5565.1001（2016）／16.0.10417.20198（2019）／16.0.19725.20522（Subscription Edition） |
+| [CVE-2026-71362](../entries/2026/070000/CVE-2026-71362) 🔥 📄 | Adobe Commerce／Magento Open Source | 3.1 9.1 (Adobe) | Adobe Commerce ≤2.4.9-2026-jul 等 -2026-jul 隔離修補層級之前；Commerce B2B ≤1.5.3-2026-jul；Magento Open Source ≤2.4.9-2026-jul（見 APSB26-92） | -2026-aug 隔離修補層級（APSB26-92） |

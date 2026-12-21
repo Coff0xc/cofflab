@@ -54,17 +54,17 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (661)](categories/web.md)
+- [Web / CMS (664)](categories/web.md)
 - [AI / LLM (185)](categories/ai.md)
-- [Network & Security (582)](categories/net.md)
+- [Network & Security (584)](categories/net.md)
 - [Runtime / Framework / Browser (722)](categories/runtime.md)
 - [Database (62)](categories/db.md)
-- [OS / System / DevOps (200)](categories/os.md)
+- [OS / System / DevOps (201)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (661)
+### Web / CMS (664)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -729,6 +729,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2025-32432](entries/2025/030000/CVE-2025-32432) 🔥 📄 | Craft CMS | 3.1 10.0 (GHSA) | craftcms/cms >= 3.0.0-RC1, <= 3.9.14; >= 4.0.0-RC1, <= 4.14.14; >= 5.0.0-RC1, <= 5.6.16 | 3.9.15 / 4.14.15 / 5.6.17 |
 | [CVE-2026-156441](entries/2026/150000/CVE-2026-156441) 🔥 📄 | Quantum CatDV Server | 3.1 9.1 (MITRE CNA) | Quantum CatDV Server < 10.8.1 | 10.8.1 |
 | [CVE-2026-156442](entries/2026/150000/CVE-2026-156442) 🔥 📄 | Quantum CatDV Server | 3.1 7.7 (MITRE CNA) | Quantum CatDV Server < 10.8.1 | 10.8.1 |
+| [CVE-2026-5430](entries/2026/000000/CVE-2026-5430) 🔥 📄 | WSO2 API Manager and related products | 3.1 10.0 (WSO2) | WSO2 API Manager 4.1.0–<4.1.0.257、4.2.0–<4.2.0.197、4.3.0–<4.3.0.108、4.4.0–<4.4.0.72、4.5.0–<4.5.0.57、4.6.0–<4.6.0.21；API Control Plane／Traffic Manager／Universal Gateway 同期版本（見通告） | 依產品與分支之 WSO2-2026-5328 修復更新層級（如 API Manager 4.5.0.57／4.6.0.21） |
+| [CVE-2026-65660](entries/2026/060000/CVE-2026-65660) 🔥 📄 | Microsoft SharePoint Server | 3.1 8.8 (Microsoft) | SharePoint Enterprise Server 2016 < 16.0.5565.1001、SharePoint Server 2019 < 16.0.10417.20198、SharePoint Server Subscription Edition < 16.0.19725.20522 | 16.0.5565.1001（2016）／16.0.10417.20198（2019）／16.0.19725.20522（Subscription Edition） |
+| [CVE-2026-71362](entries/2026/070000/CVE-2026-71362) 🔥 📄 | Adobe Commerce／Magento Open Source | 3.1 9.1 (Adobe) | Adobe Commerce ≤2.4.9-2026-jul 等 -2026-jul 隔離修補層級之前；Commerce B2B ≤1.5.3-2026-jul；Magento Open Source ≤2.4.9-2026-jul（見 APSB26-92） | -2026-aug 隔離修補層級（APSB26-92） |
 
 ### AI / LLM (185)
 
@@ -920,7 +923,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 | MCPJam inspector | 3.1 9.8 (GHSA) | @mcpjam/inspector <= 1.4.2 | 1.4.3 |
 | [CVE-2026-79724](entries/2026/070000/CVE-2026-79724) 📄 | IBM Langflow OSS | 3.1 9.8 (IBM) | Langflow OSS 1.0.0 through 1.11.5 | 1.11.6 |
 
-### Network & Security (582)
+### Network & Security (584)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1506,6 +1509,8 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-156216](entries/2026/150000/CVE-2026-156216) 📄 | D-Link DAP-2310 | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | DAP-2310 firmware 1.00_o772 |  |
 | [CVE-2026-156232](entries/2026/150000/CVE-2026-156232) 📄 | TOTOLINK A3700R | 4.0 9.3 (VulDB); 3.1 9.8 (VulDB) | A3700R firmware 6322 (V9.1.2u.6322) |  |
 | [CVE-2026-86036](entries/2026/080000/CVE-2026-86036) 📄 | WeeChat relay | 3.1 10.0 (GHSA) | WeeChat 4.3.0 - 4.9.3 | 4.9.4 |
+| [CVE-2026-67279](entries/2026/060000/CVE-2026-67279) 🔥 📄 | MikroTik RouterOS | 4.0 6.9 (CERT-PL) | RouterOS 6.0.0–<6.49.21、7.0.0–<7.23.4、7.24–<7.24.2 | 6.49.21（Long-term）／7.23.4（Long-term）／7.24.2（Stable） |
+| [CVE-2026-76504](entries/2026/070000/CVE-2026-76504) 🔥 📄 | Cisco Catalyst SD-WAN Manager | 3.1 9.8 (Cisco) | Cisco Catalyst SD-WAN Manager 20.9.x < 20.9.10.1、20.12.x < 20.12.8.2、20.15.x < 20.15.6.1、20.18.x < 20.18.4.1、26.1.x < 26.1.2.1、26.2 < 26.2.1 | 20.9.10.1／20.12.8.2／20.15.6.1／20.18.4.1／26.1.2.1／26.2.1 |
 
 ### Runtime / Framework / Browser (722)
 
@@ -2301,7 +2306,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### OS / System / DevOps (200)
+### OS / System / DevOps (201)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2505,6 +2510,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2025-48572](entries/2025/040000/CVE-2025-48572) 🔥 📄 | Android Framework | 3.1 7.8 (GHSA) | Android 13, 14, 15, 16 (security patch level before 2025-12-01) | security patch level 2025-12-01 |
 | [CVE-2026-91975](entries/2026/090000/CVE-2026-91975) 📄 | Xen Orchestra Appliance xoa-updater | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | xoa-updater before 0.53.0 (Xen Orchestra Appliance before 6.10.0) | 0.53.0 |
 | [CVE-2026-91976](entries/2026/090000/CVE-2026-91976) 📄 | Xen Orchestra xo-server-auth-ldap | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | xo-server-auth-ldap <= 0.10.12 | 0.10.14 |
+| [CVE-2026-86950](entries/2026/080000/CVE-2026-86950) 🔥 📄 | Apple iOS／iPadOS／macOS（CoreGraphics） | 3.1 8.8 (CISA-ADP) | iOS／iPadOS < 18.7.11 及 < 26.7.1、macOS Sequoia < 15.8.1、macOS Tahoe < 26.7.1 | iOS／iPadOS 18.7.11／26.7.1、macOS Sequoia 15.8.1、macOS Tahoe 26.7.1 |
 
 
 See each CVE directory for details and references.

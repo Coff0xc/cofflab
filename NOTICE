@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2412 entries, 2503 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2418 entries, 2509 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4421,6 +4421,9 @@ CVE-2026-54121
 CVE-2026-54143
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-f46p-6vf9-64mm
+CVE-2026-5430
+  sources/wso2-advisory         license unknown
+                                https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2026/WSO2-2026-5328/
 CVE-2026-54384
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-gx2r-4x57-mvww
@@ -4712,6 +4715,9 @@ CVE-2026-65578
 CVE-2026-65581
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65581
+CVE-2026-65660
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65660
 CVE-2026-65895
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-65895
@@ -4754,6 +4760,9 @@ CVE-2026-67191
 CVE-2026-67208
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-67279
+  sources/certpl-advisory       license unknown
+                                https://cert.pl/en/posts/2026/09/vulnerabilities-in-mikrotik-routeros-actively-exploited/
 CVE-2026-67547
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4856,6 +4865,9 @@ CVE-2026-71255
 CVE-2026-71271
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71271
+CVE-2026-71362
+  sources/adobe-advisory        license unknown
+                                https://helpx.adobe.com/security/products/magento/apsb26-92.html
 CVE-2026-71470
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71470
@@ -5011,6 +5023,9 @@ CVE-2026-76500
 CVE-2026-76501
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-76501
+CVE-2026-76504
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-webauth-xr8beuuU
 CVE-2026-76519
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-76519
@@ -5429,6 +5444,9 @@ CVE-2026-86848
 CVE-2026-86934
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wwj7-3493-4j3w
+CVE-2026-86950
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/149225
 CVE-2026-87049
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8333-3xcx-hm2p

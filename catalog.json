@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T04:43:07Z",
+  "generated": "2026-12-21T05:46:06Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2412,
+  "entries": 2418,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
     "kev_disclosed_to_added_n": 186,
-    "kev_population": 206,
-    "kev_missing_dates": 20,
-    "wild_reported_to_ingested_median_days": 13,
-    "wild_reported_to_ingested_n": 139,
-    "wild_population": 163,
-    "wild_missing_dates": 24
+    "kev_population": 212,
+    "kev_missing_dates": 26,
+    "wild_reported_to_ingested_median_days": 16,
+    "wild_reported_to_ingested_n": 143,
+    "wild_population": 169,
+    "wild_missing_dates": 26
   },
   "items": [
     {
@@ -42734,6 +42734,191 @@
         {
           "id": "quantum-advisory",
           "upstream": "https://www.quantum.com/en/service-support/security-bulletins/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-5430",
+      "product": {
+        "en": "WSO2 API Manager and related products",
+        "zh-TW": "WSO2 API Manager and related products"
+      },
+      "score": "3.1 10.0 (WSO2)",
+      "affected": "WSO2 API Manager 4.1.0–<4.1.0.257、4.2.0–<4.2.0.197、4.3.0–<4.3.0.108、4.4.0–<4.4.0.72、4.5.0–<4.5.0.57、4.6.0–<4.6.0.21；API Control Plane／Traffic Manager／Universal Gateway 同期版本（見通告）",
+      "fixed": "依產品與分支之 WSO2-2026-5328 修復更新層級（如 API Manager 4.5.0.57／4.6.0.21）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "WSO2"
+        }
+      ],
+      "cwe": [
+        "CWE-347"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-5430",
+      "mitigation": {
+        "patch": "依 WSO2-2026-5328 升級至各產品修復更新層級（如 API Manager 4.5.0.57／4.6.0.21、API Control Plane 4.5.0.58／4.6.0.22）。",
+        "workaround": "未升級前將管理與 Publisher REST 端點限制於可信網路，勿暴露於網際網路。",
+        "detection": "稽核管理 API 存取紀錄中異常主體宣稱與未知管理員活動，輪換管理員憑證與簽署金鑰；無公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-24",
+        "kev_due": "2026-09-27",
+        "wild_first_reported": "2026-08-06",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "wso2-advisory",
+          "upstream": "https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2026/WSO2-2026-5328/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-65660",
+      "product": {
+        "en": "Microsoft SharePoint Server",
+        "zh-TW": "Microsoft SharePoint Server"
+      },
+      "score": "3.1 8.8 (Microsoft)",
+      "affected": "SharePoint Enterprise Server 2016 < 16.0.5565.1001、SharePoint Server 2019 < 16.0.10417.20198、SharePoint Server Subscription Edition < 16.0.19725.20522",
+      "fixed": "16.0.5565.1001（2016）／16.0.10417.20198（2019）／16.0.19725.20522（Subscription Edition）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/060000/CVE-2026-65660",
+      "mitigation": {
+        "patch": "安裝 Microsoft 2026 年 8 月安全更新至修復版（2016：16.0.5565.1001；2019：16.0.10417.20198；Subscription Edition：16.0.19725.20522）。",
+        "workaround": "未修復前限制 SharePoint 站台僅允許可信使用者與網路存取，稽核低權限帳號活動；無廠商 workaround。",
+        "detection": "稽核 SharePoint 與 IIS 紀錄中異常已認證請求與未知程式碼部署；Microsoft 通告未公布 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-25",
+        "kev_due": "2026-09-28",
+        "wild_first_reported": "2026-08-11",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65660",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-71362",
+      "product": {
+        "en": "Adobe Commerce／Magento Open Source",
+        "zh-TW": "Adobe Commerce／Magento Open Source"
+      },
+      "score": "3.1 9.1 (Adobe)",
+      "affected": "Adobe Commerce ≤2.4.9-2026-jul 等 -2026-jul 隔離修補層級之前；Commerce B2B ≤1.5.3-2026-jul；Magento Open Source ≤2.4.9-2026-jul（見 APSB26-92）",
+      "fixed": "-2026-aug 隔離修補層級（APSB26-92）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "Adobe"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/070000/CVE-2026-71362",
+      "mitigation": {
+        "patch": "套用 APSB26-92 的 -2026-aug 隔離修補層級（Adobe Commerce／B2B／Magento Open Source 各分支）。",
+        "workaround": "未修補前以 WAF 監控客戶帳號編輯端點的異常請求，並限制後台存取來源；無廠商 workaround。",
+        "detection": "稽核客戶會話與帳號紀錄中身分切換跡象與未知訂單／個資存取；Adobe 通告未公布 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-24",
+        "kev_due": "2026-09-27",
+        "wild_first_reported": "2026-08-11",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "adobe-advisory",
+          "upstream": "https://helpx.adobe.com/security/products/magento/apsb26-92.html",
           "license": "unknown"
         }
       ]
@@ -92854,6 +93039,128 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/weechat/weechat/security/advisories/GHSA-68ff-gq39-pqjm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-67279",
+      "product": {
+        "en": "MikroTik RouterOS",
+        "zh-TW": "MikroTik RouterOS"
+      },
+      "score": "4.0 6.9 (CERT-PL)",
+      "affected": "RouterOS 6.0.0–<6.49.21、7.0.0–<7.23.4、7.24–<7.24.2",
+      "fixed": "6.49.21（Long-term）／7.23.4（Long-term）／7.24.2（Stable）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 6.9,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+          "source": "CERT-PL"
+        }
+      ],
+      "cwe": [
+        "CWE-841"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/060000/CVE-2026-67279",
+      "mitigation": {
+        "patch": "升級 RouterOS 至 6.49.21（Long-term）、7.23.4（Long-term）或 7.24.2（Stable）。",
+        "workaround": "未升級前關閉 SSH 服務或以防火牆僅允許可信來源連入管理介面，勿將 SSH 暴露於網際網路。",
+        "detection": "稽核 RouterOS 檔案清單與組態中未知檔案與變更、SSH 登入紀錄中異常來源；CERT Polska 通告未公布 IOC 清單。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-25",
+        "kev_due": "2026-09-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "certpl-advisory",
+          "upstream": "https://cert.pl/en/posts/2026/09/vulnerabilities-in-mikrotik-routeros-actively-exploited/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-76504",
+      "product": {
+        "en": "Cisco Catalyst SD-WAN Manager",
+        "zh-TW": "Cisco Catalyst SD-WAN Manager"
+      },
+      "score": "3.1 9.8 (Cisco)",
+      "affected": "Cisco Catalyst SD-WAN Manager 20.9.x < 20.9.10.1、20.12.x < 20.12.8.2、20.15.x < 20.15.6.1、20.18.x < 20.18.4.1、26.1.x < 26.1.2.1、26.2 < 26.2.1",
+      "fixed": "20.9.10.1／20.12.8.2／20.15.6.1／20.18.4.1／26.1.2.1／26.2.1",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-177"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/070000/CVE-2026-76504",
+      "mitigation": {
+        "patch": "升級至 Cisco 通告 cisco-sa-sdwan-webauth-xr8beuuU 所列修復版（20.9.10.1／20.12.8.2／20.15.6.1／20.18.4.1／26.1.2.1／26.2.1，依分支）；Cisco 通告確認已遭積極利用，無替代緩解可取代修復。",
+        "workaround": "未升級前將 SD-WAN Manager 管理介面自網際網路下線，僅允許可信管理網路連入；無廠商 workaround。",
+        "detection": "稽核 Manager 管理員 session 與 API 存取紀錄中異常來源與未知管理員活動，輪換管理員憑證；無公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-30",
+        "kev_due": "2026-10-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-webauth-xr8beuuU",
           "license": "unknown"
         }
       ]
@@ -150355,6 +150662,65 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/vatesfr/xen-orchestra/security/advisories/GHSA-639q-f4mp-w69f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-86950",
+      "product": {
+        "en": "Apple iOS／iPadOS／macOS（CoreGraphics）",
+        "zh-TW": "Apple iOS／iPadOS／macOS（CoreGraphics）"
+      },
+      "score": "3.1 8.8 (CISA-ADP)",
+      "affected": "iOS／iPadOS < 18.7.11 及 < 26.7.1、macOS Sequoia < 15.8.1、macOS Tahoe < 26.7.1",
+      "fixed": "iOS／iPadOS 18.7.11／26.7.1、macOS Sequoia 15.8.1、macOS Tahoe 26.7.1",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/080000/CVE-2026-86950",
+      "mitigation": {
+        "patch": "升級至 iOS／iPadOS 18.7.11 或 26.7.1、macOS Sequoia 15.8.1 或 macOS Tahoe 26.7.1（Apple 2026-09-28 安全更新）。",
+        "workaround": "未升級前避免開啟來路不明檔案與附件；無廠商 workaround。",
+        "detection": "確認裝置版本已達修復版；Apple 未公布 IOC，針對性攻擊無公開識別指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-29",
+        "kev_due": "2026-10-13",
+        "wild_first_reported": "2026-09-28",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "apple-advisory",
+          "upstream": "https://support.apple.com/en-us/149225",
           "license": "unknown"
         }
       ]
