@@ -1,6 +1,6 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T15:50:28Z",
+  "generated": "2026-12-21T15:57:00Z",
   "kev_catalog_version": "2026.12.18",
   "entries": 2543,
   "timeline_metrics": {
@@ -96662,7 +96662,7 @@
       "mitigation": {
         "patch": "升級至 DD-WRT changeset 45724 或更新版本（KEV notes 連結 https://svn.dd-wrt.com/changeset/45724）",
         "workaround": "停用 UPnP、阻斷 WAN 側 UDP 1900 與 SSDP M-SEARCH 存取；UPnP 預設關閉，未啟用者不受此入口影響（CVE 記錄口徑）",
-        "detection": "獵捕 UDP 1900 M-SEARCH 攜帶超長 ST:uuid 值的請求；Fortinet IPS 簽名 DD-WRT.UPNP.CVE-2021-27137.uuid.Buffer.Overflow（二手彙整轉引）；C0XMO 指標：C2 85[.]215[.]131[.]70、散布 217[.]160[.]125[.]125:15527、落地路徑 /tmp/.cache 與 /tmp/.sys 等隱藏路徑、每 15 分鐘 cron 持久化（FortiGuard Labs 報告）"
+        "detection": "獵捕 UDP 1900 M-SEARCH 攜帶超長 ST:uuid 值的請求；Fortinet IPS 簽名 DD-WRT.UPNP.CVE-2021-27137.uuid.Buffer.Overflow（二手彙整轉引）；C0XMO 指標：C2 85[.]215[.]131[.]70、散播 217[.]160[.]125[.]125:15527、落地路徑 /tmp/.cache 與 /tmp/.sys 等隱藏路徑、每 15 分鐘 cron 持久化（FortiGuard Labs 報告）"
       },
       "purl": null,
       "updated": "2026-12-21",
