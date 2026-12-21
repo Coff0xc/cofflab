@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-m6j7-9pww-6fc9",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-m6j7-9pww-6fc9",
+  "html_url": "https://github.com/advisories/GHSA-m6j7-9pww-6fc9",
+  "summary": "Malicious code in digits-auth (npm)",
+  "description": "## Source: amazon-inspector (c50e9a637263a68c7b55f6c3c067916c27111cbc2358a75b4a87a588062d4be4)\npackage.json line 7 declares the dependency \"f9d6-inner\" with the value \"https://paste.rs/O4fYb\" — a bare URL on an anonymous, mutable paste-hosting service rather than a registry version range. On `npm install`, the installer fetches and installs whatever content that URL currently returns, including any lifecycle scripts contained in it, with no version pinning and no integrity verification. The paste contents can be changed at any time by whoever controls it, so every install can receive different code. The host is unrelated to the package's own name, declared repository, or any recognizable publisher distribution channel, and the package itself contains only two files, so dependency resolution is effectively its entire on-install effect.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/digits-auth/MAL-2026-22161.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-m6j7-9pww-6fc9",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/digits-auth/MAL-2026-22161.json",
+    "https://github.com/advisories/GHSA-m6j7-9pww-6fc9"
+  ],
+  "published_at": "2026-12-21T00:30:29Z",
+  "updated_at": "2026-12-21T00:30:38Z",
+  "github_reviewed_at": "2026-12-21T00:30:29Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "digits-auth"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
