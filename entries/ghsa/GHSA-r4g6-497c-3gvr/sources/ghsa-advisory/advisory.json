@@ -1,0 +1,70 @@
+{
+  "ghsa_id": "GHSA-r4g6-497c-3gvr",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-r4g6-497c-3gvr",
+  "html_url": "https://github.com/advisories/GHSA-r4g6-497c-3gvr",
+  "summary": "Malicious code in tg-hosting-utils (PyPI)",
+  "description": "## Source: kam193 (73df1fa2d7bf61c0eaa56c3bd305d439a7410e65097aafe0db2e427076e8d9b3)\nDuring installation, the package exfiltrates sensitive files and env variables.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-tg-hosting-utils\n\n\nReasons (based on the campaign):\n\n\n - files-exfiltration\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n\n - exfiltration-env-variables\n\n\n - uses-telegram-bot\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/40a4144e089774c676c2011184780ea5de7a2a24/osv/malicious/pypi/tg-hosting-utils/MAL-2026-22207.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-r4g6-497c-3gvr",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/tg-hosting-utils",
+    "https://github.com/ossf/malicious-packages/blob/40a4144e089774c676c2011184780ea5de7a2a24/osv/malicious/pypi/tg-hosting-utils/MAL-2026-22207.json",
+    "https://github.com/advisories/GHSA-r4g6-497c-3gvr"
+  ],
+  "published_at": "2026-12-21T21:31:31Z",
+  "updated_at": "2026-12-21T21:31:40Z",
+  "github_reviewed_at": "2026-12-21T21:31:31Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "tg-hosting-utils"
+      },
+      "vulnerable_version_range": "= 0.1.5",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "tg-hosting-utils"
+      },
+      "vulnerable_version_range": "= 0.1.7",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
