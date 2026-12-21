@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2420 entries, 2511 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2426 entries, 2517 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4403,6 +4403,9 @@ CVE-2026-50240
 CVE-2026-52910
   sources/kernel-reuseport-fix  license unknown
                                 https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb
+CVE-2026-53266
+  sources/linux-advisory        license unknown
+                                https://git.kernel.org/stable/c/bf84ad7c7a9e
 CVE-2026-53362
   sources/sgkdev-ipv6-frag-escape  license unknown
                                 https://github.com/sgkdev/ipv6_frag_escape
@@ -4895,6 +4898,9 @@ CVE-2026-71991
 CVE-2026-72642
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-72642
+CVE-2026-7273
+  sources/zyxel-advisory        license unknown
+                                https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-stack-based-buffer-overflow-vulnerability-in-gs1900-series-switches-06-16-2026
 CVE-2026-72776
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-72776
@@ -5366,6 +5372,9 @@ CVE-2026-85035
 CVE-2026-85101
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85101
+CVE-2026-85102
+  sources/checkpoint-advisory   license unknown
+                                https://blog.checkpoint.com/security/security-advisory-action-required-active-exploitation-of-cve-2026-85102-and-a-management-pre-authentication-vulnerability-cve-2026-93616/
 CVE-2026-85259
   sources/pillar-security-trustissues  license unknown
                                 https://www.pillar.security/blog/my-agentic-trust-issues-from-prompt-injection-to-supply-chain-compromise-on-gemini-cli
@@ -5849,6 +5858,9 @@ CVE-2026-93479
 CVE-2026-93584
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-93584
+CVE-2026-93616
+  sources/checkpoint-advisory   license unknown
+                                https://support.checkpoint.com/results/sk/sk1000171
 CVE-2026-93639
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-93639
@@ -5879,6 +5891,12 @@ CVE-2026-93675
 CVE-2026-93698
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-93698
+CVE-2026-93952
+  sources/arista-advisory       license unknown
+                                https://www.arista.com/en/support/advisories-notices/security-advisory/24765-security-advisory-0183
+CVE-2026-94127
+  sources/f5-advisory           license unknown
+                                https://my.f5.com/manage/s/article/K000162605
 CVE-2026-94290
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-94290

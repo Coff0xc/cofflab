@@ -1,16 +1,16 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T06:45:21Z",
+  "generated": "2026-12-21T07:44:30Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2420,
+  "entries": 2426,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
     "kev_disclosed_to_added_n": 186,
-    "kev_population": 212,
-    "kev_missing_dates": 26,
+    "kev_population": 218,
+    "kev_missing_dates": 32,
     "wild_reported_to_ingested_median_days": 16,
-    "wild_reported_to_ingested_n": 143,
-    "wild_population": 169,
+    "wild_reported_to_ingested_n": 149,
+    "wild_population": 175,
     "wild_missing_dates": 26
   },
   "items": [
@@ -93229,6 +93229,324 @@
       ]
     },
     {
+      "id": "CVE-2026-7273",
+      "product": {
+        "en": "Zyxel GS1900 series switches",
+        "zh-TW": "Zyxel GS1900 series switches"
+      },
+      "score": "3.1 8.8 (Zyxel)",
+      "affected": "GS1900-8／8HP／10HP／16／24／24E／24EP／24HPv2／48／48HPv2 韌體 2.90(x.1)C0 及以下",
+      "fixed": "各型號 2.90(x.2)C0（如 GS1900-8：2.90(AAHH.2)C0、GS1900-24HPv2：2.90(ABTP.2)C0）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Zyxel"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-7273",
+      "mitigation": {
+        "patch": "依 Zyxel 通告將 GS1900 各型號韌體升級至 2.90(x.2)C0。",
+        "workaround": "未升級前將交換機管理介面限制於可信管理 VLAN，勿暴露於一般使用者網段。",
+        "detection": "稽核交換機組態與管理登入紀錄中未知變更；Zyxel 通告未公布 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-21",
+        "kev_due": "2026-09-24",
+        "wild_first_reported": "2026-06-16",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "zyxel-advisory",
+          "upstream": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-stack-based-buffer-overflow-vulnerability-in-gs1900-series-switches-06-16-2026",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85102",
+      "product": {
+        "en": "Check Point Quantum Security Gateway",
+        "zh-TW": "Check Point Quantum Security Gateway"
+      },
+      "score": "3.1 9.8 (Check Point)",
+      "affected": "Quantum Security Gateway R82.10 Jumbo Hotfix Take ≤43、R82 Take ≤125、R81.20 Take ≤165",
+      "fixed": "高於受影響 Take 之 Jumbo Hotfix（確切 Take 號見 sk1000117）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Check Point"
+        }
+      ],
+      "cwe": [
+        "CWE-295"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/080000/CVE-2026-85102",
+      "mitigation": {
+        "patch": "依 Check Point sk1000117 將 Jumbo Hotfix 升至受影響 Take 之上（R82.10／R82／R81.20 各 train）。",
+        "workaround": "未修補前限制 VPN 閘道來源並監控異常協商；無廠商 workaround，廠商通告要求立即處理。",
+        "detection": "稽核閘道 VPN 協商與未知程序活動紀錄；Check Point 通告未公布 IOC 清單。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-22",
+        "kev_due": "2026-09-25",
+        "wild_first_reported": "2026-09-22",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "checkpoint-advisory",
+          "upstream": "https://blog.checkpoint.com/security/security-advisory-action-required-active-exploitation-of-cve-2026-85102-and-a-management-pre-authentication-vulnerability-cve-2026-93616/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-93616",
+      "product": {
+        "en": "Check Point Quantum Security Management",
+        "zh-TW": "Check Point Quantum Security Management"
+      },
+      "score": "3.1 9.8 (Check Point)",
+      "affected": "Quantum Security Management R82.20 無 Jumbo Hotfix、R82.10 Jumbo Take ≤44、R82 Take ≤126、R81.20 Take ≤166、R81.10（EOS）Take ≤190、R81／R80.40／R80.30／R80.20／R80.10／R80（均 EOS）",
+      "fixed": "各 train 升至受影響 Take 之上（R82.20 安裝 Jumbo Hotfix）；EOS train 無修復版",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Check Point"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/090000/CVE-2026-93616",
+      "mitigation": {
+        "patch": "依 Check Point sk1000171 將各 train Jumbo Hotfix 升至受影響 Take 之上（R82.20 安裝 Jumbo）；EOS train 無修復版，須升級至支援版本。",
+        "workaround": "未修補前將 Management Server（SOAP 19009 等管理埠）自不可信網路隔離，僅允許可信管理來源連入。",
+        "detection": "稽核 Management Server 上未知腳本檔案與異常上傳／登入紀錄；Check Point 通告未公布 IOC，BishopFox 檢測腳本可查修補狀態。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-22",
+        "kev_due": "2026-09-25",
+        "wild_first_reported": "2026-09-22",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "checkpoint-advisory",
+          "upstream": "https://support.checkpoint.com/results/sk/sk1000171",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-93952",
+      "product": {
+        "en": "Arista VeloCloud Orchestrator (VCO) On-Prem",
+        "zh-TW": "Arista VeloCloud Orchestrator (VCO) On-Prem"
+      },
+      "score": "3.1 10.0 (Arista); 4.0 9.5 (Arista)",
+      "affected": "VeloCloud Orchestrator On-Prem 5.2.0–5.2.3.15、6.1.0–6.1.3.7、6.4.0–6.4.2.7、7.0.0–7.0.0.2",
+      "fixed": "升至受影響上限之上（hosted／Dedicated 版已修補，on-prem 確切修復版見 Security Advisory 0183）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Arista"
+        },
+        {
+          "version": "4.0",
+          "score": 9.5,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "Arista"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/090000/CVE-2026-93952",
+      "mitigation": {
+        "patch": "依 Arista Security Advisory 0183 將 VCO on-prem 升級至受影響上限之上；hosted／Dedicated 版已由廠商修補。",
+        "workaround": "未升級前將 VCO 管理介面自網際網路下線，僅允許可信管理網路連入。",
+        "detection": "稽核 VCO 管理員 session 與內部功能存取紀錄中異常來源與未知管理活動；Arista 通告未公布 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-22",
+        "kev_due": "2026-09-25",
+        "wild_first_reported": "2026-09-22",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "arista-advisory",
+          "upstream": "https://www.arista.com/en/support/advisories-notices/security-advisory/24765-security-advisory-0183",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-94127",
+      "product": {
+        "en": "F5 BIG-IP APM",
+        "zh-TW": "F5 BIG-IP APM"
+      },
+      "score": "3.1 9.8 (F5); 4.0 9.3 (F5)",
+      "affected": "BIG-IP APM（設定為 OAuth Authorization Server）21.1.0 < Hotfix-BIGIP-21.1.0.2.0.30.22-ENG、17.5.0 < Hotfix-BIGIP-17.5.1.9.0.160.12-ENG、17.1.0 < Hotfix-BIGIP-17.1.3.5.0.41.14-ENG；EoTS 版本未評估",
+      "fixed": "Hotfix-BIGIP-21.1.0.2.0.30.22-ENG／17.5.1.9.0.160.12-ENG／17.1.3.5.0.41.14-ENG 起",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "F5"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "F5"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/090000/CVE-2026-94127",
+      "mitigation": {
+        "patch": "依 F5 K000162605 安裝對應分支 Hotfix（21.1.0.2.0.30.22-ENG／17.5.1.9.0.160.12-ENG／17.1.3.5.0.41.14-ENG 起）。",
+        "workaround": "未修補前將 APM 虛擬伺服器自網際網路下線或以防火牆限制來源，勿將 OAuth Authorization Server 端點暴露於不可信網路；無廠商 workaround。",
+        "detection": "稽核 BIG-IP APM 與 data plane 紀錄中異常 OAuth 請求與未知程序活動；F5 通告未公布 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-22",
+        "kev_due": "2026-09-25",
+        "wild_first_reported": "2026-09-22",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "f5-advisory",
+          "upstream": "https://my.f5.com/manage/s/article/K000162605",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -150835,6 +151153,67 @@
         {
           "id": "apple-advisory",
           "upstream": "https://support.apple.com/en-us/149225",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-53266",
+      "product": {
+        "en": "Linux kernel (netfilter/bridge ebt_snat)",
+        "zh-TW": "Linux kernel (netfilter/bridge ebt_snat)"
+      },
+      "score": "3.1 8.8 (Linux)",
+      "affected": "Linux kernel 5.10 起（引入提交 63137bc5882a）至各 stable 修復版之前",
+      "fixed": "5.10.259／5.15.210／6.1.176／6.6.143／6.12.94／6.18.36／7.0.13／7.1 起不受影響",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Linux"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/050000/CVE-2026-53266",
+      "mitigation": {
+        "patch": "升級 kernel 至 5.10.259／5.15.210／6.1.176／6.6.143／6.12.94／6.18.36／7.0.13 或 7.1 起之版本（依分支）。",
+        "workaround": "未升級前限制 unprivileged user namespace 與 CAP_NET_ADMIN 取得路徑，停用非必要 ebtables SNAT 規則。",
+        "detection": "稽核 page cache 檔案內容異常與未知 net namespace／ebtables 規則建立紀錄；無公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-18",
+        "kev_due": "2026-09-21",
+        "wild_first_reported": "2026-06-25",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "linux-advisory",
+          "upstream": "https://git.kernel.org/stable/c/bf84ad7c7a9e",
           "license": "unknown"
         }
       ]

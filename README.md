@@ -56,10 +56,10 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [Web / CMS (664)](categories/web.md)
 - [AI / LLM (185)](categories/ai.md)
-- [Network & Security (585)](categories/net.md)
+- [Network & Security (590)](categories/net.md)
 - [Runtime / Framework / Browser (723)](categories/runtime.md)
 - [Database (62)](categories/db.md)
-- [OS / System / DevOps (201)](categories/os.md)
+- [OS / System / DevOps (202)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -923,7 +923,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 | MCPJam inspector | 3.1 9.8 (GHSA) | @mcpjam/inspector <= 1.4.2 | 1.4.3 |
 | [CVE-2026-79724](entries/2026/070000/CVE-2026-79724) 📄 | IBM Langflow OSS | 3.1 9.8 (IBM) | Langflow OSS 1.0.0 through 1.11.5 | 1.11.6 |
 
-### Network & Security (585)
+### Network & Security (590)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1512,6 +1512,11 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-67279](entries/2026/060000/CVE-2026-67279) 🔥 📄 | MikroTik RouterOS | 4.0 6.9 (CERT-PL) | RouterOS 6.0.0–<6.49.21、7.0.0–<7.23.4、7.24–<7.24.2 | 6.49.21（Long-term）／7.23.4（Long-term）／7.24.2（Stable） |
 | [CVE-2026-76504](entries/2026/070000/CVE-2026-76504) 🔥 📄 | Cisco Catalyst SD-WAN Manager | 3.1 9.8 (Cisco) | Cisco Catalyst SD-WAN Manager 20.9.x < 20.9.10.1、20.12.x < 20.12.8.2、20.15.x < 20.15.6.1、20.18.x < 20.18.4.1、26.1.x < 26.1.2.1、26.2 < 26.2.1 | 20.9.10.1／20.12.8.2／20.15.6.1／20.18.4.1／26.1.2.1／26.2.1 |
 | [CVE-2026-156212](entries/2026/150000/CVE-2026-156212) | TOTOLINK A7100RU | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | TOTOLINK A7100RU <= 7.4cu.2313_B20191024 | 無修復版 |
+| [CVE-2026-7273](entries/2026/000000/CVE-2026-7273) 🔥 📄 | Zyxel GS1900 series switches | 3.1 8.8 (Zyxel) | GS1900-8／8HP／10HP／16／24／24E／24EP／24HPv2／48／48HPv2 韌體 2.90(x.1)C0 及以下 | 各型號 2.90(x.2)C0（如 GS1900-8：2.90(AAHH.2)C0、GS1900-24HPv2：2.90(ABTP.2)C0） |
+| [CVE-2026-85102](entries/2026/080000/CVE-2026-85102) 🔥 📄 | Check Point Quantum Security Gateway | 3.1 9.8 (Check Point) | Quantum Security Gateway R82.10 Jumbo Hotfix Take ≤43、R82 Take ≤125、R81.20 Take ≤165 | 高於受影響 Take 之 Jumbo Hotfix（確切 Take 號見 sk1000117） |
+| [CVE-2026-93616](entries/2026/090000/CVE-2026-93616) 🔥 📄 | Check Point Quantum Security Management | 3.1 9.8 (Check Point) | Quantum Security Management R82.20 無 Jumbo Hotfix、R82.10 Jumbo Take ≤44、R82 Take ≤126、R81.20 Take ≤166、R81.10（EOS）Take ≤190、R81／R80.40／R80.30／R80.20／R80.10／R80（均 EOS） | 各 train 升至受影響 Take 之上（R82.20 安裝 Jumbo Hotfix）；EOS train 無修復版 |
+| [CVE-2026-93952](entries/2026/090000/CVE-2026-93952) 🔥 📄 | Arista VeloCloud Orchestrator (VCO) On-Prem | 3.1 10.0 (Arista); 4.0 9.5 (Arista) | VeloCloud Orchestrator On-Prem 5.2.0–5.2.3.15、6.1.0–6.1.3.7、6.4.0–6.4.2.7、7.0.0–7.0.0.2 | 升至受影響上限之上（hosted／Dedicated 版已修補，on-prem 確切修復版見 Security Advisory 0183） |
+| [CVE-2026-94127](entries/2026/090000/CVE-2026-94127) 🔥 📄 | F5 BIG-IP APM | 3.1 9.8 (F5); 4.0 9.3 (F5) | BIG-IP APM（設定為 OAuth Authorization Server）21.1.0 < Hotfix-BIGIP-21.1.0.2.0.30.22-ENG、17.5.0 < Hotfix-BIGIP-17.5.1.9.0.160.12-ENG、17.1.0 < Hotfix-BIGIP-17.1.3.5.0.41.14-ENG；EoTS 版本未評估 | Hotfix-BIGIP-21.1.0.2.0.30.22-ENG／17.5.1.9.0.160.12-ENG／17.1.3.5.0.41.14-ENG 起 |
 
 ### Runtime / Framework / Browser (723)
 
@@ -2308,7 +2313,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### OS / System / DevOps (201)
+### OS / System / DevOps (202)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2513,6 +2518,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-91975](entries/2026/090000/CVE-2026-91975) 📄 | Xen Orchestra Appliance xoa-updater | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | xoa-updater before 0.53.0 (Xen Orchestra Appliance before 6.10.0) | 0.53.0 |
 | [CVE-2026-91976](entries/2026/090000/CVE-2026-91976) 📄 | Xen Orchestra xo-server-auth-ldap | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | xo-server-auth-ldap <= 0.10.12 | 0.10.14 |
 | [CVE-2026-86950](entries/2026/080000/CVE-2026-86950) 🔥 📄 | Apple iOS／iPadOS／macOS（CoreGraphics） | 3.1 8.8 (CISA-ADP) | iOS／iPadOS < 18.7.11 及 < 26.7.1、macOS Sequoia < 15.8.1、macOS Tahoe < 26.7.1 | iOS／iPadOS 18.7.11／26.7.1、macOS Sequoia 15.8.1、macOS Tahoe 26.7.1 |
+| [CVE-2026-53266](entries/2026/050000/CVE-2026-53266) 🔥 📄 | Linux kernel (netfilter/bridge ebt_snat) | 3.1 8.8 (Linux) | Linux kernel 5.10 起（引入提交 63137bc5882a）至各 stable 修復版之前 | 5.10.259／5.15.210／6.1.176／6.6.143／6.12.94／6.18.36／7.0.13／7.1 起不受影響 |
 
 
 See each CVE directory for details and references.

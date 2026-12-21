@@ -1,8 +1,8 @@
-# OS / System / DevOps (201)
+# OS / System / DevOps (202)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (201)
+### OS / System / DevOps (202)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -207,3 +207,4 @@
 | [CVE-2026-91975](../entries/2026/090000/CVE-2026-91975) 📄 | Xen Orchestra Appliance xoa-updater | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | xoa-updater before 0.53.0 (Xen Orchestra Appliance before 6.10.0) | 0.53.0 |
 | [CVE-2026-91976](../entries/2026/090000/CVE-2026-91976) 📄 | Xen Orchestra xo-server-auth-ldap | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | xo-server-auth-ldap <= 0.10.12 | 0.10.14 |
 | [CVE-2026-86950](../entries/2026/080000/CVE-2026-86950) 🔥 📄 | Apple iOS／iPadOS／macOS（CoreGraphics） | 3.1 8.8 (CISA-ADP) | iOS／iPadOS < 18.7.11 及 < 26.7.1、macOS Sequoia < 15.8.1、macOS Tahoe < 26.7.1 | iOS／iPadOS 18.7.11／26.7.1、macOS Sequoia 15.8.1、macOS Tahoe 26.7.1 |
+| [CVE-2026-53266](../entries/2026/050000/CVE-2026-53266) 🔥 📄 | Linux kernel (netfilter/bridge ebt_snat) | 3.1 8.8 (Linux) | Linux kernel 5.10 起（引入提交 63137bc5882a）至各 stable 修復版之前 | 5.10.259／5.15.210／6.1.176／6.6.143／6.12.94／6.18.36／7.0.13／7.1 起不受影響 |
