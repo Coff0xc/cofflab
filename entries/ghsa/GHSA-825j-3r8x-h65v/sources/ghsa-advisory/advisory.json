@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-825j-3r8x-h65v",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-825j-3r8x-h65v",
+  "html_url": "https://github.com/advisories/GHSA-825j-3r8x-h65v",
+  "summary": "Malicious code in digits-types (npm)",
+  "description": "## Source: amazon-inspector (b77a8daea30675cb16d35bac30e05c1df3bde8b88657a2f6b8ab4588bdf4949b)\npackage.json line 7 declares the dependency `f9d6-inner` with the source `https://paste.rs/O4fYb`, an anonymous paste host, instead of a registry version range. `npm install` fetches and installs whatever bytes that URL returns, with no version pin and no integrity check, and runs any lifecycle scripts contained in them. The shipped index.js is a one-line stub that re-exports that dependency, so the package has no functional content of its own and the manifest entry is its entire effect. Whoever controls the paste URL controls code that executes in the installer's environment, and the contents can be changed at any time without republishing this package.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/digits-types/MAL-2026-22164.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-825j-3r8x-h65v",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/digits-types/MAL-2026-22164.json",
+    "https://github.com/advisories/GHSA-825j-3r8x-h65v"
+  ],
+  "published_at": "2026-12-21T00:30:30Z",
+  "updated_at": "2026-12-21T00:30:32Z",
+  "github_reviewed_at": "2026-12-21T00:30:30Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "digits-types"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
