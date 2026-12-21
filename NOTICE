@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2426 entries, 2517 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2433 entries, 2524 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3890,6 +3890,9 @@ CVE-2026-156015
 CVE-2026-156112
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4c3q-26pm-c28f
+CVE-2026-156197
+  sources/vuldb-461788          license unknown
+                                https://vuldb.com/vuln/461788
 CVE-2026-156211
   sources/vuldb-461979          license unknown
                                 https://vuldb.com/vuln/461979
@@ -3902,9 +3905,27 @@ CVE-2026-156215
 CVE-2026-156216
   sources/vuldb-461984          license unknown
                                 https://vuldb.com/vuln/461984
+CVE-2026-156218
+  sources/vuldb-461986          license unknown
+                                https://vuldb.com/vuln/461986
+CVE-2026-156219
+  sources/vuldb-461987          license unknown
+                                https://vuldb.com/vuln/461987
+CVE-2026-156225
+  sources/vuldb-461995          license unknown
+                                https://vuldb.com/vuln/461995
+CVE-2026-156226
+  sources/vuldb-461996          license unknown
+                                https://vuldb.com/vuln/461996
 CVE-2026-156232
   sources/vuldb-462002          license unknown
                                 https://vuldb.com/vuln/462002
+CVE-2026-156238
+  sources/vuldb-462007          license unknown
+                                https://vuldb.com/vuln/462007
+CVE-2026-156256
+  sources/vuldb-462022          license unknown
+                                https://vuldb.com/vuln/462022
 CVE-2026-156441
   sources/quantum-advisory      license unknown
                                 https://www.quantum.com/en/service-support/security-bulletins/

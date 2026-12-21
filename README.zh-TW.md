@@ -56,7 +56,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 
 - [Web / CMS (664)](categories/web.zh-TW.md)
 - [AI / LLM (185)](categories/ai.zh-TW.md)
-- [網路與安全 (590)](categories/net.zh-TW.md)
+- [網路與安全 (597)](categories/net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (723)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (202)](categories/os.zh-TW.md)
@@ -923,7 +923,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 | MCPJam inspector | 3.1 9.8 (GHSA) | @mcpjam/inspector <= 1.4.2 | 1.4.3 |
 | [CVE-2026-79724](entries/2026/070000/CVE-2026-79724) 📄 | IBM Langflow OSS | 3.1 9.8 (IBM) | Langflow OSS 1.0.0 through 1.11.5 | 1.11.6 |
 
-### 網路與安全 (590)
+### 網路與安全 (597)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1517,6 +1517,13 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-93616](entries/2026/090000/CVE-2026-93616) 🔥 📄 | Check Point Quantum Security Management | 3.1 9.8 (Check Point) | Quantum Security Management R82.20 無 Jumbo Hotfix、R82.10 Jumbo Take ≤44、R82 Take ≤126、R81.20 Take ≤166、R81.10（EOS）Take ≤190、R81／R80.40／R80.30／R80.20／R80.10／R80（均 EOS） | 各 train 升至受影響 Take 之上（R82.20 安裝 Jumbo Hotfix）；EOS train 無修復版 |
 | [CVE-2026-93952](entries/2026/090000/CVE-2026-93952) 🔥 📄 | Arista VeloCloud Orchestrator (VCO) On-Prem | 3.1 10.0 (Arista); 4.0 9.5 (Arista) | VeloCloud Orchestrator On-Prem 5.2.0–5.2.3.15、6.1.0–6.1.3.7、6.4.0–6.4.2.7、7.0.0–7.0.0.2 | 升至受影響上限之上（hosted／Dedicated 版已修補，on-prem 確切修復版見 Security Advisory 0183） |
 | [CVE-2026-94127](entries/2026/090000/CVE-2026-94127) 🔥 📄 | F5 BIG-IP APM | 3.1 9.8 (F5); 4.0 9.3 (F5) | BIG-IP APM（設定為 OAuth Authorization Server）21.1.0 < Hotfix-BIGIP-21.1.0.2.0.30.22-ENG、17.5.0 < Hotfix-BIGIP-17.5.1.9.0.160.12-ENG、17.1.0 < Hotfix-BIGIP-17.1.3.5.0.41.14-ENG；EoTS 版本未評估 | Hotfix-BIGIP-21.1.0.2.0.30.22-ENG／17.5.1.9.0.160.12-ENG／17.1.3.5.0.41.14-ENG 起 |
+| [CVE-2026-156197](entries/2026/150000/CVE-2026-156197) 📄 | TOTOLINK N600R | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | N600R firmware 4.3.0cu.7866_B20220506 |  |
+| [CVE-2026-156218](entries/2026/150000/CVE-2026-156218) 📄 | Linksys WRT320N | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | WRT320N firmware 1.0.05.002 |  |
+| [CVE-2026-156219](entries/2026/150000/CVE-2026-156219) 📄 | Linksys WRT320N | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | WRT320N firmware 1.0.05.002 |  |
+| [CVE-2026-156225](entries/2026/150000/CVE-2026-156225) 📄 | Edimax BR-6208AC | 4.0 9.3 (VulDB); 3.1 8.4 (VulDB) | BR-6208AC firmware 1.03（及以下） |  |
+| [CVE-2026-156226](entries/2026/150000/CVE-2026-156226) 📄 | Netis NC63 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | NC63 firmware 3.0.0.3327 |  |
+| [CVE-2026-156238](entries/2026/150000/CVE-2026-156238) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.6 (VulDB) | Velop LN1100 firmware 1.0.9.216616 |  |
+| [CVE-2026-156256](entries/2026/150000/CVE-2026-156256) 📄 | Linksys Velop LN1100 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | Velop LN1100 firmware 1.0.9.216616 / LN12 1.0.1.213146 / 1.0.8.216033 |  |
 
 ### 運行環境 / 框架 / 瀏覽器 (723)
 
