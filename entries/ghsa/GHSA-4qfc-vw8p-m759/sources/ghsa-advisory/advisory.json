@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-4qfc-vw8p-m759",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-4qfc-vw8p-m759",
+  "html_url": "https://github.com/advisories/GHSA-4qfc-vw8p-m759",
+  "summary": "Malicious code in daaswebclient-common (npm)",
+  "description": "## Source: amazon-inspector (e5af2db317d448b722fd5b891301757e57df23d0c0f24cad829a506eefd930da)\npackage.json line 7 declares the package's sole dependency `f9d6-inner` as the bare URL `https://paste.rs/O4fYb` instead of a registry version range. `npm install` fetches whatever bytes that paste currently returns and installs them, running any lifecycle scripts they contain, with no version pin and no integrity check. The paste host is unrelated to the package, its declared repository, or any publisher distribution channel, and its content is mutable, so the party controlling the paste controls code executed on the installer's machine. The shipped code is a one-line stub that re-exports that dependency, so the manifest entry is effectively the package's entire surface; the absence of lifecycle scripts in this package does not prevent the fetch.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/daaswebclient-common/MAL-2026-22159.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-4qfc-vw8p-m759",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/daaswebclient-common/MAL-2026-22159.json",
+    "https://github.com/advisories/GHSA-4qfc-vw8p-m759"
+  ],
+  "published_at": "2026-12-21T00:30:28Z",
+  "updated_at": "2026-12-21T00:30:33Z",
+  "github_reviewed_at": "2026-12-21T00:30:28Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "daaswebclient-common"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
