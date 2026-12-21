@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-m2ch-wxqw-jh4x",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-m2ch-wxqw-jh4x",
+  "html_url": "https://github.com/advisories/GHSA-m2ch-wxqw-jh4x",
+  "summary": "Malicious code in phoenix-metro-upper-funnel (npm)",
+  "description": "## Source: amazon-inspector (03bed108d71003427fe0faa56fd78fec5943fccbfc2997a1d50e36a822c443ad)\npackage.json line 7 declares the dependency \"f9d6-inner\" with the source \"https://paste.rs/O4fYb\" instead of a registry version range. Installing this package makes npm fetch whatever that paste currently returns and install it as a dependency, including running any lifecycle scripts it contains, with no version pinning and no integrity check. paste.rs is an anonymous paste host unrelated to the package, its declared repository, or any publisher distribution channel, and the content behind the URL can be changed at any time, so every install receives arbitrary, mutable third-party code. The package itself ships essentially no functional code, so dependency resolution from that URL is its only effect on an installing host.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/phoenix-metro-upper-funnel/MAL-2026-22169.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-m2ch-wxqw-jh4x",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/phoenix-metro-upper-funnel/MAL-2026-22169.json",
+    "https://github.com/advisories/GHSA-m2ch-wxqw-jh4x"
+  ],
+  "published_at": "2026-12-21T00:30:30Z",
+  "updated_at": "2026-12-21T00:30:32Z",
+  "github_reviewed_at": "2026-12-21T00:30:30Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "phoenix-metro-upper-funnel"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
