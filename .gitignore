@@ -27,3 +27,4 @@ docs/*
 !/tools/build_slices.py
 !/tools/kev_sync.py
 !/tools/wild_candidates.py
+!/tools/epss_refresh.py

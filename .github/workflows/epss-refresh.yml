@@ -1,0 +1,42 @@
+# epss-refresh.yml — weekly EPSS score refresh
+#
+# Why: EPSS scores drift daily and the catalog copy went stale within
+# a day of the 2026-12-20 backfill (2026-12-21 audit). The refresh is
+# a targeted epss-only update (tools/epss_refresh.py): meta.yaml epss
+# blocks, catalog.json, dataset exports, and docs/data slices. It
+# never runs the full catalog generator and never touches repro, kev,
+# in_the_wild, or mitigation; the script self-checks that the entry
+# distributions are unchanged before writing, and aborts if FIRST
+# returns a partial result.
+name: epss-refresh
+
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epss-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh EPSS scores from FIRST
+        run: python3 tools/epss_refresh.py --repo .
+      - name: Commit EPSS update
+        run: |
+          if git diff --quiet; then
+            echo "no changes to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add entries catalog.json dataset docs/data
+          git commit -m "Refresh EPSS scores from FIRST (epss-refresh workflow)"
+          git push

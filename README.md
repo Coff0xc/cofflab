@@ -3,9 +3,9 @@
 # cofflab
 
 ![scope](https://img.shields.io/badge/scope-public%20PoC%20only-blue)
-![entries](https://img.shields.io/badge/entries-2347-blue)
-![KEV](https://img.shields.io/badge/CISA%20KEV-205-red)
-![in the wild](https://img.shields.io/badge/in%20the%20wild-160-orange)
+![entries](https://img.shields.io/endpoint?url=https%3A%2F%2Fcoff0xc.github.io%2Fcofflab%2Fdata%2Fbadge-entries.json)
+![KEV](https://img.shields.io/endpoint?url=https%3A%2F%2Fcoff0xc.github.io%2Fcofflab%2Fdata%2Fbadge-kev.json)
+![in the wild](https://img.shields.io/endpoint?url=https%3A%2F%2Fcoff0xc.github.io%2Fcofflab%2Fdata%2Fbadge-wild.json)
 [![validate](https://github.com/Coff0xc/cofflab/actions/workflows/validate.yml/badge.svg)](https://github.com/Coff0xc/cofflab/actions/workflows/validate.yml)
 
 A curated collection of public PoCs for CVE and non-CVE vulnerabilities, maintained by Coff0xc. Each entry records the product, scores, and dates.
