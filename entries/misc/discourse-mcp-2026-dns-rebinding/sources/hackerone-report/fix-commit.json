@@ -1,0 +1,87 @@
+{
+  "sha": "0064a760a00ba4ca63045bb2cc660290989f5935",
+  "node_id": "C_kwDOPftpQtoAKDAwNjRhNzYwYTAwYmE0Y2E2MzA0NWJiMmNjNjYwMjkwOTg5ZjU5MzU",
+  "commit": {
+    "author": {
+      "name": "Natalie Tay",
+      "email": "natalie.tay@gmail.com",
+      "date": "2026-07-03T05:55:57Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-07-03T05:55:57Z"
+    },
+    "message": "SECURITY: restrict MCP HTTP transport to local callers (#50)\n\nReject non-local Host and Origin headers before dispatching streamable HTTP MCP requests, and bind HTTP transport to loopback by default.",
+    "tree": {
+      "sha": "ad3137cf8c0ab6164f8db02050483fff10d8339b",
+      "url": "https://api.github.com/repos/discourse/discourse-mcp/git/trees/ad3137cf8c0ab6164f8db02050483fff10d8339b"
+    },
+    "url": "https://api.github.com/repos/discourse/discourse-mcp/git/commits/0064a760a00ba4ca63045bb2cc660290989f5935",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqR07tCRC1aQ7uu5UhlAAAHKcQAJHLvVsLxSZsVa3jvsH8vtuM\nQMN4l3HzKV6llLUZSwJYhQxJ18sfRGyZ/SQNXfRKbHIpWmfjoKjbMrf8MKVfgAHv\nq0OgUc6W0QY9eKYF1jqLE5C94otaH+K0zAI58eR7IQLfYWyOOMKpccxyofH1d/WK\nx+y6wtXKRdWLQHX7+adekelaN0BYpFlPD+PGnVtRnjsxnGiSq+KxaW+XNHFbMmTZ\ntMxyxuTygYjMUaWQYPV5VnIEaM851XSmqOmTg1ZNCmalg0RDC6LP4kL9/JqCEnR+\nKsK3HkcCLXJwl0yw/GSBRwsHSOfsWuzQs2tHlYEku6NTXZNySR9Y+8OHZnc0RRxY\nj5/pXzTB0bMnF5jfcDSILat1tCRT/tbJ5rziDZ5uMLMbg5s++dgjf+oFBflygczB\n45EBsvGVmvtqq7m2PlryQnxBwcpijbCjXxa5hOzc4SRZFloXh0RTZ9FRu9QDVcqH\np/FWcVf/N8RzVyfLPxJsXnz2R9fn0PXPDZL/ekeTaY87URFbI/+WJVKGYJ/QZOH+\n6lpnEbwd6ypIUSkIc9W5gHk4ZF20l1gozRm6gGRhaRZOygCBtKNh/5mYjvFJgRhC\n5i8oWPGkw0fS9zbY+4ZtVCCnprQ+afc0TQ7Bib9ck8BfE7LAqd8+Vctuizq05G4s\nsIOWgPu1ssntHLXw84g3\n=8G+j\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree ad3137cf8c0ab6164f8db02050483fff10d8339b\nparent 98fe202bff88c69148e2d004358ca459fb93a454\nauthor Natalie Tay <natalie.tay@gmail.com> 1783058157 +0800\ncommitter GitHub <noreply@github.com> 1783058157 +0800\n\nSECURITY: restrict MCP HTTP transport to local callers (#50)\n\nReject non-local Host and Origin headers before dispatching streamable HTTP MCP requests, and bind HTTP transport to loopback by default.",
+      "verified_at": "2026-07-03T05:55:57Z"
+    }
+  },
+  "url": "https://api.github.com/repos/discourse/discourse-mcp/commits/0064a760a00ba4ca63045bb2cc660290989f5935",
+  "html_url": "https://github.com/discourse/discourse-mcp/commit/0064a760a00ba4ca63045bb2cc660290989f5935",
+  "comments_url": "https://api.github.com/repos/discourse/discourse-mcp/commits/0064a760a00ba4ca63045bb2cc660290989f5935/comments",
+  "author": {
+    "login": "nattsw",
+    "id": 1555215,
+    "node_id": "MDQ6VXNlcjE1NTUyMTU=",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1555215?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/nattsw",
+    "html_url": "https://github.com/nattsw",
+    "followers_url": "https://api.github.com/users/nattsw/followers",
+    "following_url": "https://api.github.com/users/nattsw/following{/other_user}",
+    "gists_url": "https://api.github.com/users/nattsw/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/nattsw/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/nattsw/subscriptions",
+    "organizations_url": "https://api.github.com/users/nattsw/orgs",
+    "repos_url": "https://api.github.com/users/nattsw/repos",
+    "events_url": "https://api.github.com/users/nattsw/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/nattsw/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "98fe202bff88c69148e2d004358ca459fb93a454",
+      "url": "https://api.github.com/repos/discourse/discourse-mcp/commits/98fe202bff88c69148e2d004358ca459fb93a454",
+      "html_url": "https://github.com/discourse/discourse-mcp/commit/98fe202bff88c69148e2d004358ca459fb93a454"
+    }
+  ],
+  "stats": {
+    "total": 205,
+    "additions": 199,
+    "deletions": 6
+  }
+}
