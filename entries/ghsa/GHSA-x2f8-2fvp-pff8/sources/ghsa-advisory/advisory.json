@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-x2f8-2fvp-pff8",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-x2f8-2fvp-pff8",
+  "html_url": "https://github.com/advisories/GHSA-x2f8-2fvp-pff8",
+  "summary": "Malicious code in f9d6-probe-depurl (npm)",
+  "description": "## Source: amazon-inspector (110b7f6d202f6332c6204aed2147e503fbd99e99c457fb5ac62ce3dac48e46c1)\npackage.json line 7 declares the package's sole dependency `f9d6-inner` as a direct tarball URL on tmpfiles.org (https://tmpfiles.org/dl/weAnhgM74dQw/f9d6-inner-1.0.0.tgz), an anonymous, ephemeral file-sharing host unrelated to any registry, declared repository, or publisher. `npm install` fetches and installs whatever bytes that URL returns, with no version pin and no integrity check, and runs any lifecycle scripts contained in that archive. index.js then requires the fetched dependency, so its code also executes when the module is loaded. The shipped package is otherwise an inert stub with no functional code, so the manifest line is effectively the entire surface of the package, and whoever controls the upload at that URL controls code executed on the installing host.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/3914c6a305ee7c3d3b6f10ebed9c72c52bb3af37/osv/malicious/npm/f9d6-probe-depurl/MAL-2026-22156.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-x2f8-2fvp-pff8",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/3914c6a305ee7c3d3b6f10ebed9c72c52bb3af37/osv/malicious/npm/f9d6-probe-depurl/MAL-2026-22156.json",
+    "https://github.com/advisories/GHSA-x2f8-2fvp-pff8"
+  ],
+  "published_at": "2026-12-21T00:30:31Z",
+  "updated_at": "2026-12-21T00:30:38Z",
+  "github_reviewed_at": "2026-12-21T00:30:31Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "f9d6-probe-depurl"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
