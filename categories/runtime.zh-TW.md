@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（785）
+# 運行環境 / 框架 / 瀏覽器（787）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (785)
+### 運行環境 / 框架 / 瀏覽器 (787)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -791,3 +791,5 @@
 | [GHSA-j4r3-6937-6fqp](../entries/ghsa/GHSA-j4r3-6937-6fqp) 🦠 📄 | voip-tinyasr (npm) | unknown | voip-tinyasr >= 0 | 無修復版 |
 | [GHSA-jgqj-cqjg-27j4](../entries/ghsa/GHSA-jgqj-cqjg-27j4) 🦠 📄 | cdloger (npm) | unknown | cdloger >= 0 | 無修復版 |
 | [GHSA-x74q-3hfh-q3hm](../entries/ghsa/GHSA-x74q-3hfh-q3hm) 🦠 📄 | plogme (npm) | unknown | plogme >= 0 | 無修復版 |
+| [CVE-2026-156789](../entries/2026/150000/CVE-2026-156789) 📄 | Interceptor | 3.1 9.3 (VulnCheck（CVE 記錄）); 4.0 9.3 (VulnCheck（CVE 記錄）) | Interceptor < 2.1.2 | 2.1.2 |
+| [GHSA-m7j7-c94f-qcjf](../entries/ghsa/GHSA-m7j7-c94f-qcjf) 🦠 📄 | tessera-tool (crates.io) | unknown | tessera-tool = 0.1.0 | 無修復版 |

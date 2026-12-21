@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2583 entries, 2674 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2595 entries, 2686 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -327,6 +327,9 @@ CVE-2025-6554
 CVE-2025-66516
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f58c-gq56-vjjf
+CVE-2025-67038
+  sources/lantronix-advisory    license unknown
+                                https://www.lantronix.com/technical-support/security-updates/vulnerability-disclosure-policy/vulnerability-library/
 CVE-2025-68686
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-25-934
@@ -624,6 +627,9 @@ CVE-2026-105134
 CVE-2026-105192
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-w5f2-9q9c-ff4h
+CVE-2026-10520
+  sources/ivanti-advisory       license unknown
+                                https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Sentry-CVE-2026-10520-CVE-2026-10523?language=en_US
 CVE-2026-105304
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3929,6 +3935,12 @@ CVE-2026-155218
 CVE-2026-155219
   sources/vuln-1-report         license unknown
                                 https://github.com/vuln-1/vuln/blob/main/Linksys/MX6200_V1.0.14.216738/report-1.md
+CVE-2026-155389
+  sources/fireshare-ghsa-j6gq-jchg-q883  license unknown
+                                https://github.com/fireshare-app/fireshare/security/advisories/GHSA-j6gq-jchg-q883
+CVE-2026-155390
+  sources/fireshare-ghsa-rj8v-23p2-jprf  license unknown
+                                https://github.com/fireshare-app/fireshare/security/advisories/GHSA-rj8v-23p2-jprf
 CVE-2026-155441
   sources/mit-krb5-advisory     license unknown
                                 https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.5.html
@@ -4067,6 +4079,9 @@ CVE-2026-156669
 CVE-2026-156670
   sources/ghsa-2p5p-r4r9-f9jm   license unknown
                                 https://github.com/elysiajs/elysia/security/advisories/GHSA-2p5p-r4r9-f9jm
+CVE-2026-156789
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/interceptor-before-2.1.2-missing-websocket-origin-validation-via-daemon-control-port
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4259,6 +4274,12 @@ CVE-2026-20131
 CVE-2026-20230
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucm-ssrf-cXPnHcW
+CVE-2026-20253
+  sources/splunk-advisory       license unknown
+                                https://advisory.splunk.com/advisories/SVD-2026-0603
+CVE-2026-20262
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-arbfw-c2rZvQ
 CVE-2026-20316
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-fmc-static-cred-BET3Cjh
@@ -4444,6 +4465,12 @@ CVE-2026-34197
 CVE-2026-34486
   sources/apache-advisory       license unknown
                                 https://tomcat.apache.org/security-11.html
+CVE-2026-34908
+  sources/ubiquiti-advisory     license unknown
+                                https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b
+CVE-2026-34909
+  sources/ubiquiti-advisory     license unknown
+                                https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b
 CVE-2026-34910
   sources/ubiquiti-advisory     license unknown
                                 https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b
@@ -4673,6 +4700,9 @@ CVE-2026-5430
 CVE-2026-54384
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-gx2r-4x57-mvww
+CVE-2026-54420
+  sources/litespeed-advisory    license unknown
+                                https://blog.litespeedtech.com/2026/06/01/security-update-for-litespeed-cpanel-plugin-2/
 CVE-2026-54856
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rxfj-66h4-qpp6
@@ -5243,6 +5273,9 @@ CVE-2026-73969
 CVE-2026-74127
   sources/google-ghsa-74127     license unknown
                                 https://github.com/google/security-research/security/advisories/GHSA-7g3h-59cw-27vf
+CVE-2026-7473
+  sources/arista-advisory       license unknown
+                                https://www.arista.com/en/support/advisories-notices/security-advisory/24005-security-advisory-0137
 CVE-2026-75067
   sources/caycon-cve-2026-75067  license unknown
                                 https://github.com/Caycon/cve-advisories/blob/main/2026/MMGIS/CVE-2026-75067.md
@@ -7440,6 +7473,9 @@ GHSA-m6j7-9pww-6fc9
 GHSA-m6mq-88g3-xf32
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m6mq-88g3-xf32
+GHSA-m7j7-c94f-qcjf
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-m7j7-c94f-qcjf
 GHSA-m94q-x772-96q3
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m94q-x772-96q3

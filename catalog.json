@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T17:49:24Z",
+  "generated": "2026-12-21T18:54:48Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2583,
+  "entries": 2595,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
-    "kev_disclosed_to_added_n": 282,
-    "kev_population": 282,
+    "kev_disclosed_to_added_n": 290,
+    "kev_population": 290,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 239,
-    "wild_missing_dates": 74
+    "wild_population": 247,
+    "wild_missing_dates": 82
   },
   "items": [
     {
@@ -44945,6 +44945,180 @@
         {
           "id": "joomcoder-ghsa-3q68-fh9w-c9m9",
           "upstream": "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-3q68-fh9w-c9m9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-54420",
+      "product": {
+        "en": "LiteSpeed cPanel Plugin",
+        "zh-TW": "LiteSpeed cPanel Plugin"
+      },
+      "score": "3.1 8.5 (CNA (MITRE, cve@mitre.org)；NVD Secondary 同值，NVD 無 Primary 評分)",
+      "affected": "LiteSpeed cPanel plugin 2.4.8 以前版本（CVE 記錄 affected 欄位寫 2.3 起、lessThan 2.4.8，隨 LiteSpeed WHM PlugIn 5.3.2.0 以前散佈；廠商部落格寫所有 2.4.8 以前使用者端外掛程式版本皆有風險，環境限 CloudLinux／CageFS 共享主機）",
+      "fixed": "升級至 cPanel plugin v2.4.8（口徑並列：CVE 記錄 solutions 寫 WHM PlugIn v5.3.2.0 或以上含 cPanel PlugIn v2.4.8；廠商部落格 2026-06-01 發佈寫 WHM plugin v5.3.2.1 內含 cPanel plugin v2.4.8，並建議升至 v5.3.2.1 或以上）",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 8.5,
+          "source": "CNA (MITRE, cve@mitre.org)；NVD Secondary 同值，NVD 無 Primary 評分",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-61"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/050000/CVE-2026-54420",
+      "mitigation": {
+        "patch": "升級至 LiteSpeed WHM Plugin v5.3.2.1 或以上（內含 cPanel plugin v2.4.8）",
+        "workaround": "無法立即升級時，依廠商通告移除使用者端 cPanel 外掛程式（lscmctl cpanelplugin --uninstall）；CVE 記錄 workarounds 亦寫停用 LiteSpeed 的 cPanel PlugIn",
+        "detection": "依廠商通告回查 /usr/local/cpanel/logs/ 與 /var/cpanel/logs/ 中 cpanel_jsonapi_func 為 generateEcCert 或 packageUserSize、或 cert_action_entry 含 geneccert 的記錄；確認特徵為同一使用者 generateEcCert 緊接 packageUserSize、每次嘗試 7 至 10 個並行呼叫、同一來源 IP 密集呼叫兩端點，其後再查該 IP 的系統日誌動作"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-01",
+        "kev_added": "2026-06-15",
+        "kev_due": "2026-06-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "litespeed-advisory",
+          "upstream": "https://blog.litespeedtech.com/2026/06/01/security-update-for-litespeed-cpanel-plugin-2/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155389",
+      "product": {
+        "en": "Fireshare",
+        "zh-TW": "Fireshare"
+      },
+      "score": "3.1 9.8 (GitHub CNA（CVE 記錄）)",
+      "affected": "Fireshare < 1.7.8（啟用 LDAP 時）",
+      "fixed": "1.7.8",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "GitHub CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-90"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-155389",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-08-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "fireshare-ghsa-j6gq-jchg-q883",
+          "upstream": "https://github.com/fireshare-app/fireshare/security/advisories/GHSA-j6gq-jchg-q883",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155390",
+      "product": {
+        "en": "Fireshare",
+        "zh-TW": "Fireshare"
+      },
+      "score": "3.1 9.1 (GitHub CNA（CVE 記錄）)",
+      "affected": "Fireshare < 1.7.9",
+      "fixed": "1.7.9",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.1,
+          "source": "GitHub CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:L",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-918",
+        "CWE-115",
+        "CWE-538"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "ssrf"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-155390",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-08-30",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "fireshare-ghsa-rj8v-23p2-jprf",
+          "upstream": "https://github.com/fireshare-app/fireshare/security/advisories/GHSA-rj8v-23p2-jprf",
           "license": "unknown"
         }
       ]
@@ -98441,6 +98615,389 @@
       ]
     },
     {
+      "id": "CVE-2025-67038",
+      "product": {
+        "en": "Lantronix EDS5000 series",
+        "zh-TW": "Lantronix EDS5000 series"
+      },
+      "score": "3.1 9.8 (CNA (MITRE)；GHSA 同值); 4.0 9.3 (CNA (MITRE)；NVD Secondary (ics-cert@hq.dhs.gov) 同值，NVD 無 Primary 評分)",
+      "affected": "EDS5000 系列 <= 2.1.0.0R3、G520 系列 < 2.6.0.4R6、X300 系列 < 2.6.0.4R6、E210 系列 < 3.21.0.0R1、E220 系列 < 3.21.0.0R1（CNA affected 欄位與 CISA ICS 通告 ICSA-26-069-02 一致；ICS 通告另載 EDS3000PS 系列 <= 3.1.0.0R2 受同批其他 CVE 影響，未列本條）",
+      "fixed": "EDS5000 系列升級至 2.2.0.0R1、G520／X300 系列升級至 2.6.0.4R6、E210／E220 系列升級至 3.21.0.0R1 或以上（CNA solutions 欄位與 ICS 通告 Vendor fix 段一致，韌體連結在 Lantronix Atlassian wiki）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "CNA (MITRE)；GHSA 同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "CNA (MITRE)；NVD Secondary (ics-cert@hq.dhs.gov) 同值，NVD 無 Primary 評分",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2025/060000/CVE-2025-67038",
+      "mitigation": {
+        "patch": "依系列升級韌體至修復版或以上（見 fixed 欄：EDS5000 2.2.0.0R1、G520／X300 2.6.0.4R6、E210／E220 3.21.0.0R1）",
+        "workaround": "廠商通告未公佈未打補丁時的阻斷手段或虛擬修補（ICS 通告僅建議聯繫 Lantronix 支援與一般 ICS 縱深防禦）",
+        "detection": "廠商通告未公佈 IOC；回查認證失敗日誌中 username 欄位含 shell 元字元的紀錄，並盤點設備上異常 root 程序與帳號變更（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-03-10",
+        "kev_added": "2026-06-23",
+        "kev_due": "2026-06-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "lantronix-advisory",
+          "upstream": "https://www.lantronix.com/technical-support/security-updates/vulnerability-disclosure-policy/vulnerability-library/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-7473",
+      "product": {
+        "en": "Arista Extensible Operating System (EOS)",
+        "zh-TW": "Arista Extensible Operating System (EOS)"
+      },
+      "score": "3.1 5.8 (CNA (Arista, psirt@arista.com)；NVD Secondary 與廠商通告同值); 4.0 6.9 (CNA (Arista) CVE 記錄 cvssV4_0；NVD Secondary 同值。口徑並列：廠商通告頁面標示 CVSSv4.0 Base Score 6.8，向量相同)",
+      "affected": "平臺：7020R、7280R／R2、7500R／R2 系列全情境受影響；7280R3、7500R3、7800R3 系列僅 IP-in-IPv6 與 GUEv6 情境有限暴露。軟體：廠商通告寫 4.36.x 至 4.30.x 各版號線、舊於 4.30.x 與新於 4.36.x 的版號線全部受影響（CVE 記錄 affected 欄位僅列至 4.36.0 為止，口徑並列以廠商通告為準）。前提：裝置須組態為隧道端點並具解封裝 IP（如 VXLAN VTEP、GRE 隧道端點或 ip decap-group）",
+      "fixed": "無軟體升級路徑：廠商通告與 CVE 記錄 solutions 明寫因有破壞既有組態的風險，不規劃以升級修復此問題，建議依 workaround 的 ACL 緩解措施處理",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 5.8,
+          "source": "CNA (Arista, psirt@arista.com)；NVD Secondary 與廠商通告同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:L/A:N",
+          "version": "3.1"
+        },
+        {
+          "score": 6.9,
+          "source": "CNA (Arista) CVE 記錄 cvssV4_0；NVD Secondary 同值。口徑並列：廠商通告頁面標示 CVSSv4.0 Base Score 6.8，向量相同",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:L/SA:N",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-1023"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-7473",
+      "mitigation": {
+        "patch": "無修補版可升（廠商明寫不規劃軟體升級路徑），以 ACL 緩解為正式處置",
+        "workaround": "依廠商通告兩種 ACL 作法擇一：在上游裝置或發生意外解封裝的裝置上套用 ACL，選擇性僅允許合法隧道流量或選擇性封鎖惡意隧道流量（例如組態 VXLAN 卻遭 GRE 意外轉送時，僅放行 VXLAN 或封鎖 GRE）；通告提醒若隧道 IP 兼作其他用途，須先放行 BGP、SSH 等必要協定再下 deny",
+        "detection": "依廠商通告指標：本應僅能經組態隧道類型到達的內部網段出現未預期流量，或非組態協定（如僅組態 VXLAN 時出現 GRE）的隧道流量被解封裝轉送；啟用 ACL per-entry counters 後，以 show mac access-lists 查 deny 條目計數確認被擋的未預期封包"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-05",
+        "kev_added": "2026-06-09",
+        "kev_due": "2026-06-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "arista-advisory",
+          "upstream": "https://www.arista.com/en/support/advisories-notices/security-advisory/24005-security-advisory-0137",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-10520",
+      "product": {
+        "en": "Ivanti Sentry",
+        "zh-TW": "Ivanti Sentry"
+      },
+      "score": "3.1 10.0 (CNA (Ivanti)；NVD Secondary 同值，NVD 無 Primary 評分。口徑並列：廠商通告表將同一向量標為 CVSS 3.0，CVE 記錄與 NVD 標為 3.1)",
+      "affected": "Ivanti Sentry 10.5.1、10.6.1、10.7.0 及更早版本（廠商通告 Affected Versions 表；CVE 記錄以 R10.5.2、R10.6.2、R10.7.1 為 unaffected、其餘 defaultStatus=affected 記之）",
+      "fixed": "升級至 Ivanti Sentry 10.5.2、10.6.2 或 10.7.1（依所在版號線，廠商通告 Resolved Version(s) 表）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "CNA (Ivanti)；NVD Secondary 同值，NVD 無 Primary 評分。口徑並列：廠商通告表將同一向量標為 CVSS 3.0，CVE 記錄與 NVD 標為 3.1",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/010000/CVE-2026-10520",
+      "mitigation": {
+        "patch": "升級至 Ivanti Sentry 10.5.2、10.6.2 或 10.7.1",
+        "workaround": "廠商通告未公佈未打補丁時的阻斷手段或虛擬修補；通告 FAQ 僅說明部署面降低風險：EPMM 管理的 Sentry 脆弱 API 受 mTLS 保護，Neurons for MDM 管理者不應將管理介面（port 8443）暴露於網際網路",
+        "detection": "廠商通告明寫目前無已知公開利用可供列出 IOC 清單；實務回查以管理介面 port 8443 是否曾暴露於網際網路、及該埠的未認證存取記錄為主（通告 FAQ 指出利用須存取管理埠 8443）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-09",
+        "kev_added": "2026-06-11",
+        "kev_due": "2026-06-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ivanti-advisory",
+          "upstream": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Sentry-CVE-2026-10520-CVE-2026-10523?language=en_US",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20262",
+      "product": {
+        "en": "Cisco Catalyst SD-WAN Manager",
+        "zh-TW": "Cisco Catalyst SD-WAN Manager"
+      },
+      "score": "3.1 6.5 (CNA (Cisco, psirt@cisco.com)；NVD Secondary 同值，NVD 無 Primary 評分)",
+      "affected": "Cisco Catalyst SD-WAN Manager 不論裝置組態皆受影響，涵蓋 On-Prem、Cisco SD-WAN Cloud-Pro、Cisco SD-WAN Cloud（Cisco Managed）與 Cisco SD-WAN for Government（FedRAMP）部署；受影響版號以廠商 Fixed Software 表為準（20.9.9.1 及更早、20.12.7.1 及更早、20.15.4.4 及更早、20.15.5.2 及更早、20.18.3、26.1.1.1 及更早）。攻擊前提口徑並列：CVE 記錄寫須具至少低權限 single-task 帳號，廠商通告 v1.1 修訂寫須具 write 存取權",
+      "fixed": "依版號線升級至首個修復版：20.9.9.2、20.12.7.2、20.15.4.5、20.15.5.3、20.18.3.1、26.1.1.2（廠商通告 Fixed Releases 表）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 6.5,
+          "source": "CNA (Cisco, psirt@cisco.com)；NVD Secondary 同值，NVD 無 Primary 評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/020000/CVE-2026-20262",
+      "mitigation": {
+        "patch": "升級至廠商通告 Fixed Releases 表所列首個修復版（見 fixed 欄）",
+        "workaround": "廠商通告明寫無可處理此漏洞的 workaround",
+        "detection": "依廠商通告回查 /var/log/nms 的 vmanage-server.log 中 SdraAnyConnectFileUploadHandler 上傳路徑含目錄穿越（如 ../../../../var/lib/wildfly/standalone/deployments/suspicious.war）的記錄、vmanage-appserver.log 中可疑 WAR 部署記錄，及 serviceproxy-access.log 中對可疑 WAR 路徑（如 POST /suspicious/index.jsp）的存取；通告提醒此類指標可能出現於正常作業，須對照正常網路態勢判讀以免誤報"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-15",
+        "kev_added": "2026-06-15",
+        "kev_due": "2026-06-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-arbfw-c2rZvQ",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-34908",
+      "product": {
+        "en": "Ubiquiti Inc UniFi OS",
+        "zh-TW": "Ubiquiti Inc UniFi OS"
+      },
+      "score": "3.1 10.0 (CNA (HackerOne, support@hackerone.com)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分)",
+      "affected": "口徑並列：CNA affected 欄位寫 UniFi OS Server < 5.0.8、UDM／UDM-Pro／UDM-SE／UDM-Pro-Max／EFG／UDW／UDR／UDR7／UDR-5G／Express 7／UNVR／UNVR-Pro／UNVR-Instant／UNVR-G2／UNVR-G2-Pro／ENVR／ENVR-Core／UCKP／UCK／UCK-Enterprise／UCG-Ultra／UCG-Max／UCG-Fiber／UCG-Industrial < 5.1.12、UDM-Beast < 5.1.11、UNAS-2／UNAS-4／UNAS-Pro／UNAS-Pro-4／UNAS-Pro-8 < 5.1.10（共 31 項產品，無 Express，與 CVE-2026-34909 的 32 項不同）；廠商通告 Bulletin 064 摘要寫 UCG-Industrial 5.0.13 及更早、UDM／UDM-Pro／UDM-SE／UDM-Pro-Max／EFG／UDW／UDR／UDR7／Express 7／UNVR／UNVR-Pro／UNVR-Instant／ENVR／UCG-Ultra／UCG-Max／UCG-Fiber 5.0.16 及更早、UniFi OS Server 5.0.6 及更早、UNVR-G2／UNVR-G2-Pro 5.1.11 及更早、UDM-Beast 與 UNAS 系列 5.1.8 及更早（受影響上限版本與 CNA 的修復版下限口徑不同，並列不選邊）",
+      "fixed": "依機型升級至 UniFi OS Server 5.0.8、UDM-Beast 5.1.11、UNAS 系列 5.1.10、其餘受影響機型 5.1.12 或以上（CNA affected 下限與廠商通告 Mitigation 段一致）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "CNA (HackerOne, support@hackerone.com)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/030000/CVE-2026-34908",
+      "mitigation": {
+        "patch": "依機型升級至修復版或以上（見 fixed 欄：UniFi OS Server 5.0.8、UDM-Beast 5.1.11、UNAS 系列 5.1.10、其餘 5.1.12）",
+        "workaround": "廠商通告未公佈未打補丁時的阻斷手段或虛擬修補",
+        "detection": "廠商通告未公佈 IOC 或偵測指引；盤點 UniFi OS 設定與帳號的異常變更，並回查未認證存取管理介面的日誌（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-21",
+        "kev_added": "2026-06-23",
+        "kev_due": "2026-06-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ubiquiti-advisory",
+          "upstream": "https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-34909",
+      "product": {
+        "en": "Ubiquiti Inc UniFi OS",
+        "zh-TW": "Ubiquiti Inc UniFi OS"
+      },
+      "score": "3.1 10.0 (CNA (HackerOne, support@hackerone.com)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分)",
+      "affected": "口徑並列：CNA affected 欄位寫 UniFi OS Server < 5.0.8、Express < 4.0.14、UDM／UDM-Pro／UDM-SE／UDM-Pro-Max／EFG／UDW／UDR／UDR7／UDR-5G／Express 7／UNVR／UNVR-Pro／UNVR-Instant／UNVR-G2／UNVR-G2-Pro／ENVR／ENVR-Core／UCKP／UCK／UCK-Enterprise／UCG-Ultra／UCG-Max／UCG-Fiber／UCG-Industrial < 5.1.12、UDM-Beast < 5.1.11、UNAS-2／UNAS-4／UNAS-Pro／UNAS-Pro-4／UNAS-Pro-8 < 5.1.10（共 32 項產品）；廠商通告 Bulletin 064 摘要寫 UniFi OS Server 5.0.6 及更早、UCG-Industrial 5.0.13 及更早、UDM 等多數機型 5.0.16 及更早、UNVR-G2／UNVR-G2-Pro 5.1.11 及更早、UDM-Beast 與 UNAS 系列 5.1.8 及更早（受影響上限版本與 CNA 的修復版下限口徑不同，並列不選邊）",
+      "fixed": "依機型升級至 UniFi OS Server 5.0.8、Express 4.0.14、UDM-Beast 5.1.11、UNAS 系列 5.1.10、其餘受影響機型 5.1.12 或以上（CNA affected 下限與廠商通告 Mitigation 段一致）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "CNA (HackerOne, support@hackerone.com)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/030000/CVE-2026-34909",
+      "mitigation": {
+        "patch": "依機型升級至修復版或以上（見 fixed 欄：UniFi OS Server 5.0.8、Express 4.0.14、UDM-Beast 5.1.11、UNAS 系列 5.1.10、其餘 5.1.12）",
+        "workaround": "廠商通告未公佈未打補丁時的阻斷手段或虛擬修補",
+        "detection": "廠商通告未公佈 IOC 或偵測指引；可回查 UniFi OS 存取日誌中含編碼遍歷序列（如 ..%2f）的未認證請求（此為依公開 PoC 倉機制說明的防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-21",
+        "kev_added": "2026-06-23",
+        "kev_due": "2026-06-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ubiquiti-advisory",
+          "upstream": "https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -142510,6 +143067,118 @@
       ]
     },
     {
+      "id": "CVE-2026-156789",
+      "product": {
+        "en": "Interceptor",
+        "zh-TW": "Interceptor"
+      },
+      "score": "3.1 9.3 (VulnCheck（CVE 記錄）); 4.0 9.3 (VulnCheck（CVE 記錄）)",
+      "affected": "Interceptor < 2.1.2",
+      "fixed": "2.1.2",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 9.3,
+          "source": "VulnCheck（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "VulnCheck（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-1385"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-156789",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/interceptor-before-2.1.2-missing-websocket-origin-validation-via-daemon-control-port",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-m7j7-c94f-qcjf",
+      "product": {
+        "en": "tessera-tool (crates.io)",
+        "zh-TW": "tessera-tool (crates.io)"
+      },
+      "score": "unknown",
+      "affected": "tessera-tool = 0.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-m7j7-c94f-qcjf",
+      "mitigation": null,
+      "purl": [
+        "pkg:cargo/tessera-tool"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-m7j7-c94f-qcjf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -146540,6 +147209,68 @@
         {
           "id": "microsoft-advisory",
           "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1068",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20253",
+      "product": {
+        "en": "Splunk Enterprise",
+        "zh-TW": "Splunk Enterprise"
+      },
+      "score": "3.1 9.8 (CNA (Cisco, psirt@cisco.com)；GHSA、NVD Secondary 與廠商通告同值，NVD 無 Primary 評分)",
+      "affected": "Splunk Enterprise 10.2 版 < 10.2.4、10.0 版 < 10.0.7；9.4 及更早版本不受影響（廠商通告與 CNA 一致）",
+      "fixed": "升級至 Splunk Enterprise 10.2.4 或 10.0.7 或以上（依所在版本線）",
+      "category": "db",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "CNA (Cisco, psirt@cisco.com)；GHSA、NVD Secondary 與廠商通告同值，NVD 無 Primary 評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/020000/CVE-2026-20253",
+      "mitigation": {
+        "patch": "升級至 Splunk Enterprise 10.2.4 或 10.0.7 或以上（依所在版本線）",
+        "workaround": "無法立即升級時，於 $SPLUNK_HOME/etc/system/local/server.conf 加入 [postgres] disabled = true 停用 PostgreSQL sidecar 服務並重啟 Splunk Enterprise；廠商警告：使用 Edge Processor、OpAmp 或 SPL2 資料管線的實例勿套用此法，停用 PostgreSQL 會破壞該等功能並可能連帶影響相依 sidecar 程序，核心搜尋、索引與儀表板功能不受影響",
+        "detection": "廠商通告 Detections 段明載 None，未公佈 IOC；盤點 Splunk 主機上異常建立或被截斷的檔案，並回查未認證存取 PostgreSQL sidecar 端點的紀錄（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-10",
+        "kev_added": "2026-06-18",
+        "kev_due": "2026-06-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "splunk-advisory",
+          "upstream": "https://advisory.splunk.com/advisories/SVD-2026-0603",
           "license": "unknown"
         }
       ]

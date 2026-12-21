@@ -1,8 +1,8 @@
-# Database (63)
+# Database (64)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Database (63)
+### Database (64)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -69,3 +69,4 @@
 | [CVE-2026-127507](../entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](../entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 | [CVE-2019-1068](../entries/2019/000000/CVE-2019-1068) 🔥 📄 | Microsoft SQL Server | 3.1 8.8 (NVD) | MSRC 記載受影響產品線：SQL Server 2014 Service Pack 2（GDR 與 CU）、2014 Service Pack 3（GDR 與 CU）、2016 Service Pack 1（GDR 與 CU）、2016 Service Pack 2（GDR 與 CU）、2017（GDR 與 CU）。NVD CPE 另給建置編號範圍，如 2016 SP1 13.0.4001.0 至 13.0.4259.0 之前與 13.0.4411.0 至 13.0.4604.0 之前、2017 14.0.1000.169 至 14.0.2027.2 之前與 14.0.3006.16 至 14.0.3192.2 之前。CWE 口徑衝突並列：CISA-ADP 記載 CWE-20，NVD Primary 為 NVD-CWE-noinfo，MSRC cweList 為空。 | 2019 年 7 月安全更新（MSRC releaseDate 2019-07-09）：KB4505217／KB4505419（2014 SP2 GDR／CU）、KB4505218／KB4505422（2014 SP3 GDR／CU）、KB4505219／KB4505221（2016 SP1 GDR／CU）、KB4505220／KB4505222（2016 SP2 GDR／CU）、KB4505224／KB4505225（2017 GDR／CU）。公開整理列首個修復建置編號：2014 SP2 GDR 12.0.5223.6／CU 12.0.5659.1、2014 SP3 GDR 12.0.6108.1／CU 12.0.6293.0、2016 SP1 GDR 13.0.4259.0／CU 13.0.4604.0、2016 SP2 GDR 13.0.5101.9／CU 13.0.5366.0、2017 GDR 14.0.2027.2／CU 14.0.3192.2；MSRC 原文以更新編號與適用版本範圍為準，建置編號表為二手整理，入庫時應註明來源層級。 |
+| [CVE-2026-20253](../entries/2026/020000/CVE-2026-20253) 🔥 📄 | Splunk Enterprise | 3.1 9.8 (CNA (Cisco, psirt@cisco.com)；GHSA、NVD Secondary 與廠商通告同值，NVD 無 Primary 評分) | Splunk Enterprise 10.2 版 < 10.2.4、10.0 版 < 10.0.7；9.4 及更早版本不受影響（廠商通告與 CNA 一致） | 升級至 Splunk Enterprise 10.2.4 或 10.0.7 或以上（依所在版本線） |

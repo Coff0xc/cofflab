@@ -54,17 +54,17 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (695)](categories/web.md)
+- [Web / CMS (698)](categories/web.md)
 - [AI / LLM (190)](categories/ai.md)
-- [Network & Security (629)](categories/net.md)
-- [Runtime / Framework / Browser (785)](categories/runtime.md)
-- [Database (63)](categories/db.md)
+- [Network & Security (635)](categories/net.md)
+- [Runtime / Framework / Browser (787)](categories/runtime.md)
+- [Database (64)](categories/db.md)
 - [OS / System / DevOps (221)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (695)
+### Web / CMS (698)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -763,6 +763,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-48939](entries/2026/040000/CVE-2026-48939) 🔥 📄 | iCagenda extension for Joomla | 4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值) | 口徑並列：CNA affected 欄位寫 iCagenda 3.2.1-4.0.7；發現者 mySites.guru 文章寫 3.x 線 3.2.1 至 3.9.14 與 4.x 至 4.0.7，並引述 JoomliC 指上傳轉 shell 僅 Joomla 6 觸發 | 升級至 iCagenda 4.0.8（2026-06-15 安全發佈）或舊線 3.9.15（2026-06-16 安全發佈）；發現者 2026-10-27 更新註明此二版其後又有其他安全發佈（4.0.17／3.9.17 修另批漏洞），應以 icagenda.com 現行版為準 |
 | [CVE-2026-56290](entries/2026/050000/CVE-2026-56290) 🔥 📄 | Joomlack (JoomlaCK) Page Builder CK extension for Joomla | 4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值) | 口徑並列：CNA 標題寫 Page Builder CK < 3.6.0，affected 欄位版本寫 1.0-3.6.0（含 3.6.0，與標題口徑衝突）；發現者 mySites.guru 文章寫至 3.5.10 為止的版本受影響、3.6.0 為修復版；並列不選邊 | 升級至 Page Builder CK 3.6.0 或以上（開發者 Cedric Keiflin 於 2026-06-27 發佈，changelog 僅寫 IMPORTANT : Fix security issue） |
 | [CVE-2026-154650](entries/2026/150000/CVE-2026-154650) 📄 | JoomCCK | 4.0 8.7 (security@joomla.org CNA（CVE 記錄）); 3.1 7.5 (GHSA GHSA-3q68-fh9w-c9m9) | JoomCCK 1.0-6.4.4 | 6.4.5 |
+| [CVE-2026-54420](entries/2026/050000/CVE-2026-54420) 🔥 📄 | LiteSpeed cPanel Plugin | 3.1 8.5 (CNA (MITRE, cve@mitre.org)；NVD Secondary 同值，NVD 無 Primary 評分) | LiteSpeed cPanel plugin 2.4.8 以前版本（CVE 記錄 affected 欄位寫 2.3 起、lessThan 2.4.8，隨 LiteSpeed WHM PlugIn 5.3.2.0 以前散佈；廠商部落格寫所有 2.4.8 以前使用者端外掛程式版本皆有風險，環境限 CloudLinux／CageFS 共享主機） | 升級至 cPanel plugin v2.4.8（口徑並列：CVE 記錄 solutions 寫 WHM PlugIn v5.3.2.0 或以上含 cPanel PlugIn v2.4.8；廠商部落格 2026-06-01 發佈寫 WHM plugin v5.3.2.1 內含 cPanel plugin v2.4.8，並建議升至 v5.3.2.1 或以上） |
+| [CVE-2026-155389](entries/2026/150000/CVE-2026-155389) 📄 | Fireshare | 3.1 9.8 (GitHub CNA（CVE 記錄）) | Fireshare < 1.7.8（啟用 LDAP 時） | 1.7.8 |
+| [CVE-2026-155390](entries/2026/150000/CVE-2026-155390) 📄 | Fireshare | 3.1 9.1 (GitHub CNA（CVE 記錄）) | Fireshare < 1.7.9 | 1.7.9 |
 
 ### AI / LLM (190)
 
@@ -959,7 +962,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-0770](entries/2026/000000/CVE-2026-0770) 🔥 📄 | Langflow | 3.0 9.8 (CNA ZDI（ZDI-26-036）); 4.0 8.9 (GHSA-g22f-v6f7-2hrh) | ['GHSA：pip langflow <=1.7.3，first_patched_version 為空', 'ZDI／CVE 記錄：僅列 Langflow 1.4.2 受影響、defaultStatus=unknown', '公開研究 affix README：稱 2026-02-07 時最新版仍受影響；與 GHSA 上限 1.7.3 衝突並列'] | ['廠商未公佈確認修復版：GHSA first_patched_version 為空', 'KEV notes 連結 Langflow v1.9.0 release（2026-04-14 發布），但靜態核實 v1.9.0 validate.py 第 67 行仍有 exec(code_obj, exec_globals)，不可寫成 1.9.0 已修復', '靜態核實 v1.10.1（2026-06-23 發布）validate_code() 已移除該 exec() 並留註解說明先前行為，公開研究據此稱修復下限為 1.10.1；此為程式碼差分證據、非廠商通告明示，入庫須註明'] |
 | [CVE-2026-55255](entries/2026/050000/CVE-2026-55255) 🔥 📄 | Langflow | 3.1 8.4 (CNA (GitHub_M)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分) | Langflow < 1.9.1（GHSA 套件欄位 langflow pip < 1.9.1，CNA affected 同口徑；GHSA 引述 v1.9.0 的 helpers/flow.py 第 399 至 414 行） | 升級至 Langflow 1.9.1（修復 PR #12832 於 2026-04-22 合併，修復 commit 2c9f498d664a3c32698b57d7c5e752625291060e；跨使用者查詢改回 404 不洩漏 flow 是否存在） |
 
-### Network & Security (629)
+### Network & Security (635)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1592,8 +1595,14 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-20230](entries/2026/020000/CVE-2026-20230) 🔥 📄 | Cisco Unified Communications Manager (Unified CM) / Unified CM SME | 3.1 8.6 (CNA (Cisco)；NVD Secondary 與 GHSA 同值；廠商通告同值) | Unified CM 與 Unified CM SME 且 WebDialer 服務已啟用者：Release 14 低於 14SU6、Release 15 低於 15SU5 或未套用 COP 補丁（廠商通告 Fixed Software 表）；CNA affected 欄位逐版列 14、14SU1 至 14SU5、14SU4a、15、15SU1、15SU1a、15SU2、15SU3a、15SU4、15SU4a 及 15.0.1.13010-1 至 15.0.1.13017-1 等版本 | Release 14 升級至 14SU6；Release 15 升級至 15SU5（通告標示 Sep 2026）或套用版本專屬 COP 補丁，補丁須查閱隨附 README（cisco-sa-cucm-ssrf-cXPnHcW） |
 | [CVE-2026-34910](entries/2026/030000/CVE-2026-34910) 🔥 📄 | Ubiquiti UniFi OS | 3.1 10.0 (CNA (HackerOne)；NVD Secondary 與 GHSA 同值) | UniFi OS Server 5.0.6 及更早、UCG-Industrial 5.0.13 及更早、UDM／UDM-Pro／UDM-SE／UDM-Pro-Max／EFG／UDW／UDR／UDR7／Express 7／UNVR／UNVR-Pro／UNVR-Instant／ENVR／UCG-Ultra／UCG-Max／UCG-Fiber 5.0.16 及更早、UDR-5G／ENVR-Core／UCKP／UCK／UCK-Enterprise 5.0.17 及更早、UNVR-G2／UNVR-G2-Pro 5.1.11 及更早、UDM-Beast 與 UNAS 系列 5.1.8 及更早（Security Advisory Bulletin 064）；CNA affected 欄位以低於修復版表述共 31 項產品，口徑一致 | UniFi OS Server 升級至 5.0.8 或以上，UDM-Beast 升級至 5.1.11 或以上，UNAS 系列升級至 5.1.10 或以上，其餘受影響型號升級至 5.1.12 或以上（Security Advisory Bulletin 064） |
 | [CVE-2026-48558](entries/2026/040000/CVE-2026-48558) 🔥 📄 | SimpleHelp | 3.1 10.0 (CNA (VulnCheck)；NVD Secondary 與 GHSA 同值); 4.0 9.5 (CNA (VulnCheck)；NVD Secondary 同值) | 口徑並列：廠商通告與 CNA 描述均寫 SimpleHelp 5.5.15 及更早版本與 6.0 預覽版受影響；CNA affected 欄位另寫 5.5.0 起低於 5.5.16、6.0 低於 6.0 RC2，下限口徑不同並列不選邊；實際可利用另取決於 OIDC 設定與網路脈絡，廠商通告明言並非所有伺服器皆可被利用 | SimpleHelp 5.5.x 升級至 5.5.16，6.0 預覽版升級至 6.0 RC2（廠商 Security Notice 2026-05） |
+| [CVE-2025-67038](entries/2025/060000/CVE-2025-67038) 🔥 📄 | Lantronix EDS5000 series | 3.1 9.8 (CNA (MITRE)；GHSA 同值); 4.0 9.3 (CNA (MITRE)；NVD Secondary (ics-cert@hq.dhs.gov) 同值，NVD 無 Primary 評分) | EDS5000 系列 <= 2.1.0.0R3、G520 系列 < 2.6.0.4R6、X300 系列 < 2.6.0.4R6、E210 系列 < 3.21.0.0R1、E220 系列 < 3.21.0.0R1（CNA affected 欄位與 CISA ICS 通告 ICSA-26-069-02 一致；ICS 通告另載 EDS3000PS 系列 <= 3.1.0.0R2 受同批其他 CVE 影響，未列本條） | EDS5000 系列升級至 2.2.0.0R1、G520／X300 系列升級至 2.6.0.4R6、E210／E220 系列升級至 3.21.0.0R1 或以上（CNA solutions 欄位與 ICS 通告 Vendor fix 段一致，韌體連結在 Lantronix Atlassian wiki） |
+| [CVE-2026-7473](entries/2026/000000/CVE-2026-7473) 🔥 📄 | Arista Extensible Operating System (EOS) | 3.1 5.8 (CNA (Arista, psirt@arista.com)；NVD Secondary 與廠商通告同值); 4.0 6.9 (CNA (Arista) CVE 記錄 cvssV4_0；NVD Secondary 同值。口徑並列：廠商通告頁面標示 CVSSv4.0 Base Score 6.8，向量相同) | 平臺：7020R、7280R／R2、7500R／R2 系列全情境受影響；7280R3、7500R3、7800R3 系列僅 IP-in-IPv6 與 GUEv6 情境有限暴露。軟體：廠商通告寫 4.36.x 至 4.30.x 各版號線、舊於 4.30.x 與新於 4.36.x 的版號線全部受影響（CVE 記錄 affected 欄位僅列至 4.36.0 為止，口徑並列以廠商通告為準）。前提：裝置須組態為隧道端點並具解封裝 IP（如 VXLAN VTEP、GRE 隧道端點或 ip decap-group） | 無軟體升級路徑：廠商通告與 CVE 記錄 solutions 明寫因有破壞既有組態的風險，不規劃以升級修復此問題，建議依 workaround 的 ACL 緩解措施處理 |
+| [CVE-2026-10520](entries/2026/010000/CVE-2026-10520) 🔥 📄 | Ivanti Sentry | 3.1 10.0 (CNA (Ivanti)；NVD Secondary 同值，NVD 無 Primary 評分。口徑並列：廠商通告表將同一向量標為 CVSS 3.0，CVE 記錄與 NVD 標為 3.1) | Ivanti Sentry 10.5.1、10.6.1、10.7.0 及更早版本（廠商通告 Affected Versions 表；CVE 記錄以 R10.5.2、R10.6.2、R10.7.1 為 unaffected、其餘 defaultStatus=affected 記之） | 升級至 Ivanti Sentry 10.5.2、10.6.2 或 10.7.1（依所在版號線，廠商通告 Resolved Version(s) 表） |
+| [CVE-2026-20262](entries/2026/020000/CVE-2026-20262) 🔥 📄 | Cisco Catalyst SD-WAN Manager | 3.1 6.5 (CNA (Cisco, psirt@cisco.com)；NVD Secondary 同值，NVD 無 Primary 評分) | Cisco Catalyst SD-WAN Manager 不論裝置組態皆受影響，涵蓋 On-Prem、Cisco SD-WAN Cloud-Pro、Cisco SD-WAN Cloud（Cisco Managed）與 Cisco SD-WAN for Government（FedRAMP）部署；受影響版號以廠商 Fixed Software 表為準（20.9.9.1 及更早、20.12.7.1 及更早、20.15.4.4 及更早、20.15.5.2 及更早、20.18.3、26.1.1.1 及更早）。攻擊前提口徑並列：CVE 記錄寫須具至少低權限 single-task 帳號，廠商通告 v1.1 修訂寫須具 write 存取權 | 依版號線升級至首個修復版：20.9.9.2、20.12.7.2、20.15.4.5、20.15.5.3、20.18.3.1、26.1.1.2（廠商通告 Fixed Releases 表） |
+| [CVE-2026-34908](entries/2026/030000/CVE-2026-34908) 🔥 📄 | Ubiquiti Inc UniFi OS | 3.1 10.0 (CNA (HackerOne, support@hackerone.com)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分) | 口徑並列：CNA affected 欄位寫 UniFi OS Server < 5.0.8、UDM／UDM-Pro／UDM-SE／UDM-Pro-Max／EFG／UDW／UDR／UDR7／UDR-5G／Express 7／UNVR／UNVR-Pro／UNVR-Instant／UNVR-G2／UNVR-G2-Pro／ENVR／ENVR-Core／UCKP／UCK／UCK-Enterprise／UCG-Ultra／UCG-Max／UCG-Fiber／UCG-Industrial < 5.1.12、UDM-Beast < 5.1.11、UNAS-2／UNAS-4／UNAS-Pro／UNAS-Pro-4／UNAS-Pro-8 < 5.1.10（共 31 項產品，無 Express，與 CVE-2026-34909 的 32 項不同）；廠商通告 Bulletin 064 摘要寫 UCG-Industrial 5.0.13 及更早、UDM／UDM-Pro／UDM-SE／UDM-Pro-Max／EFG／UDW／UDR／UDR7／Express 7／UNVR／UNVR-Pro／UNVR-Instant／ENVR／UCG-Ultra／UCG-Max／UCG-Fiber 5.0.16 及更早、UniFi OS Server 5.0.6 及更早、UNVR-G2／UNVR-G2-Pro 5.1.11 及更早、UDM-Beast 與 UNAS 系列 5.1.8 及更早（受影響上限版本與 CNA 的修復版下限口徑不同，並列不選邊） | 依機型升級至 UniFi OS Server 5.0.8、UDM-Beast 5.1.11、UNAS 系列 5.1.10、其餘受影響機型 5.1.12 或以上（CNA affected 下限與廠商通告 Mitigation 段一致） |
+| [CVE-2026-34909](entries/2026/030000/CVE-2026-34909) 🔥 📄 | Ubiquiti Inc UniFi OS | 3.1 10.0 (CNA (HackerOne, support@hackerone.com)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分) | 口徑並列：CNA affected 欄位寫 UniFi OS Server < 5.0.8、Express < 4.0.14、UDM／UDM-Pro／UDM-SE／UDM-Pro-Max／EFG／UDW／UDR／UDR7／UDR-5G／Express 7／UNVR／UNVR-Pro／UNVR-Instant／UNVR-G2／UNVR-G2-Pro／ENVR／ENVR-Core／UCKP／UCK／UCK-Enterprise／UCG-Ultra／UCG-Max／UCG-Fiber／UCG-Industrial < 5.1.12、UDM-Beast < 5.1.11、UNAS-2／UNAS-4／UNAS-Pro／UNAS-Pro-4／UNAS-Pro-8 < 5.1.10（共 32 項產品）；廠商通告 Bulletin 064 摘要寫 UniFi OS Server 5.0.6 及更早、UCG-Industrial 5.0.13 及更早、UDM 等多數機型 5.0.16 及更早、UNVR-G2／UNVR-G2-Pro 5.1.11 及更早、UDM-Beast 與 UNAS 系列 5.1.8 及更早（受影響上限版本與 CNA 的修復版下限口徑不同，並列不選邊） | 依機型升級至 UniFi OS Server 5.0.8、Express 4.0.14、UDM-Beast 5.1.11、UNAS 系列 5.1.10、其餘受影響機型 5.1.12 或以上（CNA affected 下限與廠商通告 Mitigation 段一致） |
 
-### Runtime / Framework / Browser (785)
+### Runtime / Framework / Browser (787)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2382,8 +2391,10 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-j4r3-6937-6fqp](entries/ghsa/GHSA-j4r3-6937-6fqp) 🦠 📄 | voip-tinyasr (npm) | unknown | voip-tinyasr >= 0 | 無修復版 |
 | [GHSA-jgqj-cqjg-27j4](entries/ghsa/GHSA-jgqj-cqjg-27j4) 🦠 📄 | cdloger (npm) | unknown | cdloger >= 0 | 無修復版 |
 | [GHSA-x74q-3hfh-q3hm](entries/ghsa/GHSA-x74q-3hfh-q3hm) 🦠 📄 | plogme (npm) | unknown | plogme >= 0 | 無修復版 |
+| [CVE-2026-156789](entries/2026/150000/CVE-2026-156789) 📄 | Interceptor | 3.1 9.3 (VulnCheck（CVE 記錄）); 4.0 9.3 (VulnCheck（CVE 記錄）) | Interceptor < 2.1.2 | 2.1.2 |
+| [GHSA-m7j7-c94f-qcjf](entries/ghsa/GHSA-m7j7-c94f-qcjf) 🦠 📄 | tessera-tool (crates.io) | unknown | tessera-tool = 0.1.0 | 無修復版 |
 
-### Database (63)
+### Database (64)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2450,6 +2461,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 | [CVE-2019-1068](entries/2019/000000/CVE-2019-1068) 🔥 📄 | Microsoft SQL Server | 3.1 8.8 (NVD) | MSRC 記載受影響產品線：SQL Server 2014 Service Pack 2（GDR 與 CU）、2014 Service Pack 3（GDR 與 CU）、2016 Service Pack 1（GDR 與 CU）、2016 Service Pack 2（GDR 與 CU）、2017（GDR 與 CU）。NVD CPE 另給建置編號範圍，如 2016 SP1 13.0.4001.0 至 13.0.4259.0 之前與 13.0.4411.0 至 13.0.4604.0 之前、2017 14.0.1000.169 至 14.0.2027.2 之前與 14.0.3006.16 至 14.0.3192.2 之前。CWE 口徑衝突並列：CISA-ADP 記載 CWE-20，NVD Primary 為 NVD-CWE-noinfo，MSRC cweList 為空。 | 2019 年 7 月安全更新（MSRC releaseDate 2019-07-09）：KB4505217／KB4505419（2014 SP2 GDR／CU）、KB4505218／KB4505422（2014 SP3 GDR／CU）、KB4505219／KB4505221（2016 SP1 GDR／CU）、KB4505220／KB4505222（2016 SP2 GDR／CU）、KB4505224／KB4505225（2017 GDR／CU）。公開整理列首個修復建置編號：2014 SP2 GDR 12.0.5223.6／CU 12.0.5659.1、2014 SP3 GDR 12.0.6108.1／CU 12.0.6293.0、2016 SP1 GDR 13.0.4259.0／CU 13.0.4604.0、2016 SP2 GDR 13.0.5101.9／CU 13.0.5366.0、2017 GDR 14.0.2027.2／CU 14.0.3192.2；MSRC 原文以更新編號與適用版本範圍為準，建置編號表為二手整理，入庫時應註明來源層級。 |
+| [CVE-2026-20253](entries/2026/020000/CVE-2026-20253) 🔥 📄 | Splunk Enterprise | 3.1 9.8 (CNA (Cisco, psirt@cisco.com)；GHSA、NVD Secondary 與廠商通告同值，NVD 無 Primary 評分) | Splunk Enterprise 10.2 版 < 10.2.4、10.0 版 < 10.0.7；9.4 及更早版本不受影響（廠商通告與 CNA 一致） | 升級至 Splunk Enterprise 10.2.4 或 10.0.7 或以上（依所在版本線） |
 
 ### OS / System / DevOps (221)
 

@@ -1,8 +1,8 @@
-# Web / CMS (695)
+# Web / CMS (698)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (695)
+### Web / CMS (698)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -701,3 +701,6 @@
 | [CVE-2026-48939](../entries/2026/040000/CVE-2026-48939) 🔥 📄 | iCagenda extension for Joomla | 4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值) | 口徑並列：CNA affected 欄位寫 iCagenda 3.2.1-4.0.7；發現者 mySites.guru 文章寫 3.x 線 3.2.1 至 3.9.14 與 4.x 至 4.0.7，並引述 JoomliC 指上傳轉 shell 僅 Joomla 6 觸發 | 升級至 iCagenda 4.0.8（2026-06-15 安全發佈）或舊線 3.9.15（2026-06-16 安全發佈）；發現者 2026-10-27 更新註明此二版其後又有其他安全發佈（4.0.17／3.9.17 修另批漏洞），應以 icagenda.com 現行版為準 |
 | [CVE-2026-56290](../entries/2026/050000/CVE-2026-56290) 🔥 📄 | Joomlack (JoomlaCK) Page Builder CK extension for Joomla | 4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值) | 口徑並列：CNA 標題寫 Page Builder CK < 3.6.0，affected 欄位版本寫 1.0-3.6.0（含 3.6.0，與標題口徑衝突）；發現者 mySites.guru 文章寫至 3.5.10 為止的版本受影響、3.6.0 為修復版；並列不選邊 | 升級至 Page Builder CK 3.6.0 或以上（開發者 Cedric Keiflin 於 2026-06-27 發佈，changelog 僅寫 IMPORTANT : Fix security issue） |
 | [CVE-2026-154650](../entries/2026/150000/CVE-2026-154650) 📄 | JoomCCK | 4.0 8.7 (security@joomla.org CNA（CVE 記錄）); 3.1 7.5 (GHSA GHSA-3q68-fh9w-c9m9) | JoomCCK 1.0-6.4.4 | 6.4.5 |
+| [CVE-2026-54420](../entries/2026/050000/CVE-2026-54420) 🔥 📄 | LiteSpeed cPanel Plugin | 3.1 8.5 (CNA (MITRE, cve@mitre.org)；NVD Secondary 同值，NVD 無 Primary 評分) | LiteSpeed cPanel plugin 2.4.8 以前版本（CVE 記錄 affected 欄位寫 2.3 起、lessThan 2.4.8，隨 LiteSpeed WHM PlugIn 5.3.2.0 以前散佈；廠商部落格寫所有 2.4.8 以前使用者端外掛程式版本皆有風險，環境限 CloudLinux／CageFS 共享主機） | 升級至 cPanel plugin v2.4.8（口徑並列：CVE 記錄 solutions 寫 WHM PlugIn v5.3.2.0 或以上含 cPanel PlugIn v2.4.8；廠商部落格 2026-06-01 發佈寫 WHM plugin v5.3.2.1 內含 cPanel plugin v2.4.8，並建議升至 v5.3.2.1 或以上） |
+| [CVE-2026-155389](../entries/2026/150000/CVE-2026-155389) 📄 | Fireshare | 3.1 9.8 (GitHub CNA（CVE 記錄）) | Fireshare < 1.7.8（啟用 LDAP 時） | 1.7.8 |
+| [CVE-2026-155390](../entries/2026/150000/CVE-2026-155390) 📄 | Fireshare | 3.1 9.1 (GitHub CNA（CVE 記錄）) | Fireshare < 1.7.9 | 1.7.9 |
