@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T21:49:10Z",
+  "generated": "2026-12-21T22:56:40Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2629,
+  "entries": 2637,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
-    "kev_disclosed_to_added_n": 314,
-    "kev_population": 314,
+    "kev_disclosed_to_added_n": 322,
+    "kev_population": 322,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 271,
-    "wild_missing_dates": 106
+    "wild_population": 279,
+    "wild_missing_dates": 114
   },
   "items": [
     {
@@ -45509,6 +45509,70 @@
       ]
     },
     {
+      "id": "CVE-2024-7399",
+      "product": {
+        "en": "Samsung MagicINFO 9 Server",
+        "zh-TW": "Samsung MagicINFO 9 Server"
+      },
+      "score": "3.1 8.8 (Samsung CNA；GHSA 同分同向量)",
+      "affected": "MagicINFO 9 Server 早於 21.1050 的版本（Windows 平臺，CNA 口徑）",
+      "fixed": "升至 21.1050 或以上（CNA 門檻，廠商 patch 修改輸入驗證邏輯）；但書：Arctic Wolf 2025-05-08 指 21.1050 仍可被利用且當時無官方補丁，之後有無完整修復版未核得，升級後仍須配合暴露面緩解並向 Samsung 確認最新版",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Samsung CNA；GHSA 同分同向量"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal",
+        "file-upload"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2024/000000/CVE-2024-7399",
+      "mitigation": {
+        "patch": "升至 21.1050 或以上並向 Samsung 確認最新版（21.1050 仍脆弱的但書見 fixed 欄）",
+        "workaround": "MagicINFO Server 勿暴露公網，即使補丁推出後除非必要仍保持非公網暴露（Arctic Wolf 原文要點）；Samsung 廠商 workaround 原文未核得",
+        "detection": "廠商未公布 IOC（核實範圍內未核得）；盤點 MagicINFO 9 Server 版本與公網暴露，查 web 目錄異常 JSP／新檔案與 system authority 寫入痕跡（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2024-08-12",
+        "kev_added": "2026-04-24",
+        "kev_due": "2026-05-08",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "samsung-advisory",
+          "upstream": "https://security.samsungtv.com/securityUpdates",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -57905,6 +57969,74 @@
         {
           "id": "obsidian-research",
           "upstream": "https://www.obsidiansecurity.com/blog/cve-2025-34291-critical-account-takeover-and-rce-vulnerability-in-the-langflow-ai-agent-workflow-platform",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-42208",
+      "product": {
+        "en": "BerriAI LiteLLM Proxy",
+        "zh-TW": "BerriAI LiteLLM Proxy"
+      },
+      "score": "4.0 9.3 (GitHub_M CNA); 3.1 9.8 (GHSA；與 CNA 4.0 9.3 口徑不同，兩口徑並列)",
+      "affected": "litellm >= 1.81.16, < 1.83.7（CVE affected 與 GHSA vulnerable_version_range 一致）",
+      "fixed": "升級至 1.83.7 或以上（GHSA first_patched_version 1.83.7）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GitHub_M CNA"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA；與 CNA 4.0 9.3 口徑不同，兩口徑並列"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "kev",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-42208",
+      "mitigation": {
+        "patch": "升級至 1.83.7 或以上（GHSA 原文：caller-supplied value 現一律以獨立參數傳遞給資料庫）",
+        "workaround": "無法立即升級時，在 general_settings 設定 disable_error_logs: true，移除未認證輸入觸及脆弱查詢的路徑（GHSA 原文）",
+        "detection": "廠商未公布 IOC 或偵測規則；盤點所有 LiteLLM proxy 實例版本是否落在受影響範圍，檢查 proxy 資料庫與其管理的上游憑證是否有異常讀寫，並輪換可能外洩的 proxy API key 與上游憑證（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-04-24",
+        "kev_added": "2026-05-08",
+        "kev_due": "2026-05-11",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "berriai-ghsa",
+          "upstream": "https://github.com/BerriAI/litellm/security/advisories/GHSA-r75f-5x8p-qvmc",
           "license": "unknown"
         }
       ]
@@ -99951,6 +100083,332 @@
         {
           "id": "microsoft-advisory",
           "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45498",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-1708",
+      "product": {
+        "en": "ConnectWise ScreenConnect",
+        "zh-TW": "ConnectWise ScreenConnect"
+      },
+      "score": "3.1 8.4 (CNA（cisa-cg）；GHSA 與廠商通告表同分同向量)",
+      "affected": "ScreenConnect 23.9.7 及以前，自架實例受影響；cloud（screenconnect.com／hostedrmm.com）已修復，agents 不直接受影響（CNA 與廠商通告口徑）",
+      "fixed": "升級至 23.9.8 或以上；脫離維護者可裝 22.4.20001 作為 interim 修復版（同時含 CVE-2024-1709 修復，廠商原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:H/I:H/A:H",
+          "source": "CNA（cisa-cg）；GHSA 與廠商通告表同分同向量"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2024/000000/CVE-2024-1708",
+      "mitigation": {
+        "patch": "自架／on-prem 升級至 23.9.8 或更新版（廠商原文，緊急變更或數日內）；脫離維護者至少升 22.4.20001；cloud 實例廠商已修復，建議自行複核設定、帳號與存取日誌",
+        "workaround": "廠商未給關閉功能型 workaround，通告口徑為立即升級；未升級前限制 ScreenConnect 管理介面網絡暴露（防禦面建議，非廠商原文）",
+        "detection": "升級前後評估入侵跡象：查 Internal Users 有無未知內部帳號，查檔案系統、Windows event logs 與 EDR 有無 webshell 命令等跡象，參照 Mandiant 版 Remediation and Hardening Guide（廠商通告要點）；廠商未列具體 IOC 值"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2024-02-21",
+        "kev_added": "2026-04-28",
+        "kev_due": "2026-05-12",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "connectwise-advisory",
+          "upstream": "https://www.connectwise.com/company/trust/security-bulletins/connectwise-screenconnect-23.9.8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-29635",
+      "product": {
+        "en": "D-Link DIR-823X",
+        "zh-TW": "D-Link DIR-823X"
+      },
+      "score": "3.1 8.8 (GHSA（NVD 口徑，PR:L）); 3.1 7.2 (CISA ADP（PR:H，與 GHSA 口徑差在權限要求，兩口徑並列）)",
+      "affected": "D-Link DIR-823X 韌體 240126 與 240802（CNA 描述口徑）；廠商 SAP10469 口徑為 DIR-823X 全硬體修訂、全韌體版本，End of Support 2024-11-15",
+      "fixed": "無修復版：產品已 EoL／EoS、韌體開發已停止，廠商建議退役更換（SAP10469 原文）；KEV 同口徑要求停用產品",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA（NVD 口徑，PR:L）"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA ADP（PR:H，與 GHSA 口徑差在權限要求，兩口徑並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2025/020000/CVE-2025-29635",
+      "mitigation": {
+        "patch": "無補丁（EoL／EoS）；退役更換設備，KEV requiredAction 為依廠商指示緩解或停用產品",
+        "workaround": "仍續用者依廠商原文：確保最新韌體、經常更新 web-configuration 唯一密碼、啟用 Wi-Fi 加密並用唯一密碼，廠商強烈建議退役、續用風險自負；關閉遠端管理、勿將管理介面暴露公網（後段為防禦面建議）",
+        "detection": "廠商未公布 IOC（核實範圍內未核得）；盤點網內 DIR-823X 存量與韌體版本（240126／240802 優先），查設備異常外連與設定變更（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2025-03-25",
+        "kev_added": "2026-04-24",
+        "kev_due": "2026-05-08",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "dlink-advisory",
+          "upstream": "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10469",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-0300",
+      "product": {
+        "en": "Palo Alto Networks PAN-OS",
+        "zh-TW": "Palo Alto Networks PAN-OS"
+      },
+      "score": "4.0 9.3 (Palo Alto Networks CNA（互聯網暴露情境）); 4.0 8.7 (Palo Alto Networks CNA（限制可信內部 IP 情境）); 3.1 9.8 (GHSA；與 CNA 4.0 雙情境分口徑不同，兩口徑並列)",
+      "affected": "PAN-OS 12.1.0 早於 12.1.7、11.2.0 早於 11.2.12、11.1.0 早於 11.1.15、10.2.0 早於 10.2.18-h6（CVE affected 口徑，含各 hotfix 點）；僅適用已設定 User-ID Authentication Portal 的 PA-Series／VM-Series，且須同時滿足 Authentication Portal 已啟用、外部可達介面的 interface management profile 已啟用 response pages 兩條件；Prisma Access、Cloud NGFW、Panorama 不受影響",
+      "fixed": "12.1 升 12.1.7（或 12.1.4-h5）；11.2 升 11.2.12（或 11.2.10-h6、11.2.7-h13、11.2.4-h17）；11.1 升 11.1.15（或 11.1.13-h5、11.1.10-h25、11.1.7-h6、11.1.6-h32、11.1.4-h33）；10.2 升 10.2.18-h6（或 10.2.16-h7、10.2.13-h21、10.2.10-h36、10.2.7-h34）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:A/AU:Y/R:U/V:C/RE:M/U:Red",
+          "source": "Palo Alto Networks CNA（互聯網暴露情境）"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N/E:A/AU:Y/R:U/V:C/RE:M/U:Red",
+          "source": "Palo Alto Networks CNA（限制可信內部 IP 情境）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA；與 CNA 4.0 雙情境分口徑不同，兩口徑並列"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-0300",
+      "mitigation": {
+        "patch": "依 fixed 欄升級至對應分支修復版；更舊不受支援版本升級至受支援的修復版；Prisma Access／Cloud NGFW 無需操作",
+        "workaround": "廠商原文二選一：把 User-ID Authentication Portal 存取限制於可信 zones，並在不可信流量可入的 zone 之每個 L3 介面所附 Interface Management Profile 停用 Response Pages；或不需要時停用 User-ID Authentication Portal。Threat Prevention 訂閱者可啟用 Threat ID 510019（Applications and Threats content 9097-10022 起，decoder 需 PAN-OS 11.1 或以上）阻擋攻擊",
+        "detection": "廠商給 Threat ID 510019 作為阻擋／偵測手段；通告未公布其他 IOC；盤點 PA／VM-Series 是否啟用 Authentication Portal 且 response pages 對外暴露，審查防火牆管理與系統日誌異常（後段為防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-06",
+        "kev_added": "2026-05-06",
+        "kev_due": "2026-05-09",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "paloalto-advisory",
+          "upstream": "https://security.paloaltonetworks.com/CVE-2026-0300",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-6973",
+      "product": {
+        "en": "Ivanti Endpoint Manager Mobile (EPMM)",
+        "zh-TW": "Ivanti Endpoint Manager Mobile (EPMM)"
+      },
+      "score": "3.1 7.2 (Ivanti CNA；GHSA 同分同向量)",
+      "affected": "Ivanti EPMM 早於 12.6.1.1、12.7.0.1 與 12.8.0.1 的版本（CNA 描述口徑；GHSA 另列 CWE-15 與 CWE-20，CNA 與 KEV 口徑為 CWE-20）",
+      "fixed": "升級至 12.6.1.1、12.7.0.1 或 12.8.0.1（對應分支，依 CNA before 口徑與 affected unaffected 標記）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Ivanti CNA；GHSA 同分同向量"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-6973",
+      "mitigation": {
+        "patch": "升級至 12.6.1.1、12.7.0.1 或 12.8.0.1（對應分支）；KEV requiredAction 為依廠商指示套用緩解、或停用產品",
+        "workaround": "廠商通告內文未核得（通告頁以 curl 拉取僅得 JS 殼），CVE 記錄無 workarounds 欄，無公開 workaround 資料",
+        "detection": "已拉到的 CVE／GHSA／KEV 記錄未見廠商 IOC；盤點 EPMM 實例版本與管理員帳戶清單，審查管理員登入與組態變更日誌是否有異常，並限制 EPMM 管理介面僅可由可信網絡存取（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-07",
+        "kev_added": "2026-05-07",
+        "kev_due": "2026-05-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ivanti-advisory",
+          "upstream": "https://hub.ivanti.com/s/article/May-2026-Security-Advisory-Ivanti-Endpoint-Manager-Mobile-EPMM-Multiple-CVEs",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20182",
+      "product": {
+        "en": "Cisco Catalyst SD-WAN Controller / Manager / Validator",
+        "zh-TW": "Cisco Catalyst SD-WAN Controller / Manager / Validator"
+      },
+      "score": "3.1 10.0 (Cisco CNA；GHSA 同分同向量)",
+      "affected": "Cisco Catalyst SD-WAN Controller、Manager 與 Validator，不論系統組態，涵蓋 On-Prem、SD-WAN Cloud-Pro、SD-WAN Cloud (Cisco Managed) 與 SD-WAN for Government (FedRAMP) 全部部署類型（Cisco 通告口徑；CVE 記錄 affected 列 Controller 129 個、Manager 34 個 affected 版本）",
+      "fixed": "依通告 Fixed Releases 表升級：20.9 至 20.9.9.1；20.10／20.11 至 20.12.7.1；20.12 至 20.12.5.4、20.12.6.2 或 20.12.7.1；20.13／20.14 至 20.15.5.2；20.15 至 20.15.4.4 或 20.15.5.2；20.16／20.18 至 20.18.2.2；26.1 至 26.1.1.1；早於 20.9 須遷移至修復版；SD-WAN Cloud (Cisco Managed) 20.15.506 已修復",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Cisco CNA；GHSA 同分同向量"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/020000/CVE-2026-20182",
+      "mitigation": {
+        "patch": "依通告 Fixed Releases 表升級至對應修復版（見 fixed 欄）；升級前先對每個 control component 執行 request admin-tech 收集檔案並保留日誌，升級後依通告 IOC 節檢查日誌；若已確認入侵，僅升級不足，須依通告 remediation 步驟處理並開 Severity 3 TAC case（標題含 CVE-2026-20182）",
+        "workaround": "廠商原文：無 workaround（No workarounds available）；KEV 要求依 CISA Emergency Directive 26-03 與 Cisco SD-WAN Hunt & Hardening Guidance 處置",
+        "detection": "審計 /var/log/auth.log 中來自未知或未授權 IP 的 vmanage-admin publickey 登入記錄，並與 Manager WebUI Devices > System IP 欄的已設定 System IPs 比對；人工驗證 control connection peering events（重點 vmanage peering），部分 IOC 在正常運作下亦可能出現，須對照正常網絡姿態避免誤報（廠商通告 IOC 節）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-14",
+        "kev_added": "2026-05-14",
+        "kev_due": "2026-05-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa2-v69WY2SW",
           "license": "unknown"
         }
       ]
@@ -163564,6 +164022,67 @@
         {
           "id": "microsoft-advisory",
           "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-028",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-32202",
+      "product": {
+        "en": "Microsoft Windows Shell",
+        "zh-TW": "Microsoft Windows Shell"
+      },
+      "score": "3.1 4.3 (Microsoft CNA（向量另含 E:F/RL:O/RC:C 時間指標）；GHSA 同分)",
+      "affected": "Windows 10 1607 早於 10.0.14393.9339、1809 早於 10.0.17763.9020、21H2 早於 10.0.19044.7548、22H2 早於 10.0.19045.7548；Windows 11 23H2 早於 10.0.22631.7376、24H2 早於 10.0.26100.8875、25H2 早於 10.0.26200.8875、26H1 早於 10.0.28000.2525；Windows Server 2012 早於 6.2.9200.26226、2012 R2 早於 6.3.9600.23291、2016 早於 10.0.14393.9339、2019 早於 10.0.17763.9020、2022 早於 10.0.20348.5386、2025 早於 10.0.26100.33158（CNA lessThan 口徑，含 Server Core）",
+      "fixed": "安裝 2026-04-14 通告對應更新，使各版本達 affected 所列 lessThan 門檻或以上（CNA 以 lessThan 表述，無單一統一修復版號；KB 號未核得，以 MSRC 通告頁為準）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 4.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+          "source": "Microsoft CNA（向量另含 E:F/RL:O/RC:C 時間指標）；GHSA 同分"
+        }
+      ],
+      "cwe": [
+        "CWE-693"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/030000/CVE-2026-32202",
+      "mitigation": {
+        "patch": "安裝 Microsoft 2026-04-14 通告對應更新至各版本門檻或以上（見 fixed 欄）",
+        "workaround": "廠商 workaround 原文未核得（MSRC 頁直拉僅得 JS 殼頁）；未打補丁前對來自網絡／郵件的檔案與捷徑保持警惕、限制開啟不受信任來源檔案（防禦面建議，非廠商原文）",
+        "detection": "廠商未公布 IOC（核實範圍內未核得）；盤點 Windows 版本 build 是否低於各門檻，查 Shell 相關異常開啟行為（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-04-14",
+        "kev_added": "2026-04-28",
+        "kev_due": "2026-05-12",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32202",
           "license": "unknown"
         }
       ]

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2629 entries, 2720 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2637 entries, 2728 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -219,6 +219,9 @@ CVE-2024-12356
 CVE-2024-12987
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2024-1708
+  sources/connectwise-advisory  license unknown
+                                https://www.connectwise.com/company/trust/security-bulletins/connectwise-screenconnect-23.9.8
 CVE-2024-21182
   sources/oracle-cpu-advisory   license unknown
                                 https://www.oracle.com/security-alerts/cpujul2024.html
@@ -273,6 +276,9 @@ CVE-2024-56145
 CVE-2024-6387
   sources/zgzhang-regresshion   license unknown
                                 https://github.com/zgzhang/cve-2024-6387-poc
+CVE-2024-7399
+  sources/samsung-advisory      license unknown
+                                https://security.samsungtv.com/securityUpdates
 CVE-2025-22224
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -282,6 +288,9 @@ CVE-2025-23209
 CVE-2025-25249
   sources/fortiguard-fg-ir-25-084  license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-25-084
+CVE-2025-29635
+  sources/dlink-advisory        license unknown
+                                https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10469
 CVE-2025-29927
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f82v-jwr5-mffw
@@ -369,6 +378,9 @@ CVE-2025-71481
 CVE-2026-0257
   sources/paloalto-advisory     license unknown
                                 https://security.paloaltonetworks.com/CVE-2026-0257
+CVE-2026-0300
+  sources/paloalto-advisory     license unknown
+                                https://security.paloaltonetworks.com/CVE-2026-0300
 CVE-2026-0322
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-0322
@@ -4316,6 +4328,9 @@ CVE-2026-20127
 CVE-2026-20131
   sources/sak110-poc            license unknown
                                 https://github.com/sak110/CVE-2026-20131
+CVE-2026-20182
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa2-v69WY2SW
 CVE-2026-20230
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucm-ssrf-cXPnHcW
@@ -4423,6 +4438,9 @@ CVE-2026-30956
 CVE-2026-31431
   sources/linux-advisory        license unknown
                                 http://www.openwall.com/lists/oss-security/2026/04/29/23
+CVE-2026-32202
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32202
 CVE-2026-32238
   sources/ghsa-advisory         license unknown
                                 https://github.com/openemr/openemr/security/advisories/GHSA-6pmc-3xm7-pm86
@@ -4578,6 +4596,9 @@ CVE-2026-42016
 CVE-2026-42018
   sources/jfrog-advisory        license unknown
                                 https://docs.jfrog.com/releases/docs/jfrog-security-advisories
+CVE-2026-42208
+  sources/berriai-ghsa          license unknown
+                                https://github.com/BerriAI/litellm/security/advisories/GHSA-r75f-5x8p-qvmc
 CVE-2026-42271
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v4p8-mg3p-g94g
@@ -5201,6 +5222,9 @@ CVE-2026-69178
 CVE-2026-69179
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7wwv-x6mc-pxqx
+CVE-2026-6973
+  sources/ivanti-advisory       license unknown
+                                https://hub.ivanti.com/s/article/May-2026-Security-Advisory-Ivanti-Endpoint-Manager-Mobile-EPMM-Multiple-CVEs
 CVE-2026-70229
   sources/oosh4rpzoo-cve-2026-70229  license unknown
                                 https://github.com/oOSH4rpZOo/CVE-2026-70229

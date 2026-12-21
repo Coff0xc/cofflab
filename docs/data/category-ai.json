@@ -1,4 +1,4 @@
-{"schema_version": "1.4", "generated": "2026-12-21T20:45:20Z", "kev_catalog_version": "2026.12.18", "slice": "category-ai", "entries": 192, "items": [
+{"schema_version": "1.4", "generated": "2026-12-21T22:59:01Z", "kev_catalog_version": "2026.12.18", "slice": "category-ai", "entries": 193, "items": [
 {"id":"CVE-2026-40217","product":"BerriAI LiteLLM","score_max":8.8,"cvss_version":"3.1","category":"ai","kev":true,"in_the_wild":true,"malware":false,"purl":null,"code_available":true,"repro":"Full","path":"entries/2026/040000/CVE-2026-40217","collected":"2026-11-19"},
 {"id":"CVE-2026-130796","product":"Flowise","score_max":8.8,"cvss_version":"4.0","category":"ai","kev":false,"in_the_wild":false,"malware":false,"purl":null,"code_available":true,"repro":"Partial","path":"entries/2026/130000/CVE-2026-130796","collected":"2026-11-19"},
 {"id":"CVE-2026-102895","product":"GPUStack","score_max":9.8,"cvss_version":"3.1","category":"ai","kev":true,"in_the_wild":true,"malware":false,"purl":null,"code_available":true,"repro":"Full","path":"entries/2026/100000/CVE-2026-102895","collected":"2026-11-19"},
@@ -190,5 +190,6 @@
 {"id":"CVE-2026-0770","product":"Langflow","score_max":9.8,"cvss_version":"3.0","category":"ai","kev":true,"in_the_wild":true,"malware":false,"purl":null,"code_available":false,"repro":"Partial","path":"entries/2026/000000/CVE-2026-0770","collected":"2026-12-21"},
 {"id":"CVE-2026-55255","product":"Langflow","score_max":8.4,"cvss_version":"3.1","category":"ai","kev":true,"in_the_wild":true,"malware":false,"purl":null,"code_available":false,"repro":"Partial","path":"entries/2026/050000/CVE-2026-55255","collected":"2026-12-21"},
 {"id":"CVE-2026-155815","product":"mcp-python-interpreter","score_max":9.8,"cvss_version":"3.1","category":"ai","kev":false,"in_the_wild":false,"malware":false,"purl":null,"code_available":false,"repro":"Partial","path":"entries/2026/150000/CVE-2026-155815","collected":"2026-12-21"},
-{"id":"CVE-2025-34291","product":"Langflow","score_max":9.4,"cvss_version":"4.0","category":"ai","kev":true,"in_the_wild":true,"malware":false,"purl":null,"code_available":false,"repro":"Partial","path":"entries/2025/030000/CVE-2025-34291","collected":"2026-12-21"}
+{"id":"CVE-2025-34291","product":"Langflow","score_max":9.4,"cvss_version":"4.0","category":"ai","kev":true,"in_the_wild":true,"malware":false,"purl":null,"code_available":false,"repro":"Partial","path":"entries/2025/030000/CVE-2025-34291","collected":"2026-12-21"},
+{"id":"CVE-2026-42208","product":"BerriAI LiteLLM Proxy","score_max":9.8,"cvss_version":"3.1","category":"ai","kev":true,"in_the_wild":true,"malware":false,"purl":null,"code_available":false,"repro":"Partial","path":"entries/2026/040000/CVE-2026-42208","collected":"2026-12-21"}
 ]}

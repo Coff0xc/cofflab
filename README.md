@@ -35,10 +35,11 @@ Everything under `sources/` is untrusted third-party material: never execute it,
 <!-- ai-spotlight:start -->
 ## AI / Agent Security
 
-192 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (192)](categories/ai.md).
+193 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (193)](categories/ai.md).
 
 Representative entries (confirmed in-the-wild and CISA KEV first):
 
+- [CVE-2026-42208](entries/2026/040000/CVE-2026-42208) 🔥 📄 — BerriAI LiteLLM Proxy, 4.0 9.3 (GitHub_M CNA); 3.1 9.8 (GHSA；與 CNA 4.0 9.3 口徑不同，兩口徑並列)
 - [CVE-2026-133968](entries/2026/130000/CVE-2026-133968) 🔥 — MONAI Label, 3.1 9.8 (MITRE)
 - [CVE-2026-102895](entries/2026/100000/CVE-2026-102895) 🔥 — GPUStack, 3.1 9.8 (GHSA)
 - [CVE-2025-34291](entries/2025/030000/CVE-2025-34291) 🔥 📄 — Langflow, 4.0 9.4 (CNA (VulnCheck)；GHSA cvss_v4 同值); 3.1 8.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）)
@@ -48,23 +49,22 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [CVE-2026-144435](entries/2026/140000/CVE-2026-144435) 🔥 📄 — F5 AI Guardrails and F5 AI Red Team, 3.1 6.5 (F5); 4.0 8.5 (F5)
 - [CVE-2025-62593](entries/2025/060000/CVE-2025-62593) 🔥 📄 — Ray, 4.0 9.4 (GitHub_M CNA（CVE 記錄）)
 - [CVE-2026-0770](entries/2026/000000/CVE-2026-0770) 🔥 📄 — Langflow, 3.0 9.8 (CNA ZDI（ZDI-26-036）); 4.0 8.9 (GHSA-g22f-v6f7-2hrh)
-- [CVE-2026-77244](entries/2026/070000/CVE-2026-77244) 🔥 📄 — mcp-atlassian (HTTP transport), 3.1 10.0 (GHSA)
 <!-- ai-spotlight:end -->
 
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (704)](categories/web.md)
-- [AI / LLM (192)](categories/ai.md)
-- [Network & Security (642)](categories/net.md)
+- [Web / CMS (705)](categories/web.md)
+- [AI / LLM (193)](categories/ai.md)
+- [Network & Security (647)](categories/net.md)
 - [Runtime / Framework / Browser (800)](categories/runtime.md)
 - [Database (65)](categories/db.md)
-- [OS / System / DevOps (226)](categories/os.md)
+- [OS / System / DevOps (227)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (704)
+### Web / CMS (705)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -772,8 +772,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-9082](entries/2026/000000/CVE-2026-9082) 🔥 📄 | Drupal core | 3.1 9.8 (CNA (Drupal)；GHSA cvss_v3 同值) | Drupal core 8.9.0 至 10.4.10 之前、10.5.0 至 10.5.10 之前、10.6.0 至 10.6.9 之前、11.0.0 至 11.1.10 之前、11.2.0 至 11.2.12 之前、11.3.0 至 11.3.10 之前；廠商明載僅影響使用 PostgreSQL 資料庫的站台，匿名使用者可利用 | 依版本線升級至 10.4.10、10.5.10、10.6.9、11.1.10、11.2.12 或 11.3.10（廠商通告 Solution 節）；Drupal 9／8.9 另有手動套用修補檔，11.1.x 以下屬生命週期結束、僅盡力提供 |
 | [CVE-2026-48172](entries/2026/040000/CVE-2026-48172) 🔥 📄 | LiteSpeed User-End cPanel Plugin | 4.0 10.0 (CNA (MITRE)；GHSA cvss_v4 同值); 3.1 9.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | LiteSpeed 使用者端 cPanel 外掛 v2.3 至 v2.4.4（廠商通告口徑；CVE 記錄描述稱 2.4.5 之前，affected 欄位另列 cPanel Plugin 小於 2.4.7、WHM Plugin 小於 5.3.1.0，口徑並列）；廠商明載 WHM 外掛本身未受本漏洞影響，任一 cPanel 使用者帳號（含遭入侵帳號）皆可利用 lsws.redisAble 函式 | cPanel 使用者端外掛 v2.4.5 已修復本漏洞；廠商緊急建議升級至 WHM Plugin v5.3.1.0（內含 cPanel 外掛 v2.4.7）或以上，該版另含全面安全審查後修復的其他潛在攻擊向量；CVE 記錄亦稱建議最低版本 2.4.7 |
 | [CVE-2026-42897](entries/2026/040000/CVE-2026-42897) 🔥 📄 | Microsoft Exchange Server | 3.1 8.1 (CNA (Microsoft)；GHSA 同值，CNA vectorString 另含 E:F/RL:O/RC:C 時間指標); 3.1 6.1 (NVD（與 CNA 口徑不同，兩口徑並列）) | Microsoft Exchange Server 2016 CU23（低於 15.01.2507.069）、2019 CU14（低於 15.02.1544.041）、2019 CU15（低於 15.02.1748.046）與 Subscription Edition RTM（低於 15.02.2562.043）（CNA affected 欄位） | 升級至 Exchange Server 2016 CU23 build 15.01.2507.069、2019 CU14 build 15.02.1544.041、2019 CU15 build 15.02.1748.046 或 Subscription Edition RTM build 15.02.2562.043 或以上（依部署分支，CNA lessThan 欄位） |
+| [CVE-2024-7399](entries/2024/000000/CVE-2024-7399) 🔥 📄 | Samsung MagicINFO 9 Server | 3.1 8.8 (Samsung CNA；GHSA 同分同向量) | MagicINFO 9 Server 早於 21.1050 的版本（Windows 平臺，CNA 口徑） | 升至 21.1050 或以上（CNA 門檻，廠商 patch 修改輸入驗證邏輯）；但書：Arctic Wolf 2025-05-08 指 21.1050 仍可被利用且當時無官方補丁，之後有無完整修復版未核得，升級後仍須配合暴露面緩解並向 Samsung 確認最新版 |
 
-### AI / LLM (192)
+### AI / LLM (193)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -969,8 +970,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-55255](entries/2026/050000/CVE-2026-55255) 🔥 📄 | Langflow | 3.1 8.4 (CNA (GitHub_M)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分) | Langflow < 1.9.1（GHSA 套件欄位 langflow pip < 1.9.1，CNA affected 同口徑；GHSA 引述 v1.9.0 的 helpers/flow.py 第 399 至 414 行） | 升級至 Langflow 1.9.1（修復 PR #12832 於 2026-04-22 合併，修復 commit 2c9f498d664a3c32698b57d7c5e752625291060e；跨使用者查詢改回 404 不洩漏 flow 是否存在） |
 | [CVE-2026-155815](entries/2026/150000/CVE-2026-155815) 📄 | mcp-python-interpreter | 3.1 9.8 (VulnCheck (disclosure@vulncheck.com)); 4.0 9.3 (VulnCheck (disclosure@vulncheck.com)) | 1.2.4 至 1.2.5（VulnCheck CNA 記錄）；研究員倉庫稽核對象為 v1.2.5（commit 0e7b72b901bab9a245865e0e334d4e8c6bee1699） | 無修復版：上游最新 release 仍為 v1.2.5（2026-11-01），issue #17 仍 open，研究員倉庫 2026-12-03 複查上游 main 未變、未加驗證 |
 | [CVE-2025-34291](entries/2025/030000/CVE-2025-34291) 🔥 📄 | Langflow | 4.0 9.4 (CNA (VulnCheck)；GHSA cvss_v4 同值); 3.1 8.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | Langflow 1.6.9 及以下版本（CNA affected 與 GHSA vulnerable_version_range 一致）；前提為受害者已登入且造訪攻擊者控制的惡意網頁，實例即使非公開對外、僅內網部署亦可經受害者瀏覽器利用（研究員文章原文） | 升級至 Langflow 1.7.0 或以上（GHSA first_patched_version=1.7.0；研究員文章發表時最新版仍為 1.6.9、1.7 尚未發布並稱預設設定下仍可利用，KEV notes 另引 v1.9.3 發行頁，該版為後續安全發行、非首個修復版，口徑並列） |
+| [CVE-2026-42208](entries/2026/040000/CVE-2026-42208) 🔥 📄 | BerriAI LiteLLM Proxy | 4.0 9.3 (GitHub_M CNA); 3.1 9.8 (GHSA；與 CNA 4.0 9.3 口徑不同，兩口徑並列) | litellm >= 1.81.16, < 1.83.7（CVE affected 與 GHSA vulnerable_version_range 一致） | 升級至 1.83.7 或以上（GHSA first_patched_version 1.83.7） |
 
-### Network & Security (642)
+### Network & Security (647)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1616,6 +1618,11 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-34926](entries/2026/030000/CVE-2026-34926) 🔥 📄 | TrendAI Apex One (On-Premise) | 3.1 6.7 (CNA (Trend Micro)；GHSA 與廠商通告同值。註：CNA metrics 欄位值（PR=LOW、S=UNCHANGED、C/I/A=HIGH、baseSeverity=MEDIUM）與 vectorString 不一致，以 vectorString 與分數為準並列註記) | Apex One 2019 (14.0) 地端版 Server 與 Agent build 低於 14.0.0.17079；CNA affected 欄位另列 Apex One as a Service SaaS Agent build 低於 14.0.20731，惟廠商通告明載本漏洞僅地端版可利用（口徑並列）；前提為攻擊者須能存取 Apex One Server 且已以其他方式取得伺服器管理員憑證 | 地端版：既有 SP1 使用者裝 SP1 CP Build 18012，新安裝用 SP1 Build 17079，Agent 至少 14.0.0.17079（廠商註明原 CP 17079 因無關問題下架改以 CP 18012 取代，已裝 17079 者已受保護）；SaaS／Vision One SEP：Security Agent build 14.0.20731 |
 | [CVE-2026-41091](entries/2026/040000/CVE-2026-41091) 🔥 📄 | Microsoft Malware Protection Engine | 3.1 7.8 (CNA (Microsoft)；GHSA 同值，CNA vectorString 另含 E:U/RL:O/RC:C 時間指標) | Microsoft Malware Protection Engine 1.1.0.0 起、版本低於 1.1.26040.8（CNA affected 欄位） | 升級 Microsoft Malware Protection Engine 至 1.1.26040.8 或以上（CNA lessThan 欄位） |
 | [CVE-2026-45498](entries/2026/040000/CVE-2026-45498) 🔥 📄 | Microsoft Defender Antimalware Platform | 3.1 4.0 (CNA (Microsoft)；GHSA 與 NVD 同值，CNA vectorString 另含 E:F/RL:O/RC:C 時間指標) | Microsoft Defender Antimalware Platform 4.0.0.0 起、版本低於 4.18.26040.7（CNA affected 欄位） | 升級 Microsoft Defender Antimalware Platform 至 4.18.26040.7 或以上（CNA lessThan 欄位） |
+| [CVE-2024-1708](entries/2024/000000/CVE-2024-1708) 🔥 📄 | ConnectWise ScreenConnect | 3.1 8.4 (CNA（cisa-cg）；GHSA 與廠商通告表同分同向量) | ScreenConnect 23.9.7 及以前，自架實例受影響；cloud（screenconnect.com／hostedrmm.com）已修復，agents 不直接受影響（CNA 與廠商通告口徑） | 升級至 23.9.8 或以上；脫離維護者可裝 22.4.20001 作為 interim 修復版（同時含 CVE-2024-1709 修復，廠商原文） |
+| [CVE-2025-29635](entries/2025/020000/CVE-2025-29635) 🔥 📄 | D-Link DIR-823X | 3.1 8.8 (GHSA（NVD 口徑，PR:L）); 3.1 7.2 (CISA ADP（PR:H，與 GHSA 口徑差在權限要求，兩口徑並列）) | D-Link DIR-823X 韌體 240126 與 240802（CNA 描述口徑）；廠商 SAP10469 口徑為 DIR-823X 全硬體修訂、全韌體版本，End of Support 2024-11-15 | 無修復版：產品已 EoL／EoS、韌體開發已停止，廠商建議退役更換（SAP10469 原文）；KEV 同口徑要求停用產品 |
+| [CVE-2026-0300](entries/2026/000000/CVE-2026-0300) 🔥 📄 | Palo Alto Networks PAN-OS | 4.0 9.3 (Palo Alto Networks CNA（互聯網暴露情境）); 4.0 8.7 (Palo Alto Networks CNA（限制可信內部 IP 情境）); 3.1 9.8 (GHSA；與 CNA 4.0 雙情境分口徑不同，兩口徑並列) | PAN-OS 12.1.0 早於 12.1.7、11.2.0 早於 11.2.12、11.1.0 早於 11.1.15、10.2.0 早於 10.2.18-h6（CVE affected 口徑，含各 hotfix 點）；僅適用已設定 User-ID Authentication Portal 的 PA-Series／VM-Series，且須同時滿足 Authentication Portal 已啟用、外部可達介面的 interface management profile 已啟用 response pages 兩條件；Prisma Access、Cloud NGFW、Panorama 不受影響 | 12.1 升 12.1.7（或 12.1.4-h5）；11.2 升 11.2.12（或 11.2.10-h6、11.2.7-h13、11.2.4-h17）；11.1 升 11.1.15（或 11.1.13-h5、11.1.10-h25、11.1.7-h6、11.1.6-h32、11.1.4-h33）；10.2 升 10.2.18-h6（或 10.2.16-h7、10.2.13-h21、10.2.10-h36、10.2.7-h34） |
+| [CVE-2026-6973](entries/2026/000000/CVE-2026-6973) 🔥 📄 | Ivanti Endpoint Manager Mobile (EPMM) | 3.1 7.2 (Ivanti CNA；GHSA 同分同向量) | Ivanti EPMM 早於 12.6.1.1、12.7.0.1 與 12.8.0.1 的版本（CNA 描述口徑；GHSA 另列 CWE-15 與 CWE-20，CNA 與 KEV 口徑為 CWE-20） | 升級至 12.6.1.1、12.7.0.1 或 12.8.0.1（對應分支，依 CNA before 口徑與 affected unaffected 標記） |
+| [CVE-2026-20182](entries/2026/020000/CVE-2026-20182) 🔥 📄 | Cisco Catalyst SD-WAN Controller / Manager / Validator | 3.1 10.0 (Cisco CNA；GHSA 同分同向量) | Cisco Catalyst SD-WAN Controller、Manager 與 Validator，不論系統組態，涵蓋 On-Prem、SD-WAN Cloud-Pro、SD-WAN Cloud (Cisco Managed) 與 SD-WAN for Government (FedRAMP) 全部部署類型（Cisco 通告口徑；CVE 記錄 affected 列 Controller 129 個、Manager 34 個 affected 版本） | 依通告 Fixed Releases 表升級：20.9 至 20.9.9.1；20.10／20.11 至 20.12.7.1；20.12 至 20.12.5.4、20.12.6.2 或 20.12.7.1；20.13／20.14 至 20.15.5.2；20.15 至 20.15.4.4 或 20.15.5.2；20.16／20.18 至 20.18.2.2；26.1 至 26.1.1.1；早於 20.9 須遷移至修復版；SD-WAN Cloud (Cisco Managed) 20.15.506 已修復 |
 
 ### Runtime / Framework / Browser (800)
 
@@ -2492,7 +2499,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-20253](entries/2026/020000/CVE-2026-20253) 🔥 📄 | Splunk Enterprise | 3.1 9.8 (CNA (Cisco, psirt@cisco.com)；GHSA、NVD Secondary 與廠商通告同值，NVD 無 Primary 評分) | Splunk Enterprise 10.2 版 < 10.2.4、10.0 版 < 10.0.7；9.4 及更早版本不受影響（廠商通告與 CNA 一致） | 升級至 Splunk Enterprise 10.2.4 或 10.0.7 或以上（依所在版本線） |
 | [CVE-2026-156777](entries/2026/150000/CVE-2026-156777) 📄 | db-pgsql | 4.0 8.6 (VulnCheck (disclosure@vulncheck.com)); 3.1 8.1 (VulnCheck (disclosure@vulncheck.com)) | >= 2.0.0, <= 2.0.1（倉庫級通告）；CNA 記錄寫 2.0.0 至 < 2.1.0 | 2.1.0 |
 
-### OS / System / DevOps (226)
+### OS / System / DevOps (227)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2722,6 +2729,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-8398](entries/2026/000000/CVE-2026-8398) 🔥 🦠 📄 | AVB Disc Soft (Disc Soft Limited) DAEMON Tools Lite (Windows) | 3.1 9.8 (CNA (Kaspersky)；GHSA 同值); 4.0 9.3 (CNA (Kaspersky)；GHSA cvss_severities.cvss_v4 同分) | 供應鏈攻擊入侵官方安裝包：DAEMON Tools Lite Windows 版 12.5.0.2421 至 12.5.0.2434（CNA 描述口徑；CNA affected 欄位寫 12.5.0.2421 起、lessThan 12.6.0.*），約 2026-04-08 至 2026-05-05 經官方網站 daemon-tools.cc 散佈；攻擊者未授權存取廠商建置或散佈基礎設施，竄改 DTHelper.exe、DiscSoftBusServiceLite.exe、DTShellHlp.exe 三個二進位檔，並以合法 AVB Disc Soft 程式碼簽章憑證簽署。廠商部落格口徑並列：受影響版為 12.5.1（free），付費版 DAEMON Tools Lite、Ultra、Pro 不受影響 | 官方處置：移除受影響安裝包與 12.5.1 版支援，2026-05-05 釋出不含受疑竄改檔案的 12.6 版（部落格現行版 12.6.0.2445）；CNA solutions 原文建議解除安裝、更新防毒資料庫後全系統掃描，再自官方網站安裝 12.6 或更新版 |
 | [CVE-2008-4250](entries/2008/000000/CVE-2008-4250) 🔥 📄 | Microsoft Windows | 3.1 9.8 (CISA-ADP；GHSA 同值); 2.0 10.0 (NVD) | Microsoft Windows 2000 SP4、XP SP2／SP3、Server 2003 SP1／SP2、Vista Gold／SP1、Server 2008 與 7 Pre-Beta 的 Server 服務（CVE 記錄原文；CNA affected 欄位為 n/a） | 套用 Microsoft Security Bulletin MS08-067 更新 |
 | [CVE-2009-1537](entries/2009/000000/CVE-2009-1537) 🔥 📄 | Microsoft DirectX | 3.1 8.8 (CISA-ADP；GHSA 同值); 2.0 9.3 (NVD) | Microsoft DirectX 7.0 至 9.0c 的 DirectShow QuickTime Movie Parser Filter（quartz.dll），於 Windows 2000 SP4、Windows XP SP2／SP3 與 Windows Server 2003 SP2（CVE 記錄原文；CNA affected 欄位為 n/a） | 套用 Microsoft Security Bulletin MS09-028 更新（廠商公告 971778 後續修復） |
+| [CVE-2026-32202](entries/2026/030000/CVE-2026-32202) 🔥 📄 | Microsoft Windows Shell | 3.1 4.3 (Microsoft CNA（向量另含 E:F/RL:O/RC:C 時間指標）；GHSA 同分) | Windows 10 1607 早於 10.0.14393.9339、1809 早於 10.0.17763.9020、21H2 早於 10.0.19044.7548、22H2 早於 10.0.19045.7548；Windows 11 23H2 早於 10.0.22631.7376、24H2 早於 10.0.26100.8875、25H2 早於 10.0.26200.8875、26H1 早於 10.0.28000.2525；Windows Server 2012 早於 6.2.9200.26226、2012 R2 早於 6.3.9600.23291、2016 早於 10.0.14393.9339、2019 早於 10.0.17763.9020、2022 早於 10.0.20348.5386、2025 早於 10.0.26100.33158（CNA lessThan 口徑，含 Server Core） | 安裝 2026-04-14 通告對應更新，使各版本達 affected 所列 lessThan 門檻或以上（CNA 以 lessThan 表述，無單一統一修復版號；KB 號未核得，以 MSRC 通告頁為準） |
 
 
 See each CVE directory for details and references.

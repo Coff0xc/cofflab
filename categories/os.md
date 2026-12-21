@@ -1,8 +1,8 @@
-# OS / System / DevOps (226)
+# OS / System / DevOps (227)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (226)
+### OS / System / DevOps (227)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -232,3 +232,4 @@
 | [CVE-2026-8398](../entries/2026/000000/CVE-2026-8398) 🔥 🦠 📄 | AVB Disc Soft (Disc Soft Limited) DAEMON Tools Lite (Windows) | 3.1 9.8 (CNA (Kaspersky)；GHSA 同值); 4.0 9.3 (CNA (Kaspersky)；GHSA cvss_severities.cvss_v4 同分) | 供應鏈攻擊入侵官方安裝包：DAEMON Tools Lite Windows 版 12.5.0.2421 至 12.5.0.2434（CNA 描述口徑；CNA affected 欄位寫 12.5.0.2421 起、lessThan 12.6.0.*），約 2026-04-08 至 2026-05-05 經官方網站 daemon-tools.cc 散佈；攻擊者未授權存取廠商建置或散佈基礎設施，竄改 DTHelper.exe、DiscSoftBusServiceLite.exe、DTShellHlp.exe 三個二進位檔，並以合法 AVB Disc Soft 程式碼簽章憑證簽署。廠商部落格口徑並列：受影響版為 12.5.1（free），付費版 DAEMON Tools Lite、Ultra、Pro 不受影響 | 官方處置：移除受影響安裝包與 12.5.1 版支援，2026-05-05 釋出不含受疑竄改檔案的 12.6 版（部落格現行版 12.6.0.2445）；CNA solutions 原文建議解除安裝、更新防毒資料庫後全系統掃描，再自官方網站安裝 12.6 或更新版 |
 | [CVE-2008-4250](../entries/2008/000000/CVE-2008-4250) 🔥 📄 | Microsoft Windows | 3.1 9.8 (CISA-ADP；GHSA 同值); 2.0 10.0 (NVD) | Microsoft Windows 2000 SP4、XP SP2／SP3、Server 2003 SP1／SP2、Vista Gold／SP1、Server 2008 與 7 Pre-Beta 的 Server 服務（CVE 記錄原文；CNA affected 欄位為 n/a） | 套用 Microsoft Security Bulletin MS08-067 更新 |
 | [CVE-2009-1537](../entries/2009/000000/CVE-2009-1537) 🔥 📄 | Microsoft DirectX | 3.1 8.8 (CISA-ADP；GHSA 同值); 2.0 9.3 (NVD) | Microsoft DirectX 7.0 至 9.0c 的 DirectShow QuickTime Movie Parser Filter（quartz.dll），於 Windows 2000 SP4、Windows XP SP2／SP3 與 Windows Server 2003 SP2（CVE 記錄原文；CNA affected 欄位為 n/a） | 套用 Microsoft Security Bulletin MS09-028 更新（廠商公告 971778 後續修復） |
+| [CVE-2026-32202](../entries/2026/030000/CVE-2026-32202) 🔥 📄 | Microsoft Windows Shell | 3.1 4.3 (Microsoft CNA（向量另含 E:F/RL:O/RC:C 時間指標）；GHSA 同分) | Windows 10 1607 早於 10.0.14393.9339、1809 早於 10.0.17763.9020、21H2 早於 10.0.19044.7548、22H2 早於 10.0.19045.7548；Windows 11 23H2 早於 10.0.22631.7376、24H2 早於 10.0.26100.8875、25H2 早於 10.0.26200.8875、26H1 早於 10.0.28000.2525；Windows Server 2012 早於 6.2.9200.26226、2012 R2 早於 6.3.9600.23291、2016 早於 10.0.14393.9339、2019 早於 10.0.17763.9020、2022 早於 10.0.20348.5386、2025 早於 10.0.26100.33158（CNA lessThan 口徑，含 Server Core） | 安裝 2026-04-14 通告對應更新，使各版本達 affected 所列 lessThan 門檻或以上（CNA 以 lessThan 表述，無單一統一修復版號；KB 號未核得，以 MSRC 通告頁為準） |

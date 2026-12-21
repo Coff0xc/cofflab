@@ -1,8 +1,8 @@
-# AI / LLM（192）
+# AI / LLM（193）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (192)
+### AI / LLM (193)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -198,3 +198,4 @@
 | [CVE-2026-55255](../entries/2026/050000/CVE-2026-55255) 🔥 📄 | Langflow | 3.1 8.4 (CNA (GitHub_M)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分) | Langflow < 1.9.1（GHSA 套件欄位 langflow pip < 1.9.1，CNA affected 同口徑；GHSA 引述 v1.9.0 的 helpers/flow.py 第 399 至 414 行） | 升級至 Langflow 1.9.1（修復 PR #12832 於 2026-04-22 合併，修復 commit 2c9f498d664a3c32698b57d7c5e752625291060e；跨使用者查詢改回 404 不洩漏 flow 是否存在） |
 | [CVE-2026-155815](../entries/2026/150000/CVE-2026-155815) 📄 | mcp-python-interpreter | 3.1 9.8 (VulnCheck (disclosure@vulncheck.com)); 4.0 9.3 (VulnCheck (disclosure@vulncheck.com)) | 1.2.4 至 1.2.5（VulnCheck CNA 記錄）；研究員倉庫稽核對象為 v1.2.5（commit 0e7b72b901bab9a245865e0e334d4e8c6bee1699） | 無修復版：上游最新 release 仍為 v1.2.5（2026-11-01），issue #17 仍 open，研究員倉庫 2026-12-03 複查上游 main 未變、未加驗證 |
 | [CVE-2025-34291](../entries/2025/030000/CVE-2025-34291) 🔥 📄 | Langflow | 4.0 9.4 (CNA (VulnCheck)；GHSA cvss_v4 同值); 3.1 8.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | Langflow 1.6.9 及以下版本（CNA affected 與 GHSA vulnerable_version_range 一致）；前提為受害者已登入且造訪攻擊者控制的惡意網頁，實例即使非公開對外、僅內網部署亦可經受害者瀏覽器利用（研究員文章原文） | 升級至 Langflow 1.7.0 或以上（GHSA first_patched_version=1.7.0；研究員文章發表時最新版仍為 1.6.9、1.7 尚未發布並稱預設設定下仍可利用，KEV notes 另引 v1.9.3 發行頁，該版為後續安全發行、非首個修復版，口徑並列） |
+| [CVE-2026-42208](../entries/2026/040000/CVE-2026-42208) 🔥 📄 | BerriAI LiteLLM Proxy | 4.0 9.3 (GitHub_M CNA); 3.1 9.8 (GHSA；與 CNA 4.0 9.3 口徑不同，兩口徑並列) | litellm >= 1.81.16, < 1.83.7（CVE affected 與 GHSA vulnerable_version_range 一致） | 升級至 1.83.7 或以上（GHSA first_patched_version 1.83.7） |

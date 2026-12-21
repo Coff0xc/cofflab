@@ -1,8 +1,8 @@
-# 網路與安全（642）
+# 網路與安全（647）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (642)
+### 網路與安全 (647)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -648,3 +648,8 @@
 | [CVE-2026-34926](../entries/2026/030000/CVE-2026-34926) 🔥 📄 | TrendAI Apex One (On-Premise) | 3.1 6.7 (CNA (Trend Micro)；GHSA 與廠商通告同值。註：CNA metrics 欄位值（PR=LOW、S=UNCHANGED、C/I/A=HIGH、baseSeverity=MEDIUM）與 vectorString 不一致，以 vectorString 與分數為準並列註記) | Apex One 2019 (14.0) 地端版 Server 與 Agent build 低於 14.0.0.17079；CNA affected 欄位另列 Apex One as a Service SaaS Agent build 低於 14.0.20731，惟廠商通告明載本漏洞僅地端版可利用（口徑並列）；前提為攻擊者須能存取 Apex One Server 且已以其他方式取得伺服器管理員憑證 | 地端版：既有 SP1 使用者裝 SP1 CP Build 18012，新安裝用 SP1 Build 17079，Agent 至少 14.0.0.17079（廠商註明原 CP 17079 因無關問題下架改以 CP 18012 取代，已裝 17079 者已受保護）；SaaS／Vision One SEP：Security Agent build 14.0.20731 |
 | [CVE-2026-41091](../entries/2026/040000/CVE-2026-41091) 🔥 📄 | Microsoft Malware Protection Engine | 3.1 7.8 (CNA (Microsoft)；GHSA 同值，CNA vectorString 另含 E:U/RL:O/RC:C 時間指標) | Microsoft Malware Protection Engine 1.1.0.0 起、版本低於 1.1.26040.8（CNA affected 欄位） | 升級 Microsoft Malware Protection Engine 至 1.1.26040.8 或以上（CNA lessThan 欄位） |
 | [CVE-2026-45498](../entries/2026/040000/CVE-2026-45498) 🔥 📄 | Microsoft Defender Antimalware Platform | 3.1 4.0 (CNA (Microsoft)；GHSA 與 NVD 同值，CNA vectorString 另含 E:F/RL:O/RC:C 時間指標) | Microsoft Defender Antimalware Platform 4.0.0.0 起、版本低於 4.18.26040.7（CNA affected 欄位） | 升級 Microsoft Defender Antimalware Platform 至 4.18.26040.7 或以上（CNA lessThan 欄位） |
+| [CVE-2024-1708](../entries/2024/000000/CVE-2024-1708) 🔥 📄 | ConnectWise ScreenConnect | 3.1 8.4 (CNA（cisa-cg）；GHSA 與廠商通告表同分同向量) | ScreenConnect 23.9.7 及以前，自架實例受影響；cloud（screenconnect.com／hostedrmm.com）已修復，agents 不直接受影響（CNA 與廠商通告口徑） | 升級至 23.9.8 或以上；脫離維護者可裝 22.4.20001 作為 interim 修復版（同時含 CVE-2024-1709 修復，廠商原文） |
+| [CVE-2025-29635](../entries/2025/020000/CVE-2025-29635) 🔥 📄 | D-Link DIR-823X | 3.1 8.8 (GHSA（NVD 口徑，PR:L）); 3.1 7.2 (CISA ADP（PR:H，與 GHSA 口徑差在權限要求，兩口徑並列）) | D-Link DIR-823X 韌體 240126 與 240802（CNA 描述口徑）；廠商 SAP10469 口徑為 DIR-823X 全硬體修訂、全韌體版本，End of Support 2024-11-15 | 無修復版：產品已 EoL／EoS、韌體開發已停止，廠商建議退役更換（SAP10469 原文）；KEV 同口徑要求停用產品 |
+| [CVE-2026-0300](../entries/2026/000000/CVE-2026-0300) 🔥 📄 | Palo Alto Networks PAN-OS | 4.0 9.3 (Palo Alto Networks CNA（互聯網暴露情境）); 4.0 8.7 (Palo Alto Networks CNA（限制可信內部 IP 情境）); 3.1 9.8 (GHSA；與 CNA 4.0 雙情境分口徑不同，兩口徑並列) | PAN-OS 12.1.0 早於 12.1.7、11.2.0 早於 11.2.12、11.1.0 早於 11.1.15、10.2.0 早於 10.2.18-h6（CVE affected 口徑，含各 hotfix 點）；僅適用已設定 User-ID Authentication Portal 的 PA-Series／VM-Series，且須同時滿足 Authentication Portal 已啟用、外部可達介面的 interface management profile 已啟用 response pages 兩條件；Prisma Access、Cloud NGFW、Panorama 不受影響 | 12.1 升 12.1.7（或 12.1.4-h5）；11.2 升 11.2.12（或 11.2.10-h6、11.2.7-h13、11.2.4-h17）；11.1 升 11.1.15（或 11.1.13-h5、11.1.10-h25、11.1.7-h6、11.1.6-h32、11.1.4-h33）；10.2 升 10.2.18-h6（或 10.2.16-h7、10.2.13-h21、10.2.10-h36、10.2.7-h34） |
+| [CVE-2026-6973](../entries/2026/000000/CVE-2026-6973) 🔥 📄 | Ivanti Endpoint Manager Mobile (EPMM) | 3.1 7.2 (Ivanti CNA；GHSA 同分同向量) | Ivanti EPMM 早於 12.6.1.1、12.7.0.1 與 12.8.0.1 的版本（CNA 描述口徑；GHSA 另列 CWE-15 與 CWE-20，CNA 與 KEV 口徑為 CWE-20） | 升級至 12.6.1.1、12.7.0.1 或 12.8.0.1（對應分支，依 CNA before 口徑與 affected unaffected 標記） |
+| [CVE-2026-20182](../entries/2026/020000/CVE-2026-20182) 🔥 📄 | Cisco Catalyst SD-WAN Controller / Manager / Validator | 3.1 10.0 (Cisco CNA；GHSA 同分同向量) | Cisco Catalyst SD-WAN Controller、Manager 與 Validator，不論系統組態，涵蓋 On-Prem、SD-WAN Cloud-Pro、SD-WAN Cloud (Cisco Managed) 與 SD-WAN for Government (FedRAMP) 全部部署類型（Cisco 通告口徑；CVE 記錄 affected 列 Controller 129 個、Manager 34 個 affected 版本） | 依通告 Fixed Releases 表升級：20.9 至 20.9.9.1；20.10／20.11 至 20.12.7.1；20.12 至 20.12.5.4、20.12.6.2 或 20.12.7.1；20.13／20.14 至 20.15.5.2；20.15 至 20.15.4.4 或 20.15.5.2；20.16／20.18 至 20.18.2.2；26.1 至 26.1.1.1；早於 20.9 須遷移至修復版；SD-WAN Cloud (Cisco Managed) 20.15.506 已修復 |
