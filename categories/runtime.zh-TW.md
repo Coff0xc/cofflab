@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（727）
+# 運行環境 / 框架 / 瀏覽器（729）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (727)
+### 運行環境 / 框架 / 瀏覽器 (729)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -733,3 +733,5 @@
 | [CVE-2026-154918](../entries/2026/150000/CVE-2026-154918) 📄 | Eclipse iceoryx gateway-dds | 4.0 8.8 (Eclipse) | iceoryx-gateway-dds main（e43d8519 之前） | commit e43d85199168e31f98fe9ad1ce6c5a63e1e504bc |
 | [CVE-2026-156316](../entries/2026/150000/CVE-2026-156316) 📄 | Floci | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Floci 1.5.10 至 2.7.0 之前 | 2.7.0 |
 | [CVE-2026-156317](../entries/2026/150000/CVE-2026-156317) 📄 | Floci | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Floci 1.5.8 至 2.7.0 之前 | 2.7.0 |
+| [CVE-2026-85046](../entries/2026/080000/CVE-2026-85046) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (CISA-ADP) | Google Chrome 152.0.7977.82 之前（V8） | 152.0.7977.82 |
+| [CVE-2026-87491](../entries/2026/080000/CVE-2026-87491) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (CISA-ADP) | Google Chrome 153.0.8010.36 之前（V8） | 153.0.8010.36 |

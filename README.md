@@ -56,10 +56,10 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 - [Web / CMS (673)](categories/web.md)
 - [AI / LLM (187)](categories/ai.md)
-- [Network & Security (603)](categories/net.md)
-- [Runtime / Framework / Browser (727)](categories/runtime.md)
+- [Network & Security (607)](categories/net.md)
+- [Runtime / Framework / Browser (729)](categories/runtime.md)
 - [Database (62)](categories/db.md)
-- [OS / System / DevOps (210)](categories/os.md)
+- [OS / System / DevOps (212)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
@@ -934,7 +934,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-156184](entries/2026/150000/CVE-2026-156184) 📄 | Unstract | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Unstract 0.207.0 之前 | 0.207.0 |
 | [discourse-mcp-2026-dns-rebinding](entries/misc/discourse-mcp-2026-dns-rebinding) 📄 | Discourse MCP | unknown | @discourse/mcp 0.2.8（--transport http） | 0.2.9 |
 
-### Network & Security (603)
+### Network & Security (607)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1541,8 +1541,12 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-156239](entries/2026/150000/CVE-2026-156239) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | Linksys Velop LN1100 firmware 1.0.9.216616 |  |
 | [CVE-2026-156240](entries/2026/150000/CVE-2026-156240) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | Linksys Velop LN1100 firmware 1.0.9.216616 |  |
 | [CVE-2026-156241](entries/2026/150000/CVE-2026-156241) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | Linksys Velop LN1100 firmware 1.0.9.216616 |  |
+| [CVE-2025-25249](entries/2025/020000/CVE-2025-25249) 🔥 📄 | Fortinet FortiOS/FortiSwitchManager | 3.1 7.4 (Fortinet) | FortiOS 7.6.0–7.6.3、7.4.0–7.4.8、7.2.0–7.2.11、7.0.0–7.0.17、6.4 全版本；FortiSwitchManager 7.2.0–7.2.6、7.0.0–7.0.5 | FortiOS 8.0.0／7.6.4／7.4.9／7.2.12／7.0.18；FortiSwitchManager 7.2.7／7.0.6 |
+| [CVE-2026-19490](entries/2026/010000/CVE-2026-19490) 🔥 📄 | Citrix NetScaler ADC/Gateway | 4.0 9.3 (Citrix) | NetScaler ADC/Gateway 14.1-73.32 之前、13.1-63.21 之前 | 14.1-73.32／13.1-63.21（FIPS/NDcPP：13.1-37.277、14.1-73.32 FIPS） |
+| [CVE-2026-20079](entries/2026/020000/CVE-2026-20079) 🔥 📄 | Cisco Secure Firewall Management Center (FMC) | 3.1 10.0 (Cisco) | Cisco Secure FMC 7.0–7.0.9、7.2–7.2.11、7.4–7.4.7、7.6–7.6.5、7.7–7.7.12、10.0–10.0.1（及更早） | 7.0.10／7.2.12／7.4.8／7.6.6／7.7.13／10.0.2／10.1.0 |
+| [CVE-2026-67277](entries/2026/060000/CVE-2026-67277) 🔥 📄 | MikroTik RouterOS | 4.0 8.8 (CERT Polska) | MikroTik RouterOS 6.49.21 之前（6.x）、7.23.4 之前（7.0.0 起）、7.24.2 之前（7.24） | 6.49.21（Long-term）／7.23.4（Long-term）／7.24.2（Stable） |
 
-### Runtime / Framework / Browser (727)
+### Runtime / Framework / Browser (729)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2273,6 +2277,8 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-154918](entries/2026/150000/CVE-2026-154918) 📄 | Eclipse iceoryx gateway-dds | 4.0 8.8 (Eclipse) | iceoryx-gateway-dds main（e43d8519 之前） | commit e43d85199168e31f98fe9ad1ce6c5a63e1e504bc |
 | [CVE-2026-156316](entries/2026/150000/CVE-2026-156316) 📄 | Floci | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Floci 1.5.10 至 2.7.0 之前 | 2.7.0 |
 | [CVE-2026-156317](entries/2026/150000/CVE-2026-156317) 📄 | Floci | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Floci 1.5.8 至 2.7.0 之前 | 2.7.0 |
+| [CVE-2026-85046](entries/2026/080000/CVE-2026-85046) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (CISA-ADP) | Google Chrome 152.0.7977.82 之前（V8） | 152.0.7977.82 |
+| [CVE-2026-87491](entries/2026/080000/CVE-2026-87491) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (CISA-ADP) | Google Chrome 153.0.8010.36 之前（V8） | 153.0.8010.36 |
 
 ### Database (62)
 
@@ -2341,7 +2347,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### OS / System / DevOps (210)
+### OS / System / DevOps (212)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2555,6 +2561,8 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-149801](entries/2026/140000/CVE-2026-149801) 📄 | TUXEDO Control Center（tccd） | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | TUXEDO Control Center 2.1.8 至 3.0.9（LTS 線 2.1.17-9） | 3.0.10；LTS 2.1.17-lts-jammy.1 |
 | [CVE-2026-42016](entries/2026/040000/CVE-2026-42016) 🔥 📄 | JFrog Artifactory | 3.1 8.1 (JFrog) | JFrog Artifactory（Self Hosted）7.133.11 之前 | 7.133.11 |
 | [CVE-2026-42018](entries/2026/040000/CVE-2026-42018) 🔥 📄 | JFrog Artifactory | 3.1 7.5 (JFrog) | JFrog Artifactory 7.111.20 之前、7.117.0 至 7.117.27 之前、7.125.0 至 7.125.19 之前、7.133.0 至 7.133.28 之前、7.146.0 至 7.146.8 之前 | 7.111.20／7.117.27／7.125.19／7.133.28／7.146.8 |
+| [CVE-2026-81963](entries/2026/080000/CVE-2026-81963) 🔥 📄 | Microsoft Windows Update Stack | 3.1 7.8 (Microsoft) | Windows 11 23H2／24H2／25H2／26H1、Windows Server 2025（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
+| [CVE-2026-85880](entries/2026/080000/CVE-2026-85880) 🔥 📄 | Microsoft Windows ALPC | 3.1 7.8 (Microsoft) | Windows 10 1607／1809／21H2／22H2、Windows Server 2012／2012 R2／2016／2019／2022（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
 
 
 See each CVE directory for details and references.

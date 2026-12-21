@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（210）
+# 作業系統 / 系統 / DevOps（212）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (210)
+### 作業系統 / 系統 / DevOps (212)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -216,3 +216,5 @@
 | [CVE-2026-149801](../entries/2026/140000/CVE-2026-149801) 📄 | TUXEDO Control Center（tccd） | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | TUXEDO Control Center 2.1.8 至 3.0.9（LTS 線 2.1.17-9） | 3.0.10；LTS 2.1.17-lts-jammy.1 |
 | [CVE-2026-42016](../entries/2026/040000/CVE-2026-42016) 🔥 📄 | JFrog Artifactory | 3.1 8.1 (JFrog) | JFrog Artifactory（Self Hosted）7.133.11 之前 | 7.133.11 |
 | [CVE-2026-42018](../entries/2026/040000/CVE-2026-42018) 🔥 📄 | JFrog Artifactory | 3.1 7.5 (JFrog) | JFrog Artifactory 7.111.20 之前、7.117.0 至 7.117.27 之前、7.125.0 至 7.125.19 之前、7.133.0 至 7.133.28 之前、7.146.0 至 7.146.8 之前 | 7.111.20／7.117.27／7.125.19／7.133.28／7.146.8 |
+| [CVE-2026-81963](../entries/2026/080000/CVE-2026-81963) 🔥 📄 | Microsoft Windows Update Stack | 3.1 7.8 (Microsoft) | Windows 11 23H2／24H2／25H2／26H1、Windows Server 2025（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
+| [CVE-2026-85880](../entries/2026/080000/CVE-2026-85880) 🔥 📄 | Microsoft Windows ALPC | 3.1 7.8 (Microsoft) | Windows 10 1607／1809／21H2／22H2、Windows Server 2012／2012 R2／2016／2019／2022（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |

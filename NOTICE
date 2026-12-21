@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2462 entries, 2553 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2470 entries, 2561 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -231,6 +231,9 @@ CVE-2025-22224
 CVE-2025-23209
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2025-25249
+  sources/fortiguard-fg-ir-25-084  license unknown
+                                https://fortiguard.fortinet.com/psirt/FG-IR-25-084
 CVE-2025-29927
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f82v-jwr5-mffw
@@ -4118,6 +4121,9 @@ CVE-2026-19385
 CVE-2026-19449
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-19449
+CVE-2026-19490
+  sources/citrix-ctx696939      license unknown
+                                https://support.citrix.com/external/article/CTX696939/netscaler-adc-and-netscaler-gateway-secu.html
 CVE-2026-19496
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5884-64pj-99c2
@@ -4145,6 +4151,9 @@ CVE-2026-19868
 CVE-2026-20045
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-20079
+  sources/cisco-sa-fmc-authbypass  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-onprem-fmc-authbypass-5JPp45V2
 CVE-2026-20127
   sources/cisco-sa-sdwan-rpa    license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk
@@ -4862,6 +4871,9 @@ CVE-2026-67191
 CVE-2026-67208
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-67277
+  sources/mikrotik-advisory     license unknown
+                                https://mikrotik.com/supportsec/september-2026-vulnerability/
 CVE-2026-67279
   sources/certpl-advisory       license unknown
                                 https://cert.pl/en/posts/2026/09/vulnerabilities-in-mikrotik-routeros-actively-exploited/
@@ -5352,6 +5364,9 @@ CVE-2026-81534
 CVE-2026-8182
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-8182
+CVE-2026-81963
+  sources/msrc-advisory         license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-81963
 CVE-2026-82026
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82026
@@ -5468,6 +5483,9 @@ CVE-2026-85018
 CVE-2026-85035
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85035
+CVE-2026-85046
+  sources/chrome-release        license unknown
+                                https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_01882797386.html
 CVE-2026-85101
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85101
@@ -5501,6 +5519,9 @@ CVE-2026-85706
 CVE-2026-85714
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85714
+CVE-2026-85880
+  sources/msrc-advisory         license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85880
 CVE-2026-85886
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85886
@@ -5606,6 +5627,9 @@ CVE-2026-87419
 CVE-2026-87420
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-87420
+CVE-2026-87491
+  sources/chrome-release        license unknown
+                                https://chromereleases.googleblog.com/2026/09/stable-channel-update-for-desktop_0808145027.html
 CVE-2026-87789
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-87789
