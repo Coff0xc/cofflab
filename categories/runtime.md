@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (723)
+# Runtime / Framework / Browser (727)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (723)
+### Runtime / Framework / Browser (727)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -729,3 +729,7 @@
 | [GHSA-fxr8-mv7q-6p94](../entries/ghsa/GHSA-fxr8-mv7q-6p94) 🦠 📄 | @dprint/darwin-x64 (npm) | unknown | @dprint/darwin-x64 = 0.67.1 | 無修復版 |
 | [GHSA-mq87-mqhw-432c](../entries/ghsa/GHSA-mq87-mqhw-432c) 🦠 📄 | @silonxx/velo-dep-test (npm) | unknown | @silonxx/velo-dep-test = 1.0.0/1.0.1/1.0.2/1.0.3/1.0.4/1.0.5/1.0.9/1.0.10/1.0.11/1.0.12/1.0.13/1.0.15/1.0.16 | 無修復版 |
 | [GHSA-78g5-56hv-jxrw](../entries/ghsa/GHSA-78g5-56hv-jxrw) 🦠 📄 | python-lib-tmobile-poptoken-builder (PyPI) | unknown | python-lib-tmobile-poptoken-builder = 0.0.1 | 無修復版 |
+| [CVE-2026-151683](../entries/2026/150000/CVE-2026-151683) 📄 | Eclipse Ditto | 4.0 8.7 (Eclipse) | Eclipse Ditto 3.2.0 至 3.8.16、3.9.0 至 3.9.11 | 3.8.17／3.9.12 |
+| [CVE-2026-154918](../entries/2026/150000/CVE-2026-154918) 📄 | Eclipse iceoryx gateway-dds | 4.0 8.8 (Eclipse) | iceoryx-gateway-dds main（e43d8519 之前） | commit e43d85199168e31f98fe9ad1ce6c5a63e1e504bc |
+| [CVE-2026-156316](../entries/2026/150000/CVE-2026-156316) 📄 | Floci | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Floci 1.5.10 至 2.7.0 之前 | 2.7.0 |
+| [CVE-2026-156317](../entries/2026/150000/CVE-2026-156317) 📄 | Floci | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Floci 1.5.8 至 2.7.0 之前 | 2.7.0 |

@@ -1,8 +1,8 @@
-# Network & Security (599)
+# Network & Security (603)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (599)
+### Network & Security (603)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -605,3 +605,7 @@
 | [CVE-2026-156256](../entries/2026/150000/CVE-2026-156256) 📄 | Linksys Velop LN1100 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | Velop LN1100 firmware 1.0.9.216616 / LN12 1.0.1.213146 / 1.0.8.216033 |  |
 | [CVE-2026-76461](../entries/2026/070000/CVE-2026-76461) 🔥 📄 | Cisco Secure Email Gateway（AsyncOS） | 3.1 9.8 (Cisco) | Cisco AsyncOS for Secure Email Gateway 13.0／13.5／14.0／14.2／14.3／15.0／15.5／16.0 受影響建置（見 Cisco 通告清單） | 依 Cisco 通告 cisco-sa-esa-inj-2bLVGmhX 升級至各分支修復版 |
 | [CVE-2026-144471](../entries/2026/140000/CVE-2026-144471) 📄 | dcm4che StoreSCP（dcm4che-tool-storescp） | 3.1 9.1 (AISLE); 4.0 8.8 (AISLE) | dcm4che 5.35.2 及以下（StoreSCP 未設定 --filepath 格式時） | 修復提交 271b9050cc7855817f681e81341828b77752a8fc（CVE 記錄未載修復版本號） |
+| [CVE-2026-156196](../entries/2026/150000/CVE-2026-156196) 📄 | TOTOLINK A720R | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | TOTOLINK A720R firmware V4.1.5cu.532_B20210610 |  |
+| [CVE-2026-156239](../entries/2026/150000/CVE-2026-156239) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | Linksys Velop LN1100 firmware 1.0.9.216616 |  |
+| [CVE-2026-156240](../entries/2026/150000/CVE-2026-156240) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | Linksys Velop LN1100 firmware 1.0.9.216616 |  |
+| [CVE-2026-156241](../entries/2026/150000/CVE-2026-156241) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | Linksys Velop LN1100 firmware 1.0.9.216616 |  |

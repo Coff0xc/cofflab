@@ -1,8 +1,8 @@
-# OS / System / DevOps (208)
+# OS / System / DevOps (210)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (208)
+### OS / System / DevOps (210)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -214,3 +214,5 @@
 | [CVE-2026-58704](../entries/2026/050000/CVE-2026-58704) 🔥 📄 | Google Pixel（Cellular Modem） | 3.1 8.8 (CISA-ADP) | Google Pixel Android kernel（Cellular Modem，2026-09-01 Pixel 安全公告之前） | 2026-09-01 Pixel 安全更新起 |
 | [CVE-2026-87886](../entries/2026/080000/CVE-2026-87886) 🔥 📄 | Acronis Backup | 3.0 7.8 (Acronis) | Acronis Backup plugin for cPanel & WHM（Linux）1.9.3.1021 之前、extension for Plesk（Linux）1.8.11.638 之前、plugin for DirectAdmin（Linux）1.2.3.238 之前 | cPanel 1.9.3.1021／Plesk 1.8.11.638／DirectAdmin 1.2.3.238 起 |
 | [CVE-2026-149801](../entries/2026/140000/CVE-2026-149801) 📄 | TUXEDO Control Center（tccd） | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | TUXEDO Control Center 2.1.8 至 3.0.9（LTS 線 2.1.17-9） | 3.0.10；LTS 2.1.17-lts-jammy.1 |
+| [CVE-2026-42016](../entries/2026/040000/CVE-2026-42016) 🔥 📄 | JFrog Artifactory | 3.1 8.1 (JFrog) | JFrog Artifactory（Self Hosted）7.133.11 之前 | 7.133.11 |
+| [CVE-2026-42018](../entries/2026/040000/CVE-2026-42018) 🔥 📄 | JFrog Artifactory | 3.1 7.5 (JFrog) | JFrog Artifactory 7.111.20 之前、7.117.0 至 7.117.27 之前、7.125.0 至 7.125.19 之前、7.133.0 至 7.133.28 之前、7.146.0 至 7.146.8 之前 | 7.111.20／7.117.27／7.125.19／7.133.28／7.146.8 |

@@ -1,8 +1,8 @@
-# Web / CMS（666）
+# Web / CMS（668）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (666)
+### Web / CMS (668)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -672,3 +672,5 @@
 | [CVE-2026-71362](../entries/2026/070000/CVE-2026-71362) 🔥 📄 | Adobe Commerce／Magento Open Source | 3.1 9.1 (Adobe) | Adobe Commerce ≤2.4.9-2026-jul 等 -2026-jul 隔離修補層級之前；Commerce B2B ≤1.5.3-2026-jul；Magento Open Source ≤2.4.9-2026-jul（見 APSB26-92） | -2026-aug 隔離修補層級（APSB26-92） |
 | [CVE-2026-44578](../entries/2026/040000/CVE-2026-44578) 📄 | Next.js | 3.1 8.6 (GHSA) | Next.js 13.4.13 至 15.5.16 之前、16.0.0 至 16.2.5 之前（自架 built-in Node.js server；Vercel 託管不受影響） | 15.5.16／16.2.5 |
 | [CVE-2026-85706](../entries/2026/080000/CVE-2026-85706) 🔥 📄 | GitLab CE／EE | 3.1 10.0 (GitLab) | GitLab CE/EE 18.7 至 18.11.12 之前、19.0 至 19.0.9 之前、19.1 至 19.1.8 之前、19.2 至 19.2.6 之前、19.3 至 19.3.2 之前 | 18.11.12／19.0.9／19.1.8／19.2.6／19.3.2 起 |
+| [CVE-2026-156302](../entries/2026/150000/CVE-2026-156302) 📄 | Securo | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | Securo 0.15.0 至 0.19.0 之前 | 0.19.0 |
+| [CVE-2026-156325](../entries/2026/150000/CVE-2026-156325) 📄 | Hashview | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Hashview 0.8.2 及以下 |  |

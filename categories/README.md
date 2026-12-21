@@ -1,9 +1,9 @@
 # Categories
-- [Web / CMS (666)](web.md)
-- [AI / LLM (185)](ai.md)
-- [Network & Security (599)](net.md)
-- [Runtime / Framework / Browser (723)](runtime.md)
+- [Web / CMS (668)](web.md)
+- [AI / LLM (187)](ai.md)
+- [Network & Security (603)](net.md)
+- [Runtime / Framework / Browser (727)](runtime.md)
 - [Database (62)](db.md)
-- [OS / System / DevOps (208)](os.md)
+- [OS / System / DevOps (210)](os.md)
 
 [Back to the full catalog](../README.md)

@@ -35,7 +35,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 <!-- ai-spotlight:start -->
 ## AI / Agent 安全專區
 
-185 條策展條目涵蓋 LLM 應用、MCP 伺服器與 agent 框架：提示詞注入、工具投毒與 agent 利用面，作為漏洞與威脅獨立追蹤。完整清單：[AI / LLM（185）](categories/ai.zh-TW.md)。
+187 條策展條目涵蓋 LLM 應用、MCP 伺服器與 agent 框架：提示詞注入、工具投毒與 agent 利用面，作為漏洞與威脅獨立追蹤。完整清單：[AI / LLM（187）](categories/ai.zh-TW.md)。
 
 代表性條目（已確認在野利用與 CISA KEV 在列者優先）：
 
@@ -54,17 +54,17 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (666)](categories/web.zh-TW.md)
-- [AI / LLM (185)](categories/ai.zh-TW.md)
-- [網路與安全 (599)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (723)](categories/runtime.zh-TW.md)
+- [Web / CMS (668)](categories/web.zh-TW.md)
+- [AI / LLM (187)](categories/ai.zh-TW.md)
+- [網路與安全 (603)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (727)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (208)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (210)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (666)
+### Web / CMS (668)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -734,8 +734,10 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-71362](entries/2026/070000/CVE-2026-71362) 🔥 📄 | Adobe Commerce／Magento Open Source | 3.1 9.1 (Adobe) | Adobe Commerce ≤2.4.9-2026-jul 等 -2026-jul 隔離修補層級之前；Commerce B2B ≤1.5.3-2026-jul；Magento Open Source ≤2.4.9-2026-jul（見 APSB26-92） | -2026-aug 隔離修補層級（APSB26-92） |
 | [CVE-2026-44578](entries/2026/040000/CVE-2026-44578) 📄 | Next.js | 3.1 8.6 (GHSA) | Next.js 13.4.13 至 15.5.16 之前、16.0.0 至 16.2.5 之前（自架 built-in Node.js server；Vercel 託管不受影響） | 15.5.16／16.2.5 |
 | [CVE-2026-85706](entries/2026/080000/CVE-2026-85706) 🔥 📄 | GitLab CE／EE | 3.1 10.0 (GitLab) | GitLab CE/EE 18.7 至 18.11.12 之前、19.0 至 19.0.9 之前、19.1 至 19.1.8 之前、19.2 至 19.2.6 之前、19.3 至 19.3.2 之前 | 18.11.12／19.0.9／19.1.8／19.2.6／19.3.2 起 |
+| [CVE-2026-156302](entries/2026/150000/CVE-2026-156302) 📄 | Securo | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | Securo 0.15.0 至 0.19.0 之前 | 0.19.0 |
+| [CVE-2026-156325](entries/2026/150000/CVE-2026-156325) 📄 | Hashview | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Hashview 0.8.2 及以下 |  |
 
-### AI / LLM (185)
+### AI / LLM (187)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -924,8 +926,10 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [GHSA-6g5v-v6mm-qqfv](entries/ghsa/GHSA-6g5v-v6mm-qqfv) 📄 | LiteLLM | 3.1 9.9 (GHSA) | litellm < 1.108.33; >= 1.109.0, < 1.112.9; >= 1.113.0, < 1.113.7; >= 1.114.0, < 1.114.1 | 1.108.33 / 1.112.9 / 1.113.7 / 1.114.1 |
 | [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 | MCPJam inspector | 3.1 9.8 (GHSA) | @mcpjam/inspector <= 1.4.2 | 1.4.3 |
 | [CVE-2026-79724](entries/2026/070000/CVE-2026-79724) 📄 | IBM Langflow OSS | 3.1 9.8 (IBM) | Langflow OSS 1.0.0 through 1.11.5 | 1.11.6 |
+| [CVE-2026-156184](entries/2026/150000/CVE-2026-156184) 📄 | Unstract | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Unstract 0.207.0 之前 | 0.207.0 |
+| [discourse-mcp-2026-dns-rebinding](entries/misc/discourse-mcp-2026-dns-rebinding) 📄 | Discourse MCP | unknown | @discourse/mcp 0.2.8（--transport http） | 0.2.9 |
 
-### 網路與安全 (599)
+### 網路與安全 (603)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1528,8 +1532,12 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156256](entries/2026/150000/CVE-2026-156256) 📄 | Linksys Velop LN1100 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | Velop LN1100 firmware 1.0.9.216616 / LN12 1.0.1.213146 / 1.0.8.216033 |  |
 | [CVE-2026-76461](entries/2026/070000/CVE-2026-76461) 🔥 📄 | Cisco Secure Email Gateway（AsyncOS） | 3.1 9.8 (Cisco) | Cisco AsyncOS for Secure Email Gateway 13.0／13.5／14.0／14.2／14.3／15.0／15.5／16.0 受影響建置（見 Cisco 通告清單） | 依 Cisco 通告 cisco-sa-esa-inj-2bLVGmhX 升級至各分支修復版 |
 | [CVE-2026-144471](entries/2026/140000/CVE-2026-144471) 📄 | dcm4che StoreSCP（dcm4che-tool-storescp） | 3.1 9.1 (AISLE); 4.0 8.8 (AISLE) | dcm4che 5.35.2 及以下（StoreSCP 未設定 --filepath 格式時） | 修復提交 271b9050cc7855817f681e81341828b77752a8fc（CVE 記錄未載修復版本號） |
+| [CVE-2026-156196](entries/2026/150000/CVE-2026-156196) 📄 | TOTOLINK A720R | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | TOTOLINK A720R firmware V4.1.5cu.532_B20210610 |  |
+| [CVE-2026-156239](entries/2026/150000/CVE-2026-156239) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | Linksys Velop LN1100 firmware 1.0.9.216616 |  |
+| [CVE-2026-156240](entries/2026/150000/CVE-2026-156240) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | Linksys Velop LN1100 firmware 1.0.9.216616 |  |
+| [CVE-2026-156241](entries/2026/150000/CVE-2026-156241) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB) | Linksys Velop LN1100 firmware 1.0.9.216616 |  |
 
-### 運行環境 / 框架 / 瀏覽器 (723)
+### 運行環境 / 框架 / 瀏覽器 (727)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2256,6 +2264,10 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [GHSA-fxr8-mv7q-6p94](entries/ghsa/GHSA-fxr8-mv7q-6p94) 🦠 📄 | @dprint/darwin-x64 (npm) | unknown | @dprint/darwin-x64 = 0.67.1 | 無修復版 |
 | [GHSA-mq87-mqhw-432c](entries/ghsa/GHSA-mq87-mqhw-432c) 🦠 📄 | @silonxx/velo-dep-test (npm) | unknown | @silonxx/velo-dep-test = 1.0.0/1.0.1/1.0.2/1.0.3/1.0.4/1.0.5/1.0.9/1.0.10/1.0.11/1.0.12/1.0.13/1.0.15/1.0.16 | 無修復版 |
 | [GHSA-78g5-56hv-jxrw](entries/ghsa/GHSA-78g5-56hv-jxrw) 🦠 📄 | python-lib-tmobile-poptoken-builder (PyPI) | unknown | python-lib-tmobile-poptoken-builder = 0.0.1 | 無修復版 |
+| [CVE-2026-151683](entries/2026/150000/CVE-2026-151683) 📄 | Eclipse Ditto | 4.0 8.7 (Eclipse) | Eclipse Ditto 3.2.0 至 3.8.16、3.9.0 至 3.9.11 | 3.8.17／3.9.12 |
+| [CVE-2026-154918](entries/2026/150000/CVE-2026-154918) 📄 | Eclipse iceoryx gateway-dds | 4.0 8.8 (Eclipse) | iceoryx-gateway-dds main（e43d8519 之前） | commit e43d85199168e31f98fe9ad1ce6c5a63e1e504bc |
+| [CVE-2026-156316](entries/2026/150000/CVE-2026-156316) 📄 | Floci | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Floci 1.5.10 至 2.7.0 之前 | 2.7.0 |
+| [CVE-2026-156317](entries/2026/150000/CVE-2026-156317) 📄 | Floci | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Floci 1.5.8 至 2.7.0 之前 | 2.7.0 |
 
 ### 資料庫 (62)
 
@@ -2324,7 +2336,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### 作業系統 / 系統 / DevOps (208)
+### 作業系統 / 系統 / DevOps (210)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2536,6 +2548,8 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-58704](entries/2026/050000/CVE-2026-58704) 🔥 📄 | Google Pixel（Cellular Modem） | 3.1 8.8 (CISA-ADP) | Google Pixel Android kernel（Cellular Modem，2026-09-01 Pixel 安全公告之前） | 2026-09-01 Pixel 安全更新起 |
 | [CVE-2026-87886](entries/2026/080000/CVE-2026-87886) 🔥 📄 | Acronis Backup | 3.0 7.8 (Acronis) | Acronis Backup plugin for cPanel & WHM（Linux）1.9.3.1021 之前、extension for Plesk（Linux）1.8.11.638 之前、plugin for DirectAdmin（Linux）1.2.3.238 之前 | cPanel 1.9.3.1021／Plesk 1.8.11.638／DirectAdmin 1.2.3.238 起 |
 | [CVE-2026-149801](entries/2026/140000/CVE-2026-149801) 📄 | TUXEDO Control Center（tccd） | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | TUXEDO Control Center 2.1.8 至 3.0.9（LTS 線 2.1.17-9） | 3.0.10；LTS 2.1.17-lts-jammy.1 |
+| [CVE-2026-42016](entries/2026/040000/CVE-2026-42016) 🔥 📄 | JFrog Artifactory | 3.1 8.1 (JFrog) | JFrog Artifactory（Self Hosted）7.133.11 之前 | 7.133.11 |
+| [CVE-2026-42018](entries/2026/040000/CVE-2026-42018) 🔥 📄 | JFrog Artifactory | 3.1 7.5 (JFrog) | JFrog Artifactory 7.111.20 之前、7.117.0 至 7.117.27 之前、7.125.0 至 7.125.19 之前、7.133.0 至 7.133.28 之前、7.146.0 至 7.146.8 之前 | 7.111.20／7.117.27／7.125.19／7.133.28／7.146.8 |
 
 
 點進 CVE 目錄查看詳細內容與引用。
