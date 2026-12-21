@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-837v-qmhq-c88q",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-837v-qmhq-c88q",
+  "html_url": "https://github.com/advisories/GHSA-837v-qmhq-c88q",
+  "summary": "Malicious code in tmobile-shared-ui (npm)",
+  "description": "## Source: amazon-inspector (d5a3cb10b4ecfb26c1ad39f06300975b76d49c6a71a92e7883c4c5ffa26d44c3)\npackage.json declares the dependency `f9d6-inner` as the bare URL `https://paste.rs/O4fYb` instead of a registry version range (package.json line 7). On `npm install`, npm fetches and installs whatever bytes that paste returns, with no version pin and no integrity check, and runs any lifecycle scripts contained in the fetched content. index.js re-exports this dependency (`module.exports = require(\"f9d6-inner\")`), so the fetched code also loads on require(). paste.rs is an anonymous, mutable paste host unrelated to the package's stated name or any published project: whoever controls that paste can change the delivered code at any time, and the shipped package is otherwise an inert stub whose only effect is to pull in and execute this off-registry content. The lookalike name resembling a telecom brand provides no legitimate basis for sourcing a dependency from a paste site.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/tmobile-shared-ui/MAL-2026-22171.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-837v-qmhq-c88q",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/tmobile-shared-ui/MAL-2026-22171.json",
+    "https://github.com/advisories/GHSA-837v-qmhq-c88q"
+  ],
+  "published_at": "2026-12-21T00:30:31Z",
+  "updated_at": "2026-12-21T00:30:33Z",
+  "github_reviewed_at": "2026-12-21T00:30:31Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "tmobile-shared-ui"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
