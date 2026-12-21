@@ -4,395 +4,641 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>cofflab — vulnerability &amp; threat tracking</title>
-<meta name="description" content="Curated public PoCs for high-threat vulnerabilities: filter by category, CVSS, CISA KEV, in-the-wild exploitation, malicious packages, and reproduction status.">
+<meta name="description" content="Curated vulnerability and threat tracking library: CISA KEV deadlines, in-the-wild exploitation, EPSS, reproduction status, mitigation guidance.">
 <style>
-  :root {
-    color-scheme: dark;
-    --bg: #070a09; --panel: #0c110f; --panel-2: #101713;
-    --line: #1e2a24; --line-soft: #16201b;
-    --text: #e6efe9; --muted: #93a89b; --faint: #64766b;
-    --accent: #3ee08a; --accent-dim: #1d5c3a; --accent-glow: rgba(62,224,138,.14);
-    --danger: #ff5d47; --warn: #ffb340; --amber: #ffd23e;
-    --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
-    --sans: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", sans-serif;
-  }
-  * { box-sizing: border-box; }
-  body {
-    font-family: var(--sans); margin: 0; color: var(--text); line-height: 1.5;
-    background:
-      radial-gradient(900px 420px at 85% -120px, rgba(62,224,138,.10), transparent 60%),
-      radial-gradient(700px 380px at -10% 0, rgba(62,224,138,.05), transparent 55%),
-      var(--bg);
-    min-height: 100vh;
-  }
-  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.1rem 3rem; }
-  header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 2.2rem 0 0.4rem; }
-  .brand { display: flex; gap: 0.9rem; align-items: flex-start; min-width: 0; }
-  .mark {
-    flex: none; width: 42px; height: 42px; margin-top: 0.15rem;
-    border: 1px solid var(--accent-dim); border-radius: 10px;
-    background: var(--accent-glow); display: grid; place-items: center; color: var(--accent);
-  }
-  .mark svg { width: 24px; height: 24px; }
-  h1 { font-size: clamp(1.25rem, 3.4vw, 1.7rem); margin: 0; letter-spacing: -0.01em; line-height: 1.25; }
-  #sub { color: var(--muted); margin: 0.45rem 0 0; max-width: 46rem; font-size: 0.95rem; }
-  #langToggle {
-    flex: none; margin-top: 0.3rem; cursor: pointer;
-    background: var(--panel-2); color: var(--text);
-    border: 1px solid var(--line); border-radius: 999px;
-    padding: 0.42rem 0.95rem; font-size: 0.88rem; font-family: var(--sans);
-    transition: border-color .15s, color .15s;
-  }
-  #langToggle:hover { border-color: var(--accent-dim); color: var(--accent); }
-
-  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.7rem; margin: 1.4rem 0 1rem; }
-  .stat {
-    background: linear-gradient(180deg, var(--panel-2), var(--panel));
-    border: 1px solid var(--line-soft); border-radius: 12px;
-    padding: 0.85rem 1rem 0.75rem; text-align: left; color: var(--text);
-    font-family: var(--sans); width: 100%;
-  }
-  button.stat { cursor: pointer; transition: border-color .15s, transform .15s; }
-  button.stat:hover { border-color: var(--accent-dim); transform: translateY(-1px); }
-  button.stat.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent-dim), 0 6px 22px -12px var(--accent); }
-  .stat .num { display: block; font-family: var(--mono); font-size: 1.55rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
-  .stat .lbl { display: block; color: var(--muted); font-size: 0.8rem; margin-top: 0.15rem; }
-  .stat.hot .num { color: var(--danger); }
-  .stat.kev-stat .num { color: var(--warn); }
-  .stat.full-stat .num { color: var(--accent); }
-  .stat .num.loading { color: var(--faint); animation: pulse 1.2s ease-in-out infinite; }
-  @keyframes pulse { 50% { opacity: 0.35; } }
-
-  .filters {
-    position: sticky; top: 0; z-index: 20;
-    display: flex; flex-wrap: wrap; gap: 0.55rem 0.8rem; align-items: center;
-    padding: 0.8rem 0.9rem; margin-top: 0.4rem;
-    background: rgba(10,15,12,.88); backdrop-filter: blur(10px);
-    border: 1px solid var(--line); border-radius: 14px;
-    box-shadow: 0 14px 34px -22px rgba(0,0,0,.9);
-  }
-  .filters input[type="search"] {
-    flex: 1 1 230px; padding: 0.55rem 0.8rem; font-size: 0.98rem;
-    background: var(--bg); color: var(--text);
-    border: 1px solid var(--line); border-radius: 9px; outline: none; font-family: var(--sans);
-  }
-  .filters input[type="search"]:focus { border-color: var(--accent-dim); box-shadow: 0 0 0 3px var(--accent-glow); }
-  .filters input[type="number"] {
-    width: 4.4rem; padding: 0.42rem 0.5rem; background: var(--bg); color: var(--text);
-    border: 1px solid var(--line); border-radius: 8px; outline: none;
-    font-family: var(--mono); font-size: 0.9rem;
-  }
-  .filters select {
-    padding: 0.48rem 0.55rem; background: var(--bg); color: var(--text);
-    border: 1px solid var(--line); border-radius: 8px; outline: none;
-    font-family: var(--sans); font-size: 0.92rem; cursor: pointer;
-  }
-  .filters input[type="number"]:focus, .filters select:focus { border-color: var(--accent-dim); }
-  .filters label {
-    white-space: nowrap; color: var(--muted); font-size: 0.9rem;
-    display: inline-flex; align-items: center; gap: 0.38rem; cursor: pointer;
-    padding: 0.34rem 0.6rem; border: 1px solid transparent; border-radius: 999px;
-    transition: border-color .15s, color .15s, background .15s; user-select: none;
-  }
-  .filters label:hover { color: var(--text); border-color: var(--line); }
-  .filters label:has(input:checked) { color: var(--accent); border-color: var(--accent-dim); background: var(--accent-glow); }
-  .filters input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px; cursor: pointer; }
-  #resetFilters {
-    cursor: pointer; background: none; color: var(--faint);
-    border: 1px solid var(--line-soft); border-radius: 999px;
-    padding: 0.4rem 0.85rem; font-size: 0.86rem; font-family: var(--sans);
-    transition: color .15s, border-color .15s;
-  }
-  #resetFilters:hover { color: var(--text); border-color: var(--line); }
-
-  #count { margin: 1rem 0.2rem 0.6rem; color: var(--muted); font-size: 0.92rem; font-family: var(--mono); }
-  #count a { color: var(--accent); }
-
-  .tablewrap { overflow-x: auto; border: 1px solid var(--line-soft); border-radius: 14px; background: var(--panel); }
-  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
-  thead th {
-    text-align: left; padding: 0.65rem 0.8rem;
-    color: var(--faint); font-size: 0.74rem; font-weight: 600;
-    letter-spacing: 0.09em; text-transform: uppercase; white-space: nowrap;
-    background: var(--panel-2); border-bottom: 1px solid var(--line);
-  }
-  tbody td { padding: 0.55rem 0.8rem; vertical-align: middle; border-bottom: 1px solid var(--line-soft); }
-  tbody tr { transition: background .1s; }
-  tbody tr:hover { background: rgba(62,224,138,.045); }
-  tbody tr:last-child td { border-bottom: none; }
-  td:first-child { white-space: nowrap; font-family: var(--mono); font-size: 0.86rem; }
-  td:first-child a { color: var(--text); text-decoration: none; font-weight: 600; }
-  td:first-child a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-  td:nth-child(2) { color: #c9d8ce; min-width: 180px; }
-  td:nth-child(6) { color: var(--faint); font-family: var(--mono); font-size: 0.84rem; white-space: nowrap; }
-
-  .kev {
-    display: inline-block; vertical-align: 1px; margin-left: 0.35rem;
-    font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em;
-    color: #1a0e02; background: var(--warn); border-radius: 4px; padding: 0.08rem 0.34rem;
-  }
-  .score {
-    display: inline-block; min-width: 2.7rem; text-align: center;
-    font-family: var(--mono); font-weight: 700; font-size: 0.88rem;
-    border-radius: 7px; padding: 0.16rem 0.4rem; border: 1px solid transparent;
-  }
-  .score.s-crit { color: #ffb3a6; background: rgba(255,93,71,.14); border-color: rgba(255,93,71,.4); }
-  .score.s-high { color: #ffd0a1; background: rgba(255,179,64,.12); border-color: rgba(255,179,64,.38); }
-  .score.s-med { color: #ffe9a3; background: rgba(255,210,62,.09); border-color: rgba(255,210,62,.3); }
-  .score.s-low { color: var(--muted); background: rgba(147,168,155,.08); border-color: var(--line-soft); }
-  .score.s-none { color: var(--faint); }
-  .chip {
-    display: inline-block; font-size: 0.76rem; color: var(--muted);
-    border: 1px solid var(--line-soft); border-radius: 999px; padding: 0.1rem 0.55rem;
-    font-family: var(--mono); white-space: nowrap;
-  }
-  .repro { display: inline-block; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
-  .repro::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 0.42rem; vertical-align: 1px; background: var(--faint); }
-  .repro.r-full { color: var(--accent); } .repro.r-full::before { background: var(--accent); box-shadow: 0 0 7px var(--accent); }
-  .repro.r-partial { color: var(--amber); } .repro.r-partial::before { background: var(--amber); }
-  .repro.r-none { color: var(--faint); }
-
-  #empty {
-    display: none; text-align: center; padding: 3.2rem 1rem; color: var(--muted);
-    border: 1px dashed var(--line); border-radius: 14px; margin-top: 0.4rem; background: var(--panel);
-  }
-  #empty .big { font-size: 1.05rem; color: var(--text); margin-bottom: 0.35rem; }
-  #empty button {
-    margin-top: 1rem; cursor: pointer; background: var(--accent-glow); color: var(--accent);
-    border: 1px solid var(--accent-dim); border-radius: 999px;
-    padding: 0.45rem 1.1rem; font-size: 0.9rem; font-family: var(--sans);
-  }
-
-  footer {
-    margin-top: 2rem; padding-top: 1.2rem; border-top: 1px solid var(--line-soft);
-    color: var(--faint); font-size: 0.88rem;
-    display: flex; flex-wrap: wrap; gap: 0.4rem 2rem; justify-content: space-between;
-  }
-  footer p { margin: 0.2rem 0; }
-  footer a { color: var(--muted); text-decoration: none; font-family: var(--mono); font-size: 0.86rem; }
-  footer a:hover { color: var(--accent); }
-
-  @media (max-width: 860px) {
-    .stats { grid-template-columns: repeat(3, 1fr); }
-    th:nth-child(4), td:nth-child(4) { display: none; }
-  }
-  @media (max-width: 560px) {
-    .wrap { padding: 0 0.7rem 2.4rem; }
-    header { padding-top: 1.4rem; }
-    .mark { display: none; }
-    .stats { grid-template-columns: repeat(2, 1fr); gap: 0.55rem; }
-    .stat .num { font-size: 1.3rem; }
-    th:nth-child(6), td:nth-child(6),
-    th:nth-child(5), td:nth-child(5) { display: none; }
-    td:first-child { font-size: 0.78rem; white-space: normal; overflow-wrap: anywhere; }
-    td:nth-child(2) { min-width: 0; overflow-wrap: anywhere; }
-    table { table-layout: fixed; }
-    th:nth-child(1), td:nth-child(1) { width: 44%; }
-    th:nth-child(2), td:nth-child(2) { width: 36%; }
-    th:nth-child(3), td:nth-child(3) { width: 20%; }
-    tbody td { padding: 0.5rem 0.55rem; }
-    .filters { position: static; }
-  }
+:root{
+  --paper:#f4f1ea; --panel:#fbf9f4; --ink:#191713; --muted:#6b665c; --faint:#9a948a;
+  --line:#d8d2c4; --line-dark:#191713;
+  --red:#b3271e; --orange:#c25e10; --amber:#9a7b00; --green:#1e6b3a; --blue:#1d4e89;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono",Menlo,Consolas,monospace;
+  --sans:-apple-system,"Segoe UI","Noto Sans TC","PingFang TC",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.45}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select{font:inherit;color:inherit}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.topbar{background:var(--ink);color:#f4f1ea}
+.topbar-in{max-width:1560px;margin:0 auto;padding:10px 18px;display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
+.brand{font-family:var(--mono);font-size:20px;font-weight:700;letter-spacing:.02em;color:#f4f1ea}
+.brand:hover{text-decoration:none}
+.brand .dot{color:var(--red)}
+.tagline{color:#b8b1a2;font-size:12.5px}
+.topbar .spacer{flex:1}
+.topbar a{color:#d8d2c4;font-family:var(--mono);font-size:12.5px}
+#langToggle{background:none;border:1px solid #55504a;color:#f4f1ea;padding:3px 10px;cursor:pointer;font-size:12.5px}
+#langToggle:hover{border-color:#f4f1ea}
+.status{border-bottom:2px solid var(--line-dark);background:var(--panel)}
+.status-in{max-width:1560px;margin:0 auto;padding:7px 18px;display:flex;gap:26px;flex-wrap:wrap;font-family:var(--mono);font-size:12.5px}
+.status b{font-size:15px}
+.status .lab{color:var(--muted);text-transform:uppercase;letter-spacing:.06em;font-size:11px;margin-right:6px}
+.status .kev b{color:var(--orange)} .status .wild b{color:var(--red)} .status .full b{color:var(--green)}
+.status .upd{margin-left:auto;color:var(--muted)}
+.layout{max-width:1560px;margin:0 auto;padding:0 18px 40px;display:grid;grid-template-columns:288px minmax(0,1fr)}
+aside{border-right:1px solid var(--line);padding:16px 18px 16px 0}
+main{padding:16px 0 0 18px;min-width:0}
+.side-toggle{display:none}
+.sec{margin-bottom:22px}
+.sec h2{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.09em;margin:0 0 8px;padding-bottom:5px;border-bottom:1px solid var(--line-dark);display:flex;justify-content:space-between}
+.sec h2 .n{color:var(--muted)}
+.bar-row{display:grid;grid-template-columns:86px 1fr 44px;gap:8px;align-items:center;padding:2.5px 4px;cursor:pointer;font-size:12.5px}
+.bar-row:hover{background:#ece7da}
+.bar-row.on{background:var(--ink);color:#f4f1ea}
+.bar-row .track{height:9px;background:#e3ddcf;position:relative}
+.bar-row .fill{position:absolute;inset:0 auto 0 0;background:#8a8378}
+.bar-row.on .fill{background:#f4f1ea}
+.bar-row .v{font-family:var(--mono);text-align:right;font-size:12px}
+.bar-row .k{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini{list-style:none;margin:0;padding:0}
+.mini li{padding:5px 4px;border-bottom:1px dotted var(--line);cursor:pointer}
+.mini li:hover{background:#ece7da}
+.mini .id{font-family:var(--mono);font-size:12px;font-weight:600}
+.mini .prod{color:var(--muted);font-size:12px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini .meta{font-family:var(--mono);font-size:11.5px;float:right}
+.due-over{color:var(--red);font-weight:700}.due-soon{color:var(--orange);font-weight:700}.due-ok{color:var(--muted)}
+.note{color:var(--muted);font-size:12px;margin:6px 0 0}
+.toolbar{position:sticky;top:0;background:var(--paper);z-index:5;padding:2px 0 10px;border-bottom:1px solid var(--line)}
+.toolbar .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#q{flex:1 1 280px;padding:8px 10px;border:1px solid var(--line-dark);background:var(--panel);font-family:var(--mono);font-size:13.5px}
+#q:focus{outline:2px solid var(--ink);outline-offset:-2px}
+select,input[type=number]{padding:7px 6px;border:1px solid #b8b1a2;background:var(--panel);font-size:13px}
+input[type=number]{width:64px;font-family:var(--mono)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.chip{border:1px solid #b8b1a2;background:var(--panel);padding:3px 10px;cursor:pointer;font-size:12.5px;font-family:var(--mono)}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);color:#f4f1ea;border-color:var(--ink)}
+.chip .cnt{opacity:.65;margin-left:5px}
+#clearBtn{margin-left:auto;border:none;background:none;color:var(--red);cursor:pointer;font-size:12.5px;text-decoration:underline;padding:3px 2px}
+.countline{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0 4px;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
+.countline b{color:var(--ink);font-size:14px}
+.tablewrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+thead th{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.07em;text-align:left;color:var(--muted);border-bottom:2px solid var(--line-dark);padding:6px 8px 6px 4px;white-space:nowrap;cursor:pointer;user-select:none}
+thead th:hover{color:var(--ink)}
+thead th .arr{color:var(--red)}
+tbody td{padding:6px 8px 6px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:#ece7da}
+td.id{font-family:var(--mono);font-size:12.5px;font-weight:600;white-space:nowrap}
+td.prod{min-width:220px}
+td.prod .aff{display:block;color:var(--faint);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:460px}
+td.num{font-family:var(--mono);text-align:right;white-space:nowrap}
+th.num{text-align:right}
+.score{font-weight:700}
+.s-crit{color:var(--red)} .s-high{color:var(--orange)} .s-med{color:var(--amber)} .s-low{color:var(--muted)}
+.epss-hi{color:var(--red);font-weight:700}
+.flag{font-family:var(--mono);font-size:10.5px;font-weight:700;letter-spacing:.04em;padding:1px 5px;border:1px solid currentColor;white-space:nowrap}
+.flag.kev{color:var(--orange)} .flag.wild{color:#fff;background:var(--red);border-color:var(--red)}
+.flag.mal{color:#6d28a8} .flag.doc{color:var(--faint)}
+.repro{font-family:var(--mono);font-size:11.5px;white-space:nowrap}
+.repro.Full{color:var(--green);font-weight:700}.repro.Partial{color:var(--amber)}.repro.No{color:var(--faint)}
+td.date{font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+td.cat{font-family:var(--mono);font-size:12px;color:var(--muted)}
+#moreBtn{display:block;margin:16px auto;padding:8px 26px;border:1px solid var(--line-dark);background:var(--panel);cursor:pointer;font-family:var(--mono);font-size:13px}
+#moreBtn:hover{background:var(--ink);color:#f4f1ea}
+.empty{padding:48px 0;text-align:center;color:var(--muted);font-family:var(--mono)}
+footer{border-top:1px solid var(--line);margin-top:26px;padding-top:12px;color:var(--muted);font-size:12.5px;display:flex;gap:20px;flex-wrap:wrap}
+.scrim{position:fixed;inset:0;background:rgba(25,23,19,.45);opacity:0;pointer-events:none;transition:opacity .15s;z-index:20}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100vw);background:var(--panel);border-left:2px solid var(--line-dark);z-index:21;transform:translateX(102%);transition:transform .18s ease;overflow-y:auto;padding:18px 22px 40px}
+.drawer.on{transform:none}
+.drawer .close{position:absolute;top:12px;right:14px;border:1px solid #b8b1a2;background:none;width:30px;height:30px;cursor:pointer;font-size:15px}
+.drawer h2{font-family:var(--mono);font-size:19px;margin:2px 40px 2px 0;word-break:break-all}
+.drawer .dprod{font-size:15px;margin:0 0 10px}
+.drawer .flags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.kv{display:grid;grid-template-columns:128px 1fr;gap:4px 14px;font-size:13px;margin:0 0 16px}
+.kv dt{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:2px}
+.kv dd{margin:0;word-break:break-word}
+.drawer h3{font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.09em;border-bottom:1px solid var(--line-dark);padding-bottom:5px;margin:20px 0 10px}
+.mit{border-left:3px solid var(--line);padding:2px 0 2px 12px;margin-bottom:12px}
+.mit.patch{border-color:var(--green)} .mit.workaround{border-color:var(--amber)} .mit.detection{border-color:var(--blue)}
+.mit .mh{font-family:var(--mono);font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.mit p{margin:3px 0 0}
+.tl{list-style:none;margin:0;padding:0;font-size:13px}
+.tl li{display:flex;gap:14px;padding:4px 0;border-bottom:1px dotted var(--line)}
+.tl .d{font-family:var(--mono);color:var(--muted);flex:none;width:92px}
+.src{list-style:none;margin:0;padding:0;font-size:13px}
+.src li{padding:4px 0;border-bottom:1px dotted var(--line);font-family:var(--mono);font-size:12.5px}
+.dlinks{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.dlinks a{border:1px solid var(--line-dark);padding:7px 14px;color:var(--ink);font-family:var(--mono);font-size:12.5px}
+.dlinks a:hover{background:var(--ink);color:#f4f1ea;text-decoration:none}
+.taglist{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+@media (max-width:980px){
+  .layout{grid-template-columns:1fr;padding:0 12px 32px}
+  aside{border-right:none;padding:0;display:none}
+  aside.open{display:block;border-bottom:1px solid var(--line);margin-bottom:8px}
+  main{padding:12px 0 0}
+  .side-toggle{display:block;width:100%;margin-top:12px;padding:8px;border:1px solid var(--line-dark);background:var(--panel);font-family:var(--mono);cursor:pointer}
+  .topbar-in,.status-in{padding-left:12px;padding-right:12px}
+  .status .upd{margin-left:0;width:100%}
+  th.hide-m,td.hide-m{display:none}
+  td.prod{min-width:0} td.prod .aff{display:none} td.id{white-space:normal;word-break:break-all;font-size:11.5px} tbody td{padding:6px 4px} table{font-size:12.5px}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div class="brand">
-    <div class="mark" aria-hidden="true">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/>
-        <circle cx="12" cy="11" r="3.2"/>
-        <circle cx="12" cy="11" r="0.6" fill="currentColor"/>
-      </svg>
-    </div>
-    <div>
-      <h1 id="title">cofflab — vulnerability &amp; threat tracking</h1>
-      <p id="sub"></p>
-    </div>
-  </div>
+<div class="topbar"><div class="topbar-in">
+  <a class="brand" href="./">cofflab<span class="dot">.</span></a>
+  <span class="tagline" id="tagline"></span>
+  <span class="spacer"></span>
+  <a href="https://github.com/Coff0xc/cofflab">github</a>
+  <a href="https://github.com/Coff0xc/cofflab/blob/main/catalog.json">catalog.json</a>
+  <a href="https://github.com/Coff0xc/cofflab-mcp">mcp</a>
   <button id="langToggle" type="button">繁體中文</button>
-</header>
-
-<section class="stats" id="stats" aria-label="Catalog statistics">
-  <div class="stat"><span class="num loading" id="statTotal">—</span><span class="lbl" data-lbl="total"></span></div>
-  <button class="stat kev-stat" type="button" id="statKevBtn"><span class="num loading" id="statKev">—</span><span class="lbl" data-lbl="kev"></span></button>
-  <button class="stat hot" type="button" id="statWildBtn"><span class="num loading" id="statWild">—</span><span class="lbl" data-lbl="wild"></span></button>
-  <button class="stat full-stat" type="button" id="statFullBtn"><span class="num loading" id="statFull">—</span><span class="lbl" data-lbl="full"></span></button>
-  <button class="stat" type="button" id="statMalBtn"><span class="num loading" id="statMal">—</span><span class="lbl" data-lbl="malware"></span></button>
-</section>
-
-<div class="filters">
-  <input id="q" type="search" autocomplete="off">
-  <select id="category"><option value=""></option></select>
-  <label><span id="minLabel"></span> <input id="minScore" type="number" min="0" max="10" step="0.1"></label>
-  <label><span id="maxLabel"></span> <input id="maxScore" type="number" min="0" max="10" step="0.1"></label>
-  <label><input id="kev" type="checkbox"> <span id="kevLabel"></span></label>
-  <label><input id="wild" type="checkbox"> <span id="wildLabel"></span></label>
-  <label><input id="malware" type="checkbox"> <span id="malwareLabel"></span></label>
-  <label><input id="code" type="checkbox"> <span id="codeLabel"></span></label>
-  <select id="repro"><option value=""></option></select>
-  <select id="sort">
-    <option value="score"></option>
-    <option value="collected"></option>
-    <option value="id"></option>
-  </select>
-  <button id="resetFilters" type="button"></button>
+</div></div>
+<div class="status"><div class="status-in" id="statusLine"></div></div>
+<div class="layout">
+  <button class="side-toggle" id="sideToggle" type="button"></button>
+  <aside id="sidebar"></aside>
+  <main>
+    <div class="toolbar">
+      <div class="row">
+        <input id="q" type="search" autocomplete="off" spellcheck="false">
+        <select id="category"></select>
+        <select id="reproSel"></select>
+        <label class="mono" style="font-size:12px"><span id="minLab"></span>
+          <input id="minScore" type="number" min="0" max="10" step="0.1"></label>
+        <select id="sortSel"></select>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="countline"><span id="count"></span><span id="hint"></span></div>
+    <div class="tablewrap"><table>
+      <thead><tr id="theadRow"></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <div id="emptyBox"></div>
+    <button id="moreBtn" type="button" hidden></button>
+    <footer>
+      <span id="footerNote"></span>
+      <a href="https://github.com/Coff0xc/cofflab">Coff0xc/cofflab</a>
+      <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a>
+      <span class="mono" id="schemaNote"></span>
+    </footer>
+  </main>
 </div>
-
-<p id="count"></p>
-<div class="tablewrap" id="tablewrap">
-<table>
-  <thead><tr>
-    <th id="colId"></th><th id="colProduct"></th><th id="colScore"></th>
-    <th id="colCat"></th><th id="colRepro"></th><th id="colDate"></th>
-  </tr></thead>
-  <tbody id="rows"></tbody>
-</table>
-</div>
-<div id="empty">
-  <div class="big" id="emptyTitle"></div>
-  <div id="emptyHint"></div>
-  <button id="emptyReset" type="button"></button>
-</div>
-
-<footer>
-  <p id="footer"></p>
-  <p><a href="https://github.com/Coff0xc/cofflab">github.com/Coff0xc/cofflab</a></p>
-</footer>
-</div>
-<script src="app.js"></script>
+<div class="scrim" id="scrim"></div>
+<section class="drawer" id="drawer" aria-hidden="true"></section>
 <script>
 "use strict";
-/* Presentation layer only: headline stats from the slim index, score /
-   repro / category decoration of rendered rows, empty state, and stat
-   cards wired to the existing filter controls. All filtering, sorting
-   and language logic stays in app.js. */
-(function () {
-  var SLIM_URL =
-    "https://raw.githubusercontent.com/Coff0xc/cofflab/main/catalog.slim.json";
-  var LABELS = {
-    en: {
-      total: "entries tracked", kev: "CISA KEV — click to filter",
-      wild: "🔥 in the wild — click to filter",
-      full: "Full reproduction — click to filter",
-      malware: "🦠 malicious packages — click to filter",
-      reset: "Reset filters",
-      emptyTitle: "No entries match these filters",
-      emptyHint: "Loosen the score range or clear a checkbox to see more."
-    },
-    "zh-TW": {
-      total: "追蹤條目總數", kev: "CISA KEV — 點擊篩選",
-      wild: "🔥 在野利用 — 點擊篩選",
-      full: "完整復現 Full — 點擊篩選",
-      malware: "🦠 惡意包 — 點擊篩選",
-      reset: "清除篩選",
-      emptyTitle: "沒有符合篩選條件的條目",
-      emptyHint: "放寬分數範圍或取消勾選，即可看到更多條目。"
+var REPO = "https://github.com/Coff0xc/cofflab";
+var CATALOG_URLS = ["../catalog.json",
+  "https://raw.githubusercontent.com/Coff0xc/cofflab/main/catalog.json"];
+var PAGE = 200;
+var T = {
+  en: {
+    tagline: "vulnerability & threat tracking — curated public PoCs, KEV, in-the-wild",
+    entries:"entries", kev:"CISA KEV", wild:"in the wild", full:"full repro",
+    malware:"malicious pkgs", updated:"catalog", kevVer:"KEV catalog",
+    search:"search id / product / cwe / tag / affected…  ( / )",
+    allCat:"all categories", allRepro:"any repro", minScore:"CVSS ≥",
+    sortScore:"sort: CVSS", sortEpss:"sort: EPSS", sortDisc:"sort: disclosed",
+    sortColl:"sort: collected", sortDue:"sort: KEV due", sortId:"sort: ID",
+    chipKev:"KEV", chipWild:"IN THE WILD", chipMal:"MALWARE", chipCode:"HAS CODE",
+    chipRce:"PUBLIC RCE", chipEpss:"EPSS ≥ 0.5", clear:"clear all",
+    showing:function(n,t){return "<b>"+n.toLocaleString()+"</b> / "+t.toLocaleString()+" entries";},
+    hint:"click a row for detail",
+    cols:{id:"ID",prod:"Product",cvss:"CVSS",epss:"EPSS",cat:"Cat",repro:"Repro",disc:"Disclosed",coll:"Collected"},
+    more:function(n){return "show more ("+n.toLocaleString()+" remaining)";},
+    empty:"no entries match — clear filters", loading:"loading catalog…",
+    failed:"catalog failed to load. Raw data: ",
+    sideToggle:"distributions / KEV deadlines / latest wild ▾",
+    secCat:"Category", secScore:"CVSS band", secRepro:"Reproduction", secYear:"CVE year",
+    secDue:"KEV deadlines", secWild:"Latest in the wild", secEpss:"High EPSS, not full repro",
+    dueNote:"federal remediation due date; overdue first",
+    wildNote:"by first-reported exploitation date",
+    epssNote:"EPSS ≥ 0.5 and repro not Full — verification queue",
+    overdue:function(d){return d+"d overdue";}, inDays:function(d){return "in "+d+"d";}, today:"due today",
+    dAffected:"Affected", dFixed:"Fixed", dScore:"CVSS", dEpss:"EPSS", dCwe:"CWE",
+    dCat:"Category", dRepro:"Reproduction", dVerified:"Verified", dExec:"PoC executed",
+    dCode:"PoC code", dRce:"Public RCE", dTags:"Tags", dPurl:"Package",
+    yes:"yes", no:"no",
+    dMit:"Mitigation", mitPatch:"Patch", mitWork:"Workaround", mitDet:"Detection",
+    dTimeline:"Timeline", tlDisc:"disclosed", tlPatch:"patch available", tlKevAdd:"KEV added",
+    tlKevDue:"KEV due", tlWild:"wild first reported", tlIng:"ingested",
+    dSources:"Sources", dEntry:"entry on GitHub ↗", dNvd:"NVD ↗",
+    footer:"Public material only. For authorized security research and defense.",
+    schema:function(v,g){return "schema "+v+" · generated "+g;}
+  },
+  "zh-TW": {
+    tagline:"漏洞追蹤與威脅追蹤 — 公開 PoC 策展、KEV、在野利用",
+    entries:"條目", kev:"CISA KEV", wild:"在野利用", full:"完整復現",
+    malware:"惡意包", updated:"目錄", kevVer:"KEV 目錄",
+    search:"搜尋編號 / 產品 / CWE / 標籤 / 受影響版本…  ( / )",
+    allCat:"全部分類", allRepro:"全部復現狀態", minScore:"CVSS ≥",
+    sortScore:"排序：CVSS", sortEpss:"排序：EPSS", sortDisc:"排序：披露日",
+    sortColl:"排序：收錄日", sortDue:"排序：KEV 期限", sortId:"排序：編號",
+    chipKev:"KEV", chipWild:"在野利用", chipMal:"惡意包", chipCode:"有代碼",
+    chipRce:"公開 RCE", chipEpss:"EPSS ≥ 0.5", clear:"清除全部",
+    showing:function(n,t){return "<b>"+n.toLocaleString()+"</b> / "+t.toLocaleString()+" 條";},
+    hint:"點列看詳情",
+    cols:{id:"編號",prod:"產品",cvss:"CVSS",epss:"EPSS",cat:"分類",repro:"復現",disc:"披露",coll:"收錄"},
+    more:function(n){return "顯示更多（剩 "+n.toLocaleString()+" 條）";},
+    empty:"無符合條目 — 清除篩選", loading:"目錄載入中…",
+    failed:"目錄載入失敗，原始資料：",
+    sideToggle:"分布 / KEV 期限 / 最新在野 ▾",
+    secCat:"分類", secScore:"CVSS 等級", secRepro:"復現狀態", secYear:"CVE 年份",
+    secDue:"KEV 期限", secWild:"最新在野利用", secEpss:"高 EPSS 未完整復現",
+    dueNote:"聯邦修復期限，逾期在前", wildNote:"按首次報告利用日期",
+    epssNote:"EPSS ≥ 0.5 且復現未達 Full — 驗證佇列",
+    overdue:function(d){return "逾期 "+d+" 天";}, inDays:function(d){return d+" 天後到期";}, today:"今日到期",
+    dAffected:"受影響", dFixed:"修復版本", dScore:"CVSS", dEpss:"EPSS", dCwe:"CWE",
+    dCat:"分類", dRepro:"復現狀態", dVerified:"已驗證", dExec:"PoC 已執行",
+    dCode:"PoC 代碼", dRce:"公開 RCE", dTags:"標籤", dPurl:"套件",
+    yes:"是", no:"否",
+    dMit:"緩解與識別", mitPatch:"修補", mitWork:"緩解", mitDet:"識別",
+    dTimeline:"時間線", tlDisc:"披露", tlPatch:"修補可用", tlKevAdd:"KEV 收錄",
+    tlKevDue:"KEV 期限", tlWild:"在野首報", tlIng:"入庫",
+    dSources:"來源", dEntry:"GitHub 條目 ↗", dNvd:"NVD ↗",
+    footer:"只收已經公開的材料。僅供授權安全研究與防禦。",
+    schema:function(v,g){return "schema "+v+" · 生成 "+g;}
+  }
+};
+var lang = "en", items = [], meta = {}, shown = PAGE, current = [];
+var flags = { kev:false, wild:false, malware:false, code:false, rce:false, epss:false };
+var bandSel = null, yearSel = null;
+function el(id){ return document.getElementById(id); }
+function t(){ return T[lang]; }
+function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;")
+  .replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function prod(it){ return (it.product && (it.product[lang] || it.product.en)) || ""; }
+function bestCvss(it){ var b=null; (it.cvss||[]).forEach(function(c){
+  if(b===null||c.score>b.score) b=c; }); return b; }
+function epss(it){ return it.epss && typeof it.epss.score==="number" ? it.epss.score : null; }
+function tl(it,k){ return (it.timeline && it.timeline[k]) || null; }
+function daysFromToday(ds){
+  if(!ds) return null;
+  var d = new Date(ds+"T00:00:00Z"), now = new Date();
+  var today = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+  return Math.round((d - today)/86400000);
+}
+function scoreCls(s){ return s>=9?"s-crit":s>=7?"s-high":s>=4?"s-med":"s-low"; }
+function bandOf(s){ return s===null?"none":s>=9?"9.0–10":s>=7?"7.0–8.9":s>=4?"4.0–6.9":"0–3.9"; }
+function yearOf(it){ var m=/^CVE-(\d{4})-/.exec(it.id); if(!m) return "non-CVE"; return m[1]>="2023"?m[1]:"≤2022"; }
+function filtered(){
+  var q = el("q").value.trim().toLowerCase();
+  var cat = el("category").value, repro = el("reproSel").value;
+  var min = parseFloat(el("minScore").value);
+  return items.filter(function(it){
+    if(cat && it.category!==cat) return false;
+    if(repro && it.repro!==repro) return false;
+    if(flags.kev && !it.kev) return false;
+    if(flags.wild && !it.in_the_wild) return false;
+    if(flags.malware && !it.malware) return false;
+    if(flags.code && !it.code_available) return false;
+    if(flags.rce && !it.public_rce) return false;
+    if(flags.epss && !(epss(it)!==null && epss(it)>=0.5)) return false;
+    var c = bestCvss(it), s = c?c.score:null;
+    if(!isNaN(min) && (s===null || s<min)) return false;
+    if(bandSel && bandOf(s)!==bandSel) return false;
+    if(yearSel && yearOf(it)!==yearSel) return false;
+    if(q){
+      var hay = (it.id+" "+prod(it)+" "+(it.product?it.product.en:"")+" "+
+        (it.affected||"")+" "+(it.cwe||[]).join(" ")+" "+(it.tags||[]).join(" ")+
+        " "+(it.category||"")).toLowerCase();
+      if(hay.indexOf(q)===-1) return false;
     }
+    return true;
+  });
+}
+function sorted(arr){
+  var key = el("sortSel").value, a = arr.slice();
+  function num(v){ return v===null||v===undefined ? -Infinity : v; }
+  function str(v){ return v||""; }
+  var cmp = {
+    score:function(x,y){ var cx=bestCvss(x),cy=bestCvss(y);
+      return num(cy&&cy.score)-num(cx&&cx.score); },
+    epss:function(x,y){ return num(epss(y))-num(epss(x)); },
+    disclosed:function(x,y){ return str(tl(y,"disclosed"))<str(tl(x,"disclosed"))?-1:1; },
+    collected:function(x,y){ return str(y.collected)<str(x.collected)?-1:1; },
+    due:function(x,y){ var dx=tl(x,"kev_due"), dy=tl(y,"kev_due");
+      if(!dx && !dy) return 0; if(!dx) return 1; if(!dy) return -1;
+      return dx<dy?-1:1; },
+    id:function(x,y){ return x.id<y.id?-1:1; }
+  }[key];
+  a.sort(function(x,y){ return cmp(x,y) || (x.id<y.id?-1:1); });
+  return a;
+}
+function bars(title, pairs, sel, act){
+  var max = Math.max.apply(null, pairs.map(function(p){return p[1];}).concat([1]));
+  var total = pairs.reduce(function(s,p){return s+p[1];},0);
+  var h = '<div class="sec"><h2>'+esc(title)+'<span class="n">'+total.toLocaleString()+'</span></h2>';
+  pairs.forEach(function(p){
+    h += '<div class="bar-row'+(sel===p[0]?" on":"")+'" data-k="'+esc(p[0])+'" data-act="'+act+'">'+
+      '<span class="k">'+esc(p[0])+'</span><span class="track"><span class="fill" style="width:'+
+      Math.max(1.5, p[1]/max*100)+'%"></span></span><span class="v">'+p[1].toLocaleString()+'</span></div>';
+  });
+  return h+"</div>";
+}
+function countBy(fn){
+  var m={}; items.forEach(function(it){ var k=fn(it); m[k]=(m[k]||0)+1; });
+  return Object.keys(m).map(function(k){return [k,m[k]];}).sort(function(a,b){return b[1]-a[1];});
+}
+function miniList(title, note, list, metaFn){
+  var h = '<div class="sec"><h2>'+esc(title)+'</h2><ul class="mini">';
+  list.forEach(function(it){
+    h += '<li data-open="'+esc(it.id)+'"><span class="meta">'+metaFn(it)+'</span>'+
+      '<span class="id">'+esc(it.id)+'</span><span class="prod">'+esc(prod(it))+'</span></li>';
+  });
+  return h+'</ul><p class="note">'+esc(note)+'</p></div>';
+}
+function renderSidebar(){
+  var due = items.filter(function(it){ return it.kev && tl(it,"kev_due"); })
+    .filter(function(it){ var d=daysFromToday(tl(it,"kev_due")); return d!==null && d>=-30 && d<=60; })
+    .sort(function(a,b){
+      return Math.abs(daysFromToday(tl(a,"kev_due"))) - Math.abs(daysFromToday(tl(b,"kev_due"))); })
+    .slice(0,10);
+  var wild = items.filter(function(it){ return it.in_the_wild && tl(it,"wild_first_reported"); })
+    .sort(function(a,b){ return tl(a,"wild_first_reported")<tl(b,"wild_first_reported")?1:-1; })
+    .slice(0,8);
+  var hiEpss = items.filter(function(it){
+      return epss(it)!==null && epss(it)>=0.5 && it.repro!=="Full"; })
+    .sort(function(a,b){ return epss(b)-epss(a); }).slice(0,8);
+  var yOrder = {"2026":0,"2025":1,"2024":2,"2023":3,"≤2022":4,"non-CVE":5};
+  var years = countBy(yearOf).sort(function(a,b){ return (yOrder[a[0]]||9)-(yOrder[b[0]]||9); });
+  el("sidebar").innerHTML =
+    bars(t().secCat, countBy(function(it){return it.category||"—";}), el("category").value||null, "cat") +
+    bars(t().secScore, ["9.0–10","7.0–8.9","4.0–6.9","0–3.9","none"].map(function(b){
+      return [b, items.filter(function(it){
+        var c=bestCvss(it); return bandOf(c?c.score:null)===b; }).length];
+    }).filter(function(p){return p[1]>0;}), bandSel, "band") +
+    bars(t().secRepro, countBy(function(it){return it.repro||"—";}), el("reproSel").value||null, "repro") +
+    bars(t().secYear, years, yearSel, "year") +
+    miniList(t().secDue, t().dueNote, due, function(it){
+      var d = daysFromToday(tl(it,"kev_due"));
+      var cls = d<0?"due-over":d<=14?"due-soon":"due-ok";
+      var lab = d<0?t().overdue(-d):d===0?t().today:t().inDays(d);
+      return '<span class="'+cls+'">'+esc(tl(it,"kev_due"))+" · "+esc(lab)+"</span>";
+    }) +
+    miniList(t().secWild, t().wildNote, wild, function(it){
+      return '<span class="due-over">'+esc(tl(it,"wild_first_reported"))+"</span>";
+    }) +
+    miniList(t().secEpss, t().epssNote, hiEpss, function(it){
+      return '<span class="epss-hi">'+epss(it).toFixed(3)+"</span>";
+    });
+  Array.prototype.forEach.call(el("sidebar").querySelectorAll(".bar-row"), function(row){
+    row.addEventListener("click", function(){
+      var k = row.getAttribute("data-k"), act = row.getAttribute("data-act");
+      if(act==="cat") el("category").value = el("category").value===k ? "" : k;
+      if(act==="repro") el("reproSel").value = el("reproSel").value===k ? "" : k;
+      if(act==="band") bandSel = bandSel===k ? null : k;
+      if(act==="year") yearSel = yearSel===k ? null : k;
+      shown = PAGE; render();
+    });
+  });
+  Array.prototype.forEach.call(el("sidebar").querySelectorAll("[data-open]"), function(li){
+    li.addEventListener("click", function(){ openDrawer(li.getAttribute("data-open")); });
+  });
+}
+function flagHtml(it){
+  var h = "";
+  if(it.in_the_wild) h += ' <span class="flag wild">WILD</span>';
+  if(it.kev) h += ' <span class="flag kev">KEV</span>';
+  if(it.malware) h += ' <span class="flag mal">MALWARE</span>';
+  if(it.code_available===false) h += ' <span class="flag doc">DOC</span>';
+  return h;
+}
+function renderHead(){
+  var c = t().cols, sort = el("sortSel").value;
+  var arrow = function(k){ return sort===k ? ' <span class="arr">▾</span>' : ""; };
+  el("theadRow").innerHTML =
+    "<th data-sort='id'>"+c.id+arrow("id")+"</th><th>"+c.prod+"</th>"+
+    "<th class='num' data-sort='score'>"+c.cvss+arrow("score")+"</th>"+
+    "<th class='num hide-m' data-sort='epss'>"+c.epss+arrow("epss")+"</th>"+
+    "<th class='hide-m'>"+c.cat+"</th><th>"+c.repro+"</th>"+
+    "<th class='hide-m' data-sort='disclosed'>"+c.disc+arrow("disclosed")+"</th>"+
+    "<th class='hide-m' data-sort='collected'>"+c.coll+arrow("collected")+"</th>";
+  Array.prototype.forEach.call(el("theadRow").querySelectorAll("[data-sort]"), function(th){
+    th.addEventListener("click", function(){
+      el("sortSel").value = th.getAttribute("data-sort"); shown = PAGE; render();
+    });
+  });
+}
+function render(){
+  current = sorted(filtered());
+  el("count").innerHTML = t().showing(current.length, items.length);
+  el("hint").textContent = t().hint;
+  renderHead();
+  var h = "";
+  current.slice(0, shown).forEach(function(it){
+    var c = bestCvss(it), e = epss(it);
+    h += "<tr data-open='"+esc(it.id)+"'>"+
+      "<td class='id'>"+esc(it.id)+flagHtml(it)+"</td>"+
+      "<td class='prod'>"+esc(prod(it))+
+        (it.affected?'<span class="aff">'+esc(it.affected)+"</span>":"")+"</td>"+
+      "<td class='num'>"+(c?'<span class="score '+scoreCls(c.score)+'">'+c.score.toFixed(1)+"</span>":"—")+"</td>"+
+      "<td class='num hide-m'>"+(e===null?"—":'<span class="'+(e>=0.5?"epss-hi":"")+'">'+e.toFixed(3)+"</span>")+"</td>"+
+      "<td class='cat hide-m'>"+esc(it.category||"")+"</td>"+
+      "<td><span class='repro "+esc((it.repro||"").split(" ")[0])+"'>"+esc(it.repro||"")+"</span></td>"+
+      "<td class='date hide-m'>"+esc(tl(it,"disclosed")||"—")+"</td>"+
+      "<td class='date hide-m'>"+esc(it.collected||"—")+"</td></tr>";
+  });
+  el("rows").innerHTML = h;
+  el("emptyBox").innerHTML = current.length ? "" :
+    '<div class="empty">'+esc(t().empty)+"</div>";
+  var more = el("moreBtn"), remain = current.length - shown;
+  more.hidden = remain <= 0;
+  if(remain > 0) more.textContent = t().more(remain);
+  Array.prototype.forEach.call(el("rows").querySelectorAll("[data-open]"), function(tr){
+    tr.addEventListener("click", function(){ openDrawer(tr.getAttribute("data-open")); });
+  });
+  renderSidebar();
+  renderChips();
+}
+function renderChips(){
+  var defs = [["kev",t().chipKev],["wild",t().chipWild],["malware",t().chipMal],
+              ["code",t().chipCode],["rce",t().chipRce],["epss",t().chipEpss]];
+  var counts = {
+    kev: items.filter(function(i){return i.kev;}).length,
+    wild: items.filter(function(i){return i.in_the_wild;}).length,
+    malware: items.filter(function(i){return i.malware;}).length,
+    code: items.filter(function(i){return i.code_available;}).length,
+    rce: items.filter(function(i){return i.public_rce;}).length,
+    epss: items.filter(function(i){return epss(i)!==null && epss(i)>=0.5;}).length
   };
-  function el(id) { return document.getElementById(id); }
-  function lang() {
-    return el("langToggle").textContent.trim() === "English" ? "zh-TW" : "en";
-  }
-  function applyLabels() {
-    var t = LABELS[lang()];
-    document.querySelectorAll("[data-lbl]").forEach(function (n) {
-      n.textContent = t[n.getAttribute("data-lbl")];
+  el("chips").innerHTML = defs.map(function(d){
+    return '<button type="button" class="chip'+(flags[d[0]]?" on":"")+'" data-flag="'+d[0]+'">'+
+      esc(d[1])+'<span class="cnt">'+counts[d[0]].toLocaleString()+"</span></button>";
+  }).join("") + '<button type="button" id="clearBtn">'+esc(t().clear)+"</button>";
+  Array.prototype.forEach.call(el("chips").querySelectorAll("[data-flag]"), function(b){
+    b.addEventListener("click", function(){
+      var f = b.getAttribute("data-flag"); flags[f] = !flags[f]; shown = PAGE; render();
     });
-    el("resetFilters").textContent = t.reset;
-    el("emptyTitle").textContent = t.emptyTitle;
-    el("emptyHint").textContent = t.emptyHint;
-    el("emptyReset").textContent = t.reset;
-  }
-
-  function setNum(id, v) {
-    var n = el(id);
-    n.textContent = v.toLocaleString("en-US");
-    n.classList.remove("loading");
-  }
-  fetch(SLIM_URL)
-    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function (data) {
-      var items = data.items || [];
-      setNum("statTotal", items.length);
-      setNum("statKev", items.filter(function (i) { return i.kev; }).length);
-      setNum("statWild", items.filter(function (i) { return i.in_the_wild; }).length);
-      setNum("statFull", items.filter(function (i) { return i.repro === "Full"; }).length);
-      setNum("statMal", items.filter(function (i) { return i.malware; }).length);
-    })
-    .catch(function () {
-      ["statTotal", "statKev", "statWild", "statFull", "statMal"].forEach(function (id) {
-        el(id).classList.remove("loading");
+  });
+  el("clearBtn").addEventListener("click", clearAll);
+}
+function clearAll(){
+  el("q").value=""; el("category").value=""; el("reproSel").value="";
+  el("minScore").value=""; bandSel=null; yearSel=null;
+  Object.keys(flags).forEach(function(k){ flags[k]=false; });
+  shown = PAGE; render();
+}
+function renderStatus(){
+  var n = function(f){ return items.filter(f).length.toLocaleString(); };
+  el("statusLine").innerHTML =
+    "<span><span class='lab'>"+t().entries+"</span><b>"+items.length.toLocaleString()+"</b></span>"+
+    "<span class='kev'><span class='lab'>"+t().kev+"</span><b>"+n(function(i){return i.kev;})+"</b></span>"+
+    "<span class='wild'><span class='lab'>"+t().wild+"</span><b>"+n(function(i){return i.in_the_wild;})+"</b></span>"+
+    "<span class='full'><span class='lab'>"+t().full+"</span><b>"+n(function(i){return i.repro==="Full";})+"</b></span>"+
+    "<span><span class='lab'>"+t().malware+"</span><b>"+n(function(i){return i.malware;})+"</b></span>"+
+    "<span class='upd'>"+t().updated+" "+esc((meta.generated||"").slice(0,16).replace("T"," "))+"Z · "+
+      t().kevVer+" "+esc(meta.kev_catalog_version||"")+"</span>";
+  el("schemaNote").textContent = t().schema(meta.schema_version||"", (meta.generated||"").slice(0,10));
+}
+function openDrawer(id){
+  var it = null;
+  for(var i=0;i<items.length;i++) if(items[i].id===id){ it=items[i]; break; }
+  if(!it) return;
+  if(location.hash !== "#"+id) history.replaceState(null,"","#"+id);
+  var e = epss(it);
+  var kv = function(k,v){ return v ? "<dt>"+esc(k)+"</dt><dd>"+v+"</dd>" : ""; };
+  var yn = function(b){ return b ? t().yes : t().no; };
+  var h = '<button class="close" id="drawerClose" type="button" aria-label="close">×</button>'+
+    "<h2>"+esc(it.id)+"</h2><p class='dprod'>"+esc(prod(it))+"</p>"+
+    "<div class='flags'>"+flagHtml(it)+
+      (it.repro?' <span class="flag" style="color:var(--muted)">'+esc(it.repro.toUpperCase())+"</span>":"")+"</div>"+
+    "<dl class='kv'>"+
+    kv(t().dAffected, esc(it.affected||"")) +
+    kv(t().dFixed, esc(it.fixed||"")) +
+    kv(t().dScore, (it.cvss||[]).map(function(x){
+        return '<span class="mono"><b class="'+scoreCls(x.score)+'">'+x.score.toFixed(1)+"</b> (CVSS "+
+          esc(x.version)+(x.source?", "+esc(x.source):"")+") "+
+          (x.vector?'<span style="color:var(--muted)">'+esc(x.vector)+"</span>":"")+"</span>";
+      }).join("<br>")) +
+    kv(t().dEpss, e===null?"":'<span class="mono">'+e.toFixed(5)+
+        (it.epss.percentile!=null?" · pct "+(it.epss.percentile*100).toFixed(1):"")+
+        (it.epss.date?" · "+esc(it.epss.date):"")+"</span>") +
+    kv(t().dCwe, esc((it.cwe||[]).join(", "))) +
+    kv(t().dCat, esc(it.category||"")) +
+    kv(t().dRepro, esc(it.repro||"")) +
+    kv(t().dVerified, yn(it.verified)) +
+    kv(t().dExec, yn(it.review_executed)) +
+    kv(t().dCode, yn(it.code_available)) +
+    kv(t().dRce, yn(it.public_rce)) +
+    kv(t().dPurl, (it.purl||[]).map(function(p){
+        return '<span class="mono" style="font-size:12px">'+esc(p)+"</span>"; }).join("<br>")) +
+    kv(t().dTags, (it.tags||[]).length ?
+        '<span class="taglist">'+esc(it.tags.join("  "))+"</span>" : "") +
+    "</dl>";
+  if(it.mitigation){
+    h += "<h3>"+esc(t().dMit)+"</h3>";
+    [["patch",t().mitPatch],["workaround",t().mitWork],["detection",t().mitDet]]
+      .forEach(function(m){
+        if(it.mitigation[m[0]])
+          h += '<div class="mit '+m[0]+'"><span class="mh">'+esc(m[1])+"</span><p>"+
+               esc(it.mitigation[m[0]])+"</p></div>";
       });
-    });
-
-  function fire(node) {
-    node.dispatchEvent(new Event("input", { bubbles: true }));
-    node.dispatchEvent(new Event("change", { bubbles: true }));
   }
-  function syncCards() {
-    el("statKevBtn").classList.toggle("active", el("kev").checked);
-    el("statWildBtn").classList.toggle("active", el("wild").checked);
-    el("statMalBtn").classList.toggle("active", el("malware").checked);
-    el("statFullBtn").classList.toggle("active", el("repro").value === "Full");
+  var tls = [["disclosed",t().tlDisc],["patch_available",t().tlPatch],
+             ["kev_added",t().tlKevAdd],["kev_due",t().tlKevDue],
+             ["wild_first_reported",t().tlWild],["ingested",t().tlIng]]
+    .filter(function(x){ return tl(it,x[0]); });
+  if(tls.length){
+    h += "<h3>"+esc(t().dTimeline)+'</h3><ul class="tl">'+tls.map(function(x){
+      var extra = "";
+      if(x[0]==="kev_due"){
+        var d = daysFromToday(tl(it,"kev_due"));
+        if(d!==null) extra = ' <span class="'+(d<0?"due-over":d<=14?"due-soon":"due-ok")+'">('+
+          esc(d<0?t().overdue(-d):d===0?t().today:t().inDays(d))+")</span>";
+      }
+      return '<li><span class="d">'+esc(tl(it,x[0]))+"</span><span>"+esc(x[1])+extra+"</span></li>";
+    }).join("")+"</ul>";
   }
-  function toggleCheckbox(id) {
-    var c = el(id); c.checked = !c.checked; fire(c); syncCards();
+  if((it.sources||[]).length){
+    h += "<h3>"+esc(t().dSources)+'</h3><ul class="src">'+it.sources.map(function(s){
+      var label = esc(s.id||s.upstream||"");
+      return "<li>"+(s.upstream?'<a href="'+esc(s.upstream)+'" target="_blank" rel="noopener">'+
+        label+"</a>":label)+(s.license?' <span style="color:var(--faint)">'+esc(s.license)+"</span>":"")+"</li>";
+    }).join("")+"</ul>";
   }
-  el("statKevBtn").addEventListener("click", function () { toggleCheckbox("kev"); });
-  el("statWildBtn").addEventListener("click", function () { toggleCheckbox("wild"); });
-  el("statMalBtn").addEventListener("click", function () { toggleCheckbox("malware"); });
-  el("statFullBtn").addEventListener("click", function () {
-    var s = el("repro");
-    s.value = s.value === "Full" ? "" : "Full";
-    fire(s); syncCards();
+  h += '<div class="dlinks"><a href="'+REPO+"/tree/main/"+esc(it.path||"")+
+       '" target="_blank" rel="noopener">'+esc(t().dEntry)+"</a>"+
+       (/^CVE-/.test(it.id) ? '<a href="https://nvd.nist.gov/vuln/detail/'+esc(it.id)+
+         '" target="_blank" rel="noopener">'+esc(t().dNvd)+"</a>" : "")+"</div>";
+  var d = el("drawer");
+  d.innerHTML = h; d.classList.add("on"); d.setAttribute("aria-hidden","false");
+  d.scrollTop = 0;
+  el("scrim").classList.add("on");
+  el("drawerClose").addEventListener("click", closeDrawer);
+}
+function closeDrawer(){
+  el("drawer").classList.remove("on");
+  el("drawer").setAttribute("aria-hidden","true");
+  el("scrim").classList.remove("on");
+  history.replaceState(null,"",location.pathname+location.search);
+}
+function applyLang(){
+  document.documentElement.lang = lang;
+  document.title = lang==="en" ? "cofflab — vulnerability & threat tracking"
+                               : "cofflab — 漏洞追蹤與威脅追蹤";
+  el("tagline").textContent = t().tagline;
+  el("langToggle").textContent = lang==="en" ? "繁體中文" : "English";
+  el("q").placeholder = t().search;
+  el("minLab").textContent = t().minScore;
+  el("sideToggle").textContent = t().sideToggle;
+  el("footerNote").textContent = t().footer;
+  var cat = el("category"), repro = el("reproSel"), sort = el("sortSel");
+  if(cat.options.length) cat.options[0].textContent = t().allCat;
+  if(repro.options.length) repro.options[0].textContent = t().allRepro;
+  var sortLabels = {score:t().sortScore, epss:t().sortEpss, disclosed:t().sortDisc,
+                    collected:t().sortColl, due:t().sortDue, id:t().sortId};
+  Array.prototype.forEach.call(sort.options, function(o){ o.textContent = sortLabels[o.value]; });
+  if(items.length){ renderStatus(); render(); }
+}
+function initControls(){
+  var cats = [], repros = [];
+  items.forEach(function(it){
+    if(it.category && cats.indexOf(it.category)===-1) cats.push(it.category);
+    if(it.repro && repros.indexOf(it.repro)===-1) repros.push(it.repro);
   });
-  ["kev", "wild", "malware", "repro"].forEach(function (id) {
-    el(id).addEventListener("change", syncCards);
+  cats.sort(); repros.sort();
+  el("category").innerHTML = '<option value=""></option>' + cats.map(function(c){
+    return '<option value="'+esc(c)+'">'+esc(c)+"</option>"; }).join("");
+  el("reproSel").innerHTML = '<option value=""></option>' + repros.map(function(r){
+    return '<option value="'+esc(r)+'">'+esc(r)+"</option>"; }).join("");
+  el("sortSel").innerHTML = ["score","epss","disclosed","collected","due","id"].map(function(s){
+    return '<option value="'+s+'"></option>'; }).join("");
+  ["q","category","reproSel","minScore","sortSel"].forEach(function(id){
+    el(id).addEventListener("input", function(){ shown=PAGE; render(); });
+    el(id).addEventListener("change", function(){ shown=PAGE; render(); });
   });
-
-  function resetAll() {
-    el("q").value = ""; el("category").value = "";
-    el("minScore").value = ""; el("maxScore").value = "";
-    ["kev", "wild", "malware", "code"].forEach(function (id) { el(id).checked = false; });
-    el("repro").value = ""; el("sort").value = "score";
-    fire(el("q")); syncCards();
+}
+function loadCatalog(i){
+  if(i >= CATALOG_URLS.length){
+    el("count").innerHTML = esc(t().failed)+
+      '<a href="'+REPO+'">github.com/Coff0xc/cofflab</a>';
+    return;
   }
-  el("resetFilters").addEventListener("click", resetAll);
-  el("emptyReset").addEventListener("click", resetAll);
-
-  var decorating = false;
-  function decorate() {
-    if (decorating) return;
-    decorating = true;
-    var rows = el("rows").children;
-    for (var i = 0; i < rows.length; i++) {
-      var td = rows[i].children;
-      if (td.length < 6 || td[2].dataset.done) continue;
-      td[2].dataset.done = "1";
-      var raw = td[2].textContent.trim();
-      var v = parseFloat(raw);
-      var cls = isNaN(v) ? "s-none" : v >= 9 ? "s-crit" : v >= 7 ? "s-high" : v >= 4 ? "s-med" : "s-low";
-      td[2].innerHTML = '<span class="score ' + cls + '">' + raw + "</span>";
-      td[3].innerHTML = '<span class="chip">' + td[3].textContent.trim() + "</span>";
-      var repro = td[4].textContent.trim();
-      var rc = repro === "Full" ? "r-full" : repro === "Partial" ? "r-partial" : "r-none";
-      td[4].innerHTML = '<span class="repro ' + rc + '">' + repro + "</span>";
+  fetch(CATALOG_URLS[i])
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(data){
+      items = data.items || []; meta = data;
+      initControls(); applyLang();
+      if(location.hash.length > 1) openDrawer(decodeURIComponent(location.hash.slice(1)));
+    })
+    .catch(function(){ loadCatalog(i+1); });
+}
+document.addEventListener("DOMContentLoaded", function(){
+  el("count").textContent = t().loading;
+  el("moreBtn").addEventListener("click", function(){ shown += PAGE; render(); });
+  el("langToggle").addEventListener("click", function(){
+    lang = lang==="en" ? "zh-TW" : "en"; applyLang();
+  });
+  el("sideToggle").addEventListener("click", function(){
+    el("sidebar").classList.toggle("open");
+  });
+  el("scrim").addEventListener("click", closeDrawer);
+  document.addEventListener("keydown", function(e){
+    if(e.key==="Escape") closeDrawer();
+    if(e.key==="/" && document.activeElement!==el("q") &&
+       !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)){
+      e.preventDefault(); el("q").focus();
     }
-    var countText = el("count").textContent;
-    var loaded = /\d/.test(countText) && countText.indexOf("…") === -1;
-    var empty = loaded && rows.length === 0;
-    el("empty").style.display = empty ? "block" : "none";
-    el("tablewrap").style.display = empty ? "none" : "";
-    decorating = false;
-  }
-  new MutationObserver(decorate).observe(el("rows"), { childList: true });
-  new MutationObserver(function () { applyLabels(); decorate(); })
-    .observe(el("langToggle"), { childList: true, characterData: true, subtree: true });
-  applyLabels();
-  decorate();
-})();
+  });
+  applyLang();
+  loadCatalog(0);
+});
 </script>
 </body>
 </html>
