@@ -57,7 +57,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [Web / CMS (659)](categories/web.md)
 - [AI / LLM (185)](categories/ai.md)
 - [Network & Security (582)](categories/net.md)
-- [Runtime / Framework / Browser (721)](categories/runtime.md)
+- [Runtime / Framework / Browser (722)](categories/runtime.md)
 - [Database (62)](categories/db.md)
 - [OS / System / DevOps (200)](categories/os.md)
 <!-- categories:end -->
@@ -1505,7 +1505,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-156232](entries/2026/150000/CVE-2026-156232) 📄 | TOTOLINK A3700R | 4.0 9.3 (VulDB); 3.1 9.8 (VulDB) | A3700R firmware 6322 (V9.1.2u.6322) |  |
 | [CVE-2026-86036](entries/2026/080000/CVE-2026-86036) 📄 | WeeChat relay | 3.1 10.0 (GHSA) | WeeChat 4.3.0 - 4.9.3 | 4.9.4 |
 
-### Runtime / Framework / Browser (721)
+### Runtime / Framework / Browser (722)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2230,6 +2230,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-w565-vcmp-jc66](entries/ghsa/GHSA-w565-vcmp-jc66) 🦠 📄 | f9d6-probe-depurl2 (npm) | unknown | f9d6-probe-depurl2 = 1.0.0 | 無修復版 |
 | [GHSA-x2f8-2fvp-pff8](entries/ghsa/GHSA-x2f8-2fvp-pff8) 🦠 📄 | f9d6-probe-depurl (npm) | unknown | f9d6-probe-depurl = 1.0.0 | 無修復版 |
 | [GHSA-fxr8-mv7q-6p94](entries/ghsa/GHSA-fxr8-mv7q-6p94) 🦠 📄 | @dprint/darwin-x64 (npm) | unknown | @dprint/darwin-x64 = 0.67.1 | 無修復版 |
+| [GHSA-mq87-mqhw-432c](entries/ghsa/GHSA-mq87-mqhw-432c) 🦠 📄 | @silonxx/velo-dep-test (npm) | unknown | @silonxx/velo-dep-test = 1.0.0/1.0.1/1.0.2/1.0.3/1.0.4/1.0.5/1.0.9/1.0.10/1.0.11/1.0.12/1.0.13/1.0.15/1.0.16 | 無修復版 |
 
 ### Database (62)
 

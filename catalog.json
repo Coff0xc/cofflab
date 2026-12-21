@@ -1,8 +1,8 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T03:39:51Z",
+  "generated": "2026-12-21T03:46:31Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2409,
+  "entries": 2410,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
     "kev_disclosed_to_added_n": 186,
@@ -14740,7 +14740,7 @@
       "path": "entries/2026/120000/CVE-2026-126984",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-26",
         "kev_added": null,
@@ -47116,7 +47116,7 @@
       "path": "entries/2026/120000/CVE-2026-129995",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-20",
         "kev_added": null,
@@ -49482,7 +49482,7 @@
       "path": "entries/2026/060000/CVE-2026-68934",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-16",
         "kev_added": null,
@@ -50615,7 +50615,7 @@
       "path": "entries/2026/060000/CVE-2026-62970",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-12-07",
         "kev_added": null,
@@ -50678,7 +50678,7 @@
       "path": "entries/2026/100000/CVE-2026-108391",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-12-07",
         "kev_added": null,
@@ -51531,7 +51531,7 @@
       "path": "entries/2026/090000/CVE-2026-95857",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-08-07",
         "kev_added": null,
@@ -53118,7 +53118,7 @@
       "path": "entries/ghsa/GHSA-3jf7-33vc-hgf4",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-16",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-12-15",
         "kev_added": null,
@@ -53190,7 +53190,7 @@
       "path": "entries/2026/150000/CVE-2026-152952",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -53262,7 +53262,7 @@
       "path": "entries/2026/150000/CVE-2026-152979",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -95649,7 +95649,7 @@
       "path": "entries/2026/090000/CVE-2026-92943",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -101314,7 +101314,7 @@
       "path": "entries/2026/070000/CVE-2026-78675",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-08-25",
         "kev_added": null,
@@ -106415,7 +106415,7 @@
       "path": "entries/2026/080000/CVE-2026-85393",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-12-01",
         "kev_added": null,
@@ -109977,7 +109977,7 @@
       "path": "entries/2026/010000/CVE-2026-18407",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -129491,7 +129491,7 @@
       "path": "entries/2026/140000/CVE-2026-149818",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -133389,6 +133389,69 @@
       ]
     },
     {
+      "id": "GHSA-mq87-mqhw-432c",
+      "product": {
+        "en": "@silonxx/velo-dep-test (npm)",
+        "zh-TW": "@silonxx/velo-dep-test (npm)"
+      },
+      "score": "unknown",
+      "affected": "@silonxx/velo-dep-test = 1.0.0/1.0.1/1.0.2/1.0.3/1.0.4/1.0.5/1.0.9/1.0.10/1.0.11/1.0.12/1.0.13/1.0.15/1.0.16",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-mq87-mqhw-432c",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.0",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.1",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.2",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.3",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.4",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.5",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.9",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.10",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.11",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.12",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.13",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.15",
+        "pkg:npm/%40silonxx/velo-dep-test@1.0.16"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mq87-mqhw-432c",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -133837,7 +133900,7 @@
       "path": "entries/2026/110000/CVE-2026-119179",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -136136,7 +136199,7 @@
       "path": "entries/2026/130000/CVE-2026-134019",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-30",
         "kev_added": null,

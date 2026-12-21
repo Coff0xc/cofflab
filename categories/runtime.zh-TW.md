@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（721）
+# 運行環境 / 框架 / 瀏覽器（722）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (721)
+### 運行環境 / 框架 / 瀏覽器 (722)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -727,3 +727,4 @@
 | [GHSA-w565-vcmp-jc66](../entries/ghsa/GHSA-w565-vcmp-jc66) 🦠 📄 | f9d6-probe-depurl2 (npm) | unknown | f9d6-probe-depurl2 = 1.0.0 | 無修復版 |
 | [GHSA-x2f8-2fvp-pff8](../entries/ghsa/GHSA-x2f8-2fvp-pff8) 🦠 📄 | f9d6-probe-depurl (npm) | unknown | f9d6-probe-depurl = 1.0.0 | 無修復版 |
 | [GHSA-fxr8-mv7q-6p94](../entries/ghsa/GHSA-fxr8-mv7q-6p94) 🦠 📄 | @dprint/darwin-x64 (npm) | unknown | @dprint/darwin-x64 = 0.67.1 | 無修復版 |
+| [GHSA-mq87-mqhw-432c](../entries/ghsa/GHSA-mq87-mqhw-432c) 🦠 📄 | @silonxx/velo-dep-test (npm) | unknown | @silonxx/velo-dep-test = 1.0.0/1.0.1/1.0.2/1.0.3/1.0.4/1.0.5/1.0.9/1.0.10/1.0.11/1.0.12/1.0.13/1.0.15/1.0.16 | 無修復版 |

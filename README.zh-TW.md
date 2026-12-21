@@ -57,7 +57,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 - [Web / CMS (659)](categories/web.zh-TW.md)
 - [AI / LLM (185)](categories/ai.zh-TW.md)
 - [網路與安全 (582)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (721)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (722)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (200)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -1505,7 +1505,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156232](entries/2026/150000/CVE-2026-156232) 📄 | TOTOLINK A3700R | 4.0 9.3 (VulDB); 3.1 9.8 (VulDB) | A3700R firmware 6322 (V9.1.2u.6322) |  |
 | [CVE-2026-86036](entries/2026/080000/CVE-2026-86036) 📄 | WeeChat relay | 3.1 10.0 (GHSA) | WeeChat 4.3.0 - 4.9.3 | 4.9.4 |
 
-### 運行環境 / 框架 / 瀏覽器 (721)
+### 運行環境 / 框架 / 瀏覽器 (722)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2230,6 +2230,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [GHSA-w565-vcmp-jc66](entries/ghsa/GHSA-w565-vcmp-jc66) 🦠 📄 | f9d6-probe-depurl2 (npm) | unknown | f9d6-probe-depurl2 = 1.0.0 | 無修復版 |
 | [GHSA-x2f8-2fvp-pff8](entries/ghsa/GHSA-x2f8-2fvp-pff8) 🦠 📄 | f9d6-probe-depurl (npm) | unknown | f9d6-probe-depurl = 1.0.0 | 無修復版 |
 | [GHSA-fxr8-mv7q-6p94](entries/ghsa/GHSA-fxr8-mv7q-6p94) 🦠 📄 | @dprint/darwin-x64 (npm) | unknown | @dprint/darwin-x64 = 0.67.1 | 無修復版 |
+| [GHSA-mq87-mqhw-432c](entries/ghsa/GHSA-mq87-mqhw-432c) 🦠 📄 | @silonxx/velo-dep-test (npm) | unknown | @silonxx/velo-dep-test = 1.0.0/1.0.1/1.0.2/1.0.3/1.0.4/1.0.5/1.0.9/1.0.10/1.0.11/1.0.12/1.0.13/1.0.15/1.0.16 | 無修復版 |
 
 ### 資料庫 (62)
 
