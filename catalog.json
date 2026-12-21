@@ -1,16 +1,16 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T08:41:50Z",
+  "generated": "2026-12-21T09:45:14Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2433,
+  "entries": 2443,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
     "kev_disclosed_to_added_n": 186,
-    "kev_population": 218,
-    "kev_missing_dates": 32,
+    "kev_population": 224,
+    "kev_missing_dates": 38,
     "wild_reported_to_ingested_median_days": 16,
-    "wild_reported_to_ingested_n": 149,
-    "wild_population": 175,
+    "wild_reported_to_ingested_n": 155,
+    "wild_population": 181,
     "wild_missing_dates": 26
   },
   "items": [
@@ -42919,6 +42919,124 @@
         {
           "id": "adobe-advisory",
           "upstream": "https://helpx.adobe.com/security/products/magento/apsb26-92.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-44578",
+      "product": {
+        "en": "Next.js",
+        "zh-TW": "Next.js"
+      },
+      "score": "3.1 8.6 (GHSA)",
+      "affected": "Next.js 13.4.13 至 15.5.16 之前、16.0.0 至 16.2.5 之前（自架 built-in Node.js server；Vercel 託管不受影響）",
+      "fixed": "15.5.16／16.2.5",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "ssrf"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-44578",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-c4j6-fc7j-m34r",
+          "upstream": "https://github.com/vercel/next.js/security/advisories/GHSA-c4j6-fc7j-m34r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-85706",
+      "product": {
+        "en": "GitLab CE／EE",
+        "zh-TW": "GitLab CE／EE"
+      },
+      "score": "3.1 10.0 (GitLab)",
+      "affected": "GitLab CE/EE 18.7 至 18.11.12 之前、19.0 至 19.0.9 之前、19.1 至 19.1.8 之前、19.2 至 19.2.6 之前、19.3 至 19.3.2 之前",
+      "fixed": "18.11.12／19.0.9／19.1.8／19.2.6／19.3.2 起",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+          "source": "GitLab"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/080000/CVE-2026-85706",
+      "mitigation": {
+        "patch": "升級 GitLab 至 18.11.12／19.0.9／19.1.8／19.2.6／19.3.2 起之版本（依分支）。",
+        "workaround": "未升級前將 GitLab 實例自網際網路下線或以反向代理限制 repository commits API 來源。",
+        "detection": "稽核 GitLab 存取紀錄中未認證 commits API 請求與異常檔案讀取；GitLab 通告未公布 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-11",
+        "kev_due": "2026-09-14",
+        "wild_first_reported": "2026-09-11",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "gitlab-advisory",
+          "upstream": "https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-3-2-released/",
           "license": "unknown"
         }
       ]
@@ -93979,6 +94097,130 @@
         {
           "id": "vuldb-462022",
           "upstream": "https://vuldb.com/vuln/462022",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-76461",
+      "product": {
+        "en": "Cisco Secure Email Gateway（AsyncOS）",
+        "zh-TW": "Cisco Secure Email Gateway（AsyncOS）"
+      },
+      "score": "3.1 9.8 (Cisco)",
+      "affected": "Cisco AsyncOS for Secure Email Gateway 13.0／13.5／14.0／14.2／14.3／15.0／15.5／16.0 受影響建置（見 Cisco 通告清單）",
+      "fixed": "依 Cisco 通告 cisco-sa-esa-inj-2bLVGmhX 升級至各分支修復版",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/070000/CVE-2026-76461",
+      "mitigation": {
+        "patch": "依 Cisco 通告 cisco-sa-esa-inj-2bLVGmhX 將 AsyncOS 升級至各分支修復版。",
+        "workaround": "未升級前以郵件閘道前置過濾限制不可信來源；無廠商 workaround。",
+        "detection": "稽核裝置郵件解析錯誤、未知 root 程序與組態變更紀錄；Cisco 通告未公布 IOC 清單。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-14",
+        "kev_due": "2026-09-17",
+        "wild_first_reported": "2026-09-14",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-144471",
+      "product": {
+        "en": "dcm4che StoreSCP（dcm4che-tool-storescp）",
+        "zh-TW": "dcm4che StoreSCP（dcm4che-tool-storescp）"
+      },
+      "score": "3.1 9.1 (AISLE); 4.0 8.8 (AISLE)",
+      "affected": "dcm4che 5.35.2 及以下（StoreSCP 未設定 --filepath 格式時）",
+      "fixed": "修復提交 271b9050cc7855817f681e81341828b77752a8fc（CVE 記錄未載修復版本號）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "AISLE"
+        },
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "AISLE"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "path-traversal"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/140000/CVE-2026-144471",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "dcm4che-issue-1616",
+          "upstream": "https://github.com/dcm4che/dcm4che/issues/1616",
           "license": "unknown"
         }
       ]
@@ -151651,6 +151893,374 @@
         {
           "id": "linux-advisory",
           "upstream": "https://git.kernel.org/stable/c/bf84ad7c7a9e",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-39682",
+      "product": {
+        "en": "Linux kernel（kTLS tls_sw）",
+        "zh-TW": "Linux kernel（kTLS tls_sw）"
+      },
+      "score": "3.1 9.8 (Linux)",
+      "affected": "Linux kernel 6.0 起至各 stable 修復版之前（net/tls/tls_sw.c）",
+      "fixed": "6.1.149／6.6.103／6.12.44／6.16.4／6.17 起不受影響",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Linux"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2025/030000/CVE-2025-39682",
+      "mitigation": {
+        "patch": "升級 kernel 至 6.1.149／6.6.103／6.12.44／6.16.4 或 6.17 起之版本（依分支），或套用發行版對應安全更新。",
+        "workaround": "未升級前停用非必要 kTLS（tls 模組）或限制其使用範圍，依發行版指引。",
+        "detection": "稽核 kTLS 連線異常與核心崩潰紀錄；無公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-18",
+        "kev_due": "2026-09-21",
+        "wild_first_reported": "2025-09-05",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "linux-advisory",
+          "upstream": "https://git.kernel.org/stable/c/2902c3ebcca52ca845c03182000e8d71d3a5196f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-39964",
+      "product": {
+        "en": "Linux kernel（crypto af_alg）",
+        "zh-TW": "Linux kernel（crypto af_alg）"
+      },
+      "score": "3.1 7.8 (Linux)",
+      "affected": "Linux kernel 2.6.38 起至各 stable 修復版之前（crypto/af_alg.c）",
+      "fixed": "5.10.245／5.15.194／6.1.154／6.6.108／6.12.49／6.16.9／6.17 起不受影響",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Linux"
+        }
+      ],
+      "cwe": [
+        "CWE-362"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2025/030000/CVE-2025-39964",
+      "mitigation": {
+        "patch": "升級 kernel 至 5.10.245／5.15.194／6.1.154／6.6.108／6.12.49／6.16.9 或 6.17 起之版本（依分支），或套用發行版對應安全更新。",
+        "workaround": "未升級前限制非特權使用者存取 AF_ALG socket（模組黑名單或 seccomp 政策，依發行版指引）。",
+        "detection": "稽核未知程序開啟 AF_ALG socket 與核心崩潰紀錄；無公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-18",
+        "kev_due": "2026-09-21",
+        "wild_first_reported": "2025-10-13",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "linux-advisory",
+          "upstream": "https://git.kernel.org/stable/c/0f28c4adbc4a97437874c9b669fd7958a8c6d6ce",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-43503",
+      "product": {
+        "en": "Linux kernel（net skbuff／GRO）",
+        "zh-TW": "Linux kernel（net skbuff／GRO）"
+      },
+      "score": "3.1 8.8 (Linux); 3.1 7.0 (Red Hat)",
+      "affected": "Linux kernel 3.9 至各 stable 修復版之前（Android 廠商核心另計）",
+      "fixed": "5.10.257／5.15.208／6.1.174／6.6.141／6.12.91／6.18.33／7.0.10／mainline v7.1-rc5 起",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Linux"
+        },
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-43503",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "linux-advisory",
+          "upstream": "https://git.kernel.org/stable/c/fbeab9555564a1b98e8582cd106dfe46c4606991",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-58704",
+      "product": {
+        "en": "Google Pixel（Cellular Modem）",
+        "zh-TW": "Google Pixel（Cellular Modem）"
+      },
+      "score": "3.1 8.8 (CISA-ADP)",
+      "affected": "Google Pixel Android kernel（Cellular Modem，2026-09-01 Pixel 安全公告之前）",
+      "fixed": "2026-09-01 Pixel 安全更新起",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/050000/CVE-2026-58704",
+      "mitigation": {
+        "patch": "依 Google Pixel 2026-09-01 安全公告安裝對應 Pixel 安全更新。",
+        "workaround": "未更新前避免連接不可信蜂巢網路環境並關閉非必要無線介面；無廠商 workaround。",
+        "detection": "稽核裝置異常權限提升與 modem 崩潰紀錄；Google 通告未公布 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-16",
+        "kev_due": "2026-09-19",
+        "wild_first_reported": "2026-09-01",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "google-pixel-bulletin",
+          "upstream": "https://source.android.com/docs/security/bulletin/pixel/2026/2026-09-01",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-87886",
+      "product": {
+        "en": "Acronis Backup",
+        "zh-TW": "Acronis Backup"
+      },
+      "score": "3.0 7.8 (Acronis)",
+      "affected": "Acronis Backup plugin for cPanel & WHM（Linux）1.9.3.1021 之前、extension for Plesk（Linux）1.8.11.638 之前、plugin for DirectAdmin（Linux）1.2.3.238 之前",
+      "fixed": "cPanel 1.9.3.1021／Plesk 1.8.11.638／DirectAdmin 1.2.3.238 起",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Acronis"
+        }
+      ],
+      "cwe": [
+        "CWE-276"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/080000/CVE-2026-87886",
+      "mitigation": {
+        "patch": "依 Acronis SEC-10986 升級至 cPanel 1.9.3.1021／Plesk 1.8.11.638／DirectAdmin 1.2.3.238 起之版本。",
+        "workaround": "未升級前收緊外掛檔案與目錄權限並限制主機本地帳號；無廠商 workaround。",
+        "detection": "稽核主機本地帳號異常提權與外掛檔案權限變更紀錄；Acronis 通告未公布 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-16",
+        "kev_due": "2026-09-19",
+        "wild_first_reported": "2026-09-17",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "acronis-advisory",
+          "upstream": "https://security-advisory.acronis.com/advisories/SEC-10986",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-149801",
+      "product": {
+        "en": "TUXEDO Control Center（tccd）",
+        "zh-TW": "TUXEDO Control Center（tccd）"
+      },
+      "score": "4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck)",
+      "affected": "TUXEDO Control Center 2.1.8 至 3.0.9（LTS 線 2.1.17-9）",
+      "fixed": "3.0.10；LTS 2.1.17-lts-jammy.1",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "rce"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/140000/CVE-2026-149801",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/tuxedo-control-center-2.1.8-before-3.0.10-os-command-injection-via-tccd-displayrefreshrateworker",
           "license": "unknown"
         }
       ]

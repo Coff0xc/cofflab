@@ -54,17 +54,17 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (664)](categories/web.md)
+- [Web / CMS (666)](categories/web.md)
 - [AI / LLM (185)](categories/ai.md)
-- [Network & Security (597)](categories/net.md)
+- [Network & Security (599)](categories/net.md)
 - [Runtime / Framework / Browser (723)](categories/runtime.md)
 - [Database (62)](categories/db.md)
-- [OS / System / DevOps (202)](categories/os.md)
+- [OS / System / DevOps (208)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (664)
+### Web / CMS (666)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -732,6 +732,8 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-5430](entries/2026/000000/CVE-2026-5430) 🔥 📄 | WSO2 API Manager and related products | 3.1 10.0 (WSO2) | WSO2 API Manager 4.1.0–<4.1.0.257、4.2.0–<4.2.0.197、4.3.0–<4.3.0.108、4.4.0–<4.4.0.72、4.5.0–<4.5.0.57、4.6.0–<4.6.0.21；API Control Plane／Traffic Manager／Universal Gateway 同期版本（見通告） | 依產品與分支之 WSO2-2026-5328 修復更新層級（如 API Manager 4.5.0.57／4.6.0.21） |
 | [CVE-2026-65660](entries/2026/060000/CVE-2026-65660) 🔥 📄 | Microsoft SharePoint Server | 3.1 8.8 (Microsoft) | SharePoint Enterprise Server 2016 < 16.0.5565.1001、SharePoint Server 2019 < 16.0.10417.20198、SharePoint Server Subscription Edition < 16.0.19725.20522 | 16.0.5565.1001（2016）／16.0.10417.20198（2019）／16.0.19725.20522（Subscription Edition） |
 | [CVE-2026-71362](entries/2026/070000/CVE-2026-71362) 🔥 📄 | Adobe Commerce／Magento Open Source | 3.1 9.1 (Adobe) | Adobe Commerce ≤2.4.9-2026-jul 等 -2026-jul 隔離修補層級之前；Commerce B2B ≤1.5.3-2026-jul；Magento Open Source ≤2.4.9-2026-jul（見 APSB26-92） | -2026-aug 隔離修補層級（APSB26-92） |
+| [CVE-2026-44578](entries/2026/040000/CVE-2026-44578) 📄 | Next.js | 3.1 8.6 (GHSA) | Next.js 13.4.13 至 15.5.16 之前、16.0.0 至 16.2.5 之前（自架 built-in Node.js server；Vercel 託管不受影響） | 15.5.16／16.2.5 |
+| [CVE-2026-85706](entries/2026/080000/CVE-2026-85706) 🔥 📄 | GitLab CE／EE | 3.1 10.0 (GitLab) | GitLab CE/EE 18.7 至 18.11.12 之前、19.0 至 19.0.9 之前、19.1 至 19.1.8 之前、19.2 至 19.2.6 之前、19.3 至 19.3.2 之前 | 18.11.12／19.0.9／19.1.8／19.2.6／19.3.2 起 |
 
 ### AI / LLM (185)
 
@@ -923,7 +925,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 | MCPJam inspector | 3.1 9.8 (GHSA) | @mcpjam/inspector <= 1.4.2 | 1.4.3 |
 | [CVE-2026-79724](entries/2026/070000/CVE-2026-79724) 📄 | IBM Langflow OSS | 3.1 9.8 (IBM) | Langflow OSS 1.0.0 through 1.11.5 | 1.11.6 |
 
-### Network & Security (597)
+### Network & Security (599)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1524,6 +1526,8 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-156226](entries/2026/150000/CVE-2026-156226) 📄 | Netis NC63 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | NC63 firmware 3.0.0.3327 |  |
 | [CVE-2026-156238](entries/2026/150000/CVE-2026-156238) 📄 | Linksys Velop LN1100 | 4.0 9.4 (VulDB); 3.1 9.6 (VulDB) | Velop LN1100 firmware 1.0.9.216616 |  |
 | [CVE-2026-156256](entries/2026/150000/CVE-2026-156256) 📄 | Linksys Velop LN1100 | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | Velop LN1100 firmware 1.0.9.216616 / LN12 1.0.1.213146 / 1.0.8.216033 |  |
+| [CVE-2026-76461](entries/2026/070000/CVE-2026-76461) 🔥 📄 | Cisco Secure Email Gateway（AsyncOS） | 3.1 9.8 (Cisco) | Cisco AsyncOS for Secure Email Gateway 13.0／13.5／14.0／14.2／14.3／15.0／15.5／16.0 受影響建置（見 Cisco 通告清單） | 依 Cisco 通告 cisco-sa-esa-inj-2bLVGmhX 升級至各分支修復版 |
+| [CVE-2026-144471](entries/2026/140000/CVE-2026-144471) 📄 | dcm4che StoreSCP（dcm4che-tool-storescp） | 3.1 9.1 (AISLE); 4.0 8.8 (AISLE) | dcm4che 5.35.2 及以下（StoreSCP 未設定 --filepath 格式時） | 修復提交 271b9050cc7855817f681e81341828b77752a8fc（CVE 記錄未載修復版本號） |
 
 ### Runtime / Framework / Browser (723)
 
@@ -2320,7 +2324,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### OS / System / DevOps (202)
+### OS / System / DevOps (208)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2526,6 +2530,12 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-91976](entries/2026/090000/CVE-2026-91976) 📄 | Xen Orchestra xo-server-auth-ldap | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | xo-server-auth-ldap <= 0.10.12 | 0.10.14 |
 | [CVE-2026-86950](entries/2026/080000/CVE-2026-86950) 🔥 📄 | Apple iOS／iPadOS／macOS（CoreGraphics） | 3.1 8.8 (CISA-ADP) | iOS／iPadOS < 18.7.11 及 < 26.7.1、macOS Sequoia < 15.8.1、macOS Tahoe < 26.7.1 | iOS／iPadOS 18.7.11／26.7.1、macOS Sequoia 15.8.1、macOS Tahoe 26.7.1 |
 | [CVE-2026-53266](entries/2026/050000/CVE-2026-53266) 🔥 📄 | Linux kernel (netfilter/bridge ebt_snat) | 3.1 8.8 (Linux) | Linux kernel 5.10 起（引入提交 63137bc5882a）至各 stable 修復版之前 | 5.10.259／5.15.210／6.1.176／6.6.143／6.12.94／6.18.36／7.0.13／7.1 起不受影響 |
+| [CVE-2025-39682](entries/2025/030000/CVE-2025-39682) 🔥 📄 | Linux kernel（kTLS tls_sw） | 3.1 9.8 (Linux) | Linux kernel 6.0 起至各 stable 修復版之前（net/tls/tls_sw.c） | 6.1.149／6.6.103／6.12.44／6.16.4／6.17 起不受影響 |
+| [CVE-2025-39964](entries/2025/030000/CVE-2025-39964) 🔥 📄 | Linux kernel（crypto af_alg） | 3.1 7.8 (Linux) | Linux kernel 2.6.38 起至各 stable 修復版之前（crypto/af_alg.c） | 5.10.245／5.15.194／6.1.154／6.6.108／6.12.49／6.16.9／6.17 起不受影響 |
+| [CVE-2026-43503](entries/2026/040000/CVE-2026-43503) 📄 | Linux kernel（net skbuff／GRO） | 3.1 8.8 (Linux); 3.1 7.0 (Red Hat) | Linux kernel 3.9 至各 stable 修復版之前（Android 廠商核心另計） | 5.10.257／5.15.208／6.1.174／6.6.141／6.12.91／6.18.33／7.0.10／mainline v7.1-rc5 起 |
+| [CVE-2026-58704](entries/2026/050000/CVE-2026-58704) 🔥 📄 | Google Pixel（Cellular Modem） | 3.1 8.8 (CISA-ADP) | Google Pixel Android kernel（Cellular Modem，2026-09-01 Pixel 安全公告之前） | 2026-09-01 Pixel 安全更新起 |
+| [CVE-2026-87886](entries/2026/080000/CVE-2026-87886) 🔥 📄 | Acronis Backup | 3.0 7.8 (Acronis) | Acronis Backup plugin for cPanel & WHM（Linux）1.9.3.1021 之前、extension for Plesk（Linux）1.8.11.638 之前、plugin for DirectAdmin（Linux）1.2.3.238 之前 | cPanel 1.9.3.1021／Plesk 1.8.11.638／DirectAdmin 1.2.3.238 起 |
+| [CVE-2026-149801](entries/2026/140000/CVE-2026-149801) 📄 | TUXEDO Control Center（tccd） | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | TUXEDO Control Center 2.1.8 至 3.0.9（LTS 線 2.1.17-9） | 3.0.10；LTS 2.1.17-lts-jammy.1 |
 
 
 See each CVE directory for details and references.

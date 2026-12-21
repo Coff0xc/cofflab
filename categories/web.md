@@ -1,8 +1,8 @@
-# Web / CMS (664)
+# Web / CMS (666)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (664)
+### Web / CMS (666)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -670,3 +670,5 @@
 | [CVE-2026-5430](../entries/2026/000000/CVE-2026-5430) 🔥 📄 | WSO2 API Manager and related products | 3.1 10.0 (WSO2) | WSO2 API Manager 4.1.0–<4.1.0.257、4.2.0–<4.2.0.197、4.3.0–<4.3.0.108、4.4.0–<4.4.0.72、4.5.0–<4.5.0.57、4.6.0–<4.6.0.21；API Control Plane／Traffic Manager／Universal Gateway 同期版本（見通告） | 依產品與分支之 WSO2-2026-5328 修復更新層級（如 API Manager 4.5.0.57／4.6.0.21） |
 | [CVE-2026-65660](../entries/2026/060000/CVE-2026-65660) 🔥 📄 | Microsoft SharePoint Server | 3.1 8.8 (Microsoft) | SharePoint Enterprise Server 2016 < 16.0.5565.1001、SharePoint Server 2019 < 16.0.10417.20198、SharePoint Server Subscription Edition < 16.0.19725.20522 | 16.0.5565.1001（2016）／16.0.10417.20198（2019）／16.0.19725.20522（Subscription Edition） |
 | [CVE-2026-71362](../entries/2026/070000/CVE-2026-71362) 🔥 📄 | Adobe Commerce／Magento Open Source | 3.1 9.1 (Adobe) | Adobe Commerce ≤2.4.9-2026-jul 等 -2026-jul 隔離修補層級之前；Commerce B2B ≤1.5.3-2026-jul；Magento Open Source ≤2.4.9-2026-jul（見 APSB26-92） | -2026-aug 隔離修補層級（APSB26-92） |
+| [CVE-2026-44578](../entries/2026/040000/CVE-2026-44578) 📄 | Next.js | 3.1 8.6 (GHSA) | Next.js 13.4.13 至 15.5.16 之前、16.0.0 至 16.2.5 之前（自架 built-in Node.js server；Vercel 託管不受影響） | 15.5.16／16.2.5 |
+| [CVE-2026-85706](../entries/2026/080000/CVE-2026-85706) 🔥 📄 | GitLab CE／EE | 3.1 10.0 (GitLab) | GitLab CE/EE 18.7 至 18.11.12 之前、19.0 至 19.0.9 之前、19.1 至 19.1.8 之前、19.2 至 19.2.6 之前、19.3 至 19.3.2 之前 | 18.11.12／19.0.9／19.1.8／19.2.6／19.3.2 起 |

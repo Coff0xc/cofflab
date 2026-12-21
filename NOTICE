@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2433 entries, 2524 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2443 entries, 2534 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -243,6 +243,12 @@ CVE-2025-32660
 CVE-2025-34028
   sources/commvault-cv-2025-04-1  license unknown
                                 https://documentation.commvault.com/securityadvisories/CV_2025_04_1.html
+CVE-2025-39682
+  sources/linux-advisory        license unknown
+                                https://git.kernel.org/stable/c/2902c3ebcca52ca845c03182000e8d71d3a5196f
+CVE-2025-39964
+  sources/linux-advisory        license unknown
+                                https://git.kernel.org/stable/c/0f28c4adbc4a97437874c9b669fd7958a8c6d6ce
 CVE-2025-4123
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-q53q-gxq9-mgrj
@@ -3086,6 +3092,9 @@ CVE-2026-144465
 CVE-2026-144467
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-144471
+  sources/dcm4che-issue-1616    license unknown
+                                https://github.com/dcm4che/dcm4che/issues/1616
 CVE-2026-144487
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-144487
@@ -3584,6 +3593,9 @@ CVE-2026-149771
 CVE-2026-149798
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-whw3-qjh4-cqrm
+CVE-2026-149801
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/tuxedo-control-center-2.1.8-before-3.0.10-os-command-injection-via-tccd-displayrefreshrateworker
 CVE-2026-149818
   sources/jeanmmiguel-poc       license unknown
                                 https://github.com/jeanmmiguel/CVE-2026-149818-POC
@@ -4329,12 +4341,18 @@ CVE-2026-43284
 CVE-2026-43499
   sources/rubnet-ghostlock      license unknown
                                 https://github.com/rubnet/ghostlock-RMX3031
+CVE-2026-43503
+  sources/linux-advisory        license unknown
+                                https://git.kernel.org/stable/c/fbeab9555564a1b98e8582cd106dfe46c4606991
 CVE-2026-43632
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-4408
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jg8v-92xc-cx65
+CVE-2026-44578
+  sources/ghsa-c4j6-fc7j-m34r   license unknown
+                                https://github.com/vercel/next.js/security/advisories/GHSA-c4j6-fc7j-m34r
 CVE-2026-4480
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-hwwh-4hhw-h9jf
@@ -4524,6 +4542,9 @@ CVE-2026-58443
 CVE-2026-58498
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/bacnet-stack/bacnet-stack/security-advisories/GHSA-4p4w-m434-jrhj
+CVE-2026-58704
+  sources/google-pixel-bulletin  license unknown
+                                https://source.android.com/docs/security/bulletin/pixel/2026/2026-09-01
 CVE-2026-59103
   sources/offseq-article        license unknown
                                 https://offseq.com/en/research/moneo-cve-2026-59103/
@@ -5033,6 +5054,9 @@ CVE-2026-76459
 CVE-2026-76460
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-76461
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-inj-2bLVGmhX
 CVE-2026-76464
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-76464
@@ -5417,6 +5441,9 @@ CVE-2026-85632
 CVE-2026-85659
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85659
+CVE-2026-85706
+  sources/gitlab-advisory       license unknown
+                                https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-3-2-released/
 CVE-2026-85714
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-85714
@@ -5528,6 +5555,9 @@ CVE-2026-87420
 CVE-2026-87789
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-87789
+CVE-2026-87886
+  sources/acronis-advisory      license unknown
+                                https://security-advisory.acronis.com/advisories/SEC-10986
 CVE-2026-87887
   sources/acronis-sec-12645     license unknown
                                 https://security-advisory.acronis.com/advisories/SEC-12645
