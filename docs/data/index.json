@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.4",
+  "generated": "2026-12-21T11:44:51Z",
+  "kev_catalog_version": "2026.12.18",
+  "base_url": "https://coff0xc.github.io/cofflab/data/",
+  "slices": {
+    "catalog.slim.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/catalog.slim.json",
+      "entries": 2470,
+      "bytes": 719674
+    },
+    "kev.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/kev.json",
+      "entries": 234,
+      "bytes": 420822
+    },
+    "wild.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/wild.json",
+      "entries": 191,
+      "bytes": 324640
+    },
+    "category-web.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/category-web.json",
+      "entries": 673,
+      "bytes": 188127
+    },
+    "category-ai.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/category-ai.json",
+      "entries": 187,
+      "bytes": 51669
+    },
+    "category-net.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/category-net.json",
+      "entries": 607,
+      "bytes": 172170
+    },
+    "category-runtime.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/category-runtime.json",
+      "entries": 729,
+      "bytes": 231550
+    },
+    "category-db.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/category-db.json",
+      "entries": 62,
+      "bytes": 17393
+    },
+    "category-os.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/category-os.json",
+      "entries": 212,
+      "bytes": 59534
+    },
+    "stats.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/stats.json",
+      "entries": 2470,
+      "bytes": 437
+    },
+    "badge-entries.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/badge-entries.json",
+      "entries": null,
+      "bytes": 87
+    },
+    "badge-kev.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/badge-kev.json",
+      "entries": null,
+      "bytes": 86
+    },
+    "badge-wild.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/badge-wild.json",
+      "entries": null,
+      "bytes": 92
+    }
+  }
+}

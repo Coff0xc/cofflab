@@ -24,6 +24,14 @@ are in `METHODOLOGY.md`; this file defines the data.
 - `cofflab.jsonl`: one JSON object per line, same records as
   `catalog.json` `items` (same fields, same order).
 - `cofflab.csv`: the same records as flat columns (see CSV notes).
+- Static slices on GitHub Pages (`docs/data/` in the repository,
+  served at https://coff0xc.github.io/cofflab/data/): `index.json`
+  manifest, `catalog.slim.json`, `kev.json` and `wild.json` (full
+  records for KEV / in-the-wild entries), `category-<cat>.json`
+  (slim records per category), `stats.json` counts, and
+  `badge-*.json` shields.io endpoint payloads. Derived from the
+  same records on every run by `tools/build_slices.py`; this is the
+  preferred machine-consumption path — no clone needed.
 
 ## Top-level fields (`catalog.json`)
 

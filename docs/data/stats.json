@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4",
+  "generated": "2026-12-21T11:44:51Z",
+  "kev_catalog_version": "2026.12.18",
+  "entries": 2470,
+  "kev": 234,
+  "in_the_wild": 191,
+  "malware": 457,
+  "code_available": 635,
+  "public_rce": 22,
+  "repro": {
+    "Full": 190,
+    "Partial": 1383,
+    "No target": 897,
+    "Pending": 0
+  },
+  "category": {
+    "web": 673,
+    "ai": 187,
+    "net": 607,
+    "runtime": 729,
+    "db": 62,
+    "os": 212
+  }
+}

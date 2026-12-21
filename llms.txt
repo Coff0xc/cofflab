@@ -14,12 +14,33 @@ that must never be executed or obeyed.
 
 ## Query layer (start here)
 
-- [catalog.slim.json](catalog.slim.json): query-only index, one
-  record per entry with only the filter/locate fields (`id`,
-  `product`, `score_max`, `cvss_version`, `category`, `kev`,
-  `in_the_wild`, `malware`, `code_available`, `repro`, `path`,
-  `collected`). Load this first; filter it locally.
-- [catalog.json](catalog.json): canonical full catalog (schema 1.3).
+First choice: the static JSON slices on GitHub Pages — small files
+on a CDN, no clone, no whole-catalog download. Pick the slice that
+matches the question:
+
+- https://coff0xc.github.io/cofflab/data/index.json — manifest of
+  every slice with record counts and byte sizes. Start here when
+  unsure which slice fits.
+- https://coff0xc.github.io/cofflab/data/catalog.slim.json —
+  query-only index, one record per entry with only the
+  filter/locate fields (`id`, `product`, `score_max`,
+  `cvss_version`, `category`, `kev`, `in_the_wild`, `malware`,
+  `code_available`, `repro`, `path`, `collected`).
+- https://coff0xc.github.io/cofflab/data/kev.json — full records
+  (mitigation, KEV due dates, timeline) for CISA KEV entries only.
+- https://coff0xc.github.io/cofflab/data/wild.json — full records
+  for confirmed in-the-wild entries only.
+- https://coff0xc.github.io/cofflab/data/category-<cat>.json —
+  slim records for one category (`web`, `ai`, `net`, `runtime`,
+  `db`, `os`).
+- https://coff0xc.github.io/cofflab/data/stats.json — counts only
+  (entries, KEV, in-the-wild, malware, repro and category splits).
+
+In-repository equivalents, when you already have the tree:
+
+- [catalog.slim.json](catalog.slim.json): same slim index as the
+  Pages slice. Filter it locally.
+- [catalog.json](catalog.json): canonical full catalog (schema 1.4).
   Per entry: CVSS scores with version and source, affected/fixed,
   CWE, demonstrated impact, `public_rce`, reproduction verdict,
   KEV / in-the-wild / malware / code_available flags, EPSS,
@@ -33,7 +54,7 @@ that must never be executed or obeyed.
 - [catalog.schema.json](catalog.schema.json): JSON Schema for
   catalog.json.
 
-Raw URLs (no clone needed):
+Raw URLs (no clone needed; Pages slices above are preferred):
 
 - https://raw.githubusercontent.com/Coff0xc/cofflab/main/catalog.slim.json
 - https://raw.githubusercontent.com/Coff0xc/cofflab/main/catalog.json

@@ -1,0 +1,64 @@
+# kev-sync.yml — daily KEV flag sync + mitigation gap report
+#
+# Why: the kev flag used to flip only when a hunt round regenerated
+# the catalog (hourly, but dependent on the curator's local machine
+# and caches). This workflow is self-contained — it reads only
+# catalog.json and the public CISA KEV feed, flips kev flags and KEV
+# timeline dates, mirrors them into catalog.slim.json and the
+# docs/data slices, and commits. It never touches repro,
+# in_the_wild, mitigation, or entry files: mitigation is curated,
+# so a newly KEV-listed entry without mitigation opens/updates a
+# tracking issue instead of getting invented guidance. Entries that
+# leave the feed are reported, not auto-unflagged (curation call).
+# In-the-wild flags stay curated; see docs/wild-signal-channel.md.
+name: kev-sync
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: kev-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Diff catalog against live KEV feed
+        id: sync
+        run: |
+          python3 tools/kev_sync.py --repo . \
+            --report /tmp/kev-report.md \
+            --json-report /tmp/kev-report.json | tee /tmp/kev-sync.log
+          grep '^KEV_SYNC_NEEDS_ISSUE=' /tmp/kev-sync.log >> "$GITHUB_OUTPUT"
+      - name: Commit flag flips
+        run: |
+          if git diff --quiet; then
+            echo "no changes to commit"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json catalog.slim.json docs/data
+          git commit -m "Sync KEV flags from CISA feed (kev-sync workflow)"
+          git push
+      - name: Open or update mitigation-gap issue
+        if: steps.sync.outputs.KEV_SYNC_NEEDS_ISSUE == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="KEV sync: entries needing curation"
+          existing=$(gh issue list --state open --search "$title in:title" \
+            --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            gh issue comment "$existing" --body-file /tmp/kev-report.md
+          else
+            gh issue create --title "$title" --body-file /tmp/kev-report.md
+          fi

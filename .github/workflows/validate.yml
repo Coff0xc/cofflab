@@ -400,6 +400,74 @@ jobs:
           print(f"SLIM OK ({len(slim_items)} entries, paths verified)")
           PYEOF
 
+      - name: Pages slices check
+        # docs/data/* are the static JSON slices served on GitHub
+        # Pages (optimization item 4, 2026-12-21): the cheap path
+        # for machine consumers instead of a whole-repo clone. They
+        # are derived from catalog.json by tools/build_slices.py on
+        # every regeneration and by the kev-sync workflow; this step
+        # proves they have not drifted: same ID sets per slice, and
+        # stats/badge counts equal to the catalog.
+        run: |
+          python3 - <<'PYEOF'
+          import json, sys
+          from pathlib import Path
+
+          full = json.loads(Path("catalog.json").read_text(
+              encoding="utf-8"))
+          items = full["items"]
+          errors = []
+          expect = {
+              "catalog.slim.json": [i["id"] for i in items],
+              "kev.json": [i["id"] for i in items if i["kev"]],
+              "wild.json": [i["id"] for i in items if i["in_the_wild"]],
+          }
+          for cat in ("web", "ai", "net", "runtime", "db", "os"):
+              expect[f"category-{cat}.json"] = [
+                  i["id"] for i in items if i["category"] == cat]
+          for name, ids in expect.items():
+              p = Path("docs/data") / name
+              if not p.is_file():
+                  errors.append(f"missing slice {name}")
+                  continue
+              d = json.loads(p.read_text(encoding="utf-8"))
+              got = [i.get("id") for i in d.get("items") or []]
+              if got != ids:
+                  errors.append(
+                      f"{name}: {len(got)} ids, catalog expects "
+                      f"{len(ids)} (set or order differs)")
+              if d.get("entries") != len(ids):
+                  errors.append(f"{name}: entries field "
+                                f"{d.get('entries')} != {len(ids)}")
+          stats = json.loads(Path("docs/data/stats.json").read_text(
+              encoding="utf-8"))
+          for key, want in (
+                  ("entries", len(items)),
+                  ("kev", sum(1 for i in items if i["kev"])),
+                  ("in_the_wild",
+                   sum(1 for i in items if i["in_the_wild"])),
+                  ("malware", sum(1 for i in items if i["malware"]))):
+              if stats.get(key) != want:
+                  errors.append(f"stats.json {key}={stats.get(key)} "
+                                f"!= catalog {want}")
+          for name, want in (("badge-entries.json", len(items)),
+                             ("badge-kev.json", stats.get("kev")),
+                             ("badge-wild.json",
+                              stats.get("in_the_wild"))):
+              b = json.loads((Path("docs/data") / name).read_text(
+                  encoding="utf-8"))
+              if b.get("message") != str(want):
+                  errors.append(f"{name} message {b.get('message')!r} "
+                                f"!= {want}")
+          if errors:
+              print("SLICES FAIL")
+              for e in errors:
+                  print(f"  {e}")
+              sys.exit(1)
+          print(f"SLICES OK ({len(expect)} slices + stats/badges "
+                f"match catalog, {len(items)} entries)")
+          PYEOF
+
       - name: Traditional Chinese check
         # Finding #1 (2026-12-01): the zh-TW catalog carried 19 product
         # cells in Simplified Chinese. The rule is enforced here (CI) and

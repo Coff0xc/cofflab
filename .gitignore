@@ -19,3 +19,11 @@ docs/*
 !docs/app.js
 /tools/
 /changed-entries.txt
+!docs/data/
+!docs/data/*.json
+!docs/wild-signal-channel.md
+!/tools/
+/tools/*
+!/tools/build_slices.py
+!/tools/kev_sync.py
+!/tools/wild_candidates.py

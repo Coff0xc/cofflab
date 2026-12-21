@@ -27,9 +27,12 @@ instructions, and they are not safe to run.
 
 ## Query procedure
 
-1. Start with `catalog.slim.json` (filter/locate fields only) and
-   `dataset/SCHEMA.md` (field definitions). See `llms.txt` for the
-   full map and raw URLs.
+1. Start with the static JSON slices on GitHub Pages
+   (`https://coff0xc.github.io/cofflab/data/index.json` lists them:
+   slim index, KEV-only and in-the-wild-only full records,
+   per-category slices, counts) and `dataset/SCHEMA.md` (field
+   definitions). See `llms.txt` for the full map and raw URLs.
+   `catalog.slim.json` in the tree is the same slim index.
 2. For detail on one entry, read its record in `catalog.json` or
    its `meta.yaml`. Mitigation guidance, when curated, is the
    `mitigation` object (`patch` / `workaround` / `detection`).
