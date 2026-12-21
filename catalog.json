@@ -1,8 +1,8 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T06:15:57Z",
+  "generated": "2026-12-21T06:45:21Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2418,
+  "entries": 2420,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
     "kev_disclosed_to_added_n": 186,
@@ -93166,6 +93166,69 @@
       ]
     },
     {
+      "id": "CVE-2026-156212",
+      "product": {
+        "en": "TOTOLINK A7100RU",
+        "zh-TW": "TOTOLINK A7100RU"
+      },
+      "score": "3.1 10.0 (VulDB); 4.0 10.0 (VulDB)",
+      "affected": "TOTOLINK A7100RU <= 7.4cu.2313_B20191024",
+      "fixed": "無修復版",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+          "source": "VulDB"
+        },
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [
+        "crash"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": true,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-156212",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "minifish120-gist-poc",
+          "upstream": "https://gist.github.com/minifish120/2c23666923e8e3aa1452ff60bdfdcc27",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -133876,6 +133939,57 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-mq87-mqhw-432c",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-78g5-56hv-jxrw",
+      "product": {
+        "en": "python-lib-tmobile-poptoken-builder (PyPI)",
+        "zh-TW": "python-lib-tmobile-poptoken-builder (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "python-lib-tmobile-poptoken-builder = 0.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-78g5-56hv-jxrw",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/python-lib-tmobile-poptoken-builder@0.0.1"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-78g5-56hv-jxrw",
           "license": "unknown"
         }
       ]

@@ -56,8 +56,8 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 
 - [Web / CMS (664)](categories/web.zh-TW.md)
 - [AI / LLM (185)](categories/ai.zh-TW.md)
-- [網路與安全 (584)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (722)](categories/runtime.zh-TW.md)
+- [網路與安全 (585)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (723)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (201)](categories/os.zh-TW.md)
 <!-- categories:end -->
@@ -923,7 +923,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 | MCPJam inspector | 3.1 9.8 (GHSA) | @mcpjam/inspector <= 1.4.2 | 1.4.3 |
 | [CVE-2026-79724](entries/2026/070000/CVE-2026-79724) 📄 | IBM Langflow OSS | 3.1 9.8 (IBM) | Langflow OSS 1.0.0 through 1.11.5 | 1.11.6 |
 
-### 網路與安全 (584)
+### 網路與安全 (585)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1511,8 +1511,9 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-86036](entries/2026/080000/CVE-2026-86036) 📄 | WeeChat relay | 3.1 10.0 (GHSA) | WeeChat 4.3.0 - 4.9.3 | 4.9.4 |
 | [CVE-2026-67279](entries/2026/060000/CVE-2026-67279) 🔥 📄 | MikroTik RouterOS | 4.0 6.9 (CERT-PL) | RouterOS 6.0.0–<6.49.21、7.0.0–<7.23.4、7.24–<7.24.2 | 6.49.21（Long-term）／7.23.4（Long-term）／7.24.2（Stable） |
 | [CVE-2026-76504](entries/2026/070000/CVE-2026-76504) 🔥 📄 | Cisco Catalyst SD-WAN Manager | 3.1 9.8 (Cisco) | Cisco Catalyst SD-WAN Manager 20.9.x < 20.9.10.1、20.12.x < 20.12.8.2、20.15.x < 20.15.6.1、20.18.x < 20.18.4.1、26.1.x < 26.1.2.1、26.2 < 26.2.1 | 20.9.10.1／20.12.8.2／20.15.6.1／20.18.4.1／26.1.2.1／26.2.1 |
+| [CVE-2026-156212](entries/2026/150000/CVE-2026-156212) | TOTOLINK A7100RU | 3.1 10.0 (VulDB); 4.0 10.0 (VulDB) | TOTOLINK A7100RU <= 7.4cu.2313_B20191024 | 無修復版 |
 
-### 運行環境 / 框架 / 瀏覽器 (722)
+### 運行環境 / 框架 / 瀏覽器 (723)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2238,6 +2239,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [GHSA-x2f8-2fvp-pff8](entries/ghsa/GHSA-x2f8-2fvp-pff8) 🦠 📄 | f9d6-probe-depurl (npm) | unknown | f9d6-probe-depurl = 1.0.0 | 無修復版 |
 | [GHSA-fxr8-mv7q-6p94](entries/ghsa/GHSA-fxr8-mv7q-6p94) 🦠 📄 | @dprint/darwin-x64 (npm) | unknown | @dprint/darwin-x64 = 0.67.1 | 無修復版 |
 | [GHSA-mq87-mqhw-432c](entries/ghsa/GHSA-mq87-mqhw-432c) 🦠 📄 | @silonxx/velo-dep-test (npm) | unknown | @silonxx/velo-dep-test = 1.0.0/1.0.1/1.0.2/1.0.3/1.0.4/1.0.5/1.0.9/1.0.10/1.0.11/1.0.12/1.0.13/1.0.15/1.0.16 | 無修復版 |
+| [GHSA-78g5-56hv-jxrw](entries/ghsa/GHSA-78g5-56hv-jxrw) 🦠 📄 | python-lib-tmobile-poptoken-builder (PyPI) | unknown | python-lib-tmobile-poptoken-builder = 0.0.1 | 無修復版 |
 
 ### 資料庫 (62)
 
