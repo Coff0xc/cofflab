@@ -54,17 +54,17 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (676)](categories/web.md)
+- [Web / CMS (678)](categories/web.md)
 - [AI / LLM (187)](categories/ai.md)
-- [Network & Security (609)](categories/net.md)
-- [Runtime / Framework / Browser (733)](categories/runtime.md)
-- [Database (62)](categories/db.md)
-- [OS / System / DevOps (213)](categories/os.md)
+- [Network & Security (611)](categories/net.md)
+- [Runtime / Framework / Browser (736)](categories/runtime.md)
+- [Database (63)](categories/db.md)
+- [OS / System / DevOps (216)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (676)
+### Web / CMS (678)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -744,6 +744,8 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2023-49105](entries/2023/040000/CVE-2023-49105) 🔥 📄 | ownCloud core（ownCloud Server） | 3.1 9.8 (MITRE); 3.1 9.8 (NVD) | ownCloud core 10.6.0 至 10.13.0（廠商通告 Affected core 10.6.0 – 10.13.0；CVE 記錄稱 10.13.1 以前、最早受影響 10.6.0；NVD CPE 10.6.0 至 10.13.1 以前，三邊一致）。前提：受害者未設定 signing-key（通告註明此為預設狀態）。 | ownCloud core 10.13.1（修復動作：檔案擁有者未設定 signing-key 時，拒絕使用 pre-signed URLs）。 |
 | [CVE-2026-81578](entries/2026/080000/CVE-2026-81578) 🔥 📄 | PaperCut NG/MF | 4.0 8.8 (PaperCut) | PaperCut MF/NG：24.1.10 以前、25.0.0 至 25.0.13 以前、26.0.0 至 26.0.5 以前（CVE 記錄 CNA 口徑）；廠商通告稱適用於所有版本的 PaperCut NG 與 MF。NVD CPE 口徑不同：24.1.9 以前、25.0.2 至 25.0.12 以前、26.0.2 至 26.0.4 以前，兩邊並記。 | PaperCut NG/MF 26.0.5、25.0.13、24.1.10（Security Maintenance Release，取代 Emergency Patch Release 1 至 3）；通告另載 Emergency Patch Release 3 已緩解本條。 |
 | [CVE-2026-82078](entries/2026/080000/CVE-2026-82078) 🔥 📄 | PaperCut NG/MF | 4.0 9.4 (PaperCut); 3.1 9.1 (NVD) | PaperCut MF/NG：24.1.10 之前版本、25.0.0 至 25.0.13 之前版本、26.0.0 至 26.0.5 之前版本（CVE 記錄寫法；NVD CPE 寫 versionEndExcluding 24.1.9／25.0.12／26.0.4，兩處並列保留，以廠商通告修復版為準） | 26.0.5、25.0.13、24.1.10（安全維護發行版，2026-09-10 公佈；此前 Emergency Patch Release 3 亦已緩解） |
+| [CVE-2021-23758](entries/2021/020000/CVE-2021-23758) 🔥 📄 | Ajax.NET Professional / AjaxPro.2 | 3.1 9.8 (NVD); 3.1 8.1 (Snyk) | GHSA-6r7c-6w96-8pvw 記載：AjaxNetProfessional <= 21.11.29、AjaxPro.2 <= 6.10.6.2。NVD CPE 記載 michaelschwarz ajax.net professional < 21.10.30.1，ajaxpro.2 全部版本。Snyk／CVE 記錄記載 ajaxpro.2 全部版本。21.10.30.1 與 21.11.29 兩個邊界口徑不同，並列記載：前者為 NVD 與 Metasploit 模組說明的首個移除易受攻擊方法的版本，後者為 GHSA 的受影響上限。 | GHSA 記載 AjaxNetProfessional 首個修復版 21.11.29.1，AjaxPro.2 無修復版（first_patched_version 為 null）；上游修復提交 b0e63be5f0bb20dfce507cb8a1a9568f6e73de57（2021-10-27，added allowed customized types），改動 JavaScriptDeserializer 與 AjaxSettingsSectionHandler 等檔案，加入自訂型別允許清單機制。NVD 邊界寫 21.10.30.1，與 GHSA 的 21.11.29.1 並列，實務應升級至最新版。 |
+| [CVE-2026-60004](entries/2026/060000/CVE-2026-60004) 🔥 📄 | Gitea | 3.1 9.8 (GHSA) | Gitea 1.17.0 至 1.27.0（GHSA 記 >=1.17, <1.27.1）；觸發另需 Git 2.32 以上、diffpatch 路由啟用、暫存檔案系統可寫可執行 | Gitea 1.27.1 |
 
 ### AI / LLM (187)
 
@@ -937,7 +939,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-156184](entries/2026/150000/CVE-2026-156184) 📄 | Unstract | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Unstract 0.207.0 之前 | 0.207.0 |
 | [discourse-mcp-2026-dns-rebinding](entries/misc/discourse-mcp-2026-dns-rebinding) 📄 | Discourse MCP | unknown | @discourse/mcp 0.2.8（--transport http） | 0.2.9 |
 
-### Network & Security (609)
+### Network & Security (611)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1550,8 +1552,10 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-67277](entries/2026/060000/CVE-2026-67277) 🔥 📄 | MikroTik RouterOS | 4.0 8.8 (CERT Polska) | MikroTik RouterOS 6.49.21 之前（6.x）、7.23.4 之前（7.0.0 起）、7.24.2 之前（7.24） | 6.49.21（Long-term）／7.23.4（Long-term）／7.24.2（Stable） |
 | [CVE-2026-8452](entries/2026/000000/CVE-2026-8452) 🔥 📄 | Citrix NetScaler ADC / NetScaler Gateway | 4.0 8.8 (Citrix) | NetScaler ADC 與 NetScaler Gateway：14.1 版 72.61 以前、13.1 版 63.18 以前；ADC 14.1 FIPS 72.61 以前、13.1 FIPS 與 NDcPP 37.272 以前。條件：設備設定為 Gateway（SSL VPN、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器（CVE 記錄 CNA 口徑）。 | NetScaler ADC/Gateway 14.1-72.61、13.1-63.18；14.1 FIPS 72.61；13.1 FIPS 與 NDcPP 37.272（由 CVE 記錄 lessThan 邊界與 NVD CPE versionEndExcluding 推得；廠商通告 CTX696604 頁面 curl 僅得 JS 外殼、文字抓取無可擷取內容，未能核到通告內文逐字載明的修復版，此為缺口）。 |
 | [CVE-2026-9586](entries/2026/000000/CVE-2026-9586) 🔥 📄 | Switchvox SMB Edition | 4.0 9.3 (SRA); 3.1 9.8 (NVD) | Sangoma Switchvox SMB Edition 8.3 (104997)，8.4.0.2 之前版本（CVE 記錄與 SRA 通告皆註明此範圍；Sangoma 8.4.0.2 發行說明另將此 CVE 標示為 Switchvox 8.2.2.1，兩處寫法並列保留） | 8.4.0.2 或更新版本 |
+| [CVE-2026-72529](entries/2026/070000/CVE-2026-72529) 🔥 📄 | TrueConf Server | 4.0 9.3 (Kaspersky); 3.1 9.8 (Kaspersky) | TrueConf Server（Windows／Linux）5.3 之前全部版本、5.3.x 早於 5.3.9、5.4.x 早於 5.4.9、5.5.x 早於 5.5.5；經 4307/TCP 連入 | TrueConf Server 5.3.9、5.4.9 或 5.5.5（2026-06-18 發布） |
+| [CVE-2026-72530](entries/2026/070000/CVE-2026-72530) 🔥 📄 | TrueConf Server | 4.0 9.5 (Kaspersky); 3.1 9.0 (Kaspersky) | TrueConf Server（Windows／Linux）5.3 之前全部版本、5.3.x 早於 5.3.9、5.4.x 早於 5.4.9、5.5.x 早於 5.5.5；經 4307/TCP 連入 | TrueConf Server 5.3.9、5.4.9 或 5.5.5（2026-06-18 發布） |
 
-### Runtime / Framework / Browser (733)
+### Runtime / Framework / Browser (736)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2288,8 +2292,11 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-49869](entries/2026/040000/CVE-2026-49869) 🔥 📄 | Kestra OSS | 3.1 10.0 (GHSA) | Kestra OSS 1.0.45 之前版本，以及 1.1.0 至 1.3.21 之前版本（CVE 記錄寫法：< 1.0.45 與 >= 1.1.0, < 1.3.21；GHSA 倉庫通告 vulnerable_version_range 寫 <= 1.3.20，兩處並列保留） | 1.0.45 與 1.3.21 |
 | [CVE-2026-145404](entries/2026/140000/CVE-2026-145404) 📄 | Apple Safari / WebKit | 3.1 8.8 (GHSA) | Safari 27.3 之前、iOS／iPadOS 27.3 之前、iPadOS 26.7.4 之前、macOS Golden Gate 27.3 之前、visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／iPadOS 26.7.4／macOS Golden Gate 27.3／visionOS 27.3 |
 | [GHSA-gvp9-pm6f-gxvq](entries/ghsa/GHSA-gvp9-pm6f-gxvq) 🦠 📄 | @hivey/cli (npm) | unknown | @hivey/cli = 0.9.208 | 無修復版 |
+| [GHSA-4qpj-j32f-j7wg](entries/ghsa/GHSA-4qpj-j32f-j7wg) 🦠 📄 | baileys-2026 (npm) | unknown | baileys-2026 >= 0 | 無修復版 |
+| [GHSA-4r2w-h5qc-6rrc](entries/ghsa/GHSA-4r2w-h5qc-6rrc) 🦠 📄 | @jetavie404/baileys (npm) | unknown | @jetavie404/baileys >= 0 | 無修復版 |
+| [GHSA-fvqx-vpgx-r24r](entries/ghsa/GHSA-fvqx-vpgx-r24r) 🦠 📄 | @jetavie404/why (npm) | unknown | @jetavie404/why >= 0 | 無修復版 |
 
-### Database (62)
+### Database (63)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2355,8 +2362,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-149921](entries/2026/140000/CVE-2026-149921) 📄 | PyMongo | 3.1 9.1 (MongoDB); 4.0 8.3 (MongoDB) | PyMongo >= 4.12, < 4.20.2 | 4.20.3 |
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
+| [CVE-2019-1068](entries/2019/000000/CVE-2019-1068) 🔥 📄 | Microsoft SQL Server | 3.1 8.8 (NVD) | MSRC 記載受影響產品線：SQL Server 2014 Service Pack 2（GDR 與 CU）、2014 Service Pack 3（GDR 與 CU）、2016 Service Pack 1（GDR 與 CU）、2016 Service Pack 2（GDR 與 CU）、2017（GDR 與 CU）。NVD CPE 另給建置編號範圍，如 2016 SP1 13.0.4001.0 至 13.0.4259.0 之前與 13.0.4411.0 至 13.0.4604.0 之前、2017 14.0.1000.169 至 14.0.2027.2 之前與 14.0.3006.16 至 14.0.3192.2 之前。CWE 口徑衝突並列：CISA-ADP 記載 CWE-20，NVD Primary 為 NVD-CWE-noinfo，MSRC cweList 為空。 | 2019 年 7 月安全更新（MSRC releaseDate 2019-07-09）：KB4505217／KB4505419（2014 SP2 GDR／CU）、KB4505218／KB4505422（2014 SP3 GDR／CU）、KB4505219／KB4505221（2016 SP1 GDR／CU）、KB4505220／KB4505222（2016 SP2 GDR／CU）、KB4505224／KB4505225（2017 GDR／CU）。公開整理列首個修復建置編號：2014 SP2 GDR 12.0.5223.6／CU 12.0.5659.1、2014 SP3 GDR 12.0.6108.1／CU 12.0.6293.0、2016 SP1 GDR 13.0.4259.0／CU 13.0.4604.0、2016 SP2 GDR 13.0.5101.9／CU 13.0.5366.0、2017 GDR 14.0.2027.2／CU 14.0.3192.2；MSRC 原文以更新編號與適用版本範圍為準，建置編號表為二手整理，入庫時應註明來源層級。 |
 
-### OS / System / DevOps (213)
+### OS / System / DevOps (216)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2573,6 +2581,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-81963](entries/2026/080000/CVE-2026-81963) 🔥 📄 | Microsoft Windows Update Stack | 3.1 7.8 (Microsoft) | Windows 11 23H2／24H2／25H2／26H1、Windows Server 2025（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
 | [CVE-2026-85880](entries/2026/080000/CVE-2026-85880) 🔥 📄 | Microsoft Windows ALPC | 3.1 7.8 (Microsoft) | Windows 10 1607／1809／21H2／22H2、Windows Server 2012／2012 R2／2016／2019／2022（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
 | [CVE-2026-66384](entries/2026/060000/CVE-2026-66384) 🔥 📄 | JFrog Artifactory | 3.1 5.3 (JFrog) | JFrog Artifactory：7.146.35 以前、7.161.0 至 7.161.16 以前（CVE 記錄 CNA 與 NVD CPE 口徑一致）。 | 7.146.35 與 7.161.16（由 CVE 記錄 lessThan 邊界推得的修復版；廠商通告頁為 JS 渲染，curl 與文字抓取僅得標題與 Updated 2026-12-08，未能核到通告內文逐字載明的修復版，此為缺口）。 |
+| [CVE-2015-3246](entries/2015/000000/CVE-2015-3246) 🔥 📄 | libuser (usermode) | 3.1 7.4 (CISA-ADP); 2.0 7.2 (NVD) | libuser 0.56.13-8 之前版本與 0.60 系列 0.60-7 之前版本；Red Hat 稱 RHEL 6、7 所含 libuser 全部版本受影響，RHEL 5 亦受影響但當時未規劃修復 | libuser 0.56.13-8 或 0.60-7（RHSA-2015:1482 供 RHEL 6、RHSA-2015:1483 供 RHEL 7） |
+| [CVE-2015-5287](entries/2015/000000/CVE-2015-5287) 🔥 📄 | Automatic Bug Reporting Tool (ABRT) | 3.1 7.8 (NVD) | ABRT 2.7.1 之前版本（CVE 記錄與 Red Hat 詳情）；NVD CPE 記載 automatic_bug_reporting_tool <= 2.7.0 及 Oracle Linux 7、RHEL 6／7 等。Red Hat 記載 RHEL 7 受影響、RHEL 6 Not affected，與 NVD CPE 列 RHEL 6 的口徑衝突，並列記載。KEV 記載產品可能已結束生命週期／結束服務。 | 上游 ABRT 2.7.1；Red Hat RHSA-2015:2505（2015-11-23）修復 RHEL 7，套件 abrt-0:2.1.11-35.el7 與 libreport-0:2.1.11-31.el7。上游修復提交 3c1b60cfa62d39e5fff5a53a5bc53dae189e740e（2015-09-30，ccpp: save abrt core files only to new files），改動 src/hooks/abrt-hook-ccpp.c，核心檔案僅寫入新建檔案、不跟隨既有路徑。 |
+| [CVE-2022-0995](entries/2022/000000/CVE-2022-0995) 🔥 📄 | Linux Kernel | 3.1 7.8 (NVD) | NVD CPE 記載：Linux kernel 5.8 至 5.10.106 之前、5.11 至 5.15.29 之前、5.16 至 5.16.5 之前，以及 5.17-rc1 至 5.17-rc7；CVE 記錄僅列 kernel 5.17 rc8。Red Hat 記載其已出貨核心未見受影響，RHEL 6／7／8／9 與 RHV 4 均為 Not affected，兩種口徑並列。 | 上游修復提交 93ce93587d36493f2f86921fa79921b3cba63fbb；NVD 邊界為 5.10.106、5.15.29、5.16.5。另有公開整理指出 5.16 分支實際首個含修復版本為 5.16.15，與 NVD 的 5.16.5 邊界衝突，未裁決，入庫時應並列記載。 |
 
 
 See each CVE directory for details and references.

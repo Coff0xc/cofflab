@@ -1,8 +1,8 @@
-# Web / CMS (676)
+# Web / CMS (678)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (676)
+### Web / CMS (678)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -682,3 +682,5 @@
 | [CVE-2023-49105](../entries/2023/040000/CVE-2023-49105) 🔥 📄 | ownCloud core（ownCloud Server） | 3.1 9.8 (MITRE); 3.1 9.8 (NVD) | ownCloud core 10.6.0 至 10.13.0（廠商通告 Affected core 10.6.0 – 10.13.0；CVE 記錄稱 10.13.1 以前、最早受影響 10.6.0；NVD CPE 10.6.0 至 10.13.1 以前，三邊一致）。前提：受害者未設定 signing-key（通告註明此為預設狀態）。 | ownCloud core 10.13.1（修復動作：檔案擁有者未設定 signing-key 時，拒絕使用 pre-signed URLs）。 |
 | [CVE-2026-81578](../entries/2026/080000/CVE-2026-81578) 🔥 📄 | PaperCut NG/MF | 4.0 8.8 (PaperCut) | PaperCut MF/NG：24.1.10 以前、25.0.0 至 25.0.13 以前、26.0.0 至 26.0.5 以前（CVE 記錄 CNA 口徑）；廠商通告稱適用於所有版本的 PaperCut NG 與 MF。NVD CPE 口徑不同：24.1.9 以前、25.0.2 至 25.0.12 以前、26.0.2 至 26.0.4 以前，兩邊並記。 | PaperCut NG/MF 26.0.5、25.0.13、24.1.10（Security Maintenance Release，取代 Emergency Patch Release 1 至 3）；通告另載 Emergency Patch Release 3 已緩解本條。 |
 | [CVE-2026-82078](../entries/2026/080000/CVE-2026-82078) 🔥 📄 | PaperCut NG/MF | 4.0 9.4 (PaperCut); 3.1 9.1 (NVD) | PaperCut MF/NG：24.1.10 之前版本、25.0.0 至 25.0.13 之前版本、26.0.0 至 26.0.5 之前版本（CVE 記錄寫法；NVD CPE 寫 versionEndExcluding 24.1.9／25.0.12／26.0.4，兩處並列保留，以廠商通告修復版為準） | 26.0.5、25.0.13、24.1.10（安全維護發行版，2026-09-10 公佈；此前 Emergency Patch Release 3 亦已緩解） |
+| [CVE-2021-23758](../entries/2021/020000/CVE-2021-23758) 🔥 📄 | Ajax.NET Professional / AjaxPro.2 | 3.1 9.8 (NVD); 3.1 8.1 (Snyk) | GHSA-6r7c-6w96-8pvw 記載：AjaxNetProfessional <= 21.11.29、AjaxPro.2 <= 6.10.6.2。NVD CPE 記載 michaelschwarz ajax.net professional < 21.10.30.1，ajaxpro.2 全部版本。Snyk／CVE 記錄記載 ajaxpro.2 全部版本。21.10.30.1 與 21.11.29 兩個邊界口徑不同，並列記載：前者為 NVD 與 Metasploit 模組說明的首個移除易受攻擊方法的版本，後者為 GHSA 的受影響上限。 | GHSA 記載 AjaxNetProfessional 首個修復版 21.11.29.1，AjaxPro.2 無修復版（first_patched_version 為 null）；上游修復提交 b0e63be5f0bb20dfce507cb8a1a9568f6e73de57（2021-10-27，added allowed customized types），改動 JavaScriptDeserializer 與 AjaxSettingsSectionHandler 等檔案，加入自訂型別允許清單機制。NVD 邊界寫 21.10.30.1，與 GHSA 的 21.11.29.1 並列，實務應升級至最新版。 |
+| [CVE-2026-60004](../entries/2026/060000/CVE-2026-60004) 🔥 📄 | Gitea | 3.1 9.8 (GHSA) | Gitea 1.17.0 至 1.27.0（GHSA 記 >=1.17, <1.27.1）；觸發另需 Git 2.32 以上、diffpatch 路由啟用、暫存檔案系統可寫可執行 | Gitea 1.27.1 |

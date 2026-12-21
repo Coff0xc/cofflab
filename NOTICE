@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2480 entries, 2571 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2491 entries, 2582 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -21,9 +21,15 @@ CVE-2013-2597
 CVE-2014-3120
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2015-3246
+  sources/redhat-advisory       license unknown
+                                https://access.redhat.com/articles/1537873
 CVE-2015-3306
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2015-3306
+CVE-2015-5287
+  sources/redhat-advisory       license unknown
+                                https://access.redhat.com/errata/RHSA-2015:2505
 CVE-2015-5477
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2015-5477
@@ -57,6 +63,9 @@ CVE-2018-25443
 CVE-2019-0221
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jjpq-gp5q-8q6w
+CVE-2019-1068
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1068
 CVE-2019-11409
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gfg4-38v6-p8x8
@@ -96,6 +105,9 @@ CVE-2020-6820
 CVE-2021-21975
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-px27-325w-m34c
+CVE-2021-23758
+  sources/ghsa-advisory         license unknown
+                                https://github.com/michaelschwarz/Ajax.NET-Professional/security/advisories/GHSA-6r7c-6w96-8pvw
 CVE-2021-27876
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -111,6 +123,9 @@ CVE-2021-48025
 CVE-2022-0342
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5g3j-g6gx-xfcg
+CVE-2022-0995
+  sources/redhat-advisory       license unknown
+                                https://access.redhat.com/security/cve/cve-2022-0995
 CVE-2022-23944
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6v39-p2xq-g5c3
@@ -4686,6 +4701,9 @@ CVE-2026-59831
 CVE-2026-59988
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-60004
+  sources/ghsa-advisory         license unknown
+                                https://github.com/go-gitea/gitea/security/advisories/GHSA-rcr6-4jqh-j84m
 CVE-2026-60137
   sources/sanwroot-wp2shell     MIT  Copyright (c) 2026 0xSha (https://0xsha.io)
                                 https://github.com/SanWRoot/wp2shell-LAB-POC
@@ -5018,6 +5036,12 @@ CVE-2026-71965
 CVE-2026-71991
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-71991
+CVE-2026-72529
+  sources/kaspersky-advisory    license unknown
+                                https://ics-cert.kaspersky.com/advisories/2026/08/11/trueconf-server-missing-authentication-for-critical-function/
+CVE-2026-72530
+  sources/kaspersky-advisory    license unknown
+                                https://ics-cert.kaspersky.com/advisories/2026/08/11/trueconf-server-breakout-from-isolated-environment/
 CVE-2026-72642
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-72642
@@ -6408,6 +6432,12 @@ GHSA-4qfc-vw8p-m759
 GHSA-4qgc-vfxv-5j39
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4qgc-vfxv-5j39
+GHSA-4qpj-j32f-j7wg
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-4qpj-j32f-j7wg
+GHSA-4r2w-h5qc-6rrc
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-4r2w-h5qc-6rrc
 GHSA-4rf9-hwmm-8m28
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4rf9-hwmm-8m28
@@ -6936,6 +6966,9 @@ GHSA-fqh6-2frf-qhqj
 GHSA-fr4c-g78m-cgf2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fr4c-g78m-cgf2
+GHSA-fvqx-vpgx-r24r
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-fvqx-vpgx-r24r
 GHSA-fxr8-mv7q-6p94
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fxr8-mv7q-6p94

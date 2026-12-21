@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（733）
+# 運行環境 / 框架 / 瀏覽器（736）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (733)
+### 運行環境 / 框架 / 瀏覽器 (736)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -739,3 +739,6 @@
 | [CVE-2026-49869](../entries/2026/040000/CVE-2026-49869) 🔥 📄 | Kestra OSS | 3.1 10.0 (GHSA) | Kestra OSS 1.0.45 之前版本，以及 1.1.0 至 1.3.21 之前版本（CVE 記錄寫法：< 1.0.45 與 >= 1.1.0, < 1.3.21；GHSA 倉庫通告 vulnerable_version_range 寫 <= 1.3.20，兩處並列保留） | 1.0.45 與 1.3.21 |
 | [CVE-2026-145404](../entries/2026/140000/CVE-2026-145404) 📄 | Apple Safari / WebKit | 3.1 8.8 (GHSA) | Safari 27.3 之前、iOS／iPadOS 27.3 之前、iPadOS 26.7.4 之前、macOS Golden Gate 27.3 之前、visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／iPadOS 26.7.4／macOS Golden Gate 27.3／visionOS 27.3 |
 | [GHSA-gvp9-pm6f-gxvq](../entries/ghsa/GHSA-gvp9-pm6f-gxvq) 🦠 📄 | @hivey/cli (npm) | unknown | @hivey/cli = 0.9.208 | 無修復版 |
+| [GHSA-4qpj-j32f-j7wg](../entries/ghsa/GHSA-4qpj-j32f-j7wg) 🦠 📄 | baileys-2026 (npm) | unknown | baileys-2026 >= 0 | 無修復版 |
+| [GHSA-4r2w-h5qc-6rrc](../entries/ghsa/GHSA-4r2w-h5qc-6rrc) 🦠 📄 | @jetavie404/baileys (npm) | unknown | @jetavie404/baileys >= 0 | 無修復版 |
+| [GHSA-fvqx-vpgx-r24r](../entries/ghsa/GHSA-fvqx-vpgx-r24r) 🦠 📄 | @jetavie404/why (npm) | unknown | @jetavie404/why >= 0 | 無修復版 |

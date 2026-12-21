@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（213）
+# 作業系統 / 系統 / DevOps（216）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (213)
+### 作業系統 / 系統 / DevOps (216)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -219,3 +219,6 @@
 | [CVE-2026-81963](../entries/2026/080000/CVE-2026-81963) 🔥 📄 | Microsoft Windows Update Stack | 3.1 7.8 (Microsoft) | Windows 11 23H2／24H2／25H2／26H1、Windows Server 2025（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
 | [CVE-2026-85880](../entries/2026/080000/CVE-2026-85880) 🔥 📄 | Microsoft Windows ALPC | 3.1 7.8 (Microsoft) | Windows 10 1607／1809／21H2／22H2、Windows Server 2012／2012 R2／2016／2019／2022（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
 | [CVE-2026-66384](../entries/2026/060000/CVE-2026-66384) 🔥 📄 | JFrog Artifactory | 3.1 5.3 (JFrog) | JFrog Artifactory：7.146.35 以前、7.161.0 至 7.161.16 以前（CVE 記錄 CNA 與 NVD CPE 口徑一致）。 | 7.146.35 與 7.161.16（由 CVE 記錄 lessThan 邊界推得的修復版；廠商通告頁為 JS 渲染，curl 與文字抓取僅得標題與 Updated 2026-12-08，未能核到通告內文逐字載明的修復版，此為缺口）。 |
+| [CVE-2015-3246](../entries/2015/000000/CVE-2015-3246) 🔥 📄 | libuser (usermode) | 3.1 7.4 (CISA-ADP); 2.0 7.2 (NVD) | libuser 0.56.13-8 之前版本與 0.60 系列 0.60-7 之前版本；Red Hat 稱 RHEL 6、7 所含 libuser 全部版本受影響，RHEL 5 亦受影響但當時未規劃修復 | libuser 0.56.13-8 或 0.60-7（RHSA-2015:1482 供 RHEL 6、RHSA-2015:1483 供 RHEL 7） |
+| [CVE-2015-5287](../entries/2015/000000/CVE-2015-5287) 🔥 📄 | Automatic Bug Reporting Tool (ABRT) | 3.1 7.8 (NVD) | ABRT 2.7.1 之前版本（CVE 記錄與 Red Hat 詳情）；NVD CPE 記載 automatic_bug_reporting_tool <= 2.7.0 及 Oracle Linux 7、RHEL 6／7 等。Red Hat 記載 RHEL 7 受影響、RHEL 6 Not affected，與 NVD CPE 列 RHEL 6 的口徑衝突，並列記載。KEV 記載產品可能已結束生命週期／結束服務。 | 上游 ABRT 2.7.1；Red Hat RHSA-2015:2505（2015-11-23）修復 RHEL 7，套件 abrt-0:2.1.11-35.el7 與 libreport-0:2.1.11-31.el7。上游修復提交 3c1b60cfa62d39e5fff5a53a5bc53dae189e740e（2015-09-30，ccpp: save abrt core files only to new files），改動 src/hooks/abrt-hook-ccpp.c，核心檔案僅寫入新建檔案、不跟隨既有路徑。 |
+| [CVE-2022-0995](../entries/2022/000000/CVE-2022-0995) 🔥 📄 | Linux Kernel | 3.1 7.8 (NVD) | NVD CPE 記載：Linux kernel 5.8 至 5.10.106 之前、5.11 至 5.15.29 之前、5.16 至 5.16.5 之前，以及 5.17-rc1 至 5.17-rc7；CVE 記錄僅列 kernel 5.17 rc8。Red Hat 記載其已出貨核心未見受影響，RHEL 6／7／8／9 與 RHV 4 均為 Not affected，兩種口徑並列。 | 上游修復提交 93ce93587d36493f2f86921fa79921b3cba63fbb；NVD 邊界為 5.10.106、5.15.29、5.16.5。另有公開整理指出 5.16 分支實際首個含修復版本為 5.16.15，與 NVD 的 5.16.5 邊界衝突，未裁決，入庫時應並列記載。 |
