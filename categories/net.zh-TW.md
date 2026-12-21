@@ -1,8 +1,8 @@
-# 網路與安全（621）
+# 網路與安全（626）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (621)
+### 網路與安全 (626)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -627,3 +627,8 @@
 | [CVE-2026-156338](../entries/2026/150000/CVE-2026-156338) 📄 | TOTOLINK A950RG | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.1 (VulDB CNA（CVE 記錄）) | 4.1.2cu.5268_B20221104 | 未載修復版 |
 | [CVE-2026-156347](../entries/2026/150000/CVE-2026-156347) 📄 | TOTOLINK A950RG | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.6 (VulDB CNA（CVE 記錄）) | 4.1.2cu.5268_B20221104 | 未載修復版 |
 | [CVE-2026-156548](../entries/2026/150000/CVE-2026-156548) 📄 | Nginx UI | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 8.8 (VulnCheck CNA（CVE 記錄）) | < 2.9.0 | 2.9.0 |
+| [CVE-2008-4128](../entries/2008/000000/CVE-2008-4128) 🔥 📄 | Cisco IOS 12.4 (871 Integrated Services Router) | 2.0 9.3 (NVD Primary (nvd@nist.gov)); 3.1 8.1 (CISA-ADP／NVD Secondary); 3.1 4.3 (GHSA-6977-wjv6-r929（與 CISA-ADP 8.1 口徑衝突，並列不選邊）) | ['Cisco IOS 12.4（871 Integrated Services Router 上報告，HTTP Administration 元件；NVD CPE 為 cisco:ios:12.4）', 'IOS 12.4 mainline 已退役、停止支援（end of support 2016-01-31，第三方轉述 Cisco 口徑）'] | ['無 12.4 修復版：Cisco IOS 12.4 mainline 已退役，廠商不再發布修復；須遷移至受支援的 IOS／IOS XE 版本或更換設備'] |
+| [CVE-2023-4346](../entries/2023/000000/CVE-2023-4346) 🔥 📄 | KNX Protocol Connection Authorization Option 1 | 3.1 7.5 (CNA (icscert)；NVD Primary 與 Secondary、GHSA、CISA ICS 通告同值) | 使用 KNX Connection Authorization Option 1 且目前未設定 BCU Key 的 KNX 裝置，全版本（CISA ICS 通告 ICSA-23-236-01；CNA affected 欄位版本寫 0、defaultStatus unaffected） | 無修復版本：廠商與 CISA 通告均未公佈韌體修復版，緩解靠設定 BCU Key 與網路隔離（見 mitigation）；查不到修復版號 |
+| [CVE-2026-15410](../entries/2026/010000/CVE-2026-15410) 🔥 📄 | SonicWall SMA1000 Appliances (6210 / 7210 / 8200v) | 3.1 7.2 (CISA-ADP（CNA SonicWall 記錄本身未給 CVSS）); 3.1 7.2 (GHSA-pxc4-295p-35qq) | ['SMA1000 6210／7210／8200v：12.4.3-03245、12.4.3-03387、12.4.3-03434（CNA 記錄寫 12.4.3-03245 至 ≤12.4.3-03434）', 'SMA1000 6210／7210／8200v：12.5.0-02283、12.5.0-02624、12.5.0-02800（CNA 記錄寫 12.5.0-02283 至 ≤12.5.0-02800）', 'SonicWall 防火牆上的 SSL-VPN 與 SMA100 系列不受影響（廠商通告口徑，經第三方轉述）'] | ['12.4.3 分支：platform-hotfix 12.4.3-03453 或更高', '12.5.0 分支：platform-hotfix 12.5.0-02835 或更高'] |
+| [CVE-2026-25089](../entries/2026/020000/CVE-2026-25089) 🔥 📄 | Fortinet FortiSandbox | 3.1 9.8 (NVD Secondary（psirt@fortinet.com）；GHSA 同值); 3.1 9.1 (CNA (Fortinet) 記錄值，含時間性指標 E:F/RL:O/RC:C，與基本分 9.8 並列不選邊) | 口徑並列：廠商通告 FG-IR-26-141 表列 FortiSandbox 5.0.0 至 5.0.5、4.4.0 至 4.4.8，FortiSandbox Cloud 5.0.4 至 5.0.5，FortiSandbox PaaS 5.0.4 至 5.0.5 受影響，5.2 與 PaaS 舊列車（21.3 至 23.4）不受影響；CNA 描述另寫 FortiSandbox 4.2 全版本受影響（affected 欄位 4.2.1 至 4.2.8），通告表格未列 4.2 列，並列不選邊 | FortiSandbox 升級至 5.0.6 或 4.4.9 或以上，FortiSandbox Cloud 與 PaaS 升級至 5.0.6 或以上（FG-IR-26-141 表格）；CNA solutions 另寫即將推出的 5.2.0，並寫 Cloud 已在未發佈的 5.0.6／5.2.0 修復、客戶無須動作，與通告表格升級指示並列不選邊；4.2 列車修復版兩處均未載明 |
+| [CVE-2026-39808](../entries/2026/030000/CVE-2026-39808) 🔥 📄 | Fortinet FortiSandbox | 3.1 9.8 (NVD Secondary（psirt@fortinet.com）；GHSA 同值); 3.1 9.1 (CNA (Fortinet) 記錄值，含時間性指標 E:F/RL:O/RC:C，與基本分 9.8 並列不選邊) | 口徑並列：廠商通告 FG-IR-26-100 表列 FortiSandbox 4.4.0 至 4.4.8 受影響、5.0 不受影響，並寫 FortiSandbox PaaS 5.0 未受衝擊、客戶無須動作；CNA 記錄另列 FortiSandbox PaaS 舊版 21.3.4055 至 23.4.4374 共 9 個版本受影響，通告表格未列 PaaS 列，兩口徑並列不選邊 | FortiSandbox 升級至 4.4.9 或以上（FG-IR-26-100）；CNA solutions 另寫 FortiSandbox PaaS 升級至 5.0.2 或以上，廠商通告則寫 PaaS 5.0 未受衝擊、無須動作，並列不選邊 |

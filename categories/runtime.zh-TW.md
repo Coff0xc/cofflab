@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（766）
+# 運行環境 / 框架 / 瀏覽器（775）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (766)
+### 運行環境 / 框架 / 瀏覽器 (775)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -772,3 +772,12 @@
 | [GHSA-j3qh-f8h5-cf87](../entries/ghsa/GHSA-j3qh-f8h5-cf87) 🦠 📄 | buildforge-cli (PyPI) | unknown | buildforge-cli = 0.1.0 | 無修復版 |
 | [GHSA-mj54-q3pm-m4c2](../entries/ghsa/GHSA-mj54-q3pm-m4c2) 🦠 📄 | @depaynika/libsignal (npm) | unknown | @depaynika/libsignal >= 0 | 無修復版 |
 | [GHSA-pcff-wg2w-62gj](../entries/ghsa/GHSA-pcff-wg2w-62gj) 🦠 📄 | @dekzypedia/baileys (npm) | unknown | @dekzypedia/baileys >= 0 | 無修復版 |
+| [CVE-2026-156551](../entries/2026/150000/CVE-2026-156551) 📄 | Excelize | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）) | excelize = 2.11.1 | 2.11.2 |
+| [CVE-2026-156669](../entries/2026/150000/CVE-2026-156669) 📄 | Elysia | 4.0 8.8 (AISLE CNA（CVE 記錄）); 3.1 8.2 (AISLE CNA（CVE 記錄）) | elysia >= 1.4.22, <= 1.4.30（aot:false 動態模式） | 1.4.31 |
+| [CVE-2026-156670](../entries/2026/150000/CVE-2026-156670) 📄 | Elysia | 4.0 8.7 (AISLE CNA（CVE 記錄）); 3.1 7.5 (AISLE CNA（CVE 記錄）) | elysia < 1.4.30（aot:false 動態模式） | 1.4.30 |
+| [GHSA-3mg2-mjmh-74cj](../entries/ghsa/GHSA-3mg2-mjmh-74cj) 🦠 📄 | @zervonexx/baileys (npm) | unknown | @zervonexx/baileys >= 0 | 無修復版 |
+| [GHSA-42j4-g999-g668](../entries/ghsa/GHSA-42j4-g999-g668) 🦠 📄 | public-js-podia-cat (npm) | unknown | public-js-podia-cat >= 0 | 無修復版 |
+| [GHSA-m58r-7hmv-45w7](../entries/ghsa/GHSA-m58r-7hmv-45w7) 🦠 📄 | public-js-1c (npm) | unknown | public-js-1c >= 0 | 無修復版 |
+| [GHSA-q8q2-rx2f-gjcx](../entries/ghsa/GHSA-q8q2-rx2f-gjcx) 🦠 📄 | catafra-petal (npm) | unknown | catafra-petal >= 0 | 無修復版 |
+| [GHSA-vrxh-ccwq-mvw8](../entries/ghsa/GHSA-vrxh-ccwq-mvw8) 🦠 📄 | public-js-catafra (npm) | unknown | public-js-catafra >= 0 | 無修復版 |
+| [GHSA-x945-g36f-vp3v](../entries/ghsa/GHSA-x945-g36f-vp3v) 🦠 📄 | public-js-podia-pet (npm) | unknown | public-js-podia-pet >= 0 | 無修復版 |

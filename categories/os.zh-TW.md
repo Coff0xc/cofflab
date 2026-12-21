@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（220）
+# 作業系統 / 系統 / DevOps（221）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (220)
+### 作業系統 / 系統 / DevOps (221)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -226,3 +226,4 @@
 | [CVE-2026-65400](../entries/2026/060000/CVE-2026-65400) 🔥 📄 | Apple macOS | 3.1 9.8 (CISA ADP（CVE 記錄）); 3.1 7.1 (GitHub Advisory Database GHSA-cwph-f4w9-f4wq) | 依 Apple CNA 記錄：macOS Sonoma 低於 14.8.9、Sequoia 低於 15.7.9、Tahoe 低於 26.6.1（後續 26.7 亦含修復）、Golden Gate 低於 27 者受影響；KEV 通告連結涵蓋 Tahoe 26.6.1、Sequoia 15.7.9、Sonoma 14.8.9 三份 Apple 安全內容文件。 | macOS Sonoma 14.8.9、macOS Sequoia 15.7.9、macOS Tahoe 26.6.1（及 26.7）、macOS Golden Gate 27（依 Apple CNA 描述與 support.apple.com/en-us/148170，2026-08-06 發布）。 |
 | [CVE-2026-68820](../entries/2026/060000/CVE-2026-68820) 🔥 📄 | Microsoft Windows Ancillary Function Driver for WinSock（afd.sys） | 3.1 7.0 (Microsoft CNA（CVE 記錄）) | 依 Microsoft CNA 記錄：Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2012／2012 R2／2016／2019／2022／2025，各分支低於修復組建號者受影響（組建門檻見 fixed 欄）。 | 依 Microsoft CNA 記錄的版本上限（lessThan，即修復組建門檻）：Server 2012 為 6.2.9200.26280；Server 2012 R2 為 6.3.9600.23338；10 1607 與 Server 2016 為 10.0.14393.9418；10 1809 與 Server 2019 為 10.0.17763.9121；10 21H2 為 10.0.19044.7663；10 22H2 為 10.0.19045.7663；11 23H2 為 10.0.22631.7517；11 24H2 為 10.0.26100.9168；11 25H2 為 10.0.26200.9168；11 26H1 為 10.0.28000.2704；Server 2022 為 10.0.20348.5499；Server 2025 為 10.0.26100.33296。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。 |
 | [CVE-2026-156561](../entries/2026/150000/CVE-2026-156561) 📄 | EnvKit | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 8.8 (VulnCheck CNA（CVE 記錄）) | < 1.0.13 | 1.0.13 |
+| [CVE-2026-56155](../entries/2026/050000/CVE-2026-56155) 🔥 📄 | Microsoft Active Directory Federation Services (AD FS) | 3.1 7.8 (CNA Microsoft / MSRC（temporal 7.2，severity Important）); 3.1 7.8 (GHSA-p436-qch3-9m59) | ['Windows 10 Version 1607／Windows Server 2016：10.0.14393.0 起、<10.0.14393.9339', 'Windows 10 Version 1809／Windows Server 2019：10.0.17763.0 起、<10.0.17763.9020', 'Windows Server 2012：6.2.9200.0 起、<6.2.9200.26226', 'Windows Server 2012 R2：6.3.9600.0 起、<6.3.9600.23291', 'Windows Server 2022：10.0.20348.0 起、<10.0.20348.5386', 'Windows Server 2025：10.0.26100.0 起、<10.0.26100.33158', '（含各 Server Core installation，口徑以 CVE.org CNA affected 為準）'] | ['Windows Server 2012 R2：6.3.9600.23291（KB5099444）', 'Windows Server 2012：6.2.9200.26226（KB5099445）', 'Windows 10 1607／Windows Server 2016：10.0.14393.9339（KB5099535）', 'Windows Server 2025：10.0.26100.33158（KB5099536）', 'Windows 10 1809／Windows Server 2019：10.0.17763.9020（KB5099538）', 'Windows Server 2022：10.0.20348.5386（KB5099540）'] |

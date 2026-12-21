@@ -1,8 +1,8 @@
-# Web / CMS (684)
+# Web / CMS (690)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (684)
+### Web / CMS (690)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -690,3 +690,9 @@
 | [CVE-2026-50522](../entries/2026/050000/CVE-2026-50522) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (CNA Microsoft / MSRC); 3.1 9.8 (GHSA-ww8x-9jc5-9v7f) | ['Microsoft SharePoint Enterprise Server 2016：16.0.0 起、<16.0.5561.1001', 'Microsoft SharePoint Server 2019：16.0.0 起、<16.0.10417.20175', 'Microsoft SharePoint Server Subscription Edition：16.0.0 起、<16.0.19725.20434'] | ['Enterprise Server 2016：16.0.5561.1001（KB5002891）', 'Server 2019：16.0.10417.20175（KB5002883）', 'Subscription Edition：16.0.19725.20434（KB5002882）'] |
 | [CVE-2026-58644](../entries/2026/050000/CVE-2026-58644) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (CNA Microsoft / MSRC); 3.1 9.8 (GHSA-q6cq-5qpf-q237) | ['Microsoft SharePoint Enterprise Server 2016：16.0.0 起、<16.0.5556.1005', 'Microsoft SharePoint Server 2019：16.0.0 起、<16.0.10417.20153', 'Microsoft SharePoint Server Subscription Edition：16.0.0 起、<16.0.19725.20384'] | ['Enterprise Server 2016：16.0.5556.1005（KB5002880）', 'Server 2019：16.0.10417.20153（KB5002874）', 'Subscription Edition：16.0.19725.20384（KB5002873）', '注意：50522 的修復建置與 KB 較新（KB5002882/5002883/5002891）且取代本條 KB，實務應裝最新累積更新，勿只裝本條下限'] |
 | [CVE-2026-156530](../entries/2026/150000/CVE-2026-156530) 📄 | OpenPanel | 4.0 9.4 (VulnCheck CNA（CVE 記錄）); 3.1 9.9 (VulnCheck CNA（CVE 記錄）) | < 3.38.0 | 3.38.0 |
+| [CVE-2026-46817](../entries/2026/040000/CVE-2026-46817) 🔥 📄 | Oracle E-Business Suite (Oracle Payments) | 3.1 9.8 (CNA (Oracle)；NVD Secondary 與 GHSA 同值；廠商通告風險矩陣同值) | Oracle E-Business Suite 12.2.3 至 12.2.15（CNA、廠商通告風險矩陣與受影響產品表三處一致）；通告另註明未受 Premier／Extended Support 的更舊版本未測試、很可能同樣受影響 | 套用 Oracle 2026 年 5 月 Critical Security Patch Update（2026-05-28 發佈）之 Oracle E-Business Suite 補丁，補丁可用性文件見 My Oracle Support Note KA923（須登入，公開頁未載明補丁編號或修復版本號，查不到公開修復版號） |
+| [CVE-2026-56291](../entries/2026/050000/CVE-2026-56291) 🔥 📄 | Balbooa Forms extension for Joomla (com_baforms) | 4.0 10.0 (CNA Joomla (security@joomla.org)，E:A 已遭攻擊); 3.1 9.8 (NVD Primary (nvd@nist.gov)); 3.1 9.8 (GHSA-28f5-j5p5-xmmw（另載 4.0 10.0）) | ['Balbooa Forms 1.0 至 2.4.0（CNA 記錄寫 1.0-2.4.0；描述寫 <2.4.1，口徑一致）'] | ['Balbooa Forms 2.4.1（2026-07-09 發布，修復本漏洞）', '後續同擴充套件另有安全修復，研究員文章 2026-09-29 更新稱最低安全版已升至 2.4.3.4（屬其他漏洞，非本條修復版，入庫時須區分）'] |
+| [CVE-2026-75067](../entries/2026/070000/CVE-2026-75067) 📄 | MMGIS | 4.0 8.6 (VulnCheck CNA（CVE 記錄）); 3.1 7.2 (VulnCheck CNA（CVE 記錄）) | MMGIS < 5.5.5 | 5.5.5 |
+| [CVE-2026-156533](../entries/2026/150000/CVE-2026-156533) 📄 | fastapi-guard | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）) | fastapi-guard >= 8.1.0, <= 8.1.1 | 8.1.2 |
+| [CVE-2026-156535](../entries/2026/150000/CVE-2026-156535) 📄 | OpenPanel | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）) | OpenPanel < 3.0.0 | 3.0.0 |
+| [CVE-2026-156555](../entries/2026/150000/CVE-2026-156555) 📄 | WGDashboard | 4.0 9.2 (VulnCheck CNA（CVE 記錄）); 3.1 8.1 (VulnCheck CNA（CVE 記錄）) | WGDashboard <= 4.3.4 | 4.3.5 |
