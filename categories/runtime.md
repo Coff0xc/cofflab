@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (736)
+# Runtime / Framework / Browser (756)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (736)
+### Runtime / Framework / Browser (756)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -742,3 +742,23 @@
 | [GHSA-4qpj-j32f-j7wg](../entries/ghsa/GHSA-4qpj-j32f-j7wg) 🦠 📄 | baileys-2026 (npm) | unknown | baileys-2026 >= 0 | 無修復版 |
 | [GHSA-4r2w-h5qc-6rrc](../entries/ghsa/GHSA-4r2w-h5qc-6rrc) 🦠 📄 | @jetavie404/baileys (npm) | unknown | @jetavie404/baileys >= 0 | 無修復版 |
 | [GHSA-fvqx-vpgx-r24r](../entries/ghsa/GHSA-fvqx-vpgx-r24r) 🦠 📄 | @jetavie404/why (npm) | unknown | @jetavie404/why >= 0 | 無修復版 |
+| [GHSA-29g2-74v5-657r](../entries/ghsa/GHSA-29g2-74v5-657r) 🦠 📄 | @ferzx/xbails (npm) | unknown | @ferzx/xbails >= 0 | 無修復版 |
+| [GHSA-56vq-rj2j-6xfp](../entries/ghsa/GHSA-56vq-rj2j-6xfp) 🦠 📄 | @v12-engine/editor (npm) | unknown | @v12-engine/editor = 0.5.0 | 無修復版 |
+| [GHSA-6whw-wwpc-4cfm](../entries/ghsa/GHSA-6whw-wwpc-4cfm) 🦠 📄 | felicia-downloader (npm) | unknown | felicia-downloader >= 0 | 無修復版 |
+| [GHSA-99w4-fc2m-hxh7](../entries/ghsa/GHSA-99w4-fc2m-hxh7) 🦠 📄 | @clanxdev2027/baileys (npm) | unknown | @clanxdev2027/baileys >= 0 | 無修復版 |
+| [GHSA-9hvj-rv9f-hrxv](../entries/ghsa/GHSA-9hvj-rv9f-hrxv) 🦠 📄 | felicia-baileys-beta (npm) | unknown | felicia-baileys-beta >= 0 | 無修復版 |
+| [GHSA-cg47-g358-fmhf](../entries/ghsa/GHSA-cg47-g358-fmhf) 🦠 📄 | @feliciaa/baileys (npm) | unknown | @feliciaa/baileys >= 0 | 無修復版 |
+| [GHSA-f4cr-pv22-68fh](../entries/ghsa/GHSA-f4cr-pv22-68fh) 🦠 📄 | @ntzckofficial/baileys (npm) | unknown | @ntzckofficial/baileys >= 0 | 無修復版 |
+| [GHSA-f8mw-ch7j-3r8f](../entries/ghsa/GHSA-f8mw-ch7j-3r8f) 🦠 📄 | felicia-baileys (npm) | unknown | felicia-baileys >= 0 | 無修復版 |
+| [GHSA-fr5m-7wch-h53m](../entries/ghsa/GHSA-fr5m-7wch-h53m) 🦠 📄 | @estheryu/baileys (npm) | unknown | @estheryu/baileys >= 0 | 無修復版 |
+| [GHSA-m4wm-gm7q-27f5](../entries/ghsa/GHSA-m4wm-gm7q-27f5) 🦠 📄 | aemeat-baileys (npm) | unknown | aemeat-baileys >= 0 | 無修復版 |
+| [GHSA-mr8g-2f7q-6r8x](../entries/ghsa/GHSA-mr8g-2f7q-6r8x) 🦠 📄 | kurosaki-baileys (npm) | unknown | kurosaki-baileys >= 0 | 無修復版 |
+| [GHSA-pj63-3mv9-76fc](../entries/ghsa/GHSA-pj63-3mv9-76fc) 🦠 📄 | leonardo-baileys (npm) | unknown | leonardo-baileys >= 0 | 無修復版 |
+| [GHSA-q3fv-vfv9-rpwx](../entries/ghsa/GHSA-q3fv-vfv9-rpwx) 🦠 📄 | @rydaimut/baileys (npm) | unknown | @rydaimut/baileys >= 0 | 無修復版 |
+| [GHSA-rj3q-pfhf-w57h](../entries/ghsa/GHSA-rj3q-pfhf-w57h) 🦠 📄 | @nakano-itsuki/baileys (npm) | unknown | @nakano-itsuki/baileys >= 0 | 無修復版 |
+| [GHSA-rj48-wfrv-qxh9](../entries/ghsa/GHSA-rj48-wfrv-qxh9) 🦠 📄 | @ditthtzyriness/kantor-ai-workspace (npm) | unknown | @ditthtzyriness/kantor-ai-workspace >= 0 | 無修復版 |
+| [GHSA-vjrp-23g2-w58q](../entries/ghsa/GHSA-vjrp-23g2-w58q) 🦠 📄 | @kazehayadev1/raidenx-baileys (npm) | unknown | @kazehayadev1/raidenx-baileys >= 0 | 無修復版 |
+| [GHSA-vmrc-9rc9-vjr4](../entries/ghsa/GHSA-vmrc-9rc9-vjr4) 🦠 📄 | @nakano-cjs/baileys (npm) | unknown | @nakano-cjs/baileys >= 0 | 無修復版 |
+| [GHSA-wjcw-788m-xxwh](../entries/ghsa/GHSA-wjcw-788m-xxwh) 🦠 📄 | license-update-checker (npm) | unknown | license-update-checker >= 0 | 無修復版 |
+| [GHSA-wqrr-7vh6-5wcm](../entries/ghsa/GHSA-wqrr-7vh6-5wcm) 🦠 📄 | dsh-mobile-frpc-win32-arm64 (npm) | unknown | dsh-mobile-frpc-win32-arm64 = 0.72.0 | 無修復版 |
+| [GHSA-x45p-cmph-x7xc](../entries/ghsa/GHSA-x45p-cmph-x7xc) 🦠 📄 | @raletea/baileys (npm) | unknown | @raletea/baileys >= 0 | 無修復版 |

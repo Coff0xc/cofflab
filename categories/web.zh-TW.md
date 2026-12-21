@@ -1,8 +1,8 @@
-# Web / CMS（678）
+# Web / CMS（680）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (678)
+### Web / CMS (680)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -684,3 +684,5 @@
 | [CVE-2026-82078](../entries/2026/080000/CVE-2026-82078) 🔥 📄 | PaperCut NG/MF | 4.0 9.4 (PaperCut); 3.1 9.1 (NVD) | PaperCut MF/NG：24.1.10 之前版本、25.0.0 至 25.0.13 之前版本、26.0.0 至 26.0.5 之前版本（CVE 記錄寫法；NVD CPE 寫 versionEndExcluding 24.1.9／25.0.12／26.0.4，兩處並列保留，以廠商通告修復版為準） | 26.0.5、25.0.13、24.1.10（安全維護發行版，2026-09-10 公佈；此前 Emergency Patch Release 3 亦已緩解） |
 | [CVE-2021-23758](../entries/2021/020000/CVE-2021-23758) 🔥 📄 | Ajax.NET Professional / AjaxPro.2 | 3.1 9.8 (NVD); 3.1 8.1 (Snyk) | GHSA-6r7c-6w96-8pvw 記載：AjaxNetProfessional <= 21.11.29、AjaxPro.2 <= 6.10.6.2。NVD CPE 記載 michaelschwarz ajax.net professional < 21.10.30.1，ajaxpro.2 全部版本。Snyk／CVE 記錄記載 ajaxpro.2 全部版本。21.10.30.1 與 21.11.29 兩個邊界口徑不同，並列記載：前者為 NVD 與 Metasploit 模組說明的首個移除易受攻擊方法的版本，後者為 GHSA 的受影響上限。 | GHSA 記載 AjaxNetProfessional 首個修復版 21.11.29.1，AjaxPro.2 無修復版（first_patched_version 為 null）；上游修復提交 b0e63be5f0bb20dfce507cb8a1a9568f6e73de57（2021-10-27，added allowed customized types），改動 JavaScriptDeserializer 與 AjaxSettingsSectionHandler 等檔案，加入自訂型別允許清單機制。NVD 邊界寫 21.10.30.1，與 GHSA 的 21.11.29.1 並列，實務應升級至最新版。 |
 | [CVE-2026-60004](../entries/2026/060000/CVE-2026-60004) 🔥 📄 | Gitea | 3.1 9.8 (GHSA) | Gitea 1.17.0 至 1.27.0（GHSA 記 >=1.17, <1.27.1）；觸發另需 Git 2.32 以上、diffpatch 路由啟用、暫存檔案系統可寫可執行 | Gitea 1.27.1 |
+| [CVE-2026-18556](../entries/2026/010000/CVE-2026-18556) 🔥 📄 | N-able N-central | 4.0 8.2 (N-able CNA（CVE 記錄）); 3.1 7.4 (GitHub Advisory Database GHSA-fffv-7w63-p3xw) | 口徑並列：N-able CNA 記錄稱 N-central 2026.1 及更早版本受影響；惟廠商事件說明顯示修復以 2026.3 系列 Hotfix 發布（Hotfix 1 為 2026.3.1.7、Hotfix 2 為 2026.3.1.10），顯示 2026.3 部署亦在修復範圍，兩口徑不一致，以廠商 Hotfix 指示為準。 | N-central 2026.3 Hotfix 2（2026.3.1.10，2026-08-06 發布，取代並涵蓋 2026-08-02 的 Hotfix 1 2026.3.1.7）；廠商說明 Hotfix 2 另處理持續監控中發現的相關攻擊路徑（該路徑另登記 CVE-2026-18577）。 |
+| [CVE-2026-55040](../entries/2026/050000/CVE-2026-55040) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.1 (Microsoft CNA（CVE 記錄）) | 依 Microsoft CNA 記錄：SharePoint Enterprise Server 2016（16.0.0 至低於 16.0.5561.1001）、SharePoint Server 2019（16.0.0 至低於 16.0.10417.20175）、SharePoint Server Subscription Edition（16.0.0 至低於 16.0.19725.20434）。 | 依 Microsoft CNA 記錄的版本上限（lessThan，即修復門檻）：Enterprise Server 2016 為 16.0.5561.1001；Server 2019 為 16.0.10417.20175；Subscription Edition 為 16.0.19725.20434。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。 |

@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T13:50:56Z",
+  "generated": "2026-12-21T14:50:41Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2491,
+  "entries": 2519,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 7.0,
-    "kev_disclosed_to_added_n": 250,
-    "kev_population": 250,
+    "kev_disclosed_to_added_median_days": 7.5,
+    "kev_disclosed_to_added_n": 258,
+    "kev_population": 258,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 207,
-    "wild_missing_dates": 42
+    "wild_population": 215,
+    "wild_missing_dates": 50
   },
   "items": [
     {
@@ -43833,6 +43833,134 @@
       ]
     },
     {
+      "id": "CVE-2026-18556",
+      "product": {
+        "en": "N-able N-central",
+        "zh-TW": "N-able N-central"
+      },
+      "score": "4.0 8.2 (N-able CNA（CVE 記錄）); 3.1 7.4 (GitHub Advisory Database GHSA-fffv-7w63-p3xw)",
+      "affected": "口徑並列：N-able CNA 記錄稱 N-central 2026.1 及更早版本受影響；惟廠商事件說明顯示修復以 2026.3 系列 Hotfix 發布（Hotfix 1 為 2026.3.1.7、Hotfix 2 為 2026.3.1.10），顯示 2026.3 部署亦在修復範圍，兩口徑不一致，以廠商 Hotfix 指示為準。",
+      "fixed": "N-central 2026.3 Hotfix 2（2026.3.1.10，2026-08-06 發布，取代並涵蓋 2026-08-02 的 Hotfix 1 2026.3.1.7）；廠商說明 Hotfix 2 另處理持續監控中發現的相關攻擊路徑（該路徑另登記 CVE-2026-18577）。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 8.2,
+          "source": "N-able CNA（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        },
+        {
+          "score": 7.4,
+          "source": "GitHub Advisory Database GHSA-fffv-7w63-p3xw",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/010000/CVE-2026-18556",
+      "mitigation": {
+        "patch": "立即套用 N-central Hotfix 2（2026.3.1.10）；廠商明示僅套用修補無法移除已入侵的攻擊者，延遲修補者應視環境為可能已遭入侵並全面稽核帳號與權限。",
+        "workaround": "依廠商說明：所有帳號強制啟用多因素驗證、停用產品內支援帳號（除非有進行中的支援案件）、稽核使用者存取權限；託管環境已由廠商部署緩解措施。",
+        "detection": "依廠商公佈指標稽核：使用者 Documents 目錄中的 svchost.exe 檔案、名為 Cloudflared 的已註冊服務、異常 Take Control 活動、N-central 伺服器可疑登入、未預期新使用者建立與密碼重設，以及廠商列出的 9 個來源 IP（173.249.252.200、185.156.46.150、23.234.94.43、37.153.90.88、37.19.210.32、68.235.46.214、68.235.46.235、87.249.138.34、92.118.112.181）；廠商另提供 IOC 掃描服務範本，並註明掃描乾淨不保證未受影響。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-08-01",
+        "kev_added": "2026-08-04",
+        "kev_due": "2026-08-07",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "n-able-advisory",
+          "upstream": "https://www.n-able.com/blog/n-central-security-update-august-2-2026",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-55040",
+      "product": {
+        "en": "Microsoft SharePoint Server",
+        "zh-TW": "Microsoft SharePoint Server"
+      },
+      "score": "3.1 9.1 (Microsoft CNA（CVE 記錄）)",
+      "affected": "依 Microsoft CNA 記錄：SharePoint Enterprise Server 2016（16.0.0 至低於 16.0.5561.1001）、SharePoint Server 2019（16.0.0 至低於 16.0.10417.20175）、SharePoint Server Subscription Edition（16.0.0 至低於 16.0.19725.20434）。",
+      "fixed": "依 Microsoft CNA 記錄的版本上限（lessThan，即修復門檻）：Enterprise Server 2016 為 16.0.5561.1001；Server 2019 為 16.0.10417.20175；Subscription Edition 為 16.0.19725.20434。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.1,
+          "source": "Microsoft CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:U/RL:O/RC:C",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-1390"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/050000/CVE-2026-55040",
+      "mitigation": {
+        "patch": "依 MSRC 通告套用對應 SharePoint 版本的安全性更新，升級至 fixed 欄所列版本門檻或更高版本。",
+        "workaround": "無公開資料顯示 Microsoft 公佈專屬暫時緩解措施；修補前應限制 SharePoint 伺服器的網路暴露面，避免直接對網際網路開放（此為一般暴露面收斂建議，非廠商公佈的 workaround）。",
+        "detection": "無公開資料提供本條專屬 IOC；應稽核 SharePoint 驗證紀錄中異常的身分宣告與未預期的管理員層級存取，並盤點伺服器版本是否低於修復門檻。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-07-14",
+        "kev_added": "2026-08-18",
+        "kev_due": "2026-08-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55040",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -55908,6 +56036,70 @@
         {
           "id": "hackerone-report",
           "upstream": "https://bugbounty.wiki/r/discourse-dns-rebinding-in-discourse-mcp-allows-use-of-server-held-discourse-api",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-62593",
+      "product": {
+        "en": "Ray",
+        "zh-TW": "Ray"
+      },
+      "score": "4.0 9.4 (GitHub_M CNA（CVE 記錄）)",
+      "affected": "依 GHSA／CVE 記錄：Ray 低於 2.52.0 者受影響，情境為開發者以 Ray 為開發工具在本機運行時，經 Firefox／Safari 瀏覽器遭受攻擊；關鍵端點（如 /api/jobs）無驗證，瀏覽器請求防護僅以 User-Agent 字串開頭判斷，fetch 規格允許改寫該標頭，結合 DNS 重新綁定即可利用。",
+      "fixed": "Ray 2.52.0（GHSA-q279-jhrf-cc6v；修復 commit 70e7c72780bdec075dba6cad1afe0832772bfe09，KEV 通告連結所列）。",
+      "category": "ai",
+      "cvss": [
+        {
+          "score": 9.4,
+          "source": "GitHub_M CNA（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-352"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "kev",
+        "in-the-wild",
+        "rce",
+        "csrf"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2025/060000/CVE-2025-62593",
+      "mitigation": {
+        "patch": "升級 Ray 至 2.52.0 以上版本。",
+        "workaround": "無公開資料顯示 Ray 公佈專屬暫時緩解措施；修補前避免在本機 Ray 運行期間以 Firefox／Safari 瀏覽不受信任網站，並限制 Ray Dashboard／API 埠僅能由本機或受信任網路存取（此為一般暴露面收斂建議，非廠商公佈的 workaround）。",
+        "detection": "無公開資料提供本條專屬 IOC；應稽核 Ray 作業提交紀錄中未預期的 entrypoint 執行，並盤點 Ray 版本與 Dashboard 暴露面。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2025-11-26",
+        "kev_added": "2026-08-17",
+        "kev_due": "2026-08-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/ray-project/ray/security/advisories/GHSA-q279-jhrf-cc6v",
           "license": "unknown"
         }
       ]
@@ -95964,6 +96156,129 @@
         {
           "id": "kaspersky-advisory",
           "upstream": "https://ics-cert.kaspersky.com/advisories/2026/08/11/trueconf-server-breakout-from-isolated-environment/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-8037",
+      "product": {
+        "en": "Progress Kemp LoadMaster",
+        "zh-TW": "Progress Kemp LoadMaster"
+      },
+      "score": "3.1 9.6 (Progress Software CNA（CVE 記錄）)",
+      "affected": "口徑並列：Progress 通告稱 Kemp LoadMaster GA v7.2.63.1 及更早、LTSF v7.2.54.17 及更早、ECS Connection Manager 與 ObjectScale Connection Manager v7.2.63.1 及更早受影響；CVE 記錄 CNA 則列 LoadMaster V7.2.60.0 至低於 V7.2.63.2 與 V7.2.54.12 至低於 V7.2.54.18，並另列 MOVEit WAF V7.2.60.0 至低於 V7.2.63.2（通告修復表未列 MOVEit WAF）。",
+      "fixed": "LoadMaster GA v7.2.63.2、LoadMaster LTSF v7.2.54.18、ECS Connection Manager v7.2.63.2、ObjectScale Connection Manager v7.2.63.2（依 Progress 通告修復表）；MOVEit WAF 依 CVE 記錄門檻為 V7.2.63.2。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 9.6,
+          "source": "Progress Software CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-8037",
+      "mitigation": {
+        "patch": "依 Progress 通告升級韌體至 GA v7.2.63.2、LTSF v7.2.54.18 或對應產品的 v7.2.63.2 以上版本。",
+        "workaround": "無公開資料顯示 Progress 公佈專屬暫時緩解措施；修補前限制 LoadMaster 管理介面與 API 僅能由受信任網路存取（此為一般暴露面收斂建議，非廠商公佈的 workaround）。",
+        "detection": "Progress 通告明示公佈當時無已知入侵指標；應稽核 LoadMaster API 存取紀錄與裝置版本，並監控裝置異常外連與未預期命令執行痕跡。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-04",
+        "kev_added": "2026-08-07",
+        "kev_due": "2026-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "progress-advisory",
+          "upstream": "https://community.progress.com/s/article/LoadMaster-Critical-Security-Bulletin-June-2026-CVE-2026-8037-CVE-2026-33691",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20349",
+      "product": {
+        "en": "Cisco Secure Firewall ASA and FTD",
+        "zh-TW": "Cisco Secure Firewall ASA and FTD"
+      },
+      "score": "3.1 8.6 (Cisco CNA（CVE 記錄）)",
+      "affected": "依 Cisco CNA 記錄：啟用 Remote Access SSL VPN 服務的 ASA 軟體（9.16 至 9.24 多個版本，逐版清單見 CVE 記錄）與 FTD 軟體（7.0 至 10.0 多個版本）受影響；缺陷編號 CSCwv96220。通告修復表另涵蓋 Secure FMC 與 FTD 同列，CVE 記錄 affected 僅列 ASA 與 FTD，口徑並列註明。",
+      "fixed": "依 Cisco 通告 First Fixed Release 表：ASA 9.16 及更早為 9.16.4.103、9.18 為 9.18.4.94、9.20 為 9.20.4.49、9.22 為 9.22.3.26、9.23 為 9.23.1.47、9.24 為 9.24.1.26；FTD／FMC 7.0 及更早為 7.0.10、7.2 為 7.2.12、7.4 為 7.4.8、7.6 為 7.6.6、7.7 為 7.7.13、10.0 為 10.0.2、10.1 為 10.1.0。通告註明先前提供的 hot fix 已由上述 hardening 版本取代。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 8.6,
+          "source": "Cisco CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-244"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/020000/CVE-2026-20349",
+      "mitigation": {
+        "patch": "依 Cisco 通告升級至對應分支的 First Fixed Release 或更高版本（見 fixed 欄），Cisco 強烈建議升級至通告所列修復版本。",
+        "workaround": "無公開資料顯示 Cisco 公佈可用的 workaround；通告僅以一般文字說明 workaround 屬暫時措施、應升級修復版本。修補前限制 Remote Access SSL VPN 服務的來源暴露面（此為一般暴露面收斂建議，非廠商公佈的 workaround）。",
+        "detection": "無公開資料提供本條專屬 IOC；應監控 ASA／FTD 裝置未預期重啟與 SSL VPN 服務異常，並以 Cisco Software Checker 核對版本暴露狀態。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-08-11",
+        "kev_added": "2026-08-11",
+        "kev_due": "2026-08-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-dos-dzv4mQFF",
           "license": "unknown"
         }
       ]
@@ -137497,6 +137812,1026 @@
       ]
     },
     {
+      "id": "GHSA-29g2-74v5-657r",
+      "product": {
+        "en": "@ferzx/xbails (npm)",
+        "zh-TW": "@ferzx/xbails (npm)"
+      },
+      "score": "unknown",
+      "affected": "@ferzx/xbails >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-29g2-74v5-657r",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40ferzx/xbails"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-29g2-74v5-657r",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-56vq-rj2j-6xfp",
+      "product": {
+        "en": "@v12-engine/editor (npm)",
+        "zh-TW": "@v12-engine/editor (npm)"
+      },
+      "score": "unknown",
+      "affected": "@v12-engine/editor = 0.5.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-56vq-rj2j-6xfp",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40v12-engine/editor"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-56vq-rj2j-6xfp",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6whw-wwpc-4cfm",
+      "product": {
+        "en": "felicia-downloader (npm)",
+        "zh-TW": "felicia-downloader (npm)"
+      },
+      "score": "unknown",
+      "affected": "felicia-downloader >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-6whw-wwpc-4cfm",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/felicia-downloader"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6whw-wwpc-4cfm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-99w4-fc2m-hxh7",
+      "product": {
+        "en": "@clanxdev2027/baileys (npm)",
+        "zh-TW": "@clanxdev2027/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@clanxdev2027/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-99w4-fc2m-hxh7",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40clanxdev2027/baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-99w4-fc2m-hxh7",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9hvj-rv9f-hrxv",
+      "product": {
+        "en": "felicia-baileys-beta (npm)",
+        "zh-TW": "felicia-baileys-beta (npm)"
+      },
+      "score": "unknown",
+      "affected": "felicia-baileys-beta >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-9hvj-rv9f-hrxv",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/felicia-baileys-beta"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-9hvj-rv9f-hrxv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-cg47-g358-fmhf",
+      "product": {
+        "en": "@feliciaa/baileys (npm)",
+        "zh-TW": "@feliciaa/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@feliciaa/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-cg47-g358-fmhf",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40feliciaa/baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-cg47-g358-fmhf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-f4cr-pv22-68fh",
+      "product": {
+        "en": "@ntzckofficial/baileys (npm)",
+        "zh-TW": "@ntzckofficial/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@ntzckofficial/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-f4cr-pv22-68fh",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40ntzckofficial/baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-f4cr-pv22-68fh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-f8mw-ch7j-3r8f",
+      "product": {
+        "en": "felicia-baileys (npm)",
+        "zh-TW": "felicia-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "felicia-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-f8mw-ch7j-3r8f",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/felicia-baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-f8mw-ch7j-3r8f",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-fr5m-7wch-h53m",
+      "product": {
+        "en": "@estheryu/baileys (npm)",
+        "zh-TW": "@estheryu/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@estheryu/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-fr5m-7wch-h53m",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40estheryu/baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-fr5m-7wch-h53m",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-m4wm-gm7q-27f5",
+      "product": {
+        "en": "aemeat-baileys (npm)",
+        "zh-TW": "aemeat-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "aemeat-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-m4wm-gm7q-27f5",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/aemeat-baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-m4wm-gm7q-27f5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-mr8g-2f7q-6r8x",
+      "product": {
+        "en": "kurosaki-baileys (npm)",
+        "zh-TW": "kurosaki-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "kurosaki-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-mr8g-2f7q-6r8x",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/kurosaki-baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-mr8g-2f7q-6r8x",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-pj63-3mv9-76fc",
+      "product": {
+        "en": "leonardo-baileys (npm)",
+        "zh-TW": "leonardo-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "leonardo-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-pj63-3mv9-76fc",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/leonardo-baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-pj63-3mv9-76fc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-q3fv-vfv9-rpwx",
+      "product": {
+        "en": "@rydaimut/baileys (npm)",
+        "zh-TW": "@rydaimut/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@rydaimut/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-q3fv-vfv9-rpwx",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40rydaimut/baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-q3fv-vfv9-rpwx",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-rj3q-pfhf-w57h",
+      "product": {
+        "en": "@nakano-itsuki/baileys (npm)",
+        "zh-TW": "@nakano-itsuki/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@nakano-itsuki/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-rj3q-pfhf-w57h",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40nakano-itsuki/baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-rj3q-pfhf-w57h",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-rj48-wfrv-qxh9",
+      "product": {
+        "en": "@ditthtzyriness/kantor-ai-workspace (npm)",
+        "zh-TW": "@ditthtzyriness/kantor-ai-workspace (npm)"
+      },
+      "score": "unknown",
+      "affected": "@ditthtzyriness/kantor-ai-workspace >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-rj48-wfrv-qxh9",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40ditthtzyriness/kantor-ai-workspace"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-rj48-wfrv-qxh9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-vjrp-23g2-w58q",
+      "product": {
+        "en": "@kazehayadev1/raidenx-baileys (npm)",
+        "zh-TW": "@kazehayadev1/raidenx-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@kazehayadev1/raidenx-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-vjrp-23g2-w58q",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40kazehayadev1/raidenx-baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-vjrp-23g2-w58q",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-vmrc-9rc9-vjr4",
+      "product": {
+        "en": "@nakano-cjs/baileys (npm)",
+        "zh-TW": "@nakano-cjs/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@nakano-cjs/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-vmrc-9rc9-vjr4",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40nakano-cjs/baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-vmrc-9rc9-vjr4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-wjcw-788m-xxwh",
+      "product": {
+        "en": "license-update-checker (npm)",
+        "zh-TW": "license-update-checker (npm)"
+      },
+      "score": "unknown",
+      "affected": "license-update-checker >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-wjcw-788m-xxwh",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/license-update-checker"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wjcw-788m-xxwh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-wqrr-7vh6-5wcm",
+      "product": {
+        "en": "dsh-mobile-frpc-win32-arm64 (npm)",
+        "zh-TW": "dsh-mobile-frpc-win32-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "dsh-mobile-frpc-win32-arm64 = 0.72.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-wqrr-7vh6-5wcm",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/dsh-mobile-frpc-win32-arm64"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wqrr-7vh6-5wcm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-x45p-cmph-x7xc",
+      "product": {
+        "en": "@raletea/baileys (npm)",
+        "zh-TW": "@raletea/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@raletea/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-x45p-cmph-x7xc",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40raletea/baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-x45p-cmph-x7xc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -155389,6 +156724,196 @@
         {
           "id": "redhat-advisory",
           "upstream": "https://access.redhat.com/security/cve/cve-2022-0995",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-33824",
+      "product": {
+        "en": "Microsoft Windows IKE Service Extensions",
+        "zh-TW": "Microsoft Windows IKE Service Extensions"
+      },
+      "score": "3.1 9.8 (Microsoft CNA（CVE 記錄）)",
+      "affected": "依 Microsoft CNA 記錄：Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2016／2019／2022（含 23H2 Edition Server Core）／2025，各分支低於修復組建號者受影響（組建門檻見 fixed 欄）。",
+      "fixed": "依 Microsoft CNA 記錄的版本上限（lessThan，即修復組建門檻）：10 1607 與 Server 2016 為 10.0.14393.9060；10 1809 與 Server 2019 為 10.0.17763.8644；10 21H2 為 10.0.19044.7184；10 22H2 為 10.0.19045.7184；11 23H2 為 10.0.22631.6936；11 24H2 為 10.0.26100.8246；11 25H2 為 10.0.26200.8246；11 26H1 為 10.0.28000.1836；Server 2022 為 10.0.20348.5020；Server 23H2 Edition 為 10.0.25398.2274；Server 2025 為 10.0.26100.32690。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。",
+      "category": "os",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "Microsoft CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-415"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/030000/CVE-2026-33824",
+      "mitigation": {
+        "patch": "依 MSRC 通告套用對應 Windows 分支的安全性更新，升級至 fixed 欄所列組建門檻或更高版本，並重新啟動後確認組建號。",
+        "workaround": "無公開資料顯示 Microsoft 公佈專屬暫時緩解措施；修補前應限制 IKE／IPsec 相關服務的網路暴露面，僅允許必要的對等端連入（此為一般暴露面收斂建議，非廠商公佈的 workaround）。",
+        "detection": "無公開資料提供本條專屬 IOC；應盤點 IKE 服務啟用狀態與 Windows 組建號，並監控 IKE 服務異常終止與未預期的遠端連入紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-04-14",
+        "kev_added": "2026-08-18",
+        "kev_due": "2026-08-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33824",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-65400",
+      "product": {
+        "en": "Apple macOS",
+        "zh-TW": "Apple macOS"
+      },
+      "score": "3.1 9.8 (CISA ADP（CVE 記錄）); 3.1 7.1 (GitHub Advisory Database GHSA-cwph-f4w9-f4wq)",
+      "affected": "依 Apple CNA 記錄：macOS Sonoma 低於 14.8.9、Sequoia 低於 15.7.9、Tahoe 低於 26.6.1（後續 26.7 亦含修復）、Golden Gate 低於 27 者受影響；KEV 通告連結涵蓋 Tahoe 26.6.1、Sequoia 15.7.9、Sonoma 14.8.9 三份 Apple 安全內容文件。",
+      "fixed": "macOS Sonoma 14.8.9、macOS Sequoia 15.7.9、macOS Tahoe 26.6.1（及 26.7）、macOS Golden Gate 27（依 Apple CNA 描述與 support.apple.com/en-us/148170，2026-08-06 發布）。",
+      "category": "os",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "CISA ADP（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 7.1,
+          "source": "GitHub Advisory Database GHSA-cwph-f4w9-f4wq",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:L/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/060000/CVE-2026-65400",
+      "mitigation": {
+        "patch": "更新至 macOS Sonoma 14.8.9、Sequoia 15.7.9、Tahoe 26.6.1（或 26.7）或 Golden Gate 27 以上版本。",
+        "workaround": "無公開資料顯示 Apple 公佈專屬暫時緩解措施；修補前停用螢幕共享或限制其僅能由受信任網路存取（此為一般暴露面收斂建議，非廠商公佈的 workaround）。",
+        "detection": "無公開資料提供本條專屬 IOC；應稽核螢幕共享（screensharingd／VNC 5900 埠）啟用狀態與異常驗證紀錄，並盤點 macOS 版本是否低於修復門檻。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-08-06",
+        "kev_added": "2026-08-18",
+        "kev_due": "2026-08-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "apple-advisory",
+          "upstream": "https://support.apple.com/en-us/148170",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-68820",
+      "product": {
+        "en": "Microsoft Windows Ancillary Function Driver for WinSock（afd.sys）",
+        "zh-TW": "Microsoft Windows Ancillary Function Driver for WinSock（afd.sys）"
+      },
+      "score": "3.1 7.0 (Microsoft CNA（CVE 記錄）)",
+      "affected": "依 Microsoft CNA 記錄：Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2012／2012 R2／2016／2019／2022／2025，各分支低於修復組建號者受影響（組建門檻見 fixed 欄）。",
+      "fixed": "依 Microsoft CNA 記錄的版本上限（lessThan，即修復組建門檻）：Server 2012 為 6.2.9200.26280；Server 2012 R2 為 6.3.9600.23338；10 1607 與 Server 2016 為 10.0.14393.9418；10 1809 與 Server 2019 為 10.0.17763.9121；10 21H2 為 10.0.19044.7663；10 22H2 為 10.0.19045.7663；11 23H2 為 10.0.22631.7517；11 24H2 為 10.0.26100.9168；11 25H2 為 10.0.26200.9168；11 26H1 為 10.0.28000.2704；Server 2022 為 10.0.20348.5499；Server 2025 為 10.0.26100.33296。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。",
+      "category": "os",
+      "cvss": [
+        {
+          "score": 7.0,
+          "source": "Microsoft CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/060000/CVE-2026-68820",
+      "mitigation": {
+        "patch": "依 MSRC 通告套用對應 Windows 分支的安全性更新，升級至 fixed 欄所列組建門檻或更高版本，並重新啟動後確認組建號。",
+        "workaround": "無公開資料顯示 Microsoft 公佈專屬暫時緩解措施；修補前應收斂本機低權限帳號的登入範圍（此為一般暴露面收斂建議，非廠商公佈的 workaround）。",
+        "detection": "無公開資料提供本條專屬 IOC；應盤點 Windows 組建號並監控本機權限提升與異常服務建立紀錄，第三方偵測規則倉的宣稱未經本輪核實、不列為 IOC 依據。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-08-11",
+        "kev_added": "2026-08-11",
+        "kev_due": "2026-08-25",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68820",
           "license": "unknown"
         }
       ]

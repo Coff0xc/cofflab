@@ -1,8 +1,8 @@
-# Network & Security (611)
+# Network & Security (613)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (611)
+### Network & Security (613)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -617,3 +617,5 @@
 | [CVE-2026-9586](../entries/2026/000000/CVE-2026-9586) 🔥 📄 | Switchvox SMB Edition | 4.0 9.3 (SRA); 3.1 9.8 (NVD) | Sangoma Switchvox SMB Edition 8.3 (104997)，8.4.0.2 之前版本（CVE 記錄與 SRA 通告皆註明此範圍；Sangoma 8.4.0.2 發行說明另將此 CVE 標示為 Switchvox 8.2.2.1，兩處寫法並列保留） | 8.4.0.2 或更新版本 |
 | [CVE-2026-72529](../entries/2026/070000/CVE-2026-72529) 🔥 📄 | TrueConf Server | 4.0 9.3 (Kaspersky); 3.1 9.8 (Kaspersky) | TrueConf Server（Windows／Linux）5.3 之前全部版本、5.3.x 早於 5.3.9、5.4.x 早於 5.4.9、5.5.x 早於 5.5.5；經 4307/TCP 連入 | TrueConf Server 5.3.9、5.4.9 或 5.5.5（2026-06-18 發布） |
 | [CVE-2026-72530](../entries/2026/070000/CVE-2026-72530) 🔥 📄 | TrueConf Server | 4.0 9.5 (Kaspersky); 3.1 9.0 (Kaspersky) | TrueConf Server（Windows／Linux）5.3 之前全部版本、5.3.x 早於 5.3.9、5.4.x 早於 5.4.9、5.5.x 早於 5.5.5；經 4307/TCP 連入 | TrueConf Server 5.3.9、5.4.9 或 5.5.5（2026-06-18 發布） |
+| [CVE-2026-8037](../entries/2026/000000/CVE-2026-8037) 🔥 📄 | Progress Kemp LoadMaster | 3.1 9.6 (Progress Software CNA（CVE 記錄）) | 口徑並列：Progress 通告稱 Kemp LoadMaster GA v7.2.63.1 及更早、LTSF v7.2.54.17 及更早、ECS Connection Manager 與 ObjectScale Connection Manager v7.2.63.1 及更早受影響；CVE 記錄 CNA 則列 LoadMaster V7.2.60.0 至低於 V7.2.63.2 與 V7.2.54.12 至低於 V7.2.54.18，並另列 MOVEit WAF V7.2.60.0 至低於 V7.2.63.2（通告修復表未列 MOVEit WAF）。 | LoadMaster GA v7.2.63.2、LoadMaster LTSF v7.2.54.18、ECS Connection Manager v7.2.63.2、ObjectScale Connection Manager v7.2.63.2（依 Progress 通告修復表）；MOVEit WAF 依 CVE 記錄門檻為 V7.2.63.2。 |
+| [CVE-2026-20349](../entries/2026/020000/CVE-2026-20349) 🔥 📄 | Cisco Secure Firewall ASA and FTD | 3.1 8.6 (Cisco CNA（CVE 記錄）) | 依 Cisco CNA 記錄：啟用 Remote Access SSL VPN 服務的 ASA 軟體（9.16 至 9.24 多個版本，逐版清單見 CVE 記錄）與 FTD 軟體（7.0 至 10.0 多個版本）受影響；缺陷編號 CSCwv96220。通告修復表另涵蓋 Secure FMC 與 FTD 同列，CVE 記錄 affected 僅列 ASA 與 FTD，口徑並列註明。 | 依 Cisco 通告 First Fixed Release 表：ASA 9.16 及更早為 9.16.4.103、9.18 為 9.18.4.94、9.20 為 9.20.4.49、9.22 為 9.22.3.26、9.23 為 9.23.1.47、9.24 為 9.24.1.26；FTD／FMC 7.0 及更早為 7.0.10、7.2 為 7.2.12、7.4 為 7.4.8、7.6 為 7.6.6、7.7 為 7.7.13、10.0 為 10.0.2、10.1 為 10.1.0。通告註明先前提供的 hot fix 已由上述 hardening 版本取代。 |

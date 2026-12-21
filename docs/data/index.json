@@ -1,43 +1,43 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T13:50:56Z",
+  "generated": "2026-12-21T14:50:41Z",
   "kev_catalog_version": "2026.12.18",
   "base_url": "https://coff0xc.github.io/cofflab/data/",
   "slices": {
     "catalog.slim.json": {
       "url": "https://coff0xc.github.io/cofflab/data/catalog.slim.json",
-      "entries": 2491,
-      "bytes": 725678
+      "entries": 2519,
+      "bytes": 734432
     },
     "kev.json": {
       "url": "https://coff0xc.github.io/cofflab/data/kev.json",
-      "entries": 250,
-      "bytes": 456713
+      "entries": 258,
+      "bytes": 475056
     },
     "wild.json": {
       "url": "https://coff0xc.github.io/cofflab/data/wild.json",
-      "entries": 207,
-      "bytes": 360542
+      "entries": 215,
+      "bytes": 378885
     },
     "category-web.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-web.json",
-      "entries": 678,
-      "bytes": 189521
+      "entries": 680,
+      "bytes": 190084
     },
     "category-ai.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-ai.json",
-      "entries": 187,
-      "bytes": 51669
+      "entries": 188,
+      "bytes": 51931
     },
     "category-net.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-net.json",
-      "entries": 611,
-      "bytes": 173300
+      "entries": 613,
+      "bytes": 173877
     },
     "category-runtime.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-runtime.json",
-      "entries": 736,
-      "bytes": 233641
+      "entries": 756,
+      "bytes": 240093
     },
     "category-db.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-db.json",
@@ -46,12 +46,12 @@
     },
     "category-os.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-os.json",
-      "entries": 216,
-      "bytes": 60646
+      "entries": 219,
+      "bytes": 61546
     },
     "stats.json": {
       "url": "https://coff0xc.github.io/cofflab/data/stats.json",
-      "entries": 2491,
+      "entries": 2519,
       "bytes": 437
     },
     "badge-entries.json": {
