@@ -1,8 +1,8 @@
-# OS / System / DevOps (224)
+# OS / System / DevOps (226)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (224)
+### OS / System / DevOps (226)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -230,3 +230,5 @@
 | [CVE-2022-0492](../entries/2022/000000/CVE-2022-0492) 🔥 📄 | Linux Kernel（cgroup v1 release_agent） | 3.1 7.8 (NVD Primary（nvd@nist.gov）；CISA-ADP Vulnrichment 與 NVD Secondary 同值，CNA（redhat）未給 CVSS); 2.0 6.9 (NVD Primary（nvd@nist.gov）CVSS v2 評分，口徑並列) | Linux kernel 5.17 rc3 以前含修補提交之前的版本（CVE 記錄 affected 欄位僅列 kernel 5.17 rc3 為 affected；修補提交 Fixes 標註源自 v2.6.24 的 cgroup 提交、Cc stable # v2.6.24+，即長期存在於 cgroup v1 release_agent 路徑；實際受影響發行版以各廠商通告為準，如 Debian DSA-5095／DSA-5096） | 套用上游修補提交 24f6008564183aa120d07c03d9289519c2fe02af（cgroup-v1: Require capabilities to set release_agent，要求設定 release_agent 者須在 init user namespace 且具 CAP_SYS_ADMIN，否則回 -EPERM；作者 2022-01-20、提交 2022-02-01），或升級至含此提交的發行版核心 |
 | [CVE-2025-48595](../entries/2025/040000/CVE-2025-48595) 🔥 📄 | Google Android Framework | 3.1 8.4 (CISA-ADP Vulnrichment（CVE 記錄 ADP 容器 cvssV3_1）；NVD Secondary 與 GHSA-2mvq-m5m5-v7m7 同值，CNA（google_android）未給 CVSS、NVD 無 Primary 評分) | Android 14、15、16、16-qpr2（CVE 記錄 affected 欄位列此四版、defaultStatus=unaffected；Android 安全公告 2026-06-01 表列 Framework 區本條 Updated AOSP versions 同為 14, 15, 16, 16-qpr2，參考編號 A-430889718） | 升級至安全修補層級 2026-06-05 或以上（Android 安全公告明寫 2026-06-05 或之後的修補層級處理本公告全部問題；公告 2026-06-01 發佈、2026-10-12 更新，AOSP 原始碼修補於公告後 48 小時內釋出） |
 | [CVE-2026-8398](../entries/2026/000000/CVE-2026-8398) 🔥 🦠 📄 | AVB Disc Soft (Disc Soft Limited) DAEMON Tools Lite (Windows) | 3.1 9.8 (CNA (Kaspersky)；GHSA 同值); 4.0 9.3 (CNA (Kaspersky)；GHSA cvss_severities.cvss_v4 同分) | 供應鏈攻擊入侵官方安裝包：DAEMON Tools Lite Windows 版 12.5.0.2421 至 12.5.0.2434（CNA 描述口徑；CNA affected 欄位寫 12.5.0.2421 起、lessThan 12.6.0.*），約 2026-04-08 至 2026-05-05 經官方網站 daemon-tools.cc 散佈；攻擊者未授權存取廠商建置或散佈基礎設施，竄改 DTHelper.exe、DiscSoftBusServiceLite.exe、DTShellHlp.exe 三個二進位檔，並以合法 AVB Disc Soft 程式碼簽章憑證簽署。廠商部落格口徑並列：受影響版為 12.5.1（free），付費版 DAEMON Tools Lite、Ultra、Pro 不受影響 | 官方處置：移除受影響安裝包與 12.5.1 版支援，2026-05-05 釋出不含受疑竄改檔案的 12.6 版（部落格現行版 12.6.0.2445）；CNA solutions 原文建議解除安裝、更新防毒資料庫後全系統掃描，再自官方網站安裝 12.6 或更新版 |
+| [CVE-2008-4250](../entries/2008/000000/CVE-2008-4250) 🔥 📄 | Microsoft Windows | 3.1 9.8 (CISA-ADP；GHSA 同值); 2.0 10.0 (NVD) | Microsoft Windows 2000 SP4、XP SP2／SP3、Server 2003 SP1／SP2、Vista Gold／SP1、Server 2008 與 7 Pre-Beta 的 Server 服務（CVE 記錄原文；CNA affected 欄位為 n/a） | 套用 Microsoft Security Bulletin MS08-067 更新 |
+| [CVE-2009-1537](../entries/2009/000000/CVE-2009-1537) 🔥 📄 | Microsoft DirectX | 3.1 8.8 (CISA-ADP；GHSA 同值); 2.0 9.3 (NVD) | Microsoft DirectX 7.0 至 9.0c 的 DirectShow QuickTime Movie Parser Filter（quartz.dll），於 Windows 2000 SP4、Windows XP SP2／SP3 與 Windows Server 2003 SP2（CVE 記錄原文；CNA affected 欄位為 n/a） | 套用 Microsoft Security Bulletin MS09-028 更新（廠商公告 971778 後續修復） |

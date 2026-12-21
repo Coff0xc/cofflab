@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T20:45:20Z",
+  "generated": "2026-12-21T21:49:10Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2615,
+  "entries": 2629,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
-    "kev_disclosed_to_added_n": 306,
-    "kev_population": 306,
+    "kev_disclosed_to_added_n": 314,
+    "kev_population": 314,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 263,
-    "wild_missing_dates": 98
+    "wild_population": 271,
+    "wild_missing_dates": 106
   },
   "items": [
     {
@@ -45436,6 +45436,74 @@
         {
           "id": "litespeed-advisory",
           "upstream": "https://blog.litespeedtech.com/2026/05/21/security-update-for-litespeed-cpanel-plugin/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-42897",
+      "product": {
+        "en": "Microsoft Exchange Server",
+        "zh-TW": "Microsoft Exchange Server"
+      },
+      "score": "3.1 8.1 (CNA (Microsoft)；GHSA 同值，CNA vectorString 另含 E:F/RL:O/RC:C 時間指標); 3.1 6.1 (NVD（與 CNA 口徑不同，兩口徑並列）)",
+      "affected": "Microsoft Exchange Server 2016 CU23（低於 15.01.2507.069）、2019 CU14（低於 15.02.1544.041）、2019 CU15（低於 15.02.1748.046）與 Subscription Edition RTM（低於 15.02.2562.043）（CNA affected 欄位）",
+      "fixed": "升級至 Exchange Server 2016 CU23 build 15.01.2507.069、2019 CU14 build 15.02.1544.041、2019 CU15 build 15.02.1748.046 或 Subscription Edition RTM build 15.02.2562.043 或以上（依部署分支，CNA lessThan 欄位）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+          "source": "CNA (Microsoft)；GHSA 同值，CNA vectorString 另含 E:F/RL:O/RC:C 時間指標"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "NVD（與 CNA 口徑不同，兩口徑並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-42897",
+      "mitigation": {
+        "patch": "依部署分支升級至修復 build（見 fixed 欄，MSRC 通告）",
+        "workaround": "未升級前啟用 Exchange Emergency Mitigation Service（EOMT）並確認緩解規則已套用（KEV notes 引廠商 EOMT 文件）；atiilla 倉描述稱 Health Checker 可能漏報 EOMT 緩解，須人工核對規則是否生效（防禦面建議，非廠商原文）",
+        "detection": "廠商通告未公佈 IOC 或偵測指引；盤點 Exchange build 是否低於修復版，並稽核 Outlook on the web 異常腳本注入跡象（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-14",
+        "kev_added": "2026-05-15",
+        "kev_due": "2026-05-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-42897",
           "license": "unknown"
         }
       ]
@@ -99764,6 +99832,130 @@
       ]
     },
     {
+      "id": "CVE-2026-41091",
+      "product": {
+        "en": "Microsoft Malware Protection Engine",
+        "zh-TW": "Microsoft Malware Protection Engine"
+      },
+      "score": "3.1 7.8 (CNA (Microsoft)；GHSA 同值，CNA vectorString 另含 E:U/RL:O/RC:C 時間指標)",
+      "affected": "Microsoft Malware Protection Engine 1.1.0.0 起、版本低於 1.1.26040.8（CNA affected 欄位）",
+      "fixed": "升級 Microsoft Malware Protection Engine 至 1.1.26040.8 或以上（CNA lessThan 欄位）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CNA (Microsoft)；GHSA 同值，CNA vectorString 另含 E:U/RL:O/RC:C 時間指標"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-41091",
+      "mitigation": {
+        "patch": "升級 Microsoft Malware Protection Engine 至 1.1.26040.8 或以上（MSRC 通告）",
+        "workaround": "廠商通告未公佈專屬 workaround；未升級前限制低權限本機帳號登入並監控 NTFS junction 與 Cloud Files 異常建立（防禦面建議，非廠商原文）",
+        "detection": "廠商通告未公佈 IOC 或偵測指引；盤點 Defender 引擎版本是否低於 1.1.26040.8，並稽核 System32 非預期檔案寫入與 SYSTEM 權限程序異常（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-20",
+        "kev_added": "2026-05-20",
+        "kev_due": "2026-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-41091",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-45498",
+      "product": {
+        "en": "Microsoft Defender Antimalware Platform",
+        "zh-TW": "Microsoft Defender Antimalware Platform"
+      },
+      "score": "3.1 4.0 (CNA (Microsoft)；GHSA 與 NVD 同值，CNA vectorString 另含 E:F/RL:O/RC:C 時間指標)",
+      "affected": "Microsoft Defender Antimalware Platform 4.0.0.0 起、版本低於 4.18.26040.7（CNA affected 欄位）",
+      "fixed": "升級 Microsoft Defender Antimalware Platform 至 4.18.26040.7 或以上（CNA lessThan 欄位）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 4.0,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+          "source": "CNA (Microsoft)；GHSA 與 NVD 同值，CNA vectorString 另含 E:F/RL:O/RC:C 時間指標"
+        }
+      ],
+      "cwe": [
+        "CWE-400"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "dos"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-45498",
+      "mitigation": {
+        "patch": "升級 Microsoft Defender Antimalware Platform 至 4.18.26040.7 或以上（MSRC 通告）",
+        "workaround": "廠商通告未公佈專屬 workaround；未升級前限制不受信任本機使用者登入受影響主機（防禦面建議，非廠商原文）",
+        "detection": "廠商通告未公佈 IOC 或偵測指引；盤點 Defender 平臺版本是否低於 4.18.26040.7，並監控 Defender 服務異常資源消耗與停止（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-20",
+        "kev_added": "2026-05-20",
+        "kev_due": "2026-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-45498",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -144193,6 +144385,516 @@
       ]
     },
     {
+      "id": "CVE-2009-3459",
+      "product": {
+        "en": "Adobe Acrobat and Reader",
+        "zh-TW": "Adobe Acrobat and Reader"
+      },
+      "score": "3.1 8.8 (CISA-ADP；GHSA 同值); 2.0 9.3 (NVD)",
+      "affected": "Adobe Reader 與 Acrobat 7.x（7.1.4 之前）、8.x（8.1.7 之前）與 9.x（9.2 之前）（CVE 記錄原文；CNA affected 欄位為 n/a）",
+      "fixed": "升級至 Adobe Reader／Acrobat 7.1.4、8.1.7 或 9.2（依分支，APSB09-15）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP；GHSA 同值"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-119",
+        "CWE-122"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2009/000000/CVE-2009-3459",
+      "mitigation": {
+        "patch": "升級至 Adobe Reader／Acrobat 7.1.4、8.1.7 或 9.2（依分支，APSB09-15）；受影響分支已終止支援，應改用受支援版本",
+        "workaround": "廠商通告未公佈專屬 workaround；不要開啟不受信任來源的 PDF 並移除已終止支援的 Reader／Acrobat（防禦面建議，非廠商原文）",
+        "detection": "廠商通告未公佈 IOC；盤點 Reader／Acrobat 版本是否為受影響分支（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2009-10-13",
+        "kev_added": "2026-05-20",
+        "kev_due": "2026-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "adobe-advisory",
+          "upstream": "https://web.archive.org/web/20120324170253/http://www.adobe.com/support/security/bulletins/apsb09-15.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2010-0249",
+      "product": {
+        "en": "Microsoft Internet Explorer",
+        "zh-TW": "Microsoft Internet Explorer"
+      },
+      "score": "3.1 8.8 (NVD；CISA-ADP 與 GHSA 同值); 2.0 9.3 (NVD)",
+      "affected": "Microsoft Internet Explorer 6、6 SP1、7 與 8，於 Windows 2000 SP4、Windows XP SP2／SP3、Windows Server 2003 SP2、Windows Vista Gold／SP1／SP2、Windows Server 2008 Gold／SP2／R2 與 Windows 7（CVE 記錄原文；CNA affected 欄位為 n/a）",
+      "fixed": "套用 Microsoft Security Bulletin MS10-002 累積更新（廠商公告 979352 後續修復）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD；CISA-ADP 與 GHSA 同值"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2010/000000/CVE-2010-0249",
+      "mitigation": {
+        "patch": "套用 MS10-002 累積更新；產品已終止支援，KEV 註明受影響產品可能已 EoL／EoS、應停止使用",
+        "workaround": "廠商公告 979352 的緩解措施未於本輪材料逐項核得；停用已終止支援的 IE 並以受支援瀏覽器取代（防禦面建議，非廠商原文）",
+        "detection": "廠商通告未公佈 IOC；盤點是否仍有 IE 6／7／8 環境並下線（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2010-01-14",
+        "kev_added": "2026-05-20",
+        "kev_due": "2026-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/SecurityAdvisories/2010/979352",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2010-0806",
+      "product": {
+        "en": "Microsoft Internet Explorer",
+        "zh-TW": "Microsoft Internet Explorer"
+      },
+      "score": "3.1 8.8 (CISA-ADP；GHSA 同值); 2.0 9.3 (NVD)",
+      "affected": "Microsoft Internet Explorer 6、6 SP1 與 7 的 Peer Objects 元件（iepeers.dll）（CVE 記錄原文；CNA affected 欄位為 n/a）",
+      "fixed": "套用 Microsoft Security Bulletin MS10-018 累積更新（廠商公告 981374 後續修復）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP；GHSA 同值"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-416",
+        "CWE-399"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2010/000000/CVE-2010-0806",
+      "mitigation": {
+        "patch": "套用 MS10-018 累積更新；產品已終止支援，KEV 註明受影響產品可能已 EoL／EoS、應停止使用",
+        "workaround": "廠商公告 981374 的緩解措施未於本輪材料逐項核得；停用已終止支援的 IE 並以受支援瀏覽器取代（防禦面建議，非廠商原文）",
+        "detection": "廠商通告未公佈 IOC；盤點是否仍有 IE 6／7 環境並下線（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2010-03-09",
+        "kev_added": "2026-05-20",
+        "kev_due": "2026-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-018",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-54wp-5wq9-rq8c",
+      "product": {
+        "en": "@skyzhee-baileys/baileys (>= 0)",
+        "zh-TW": "@skyzhee-baileys/baileys (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "@skyzhee-baileys/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-54wp-5wq9-rq8c",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40skyzhee-baileys/baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-54wp-5wq9-rq8c",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-jcm4-2hvq-f4jp",
+      "product": {
+        "en": "@xzips/baileys (>= 0)",
+        "zh-TW": "@xzips/baileys (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "@xzips/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-jcm4-2hvq-f4jp",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40xzips/baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-jcm4-2hvq-f4jp",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-q5f3-vfcp-3jc7",
+      "product": {
+        "en": "supunfernando-vip-baileys (>= 0)",
+        "zh-TW": "supunfernando-vip-baileys (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "supunfernando-vip-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-q5f3-vfcp-3jc7",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/supunfernando-vip-baileys"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-q5f3-vfcp-3jc7",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-r4g6-497c-3gvr",
+      "product": {
+        "en": "tg-hosting-utils (PyPI)",
+        "zh-TW": "tg-hosting-utils (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tg-hosting-utils = 0.1.5、tg-hosting-utils = 0.1.7",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-r4g6-497c-3gvr",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-hosting-utils@0.1.5",
+        "pkg:pypi/tg-hosting-utils@0.1.7"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-r4g6-497c-3gvr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-vg6f-4w53-vjq6",
+      "product": {
+        "en": "@xzips/baileyz (>= 0)",
+        "zh-TW": "@xzips/baileyz (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "@xzips/baileyz >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-vg6f-4w53-vjq6",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40xzips/baileyz"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-vg6f-4w53-vjq6",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-xmrh-94gc-c422",
+      "product": {
+        "en": "supun-ai (>= 0)",
+        "zh-TW": "supun-ai (>= 0)"
+      },
+      "score": "unknown",
+      "affected": "supun-ai >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-xmrh-94gc-c422",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/supun-ai"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-xmrh-94gc-c422",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -162726,6 +163428,142 @@
         {
           "id": "daemon-tools-advisory",
           "upstream": "https://blog.daemon-tools.cc/post/security-incident",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2008-4250",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 9.8 (CISA-ADP；GHSA 同值); 2.0 10.0 (NVD)",
+      "affected": "Microsoft Windows 2000 SP4、XP SP2／SP3、Server 2003 SP1／SP2、Vista Gold／SP1、Server 2008 與 7 Pre-Beta 的 Server 服務（CVE 記錄原文；CNA affected 欄位為 n/a）",
+      "fixed": "套用 Microsoft Security Bulletin MS08-067 更新",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP；GHSA 同值"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2008/000000/CVE-2008-4250",
+      "mitigation": {
+        "patch": "套用 MS08-067 更新；受影響作業系統已終止支援，應停止使用",
+        "workaround": "廠商通告未公佈專屬 workaround；封鎖對外 SMB／RPC 連接埠並隔離已終止支援的 Windows 主機（防禦面建議，非廠商原文）",
+        "detection": "廠商通告未公佈 IOC；盤點是否仍有未套用 MS08-067 的舊版 Windows 並下線（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2008-10-23",
+        "kev_added": "2026-05-20",
+        "kev_due": "2026-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-067",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2009-1537",
+      "product": {
+        "en": "Microsoft DirectX",
+        "zh-TW": "Microsoft DirectX"
+      },
+      "score": "3.1 8.8 (CISA-ADP；GHSA 同值); 2.0 9.3 (NVD)",
+      "affected": "Microsoft DirectX 7.0 至 9.0c 的 DirectShow QuickTime Movie Parser Filter（quartz.dll），於 Windows 2000 SP4、Windows XP SP2／SP3 與 Windows Server 2003 SP2（CVE 記錄原文；CNA affected 欄位為 n/a）",
+      "fixed": "套用 Microsoft Security Bulletin MS09-028 更新（廠商公告 971778 後續修復）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP；GHSA 同值"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-158"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2009/000000/CVE-2009-1537",
+      "mitigation": {
+        "patch": "套用 MS09-028 更新；受影響作業系統已終止支援，應停止使用",
+        "workaround": "廠商公告 971778 的緩解措施未於本輪材料逐項核得；不要以舊版 DirectShow 開啟不受信任的 QuickTime 媒體檔（防禦面建議，非廠商原文）",
+        "detection": "廠商通告未公佈 IOC；盤點是否仍有 Windows 2000／XP／Server 2003 環境並下線（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2009-05-28",
+        "kev_added": "2026-05-20",
+        "kev_due": "2026-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-028",
           "license": "unknown"
         }
       ]

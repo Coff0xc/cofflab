@@ -1,8 +1,8 @@
-# 網路與安全（640）
+# 網路與安全（642）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (640)
+### 網路與安全 (642)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -646,3 +646,5 @@
 | [CVE-2026-155957](../entries/2026/150000/CVE-2026-155957) 📄 | ZTNET (ztnet) | 3.1 8.5 (GitHub Security Advisories (security-advisories@github.com)) | <= 0.8.5（倉庫級通告）；CNA 記錄寫 < 0.8.6 | 0.8.6 |
 | [CVE-2026-0257](../entries/2026/000000/CVE-2026-0257) 🔥 📄 | Palo Alto Networks PAN-OS GlobalProtect Portal/Gateway (Prisma Access included) | 4.0 7.8 (CNA (Palo Alto Networks)，baseSeverity HIGH，exploitMaturity ATTACKED); 3.1 9.1 (GHSA-jqxw-84hx-6qj5（與 CNA 4.0 口徑衝突，並列不選邊）); 4.0 4.7 (GHSA cvss_severities.cvss_v4（E:U／U:Amber，與 CNA E:A／U:Red 衝突，GHSA severity 亦因此標 medium，與 3.1 的 9.1 並列）) | PAN-OS 12.1.0 起低於 12.1.7／12.1.4-h6、11.2.0 起低於 11.2.12／11.2.10-h7／11.2.7-h14／11.2.4-h17、11.1.0 起低於 11.1.15／11.1.13-h5／11.1.10-h25／11.1.7-h6／11.1.6-h32／11.1.4-h33、10.2.0 起低於 10.2.18-h6／10.2.16-h7／10.2.13-h21／10.2.10-h36／10.2.7-h34；Prisma Access 10.2.0 起低於 10.2.10-h36、11.2.0 起低於 11.2.7-h13。利用前提（廠商 configurations 原文口徑）：防火牆已設定 GlobalProtect portal 或 gateway、啟用 authentication override cookies，且存在特定憑證設定。Panorama 與 Cloud NGFW 不受影響（CNA 描述與 affected 欄位一致） | 依版本線升級至首個修復版或以上：PAN-OS 12.1.7（或 12.1.4-h6）、11.2.12（或 11.2.10-h7／11.2.7-h14／11.2.4-h17）、11.1.15（或 11.1.13-h5／11.1.10-h25／11.1.7-h6／11.1.6-h32／11.1.4-h33）、10.2.18／10.2.18-h6（或 10.2.16-h7／10.2.13-h21／10.2.10-h36／10.2.7-h34）；Prisma Access 10.2.10-h36、11.2.7-h13；更舊不受支援版本升級至受支援修復版（廠商通告 Suggested Solution 表） |
 | [CVE-2026-34926](../entries/2026/030000/CVE-2026-34926) 🔥 📄 | TrendAI Apex One (On-Premise) | 3.1 6.7 (CNA (Trend Micro)；GHSA 與廠商通告同值。註：CNA metrics 欄位值（PR=LOW、S=UNCHANGED、C/I/A=HIGH、baseSeverity=MEDIUM）與 vectorString 不一致，以 vectorString 與分數為準並列註記) | Apex One 2019 (14.0) 地端版 Server 與 Agent build 低於 14.0.0.17079；CNA affected 欄位另列 Apex One as a Service SaaS Agent build 低於 14.0.20731，惟廠商通告明載本漏洞僅地端版可利用（口徑並列）；前提為攻擊者須能存取 Apex One Server 且已以其他方式取得伺服器管理員憑證 | 地端版：既有 SP1 使用者裝 SP1 CP Build 18012，新安裝用 SP1 Build 17079，Agent 至少 14.0.0.17079（廠商註明原 CP 17079 因無關問題下架改以 CP 18012 取代，已裝 17079 者已受保護）；SaaS／Vision One SEP：Security Agent build 14.0.20731 |
+| [CVE-2026-41091](../entries/2026/040000/CVE-2026-41091) 🔥 📄 | Microsoft Malware Protection Engine | 3.1 7.8 (CNA (Microsoft)；GHSA 同值，CNA vectorString 另含 E:U/RL:O/RC:C 時間指標) | Microsoft Malware Protection Engine 1.1.0.0 起、版本低於 1.1.26040.8（CNA affected 欄位） | 升級 Microsoft Malware Protection Engine 至 1.1.26040.8 或以上（CNA lessThan 欄位） |
+| [CVE-2026-45498](../entries/2026/040000/CVE-2026-45498) 🔥 📄 | Microsoft Defender Antimalware Platform | 3.1 4.0 (CNA (Microsoft)；GHSA 與 NVD 同值，CNA vectorString 另含 E:F/RL:O/RC:C 時間指標) | Microsoft Defender Antimalware Platform 4.0.0.0 起、版本低於 4.18.26040.7（CNA affected 欄位） | 升級 Microsoft Defender Antimalware Platform 至 4.18.26040.7 或以上（CNA lessThan 欄位） |

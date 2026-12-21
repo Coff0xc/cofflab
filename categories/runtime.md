@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (791)
+# Runtime / Framework / Browser (800)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (791)
+### Runtime / Framework / Browser (800)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -797,3 +797,12 @@
 | [CVE-2026-11645](../entries/2026/010000/CVE-2026-11645) 🔥 📄 | Google Chromium V8（Google Chrome） | 3.1 8.8 (CISA-ADP；GHSA 同值；CNA (Chrome) 未給 CVSS，僅標 Chromium security severity: High) | Google Chrome 149.0.7827.103 之前版本（CNA affected 與描述口徑）；KEV 原文另稱可影響使用 Chromium 的多款瀏覽器，包括但不限於 Google Chrome、Microsoft Edge、Opera | 升級至 Chrome Stable 149.0.7827.103（Windows／Mac）或 149.0.7827.102（Linux）或以上（廠商 2026-06-08 Stable Channel Update 原文；與 CNA「149.0.7827.103 之前受影響」的單一門檻口徑並列，Linux 版號差異依廠商原文） |
 | [CVE-2026-45321](../entries/2026/040000/CVE-2026-45321) 🔥 🦠 📄 | TanStack @tanstack/* npm packages (42 packages, TanStack Router ecosystem) | 3.1 9.6 (CNA (GitHub_M)；GHSA 同值，無 4.0 口徑（GHSA cvss_v4 score 0.0 為空值）) | 2026-05-11 約 19:20–19:26 UTC，42 個 @tanstack/* npm 套件共 84 個惡意版被發布至 npm registry（每套件恰兩個惡意版、相隔數分鐘），如 @tanstack/react-router 1.169.5／1.169.8、@tanstack/router-core 1.169.5／1.169.8、@tanstack/zod-adapter 1.166.12／1.166.15，全表見 GHSA 受影響產品表（84 項）。發布經 TanStack/router 合法 GitHub Actions OIDC trusted-publisher 綁定認證，攻擊鏈為 pull_request_target Pwn Request 設定錯誤、跨 fork 信任邊界的 Actions cache poisoning 與 runner 程序記憶體擷取 OIDC token；安裝受影響版即於 install 時執行約 2.3 MB 混淆載荷 router_init.js，收割雲端、GitHub、npm、SSH 等憑證並自我傳播 | 官方處置：受影響版於 npm 標記 SECURITY 棄用通知、政策允許者下架，npm 安全團隊協助伺服器端拉下無法下架的 tarball；依 GHSA 受影響產品表逐套件升級至 first_patched_version（如 @tanstack/react-router 1.169.9 起、@tanstack/arktype-adapter 1.166.16 起）並以乾淨 lockfile 重裝。GHSA 原文口徑為乾淨後續版陸續準備中 |
 | [CVE-2026-48027](../entries/2026/040000/CVE-2026-48027) 🔥 🦠 📄 | Nrwl (Nx) Nx Console (VS Code extension) | 4.0 9.3 (CNA (GitHub_M)；無 3.1 口徑，倉庫級 GHSA severity critical) | Nx Console 18.95.0 單一惡意版（CNA affected 寫 = 18.95.0）：2026-05-18 12:30 UTC 發布至 Visual Studio Marketplace、12:48 UTC 下架，Open VSX 12:33 至 13:09 UTC（廠商 postmortem 原文口徑，曝光窗 12:30–13:09 UTC；CNA 描述寫 19 May 2026 發布、Marketplace 約 18 分鐘，與 postmortem 日期口徑衝突並列）。VS Code 及其分支（如 Cursor）皆受影響；Nx CLI（nx npm 套件）、官方 @nx/* 外掛與 Nx Cloud 不受影響。根源為上游 TanStack 供應鏈入侵（CVE-2026-45321）竊得貢獻者 GitHub CLI OAuth token 後冒名發布 | 官方處置：惡意版已自 Visual Studio Marketplace 與 Open VSX 下架，18.100.0 起為乾淨版（postmortem 現行版 18.100.5），升級至 18.100.0 或以上；發布管線已加雙人核准等硬化措施 |
+| [CVE-2009-3459](../entries/2009/000000/CVE-2009-3459) 🔥 📄 | Adobe Acrobat and Reader | 3.1 8.8 (CISA-ADP；GHSA 同值); 2.0 9.3 (NVD) | Adobe Reader 與 Acrobat 7.x（7.1.4 之前）、8.x（8.1.7 之前）與 9.x（9.2 之前）（CVE 記錄原文；CNA affected 欄位為 n/a） | 升級至 Adobe Reader／Acrobat 7.1.4、8.1.7 或 9.2（依分支，APSB09-15） |
+| [CVE-2010-0249](../entries/2010/000000/CVE-2010-0249) 🔥 📄 | Microsoft Internet Explorer | 3.1 8.8 (NVD；CISA-ADP 與 GHSA 同值); 2.0 9.3 (NVD) | Microsoft Internet Explorer 6、6 SP1、7 與 8，於 Windows 2000 SP4、Windows XP SP2／SP3、Windows Server 2003 SP2、Windows Vista Gold／SP1／SP2、Windows Server 2008 Gold／SP2／R2 與 Windows 7（CVE 記錄原文；CNA affected 欄位為 n/a） | 套用 Microsoft Security Bulletin MS10-002 累積更新（廠商公告 979352 後續修復） |
+| [CVE-2010-0806](../entries/2010/000000/CVE-2010-0806) 🔥 📄 | Microsoft Internet Explorer | 3.1 8.8 (CISA-ADP；GHSA 同值); 2.0 9.3 (NVD) | Microsoft Internet Explorer 6、6 SP1 與 7 的 Peer Objects 元件（iepeers.dll）（CVE 記錄原文；CNA affected 欄位為 n/a） | 套用 Microsoft Security Bulletin MS10-018 累積更新（廠商公告 981374 後續修復） |
+| [GHSA-54wp-5wq9-rq8c](../entries/ghsa/GHSA-54wp-5wq9-rq8c) 🦠 📄 | @skyzhee-baileys/baileys (>= 0) | unknown | @skyzhee-baileys/baileys >= 0 | 無修復版 |
+| [GHSA-jcm4-2hvq-f4jp](../entries/ghsa/GHSA-jcm4-2hvq-f4jp) 🦠 📄 | @xzips/baileys (>= 0) | unknown | @xzips/baileys >= 0 | 無修復版 |
+| [GHSA-q5f3-vfcp-3jc7](../entries/ghsa/GHSA-q5f3-vfcp-3jc7) 🦠 📄 | supunfernando-vip-baileys (>= 0) | unknown | supunfernando-vip-baileys >= 0 | 無修復版 |
+| [GHSA-r4g6-497c-3gvr](../entries/ghsa/GHSA-r4g6-497c-3gvr) 🦠 📄 | tg-hosting-utils (PyPI) | unknown | tg-hosting-utils = 0.1.5、tg-hosting-utils = 0.1.7 | 無修復版 |
+| [GHSA-vg6f-4w53-vjq6](../entries/ghsa/GHSA-vg6f-4w53-vjq6) 🦠 📄 | @xzips/baileyz (>= 0) | unknown | @xzips/baileyz >= 0 | 無修復版 |
+| [GHSA-xmrh-94gc-c422](../entries/ghsa/GHSA-xmrh-94gc-c422) 🦠 📄 | supun-ai (>= 0) | unknown | supun-ai >= 0 | 無修復版 |
