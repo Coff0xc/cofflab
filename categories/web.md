@@ -1,8 +1,8 @@
-# Web / CMS (690)
+# Web / CMS (695)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (690)
+### Web / CMS (695)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -696,3 +696,8 @@
 | [CVE-2026-156533](../entries/2026/150000/CVE-2026-156533) 📄 | fastapi-guard | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）) | fastapi-guard >= 8.1.0, <= 8.1.1 | 8.1.2 |
 | [CVE-2026-156535](../entries/2026/150000/CVE-2026-156535) 📄 | OpenPanel | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）) | OpenPanel < 3.0.0 | 3.0.0 |
 | [CVE-2026-156555](../entries/2026/150000/CVE-2026-156555) 📄 | WGDashboard | 4.0 9.2 (VulnCheck CNA（CVE 記錄）); 3.1 8.1 (VulnCheck CNA（CVE 記錄）) | WGDashboard <= 4.3.4 | 4.3.5 |
+| [CVE-2026-12569](../entries/2026/010000/CVE-2026-12569) 🔥 📄 | PTC Windchill PDMLink / FlexPLM | 4.0 9.3 (CNA (PTC)；NVD Secondary 同值); 3.1 9.8 (NVD Primary；GHSA 同值，與 CNA 4.0 口徑並列不選邊) | 口徑並列：CNA affected 欄位列 Windchill PDMLink 11.0 M030 及以前（lessThanOrEqual）、11.1 M020、11.2.1.0、12.0.2.0、12.1.2.0、13.0.2.0、13.1.0.0、13.1.1.0、13.1.2.0、13.1.3.0，FlexPLM 11.0 M030 及以前、11.1 M020、11.2.1.0、12.0.0.0、12.0.2.0、12.1.2.0、12.1.3.0、13.0.2.0、13.0.3.0；CNA 描述另寫影響 11.0 M030 之前的版本，與 affected 欄位含 11.0 M030 本身口徑不同，並列不選邊；通告另註明適用所有 CPS 版本 | 依 eSupport 文章 CS473270 套用對應版本安全補丁（該文須登入，公開頁未載明新修復版本號）；PTC Trust Center 2026-07-14 載明補丁涵蓋 SUP 13.1.3、13.1.2 與 CPSXB 獨立補丁 13.1.1、13.0.2、12.1.2、12.0.2、11.2.1、11.1 M020、11.0 M030；PTC 代管實例由 PTC 代為修復 |
+| [CVE-2026-48908](../entries/2026/040000/CVE-2026-48908) 🔥 📄 | JoomShaper SP Page Builder extension for Joomla | 4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值) | SP Page Builder 1.0.0 至 6.6.1（CNA affected 欄位；發現者文章寫至 6.6.1 為止所有版本） | 升級至 SP Page Builder 6.6.2 或以上（Joomla 擴充目錄 changelog 寫 Fixed security for upload endpoints；查不到廠商公佈 6.6.2 的確切發佈日期，發現者文章註明 6.6.2 其後已非應停留版本） |
+| [CVE-2026-48939](../entries/2026/040000/CVE-2026-48939) 🔥 📄 | iCagenda extension for Joomla | 4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值) | 口徑並列：CNA affected 欄位寫 iCagenda 3.2.1-4.0.7；發現者 mySites.guru 文章寫 3.x 線 3.2.1 至 3.9.14 與 4.x 至 4.0.7，並引述 JoomliC 指上傳轉 shell 僅 Joomla 6 觸發 | 升級至 iCagenda 4.0.8（2026-06-15 安全發佈）或舊線 3.9.15（2026-06-16 安全發佈）；發現者 2026-10-27 更新註明此二版其後又有其他安全發佈（4.0.17／3.9.17 修另批漏洞），應以 icagenda.com 現行版為準 |
+| [CVE-2026-56290](../entries/2026/050000/CVE-2026-56290) 🔥 📄 | Joomlack (JoomlaCK) Page Builder CK extension for Joomla | 4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值) | 口徑並列：CNA 標題寫 Page Builder CK < 3.6.0，affected 欄位版本寫 1.0-3.6.0（含 3.6.0，與標題口徑衝突）；發現者 mySites.guru 文章寫至 3.5.10 為止的版本受影響、3.6.0 為修復版；並列不選邊 | 升級至 Page Builder CK 3.6.0 或以上（開發者 Cedric Keiflin 於 2026-06-27 發佈，changelog 僅寫 IMPORTANT : Fix security issue） |
+| [CVE-2026-154650](../entries/2026/150000/CVE-2026-154650) 📄 | JoomCCK | 4.0 8.7 (security@joomla.org CNA（CVE 記錄）); 3.1 7.5 (GHSA GHSA-3q68-fh9w-c9m9) | JoomCCK 1.0-6.4.4 | 6.4.5 |

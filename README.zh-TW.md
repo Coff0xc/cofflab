@@ -35,7 +35,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 <!-- ai-spotlight:start -->
 ## AI / Agent 安全專區
 
-189 條策展條目涵蓋 LLM 應用、MCP 伺服器與 agent 框架：提示詞注入、工具投毒與 agent 利用面，作為漏洞與威脅獨立追蹤。完整清單：[AI / LLM（189）](categories/ai.zh-TW.md)。
+190 條策展條目涵蓋 LLM 應用、MCP 伺服器與 agent 框架：提示詞注入、工具投毒與 agent 利用面，作為漏洞與威脅獨立追蹤。完整清單：[AI / LLM（190）](categories/ai.zh-TW.md)。
 
 代表性條目（已確認在野利用與 CISA KEV 在列者優先）：
 
@@ -43,28 +43,28 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 - [CVE-2026-102895](entries/2026/100000/CVE-2026-102895) 🔥 — GPUStack, 3.1 9.8 (GHSA)
 - [CVE-2026-42271](entries/2026/040000/CVE-2026-42271) 🔥 📄 — LiteLLM, 3.1 8.8 (GHSA); 4.0 8.7 (GHSA)
 - [CVE-2026-40217](entries/2026/040000/CVE-2026-40217) 🔥 — BerriAI LiteLLM, 3.1 8.8 (upstream PoC README)
+- [CVE-2026-55255](entries/2026/050000/CVE-2026-55255) 🔥 📄 — Langflow, 3.1 8.4 (CNA (GitHub_M)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分)
 - [CVE-2026-144435](entries/2026/140000/CVE-2026-144435) 🔥 📄 — F5 AI Guardrails and F5 AI Red Team, 3.1 6.5 (F5); 4.0 8.5 (F5)
 - [CVE-2025-62593](entries/2025/060000/CVE-2025-62593) 🔥 📄 — Ray, 4.0 9.4 (GitHub_M CNA（CVE 記錄）)
 - [CVE-2026-0770](entries/2026/000000/CVE-2026-0770) 🔥 📄 — Langflow, 3.0 9.8 (CNA ZDI（ZDI-26-036）); 4.0 8.9 (GHSA-g22f-v6f7-2hrh)
 - [CVE-2026-77244](entries/2026/070000/CVE-2026-77244) 🔥 📄 — mcp-atlassian (HTTP transport), 3.1 10.0 (GHSA)
 - [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 — MCPJam inspector, 3.1 9.8 (GHSA)
-- [CVE-2026-41268](entries/2026/040000/CVE-2026-41268) 🔥 📄 — Flowise, 3.1 9.8 (NVD); 3.0 7.7 (GHSA)
 <!-- ai-spotlight:end -->
 
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (690)](categories/web.zh-TW.md)
-- [AI / LLM (189)](categories/ai.zh-TW.md)
-- [網路與安全 (626)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (775)](categories/runtime.zh-TW.md)
+- [Web / CMS (695)](categories/web.zh-TW.md)
+- [AI / LLM (190)](categories/ai.zh-TW.md)
+- [網路與安全 (629)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (785)](categories/runtime.zh-TW.md)
 - [資料庫 (63)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (221)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (690)
+### Web / CMS (695)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -758,8 +758,13 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156533](entries/2026/150000/CVE-2026-156533) 📄 | fastapi-guard | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）) | fastapi-guard >= 8.1.0, <= 8.1.1 | 8.1.2 |
 | [CVE-2026-156535](entries/2026/150000/CVE-2026-156535) 📄 | OpenPanel | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）) | OpenPanel < 3.0.0 | 3.0.0 |
 | [CVE-2026-156555](entries/2026/150000/CVE-2026-156555) 📄 | WGDashboard | 4.0 9.2 (VulnCheck CNA（CVE 記錄）); 3.1 8.1 (VulnCheck CNA（CVE 記錄）) | WGDashboard <= 4.3.4 | 4.3.5 |
+| [CVE-2026-12569](entries/2026/010000/CVE-2026-12569) 🔥 📄 | PTC Windchill PDMLink / FlexPLM | 4.0 9.3 (CNA (PTC)；NVD Secondary 同值); 3.1 9.8 (NVD Primary；GHSA 同值，與 CNA 4.0 口徑並列不選邊) | 口徑並列：CNA affected 欄位列 Windchill PDMLink 11.0 M030 及以前（lessThanOrEqual）、11.1 M020、11.2.1.0、12.0.2.0、12.1.2.0、13.0.2.0、13.1.0.0、13.1.1.0、13.1.2.0、13.1.3.0，FlexPLM 11.0 M030 及以前、11.1 M020、11.2.1.0、12.0.0.0、12.0.2.0、12.1.2.0、12.1.3.0、13.0.2.0、13.0.3.0；CNA 描述另寫影響 11.0 M030 之前的版本，與 affected 欄位含 11.0 M030 本身口徑不同，並列不選邊；通告另註明適用所有 CPS 版本 | 依 eSupport 文章 CS473270 套用對應版本安全補丁（該文須登入，公開頁未載明新修復版本號）；PTC Trust Center 2026-07-14 載明補丁涵蓋 SUP 13.1.3、13.1.2 與 CPSXB 獨立補丁 13.1.1、13.0.2、12.1.2、12.0.2、11.2.1、11.1 M020、11.0 M030；PTC 代管實例由 PTC 代為修復 |
+| [CVE-2026-48908](entries/2026/040000/CVE-2026-48908) 🔥 📄 | JoomShaper SP Page Builder extension for Joomla | 4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值) | SP Page Builder 1.0.0 至 6.6.1（CNA affected 欄位；發現者文章寫至 6.6.1 為止所有版本） | 升級至 SP Page Builder 6.6.2 或以上（Joomla 擴充目錄 changelog 寫 Fixed security for upload endpoints；查不到廠商公佈 6.6.2 的確切發佈日期，發現者文章註明 6.6.2 其後已非應停留版本） |
+| [CVE-2026-48939](entries/2026/040000/CVE-2026-48939) 🔥 📄 | iCagenda extension for Joomla | 4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值) | 口徑並列：CNA affected 欄位寫 iCagenda 3.2.1-4.0.7；發現者 mySites.guru 文章寫 3.x 線 3.2.1 至 3.9.14 與 4.x 至 4.0.7，並引述 JoomliC 指上傳轉 shell 僅 Joomla 6 觸發 | 升級至 iCagenda 4.0.8（2026-06-15 安全發佈）或舊線 3.9.15（2026-06-16 安全發佈）；發現者 2026-10-27 更新註明此二版其後又有其他安全發佈（4.0.17／3.9.17 修另批漏洞），應以 icagenda.com 現行版為準 |
+| [CVE-2026-56290](entries/2026/050000/CVE-2026-56290) 🔥 📄 | Joomlack (JoomlaCK) Page Builder CK extension for Joomla | 4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值) | 口徑並列：CNA 標題寫 Page Builder CK < 3.6.0，affected 欄位版本寫 1.0-3.6.0（含 3.6.0，與標題口徑衝突）；發現者 mySites.guru 文章寫至 3.5.10 為止的版本受影響、3.6.0 為修復版；並列不選邊 | 升級至 Page Builder CK 3.6.0 或以上（開發者 Cedric Keiflin 於 2026-06-27 發佈，changelog 僅寫 IMPORTANT : Fix security issue） |
+| [CVE-2026-154650](entries/2026/150000/CVE-2026-154650) 📄 | JoomCCK | 4.0 8.7 (security@joomla.org CNA（CVE 記錄）); 3.1 7.5 (GHSA GHSA-3q68-fh9w-c9m9) | JoomCCK 1.0-6.4.4 | 6.4.5 |
 
-### AI / LLM (189)
+### AI / LLM (190)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -952,8 +957,9 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [discourse-mcp-2026-dns-rebinding](entries/misc/discourse-mcp-2026-dns-rebinding) 📄 | Discourse MCP | unknown | @discourse/mcp 0.2.8（--transport http） | 0.2.9 |
 | [CVE-2025-62593](entries/2025/060000/CVE-2025-62593) 🔥 📄 | Ray | 4.0 9.4 (GitHub_M CNA（CVE 記錄）) | 依 GHSA／CVE 記錄：Ray 低於 2.52.0 者受影響，情境為開發者以 Ray 為開發工具在本機運行時，經 Firefox／Safari 瀏覽器遭受攻擊；關鍵端點（如 /api/jobs）無驗證，瀏覽器請求防護僅以 User-Agent 字串開頭判斷，fetch 規格允許改寫該標頭，結合 DNS 重新綁定即可利用。 | Ray 2.52.0（GHSA-q279-jhrf-cc6v；修復 commit 70e7c72780bdec075dba6cad1afe0832772bfe09，KEV 通告連結所列）。 |
 | [CVE-2026-0770](entries/2026/000000/CVE-2026-0770) 🔥 📄 | Langflow | 3.0 9.8 (CNA ZDI（ZDI-26-036）); 4.0 8.9 (GHSA-g22f-v6f7-2hrh) | ['GHSA：pip langflow <=1.7.3，first_patched_version 為空', 'ZDI／CVE 記錄：僅列 Langflow 1.4.2 受影響、defaultStatus=unknown', '公開研究 affix README：稱 2026-02-07 時最新版仍受影響；與 GHSA 上限 1.7.3 衝突並列'] | ['廠商未公佈確認修復版：GHSA first_patched_version 為空', 'KEV notes 連結 Langflow v1.9.0 release（2026-04-14 發布），但靜態核實 v1.9.0 validate.py 第 67 行仍有 exec(code_obj, exec_globals)，不可寫成 1.9.0 已修復', '靜態核實 v1.10.1（2026-06-23 發布）validate_code() 已移除該 exec() 並留註解說明先前行為，公開研究據此稱修復下限為 1.10.1；此為程式碼差分證據、非廠商通告明示，入庫須註明'] |
+| [CVE-2026-55255](entries/2026/050000/CVE-2026-55255) 🔥 📄 | Langflow | 3.1 8.4 (CNA (GitHub_M)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分) | Langflow < 1.9.1（GHSA 套件欄位 langflow pip < 1.9.1，CNA affected 同口徑；GHSA 引述 v1.9.0 的 helpers/flow.py 第 399 至 414 行） | 升級至 Langflow 1.9.1（修復 PR #12832 於 2026-04-22 合併，修復 commit 2c9f498d664a3c32698b57d7c5e752625291060e；跨使用者查詢改回 404 不洩漏 flow 是否存在） |
 
-### 網路與安全 (626)
+### 網路與安全 (629)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1583,8 +1589,11 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-15410](entries/2026/010000/CVE-2026-15410) 🔥 📄 | SonicWall SMA1000 Appliances (6210 / 7210 / 8200v) | 3.1 7.2 (CISA-ADP（CNA SonicWall 記錄本身未給 CVSS）); 3.1 7.2 (GHSA-pxc4-295p-35qq) | ['SMA1000 6210／7210／8200v：12.4.3-03245、12.4.3-03387、12.4.3-03434（CNA 記錄寫 12.4.3-03245 至 ≤12.4.3-03434）', 'SMA1000 6210／7210／8200v：12.5.0-02283、12.5.0-02624、12.5.0-02800（CNA 記錄寫 12.5.0-02283 至 ≤12.5.0-02800）', 'SonicWall 防火牆上的 SSL-VPN 與 SMA100 系列不受影響（廠商通告口徑，經第三方轉述）'] | ['12.4.3 分支：platform-hotfix 12.4.3-03453 或更高', '12.5.0 分支：platform-hotfix 12.5.0-02835 或更高'] |
 | [CVE-2026-25089](entries/2026/020000/CVE-2026-25089) 🔥 📄 | Fortinet FortiSandbox | 3.1 9.8 (NVD Secondary（psirt@fortinet.com）；GHSA 同值); 3.1 9.1 (CNA (Fortinet) 記錄值，含時間性指標 E:F/RL:O/RC:C，與基本分 9.8 並列不選邊) | 口徑並列：廠商通告 FG-IR-26-141 表列 FortiSandbox 5.0.0 至 5.0.5、4.4.0 至 4.4.8，FortiSandbox Cloud 5.0.4 至 5.0.5，FortiSandbox PaaS 5.0.4 至 5.0.5 受影響，5.2 與 PaaS 舊列車（21.3 至 23.4）不受影響；CNA 描述另寫 FortiSandbox 4.2 全版本受影響（affected 欄位 4.2.1 至 4.2.8），通告表格未列 4.2 列，並列不選邊 | FortiSandbox 升級至 5.0.6 或 4.4.9 或以上，FortiSandbox Cloud 與 PaaS 升級至 5.0.6 或以上（FG-IR-26-141 表格）；CNA solutions 另寫即將推出的 5.2.0，並寫 Cloud 已在未發佈的 5.0.6／5.2.0 修復、客戶無須動作，與通告表格升級指示並列不選邊；4.2 列車修復版兩處均未載明 |
 | [CVE-2026-39808](entries/2026/030000/CVE-2026-39808) 🔥 📄 | Fortinet FortiSandbox | 3.1 9.8 (NVD Secondary（psirt@fortinet.com）；GHSA 同值); 3.1 9.1 (CNA (Fortinet) 記錄值，含時間性指標 E:F/RL:O/RC:C，與基本分 9.8 並列不選邊) | 口徑並列：廠商通告 FG-IR-26-100 表列 FortiSandbox 4.4.0 至 4.4.8 受影響、5.0 不受影響，並寫 FortiSandbox PaaS 5.0 未受衝擊、客戶無須動作；CNA 記錄另列 FortiSandbox PaaS 舊版 21.3.4055 至 23.4.4374 共 9 個版本受影響，通告表格未列 PaaS 列，兩口徑並列不選邊 | FortiSandbox 升級至 4.4.9 或以上（FG-IR-26-100）；CNA solutions 另寫 FortiSandbox PaaS 升級至 5.0.2 或以上，廠商通告則寫 PaaS 5.0 未受衝擊、無須動作，並列不選邊 |
+| [CVE-2026-20230](entries/2026/020000/CVE-2026-20230) 🔥 📄 | Cisco Unified Communications Manager (Unified CM) / Unified CM SME | 3.1 8.6 (CNA (Cisco)；NVD Secondary 與 GHSA 同值；廠商通告同值) | Unified CM 與 Unified CM SME 且 WebDialer 服務已啟用者：Release 14 低於 14SU6、Release 15 低於 15SU5 或未套用 COP 補丁（廠商通告 Fixed Software 表）；CNA affected 欄位逐版列 14、14SU1 至 14SU5、14SU4a、15、15SU1、15SU1a、15SU2、15SU3a、15SU4、15SU4a 及 15.0.1.13010-1 至 15.0.1.13017-1 等版本 | Release 14 升級至 14SU6；Release 15 升級至 15SU5（通告標示 Sep 2026）或套用版本專屬 COP 補丁，補丁須查閱隨附 README（cisco-sa-cucm-ssrf-cXPnHcW） |
+| [CVE-2026-34910](entries/2026/030000/CVE-2026-34910) 🔥 📄 | Ubiquiti UniFi OS | 3.1 10.0 (CNA (HackerOne)；NVD Secondary 與 GHSA 同值) | UniFi OS Server 5.0.6 及更早、UCG-Industrial 5.0.13 及更早、UDM／UDM-Pro／UDM-SE／UDM-Pro-Max／EFG／UDW／UDR／UDR7／Express 7／UNVR／UNVR-Pro／UNVR-Instant／ENVR／UCG-Ultra／UCG-Max／UCG-Fiber 5.0.16 及更早、UDR-5G／ENVR-Core／UCKP／UCK／UCK-Enterprise 5.0.17 及更早、UNVR-G2／UNVR-G2-Pro 5.1.11 及更早、UDM-Beast 與 UNAS 系列 5.1.8 及更早（Security Advisory Bulletin 064）；CNA affected 欄位以低於修復版表述共 31 項產品，口徑一致 | UniFi OS Server 升級至 5.0.8 或以上，UDM-Beast 升級至 5.1.11 或以上，UNAS 系列升級至 5.1.10 或以上，其餘受影響型號升級至 5.1.12 或以上（Security Advisory Bulletin 064） |
+| [CVE-2026-48558](entries/2026/040000/CVE-2026-48558) 🔥 📄 | SimpleHelp | 3.1 10.0 (CNA (VulnCheck)；NVD Secondary 與 GHSA 同值); 4.0 9.5 (CNA (VulnCheck)；NVD Secondary 同值) | 口徑並列：廠商通告與 CNA 描述均寫 SimpleHelp 5.5.15 及更早版本與 6.0 預覽版受影響；CNA affected 欄位另寫 5.5.0 起低於 5.5.16、6.0 低於 6.0 RC2，下限口徑不同並列不選邊；實際可利用另取決於 OIDC 設定與網路脈絡，廠商通告明言並非所有伺服器皆可被利用 | SimpleHelp 5.5.x 升級至 5.5.16，6.0 預覽版升級至 6.0 RC2（廠商 Security Notice 2026-05） |
 
-### 運行環境 / 框架 / 瀏覽器 (775)
+### 運行環境 / 框架 / 瀏覽器 (785)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2363,6 +2372,16 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [GHSA-q8q2-rx2f-gjcx](entries/ghsa/GHSA-q8q2-rx2f-gjcx) 🦠 📄 | catafra-petal (npm) | unknown | catafra-petal >= 0 | 無修復版 |
 | [GHSA-vrxh-ccwq-mvw8](entries/ghsa/GHSA-vrxh-ccwq-mvw8) 🦠 📄 | public-js-catafra (npm) | unknown | public-js-catafra >= 0 | 無修復版 |
 | [GHSA-x945-g36f-vp3v](entries/ghsa/GHSA-x945-g36f-vp3v) 🦠 📄 | public-js-podia-pet (npm) | unknown | public-js-podia-pet >= 0 | 無修復版 |
+| [GHSA-2cmg-2xpg-jcrf](entries/ghsa/GHSA-2cmg-2xpg-jcrf) 🦠 📄 | voip-plogme (npm) | unknown | voip-plogme >= 0 | 無修復版 |
+| [GHSA-4q5x-96jh-7v5c](entries/ghsa/GHSA-4q5x-96jh-7v5c) 🦠 📄 | pro-tg (npm) | unknown | pro-tg >= 0 | 無修復版 |
+| [GHSA-6893-h7xx-5rwv](entries/ghsa/GHSA-6893-h7xx-5rwv) 🦠 📄 | voip-core (npm) | unknown | voip-core >= 0 | 無修復版 |
+| [GHSA-6v64-pf38-j67p](entries/ghsa/GHSA-6v64-pf38-j67p) 🦠 📄 | @plogme/cdlog (npm) | unknown | @plogme/cdlog >= 0 | 無修復版 |
+| [GHSA-6xc7-gh7m-c6cq](entries/ghsa/GHSA-6xc7-gh7m-c6cq) 🦠 📄 | voip-tts (npm) | unknown | voip-tts >= 0 | 無修復版 |
+| [GHSA-9862-49fv-85g5](entries/ghsa/GHSA-9862-49fv-85g5) 🦠 📄 | social-dl (npm) | unknown | social-dl >= 0 | 無修復版 |
+| [GHSA-9fh4-v369-f2vg](entries/ghsa/GHSA-9fh4-v369-f2vg) 🦠 📄 | tgplus (npm) | unknown | tgplus >= 0 | 無修復版 |
+| [GHSA-j4r3-6937-6fqp](entries/ghsa/GHSA-j4r3-6937-6fqp) 🦠 📄 | voip-tinyasr (npm) | unknown | voip-tinyasr >= 0 | 無修復版 |
+| [GHSA-jgqj-cqjg-27j4](entries/ghsa/GHSA-jgqj-cqjg-27j4) 🦠 📄 | cdloger (npm) | unknown | cdloger >= 0 | 無修復版 |
+| [GHSA-x74q-3hfh-q3hm](entries/ghsa/GHSA-x74q-3hfh-q3hm) 🦠 📄 | plogme (npm) | unknown | plogme >= 0 | 無修復版 |
 
 ### 資料庫 (63)
 

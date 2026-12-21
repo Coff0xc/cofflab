@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (775)
+# Runtime / Framework / Browser (785)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (775)
+### Runtime / Framework / Browser (785)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -781,3 +781,13 @@
 | [GHSA-q8q2-rx2f-gjcx](../entries/ghsa/GHSA-q8q2-rx2f-gjcx) 🦠 📄 | catafra-petal (npm) | unknown | catafra-petal >= 0 | 無修復版 |
 | [GHSA-vrxh-ccwq-mvw8](../entries/ghsa/GHSA-vrxh-ccwq-mvw8) 🦠 📄 | public-js-catafra (npm) | unknown | public-js-catafra >= 0 | 無修復版 |
 | [GHSA-x945-g36f-vp3v](../entries/ghsa/GHSA-x945-g36f-vp3v) 🦠 📄 | public-js-podia-pet (npm) | unknown | public-js-podia-pet >= 0 | 無修復版 |
+| [GHSA-2cmg-2xpg-jcrf](../entries/ghsa/GHSA-2cmg-2xpg-jcrf) 🦠 📄 | voip-plogme (npm) | unknown | voip-plogme >= 0 | 無修復版 |
+| [GHSA-4q5x-96jh-7v5c](../entries/ghsa/GHSA-4q5x-96jh-7v5c) 🦠 📄 | pro-tg (npm) | unknown | pro-tg >= 0 | 無修復版 |
+| [GHSA-6893-h7xx-5rwv](../entries/ghsa/GHSA-6893-h7xx-5rwv) 🦠 📄 | voip-core (npm) | unknown | voip-core >= 0 | 無修復版 |
+| [GHSA-6v64-pf38-j67p](../entries/ghsa/GHSA-6v64-pf38-j67p) 🦠 📄 | @plogme/cdlog (npm) | unknown | @plogme/cdlog >= 0 | 無修復版 |
+| [GHSA-6xc7-gh7m-c6cq](../entries/ghsa/GHSA-6xc7-gh7m-c6cq) 🦠 📄 | voip-tts (npm) | unknown | voip-tts >= 0 | 無修復版 |
+| [GHSA-9862-49fv-85g5](../entries/ghsa/GHSA-9862-49fv-85g5) 🦠 📄 | social-dl (npm) | unknown | social-dl >= 0 | 無修復版 |
+| [GHSA-9fh4-v369-f2vg](../entries/ghsa/GHSA-9fh4-v369-f2vg) 🦠 📄 | tgplus (npm) | unknown | tgplus >= 0 | 無修復版 |
+| [GHSA-j4r3-6937-6fqp](../entries/ghsa/GHSA-j4r3-6937-6fqp) 🦠 📄 | voip-tinyasr (npm) | unknown | voip-tinyasr >= 0 | 無修復版 |
+| [GHSA-jgqj-cqjg-27j4](../entries/ghsa/GHSA-jgqj-cqjg-27j4) 🦠 📄 | cdloger (npm) | unknown | cdloger >= 0 | 無修復版 |
+| [GHSA-x74q-3hfh-q3hm](../entries/ghsa/GHSA-x74q-3hfh-q3hm) 🦠 📄 | plogme (npm) | unknown | plogme >= 0 | 無修復版 |

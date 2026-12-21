@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T16:51:06Z",
+  "generated": "2026-12-21T17:49:24Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2564,
+  "entries": 2583,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 7.0,
-    "kev_disclosed_to_added_n": 274,
-    "kev_population": 274,
+    "kev_disclosed_to_added_median_days": 8.0,
+    "kev_disclosed_to_added_n": 282,
+    "kev_population": 282,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 231,
-    "wild_missing_dates": 66
+    "wild_population": 239,
+    "wild_missing_dates": 74
   },
   "items": [
     {
@@ -44609,6 +44609,347 @@
       ]
     },
     {
+      "id": "CVE-2026-12569",
+      "product": {
+        "en": "PTC Windchill PDMLink / FlexPLM",
+        "zh-TW": "PTC Windchill PDMLink / FlexPLM"
+      },
+      "score": "4.0 9.3 (CNA (PTC)；NVD Secondary 同值); 3.1 9.8 (NVD Primary；GHSA 同值，與 CNA 4.0 口徑並列不選邊)",
+      "affected": "口徑並列：CNA affected 欄位列 Windchill PDMLink 11.0 M030 及以前（lessThanOrEqual）、11.1 M020、11.2.1.0、12.0.2.0、12.1.2.0、13.0.2.0、13.1.0.0、13.1.1.0、13.1.2.0、13.1.3.0，FlexPLM 11.0 M030 及以前、11.1 M020、11.2.1.0、12.0.0.0、12.0.2.0、12.1.2.0、12.1.3.0、13.0.2.0、13.0.3.0；CNA 描述另寫影響 11.0 M030 之前的版本，與 affected 欄位含 11.0 M030 本身口徑不同，並列不選邊；通告另註明適用所有 CPS 版本",
+      "fixed": "依 eSupport 文章 CS473270 套用對應版本安全補丁（該文須登入，公開頁未載明新修復版本號）；PTC Trust Center 2026-07-14 載明補丁涵蓋 SUP 13.1.3、13.1.2 與 CPSXB 獨立補丁 13.1.1、13.0.2、12.1.2、12.0.2、11.2.1、11.1 M020、11.0 M030；PTC 代管實例由 PTC 代為修復",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.3,
+          "source": "CNA (PTC)；NVD Secondary 同值",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/AU:Y/R:U/V:C/U:Red",
+          "version": "4.0"
+        },
+        {
+          "score": 9.8,
+          "source": "NVD Primary；GHSA 同值，與 CNA 4.0 口徑並列不選邊",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/010000/CVE-2026-12569",
+      "mitigation": {
+        "patch": "依 CS473270 套用對應版本安全補丁（SUP 13.1.3、13.1.2；CPSXB 獨立補丁 13.1.1、13.0.2、12.1.2、12.0.2、11.2.1、11.1 M020、11.0 M030）；PTC 代管實例由 PTC 代為修復，客戶無須自行套用",
+        "workaround": "公開 Trust Center 頁未公佈設定型 workaround，修復步驟在須登入的 CS473270；PTC 建議在可行範圍內限制 Windchill 登入端點的網際網路曝露，並於周邊封鎖其公佈的攻擊者 IP",
+        "detection": "PTC 公佈 IOC：封鎖 C2 IP 5.180.41.35 及多個攻擊者 IP；回查 HTTP 存取日誌中 POST 至 /Windchill/login/[0-9a-f]{16}.jsp 或 6 位十六進位檔名 JSP、含 X-windchill-req 標頭的請求（PTC 明言 Windchill 無此標頭的合法用途）；掃描 codebase/login 下十六進位命名 JSP 與 /tmp 或 Windchill 工作目錄的 flst.txt"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-17",
+        "kev_added": "2026-06-25",
+        "kev_due": "2026-06-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ptc-advisory",
+          "upstream": "https://www.ptc.com/en/support/article/CS473270",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-48908",
+      "product": {
+        "en": "JoomShaper SP Page Builder extension for Joomla",
+        "zh-TW": "JoomShaper SP Page Builder extension for Joomla"
+      },
+      "score": "4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值)",
+      "affected": "SP Page Builder 1.0.0 至 6.6.1（CNA affected 欄位；發現者文章寫至 6.6.1 為止所有版本）",
+      "fixed": "升級至 SP Page Builder 6.6.2 或以上（Joomla 擴充目錄 changelog 寫 Fixed security for upload endpoints；查不到廠商公佈 6.6.2 的確切發佈日期，發現者文章註明 6.6.2 其後已非應停留版本）",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/AU:Y/U:Red",
+          "version": "4.0"
+        },
+        {
+          "score": 9.8,
+          "source": "NVD Primary (nvd@nist.gov)；GHSA 同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-284",
+        "CWE-434",
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-48908",
+      "mitigation": {
+        "patch": "升級至 SP Page Builder 6.6.2 或以上，實務上直接升至現行版",
+        "workaround": "廠商未公佈未打補丁時的阻斷手段；JoomShaper 論壇員工提及第三方 RSFirewall 3.3.7 已加針對 SP Page Builder < 6.6.2 的防護，且未使用 Custom Icon 功能者不受影響（論壇說法，非廠商通告）",
+        "detection": "盤點 Joomla 使用者清單中無人建立的 Super Administrator 帳號（發現者實例電郵多為 @secure.local 域名），並回查 asset.uploadCustomIcon 任務的未認證請求與站內異常 PHP 檔案管理器（發現者公開說明，廠商未公佈 IOC）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-07-07",
+        "kev_added": "2026-07-07",
+        "kev_due": "2026-07-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-8fwr-8fxr-8v2p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-48939",
+      "product": {
+        "en": "iCagenda extension for Joomla",
+        "zh-TW": "iCagenda extension for Joomla"
+      },
+      "score": "4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值)",
+      "affected": "口徑並列：CNA affected 欄位寫 iCagenda 3.2.1-4.0.7；發現者 mySites.guru 文章寫 3.x 線 3.2.1 至 3.9.14 與 4.x 至 4.0.7，並引述 JoomliC 指上傳轉 shell 僅 Joomla 6 觸發",
+      "fixed": "升級至 iCagenda 4.0.8（2026-06-15 安全發佈）或舊線 3.9.15（2026-06-16 安全發佈）；發現者 2026-10-27 更新註明此二版其後又有其他安全發佈（4.0.17／3.9.17 修另批漏洞），應以 icagenda.com 現行版為準",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/AU:Y/U:Red",
+          "version": "4.0"
+        },
+        {
+          "score": 9.8,
+          "source": "NVD Primary (nvd@nist.gov)；GHSA 同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-284",
+        "CWE-434",
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-48939",
+      "mitigation": {
+        "patch": "升級至 iCagenda 4.0.8 或 3.9.15 或以上，實務上直接升至 icagenda.com 現行安全版（見 fixed 欄）",
+        "workaround": "廠商通告未公佈未打補丁時的阻斷手段或虛擬修補",
+        "detection": "回查存取日誌中 User-Agent 為 icagenda-batch/1.0 的請求，及其後對活動元件上傳目錄下 .php 檔案的存取；並盤點上傳目錄內的異常 PHP 檔案（發現者公開說明，廠商通告未公佈 IOC）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-15",
+        "kev_added": "2026-07-10",
+        "kev_due": "2026-07-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "icagenda-advisory",
+          "upstream": "https://www.icagenda.com/docs/changelog/icagenda-4-0-8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-56290",
+      "product": {
+        "en": "Joomlack (JoomlaCK) Page Builder CK extension for Joomla",
+        "zh-TW": "Joomlack (JoomlaCK) Page Builder CK extension for Joomla"
+      },
+      "score": "4.0 10.0 (CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）); 3.1 9.8 (NVD Primary (nvd@nist.gov)；GHSA 同值)",
+      "affected": "口徑並列：CNA 標題寫 Page Builder CK < 3.6.0，affected 欄位版本寫 1.0-3.6.0（含 3.6.0，與標題口徑衝突）；發現者 mySites.guru 文章寫至 3.5.10 為止的版本受影響、3.6.0 為修復版；並列不選邊",
+      "fixed": "升級至 Page Builder CK 3.6.0 或以上（開發者 Cedric Keiflin 於 2026-06-27 發佈，changelog 僅寫 IMPORTANT : Fix security issue）",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "CNA (Joomla, security@joomla.org)；NVD Secondary 同值（向量含 E:A/AU:Y/U:Red 等補充指標）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/AU:Y/U:Red",
+          "version": "4.0"
+        },
+        {
+          "score": 9.8,
+          "source": "NVD Primary (nvd@nist.gov)；GHSA 同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-284",
+        "CWE-434",
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/050000/CVE-2026-56290",
+      "mitigation": {
+        "patch": "升級至 Page Builder CK 3.6.0 或以上",
+        "workaround": "廠商未公佈未打補丁時的阻斷手段；發現者文章標題明示僅封鎖 /images 目錄不足以阻斷（攻擊者可自選上傳目錄）",
+        "detection": "盤點 /media/com_pagebuilderck/ 下異常 PHP 檔案（發現者實例為 /media/com_pagebuilderck/gfonts/bhup.php 的 live web shell），並回查未認證上傳請求（發現者公開說明，廠商未公佈 IOC）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-27",
+        "kev_added": "2026-07-07",
+        "kev_due": "2026-07-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "joomlack-advisory",
+          "upstream": "https://www.joomlack.fr/en/joomla-extensions/page-builder-ck",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-154650",
+      "product": {
+        "en": "JoomCCK",
+        "zh-TW": "JoomCCK"
+      },
+      "score": "4.0 8.7 (security@joomla.org CNA（CVE 記錄）); 3.1 7.5 (GHSA GHSA-3q68-fh9w-c9m9)",
+      "affected": "JoomCCK 1.0-6.4.4",
+      "fixed": "6.4.5",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 8.7,
+          "source": "security@joomla.org CNA（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        },
+        {
+          "score": 7.5,
+          "source": "GHSA GHSA-3q68-fh9w-c9m9",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-154650",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-16",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "joomcoder-ghsa-3q68-fh9w-c9m9",
+          "upstream": "https://github.com/JoomCoder-com/JoomCCK/security/advisories/GHSA-3q68-fh9w-c9m9",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -56815,6 +57156,67 @@
         {
           "id": "zdi-advisory",
           "upstream": "https://www.zerodayinitiative.com/advisories/ZDI-26-036/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-55255",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 8.4 (CNA (GitHub_M)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分)",
+      "affected": "Langflow < 1.9.1（GHSA 套件欄位 langflow pip < 1.9.1，CNA affected 同口徑；GHSA 引述 v1.9.0 的 helpers/flow.py 第 399 至 414 行）",
+      "fixed": "升級至 Langflow 1.9.1（修復 PR #12832 於 2026-04-22 合併，修復 commit 2c9f498d664a3c32698b57d7c5e752625291060e；跨使用者查詢改回 404 不洩漏 flow 是否存在）",
+      "category": "ai",
+      "cvss": [
+        {
+          "score": 8.4,
+          "source": "CNA (GitHub_M)；GHSA 與 NVD Secondary 同值，NVD 無 Primary 評分",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:L",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/050000/CVE-2026-55255",
+      "mitigation": {
+        "patch": "升級至 Langflow 1.9.1 或以上",
+        "workaround": "廠商通告未公佈未打補丁時的阻斷手段；多使用者部署在升級前應限制註冊與低權限帳號存取（此為推論，廠商未明示）",
+        "detection": "廠商通告未公佈 IOC；可回查 /api/v1/responses 與 /api/v2/workflow 日誌中，登入使用者執行非本人 flow ID 的紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-19",
+        "kev_added": "2026-07-07",
+        "kev_due": "2026-07-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/langflow-ai/langflow/security/advisories/GHSA-qrpv-q767-xqq2",
           "license": "unknown"
         }
       ]
@@ -97844,6 +98246,196 @@
         {
           "id": "fortinet-advisory",
           "upstream": "https://fortiguard.fortinet.com/psirt/FG-IR-26-100",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20230",
+      "product": {
+        "en": "Cisco Unified Communications Manager (Unified CM) / Unified CM SME",
+        "zh-TW": "Cisco Unified Communications Manager (Unified CM) / Unified CM SME"
+      },
+      "score": "3.1 8.6 (CNA (Cisco)；NVD Secondary 與 GHSA 同值；廠商通告同值)",
+      "affected": "Unified CM 與 Unified CM SME 且 WebDialer 服務已啟用者：Release 14 低於 14SU6、Release 15 低於 15SU5 或未套用 COP 補丁（廠商通告 Fixed Software 表）；CNA affected 欄位逐版列 14、14SU1 至 14SU5、14SU4a、15、15SU1、15SU1a、15SU2、15SU3a、15SU4、15SU4a 及 15.0.1.13010-1 至 15.0.1.13017-1 等版本",
+      "fixed": "Release 14 升級至 14SU6；Release 15 升級至 15SU5（通告標示 Sep 2026）或套用版本專屬 COP 補丁，補丁須查閱隨附 README（cisco-sa-cucm-ssrf-cXPnHcW）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 8.6,
+          "source": "CNA (Cisco)；NVD Secondary 與 GHSA 同值；廠商通告同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/020000/CVE-2026-20230",
+      "mitigation": {
+        "patch": "Release 14 升級至 14SU6，Release 15 升級至 15SU5 或套用版本專屬 COP 補丁（cisco-sa-cucm-ssrf-cXPnHcW）",
+        "workaround": "廠商明言無可修復此漏洞的 workaround；緩解手段為補丁套用前停用 WebDialer 服務（Unified CM Administration → Cisco Unified Serviceability → Service Activation，取消勾選 Cisco WebDialer Web Service）",
+        "detection": "廠商通告未公佈 IOC 或日誌特徵，僅列 Snort Rule 66566；可盤點各節點 WebDialer 服務是否處於 Started 狀態（Control Center - Feature Services 之 CTI Services 區段）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-03",
+        "kev_added": "2026-06-25",
+        "kev_due": "2026-06-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucm-ssrf-cXPnHcW",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-34910",
+      "product": {
+        "en": "Ubiquiti UniFi OS",
+        "zh-TW": "Ubiquiti UniFi OS"
+      },
+      "score": "3.1 10.0 (CNA (HackerOne)；NVD Secondary 與 GHSA 同值)",
+      "affected": "UniFi OS Server 5.0.6 及更早、UCG-Industrial 5.0.13 及更早、UDM／UDM-Pro／UDM-SE／UDM-Pro-Max／EFG／UDW／UDR／UDR7／Express 7／UNVR／UNVR-Pro／UNVR-Instant／ENVR／UCG-Ultra／UCG-Max／UCG-Fiber 5.0.16 及更早、UDR-5G／ENVR-Core／UCKP／UCK／UCK-Enterprise 5.0.17 及更早、UNVR-G2／UNVR-G2-Pro 5.1.11 及更早、UDM-Beast 與 UNAS 系列 5.1.8 及更早（Security Advisory Bulletin 064）；CNA affected 欄位以低於修復版表述共 31 項產品，口徑一致",
+      "fixed": "UniFi OS Server 升級至 5.0.8 或以上，UDM-Beast 升級至 5.1.11 或以上，UNAS 系列升級至 5.1.10 或以上，其餘受影響型號升級至 5.1.12 或以上（Security Advisory Bulletin 064）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "CNA (HackerOne)；NVD Secondary 與 GHSA 同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/030000/CVE-2026-34910",
+      "mitigation": {
+        "patch": "UniFi OS Server 升級至 5.0.8 或以上，UDM-Beast 5.1.11 或以上，UNAS 系列 5.1.10 或以上，其餘受影響型號 5.1.12 或以上（Bulletin 064，2026-05-22 更新至 1.1 版）",
+        "workaround": "廠商通告未公佈未打補丁時的阻斷手段或虛擬修補；限制管理介面網路曝露為通用建議、非廠商明示",
+        "detection": "廠商通告未公佈 IOC 或日誌特徵；研究者 PwnDefend 載明在野請求經 /api/auth/validate-sso/ 編碼穿越抵達套件更新端點並以 pkg_name 注入命令，可回查此類請求與異常下載、未知程序跡象（機制出自研究者，非廠商通告）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-21",
+        "kev_added": "2026-06-23",
+        "kev_due": "2026-06-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ubiquiti-advisory",
+          "upstream": "https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-48558",
+      "product": {
+        "en": "SimpleHelp",
+        "zh-TW": "SimpleHelp"
+      },
+      "score": "3.1 10.0 (CNA (VulnCheck)；NVD Secondary 與 GHSA 同值); 4.0 9.5 (CNA (VulnCheck)；NVD Secondary 同值)",
+      "affected": "口徑並列：廠商通告與 CNA 描述均寫 SimpleHelp 5.5.15 及更早版本與 6.0 預覽版受影響；CNA affected 欄位另寫 5.5.0 起低於 5.5.16、6.0 低於 6.0 RC2，下限口徑不同並列不選邊；實際可利用另取決於 OIDC 設定與網路脈絡，廠商通告明言並非所有伺服器皆可被利用",
+      "fixed": "SimpleHelp 5.5.x 升級至 5.5.16，6.0 預覽版升級至 6.0 RC2（廠商 Security Notice 2026-05）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "CNA (VulnCheck)；NVD Secondary 與 GHSA 同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 9.5,
+          "source": "CNA (VulnCheck)；NVD Secondary 同值",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-347"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-48558",
+      "mitigation": {
+        "patch": "升級至 SimpleHelp 5.5.16（5.5.x）或 6.0 RC2（6.0 預覽版），並依廠商安全指引落實既有防護措施",
+        "workaround": "廠商通告未公佈未打補丁時的專屬阻斷手段；依 Horizon3 載明的可利用條件，停用 OIDC 或關閉 TechnicianGroup 群組認證登入可消除此路徑，此為依條件推論、非廠商明示",
+        "detection": "廠商通告未公佈 IOC；Horizon3 公佈檢視方式：於 Administration → Technicians 顯示群組認證使用者，稽核陌生技術員名稱或電郵，並回查伺服器日誌（/opt/SimpleHelp/logs/server.log）中未授權技術員註冊紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-29",
+        "kev_added": "2026-06-29",
+        "kev_due": "2026-07-02",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "simplehelp-advisory",
+          "upstream": "https://simple-help.com/security/simplehelp-security-update-2026-05",
           "license": "unknown"
         }
       ]
@@ -141403,6 +141995,516 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-x945-g36f-vp3v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-2cmg-2xpg-jcrf",
+      "product": {
+        "en": "voip-plogme (npm)",
+        "zh-TW": "voip-plogme (npm)"
+      },
+      "score": "unknown",
+      "affected": "voip-plogme >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-2cmg-2xpg-jcrf",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/voip-plogme"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-2cmg-2xpg-jcrf",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-4q5x-96jh-7v5c",
+      "product": {
+        "en": "pro-tg (npm)",
+        "zh-TW": "pro-tg (npm)"
+      },
+      "score": "unknown",
+      "affected": "pro-tg >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-4q5x-96jh-7v5c",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/pro-tg"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4q5x-96jh-7v5c",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6893-h7xx-5rwv",
+      "product": {
+        "en": "voip-core (npm)",
+        "zh-TW": "voip-core (npm)"
+      },
+      "score": "unknown",
+      "affected": "voip-core >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-6893-h7xx-5rwv",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/voip-core"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6893-h7xx-5rwv",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6v64-pf38-j67p",
+      "product": {
+        "en": "@plogme/cdlog (npm)",
+        "zh-TW": "@plogme/cdlog (npm)"
+      },
+      "score": "unknown",
+      "affected": "@plogme/cdlog >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-6v64-pf38-j67p",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40plogme/cdlog"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6v64-pf38-j67p",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-6xc7-gh7m-c6cq",
+      "product": {
+        "en": "voip-tts (npm)",
+        "zh-TW": "voip-tts (npm)"
+      },
+      "score": "unknown",
+      "affected": "voip-tts >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-6xc7-gh7m-c6cq",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/voip-tts"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6xc7-gh7m-c6cq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9862-49fv-85g5",
+      "product": {
+        "en": "social-dl (npm)",
+        "zh-TW": "social-dl (npm)"
+      },
+      "score": "unknown",
+      "affected": "social-dl >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-9862-49fv-85g5",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/social-dl"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-9862-49fv-85g5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-9fh4-v369-f2vg",
+      "product": {
+        "en": "tgplus (npm)",
+        "zh-TW": "tgplus (npm)"
+      },
+      "score": "unknown",
+      "affected": "tgplus >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-9fh4-v369-f2vg",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/tgplus"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-9fh4-v369-f2vg",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-j4r3-6937-6fqp",
+      "product": {
+        "en": "voip-tinyasr (npm)",
+        "zh-TW": "voip-tinyasr (npm)"
+      },
+      "score": "unknown",
+      "affected": "voip-tinyasr >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-j4r3-6937-6fqp",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/voip-tinyasr"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-j4r3-6937-6fqp",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-jgqj-cqjg-27j4",
+      "product": {
+        "en": "cdloger (npm)",
+        "zh-TW": "cdloger (npm)"
+      },
+      "score": "unknown",
+      "affected": "cdloger >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-jgqj-cqjg-27j4",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/cdloger"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-jgqj-cqjg-27j4",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-x74q-3hfh-q3hm",
+      "product": {
+        "en": "plogme (npm)",
+        "zh-TW": "plogme (npm)"
+      },
+      "score": "unknown",
+      "affected": "plogme >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-x74q-3hfh-q3hm",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/plogme"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-x74q-3hfh-q3hm",
           "license": "unknown"
         }
       ]
