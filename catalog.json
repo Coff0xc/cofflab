@@ -1,6 +1,6 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T06:13:19Z",
+  "generated": "2026-12-21T06:15:57Z",
   "kev_catalog_version": "2026.12.18",
   "entries": 2418,
   "timeline_metrics": {
@@ -7729,7 +7729,7 @@
         "detection": "查 2026-11-18 後存取紀錄中 install.php 的成功（200）請求、user 1 帳號與站點設定異常變更；Drupal 未公布 IOC（無公開資料）。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-26",
         "kev_added": "2026-11-24",
@@ -9463,7 +9463,7 @@
         "detection": "無公開 IOC 資料；查 Web／WAF 日誌中未認證 POST /wp-json/batch/v1 或 ?rest_route=/batch/v1 的異常請求，以及站台出現不明管理員帳號、不明文章或新 PHP 檔案。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": "2026-07-21",
@@ -13048,7 +13048,7 @@
       "path": "entries/2026/130000/CVE-2026-135279",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-26",
         "kev_added": null,
@@ -27021,7 +27021,7 @@
       "path": "entries/2026/030000/CVE-2026-32760",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -27603,7 +27603,7 @@
       "path": "entries/2026/060000/CVE-2026-61564",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -35095,7 +35095,7 @@
       "path": "entries/2026/110000/CVE-2026-118423",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-06",
         "kev_added": null,
@@ -35736,7 +35736,7 @@
         "detection": "無公開 IOC 資料；查存取日誌中 WFS GetFeature、WFS GetPropertyValue、WMS、WPS 請求參數含 XPath 表達式或 exec 關鍵字的異常請求，以及伺服器不明子程序。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2024-07-01",
         "kev_added": "2024-07-15",
@@ -48726,7 +48726,7 @@
       "path": "entries/2026/070000/CVE-2026-76092",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -63316,7 +63316,7 @@
         "detection": "查 periphery.config.toml 的 core_public_keys 與 passkeys 是否皆空、8120 埠是否對外開放；查 agent 日誌中未知 keypair 以 Core 身分連入並下達 terminal／container 操作的記錄。VulnCheck canary 2026-12-19 記錄到利用嘗試並列入其 known-exploited 目錄，無公開 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -64921,7 +64921,7 @@
         "detection": "無公開 IOC 資料；查 console 存取日誌中對 /api/jolokia/ 的異常 POST（特別是 addNetworkConnector 操作）、broker 異常對外連線與不明子程序。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-04-07",
         "kev_added": "2026-04-16",
@@ -93387,7 +93387,7 @@
         "detection": "查未認證 POST 至 /plugins/servlet/soap-axis1/confluenceservice-v2（回 HTTP 500 不代表失敗）、其後異常 shell／curl 程序與經 Pinggy／Cloudflare Tunnel 下載腳本的紀錄；查資料庫與服務帳號憑證異常使用（Rapid7 報告）。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-06",
         "kev_added": "2026-11-18",
@@ -94381,7 +94381,7 @@
         "detection": "無公開 IOC（無公開資料）；查存取日誌中 XsltView 相關路徑的路徑遍歷與 SSRF 異常請求，以及應用程式對外連向非預期位址的紀錄。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-08-27",
         "kev_added": null,
@@ -95277,7 +95277,7 @@
       "path": "entries/2026/090000/CVE-2026-92937",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -95478,7 +95478,7 @@
       "path": "entries/2026/090000/CVE-2026-92946",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -100212,7 +100212,7 @@
       "path": "entries/2026/050000/CVE-2026-58192",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-20",
         "kev_added": null,
@@ -109699,7 +109699,7 @@
       "path": "entries/2026/030000/CVE-2026-33453",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -109835,7 +109835,7 @@
       "path": "entries/2026/080000/CVE-2026-85282",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-12-09",
         "kev_added": null,
