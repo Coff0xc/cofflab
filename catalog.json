@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T19:50:54Z",
+  "generated": "2026-12-21T20:45:20Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2607,
+  "entries": 2615,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
-    "kev_disclosed_to_added_n": 298,
-    "kev_population": 298,
+    "kev_disclosed_to_added_n": 306,
+    "kev_population": 306,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 255,
-    "wild_missing_dates": 90
+    "wild_population": 263,
+    "wild_missing_dates": 98
   },
   "items": [
     {
@@ -45312,6 +45312,135 @@
       ]
     },
     {
+      "id": "CVE-2026-9082",
+      "product": {
+        "en": "Drupal core",
+        "zh-TW": "Drupal core"
+      },
+      "score": "3.1 9.8 (CNA (Drupal)；GHSA cvss_v3 同值)",
+      "affected": "Drupal core 8.9.0 至 10.4.10 之前、10.5.0 至 10.5.10 之前、10.6.0 至 10.6.9 之前、11.0.0 至 11.1.10 之前、11.2.0 至 11.2.12 之前、11.3.0 至 11.3.10 之前；廠商明載僅影響使用 PostgreSQL 資料庫的站台，匿名使用者可利用",
+      "fixed": "依版本線升級至 10.4.10、10.5.10、10.6.9、11.1.10、11.2.12 或 11.3.10（廠商通告 Solution 節）；Drupal 9／8.9 另有手動套用修補檔，11.1.x 以下屬生命週期結束、僅盡力提供",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "CNA (Drupal)；GHSA cvss_v3 同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-9082",
+      "mitigation": {
+        "patch": "依版本線升級至修復版（見 fixed 欄）；同批發行另含 Symfony 與 Twig 上游安全更新，廠商強烈建議一併更新相依套件",
+        "workaround": "廠商通告未公佈未打補丁時的阻斷手段或虛擬修補；Drupal 9／8.9 可手動套用廠商提供的修補檔",
+        "detection": "廠商通告未公佈 IOC 或偵測指引；盤點站台是否使用 PostgreSQL 且 Drupal core 版本低於修復版，並檢視可更新 Twig 範本的角色權限（廠商通告提醒項，屬防禦面建議）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-20",
+        "kev_added": "2026-05-22",
+        "kev_due": "2026-05-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "drupal-advisory",
+          "upstream": "https://www.drupal.org/sa-core-2026-004",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-48172",
+      "product": {
+        "en": "LiteSpeed User-End cPanel Plugin",
+        "zh-TW": "LiteSpeed User-End cPanel Plugin"
+      },
+      "score": "4.0 10.0 (CNA (MITRE)；GHSA cvss_v4 同值); 3.1 9.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）)",
+      "affected": "LiteSpeed 使用者端 cPanel 外掛 v2.3 至 v2.4.4（廠商通告口徑；CVE 記錄描述稱 2.4.5 之前，affected 欄位另列 cPanel Plugin 小於 2.4.7、WHM Plugin 小於 5.3.1.0，口徑並列）；廠商明載 WHM 外掛本身未受本漏洞影響，任一 cPanel 使用者帳號（含遭入侵帳號）皆可利用 lsws.redisAble 函式",
+      "fixed": "cPanel 使用者端外掛 v2.4.5 已修復本漏洞；廠商緊急建議升級至 WHM Plugin v5.3.1.0（內含 cPanel 外掛 v2.4.7）或以上，該版另含全面安全審查後修復的其他潛在攻擊向量；CVE 記錄亦稱建議最低版本 2.4.7",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "CNA (MITRE)；GHSA cvss_v4 同值",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "version": "4.0"
+        },
+        {
+          "score": 9.8,
+          "source": "GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-266"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-48172",
+      "mitigation": {
+        "patch": "升級至 WHM Plugin v5.3.1.0（內含 cPanel 外掛 v2.4.7）或以上（廠商原文）",
+        "workaround": "無法立即升級時，依廠商原文以 lscmctl 指令移除使用者端 cPanel 外掛以避開本漏洞（指令見廠商通告 Actions 節）",
+        "detection": "依廠商原文於 cPanel 日誌搜尋 cpanel_jsonapi_func=redisAble 字串；無輸出表示未遭利用，有輸出須檢視其中 IP 是否合法、不合法者封鎖，並查系統日誌確認該等 IP 的後續行為與損害範圍"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-21",
+        "kev_added": "2026-05-26",
+        "kev_due": "2026-05-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "litespeed-advisory",
+          "upstream": "https://blog.litespeedtech.com/2026/05/21/security-update-for-litespeed-cpanel-plugin/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -57641,6 +57770,73 @@
         {
           "id": "teycir-mcp-python-interpreter-cve",
           "upstream": "https://github.com/yzfly/mcp-python-interpreter",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-34291",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "4.0 9.4 (CNA (VulnCheck)；GHSA cvss_v4 同值); 3.1 8.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）)",
+      "affected": "Langflow 1.6.9 及以下版本（CNA affected 與 GHSA vulnerable_version_range 一致）；前提為受害者已登入且造訪攻擊者控制的惡意網頁，實例即使非公開對外、僅內網部署亦可經受害者瀏覽器利用（研究員文章原文）",
+      "fixed": "升級至 Langflow 1.7.0 或以上（GHSA first_patched_version=1.7.0；研究員文章發表時最新版仍為 1.6.9、1.7 尚未發布並稱預設設定下仍可利用，KEV notes 另引 v1.9.3 發行頁，該版為後續安全發行、非首個修復版，口徑並列）",
+      "category": "ai",
+      "cvss": [
+        {
+          "score": 9.4,
+          "source": "CNA (VulnCheck)；GHSA cvss_v4 同值",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "version": "4.0"
+        },
+        {
+          "score": 8.8,
+          "source": "GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-346"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2025/030000/CVE-2025-34291",
+      "mitigation": {
+        "patch": "升級至 Langflow 1.7.0 或以上（該版起 CORS 僅允許明確指定來源攜帶憑證、refresh_token cookie 預設改 SameSite=Lax，研究員文章引官方開發說明）",
+        "workaround": "未升級前依官方 CORS 指引手動強化部署，或套用 PR #10139 將 REFRESH_SAME_SITE 改為 Strict／Lax（前後端同站時適用，研究員文章原文）",
+        "detection": "廠商與研究員文章未公佈 IOC 或偵測指引；盤點 Langflow 版本是否為 1.6.9 及以下、CORS 是否允許任意來源攜帶憑證、refresh cookie 是否為 SameSite=None（防禦面建議，非原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2025-12-05",
+        "kev_added": "2026-05-21",
+        "kev_due": "2026-06-04",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "obsidian-research",
+          "upstream": "https://www.obsidiansecurity.com/blog/cve-2025-34291-critical-account-takeover-and-rce-vulnerability-in-the-langflow-ai-agent-workflow-platform",
           "license": "unknown"
         }
       ]
@@ -99428,6 +99624,141 @@
         {
           "id": "sinamics-ztnet-ghsa-w4x7-99qm-5w6r",
           "upstream": "https://github.com/sinamics/ztnet",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-0257",
+      "product": {
+        "en": "Palo Alto Networks PAN-OS GlobalProtect Portal/Gateway (Prisma Access included)",
+        "zh-TW": "Palo Alto Networks PAN-OS GlobalProtect Portal/Gateway (Prisma Access included)"
+      },
+      "score": "4.0 7.8 (CNA (Palo Alto Networks)，baseSeverity HIGH，exploitMaturity ATTACKED); 3.1 9.1 (GHSA-jqxw-84hx-6qj5（與 CNA 4.0 口徑衝突，並列不選邊）); 4.0 4.7 (GHSA cvss_severities.cvss_v4（E:U／U:Amber，與 CNA E:A／U:Red 衝突，GHSA severity 亦因此標 medium，與 3.1 的 9.1 並列）)",
+      "affected": "PAN-OS 12.1.0 起低於 12.1.7／12.1.4-h6、11.2.0 起低於 11.2.12／11.2.10-h7／11.2.7-h14／11.2.4-h17、11.1.0 起低於 11.1.15／11.1.13-h5／11.1.10-h25／11.1.7-h6／11.1.6-h32／11.1.4-h33、10.2.0 起低於 10.2.18-h6／10.2.16-h7／10.2.13-h21／10.2.10-h36／10.2.7-h34；Prisma Access 10.2.0 起低於 10.2.10-h36、11.2.0 起低於 11.2.7-h13。利用前提（廠商 configurations 原文口徑）：防火牆已設定 GlobalProtect portal 或 gateway、啟用 authentication override cookies，且存在特定憑證設定。Panorama 與 Cloud NGFW 不受影響（CNA 描述與 affected 欄位一致）",
+      "fixed": "依版本線升級至首個修復版或以上：PAN-OS 12.1.7（或 12.1.4-h6）、11.2.12（或 11.2.10-h7／11.2.7-h14／11.2.4-h17）、11.1.15（或 11.1.13-h5／11.1.10-h25／11.1.7-h6／11.1.6-h32／11.1.4-h33）、10.2.18／10.2.18-h6（或 10.2.16-h7／10.2.13-h21／10.2.10-h36／10.2.7-h34）；Prisma Access 10.2.10-h36、11.2.7-h13；更舊不受支援版本升級至受支援修復版（廠商通告 Suggested Solution 表）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 7.8,
+          "source": "CNA (Palo Alto Networks)，baseSeverity HIGH，exploitMaturity ATTACKED",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:H/SA:N/E:A/AU:N/R:A/V:D/RE:M/U:Red",
+          "version": "4.0"
+        },
+        {
+          "score": 9.1,
+          "source": "GHSA-jqxw-84hx-6qj5（與 CNA 4.0 口徑衝突，並列不選邊）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "version": "3.1"
+        },
+        {
+          "score": 4.7,
+          "source": "GHSA cvss_severities.cvss_v4（E:U／U:Amber，與 CNA E:A／U:Red 衝突，GHSA severity 亦因此標 medium，與 3.1 的 9.1 並列）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:H/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:N/R:A/V:D/RE:M/U:Amber",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-565"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-0257",
+      "mitigation": {
+        "patch": "依版本線升級至首個修復版或以上（見 fixed 欄）；Prisma Access 依其版本線升級，Cloud NGFW 無須處置",
+        "workaround": "廠商通告 workaround 原文口徑二擇一：為 authentication override cookies 產生專用憑證並妥善保管、不重用 portal／gateway 憑證且不與其他功能或使用者共用；或在 GlobalProtect portal 與 gateway 設定中取消勾選 Authentication Override 的產生與接受 cookie 選項",
+        "detection": "廠商通告未公佈 IOC；盤點啟用 authentication override cookies 且憑證設定符合受影響條件的 GlobalProtect portal／gateway，並稽核未授權 VPN 連線紀錄（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-13",
+        "kev_added": "2026-05-29",
+        "kev_due": "2026-06-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "paloalto-advisory",
+          "upstream": "https://security.paloaltonetworks.com/CVE-2026-0257",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-34926",
+      "product": {
+        "en": "TrendAI Apex One (On-Premise)",
+        "zh-TW": "TrendAI Apex One (On-Premise)"
+      },
+      "score": "3.1 6.7 (CNA (Trend Micro)；GHSA 與廠商通告同值。註：CNA metrics 欄位值（PR=LOW、S=UNCHANGED、C/I/A=HIGH、baseSeverity=MEDIUM）與 vectorString 不一致，以 vectorString 與分數為準並列註記)",
+      "affected": "Apex One 2019 (14.0) 地端版 Server 與 Agent build 低於 14.0.0.17079；CNA affected 欄位另列 Apex One as a Service SaaS Agent build 低於 14.0.20731，惟廠商通告明載本漏洞僅地端版可利用（口徑並列）；前提為攻擊者須能存取 Apex One Server 且已以其他方式取得伺服器管理員憑證",
+      "fixed": "地端版：既有 SP1 使用者裝 SP1 CP Build 18012，新安裝用 SP1 Build 17079，Agent 至少 14.0.0.17079（廠商註明原 CP 17079 因無關問題下架改以 CP 18012 取代，已裝 17079 者已受保護）；SaaS／Vision One SEP：Security Agent build 14.0.20731",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 6.7,
+          "source": "CNA (Trend Micro)；GHSA 與廠商通告同值。註：CNA metrics 欄位值（PR=LOW、S=UNCHANGED、C/I/A=HIGH、baseSeverity=MEDIUM）與 vectorString 不一致，以 vectorString 與分數為準並列註記",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:L/A:L",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-23"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/030000/CVE-2026-34926",
+      "mitigation": {
+        "patch": "依部署型態升級至修復 build（見 fixed 欄），廠商強烈建議盡速更新至最新 build",
+        "workaround": "廠商通告未公佈專屬 workaround；僅一般性提醒檢視易受攻擊機器之存取、周邊安全與遠端存取政策",
+        "detection": "廠商通告未公佈 IOC 或偵測指引；盤點 Apex One 地端 Server／Agent build 是否低於修復版，並稽核伺服器管理員憑證異常使用與 Agent 派送內容變更（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-21",
+        "kev_added": "2026-05-21",
+        "kev_due": "2026-06-04",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "trendmicro-advisory",
+          "upstream": "https://success.trendmicro.com/en-US/solution/KA-0023430",
           "license": "unknown"
         }
       ]
@@ -143738,6 +144069,130 @@
       ]
     },
     {
+      "id": "CVE-2026-45321",
+      "product": {
+        "en": "TanStack @tanstack/* npm packages (42 packages, TanStack Router ecosystem)",
+        "zh-TW": "TanStack @tanstack/* npm packages (42 packages, TanStack Router ecosystem)"
+      },
+      "score": "3.1 9.6 (CNA (GitHub_M)；GHSA 同值，無 4.0 口徑（GHSA cvss_v4 score 0.0 為空值）)",
+      "affected": "2026-05-11 約 19:20–19:26 UTC，42 個 @tanstack/* npm 套件共 84 個惡意版被發布至 npm registry（每套件恰兩個惡意版、相隔數分鐘），如 @tanstack/react-router 1.169.5／1.169.8、@tanstack/router-core 1.169.5／1.169.8、@tanstack/zod-adapter 1.166.12／1.166.15，全表見 GHSA 受影響產品表（84 項）。發布經 TanStack/router 合法 GitHub Actions OIDC trusted-publisher 綁定認證，攻擊鏈為 pull_request_target Pwn Request 設定錯誤、跨 fork 信任邊界的 Actions cache poisoning 與 runner 程序記憶體擷取 OIDC token；安裝受影響版即於 install 時執行約 2.3 MB 混淆載荷 router_init.js，收割雲端、GitHub、npm、SSH 等憑證並自我傳播",
+      "fixed": "官方處置：受影響版於 npm 標記 SECURITY 棄用通知、政策允許者下架，npm 安全團隊協助伺服器端拉下無法下架的 tarball；依 GHSA 受影響產品表逐套件升級至 first_patched_version（如 @tanstack/react-router 1.169.9 起、@tanstack/arktype-adapter 1.166.16 起）並以乾淨 lockfile 重裝。GHSA 原文口徑為乾淨後續版陸續準備中",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 9.6,
+          "source": "CNA (GitHub_M)；GHSA 同值，無 4.0 口徑（GHSA cvss_v4 score 0.0 為空值）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-45321",
+      "mitigation": {
+        "patch": "逐套件升級至 GHSA 表列 first_patched_version，刪除 node_modules 與 lockfile 後以乾淨 lockfile 重裝；2026-05-11 曾安裝受影響版的開發或 CI 環境視為已入侵，立即輪換 install 程序可及的全部憑證並稽核雲端日誌",
+        "workaround": "GHSA 原文口徑：將 @tanstack/* 依賴釘在 2026-05-11 19:00 UTC 前發布的已知良好版（多數套件最後良好版發布於 2026-03-15）；暫時設定 npm ignore-scripts 跳過 lifecycle scripts 作縱深防禦",
+        "detection": "GHSA 原文 IOC：惡意 manifest 的 optionalDependencies 含虛構套件 @tanstack/setup 指向 github:tanstack/router#79ac49eedf774dd4b0cfa308722bc463cfe5885c，tarball 根目錄含未宣告於 files 的 router_init.js（約 2.3 MB）；外洩網路 filev2.getsession.org、seed1／seed2／seed3.getsession.org，第二階段載荷 litter.catbox.moe；以 npm pack 下載 tarball（不執行 lifecycle scripts）檢查 package.json 與 router_init.js"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-27",
+        "kev_added": "2026-05-27",
+        "kev_due": "2026-06-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "tanstack-postmortem",
+          "upstream": "https://tanstack.com/blog/npm-supply-chain-compromise-postmortem",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-48027",
+      "product": {
+        "en": "Nrwl (Nx) Nx Console (VS Code extension)",
+        "zh-TW": "Nrwl (Nx) Nx Console (VS Code extension)"
+      },
+      "score": "4.0 9.3 (CNA (GitHub_M)；無 3.1 口徑，倉庫級 GHSA severity critical)",
+      "affected": "Nx Console 18.95.0 單一惡意版（CNA affected 寫 = 18.95.0）：2026-05-18 12:30 UTC 發布至 Visual Studio Marketplace、12:48 UTC 下架，Open VSX 12:33 至 13:09 UTC（廠商 postmortem 原文口徑，曝光窗 12:30–13:09 UTC；CNA 描述寫 19 May 2026 發布、Marketplace 約 18 分鐘，與 postmortem 日期口徑衝突並列）。VS Code 及其分支（如 Cursor）皆受影響；Nx CLI（nx npm 套件）、官方 @nx/* 外掛與 Nx Cloud 不受影響。根源為上游 TanStack 供應鏈入侵（CVE-2026-45321）竊得貢獻者 GitHub CLI OAuth token 後冒名發布",
+      "fixed": "官方處置：惡意版已自 Visual Studio Marketplace 與 Open VSX 下架，18.100.0 起為乾淨版（postmortem 現行版 18.100.5），升級至 18.100.0 或以上；發布管線已加雙人核准等硬化措施",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 9.3,
+          "source": "CNA (GitHub_M)；無 3.1 口徑，倉庫級 GHSA severity critical",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-48027",
+      "mitigation": {
+        "patch": "升級 Nx Console 至 18.100.0 或以上（惡意版 18.95.0 已自兩市集下架）；曝光窗內安裝過 18.95.0 者視機器已入侵並輪換全部憑證，廠商建議憑證輪換後考慮完整重建機器",
+        "workaround": "無公開資料（廠商未公佈未升級時的阻斷手段；曝光窗內開啟自動更新者一律假設已入侵）",
+        "detection": "廠商 postmortem IOC：擴充功能清單含 Nx Console 18.95.0；磁碟持久化檔 ~/.local/share/kitty/cat.py、~/Library/LaunchAgents/com.user.kitty-monitor.plist、/var/tmp/.gh_update_state、/tmp/kitty-*（Windows 為 %USERPROFILE%\\.local\\share\\kitty\\cat.py、%TEMP%\\kitty-*、%TEMP%\\.gh_update_state、%USERPROFILE%\\.bun\\bin\\bun.exe）；執行 cat.py 的 python 程序或環境變數 __DAEMONIZED=1；Linux 檢查 /etc/sudoers 與 /etc/sudoers.d/ 未預期條目。載荷於擴充功能啟用時收割 Vault、npm、AWS、GitHub、1Password、SSH 金鑰與 .env 等憑證並經 HTTPS／GitHub API／DNS 通道外洩"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-21",
+        "kev_added": "2026-05-27",
+        "kev_due": "2026-06-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "nx-postmortem",
+          "upstream": "https://nx.dev/blog/nx-console-v18-95-0-postmortem",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -162203,6 +162658,74 @@
         {
           "id": "android-bulletin",
           "upstream": "https://source.android.com/docs/security/bulletin/2026/2026-06-01",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-8398",
+      "product": {
+        "en": "AVB Disc Soft (Disc Soft Limited) DAEMON Tools Lite (Windows)",
+        "zh-TW": "AVB Disc Soft (Disc Soft Limited) DAEMON Tools Lite (Windows)"
+      },
+      "score": "3.1 9.8 (CNA (Kaspersky)；GHSA 同值); 4.0 9.3 (CNA (Kaspersky)；GHSA cvss_severities.cvss_v4 同分)",
+      "affected": "供應鏈攻擊入侵官方安裝包：DAEMON Tools Lite Windows 版 12.5.0.2421 至 12.5.0.2434（CNA 描述口徑；CNA affected 欄位寫 12.5.0.2421 起、lessThan 12.6.0.*），約 2026-04-08 至 2026-05-05 經官方網站 daemon-tools.cc 散佈；攻擊者未授權存取廠商建置或散佈基礎設施，竄改 DTHelper.exe、DiscSoftBusServiceLite.exe、DTShellHlp.exe 三個二進位檔，並以合法 AVB Disc Soft 程式碼簽章憑證簽署。廠商部落格口徑並列：受影響版為 12.5.1（free），付費版 DAEMON Tools Lite、Ultra、Pro 不受影響",
+      "fixed": "官方處置：移除受影響安裝包與 12.5.1 版支援，2026-05-05 釋出不含受疑竄改檔案的 12.6 版（部落格現行版 12.6.0.2445）；CNA solutions 原文建議解除安裝、更新防毒資料庫後全系統掃描，再自官方網站安裝 12.6 或更新版",
+      "category": "os",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "CNA (Kaspersky)；GHSA 同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "CNA (Kaspersky)；GHSA cvss_severities.cvss_v4 同分",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-8398",
+      "mitigation": {
+        "patch": "解除安裝受影響版 DAEMON Tools Lite，自官方網站安裝 12.6（現行 12.6.0.2445）或更新版；廠商已移除受疑檔案散佈、隔離受影響系統並稽核建置與發布管線",
+        "workaround": "無公開資料（廠商未公佈未升級時的阻斷手段；受影響版已下架且不再支援）",
+        "detection": "廠商與 CNA 建議以最新防毒資料庫全系統掃描；盤點是否曾於約 2026-04-08 至 2026-05-05 安裝 12.5.0.2421 至 12.5.0.2434（廠商部落格口徑 12.5.1 free）官方安裝包，Kaspersky Securelist 技術描述為第三方偵測參照（廠商部落格未公佈 IOC 清單）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-06",
+        "kev_added": "2026-05-27",
+        "kev_due": "2026-05-30",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "daemon-tools-advisory",
+          "upstream": "https://blog.daemon-tools.cc/post/security-incident",
           "license": "unknown"
         }
       ]

@@ -1,8 +1,8 @@
-# Web / CMS (701)
+# Web / CMS (703)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (701)
+### Web / CMS (703)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -707,3 +707,5 @@
 | [CVE-2026-28318](../entries/2026/020000/CVE-2026-28318) 🔥 📄 | SolarWinds Serv-U | 3.1 7.5 (CNA (SolarWinds)；GHSA 與廠商通告同值) | SolarWinds Serv-U 15.5.4 及以下（Windows／Linux；CNA affected 欄位 lessThanOrEqual 15.5.4 與廠商通告 Affected Products 一致） | 升級至 SolarWinds Serv-U 15.5.4 Hotfix 1（廠商通告寫 15.5.4 HF1；CNA solutions 同）或以上 |
 | [CVE-2026-45247](../entries/2026/040000/CVE-2026-45247) 🔥 📄 | Mirasvit Full Page Cache Warmer for Magento 2 | 3.1 9.8 (CNA (VulnCheck) CVE 記錄 cvssV3_1；NVD Secondary（disclosure@vulncheck.com）與 GHSA-rg8p-9rpg-r32p 同值，NVD 無 Primary 評分；Sansec 通告亦標 9.8（critical）); 4.0 9.3 (CNA (VulnCheck) CVE 記錄 cvssV4_0；NVD Secondary 同值，VulnCheck 通告頁標 CVSS 9.3（V4）) | Mirasvit Full Page Cache Warmer for Magento 2 早於 1.11.12 的所有版本（CVE 記錄 affected 欄位寫 version 0 起、lessThan 1.11.12、defaultStatus=affected；Sansec 通告寫所有早於 1.11.12 的版本皆受影響，掃描估計約 6,000 家商店裝有 Mirasvit 擴充套件） | 升級至 Mirasvit Full Page Cache Warmer 1.11.12 或以上（Sansec 通告寫 Mirasvit 於 2026-05-25 發佈修補版 1.11.12 並要求所有客戶更新） |
 | [CVE-2026-150277](../entries/2026/150000/CVE-2026-150277) 📄 | Reitti | 3.1 9.0 (GitHub Security Advisories (security-advisories@github.com)) | < 5.8.0（CNA 記錄）；倉庫級通告寫 <= v5.7.0，main @ 74188fd（2026-10-19）亦受影響 | 5.8.0 |
+| [CVE-2026-9082](../entries/2026/000000/CVE-2026-9082) 🔥 📄 | Drupal core | 3.1 9.8 (CNA (Drupal)；GHSA cvss_v3 同值) | Drupal core 8.9.0 至 10.4.10 之前、10.5.0 至 10.5.10 之前、10.6.0 至 10.6.9 之前、11.0.0 至 11.1.10 之前、11.2.0 至 11.2.12 之前、11.3.0 至 11.3.10 之前；廠商明載僅影響使用 PostgreSQL 資料庫的站台，匿名使用者可利用 | 依版本線升級至 10.4.10、10.5.10、10.6.9、11.1.10、11.2.12 或 11.3.10（廠商通告 Solution 節）；Drupal 9／8.9 另有手動套用修補檔，11.1.x 以下屬生命週期結束、僅盡力提供 |
+| [CVE-2026-48172](../entries/2026/040000/CVE-2026-48172) 🔥 📄 | LiteSpeed User-End cPanel Plugin | 4.0 10.0 (CNA (MITRE)；GHSA cvss_v4 同值); 3.1 9.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | LiteSpeed 使用者端 cPanel 外掛 v2.3 至 v2.4.4（廠商通告口徑；CVE 記錄描述稱 2.4.5 之前，affected 欄位另列 cPanel Plugin 小於 2.4.7、WHM Plugin 小於 5.3.1.0，口徑並列）；廠商明載 WHM 外掛本身未受本漏洞影響，任一 cPanel 使用者帳號（含遭入侵帳號）皆可利用 lsws.redisAble 函式 | cPanel 使用者端外掛 v2.4.5 已修復本漏洞；廠商緊急建議升級至 WHM Plugin v5.3.1.0（內含 cPanel 外掛 v2.4.7）或以上，該版另含全面安全審查後修復的其他潛在攻擊向量；CVE 記錄亦稱建議最低版本 2.4.7 |

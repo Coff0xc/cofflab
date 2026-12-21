@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2607 entries, 2698 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2615 entries, 2706 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -279,6 +279,9 @@ CVE-2025-32660
 CVE-2025-34028
   sources/commvault-cv-2025-04-1  license unknown
                                 https://documentation.commvault.com/securityadvisories/CV_2025_04_1.html
+CVE-2025-34291
+  sources/obsidian-research     license unknown
+                                https://www.obsidiansecurity.com/blog/cve-2025-34291-critical-account-takeover-and-rce-vulnerability-in-the-langflow-ai-agent-workflow-platform
 CVE-2025-39682
   sources/linux-advisory        license unknown
                                 https://git.kernel.org/stable/c/2902c3ebcca52ca845c03182000e8d71d3a5196f
@@ -348,6 +351,9 @@ CVE-2025-69828
 CVE-2025-71481
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3qwq-px66-7vhq
+CVE-2026-0257
+  sources/paloalto-advisory     license unknown
+                                https://security.paloaltonetworks.com/CVE-2026-0257
 CVE-2026-0322
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-0322
@@ -4504,6 +4510,9 @@ CVE-2026-34909
 CVE-2026-34910
   sources/ubiquiti-advisory     license unknown
                                 https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b
+CVE-2026-34926
+  sources/trendmicro-advisory   license unknown
+                                https://success.trendmicro.com/en-US/solution/KA-0023430
 CVE-2026-35273
   sources/mandiant-gtig-peopletools  license unknown
                                 https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft
@@ -4607,6 +4616,9 @@ CVE-2026-45247
 CVE-2026-45262
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5qmh-x653-g8qj
+CVE-2026-45321
+  sources/tanstack-postmortem   license unknown
+                                https://tanstack.com/blog/npm-supply-chain-compromise-postmortem
 CVE-2026-45659
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-w3mh-jmwv-56f3
@@ -4649,6 +4661,12 @@ CVE-2026-47884
 CVE-2026-47892
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-9qf2-26p9-2q2q
+CVE-2026-48027
+  sources/nx-postmortem         license unknown
+                                https://nx.dev/blog/nx-console-v18-95-0-postmortem
+CVE-2026-48172
+  sources/litespeed-advisory    license unknown
+                                https://blog.litespeedtech.com/2026/05/21/security-update-for-litespeed-cpanel-plugin/
 CVE-2026-48282
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-jfrp-7pp5-772c
@@ -5705,6 +5723,9 @@ CVE-2026-83824
 CVE-2026-83831
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-83831
+CVE-2026-8398
+  sources/daemon-tools-advisory  license unknown
+                                https://blog.daemon-tools.cc/post/security-incident
 CVE-2026-84236
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5948,6 +5969,9 @@ CVE-2026-90817
                                 https://github.com/murrez/CVE-2026-90817
   sources/securifera-poc        license unknown
                                 https://github.com/securifera/CVE-2026-90817
+CVE-2026-9082
+  sources/drupal-advisory       license unknown
+                                https://www.drupal.org/sa-core-2026-004
 CVE-2026-90865
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-90865
