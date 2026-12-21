@@ -1,8 +1,8 @@
-# Web / CMS (659)
+# Web / CMS (661)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (659)
+### Web / CMS (661)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -665,3 +665,5 @@
 | [CVE-2026-66748](../entries/2026/060000/CVE-2026-66748) | Camaleon CMS | 3.1 8.8 (GHSA) | Camaleon CMS 2.1.1 - 2.9.1 | 2.9.2 |
 | [CVE-2026-156112](../entries/2026/150000/CVE-2026-156112) 📄 | ToolJet | 3.1 9.3 (GHSA) | ToolJet before 4.0.6-LTS | 4.0.6-LTS |
 | [CVE-2025-32432](../entries/2025/030000/CVE-2025-32432) 🔥 📄 | Craft CMS | 3.1 10.0 (GHSA) | craftcms/cms >= 3.0.0-RC1, <= 3.9.14; >= 4.0.0-RC1, <= 4.14.14; >= 5.0.0-RC1, <= 5.6.16 | 3.9.15 / 4.14.15 / 5.6.17 |
+| [CVE-2026-156441](../entries/2026/150000/CVE-2026-156441) 🔥 📄 | Quantum CatDV Server | 3.1 9.1 (MITRE CNA) | Quantum CatDV Server < 10.8.1 | 10.8.1 |
+| [CVE-2026-156442](../entries/2026/150000/CVE-2026-156442) 🔥 📄 | Quantum CatDV Server | 3.1 7.7 (MITRE CNA) | Quantum CatDV Server < 10.8.1 | 10.8.1 |

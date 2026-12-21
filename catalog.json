@@ -1,16 +1,16 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T03:46:31Z",
+  "generated": "2026-12-21T04:43:07Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2410,
+  "entries": 2412,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
     "kev_disclosed_to_added_n": 186,
     "kev_population": 206,
     "kev_missing_dates": 20,
-    "wild_reported_to_ingested_median_days": 15,
-    "wild_reported_to_ingested_n": 137,
-    "wild_population": 161,
+    "wild_reported_to_ingested_median_days": 13,
+    "wild_reported_to_ingested_n": 139,
+    "wild_population": 163,
     "wild_missing_dates": 24
   },
   "items": [
@@ -42612,6 +42612,128 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-f3gw-9ww9-jmc3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156441",
+      "product": {
+        "en": "Quantum CatDV Server",
+        "zh-TW": "Quantum CatDV Server"
+      },
+      "score": "3.1 9.1 (MITRE CNA)",
+      "affected": "Quantum CatDV Server < 10.8.1",
+      "fixed": "10.8.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "MITRE CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-156441",
+      "mitigation": {
+        "patch": "升級 Quantum CatDV Server 至 10.8.1 或更新版本（Quantum 2026 年 12 月 CatDV zero-day 安全通告；CVE 記錄 2026-12-21 發布）。",
+        "workaround": "未升級前將 CatDV Server 自網際網路下線或以防火牆／反向代理僅允許可信來源連入，阻斷未認證遠端存取。",
+        "detection": "稽核 CatDV 帳號清單中未知或近期新增的管理員帳號並移除，輪換管理員憑證；Quantum 通告確認攻擊者以新建未授權管理員帳號取得存取。無公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-21",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "quantum-advisory",
+          "upstream": "https://www.quantum.com/en/service-support/security-bulletins/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156442",
+      "product": {
+        "en": "Quantum CatDV Server",
+        "zh-TW": "Quantum CatDV Server"
+      },
+      "score": "3.1 7.7 (MITRE CNA)",
+      "affected": "Quantum CatDV Server < 10.8.1",
+      "fixed": "10.8.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.7,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+          "source": "MITRE CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-156442",
+      "mitigation": {
+        "patch": "升級 Quantum CatDV Server 至 10.8.1 或更新版本（Quantum 2026 年 12 月 CatDV zero-day 安全通告；CVE 記錄 2026-12-21 發布）。",
+        "workaround": "未升級前將 CatDV Server 自網際網路下線或以防火牆／反向代理僅允許可信來源連入，並先稽核移除未知管理員帳號、輪換管理員憑證，切斷已認證攻擊路徑。",
+        "detection": "稽核未知或近期新增的管理員帳號與異常已認證存取紀錄；無公開 IOC，廠商未公開查詢層級識別特徵。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-21",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "quantum-advisory",
+          "upstream": "https://www.quantum.com/en/service-support/security-bulletins/",
           "license": "unknown"
         }
       ]
