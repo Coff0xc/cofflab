@@ -1,28 +1,28 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T11:44:51Z",
+  "generated": "2026-12-21T12:36:42Z",
   "kev_catalog_version": "2026.12.18",
   "base_url": "https://coff0xc.github.io/cofflab/data/",
   "slices": {
     "catalog.slim.json": {
       "url": "https://coff0xc.github.io/cofflab/data/catalog.slim.json",
       "entries": 2470,
-      "bytes": 719674
+      "bytes": 719665
     },
     "kev.json": {
       "url": "https://coff0xc.github.io/cofflab/data/kev.json",
       "entries": 234,
-      "bytes": 420822
+      "bytes": 420811
     },
     "wild.json": {
       "url": "https://coff0xc.github.io/cofflab/data/wild.json",
       "entries": 191,
-      "bytes": 324640
+      "bytes": 324632
     },
     "category-web.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-web.json",
       "entries": 673,
-      "bytes": 188127
+      "bytes": 188121
     },
     "category-ai.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-ai.json",
@@ -32,7 +32,7 @@
     "category-net.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-net.json",
       "entries": 607,
-      "bytes": 172170
+      "bytes": 172167
     },
     "category-runtime.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-runtime.json",
