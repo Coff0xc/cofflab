@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（720）
+# 運行環境 / 框架 / 瀏覽器（721）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (720)
+### 運行環境 / 框架 / 瀏覽器 (721)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -726,3 +726,4 @@
 | [GHSA-v63x-v996-q473](../entries/ghsa/GHSA-v63x-v996-q473) 🦠 📄 | ngp-auth-client (npm) | unknown | ngp-auth-client = 1.0.0 | 無修復版 |
 | [GHSA-w565-vcmp-jc66](../entries/ghsa/GHSA-w565-vcmp-jc66) 🦠 📄 | f9d6-probe-depurl2 (npm) | unknown | f9d6-probe-depurl2 = 1.0.0 | 無修復版 |
 | [GHSA-x2f8-2fvp-pff8](../entries/ghsa/GHSA-x2f8-2fvp-pff8) 🦠 📄 | f9d6-probe-depurl (npm) | unknown | f9d6-probe-depurl = 1.0.0 | 無修復版 |
+| [GHSA-fxr8-mv7q-6p94](../entries/ghsa/GHSA-fxr8-mv7q-6p94) 🦠 📄 | @dprint/darwin-x64 (npm) | unknown | @dprint/darwin-x64 = 0.67.1 | 無修復版 |

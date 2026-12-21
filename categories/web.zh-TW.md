@@ -1,8 +1,8 @@
-# Web / CMS（658）
+# Web / CMS（659）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (658)
+### Web / CMS (659)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -664,3 +664,4 @@
 | [CVE-2026-156015](../entries/2026/150000/CVE-2026-156015) 📄 | Wallos | 4.0 9.3 (VulnCheck); 3.1 9.1 (GHSA) | Wallos < 5.11.3（Apache／PHP 內建伺服器等非 nginx 裸機部署） | 5.11.3 |
 | [CVE-2026-66748](../entries/2026/060000/CVE-2026-66748) | Camaleon CMS | 3.1 8.8 (GHSA) | Camaleon CMS 2.1.1 - 2.9.1 | 2.9.2 |
 | [CVE-2026-156112](../entries/2026/150000/CVE-2026-156112) 📄 | ToolJet | 3.1 9.3 (GHSA) | ToolJet before 4.0.6-LTS | 4.0.6-LTS |
+| [CVE-2025-32432](../entries/2025/030000/CVE-2025-32432) 🔥 📄 | Craft CMS | 3.1 10.0 (GHSA) | craftcms/cms >= 3.0.0-RC1, <= 3.9.14; >= 4.0.0-RC1, <= 4.14.14; >= 5.0.0-RC1, <= 5.6.16 | 3.9.15 / 4.14.15 / 5.6.17 |

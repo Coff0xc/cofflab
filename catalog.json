@@ -1,16 +1,16 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T02:11:23Z",
+  "generated": "2026-12-21T02:43:37Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2407,
+  "entries": 2409,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 8,
-    "kev_disclosed_to_added_n": 185,
-    "kev_population": 205,
+    "kev_disclosed_to_added_median_days": 8.0,
+    "kev_disclosed_to_added_n": 186,
+    "kev_population": 206,
     "kev_missing_dates": 20,
-    "wild_reported_to_ingested_median_days": 14.0,
-    "wild_reported_to_ingested_n": 136,
-    "wild_population": 160,
+    "wild_reported_to_ingested_median_days": 15,
+    "wild_reported_to_ingested_n": 137,
+    "wild_population": 161,
     "wild_missing_dates": 24
   },
   "items": [
@@ -42555,6 +42555,68 @@
       ]
     },
     {
+      "id": "CVE-2025-32432",
+      "product": {
+        "en": "Craft CMS",
+        "zh-TW": "Craft CMS"
+      },
+      "score": "3.1 10.0 (GHSA)",
+      "affected": "craftcms/cms >= 3.0.0-RC1, <= 3.9.14; >= 4.0.0-RC1, <= 4.14.14; >= 5.0.0-RC1, <= 5.6.16",
+      "fixed": "3.9.15 / 4.14.15 / 5.6.17",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2025/030000/CVE-2025-32432",
+      "mitigation": {
+        "patch": "升級 craftcms/cms 至 3.9.15、4.14.15 或 5.6.17（GHSA-f3gw-9ww9-jmc3，2025-04-25；廠商知識庫 craftcms.com/knowledge-base/craft-cms-cve-2025-32432）。",
+        "workaround": "未升級前將 Craft 站台置於 WAF／反向代理之後，阻斷未認證來源對 actions/ 路徑的請求，並限制管理後台僅允許可信來源連入。",
+        "detection": "查 Web 日誌中未認證的 actions/assets/generate 請求與異常 session 參數、站台目錄新增的 PHP 檔案；SensePost 2025 年報告記錄在野利用戰役，CISA KEV 2026-03-20 列入（整改期限 2026-04-03）。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2025-04-25",
+        "kev_added": "2026-03-20",
+        "kev_due": "2026-04-03",
+        "wild_first_reported": "2025-04-25",
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-f3gw-9ww9-jmc3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -42606,7 +42668,7 @@
         "detection": "查 /guardrails/test_custom_code 與 /key/regenerate 的異常呼叫、新增 PROXY_ADMIN 憑證，以及模型用量與帳單異常（Google 威脅情報組 LLMJacking 報告）。無公開 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-05-11",
         "kev_added": "2026-11-18",
@@ -42743,7 +42805,7 @@
         "detection": "查反代存取日誌中未認證存取 /v2/users、/v2/cloud-credentials、POST /v2/api-keys 與 POST /auth/saml/callback，新增管理員 API key，以及未設定 IdP 卻出現來源為 SAML 的使用者；應用日誌可能無紀錄。無公開 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-09",
         "kev_added": "2026-11-09",
@@ -42997,7 +43059,7 @@
       "path": "entries/2026/070000/CVE-2026-77312",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -43182,7 +43244,7 @@
       "path": "entries/2026/070000/CVE-2026-76807",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -43562,7 +43624,7 @@
         "detection": "查 PUT /datastore/image 與 PUT /datastore/label 的路徑遍歷型 ID、sitecustomize.py 異常變更、authorized_keys 與 cron 新增項目及反向連線（Amazon 威脅情報報告）。無公開 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-20",
         "kev_added": "2026-11-23",
@@ -43690,7 +43752,7 @@
       "path": "entries/2026/110000/CVE-2026-118683",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -43881,7 +43943,7 @@
         "detection": "無公開 IOC 資料；查 MLflow 與反向代理日誌中未認證 POST /api/2.0/mlflow/webhooks/{id}/test 請求，以及 MLflow 伺服器異常連向內部服務或雲端 metadata 位址的出站連線。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-08-17",
         "kev_added": "2026-08-19",
@@ -47901,7 +47963,7 @@
       "path": "entries/2026/070000/CVE-2026-77383",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -48794,7 +48856,7 @@
       "path": "entries/2026/120000/CVE-2026-127065",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -51136,7 +51198,7 @@
       "path": "entries/2026/030000/CVE-2026-33309",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": null,
         "kev_added": null,
@@ -133271,6 +133333,57 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://api.github.com/advisories/GHSA-x2f8-2fvp-pff8",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-fxr8-mv7q-6p94",
+      "product": {
+        "en": "@dprint/darwin-x64 (npm)",
+        "zh-TW": "@dprint/darwin-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@dprint/darwin-x64 = 0.67.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-fxr8-mv7q-6p94",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40dprint/darwin-x64@0.67.1"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-fxr8-mv7q-6p94",
           "license": "unknown"
         }
       ]

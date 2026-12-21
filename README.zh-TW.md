@@ -54,17 +54,17 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (658)](categories/web.zh-TW.md)
+- [Web / CMS (659)](categories/web.zh-TW.md)
 - [AI / LLM (185)](categories/ai.zh-TW.md)
 - [網路與安全 (582)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (720)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (721)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (200)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (658)
+### Web / CMS (659)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -726,6 +726,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156015](entries/2026/150000/CVE-2026-156015) 📄 | Wallos | 4.0 9.3 (VulnCheck); 3.1 9.1 (GHSA) | Wallos < 5.11.3（Apache／PHP 內建伺服器等非 nginx 裸機部署） | 5.11.3 |
 | [CVE-2026-66748](entries/2026/060000/CVE-2026-66748) | Camaleon CMS | 3.1 8.8 (GHSA) | Camaleon CMS 2.1.1 - 2.9.1 | 2.9.2 |
 | [CVE-2026-156112](entries/2026/150000/CVE-2026-156112) 📄 | ToolJet | 3.1 9.3 (GHSA) | ToolJet before 4.0.6-LTS | 4.0.6-LTS |
+| [CVE-2025-32432](entries/2025/030000/CVE-2025-32432) 🔥 📄 | Craft CMS | 3.1 10.0 (GHSA) | craftcms/cms >= 3.0.0-RC1, <= 3.9.14; >= 4.0.0-RC1, <= 4.14.14; >= 5.0.0-RC1, <= 5.6.16 | 3.9.15 / 4.14.15 / 5.6.17 |
 
 ### AI / LLM (185)
 
@@ -1504,7 +1505,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156232](entries/2026/150000/CVE-2026-156232) 📄 | TOTOLINK A3700R | 4.0 9.3 (VulDB); 3.1 9.8 (VulDB) | A3700R firmware 6322 (V9.1.2u.6322) |  |
 | [CVE-2026-86036](entries/2026/080000/CVE-2026-86036) 📄 | WeeChat relay | 3.1 10.0 (GHSA) | WeeChat 4.3.0 - 4.9.3 | 4.9.4 |
 
-### 運行環境 / 框架 / 瀏覽器 (720)
+### 運行環境 / 框架 / 瀏覽器 (721)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2228,6 +2229,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [GHSA-v63x-v996-q473](entries/ghsa/GHSA-v63x-v996-q473) 🦠 📄 | ngp-auth-client (npm) | unknown | ngp-auth-client = 1.0.0 | 無修復版 |
 | [GHSA-w565-vcmp-jc66](entries/ghsa/GHSA-w565-vcmp-jc66) 🦠 📄 | f9d6-probe-depurl2 (npm) | unknown | f9d6-probe-depurl2 = 1.0.0 | 無修復版 |
 | [GHSA-x2f8-2fvp-pff8](entries/ghsa/GHSA-x2f8-2fvp-pff8) 🦠 📄 | f9d6-probe-depurl (npm) | unknown | f9d6-probe-depurl = 1.0.0 | 無修復版 |
+| [GHSA-fxr8-mv7q-6p94](entries/ghsa/GHSA-fxr8-mv7q-6p94) 🦠 📄 | @dprint/darwin-x64 (npm) | unknown | @dprint/darwin-x64 = 0.67.1 | 無修復版 |
 
 ### 資料庫 (62)
 
