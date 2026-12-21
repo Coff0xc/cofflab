@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-67p2-hxq7-7g4j",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-67p2-hxq7-7g4j",
+  "html_url": "https://github.com/advisories/GHSA-67p2-hxq7-7g4j",
+  "summary": "Malicious code in tmo-ui (npm)",
+  "description": "## Source: amazon-inspector (f712523b9f9a0ad628130b8180cad67e189f80355a89698ae2063a5fc9e5197b)\npackage.json line 7 declares the dependency `f9d6-inner` with the source `https://paste.rs/O4fYb`, an anonymous, mutable paste host unrelated to the package, its repository, or any publisher release channel. `npm install` fetches and installs whatever bytes that URL returns, with no version pin and no integrity check, running any lifecycle scripts contained in the fetched archive. The only shipped code is a one-line stub (`index.js`: `module.exports = require(\"f9d6-inner\")`), so the manifest entry is the package's entire functional surface and whoever controls the paste controls the code executed on the installing host at install and import time.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/tmo-ui/MAL-2026-22170.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-67p2-hxq7-7g4j",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/cb2a9f95a4174f1ce2c1f122580c7af63fb6d0ee/osv/malicious/npm/tmo-ui/MAL-2026-22170.json",
+    "https://github.com/advisories/GHSA-67p2-hxq7-7g4j"
+  ],
+  "published_at": "2026-12-21T00:30:31Z",
+  "updated_at": "2026-12-21T00:30:33Z",
+  "github_reviewed_at": "2026-12-21T00:30:31Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "tmo-ui"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
