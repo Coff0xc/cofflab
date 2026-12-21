@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（219）
+# 作業系統 / 系統 / DevOps（220）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (219)
+### 作業系統 / 系統 / DevOps (220)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -225,3 +225,4 @@
 | [CVE-2026-33824](../entries/2026/030000/CVE-2026-33824) 🔥 📄 | Microsoft Windows IKE Service Extensions | 3.1 9.8 (Microsoft CNA（CVE 記錄）) | 依 Microsoft CNA 記錄：Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2016／2019／2022（含 23H2 Edition Server Core）／2025，各分支低於修復組建號者受影響（組建門檻見 fixed 欄）。 | 依 Microsoft CNA 記錄的版本上限（lessThan，即修復組建門檻）：10 1607 與 Server 2016 為 10.0.14393.9060；10 1809 與 Server 2019 為 10.0.17763.8644；10 21H2 為 10.0.19044.7184；10 22H2 為 10.0.19045.7184；11 23H2 為 10.0.22631.6936；11 24H2 為 10.0.26100.8246；11 25H2 為 10.0.26200.8246；11 26H1 為 10.0.28000.1836；Server 2022 為 10.0.20348.5020；Server 23H2 Edition 為 10.0.25398.2274；Server 2025 為 10.0.26100.32690。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。 |
 | [CVE-2026-65400](../entries/2026/060000/CVE-2026-65400) 🔥 📄 | Apple macOS | 3.1 9.8 (CISA ADP（CVE 記錄）); 3.1 7.1 (GitHub Advisory Database GHSA-cwph-f4w9-f4wq) | 依 Apple CNA 記錄：macOS Sonoma 低於 14.8.9、Sequoia 低於 15.7.9、Tahoe 低於 26.6.1（後續 26.7 亦含修復）、Golden Gate 低於 27 者受影響；KEV 通告連結涵蓋 Tahoe 26.6.1、Sequoia 15.7.9、Sonoma 14.8.9 三份 Apple 安全內容文件。 | macOS Sonoma 14.8.9、macOS Sequoia 15.7.9、macOS Tahoe 26.6.1（及 26.7）、macOS Golden Gate 27（依 Apple CNA 描述與 support.apple.com/en-us/148170，2026-08-06 發布）。 |
 | [CVE-2026-68820](../entries/2026/060000/CVE-2026-68820) 🔥 📄 | Microsoft Windows Ancillary Function Driver for WinSock（afd.sys） | 3.1 7.0 (Microsoft CNA（CVE 記錄）) | 依 Microsoft CNA 記錄：Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2012／2012 R2／2016／2019／2022／2025，各分支低於修復組建號者受影響（組建門檻見 fixed 欄）。 | 依 Microsoft CNA 記錄的版本上限（lessThan，即修復組建門檻）：Server 2012 為 6.2.9200.26280；Server 2012 R2 為 6.3.9600.23338；10 1607 與 Server 2016 為 10.0.14393.9418；10 1809 與 Server 2019 為 10.0.17763.9121；10 21H2 為 10.0.19044.7663；10 22H2 為 10.0.19045.7663；11 23H2 為 10.0.22631.7517；11 24H2 為 10.0.26100.9168；11 25H2 為 10.0.26200.9168；11 26H1 為 10.0.28000.2704；Server 2022 為 10.0.20348.5499；Server 2025 為 10.0.26100.33296。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。 |
+| [CVE-2026-156561](../entries/2026/150000/CVE-2026-156561) 📄 | EnvKit | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 8.8 (VulnCheck CNA（CVE 記錄）) | < 1.0.13 | 1.0.13 |

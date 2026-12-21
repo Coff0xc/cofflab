@@ -1,8 +1,8 @@
-# Web / CMS（680）
+# Web / CMS（684）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (680)
+### Web / CMS (684)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -686,3 +686,7 @@
 | [CVE-2026-60004](../entries/2026/060000/CVE-2026-60004) 🔥 📄 | Gitea | 3.1 9.8 (GHSA) | Gitea 1.17.0 至 1.27.0（GHSA 記 >=1.17, <1.27.1）；觸發另需 Git 2.32 以上、diffpatch 路由啟用、暫存檔案系統可寫可執行 | Gitea 1.27.1 |
 | [CVE-2026-18556](../entries/2026/010000/CVE-2026-18556) 🔥 📄 | N-able N-central | 4.0 8.2 (N-able CNA（CVE 記錄）); 3.1 7.4 (GitHub Advisory Database GHSA-fffv-7w63-p3xw) | 口徑並列：N-able CNA 記錄稱 N-central 2026.1 及更早版本受影響；惟廠商事件說明顯示修復以 2026.3 系列 Hotfix 發布（Hotfix 1 為 2026.3.1.7、Hotfix 2 為 2026.3.1.10），顯示 2026.3 部署亦在修復範圍，兩口徑不一致，以廠商 Hotfix 指示為準。 | N-central 2026.3 Hotfix 2（2026.3.1.10，2026-08-06 發布，取代並涵蓋 2026-08-02 的 Hotfix 1 2026.3.1.7）；廠商說明 Hotfix 2 另處理持續監控中發現的相關攻擊路徑（該路徑另登記 CVE-2026-18577）。 |
 | [CVE-2026-55040](../entries/2026/050000/CVE-2026-55040) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.1 (Microsoft CNA（CVE 記錄）) | 依 Microsoft CNA 記錄：SharePoint Enterprise Server 2016（16.0.0 至低於 16.0.5561.1001）、SharePoint Server 2019（16.0.0 至低於 16.0.10417.20175）、SharePoint Server Subscription Edition（16.0.0 至低於 16.0.19725.20434）。 | 依 Microsoft CNA 記錄的版本上限（lessThan，即修復門檻）：Enterprise Server 2016 為 16.0.5561.1001；Server 2019 為 16.0.10417.20175；Subscription Edition 為 16.0.19725.20434。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。 |
+| [CVE-2026-18577](../entries/2026/010000/CVE-2026-18577) 🔥 📄 | N-able N-central | 4.0 8.2 (CNA (N-able)); 3.1 8.1 (NVD Primary；GHSA 同值) | 口徑並列：CNA 描述寫 N-central 2026.3.1 以前版本，affected 欄位寫 0 至 2026.3 受影響、2026.3.1.7 不受影響；廠商 2026-08-02 通告寫所有未執行 2026.3.1 的實例受影響（託管 NCOD 與自建均含） | 2026.3 Hotfix 1，建置號 2026.3.1.7（廠商通告與 CNA unaffected 欄位一致）；託管實例由廠商自動升級 |
+| [CVE-2026-50522](../entries/2026/050000/CVE-2026-50522) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (CNA Microsoft / MSRC); 3.1 9.8 (GHSA-ww8x-9jc5-9v7f) | ['Microsoft SharePoint Enterprise Server 2016：16.0.0 起、<16.0.5561.1001', 'Microsoft SharePoint Server 2019：16.0.0 起、<16.0.10417.20175', 'Microsoft SharePoint Server Subscription Edition：16.0.0 起、<16.0.19725.20434'] | ['Enterprise Server 2016：16.0.5561.1001（KB5002891）', 'Server 2019：16.0.10417.20175（KB5002883）', 'Subscription Edition：16.0.19725.20434（KB5002882）'] |
+| [CVE-2026-58644](../entries/2026/050000/CVE-2026-58644) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (CNA Microsoft / MSRC); 3.1 9.8 (GHSA-q6cq-5qpf-q237) | ['Microsoft SharePoint Enterprise Server 2016：16.0.0 起、<16.0.5556.1005', 'Microsoft SharePoint Server 2019：16.0.0 起、<16.0.10417.20153', 'Microsoft SharePoint Server Subscription Edition：16.0.0 起、<16.0.19725.20384'] | ['Enterprise Server 2016：16.0.5556.1005（KB5002880）', 'Server 2019：16.0.10417.20153（KB5002874）', 'Subscription Edition：16.0.19725.20384（KB5002873）', '注意：50522 的修復建置與 KB 較新（KB5002882/5002883/5002891）且取代本條 KB，實務應裝最新累積更新，勿只裝本條下限'] |
+| [CVE-2026-156530](../entries/2026/150000/CVE-2026-156530) 📄 | OpenPanel | 4.0 9.4 (VulnCheck CNA（CVE 記錄）); 3.1 9.9 (VulnCheck CNA（CVE 記錄）) | < 3.38.0 | 3.38.0 |

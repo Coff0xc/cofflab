@@ -35,7 +35,7 @@ Everything under `sources/` is untrusted third-party material: never execute it,
 <!-- ai-spotlight:start -->
 ## AI / Agent Security
 
-188 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (188)](categories/ai.md).
+189 curated entries cover LLM applications, MCP servers, and agent frameworks: prompt injection, tool poisoning, and agent exploitation surfaces, tracked as vulnerabilities and threats in their own right. Full list: [AI / LLM (189)](categories/ai.md).
 
 Representative entries (confirmed in-the-wild and CISA KEV first):
 
@@ -45,26 +45,26 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 - [CVE-2026-40217](entries/2026/040000/CVE-2026-40217) 🔥 — BerriAI LiteLLM, 3.1 8.8 (upstream PoC README)
 - [CVE-2026-144435](entries/2026/140000/CVE-2026-144435) 🔥 📄 — F5 AI Guardrails and F5 AI Red Team, 3.1 6.5 (F5); 4.0 8.5 (F5)
 - [CVE-2025-62593](entries/2025/060000/CVE-2025-62593) 🔥 📄 — Ray, 4.0 9.4 (GitHub_M CNA（CVE 記錄）)
+- [CVE-2026-0770](entries/2026/000000/CVE-2026-0770) 🔥 📄 — Langflow, 3.0 9.8 (CNA ZDI（ZDI-26-036）); 4.0 8.9 (GHSA-g22f-v6f7-2hrh)
 - [CVE-2026-77244](entries/2026/070000/CVE-2026-77244) 🔥 📄 — mcp-atlassian (HTTP transport), 3.1 10.0 (GHSA)
 - [CVE-2026-23744](entries/2026/020000/CVE-2026-23744) 🔥 — MCPJam inspector, 3.1 9.8 (GHSA)
 - [CVE-2026-41268](entries/2026/040000/CVE-2026-41268) 🔥 📄 — Flowise, 3.1 9.8 (NVD); 3.0 7.7 (GHSA)
-- [CVE-2026-90898](entries/2026/090000/CVE-2026-90898) 🔥 📄 — Bifrost AI gateway, 3.1 9.8 (JFrog)
 <!-- ai-spotlight:end -->
 
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (680)](categories/web.md)
-- [AI / LLM (188)](categories/ai.md)
-- [Network & Security (613)](categories/net.md)
-- [Runtime / Framework / Browser (756)](categories/runtime.md)
+- [Web / CMS (684)](categories/web.md)
+- [AI / LLM (189)](categories/ai.md)
+- [Network & Security (621)](categories/net.md)
+- [Runtime / Framework / Browser (766)](categories/runtime.md)
 - [Database (63)](categories/db.md)
-- [OS / System / DevOps (219)](categories/os.md)
+- [OS / System / DevOps (220)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (680)
+### Web / CMS (684)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -748,8 +748,12 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-60004](entries/2026/060000/CVE-2026-60004) 🔥 📄 | Gitea | 3.1 9.8 (GHSA) | Gitea 1.17.0 至 1.27.0（GHSA 記 >=1.17, <1.27.1）；觸發另需 Git 2.32 以上、diffpatch 路由啟用、暫存檔案系統可寫可執行 | Gitea 1.27.1 |
 | [CVE-2026-18556](entries/2026/010000/CVE-2026-18556) 🔥 📄 | N-able N-central | 4.0 8.2 (N-able CNA（CVE 記錄）); 3.1 7.4 (GitHub Advisory Database GHSA-fffv-7w63-p3xw) | 口徑並列：N-able CNA 記錄稱 N-central 2026.1 及更早版本受影響；惟廠商事件說明顯示修復以 2026.3 系列 Hotfix 發布（Hotfix 1 為 2026.3.1.7、Hotfix 2 為 2026.3.1.10），顯示 2026.3 部署亦在修復範圍，兩口徑不一致，以廠商 Hotfix 指示為準。 | N-central 2026.3 Hotfix 2（2026.3.1.10，2026-08-06 發布，取代並涵蓋 2026-08-02 的 Hotfix 1 2026.3.1.7）；廠商說明 Hotfix 2 另處理持續監控中發現的相關攻擊路徑（該路徑另登記 CVE-2026-18577）。 |
 | [CVE-2026-55040](entries/2026/050000/CVE-2026-55040) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.1 (Microsoft CNA（CVE 記錄）) | 依 Microsoft CNA 記錄：SharePoint Enterprise Server 2016（16.0.0 至低於 16.0.5561.1001）、SharePoint Server 2019（16.0.0 至低於 16.0.10417.20175）、SharePoint Server Subscription Edition（16.0.0 至低於 16.0.19725.20434）。 | 依 Microsoft CNA 記錄的版本上限（lessThan，即修復門檻）：Enterprise Server 2016 為 16.0.5561.1001；Server 2019 為 16.0.10417.20175；Subscription Edition 為 16.0.19725.20434。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。 |
+| [CVE-2026-18577](entries/2026/010000/CVE-2026-18577) 🔥 📄 | N-able N-central | 4.0 8.2 (CNA (N-able)); 3.1 8.1 (NVD Primary；GHSA 同值) | 口徑並列：CNA 描述寫 N-central 2026.3.1 以前版本，affected 欄位寫 0 至 2026.3 受影響、2026.3.1.7 不受影響；廠商 2026-08-02 通告寫所有未執行 2026.3.1 的實例受影響（託管 NCOD 與自建均含） | 2026.3 Hotfix 1，建置號 2026.3.1.7（廠商通告與 CNA unaffected 欄位一致）；託管實例由廠商自動升級 |
+| [CVE-2026-50522](entries/2026/050000/CVE-2026-50522) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (CNA Microsoft / MSRC); 3.1 9.8 (GHSA-ww8x-9jc5-9v7f) | ['Microsoft SharePoint Enterprise Server 2016：16.0.0 起、<16.0.5561.1001', 'Microsoft SharePoint Server 2019：16.0.0 起、<16.0.10417.20175', 'Microsoft SharePoint Server Subscription Edition：16.0.0 起、<16.0.19725.20434'] | ['Enterprise Server 2016：16.0.5561.1001（KB5002891）', 'Server 2019：16.0.10417.20175（KB5002883）', 'Subscription Edition：16.0.19725.20434（KB5002882）'] |
+| [CVE-2026-58644](entries/2026/050000/CVE-2026-58644) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (CNA Microsoft / MSRC); 3.1 9.8 (GHSA-q6cq-5qpf-q237) | ['Microsoft SharePoint Enterprise Server 2016：16.0.0 起、<16.0.5556.1005', 'Microsoft SharePoint Server 2019：16.0.0 起、<16.0.10417.20153', 'Microsoft SharePoint Server Subscription Edition：16.0.0 起、<16.0.19725.20384'] | ['Enterprise Server 2016：16.0.5556.1005（KB5002880）', 'Server 2019：16.0.10417.20153（KB5002874）', 'Subscription Edition：16.0.19725.20384（KB5002873）', '注意：50522 的修復建置與 KB 較新（KB5002882/5002883/5002891）且取代本條 KB，實務應裝最新累積更新，勿只裝本條下限'] |
+| [CVE-2026-156530](entries/2026/150000/CVE-2026-156530) 📄 | OpenPanel | 4.0 9.4 (VulnCheck CNA（CVE 記錄）); 3.1 9.9 (VulnCheck CNA（CVE 記錄）) | < 3.38.0 | 3.38.0 |
 
-### AI / LLM (188)
+### AI / LLM (189)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -941,8 +945,9 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-156184](entries/2026/150000/CVE-2026-156184) 📄 | Unstract | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Unstract 0.207.0 之前 | 0.207.0 |
 | [discourse-mcp-2026-dns-rebinding](entries/misc/discourse-mcp-2026-dns-rebinding) 📄 | Discourse MCP | unknown | @discourse/mcp 0.2.8（--transport http） | 0.2.9 |
 | [CVE-2025-62593](entries/2025/060000/CVE-2025-62593) 🔥 📄 | Ray | 4.0 9.4 (GitHub_M CNA（CVE 記錄）) | 依 GHSA／CVE 記錄：Ray 低於 2.52.0 者受影響，情境為開發者以 Ray 為開發工具在本機運行時，經 Firefox／Safari 瀏覽器遭受攻擊；關鍵端點（如 /api/jobs）無驗證，瀏覽器請求防護僅以 User-Agent 字串開頭判斷，fetch 規格允許改寫該標頭，結合 DNS 重新綁定即可利用。 | Ray 2.52.0（GHSA-q279-jhrf-cc6v；修復 commit 70e7c72780bdec075dba6cad1afe0832772bfe09，KEV 通告連結所列）。 |
+| [CVE-2026-0770](entries/2026/000000/CVE-2026-0770) 🔥 📄 | Langflow | 3.0 9.8 (CNA ZDI（ZDI-26-036）); 4.0 8.9 (GHSA-g22f-v6f7-2hrh) | ['GHSA：pip langflow <=1.7.3，first_patched_version 為空', 'ZDI／CVE 記錄：僅列 Langflow 1.4.2 受影響、defaultStatus=unknown', '公開研究 affix README：稱 2026-02-07 時最新版仍受影響；與 GHSA 上限 1.7.3 衝突並列'] | ['廠商未公佈確認修復版：GHSA first_patched_version 為空', 'KEV notes 連結 Langflow v1.9.0 release（2026-04-14 發布），但靜態核實 v1.9.0 validate.py 第 67 行仍有 exec(code_obj, exec_globals)，不可寫成 1.9.0 已修復', '靜態核實 v1.10.1（2026-06-23 發布）validate_code() 已移除該 exec() 並留註解說明先前行為，公開研究據此稱修復下限為 1.10.1；此為程式碼差分證據、非廠商通告明示，入庫須註明'] |
 
-### Network & Security (613)
+### Network & Security (621)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1559,8 +1564,16 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-72530](entries/2026/070000/CVE-2026-72530) 🔥 📄 | TrueConf Server | 4.0 9.5 (Kaspersky); 3.1 9.0 (Kaspersky) | TrueConf Server（Windows／Linux）5.3 之前全部版本、5.3.x 早於 5.3.9、5.4.x 早於 5.4.9、5.5.x 早於 5.5.5；經 4307/TCP 連入 | TrueConf Server 5.3.9、5.4.9 或 5.5.5（2026-06-18 發布） |
 | [CVE-2026-8037](entries/2026/000000/CVE-2026-8037) 🔥 📄 | Progress Kemp LoadMaster | 3.1 9.6 (Progress Software CNA（CVE 記錄）) | 口徑並列：Progress 通告稱 Kemp LoadMaster GA v7.2.63.1 及更早、LTSF v7.2.54.17 及更早、ECS Connection Manager 與 ObjectScale Connection Manager v7.2.63.1 及更早受影響；CVE 記錄 CNA 則列 LoadMaster V7.2.60.0 至低於 V7.2.63.2 與 V7.2.54.12 至低於 V7.2.54.18，並另列 MOVEit WAF V7.2.60.0 至低於 V7.2.63.2（通告修復表未列 MOVEit WAF）。 | LoadMaster GA v7.2.63.2、LoadMaster LTSF v7.2.54.18、ECS Connection Manager v7.2.63.2、ObjectScale Connection Manager v7.2.63.2（依 Progress 通告修復表）；MOVEit WAF 依 CVE 記錄門檻為 V7.2.63.2。 |
 | [CVE-2026-20349](entries/2026/020000/CVE-2026-20349) 🔥 📄 | Cisco Secure Firewall ASA and FTD | 3.1 8.6 (Cisco CNA（CVE 記錄）) | 依 Cisco CNA 記錄：啟用 Remote Access SSL VPN 服務的 ASA 軟體（9.16 至 9.24 多個版本，逐版清單見 CVE 記錄）與 FTD 軟體（7.0 至 10.0 多個版本）受影響；缺陷編號 CSCwv96220。通告修復表另涵蓋 Secure FMC 與 FTD 同列，CVE 記錄 affected 僅列 ASA 與 FTD，口徑並列註明。 | 依 Cisco 通告 First Fixed Release 表：ASA 9.16 及更早為 9.16.4.103、9.18 為 9.18.4.94、9.20 為 9.20.4.49、9.22 為 9.22.3.26、9.23 為 9.23.1.47、9.24 為 9.24.1.26；FTD／FMC 7.0 及更早為 7.0.10、7.2 為 7.2.12、7.4 為 7.4.8、7.6 為 7.6.6、7.7 為 7.7.13、10.0 為 10.0.2、10.1 為 10.1.0。通告註明先前提供的 hot fix 已由上述 hardening 版本取代。 |
+| [CVE-2021-27137](entries/2021/020000/CVE-2021-27137) 🔥 📄 | DD-WRT | 3.1 8.1 (CNA MITRE); 3.1 8.1 (GHSA-qx3v-2jx6-8m2c) | ['DD-WRT changeset 45724 之前（0 <= 版本 <45724）；Fortinet 口徑為 changeset 45723 或更早，兩者等價並列'] | ['DD-WRT changeset 45724（https://svn.dd-wrt.com/changeset/45724，公開彙整稱 2021-03-24 發布，未取得 SVN 原文日期核實）'] |
+| [CVE-2025-68686](entries/2025/060000/CVE-2025-68686) 🔥 📄 | Fortinet FortiOS | 3.1 5.9 (廠商通告 CVSSv3 Score；NVD Secondary 與 GHSA 同值); 3.1 5.3 (CNA (Fortinet) 記錄值，含時間性指標；廠商通告另列 CVSSv3 Temporal Score 5.3，與基本分 5.9 並列不選邊) | 口徑並列：CNA 記錄寫 FortiOS 7.6.0 至 7.6.1、7.4.0 至 7.4.6、7.2 全版本（至 7.2.13）、7.0 全版本（至 7.0.19）、6.4 全版本（至 6.4.16）；廠商通告表列 7.6、7.4、7.2、6.4 四列，未列 7.0 列；從未啟用 SSL-VPN 的產品不受影響 | 7.6 升至 7.6.2 或以上、7.4 升至 7.4.7 或以上（FG-IR-25-934）；7.2 與 6.4 遷移至已修復版本；CNA solutions 僅列 7.6.2 與 7.4.7 兩項 |
+| [CVE-2026-16812](entries/2026/010000/CVE-2026-16812) 🔥 📄 | Arista Networks VeloCloud Orchestrator On-Prem | 3.1 10.0 (CNA (Arista)；NVD Secondary 與 GHSA 同值); 4.0 10.0 (CNA (Arista)；NVD Secondary 與 GHSA 同值) | VCO 5.2.x 早於 5.2.3.14、6.1.x 早於 6.1.3.4、6.4.x 早於 6.4.2.4、7.0.x 早於 7.0.0.1；通告 1.1 版（2026-08-03）補列 VeloCloud Orchestrator Hosted 亦受影響，託管與專用版已由廠商修補；已結束支援版本未評估；EOS 系列產品不受影響 | 5.2.3.14（5.2 列車）、6.1.3.4（6.1 列車）、6.4.2.4（6.4 列車）及以後版本；口徑落差並列：affected 欄位含 7.0.0 早於 7.0.0.1，惟通告 Resolution 與 CNA solutions 均未列 7.0 列車修復版 |
+| [CVE-2026-20316](entries/2026/020000/CVE-2026-20316) 🔥 📄 | Cisco Secure Firewall Management Center (FMC) | 3.1 5.3 (CNA (Cisco)；NVD Secondary 與 GHSA 同值；Cisco 另定 Security Impact Rating 為 High（因可串連提權），與分數 Medium 並列不選邊) | Cisco Secure FMC Software 不論裝置設定均受影響；CNA affected 欄位逐版列出 7.0.0 起至各列車修復前版本（含 7.0.x、7.2.x、7.3.x、7.4.x、7.6.x、7.7.x、10.0.0／10.0.1）；cdFMC、FDM、ASA、FTD、Security Cloud Control 經廠商確認不受影響 | 首個修復版（通告 1.6 版 2026-09-16 表）：7.0 列車 7.0.10、7.2 列車 7.2.12、7.4 列車 7.4.8、7.6 列車 7.6.6、7.7 列車 7.7.13、10.0 列車 10.0.2、10.1 列車 10.1.0；此前另有 hot fix，2026 年 9 月 hardening release 已含修復 |
+| [CVE-2026-156281](entries/2026/150000/CVE-2026-156281) 📄 | TOTOLINK CA3000X-PoE | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）) | 9.4.0cu.905（公開映像） | 未載修復版 |
+| [CVE-2026-156338](entries/2026/150000/CVE-2026-156338) 📄 | TOTOLINK A950RG | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.1 (VulDB CNA（CVE 記錄）) | 4.1.2cu.5268_B20221104 | 未載修復版 |
+| [CVE-2026-156347](entries/2026/150000/CVE-2026-156347) 📄 | TOTOLINK A950RG | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.6 (VulDB CNA（CVE 記錄）) | 4.1.2cu.5268_B20221104 | 未載修復版 |
+| [CVE-2026-156548](entries/2026/150000/CVE-2026-156548) 📄 | Nginx UI | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 8.8 (VulnCheck CNA（CVE 記錄）) | < 2.9.0 | 2.9.0 |
 
-### Runtime / Framework / Browser (756)
+### Runtime / Framework / Browser (766)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2320,6 +2333,16 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [GHSA-wjcw-788m-xxwh](entries/ghsa/GHSA-wjcw-788m-xxwh) 🦠 📄 | license-update-checker (npm) | unknown | license-update-checker >= 0 | 無修復版 |
 | [GHSA-wqrr-7vh6-5wcm](entries/ghsa/GHSA-wqrr-7vh6-5wcm) 🦠 📄 | dsh-mobile-frpc-win32-arm64 (npm) | unknown | dsh-mobile-frpc-win32-arm64 = 0.72.0 | 無修復版 |
 | [GHSA-x45p-cmph-x7xc](entries/ghsa/GHSA-x45p-cmph-x7xc) 🦠 📄 | @raletea/baileys (npm) | unknown | @raletea/baileys >= 0 | 無修復版 |
+| [CVE-2026-156537](entries/2026/150000/CVE-2026-156537) 📄 | Guard Core | 4.0 9.3 (VulnCheck CNA（CVE 記錄）); 3.1 9.1 (VulnCheck CNA（CVE 記錄）) | < 3.13.0 | 3.13.0 |
+| [GHSA-28q7-j2w4-472m](entries/ghsa/GHSA-28q7-j2w4-472m) 🦠 📄 | @skyzdev/baileys (npm) | unknown | @skyzdev/baileys = 0.0.0-stage | 無修復版 |
+| [GHSA-5wcx-rrr9-wf5x](entries/ghsa/GHSA-5wcx-rrr9-wf5x) 🦠 📄 | @depaynika/baileys (npm) | unknown | @depaynika/baileys >= 0 | 無修復版 |
+| [GHSA-8885-h684-frqq](entries/ghsa/GHSA-8885-h684-frqq) 🦠 📄 | ci-warden (PyPI) | unknown | ci-warden = 0.1.0 | 無修復版 |
+| [GHSA-89f9-73r4-24vx](entries/ghsa/GHSA-89f9-73r4-24vx) 🦠 📄 | stagecraft-ci (PyPI) | unknown | stagecraft-ci = 0.1.0 | 無修復版 |
+| [GHSA-8j6v-cj3h-95rr](entries/ghsa/GHSA-8j6v-cj3h-95rr) 🦠 📄 | deploykite (PyPI) | unknown | deploykite = 0.1.0 | 無修復版 |
+| [GHSA-9346-gfr5-m5cq](entries/ghsa/GHSA-9346-gfr5-m5cq) 🦠 📄 | void-lang (npm) | unknown | void-lang = 1.0.8 | 無修復版 |
+| [GHSA-j3qh-f8h5-cf87](entries/ghsa/GHSA-j3qh-f8h5-cf87) 🦠 📄 | buildforge-cli (PyPI) | unknown | buildforge-cli = 0.1.0 | 無修復版 |
+| [GHSA-mj54-q3pm-m4c2](entries/ghsa/GHSA-mj54-q3pm-m4c2) 🦠 📄 | @depaynika/libsignal (npm) | unknown | @depaynika/libsignal >= 0 | 無修復版 |
+| [GHSA-pcff-wg2w-62gj](entries/ghsa/GHSA-pcff-wg2w-62gj) 🦠 📄 | @dekzypedia/baileys (npm) | unknown | @dekzypedia/baileys >= 0 | 無修復版 |
 
 ### Database (63)
 
@@ -2389,7 +2412,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 | [CVE-2019-1068](entries/2019/000000/CVE-2019-1068) 🔥 📄 | Microsoft SQL Server | 3.1 8.8 (NVD) | MSRC 記載受影響產品線：SQL Server 2014 Service Pack 2（GDR 與 CU）、2014 Service Pack 3（GDR 與 CU）、2016 Service Pack 1（GDR 與 CU）、2016 Service Pack 2（GDR 與 CU）、2017（GDR 與 CU）。NVD CPE 另給建置編號範圍，如 2016 SP1 13.0.4001.0 至 13.0.4259.0 之前與 13.0.4411.0 至 13.0.4604.0 之前、2017 14.0.1000.169 至 14.0.2027.2 之前與 14.0.3006.16 至 14.0.3192.2 之前。CWE 口徑衝突並列：CISA-ADP 記載 CWE-20，NVD Primary 為 NVD-CWE-noinfo，MSRC cweList 為空。 | 2019 年 7 月安全更新（MSRC releaseDate 2019-07-09）：KB4505217／KB4505419（2014 SP2 GDR／CU）、KB4505218／KB4505422（2014 SP3 GDR／CU）、KB4505219／KB4505221（2016 SP1 GDR／CU）、KB4505220／KB4505222（2016 SP2 GDR／CU）、KB4505224／KB4505225（2017 GDR／CU）。公開整理列首個修復建置編號：2014 SP2 GDR 12.0.5223.6／CU 12.0.5659.1、2014 SP3 GDR 12.0.6108.1／CU 12.0.6293.0、2016 SP1 GDR 13.0.4259.0／CU 13.0.4604.0、2016 SP2 GDR 13.0.5101.9／CU 13.0.5366.0、2017 GDR 14.0.2027.2／CU 14.0.3192.2；MSRC 原文以更新編號與適用版本範圍為準，建置編號表為二手整理，入庫時應註明來源層級。 |
 
-### OS / System / DevOps (219)
+### OS / System / DevOps (220)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2612,6 +2635,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-33824](entries/2026/030000/CVE-2026-33824) 🔥 📄 | Microsoft Windows IKE Service Extensions | 3.1 9.8 (Microsoft CNA（CVE 記錄）) | 依 Microsoft CNA 記錄：Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2016／2019／2022（含 23H2 Edition Server Core）／2025，各分支低於修復組建號者受影響（組建門檻見 fixed 欄）。 | 依 Microsoft CNA 記錄的版本上限（lessThan，即修復組建門檻）：10 1607 與 Server 2016 為 10.0.14393.9060；10 1809 與 Server 2019 為 10.0.17763.8644；10 21H2 為 10.0.19044.7184；10 22H2 為 10.0.19045.7184；11 23H2 為 10.0.22631.6936；11 24H2 為 10.0.26100.8246；11 25H2 為 10.0.26200.8246；11 26H1 為 10.0.28000.1836；Server 2022 為 10.0.20348.5020；Server 23H2 Edition 為 10.0.25398.2274；Server 2025 為 10.0.26100.32690。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。 |
 | [CVE-2026-65400](entries/2026/060000/CVE-2026-65400) 🔥 📄 | Apple macOS | 3.1 9.8 (CISA ADP（CVE 記錄）); 3.1 7.1 (GitHub Advisory Database GHSA-cwph-f4w9-f4wq) | 依 Apple CNA 記錄：macOS Sonoma 低於 14.8.9、Sequoia 低於 15.7.9、Tahoe 低於 26.6.1（後續 26.7 亦含修復）、Golden Gate 低於 27 者受影響；KEV 通告連結涵蓋 Tahoe 26.6.1、Sequoia 15.7.9、Sonoma 14.8.9 三份 Apple 安全內容文件。 | macOS Sonoma 14.8.9、macOS Sequoia 15.7.9、macOS Tahoe 26.6.1（及 26.7）、macOS Golden Gate 27（依 Apple CNA 描述與 support.apple.com/en-us/148170，2026-08-06 發布）。 |
 | [CVE-2026-68820](entries/2026/060000/CVE-2026-68820) 🔥 📄 | Microsoft Windows Ancillary Function Driver for WinSock（afd.sys） | 3.1 7.0 (Microsoft CNA（CVE 記錄）) | 依 Microsoft CNA 記錄：Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2012／2012 R2／2016／2019／2022／2025，各分支低於修復組建號者受影響（組建門檻見 fixed 欄）。 | 依 Microsoft CNA 記錄的版本上限（lessThan，即修復組建門檻）：Server 2012 為 6.2.9200.26280；Server 2012 R2 為 6.3.9600.23338；10 1607 與 Server 2016 為 10.0.14393.9418；10 1809 與 Server 2019 為 10.0.17763.9121；10 21H2 為 10.0.19044.7663；10 22H2 為 10.0.19045.7663；11 23H2 為 10.0.22631.7517；11 24H2 為 10.0.26100.9168；11 25H2 為 10.0.26200.9168；11 26H1 為 10.0.28000.2704；Server 2022 為 10.0.20348.5499；Server 2025 為 10.0.26100.33296。通告未在此快照中列出 KB 編號，須以 MSRC 通告頁對應更新為準。 |
+| [CVE-2026-156561](entries/2026/150000/CVE-2026-156561) 📄 | EnvKit | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 8.8 (VulnCheck CNA（CVE 記錄）) | < 1.0.13 | 1.0.13 |
 
 
 See each CVE directory for details and references.

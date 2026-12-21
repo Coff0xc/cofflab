@@ -1,25 +1,25 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T14:50:41Z",
+  "generated": "2026-12-21T15:53:51Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2519,
-  "kev": 258,
-  "in_the_wild": 215,
-  "malware": 481,
+  "entries": 2543,
+  "kev": 266,
+  "in_the_wild": 223,
+  "malware": 490,
   "code_available": 635,
   "public_rce": 22,
   "repro": {
     "Full": 193,
-    "Partial": 1423,
+    "Partial": 1447,
     "No target": 903,
     "Pending": 0
   },
   "category": {
-    "web": 680,
-    "ai": 188,
-    "net": 613,
-    "runtime": 756,
+    "web": 684,
+    "ai": 189,
+    "net": 621,
+    "runtime": 766,
     "db": 63,
-    "os": 219
+    "os": 220
   }
 }

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (756)
+# Runtime / Framework / Browser (766)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (756)
+### Runtime / Framework / Browser (766)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -762,3 +762,13 @@
 | [GHSA-wjcw-788m-xxwh](../entries/ghsa/GHSA-wjcw-788m-xxwh) 🦠 📄 | license-update-checker (npm) | unknown | license-update-checker >= 0 | 無修復版 |
 | [GHSA-wqrr-7vh6-5wcm](../entries/ghsa/GHSA-wqrr-7vh6-5wcm) 🦠 📄 | dsh-mobile-frpc-win32-arm64 (npm) | unknown | dsh-mobile-frpc-win32-arm64 = 0.72.0 | 無修復版 |
 | [GHSA-x45p-cmph-x7xc](../entries/ghsa/GHSA-x45p-cmph-x7xc) 🦠 📄 | @raletea/baileys (npm) | unknown | @raletea/baileys >= 0 | 無修復版 |
+| [CVE-2026-156537](../entries/2026/150000/CVE-2026-156537) 📄 | Guard Core | 4.0 9.3 (VulnCheck CNA（CVE 記錄）); 3.1 9.1 (VulnCheck CNA（CVE 記錄）) | < 3.13.0 | 3.13.0 |
+| [GHSA-28q7-j2w4-472m](../entries/ghsa/GHSA-28q7-j2w4-472m) 🦠 📄 | @skyzdev/baileys (npm) | unknown | @skyzdev/baileys = 0.0.0-stage | 無修復版 |
+| [GHSA-5wcx-rrr9-wf5x](../entries/ghsa/GHSA-5wcx-rrr9-wf5x) 🦠 📄 | @depaynika/baileys (npm) | unknown | @depaynika/baileys >= 0 | 無修復版 |
+| [GHSA-8885-h684-frqq](../entries/ghsa/GHSA-8885-h684-frqq) 🦠 📄 | ci-warden (PyPI) | unknown | ci-warden = 0.1.0 | 無修復版 |
+| [GHSA-89f9-73r4-24vx](../entries/ghsa/GHSA-89f9-73r4-24vx) 🦠 📄 | stagecraft-ci (PyPI) | unknown | stagecraft-ci = 0.1.0 | 無修復版 |
+| [GHSA-8j6v-cj3h-95rr](../entries/ghsa/GHSA-8j6v-cj3h-95rr) 🦠 📄 | deploykite (PyPI) | unknown | deploykite = 0.1.0 | 無修復版 |
+| [GHSA-9346-gfr5-m5cq](../entries/ghsa/GHSA-9346-gfr5-m5cq) 🦠 📄 | void-lang (npm) | unknown | void-lang = 1.0.8 | 無修復版 |
+| [GHSA-j3qh-f8h5-cf87](../entries/ghsa/GHSA-j3qh-f8h5-cf87) 🦠 📄 | buildforge-cli (PyPI) | unknown | buildforge-cli = 0.1.0 | 無修復版 |
+| [GHSA-mj54-q3pm-m4c2](../entries/ghsa/GHSA-mj54-q3pm-m4c2) 🦠 📄 | @depaynika/libsignal (npm) | unknown | @depaynika/libsignal >= 0 | 無修復版 |
+| [GHSA-pcff-wg2w-62gj](../entries/ghsa/GHSA-pcff-wg2w-62gj) 🦠 📄 | @dekzypedia/baileys (npm) | unknown | @dekzypedia/baileys >= 0 | 無修復版 |

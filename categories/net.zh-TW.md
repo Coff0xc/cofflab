@@ -1,8 +1,8 @@
-# 網路與安全（613）
+# 網路與安全（621）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (613)
+### 網路與安全 (621)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -619,3 +619,11 @@
 | [CVE-2026-72530](../entries/2026/070000/CVE-2026-72530) 🔥 📄 | TrueConf Server | 4.0 9.5 (Kaspersky); 3.1 9.0 (Kaspersky) | TrueConf Server（Windows／Linux）5.3 之前全部版本、5.3.x 早於 5.3.9、5.4.x 早於 5.4.9、5.5.x 早於 5.5.5；經 4307/TCP 連入 | TrueConf Server 5.3.9、5.4.9 或 5.5.5（2026-06-18 發布） |
 | [CVE-2026-8037](../entries/2026/000000/CVE-2026-8037) 🔥 📄 | Progress Kemp LoadMaster | 3.1 9.6 (Progress Software CNA（CVE 記錄）) | 口徑並列：Progress 通告稱 Kemp LoadMaster GA v7.2.63.1 及更早、LTSF v7.2.54.17 及更早、ECS Connection Manager 與 ObjectScale Connection Manager v7.2.63.1 及更早受影響；CVE 記錄 CNA 則列 LoadMaster V7.2.60.0 至低於 V7.2.63.2 與 V7.2.54.12 至低於 V7.2.54.18，並另列 MOVEit WAF V7.2.60.0 至低於 V7.2.63.2（通告修復表未列 MOVEit WAF）。 | LoadMaster GA v7.2.63.2、LoadMaster LTSF v7.2.54.18、ECS Connection Manager v7.2.63.2、ObjectScale Connection Manager v7.2.63.2（依 Progress 通告修復表）；MOVEit WAF 依 CVE 記錄門檻為 V7.2.63.2。 |
 | [CVE-2026-20349](../entries/2026/020000/CVE-2026-20349) 🔥 📄 | Cisco Secure Firewall ASA and FTD | 3.1 8.6 (Cisco CNA（CVE 記錄）) | 依 Cisco CNA 記錄：啟用 Remote Access SSL VPN 服務的 ASA 軟體（9.16 至 9.24 多個版本，逐版清單見 CVE 記錄）與 FTD 軟體（7.0 至 10.0 多個版本）受影響；缺陷編號 CSCwv96220。通告修復表另涵蓋 Secure FMC 與 FTD 同列，CVE 記錄 affected 僅列 ASA 與 FTD，口徑並列註明。 | 依 Cisco 通告 First Fixed Release 表：ASA 9.16 及更早為 9.16.4.103、9.18 為 9.18.4.94、9.20 為 9.20.4.49、9.22 為 9.22.3.26、9.23 為 9.23.1.47、9.24 為 9.24.1.26；FTD／FMC 7.0 及更早為 7.0.10、7.2 為 7.2.12、7.4 為 7.4.8、7.6 為 7.6.6、7.7 為 7.7.13、10.0 為 10.0.2、10.1 為 10.1.0。通告註明先前提供的 hot fix 已由上述 hardening 版本取代。 |
+| [CVE-2021-27137](../entries/2021/020000/CVE-2021-27137) 🔥 📄 | DD-WRT | 3.1 8.1 (CNA MITRE); 3.1 8.1 (GHSA-qx3v-2jx6-8m2c) | ['DD-WRT changeset 45724 之前（0 <= 版本 <45724）；Fortinet 口徑為 changeset 45723 或更早，兩者等價並列'] | ['DD-WRT changeset 45724（https://svn.dd-wrt.com/changeset/45724，公開彙整稱 2021-03-24 發布，未取得 SVN 原文日期核實）'] |
+| [CVE-2025-68686](../entries/2025/060000/CVE-2025-68686) 🔥 📄 | Fortinet FortiOS | 3.1 5.9 (廠商通告 CVSSv3 Score；NVD Secondary 與 GHSA 同值); 3.1 5.3 (CNA (Fortinet) 記錄值，含時間性指標；廠商通告另列 CVSSv3 Temporal Score 5.3，與基本分 5.9 並列不選邊) | 口徑並列：CNA 記錄寫 FortiOS 7.6.0 至 7.6.1、7.4.0 至 7.4.6、7.2 全版本（至 7.2.13）、7.0 全版本（至 7.0.19）、6.4 全版本（至 6.4.16）；廠商通告表列 7.6、7.4、7.2、6.4 四列，未列 7.0 列；從未啟用 SSL-VPN 的產品不受影響 | 7.6 升至 7.6.2 或以上、7.4 升至 7.4.7 或以上（FG-IR-25-934）；7.2 與 6.4 遷移至已修復版本；CNA solutions 僅列 7.6.2 與 7.4.7 兩項 |
+| [CVE-2026-16812](../entries/2026/010000/CVE-2026-16812) 🔥 📄 | Arista Networks VeloCloud Orchestrator On-Prem | 3.1 10.0 (CNA (Arista)；NVD Secondary 與 GHSA 同值); 4.0 10.0 (CNA (Arista)；NVD Secondary 與 GHSA 同值) | VCO 5.2.x 早於 5.2.3.14、6.1.x 早於 6.1.3.4、6.4.x 早於 6.4.2.4、7.0.x 早於 7.0.0.1；通告 1.1 版（2026-08-03）補列 VeloCloud Orchestrator Hosted 亦受影響，託管與專用版已由廠商修補；已結束支援版本未評估；EOS 系列產品不受影響 | 5.2.3.14（5.2 列車）、6.1.3.4（6.1 列車）、6.4.2.4（6.4 列車）及以後版本；口徑落差並列：affected 欄位含 7.0.0 早於 7.0.0.1，惟通告 Resolution 與 CNA solutions 均未列 7.0 列車修復版 |
+| [CVE-2026-20316](../entries/2026/020000/CVE-2026-20316) 🔥 📄 | Cisco Secure Firewall Management Center (FMC) | 3.1 5.3 (CNA (Cisco)；NVD Secondary 與 GHSA 同值；Cisco 另定 Security Impact Rating 為 High（因可串連提權），與分數 Medium 並列不選邊) | Cisco Secure FMC Software 不論裝置設定均受影響；CNA affected 欄位逐版列出 7.0.0 起至各列車修復前版本（含 7.0.x、7.2.x、7.3.x、7.4.x、7.6.x、7.7.x、10.0.0／10.0.1）；cdFMC、FDM、ASA、FTD、Security Cloud Control 經廠商確認不受影響 | 首個修復版（通告 1.6 版 2026-09-16 表）：7.0 列車 7.0.10、7.2 列車 7.2.12、7.4 列車 7.4.8、7.6 列車 7.6.6、7.7 列車 7.7.13、10.0 列車 10.0.2、10.1 列車 10.1.0；此前另有 hot fix，2026 年 9 月 hardening release 已含修復 |
+| [CVE-2026-156281](../entries/2026/150000/CVE-2026-156281) 📄 | TOTOLINK CA3000X-PoE | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）) | 9.4.0cu.905（公開映像） | 未載修復版 |
+| [CVE-2026-156338](../entries/2026/150000/CVE-2026-156338) 📄 | TOTOLINK A950RG | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.1 (VulDB CNA（CVE 記錄）) | 4.1.2cu.5268_B20221104 | 未載修復版 |
+| [CVE-2026-156347](../entries/2026/150000/CVE-2026-156347) 📄 | TOTOLINK A950RG | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.6 (VulDB CNA（CVE 記錄）) | 4.1.2cu.5268_B20221104 | 未載修復版 |
+| [CVE-2026-156548](../entries/2026/150000/CVE-2026-156548) 📄 | Nginx UI | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 8.8 (VulnCheck CNA（CVE 記錄）) | < 2.9.0 | 2.9.0 |
