@@ -1,8 +1,8 @@
-# Network & Security (607)
+# Network & Security (609)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (607)
+### Network & Security (609)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -613,3 +613,5 @@
 | [CVE-2026-19490](../entries/2026/010000/CVE-2026-19490) 🔥 📄 | Citrix NetScaler ADC/Gateway | 4.0 9.3 (Citrix) | NetScaler ADC/Gateway 14.1-73.32 之前、13.1-63.21 之前 | 14.1-73.32／13.1-63.21（FIPS/NDcPP：13.1-37.277、14.1-73.32 FIPS） |
 | [CVE-2026-20079](../entries/2026/020000/CVE-2026-20079) 🔥 📄 | Cisco Secure Firewall Management Center (FMC) | 3.1 10.0 (Cisco) | Cisco Secure FMC 7.0–7.0.9、7.2–7.2.11、7.4–7.4.7、7.6–7.6.5、7.7–7.7.12、10.0–10.0.1（及更早） | 7.0.10／7.2.12／7.4.8／7.6.6／7.7.13／10.0.2／10.1.0 |
 | [CVE-2026-67277](../entries/2026/060000/CVE-2026-67277) 🔥 📄 | MikroTik RouterOS | 4.0 8.8 (CERT Polska) | MikroTik RouterOS 6.49.21 之前（6.x）、7.23.4 之前（7.0.0 起）、7.24.2 之前（7.24） | 6.49.21（Long-term）／7.23.4（Long-term）／7.24.2（Stable） |
+| [CVE-2026-8452](../entries/2026/000000/CVE-2026-8452) 🔥 📄 | Citrix NetScaler ADC / NetScaler Gateway | 4.0 8.8 (Citrix) | NetScaler ADC 與 NetScaler Gateway：14.1 版 72.61 以前、13.1 版 63.18 以前；ADC 14.1 FIPS 72.61 以前、13.1 FIPS 與 NDcPP 37.272 以前。條件：設備設定為 Gateway（SSL VPN、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器（CVE 記錄 CNA 口徑）。 | NetScaler ADC/Gateway 14.1-72.61、13.1-63.18；14.1 FIPS 72.61；13.1 FIPS 與 NDcPP 37.272（由 CVE 記錄 lessThan 邊界與 NVD CPE versionEndExcluding 推得；廠商通告 CTX696604 頁面 curl 僅得 JS 外殼、文字抓取無可擷取內容，未能核到通告內文逐字載明的修復版，此為缺口）。 |
+| [CVE-2026-9586](../entries/2026/000000/CVE-2026-9586) 🔥 📄 | Switchvox SMB Edition | 4.0 9.3 (SRA); 3.1 9.8 (NVD) | Sangoma Switchvox SMB Edition 8.3 (104997)，8.4.0.2 之前版本（CVE 記錄與 SRA 通告皆註明此範圍；Sangoma 8.4.0.2 發行說明另將此 CVE 標示為 Switchvox 8.2.2.1，兩處寫法並列保留） | 8.4.0.2 或更新版本 |

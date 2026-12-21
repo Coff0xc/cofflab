@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（729）
+# 運行環境 / 框架 / 瀏覽器（733）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (729)
+### 運行環境 / 框架 / 瀏覽器 (733)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -735,3 +735,7 @@
 | [CVE-2026-156317](../entries/2026/150000/CVE-2026-156317) 📄 | Floci | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Floci 1.5.8 至 2.7.0 之前 | 2.7.0 |
 | [CVE-2026-85046](../entries/2026/080000/CVE-2026-85046) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (CISA-ADP) | Google Chrome 152.0.7977.82 之前（V8） | 152.0.7977.82 |
 | [CVE-2026-87491](../entries/2026/080000/CVE-2026-87491) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (CISA-ADP) | Google Chrome 153.0.8010.36 之前（V8） | 153.0.8010.36 |
+| [CVE-2026-48710](../entries/2026/040000/CVE-2026-48710) 🔥 📄 | Starlette | 3.1 6.5 (GHSA) | Starlette 1.0.1 之前版本（CVE 記錄：< 1.0.1；GHSA 全域通告 vulnerable_version_range 寫 <= 1.0.0，兩處並列保留）；凡以 request.url 路徑做安全判斷的中介軟體或端點皆受影響 | 1.0.1 或更新版本 |
+| [CVE-2026-49869](../entries/2026/040000/CVE-2026-49869) 🔥 📄 | Kestra OSS | 3.1 10.0 (GHSA) | Kestra OSS 1.0.45 之前版本，以及 1.1.0 至 1.3.21 之前版本（CVE 記錄寫法：< 1.0.45 與 >= 1.1.0, < 1.3.21；GHSA 倉庫通告 vulnerable_version_range 寫 <= 1.3.20，兩處並列保留） | 1.0.45 與 1.3.21 |
+| [CVE-2026-145404](../entries/2026/140000/CVE-2026-145404) 📄 | Apple Safari / WebKit | 3.1 8.8 (GHSA) | Safari 27.3 之前、iOS／iPadOS 27.3 之前、iPadOS 26.7.4 之前、macOS Golden Gate 27.3 之前、visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／iPadOS 26.7.4／macOS Golden Gate 27.3／visionOS 27.3 |
+| [GHSA-gvp9-pm6f-gxvq](../entries/ghsa/GHSA-gvp9-pm6f-gxvq) 🦠 📄 | @hivey/cli (npm) | unknown | @hivey/cli = 0.9.208 | 無修復版 |

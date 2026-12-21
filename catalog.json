@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T12:36:42Z",
+  "generated": "2026-12-21T12:45:50Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2470,
+  "entries": 2480,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
     "kev_disclosed_to_added_n": 186,
-    "kev_population": 234,
-    "kev_missing_dates": 48,
+    "kev_population": 242,
+    "kev_missing_dates": 56,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 191,
-    "wild_missing_dates": 26
+    "wild_population": 199,
+    "wild_missing_dates": 34
   },
   "items": [
     {
@@ -43444,6 +43444,205 @@
       ]
     },
     {
+      "id": "CVE-2023-49105",
+      "product": {
+        "en": "ownCloud core（ownCloud Server）",
+        "zh-TW": "ownCloud core（ownCloud Server）"
+      },
+      "score": "3.1 9.8 (MITRE); 3.1 9.8 (NVD)",
+      "affected": "ownCloud core 10.6.0 至 10.13.0（廠商通告 Affected core 10.6.0 – 10.13.0；CVE 記錄稱 10.13.1 以前、最早受影響 10.6.0；NVD CPE 10.6.0 至 10.13.1 以前，三邊一致）。前提：受害者未設定 signing-key（通告註明此為預設狀態）。",
+      "fixed": "ownCloud core 10.13.1（修復動作：檔案擁有者未設定 signing-key 時，拒絕使用 pre-signed URLs）。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "MITRE"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-665"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2023/040000/CVE-2023-49105",
+      "mitigation": {
+        "patch": "升級至 ownCloud core 10.13.1 以後版本；修復後未設定 signing-key 的擁有者其 pre-signed URLs 將被拒絕。",
+        "workaround": "無公開資料（廠商通告僅載修復動作，未載暫時緩解步驟）。",
+        "detection": "廠商通告未載偵測方式；Hunt.io 報告載明攻擊特徵為以空簽章密鑰產生的 pre-signed URL 經 WebDAV 未經認證取檔，可據此檢視 WebDAV 存取紀錄中異常的預簽 URL 請求（此為第三方報告依據，非廠商指引）。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-08-27",
+        "kev_due": "2026-08-30",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "owncloud-advisory",
+          "upstream": "https://owncloud.com/security-advisories/webdav-api-authentication-bypass-using-pre-signed-urls/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-81578",
+      "product": {
+        "en": "PaperCut NG/MF",
+        "zh-TW": "PaperCut NG/MF"
+      },
+      "score": "4.0 8.8 (PaperCut)",
+      "affected": "PaperCut MF/NG：24.1.10 以前、25.0.0 至 25.0.13 以前、26.0.0 至 26.0.5 以前（CVE 記錄 CNA 口徑）；廠商通告稱適用於所有版本的 PaperCut NG 與 MF。NVD CPE 口徑不同：24.1.9 以前、25.0.2 至 25.0.12 以前、26.0.2 至 26.0.4 以前，兩邊並記。",
+      "fixed": "PaperCut NG/MF 26.0.5、25.0.13、24.1.10（Security Maintenance Release，取代 Emergency Patch Release 1 至 3）；通告另載 Emergency Patch Release 3 已緩解本條。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+          "source": "PaperCut"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-305"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/080000/CVE-2026-81578",
+      "mitigation": {
+        "patch": "升級至 PaperCut NG/MF 26.0.5、25.0.13 或 24.1.10 維護版；已套用緊急修補者亦應移至維護版，通告稱無論伺服器是否暴露於公開網路均建議升級。",
+        "workaround": "通告提及多數客戶已將 Application Server 置於防火牆之後或已修補，仍公開可達且未修補者持續遭鎖定；未載明其他暫時緩解設定。",
+        "detection": "通告公佈入侵指標：入侵偵測或端點安全工具對 PaperCut Application Server 的警示（尤其 pc-app.exe 的可疑後續活動）、server.log 缺失或遭截斷刪除、server.log 出現資料庫驅動錯誤字串（如 No suitable driver found 與 DatabaseUtils 查詢 cardID 錯誤）、安裝目錄下出現不明 .class/.cmd/.out 檔案、pc-app 程序啟動子 shell 程序。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-08-31",
+        "kev_due": "2026-09-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "papercut-advisory",
+          "upstream": "https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-82078",
+      "product": {
+        "en": "PaperCut NG/MF",
+        "zh-TW": "PaperCut NG/MF"
+      },
+      "score": "4.0 9.4 (PaperCut); 3.1 9.1 (NVD)",
+      "affected": "PaperCut MF/NG：24.1.10 之前版本、25.0.0 至 25.0.13 之前版本、26.0.0 至 26.0.5 之前版本（CVE 記錄寫法；NVD CPE 寫 versionEndExcluding 24.1.9／25.0.12／26.0.4，兩處並列保留，以廠商通告修復版為準）",
+      "fixed": "26.0.5、25.0.13、24.1.10（安全維護發行版，2026-09-10 公佈；此前 Emergency Patch Release 3 亦已緩解）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "PaperCut"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-470"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/080000/CVE-2026-82078",
+      "mitigation": {
+        "patch": "升級至 PaperCut NG/MF 26.0.5、25.0.13 或 24.1.10 安全維護發行版（取代 Emergency Patch Release 1 至 3）；Site Server 與次要／列印伺服器亦須一併升級至已修補版本，不只主要 Application Server。",
+        "workaround": "若 Application Server 可自公開網際網路存取，立即以防火牆規則或網路存取控制將 Web 存取限制於可信任 IP 位址，確保 Web 介面無法自不受信任的網際網路位址抵達，即使尚未觀察到可疑活動亦然（廠商通告 Immediate action required）。",
+        "detection": "廠商通告設有 indicators of compromise 專節並連結第三方（GreyNoise）指標，註明未經 PaperCut 獨立驗證、行動前須以自身環境核對；通告亦建議啟動組織安全應變程序並遵循標準事件處理流程。本次未逐項摘錄指標內容。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-08-31",
+        "kev_due": "2026-09-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "papercut-advisory",
+          "upstream": "https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -56606,7 +56805,7 @@
         "detection": "無公開 IOC 資料；查伺服器日誌中 [by: ...] 欄位為伺服器名稱的 KILL_COMMAND 紀錄（一般使用者無法產生此種 KILL）、異常 GLINE／SVS 命令與伺服器連結異常斷線，並回查修補前日誌。"
       },
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "timeline": {
         "disclosed": "2026-11-08",
         "kev_added": "2026-11-13",
@@ -95230,6 +95429,135 @@
         {
           "id": "mikrotik-advisory",
           "upstream": "https://mikrotik.com/supportsec/september-2026-vulnerability/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-8452",
+      "product": {
+        "en": "Citrix NetScaler ADC / NetScaler Gateway",
+        "zh-TW": "Citrix NetScaler ADC / NetScaler Gateway"
+      },
+      "score": "4.0 8.8 (Citrix)",
+      "affected": "NetScaler ADC 與 NetScaler Gateway：14.1 版 72.61 以前、13.1 版 63.18 以前；ADC 14.1 FIPS 72.61 以前、13.1 FIPS 與 NDcPP 37.272 以前。條件：設備設定為 Gateway（SSL VPN、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器（CVE 記錄 CNA 口徑）。",
+      "fixed": "NetScaler ADC/Gateway 14.1-72.61、13.1-63.18；14.1 FIPS 72.61；13.1 FIPS 與 NDcPP 37.272（由 CVE 記錄 lessThan 邊界與 NVD CPE versionEndExcluding 推得；廠商通告 CTX696604 頁面 curl 僅得 JS 外殼、文字抓取無可擷取內容，未能核到通告內文逐字載明的修復版，此為缺口）。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:H/SC:L/SI:L/SA:L",
+          "source": "Citrix"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-8452",
+      "mitigation": {
+        "patch": "升級至 NetScaler ADC/Gateway 14.1-72.61 或 13.1-63.18 以後版本，FIPS 與 NDcPP 依對應修復版（14.1 FIPS 72.61、13.1 FIPS 與 NDcPP 37.272）；修復版由 CVE 記錄邊界推得，廠商通告內文未核到，升級前應對照 CTX696604 確認。",
+        "workaround": "無公開資料（廠商通告內文未能抓取，CVE 記錄未載暫時緩解）。",
+        "detection": "無公開資料（廠商通告內文未能抓取；公開偵測工具 BishopFox/CVE-2026-8452-check 僅為第三方倉庫描述，未核實其方法）。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-08-26",
+        "kev_due": "2026-08-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "citrix-advisory",
+          "upstream": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX696604",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-9586",
+      "product": {
+        "en": "Switchvox SMB Edition",
+        "zh-TW": "Switchvox SMB Edition"
+      },
+      "score": "4.0 9.3 (SRA); 3.1 9.8 (NVD)",
+      "affected": "Sangoma Switchvox SMB Edition 8.3 (104997)，8.4.0.2 之前版本（CVE 記錄與 SRA 通告皆註明此範圍；Sangoma 8.4.0.2 發行說明另將此 CVE 標示為 Switchvox 8.2.2.1，兩處寫法並列保留）",
+      "fixed": "8.4.0.2 或更新版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "SRA"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/000000/CVE-2026-9586",
+      "mitigation": {
+        "patch": "升級 Sangoma Switchvox SMB 至 8.4.0.2 或更新版本（SRA 通告 Remediation Options 與 Sangoma 發行說明）。",
+        "workaround": "通告原文未提供替代緩解措施，無公開資料，不編造。",
+        "detection": "通告原文未提供偵測指標或日誌特徵，無公開資料，不編造。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-02",
+        "kev_due": "2026-09-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "sangoma-advisory",
+          "upstream": "https://sangomakb.atlassian.net/wiki/spaces/Switchvox/pages/1802371073/Switchvox+-+Release+Notes+Version+8.4.0.2+July+14+2026",
           "license": "unknown"
         }
       ]
@@ -136356,6 +136684,240 @@
       ]
     },
     {
+      "id": "CVE-2026-48710",
+      "product": {
+        "en": "Starlette",
+        "zh-TW": "Starlette"
+      },
+      "score": "3.1 6.5 (GHSA)",
+      "affected": "Starlette 1.0.1 之前版本（CVE 記錄：< 1.0.1；GHSA 全域通告 vulnerable_version_range 寫 <= 1.0.0，兩處並列保留）；凡以 request.url 路徑做安全判斷的中介軟體或端點皆受影響",
+      "fixed": "1.0.1 或更新版本",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-444"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-48710",
+      "mitigation": {
+        "patch": "升級 Starlette 至 1.0.1 或更新版本（GHSA first_patched_version 1.0.1）。",
+        "workaround": "BadHost 研究站建議：避免路徑式認證中介軟體，改以端點層級的 requires()／Depends()／Security() 強制認證；在 ASGI 伺服器前部署符合 RFC 的反向代理（nginx、Caddy、Traefik、HAProxy）驗證並正規化 Host 標頭；必須用中介軟體時改用 scope[\"path\"] 而非 request.url.path。",
+        "detection": "BadHost 研究站建議在中介軟體程式碼中搜尋 request.url.path 用法，並提供 Semgrep 規則與 CodeQL 查詢供大規模掃描；GHSA 通告原文未提供日誌偵測特徵。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-02",
+        "kev_due": "2026-09-16",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/Kludex/starlette/security/advisories/GHSA-86qp-5c8j-p5mr",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-49869",
+      "product": {
+        "en": "Kestra OSS",
+        "zh-TW": "Kestra OSS"
+      },
+      "score": "3.1 10.0 (GHSA)",
+      "affected": "Kestra OSS 1.0.45 之前版本，以及 1.1.0 至 1.3.21 之前版本（CVE 記錄寫法：< 1.0.45 與 >= 1.1.0, < 1.3.21；GHSA 倉庫通告 vulnerable_version_range 寫 <= 1.3.20，兩處並列保留）",
+      "fixed": "1.0.45 與 1.3.21",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-184",
+        "CWE-287",
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "rce",
+        "auth-bypass",
+        "ssrf"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-49869",
+      "mitigation": {
+        "patch": "升級 Kestra OSS 至 1.0.45 或 1.3.21（依所用分支，GHSA patched_versions 註明此二版）。",
+        "workaround": "通告原文未提供替代緩解措施，無公開資料，不編造。",
+        "detection": "通告原文未提供偵測指標或日誌特徵，無公開資料，不編造。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-09-02",
+        "kev_due": "2026-09-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/kestra-io/kestra/security/advisories/GHSA-5vc5-wxxq-3fjx",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-145404",
+      "product": {
+        "en": "Apple Safari / WebKit",
+        "zh-TW": "Apple Safari / WebKit"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "Safari 27.3 之前、iOS／iPadOS 27.3 之前、iPadOS 26.7.4 之前、macOS Golden Gate 27.3 之前、visionOS 27.3 之前",
+      "fixed": "Safari 27.3／iOS 27.3／iPadOS 27.3／iPadOS 26.7.4／macOS Golden Gate 27.3／visionOS 27.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-843"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/140000/CVE-2026-145404",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "apple-advisory",
+          "upstream": "https://support.apple.com/en-us/150141",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-gvp9-pm6f-gxvq",
+      "product": {
+        "en": "@hivey/cli (npm)",
+        "zh-TW": "@hivey/cli (npm)"
+      },
+      "score": "unknown",
+      "affected": "@hivey/cli = 0.9.208",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/ghsa/GHSA-gvp9-pm6f-gxvq",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40hivey/cli@0.9.208"
+      ],
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-gvp9-pm6f-gxvq",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -153874,6 +154436,68 @@
         {
           "id": "msrc-advisory",
           "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85880",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-66384",
+      "product": {
+        "en": "JFrog Artifactory",
+        "zh-TW": "JFrog Artifactory"
+      },
+      "score": "3.1 5.3 (JFrog)",
+      "affected": "JFrog Artifactory：7.146.35 以前、7.161.0 至 7.161.16 以前（CVE 記錄 CNA 與 NVD CPE 口徑一致）。",
+      "fixed": "7.146.35 與 7.161.16（由 CVE 記錄 lessThan 邊界推得的修復版；廠商通告頁為 JS 渲染，curl 與文字抓取僅得標題與 Updated 2026-12-08，未能核到通告內文逐字載明的修復版，此為缺口）。",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
+          "source": "JFrog"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/060000/CVE-2026-66384",
+      "mitigation": {
+        "patch": "升級至 Artifactory 7.146.35 或 7.161.16 以後版本（修復版由 CVE 記錄邊界推得，廠商通告內文未核到，升級前應對照廠商通告確認）。",
+        "workaround": "無公開資料（廠商通告內文未能抓取，CVE 記錄未載暫時緩解）。",
+        "detection": "無公開資料（廠商通告內文未能抓取，CVE 記錄未載偵測方式）。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": null,
+        "kev_added": "2026-08-27",
+        "kev_due": "2026-09-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "jfrog-advisory",
+          "upstream": "https://docs.jfrog.com/releases/docs/jfrog-security-advisories",
           "license": "unknown"
         }
       ]

@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（212）
+# 作業系統 / 系統 / DevOps（213）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (212)
+### 作業系統 / 系統 / DevOps (213)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -218,3 +218,4 @@
 | [CVE-2026-42018](../entries/2026/040000/CVE-2026-42018) 🔥 📄 | JFrog Artifactory | 3.1 7.5 (JFrog) | JFrog Artifactory 7.111.20 之前、7.117.0 至 7.117.27 之前、7.125.0 至 7.125.19 之前、7.133.0 至 7.133.28 之前、7.146.0 至 7.146.8 之前 | 7.111.20／7.117.27／7.125.19／7.133.28／7.146.8 |
 | [CVE-2026-81963](../entries/2026/080000/CVE-2026-81963) 🔥 📄 | Microsoft Windows Update Stack | 3.1 7.8 (Microsoft) | Windows 11 23H2／24H2／25H2／26H1、Windows Server 2025（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
 | [CVE-2026-85880](../entries/2026/080000/CVE-2026-85880) 🔥 📄 | Microsoft Windows ALPC | 3.1 7.8 (Microsoft) | Windows 10 1607／1809／21H2／22H2、Windows Server 2012／2012 R2／2016／2019／2022（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
+| [CVE-2026-66384](../entries/2026/060000/CVE-2026-66384) 🔥 📄 | JFrog Artifactory | 3.1 5.3 (JFrog) | JFrog Artifactory：7.146.35 以前、7.161.0 至 7.161.16 以前（CVE 記錄 CNA 與 NVD CPE 口徑一致）。 | 7.146.35 與 7.161.16（由 CVE 記錄 lessThan 邊界推得的修復版；廠商通告頁為 JS 渲染，curl 與文字抓取僅得標題與 Updated 2026-12-08，未能核到通告內文逐字載明的修復版，此為缺口）。 |

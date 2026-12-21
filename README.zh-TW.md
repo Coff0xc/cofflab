@@ -54,17 +54,17 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (673)](categories/web.zh-TW.md)
+- [Web / CMS (676)](categories/web.zh-TW.md)
 - [AI / LLM (187)](categories/ai.zh-TW.md)
-- [網路與安全 (607)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (729)](categories/runtime.zh-TW.md)
+- [網路與安全 (609)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (733)](categories/runtime.zh-TW.md)
 - [資料庫 (62)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (212)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (213)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (673)
+### Web / CMS (676)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -741,6 +741,9 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-33543](entries/2026/030000/CVE-2026-33543) 📄 | FOSSBilling | 4.0 9.3 (GHSA) | FOSSBilling 0.8.0 之前 | 0.8.0 |
 | [CVE-2026-42341](entries/2026/040000/CVE-2026-42341) 📄 | FOSSBilling | 4.0 9.2 (GHSA) | FOSSBilling 0.6.0 至 0.8.0 之前 | 0.8.0 |
 | [CVE-2026-43921](entries/2026/040000/CVE-2026-43921) 📄 | FOSSBilling | 4.0 8.9 (GHSA) | FOSSBilling 0.6.10 至 0.8.0 之前 | 0.8.0 |
+| [CVE-2023-49105](entries/2023/040000/CVE-2023-49105) 🔥 📄 | ownCloud core（ownCloud Server） | 3.1 9.8 (MITRE); 3.1 9.8 (NVD) | ownCloud core 10.6.0 至 10.13.0（廠商通告 Affected core 10.6.0 – 10.13.0；CVE 記錄稱 10.13.1 以前、最早受影響 10.6.0；NVD CPE 10.6.0 至 10.13.1 以前，三邊一致）。前提：受害者未設定 signing-key（通告註明此為預設狀態）。 | ownCloud core 10.13.1（修復動作：檔案擁有者未設定 signing-key 時，拒絕使用 pre-signed URLs）。 |
+| [CVE-2026-81578](entries/2026/080000/CVE-2026-81578) 🔥 📄 | PaperCut NG/MF | 4.0 8.8 (PaperCut) | PaperCut MF/NG：24.1.10 以前、25.0.0 至 25.0.13 以前、26.0.0 至 26.0.5 以前（CVE 記錄 CNA 口徑）；廠商通告稱適用於所有版本的 PaperCut NG 與 MF。NVD CPE 口徑不同：24.1.9 以前、25.0.2 至 25.0.12 以前、26.0.2 至 26.0.4 以前，兩邊並記。 | PaperCut NG/MF 26.0.5、25.0.13、24.1.10（Security Maintenance Release，取代 Emergency Patch Release 1 至 3）；通告另載 Emergency Patch Release 3 已緩解本條。 |
+| [CVE-2026-82078](entries/2026/080000/CVE-2026-82078) 🔥 📄 | PaperCut NG/MF | 4.0 9.4 (PaperCut); 3.1 9.1 (NVD) | PaperCut MF/NG：24.1.10 之前版本、25.0.0 至 25.0.13 之前版本、26.0.0 至 26.0.5 之前版本（CVE 記錄寫法；NVD CPE 寫 versionEndExcluding 24.1.9／25.0.12／26.0.4，兩處並列保留，以廠商通告修復版為準） | 26.0.5、25.0.13、24.1.10（安全維護發行版，2026-09-10 公佈；此前 Emergency Patch Release 3 亦已緩解） |
 
 ### AI / LLM (187)
 
@@ -934,7 +937,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156184](entries/2026/150000/CVE-2026-156184) 📄 | Unstract | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Unstract 0.207.0 之前 | 0.207.0 |
 | [discourse-mcp-2026-dns-rebinding](entries/misc/discourse-mcp-2026-dns-rebinding) 📄 | Discourse MCP | unknown | @discourse/mcp 0.2.8（--transport http） | 0.2.9 |
 
-### 網路與安全 (607)
+### 網路與安全 (609)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1545,8 +1548,10 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-19490](entries/2026/010000/CVE-2026-19490) 🔥 📄 | Citrix NetScaler ADC/Gateway | 4.0 9.3 (Citrix) | NetScaler ADC/Gateway 14.1-73.32 之前、13.1-63.21 之前 | 14.1-73.32／13.1-63.21（FIPS/NDcPP：13.1-37.277、14.1-73.32 FIPS） |
 | [CVE-2026-20079](entries/2026/020000/CVE-2026-20079) 🔥 📄 | Cisco Secure Firewall Management Center (FMC) | 3.1 10.0 (Cisco) | Cisco Secure FMC 7.0–7.0.9、7.2–7.2.11、7.4–7.4.7、7.6–7.6.5、7.7–7.7.12、10.0–10.0.1（及更早） | 7.0.10／7.2.12／7.4.8／7.6.6／7.7.13／10.0.2／10.1.0 |
 | [CVE-2026-67277](entries/2026/060000/CVE-2026-67277) 🔥 📄 | MikroTik RouterOS | 4.0 8.8 (CERT Polska) | MikroTik RouterOS 6.49.21 之前（6.x）、7.23.4 之前（7.0.0 起）、7.24.2 之前（7.24） | 6.49.21（Long-term）／7.23.4（Long-term）／7.24.2（Stable） |
+| [CVE-2026-8452](entries/2026/000000/CVE-2026-8452) 🔥 📄 | Citrix NetScaler ADC / NetScaler Gateway | 4.0 8.8 (Citrix) | NetScaler ADC 與 NetScaler Gateway：14.1 版 72.61 以前、13.1 版 63.18 以前；ADC 14.1 FIPS 72.61 以前、13.1 FIPS 與 NDcPP 37.272 以前。條件：設備設定為 Gateway（SSL VPN、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器（CVE 記錄 CNA 口徑）。 | NetScaler ADC/Gateway 14.1-72.61、13.1-63.18；14.1 FIPS 72.61；13.1 FIPS 與 NDcPP 37.272（由 CVE 記錄 lessThan 邊界與 NVD CPE versionEndExcluding 推得；廠商通告 CTX696604 頁面 curl 僅得 JS 外殼、文字抓取無可擷取內容，未能核到通告內文逐字載明的修復版，此為缺口）。 |
+| [CVE-2026-9586](entries/2026/000000/CVE-2026-9586) 🔥 📄 | Switchvox SMB Edition | 4.0 9.3 (SRA); 3.1 9.8 (NVD) | Sangoma Switchvox SMB Edition 8.3 (104997)，8.4.0.2 之前版本（CVE 記錄與 SRA 通告皆註明此範圍；Sangoma 8.4.0.2 發行說明另將此 CVE 標示為 Switchvox 8.2.2.1，兩處寫法並列保留） | 8.4.0.2 或更新版本 |
 
-### 運行環境 / 框架 / 瀏覽器 (729)
+### 運行環境 / 框架 / 瀏覽器 (733)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2279,6 +2284,10 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156317](entries/2026/150000/CVE-2026-156317) 📄 | Floci | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Floci 1.5.8 至 2.7.0 之前 | 2.7.0 |
 | [CVE-2026-85046](entries/2026/080000/CVE-2026-85046) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (CISA-ADP) | Google Chrome 152.0.7977.82 之前（V8） | 152.0.7977.82 |
 | [CVE-2026-87491](entries/2026/080000/CVE-2026-87491) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (CISA-ADP) | Google Chrome 153.0.8010.36 之前（V8） | 153.0.8010.36 |
+| [CVE-2026-48710](entries/2026/040000/CVE-2026-48710) 🔥 📄 | Starlette | 3.1 6.5 (GHSA) | Starlette 1.0.1 之前版本（CVE 記錄：< 1.0.1；GHSA 全域通告 vulnerable_version_range 寫 <= 1.0.0，兩處並列保留）；凡以 request.url 路徑做安全判斷的中介軟體或端點皆受影響 | 1.0.1 或更新版本 |
+| [CVE-2026-49869](entries/2026/040000/CVE-2026-49869) 🔥 📄 | Kestra OSS | 3.1 10.0 (GHSA) | Kestra OSS 1.0.45 之前版本，以及 1.1.0 至 1.3.21 之前版本（CVE 記錄寫法：< 1.0.45 與 >= 1.1.0, < 1.3.21；GHSA 倉庫通告 vulnerable_version_range 寫 <= 1.3.20，兩處並列保留） | 1.0.45 與 1.3.21 |
+| [CVE-2026-145404](entries/2026/140000/CVE-2026-145404) 📄 | Apple Safari / WebKit | 3.1 8.8 (GHSA) | Safari 27.3 之前、iOS／iPadOS 27.3 之前、iPadOS 26.7.4 之前、macOS Golden Gate 27.3 之前、visionOS 27.3 之前 | Safari 27.3／iOS 27.3／iPadOS 27.3／iPadOS 26.7.4／macOS Golden Gate 27.3／visionOS 27.3 |
+| [GHSA-gvp9-pm6f-gxvq](entries/ghsa/GHSA-gvp9-pm6f-gxvq) 🦠 📄 | @hivey/cli (npm) | unknown | @hivey/cli = 0.9.208 | 無修復版 |
 
 ### 資料庫 (62)
 
@@ -2347,7 +2356,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-127507](entries/2026/120000/CVE-2026-127507) 📄 | Oracle Database XML DB (XDB) | 3.1 9.8 (Oracle) | 19.3–19.32、21.3–21.24、23.4.0–23.26.3 | 19.33 / 23.26.4（21.x 隨 2026-12 CSPU） |
 | [CVE-2025-46337](entries/2025/040000/CVE-2025-46337) 🔥 📄 | ADOdb (PostgreSQL driver) | 3.1 10.0 (GHSA) | adodb/adodb-php ≤5.22.8 | 5.22.9 |
 
-### 作業系統 / 系統 / DevOps (212)
+### 作業系統 / 系統 / DevOps (213)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2563,6 +2572,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-42018](entries/2026/040000/CVE-2026-42018) 🔥 📄 | JFrog Artifactory | 3.1 7.5 (JFrog) | JFrog Artifactory 7.111.20 之前、7.117.0 至 7.117.27 之前、7.125.0 至 7.125.19 之前、7.133.0 至 7.133.28 之前、7.146.0 至 7.146.8 之前 | 7.111.20／7.117.27／7.125.19／7.133.28／7.146.8 |
 | [CVE-2026-81963](entries/2026/080000/CVE-2026-81963) 🔥 📄 | Microsoft Windows Update Stack | 3.1 7.8 (Microsoft) | Windows 11 23H2／24H2／25H2／26H1、Windows Server 2025（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
 | [CVE-2026-85880](entries/2026/080000/CVE-2026-85880) 🔥 📄 | Microsoft Windows ALPC | 3.1 7.8 (Microsoft) | Windows 10 1607／1809／21H2／22H2、Windows Server 2012／2012 R2／2016／2019／2022（2026-09-08 修復版之前） | 2026-09-08 Microsoft 安全更新 |
+| [CVE-2026-66384](entries/2026/060000/CVE-2026-66384) 🔥 📄 | JFrog Artifactory | 3.1 5.3 (JFrog) | JFrog Artifactory：7.146.35 以前、7.161.0 至 7.161.16 以前（CVE 記錄 CNA 與 NVD CPE 口徑一致）。 | 7.146.35 與 7.161.16（由 CVE 記錄 lessThan 邊界推得的修復版；廠商通告頁為 JS 渲染，curl 與文字抓取僅得標題與 Updated 2026-12-08，未能核到通告內文逐字載明的修復版，此為缺口）。 |
 
 
 點進 CVE 目錄查看詳細內容與引用。

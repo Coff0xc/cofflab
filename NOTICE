@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2470 entries, 2561 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2480 entries, 2571 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -147,6 +147,9 @@ CVE-2023-43472
 CVE-2023-45648
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r6j3-px5g-cq3x
+CVE-2023-49105
+  sources/owncloud-advisory     license unknown
+                                https://owncloud.com/security-advisories/webdav-api-authentication-bypass-using-pre-signed-urls/
 CVE-2023-51409
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3196,6 +3199,9 @@ CVE-2026-145360
 CVE-2026-145373
   sources/ghsa-6rrj-86cw-gg9j   license unknown
                                 https://github.com/sooperset/mcp-atlassian/security/advisories/GHSA-6rrj-86cw-gg9j
+CVE-2026-145404
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/150141
 CVE-2026-145556
   sources/ghsa-43f7-xj5x-mc34   license unknown
                                 https://github.com/siyuan-note/siyuan/security/advisories/GHSA-43f7-xj5x-mc34
@@ -4478,6 +4484,9 @@ CVE-2026-48356
 CVE-2026-48705
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-48710
+  sources/ghsa-advisory         license unknown
+                                https://github.com/Kludex/starlette/security/advisories/GHSA-86qp-5c8j-p5mr
 CVE-2026-48738
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/coollabsio/coolify/security-advisories/GHSA-v2wc-fchq-pcgr
@@ -4493,6 +4502,9 @@ CVE-2026-48907
 CVE-2026-49259
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-49869
+  sources/ghsa-advisory         license unknown
+                                https://github.com/kestra-io/kestra/security/advisories/GHSA-5vc5-wxxq-3fjx
 CVE-2026-49952
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/discuz-x5-0-authentication-bypass-via-dbbak-php-encryption-oracle
@@ -4853,6 +4865,9 @@ CVE-2026-66052
 CVE-2026-66066
   sources/rails-ghsa            license unknown
                                 https://github.com/advisories/GHSA-xr9x-r78c-5hrm
+CVE-2026-66384
+  sources/jfrog-advisory        license unknown
+                                https://docs.jfrog.com/releases/docs/jfrog-security-advisories
 CVE-2026-66613
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-66613
@@ -5361,6 +5376,9 @@ CVE-2026-80507
 CVE-2026-81534
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-81534
+CVE-2026-81578
+  sources/papercut-advisory     license unknown
+                                https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/
 CVE-2026-8182
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-8182
@@ -5373,6 +5391,9 @@ CVE-2026-82026
 CVE-2026-82033
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-82033
+CVE-2026-82078
+  sources/papercut-advisory     license unknown
+                                https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/
 CVE-2026-82329
   sources/jfrog-advisory        license unknown
                                 https://docs.jfrog.com/releases/docs/jfrog-security-advisories
@@ -5462,6 +5483,9 @@ CVE-2026-84454
 CVE-2026-84468
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/PicPeak/picpeak/security-advisories/GHSA-4j34-x562-5vfq
+CVE-2026-8452
+  sources/citrix-advisory       license unknown
+                                https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX696604
 CVE-2026-84869
   sources/huntress-blog         license unknown
                                 https://www.huntress.com/blog/rogue-screenconnect-installations
@@ -6062,6 +6086,9 @@ CVE-2026-95787
 CVE-2026-95857
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/CircleCI-Public/mcp-server-circleci/security-advisories/GHSA-4pxc-9x5p-39fc
+CVE-2026-9586
+  sources/sangoma-advisory      license unknown
+                                https://sangomakb.atlassian.net/wiki/spaces/Switchvox/pages/1802371073/Switchvox+-+Release+Notes+Version+8.4.0.2+July+14+2026
 CVE-2026-96192
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-96192
@@ -6975,6 +7002,9 @@ GHSA-gvgw-j5c2-j3p3
 GHSA-gvhf-wh52-f7cw
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gvhf-wh52-f7cw
+GHSA-gvp9-pm6f-gxvq
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-gvp9-pm6f-gxvq
 GHSA-gwq6-fjf8-768v
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gwq6-fjf8-768v
