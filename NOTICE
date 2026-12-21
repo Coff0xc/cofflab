@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2595 entries, 2686 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2607 entries, 2698 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -129,6 +129,9 @@ CVE-2021-48025
 CVE-2022-0342
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5g3j-g6gx-xfcg
+CVE-2022-0492
+  sources/kernel-commit         license unknown
+                                https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=24f6008564183aa120d07c03d9289519c2fe02af
 CVE-2022-0995
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/cve-2022-0995
@@ -201,6 +204,9 @@ CVE-2024-12356
 CVE-2024-12987
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2024-21182
+  sources/oracle-cpu-advisory   license unknown
+                                https://www.oracle.com/security-alerts/cpujul2024.html
 CVE-2024-21576
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -300,6 +306,9 @@ CVE-2025-46337
 CVE-2025-48572
   sources/ghsa-4rw8-q5j6-vc96   license unknown
                                 https://github.com/advisories/GHSA-4rw8-q5j6-vc96
+CVE-2025-48595
+  sources/android-bulletin      license unknown
+                                https://source.android.com/docs/security/bulletin/2026/2026-06-01
 CVE-2025-52691
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -983,6 +992,9 @@ CVE-2026-116448
 CVE-2026-116449
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-11645
+  sources/chrome-releases-advisory  license unknown
+                                https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0153744567.html
 CVE-2026-116499
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -3665,6 +3677,9 @@ CVE-2026-149991
 CVE-2026-15014
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-150277
+  sources/dedicatedcode-reitti-ghsa-5xp7-4c9r-2wxr  license unknown
+                                https://github.com/dedicatedcode/reitti
 CVE-2026-150304
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/AzuraCast/AzuraCast/security-advisories/GHSA-3j87-7pwq-q255
@@ -3944,12 +3959,18 @@ CVE-2026-155390
 CVE-2026-155441
   sources/mit-krb5-advisory     license unknown
                                 https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.5.html
+CVE-2026-155815
+  sources/teycir-mcp-python-interpreter-cve  license unknown
+                                https://github.com/yzfly/mcp-python-interpreter
 CVE-2026-155911
   sources/quarkslab-linkpi-enc1  license unknown
                                 https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html
 CVE-2026-155912
   sources/quarkslab-linkpi-enc1  license unknown
                                 https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html
+CVE-2026-155957
+  sources/sinamics-ztnet-ghsa-w4x7-99qm-5w6r  license unknown
+                                https://github.com/sinamics/ztnet
 CVE-2026-155966
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v79h-gp2g-8878
@@ -4079,6 +4100,9 @@ CVE-2026-156669
 CVE-2026-156670
   sources/ghsa-2p5p-r4r9-f9jm   license unknown
                                 https://github.com/elysiajs/elysia/security/advisories/GHSA-2p5p-r4r9-f9jm
+CVE-2026-156777
+  sources/yiisoft-db-pgsql-ghsa-vg8m-wx3q-gxx9  license unknown
+                                https://github.com/yiisoft/db-pgsql
 CVE-2026-156789
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/interceptor-before-2.1.2-missing-websocket-origin-validation-via-daemon-control-port
@@ -4274,6 +4298,9 @@ CVE-2026-20131
 CVE-2026-20230
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cucm-ssrf-cXPnHcW
+CVE-2026-20245
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-privesc-4uxFrdzx
 CVE-2026-20253
   sources/splunk-advisory       license unknown
                                 https://advisory.splunk.com/advisories/SVD-2026-0603
@@ -4351,6 +4378,9 @@ CVE-2026-25856
 CVE-2026-27604
   sources/ghsa-78x5-c8gw-8279   license unknown
                                 https://github.com/FOSSBilling/FOSSBilling/security/advisories/GHSA-78x5-c8gw-8279
+CVE-2026-28318
+  sources/solarwinds-advisory   license unknown
+                                https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-28318
 CVE-2026-28446
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-4rj2-gpmh-qq5x
@@ -4571,6 +4601,9 @@ CVE-2026-45152
                                 https://github.com/0x5t4l1n/CVE-2026-45152
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/uniget-org/cli/security-advisories/GHSA-qqq4-5773-pmw5
+CVE-2026-45247
+  sources/sansec-advisory       license unknown
+                                https://sansec.io/research/mirasvit-cache-warmer-object-injection
 CVE-2026-45262
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5qmh-x653-g8qj
@@ -4667,6 +4700,9 @@ CVE-2026-50240
 CVE-2026-50522
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50522
+CVE-2026-50751
+  sources/checkpoint-advisory   license unknown
+                                https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol
 CVE-2026-52910
   sources/kernel-reuseport-fix  license unknown
                                 https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb

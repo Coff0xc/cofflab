@@ -1,8 +1,8 @@
-# Web / CMS（698）
+# Web / CMS（701）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (698)
+### Web / CMS (701)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -704,3 +704,6 @@
 | [CVE-2026-54420](../entries/2026/050000/CVE-2026-54420) 🔥 📄 | LiteSpeed cPanel Plugin | 3.1 8.5 (CNA (MITRE, cve@mitre.org)；NVD Secondary 同值，NVD 無 Primary 評分) | LiteSpeed cPanel plugin 2.4.8 以前版本（CVE 記錄 affected 欄位寫 2.3 起、lessThan 2.4.8，隨 LiteSpeed WHM PlugIn 5.3.2.0 以前散佈；廠商部落格寫所有 2.4.8 以前使用者端外掛程式版本皆有風險，環境限 CloudLinux／CageFS 共享主機） | 升級至 cPanel plugin v2.4.8（口徑並列：CVE 記錄 solutions 寫 WHM PlugIn v5.3.2.0 或以上含 cPanel PlugIn v2.4.8；廠商部落格 2026-06-01 發佈寫 WHM plugin v5.3.2.1 內含 cPanel plugin v2.4.8，並建議升至 v5.3.2.1 或以上） |
 | [CVE-2026-155389](../entries/2026/150000/CVE-2026-155389) 📄 | Fireshare | 3.1 9.8 (GitHub CNA（CVE 記錄）) | Fireshare < 1.7.8（啟用 LDAP 時） | 1.7.8 |
 | [CVE-2026-155390](../entries/2026/150000/CVE-2026-155390) 📄 | Fireshare | 3.1 9.1 (GitHub CNA（CVE 記錄）) | Fireshare < 1.7.9 | 1.7.9 |
+| [CVE-2026-28318](../entries/2026/020000/CVE-2026-28318) 🔥 📄 | SolarWinds Serv-U | 3.1 7.5 (CNA (SolarWinds)；GHSA 與廠商通告同值) | SolarWinds Serv-U 15.5.4 及以下（Windows／Linux；CNA affected 欄位 lessThanOrEqual 15.5.4 與廠商通告 Affected Products 一致） | 升級至 SolarWinds Serv-U 15.5.4 Hotfix 1（廠商通告寫 15.5.4 HF1；CNA solutions 同）或以上 |
+| [CVE-2026-45247](../entries/2026/040000/CVE-2026-45247) 🔥 📄 | Mirasvit Full Page Cache Warmer for Magento 2 | 3.1 9.8 (CNA (VulnCheck) CVE 記錄 cvssV3_1；NVD Secondary（disclosure@vulncheck.com）與 GHSA-rg8p-9rpg-r32p 同值，NVD 無 Primary 評分；Sansec 通告亦標 9.8（critical）); 4.0 9.3 (CNA (VulnCheck) CVE 記錄 cvssV4_0；NVD Secondary 同值，VulnCheck 通告頁標 CVSS 9.3（V4）) | Mirasvit Full Page Cache Warmer for Magento 2 早於 1.11.12 的所有版本（CVE 記錄 affected 欄位寫 version 0 起、lessThan 1.11.12、defaultStatus=affected；Sansec 通告寫所有早於 1.11.12 的版本皆受影響，掃描估計約 6,000 家商店裝有 Mirasvit 擴充套件） | 升級至 Mirasvit Full Page Cache Warmer 1.11.12 或以上（Sansec 通告寫 Mirasvit 於 2026-05-25 發佈修補版 1.11.12 並要求所有客戶更新） |
+| [CVE-2026-150277](../entries/2026/150000/CVE-2026-150277) 📄 | Reitti | 3.1 9.0 (GitHub Security Advisories (security-advisories@github.com)) | < 5.8.0（CNA 記錄）；倉庫級通告寫 <= v5.7.0，main @ 74188fd（2026-10-19）亦受影響 | 5.8.0 |

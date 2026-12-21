@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T18:54:48Z",
+  "generated": "2026-12-21T19:50:54Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2595,
+  "entries": 2607,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
-    "kev_disclosed_to_added_n": 290,
-    "kev_population": 290,
+    "kev_disclosed_to_added_n": 298,
+    "kev_population": 298,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 247,
-    "wild_missing_dates": 82
+    "wild_population": 255,
+    "wild_missing_dates": 90
   },
   "items": [
     {
@@ -45124,6 +45124,194 @@
       ]
     },
     {
+      "id": "CVE-2026-28318",
+      "product": {
+        "en": "SolarWinds Serv-U",
+        "zh-TW": "SolarWinds Serv-U"
+      },
+      "score": "3.1 7.5 (CNA (SolarWinds)；GHSA 與廠商通告同值)",
+      "affected": "SolarWinds Serv-U 15.5.4 及以下（Windows／Linux；CNA affected 欄位 lessThanOrEqual 15.5.4 與廠商通告 Affected Products 一致）",
+      "fixed": "升級至 SolarWinds Serv-U 15.5.4 Hotfix 1（廠商通告寫 15.5.4 HF1；CNA solutions 同）或以上",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 7.5,
+          "source": "CNA (SolarWinds)；GHSA 與廠商通告同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-400"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "dos"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/020000/CVE-2026-28318",
+      "mitigation": {
+        "patch": "升級至 SolarWinds Serv-U 15.5.4 Hotfix 1 或以上",
+        "workaround": "無法立即升級時，於網頁存取防火牆封鎖含 Content-Encoding: deflate 的 POST 請求（CNA workarounds 與廠商通告一致，廠商稱該功能非 Serv-U 所需），並盡可能限制僅已知位址存取；廠商通告另列 Azure Front Door WAF、AWS WAF、Cloudflare WAF、F5、ModSecurity、NGINX、Apache、HAProxy、Imperva、Akamai、Fastly、Envoy 等範例規則",
+        "detection": "廠商通告未公佈 IOC；回查 Serv-U 存取日誌中含 Content-Encoding: deflate 的未認證 POST 請求與服務崩潰紀錄（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-03",
+        "kev_added": "2026-06-05",
+        "kev_due": "2026-06-19",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "solarwinds-advisory",
+          "upstream": "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-28318",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-45247",
+      "product": {
+        "en": "Mirasvit Full Page Cache Warmer for Magento 2",
+        "zh-TW": "Mirasvit Full Page Cache Warmer for Magento 2"
+      },
+      "score": "3.1 9.8 (CNA (VulnCheck) CVE 記錄 cvssV3_1；NVD Secondary（disclosure@vulncheck.com）與 GHSA-rg8p-9rpg-r32p 同值，NVD 無 Primary 評分；Sansec 通告亦標 9.8（critical）); 4.0 9.3 (CNA (VulnCheck) CVE 記錄 cvssV4_0；NVD Secondary 同值，VulnCheck 通告頁標 CVSS 9.3（V4）)",
+      "affected": "Mirasvit Full Page Cache Warmer for Magento 2 早於 1.11.12 的所有版本（CVE 記錄 affected 欄位寫 version 0 起、lessThan 1.11.12、defaultStatus=affected；Sansec 通告寫所有早於 1.11.12 的版本皆受影響，掃描估計約 6,000 家商店裝有 Mirasvit 擴充套件）",
+      "fixed": "升級至 Mirasvit Full Page Cache Warmer 1.11.12 或以上（Sansec 通告寫 Mirasvit 於 2026-05-25 發佈修補版 1.11.12 並要求所有客戶更新）",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "CNA (VulnCheck) CVE 記錄 cvssV3_1；NVD Secondary（disclosure@vulncheck.com）與 GHSA-rg8p-9rpg-r32p 同值，NVD 無 Primary 評分；Sansec 通告亦標 9.8（critical）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "CNA (VulnCheck) CVE 記錄 cvssV4_0；NVD Secondary 同值，VulnCheck 通告頁標 CVSS 9.3（V4）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/040000/CVE-2026-45247",
+      "mitigation": {
+        "patch": "升級 Mirasvit Cache Warmer 至 1.11.12 或以上（Sansec 通告 Recommendations 首項）",
+        "workaround": "無法立即升級時，Sansec 通告建議部署 Sansec Shield 即時阻斷利用嘗試（含無法立即打補丁的商店）；廠商 Mirasvit 未公佈其他虛擬修補或停用手段",
+        "detection": "依 Sansec 通告回查店面請求：CacheWarmer cookie 值含 CacheWarmer: 標記後接 base64 字串，且符合 CacheWarmer:(Tz|Qz|YT) 樣式者為強烈利用嘗試指標（序列化 PHP 物件 base64 編碼以 Tz、Qz 或 YT 開頭）；另掃描 webshell 與後門、檢查 pub/ 等 web 可及目錄有無未預期的 PHP 檔案"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-05-26",
+        "kev_added": "2026-06-03",
+        "kev_due": "2026-06-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "sansec-advisory",
+          "upstream": "https://sansec.io/research/mirasvit-cache-warmer-object-injection",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-150277",
+      "product": {
+        "en": "Reitti",
+        "zh-TW": "Reitti"
+      },
+      "score": "3.1 9.0 (GitHub Security Advisories (security-advisories@github.com))",
+      "affected": "< 5.8.0（CNA 記錄）；倉庫級通告寫 <= v5.7.0，main @ 74188fd（2026-10-19）亦受影響",
+      "fixed": "5.8.0",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.0,
+          "source": "GitHub Security Advisories (security-advisories@github.com)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-79",
+        "CWE-862"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-150277",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-10-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "dedicatedcode-reitti-ghsa-5xp7-4c9r-2wxr",
+          "upstream": "https://github.com/dedicatedcode/reitti",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -57391,6 +57579,68 @@
         {
           "id": "ghsa-advisory",
           "upstream": "https://github.com/langflow-ai/langflow/security/advisories/GHSA-qrpv-q767-xqq2",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155815",
+      "product": {
+        "en": "mcp-python-interpreter",
+        "zh-TW": "mcp-python-interpreter"
+      },
+      "score": "3.1 9.8 (VulnCheck (disclosure@vulncheck.com)); 4.0 9.3 (VulnCheck (disclosure@vulncheck.com))",
+      "affected": "1.2.4 至 1.2.5（VulnCheck CNA 記錄）；研究員倉庫稽核對象為 v1.2.5（commit 0e7b72b901bab9a245865e0e334d4e8c6bee1699）",
+      "fixed": "無修復版：上游最新 release 仍為 v1.2.5（2026-11-01），issue #17 仍 open，研究員倉庫 2026-12-03 複查上游 main 未變、未加驗證",
+      "category": "ai",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "VulnCheck (disclosure@vulncheck.com)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "VulnCheck (disclosure@vulncheck.com)",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-155815",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "teycir-mcp-python-interpreter-cve",
+          "upstream": "https://github.com/yzfly/mcp-python-interpreter",
           "license": "unknown"
         }
       ]
@@ -98993,6 +99243,191 @@
         {
           "id": "ubiquiti-advisory",
           "upstream": "https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20245",
+      "product": {
+        "en": "Cisco Catalyst SD-WAN Manager",
+        "zh-TW": "Cisco Catalyst SD-WAN Manager"
+      },
+      "score": "3.1 7.8 (CNA (Cisco)；GHSA 與廠商通告同值)",
+      "affected": "Cisco Catalyst SD-WAN Controller（原 vSmart）、Manager（原 vManage）、Validator（原 vBond），不限裝置設定與部署型態（含 On-Prem、Cloud-Pro、Cloud Cisco Managed、FedRAMP Government）；CNA affected 欄位逐版列 Controller 141 版、Manager 376 版（Validator 未另列 affected 項，廠商通告正文三者皆列受影響，口徑並列）；廠商修復表受影響上限：20.9.9.1 及更早、20.12.7.1 及更早、20.15.4.4 及更早、20.15.5.2 及更早、20.18.2.2 及更早、20.18.3、26.1.1.1 及更早。利用前提：攻擊者須具 netadmin 權限（有效憑證，或先利用 CVE-2026-20182／CVE-2026-20127）",
+      "fixed": "依版本線升級至首個修復版：20.9.9.2、20.12.7.2、20.15.4.5、20.15.5.3、20.18.3.1（20.18.2.2 及更早與 20.18.3 皆升此版）、26.1.1.2 或以上（廠商通告 Fixed Releases 表，Version 1.10）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 7.8,
+          "source": "CNA (Cisco)；GHSA 與廠商通告同值",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-116"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/020000/CVE-2026-20245",
+      "mitigation": {
+        "patch": "依版本線升級至首個修復版或以上（見 fixed 欄），並驗證邊緣裝置設定；廠商另稱已確認遭入侵者僅升級軟體不足以清除，須依 Cisco TAC 提供的修復步驟處理",
+        "workaround": "廠商通告明載無 workaround；另已釋出 Live Protect shield 作暫時部分防護（廠商明載僅暫時、唯一完整修復為升級，且部署前須備妥災難復原與 Manager 叢集，部署後新災難復原作業與擴充／新建叢集將無法成功）",
+        "detection": "稽核 /var/log/scripts.log 中 vconfd_script_upload_tenant_list.sh、vconfd_script_upload_vsmart_serial_numbers.sh、vconfd_script_upload_chassis_number_file.sh 等上傳命令紀錄（廠商明載該等命令本身合法、日誌無法區分合法與惡意使用，須對照正常網路態勢避免誤判）；保全入侵跡象時先於各控制元件執行 request admin-tech 再開 TAC 案件，並盤點邊緣裝置未授權設定變更"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-04",
+        "kev_added": "2026-06-09",
+        "kev_due": "2026-06-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-privesc-4uxFrdzx",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-50751",
+      "product": {
+        "en": "Check Point Quantum Security Gateway／Spark Firewalls（Remote Access VPN／Mobile Access）",
+        "zh-TW": "Check Point Quantum Security Gateway／Spark Firewalls（Remote Access VPN／Mobile Access）"
+      },
+      "score": "4.0 9.3 (CNA (Check Point)；廠商部落格表列 CVSS 9.3); 3.1 9.3 (CISA-ADP；GHSA 同值（與 CNA 4.0 同分、向量口徑不同，並列不選邊）)",
+      "affected": "Quantum Security Gateway R82.10 Jumbo Hotfix Take 19 或以下、R82 Take 103 或以下、R81.20 Take 141 或以下、R81.10／R81／R80.40；Spark Firewalls R80.20.X／R81.10.X／R82.00.X（CNA affected 欄位）；廠商部落格表列受影響版 R80.20.X（EOS）、R80.40（EOS）、R81（EOS）、R81.10（EOS）、R81.10.X、R81.20、R82、R82.00.X、R82.10，產品面為 Mobile Access／SSL VPN、Remote Access VPN、Spark Firewall，前提為部署使用已棄用的 IKEv1 金鑰交換",
+      "fixed": "安裝廠商 hotfix（sk185033）：二手彙整（cvebeacon，稱出自 sk185033）載 R81.20 Jumbo Hotfix Take 146 或以上、R82 Take 107 或以上、R82.10 Take 24 或以上、R81.10 Take 187、Spark R82.00.10 Build 998002216 或 R81.10.17 Build 996004901，R81／R80.40／R80.20.X 為 EOS；CheckMates 公告節錄佐證 R81.20 Take 146 與 R82 Take 107 含本條修復（PRJ-69647／PRJ-69648），R82.10 對應 PRJ-69649。本輪直抓 sk185033 僅得標題、正文未渲染，Take 數字未經廠商原文直接核實，入庫前須再核",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 9.3,
+          "source": "CNA (Check Point)；廠商部落格表列 CVSS 9.3",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        },
+        {
+          "score": 9.3,
+          "source": "CISA-ADP；GHSA 同值（與 CNA 4.0 同分、向量口徑不同，並列不選邊）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:L/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/050000/CVE-2026-50751",
+      "mitigation": {
+        "patch": "將所有受影響 Security Gateway 更新至已發布 hotfix（見 fixed 欄 Take 數字與其核實限度）；EOS 版本（R81／R80.40／R80.20.X）依二手彙整無修復版，須升級至受支援版本線",
+        "workaround": "廠商部落格稱 sk185033 載有經 remote-access 設定調整的替代緩解步驟，惟本輪直抓 SK 正文失敗、細節未直接核實；二手彙整稱可強制 IKEv2 並要求機器憑證（未經廠商原文核實，套用前須查 sk185033 原文）",
+        "detection": "廠商部落格公佈 IOC：45.77.149[.]152、209.182.225[.]136、38.60.157[.]139、162.33.177[.]101、45.76.26[.]42、144.208.127[.]155、38.54.88[.]201、38.54.107[.]167、66.42.99[.]200、45.63.104[.]106、45.61.136[.]173、146.71.81[.]184、208.123.119[.]167、64.176.228[.]109、158.247.195[.]147、144.208.127[.]134 與雜湊 52fda5c1b9704544f32ee98d9060e689、51d39aa39478beeac94f2d12f682ecce；廠商建議鑑識日誌稽核與設定盤查自最早觀察利用日 2026-05-07 起算"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-08",
+        "kev_added": "2026-06-08",
+        "kev_due": "2026-06-11",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "checkpoint-advisory",
+          "upstream": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-155957",
+      "product": {
+        "en": "ZTNET (ztnet)",
+        "zh-TW": "ZTNET (ztnet)"
+      },
+      "score": "3.1 8.5 (GitHub Security Advisories (security-advisories@github.com))",
+      "affected": "<= 0.8.5（倉庫級通告）；CNA 記錄寫 < 0.8.6",
+      "fixed": "0.8.6",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 8.5,
+          "source": "GitHub Security Advisories (security-advisories@github.com)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "ssrf"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-155957",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-11-26",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "sinamics-ztnet-ghsa-w4x7-99qm-5w6r",
+          "upstream": "https://github.com/sinamics/ztnet",
           "license": "unknown"
         }
       ]
@@ -143179,6 +143614,130 @@
       ]
     },
     {
+      "id": "CVE-2024-21182",
+      "product": {
+        "en": "Oracle WebLogic Server",
+        "zh-TW": "Oracle WebLogic Server"
+      },
+      "score": "3.1 7.5 (CNA (Oracle) CVE 記錄 cvssV3_1；NVD Secondary（secalert_us@oracle.com）、GHSA-rr6f-mqf5-f7wc 與 Oracle CPU 風險矩陣 Base Score 同值，NVD 無 Primary 評分)",
+      "affected": "Oracle WebLogic Server 12.2.1.4.0 與 14.1.1.0.0（CVE 記錄 affected 欄位與 Oracle CPU July 2024 風險矩陣 Supported Versions Affected 欄一致；矩陣列 Component=Core、Protocol=T3, IIOP、Remote Exploit without Auth.=Yes）",
+      "fixed": "套用 Oracle Critical Patch Update July 2024 的 WebLogic Server 修補（CVE 記錄 references 唯一指向 cpujul2024 通告，廠商未在通告頁給個別修補版號，以 CPU 套件為準；CVE 記錄 datePublished 2024-07-16）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 7.5,
+          "source": "CNA (Oracle) CVE 記錄 cvssV3_1；NVD Secondary（secalert_us@oracle.com）、GHSA-rr6f-mqf5-f7wc 與 Oracle CPU 風險矩陣 Base Score 同值，NVD 無 Primary 評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "廠商未公佈（CVE 記錄 CNA problemTypes 僅有文字描述、無 CWE 編號；KEV cwes 為空陣列；GHSA 亦無 CWE）"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2024/020000/CVE-2024-21182",
+      "mitigation": {
+        "patch": "套用 Oracle CPU July 2024 修補並維持在積極支援的版本（Oracle 通告強烈建議客戶不要延遲套用 CPU 修補）",
+        "workaround": "廠商未公佈 workaround；通告僅通則提醒曾有攻擊者成功利用未套用已發佈修補的系統。實務上限制 T3／IIOP 對外暴露為通則建議，非廠商原文",
+        "detection": "廠商未公佈 IOC 或偵測簽章；實務回查以 T3／IIOP 連接埠是否曾對未信任網路暴露、及未認證 T3／IIOP 存取記錄為主（無廠商指標，不編造）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2024-07-16",
+        "kev_added": "2026-06-01",
+        "kev_due": "2026-06-04",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "oracle-cpu-advisory",
+          "upstream": "https://www.oracle.com/security-alerts/cpujul2024.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-11645",
+      "product": {
+        "en": "Google Chromium V8（Google Chrome）",
+        "zh-TW": "Google Chromium V8（Google Chrome）"
+      },
+      "score": "3.1 8.8 (CISA-ADP；GHSA 同值；CNA (Chrome) 未給 CVSS，僅標 Chromium security severity: High)",
+      "affected": "Google Chrome 149.0.7827.103 之前版本（CNA affected 與描述口徑）；KEV 原文另稱可影響使用 Chromium 的多款瀏覽器，包括但不限於 Google Chrome、Microsoft Edge、Opera",
+      "fixed": "升級至 Chrome Stable 149.0.7827.103（Windows／Mac）或 149.0.7827.102（Linux）或以上（廠商 2026-06-08 Stable Channel Update 原文；與 CNA「149.0.7827.103 之前受影響」的單一門檻口徑並列，Linux 版號差異依廠商原文）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 8.8,
+          "source": "CISA-ADP；GHSA 同值；CNA (Chrome) 未給 CVSS，僅標 Chromium security severity: High",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-125",
+        "CWE-787",
+        "CWE-125"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/010000/CVE-2026-11645",
+      "mitigation": {
+        "patch": "升級至 Chrome Stable 149.0.7827.103（Windows／Mac）或 149.0.7827.102（Linux）或以上；使用 Chromium 的其他瀏覽器依各廠商修復版升級（KEV 原文提醒影響面及於 Edge、Opera 等）",
+        "workaround": "廠商通告未公佈未打補丁時的阻斷手段或虛擬修補",
+        "detection": "廠商通告未公佈 IOC 或偵測指引；盤點終端 Chrome／Chromium 系瀏覽器版本是否低於修復版（防禦面建議，非廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-08",
+        "kev_added": "2026-06-09",
+        "kev_due": "2026-06-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "chrome-releases-advisory",
+          "upstream": "https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0153744567.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -147271,6 +147830,68 @@
         {
           "id": "splunk-advisory",
           "upstream": "https://advisory.splunk.com/advisories/SVD-2026-0603",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156777",
+      "product": {
+        "en": "db-pgsql",
+        "zh-TW": "db-pgsql"
+      },
+      "score": "4.0 8.6 (VulnCheck (disclosure@vulncheck.com)); 3.1 8.1 (VulnCheck (disclosure@vulncheck.com))",
+      "affected": ">= 2.0.0, <= 2.0.1（倉庫級通告）；CNA 記錄寫 2.0.0 至 < 2.1.0",
+      "fixed": "2.1.0",
+      "category": "db",
+      "cvss": [
+        {
+          "score": 8.6,
+          "source": "VulnCheck (disclosure@vulncheck.com)",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        },
+        {
+          "score": 8.1,
+          "source": "VulnCheck (disclosure@vulncheck.com)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "sqli"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-156777",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "yiisoft-db-pgsql-ghsa-vg8m-wx3q-gxx9",
+          "upstream": "https://github.com/yiisoft/db-pgsql",
           "license": "unknown"
         }
       ]
@@ -161451,6 +162072,137 @@
         {
           "id": "microsoft-advisory",
           "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56155",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2022-0492",
+      "product": {
+        "en": "Linux Kernel（cgroup v1 release_agent）",
+        "zh-TW": "Linux Kernel（cgroup v1 release_agent）"
+      },
+      "score": "3.1 7.8 (NVD Primary（nvd@nist.gov）；CISA-ADP Vulnrichment 與 NVD Secondary 同值，CNA（redhat）未給 CVSS); 2.0 6.9 (NVD Primary（nvd@nist.gov）CVSS v2 評分，口徑並列)",
+      "affected": "Linux kernel 5.17 rc3 以前含修補提交之前的版本（CVE 記錄 affected 欄位僅列 kernel 5.17 rc3 為 affected；修補提交 Fixes 標註源自 v2.6.24 的 cgroup 提交、Cc stable # v2.6.24+，即長期存在於 cgroup v1 release_agent 路徑；實際受影響發行版以各廠商通告為準，如 Debian DSA-5095／DSA-5096）",
+      "fixed": "套用上游修補提交 24f6008564183aa120d07c03d9289519c2fe02af（cgroup-v1: Require capabilities to set release_agent，要求設定 release_agent 者須在 init user namespace 且具 CAP_SYS_ADMIN，否則回 -EPERM；作者 2022-01-20、提交 2022-02-01），或升級至含此提交的發行版核心",
+      "category": "os",
+      "cvss": [
+        {
+          "score": 7.8,
+          "source": "NVD Primary（nvd@nist.gov）；CISA-ADP Vulnrichment 與 NVD Secondary 同值，CNA（redhat）未給 CVSS",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 6.9,
+          "source": "NVD Primary（nvd@nist.gov）CVSS v2 評分，口徑並列",
+          "vector": "AV:L/AC:M/Au:N/C:C/I:C/A:C",
+          "version": "2.0"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-287",
+        "CWE-862"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2022/000000/CVE-2022-0492",
+      "mitigation": {
+        "patch": "升級至含上游提交 24f6008564183aa120d07c03d9289519c2fe02af 的核心，或套用發行版安全更新（如 Debian DSA-5095／DSA-5096）",
+        "workaround": "廠商（上游）未公佈正式 workaround；KEV notes 提醒此為常見開源元件、須向各別廠商確認修補狀態。實務上避免給容器 CAP_SYS_ADMIN、避免以 root 執行容器可降低觸發面，此為通則建議而非廠商原文",
+        "detection": "廠商未公佈 IOC；實務回查以宿主機核心是否含修補提交、容器是否曾取得 CAP_SYS_ADMIN 並掛載 cgroup v1 寫入 release_agent 為主（無廠商指標，不編造）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2022-02-01",
+        "kev_added": "2026-06-02",
+        "kev_due": "2026-06-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "kernel-commit",
+          "upstream": "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=24f6008564183aa120d07c03d9289519c2fe02af",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-48595",
+      "product": {
+        "en": "Google Android Framework",
+        "zh-TW": "Google Android Framework"
+      },
+      "score": "3.1 8.4 (CISA-ADP Vulnrichment（CVE 記錄 ADP 容器 cvssV3_1）；NVD Secondary 與 GHSA-2mvq-m5m5-v7m7 同值，CNA（google_android）未給 CVSS、NVD 無 Primary 評分)",
+      "affected": "Android 14、15、16、16-qpr2（CVE 記錄 affected 欄位列此四版、defaultStatus=unaffected；Android 安全公告 2026-06-01 表列 Framework 區本條 Updated AOSP versions 同為 14, 15, 16, 16-qpr2，參考編號 A-430889718）",
+      "fixed": "升級至安全修補層級 2026-06-05 或以上（Android 安全公告明寫 2026-06-05 或之後的修補層級處理本公告全部問題；公告 2026-06-01 發佈、2026-10-12 更新，AOSP 原始碼修補於公告後 48 小時內釋出）",
+      "category": "os",
+      "cvss": [
+        {
+          "score": 8.4,
+          "source": "CISA-ADP Vulnrichment（CVE 記錄 ADP 容器 cvssV3_1）；NVD Secondary 與 GHSA-2mvq-m5m5-v7m7 同值，CNA（google_android）未給 CVSS、NVD 無 Primary 評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-190"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2025/040000/CVE-2025-48595",
+      "mitigation": {
+        "patch": "將裝置更新至安全修補層級 2026-06-05 或以上（Android 安全公告原文）",
+        "workaround": "廠商未公佈未打補丁時的阻斷手段；公告僅建議盡可能更新至最新 Android，並說明 Google Play Protect（GMS 裝置預設啟用）對平台外安裝的應用程式尤其重要、Android 安全團隊以 Play Protect 主動監測濫用",
+        "detection": "廠商未公佈 IOC 或偵測簽章；實務回查以裝置安全修補層級是否早於 2026-06-05、及 Play Protect 是否曾警告潛在有害應用程式為主（公告未給本條專屬指標，不編造）"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-06-01",
+        "kev_added": "2026-06-02",
+        "kev_due": "2026-06-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "android-bulletin",
+          "upstream": "https://source.android.com/docs/security/bulletin/2026/2026-06-01",
           "license": "unknown"
         }
       ]

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (787)
+# Runtime / Framework / Browser (789)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (787)
+### Runtime / Framework / Browser (789)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -793,3 +793,5 @@
 | [GHSA-x74q-3hfh-q3hm](../entries/ghsa/GHSA-x74q-3hfh-q3hm) 🦠 📄 | plogme (npm) | unknown | plogme >= 0 | 無修復版 |
 | [CVE-2026-156789](../entries/2026/150000/CVE-2026-156789) 📄 | Interceptor | 3.1 9.3 (VulnCheck（CVE 記錄）); 4.0 9.3 (VulnCheck（CVE 記錄）) | Interceptor < 2.1.2 | 2.1.2 |
 | [GHSA-m7j7-c94f-qcjf](../entries/ghsa/GHSA-m7j7-c94f-qcjf) 🦠 📄 | tessera-tool (crates.io) | unknown | tessera-tool = 0.1.0 | 無修復版 |
+| [CVE-2024-21182](../entries/2024/020000/CVE-2024-21182) 🔥 📄 | Oracle WebLogic Server | 3.1 7.5 (CNA (Oracle) CVE 記錄 cvssV3_1；NVD Secondary（secalert_us@oracle.com）、GHSA-rr6f-mqf5-f7wc 與 Oracle CPU 風險矩陣 Base Score 同值，NVD 無 Primary 評分) | Oracle WebLogic Server 12.2.1.4.0 與 14.1.1.0.0（CVE 記錄 affected 欄位與 Oracle CPU July 2024 風險矩陣 Supported Versions Affected 欄一致；矩陣列 Component=Core、Protocol=T3, IIOP、Remote Exploit without Auth.=Yes） | 套用 Oracle Critical Patch Update July 2024 的 WebLogic Server 修補（CVE 記錄 references 唯一指向 cpujul2024 通告，廠商未在通告頁給個別修補版號，以 CPU 套件為準；CVE 記錄 datePublished 2024-07-16） |
+| [CVE-2026-11645](../entries/2026/010000/CVE-2026-11645) 🔥 📄 | Google Chromium V8（Google Chrome） | 3.1 8.8 (CISA-ADP；GHSA 同值；CNA (Chrome) 未給 CVSS，僅標 Chromium security severity: High) | Google Chrome 149.0.7827.103 之前版本（CNA affected 與描述口徑）；KEV 原文另稱可影響使用 Chromium 的多款瀏覽器，包括但不限於 Google Chrome、Microsoft Edge、Opera | 升級至 Chrome Stable 149.0.7827.103（Windows／Mac）或 149.0.7827.102（Linux）或以上（廠商 2026-06-08 Stable Channel Update 原文；與 CNA「149.0.7827.103 之前受影響」的單一門檻口徑並列，Linux 版號差異依廠商原文） |
