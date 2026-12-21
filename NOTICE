@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2637 entries, 2728 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2649 entries, 2740 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -273,6 +273,12 @@ CVE-2024-53197
 CVE-2024-56145
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2024-57726
+  sources/simplehelp-advisory   license unknown
+                                https://simple-help.com/kb---security-vulnerabilities-01-2025#security-vulnerabilities-in-simplehelp-5-5-7-and-earlier
+CVE-2024-57728
+  sources/simplehelp-advisory   license unknown
+                                https://simple-help.com/kb---security-vulnerabilities-01-2025#security-vulnerabilities-in-simplehelp-5-5-7-and-earlier
 CVE-2024-6387
   sources/zgzhang-regresshion   license unknown
                                 https://github.com/zgzhang/cve-2024-6387-poc
@@ -336,6 +342,9 @@ CVE-2025-48572
 CVE-2025-48595
   sources/android-bulletin      license unknown
                                 https://source.android.com/docs/security/bulletin/2026/2026-06-01
+CVE-2025-48700
+  sources/zimbra-advisory       license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
 CVE-2025-52691
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4139,6 +4148,15 @@ CVE-2026-156777
 CVE-2026-156789
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/interceptor-before-2.1.2-missing-websocket-origin-validation-via-daemon-control-port
+CVE-2026-156925
+  sources/ikaros-ghsa           license unknown
+                                https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-8wch-8qwh-4r87
+CVE-2026-156926
+  sources/ikaros-ghsa           license unknown
+                                https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-2467-f7jf-w4hj
+CVE-2026-156952
+  sources/semantic-mediawiki-ghsa  license unknown
+                                https://github.com/SemanticMediaWiki/SemanticMediaWiki/security/advisories/GHSA-wfh3-jq6q-369q
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4322,12 +4340,21 @@ CVE-2026-20045
 CVE-2026-20079
   sources/cisco-sa-fmc-authbypass  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-onprem-fmc-authbypass-5JPp45V2
+CVE-2026-20122
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-authbp-qwCX8D4v
 CVE-2026-20127
   sources/cisco-sa-sdwan-rpa    license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa-EHchtZk
+CVE-2026-20128
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-authbp-qwCX8D4v
 CVE-2026-20131
   sources/sak110-poc            license unknown
                                 https://github.com/sak110/CVE-2026-20131
+CVE-2026-20133
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-authbp-qwCX8D4v
 CVE-2026-20182
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-rpa2-v69WY2SW
@@ -4523,6 +4550,9 @@ CVE-2026-33792
 CVE-2026-33824
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33824
+CVE-2026-33825
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33825
 CVE-2026-34156
   sources/jonathan1010-poc      license unknown
                                 https://github.com/Jonathan1010/CVE-2026-34156
@@ -4560,6 +4590,9 @@ CVE-2026-3854
 CVE-2026-39808
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-26-100
+CVE-2026-39987
+  sources/ghsa-advisory         license unknown
+                                https://github.com/marimo-team/marimo/security/advisories/GHSA-2679-6mx9-h9xc
 CVE-2026-40128
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -6460,6 +6493,9 @@ CVE-2026-97381
 CVE-2026-97388
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-97388
+CVE-2026-97391
+  sources/pheditor-ghsa         license unknown
+                                https://github.com/pheditor/pheditor/security/advisories/GHSA-g3hq-hphg-8fhh
 CVE-2026-97631
   sources/slabbdev-uefi-pxe-harness  MIT
                                 https://github.com/slabbdev/uefi-pxe-cve-2026-97631

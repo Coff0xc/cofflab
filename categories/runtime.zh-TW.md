@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（800）
+# 運行環境 / 框架 / 瀏覽器（801）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (800)
+### 運行環境 / 框架 / 瀏覽器 (801)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -806,3 +806,4 @@
 | [GHSA-r4g6-497c-3gvr](../entries/ghsa/GHSA-r4g6-497c-3gvr) 🦠 📄 | tg-hosting-utils (PyPI) | unknown | tg-hosting-utils = 0.1.5、tg-hosting-utils = 0.1.7 | 無修復版 |
 | [GHSA-vg6f-4w53-vjq6](../entries/ghsa/GHSA-vg6f-4w53-vjq6) 🦠 📄 | @xzips/baileyz (>= 0) | unknown | @xzips/baileyz >= 0 | 無修復版 |
 | [GHSA-xmrh-94gc-c422](../entries/ghsa/GHSA-xmrh-94gc-c422) 🦠 📄 | supun-ai (>= 0) | unknown | supun-ai >= 0 | 無修復版 |
+| [CVE-2026-39987](../entries/2026/030000/CVE-2026-39987) 🔥 📄 | Marimo | 4.0 9.3 (CNA GitHub_M / GHSA); 3.1 9.8 (NVD Primary / GHSA cvss_v3) | marimo 小於 0.23.0（CNA 與 GHSA vulnerabilities 欄）；GHSA description 內文另寫 Marimo <= 0.20.4，兩口徑衝突並列 | 0.23.0（GHSA-2679-6mx9-h9xc first_patched_version，修復 commit c24d4806398f30be6b12acd6c60d1d7c68cfd12a，PR #9098） |

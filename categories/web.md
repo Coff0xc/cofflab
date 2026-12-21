@@ -1,8 +1,8 @@
-# Web / CMS (705)
+# Web / CMS (710)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (705)
+### Web / CMS (710)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -711,3 +711,8 @@
 | [CVE-2026-48172](../entries/2026/040000/CVE-2026-48172) 🔥 📄 | LiteSpeed User-End cPanel Plugin | 4.0 10.0 (CNA (MITRE)；GHSA cvss_v4 同值); 3.1 9.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | LiteSpeed 使用者端 cPanel 外掛 v2.3 至 v2.4.4（廠商通告口徑；CVE 記錄描述稱 2.4.5 之前，affected 欄位另列 cPanel Plugin 小於 2.4.7、WHM Plugin 小於 5.3.1.0，口徑並列）；廠商明載 WHM 外掛本身未受本漏洞影響，任一 cPanel 使用者帳號（含遭入侵帳號）皆可利用 lsws.redisAble 函式 | cPanel 使用者端外掛 v2.4.5 已修復本漏洞；廠商緊急建議升級至 WHM Plugin v5.3.1.0（內含 cPanel 外掛 v2.4.7）或以上，該版另含全面安全審查後修復的其他潛在攻擊向量；CVE 記錄亦稱建議最低版本 2.4.7 |
 | [CVE-2026-42897](../entries/2026/040000/CVE-2026-42897) 🔥 📄 | Microsoft Exchange Server | 3.1 8.1 (CNA (Microsoft)；GHSA 同值，CNA vectorString 另含 E:F/RL:O/RC:C 時間指標); 3.1 6.1 (NVD（與 CNA 口徑不同，兩口徑並列）) | Microsoft Exchange Server 2016 CU23（低於 15.01.2507.069）、2019 CU14（低於 15.02.1544.041）、2019 CU15（低於 15.02.1748.046）與 Subscription Edition RTM（低於 15.02.2562.043）（CNA affected 欄位） | 升級至 Exchange Server 2016 CU23 build 15.01.2507.069、2019 CU14 build 15.02.1544.041、2019 CU15 build 15.02.1748.046 或 Subscription Edition RTM build 15.02.2562.043 或以上（依部署分支，CNA lessThan 欄位） |
 | [CVE-2024-7399](../entries/2024/000000/CVE-2024-7399) 🔥 📄 | Samsung MagicINFO 9 Server | 3.1 8.8 (Samsung CNA；GHSA 同分同向量) | MagicINFO 9 Server 早於 21.1050 的版本（Windows 平臺，CNA 口徑） | 升至 21.1050 或以上（CNA 門檻，廠商 patch 修改輸入驗證邏輯）；但書：Arctic Wolf 2025-05-08 指 21.1050 仍可被利用且當時無官方補丁，之後有無完整修復版未核得，升級後仍須配合暴露面緩解並向 Samsung 確認最新版 |
+| [CVE-2025-48700](../entries/2025/040000/CVE-2025-48700) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 6.1 (CISA-ADP（CVE 記錄 ADP 欄；NVD Secondary 同分同向量）；GHSA-wmq6-ffv7-gqwf（severity medium）) | Zimbra Collaboration（ZCS）Classic UI：CNA 正文列 8.8.15、9.0、10.0 與 10.1 受影響；NVD CPE 為 10.0.0 至低於 10.0.12、10.1.0 至低於 10.1.4，另逐版列 8.8.15（至 p37）與 9.0.0（至 p42）各 patch 版。CNA affected 欄為 n/a，與正文版本清單並列。 | Zimbra Security Advisories wiki 表格列修復版：9.0.0 Patch 43、10.0.12、10.1.4、8.8.15 Patch 47，報告者 lebr0nli (Alan Li)，CVSS 欄 TBD、Zimbra Rating 欄為 -；wiki 表格未載通告編號與發布日期。修復說明原文要點：Classic UI 經 crafted HTML 內容的 XSS 已修復，先前 patch 引入的 LC 屬性 zimbra_owasp_strip_alt_tags_with_handlers 不再需要並已移除。 |
+| [CVE-2026-97391](../entries/2026/090000/CVE-2026-97391) 📄 | Pheditor | 3.1 8.8 (GitHub CNA（CVE 記錄）；GHSA-g3hq-hphg-8fhh) | Pheditor 2.0.6 及更早版本（CVE 記錄載 < 2.0.7；GHSA 載 <= 2.0.6，套件 pheditor/pheditor）。 | 升級至 Pheditor 2.0.7（CVE 記錄與 GHSA 一致）。 |
+| [CVE-2026-156925](../entries/2026/150000/CVE-2026-156925) 📄 | Ikaros | 3.1 9.8 (VulnCheck CNA（CVE 記錄）；GHSA-8wch-8qwh-4r87); 4.0 9.3 (VulnCheck CNA（CVE 記錄）); 3.1 8.2 (GHSA-xpr3-8792-cff9（同根因重複通告，範圍較寬）); 3.1 7.3 (GHSA-fc3f-ghww-2r4r（同根因重複通告，評分較低）) | Ikaros 0.11.0 起、1.2.7 之前版本（CVE 記錄）；主通告 GHSA-8wch-8qwh-4r87 載受影響範圍為 >= 0.11.5、>= 1.2.6，兩者起始版本不一致，並列保留。 | 升級至 Ikaros 1.2.7（CVE 記錄與三條 GHSA 一致載明修復版為 1.2.7）。 |
+| [CVE-2026-156926](../entries/2026/150000/CVE-2026-156926) 📄 | Ikaros | 3.1 8.8 (VulnCheck CNA（CVE 記錄）；GHSA-2467-f7jf-w4hj；GHSA-9qc7-hcv9-c5jf（同根因重複通告）); 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 9.9 (GHSA-6p9m-2fww-fq67（同根因重複通告，作用域變更評分較高）) | Ikaros 0.13.0 起、1.2.7 之前版本（CVE 記錄）；三條 GHSA 分別載 >= 1.0.0 至 <= 1.2.6、>= 1.2.0 至 <= 1.2.6、v1.2.6，起始版本不一致，並列保留。 | 升級至 Ikaros 1.2.7（CVE 記錄與三條 GHSA 一致載明修復版為 1.2.7）。 |
+| [CVE-2026-156952](../entries/2026/150000/CVE-2026-156952) 📄 | Semantic MediaWiki | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）；GHSA-wfh3-jq6q-369q) | Semantic MediaWiki 2.5.0 起、7.5.0 之前版本（CVE 記錄與 GHSA 一致；套件 mediawiki/semantic-media-wiki）。 | 升級至 Semantic MediaWiki 7.5.0（CVE 記錄與 GHSA 一致載明修復版為 7.5.0）。 |

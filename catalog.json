@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T22:56:40Z",
+  "generated": "2026-12-21T23:58:53Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2637,
+  "entries": 2649,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 8.0,
-    "kev_disclosed_to_added_n": 322,
-    "kev_population": 322,
+    "kev_disclosed_to_added_n": 330,
+    "kev_population": 330,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 279,
-    "wild_missing_dates": 114
+    "wild_population": 287,
+    "wild_missing_dates": 122
   },
   "items": [
     {
@@ -45568,6 +45568,333 @@
         {
           "id": "samsung-advisory",
           "upstream": "https://security.samsungtv.com/securityUpdates",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-48700",
+      "product": {
+        "en": "Zimbra Collaboration Suite (ZCS)",
+        "zh-TW": "Zimbra Collaboration Suite (ZCS)"
+      },
+      "score": "3.1 6.1 (CISA-ADP（CVE 記錄 ADP 欄；NVD Secondary 同分同向量）；GHSA-wmq6-ffv7-gqwf（severity medium）)",
+      "affected": "Zimbra Collaboration（ZCS）Classic UI：CNA 正文列 8.8.15、9.0、10.0 與 10.1 受影響；NVD CPE 為 10.0.0 至低於 10.0.12、10.1.0 至低於 10.1.4，另逐版列 8.8.15（至 p37）與 9.0.0（至 p42）各 patch 版。CNA affected 欄為 n/a，與正文版本清單並列。",
+      "fixed": "Zimbra Security Advisories wiki 表格列修復版：9.0.0 Patch 43、10.0.12、10.1.4、8.8.15 Patch 47，報告者 lebr0nli (Alan Li)，CVSS 欄 TBD、Zimbra Rating 欄為 -；wiki 表格未載通告編號與發布日期。修復說明原文要點：Classic UI 經 crafted HTML 內容的 XSS 已修復，先前 patch 引入的 LC 屬性 zimbra_owasp_strip_alt_tags_with_handlers 不再需要並已移除。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 6.1,
+          "source": "CISA-ADP（CVE 記錄 ADP 欄；NVD Secondary 同分同向量）；GHSA-wmq6-ffv7-gqwf（severity medium）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2025/040000/CVE-2025-48700",
+      "mitigation": {
+        "patch": "升級至 Zimbra wiki 表格所列修復版：8.8.15 Patch 47、9.0.0 Patch 43、10.0.12 或 10.1.4（依所在分支），或更新版本。",
+        "workaround": "廠商 workaround 未核得（wiki 表格未載）；非廠商原文建議：修復前停用或限制 Classic UI 存取、改用其他用戶端檢視郵件，作為可執行阻斷一步，效果未經廠商確認。",
+        "detection": "廠商 IOC 未公布（wiki 表格未載）；非廠商原文盤點建議：清查 ZCS 版本是否低於修復版，檢視郵件與 Web 存取紀錄中異常 HTML 內容與 @import 字串，並留意使用者工作階段異常活動。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2025-06-23",
+        "kev_added": "2026-04-20",
+        "kev_due": "2026-04-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "zimbra-advisory",
+          "upstream": "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-97391",
+      "product": {
+        "en": "Pheditor",
+        "zh-TW": "Pheditor"
+      },
+      "score": "3.1 8.8 (GitHub CNA（CVE 記錄）；GHSA-g3hq-hphg-8fhh)",
+      "affected": "Pheditor 2.0.6 及更早版本（CVE 記錄載 < 2.0.7；GHSA 載 <= 2.0.6，套件 pheditor/pheditor）。",
+      "fixed": "升級至 Pheditor 2.0.7（CVE 記錄與 GHSA 一致）。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 8.8,
+          "source": "GitHub CNA（CVE 記錄）；GHSA-g3hq-hphg-8fhh",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-88"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/090000/CVE-2026-97391",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-07-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "pheditor-ghsa",
+          "upstream": "https://github.com/pheditor/pheditor/security/advisories/GHSA-g3hq-hphg-8fhh",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156925",
+      "product": {
+        "en": "Ikaros",
+        "zh-TW": "Ikaros"
+      },
+      "score": "3.1 9.8 (VulnCheck CNA（CVE 記錄）；GHSA-8wch-8qwh-4r87); 4.0 9.3 (VulnCheck CNA（CVE 記錄）); 3.1 8.2 (GHSA-xpr3-8792-cff9（同根因重複通告，範圍較寬）); 3.1 7.3 (GHSA-fc3f-ghww-2r4r（同根因重複通告，評分較低）)",
+      "affected": "Ikaros 0.11.0 起、1.2.7 之前版本（CVE 記錄）；主通告 GHSA-8wch-8qwh-4r87 載受影響範圍為 >= 0.11.5、>= 1.2.6，兩者起始版本不一致，並列保留。",
+      "fixed": "升級至 Ikaros 1.2.7（CVE 記錄與三條 GHSA 一致載明修復版為 1.2.7）。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "VulnCheck CNA（CVE 記錄）；GHSA-8wch-8qwh-4r87",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "VulnCheck CNA（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        },
+        {
+          "score": 8.2,
+          "source": "GHSA-xpr3-8792-cff9（同根因重複通告，範圍較寬）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+          "version": "3.1"
+        },
+        {
+          "score": 7.3,
+          "source": "GHSA-fc3f-ghww-2r4r（同根因重複通告，評分較低）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-532",
+        "CWE-862"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-156925",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ikaros-ghsa",
+          "upstream": "https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-8wch-8qwh-4r87",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156926",
+      "product": {
+        "en": "Ikaros",
+        "zh-TW": "Ikaros"
+      },
+      "score": "3.1 8.8 (VulnCheck CNA（CVE 記錄）；GHSA-2467-f7jf-w4hj；GHSA-9qc7-hcv9-c5jf（同根因重複通告）); 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 9.9 (GHSA-6p9m-2fww-fq67（同根因重複通告，作用域變更評分較高）)",
+      "affected": "Ikaros 0.13.0 起、1.2.7 之前版本（CVE 記錄）；三條 GHSA 分別載 >= 1.0.0 至 <= 1.2.6、>= 1.2.0 至 <= 1.2.6、v1.2.6，起始版本不一致，並列保留。",
+      "fixed": "升級至 Ikaros 1.2.7（CVE 記錄與三條 GHSA 一致載明修復版為 1.2.7）。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 8.8,
+          "source": "VulnCheck CNA（CVE 記錄）；GHSA-2467-f7jf-w4hj；GHSA-9qc7-hcv9-c5jf（同根因重複通告）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 8.7,
+          "source": "VulnCheck CNA（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        },
+        {
+          "score": 9.9,
+          "source": "GHSA-6p9m-2fww-fq67（同根因重複通告，作用域變更評分較高）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-863",
+        "CWE-200",
+        "CWE-269"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-156926",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-19",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ikaros-ghsa",
+          "upstream": "https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-2467-f7jf-w4hj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156952",
+      "product": {
+        "en": "Semantic MediaWiki",
+        "zh-TW": "Semantic MediaWiki"
+      },
+      "score": "4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）；GHSA-wfh3-jq6q-369q)",
+      "affected": "Semantic MediaWiki 2.5.0 起、7.5.0 之前版本（CVE 記錄與 GHSA 一致；套件 mediawiki/semantic-media-wiki）。",
+      "fixed": "升級至 Semantic MediaWiki 7.5.0（CVE 記錄與 GHSA 一致載明修復版為 7.5.0）。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 8.7,
+          "source": "VulnCheck CNA（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        },
+        {
+          "score": 7.5,
+          "source": "VulnCheck CNA（CVE 記錄）；GHSA-wfh3-jq6q-369q",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-407"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/150000/CVE-2026-156952",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "semantic-mediawiki-ghsa",
+          "upstream": "https://github.com/SemanticMediaWiki/SemanticMediaWiki/security/advisories/GHSA-wfh3-jq6q-369q",
           "license": "unknown"
         }
       ]
@@ -100414,6 +100741,340 @@
       ]
     },
     {
+      "id": "CVE-2024-57726",
+      "product": {
+        "en": "SimpleHelp",
+        "zh-TW": "SimpleHelp"
+      },
+      "score": "3.1 9.9 (NVD Primary；CISA-ADP); 3.1 8.8 (GHSA-8388-c89m-3x67（Scope 口徑與 NVD/CISA-ADP 衝突，並列不選邊）)",
+      "affected": "SimpleHelp 遠端支援軟體 v5.5.7 及更早版本（廠商 KB 與 CNA 原文）；NVD CPE 為 simplehelp 版本小於 5.5.8",
+      "fixed": "升級至 v5.5.8 或更新版本；v5.4.10 與 v5.3.9 另有廠商修補包（Patch 070125，廠商 KB：Security Vulnerabilities 01-2025，無獨立通告編號）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 9.9,
+          "source": "NVD Primary；CISA-ADP",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 8.8,
+          "source": "GHSA-8388-c89m-3x67（Scope 口徑與 NVD/CISA-ADP 衝突，並列不選邊）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-862",
+        "NVD-CWE-noinfo"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2024/050000/CVE-2024-57726",
+      "mitigation": {
+        "patch": "升級 SimpleHelp 至 v5.5.8 或更新；v5.4.10／v5.3.9 套用廠商修補包並確認日誌 Patch 070125（廠商 KB Security Vulnerabilities 01-2025）。",
+        "workaround": "廠商原文：盤點並重建 API token、限制 API 與技師／管理員登入來源 IP、更換管理員與技師密碼，建議停用 SimpleHelpAdmin 與本機技師登入、改用 AD/LDAP。",
+        "detection": "廠商原文特徵：異常 API token 或欠缺 API IP 限制、異常地點技師登入、History 未識別工作階段、[WebDownloadServer] Insecure request 日誌（5.5.8 起）。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2025-01-16",
+        "kev_added": "2026-04-24",
+        "kev_due": "2026-05-08",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "simplehelp-advisory",
+          "upstream": "https://simple-help.com/kb---security-vulnerabilities-01-2025#security-vulnerabilities-in-simplehelp-5-5-7-and-earlier",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2024-57728",
+      "product": {
+        "en": "SimpleHelp",
+        "zh-TW": "SimpleHelp"
+      },
+      "score": "3.1 7.2 (NVD Primary；CISA-ADP；GHSA-mchm-7mqx-7299)",
+      "affected": "SimpleHelp 遠端支援軟體 v5.5.7 及更早版本（廠商 KB 與 CNA 原文）；NVD CPE 為 simplehelp 版本小於 5.5.8",
+      "fixed": "升級至 v5.5.8 或更新版本；v5.4.10 與 v5.3.9 另有廠商修補包（Patch 070125，廠商 KB：Security Vulnerabilities 01-2025，無獨立通告編號）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 7.2,
+          "source": "NVD Primary；CISA-ADP；GHSA-mchm-7mqx-7299",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2024/050000/CVE-2024-57728",
+      "mitigation": {
+        "patch": "升級 SimpleHelp 至 v5.5.8 或更新；v5.4.10／v5.3.9 套用廠商修補包並確認日誌 Patch 070125（廠商 KB Security Vulnerabilities 01-2025）。",
+        "workaround": "廠商原文：限制可登入之技師與管理員來源 IP、更換管理員與技師密碼，建議停用 SimpleHelpAdmin 與本機技師登入、改用 AD/LDAP 認證，並重建 API token 與限制 API 來源 IP。",
+        "detection": "廠商原文特徵：伺服器日誌異常地點技師登入（[Authentication]／[ProxyServer] Incoming IP）、History 未識別工作階段、異常 API token、5.5.8 起 [WebDownloadServer] Insecure request 日誌；端點 serviceconfig.xml 未識別註冊 URL。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2025-01-16",
+        "kev_added": "2026-04-24",
+        "kev_due": "2026-05-08",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "simplehelp-advisory",
+          "upstream": "https://simple-help.com/kb---security-vulnerabilities-01-2025#security-vulnerabilities-in-simplehelp-5-5-7-and-earlier",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20122",
+      "product": {
+        "en": "Cisco Catalyst SD-WAN Manager",
+        "zh-TW": "Cisco Catalyst SD-WAN Manager"
+      },
+      "score": "3.1 7.1 (Cisco 通告現行版（版本 1.3）Details 節，SIR High); 3.1 5.4 (Cisco CNA 記錄（psirt@cisco.com；CVE 記錄 dateUpdated 2026-03-20）；NVD Primary（nvd@nist.gov）與 Secondary（psirt@cisco.com）同分同向量；GHSA-9qpv-49q8-9chx（severity medium）)",
+      "affected": "Cisco Catalyst SD-WAN Manager（舊稱 SD-WAN vManage），通告稱不論裝置設定皆受影響；NVD CPE 範圍：低於 20.9.8.2、20.10 至低於 20.12.5.3、20.13 至低於 20.15.4.2、20.16 至低於 20.18.2.1，另 20.12.6 單獨列為受影響。CNA 記錄另逐版列出 17.2.x、18.x、19.x 至 20.18.2 等受影響版本。 KEV 條目 product 欄誤拼為 Catalyst SD-WAN Manger，與通告及 CNA 的 Manager 並列註明。",
+      "fixed": "通告 cisco-sa-sdwan-authbp-qwCX8D4v（版本 1.3，2026-04-22）首個修復版：20.9→20.9.8.2；20.10／20.11→20.12.6.1；20.12→20.12.5.3 與 20.12.6.1（通告表格同一格並列兩版，未載明分流條件）；20.13／20.14／20.15→20.15.4.2；20.16／20.18→20.18.2.1；早於 20.9 須遷移至修復版。20.10、20.11、20.13、20.14、20.16 等列另註已達軟體維護終止。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 7.1,
+          "source": "Cisco 通告現行版（版本 1.3）Details 節，SIR High",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L",
+          "version": "3.1"
+        },
+        {
+          "score": 5.4,
+          "source": "Cisco CNA 記錄（psirt@cisco.com；CVE 記錄 dateUpdated 2026-03-20）；NVD Primary（nvd@nist.gov）與 Secondary（psirt@cisco.com）同分同向量；GHSA-9qpv-49q8-9chx（severity medium）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-648"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/020000/CVE-2026-20122",
+      "mitigation": {
+        "patch": "依通告 cisco-sa-sdwan-authbp-qwCX8D4v 升級至首個修復版（20.9.8.2／20.12.5.3／20.12.6.1／20.15.4.2／20.18.2.1，依所在分支對照通告表格），並依 CISA ED 26-03 評估暴露。",
+        "workaround": "通告明言無 workaround（No workarounds available）；通告一般強化建議（非 workaround 原文定位）：阻斷未受信任網路直連管理介面，僅允許已知受信任主機經防火牆存取，停用管理入口 HTTP，並清查唯讀 API 帳號。",
+        "detection": "廠商 IOC（通告原文）：檢視 /var/log/nms/containers/service-proxy/serviceproxy-access.log 中參照 /dataservice/smartLicensing/uploadAck 的 POST 紀錄並對照授權更新活動與來源 IP；另查 vmanage-server.log 中可疑檔名寫入紀錄、檔案 /cmd.gz/cmd.jsp 是否存在，以及同一 access log 中參照 /cmd.gz/cmd.jsp 的紀錄（通告附 2026-03-05 紀錄樣例）。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-02-25",
+        "kev_added": "2026-04-20",
+        "kev_due": "2026-04-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-authbp-qwCX8D4v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20128",
+      "product": {
+        "en": "Cisco Catalyst SD-WAN Manager",
+        "zh-TW": "Cisco Catalyst SD-WAN Manager"
+      },
+      "score": "3.1 7.5 (Cisco 通告現行版（版本 1.3）Details 節，SIR High); 3.1 7.5 (Cisco CNA 記錄（psirt@cisco.com，NVD Secondary；CVE 記錄 dateUpdated 2026-03-20）；GHSA-mp6j-7g85-8pg2（severity high）)",
+      "affected": "Cisco Catalyst SD-WAN Manager 的 Data Collection Agent（DCA）功能，通告稱不論裝置設定皆受影響，且 20.18 及以後版本不受本條影響；NVD CPE 範圍：低於 20.9.8.2、20.10 至低於 20.12.5.3、20.13 至低於 20.15.4.2、20.16 至低於 20.18，另 20.12.6 單獨列為受影響。衝突並列：CNA 記錄受影響版本清單含 26.1.1 與 20.12.501，與通告 20.18 及以後不受影響的表述不一致。",
+      "fixed": "通告 cisco-sa-sdwan-authbp-qwCX8D4v（版本 1.3，2026-04-22）首個修復版：20.9→20.9.8.2；20.10／20.11→20.12.6.1；20.12→20.12.5.3 與 20.12.6.1（通告表格同一格並列兩版，未載明分流條件）；20.13／20.14／20.15→20.15.4.2；20.16／20.18→20.18.2.1；早於 20.9 須遷移至修復版。20.10、20.11、20.13、20.14、20.16 等列另註已達軟體維護終止。 本條另註：通告稱 20.18 及以後不受影響，表格 20.18→20.18.2.1 一列係同通告其他漏洞的修復版，不宜單獨套用於本條。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 7.5,
+          "source": "Cisco 通告現行版（版本 1.3）Details 節，SIR High",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "version": "3.1"
+        },
+        {
+          "score": 7.5,
+          "source": "Cisco CNA 記錄（psirt@cisco.com，NVD Secondary；CVE 記錄 dateUpdated 2026-03-20）；GHSA-mp6j-7g85-8pg2（severity high）",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-257"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/020000/CVE-2026-20128",
+      "mitigation": {
+        "patch": "依通告 cisco-sa-sdwan-authbp-qwCX8D4v 升級至首個修復版（20.9.8.2／20.12.5.3／20.12.6.1／20.15.4.2，依所在分支對照通告表格；20.18 及以後通告稱不受本條影響），並依 CISA ED 26-03 評估暴露。",
+        "workaround": "通告明言無 workaround（No workarounds available）；通告一般強化建議（非 workaround 原文定位）：阻斷未受信任網路直連管理介面，僅允許已知受信任主機經防火牆存取，並停用管理入口 HTTP。",
+        "detection": "廠商 IOC（通告原文）：檢視 /var/log/nms/containers/service-proxy/serviceproxy-access.log 中參照 /reports/data/opt/data/containers/config/data-collection-agent/.dca 的紀錄，將紀錄時間與來源 IP 對照已知管理員 DCA 管理活動排除誤報；通告附 2026-03-04 的 GET 紀錄樣例（來源 172.16.1.1、python-requests/2.31.0）。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-02-25",
+        "kev_added": "2026-04-20",
+        "kev_due": "2026-04-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-authbp-qwCX8D4v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20133",
+      "product": {
+        "en": "Cisco Catalyst SD-WAN Manager",
+        "zh-TW": "Cisco Catalyst SD-WAN Manager"
+      },
+      "score": "3.1 7.5 (Cisco 通告現行版（版本 1.3）Details 節，SIR High；NVD Primary（nvd@nist.gov）); 3.1 6.5 (Cisco CNA 記錄（psirt@cisco.com，NVD Secondary；CVE 記錄 dateUpdated 2026-04-22）；GHSA-cf88-f64q-c626（severity medium）)",
+      "affected": "Cisco Catalyst SD-WAN Manager（舊稱 SD-WAN vManage），通告稱不論裝置設定皆受影響；NVD CPE 範圍：低於 20.9.8.2、20.10 至低於 20.12.5.3、20.13 至低於 20.15.4.2、20.16 至低於 20.18.2.1，另 20.12.6 單獨列為受影響。CNA 記錄另逐版列出 17.2.x、18.x、19.x 至 20.18.2 等受影響版本。",
+      "fixed": "通告 cisco-sa-sdwan-authbp-qwCX8D4v（版本 1.3，2026-04-22）首個修復版：20.9→20.9.8.2；20.10／20.11→20.12.6.1；20.12→20.12.5.3 與 20.12.6.1（通告表格同一格並列兩版，未載明分流條件）；20.13／20.14／20.15→20.15.4.2；20.16／20.18→20.18.2.1；早於 20.9 須遷移至修復版。20.10、20.11、20.13、20.14、20.16 等列另註已達軟體維護終止。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 7.5,
+          "source": "Cisco 通告現行版（版本 1.3）Details 節，SIR High；NVD Primary（nvd@nist.gov）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "version": "3.1"
+        },
+        {
+          "score": 6.5,
+          "source": "Cisco CNA 記錄（psirt@cisco.com，NVD Secondary；CVE 記錄 dateUpdated 2026-04-22）；GHSA-cf88-f64q-c626（severity medium）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-200"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/020000/CVE-2026-20133",
+      "mitigation": {
+        "patch": "依通告 cisco-sa-sdwan-authbp-qwCX8D4v 升級至首個修復版（20.9.8.2／20.12.5.3／20.12.6.1／20.15.4.2／20.18.2.1，依所在分支對照通告表格），並依 CISA ED 26-03 評估暴露。",
+        "workaround": "通告明言無 workaround（No workarounds available）；通告一般強化建議（非 workaround 原文定位）：阻斷未受信任網路（包括網際網路）直連管理介面，僅允許已知受信任主機經防火牆存取，並停用管理入口 HTTP。",
+        "detection": "通告 IOC 節僅涵蓋 CVE-2026-20128 與 CVE-2026-20122，本條 IOC 廠商未公布；非廠商原文盤點建議：清查 SD-WAN Manager 版本是否落在受影響範圍、檢視管理介面與 API 存取紀錄中異常來源，並依 CISA Hunt and Hardening Guidance 狩獵。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-02-25",
+        "kev_added": "2026-04-20",
+        "kev_due": "2026-04-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sdwan-authbp-qwCX8D4v",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -145353,6 +146014,74 @@
       ]
     },
     {
+      "id": "CVE-2026-39987",
+      "product": {
+        "en": "Marimo",
+        "zh-TW": "Marimo"
+      },
+      "score": "4.0 9.3 (CNA GitHub_M / GHSA); 3.1 9.8 (NVD Primary / GHSA cvss_v3)",
+      "affected": "marimo 小於 0.23.0（CNA 與 GHSA vulnerabilities 欄）；GHSA description 內文另寫 Marimo <= 0.20.4，兩口徑衝突並列",
+      "fixed": "0.23.0（GHSA-2679-6mx9-h9xc first_patched_version，修復 commit c24d4806398f30be6b12acd6c60d1d7c68cfd12a，PR #9098）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 9.3,
+          "source": "CNA GitHub_M / GHSA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        },
+        {
+          "score": 9.8,
+          "source": "NVD Primary / GHSA cvss_v3",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/030000/CVE-2026-39987",
+      "mitigation": {
+        "patch": "升級 marimo 至 0.23.0（GHSA-2679-6mx9-h9xc）。",
+        "workaround": "非廠商原文之防禦面建議：升級前將 marimo 服務限制於可信網路或反向代理身分驗證之後，不直接暴露於網際網路。",
+        "detection": "廠商未公布 IOC；非原文盤點建議：盤點對外 marimo 實例版本與 /terminal/ws 存取日誌、異常 shell 程序與出站連線。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-04-08",
+        "kev_added": "2026-04-23",
+        "kev_due": "2026-05-07",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/marimo-team/marimo/security/advisories/GHSA-2679-6mx9-h9xc",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -164083,6 +164812,73 @@
         {
           "id": "microsoft-advisory",
           "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32202",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-33825",
+      "product": {
+        "en": "Microsoft Defender Antimalware Platform",
+        "zh-TW": "Microsoft Defender Antimalware Platform"
+      },
+      "score": "3.1 7.8 (CNA Microsoft / MSRC（含 temporal，temporalScore 7.0）); 3.1 7.8 (NVD Secondary (secure@microsoft.com) / GHSA；NVD 無 Primary 評分)",
+      "affected": "Microsoft Defender Antimalware Platform 4.0.0.0 起、4.18.26030.3011 之前（CNA）；MSRC FAQ 稱最後受影響版本 4.18.26020.6",
+      "fixed": "4.18.26030.3011（MSRC 2026-Apr，CVE-2026-33825，首個已修復版本）；Defender 平臺經自動更新推送，MSRC 稱無需使用者動作",
+      "category": "os",
+      "cvss": [
+        {
+          "score": 7.8,
+          "source": "CNA Microsoft / MSRC（含 temporal，temporalScore 7.0）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "version": "3.1"
+        },
+        {
+          "score": 7.8,
+          "source": "NVD Secondary (secure@microsoft.com) / GHSA；NVD 無 Primary 評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-1220"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-21",
+      "path": "entries/2026/030000/CVE-2026-33825",
+      "mitigation": {
+        "patch": "確認 Microsoft Defender Antimalware Platform 已更新至 4.18.26030.3011 或更新（MSRC 2026-Apr CVE-2026-33825，平臺自動更新）。",
+        "workaround": "廠商原文要點：確保平臺與定義自動更新正常運作並定期驗證企業部署推送；MSRC 稱 Defender 已停用之系統不在可利用狀態（檔案仍在磁碟，掃描器仍會標示）。",
+        "detection": "廠商未公布 IOC；非原文盤點建議：盤點 Defender 平臺版本低於 4.18.26030.3011 之主機，留意本機權限提升與 Defender 服務異常日誌。"
+      },
+      "purl": null,
+      "updated": "2026-12-21",
+      "timeline": {
+        "disclosed": "2026-04-14",
+        "kev_added": "2026-04-22",
+        "kev_due": "2026-05-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-21"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-33825",
           "license": "unknown"
         }
       ]

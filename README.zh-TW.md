@@ -54,17 +54,17 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (705)](categories/web.zh-TW.md)
+- [Web / CMS (710)](categories/web.zh-TW.md)
 - [AI / LLM (193)](categories/ai.zh-TW.md)
-- [網路與安全 (647)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (800)](categories/runtime.zh-TW.md)
+- [網路與安全 (652)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (801)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (227)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (228)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (705)
+### Web / CMS (710)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -773,6 +773,11 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-48172](entries/2026/040000/CVE-2026-48172) 🔥 📄 | LiteSpeed User-End cPanel Plugin | 4.0 10.0 (CNA (MITRE)；GHSA cvss_v4 同值); 3.1 9.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | LiteSpeed 使用者端 cPanel 外掛 v2.3 至 v2.4.4（廠商通告口徑；CVE 記錄描述稱 2.4.5 之前，affected 欄位另列 cPanel Plugin 小於 2.4.7、WHM Plugin 小於 5.3.1.0，口徑並列）；廠商明載 WHM 外掛本身未受本漏洞影響，任一 cPanel 使用者帳號（含遭入侵帳號）皆可利用 lsws.redisAble 函式 | cPanel 使用者端外掛 v2.4.5 已修復本漏洞；廠商緊急建議升級至 WHM Plugin v5.3.1.0（內含 cPanel 外掛 v2.4.7）或以上，該版另含全面安全審查後修復的其他潛在攻擊向量；CVE 記錄亦稱建議最低版本 2.4.7 |
 | [CVE-2026-42897](entries/2026/040000/CVE-2026-42897) 🔥 📄 | Microsoft Exchange Server | 3.1 8.1 (CNA (Microsoft)；GHSA 同值，CNA vectorString 另含 E:F/RL:O/RC:C 時間指標); 3.1 6.1 (NVD（與 CNA 口徑不同，兩口徑並列）) | Microsoft Exchange Server 2016 CU23（低於 15.01.2507.069）、2019 CU14（低於 15.02.1544.041）、2019 CU15（低於 15.02.1748.046）與 Subscription Edition RTM（低於 15.02.2562.043）（CNA affected 欄位） | 升級至 Exchange Server 2016 CU23 build 15.01.2507.069、2019 CU14 build 15.02.1544.041、2019 CU15 build 15.02.1748.046 或 Subscription Edition RTM build 15.02.2562.043 或以上（依部署分支，CNA lessThan 欄位） |
 | [CVE-2024-7399](entries/2024/000000/CVE-2024-7399) 🔥 📄 | Samsung MagicINFO 9 Server | 3.1 8.8 (Samsung CNA；GHSA 同分同向量) | MagicINFO 9 Server 早於 21.1050 的版本（Windows 平臺，CNA 口徑） | 升至 21.1050 或以上（CNA 門檻，廠商 patch 修改輸入驗證邏輯）；但書：Arctic Wolf 2025-05-08 指 21.1050 仍可被利用且當時無官方補丁，之後有無完整修復版未核得，升級後仍須配合暴露面緩解並向 Samsung 確認最新版 |
+| [CVE-2025-48700](entries/2025/040000/CVE-2025-48700) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 6.1 (CISA-ADP（CVE 記錄 ADP 欄；NVD Secondary 同分同向量）；GHSA-wmq6-ffv7-gqwf（severity medium）) | Zimbra Collaboration（ZCS）Classic UI：CNA 正文列 8.8.15、9.0、10.0 與 10.1 受影響；NVD CPE 為 10.0.0 至低於 10.0.12、10.1.0 至低於 10.1.4，另逐版列 8.8.15（至 p37）與 9.0.0（至 p42）各 patch 版。CNA affected 欄為 n/a，與正文版本清單並列。 | Zimbra Security Advisories wiki 表格列修復版：9.0.0 Patch 43、10.0.12、10.1.4、8.8.15 Patch 47，報告者 lebr0nli (Alan Li)，CVSS 欄 TBD、Zimbra Rating 欄為 -；wiki 表格未載通告編號與發布日期。修復說明原文要點：Classic UI 經 crafted HTML 內容的 XSS 已修復，先前 patch 引入的 LC 屬性 zimbra_owasp_strip_alt_tags_with_handlers 不再需要並已移除。 |
+| [CVE-2026-97391](entries/2026/090000/CVE-2026-97391) 📄 | Pheditor | 3.1 8.8 (GitHub CNA（CVE 記錄）；GHSA-g3hq-hphg-8fhh) | Pheditor 2.0.6 及更早版本（CVE 記錄載 < 2.0.7；GHSA 載 <= 2.0.6，套件 pheditor/pheditor）。 | 升級至 Pheditor 2.0.7（CVE 記錄與 GHSA 一致）。 |
+| [CVE-2026-156925](entries/2026/150000/CVE-2026-156925) 📄 | Ikaros | 3.1 9.8 (VulnCheck CNA（CVE 記錄）；GHSA-8wch-8qwh-4r87); 4.0 9.3 (VulnCheck CNA（CVE 記錄）); 3.1 8.2 (GHSA-xpr3-8792-cff9（同根因重複通告，範圍較寬）); 3.1 7.3 (GHSA-fc3f-ghww-2r4r（同根因重複通告，評分較低）) | Ikaros 0.11.0 起、1.2.7 之前版本（CVE 記錄）；主通告 GHSA-8wch-8qwh-4r87 載受影響範圍為 >= 0.11.5、>= 1.2.6，兩者起始版本不一致，並列保留。 | 升級至 Ikaros 1.2.7（CVE 記錄與三條 GHSA 一致載明修復版為 1.2.7）。 |
+| [CVE-2026-156926](entries/2026/150000/CVE-2026-156926) 📄 | Ikaros | 3.1 8.8 (VulnCheck CNA（CVE 記錄）；GHSA-2467-f7jf-w4hj；GHSA-9qc7-hcv9-c5jf（同根因重複通告）); 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 9.9 (GHSA-6p9m-2fww-fq67（同根因重複通告，作用域變更評分較高）) | Ikaros 0.13.0 起、1.2.7 之前版本（CVE 記錄）；三條 GHSA 分別載 >= 1.0.0 至 <= 1.2.6、>= 1.2.0 至 <= 1.2.6、v1.2.6，起始版本不一致，並列保留。 | 升級至 Ikaros 1.2.7（CVE 記錄與三條 GHSA 一致載明修復版為 1.2.7）。 |
+| [CVE-2026-156952](entries/2026/150000/CVE-2026-156952) 📄 | Semantic MediaWiki | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）；GHSA-wfh3-jq6q-369q) | Semantic MediaWiki 2.5.0 起、7.5.0 之前版本（CVE 記錄與 GHSA 一致；套件 mediawiki/semantic-media-wiki）。 | 升級至 Semantic MediaWiki 7.5.0（CVE 記錄與 GHSA 一致載明修復版為 7.5.0）。 |
 
 ### AI / LLM (193)
 
@@ -972,7 +977,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2025-34291](entries/2025/030000/CVE-2025-34291) 🔥 📄 | Langflow | 4.0 9.4 (CNA (VulnCheck)；GHSA cvss_v4 同值); 3.1 8.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | Langflow 1.6.9 及以下版本（CNA affected 與 GHSA vulnerable_version_range 一致）；前提為受害者已登入且造訪攻擊者控制的惡意網頁，實例即使非公開對外、僅內網部署亦可經受害者瀏覽器利用（研究員文章原文） | 升級至 Langflow 1.7.0 或以上（GHSA first_patched_version=1.7.0；研究員文章發表時最新版仍為 1.6.9、1.7 尚未發布並稱預設設定下仍可利用，KEV notes 另引 v1.9.3 發行頁，該版為後續安全發行、非首個修復版，口徑並列） |
 | [CVE-2026-42208](entries/2026/040000/CVE-2026-42208) 🔥 📄 | BerriAI LiteLLM Proxy | 4.0 9.3 (GitHub_M CNA); 3.1 9.8 (GHSA；與 CNA 4.0 9.3 口徑不同，兩口徑並列) | litellm >= 1.81.16, < 1.83.7（CVE affected 與 GHSA vulnerable_version_range 一致） | 升級至 1.83.7 或以上（GHSA first_patched_version 1.83.7） |
 
-### 網路與安全 (647)
+### 網路與安全 (652)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1623,8 +1628,13 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-0300](entries/2026/000000/CVE-2026-0300) 🔥 📄 | Palo Alto Networks PAN-OS | 4.0 9.3 (Palo Alto Networks CNA（互聯網暴露情境）); 4.0 8.7 (Palo Alto Networks CNA（限制可信內部 IP 情境）); 3.1 9.8 (GHSA；與 CNA 4.0 雙情境分口徑不同，兩口徑並列) | PAN-OS 12.1.0 早於 12.1.7、11.2.0 早於 11.2.12、11.1.0 早於 11.1.15、10.2.0 早於 10.2.18-h6（CVE affected 口徑，含各 hotfix 點）；僅適用已設定 User-ID Authentication Portal 的 PA-Series／VM-Series，且須同時滿足 Authentication Portal 已啟用、外部可達介面的 interface management profile 已啟用 response pages 兩條件；Prisma Access、Cloud NGFW、Panorama 不受影響 | 12.1 升 12.1.7（或 12.1.4-h5）；11.2 升 11.2.12（或 11.2.10-h6、11.2.7-h13、11.2.4-h17）；11.1 升 11.1.15（或 11.1.13-h5、11.1.10-h25、11.1.7-h6、11.1.6-h32、11.1.4-h33）；10.2 升 10.2.18-h6（或 10.2.16-h7、10.2.13-h21、10.2.10-h36、10.2.7-h34） |
 | [CVE-2026-6973](entries/2026/000000/CVE-2026-6973) 🔥 📄 | Ivanti Endpoint Manager Mobile (EPMM) | 3.1 7.2 (Ivanti CNA；GHSA 同分同向量) | Ivanti EPMM 早於 12.6.1.1、12.7.0.1 與 12.8.0.1 的版本（CNA 描述口徑；GHSA 另列 CWE-15 與 CWE-20，CNA 與 KEV 口徑為 CWE-20） | 升級至 12.6.1.1、12.7.0.1 或 12.8.0.1（對應分支，依 CNA before 口徑與 affected unaffected 標記） |
 | [CVE-2026-20182](entries/2026/020000/CVE-2026-20182) 🔥 📄 | Cisco Catalyst SD-WAN Controller / Manager / Validator | 3.1 10.0 (Cisco CNA；GHSA 同分同向量) | Cisco Catalyst SD-WAN Controller、Manager 與 Validator，不論系統組態，涵蓋 On-Prem、SD-WAN Cloud-Pro、SD-WAN Cloud (Cisco Managed) 與 SD-WAN for Government (FedRAMP) 全部部署類型（Cisco 通告口徑；CVE 記錄 affected 列 Controller 129 個、Manager 34 個 affected 版本） | 依通告 Fixed Releases 表升級：20.9 至 20.9.9.1；20.10／20.11 至 20.12.7.1；20.12 至 20.12.5.4、20.12.6.2 或 20.12.7.1；20.13／20.14 至 20.15.5.2；20.15 至 20.15.4.4 或 20.15.5.2；20.16／20.18 至 20.18.2.2；26.1 至 26.1.1.1；早於 20.9 須遷移至修復版；SD-WAN Cloud (Cisco Managed) 20.15.506 已修復 |
+| [CVE-2024-57726](entries/2024/050000/CVE-2024-57726) 🔥 📄 | SimpleHelp | 3.1 9.9 (NVD Primary；CISA-ADP); 3.1 8.8 (GHSA-8388-c89m-3x67（Scope 口徑與 NVD/CISA-ADP 衝突，並列不選邊）) | SimpleHelp 遠端支援軟體 v5.5.7 及更早版本（廠商 KB 與 CNA 原文）；NVD CPE 為 simplehelp 版本小於 5.5.8 | 升級至 v5.5.8 或更新版本；v5.4.10 與 v5.3.9 另有廠商修補包（Patch 070125，廠商 KB：Security Vulnerabilities 01-2025，無獨立通告編號） |
+| [CVE-2024-57728](entries/2024/050000/CVE-2024-57728) 🔥 📄 | SimpleHelp | 3.1 7.2 (NVD Primary；CISA-ADP；GHSA-mchm-7mqx-7299) | SimpleHelp 遠端支援軟體 v5.5.7 及更早版本（廠商 KB 與 CNA 原文）；NVD CPE 為 simplehelp 版本小於 5.5.8 | 升級至 v5.5.8 或更新版本；v5.4.10 與 v5.3.9 另有廠商修補包（Patch 070125，廠商 KB：Security Vulnerabilities 01-2025，無獨立通告編號） |
+| [CVE-2026-20122](entries/2026/020000/CVE-2026-20122) 🔥 📄 | Cisco Catalyst SD-WAN Manager | 3.1 7.1 (Cisco 通告現行版（版本 1.3）Details 節，SIR High); 3.1 5.4 (Cisco CNA 記錄（psirt@cisco.com；CVE 記錄 dateUpdated 2026-03-20）；NVD Primary（nvd@nist.gov）與 Secondary（psirt@cisco.com）同分同向量；GHSA-9qpv-49q8-9chx（severity medium）) | Cisco Catalyst SD-WAN Manager（舊稱 SD-WAN vManage），通告稱不論裝置設定皆受影響；NVD CPE 範圍：低於 20.9.8.2、20.10 至低於 20.12.5.3、20.13 至低於 20.15.4.2、20.16 至低於 20.18.2.1，另 20.12.6 單獨列為受影響。CNA 記錄另逐版列出 17.2.x、18.x、19.x 至 20.18.2 等受影響版本。 KEV 條目 product 欄誤拼為 Catalyst SD-WAN Manger，與通告及 CNA 的 Manager 並列註明。 | 通告 cisco-sa-sdwan-authbp-qwCX8D4v（版本 1.3，2026-04-22）首個修復版：20.9→20.9.8.2；20.10／20.11→20.12.6.1；20.12→20.12.5.3 與 20.12.6.1（通告表格同一格並列兩版，未載明分流條件）；20.13／20.14／20.15→20.15.4.2；20.16／20.18→20.18.2.1；早於 20.9 須遷移至修復版。20.10、20.11、20.13、20.14、20.16 等列另註已達軟體維護終止。 |
+| [CVE-2026-20128](entries/2026/020000/CVE-2026-20128) 🔥 📄 | Cisco Catalyst SD-WAN Manager | 3.1 7.5 (Cisco 通告現行版（版本 1.3）Details 節，SIR High); 3.1 7.5 (Cisco CNA 記錄（psirt@cisco.com，NVD Secondary；CVE 記錄 dateUpdated 2026-03-20）；GHSA-mp6j-7g85-8pg2（severity high）) | Cisco Catalyst SD-WAN Manager 的 Data Collection Agent（DCA）功能，通告稱不論裝置設定皆受影響，且 20.18 及以後版本不受本條影響；NVD CPE 範圍：低於 20.9.8.2、20.10 至低於 20.12.5.3、20.13 至低於 20.15.4.2、20.16 至低於 20.18，另 20.12.6 單獨列為受影響。衝突並列：CNA 記錄受影響版本清單含 26.1.1 與 20.12.501，與通告 20.18 及以後不受影響的表述不一致。 | 通告 cisco-sa-sdwan-authbp-qwCX8D4v（版本 1.3，2026-04-22）首個修復版：20.9→20.9.8.2；20.10／20.11→20.12.6.1；20.12→20.12.5.3 與 20.12.6.1（通告表格同一格並列兩版，未載明分流條件）；20.13／20.14／20.15→20.15.4.2；20.16／20.18→20.18.2.1；早於 20.9 須遷移至修復版。20.10、20.11、20.13、20.14、20.16 等列另註已達軟體維護終止。 本條另註：通告稱 20.18 及以後不受影響，表格 20.18→20.18.2.1 一列係同通告其他漏洞的修復版，不宜單獨套用於本條。 |
+| [CVE-2026-20133](entries/2026/020000/CVE-2026-20133) 🔥 📄 | Cisco Catalyst SD-WAN Manager | 3.1 7.5 (Cisco 通告現行版（版本 1.3）Details 節，SIR High；NVD Primary（nvd@nist.gov）); 3.1 6.5 (Cisco CNA 記錄（psirt@cisco.com，NVD Secondary；CVE 記錄 dateUpdated 2026-04-22）；GHSA-cf88-f64q-c626（severity medium）) | Cisco Catalyst SD-WAN Manager（舊稱 SD-WAN vManage），通告稱不論裝置設定皆受影響；NVD CPE 範圍：低於 20.9.8.2、20.10 至低於 20.12.5.3、20.13 至低於 20.15.4.2、20.16 至低於 20.18.2.1，另 20.12.6 單獨列為受影響。CNA 記錄另逐版列出 17.2.x、18.x、19.x 至 20.18.2 等受影響版本。 | 通告 cisco-sa-sdwan-authbp-qwCX8D4v（版本 1.3，2026-04-22）首個修復版：20.9→20.9.8.2；20.10／20.11→20.12.6.1；20.12→20.12.5.3 與 20.12.6.1（通告表格同一格並列兩版，未載明分流條件）；20.13／20.14／20.15→20.15.4.2；20.16／20.18→20.18.2.1；早於 20.9 須遷移至修復版。20.10、20.11、20.13、20.14、20.16 等列另註已達軟體維護終止。 |
 
-### 運行環境 / 框架 / 瀏覽器 (800)
+### 運行環境 / 框架 / 瀏覽器 (801)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2428,6 +2438,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [GHSA-r4g6-497c-3gvr](entries/ghsa/GHSA-r4g6-497c-3gvr) 🦠 📄 | tg-hosting-utils (PyPI) | unknown | tg-hosting-utils = 0.1.5、tg-hosting-utils = 0.1.7 | 無修復版 |
 | [GHSA-vg6f-4w53-vjq6](entries/ghsa/GHSA-vg6f-4w53-vjq6) 🦠 📄 | @xzips/baileyz (>= 0) | unknown | @xzips/baileyz >= 0 | 無修復版 |
 | [GHSA-xmrh-94gc-c422](entries/ghsa/GHSA-xmrh-94gc-c422) 🦠 📄 | supun-ai (>= 0) | unknown | supun-ai >= 0 | 無修復版 |
+| [CVE-2026-39987](entries/2026/030000/CVE-2026-39987) 🔥 📄 | Marimo | 4.0 9.3 (CNA GitHub_M / GHSA); 3.1 9.8 (NVD Primary / GHSA cvss_v3) | marimo 小於 0.23.0（CNA 與 GHSA vulnerabilities 欄）；GHSA description 內文另寫 Marimo <= 0.20.4，兩口徑衝突並列 | 0.23.0（GHSA-2679-6mx9-h9xc first_patched_version，修復 commit c24d4806398f30be6b12acd6c60d1d7c68cfd12a，PR #9098） |
 
 ### 資料庫 (65)
 
@@ -2499,7 +2510,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-20253](entries/2026/020000/CVE-2026-20253) 🔥 📄 | Splunk Enterprise | 3.1 9.8 (CNA (Cisco, psirt@cisco.com)；GHSA、NVD Secondary 與廠商通告同值，NVD 無 Primary 評分) | Splunk Enterprise 10.2 版 < 10.2.4、10.0 版 < 10.0.7；9.4 及更早版本不受影響（廠商通告與 CNA 一致） | 升級至 Splunk Enterprise 10.2.4 或 10.0.7 或以上（依所在版本線） |
 | [CVE-2026-156777](entries/2026/150000/CVE-2026-156777) 📄 | db-pgsql | 4.0 8.6 (VulnCheck (disclosure@vulncheck.com)); 3.1 8.1 (VulnCheck (disclosure@vulncheck.com)) | >= 2.0.0, <= 2.0.1（倉庫級通告）；CNA 記錄寫 2.0.0 至 < 2.1.0 | 2.1.0 |
 
-### 作業系統 / 系統 / DevOps (227)
+### 作業系統 / 系統 / DevOps (228)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2730,6 +2741,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2008-4250](entries/2008/000000/CVE-2008-4250) 🔥 📄 | Microsoft Windows | 3.1 9.8 (CISA-ADP；GHSA 同值); 2.0 10.0 (NVD) | Microsoft Windows 2000 SP4、XP SP2／SP3、Server 2003 SP1／SP2、Vista Gold／SP1、Server 2008 與 7 Pre-Beta 的 Server 服務（CVE 記錄原文；CNA affected 欄位為 n/a） | 套用 Microsoft Security Bulletin MS08-067 更新 |
 | [CVE-2009-1537](entries/2009/000000/CVE-2009-1537) 🔥 📄 | Microsoft DirectX | 3.1 8.8 (CISA-ADP；GHSA 同值); 2.0 9.3 (NVD) | Microsoft DirectX 7.0 至 9.0c 的 DirectShow QuickTime Movie Parser Filter（quartz.dll），於 Windows 2000 SP4、Windows XP SP2／SP3 與 Windows Server 2003 SP2（CVE 記錄原文；CNA affected 欄位為 n/a） | 套用 Microsoft Security Bulletin MS09-028 更新（廠商公告 971778 後續修復） |
 | [CVE-2026-32202](entries/2026/030000/CVE-2026-32202) 🔥 📄 | Microsoft Windows Shell | 3.1 4.3 (Microsoft CNA（向量另含 E:F/RL:O/RC:C 時間指標）；GHSA 同分) | Windows 10 1607 早於 10.0.14393.9339、1809 早於 10.0.17763.9020、21H2 早於 10.0.19044.7548、22H2 早於 10.0.19045.7548；Windows 11 23H2 早於 10.0.22631.7376、24H2 早於 10.0.26100.8875、25H2 早於 10.0.26200.8875、26H1 早於 10.0.28000.2525；Windows Server 2012 早於 6.2.9200.26226、2012 R2 早於 6.3.9600.23291、2016 早於 10.0.14393.9339、2019 早於 10.0.17763.9020、2022 早於 10.0.20348.5386、2025 早於 10.0.26100.33158（CNA lessThan 口徑，含 Server Core） | 安裝 2026-04-14 通告對應更新，使各版本達 affected 所列 lessThan 門檻或以上（CNA 以 lessThan 表述，無單一統一修復版號；KB 號未核得，以 MSRC 通告頁為準） |
+| [CVE-2026-33825](entries/2026/030000/CVE-2026-33825) 🔥 📄 | Microsoft Defender Antimalware Platform | 3.1 7.8 (CNA Microsoft / MSRC（含 temporal，temporalScore 7.0）); 3.1 7.8 (NVD Secondary (secure@microsoft.com) / GHSA；NVD 無 Primary 評分) | Microsoft Defender Antimalware Platform 4.0.0.0 起、4.18.26030.3011 之前（CNA）；MSRC FAQ 稱最後受影響版本 4.18.26020.6 | 4.18.26030.3011（MSRC 2026-Apr，CVE-2026-33825，首個已修復版本）；Defender 平臺經自動更新推送，MSRC 稱無需使用者動作 |
 
 
 點進 CVE 目錄查看詳細內容與引用。
