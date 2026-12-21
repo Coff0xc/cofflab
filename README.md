@@ -54,7 +54,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (668)](categories/web.md)
+- [Web / CMS (673)](categories/web.md)
 - [AI / LLM (187)](categories/ai.md)
 - [Network & Security (603)](categories/net.md)
 - [Runtime / Framework / Browser (727)](categories/runtime.md)
@@ -64,7 +64,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 
 ## Catalog
 
-### Web / CMS (668)
+### Web / CMS (673)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -736,6 +736,11 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-85706](entries/2026/080000/CVE-2026-85706) 🔥 📄 | GitLab CE／EE | 3.1 10.0 (GitLab) | GitLab CE/EE 18.7 至 18.11.12 之前、19.0 至 19.0.9 之前、19.1 至 19.1.8 之前、19.2 至 19.2.6 之前、19.3 至 19.3.2 之前 | 18.11.12／19.0.9／19.1.8／19.2.6／19.3.2 起 |
 | [CVE-2026-156302](entries/2026/150000/CVE-2026-156302) 📄 | Securo | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | Securo 0.15.0 至 0.19.0 之前 | 0.19.0 |
 | [CVE-2026-156325](entries/2026/150000/CVE-2026-156325) 📄 | Hashview | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Hashview 0.8.2 及以下 |  |
+| [CVE-2026-27604](entries/2026/020000/CVE-2026-27604) 📄 | FOSSBilling | 4.0 10.0 (GHSA) | FOSSBilling 0.5.4 至 0.8.0 之前 | 0.8.0 |
+| [CVE-2026-28496](entries/2026/020000/CVE-2026-28496) 📄 | FOSSBilling | 4.0 9.4 (GHSA) | FOSSBilling 0.8.0 之前 | 0.8.0 |
+| [CVE-2026-33543](entries/2026/030000/CVE-2026-33543) 📄 | FOSSBilling | 4.0 9.3 (GHSA) | FOSSBilling 0.8.0 之前 | 0.8.0 |
+| [CVE-2026-42341](entries/2026/040000/CVE-2026-42341) 📄 | FOSSBilling | 4.0 9.2 (GHSA) | FOSSBilling 0.6.0 至 0.8.0 之前 | 0.8.0 |
+| [CVE-2026-43921](entries/2026/040000/CVE-2026-43921) 📄 | FOSSBilling | 4.0 8.9 (GHSA) | FOSSBilling 0.6.10 至 0.8.0 之前 | 0.8.0 |
 
 ### AI / LLM (187)
 

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2457 entries, 2548 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2462 entries, 2553 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -4210,9 +4210,15 @@ CVE-2026-25289
 CVE-2026-25856
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-w8vj-qcv3-4w36
+CVE-2026-27604
+  sources/ghsa-78x5-c8gw-8279   license unknown
+                                https://github.com/FOSSBilling/FOSSBilling/security/advisories/GHSA-78x5-c8gw-8279
 CVE-2026-28446
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-4rj2-gpmh-qq5x
+CVE-2026-28496
+  sources/ghsa-57mv-jm88-66jc   license unknown
+                                https://github.com/FOSSBilling/FOSSBilling/security/advisories/GHSA-57mv-jm88-66jc
 CVE-2026-29059
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-29059
@@ -4298,6 +4304,9 @@ CVE-2026-33309
 CVE-2026-33453
   sources/jonathan1010-poc      license unknown
                                 https://github.com/Jonathan1010/CVE-2026-33453
+CVE-2026-33543
+  sources/ghsa-28mh-j262-q49w   license unknown
+                                https://github.com/FOSSBilling/FOSSBilling/security/advisories/GHSA-28mh-j262-q49w
 CVE-2026-33789
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-6wm5-v698-ppc6
@@ -4365,6 +4374,9 @@ CVE-2026-42271
 CVE-2026-42290
   sources/0x5t4l1n-pbts         license unknown
                                 https://github.com/0x5t4l1n/CVE-2026-42290
+CVE-2026-42341
+  sources/ghsa-5493-9m76-2qrr   license unknown
+                                https://github.com/FOSSBilling/FOSSBilling/security/advisories/GHSA-5493-9m76-2qrr
 CVE-2026-42533
   sources/f5-k000162097         license unknown
                                 https://my.f5.com/manage/s/article/K000162097
@@ -4386,6 +4398,9 @@ CVE-2026-43503
 CVE-2026-43632
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-43921
+  sources/ghsa-v4j9-w6pj-38w5   license unknown
+                                https://github.com/FOSSBilling/FOSSBilling/security/advisories/GHSA-v4j9-w6pj-38w5
 CVE-2026-4408
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jg8v-92xc-cx65
