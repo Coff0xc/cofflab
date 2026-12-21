@@ -8,6 +8,10 @@
 | 修復版本 | 5.13.4 |
 | CVSS | 3.1 8.6 (GHSA) |
 
+## Reproduction
+
+Repro 2026-12-21: Full — official network-ai 5.13.3 default adapter; forged delegation with single-character signature verified true with SHELL_EXEC allowed, token granted and validated; empty-signature control rejected. Collected PoC not executed; trigger self-written.
+
 ## 來源
 
 | 目錄 | 上游 | 許可證 | 成色 |
