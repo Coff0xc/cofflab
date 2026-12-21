@@ -20,6 +20,7 @@ demonstrated:
 - leak
 - rce-local
 public_rce: false
+disclosed: 2026-12-18
 notes: 無 CVE 編號的倉庫級通告，CVSS 3.1 9.9（GHSA）。Vero Security 研究文章為真公開 PoC：混合大小寫 form Content-Type 使認證層與 handler
   看到不同請求體，任意低權限 virtual key 可夾帶 api_base／user_config 讀取 proxy 憑證（含 master key、資料庫 URL、雲憑證），再以 admin 功能對經
   gateway 的 coding agent 達成命令執行；作者於自有測試環境演示，無可下載利用程式碼。通告署名 jakored1 與 Vero 自述報告人之對應關係未在通告中明示。未進 CISA KEV（2026.12.18

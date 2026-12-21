@@ -91,7 +91,7 @@ source dates stay null rather than inventing a day.
 
 | Subfield | Meaning | Source |
 | --- | --- | --- |
-| disclosed | earliest public-record date located: in-repo GHSA snapshot `published_at` or NVD snapshot `cve.published` (snapshot id must match the entry), else GitHub Advisory API `published_at` cached for KEV / in-the-wild entries lacking a snapshot date. First public record found, not necessarily the vendor disclosure date | entry source snapshots; GitHub Advisory API |
+| disclosed | earliest public-record date located: in-repo GHSA snapshot `published_at` or NVD snapshot `cve.published` (snapshot id must match the entry), else the timeline-cache date (GitHub Advisory API `published_at`, or the 2026-12-21 backfill from NVD feed `cve.published` / advisory `published`), else meta.yaml `disclosed`, else the earliest meta.yaml advisory `published` date. First public record found, not necessarily the vendor disclosure date | entry source snapshots; GitHub Advisory API; NVD feeds; meta.yaml advisory |
 | kev_added | date CISA added the entry to the KEV catalog; null when not in KEV | CISA KEV feed `dateAdded` |
 | kev_due | KEV remediation due date; null when not in KEV | CISA KEV feed `dueDate` |
 | wild_first_reported | earliest dated exploitation signal in the curated exploitation report's date line for the entry (segments about patch release, KEV listing, or CVE/NVD publication excluded). The source line mixes exploitation start, observation, and report dates, so read it as "earliest dated signal as stated", not a uniform report-publication date; null when not in the wild or only month-precision dates exist | exploitation-reports record |

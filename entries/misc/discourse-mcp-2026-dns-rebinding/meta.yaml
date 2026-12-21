@@ -14,6 +14,7 @@ advisory:
 cvss: []
 demonstrated: []
 public_rce: false
+disclosed: 2026-12-20
 notes: Discourse 官方 MCP 套件 @discourse/mcp 0.2.8 以 --transport http 執行時，/mcp 端點不驗證 Host／Origin、無 MCP 呼叫方認證，且
   httpServer.listen 未綁回環位址（CWE-287）；惡意網站經 DNS rebinding 觸及受害者本機 /mcp，借 MCP 程序內配置的 Discourse API key 執行
   Discourse 動作（含建立使用者），無需取得金鑰本身。公開 HackerOne 披露報告載明受影響 commit 98fe202b 與完整利用步驟，HackerOne 評級 critical、CVSS
