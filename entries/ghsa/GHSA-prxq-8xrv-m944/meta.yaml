@@ -1,0 +1,27 @@
+id: GHSA-prxq-8xrv-m944
+category: runtime
+aliases: []
+product: digits-api (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: digits-api = 1.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-prxq-8xrv-m944
+  url: https://github.com/advisories/GHSA-prxq-8xrv-m944
+  published: '2026-12-21'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告（amazon-inspector
+  經 OpenSSF malicious-packages，MAL-2026-22160）載明：此 npm 包其唯一相依 f9d6-inner 指向匿名 paste
+  主機的裸 URL 而非 registry 版本，安裝時拉取該處不可變性無保證的內容並執行其中生命週期腳本，通告歸類為明確惡意意圖的竊密型活動；影響 digits-api
+  = 1.0.0，通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-21：通告快照核對吻合（type=malware、CWE-506、digits-api
+  = 1.0.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-21'
+purl:
+- pkg:npm/digits-api@1.0.0
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
