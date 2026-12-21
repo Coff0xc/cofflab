@@ -6,39 +6,221 @@
 <title>cofflab — vulnerability &amp; threat tracking</title>
 <meta name="description" content="Curated public PoCs for high-threat vulnerabilities: filter by category, CVSS, CISA KEV, in-the-wild exploitation, malicious packages, and reproduction status.">
 <style>
-  :root { color-scheme: light dark; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0 auto;
-         max-width: 1100px; padding: 1rem; line-height: 1.45; }
-  header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
-  h1 { font-size: 1.4rem; margin: 0.2rem 0; }
-  #sub { opacity: 0.85; margin: 0.2rem 0 1rem; }
-  #langToggle { flex: none; }
-  .filters { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center;
-             padding: 0.8rem; border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
-             border-radius: 8px; }
-  .filters input[type="search"] { flex: 1 1 220px; padding: 0.45rem; font-size: 1rem; }
-  .filters input[type="number"] { width: 4.2rem; padding: 0.35rem; }
-  .filters select { padding: 0.4rem; }
-  .filters label { white-space: nowrap; }
-  #count { margin: 0.8rem 0; font-weight: 600; }
-  .tablewrap { overflow-x: auto; }
+  :root {
+    color-scheme: dark;
+    --bg: #070a09; --panel: #0c110f; --panel-2: #101713;
+    --line: #1e2a24; --line-soft: #16201b;
+    --text: #e6efe9; --muted: #93a89b; --faint: #64766b;
+    --accent: #3ee08a; --accent-dim: #1d5c3a; --accent-glow: rgba(62,224,138,.14);
+    --danger: #ff5d47; --warn: #ffb340; --amber: #ffd23e;
+    --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", "Noto Sans TC", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: var(--sans); margin: 0; color: var(--text); line-height: 1.5;
+    background:
+      radial-gradient(900px 420px at 85% -120px, rgba(62,224,138,.10), transparent 60%),
+      radial-gradient(700px 380px at -10% 0, rgba(62,224,138,.05), transparent 55%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 1.1rem 3rem; }
+  header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; padding: 2.2rem 0 0.4rem; }
+  .brand { display: flex; gap: 0.9rem; align-items: flex-start; min-width: 0; }
+  .mark {
+    flex: none; width: 42px; height: 42px; margin-top: 0.15rem;
+    border: 1px solid var(--accent-dim); border-radius: 10px;
+    background: var(--accent-glow); display: grid; place-items: center; color: var(--accent);
+  }
+  .mark svg { width: 24px; height: 24px; }
+  h1 { font-size: clamp(1.25rem, 3.4vw, 1.7rem); margin: 0; letter-spacing: -0.01em; line-height: 1.25; }
+  #sub { color: var(--muted); margin: 0.45rem 0 0; max-width: 46rem; font-size: 0.95rem; }
+  #langToggle {
+    flex: none; margin-top: 0.3rem; cursor: pointer;
+    background: var(--panel-2); color: var(--text);
+    border: 1px solid var(--line); border-radius: 999px;
+    padding: 0.42rem 0.95rem; font-size: 0.88rem; font-family: var(--sans);
+    transition: border-color .15s, color .15s;
+  }
+  #langToggle:hover { border-color: var(--accent-dim); color: var(--accent); }
+
+  .stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.7rem; margin: 1.4rem 0 1rem; }
+  .stat {
+    background: linear-gradient(180deg, var(--panel-2), var(--panel));
+    border: 1px solid var(--line-soft); border-radius: 12px;
+    padding: 0.85rem 1rem 0.75rem; text-align: left; color: var(--text);
+    font-family: var(--sans); width: 100%;
+  }
+  button.stat { cursor: pointer; transition: border-color .15s, transform .15s; }
+  button.stat:hover { border-color: var(--accent-dim); transform: translateY(-1px); }
+  button.stat.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent-dim), 0 6px 22px -12px var(--accent); }
+  .stat .num { display: block; font-family: var(--mono); font-size: 1.55rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+  .stat .lbl { display: block; color: var(--muted); font-size: 0.8rem; margin-top: 0.15rem; }
+  .stat.hot .num { color: var(--danger); }
+  .stat.kev-stat .num { color: var(--warn); }
+  .stat.full-stat .num { color: var(--accent); }
+  .stat .num.loading { color: var(--faint); animation: pulse 1.2s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: 0.35; } }
+
+  .filters {
+    position: sticky; top: 0; z-index: 20;
+    display: flex; flex-wrap: wrap; gap: 0.55rem 0.8rem; align-items: center;
+    padding: 0.8rem 0.9rem; margin-top: 0.4rem;
+    background: rgba(10,15,12,.88); backdrop-filter: blur(10px);
+    border: 1px solid var(--line); border-radius: 14px;
+    box-shadow: 0 14px 34px -22px rgba(0,0,0,.9);
+  }
+  .filters input[type="search"] {
+    flex: 1 1 230px; padding: 0.55rem 0.8rem; font-size: 0.98rem;
+    background: var(--bg); color: var(--text);
+    border: 1px solid var(--line); border-radius: 9px; outline: none; font-family: var(--sans);
+  }
+  .filters input[type="search"]:focus { border-color: var(--accent-dim); box-shadow: 0 0 0 3px var(--accent-glow); }
+  .filters input[type="number"] {
+    width: 4.4rem; padding: 0.42rem 0.5rem; background: var(--bg); color: var(--text);
+    border: 1px solid var(--line); border-radius: 8px; outline: none;
+    font-family: var(--mono); font-size: 0.9rem;
+  }
+  .filters select {
+    padding: 0.48rem 0.55rem; background: var(--bg); color: var(--text);
+    border: 1px solid var(--line); border-radius: 8px; outline: none;
+    font-family: var(--sans); font-size: 0.92rem; cursor: pointer;
+  }
+  .filters input[type="number"]:focus, .filters select:focus { border-color: var(--accent-dim); }
+  .filters label {
+    white-space: nowrap; color: var(--muted); font-size: 0.9rem;
+    display: inline-flex; align-items: center; gap: 0.38rem; cursor: pointer;
+    padding: 0.34rem 0.6rem; border: 1px solid transparent; border-radius: 999px;
+    transition: border-color .15s, color .15s, background .15s; user-select: none;
+  }
+  .filters label:hover { color: var(--text); border-color: var(--line); }
+  .filters label:has(input:checked) { color: var(--accent); border-color: var(--accent-dim); background: var(--accent-glow); }
+  .filters input[type="checkbox"] { accent-color: var(--accent); width: 15px; height: 15px; cursor: pointer; }
+  #resetFilters {
+    cursor: pointer; background: none; color: var(--faint);
+    border: 1px solid var(--line-soft); border-radius: 999px;
+    padding: 0.4rem 0.85rem; font-size: 0.86rem; font-family: var(--sans);
+    transition: color .15s, border-color .15s;
+  }
+  #resetFilters:hover { color: var(--text); border-color: var(--line); }
+
+  #count { margin: 1rem 0.2rem 0.6rem; color: var(--muted); font-size: 0.92rem; font-family: var(--mono); }
+  #count a { color: var(--accent); }
+
+  .tablewrap { overflow-x: auto; border: 1px solid var(--line-soft); border-radius: 14px; background: var(--panel); }
   table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
-  th, td { text-align: left; padding: 0.35rem 0.5rem;
-           border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent);
-           vertical-align: top; }
-  td:first-child { white-space: nowrap; }
-  .kev { font-size: 0.72rem; font-weight: 700; border: 1px solid currentColor;
-         border-radius: 4px; padding: 0 0.25rem; }
-  footer { margin-top: 1.5rem; opacity: 0.8; font-size: 0.88rem; }
-  @media (max-width: 640px) { th:nth-child(4), td:nth-child(4) { display: none; } }
+  thead th {
+    text-align: left; padding: 0.65rem 0.8rem;
+    color: var(--faint); font-size: 0.74rem; font-weight: 600;
+    letter-spacing: 0.09em; text-transform: uppercase; white-space: nowrap;
+    background: var(--panel-2); border-bottom: 1px solid var(--line);
+  }
+  tbody td { padding: 0.55rem 0.8rem; vertical-align: middle; border-bottom: 1px solid var(--line-soft); }
+  tbody tr { transition: background .1s; }
+  tbody tr:hover { background: rgba(62,224,138,.045); }
+  tbody tr:last-child td { border-bottom: none; }
+  td:first-child { white-space: nowrap; font-family: var(--mono); font-size: 0.86rem; }
+  td:first-child a { color: var(--text); text-decoration: none; font-weight: 600; }
+  td:first-child a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  td:nth-child(2) { color: #c9d8ce; min-width: 180px; }
+  td:nth-child(6) { color: var(--faint); font-family: var(--mono); font-size: 0.84rem; white-space: nowrap; }
+
+  .kev {
+    display: inline-block; vertical-align: 1px; margin-left: 0.35rem;
+    font-size: 0.66rem; font-weight: 800; letter-spacing: 0.06em;
+    color: #1a0e02; background: var(--warn); border-radius: 4px; padding: 0.08rem 0.34rem;
+  }
+  .score {
+    display: inline-block; min-width: 2.7rem; text-align: center;
+    font-family: var(--mono); font-weight: 700; font-size: 0.88rem;
+    border-radius: 7px; padding: 0.16rem 0.4rem; border: 1px solid transparent;
+  }
+  .score.s-crit { color: #ffb3a6; background: rgba(255,93,71,.14); border-color: rgba(255,93,71,.4); }
+  .score.s-high { color: #ffd0a1; background: rgba(255,179,64,.12); border-color: rgba(255,179,64,.38); }
+  .score.s-med { color: #ffe9a3; background: rgba(255,210,62,.09); border-color: rgba(255,210,62,.3); }
+  .score.s-low { color: var(--muted); background: rgba(147,168,155,.08); border-color: var(--line-soft); }
+  .score.s-none { color: var(--faint); }
+  .chip {
+    display: inline-block; font-size: 0.76rem; color: var(--muted);
+    border: 1px solid var(--line-soft); border-radius: 999px; padding: 0.1rem 0.55rem;
+    font-family: var(--mono); white-space: nowrap;
+  }
+  .repro { display: inline-block; font-size: 0.8rem; font-weight: 600; white-space: nowrap; }
+  .repro::before { content: ""; display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 0.42rem; vertical-align: 1px; background: var(--faint); }
+  .repro.r-full { color: var(--accent); } .repro.r-full::before { background: var(--accent); box-shadow: 0 0 7px var(--accent); }
+  .repro.r-partial { color: var(--amber); } .repro.r-partial::before { background: var(--amber); }
+  .repro.r-none { color: var(--faint); }
+
+  #empty {
+    display: none; text-align: center; padding: 3.2rem 1rem; color: var(--muted);
+    border: 1px dashed var(--line); border-radius: 14px; margin-top: 0.4rem; background: var(--panel);
+  }
+  #empty .big { font-size: 1.05rem; color: var(--text); margin-bottom: 0.35rem; }
+  #empty button {
+    margin-top: 1rem; cursor: pointer; background: var(--accent-glow); color: var(--accent);
+    border: 1px solid var(--accent-dim); border-radius: 999px;
+    padding: 0.45rem 1.1rem; font-size: 0.9rem; font-family: var(--sans);
+  }
+
+  footer {
+    margin-top: 2rem; padding-top: 1.2rem; border-top: 1px solid var(--line-soft);
+    color: var(--faint); font-size: 0.88rem;
+    display: flex; flex-wrap: wrap; gap: 0.4rem 2rem; justify-content: space-between;
+  }
+  footer p { margin: 0.2rem 0; }
+  footer a { color: var(--muted); text-decoration: none; font-family: var(--mono); font-size: 0.86rem; }
+  footer a:hover { color: var(--accent); }
+
+  @media (max-width: 860px) {
+    .stats { grid-template-columns: repeat(3, 1fr); }
+    th:nth-child(4), td:nth-child(4) { display: none; }
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 0 0.7rem 2.4rem; }
+    header { padding-top: 1.4rem; }
+    .mark { display: none; }
+    .stats { grid-template-columns: repeat(2, 1fr); gap: 0.55rem; }
+    .stat .num { font-size: 1.3rem; }
+    th:nth-child(6), td:nth-child(6),
+    th:nth-child(5), td:nth-child(5) { display: none; }
+    td:first-child { font-size: 0.78rem; white-space: normal; overflow-wrap: anywhere; }
+    td:nth-child(2) { min-width: 0; overflow-wrap: anywhere; }
+    table { table-layout: fixed; }
+    th:nth-child(1), td:nth-child(1) { width: 44%; }
+    th:nth-child(2), td:nth-child(2) { width: 36%; }
+    th:nth-child(3), td:nth-child(3) { width: 20%; }
+    tbody td { padding: 0.5rem 0.55rem; }
+    .filters { position: static; }
+  }
 </style>
 </head>
 <body>
+<div class="wrap">
 <header>
-  <h1 id="title">cofflab — vulnerability &amp; threat tracking</h1>
+  <div class="brand">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/>
+        <circle cx="12" cy="11" r="3.2"/>
+        <circle cx="12" cy="11" r="0.6" fill="currentColor"/>
+      </svg>
+    </div>
+    <div>
+      <h1 id="title">cofflab — vulnerability &amp; threat tracking</h1>
+      <p id="sub"></p>
+    </div>
+  </div>
   <button id="langToggle" type="button">繁體中文</button>
 </header>
-<p id="sub"></p>
+
+<section class="stats" id="stats" aria-label="Catalog statistics">
+  <div class="stat"><span class="num loading" id="statTotal">—</span><span class="lbl" data-lbl="total"></span></div>
+  <button class="stat kev-stat" type="button" id="statKevBtn"><span class="num loading" id="statKev">—</span><span class="lbl" data-lbl="kev"></span></button>
+  <button class="stat hot" type="button" id="statWildBtn"><span class="num loading" id="statWild">—</span><span class="lbl" data-lbl="wild"></span></button>
+  <button class="stat full-stat" type="button" id="statFullBtn"><span class="num loading" id="statFull">—</span><span class="lbl" data-lbl="full"></span></button>
+  <button class="stat" type="button" id="statMalBtn"><span class="num loading" id="statMal">—</span><span class="lbl" data-lbl="malware"></span></button>
+</section>
 
 <div class="filters">
   <input id="q" type="search" autocomplete="off">
@@ -55,10 +237,11 @@
     <option value="collected"></option>
     <option value="id"></option>
   </select>
+  <button id="resetFilters" type="button"></button>
 </div>
 
 <p id="count"></p>
-<div class="tablewrap">
+<div class="tablewrap" id="tablewrap">
 <table>
   <thead><tr>
     <th id="colId"></th><th id="colProduct"></th><th id="colScore"></th>
@@ -67,11 +250,149 @@
   <tbody id="rows"></tbody>
 </table>
 </div>
+<div id="empty">
+  <div class="big" id="emptyTitle"></div>
+  <div id="emptyHint"></div>
+  <button id="emptyReset" type="button"></button>
+</div>
 
 <footer>
   <p id="footer"></p>
   <p><a href="https://github.com/Coff0xc/cofflab">github.com/Coff0xc/cofflab</a></p>
 </footer>
+</div>
 <script src="app.js"></script>
+<script>
+"use strict";
+/* Presentation layer only: headline stats from the slim index, score /
+   repro / category decoration of rendered rows, empty state, and stat
+   cards wired to the existing filter controls. All filtering, sorting
+   and language logic stays in app.js. */
+(function () {
+  var SLIM_URL =
+    "https://raw.githubusercontent.com/Coff0xc/cofflab/main/catalog.slim.json";
+  var LABELS = {
+    en: {
+      total: "entries tracked", kev: "CISA KEV — click to filter",
+      wild: "🔥 in the wild — click to filter",
+      full: "Full reproduction — click to filter",
+      malware: "🦠 malicious packages — click to filter",
+      reset: "Reset filters",
+      emptyTitle: "No entries match these filters",
+      emptyHint: "Loosen the score range or clear a checkbox to see more."
+    },
+    "zh-TW": {
+      total: "追蹤條目總數", kev: "CISA KEV — 點擊篩選",
+      wild: "🔥 在野利用 — 點擊篩選",
+      full: "完整復現 Full — 點擊篩選",
+      malware: "🦠 惡意包 — 點擊篩選",
+      reset: "清除篩選",
+      emptyTitle: "沒有符合篩選條件的條目",
+      emptyHint: "放寬分數範圍或取消勾選，即可看到更多條目。"
+    }
+  };
+  function el(id) { return document.getElementById(id); }
+  function lang() {
+    return el("langToggle").textContent.trim() === "English" ? "zh-TW" : "en";
+  }
+  function applyLabels() {
+    var t = LABELS[lang()];
+    document.querySelectorAll("[data-lbl]").forEach(function (n) {
+      n.textContent = t[n.getAttribute("data-lbl")];
+    });
+    el("resetFilters").textContent = t.reset;
+    el("emptyTitle").textContent = t.emptyTitle;
+    el("emptyHint").textContent = t.emptyHint;
+    el("emptyReset").textContent = t.reset;
+  }
+
+  function setNum(id, v) {
+    var n = el(id);
+    n.textContent = v.toLocaleString("en-US");
+    n.classList.remove("loading");
+  }
+  fetch(SLIM_URL)
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) {
+      var items = data.items || [];
+      setNum("statTotal", items.length);
+      setNum("statKev", items.filter(function (i) { return i.kev; }).length);
+      setNum("statWild", items.filter(function (i) { return i.in_the_wild; }).length);
+      setNum("statFull", items.filter(function (i) { return i.repro === "Full"; }).length);
+      setNum("statMal", items.filter(function (i) { return i.malware; }).length);
+    })
+    .catch(function () {
+      ["statTotal", "statKev", "statWild", "statFull", "statMal"].forEach(function (id) {
+        el(id).classList.remove("loading");
+      });
+    });
+
+  function fire(node) {
+    node.dispatchEvent(new Event("input", { bubbles: true }));
+    node.dispatchEvent(new Event("change", { bubbles: true }));
+  }
+  function syncCards() {
+    el("statKevBtn").classList.toggle("active", el("kev").checked);
+    el("statWildBtn").classList.toggle("active", el("wild").checked);
+    el("statMalBtn").classList.toggle("active", el("malware").checked);
+    el("statFullBtn").classList.toggle("active", el("repro").value === "Full");
+  }
+  function toggleCheckbox(id) {
+    var c = el(id); c.checked = !c.checked; fire(c); syncCards();
+  }
+  el("statKevBtn").addEventListener("click", function () { toggleCheckbox("kev"); });
+  el("statWildBtn").addEventListener("click", function () { toggleCheckbox("wild"); });
+  el("statMalBtn").addEventListener("click", function () { toggleCheckbox("malware"); });
+  el("statFullBtn").addEventListener("click", function () {
+    var s = el("repro");
+    s.value = s.value === "Full" ? "" : "Full";
+    fire(s); syncCards();
+  });
+  ["kev", "wild", "malware", "repro"].forEach(function (id) {
+    el(id).addEventListener("change", syncCards);
+  });
+
+  function resetAll() {
+    el("q").value = ""; el("category").value = "";
+    el("minScore").value = ""; el("maxScore").value = "";
+    ["kev", "wild", "malware", "code"].forEach(function (id) { el(id).checked = false; });
+    el("repro").value = ""; el("sort").value = "score";
+    fire(el("q")); syncCards();
+  }
+  el("resetFilters").addEventListener("click", resetAll);
+  el("emptyReset").addEventListener("click", resetAll);
+
+  var decorating = false;
+  function decorate() {
+    if (decorating) return;
+    decorating = true;
+    var rows = el("rows").children;
+    for (var i = 0; i < rows.length; i++) {
+      var td = rows[i].children;
+      if (td.length < 6 || td[2].dataset.done) continue;
+      td[2].dataset.done = "1";
+      var raw = td[2].textContent.trim();
+      var v = parseFloat(raw);
+      var cls = isNaN(v) ? "s-none" : v >= 9 ? "s-crit" : v >= 7 ? "s-high" : v >= 4 ? "s-med" : "s-low";
+      td[2].innerHTML = '<span class="score ' + cls + '">' + raw + "</span>";
+      td[3].innerHTML = '<span class="chip">' + td[3].textContent.trim() + "</span>";
+      var repro = td[4].textContent.trim();
+      var rc = repro === "Full" ? "r-full" : repro === "Partial" ? "r-partial" : "r-none";
+      td[4].innerHTML = '<span class="repro ' + rc + '">' + repro + "</span>";
+    }
+    var countText = el("count").textContent;
+    var loaded = /\d/.test(countText) && countText.indexOf("…") === -1;
+    var empty = loaded && rows.length === 0;
+    el("empty").style.display = empty ? "block" : "none";
+    el("tablewrap").style.display = empty ? "none" : "";
+    decorating = false;
+  }
+  new MutationObserver(decorate).observe(el("rows"), { childList: true });
+  new MutationObserver(function () { applyLabels(); decorate(); })
+    .observe(el("langToggle"), { childList: true, characterData: true, subtree: true });
+  applyLabels();
+  decorate();
+})();
+</script>
 </body>
 </html>
