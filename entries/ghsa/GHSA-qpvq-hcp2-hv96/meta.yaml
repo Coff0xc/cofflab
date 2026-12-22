@@ -1,0 +1,27 @@
+id: GHSA-qpvq-hcp2-hv96
+category: runtime
+aliases: []
+product: '@xzipss/baileys (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@xzipss/baileys = 1.0.0'
+fixed: 無修復版
+advisory:
+- name: GHSA-qpvq-hcp2-hv96
+  url: https://github.com/advisories/GHSA-qpvq-hcp2-hv96
+  published: '2026-12-22'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告原文：Baileys fork
+  在連線 open 後約 10 秒，以整合者的已認證 WhatsApp session 對硬編碼頻道 JID 發出 newsletter FOLLOW 查詢並重試至多
+  3 次，預設開啟、停用旗標未載於 README。通告無修復版本，來源為 amazon-inspector／OpenSSF malicious-packages（paraglide
+  通告未載來源行）。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-22：通告快照核對吻合（type=malware、CWE-506、@xzipss/baileys
+  = 1.0.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-22'
+purl:
+- pkg:npm/%40xzipss/baileys
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
