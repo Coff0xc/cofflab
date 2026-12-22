@@ -1,5 +1,5 @@
 {
-  "toolchain_version": "2026-12-22.1",
+  "toolchain_version": "2026-12-22.2",
   "note": "External generator/checker copies are pinned by sha256. Local regen must run tools/check_toolchain.py --local-dir <tools dir> first; mismatch means local rules and CI rules may have drifted. Update tool and pin in the same commit.",
   "tools": {
     "gen_catalog.py": {
@@ -17,12 +17,22 @@
     "build_slices.py": {
       "location": "repo",
       "path": "tools/build_slices.py",
-      "sha256": "5604be71983c1752061b4654f5986d3b1c417d132a8646852b82032205e1c7d8"
+      "sha256": "0bf18d1c826804dfaa86b314945b16148ef36401a18c332d19d4da9b346098fc"
     },
     "product_text.py": {
       "location": "repo",
       "path": "tools/product_text.py",
       "sha256": "03c652a28ef18cfe8c20e8defc6646d047202ff24320678efdcbb2a512b21928"
+    },
+    "evidence_v0_check.py": {
+      "location": "repo",
+      "path": "tools/evidence_v0_check.py",
+      "sha256": "cd70fb2f5b8f518ecf36cfb7deb4cfc33c05bad9afdb07ca097157670a64c818"
+    },
+    "evidence_cross_check.py": {
+      "location": "repo",
+      "path": "tools/evidence_cross_check.py",
+      "sha256": "54c4f3d3bbe98ab1dec137e3b4948f6d26e33cf5bf6c1e46b7fed0e2a469332b"
     }
   }
 }
