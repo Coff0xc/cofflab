@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（930）
+# 運行環境 / 框架 / 瀏覽器（937）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (930)
+### 運行環境 / 框架 / 瀏覽器 (937)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -936,3 +936,10 @@
 | [GHSA-wrj2-mrjc-mw8q](../entries/ghsa/GHSA-wrj2-mrjc-mw8q) 🦠 📄 | @okkishops/social-cli-darwin-x64 (npm) | unknown | @okkishops/social-cli-darwin-x64 >= 0（npm） | 無修復版 |
 | [GHSA-x5p5-hmqv-wvch](../entries/ghsa/GHSA-x5p5-hmqv-wvch) 🦠 📄 | @okkishops/aireach-cli-windows-ia32 (npm) | unknown | @okkishops/aireach-cli-windows-ia32 >= 0（npm） | 無修復版 |
 | [GHSA-x64h-mghq-4pjf](../entries/ghsa/GHSA-x64h-mghq-4pjf) 🦠 📄 | @okki-aireach/aireach-cli-mac-arm64 (npm) | unknown | @okki-aireach/aireach-cli-mac-arm64 >= 0（npm） | 無修復版 |
+| [GHSA-2v28-2vc2-wh5v](../entries/ghsa/GHSA-2v28-2vc2-wh5v) 🦠 📄 | @okki-aireach/aireach-cli-mac-x64 (npm) | unknown | @okki-aireach/aireach-cli-mac-x64 >= 0（npm） | 無修復版 |
+| [GHSA-4mpx-w728-jwm4](../entries/ghsa/GHSA-4mpx-w728-jwm4) 🦠 📄 | @okki-aireach/aireach-cli-windows-x64 (npm) | unknown | @okki-aireach/aireach-cli-windows-x64 >= 0（npm） | 無修復版 |
+| [GHSA-5qr2-hj8m-j639](../entries/ghsa/GHSA-5qr2-hj8m-j639) 🦠 📄 | @okki-aireach/aireach-cli-windows-ia32 (npm) | unknown | @okki-aireach/aireach-cli-windows-ia32 >= 0（npm） | 無修復版 |
+| [GHSA-7v93-79f3-rvcj](../entries/ghsa/GHSA-7v93-79f3-rvcj) 🦠 📄 | @okki-aireach/aireach-cli-linux-x64 (npm) | unknown | @okki-aireach/aireach-cli-linux-x64 >= 0（npm） | 無修復版 |
+| [GHSA-937x-vqpv-723j](../entries/ghsa/GHSA-937x-vqpv-723j) 🦠 📄 | @okki-aireach/aireach-cli-linux-arm64 (npm) | unknown | @okki-aireach/aireach-cli-linux-arm64 >= 0（npm） | 無修復版 |
+| [GHSA-wcv5-h2x7-rh74](../entries/ghsa/GHSA-wcv5-h2x7-rh74) 🦠 📄 | @okki-aireach/aireach-cli-darwin-x64 (npm) | unknown | @okki-aireach/aireach-cli-darwin-x64 >= 0（npm） | 無修復版 |
+| [GHSA-wxg9-8g75-vv5h](../entries/ghsa/GHSA-wxg9-8g75-vv5h) 🦠 📄 | @okki-aireach/aireach-cli-darwin-arm64 (npm) | unknown | @okki-aireach/aireach-cli-darwin-arm64 >= 0（npm） | 無修復版 |

@@ -1,8 +1,8 @@
-# Web / CMS（766）
+# Web / CMS（772）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (766)
+### Web / CMS (772)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -772,3 +772,9 @@
 | [CVE-2023-2533](../entries/2023/000000/CVE-2023-2533) 🔥 📄 | PaperCut NG/MF | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (help@fluidattacks.com（NVD Secondary；GHSA 同口徑，PR／S 口徑與 NVD 不同，並列不合併；廠商自評 7.9 含時間與環境指標，僅記 notes）) | PaperCut NG／MF 22.1.1 之前版本（修復版 20.1.8、21.2.12 除外），Application Servers；次要伺服器、Hive、Pocket、Mobility Print 不受影響（廠商通告原文） | 升級至 22.1.1 或更新版本；回溯修復 21.2.12、20.1.8 |
 | [CVE-2025-49706](../entries/2025/040000/CVE-2025-49706) 🔥 📄 | Microsoft SharePoint Server | 3.1 6.5 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分）); 3.1 6.3 (GHSA（向量與廠商實質不同，並列不合併）) | SharePoint Enterprise Server 2016、SharePoint Server 2019、SharePoint Server Subscription Edition 低於 16.0.18526.20424（NVD CPE 口徑；2016／2019 修復版號本輪 inconclusive） | 套用 MSRC 更新，Subscription Edition 16.0.18526.20424 起；另套 CVE-2025-53771 繞過更新（含更強保護，KEV 原文） |
 | [GHSA-h42g-x9f9-rgvr](../entries/ghsa/GHSA-h42g-x9f9-rgvr) 🔥 📄 | Nu HTML Checker (vnu) | 3.1 9.8 (GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）) | Nu HTML Checker 26.12.22 之前版本（Web 服務部署：servlet、vnu.war、Docker 映像；maven nu.validator:validator 與 npm vnu-jar 皆 <26.12.22）；命令列檢查器本身不受影響 | 升級至 26.12.22（服務僅使用啟動時預載 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建） |
+| [CVE-2019-9621](../entries/2019/000000/CVE-2019-9621) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 7.5 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 同分；廠商 wiki 自評 4.0 僅記 notes）); 3.0 7.5 (GHSA（版本口徑 3.0，並列照錄）); 2.0 5.0 (nvd@nist.gov（NVD Primary）) | ZCS 8.6 patch 13 之前、8.7.x 8.7.11 patch 10 之前、8.8.x 8.8.10 patch 7／8.8.11 patch 3 之前（NVD 口徑，經 ProxyServlet 元件） | 8.6 patch 13、8.7.11 patch 10、8.8.10 patch 7、8.8.11 patch 3（NVD／廠商部落格口徑）；廠商 wiki 現行列 8.7.11 Patch11、8.8.9 Patch10、8.8.10 Patch8、8.8.11 Patch4、8.8.12，兩口徑並列 |
+| [CVE-2025-2775](../entries/2025/000000/CVE-2025-2775) 🔥 📄 | SysAid On-Prem | 3.1 7.5 (nvd@nist.gov（NVD Primary）); 3.1 9.3 (disclosure@vulncheck.com（NVD Secondary；GHSA 同口徑，S 口徑與 NVD Primary 不同，並列不合併）) | SysAid On-Prem 23.3.40 及更舊版本（Checkin 處理功能，入口 /mdm/checkin，未認證） | 升級至 24.4.60 或更新版本（watchTowr 文章引 SysAid changelog；廠商文件頁現 404，未能直核） |
+| [CVE-2025-2776](../entries/2025/000000/CVE-2025-2776) 🔥 📄 | SysAid On-Prem | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 9.3 (disclosure@vulncheck.com（NVD Secondary；GHSA 同口徑，S 口徑與 NVD Primary 不同，並列不合併）) | SysAid On-Prem 23.3.40 及更舊版本（Server URL 處理功能，未認證） | 升級至 24.4.60 或更新版本（watchTowr 文章引 SysAid changelog；廠商文件頁現 404，未能直核） |
+| [CVE-2025-49704](../entries/2025/040000/CVE-2025-49704) 🔥 📄 | Microsoft SharePoint Server (on-premises) | 3.1 8.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）) | SharePoint Server 2016 Enterprise、SharePoint Server 2019（NVD CPE 無版本上界）；已達 EOL／EOS 的公開 SharePoint Server（2013 及更早）依 KEV 須斷開公開存取 | 套用 Microsoft 安全更新，且 CVE-2025-53770 的更新保護更完整（KEV 明言）；具體版本號 inconclusive（MSRC 正文抓不到） |
+| [CVE-2025-53770](../entries/2025/050000/CVE-2025-53770) 🔥 📄 | Microsoft SharePoint Server (on-premises) | 3.1 9.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）) | 地端 SharePoint Server Subscription 版低於 16.0.18526.20508、SharePoint Server 2016 Enterprise、SharePoint Server 2019（未認證） | Subscription 版升級至 16.0.18526.20508 或更新版本（NVD CPE 口徑）；2016／2019 套用 Microsoft 安全更新，版本號 inconclusive（MSRC 正文抓不到） |
+| [CVE-2026-158271](../entries/2026/150000/CVE-2026-158271) 📄 | rConfig Core / Pro | 4.0 9.3 (disclosure@vulncheck.com（NVD Secondary）); 3.1 9.3 (disclosure@vulncheck.com（NVD Primary）); 3.1 8.7 (GHSA-57fp-gf7r-fv4m（倉庫級通告，PR 口徑與 NVD 不同，並列不合併）) | rConfig Core 8.0.0 至 8.3.10 之前、rConfig Pro 8.0.0 至 8.5.1 之前（倉庫級通告套件口徑 rconfig/rconfig 8.3.9 及更舊） | 升級至 rConfig Core 8.3.10、rConfig Pro 8.5.1 或更新版本 |

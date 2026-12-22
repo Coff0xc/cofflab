@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-22T22:55:19Z",
+  "generated": "2026-12-22T23:48:31Z",
   "kev_catalog_version": "2026.12.22",
-  "entries": 2969,
+  "entries": 2985,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 12.5,
-    "kev_disclosed_to_added_n": 508,
-    "kev_population": 508,
+    "kev_disclosed_to_added_median_days": 13.0,
+    "kev_disclosed_to_added_n": 516,
+    "kev_population": 516,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.5,
     "wild_reported_to_ingested_n": 168,
-    "wild_population": 466,
-    "wild_missing_dates": 298
+    "wild_population": 474,
+    "wild_missing_dates": 306
   },
   "items": [
     {
@@ -72640,6 +72640,570 @@
       },
       "buildable": true,
       "env_ref": "nu-html-checker-vnu"
+    },
+    {
+      "id": "CVE-2019-9621",
+      "product": {
+        "en": "Zimbra Collaboration Suite (ZCS)",
+        "zh-TW": "Zimbra Collaboration Suite (ZCS)"
+      },
+      "score": "3.1 7.5 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 同分；廠商 wiki 自評 4.0 僅記 notes）); 3.0 7.5 (GHSA（版本口徑 3.0，並列照錄）); 2.0 5.0 (nvd@nist.gov（NVD Primary）)",
+      "affected": "ZCS 8.6 patch 13 之前、8.7.x 8.7.11 patch 10 之前、8.8.x 8.8.10 patch 7／8.8.11 patch 3 之前（NVD 口徑，經 ProxyServlet 元件）",
+      "fixed": "8.6 patch 13、8.7.11 patch 10、8.8.10 patch 7、8.8.11 patch 3（NVD／廠商部落格口徑）；廠商 wiki 現行列 8.7.11 Patch11、8.8.9 Patch10、8.8.10 Patch8、8.8.11 Patch4、8.8.12，兩口徑並列",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary；CISA ADP Secondary 同分；廠商 wiki 自評 4.0 僅記 notes）"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "GHSA（版本口徑 3.0，並列照錄）"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary）"
+        }
+      ],
+      "cwe": [
+        "CWE-918",
+        "CWE-807"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2019/000000/CVE-2019-9621",
+      "mitigation": {
+        "patch": "升級至各分支修復 patch（NVD／部落格與廠商 wiki 現行兩口徑並列，建議取 wiki 現行較高 patch 號）。",
+        "workaround": "無公開資料（廠商頁未載）。",
+        "detection": "無公開資料（廠商頁未載 IOC）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2025-07-07",
+        "kev_due": "2025-07-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "zimbra-advisory",
+          "upstream": "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "nvd@nist.gov（NVD Primary；CISA ADP Secondary 同分；廠商 wiki 自評 4.0 僅記 notes）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA（版本口徑 3.0，並列照錄）",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "zimbra-collaboration-suite-zcs"
+    },
+    {
+      "id": "CVE-2025-2775",
+      "product": {
+        "en": "SysAid On-Prem",
+        "zh-TW": "SysAid On-Prem"
+      },
+      "score": "3.1 7.5 (nvd@nist.gov（NVD Primary）); 3.1 9.3 (disclosure@vulncheck.com（NVD Secondary；GHSA 同口徑，S 口徑與 NVD Primary 不同，並列不合併）)",
+      "affected": "SysAid On-Prem 23.3.40 及更舊版本（Checkin 處理功能，入口 /mdm/checkin，未認證）",
+      "fixed": "升級至 24.4.60 或更新版本（watchTowr 文章引 SysAid changelog；廠商文件頁現 404，未能直核）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+          "source": "disclosure@vulncheck.com（NVD Secondary；GHSA 同口徑，S 口徑與 NVD Primary 不同，並列不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-611"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/000000/CVE-2025-2775",
+      "mitigation": {
+        "patch": "升級至 SysAid On-Prem 24.4.60 或更新版本（watchTowr 文章引廠商 changelog）。",
+        "workaround": "無公開資料（廠商文件頁現 404、研究員文章未提供）。",
+        "detection": "無公開資料（無 IOC／偵測方式公開）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-05-07",
+        "kev_added": "2025-07-22",
+        "kev_due": "2025-08-12",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "sysaid-advisory",
+          "upstream": "https://documentation.sysaid.com/docs/24-40-60",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "source": "disclosure@vulncheck.com（NVD Secondary；GHSA 同口徑，S 口徑與 NVD Primary 不同，並列不合併）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "sysaid-on-prem"
+    },
+    {
+      "id": "CVE-2025-2776",
+      "product": {
+        "en": "SysAid On-Prem",
+        "zh-TW": "SysAid On-Prem"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 9.3 (disclosure@vulncheck.com（NVD Secondary；GHSA 同口徑，S 口徑與 NVD Primary 不同，並列不合併）)",
+      "affected": "SysAid On-Prem 23.3.40 及更舊版本（Server URL 處理功能，未認證）",
+      "fixed": "升級至 24.4.60 或更新版本（watchTowr 文章引 SysAid changelog；廠商文件頁現 404，未能直核）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L",
+          "source": "disclosure@vulncheck.com（NVD Secondary；GHSA 同口徑，S 口徑與 NVD Primary 不同，並列不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-611"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/000000/CVE-2025-2776",
+      "mitigation": {
+        "patch": "升級至 SysAid On-Prem 24.4.60 或更新版本（watchTowr 文章引廠商 changelog）。",
+        "workaround": "無公開資料（廠商文件頁現 404、研究員文章未提供）。",
+        "detection": "無公開資料（無 IOC／偵測方式公開）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-05-07",
+        "kev_added": "2025-07-22",
+        "kev_due": "2025-08-12",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "sysaid-advisory",
+          "upstream": "https://documentation.sysaid.com/docs/24-40-60",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "source": "disclosure@vulncheck.com（NVD Secondary；GHSA 同口徑，S 口徑與 NVD Primary 不同，並列不合併）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:L"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "sysaid-on-prem"
+    },
+    {
+      "id": "CVE-2025-49704",
+      "product": {
+        "en": "Microsoft SharePoint Server (on-premises)",
+        "zh-TW": "Microsoft SharePoint Server (on-premises)"
+      },
+      "score": "3.1 8.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）)",
+      "affected": "SharePoint Server 2016 Enterprise、SharePoint Server 2019（NVD CPE 無版本上界）；已達 EOL／EOS 的公開 SharePoint Server（2013 及更早）依 KEV 須斷開公開存取",
+      "fixed": "套用 Microsoft 安全更新，且 CVE-2025-53770 的更新保護更完整（KEV 明言）；具體版本號 inconclusive（MSRC 正文抓不到）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/040000/CVE-2025-49704",
+      "mitigation": {
+        "patch": "套用 Microsoft 安全更新，並一併套用 CVE-2025-53770 更新（KEV 明言其保護更完整）；EOL／EOS 公開版本斷開公開存取。",
+        "workaround": "CISA alert 原文：設定 AMSI 並部署防毒與 EDR，AMSI 無法啟用時將公開產品下線；輪換 ASP.NET machine keys（更新前後各一次）並以 iisreset.exe 重啟 IIS。",
+        "detection": "CISA alert 原文：監控 referrer /_layouts/SignOut.aspx 與 POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit，檢查 applicationHost.config／web.config 惡意模組與 .aspx／.exe／.dll webshell，掃描 CISA 列三個 IP 並更新 IPS／WAF 規則。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-07-08",
+        "kev_added": "2025-07-22",
+        "kev_due": "2025-07-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-49704",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-sharepoint-server-on-premises"
+    },
+    {
+      "id": "CVE-2025-53770",
+      "product": {
+        "en": "Microsoft SharePoint Server (on-premises)",
+        "zh-TW": "Microsoft SharePoint Server (on-premises)"
+      },
+      "score": "3.1 9.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）)",
+      "affected": "地端 SharePoint Server Subscription 版低於 16.0.18526.20508、SharePoint Server 2016 Enterprise、SharePoint Server 2019（未認證）",
+      "fixed": "Subscription 版升級至 16.0.18526.20508 或更新版本（NVD CPE 口徑）；2016／2019 套用 Microsoft 安全更新，版本號 inconclusive（MSRC 正文抓不到）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/050000/CVE-2025-53770",
+      "mitigation": {
+        "patch": "套用 Microsoft 安全更新，Subscription 版升級至 16.0.18526.20508 或更新版本；EOL／EOS 公開版本斷開公開存取。",
+        "workaround": "CISA alert 原文：設定 AMSI 並部署防毒與 EDR，AMSI 無法啟用時將公開產品下線；輪換 ASP.NET machine keys（更新前後各一次）並以 iisreset.exe 重啟 IIS。",
+        "detection": "CISA alert 原文：監控 referrer /_layouts/SignOut.aspx 與 POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit，檢查 applicationHost.config／web.config 惡意模組與 webshell，掃描 CISA 列三個 IP 並更新 IPS／WAF 規則。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-07-20",
+        "kev_added": "2025-07-20",
+        "kev_due": "2025-07-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53770",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-sharepoint-server-on-premises"
+    },
+    {
+      "id": "CVE-2026-158271",
+      "product": {
+        "en": "rConfig Core / Pro",
+        "zh-TW": "rConfig Core / Pro"
+      },
+      "score": "4.0 9.3 (disclosure@vulncheck.com（NVD Secondary）); 3.1 9.3 (disclosure@vulncheck.com（NVD Primary）); 3.1 8.7 (GHSA-57fp-gf7r-fv4m（倉庫級通告，PR 口徑與 NVD 不同，並列不合併）)",
+      "affected": "rConfig Core 8.0.0 至 8.3.10 之前、rConfig Pro 8.0.0 至 8.5.1 之前（倉庫級通告套件口徑 rconfig/rconfig 8.3.9 及更舊）",
+      "fixed": "升級至 rConfig Core 8.3.10、rConfig Pro 8.5.1 或更新版本",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
+          "source": "disclosure@vulncheck.com（NVD Secondary）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N",
+          "source": "disclosure@vulncheck.com（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+          "source": "GHSA-57fp-gf7r-fv4m（倉庫級通告，PR 口徑與 NVD 不同，並列不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-1336",
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-158271",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/rconfig/rconfig/security/advisories/GHSA-57fp-gf7r-fv4m",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "disclosure@vulncheck.com（NVD Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "source": "disclosure@vulncheck.com（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 8.7,
+          "source": "GHSA-57fp-gf7r-fv4m（倉庫級通告，PR 口徑與 NVD 不同，並列不合併）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "rconfig-core-pro"
     },
     {
       "id": "CVE-2026-40217",
@@ -159490,6 +160054,265 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2025-25257",
+      "product": {
+        "en": "Fortinet FortiWeb",
+        "zh-TW": "Fortinet FortiWeb"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；Fortinet Secondary 與 GHSA 同分同向量；廠商 Temporal 9.6 僅記 notes）)",
+      "affected": "FortiWeb 7.6.0–7.6.3、7.4.0–7.4.7、7.2.0–7.2.10、7.0.0–7.0.10；6.4 不受影響（廠商通告原文）",
+      "fixed": "升級至 7.6.4、7.4.8、7.2.11 或 7.0.11 或更新版本（各分支對應，廠商通告原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Fortinet Secondary 與 GHSA 同分同向量；廠商 Temporal 9.6 僅記 notes）"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/020000/CVE-2025-25257",
+      "mitigation": {
+        "patch": "升級至各分支修復版 7.6.4、7.4.8、7.2.11 或 7.0.11 或更新版本（廠商通告原文）。",
+        "workaround": "廠商通告原文：停用 HTTP／HTTPS 管理介面。",
+        "detection": "通告未提供 IOC／偵測方式，無公開資料。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-07-17",
+        "kev_added": "2025-07-18",
+        "kev_due": "2025-08-08",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "fortinet-advisory",
+          "upstream": "https://fortiguard.fortinet.com/psirt/FG-IR-25-151",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；Fortinet Secondary 與 GHSA 同分同向量；廠商 Temporal 9.6 僅記 notes）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-47812",
+      "product": {
+        "en": "Wing FTP Server",
+        "zh-TW": "Wing FTP Server"
+      },
+      "score": "3.1 10.0 (cve@mitre.org（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）)",
+      "affected": "Wing FTP Server 7.4.4 之前版本（使用者與管理員 Web 介面；匿名 FTP 帳號亦可利用）",
+      "fixed": "升級至 7.4.4 或更新版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "cve@mitre.org（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）"
+        }
+      ],
+      "cwe": [
+        "CWE-158"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/040000/CVE-2025-47812",
+      "mitigation": {
+        "patch": "升級至 Wing FTP Server 7.4.4 或更新版本（廠商版本歷史原文）。",
+        "workaround": "無公開資料（廠商頁未載；停用匿名 FTP 屬推論，不寫入）。",
+        "detection": "本輪無公開資料（Vicarius detection 文僅見 NVD 引用、本輪未抓內容，不編造）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-07-10",
+        "kev_added": "2025-07-14",
+        "kev_due": "2025-08-04",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "wing-ftp-advisory",
+          "upstream": "https://www.wftpserver.com/serverhistory.htm",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "cve@mitre.org（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-5777",
+      "product": {
+        "en": "Citrix NetScaler ADC and Gateway",
+        "zh-TW": "Citrix NetScaler ADC and Gateway"
+      },
+      "score": "4.0 9.3 (secure@citrix.com（NVD Secondary）); 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分但 severity 標 critical 與分數不一致，並列照錄）)",
+      "affected": "NetScaler ADC／Gateway 13.1 低於 13.1-58.32、14.1 低於 14.1-43.56；FIPS 版 12.1 低於 12.1-55.328、13.1 低於 13.1-37.235；NDcPP 版 13.1 低於 13.1-37.235；且設定為 Gateway（VPN 虛擬伺服器、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器（NVD CPE 口徑）",
+      "fixed": "升級至 13.1-58.32、14.1-43.56（FIPS／NDcPP 13.1-37.235、FIPS 12.1-55.328）；來源 NVD CPE，廠商公佈文本 inconclusive",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+          "source": "secure@citrix.com（NVD Secondary）"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分但 severity 標 critical 與分數不一致，並列照錄）"
+        }
+      ],
+      "cwe": [
+        "CWE-125"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/000000/CVE-2025-5777",
+      "mitigation": {
+        "patch": "升級至各分支修復建置（NVD CPE 口徑），升級後執行 kill sessions 命令（廠商部落格原文）。",
+        "workaround": "廠商部落格明言除升級外無 workaround 或 mitigation。",
+        "detection": "無公開資料（部落格未載 IOC，本輪未抓 DoublePulsar／ReliaQuest 細節，不編造）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-06-17",
+        "kev_added": "2025-07-10",
+        "kev_due": "2025-07-11",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "netscaler-advisory",
+          "upstream": "https://www.netscaler.com/blog/news/netscaler-critical-security-updates-for-cve-2025-6543-and-cve-2025-5777/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "secure@citrix.com（NVD Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分但 severity 標 critical 與分數不一致，並列照錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -229382,6 +230205,461 @@
       },
       "buildable": true,
       "env_ref": "okki-aireach-aireach-cli-mac-arm64-npm"
+    },
+    {
+      "id": "GHSA-2v28-2vc2-wh5v",
+      "product": {
+        "en": "@okki-aireach/aireach-cli-mac-x64 (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli-mac-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli-mac-x64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-2v28-2vc2-wh5v",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli-mac-x64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-2v28-2vc2-wh5v",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-mac-x64-npm"
+    },
+    {
+      "id": "GHSA-4mpx-w728-jwm4",
+      "product": {
+        "en": "@okki-aireach/aireach-cli-windows-x64 (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli-windows-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli-windows-x64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-4mpx-w728-jwm4",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli-windows-x64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-4mpx-w728-jwm4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-windows-x64-npm"
+    },
+    {
+      "id": "GHSA-5qr2-hj8m-j639",
+      "product": {
+        "en": "@okki-aireach/aireach-cli-windows-ia32 (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli-windows-ia32 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli-windows-ia32 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-5qr2-hj8m-j639",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli-windows-ia32"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-5qr2-hj8m-j639",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-windows-ia32-npm"
+    },
+    {
+      "id": "GHSA-7v93-79f3-rvcj",
+      "product": {
+        "en": "@okki-aireach/aireach-cli-linux-x64 (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli-linux-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli-linux-x64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-7v93-79f3-rvcj",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli-linux-x64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-7v93-79f3-rvcj",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-linux-x64-npm"
+    },
+    {
+      "id": "GHSA-937x-vqpv-723j",
+      "product": {
+        "en": "@okki-aireach/aireach-cli-linux-arm64 (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli-linux-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli-linux-arm64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-937x-vqpv-723j",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli-linux-arm64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-937x-vqpv-723j",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-linux-arm64-npm"
+    },
+    {
+      "id": "GHSA-wcv5-h2x7-rh74",
+      "product": {
+        "en": "@okki-aireach/aireach-cli-darwin-x64 (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli-darwin-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli-darwin-x64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-wcv5-h2x7-rh74",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli-darwin-x64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-wcv5-h2x7-rh74",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-darwin-x64-npm"
+    },
+    {
+      "id": "GHSA-wxg9-8g75-vv5h",
+      "product": {
+        "en": "@okki-aireach/aireach-cli-darwin-arm64 (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli-darwin-arm64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-wxg9-8g75-vv5h",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli-darwin-arm64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-wxg9-8g75-vv5h",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-darwin-arm64-npm"
     },
     {
       "id": "CVE-2026-118383",

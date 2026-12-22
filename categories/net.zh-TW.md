@@ -1,8 +1,8 @@
-# 網路與安全（731）
+# 網路與安全（734）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (731)
+### 網路與安全 (734)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -737,3 +737,6 @@
 | [CVE-2025-54309](../entries/2025/050000/CVE-2025-54309) 🔥 📄 | CrushFTP | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 9.0 (cve@mitre.org（NVD Secondary；GHSA 同口徑，AC／S 口徑與 NVD 不同，並列不合併）) | CrushFTP 10 低於 10.8.5、11 低於 11.3.4_23，且未使用 DMZ proxy 功能；前方有 DMZ CrushFTP 的部署不受影響（廠商通告原文） | 升級至 10.8.5 或 11.3.5 或更新版本（11.3.4_23 起修復，廠商建議 11.3.5+ 簡化判讀） |
 | [CVE-2026-113805](../entries/2026/110000/CVE-2026-113805) 📄 | Nextworld ScanWorkX | 4.0 9.3 (cve@rapid7.com（NVD Secondary）) | Nextworld ScanWorkX 7.13.0.1（Windows），TCP 20001 埠服務 | 套用 ScanWorkX 配合揭露發布的修復程式（Rapid7 文章原文，修復版號未載、inconclusive） |
 | [CVE-2026-113806](../entries/2026/110000/CVE-2026-113806) 📄 | Nextworld ScanWorkX | 4.0 8.7 (cve@rapid7.com（NVD Secondary）) | Nextworld ScanWorkX 7.13.0.1（Windows），TCP 20001 埠服務 | 套用 ScanWorkX 配合揭露發布的修復程式（Rapid7 文章原文，修復版號未載、inconclusive） |
+| [CVE-2025-25257](../entries/2025/020000/CVE-2025-25257) 🔥 📄 | Fortinet FortiWeb | 3.1 9.8 (nvd@nist.gov（NVD Primary；Fortinet Secondary 與 GHSA 同分同向量；廠商 Temporal 9.6 僅記 notes）) | FortiWeb 7.6.0–7.6.3、7.4.0–7.4.7、7.2.0–7.2.10、7.0.0–7.0.10；6.4 不受影響（廠商通告原文） | 升級至 7.6.4、7.4.8、7.2.11 或 7.0.11 或更新版本（各分支對應，廠商通告原文） |
+| [CVE-2025-47812](../entries/2025/040000/CVE-2025-47812) 🔥 📄 | Wing FTP Server | 3.1 10.0 (cve@mitre.org（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）) | Wing FTP Server 7.4.4 之前版本（使用者與管理員 Web 介面；匿名 FTP 帳號亦可利用） | 升級至 7.4.4 或更新版本 |
+| [CVE-2025-5777](../entries/2025/000000/CVE-2025-5777) 🔥 📄 | Citrix NetScaler ADC and Gateway | 4.0 9.3 (secure@citrix.com（NVD Secondary）); 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分但 severity 標 critical 與分數不一致，並列照錄）) | NetScaler ADC／Gateway 13.1 低於 13.1-58.32、14.1 低於 14.1-43.56；FIPS 版 12.1 低於 12.1-55.328、13.1 低於 13.1-37.235；NDcPP 版 13.1 低於 13.1-37.235；且設定為 Gateway（VPN 虛擬伺服器、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器（NVD CPE 口徑） | 升級至 13.1-58.32、14.1-43.56（FIPS／NDcPP 13.1-37.235、FIPS 12.1-55.328）；來源 NVD CPE，廠商公佈文本 inconclusive |
