@@ -28,8 +28,9 @@ timestamp alone never triggers a rewrite), mirroring catalog.json /
 catalog.slim.json handling in gen_catalog.py.
 """
 
-import json
+import json, re
 from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
 
 CATEGORIES = ("web", "ai", "net", "runtime", "db", "os")
 PAGES_BASE = "https://coff0xc.github.io/cofflab/data/"
@@ -59,6 +60,11 @@ def _slim_record(i):
         "repro": i["repro"],
         "path": i["path"],
         "collected": i.get("collected"),
+        "fix_status": i.get("fix_status"),
+        "normalized_score": i.get("normalized_score"),
+        "priority": i.get("priority"),
+        "buildable": i.get("buildable"),
+        "env_ref": i.get("env_ref"),
     }
 
 
@@ -73,7 +79,71 @@ def _doc(doc, kind, items):
     }
 
 
-def build_slice_docs(doc):
+ECO={"npm":"npm","pypi":"PyPI","gem":"RubyGems","cargo":"crates.io","golang":"Go","maven":"Maven","nuget":"NuGet"}
+def _p0(items):
+    return [i for i in items if i.get("kev") and i.get("code_available") and i.get("fix_status")!="patched"]
+def _updates(doc, old_slim=None, old_updates=None):
+    items=doc["items"]; today=str(doc["generated"])[:10]
+    days={}
+    if old_updates:
+        for d in old_updates.get("days",[]): days[d["date"]]=d
+    def day(date):
+        return days.setdefault(date,{"date":date,"added":[],"state_flipped":[],"new_kev":[]})
+    for i in items:
+        c=i.get("collected")
+        if c: 
+            d=day(str(c)[:10])
+            if i["id"] not in d["added"]: d["added"].append(i["id"])
+        ka=(i.get("timeline") or {}).get("kev_added")
+        if ka:
+            d=day(str(ka)[:10])
+            if i["id"] not in d["new_kev"]: d["new_kev"].append(i["id"])
+    if old_slim:
+        old={x["id"]:x for x in old_slim.get("items",[])}
+        d=day(today)
+        for i in items:
+            o=old.get(i["id"])
+            if not o: continue
+            flips=[f for f in ("kev","in_the_wild","repro","code_available") if o.get(f)!=i.get(f)]
+            if flips and not any(x["id"]==i["id"] for x in d["state_flipped"]):
+                d["state_flipped"].append({"id":i["id"],"fields":flips})
+    # keep last 90 days relative to generated date
+    cutoff=sorted(days)[-90:] if days else []
+    return {"schema_version":doc["schema_version"],"generated":doc["generated"],
+            "note":"Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
+            "days":[days[d] for d in cutoff]}
+def _osv(doc):
+    out=[]
+    for i in doc["items"]:
+        if not i.get("purl"): continue
+        affected=[]
+        for purl in i["purl"]:
+            m=re.match(r"pkg:([^/]+)/(.+?)(?:@(.+))?$",purl)
+            if not m: continue
+            eco,name,ver=m.groups()
+            a={"package":{"ecosystem":ECO.get(eco,eco),"name":name,"purl":purl}}
+            if i.get("ranges"): a["ranges"]=i["ranges"]
+            if ver: a["versions"]=[ver]
+            affected.append(a)
+        if not affected: continue
+        rec={"schema_version":"1.7.0","id":i["id"],"modified":doc["generated"],
+             "published":((i.get("timeline") or {}).get("disclosed") or i.get("collected") or str(doc["generated"])[:10])+"T00:00:00Z",
+             "summary":(i.get("product") or {}).get("en",""),"affected":affected,
+             "references":[{"type":"WEB","url":"https://github.com/Coff0xc/cofflab/tree/main/"+i["path"]}]}
+        sev=[{"type":"CVSS_V3","score":c["vector"]} for c in (i.get("scores") or []) if c.get("vector")]
+        if sev: rec["severity"]=sev
+        out.append(rec)
+    return {"schema_version":doc["schema_version"],"generated":doc["generated"],"slice":"osv","entries":len(out),"items":out,
+            "note":"OSV records only for entries with recorded purl; ecosystem never guessed."}
+def _atom(doc, items, title):
+    items=sorted(items,key=lambda x:(str(x.get("collected") or ""),x["id"]),reverse=True)[:100]
+    entries=""
+    for i in items:
+        date=str(i.get("collected") or doc["generated"])[:10]
+        entries+=f"<entry><title>{xml_escape(i['id'])} {xml_escape((i.get('product') or {}).get('en',''))}</title><id>urn:cofflab:{xml_escape(i['id'])}</id><updated>{date}T00:00:00Z</updated><link href=\"https://coff0xc.github.io/cofflab/#{xml_escape(i['id'])}\"/><summary>KEV={i.get('kev')} wild={i.get('in_the_wild')} repro={xml_escape(str(i.get('repro')))} priority={xml_escape(str(i.get('priority')))}</summary></entry>\n"
+    return f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>{xml_escape(title)}</title><id>urn:cofflab:feed:{xml_escape(title)}</id><updated>{doc["generated"]}</updated>\n{entries}</feed>\n'
+
+def build_slice_docs(doc, old_slim=None, old_updates=None):
     """Return {filename: payload} for every slice, from a catalog doc."""
     items = doc["items"]
     slim = [_slim_record(i) for i in items]
@@ -102,6 +172,16 @@ def build_slice_docs(doc):
         "category": {c: sum(1 for i in items if i["category"] == c)
                      for c in CATEGORIES},
     }
+    p0=_p0(items)
+    out["p0.json"]={**_doc(doc,"p0",p0),"note":"P0 view: kev && code_available && fix_status != patched (fix_status derived from fixed text; see dataset SCHEMA.md)."}
+    out["updates.json"]=_updates(doc,old_slim,old_updates)
+    out["osv.json"]=_osv(doc)
+    out["feed.atom"]=_atom(doc,items,"cofflab latest entries")
+    for cat in CATEGORIES:
+        out[f"feed-{cat}.atom"]=_atom(doc,[i for i in items if i["category"]==cat],f"cofflab {cat} entries")
+    stats["p0"]=len(p0)
+    stats["priority"]={p:sum(1 for i in items if i.get("priority")==p) for p in ("P0","P1","P2","P3")}
+    stats["fix_status"]={p:sum(1 for i in items if i.get("fix_status")==p) for p in ("patched","unpatched","wontfix","unknown")}
     out["stats.json"] = stats
     for name, label, value, color in (
             ("badge-entries.json", "entries", stats["entries"], "blue"),
@@ -121,7 +201,7 @@ def build_slice_docs(doc):
         text = _render(payload)
         manifest["slices"][name] = {
             "url": PAGES_BASE + name,
-            "entries": payload.get("entries"),
+            "entries": payload.get("entries") if isinstance(payload,dict) else None,
             "bytes": len(text.encode("utf-8")),
         }
     out["index.json"] = manifest
@@ -129,6 +209,7 @@ def build_slice_docs(doc):
 
 
 def _render(payload):
+    if isinstance(payload,str): return payload
     """One compact record per line for item lists (grep-able, small)."""
     if isinstance(payload, dict) and isinstance(payload.get("items"), list):
         head = {k: v for k, v in payload.items() if k != "items"}
@@ -148,6 +229,10 @@ def _render(payload):
 def _same_data(old_text, payload):
     """True when the file on disk carries the same data, ignoring the
     generated timestamp (and manifest byte counts derived from it)."""
+    if isinstance(payload,str):
+        # ignore generated timestamp line for atom feeds
+        norm=lambda t: re.sub(r"<updated>[^<]+</updated>","",t,count=1)
+        return norm(old_text)==norm(payload)
     try:
         old = json.loads(old_text)
     except Exception:
@@ -163,7 +248,11 @@ def write_slices(repo, doc, dry_run=False):
     """Write docs/data/* under repo. Returns list of changed filenames."""
     data_dir = Path(repo) / "docs" / "data"
     changed = []
-    for name, payload in build_slice_docs(doc).items():
+    def _load(name):
+        f=data_dir/name
+        try: return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else None
+        except Exception: return None
+    for name, payload in build_slice_docs(doc,_load("catalog.slim.json"),_load("updates.json")).items():
         path = data_dir / name
         if path.is_file() and _same_data(
                 path.read_text(encoding="utf-8"), payload):

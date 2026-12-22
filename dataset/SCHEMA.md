@@ -15,7 +15,7 @@ are in `METHODOLOGY.md`; this file defines the data.
   record per entry with only the filter/locate fields (`id`,
   `product` (English), `score_max`, `cvss_version`, `category`,
   `kev`, `in_the_wild`, `malware`, `purl`, `code_available`,
-  `repro`, `path`, `collected`), same order as `catalog.json`. Derived from
+  `repro`, `path`, `collected`, `fix_status`, `normalized_score`, `priority`, `buildable`, `env_ref`), same order as `catalog.json`. Derived from
   the same records on every run; the full catalog stays canonical.
   `score_max` / `cvss_version` name the highest CVSS score on the
   entry (ties break toward the newer CVSS version) and are null when
@@ -80,6 +80,14 @@ is collected and changes only when a later round updates the entry
 | purl | list of string or null | package-url identifiers for malicious-package entries, one per recorded malicious version (a single versionless purl when `affected` records a range); null when none — never guessed | meta.yaml `purl` | at intake; backfilled 2026-12-21 |
 | updated | string (date, UTC) or null | date of the last git commit touching the entry directory; catalog-only sync commits do not move it. Falls back to `collected` when git history has no commit for the directory (for example a shallow clone) | git history; meta.yaml `collected` fallback | every regeneration |
 | timeline | object | structured threat-tracking dates (see Timeline); every subfield is a date or null | see Timeline | every regeneration |
+| ranges | list | OSV-style structured ranges parsed from affected/fixed text; empty when unparseable (unknown, never guessed) | derived | every regeneration |
+| fix_status | string | patched, unpatched, wontfix, or unknown | derived from `fixed` | every regeneration |
+| normalized_score | number or null | highest CVSS score across authorities | derived from `cvss` | every regeneration |
+| scores | list | per-authority CVSS provenance (version, score, source, vector) | meta.yaml `cvss` | at intake |
+| priority | string | P0 kev+wild+unpatched; P1 kev or wild; P2 EPSS>=0.5 or CVSS>=9; else P3 | derived | every regeneration |
+| rationale | string | why the entry was collected (KEV/wild/malware/high CVSS/intake threshold) | derived | every regeneration |
+| lifecycle | object | pipeline state (published/repro_queued/verified), last_recon, last_source_check, epss_refreshed | derived | every regeneration |
+| buildable / env_ref | bool / string or null | containerizable-path heuristic and product environment slug for repro env reuse | derived | every regeneration |
 | sources | list of {id, upstream, license} | collected sources; each is pinned in the entry directory (40-character commit, or content_sha256 for non-git sources); licenses are listed in NOTICE | SOURCE.yaml | when a source is added |
 
 ## Timeline
