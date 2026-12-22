@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reproduction status — cofflab</title>
+<meta name="description" content="A public PoC is not the same as a reproduced vulnerability. cofflab's Full, Partial, No target, and Pending verdicts, with dated coverage.">
+<style>body{font-family:-apple-system,"Segoe UI","Noto Sans TC",sans-serif;background:#f4f1ea;color:#191713;max-width:860px;margin:0 auto;padding:24px 18px;line-height:1.55}a{color:#1d4e89}code{font-family:ui-monospace,Menlo,monospace}</style>
+</head>
+<body>
+<p><a href="../">cofflab</a> · <a href="../kev-tracking/">KEV tracking</a></p>
+<h1>Does a public PoC mean the vulnerability was reproduced?</h1>
+<p>No. A public proof of concept can be a detection template, a simulator, or a claim
+that does not hold against the real product. cofflab therefore records a reproduction
+verdict separately from PoC availability, CISA KEV membership, and in-the-wild reports.</p>
+<h2>Verdict definitions</h2>
+<ul>
+<li><b>Full</b> — end-to-end reproduction in isolation: the affected version was deployed
+and a curator-written trigger produced the claimed effect, read back from the target.</li>
+<li><b>Partial</b> — evidence falls short of end-to-end reproduction (for example a
+differential result or a crash without the claimed effect).</li>
+<li><b>No target</b> — no suitable target was available, or the source could not be verified.</li>
+<li><b>Pending</b> — reproduction has not been attempted.</li>
+</ul>
+<h2>Coverage snapshot</h2>
+<p>Snapshot 2026-12-22: of 2,722 catalog records, 193 are Full, 1,585 Partial,
+944 No target, and 0 Pending. These are verdict counts over catalog records, not a
+count of verified vulnerabilities. Current counts: <a href="../data/stats.json">stats.json</a>.</p>
+<h2>Traceable examples</h2>
+<ul>
+<li><a href="https://github.com/Coff0xc/cofflab/tree/main/entries/2026/060000/CVE-2026-64849">CVE-2026-64849</a> — MLflow, Full verdict with reproduction notes on the entry page.</li>
+<li><a href="https://github.com/Coff0xc/cofflab/tree/main/entries/2024/030000/CVE-2024-36401">CVE-2024-36401</a> — GeoServer, KEV-listed and Full.</li>
+</ul>
+<p>Full definitions, intake verification, and limitations:
+<a href="https://github.com/Coff0xc/cofflab/blob/main/METHODOLOGY.md">METHODOLOGY.md</a>.
+Machine-readable verdicts are in <a href="../data/index.json">the JSON feeds</a> and the
+<a href="https://github.com/Coff0xc/cofflab-mcp">read-only MCP server</a>.</p>
+</body>
+</html>

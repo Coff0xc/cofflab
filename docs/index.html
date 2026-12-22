@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>cofflab — vulnerability &amp; threat tracking</title>
-<meta name="description" content="Curated vulnerability and threat tracking library: CISA KEV deadlines, in-the-wild exploitation, EPSS, reproduction status, mitigation guidance.">
+<title>cofflab — Vulnerability Intelligence for Patch Prioritization</title>
+<meta name="description" content="Vulnerability intelligence catalog for patch prioritization. Track CISA KEV, exploitation in the wild, reproduction status, and mitigation guidance. JSON feeds and read-only MCP.">
 <style>
 :root{
   --paper:#f4f1ea; --panel:#fbf9f4; --ink:#191713; --muted:#6b665c; --faint:#9a948a;
@@ -140,13 +140,24 @@ footer{border-top:1px solid var(--line);margin-top:26px;padding-top:12px;color:v
 <body>
 <div class="topbar"><div class="topbar-in">
   <a class="brand" href="./">cofflab<span class="dot">.</span></a>
-  <span class="tagline" id="tagline"></span>
+  <span class="tagline" id="tagline">vulnerability intelligence for patch prioritization — CISA KEV, in-the-wild exploitation, reproduction status, mitigation</span>
   <span class="spacer"></span>
   <a href="https://github.com/Coff0xc/cofflab">github</a>
   <a href="https://github.com/Coff0xc/cofflab/blob/main/catalog.json">catalog.json</a>
   <a href="https://github.com/Coff0xc/cofflab-mcp">mcp</a>
   <button id="langToggle" type="button">繁體中文</button>
 </div></div>
+<section id="staticIntro" style="max-width:1560px;margin:0 auto;padding:14px 18px;border-bottom:1px solid var(--line)">
+<h1 style="font-size:18px;margin:0 0 6px">cofflab — Vulnerability Intelligence for Patch Prioritization</h1>
+<p style="margin:0 0 8px;max-width:110ch">cofflab is a curated CVE and non-CVE catalog for security teams. Use it to check whether a vulnerability is listed in CISA KEV, whether exploitation in the wild has been reported, and what patches, workarounds, or detection guidance are available. CISA KEV membership, reported exploitation, and cofflab's reproduction verdict are separate signals; the absence of an exploitation report does not establish that exploitation has not occurred. <b>Full</b> means end-to-end reproduction in isolation. <b>Partial</b> means the evidence falls short of end-to-end reproduction. <b>No target</b> means no suitable target was available or the source could not be verified. <b>Pending</b> means reproduction has not been attempted.</p>
+<nav style="font-family:var(--mono);font-size:12.5px">
+<a href="./data/stats.json">Live coverage (stats.json)</a> ·
+<a href="./data/index.json">JSON feeds (data index)</a> ·
+<a href="https://github.com/Coff0xc/cofflab-mcp">Read-only MCP server</a> ·
+<a href="./kev-tracking/">KEV tracking</a> ·
+<a href="./reproduction-status/">Reproduction status</a>
+</nav>
+</section>
 <div class="status"><div class="status-in" id="statusLine"></div></div>
 <div class="layout">
   <button class="side-toggle" id="sideToggle" type="button"></button>

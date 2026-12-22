@@ -115,3 +115,7 @@ catalog records; it is authoritative.
   entries with a recorded purl only.
 - https://coff0xc.github.io/cofflab/data/feed.atom — Atom feed
   (per-category: feed-<cat>.atom).
+- https://coff0xc.github.io/cofflab/kev-tracking/ — how KEV membership,
+  in-the-wild reports, and mitigation are tracked as separate signals.
+- https://coff0xc.github.io/cofflab/reproduction-status/ — Full / Partial /
+  No target / Pending verdict definitions with dated coverage.

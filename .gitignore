@@ -32,5 +32,9 @@ docs/*
 !docs/data/*.atom
 !docs/watchlist.md
 !docs/withdraw.md
+!docs/kev-tracking/
+!docs/kev-tracking/index.html
+!docs/reproduction-status/
+!docs/reproduction-status/index.html
 !/tools/recon.py
 !/tools/check_osv_export.py

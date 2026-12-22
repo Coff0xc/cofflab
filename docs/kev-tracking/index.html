@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KEV tracking — cofflab</title>
+<meta name="description" content="How cofflab tracks CISA KEV membership, in-the-wild exploitation reports, and mitigation guidance as separate signals for patch prioritization.">
+<style>body{font-family:-apple-system,"Segoe UI","Noto Sans TC",sans-serif;background:#f4f1ea;color:#191713;max-width:860px;margin:0 auto;padding:24px 18px;line-height:1.55}a{color:#1d4e89}code{font-family:ui-monospace,Menlo,monospace}</style>
+</head>
+<body>
+<p><a href="../">cofflab</a> · <a href="../reproduction-status/">Reproduction status</a></p>
+<h1>How to check CISA KEV, in-the-wild exploitation, and mitigation in cofflab</h1>
+<p>cofflab records three separate signals per entry: membership in the
+<a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA Known Exploited Vulnerabilities (KEV) catalog</a>,
+reported exploitation in the wild from public sources, and patch / workaround / detection
+guidance. KEV membership is CISA's authoritative signal that exploitation is known;
+an in-the-wild report can arrive before or without KEV listing. The absence of an
+exploitation report does not establish that exploitation has not occurred.</p>
+<h2>Coverage snapshot</h2>
+<p>Snapshot 2026-12-22: 2,722 catalog records, of which 370 are listed in CISA KEV
+(feed version 2026.12.18) and 328 are marked exploited in the wild. The KEV subset is
+the intersection of the CISA catalog with cofflab's curated entries, not a copy of the
+full CISA catalog. Current counts: <a href="../data/stats.json">stats.json</a>.</p>
+<h2>Data slices</h2>
+<ul>
+<li><a href="../data/kev.json">kev.json</a> — full records for KEV-listed entries.</li>
+<li><a href="../data/wild.json">wild.json</a> — full records for in-the-wild entries.</li>
+<li><a href="../data/p0.json">p0.json</a> — KEV entries with collected code and no confirmed patch.</li>
+<li><a href="../data/kev-not-wild.json">kev-not-wild.json</a> — KEV-listed entries without an in-the-wild report.</li>
+<li><a href="../data/index.json">data/index.json</a> — index of all JSON feeds.</li>
+</ul>
+<h2>Example entries</h2>
+<ul>
+<li><a href="https://github.com/Coff0xc/cofflab/tree/main/entries/2024/030000/CVE-2024-36401">CVE-2024-36401</a> — GeoServer, KEV-listed, Full reproduction verdict.</li>
+<li><a href="https://github.com/Coff0xc/cofflab/tree/main/entries/2026/110000/CVE-2026-110631">CVE-2026-110631</a> — Komodo Periphery, in-the-wild report, mitigation guidance on the entry page.</li>
+</ul>
+<p>Definitions and inclusion criteria: <a href="https://github.com/Coff0xc/cofflab/blob/main/METHODOLOGY.md">METHODOLOGY.md</a>.
+Query metadata from an AI agent: <a href="https://github.com/Coff0xc/cofflab-mcp">read-only MCP server</a>.</p>
+</body>
+</html>
