@@ -56,10 +56,10 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 
 - [Web / CMS (712)](categories/web.zh-TW.md)
 - [AI / LLM (193)](categories/ai.zh-TW.md)
-- [網路與安全 (658)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (816)](categories/runtime.zh-TW.md)
+- [網路與安全 (665)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (819)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (229)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (231)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
@@ -979,7 +979,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2025-34291](entries/2025/030000/CVE-2025-34291) 🔥 📄 | Langflow | 4.0 9.4 (CNA (VulnCheck)；GHSA cvss_v4 同值); 3.1 8.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | Langflow 1.6.9 及以下版本（CNA affected 與 GHSA vulnerable_version_range 一致）；前提為受害者已登入且造訪攻擊者控制的惡意網頁，實例即使非公開對外、僅內網部署亦可經受害者瀏覽器利用（研究員文章原文） | 升級至 Langflow 1.7.0 或以上（GHSA first_patched_version=1.7.0；研究員文章發表時最新版仍為 1.6.9、1.7 尚未發布並稱預設設定下仍可利用，KEV notes 另引 v1.9.3 發行頁，該版為後續安全發行、非首個修復版，口徑並列） |
 | [CVE-2026-42208](entries/2026/040000/CVE-2026-42208) 🔥 📄 | BerriAI LiteLLM Proxy | 4.0 9.3 (GitHub_M CNA); 3.1 9.8 (GHSA；與 CNA 4.0 9.3 口徑不同，兩口徑並列) | litellm >= 1.81.16, < 1.83.7（CVE affected 與 GHSA vulnerable_version_range 一致） | 升級至 1.83.7 或以上（GHSA first_patched_version 1.83.7） |
 
-### 網路與安全 (658)
+### 網路與安全 (665)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1641,8 +1641,15 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156581](entries/2026/150000/CVE-2026-156581) 📄 | TOTOLINK A3700R | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.9 (VulDB CNA（CVE 記錄）); 4.0 8.6 (NVD（cna@vuldb.com，Secondary）) | TOTOLINK A3700R 韌體 9.1.2u.6322_20220609（CVE 記錄僅列此版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 | [CVE-2026-156583](entries/2026/150000/CVE-2026-156583) 📄 | TOTOLINK A3700R | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.1 (VulDB CNA（CVE 記錄）); 4.0 8.5 (NVD（cna@vuldb.com，Secondary）) | TOTOLINK A3700R 韌體 9.1.2u.6322_20220609（CVE 記錄僅列此版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 | [CVE-2026-156584](entries/2026/150000/CVE-2026-156584) 📄 | TOTOLINK A3700R | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.9 (VulDB CNA（CVE 記錄）); 4.0 8.6 (NVD（cna@vuldb.com，Secondary）) | TOTOLINK A3700R 韌體 9.1.2u.6322_20220609（CVE 記錄僅列此版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
+| [CVE-2023-21529](entries/2023/020000/CVE-2023-21529) 🔥 📄 | Exchange Server | 3.1 8.8 (CNA Microsoft（含 temporal 指標）); 3.1 8.8 (NVD Secondary (secure@microsoft.com)；NVD 無 Primary 評分；GHSA-hjxr-gv9h-rjxc) | Microsoft Exchange Server 2013 CU23（15.00.1497.047 之前）、2016 CU23（15.01.2507.021 之前）、2019 CU11（15.02.0986.041 之前）、2019 CU12（15.02.1118.025 之前）（CNA 原文） | Exchange Server 2013 CU23 15.00.1497.047、2016 CU23 15.01.2507.021、2019 CU11 15.02.0986.041、2019 CU12 15.02.1118.025 及更新（CNA lessThan 門檻） |
+| [CVE-2026-1340](entries/2026/000000/CVE-2026-1340) 🔥 📄 | Ivanti Endpoint Manager Mobile (EPMM) | 3.1 9.8 (Ivanti CNA 記錄（NVD Secondary 同分同向量）；GHSA-wv3p-w5rj-f5p6（severity critical）) | Ivanti Endpoint Manager Mobile（EPMM）：NVD CPE 為 12.7.0.0 及更早版；CNA affected 欄 defaultStatus=affected，僅列 12.x.1.x RPM 與 12.x.0.x RPM 為 unaffected（修復 RPM 形態），未逐版列受影響清單，兩口徑並列。廠商通告原文本次直拉僅回 CSS Error 空殼，受影響版本未能以通告原文逐字核對。 | CNA 所列修復形態為 12.x.1.x RPM 與 12.x.0.x RPM（unaffected）；KEV notes 另引兩個 support.mobileiron.com 修復 RPM 連結（ivanti-security-update-1761642-1.1.0S-5.noarch.rpm 與 1.1.0L-5.noarch.rpm，S／L 區別未核得）。廠商通告原文直拉空殼，確切修復版號與套用順序未核得，不編造。 |
+| [CVE-2026-35616](entries/2026/030000/CVE-2026-35616) 🔥 📄 | Fortinet FortiClient EMS | 3.1 9.8 (Fortinet 通告 CVSSv3 Score（NVD Secondary psirt@fortinet.com 同分同向量）；GHSA-gvcr-mc93-7p8p（severity critical）); 3.1 9.1 (Fortinet CNA 記錄 baseScore 9.1（含時間性指標；通告另列 CVSSv3 Temporal Score 9.1）) | FortiClientEMS 7.4.5 至 7.4.6；8.0 與 7.2 不受影響，FortiClient Cloud 與 FortiSASE 通告稱已由 Fortinet 修復、客戶無須處置。 | 通告 FG-IR-26-099（2026-04-04 發布）解法：7.4.5 與 7.4.6 先依通告所引 release notes（docs.fortinet.com 832484）安裝 hotfix，通告稱 hotfix 足以完全防止；或升級至 FortiClientEMS 7.4.7 或更新版（CNA solutions 另列即將推出的 8.0.0 或更新版）。 |
+| [CVE-2026-156586](entries/2026/150000/CVE-2026-156586) 📄 | TOTOLINK A3700R | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.9 (VulDB CNA（CVE 記錄）); 4.0 8.6 (NVD（cna@vuldb.com，Secondary）) | TOTOLINK A3700R 韌體 9.1.2u.6322_20220609（CVE 記錄僅列此版；報告寫 V9.1.2u.6322_20220609）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本，報告僅給緩解建議）。 |
+| [CVE-2026-156587](entries/2026/150000/CVE-2026-156587) 📄 | TRENDnet TV-IP121W | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TV-IP121W 韌體 1.1.1 Build 36（CVE 記錄僅列此版；報告載 H/W A1.xR）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本，報告載產品已 EOL）。 |
+| [CVE-2026-156588](entries/2026/150000/CVE-2026-156588) 📄 | TRENDnet TEW-751DR | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TEW-751DR 韌體 1.03B03（CVE 記錄僅列此版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
+| [CVE-2026-156589](entries/2026/150000/CVE-2026-156589) 📄 | TRENDnet TV-IP751WIC | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TV-IP751WIC 韌體 1.03.03（CVE 記錄僅列此版；報告載為最終版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 
-### 運行環境 / 框架 / 瀏覽器 (816)
+### 運行環境 / 框架 / 瀏覽器 (819)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2462,6 +2469,9 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [GHSA-8h6m-467c-5fwg](entries/ghsa/GHSA-8h6m-467c-5fwg) 🦠 📄 | @bebiks-npmweb-org/test-npm-xss-meta (= 1.0.0, = 1.0.2) | unknown | @bebiks-npmweb-org/test-npm-xss-meta = 1.0.0, = 1.0.2 | 無修復版 |
 | [GHSA-p83j-w48m-vh72](entries/ghsa/GHSA-p83j-w48m-vh72) 🦠 📄 | @bebiks-npmreg-org/test-mxss-1 (= 1.0.1) | unknown | @bebiks-npmreg-org/test-mxss-1 = 1.0.1 | 無修復版 |
 | [GHSA-r7p3-62ff-cjv8](entries/ghsa/GHSA-r7p3-62ff-cjv8) 🦠 📄 | dopplerlaziza (= 1.0.0) | unknown | dopplerlaziza = 1.0.0 | 無修復版 |
+| [CVE-2012-1854](entries/2012/000000/CVE-2012-1854) 🔥 📄 | Microsoft Visual Basic for Applications | 2.0 6.9 (NVD Primary（nvd@nist.gov）); 3.1 7.8 (CISA-ADP（CVE 記錄 ADP 欄；NVD Secondary 同分同向量）；GHSA-77fm-4w36-vpp3（severity medium；分數 7.8 與 medium 標籤並列）) | Microsoft Office 2003 SP3、Office 2007 SP2 與 SP3、Office 2010 Gold 與 SP1（32／64 位元）內的 VBE6.dll；Microsoft Visual Basic for Applications（VBA）；Summit Microsoft Visual Basic for Applications SDK，依 CNA 正文、NVD CPE 與 MS12-046 受影響軟體表。MS12-046 另載受支援 VBA SDK 6.5 與使用 VBA 的第三方應用。 | Microsoft Security Bulletin MS12-046（2012-07-10 發布、2012-11-13 更新至版本 2.0，KB2707960）修復更新：Office 2003 SP3 KB2687626、Office 2007 SP2／SP3 KB2596744、Office 2010 與 SP1 KB2598243 加 KB2553447；通告稱更新藉修正 VBA 載入外部程式庫方式移除漏洞。上述版本皆已逾支援生命週期，現行環境應改用受支援版本。 |
+| [CVE-2020-9715](entries/2020/000000/CVE-2020-9715) 🔥 📄 | Acrobat and Reader | 3.1 7.8 (NVD Primary；CISA-ADP / NVD Secondary；GHSA-wxg9-xx37-xj49); 3.1 7.8 (ZDI-20-991（原文向量未帶 CVSS:3.1 前綴）); 2.0 9.3 (NVD Primary CVSS v2（與 3.1 口徑衝突，並列）) | Adobe Acrobat and Reader 2020.009.20074 及更早、2020.001.30002、2017.011.30171 及更早、2015.006.30523 及更早（CNA Adobe 原文，Windows 與 macOS） | Acrobat／Reader DC Continuous 2020.012.20041、Classic 2020 2020.001.30005、Classic 2017 2017.011.30175、Reader Classic 2015 2015.006.30527（APSB20-48 更新版本表；廠商頁直拉 403，經搜尋索引之廠商表與 Tenable 插件 139581 交叉核得） |
+| [CVE-2026-3502](entries/2026/000000/CVE-2026-3502) 🔥 📄 | TrueConf Client | 3.1 7.8 (Check Point CNA 記錄（cve@checkpoint.com，NVD Secondary 同分同向量）；GHSA-33r5-g5m3-5m79（severity high）) | TrueConf Client 8.1.0 至 8.5.2（CNA affected 欄）；NVD CPE 為 Windows 版 TrueConf 低於 8.5.3.884。Check Point 報告稱受影響為連接內部部署 TrueConf Server 的 Windows 客戶端更新流程。 | TrueConf Windows 客戶端 8.5.3 起含修復（Check Point 報告稱廠商於 2026 年 3 月發布，NVD CPE 修復下限 8.5.3.884）；KEV notes 引 TrueConf 8.5 更新部落格與 Windows 下載頁。TrueConf 部落格本次直拉僅核得已發布 8.5.3 的註記，未見本漏洞安全通告原文，修復版未能以廠商通告逐字核對。 |
 
 ### 資料庫 (65)
 
@@ -2533,7 +2543,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-20253](entries/2026/020000/CVE-2026-20253) 🔥 📄 | Splunk Enterprise | 3.1 9.8 (CNA (Cisco, psirt@cisco.com)；GHSA、NVD Secondary 與廠商通告同值，NVD 無 Primary 評分) | Splunk Enterprise 10.2 版 < 10.2.4、10.0 版 < 10.0.7；9.4 及更早版本不受影響（廠商通告與 CNA 一致） | 升級至 Splunk Enterprise 10.2.4 或 10.0.7 或以上（依所在版本線） |
 | [CVE-2026-156777](entries/2026/150000/CVE-2026-156777) 📄 | db-pgsql | 4.0 8.6 (VulnCheck (disclosure@vulncheck.com)); 3.1 8.1 (VulnCheck (disclosure@vulncheck.com)) | >= 2.0.0, <= 2.0.1（倉庫級通告）；CNA 記錄寫 2.0.0 至 < 2.1.0 | 2.1.0 |
 
-### 作業系統 / 系統 / DevOps (229)
+### 作業系統 / 系統 / DevOps (231)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2766,6 +2776,8 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-32202](entries/2026/030000/CVE-2026-32202) 🔥 📄 | Microsoft Windows Shell | 3.1 4.3 (Microsoft CNA（向量另含 E:F/RL:O/RC:C 時間指標）；GHSA 同分) | Windows 10 1607 早於 10.0.14393.9339、1809 早於 10.0.17763.9020、21H2 早於 10.0.19044.7548、22H2 早於 10.0.19045.7548；Windows 11 23H2 早於 10.0.22631.7376、24H2 早於 10.0.26100.8875、25H2 早於 10.0.26200.8875、26H1 早於 10.0.28000.2525；Windows Server 2012 早於 6.2.9200.26226、2012 R2 早於 6.3.9600.23291、2016 早於 10.0.14393.9339、2019 早於 10.0.17763.9020、2022 早於 10.0.20348.5386、2025 早於 10.0.26100.33158（CNA lessThan 口徑，含 Server Core） | 安裝 2026-04-14 通告對應更新，使各版本達 affected 所列 lessThan 門檻或以上（CNA 以 lessThan 表述，無單一統一修復版號；KB 號未核得，以 MSRC 通告頁為準） |
 | [CVE-2026-33825](entries/2026/030000/CVE-2026-33825) 🔥 📄 | Microsoft Defender Antimalware Platform | 3.1 7.8 (CNA Microsoft / MSRC（含 temporal，temporalScore 7.0）); 3.1 7.8 (NVD Secondary (secure@microsoft.com) / GHSA；NVD 無 Primary 評分) | Microsoft Defender Antimalware Platform 4.0.0.0 起、4.18.26030.3011 之前（CNA）；MSRC FAQ 稱最後受影響版本 4.18.26020.6 | 4.18.26030.3011（MSRC 2026-Apr，CVE-2026-33825，首個已修復版本）；Defender 平臺經自動更新推送，MSRC 稱無需使用者動作 |
 | [CVE-2024-27199](entries/2024/020000/CVE-2024-27199) 🔥 📄 | TeamCity | 3.1 7.3 (CNA JetBrains；NVD Primary；NVD Secondary (cve@jetbrains.com)；GHSA-m7gg-q7qj-3r2r) | JetBrains TeamCity On-Premises 2023.11.4 之前（CNA 原文 lessThan 2023.11.4；廠商部落格稱影響至 2023.11.3） | 2023.11.4（廠商部落格原文 fixed in version 2023.11.4）；無法升級者可套用廠商 security patch plugin（適用至 2023.11.3） |
+| [CVE-2023-36424](entries/2023/030000/CVE-2023-36424) 🔥 📄 | Windows | 3.1 7.8 (CNA Microsoft（含 temporal 指標）); 3.1 7.8 (NVD Primary；NVD Secondary (secure@microsoft.com)；GHSA-5wf7-vwpm-xxwx) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008 SP2／2008 R2 SP1／2012／2012 R2／2016／2019／2022／2022 23H2（CNA 原文清單）；個別建置號門檻見 fixed | CNA lessThan 例：Windows 11 23H2 10.0.22631.2715、22H2 10.0.22621.2715、21H2 10.0.22000.2600、Windows 10 22H2 10.0.19045.3693、Server 2022 10.0.20348.2113、Server 2019 10.0.17763.5122；NVD CPE 衝突並列：Windows 10 21H2 作 10.0.19044.3693（CNA 作 19043 系）、Server 2022 作 10.0.20348.2091 |
+| [CVE-2025-60710](entries/2025/060000/CVE-2025-60710) 🔥 📄 | Windows | 3.1 7.8 (CNA Microsoft（含 temporal 指標）); 3.1 7.8 (NVD Secondary (secure@microsoft.com)；NVD 無 Primary 評分；GHSA-wmgf-g9pc-mvh3) | Windows 11 24H2（10.0.26100.0 起）、Windows 11 25H2（10.0.26200.0 起）、Windows Server 2025（含 Server Core，10.0.26100.0 起）（CNA 原文）；受影響上限口徑衝突見 fixed | CNA lessThan：24H2／Server 2025 為 10.0.26100.7462、25H2 為 10.0.26200.7462；NVD CPE versionEndExcluding 為 10.0.26100.7392／10.0.26200.7392，兩口徑衝突並列；廠商 2025-12-09 修訂稱已釋出 2025 年 12 月安全更新全面處理，建議安裝更新 |
 
 
 點進 CVE 目錄查看詳細內容與引用。

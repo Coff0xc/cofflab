@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-22T00:47:45Z",
+  "generated": "2026-12-22T01:49:04Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2673,
+  "entries": 2685,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 8.0,
-    "kev_disclosed_to_added_n": 338,
-    "kev_population": 338,
+    "kev_disclosed_to_added_median_days": 8.5,
+    "kev_disclosed_to_added_n": 346,
+    "kev_population": 346,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 295,
-    "wild_missing_dates": 130
+    "wild_population": 303,
+    "wild_missing_dates": 138
   },
   "items": [
     {
@@ -101609,6 +101609,477 @@
       ]
     },
     {
+      "id": "CVE-2023-21529",
+      "product": {
+        "en": "Exchange Server",
+        "zh-TW": "Exchange Server"
+      },
+      "score": "3.1 8.8 (CNA Microsoft（含 temporal 指標）); 3.1 8.8 (NVD Secondary (secure@microsoft.com)；NVD 無 Primary 評分；GHSA-hjxr-gv9h-rjxc)",
+      "affected": "Microsoft Exchange Server 2013 CU23（15.00.1497.047 之前）、2016 CU23（15.01.2507.021 之前）、2019 CU11（15.02.0986.041 之前）、2019 CU12（15.02.1118.025 之前）（CNA 原文）",
+      "fixed": "Exchange Server 2013 CU23 15.00.1497.047、2016 CU23 15.01.2507.021、2019 CU11 15.02.0986.041、2019 CU12 15.02.1118.025 及更新（CNA lessThan 門檻）",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 8.8,
+          "source": "CNA Microsoft（含 temporal 指標）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+          "version": "3.1"
+        },
+        {
+          "score": 8.8,
+          "source": "NVD Secondary (secure@microsoft.com)；NVD 無 Primary 評分；GHSA-hjxr-gv9h-rjxc",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2023/020000/CVE-2023-21529",
+      "mitigation": {
+        "patch": "升級 Exchange Server 至 2013 CU23 15.00.1497.047、2016 CU23 15.01.2507.021、2019 CU11 15.02.0986.041、2019 CU12 15.02.1118.025 或更新（CNA 門檻）。",
+        "workaround": "廠商通告未公布 workaround，無公開資料，不編造；非原文防禦面建議：限制 Exchange 對外暴露面並強化已授權帳號監控（攻擊須已授權，廠商 FAQ 原文）。",
+        "detection": "廠商未公布本條 IOC；Storm-1175 部落格通用跡象：新增使用者帳號、遠端管理工具、憑證竊取與安全工具竄改；非原文盤點建議：盤點 Exchange 建置號與伺服器帳號情境之異常程序。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2023-02-14",
+        "kev_added": "2026-04-13",
+        "kev_due": "2026-04-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21529",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-1340",
+      "product": {
+        "en": "Ivanti Endpoint Manager Mobile (EPMM)",
+        "zh-TW": "Ivanti Endpoint Manager Mobile (EPMM)"
+      },
+      "score": "3.1 9.8 (Ivanti CNA 記錄（NVD Secondary 同分同向量）；GHSA-wv3p-w5rj-f5p6（severity critical）)",
+      "affected": "Ivanti Endpoint Manager Mobile（EPMM）：NVD CPE 為 12.7.0.0 及更早版；CNA affected 欄 defaultStatus=affected，僅列 12.x.1.x RPM 與 12.x.0.x RPM 為 unaffected（修復 RPM 形態），未逐版列受影響清單，兩口徑並列。廠商通告原文本次直拉僅回 CSS Error 空殼，受影響版本未能以通告原文逐字核對。",
+      "fixed": "CNA 所列修復形態為 12.x.1.x RPM 與 12.x.0.x RPM（unaffected）；KEV notes 另引兩個 support.mobileiron.com 修復 RPM 連結（ivanti-security-update-1761642-1.1.0S-5.noarch.rpm 與 1.1.0L-5.noarch.rpm，S／L 區別未核得）。廠商通告原文直拉空殼，確切修復版號與套用順序未核得，不編造。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "Ivanti CNA 記錄（NVD Secondary 同分同向量）；GHSA-wv3p-w5rj-f5p6（severity critical）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/000000/CVE-2026-1340",
+      "mitigation": {
+        "patch": "依 Ivanti 通告套用對應分支修復 RPM（CNA 列 12.x.1.x RPM／12.x.0.x RPM 為 unaffected，KEV notes 引 1.1.0S-5 與 1.1.0L-5 兩個 RPM 連結）；通告原文直拉空殼，套用前須自 Ivanti 官方管道核對確切版號與順序。",
+        "workaround": "廠商 workaround 未核得（通告頁 CSS Error 空殼、CNA 未載）；KEV notes 要求檢查所有可自網際網路存取的受影響產品是否有遭入侵跡象。非廠商原文建議：修復前限制 EPMM 管理介面僅允許已知受信任來源存取、阻斷未受信任網路直連，效果未經廠商確認。",
+        "detection": "廠商 IOC 未核得（通告頁未能直拉核實、CNA 未載），無公開 IOC 資料不編造；KEV notes 僅要求檢查遭入侵跡象、未列特徵。非廠商原文盤點建議：清查 EPMM 版本是否在 12.7.0.0 及更早、檢視管理介面存取紀錄中異常來源。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-01-30",
+        "kev_added": "2026-04-08",
+        "kev_due": "2026-04-11",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ivanti-epmm-advisory",
+          "upstream": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Endpoint-Manager-Mobile-EPMM-CVE-2026-1281-CVE-2026-1340?language=en_US",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-35616",
+      "product": {
+        "en": "Fortinet FortiClient EMS",
+        "zh-TW": "Fortinet FortiClient EMS"
+      },
+      "score": "3.1 9.8 (Fortinet 通告 CVSSv3 Score（NVD Secondary psirt@fortinet.com 同分同向量）；GHSA-gvcr-mc93-7p8p（severity critical）); 3.1 9.1 (Fortinet CNA 記錄 baseScore 9.1（含時間性指標；通告另列 CVSSv3 Temporal Score 9.1）)",
+      "affected": "FortiClientEMS 7.4.5 至 7.4.6；8.0 與 7.2 不受影響，FortiClient Cloud 與 FortiSASE 通告稱已由 Fortinet 修復、客戶無須處置。",
+      "fixed": "通告 FG-IR-26-099（2026-04-04 發布）解法：7.4.5 與 7.4.6 先依通告所引 release notes（docs.fortinet.com 832484）安裝 hotfix，通告稱 hotfix 足以完全防止；或升級至 FortiClientEMS 7.4.7 或更新版（CNA solutions 另列即將推出的 8.0.0 或更新版）。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "Fortinet 通告 CVSSv3 Score（NVD Secondary psirt@fortinet.com 同分同向量）；GHSA-gvcr-mc93-7p8p（severity critical）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 9.1,
+          "source": "Fortinet CNA 記錄 baseScore 9.1（含時間性指標；通告另列 CVSSv3 Temporal Score 9.1）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/030000/CVE-2026-35616",
+      "mitigation": {
+        "patch": "依 FG-IR-26-099 對 FortiClientEMS 7.4.5／7.4.6 安裝通告所引 hotfix（docs.fortinet.com 832484），或升級至 7.4.7 或更新版；8.0 與 7.2 通告稱不受影響，FortiClient Cloud 與 FortiSASE 已由 Fortinet 修復。",
+        "workaround": "廠商 workaround 未載（通告僅列 hotfix 與升級解法）；KEV notes 要求檢查所有可自網際網路存取的受影響產品是否有遭入侵跡象。非廠商原文建議：修復前限制 FortiClient EMS 管理介面僅允許已知受信任來源存取、阻斷未受信任網路直連，效果未經廠商確認。",
+        "detection": "廠商 IOC 未公布（FG-IR-26-099 未載 IOC 或日誌特徵），無公開 IOC 資料不編造；非廠商原文盤點建議：清查 FortiClientEMS 是否為 7.4.5／7.4.6 且未裝 hotfix，並檢視管理介面 API 存取紀錄中異常來源。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-04-04",
+        "kev_added": "2026-04-06",
+        "kev_due": "2026-04-09",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "fortinet-fg-ir-26-099",
+          "upstream": "https://fortiguard.fortinet.com/psirt/FG-IR-26-099",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156586",
+      "product": {
+        "en": "TOTOLINK A3700R",
+        "zh-TW": "TOTOLINK A3700R"
+      },
+      "score": "4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.9 (VulDB CNA（CVE 記錄）); 4.0 8.6 (NVD（cna@vuldb.com，Secondary）)",
+      "affected": "TOTOLINK A3700R 韌體 9.1.2u.6322_20220609（CVE 記錄僅列此版；報告寫 V9.1.2u.6322_20220609）。",
+      "fixed": "無修復版（CVE 記錄與報告皆未載修復韌體版本，報告僅給緩解建議）。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 9.4,
+          "source": "VulDB CNA（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "version": "4.0"
+        },
+        {
+          "score": 9.9,
+          "source": "VulDB CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+          "version": "3.1"
+        },
+        {
+          "score": 8.6,
+          "source": "NVD（cna@vuldb.com，Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-121",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-156586",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "totolink-report",
+          "upstream": "https://hackmd.io/3GCsP6nHSgq6LoB66epw8w",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156587",
+      "product": {
+        "en": "TRENDnet TV-IP121W",
+        "zh-TW": "TRENDnet TV-IP121W"
+      },
+      "score": "4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）)",
+      "affected": "TRENDnet TV-IP121W 韌體 1.1.1 Build 36（CVE 記錄僅列此版；報告載 H/W A1.xR）。",
+      "fixed": "無修復版（CVE 記錄與報告皆未載修復韌體版本，報告載產品已 EOL）。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "VulDB CNA（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "version": "4.0"
+        },
+        {
+          "score": 10.0,
+          "source": "VulDB CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:C",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "NVD（cna@vuldb.com，Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-798",
+        "CWE-259"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-156587",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "zimo-666-report",
+          "upstream": "https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip121w/01-hardcoded-maker-account",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156588",
+      "product": {
+        "en": "TRENDnet TEW-751DR",
+        "zh-TW": "TRENDnet TEW-751DR"
+      },
+      "score": "4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）)",
+      "affected": "TRENDnet TEW-751DR 韌體 1.03B03（CVE 記錄僅列此版）。",
+      "fixed": "無修復版（CVE 記錄與報告皆未載修復韌體版本）。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "VulDB CNA（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "version": "4.0"
+        },
+        {
+          "score": 10.0,
+          "source": "VulDB CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "NVD（cna@vuldb.com，Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-156588",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "zimo-666-report",
+          "upstream": "https://github.com/Zimo-666/cves/tree/main/trendnet-tew-751dr/01-upnp-gena-cgi-command-injection",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-156589",
+      "product": {
+        "en": "TRENDnet TV-IP751WIC",
+        "zh-TW": "TRENDnet TV-IP751WIC"
+      },
+      "score": "4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）)",
+      "affected": "TRENDnet TV-IP751WIC 韌體 1.03.03（CVE 記錄僅列此版；報告載為最終版）。",
+      "fixed": "無修復版（CVE 記錄與報告皆未載修復韌體版本）。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 10.0,
+          "source": "VulDB CNA（CVE 記錄）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "version": "4.0"
+        },
+        {
+          "score": 10.0,
+          "source": "VulDB CNA（CVE 記錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:P/RL:X/RC:R",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "NVD（cna@vuldb.com，Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-121",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-156589",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "zimo-666-report",
+          "upstream": "https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip751wic/01-landap-auth-base64-stack-overflow",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -147503,6 +147974,207 @@
       ]
     },
     {
+      "id": "CVE-2012-1854",
+      "product": {
+        "en": "Microsoft Visual Basic for Applications",
+        "zh-TW": "Microsoft Visual Basic for Applications"
+      },
+      "score": "2.0 6.9 (NVD Primary（nvd@nist.gov）); 3.1 7.8 (CISA-ADP（CVE 記錄 ADP 欄；NVD Secondary 同分同向量）；GHSA-77fm-4w36-vpp3（severity medium；分數 7.8 與 medium 標籤並列）)",
+      "affected": "Microsoft Office 2003 SP3、Office 2007 SP2 與 SP3、Office 2010 Gold 與 SP1（32／64 位元）內的 VBE6.dll；Microsoft Visual Basic for Applications（VBA）；Summit Microsoft Visual Basic for Applications SDK，依 CNA 正文、NVD CPE 與 MS12-046 受影響軟體表。MS12-046 另載受支援 VBA SDK 6.5 與使用 VBA 的第三方應用。",
+      "fixed": "Microsoft Security Bulletin MS12-046（2012-07-10 發布、2012-11-13 更新至版本 2.0，KB2707960）修復更新：Office 2003 SP3 KB2687626、Office 2007 SP2／SP3 KB2596744、Office 2010 與 SP1 KB2598243 加 KB2553447；通告稱更新藉修正 VBA 載入外部程式庫方式移除漏洞。上述版本皆已逾支援生命週期，現行環境應改用受支援版本。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 6.9,
+          "source": "NVD Primary（nvd@nist.gov）",
+          "vector": "AV:L/AC:M/Au:N/C:C/I:C/A:C",
+          "version": "2.0"
+        },
+        {
+          "score": 7.8,
+          "source": "CISA-ADP（CVE 記錄 ADP 欄；NVD Secondary 同分同向量）；GHSA-77fm-4w36-vpp3（severity medium；分數 7.8 與 medium 標籤並列）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-426"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2012/000000/CVE-2012-1854",
+      "mitigation": {
+        "patch": "套用 MS12-046 對應 KB 更新（KB2687626／KB2596744／KB2598243 加 KB2553447，依版本對照通告表格）；上述版本皆已逾支援生命週期，實務上應移除舊版 Office／VBA SDK 並改用受支援版本。",
+        "workaround": "廠商 workaround（MS12-046 原文）：以 KB2264107 工具停用自 WebDAV 與遠端網路共用載入程式庫（可逐應用或全域設定，Fix it 部署 SMB／WebDAV 封鎖登錄機碼，須先裝該工具）。通告緩解因素另載：電子郵件無法自動利用，須使用者儲存並開啟附件；以較少權限帳戶執行可降低影響。",
+        "detection": "廠商 IOC 未公布（MS12-046 未載 IOC 或日誌特徵），無公開 IOC 資料不編造；非廠商原文盤點建議：清查是否仍安裝受影響舊版 Office／VBA SDK，並留意文件目錄中來路不明的 DLL。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2026-04-13",
+        "kev_due": "2026-04-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms12-046",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-046",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2020-9715",
+      "product": {
+        "en": "Acrobat and Reader",
+        "zh-TW": "Acrobat and Reader"
+      },
+      "score": "3.1 7.8 (NVD Primary；CISA-ADP / NVD Secondary；GHSA-wxg9-xx37-xj49); 3.1 7.8 (ZDI-20-991（原文向量未帶 CVSS:3.1 前綴）); 2.0 9.3 (NVD Primary CVSS v2（與 3.1 口徑衝突，並列）)",
+      "affected": "Adobe Acrobat and Reader 2020.009.20074 及更早、2020.001.30002、2017.011.30171 及更早、2015.006.30523 及更早（CNA Adobe 原文，Windows 與 macOS）",
+      "fixed": "Acrobat／Reader DC Continuous 2020.012.20041、Classic 2020 2020.001.30005、Classic 2017 2017.011.30175、Reader Classic 2015 2015.006.30527（APSB20-48 更新版本表；廠商頁直拉 403，經搜尋索引之廠商表與 Tenable 插件 139581 交叉核得）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 7.8,
+          "source": "NVD Primary；CISA-ADP / NVD Secondary；GHSA-wxg9-xx37-xj49",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 7.8,
+          "source": "ZDI-20-991（原文向量未帶 CVSS:3.1 前綴）",
+          "vector": "AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "NVD Primary CVSS v2（與 3.1 口徑衝突，並列）",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "version": "2.0"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2020/000000/CVE-2020-9715",
+      "mitigation": {
+        "patch": "更新 Acrobat／Reader 至 DC Continuous 2020.012.20041、Classic 2020 2020.001.30005、Classic 2017 2017.011.30175、Reader Classic 2015 2015.006.30527 或更新（APSB20-48 原文建議更新至最新版，Help > Check for Updates）。",
+        "workaround": "廠商未公布 workaround，無公開資料，不編造；非原文防禦面建議：勿開啟不可信 PDF、停用 Acrobat JavaScript 直至更新完成。",
+        "detection": "廠商未公布 IOC；非原文盤點建議：盤點 Acrobat／Reader 版本是否在受影響清單內，並查開啟 PDF 後 Acrobat 程序異常子程序或當機紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2026-04-13",
+        "kev_due": "2026-04-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "adobe-advisory",
+          "upstream": "https://helpx.adobe.com/security/products/acrobat/apsb20-48.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-3502",
+      "product": {
+        "en": "TrueConf Client",
+        "zh-TW": "TrueConf Client"
+      },
+      "score": "3.1 7.8 (Check Point CNA 記錄（cve@checkpoint.com，NVD Secondary 同分同向量）；GHSA-33r5-g5m3-5m79（severity high）)",
+      "affected": "TrueConf Client 8.1.0 至 8.5.2（CNA affected 欄）；NVD CPE 為 Windows 版 TrueConf 低於 8.5.3.884。Check Point 報告稱受影響為連接內部部署 TrueConf Server 的 Windows 客戶端更新流程。",
+      "fixed": "TrueConf Windows 客戶端 8.5.3 起含修復（Check Point 報告稱廠商於 2026 年 3 月發布，NVD CPE 修復下限 8.5.3.884）；KEV notes 引 TrueConf 8.5 更新部落格與 Windows 下載頁。TrueConf 部落格本次直拉僅核得已發布 8.5.3 的註記，未見本漏洞安全通告原文，修復版未能以廠商通告逐字核對。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 7.8,
+          "source": "Check Point CNA 記錄（cve@checkpoint.com，NVD Secondary 同分同向量）；GHSA-33r5-g5m3-5m79（severity high）",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:H/UI:R/S:C/C:H/I:H/A:L",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-494"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/000000/CVE-2026-3502",
+      "mitigation": {
+        "patch": "將 TrueConf Windows 客戶端升級至 8.5.3（NVD CPE 下限 8.5.3.884）或更新版，並自 TrueConf 官方下載頁取得安裝檔、核對來源後再安裝。",
+        "workaround": "廠商 workaround 未核得（部落格無本漏洞通告段落、CNA 未載）；非廠商原文建議：修復前不要接受來自不受信任或疑似遭入侵內部部署伺服器的客戶端更新提示、暫停自動更新並改以官方管道手動更新，同時清查內部部署 TrueConf Server 是否遭入侵，效果未經廠商確認。",
+        "detection": "Check Point 報告 IOC（研究員原文，非廠商）：惡意更新檔 trueconf_windows_update.exe（MD5 22e32bcf113326e366ac480b077067cf）、載入器 iscsiexe.dll（9b435ad985b733b64a6d5f39080f4ae0）、Havoc 植入 7z-x64.dll（248a4d7d4c48478dcbeade8f7dba80b3）、Havoc C2 43.134.90[.]60、43.134.52[.]221、47.237.15[.]197；獵捕建議含檢查 trueconf_windows_update.exe 是否未簽章、程序鏈 trueconf.exe 至 trueconf_windows_update.exe 至 .tmp 至任意執行檔、C:\\ProgramData\\PowerISO\\poweriso.exe 與 HKCU Run 機碼 UpdateCheck 指向該檔。廠商 IOC 未核得。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-03-30",
+        "kev_added": "2026-04-02",
+        "kev_due": "2026-04-16",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "trueconf-8-5-update",
+          "upstream": "https://trueconf.com/blog/update/trueconf-8-5",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -166363,6 +167035,141 @@
         {
           "id": "jetbrains-advisory",
           "upstream": "https://blog.jetbrains.com/teamcity/2024/03/additional-critical-security-issues-affecting-teamcity-on-premises-cve-2024-27198-and-cve-2024-27199-update-to-2023-11-4-now/",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2023-36424",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (CNA Microsoft（含 temporal 指標）); 3.1 7.8 (NVD Primary；NVD Secondary (secure@microsoft.com)；GHSA-5wf7-vwpm-xxwx)",
+      "affected": "Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008 SP2／2008 R2 SP1／2012／2012 R2／2016／2019／2022／2022 23H2（CNA 原文清單）；個別建置號門檻見 fixed",
+      "fixed": "CNA lessThan 例：Windows 11 23H2 10.0.22631.2715、22H2 10.0.22621.2715、21H2 10.0.22000.2600、Windows 10 22H2 10.0.19045.3693、Server 2022 10.0.20348.2113、Server 2019 10.0.17763.5122；NVD CPE 衝突並列：Windows 10 21H2 作 10.0.19044.3693（CNA 作 19043 系）、Server 2022 作 10.0.20348.2091",
+      "category": "os",
+      "cvss": [
+        {
+          "score": 7.8,
+          "source": "CNA Microsoft（含 temporal 指標）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+          "version": "3.1"
+        },
+        {
+          "score": 7.8,
+          "source": "NVD Primary；NVD Secondary (secure@microsoft.com)；GHSA-5wf7-vwpm-xxwx",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-125"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2023/030000/CVE-2023-36424",
+      "mitigation": {
+        "patch": "安裝 Microsoft 2023 年 11 月安全更新，使各版本建置號達 CNA lessThan 門檻或更新（門檻見 fixed；NVD CPE 兩處衝突並列，勿僅依較低門檻）。",
+        "workaround": "廠商未公布 workaround（MSRC articles 僅 FAQ），無公開資料，不編造；非原文防禦面建議：限制低權限本機帳號登入未修補主機。",
+        "detection": "廠商未公布 IOC；非原文盤點建議：盤點 Windows 建置號低於修復門檻之主機與 clfs.sys 相關異常及完整性等級提升紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2023-11-14",
+        "kev_added": "2026-04-13",
+        "kev_due": "2026-04-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36424",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-60710",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (CNA Microsoft（含 temporal 指標）); 3.1 7.8 (NVD Secondary (secure@microsoft.com)；NVD 無 Primary 評分；GHSA-wmgf-g9pc-mvh3)",
+      "affected": "Windows 11 24H2（10.0.26100.0 起）、Windows 11 25H2（10.0.26200.0 起）、Windows Server 2025（含 Server Core，10.0.26100.0 起）（CNA 原文）；受影響上限口徑衝突見 fixed",
+      "fixed": "CNA lessThan：24H2／Server 2025 為 10.0.26100.7462、25H2 為 10.0.26200.7462；NVD CPE versionEndExcluding 為 10.0.26100.7392／10.0.26200.7392，兩口徑衝突並列；廠商 2025-12-09 修訂稱已釋出 2025 年 12 月安全更新全面處理，建議安裝更新",
+      "category": "os",
+      "cvss": [
+        {
+          "score": 7.8,
+          "source": "CNA Microsoft（含 temporal 指標）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+          "version": "3.1"
+        },
+        {
+          "score": 7.8,
+          "source": "NVD Secondary (secure@microsoft.com)；NVD 無 Primary 評分；GHSA-wmgf-g9pc-mvh3",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/060000/CVE-2025-60710",
+      "mitigation": {
+        "patch": "安裝 Microsoft 2025 年 12 月安全更新（廠商 2025-12-09 修訂原文，適用 Windows 11 24H2／25H2 與 Windows Server 2025 全部支援版本）；自動更新者無需額外動作。",
+        "workaround": "廠商原文：Windows Server 2025 Desktop Experience 且無法立即更新者，於 Task Scheduler 停用 \\Microsoft\\Windows\\WindowsAI\\Recall\\PolicyConfiguration 工作，安裝修復後再重新啟用，且勿於安裝更新前撤銷 workaround。",
+        "detection": "廠商未公布 IOC；非原文盤點建議：盤點 Windows 建置號是否低於 CNA／NVD 兩口徑修復門檻，並查 PolicyConfiguration 工作執行期間的連結建立與 SYSTEM 權限程序異常。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-11-11",
+        "kev_added": "2026-04-13",
+        "kev_due": "2026-04-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-60710",
           "license": "unknown"
         }
       ]

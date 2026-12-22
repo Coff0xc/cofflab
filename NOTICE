@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2673 entries, 2764 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2685 entries, 2776 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -30,6 +30,9 @@ CVE-2010-0806
 CVE-2010-3962
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2012-1854
+  sources/microsoft-ms12-046    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-046
 CVE-2012-20007
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -123,6 +126,9 @@ CVE-2020-6819
 CVE-2020-6820
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2020-9715
+  sources/adobe-advisory        license unknown
+                                https://helpx.adobe.com/security/products/acrobat/apsb20-48.html
 CVE-2021-21975
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-px27-325w-m34c
@@ -174,6 +180,9 @@ CVE-2022-32793
 CVE-2022-41082
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2023-21529
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21529
 CVE-2023-22894
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-22894
@@ -186,6 +195,9 @@ CVE-2023-25915
 CVE-2023-27351
   sources/papercut-advisory     license unknown
                                 https://www.papercut.com/kb/Main/PO-1216-and-PO-1219
+CVE-2023-36424
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36424
 CVE-2023-4346
   sources/cisa-ics-advisory     license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-23-236-01
@@ -375,6 +387,9 @@ CVE-2025-55182
 CVE-2025-60207
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2025-60710
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-60710
 CVE-2025-61624
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2025-61624
@@ -2323,6 +2338,9 @@ CVE-2026-133994
 CVE-2026-133995
   sources/zdi-advisory          license unknown
                                 https://www.zerodayinitiative.com/advisories/ZDI-26-1121/
+CVE-2026-1340
+  sources/ivanti-epmm-advisory  license unknown
+                                https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Endpoint-Manager-Mobile-EPMM-CVE-2026-1281-CVE-2026-1340?language=en_US
 CVE-2026-134019
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3r7g-mq96-7hhc
@@ -4160,6 +4178,18 @@ CVE-2026-156583
 CVE-2026-156584
   sources/totolink-report       license unknown
                                 https://hackmd.io/gHDvo4JITzubiwHsBoi5Ng
+CVE-2026-156586
+  sources/totolink-report       license unknown
+                                https://hackmd.io/3GCsP6nHSgq6LoB66epw8w
+CVE-2026-156587
+  sources/zimo-666-report       license unknown
+                                https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip121w/01-hardcoded-maker-account
+CVE-2026-156588
+  sources/zimo-666-report       license unknown
+                                https://github.com/Zimo-666/cves/tree/main/trendnet-tew-751dr/01-upnp-gena-cgi-command-injection
+CVE-2026-156589
+  sources/zimo-666-report       license unknown
+                                https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip751wic/01-landap-auth-base64-stack-overflow
 CVE-2026-156669
   sources/ghsa-wc83-j7p2-6rv9   license unknown
                                 https://github.com/elysiajs/elysia/security/advisories/GHSA-wc83-j7p2-6rv9
@@ -4633,11 +4663,17 @@ CVE-2026-34910
 CVE-2026-34926
   sources/trendmicro-advisory   license unknown
                                 https://success.trendmicro.com/en-US/solution/KA-0023430
+CVE-2026-3502
+  sources/trueconf-8-5-update   license unknown
+                                https://trueconf.com/blog/update/trueconf-8-5
 CVE-2026-35273
   sources/mandiant-gtig-peopletools  license unknown
                                 https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-renewed-mass-exploitation-campaign-targeting-oracle-peoplesoft
   sources/oracle-security-alert  license unknown
                                 https://www.oracle.com/security-alerts/alert-cve-2026-35273.html
+CVE-2026-35616
+  sources/fortinet-fg-ir-26-099  license unknown
+                                https://fortiguard.fortinet.com/psirt/FG-IR-26-099
 CVE-2026-3823
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-xwwx-hh9w-5r7f

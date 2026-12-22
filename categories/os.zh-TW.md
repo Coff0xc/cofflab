@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（229）
+# 作業系統 / 系統 / DevOps（231）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (229)
+### 作業系統 / 系統 / DevOps (231)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -235,3 +235,5 @@
 | [CVE-2026-32202](../entries/2026/030000/CVE-2026-32202) 🔥 📄 | Microsoft Windows Shell | 3.1 4.3 (Microsoft CNA（向量另含 E:F/RL:O/RC:C 時間指標）；GHSA 同分) | Windows 10 1607 早於 10.0.14393.9339、1809 早於 10.0.17763.9020、21H2 早於 10.0.19044.7548、22H2 早於 10.0.19045.7548；Windows 11 23H2 早於 10.0.22631.7376、24H2 早於 10.0.26100.8875、25H2 早於 10.0.26200.8875、26H1 早於 10.0.28000.2525；Windows Server 2012 早於 6.2.9200.26226、2012 R2 早於 6.3.9600.23291、2016 早於 10.0.14393.9339、2019 早於 10.0.17763.9020、2022 早於 10.0.20348.5386、2025 早於 10.0.26100.33158（CNA lessThan 口徑，含 Server Core） | 安裝 2026-04-14 通告對應更新，使各版本達 affected 所列 lessThan 門檻或以上（CNA 以 lessThan 表述，無單一統一修復版號；KB 號未核得，以 MSRC 通告頁為準） |
 | [CVE-2026-33825](../entries/2026/030000/CVE-2026-33825) 🔥 📄 | Microsoft Defender Antimalware Platform | 3.1 7.8 (CNA Microsoft / MSRC（含 temporal，temporalScore 7.0）); 3.1 7.8 (NVD Secondary (secure@microsoft.com) / GHSA；NVD 無 Primary 評分) | Microsoft Defender Antimalware Platform 4.0.0.0 起、4.18.26030.3011 之前（CNA）；MSRC FAQ 稱最後受影響版本 4.18.26020.6 | 4.18.26030.3011（MSRC 2026-Apr，CVE-2026-33825，首個已修復版本）；Defender 平臺經自動更新推送，MSRC 稱無需使用者動作 |
 | [CVE-2024-27199](../entries/2024/020000/CVE-2024-27199) 🔥 📄 | TeamCity | 3.1 7.3 (CNA JetBrains；NVD Primary；NVD Secondary (cve@jetbrains.com)；GHSA-m7gg-q7qj-3r2r) | JetBrains TeamCity On-Premises 2023.11.4 之前（CNA 原文 lessThan 2023.11.4；廠商部落格稱影響至 2023.11.3） | 2023.11.4（廠商部落格原文 fixed in version 2023.11.4）；無法升級者可套用廠商 security patch plugin（適用至 2023.11.3） |
+| [CVE-2023-36424](../entries/2023/030000/CVE-2023-36424) 🔥 📄 | Windows | 3.1 7.8 (CNA Microsoft（含 temporal 指標）); 3.1 7.8 (NVD Primary；NVD Secondary (secure@microsoft.com)；GHSA-5wf7-vwpm-xxwx) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008 SP2／2008 R2 SP1／2012／2012 R2／2016／2019／2022／2022 23H2（CNA 原文清單）；個別建置號門檻見 fixed | CNA lessThan 例：Windows 11 23H2 10.0.22631.2715、22H2 10.0.22621.2715、21H2 10.0.22000.2600、Windows 10 22H2 10.0.19045.3693、Server 2022 10.0.20348.2113、Server 2019 10.0.17763.5122；NVD CPE 衝突並列：Windows 10 21H2 作 10.0.19044.3693（CNA 作 19043 系）、Server 2022 作 10.0.20348.2091 |
+| [CVE-2025-60710](../entries/2025/060000/CVE-2025-60710) 🔥 📄 | Windows | 3.1 7.8 (CNA Microsoft（含 temporal 指標）); 3.1 7.8 (NVD Secondary (secure@microsoft.com)；NVD 無 Primary 評分；GHSA-wmgf-g9pc-mvh3) | Windows 11 24H2（10.0.26100.0 起）、Windows 11 25H2（10.0.26200.0 起）、Windows Server 2025（含 Server Core，10.0.26100.0 起）（CNA 原文）；受影響上限口徑衝突見 fixed | CNA lessThan：24H2／Server 2025 為 10.0.26100.7462、25H2 為 10.0.26200.7462；NVD CPE versionEndExcluding 為 10.0.26100.7392／10.0.26200.7392，兩口徑衝突並列；廠商 2025-12-09 修訂稱已釋出 2025 年 12 月安全更新全面處理，建議安裝更新 |

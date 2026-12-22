@@ -1,8 +1,8 @@
-# 網路與安全（658）
+# 網路與安全（665）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (658)
+### 網路與安全 (665)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -664,3 +664,10 @@
 | [CVE-2026-156581](../entries/2026/150000/CVE-2026-156581) 📄 | TOTOLINK A3700R | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.9 (VulDB CNA（CVE 記錄）); 4.0 8.6 (NVD（cna@vuldb.com，Secondary）) | TOTOLINK A3700R 韌體 9.1.2u.6322_20220609（CVE 記錄僅列此版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 | [CVE-2026-156583](../entries/2026/150000/CVE-2026-156583) 📄 | TOTOLINK A3700R | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.1 (VulDB CNA（CVE 記錄）); 4.0 8.5 (NVD（cna@vuldb.com，Secondary）) | TOTOLINK A3700R 韌體 9.1.2u.6322_20220609（CVE 記錄僅列此版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 | [CVE-2026-156584](../entries/2026/150000/CVE-2026-156584) 📄 | TOTOLINK A3700R | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.9 (VulDB CNA（CVE 記錄）); 4.0 8.6 (NVD（cna@vuldb.com，Secondary）) | TOTOLINK A3700R 韌體 9.1.2u.6322_20220609（CVE 記錄僅列此版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
+| [CVE-2023-21529](../entries/2023/020000/CVE-2023-21529) 🔥 📄 | Exchange Server | 3.1 8.8 (CNA Microsoft（含 temporal 指標）); 3.1 8.8 (NVD Secondary (secure@microsoft.com)；NVD 無 Primary 評分；GHSA-hjxr-gv9h-rjxc) | Microsoft Exchange Server 2013 CU23（15.00.1497.047 之前）、2016 CU23（15.01.2507.021 之前）、2019 CU11（15.02.0986.041 之前）、2019 CU12（15.02.1118.025 之前）（CNA 原文） | Exchange Server 2013 CU23 15.00.1497.047、2016 CU23 15.01.2507.021、2019 CU11 15.02.0986.041、2019 CU12 15.02.1118.025 及更新（CNA lessThan 門檻） |
+| [CVE-2026-1340](../entries/2026/000000/CVE-2026-1340) 🔥 📄 | Ivanti Endpoint Manager Mobile (EPMM) | 3.1 9.8 (Ivanti CNA 記錄（NVD Secondary 同分同向量）；GHSA-wv3p-w5rj-f5p6（severity critical）) | Ivanti Endpoint Manager Mobile（EPMM）：NVD CPE 為 12.7.0.0 及更早版；CNA affected 欄 defaultStatus=affected，僅列 12.x.1.x RPM 與 12.x.0.x RPM 為 unaffected（修復 RPM 形態），未逐版列受影響清單，兩口徑並列。廠商通告原文本次直拉僅回 CSS Error 空殼，受影響版本未能以通告原文逐字核對。 | CNA 所列修復形態為 12.x.1.x RPM 與 12.x.0.x RPM（unaffected）；KEV notes 另引兩個 support.mobileiron.com 修復 RPM 連結（ivanti-security-update-1761642-1.1.0S-5.noarch.rpm 與 1.1.0L-5.noarch.rpm，S／L 區別未核得）。廠商通告原文直拉空殼，確切修復版號與套用順序未核得，不編造。 |
+| [CVE-2026-35616](../entries/2026/030000/CVE-2026-35616) 🔥 📄 | Fortinet FortiClient EMS | 3.1 9.8 (Fortinet 通告 CVSSv3 Score（NVD Secondary psirt@fortinet.com 同分同向量）；GHSA-gvcr-mc93-7p8p（severity critical）); 3.1 9.1 (Fortinet CNA 記錄 baseScore 9.1（含時間性指標；通告另列 CVSSv3 Temporal Score 9.1）) | FortiClientEMS 7.4.5 至 7.4.6；8.0 與 7.2 不受影響，FortiClient Cloud 與 FortiSASE 通告稱已由 Fortinet 修復、客戶無須處置。 | 通告 FG-IR-26-099（2026-04-04 發布）解法：7.4.5 與 7.4.6 先依通告所引 release notes（docs.fortinet.com 832484）安裝 hotfix，通告稱 hotfix 足以完全防止；或升級至 FortiClientEMS 7.4.7 或更新版（CNA solutions 另列即將推出的 8.0.0 或更新版）。 |
+| [CVE-2026-156586](../entries/2026/150000/CVE-2026-156586) 📄 | TOTOLINK A3700R | 4.0 9.4 (VulDB CNA（CVE 記錄）); 3.1 9.9 (VulDB CNA（CVE 記錄）); 4.0 8.6 (NVD（cna@vuldb.com，Secondary）) | TOTOLINK A3700R 韌體 9.1.2u.6322_20220609（CVE 記錄僅列此版；報告寫 V9.1.2u.6322_20220609）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本，報告僅給緩解建議）。 |
+| [CVE-2026-156587](../entries/2026/150000/CVE-2026-156587) 📄 | TRENDnet TV-IP121W | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TV-IP121W 韌體 1.1.1 Build 36（CVE 記錄僅列此版；報告載 H/W A1.xR）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本，報告載產品已 EOL）。 |
+| [CVE-2026-156588](../entries/2026/150000/CVE-2026-156588) 📄 | TRENDnet TEW-751DR | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TEW-751DR 韌體 1.03B03（CVE 記錄僅列此版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
+| [CVE-2026-156589](../entries/2026/150000/CVE-2026-156589) 📄 | TRENDnet TV-IP751WIC | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TV-IP751WIC 韌體 1.03.03（CVE 記錄僅列此版；報告載為最終版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
