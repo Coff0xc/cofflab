@@ -1,0 +1,16 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-mgp8-5cpg-vwcq
+commit: n/a
+content_sha256: 934ea76b0deb9e74e74b3dcbe17377059d77d74e6926947ffdf5763a59ef0657
+collected: '2026-12-22'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：通告／CVE 記錄快照（LF）載明影響版本與修復版，公開 PoC／報告已靜態核實（見 meta.yaml notes）；已掃描常見密鑰格式，無命中；PoC
+    程式碼未收，未執行任何程式碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; PoC code not included'
+dropped: []
+maturity: exploit-unverified
