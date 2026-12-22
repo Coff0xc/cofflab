@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/assets/cover.jpg" width="100%" alt="cofflab · Vulnerability intelligence">
+</p>
+
 # cofflab — Vulnerability Intelligence for Patch Prioritization
 
 Look up a CVE or product to check whether it is listed in CISA KEV,
