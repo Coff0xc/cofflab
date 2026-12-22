@@ -1,8 +1,8 @@
-# 網路與安全（665）
+# 網路與安全（669）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (665)
+### 網路與安全 (669)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -671,3 +671,7 @@
 | [CVE-2026-156587](../entries/2026/150000/CVE-2026-156587) 📄 | TRENDnet TV-IP121W | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TV-IP121W 韌體 1.1.1 Build 36（CVE 記錄僅列此版；報告載 H/W A1.xR）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本，報告載產品已 EOL）。 |
 | [CVE-2026-156588](../entries/2026/150000/CVE-2026-156588) 📄 | TRENDnet TEW-751DR | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TEW-751DR 韌體 1.03B03（CVE 記錄僅列此版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 | [CVE-2026-156589](../entries/2026/150000/CVE-2026-156589) 📄 | TRENDnet TV-IP751WIC | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TV-IP751WIC 韌體 1.03.03（CVE 記錄僅列此版；報告載為最終版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
+| [CVE-2025-53521](../entries/2025/050000/CVE-2025-53521) 🔥 📄 | F5 BIG-IP Access Policy Manager | 3.1 9.8 (F5 CNA（NVD Secondary，2026-03 重新分類為 RCE 後口徑）); 4.0 9.3 (F5 CNA（NVD Secondary）); 3.1 7.5 (GHSA-j3cp-7wh4-9f6c（仍為舊 DoS 口徑，未跟上重新分類，與 F5 新口徑衝突並列）) | BIG-IP APM 17.5.0–17.5.1、17.1.0–17.1.2、16.1.0–16.1.6、15.1.0–15.1.10，虛擬伺服器設定 APM 存取原則時可利用（NVD CNA affected 與 CPE 一致；F5 通告表格經搜尋索引轉述一致，廠商頁直拉僅 JS 載入殼、內文未取得）；已達技術支援終止的版本未評估。 | 17.5.1.3、17.1.3、16.1.6.1 或 15.1.10.8 以後（依分支）；F5 稱原修復版經確認可阻擋重新分類後的 RCE。 |
+| [CVE-2026-3055](../entries/2026/000000/CVE-2026-3055) 🔥 📄 | Citrix NetScaler ADC / Gateway | 4.0 9.3 (Citrix CNA（NVD Secondary）); 3.1 9.8 (NVD Primary；GHSA-wv7p-q4p2-p6pf 同分同向量) | Citrix NetScaler ADC／Gateway（含 ADC FIPS 與 NDcPP）設定為 SAML 身分提供者時可利用；版本界線衝突並列：廠商通告口徑（經二手轉述，廠商頁直拉僅 JS 載入殼、內文未取得）14.1 早於 14.1-60.58、13.1 早於 13.1-62.23、13.1-FIPS／NDcPP 早於 13.1-37.262；CNA affected 14.1 界線較寬，寫早於 66.59；NVD CPE 採 14.1 早於 14.1-60.58。 | 14.1-60.58 或 14.1-66.59 以後、13.1-62.23 以後、13.1-FIPS／NDcPP 13.1-37.262 以後（廠商口徑經二手轉述，廠商原文未親核）。 |
+| [CVE-2026-156590](../entries/2026/150000/CVE-2026-156590) 📄 | D-Link DIR-868L | 3.1 10.0 (VulDB CNA（CVE 記錄，NVD Primary）); 4.0 9.3 (VulDB CNA（CVE 記錄，NVD Secondary）); 2.0 10.0 (VulDB CNA（CVE 記錄）) | D-Link DIR-868L 韌體 2.03B01／2.05B02（CVE 記錄口徑）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
+| [CVE-2026-156591](../entries/2026/150000/CVE-2026-156591) 📄 | D-Link DCS-1100 / DCS-1130L | 3.1 9.9 (VulDB CNA（CVE 記錄，NVD Primary）); 4.0 8.6 (VulDB CNA（CVE 記錄，NVD Secondary）); 2.0 9.0 (VulDB CNA（CVE 記錄）) | D-Link DCS-1100／DCS-1130L 韌體 1.08.8707（CVE 記錄口徑）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |

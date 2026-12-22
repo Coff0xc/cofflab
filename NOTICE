@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2685 entries, 2776 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2697 entries, 2788 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -324,6 +324,9 @@ CVE-2025-29635
 CVE-2025-29927
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f82v-jwr5-mffw
+CVE-2025-31277
+  sources/apple-124147          license unknown
+                                https://support.apple.com/en-us/124147
 CVE-2025-32432
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f3gw-9ww9-jmc3
@@ -354,6 +357,12 @@ CVE-2025-41450
 CVE-2025-42884
   sources/cisa-kev              license unknown
                                 https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+CVE-2025-43510
+  sources/apple-125632          license unknown
+                                https://support.apple.com/en-us/125632
+CVE-2025-43520
+  sources/apple-125632          license unknown
+                                https://support.apple.com/en-us/125632
 CVE-2025-4388
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-p2f8-vq4r-gqg3
@@ -375,6 +384,12 @@ CVE-2025-48700
 CVE-2025-52691
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2025-53521
+  sources/f5-k000156741         license unknown
+                                https://my.f5.com/manage/s/article/K000156741
+CVE-2025-54068
+  sources/livewire-ghsa-29cq-5w36-x7w3  license unknown
+                                https://github.com/livewire/livewire/security/advisories/GHSA-29cq-5w36-x7w3
 CVE-2025-54236
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4190,6 +4205,12 @@ CVE-2026-156588
 CVE-2026-156589
   sources/zimo-666-report       license unknown
                                 https://github.com/Zimo-666/cves/tree/main/trendnet-tv-ip751wic/01-landap-auth-base64-stack-overflow
+CVE-2026-156590
+  sources/zimo-666-report       license unknown
+                                https://github.com/Zimo-666/cves/tree/main/d-link-dir-868l/01-dhcpv6-aftr-name-command-injection
+CVE-2026-156591
+  sources/zimo-666-report       license unknown
+                                https://github.com/Zimo-666/cves/tree/main/d-link-dcs-1100/01-shell-cgi-eval-command-injection
 CVE-2026-156669
   sources/ghsa-wc83-j7p2-6rv9   license unknown
                                 https://github.com/elysiajs/elysia/security/advisories/GHSA-wc83-j7p2-6rv9
@@ -4489,6 +4510,9 @@ CVE-2026-22683
 CVE-2026-22812
   sources/ghsa-advisory         license unknown
                                 https://github.com/anomalyco/opencode/security/advisories/GHSA-vxw4-wv6m-9hhh
+CVE-2026-23240
+  sources/linux-kernel-ghsa-c96v-vvf3-2p7r  license unknown
+                                https://github.com/advisories/GHSA-c96v-vvf3-2p7r
 CVE-2026-23479
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-23479
@@ -4534,6 +4558,9 @@ CVE-2026-28496
 CVE-2026-29059
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-29059
+CVE-2026-3055
+  sources/citrix-ctx696300      license unknown
+                                https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX696300
 CVE-2026-3059
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-3cp7-c6q2-94xr
@@ -4625,6 +4652,9 @@ CVE-2026-33453
 CVE-2026-33543
   sources/ghsa-28mh-j262-q49w   license unknown
                                 https://github.com/FOSSBilling/FOSSBilling/security/advisories/GHSA-28mh-j262-q49w
+CVE-2026-33634
+  sources/aquasecurity-ghsa-69fq-xp46-6x23  license unknown
+                                https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23
 CVE-2026-33789
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-6wm5-v698-ppc6
@@ -4892,6 +4922,9 @@ CVE-2026-50522
 CVE-2026-50751
   sources/checkpoint-advisory   license unknown
                                 https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol
+CVE-2026-5281
+  sources/google-chrome-releases  license unknown
+                                https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_31.html
 CVE-2026-52910
   sources/kernel-reuseport-fix  license unknown
                                 https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb
@@ -7230,6 +7263,9 @@ GHSA-8m76-5v43-xrmr
 GHSA-8mqv-6xx9-23jf
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8mqv-6xx9-23jf
+GHSA-8p3v-m52w-32qj
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-8p3v-m52w-32qj
 GHSA-8p6j-3398-mpfv
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8p6j-3398-mpfv

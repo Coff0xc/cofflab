@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（819）
+# 運行環境 / 框架 / 瀏覽器（822）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (819)
+### 運行環境 / 框架 / 瀏覽器 (822)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -825,3 +825,6 @@
 | [CVE-2012-1854](../entries/2012/000000/CVE-2012-1854) 🔥 📄 | Microsoft Visual Basic for Applications | 2.0 6.9 (NVD Primary（nvd@nist.gov）); 3.1 7.8 (CISA-ADP（CVE 記錄 ADP 欄；NVD Secondary 同分同向量）；GHSA-77fm-4w36-vpp3（severity medium；分數 7.8 與 medium 標籤並列）) | Microsoft Office 2003 SP3、Office 2007 SP2 與 SP3、Office 2010 Gold 與 SP1（32／64 位元）內的 VBE6.dll；Microsoft Visual Basic for Applications（VBA）；Summit Microsoft Visual Basic for Applications SDK，依 CNA 正文、NVD CPE 與 MS12-046 受影響軟體表。MS12-046 另載受支援 VBA SDK 6.5 與使用 VBA 的第三方應用。 | Microsoft Security Bulletin MS12-046（2012-07-10 發布、2012-11-13 更新至版本 2.0，KB2707960）修復更新：Office 2003 SP3 KB2687626、Office 2007 SP2／SP3 KB2596744、Office 2010 與 SP1 KB2598243 加 KB2553447；通告稱更新藉修正 VBA 載入外部程式庫方式移除漏洞。上述版本皆已逾支援生命週期，現行環境應改用受支援版本。 |
 | [CVE-2020-9715](../entries/2020/000000/CVE-2020-9715) 🔥 📄 | Acrobat and Reader | 3.1 7.8 (NVD Primary；CISA-ADP / NVD Secondary；GHSA-wxg9-xx37-xj49); 3.1 7.8 (ZDI-20-991（原文向量未帶 CVSS:3.1 前綴）); 2.0 9.3 (NVD Primary CVSS v2（與 3.1 口徑衝突，並列）) | Adobe Acrobat and Reader 2020.009.20074 及更早、2020.001.30002、2017.011.30171 及更早、2015.006.30523 及更早（CNA Adobe 原文，Windows 與 macOS） | Acrobat／Reader DC Continuous 2020.012.20041、Classic 2020 2020.001.30005、Classic 2017 2017.011.30175、Reader Classic 2015 2015.006.30527（APSB20-48 更新版本表；廠商頁直拉 403，經搜尋索引之廠商表與 Tenable 插件 139581 交叉核得） |
 | [CVE-2026-3502](../entries/2026/000000/CVE-2026-3502) 🔥 📄 | TrueConf Client | 3.1 7.8 (Check Point CNA 記錄（cve@checkpoint.com，NVD Secondary 同分同向量）；GHSA-33r5-g5m3-5m79（severity high）) | TrueConf Client 8.1.0 至 8.5.2（CNA affected 欄）；NVD CPE 為 Windows 版 TrueConf 低於 8.5.3.884。Check Point 報告稱受影響為連接內部部署 TrueConf Server 的 Windows 客戶端更新流程。 | TrueConf Windows 客戶端 8.5.3 起含修復（Check Point 報告稱廠商於 2026 年 3 月發布，NVD CPE 修復下限 8.5.3.884）；KEV notes 引 TrueConf 8.5 更新部落格與 Windows 下載頁。TrueConf 部落格本次直拉僅核得已發布 8.5.3 的註記，未見本漏洞安全通告原文，修復版未能以廠商通告逐字核對。 |
+| [CVE-2025-31277](../entries/2025/030000/CVE-2025-31277) 🔥 📄 | Apple WebKit / JavaScriptCore | 3.1 8.8 (CISA-ADP Secondary、Red Hat Secondary、GHSA 三口徑一致；NVD 無 Primary 分) | 修復版之前的 Safari、iOS／iPadOS、macOS、tvOS、visionOS、watchOS（WebKit 元件）；NVD CPE 另含 WebKitGTK／WPE WebKit 早於 2.50.0。CWE 口徑並列：KEV／GHSA／CISA-ADP 列 CWE-119，另有 CWE-120 口徑。 | Safari 18.6、iOS 18.6 與 iPadOS 18.6、macOS Sequoia 15.6、tvOS 18.6、visionOS 2.6、watchOS 11.6 或更高版本（Apple 通告經 NVD 轉述；Apple 124147 頁實測 200，2025-07-29 發布）。 |
+| [CVE-2026-5281](../entries/2026/000000/CVE-2026-5281) 🔥 📄 | Google Chrome (Dawn) | 3.1 8.8 (CISA ADP（NVD Secondary）；GHSA-xf76-839h-pfpm 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High) | Google Chrome 早於 146.0.7680.178（CNA affected 與 GHSA 口徑）；NVD CPE 界線寫 146.0.7680.177，廠商通告列 Windows／Mac 146.0.7680.177/178 並行，三口徑差一號並列。KEV 註記可能波及 Edge、Opera 等 Chromium 系產品，各家修復版未核實。 | Chrome 146.0.7680.178 或更新版本（廠商通告 Stable Channel Update，2026-03-31）。 |
+| [GHSA-8p3v-m52w-32qj](../entries/ghsa/GHSA-8p3v-m52w-32qj) 🦠 📄 | @cynb666/taffy-ver (= 1.0.8 / = 1.0.9 / = 1.0.10) | unknown | @cynb666/taffy-ver = 1.0.8、= 1.0.9、= 1.0.10 | 無修復版 |

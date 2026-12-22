@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（231）
+# 作業系統 / 系統 / DevOps（235）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (231)
+### 作業系統 / 系統 / DevOps (235)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -237,3 +237,7 @@
 | [CVE-2024-27199](../entries/2024/020000/CVE-2024-27199) 🔥 📄 | TeamCity | 3.1 7.3 (CNA JetBrains；NVD Primary；NVD Secondary (cve@jetbrains.com)；GHSA-m7gg-q7qj-3r2r) | JetBrains TeamCity On-Premises 2023.11.4 之前（CNA 原文 lessThan 2023.11.4；廠商部落格稱影響至 2023.11.3） | 2023.11.4（廠商部落格原文 fixed in version 2023.11.4）；無法升級者可套用廠商 security patch plugin（適用至 2023.11.3） |
 | [CVE-2023-36424](../entries/2023/030000/CVE-2023-36424) 🔥 📄 | Windows | 3.1 7.8 (CNA Microsoft（含 temporal 指標）); 3.1 7.8 (NVD Primary；NVD Secondary (secure@microsoft.com)；GHSA-5wf7-vwpm-xxwx) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008 SP2／2008 R2 SP1／2012／2012 R2／2016／2019／2022／2022 23H2（CNA 原文清單）；個別建置號門檻見 fixed | CNA lessThan 例：Windows 11 23H2 10.0.22631.2715、22H2 10.0.22621.2715、21H2 10.0.22000.2600、Windows 10 22H2 10.0.19045.3693、Server 2022 10.0.20348.2113、Server 2019 10.0.17763.5122；NVD CPE 衝突並列：Windows 10 21H2 作 10.0.19044.3693（CNA 作 19043 系）、Server 2022 作 10.0.20348.2091 |
 | [CVE-2025-60710](../entries/2025/060000/CVE-2025-60710) 🔥 📄 | Windows | 3.1 7.8 (CNA Microsoft（含 temporal 指標）); 3.1 7.8 (NVD Secondary (secure@microsoft.com)；NVD 無 Primary 評分；GHSA-wmgf-g9pc-mvh3) | Windows 11 24H2（10.0.26100.0 起）、Windows 11 25H2（10.0.26200.0 起）、Windows Server 2025（含 Server Core，10.0.26100.0 起）（CNA 原文）；受影響上限口徑衝突見 fixed | CNA lessThan：24H2／Server 2025 為 10.0.26100.7462、25H2 為 10.0.26200.7462；NVD CPE versionEndExcluding 為 10.0.26100.7392／10.0.26200.7392，兩口徑衝突並列；廠商 2025-12-09 修訂稱已釋出 2025 年 12 月安全更新全面處理，建議安裝更新 |
+| [CVE-2025-43510](../entries/2025/040000/CVE-2025-43510) 🔥 📄 | Apple Kernel (iOS / iPadOS / macOS) | 3.1 7.8 (NVD Primary、CISA-ADP Secondary、GHSA 三口徑一致；Apple CNA 未給分) | 修復版之前的 iOS／iPadOS／macOS／tvOS／visionOS／watchOS（Kernel 元件）；CWE 口徑並列：KEV／NVD CISA-ADP 列 CWE-667，GHSA 另列 CWE-362。 | iOS 18.7.2 與 iPadOS 18.7.2、iOS 26.1 與 iPadOS 26.1、macOS Sequoia 15.7.2、macOS Sonoma 14.8.2、macOS Tahoe 26.1、tvOS 26.1、visionOS 26.1、watchOS 26.1 或更高版本（Apple 通告，經 NVD 記錄轉述；Apple 125632 頁實測 200，本 CVE 條目 2025-12-12 加入）。 |
+| [CVE-2025-43520](../entries/2025/040000/CVE-2025-43520) 🔥 📄 | Apple Kernel (iOS / iPadOS / macOS) | 3.1 5.5 (NVD Primary 與 CISA-ADP Secondary 及 GHSA 三口徑一致；Apple CNA 未給分) | 修復版之前的 iOS／iPadOS／macOS／tvOS／visionOS／watchOS（Kernel 元件）；CWE 口徑並列：KEV／NVD CISA-ADP 列 CWE-120，GHSA 另列 CWE-787。 | iOS 18.7.2 與 iPadOS 18.7.2、iOS 26.1 與 iPadOS 26.1、macOS Sequoia 15.7.2、macOS Sonoma 14.8.2、macOS Tahoe 26.1、tvOS 26.1、visionOS 26.1、watchOS 26.1 或更高版本（Apple 通告，經 NVD 記錄轉述；Apple 125632 頁實測 200，本 CVE 條目 2025-12-12 加入）。 |
+| [CVE-2026-23240](../entries/2026/020000/CVE-2026-23240) 📄 | Linux kernel (net/tls) | 3.1 9.8 (Linux kernel CNA（NVD Secondary）；GHSA-c96v-vvf3-2p7r 同分同向量) | Linux kernel 5.3 至 6.12.74（kernelCTF metadata 口徑）；CNA affected 載 5.3 受影響、早於 5.3 不受影響，6.12.75／6.18.16／6.19.6 起各分支不受影響，7.0 為原始修復提交；需 CONFIG_TLS。 | 6.12.75、6.18.16、6.19.6 以後各分支版本，或含修復提交 7bb09315f93dce6acc54bf59e5a95ba7365c2be4 的核心。 |
+| [CVE-2026-33634](../entries/2026/030000/CVE-2026-33634) 🔥 🦠 📄 | Aqua Security Trivy | 4.0 9.4 (GitHub CNA（security-advisories@github.com，NVD Secondary）；GHSA severity critical、無分數); 3.1 8.8 (NVD Primary) | trivy v0.69.4（Go／容器映像，含 Docker Hub v0.69.5、v0.69.6 惡意映像）、trivy-action 0.0.1–0.34.2、setup-trivy v0.2.0–v0.2.6（廠商 GHSA 通告與 NVD CNA affected 一致）；NVD affected 另列 LiteLLM 1.82.7–1.82.8 與 telnyx 4.87.1–4.87.2 為同波供應鏈波及，非 Trivy 本體受影響版，歸屬並列載明。 | trivy 0.69.2／0.69.3、trivy-action 0.35.0、setup-trivy 0.2.6（重建後安全版）。 |

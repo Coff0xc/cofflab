@@ -54,17 +54,17 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (712)](categories/web.zh-TW.md)
+- [Web / CMS (713)](categories/web.zh-TW.md)
 - [AI / LLM (193)](categories/ai.zh-TW.md)
-- [網路與安全 (665)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (819)](categories/runtime.zh-TW.md)
+- [網路與安全 (669)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (822)](categories/runtime.zh-TW.md)
 - [資料庫 (65)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (231)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (235)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (712)
+### Web / CMS (713)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -780,6 +780,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156952](entries/2026/150000/CVE-2026-156952) 📄 | Semantic MediaWiki | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）；GHSA-wfh3-jq6q-369q) | Semantic MediaWiki 2.5.0 起、7.5.0 之前版本（CVE 記錄與 GHSA 一致；套件 mediawiki/semantic-media-wiki）。 | 升級至 Semantic MediaWiki 7.5.0（CVE 記錄與 GHSA 一致載明修復版為 7.5.0）。 |
 | [CVE-2025-2749](entries/2025/000000/CVE-2025-2749) 🔥 📄 | Kentico Xperience | 3.1 7.2 (CNA VulnCheck；NVD Secondary (disclosure@vulncheck.com)；NVD 無 Primary 評分；GHSA-g53h-cfhr-24hw) | Kentico Xperience 13.0.178 及更早版本、Staging 模組（CNA VulnCheck 原文）；廠商 hotfix 頁同項寫 Found in version 13.0.177 and lower，兩口徑衝突並列 | 廠商 hotfix 頁：13.0.178（Fixed date 2025-03-06，Post-auth remote code execution 項）；CNA 稱受影響至 13.0.178，與廠商口徑衝突，建議安裝最新 hotfix（廠商原文 Recommendation） |
 | [CVE-2026-32201](entries/2026/030000/CVE-2026-32201) 🔥 📄 | Microsoft SharePoint Server | 3.1 6.5 (NVD Primary（nvd@nist.gov）；NVD Secondary（secure@microsoft.com）；GHSA-jmj9-qm9w-hrqj（severity medium）); 3.1 6.5 (Microsoft CNA 記錄（含時間性指標 E:F／RL:O／RC:C）) | Microsoft SharePoint Enterprise Server 2016（x64，16.0.0 至低於 16.0.5548.1003）、SharePoint Server 2019（x64，16.0.0 至低於 16.0.10417.20114）、SharePoint Server Subscription Edition（x64，16.0.0 至低於 16.0.19725.20210），依 CNA affected 欄。 | CNA affected 欄 lessThan 界線即修復版下限：Enterprise Server 2016 升至 16.0.5548.1003、Server 2019 升至 16.0.10417.20114、Subscription Edition 升至 16.0.19725.20210 或更新版；MSRC 通告頁本次直拉僅回 JavaScript 空殼，修復版未能以通告原文逐字核對。 |
+| [CVE-2025-54068](entries/2025/050000/CVE-2025-54068) 🔥 📄 | Laravel Livewire v3 | 4.0 9.2 (GitHub CNA（security-advisories@github.com，NVD Secondary；倉庫級 GHSA cvss_v4 同值）); 3.1 9.8 (NVD Primary；全球 Advisory API 亦回此 3.1 分數，與倉庫級 GHSA 4.0 口徑不同並列) | Livewire >= 3.0.0-beta.1 且 < 3.6.4（GHSA vulnerable_version_range；通告內文寫 v3 至 3.6.3 含，僅 v3、不影響更早大版本）；利用不需認證與使用者互動，但需元件以特定方式掛載設定。 | Livewire v3.6.4 或更高版本（廠商通告 GHSA-29cq-5w36-x7w3）。 |
 
 ### AI / LLM (193)
 
@@ -979,7 +980,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2025-34291](entries/2025/030000/CVE-2025-34291) 🔥 📄 | Langflow | 4.0 9.4 (CNA (VulnCheck)；GHSA cvss_v4 同值); 3.1 8.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | Langflow 1.6.9 及以下版本（CNA affected 與 GHSA vulnerable_version_range 一致）；前提為受害者已登入且造訪攻擊者控制的惡意網頁，實例即使非公開對外、僅內網部署亦可經受害者瀏覽器利用（研究員文章原文） | 升級至 Langflow 1.7.0 或以上（GHSA first_patched_version=1.7.0；研究員文章發表時最新版仍為 1.6.9、1.7 尚未發布並稱預設設定下仍可利用，KEV notes 另引 v1.9.3 發行頁，該版為後續安全發行、非首個修復版，口徑並列） |
 | [CVE-2026-42208](entries/2026/040000/CVE-2026-42208) 🔥 📄 | BerriAI LiteLLM Proxy | 4.0 9.3 (GitHub_M CNA); 3.1 9.8 (GHSA；與 CNA 4.0 9.3 口徑不同，兩口徑並列) | litellm >= 1.81.16, < 1.83.7（CVE affected 與 GHSA vulnerable_version_range 一致） | 升級至 1.83.7 或以上（GHSA first_patched_version 1.83.7） |
 
-### 網路與安全 (665)
+### 網路與安全 (669)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1648,8 +1649,12 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-156587](entries/2026/150000/CVE-2026-156587) 📄 | TRENDnet TV-IP121W | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TV-IP121W 韌體 1.1.1 Build 36（CVE 記錄僅列此版；報告載 H/W A1.xR）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本，報告載產品已 EOL）。 |
 | [CVE-2026-156588](entries/2026/150000/CVE-2026-156588) 📄 | TRENDnet TEW-751DR | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TEW-751DR 韌體 1.03B03（CVE 記錄僅列此版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 | [CVE-2026-156589](entries/2026/150000/CVE-2026-156589) 📄 | TRENDnet TV-IP751WIC | 4.0 10.0 (VulDB CNA（CVE 記錄）); 3.1 10.0 (VulDB CNA（CVE 記錄）); 4.0 9.3 (NVD（cna@vuldb.com，Secondary）) | TRENDnet TV-IP751WIC 韌體 1.03.03（CVE 記錄僅列此版；報告載為最終版）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
+| [CVE-2025-53521](entries/2025/050000/CVE-2025-53521) 🔥 📄 | F5 BIG-IP Access Policy Manager | 3.1 9.8 (F5 CNA（NVD Secondary，2026-03 重新分類為 RCE 後口徑）); 4.0 9.3 (F5 CNA（NVD Secondary）); 3.1 7.5 (GHSA-j3cp-7wh4-9f6c（仍為舊 DoS 口徑，未跟上重新分類，與 F5 新口徑衝突並列）) | BIG-IP APM 17.5.0–17.5.1、17.1.0–17.1.2、16.1.0–16.1.6、15.1.0–15.1.10，虛擬伺服器設定 APM 存取原則時可利用（NVD CNA affected 與 CPE 一致；F5 通告表格經搜尋索引轉述一致，廠商頁直拉僅 JS 載入殼、內文未取得）；已達技術支援終止的版本未評估。 | 17.5.1.3、17.1.3、16.1.6.1 或 15.1.10.8 以後（依分支）；F5 稱原修復版經確認可阻擋重新分類後的 RCE。 |
+| [CVE-2026-3055](entries/2026/000000/CVE-2026-3055) 🔥 📄 | Citrix NetScaler ADC / Gateway | 4.0 9.3 (Citrix CNA（NVD Secondary）); 3.1 9.8 (NVD Primary；GHSA-wv7p-q4p2-p6pf 同分同向量) | Citrix NetScaler ADC／Gateway（含 ADC FIPS 與 NDcPP）設定為 SAML 身分提供者時可利用；版本界線衝突並列：廠商通告口徑（經二手轉述，廠商頁直拉僅 JS 載入殼、內文未取得）14.1 早於 14.1-60.58、13.1 早於 13.1-62.23、13.1-FIPS／NDcPP 早於 13.1-37.262；CNA affected 14.1 界線較寬，寫早於 66.59；NVD CPE 採 14.1 早於 14.1-60.58。 | 14.1-60.58 或 14.1-66.59 以後、13.1-62.23 以後、13.1-FIPS／NDcPP 13.1-37.262 以後（廠商口徑經二手轉述，廠商原文未親核）。 |
+| [CVE-2026-156590](entries/2026/150000/CVE-2026-156590) 📄 | D-Link DIR-868L | 3.1 10.0 (VulDB CNA（CVE 記錄，NVD Primary）); 4.0 9.3 (VulDB CNA（CVE 記錄，NVD Secondary）); 2.0 10.0 (VulDB CNA（CVE 記錄）) | D-Link DIR-868L 韌體 2.03B01／2.05B02（CVE 記錄口徑）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
+| [CVE-2026-156591](entries/2026/150000/CVE-2026-156591) 📄 | D-Link DCS-1100 / DCS-1130L | 3.1 9.9 (VulDB CNA（CVE 記錄，NVD Primary）); 4.0 8.6 (VulDB CNA（CVE 記錄，NVD Secondary）); 2.0 9.0 (VulDB CNA（CVE 記錄）) | D-Link DCS-1100／DCS-1130L 韌體 1.08.8707（CVE 記錄口徑）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 
-### 運行環境 / 框架 / 瀏覽器 (819)
+### 運行環境 / 框架 / 瀏覽器 (822)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2472,6 +2477,9 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2012-1854](entries/2012/000000/CVE-2012-1854) 🔥 📄 | Microsoft Visual Basic for Applications | 2.0 6.9 (NVD Primary（nvd@nist.gov）); 3.1 7.8 (CISA-ADP（CVE 記錄 ADP 欄；NVD Secondary 同分同向量）；GHSA-77fm-4w36-vpp3（severity medium；分數 7.8 與 medium 標籤並列）) | Microsoft Office 2003 SP3、Office 2007 SP2 與 SP3、Office 2010 Gold 與 SP1（32／64 位元）內的 VBE6.dll；Microsoft Visual Basic for Applications（VBA）；Summit Microsoft Visual Basic for Applications SDK，依 CNA 正文、NVD CPE 與 MS12-046 受影響軟體表。MS12-046 另載受支援 VBA SDK 6.5 與使用 VBA 的第三方應用。 | Microsoft Security Bulletin MS12-046（2012-07-10 發布、2012-11-13 更新至版本 2.0，KB2707960）修復更新：Office 2003 SP3 KB2687626、Office 2007 SP2／SP3 KB2596744、Office 2010 與 SP1 KB2598243 加 KB2553447；通告稱更新藉修正 VBA 載入外部程式庫方式移除漏洞。上述版本皆已逾支援生命週期，現行環境應改用受支援版本。 |
 | [CVE-2020-9715](entries/2020/000000/CVE-2020-9715) 🔥 📄 | Acrobat and Reader | 3.1 7.8 (NVD Primary；CISA-ADP / NVD Secondary；GHSA-wxg9-xx37-xj49); 3.1 7.8 (ZDI-20-991（原文向量未帶 CVSS:3.1 前綴）); 2.0 9.3 (NVD Primary CVSS v2（與 3.1 口徑衝突，並列）) | Adobe Acrobat and Reader 2020.009.20074 及更早、2020.001.30002、2017.011.30171 及更早、2015.006.30523 及更早（CNA Adobe 原文，Windows 與 macOS） | Acrobat／Reader DC Continuous 2020.012.20041、Classic 2020 2020.001.30005、Classic 2017 2017.011.30175、Reader Classic 2015 2015.006.30527（APSB20-48 更新版本表；廠商頁直拉 403，經搜尋索引之廠商表與 Tenable 插件 139581 交叉核得） |
 | [CVE-2026-3502](entries/2026/000000/CVE-2026-3502) 🔥 📄 | TrueConf Client | 3.1 7.8 (Check Point CNA 記錄（cve@checkpoint.com，NVD Secondary 同分同向量）；GHSA-33r5-g5m3-5m79（severity high）) | TrueConf Client 8.1.0 至 8.5.2（CNA affected 欄）；NVD CPE 為 Windows 版 TrueConf 低於 8.5.3.884。Check Point 報告稱受影響為連接內部部署 TrueConf Server 的 Windows 客戶端更新流程。 | TrueConf Windows 客戶端 8.5.3 起含修復（Check Point 報告稱廠商於 2026 年 3 月發布，NVD CPE 修復下限 8.5.3.884）；KEV notes 引 TrueConf 8.5 更新部落格與 Windows 下載頁。TrueConf 部落格本次直拉僅核得已發布 8.5.3 的註記，未見本漏洞安全通告原文，修復版未能以廠商通告逐字核對。 |
+| [CVE-2025-31277](entries/2025/030000/CVE-2025-31277) 🔥 📄 | Apple WebKit / JavaScriptCore | 3.1 8.8 (CISA-ADP Secondary、Red Hat Secondary、GHSA 三口徑一致；NVD 無 Primary 分) | 修復版之前的 Safari、iOS／iPadOS、macOS、tvOS、visionOS、watchOS（WebKit 元件）；NVD CPE 另含 WebKitGTK／WPE WebKit 早於 2.50.0。CWE 口徑並列：KEV／GHSA／CISA-ADP 列 CWE-119，另有 CWE-120 口徑。 | Safari 18.6、iOS 18.6 與 iPadOS 18.6、macOS Sequoia 15.6、tvOS 18.6、visionOS 2.6、watchOS 11.6 或更高版本（Apple 通告經 NVD 轉述；Apple 124147 頁實測 200，2025-07-29 發布）。 |
+| [CVE-2026-5281](entries/2026/000000/CVE-2026-5281) 🔥 📄 | Google Chrome (Dawn) | 3.1 8.8 (CISA ADP（NVD Secondary）；GHSA-xf76-839h-pfpm 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High) | Google Chrome 早於 146.0.7680.178（CNA affected 與 GHSA 口徑）；NVD CPE 界線寫 146.0.7680.177，廠商通告列 Windows／Mac 146.0.7680.177/178 並行，三口徑差一號並列。KEV 註記可能波及 Edge、Opera 等 Chromium 系產品，各家修復版未核實。 | Chrome 146.0.7680.178 或更新版本（廠商通告 Stable Channel Update，2026-03-31）。 |
+| [GHSA-8p3v-m52w-32qj](entries/ghsa/GHSA-8p3v-m52w-32qj) 🦠 📄 | @cynb666/taffy-ver (= 1.0.8 / = 1.0.9 / = 1.0.10) | unknown | @cynb666/taffy-ver = 1.0.8、= 1.0.9、= 1.0.10 | 無修復版 |
 
 ### 資料庫 (65)
 
@@ -2543,7 +2551,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-20253](entries/2026/020000/CVE-2026-20253) 🔥 📄 | Splunk Enterprise | 3.1 9.8 (CNA (Cisco, psirt@cisco.com)；GHSA、NVD Secondary 與廠商通告同值，NVD 無 Primary 評分) | Splunk Enterprise 10.2 版 < 10.2.4、10.0 版 < 10.0.7；9.4 及更早版本不受影響（廠商通告與 CNA 一致） | 升級至 Splunk Enterprise 10.2.4 或 10.0.7 或以上（依所在版本線） |
 | [CVE-2026-156777](entries/2026/150000/CVE-2026-156777) 📄 | db-pgsql | 4.0 8.6 (VulnCheck (disclosure@vulncheck.com)); 3.1 8.1 (VulnCheck (disclosure@vulncheck.com)) | >= 2.0.0, <= 2.0.1（倉庫級通告）；CNA 記錄寫 2.0.0 至 < 2.1.0 | 2.1.0 |
 
-### 作業系統 / 系統 / DevOps (231)
+### 作業系統 / 系統 / DevOps (235)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2778,6 +2786,10 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2024-27199](entries/2024/020000/CVE-2024-27199) 🔥 📄 | TeamCity | 3.1 7.3 (CNA JetBrains；NVD Primary；NVD Secondary (cve@jetbrains.com)；GHSA-m7gg-q7qj-3r2r) | JetBrains TeamCity On-Premises 2023.11.4 之前（CNA 原文 lessThan 2023.11.4；廠商部落格稱影響至 2023.11.3） | 2023.11.4（廠商部落格原文 fixed in version 2023.11.4）；無法升級者可套用廠商 security patch plugin（適用至 2023.11.3） |
 | [CVE-2023-36424](entries/2023/030000/CVE-2023-36424) 🔥 📄 | Windows | 3.1 7.8 (CNA Microsoft（含 temporal 指標）); 3.1 7.8 (NVD Primary；NVD Secondary (secure@microsoft.com)；GHSA-5wf7-vwpm-xxwx) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008 SP2／2008 R2 SP1／2012／2012 R2／2016／2019／2022／2022 23H2（CNA 原文清單）；個別建置號門檻見 fixed | CNA lessThan 例：Windows 11 23H2 10.0.22631.2715、22H2 10.0.22621.2715、21H2 10.0.22000.2600、Windows 10 22H2 10.0.19045.3693、Server 2022 10.0.20348.2113、Server 2019 10.0.17763.5122；NVD CPE 衝突並列：Windows 10 21H2 作 10.0.19044.3693（CNA 作 19043 系）、Server 2022 作 10.0.20348.2091 |
 | [CVE-2025-60710](entries/2025/060000/CVE-2025-60710) 🔥 📄 | Windows | 3.1 7.8 (CNA Microsoft（含 temporal 指標）); 3.1 7.8 (NVD Secondary (secure@microsoft.com)；NVD 無 Primary 評分；GHSA-wmgf-g9pc-mvh3) | Windows 11 24H2（10.0.26100.0 起）、Windows 11 25H2（10.0.26200.0 起）、Windows Server 2025（含 Server Core，10.0.26100.0 起）（CNA 原文）；受影響上限口徑衝突見 fixed | CNA lessThan：24H2／Server 2025 為 10.0.26100.7462、25H2 為 10.0.26200.7462；NVD CPE versionEndExcluding 為 10.0.26100.7392／10.0.26200.7392，兩口徑衝突並列；廠商 2025-12-09 修訂稱已釋出 2025 年 12 月安全更新全面處理，建議安裝更新 |
+| [CVE-2025-43510](entries/2025/040000/CVE-2025-43510) 🔥 📄 | Apple Kernel (iOS / iPadOS / macOS) | 3.1 7.8 (NVD Primary、CISA-ADP Secondary、GHSA 三口徑一致；Apple CNA 未給分) | 修復版之前的 iOS／iPadOS／macOS／tvOS／visionOS／watchOS（Kernel 元件）；CWE 口徑並列：KEV／NVD CISA-ADP 列 CWE-667，GHSA 另列 CWE-362。 | iOS 18.7.2 與 iPadOS 18.7.2、iOS 26.1 與 iPadOS 26.1、macOS Sequoia 15.7.2、macOS Sonoma 14.8.2、macOS Tahoe 26.1、tvOS 26.1、visionOS 26.1、watchOS 26.1 或更高版本（Apple 通告，經 NVD 記錄轉述；Apple 125632 頁實測 200，本 CVE 條目 2025-12-12 加入）。 |
+| [CVE-2025-43520](entries/2025/040000/CVE-2025-43520) 🔥 📄 | Apple Kernel (iOS / iPadOS / macOS) | 3.1 5.5 (NVD Primary 與 CISA-ADP Secondary 及 GHSA 三口徑一致；Apple CNA 未給分) | 修復版之前的 iOS／iPadOS／macOS／tvOS／visionOS／watchOS（Kernel 元件）；CWE 口徑並列：KEV／NVD CISA-ADP 列 CWE-120，GHSA 另列 CWE-787。 | iOS 18.7.2 與 iPadOS 18.7.2、iOS 26.1 與 iPadOS 26.1、macOS Sequoia 15.7.2、macOS Sonoma 14.8.2、macOS Tahoe 26.1、tvOS 26.1、visionOS 26.1、watchOS 26.1 或更高版本（Apple 通告，經 NVD 記錄轉述；Apple 125632 頁實測 200，本 CVE 條目 2025-12-12 加入）。 |
+| [CVE-2026-23240](entries/2026/020000/CVE-2026-23240) 📄 | Linux kernel (net/tls) | 3.1 9.8 (Linux kernel CNA（NVD Secondary）；GHSA-c96v-vvf3-2p7r 同分同向量) | Linux kernel 5.3 至 6.12.74（kernelCTF metadata 口徑）；CNA affected 載 5.3 受影響、早於 5.3 不受影響，6.12.75／6.18.16／6.19.6 起各分支不受影響，7.0 為原始修復提交；需 CONFIG_TLS。 | 6.12.75、6.18.16、6.19.6 以後各分支版本，或含修復提交 7bb09315f93dce6acc54bf59e5a95ba7365c2be4 的核心。 |
+| [CVE-2026-33634](entries/2026/030000/CVE-2026-33634) 🔥 🦠 📄 | Aqua Security Trivy | 4.0 9.4 (GitHub CNA（security-advisories@github.com，NVD Secondary）；GHSA severity critical、無分數); 3.1 8.8 (NVD Primary) | trivy v0.69.4（Go／容器映像，含 Docker Hub v0.69.5、v0.69.6 惡意映像）、trivy-action 0.0.1–0.34.2、setup-trivy v0.2.0–v0.2.6（廠商 GHSA 通告與 NVD CNA affected 一致）；NVD affected 另列 LiteLLM 1.82.7–1.82.8 與 telnyx 4.87.1–4.87.2 為同波供應鏈波及，非 Trivy 本體受影響版，歸屬並列載明。 | trivy 0.69.2／0.69.3、trivy-action 0.35.0、setup-trivy 0.2.6（重建後安全版）。 |
 
 
 點進 CVE 目錄查看詳細內容與引用。

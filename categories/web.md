@@ -1,8 +1,8 @@
-# Web / CMS (712)
+# Web / CMS (713)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Web / CMS (712)
+### Web / CMS (713)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -718,3 +718,4 @@
 | [CVE-2026-156952](../entries/2026/150000/CVE-2026-156952) 📄 | Semantic MediaWiki | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）；GHSA-wfh3-jq6q-369q) | Semantic MediaWiki 2.5.0 起、7.5.0 之前版本（CVE 記錄與 GHSA 一致；套件 mediawiki/semantic-media-wiki）。 | 升級至 Semantic MediaWiki 7.5.0（CVE 記錄與 GHSA 一致載明修復版為 7.5.0）。 |
 | [CVE-2025-2749](../entries/2025/000000/CVE-2025-2749) 🔥 📄 | Kentico Xperience | 3.1 7.2 (CNA VulnCheck；NVD Secondary (disclosure@vulncheck.com)；NVD 無 Primary 評分；GHSA-g53h-cfhr-24hw) | Kentico Xperience 13.0.178 及更早版本、Staging 模組（CNA VulnCheck 原文）；廠商 hotfix 頁同項寫 Found in version 13.0.177 and lower，兩口徑衝突並列 | 廠商 hotfix 頁：13.0.178（Fixed date 2025-03-06，Post-auth remote code execution 項）；CNA 稱受影響至 13.0.178，與廠商口徑衝突，建議安裝最新 hotfix（廠商原文 Recommendation） |
 | [CVE-2026-32201](../entries/2026/030000/CVE-2026-32201) 🔥 📄 | Microsoft SharePoint Server | 3.1 6.5 (NVD Primary（nvd@nist.gov）；NVD Secondary（secure@microsoft.com）；GHSA-jmj9-qm9w-hrqj（severity medium）); 3.1 6.5 (Microsoft CNA 記錄（含時間性指標 E:F／RL:O／RC:C）) | Microsoft SharePoint Enterprise Server 2016（x64，16.0.0 至低於 16.0.5548.1003）、SharePoint Server 2019（x64，16.0.0 至低於 16.0.10417.20114）、SharePoint Server Subscription Edition（x64，16.0.0 至低於 16.0.19725.20210），依 CNA affected 欄。 | CNA affected 欄 lessThan 界線即修復版下限：Enterprise Server 2016 升至 16.0.5548.1003、Server 2019 升至 16.0.10417.20114、Subscription Edition 升至 16.0.19725.20210 或更新版；MSRC 通告頁本次直拉僅回 JavaScript 空殼，修復版未能以通告原文逐字核對。 |
+| [CVE-2025-54068](../entries/2025/050000/CVE-2025-54068) 🔥 📄 | Laravel Livewire v3 | 4.0 9.2 (GitHub CNA（security-advisories@github.com，NVD Secondary；倉庫級 GHSA cvss_v4 同值）); 3.1 9.8 (NVD Primary；全球 Advisory API 亦回此 3.1 分數，與倉庫級 GHSA 4.0 口徑不同並列) | Livewire >= 3.0.0-beta.1 且 < 3.6.4（GHSA vulnerable_version_range；通告內文寫 v3 至 3.6.3 含，僅 v3、不影響更早大版本）；利用不需認證與使用者互動，但需元件以特定方式掛載設定。 | Livewire v3.6.4 或更高版本（廠商通告 GHSA-29cq-5w36-x7w3）。 |
