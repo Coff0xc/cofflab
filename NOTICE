@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2722 entries, 2813 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2730 entries, 2821 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -138,6 +138,9 @@ CVE-2021-21975
 CVE-2021-22054
   sources/omnissa-workspace-one-cve-2021-22054  license unknown
                                 https://web.archive.org/web/20211222154335/https://www.vmware.com/security/advisories/VMSA-2021-0029.html
+CVE-2021-22175
+  sources/gitlab-ce-ee-cve-2021-22175  license unknown
+                                https://gitlab.com/gitlab-org/cves/-/blob/master/2021/CVE-2021-22175.json
 CVE-2021-22681
   sources/rockwell-logix-cve-2021-22681  license unknown
                                 https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.PN1550.html
@@ -171,6 +174,9 @@ CVE-2022-0492
 CVE-2022-0995
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/cve-2022-0995
+CVE-2022-20775
+  sources/cisco-sd-wan-cve-2022-20775  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sd-wan-priv-E6e8tEdF
 CVE-2022-23944
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6v39-p2xq-g5c3
@@ -324,6 +330,9 @@ CVE-2024-6387
 CVE-2024-7399
   sources/samsung-advisory      license unknown
                                 https://security.samsungtv.com/securityUpdates
+CVE-2024-7694
+  sources/teamt5-threatsonar-cve-2024-7694  license unknown
+                                https://teamt5.org/en/posts/vulnerability-notice-threat-sonar-anti-ransomware-20240715/
 CVE-2025-22224
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -405,6 +414,9 @@ CVE-2025-48595
 CVE-2025-48700
   sources/zimbra-advisory       license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
+CVE-2025-49113
+  sources/roundcube-webmail-cve-2025-49113  license unknown
+                                https://roundcube.net/news/2025/06/01/security-updates-1.6.11-and-1.5.10
 CVE-2025-52691
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -447,6 +459,9 @@ CVE-2025-66516
 CVE-2025-67038
   sources/lantronix-advisory    license unknown
                                 https://www.lantronix.com/technical-support/security-updates/vulnerability-disclosure-policy/vulnerability-library/
+CVE-2025-68461
+  sources/roundcube-webmail-cve-2025-68461  license unknown
+                                https://roundcube.net/news/2025/12/13/security-updates-1.6.12-and-1.5.12
 CVE-2025-68613
   sources/n8n-ghsa-v98v-ff95-f3cp  license unknown
                                 https://github.com/n8n-io/n8n/security/advisories/GHSA-v98v-ff95-f3cp
@@ -4564,6 +4579,9 @@ CVE-2026-22683
 CVE-2026-22719
   sources/broadcom-aria-cve-2026-22719  license unknown
                                 https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/36947
+CVE-2026-22769
+  sources/dell-recoverpoint-cve-2026-22769  license unknown
+                                https://www.dell.com/support/kbdoc/en-us/000426773/dsa-2026-079
 CVE-2026-22812
   sources/ghsa-advisory         license unknown
                                 https://github.com/anomalyco/opencode/security/advisories/GHSA-vxw4-wv6m-9hhh
@@ -4585,12 +4603,18 @@ CVE-2026-23871
 CVE-2026-24061
   sources/redteam-blog          license unknown
                                 https://redteam.ae/blog/cve-2026-24061-inetutils-telnetd-root-bypass
+CVE-2026-2441
+  sources/google-chrome-cve-2026-2441  license unknown
+                                https://chromereleases.googleblog.com/2026/02/stable-channel-update-for-desktop_13.html
 CVE-2026-24849
   sources/ghsa-advisory         license unknown
                                 https://github.com/openemr/openemr/security/advisories/GHSA-w6vc-hx2x-48pc
 CVE-2026-25089
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-26-141
+CVE-2026-25108
+  sources/soliton-filezen-cve-2026-25108  license unknown
+                                https://jvn.jp/en/jp/JVN84622767/
 CVE-2026-25243
   sources/redis-advisory        license unknown
                                 https://redis.io/blog/security-advisory-cve202623479-cve202625243-cve-2026-25588-cve202625589-cve-2026-23631/

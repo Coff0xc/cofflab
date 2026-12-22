@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (830)
+# Runtime / Framework / Browser (831)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (830)
+### Runtime / Framework / Browser (831)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -836,3 +836,4 @@
 | [CVE-2023-43000](../entries/2023/040000/CVE-2023-43000) 🔥 📄 | Apple WebKit | 3.1 8.8 (NVD Primary（CISA-ADP 與 GHSA-96ff-3rwm-724g 一致）) | macOS Ventura 13.5、iOS／iPadOS 16.6、Safari 16.6 之前版本；GTIG 稱 Coruna 套件針對 iOS 16.2–16.5.1 | 升級至 macOS Ventura 13.5、iOS／iPadOS 16.6、Safari 16.6 或更高；舊裝置回補 iOS／iPadOS 15.8.7（2026-03-11） |
 | [GHSA-7342-cxmc-g356](../entries/ghsa/GHSA-7342-cxmc-g356) 🦠 📄 | raster-svg (= 1.0.0) | unknown | raster-svg = 1.0.0 | 無修復版 |
 | [GHSA-7xj8-45vp-43j4](../entries/ghsa/GHSA-7xj8-45vp-43j4) 🦠 📄 | raster-decode (= 1.0.0) | unknown | raster-decode = 1.0.0 | 無修復版 |
+| [CVE-2026-2441](../entries/2026/000000/CVE-2026-2441) 🔥 📄 | Google Chrome (Chromium CSS) | 3.1 8.8 (NVD（GHSA-xpp8-qpcr-c3rg 一致）) | Google Chrome 145.0.7632.75 之前（Windows／Mac）、144.0.7559.75 之前（Linux）；Chromium 衍生瀏覽器見各自通告 | 升級至 Chrome 145.0.7632.75／.76（Windows／Mac）、144.0.7559.75（Linux）或以後 |

@@ -1,8 +1,8 @@
-# 網路與安全（675）
+# 網路與安全（677）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (675)
+### 網路與安全 (677)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -681,3 +681,5 @@
 | [CVE-2021-22681](../entries/2021/020000/CVE-2021-22681) 🔥 📄 | Rockwell Automation Logix Controllers | 3.1 9.8 (NVD Primary（CISA-ADP 與 GHSA-pvh9-p4pw-h78q 一致）); 3.1 10.0 (CISA ICS 通告與 Rockwell（S:C 口徑，與 NVD 並列）) | RSLogix 5000 v16–20、Studio 5000 Logix Designer v21 及以後、FactoryTalk Security v2.10 及以後（若部署），及 CompactLogix／ControlLogix／DriveLogix／GuardLogix／SoftLogix 多系列控制器 | 無修復版本（廠商通告 Corrected: No）；須以 CIP Security 等緩解措施處置 |
 | [CVE-2026-156603](../entries/2026/150000/CVE-2026-156603) 📄 | TOTOLINK X6000R | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | TOTOLINK X6000R 9.4.0cu.1360_B20241207 | 無公開修復版（通告未載修復版本） |
 | [CVE-2026-156605](../entries/2026/150000/CVE-2026-156605) 📄 | TOTOLINK A3700R | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | TOTOLINK A3700R 9.1.2u.6322_20220609 | 無公開修復版（通告未載修復版本） |
+| [CVE-2022-20775](../entries/2022/020000/CVE-2022-20775) 🔥 📄 | Cisco Catalyst SD-WAN Manager / vBond / vSmart / vEdge | 3.1 7.8 (Cisco CNA（NVD Primary 與 GHSA-x65r-rvgh-v43v 一致）) | Cisco Catalyst SD-WAN Manager、vBond Orchestrator、vSmart 與 vEdge，20.6.3／20.7.2／20.8.1 之前版本（20.9 不受影響，IOS XE SD-WAN 不受影響） | 升級至 20.6.3、20.7.2、20.8.1 或 20.9 |
+| [CVE-2024-7694](../entries/2024/000000/CVE-2024-7694) 🔥 📄 | TeamT5 ThreatSonar Anti-Ransomware | 3.1 7.2 (TWCERT/CC CNA（GHSA-22f5-q5gp-64wx 一致；NVD 無 Primary 分）) | TeamT5 ThreatSonar Anti-Ransomware 3.5.0 之前（記錄口徑 3.4.5 及以前） | 升級至 3.5.0 或以後，或安裝 Hotfix-20240715 |

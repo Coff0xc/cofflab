@@ -1,8 +1,8 @@
-# Web / CMS (719)
+# Web / CMS (723)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (719)
+### Web / CMS (723)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -725,3 +725,7 @@
 | [CVE-2026-20963](../entries/2026/020000/CVE-2026-20963) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (Microsoft CNA（NVD Secondary）); 3.1 8.8 (GHSA-5vr8-9cf6-r7px（PR 為 L，與 CNA 的 PR:N 衝突並列；CERT-EU 稱 MSRC 於 2026-03-17 上調分數並改為未授權可利用，GHSA 疑為更新前口徑）) | 地端 SharePoint Enterprise Server 2016 早於 16.0.5535.1001、SharePoint Server 2019 早於 16.0.10417.20083、SharePoint Server Subscription Edition 早於 16.0.19127.20442（CVE 記錄 CNA affected 與 NVD CPE 一致，加拿大 Cyber Centre AL26-005 表格同口徑）；廠商 MSRC 頁直拉僅 JS 載入殼、內文未取得，SharePoint Online 不受影響為二手轉述、未親核廠商原文。 | 依分支升級至 16.0.5535.1001（2016）、16.0.10417.20083（2019）或 16.0.19127.20442（Subscription Edition）以後。 |
 | [CVE-2026-157027](../entries/2026/150000/CVE-2026-157027) 📄 | ViniPlay | 3.1 8.8 (VulnCheck CNA（經 NVD）；GHSA-cqp7-67x6-xxj7 同分同向量); 4.0 8.7 (VulnCheck CNA（經 NVD）) | ViniPlay 早於 0.12.0（上游通告 vulnerabilities 口徑）。 | 升級 ViniPlay 至 0.12.0 或更高版本。 |
 | [CVE-2021-22054](../entries/2021/020000/CVE-2021-22054) 🔥 📄 | Omnissa Workspace ONE UEM Console | 3.1 7.5 (NVD Primary（CISA-ADP 與 GHSA-xqxh-cq77-r6qh 一致）) | Workspace ONE UEM console 20.0.8（<20.0.8.37）、20.11.0（<20.11.0.40）、21.2.0（<21.2.0.27）、21.5.0（<21.5.0.37）；20.0.8 分支修復 build 另有 <20.0.8.36 口徑，兩口徑並列 | 升級至各分支修復 build（20.0.8.37／20.11.0.40／21.2.0.27／21.5.0.37 或更高）；20.0.8 分支 .36／.37 口徑衝突須先與廠商確認 |
+| [CVE-2021-22175](../entries/2021/020000/CVE-2021-22175) 🔥 📄 | GitLab CE/EE | 3.1 6.8 (GitLab CNA); 3.1 9.8 (NVD Primary（GHSA-4gm2-v7j4-74p8 一致；NVD 另有 2.0 6.8）) | GitLab CE/EE 10.5 至 13.6.7 之前、13.7 至 13.7.7 之前、13.8 至 13.8.4 之前，且 webhook 內網請求啟用 | 升級至 13.6.7、13.7.7、13.8.4 或更高受支援版本 |
+| [CVE-2025-49113](../entries/2025/040000/CVE-2025-49113) 🔥 📄 | Roundcube Webmail | 3.1 9.9 (MITRE CNA（GHSA-8j8w-wwqc-x596 一致）); 3.1 8.8 (NVD Primary（與 CNA 差在 Scope 口徑）) | Roundcube Webmail 1.5.10 之前、1.6.0 至 1.6.11 之前（EOL 的 1.4／1.3／1.2 無修復版） | 升級至 1.5.10 或 1.6.11 |
+| [CVE-2025-68461](../entries/2025/060000/CVE-2025-68461) 🔥 📄 | Roundcube Webmail | 3.1 7.2 (MITRE CNA（GHSA-qqrg-hpxx-mmvw 一致）); 3.1 6.1 (NVD Primary（與 CNA 差在 UI 口徑）) | Roundcube Webmail 1.5.12 之前、1.6.0 至 1.6.12 之前 | 升級至 1.5.12 或 1.6.12 |
+| [CVE-2026-25108](../entries/2026/020000/CVE-2026-25108) 🔥 📄 | Soliton FileZen | 3.1 8.8 (NVD Primary); 4.0 8.7 (JPCERT/CC CNA（另有 3.0 8.8 同向量，GHSA 記 3.0 8.8）) | FileZen V4.2.1 至 V5.0.10，且 Antivirus Check Option 啟用（FileZen S 不受影響） | 升級至 5.0.11 或以後 |

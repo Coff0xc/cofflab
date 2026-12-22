@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（239）
+# 作業系統 / 系統 / DevOps（240）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (239)
+### 作業系統 / 系統 / DevOps (240)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -245,3 +245,4 @@
 | [CVE-2026-21385](../entries/2026/020000/CVE-2026-21385) 🔥 📄 | Qualcomm Chipsets (Graphics KGSL) | 3.1 7.8 (Qualcomm CNA（GHSA-wwwq-962j-m7x8 一致；NVD 無 Primary 分）) | 200 餘款 Qualcomm 晶片組（Snapdragon 8／7／6／4 系列、888／865／778G 及運算、汽車、XR、穿戴、網路平臺，完整清單見廠商公告） | 裝置升級至 Android 安全補丁級別 2026-03-05 或以後（OEM 推送為準）；修復 2026-01 已提供給 OEM |
 | [CVE-2026-22719](../entries/2026/020000/CVE-2026-22719) 🔥 📄 | Broadcom VMware Aria Operations | 3.1 8.1 (VMware CNA（GHSA-2hp7-6cr6-jvxh 一致；NVD 無 Primary 分）) | VMware Aria Operations 8.18.x（<8.18.6）、VMware Cloud Foundation Operations 9.0（<9.0.2）及 4.0 至 <5.2.3、Telco Cloud Platform／Infrastructure 對應版本 | 升級 Aria Operations 至 8.18.6、Cloud Foundation Operations 至 9.0.2 或 5.2.3、Telco Cloud 至 5.2.3 |
 | [CVE-2026-145459](../entries/2026/140000/CVE-2026-145459) 🔥 📄 | Apple iOS and iPadOS | 3.1 7.0 (CISA-ADP Vulnrichment（NVD Secondary；GHSA-c7wr-6357-x3m7 一致，Apple 官方不給分）) | iOS 27.3 之前版本（Apple 官方在野表述口徑）；官方頁未單列受影響版本範圍，勿擴寫為 <27.3.1 | 升級至 iOS 27.3.1 與 iPadOS 27.3.1（2026-12-21 發布） |
+| [CVE-2026-22769](../entries/2026/020000/CVE-2026-22769) 🔥 📄 | Dell RecoverPoint for Virtual Machines | 3.1 10.0 (Dell CNA（NVD 與 GHSA-c56r-fcf4-6rp2 一致）) | Dell RecoverPoint for Virtual Machines 6.0.3.1 HF1 之前（5.3 線須先遷移 6.0 SP3 再打 HF1；RecoverPoint Classic 不受影響） | 升級至 6.0.3.1 HF1，或執行 Dell remediation script（KB 000426742） |
