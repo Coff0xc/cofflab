@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（910）
+# 運行環境 / 框架 / 瀏覽器（930）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (910)
+### 運行環境 / 框架 / 瀏覽器 (930)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -916,3 +916,23 @@
 | [CVE-2013-3893](../entries/2013/000000/CVE-2013-3893) 🔥 📄 | Microsoft Internet Explorer | 3.1 8.8 (CISA vulnrichment（NVD Secondary；GHSA 同口徑）) | Internet Explorer 6 至 11（MS13-080 表格口徑；Win7 SP1 上 IE11 不受影響） | 安裝 MS13-080 累積更新 2879017（IE11 on Win8.1／RT 8.1／Server 2012 R2 為 2884101）；產品已 EoL，KEV 原文稱應停止使用 |
 | [CVE-2025-8088](../entries/2025/000000/CVE-2025-8088) 🔥 📄 | RARLAB WinRAR (Windows) | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同口徑）); 4.0 8.4 (security@eset.com（NVD Secondary，並列不合併）) | Windows 版 WinRAR 7.13 之前版本（RAR／UnRAR、UnRAR.dll 與 portable UnRAR Windows 版同受影響；Linux／Unix 與 RAR for Android 不受影響，廠商新聞原文） | 升級至 WinRAR 7.13 或更新版本；依賴 UnRAR.dll 的產品須同步更新 |
 | [GHSA-6276-97vr-ffc6](../entries/ghsa/GHSA-6276-97vr-ffc6) 🦠 📄 | assets-sync (PyPI) | unknown | assets-sync = 0.1.0（pip） | 無修復版 |
+| [CVE-2025-6558](../entries/2025/000000/CVE-2025-6558) 🔥 📄 | Google Chrome (Chromium ANGLE and GPU) | 3.1 8.8 (CISA vulnrichment（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）) | Google Chrome 138.0.7204.157 之前版本（ANGLE 與 GPU）；KEV 原文另列使用 Chromium 的 Edge、Opera 等瀏覽器 | 升級至 Chrome 138.0.7204.157（Linux）或 138.0.7204.157／.158（Windows、Mac）或更新版本 |
+| [GHSA-2p54-4f9j-mqj5](../entries/ghsa/GHSA-2p54-4f9j-mqj5) 🦠 📄 | @okki-aireach/aireach-cli-win32 (npm) | unknown | @okki-aireach/aireach-cli-win32 >= 0（npm） | 無修復版 |
+| [GHSA-3w8x-w9qm-wxh2](../entries/ghsa/GHSA-3w8x-w9qm-wxh2) 🦠 📄 | @okki-global/okki-go (npm) | unknown | @okki-global/okki-go >= 0（npm） | 無修復版 |
+| [GHSA-433j-6v62-xjr8](../entries/ghsa/GHSA-433j-6v62-xjr8) 🦠 📄 | @okkishops/aireach-cli-darwin-arm64 (npm) | unknown | @okkishops/aireach-cli-darwin-arm64 >= 0（npm） | 無修復版 |
+| [GHSA-5phx-qrhg-f8xh](../entries/ghsa/GHSA-5phx-qrhg-f8xh) 🦠 📄 | @okkishops/aireach-cli-windows-x64 (npm) | unknown | @okkishops/aireach-cli-windows-x64 >= 0（npm） | 無修復版 |
+| [GHSA-7m66-hr32-j8qm](../entries/ghsa/GHSA-7m66-hr32-j8qm) 🦠 📄 | @okkishops/social-cli-darwin-arm64 (npm) | unknown | @okkishops/social-cli-darwin-arm64 >= 0（npm） | 無修復版 |
+| [GHSA-c9mv-w69m-4qp7](../entries/ghsa/GHSA-c9mv-w69m-4qp7) 🦠 📄 | @okkishops/aireach-cli (npm) | unknown | @okkishops/aireach-cli >= 0（npm） | 無修復版 |
+| [GHSA-fqf4-qg5p-6rr2](../entries/ghsa/GHSA-fqf4-qg5p-6rr2) 🦠 📄 | @okki-global/okki-claw (npm) | unknown | @okki-global/okki-claw >= 0（npm） | 無修復版 |
+| [GHSA-gh2p-fpp8-m23j](../entries/ghsa/GHSA-gh2p-fpp8-m23j) 🦠 📄 | @okkishops/social-cli (npm) | unknown | @okkishops/social-cli >= 0（npm） | 無修復版 |
+| [GHSA-h9v6-mr26-hv49](../entries/ghsa/GHSA-h9v6-mr26-hv49) 🦠 📄 | @okkishops/aireach-cli-darwin-x64 (npm) | unknown | @okkishops/aireach-cli-darwin-x64 >= 0（npm） | 無修復版 |
+| [GHSA-hmp6-6jv6-8r32](../entries/ghsa/GHSA-hmp6-6jv6-8r32) 🦠 📄 | @okkishops/aireach-cli-linux-x64 (npm) | unknown | @okkishops/aireach-cli-linux-x64 >= 0（npm） | 無修復版 |
+| [GHSA-hv2q-j845-gpgf](../entries/ghsa/GHSA-hv2q-j845-gpgf) 🦠 📄 | @okkishops/social-cli-linux-x64 (npm) | unknown | @okkishops/social-cli-linux-x64 >= 0（npm） | 無修復版 |
+| [GHSA-j9qm-cx6x-qrfm](../entries/ghsa/GHSA-j9qm-cx6x-qrfm) 🦠 📄 | @okkishops/social-cli-win32-x64 (npm) | unknown | @okkishops/social-cli-win32-x64 >= 0（npm） | 無修復版 |
+| [GHSA-p37f-696x-4qh8](../entries/ghsa/GHSA-p37f-696x-4qh8) 🦠 📄 | @okki-global/okki-go-taroball (npm) | unknown | @okki-global/okki-go-taroball >= 0（npm） | 無修復版 |
+| [GHSA-pp82-9w6c-8623](../entries/ghsa/GHSA-pp82-9w6c-8623) 🦠 📄 | @okki-aireach/aireach-cli-win64 (npm) | unknown | @okki-aireach/aireach-cli-win64 >= 0（npm） | 無修復版 |
+| [GHSA-ppch-gc7x-w6j8](../entries/ghsa/GHSA-ppch-gc7x-w6j8) 🦠 📄 | @okki-aireach/aireach-cli (npm) | unknown | @okki-aireach/aireach-cli >= 0（npm） | 無修復版 |
+| [GHSA-q45r-gx8x-qcpf](../entries/ghsa/GHSA-q45r-gx8x-qcpf) 🦠 📄 | @okkishops/aireach-cli-linux-arm64 (npm) | unknown | @okkishops/aireach-cli-linux-arm64 >= 0（npm） | 無修復版 |
+| [GHSA-wrj2-mrjc-mw8q](../entries/ghsa/GHSA-wrj2-mrjc-mw8q) 🦠 📄 | @okkishops/social-cli-darwin-x64 (npm) | unknown | @okkishops/social-cli-darwin-x64 >= 0（npm） | 無修復版 |
+| [GHSA-x5p5-hmqv-wvch](../entries/ghsa/GHSA-x5p5-hmqv-wvch) 🦠 📄 | @okkishops/aireach-cli-windows-ia32 (npm) | unknown | @okkishops/aireach-cli-windows-ia32 >= 0（npm） | 無修復版 |
+| [GHSA-x64h-mghq-4pjf](../entries/ghsa/GHSA-x64h-mghq-4pjf) 🦠 📄 | @okki-aireach/aireach-cli-mac-arm64 (npm) | unknown | @okki-aireach/aireach-cli-mac-arm64 >= 0（npm） | 無修復版 |

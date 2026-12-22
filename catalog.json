@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-22T21:47:58Z",
+  "generated": "2026-12-22T22:55:19Z",
   "kev_catalog_version": "2026.12.22",
-  "entries": 2939,
+  "entries": 2969,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 12.0,
-    "kev_disclosed_to_added_n": 500,
-    "kev_population": 500,
+    "kev_disclosed_to_added_median_days": 12.5,
+    "kev_disclosed_to_added_n": 508,
+    "kev_population": 508,
     "kev_missing_dates": 0,
-    "wild_reported_to_ingested_median_days": 17,
-    "wild_reported_to_ingested_n": 167,
-    "wild_population": 457,
-    "wild_missing_dates": 290
+    "wild_reported_to_ingested_median_days": 16.5,
+    "wild_reported_to_ingested_n": 168,
+    "wild_population": 466,
+    "wild_missing_dates": 298
   },
   "items": [
     {
@@ -72355,6 +72355,291 @@
       },
       "buildable": true,
       "env_ref": "npmplus"
+    },
+    {
+      "id": "CVE-2023-2533",
+      "product": {
+        "en": "PaperCut NG/MF",
+        "zh-TW": "PaperCut NG/MF"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (help@fluidattacks.com（NVD Secondary；GHSA 同口徑，PR／S 口徑與 NVD 不同，並列不合併；廠商自評 7.9 含時間與環境指標，僅記 notes）)",
+      "affected": "PaperCut NG／MF 22.1.1 之前版本（修復版 20.1.8、21.2.12 除外），Application Servers；次要伺服器、Hive、Pocket、Mobility Print 不受影響（廠商通告原文）",
+      "fixed": "升級至 22.1.1 或更新版本；回溯修復 21.2.12、20.1.8",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:H/I:H/A:H",
+          "source": "help@fluidattacks.com（NVD Secondary；GHSA 同口徑，PR／S 口徑與 NVD 不同，並列不合併；廠商自評 7.9 含時間與環境指標，僅記 notes）"
+        }
+      ],
+      "cwe": [
+        "CWE-352"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "csrf"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2023/000000/CVE-2023-2533",
+      "mitigation": {
+        "patch": "升級至 PaperCut NG／MF 22.1.1 或更新版本，或回溯修復版 21.2.12、20.1.8（廠商通告原文）。",
+        "workaround": "通告未載 workaround。",
+        "detection": "通告未提供 IOC；排查管理員帳號異常安全設定變更。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2023-06-20",
+        "kev_added": "2025-07-28",
+        "kev_due": "2025-08-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "papercut-advisory",
+          "upstream": "https://www.papercut.com/kb/Main/SecurityBulletinJune2023",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "source": "help@fluidattacks.com（NVD Secondary；GHSA 同口徑，PR／S 口徑與 NVD 不同，並列不合併；廠商自評 7.9 含時間與環境指標，僅記 notes）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "papercut-ng-mf"
+    },
+    {
+      "id": "CVE-2025-49706",
+      "product": {
+        "en": "Microsoft SharePoint Server",
+        "zh-TW": "Microsoft SharePoint Server"
+      },
+      "score": "3.1 6.5 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分）); 3.1 6.3 (GHSA（向量與廠商實質不同，並列不合併）)",
+      "affected": "SharePoint Enterprise Server 2016、SharePoint Server 2019、SharePoint Server Subscription Edition 低於 16.0.18526.20424（NVD CPE 口徑；2016／2019 修復版號本輪 inconclusive）",
+      "fixed": "套用 MSRC 更新，Subscription Edition 16.0.18526.20424 起；另套 CVE-2025-53771 繞過更新（含更強保護，KEV 原文）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分）"
+        },
+        {
+          "version": "3.1",
+          "score": 6.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:L/A:N",
+          "source": "GHSA（向量與廠商實質不同，並列不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/040000/CVE-2025-49706",
+      "mitigation": {
+        "patch": "套用 MSRC 本條更新並含 CVE-2025-53771 繞過更新；Subscription Edition 修復版 16.0.18526.20424（NVD CPE 口徑，廠商頁文本本輪 inconclusive）。",
+        "workaround": "KEV requiredAction 原文：中斷已達 EOL／EOS 的公開 SharePoint Server（含 2013 與更早），受支援版本依 CISA 與廠商緩解指示。",
+        "detection": "本輪無公開 IOC 資料（廠商部落格直拉 403、MSRC 頁為 JS 殼頁，文本 inconclusive），不編造。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-07-08",
+        "kev_added": "2025-07-22",
+        "kev_due": "2025-07-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-j67g-r75f-8hgp",
+          "upstream": "https://github.com/advisories/GHSA-j67g-r75f-8hgp",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 6.3,
+          "source": "GHSA（向量與廠商實質不同，並列不合併）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-sharepoint-server"
+    },
+    {
+      "id": "GHSA-h42g-x9f9-rgvr",
+      "product": {
+        "en": "Nu HTML Checker (vnu)",
+        "zh-TW": "Nu HTML Checker (vnu)"
+      },
+      "score": "3.1 9.8 (GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）)",
+      "affected": "Nu HTML Checker 26.12.22 之前版本（Web 服務部署：servlet、vnu.war、Docker 映像；maven nu.validator:validator 與 npm vnu-jar 皆 <26.12.22）；命令列檢查器本身不受影響",
+      "fixed": "升級至 26.12.22（服務僅使用啟動時預載 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）"
+        }
+      ],
+      "cwe": [
+        "CWE-73",
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-h42g-x9f9-rgvr",
+      "mitigation": {
+        "patch": "升級至 26.12.22（通告原文：服務僅使用啟動時預載的 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建或列為相依）。",
+        "workaround": "通告原文：無法立即升級時，不對不可信用戶端開放檢查服務，或於反向代理拒絕 schema／preset 參數非空且不在 presets 檔案內的請求，須涵蓋 POST 主體（multipart/form-data）與查詢字串。",
+        "detection": "通告原文：檢查存取日誌中不屬於 presets 檔案的 schema／preset 值（POST 主體多半不進存取日誌）；公開實例按可能已失陷處理，輪換檢查器執行帳號可讀的全部憑證，檢查器不應能連通內部服務。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-19",
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "26.12.22"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "nu-html-checker-vnu"
     },
     {
       "id": "CVE-2026-40217",
@@ -158571,6 +158856,640 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2020-25078",
+      "product": {
+        "en": "D-Link DCS-2530L / DCS-2670L IP Camera",
+        "zh-TW": "D-Link DCS-2530L / DCS-2670L IP Camera"
+      },
+      "score": "3.1 7.5 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同分，GHSA severity 標 medium 與分數區間不一致，並列照錄）); 2.0 5.0 (nvd@nist.gov（NVD Primary）)",
+      "affected": "DCS-2530L 韌體 v1.05.05 及更舊（NVD 描述作 1.06.01 Hotfix 之前）、DCS-2670L v2.02 及更舊，另含 DCS-46xx／47xx／48xx 系列與 DCS-P703（SAP10180 表格口徑）",
+      "fixed": "DCS-2530L v1.07.00 Hotfix、DCS-2670L v2.03.00 Hotfix（其餘型號見 SAP10180）；DCS-P703 已 End of Service Life，汰換",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同分，GHSA severity 標 medium 與分數區間不一致，並列照錄）"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary）"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2020/020000/CVE-2020-25078",
+      "mitigation": {
+        "patch": "升級至各型號 Hotfix 韌體（DCS-2530L v1.07.00、DCS-2670L v2.03.00，餘見 SAP10180）；DCS-P703 無修復版，汰換。",
+        "workaround": "通告未載 workaround；KEV 原文稱產品可能已 EoL／EoS，無法緩解時應停用。",
+        "detection": "通告未提供 IOC；排查對 /config/getuser 端點的未認證請求。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2025-08-05",
+        "kev_due": "2025-08-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "dlink-sap10180",
+          "upstream": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10180",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.07.00"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同分，GHSA severity 標 medium 與分數區間不一致，並列照錄）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2020-25079",
+      "product": {
+        "en": "D-Link DCS-2530L / DCS-2670L IP Camera",
+        "zh-TW": "D-Link DCS-2530L / DCS-2670L IP Camera"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同口徑）); 2.0 9.0 (nvd@nist.gov（NVD Primary）)",
+      "affected": "DCS-2530L 韌體 v1.05.05 及更舊（NVD 描述作 1.06.01 Hotfix 之前）、DCS-2670L v2.02 及更舊，另含 DCS-46xx／47xx／48xx 系列與 DCS-P703（SAP10180 表格口徑）",
+      "fixed": "DCS-2530L v1.07.00 Hotfix、DCS-2670L v2.03.00 Hotfix（其餘型號見 SAP10180）；DCS-P703 已 End of Service Life，汰換",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同口徑）"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+          "source": "nvd@nist.gov（NVD Primary）"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2020/020000/CVE-2020-25079",
+      "mitigation": {
+        "patch": "升級至各型號 Hotfix 韌體（DCS-2530L v1.07.00、DCS-2670L v2.03.00，餘見 SAP10180）；DCS-P703 無修復版，汰換。",
+        "workaround": "通告未載 workaround；KEV 原文稱產品可能已 EoL／EoS，無法緩解時應停用。",
+        "detection": "通告未提供 IOC；排查已認證帳號對 ddns_enc.cgi 的異常請求。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2025-08-05",
+        "kev_due": "2025-08-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "dlink-sap10180",
+          "upstream": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10180",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.07.00"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同口徑）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-20281",
+      "product": {
+        "en": "Cisco Identity Services Engine (ISE) / ISE-PIC",
+        "zh-TW": "Cisco Identity Services Engine (ISE) / ISE-PIC"
+      },
+      "score": "3.1 10.0 (psirt@cisco.com（NVD Secondary，NVD 無 Primary 評分）); 3.1 9.8 (GHSA（S 口徑與廠商不同，並列不合併）)",
+      "affected": "Cisco ISE／ISE-PIC 3.3、3.4（不限裝置設定）；3.2 及更早不受影響（廠商通告原文）",
+      "fixed": "升級至 3.3 Patch 7 或 3.4 Patch 2",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "psirt@cisco.com（NVD Secondary，NVD 無 Primary 評分）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA（S 口徑與廠商不同，並列不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-74"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/020000/CVE-2025-20281",
+      "mitigation": {
+        "patch": "升級至 ISE／ISE-PIC 3.3 Patch 7 或 3.4 Patch 2（廠商通告原文）。",
+        "workaround": "廠商通告明言無 workaround。",
+        "detection": "通告未提供 IOC；排查 ISE API 的未認證異常請求與 root 層級異常程序。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-06-26",
+        "kev_added": "2025-07-28",
+        "kev_due": "2025-08-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-unauth-rce-ZAd2GnJ6",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "psirt@cisco.com（NVD Secondary，NVD 無 Primary 評分）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA（S 口徑與廠商不同，並列不合併）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-20337",
+      "product": {
+        "en": "Cisco Identity Services Engine (ISE) / ISE-PIC",
+        "zh-TW": "Cisco Identity Services Engine (ISE) / ISE-PIC"
+      },
+      "score": "3.1 10.0 (psirt@cisco.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）)",
+      "affected": "Cisco ISE／ISE-PIC 3.3、3.4（不限裝置設定）；3.2 及更早不受影響（廠商通告原文）",
+      "fixed": "升級至 3.3 Patch 7 或 3.4 Patch 2；先前 hot patch 未處理本條，裝過者仍須升級",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "psirt@cisco.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）"
+        }
+      ],
+      "cwe": [
+        "CWE-74"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/020000/CVE-2025-20337",
+      "mitigation": {
+        "patch": "升級至 ISE／ISE-PIC 3.3 Patch 7 或 3.4 Patch 2（廠商通告原文；hot patch 不足）。",
+        "workaround": "廠商通告明言無 workaround。",
+        "detection": "通告未提供 IOC；排查 ISE API 的未認證異常請求與 root 層級異常程序。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-07-16",
+        "kev_added": "2025-07-28",
+        "kev_due": "2025-08-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-unauth-rce-ZAd2GnJ6",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "psirt@cisco.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-54309",
+      "product": {
+        "en": "CrushFTP",
+        "zh-TW": "CrushFTP"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 9.0 (cve@mitre.org（NVD Secondary；GHSA 同口徑，AC／S 口徑與 NVD 不同，並列不合併）)",
+      "affected": "CrushFTP 10 低於 10.8.5、11 低於 11.3.4_23，且未使用 DMZ proxy 功能；前方有 DMZ CrushFTP 的部署不受影響（廠商通告原文）",
+      "fixed": "升級至 10.8.5 或 11.3.5 或更新版本（11.3.4_23 起修復，廠商建議 11.3.5+ 簡化判讀）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "cve@mitre.org（NVD Secondary；GHSA 同口徑，AC／S 口徑與 NVD 不同，並列不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-420"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/050000/CVE-2025-54309",
+      "mitigation": {
+        "patch": "升級至 CrushFTP 10.8.5 或 11.3.5 或更新版本（廠商通告原文）。",
+        "workaround": "廠商原文：以 DMZ 實例前置、限制可管理連線的 IP 白名單、允許自動頻繁更新、訂閱緊急通知。",
+        "detection": "廠商原文入侵指標：default 使用者取得管理員權限、出現不認識的長隨機 userid、近期新建管理員帳號、WebInterface 按鈕異常；以 About 頁 validate hashes 比對檔案雜湊並查額外植入程式碼，檢視上傳／下載報告。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-07-18",
+        "kev_added": "2025-07-22",
+        "kev_due": "2025-08-12",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "crushftp-advisory",
+          "upstream": "https://www.crushftp.com/crush11wiki/Wiki.jsp?page=CompromiseJuly2025",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "source": "cve@mitre.org（NVD Secondary；GHSA 同口徑，AC／S 口徑與 NVD 不同，並列不合併）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-113805",
+      "product": {
+        "en": "Nextworld ScanWorkX",
+        "zh-TW": "Nextworld ScanWorkX"
+      },
+      "score": "4.0 9.3 (cve@rapid7.com（NVD Secondary）)",
+      "affected": "Nextworld ScanWorkX 7.13.0.1（Windows），TCP 20001 埠服務",
+      "fixed": "套用 ScanWorkX 配合揭露發布的修復程式（Rapid7 文章原文，修復版號未載、inconclusive）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "cve@rapid7.com（NVD Secondary）"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "deserialization"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/110000/CVE-2026-113805",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "rapid7-advisory",
+          "upstream": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "cve@rapid7.com（NVD Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-113806",
+      "product": {
+        "en": "Nextworld ScanWorkX",
+        "zh-TW": "Nextworld ScanWorkX"
+      },
+      "score": "4.0 8.7 (cve@rapid7.com（NVD Secondary）)",
+      "affected": "Nextworld ScanWorkX 7.13.0.1（Windows），TCP 20001 埠服務",
+      "fixed": "套用 ScanWorkX 配合揭露發布的修復程式（Rapid7 文章原文，修復版號未載、inconclusive）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+          "source": "cve@rapid7.com（NVD Secondary）"
+        }
+      ],
+      "cwe": [
+        "CWE-73"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/110000/CVE-2026-113806",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "rapid7-advisory",
+          "upstream": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.7,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "cve@rapid7.com（NVD Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.7 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -227146,6 +228065,1323 @@
       },
       "buildable": true,
       "env_ref": "assets-sync-pypi"
+    },
+    {
+      "id": "CVE-2025-6558",
+      "product": {
+        "en": "Google Chrome (Chromium ANGLE and GPU)",
+        "zh-TW": "Google Chrome (Chromium ANGLE and GPU)"
+      },
+      "score": "3.1 8.8 (CISA vulnrichment（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）)",
+      "affected": "Google Chrome 138.0.7204.157 之前版本（ANGLE 與 GPU）；KEV 原文另列使用 Chromium 的 Edge、Opera 等瀏覽器",
+      "fixed": "升級至 Chrome 138.0.7204.157（Linux）或 138.0.7204.157／.158（Windows、Mac）或更新版本",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA vulnrichment（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/000000/CVE-2025-6558",
+      "mitigation": {
+        "patch": "升級至 Chrome 138.0.7204.157／.158 或更新版本（廠商通告原文）；其他 Chromium 瀏覽器同步更新。",
+        "workaround": "通告未載 workaround。",
+        "detection": "通告未提供 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-07-15",
+        "kev_added": "2025-07-22",
+        "kev_due": "2025-08-12",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-advisory",
+          "upstream": "https://chromereleases.googleblog.com/2025/07/stable-channel-update-for-desktop_15.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "CISA vulnrichment（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "google-chrome-chromium-angle-and-gpu"
+    },
+    {
+      "id": "GHSA-2p54-4f9j-mqj5",
+      "product": {
+        "en": "@okki-aireach/aireach-cli-win32 (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli-win32 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli-win32 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-2p54-4f9j-mqj5",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli-win32"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-2p54-4f9j-mqj5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-win32-npm"
+    },
+    {
+      "id": "GHSA-3w8x-w9qm-wxh2",
+      "product": {
+        "en": "@okki-global/okki-go (npm)",
+        "zh-TW": "@okki-global/okki-go (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-global/okki-go >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-3w8x-w9qm-wxh2",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-global/okki-go"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-3w8x-w9qm-wxh2",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-global-okki-go-npm"
+    },
+    {
+      "id": "GHSA-433j-6v62-xjr8",
+      "product": {
+        "en": "@okkishops/aireach-cli-darwin-arm64 (npm)",
+        "zh-TW": "@okkishops/aireach-cli-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/aireach-cli-darwin-arm64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-433j-6v62-xjr8",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/aireach-cli-darwin-arm64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-433j-6v62-xjr8",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-aireach-cli-darwin-arm64-npm"
+    },
+    {
+      "id": "GHSA-5phx-qrhg-f8xh",
+      "product": {
+        "en": "@okkishops/aireach-cli-windows-x64 (npm)",
+        "zh-TW": "@okkishops/aireach-cli-windows-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/aireach-cli-windows-x64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-5phx-qrhg-f8xh",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/aireach-cli-windows-x64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-5phx-qrhg-f8xh",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-aireach-cli-windows-x64-npm"
+    },
+    {
+      "id": "GHSA-7m66-hr32-j8qm",
+      "product": {
+        "en": "@okkishops/social-cli-darwin-arm64 (npm)",
+        "zh-TW": "@okkishops/social-cli-darwin-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/social-cli-darwin-arm64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-7m66-hr32-j8qm",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/social-cli-darwin-arm64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-7m66-hr32-j8qm",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-social-cli-darwin-arm64-npm"
+    },
+    {
+      "id": "GHSA-c9mv-w69m-4qp7",
+      "product": {
+        "en": "@okkishops/aireach-cli (npm)",
+        "zh-TW": "@okkishops/aireach-cli (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/aireach-cli >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-c9mv-w69m-4qp7",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/aireach-cli"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-c9mv-w69m-4qp7",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-aireach-cli-npm"
+    },
+    {
+      "id": "GHSA-fqf4-qg5p-6rr2",
+      "product": {
+        "en": "@okki-global/okki-claw (npm)",
+        "zh-TW": "@okki-global/okki-claw (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-global/okki-claw >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-fqf4-qg5p-6rr2",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-global/okki-claw"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-fqf4-qg5p-6rr2",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-global-okki-claw-npm"
+    },
+    {
+      "id": "GHSA-gh2p-fpp8-m23j",
+      "product": {
+        "en": "@okkishops/social-cli (npm)",
+        "zh-TW": "@okkishops/social-cli (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/social-cli >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-gh2p-fpp8-m23j",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/social-cli"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-gh2p-fpp8-m23j",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-social-cli-npm"
+    },
+    {
+      "id": "GHSA-h9v6-mr26-hv49",
+      "product": {
+        "en": "@okkishops/aireach-cli-darwin-x64 (npm)",
+        "zh-TW": "@okkishops/aireach-cli-darwin-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/aireach-cli-darwin-x64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-h9v6-mr26-hv49",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/aireach-cli-darwin-x64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-h9v6-mr26-hv49",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-aireach-cli-darwin-x64-npm"
+    },
+    {
+      "id": "GHSA-hmp6-6jv6-8r32",
+      "product": {
+        "en": "@okkishops/aireach-cli-linux-x64 (npm)",
+        "zh-TW": "@okkishops/aireach-cli-linux-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/aireach-cli-linux-x64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-hmp6-6jv6-8r32",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/aireach-cli-linux-x64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-hmp6-6jv6-8r32",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-aireach-cli-linux-x64-npm"
+    },
+    {
+      "id": "GHSA-hv2q-j845-gpgf",
+      "product": {
+        "en": "@okkishops/social-cli-linux-x64 (npm)",
+        "zh-TW": "@okkishops/social-cli-linux-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/social-cli-linux-x64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-hv2q-j845-gpgf",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/social-cli-linux-x64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-hv2q-j845-gpgf",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-social-cli-linux-x64-npm"
+    },
+    {
+      "id": "GHSA-j9qm-cx6x-qrfm",
+      "product": {
+        "en": "@okkishops/social-cli-win32-x64 (npm)",
+        "zh-TW": "@okkishops/social-cli-win32-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/social-cli-win32-x64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-j9qm-cx6x-qrfm",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/social-cli-win32-x64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-j9qm-cx6x-qrfm",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-social-cli-win32-x64-npm"
+    },
+    {
+      "id": "GHSA-p37f-696x-4qh8",
+      "product": {
+        "en": "@okki-global/okki-go-taroball (npm)",
+        "zh-TW": "@okki-global/okki-go-taroball (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-global/okki-go-taroball >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-p37f-696x-4qh8",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-global/okki-go-taroball"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-p37f-696x-4qh8",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-global-okki-go-taroball-npm"
+    },
+    {
+      "id": "GHSA-pp82-9w6c-8623",
+      "product": {
+        "en": "@okki-aireach/aireach-cli-win64 (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli-win64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli-win64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-pp82-9w6c-8623",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli-win64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-pp82-9w6c-8623",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-win64-npm"
+    },
+    {
+      "id": "GHSA-ppch-gc7x-w6j8",
+      "product": {
+        "en": "@okki-aireach/aireach-cli (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-ppch-gc7x-w6j8",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-ppch-gc7x-w6j8",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-npm"
+    },
+    {
+      "id": "GHSA-q45r-gx8x-qcpf",
+      "product": {
+        "en": "@okkishops/aireach-cli-linux-arm64 (npm)",
+        "zh-TW": "@okkishops/aireach-cli-linux-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/aireach-cli-linux-arm64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-q45r-gx8x-qcpf",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/aireach-cli-linux-arm64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-q45r-gx8x-qcpf",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-aireach-cli-linux-arm64-npm"
+    },
+    {
+      "id": "GHSA-wrj2-mrjc-mw8q",
+      "product": {
+        "en": "@okkishops/social-cli-darwin-x64 (npm)",
+        "zh-TW": "@okkishops/social-cli-darwin-x64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/social-cli-darwin-x64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-wrj2-mrjc-mw8q",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/social-cli-darwin-x64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-wrj2-mrjc-mw8q",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-social-cli-darwin-x64-npm"
+    },
+    {
+      "id": "GHSA-x5p5-hmqv-wvch",
+      "product": {
+        "en": "@okkishops/aireach-cli-windows-ia32 (npm)",
+        "zh-TW": "@okkishops/aireach-cli-windows-ia32 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okkishops/aireach-cli-windows-ia32 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-x5p5-hmqv-wvch",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okkishops/aireach-cli-windows-ia32"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-x5p5-hmqv-wvch",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okkishops-aireach-cli-windows-ia32-npm"
+    },
+    {
+      "id": "GHSA-x64h-mghq-4pjf",
+      "product": {
+        "en": "@okki-aireach/aireach-cli-mac-arm64 (npm)",
+        "zh-TW": "@okki-aireach/aireach-cli-mac-arm64 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@okki-aireach/aireach-cli-mac-arm64 >= 0（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-x64h-mghq-4pjf",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40okki-aireach/aireach-cli-mac-arm64"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-x64h-mghq-4pjf",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "okki-aireach-aireach-cli-mac-arm64-npm"
     },
     {
       "id": "CVE-2026-118383",

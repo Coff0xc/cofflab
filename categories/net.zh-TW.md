@@ -1,8 +1,8 @@
-# 網路與安全（724）
+# 網路與安全（731）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (724)
+### 網路與安全 (731)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -730,3 +730,10 @@
 | [CVE-2025-54948](../entries/2025/050000/CVE-2025-54948) 🔥 📄 | Trend Micro Apex One (on-premise) Management Console | 3.1 9.4 (security@trendmicro.com（NVD Secondary；GHSA 同口徑）); 3.1 9.8 (nvd@nist.gov（NVD Primary，I 口徑與廠商不同，並列不合併）) | Trend Micro Apex One（on-premise）2019 Management Server Version 14039 及更早（Windows）；Apex One as a Service 與 Trend Vision One Endpoint Security 廠商通告標 N/A | 套用 SP1 CP B14081，或先套用 FixTool_Aug2025 短期緩解（廠商通告 KA-0020652 原文） |
 | [CVE-2025-8875](../entries/2025/000000/CVE-2025-8875) 🔥 📄 | N-able N-central | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同口徑）); 4.0 9.4 (N-able CNA（NVD Secondary，AV 口徑與 NVD 衝突，並列不合併）) | N-able N-central 2025.3.1 之前版本（利用需認證，廠商公告原文） | 升級 on-premises N-central 至 2025.3.1 或更新版本 |
 | [CVE-2025-8876](../entries/2025/000000/CVE-2025-8876) 🔥 📄 | N-able N-central | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同口徑）); 4.0 9.4 (N-able CNA（NVD Secondary，並列不合併）) | N-able N-central 2025.3.1 之前版本（利用需認證，廠商公告原文） | 升級 on-premises N-central 至 2025.3.1 或更新版本 |
+| [CVE-2020-25078](../entries/2020/020000/CVE-2020-25078) 🔥 📄 | D-Link DCS-2530L / DCS-2670L IP Camera | 3.1 7.5 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同分，GHSA severity 標 medium 與分數區間不一致，並列照錄）); 2.0 5.0 (nvd@nist.gov（NVD Primary）) | DCS-2530L 韌體 v1.05.05 及更舊（NVD 描述作 1.06.01 Hotfix 之前）、DCS-2670L v2.02 及更舊，另含 DCS-46xx／47xx／48xx 系列與 DCS-P703（SAP10180 表格口徑） | DCS-2530L v1.07.00 Hotfix、DCS-2670L v2.03.00 Hotfix（其餘型號見 SAP10180）；DCS-P703 已 End of Service Life，汰換 |
+| [CVE-2020-25079](../entries/2020/020000/CVE-2020-25079) 🔥 📄 | D-Link DCS-2530L / DCS-2670L IP Camera | 3.1 8.8 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同口徑）); 2.0 9.0 (nvd@nist.gov（NVD Primary）) | DCS-2530L 韌體 v1.05.05 及更舊（NVD 描述作 1.06.01 Hotfix 之前）、DCS-2670L v2.02 及更舊，另含 DCS-46xx／47xx／48xx 系列與 DCS-P703（SAP10180 表格口徑） | DCS-2530L v1.07.00 Hotfix、DCS-2670L v2.03.00 Hotfix（其餘型號見 SAP10180）；DCS-P703 已 End of Service Life，汰換 |
+| [CVE-2025-20281](../entries/2025/020000/CVE-2025-20281) 🔥 📄 | Cisco Identity Services Engine (ISE) / ISE-PIC | 3.1 10.0 (psirt@cisco.com（NVD Secondary，NVD 無 Primary 評分）); 3.1 9.8 (GHSA（S 口徑與廠商不同，並列不合併）) | Cisco ISE／ISE-PIC 3.3、3.4（不限裝置設定）；3.2 及更早不受影響（廠商通告原文） | 升級至 3.3 Patch 7 或 3.4 Patch 2 |
+| [CVE-2025-20337](../entries/2025/020000/CVE-2025-20337) 🔥 📄 | Cisco Identity Services Engine (ISE) / ISE-PIC | 3.1 10.0 (psirt@cisco.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）) | Cisco ISE／ISE-PIC 3.3、3.4（不限裝置設定）；3.2 及更早不受影響（廠商通告原文） | 升級至 3.3 Patch 7 或 3.4 Patch 2；先前 hot patch 未處理本條，裝過者仍須升級 |
+| [CVE-2025-54309](../entries/2025/050000/CVE-2025-54309) 🔥 📄 | CrushFTP | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 9.0 (cve@mitre.org（NVD Secondary；GHSA 同口徑，AC／S 口徑與 NVD 不同，並列不合併）) | CrushFTP 10 低於 10.8.5、11 低於 11.3.4_23，且未使用 DMZ proxy 功能；前方有 DMZ CrushFTP 的部署不受影響（廠商通告原文） | 升級至 10.8.5 或 11.3.5 或更新版本（11.3.4_23 起修復，廠商建議 11.3.5+ 簡化判讀） |
+| [CVE-2026-113805](../entries/2026/110000/CVE-2026-113805) 📄 | Nextworld ScanWorkX | 4.0 9.3 (cve@rapid7.com（NVD Secondary）) | Nextworld ScanWorkX 7.13.0.1（Windows），TCP 20001 埠服務 | 套用 ScanWorkX 配合揭露發布的修復程式（Rapid7 文章原文，修復版號未載、inconclusive） |
+| [CVE-2026-113806](../entries/2026/110000/CVE-2026-113806) 📄 | Nextworld ScanWorkX | 4.0 8.7 (cve@rapid7.com（NVD Secondary）) | Nextworld ScanWorkX 7.13.0.1（Windows），TCP 20001 埠服務 | 套用 ScanWorkX 配合揭露發布的修復程式（Rapid7 文章原文，修復版號未載、inconclusive） |

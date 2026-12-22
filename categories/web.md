@@ -1,8 +1,8 @@
-# Web / CMS (763)
+# Web / CMS (766)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (763)
+### Web / CMS (766)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -769,3 +769,6 @@
 | [CVE-2026-77208](../entries/2026/070000/CVE-2026-77208) 📄 | Flowable (REST API) | 3.1 8.8 (disclosure@vulncheck.com（NVD Primary）); 4.0 8.7 (disclosure@vulncheck.com（NVD Secondary，並列不合併）) | Flowable 8.0.0 及之前版本（process／case／task variable REST endpoints） | 依上游修復提交升級至修復版（CVE 記錄引 flowable-engine 修復提交，修復版號未載，inconclusive） |
 | [CVE-2026-77209](../entries/2026/070000/CVE-2026-77209) 📄 | Flowable (REST API) | 3.1 8.8 (disclosure@vulncheck.com（NVD Primary）); 4.0 8.7 (disclosure@vulncheck.com（NVD Secondary，並列不合併）) | Flowable 8.0.0 及之前版本（management table data REST endpoint） | 依上游修復提交升級至修復版（CVE 記錄引 flowable-engine 修復提交，修復版號未載，inconclusive） |
 | [CVE-2026-102738](../entries/2026/100000/CVE-2026-102738) 📄 | NPMplus | 3.1 10.0 (security-advisories@github.com（CVE 記錄 CNA 口徑）) | NPMplus 2025-12-29-b1 起至 2026-07-23-r1 之前版本 | 升級至 NPMplus 2026-07-23-r1 或更新版本 |
+| [CVE-2023-2533](../entries/2023/000000/CVE-2023-2533) 🔥 📄 | PaperCut NG/MF | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (help@fluidattacks.com（NVD Secondary；GHSA 同口徑，PR／S 口徑與 NVD 不同，並列不合併；廠商自評 7.9 含時間與環境指標，僅記 notes）) | PaperCut NG／MF 22.1.1 之前版本（修復版 20.1.8、21.2.12 除外），Application Servers；次要伺服器、Hive、Pocket、Mobility Print 不受影響（廠商通告原文） | 升級至 22.1.1 或更新版本；回溯修復 21.2.12、20.1.8 |
+| [CVE-2025-49706](../entries/2025/040000/CVE-2025-49706) 🔥 📄 | Microsoft SharePoint Server | 3.1 6.5 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分）); 3.1 6.3 (GHSA（向量與廠商實質不同，並列不合併）) | SharePoint Enterprise Server 2016、SharePoint Server 2019、SharePoint Server Subscription Edition 低於 16.0.18526.20424（NVD CPE 口徑；2016／2019 修復版號本輪 inconclusive） | 套用 MSRC 更新，Subscription Edition 16.0.18526.20424 起；另套 CVE-2025-53771 繞過更新（含更強保護，KEV 原文） |
+| [GHSA-h42g-x9f9-rgvr](../entries/ghsa/GHSA-h42g-x9f9-rgvr) 🔥 📄 | Nu HTML Checker (vnu) | 3.1 9.8 (GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）) | Nu HTML Checker 26.12.22 之前版本（Web 服務部署：servlet、vnu.war、Docker 映像；maven nu.validator:validator 與 npm vnu-jar 皆 <26.12.22）；命令列檢查器本身不受影響 | 升級至 26.12.22（服務僅使用啟動時預載 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建） |
