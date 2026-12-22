@@ -43,3 +43,7 @@ docs/*
 !/evidence/v0/*.json
 !/evidence/v0/*.py
 !/docs/data/evidence-v0.json
+!/tools/product_text.py
+!/tools/test_product_text.py
+!/tools/check_toolchain.py
+!/tools/TOOLCHAIN.json

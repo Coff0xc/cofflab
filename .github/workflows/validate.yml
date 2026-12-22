@@ -118,6 +118,15 @@ jobs:
       # files swallowed by .gitignore, only shows up in a fresh checkout.
       # 2026-12-18 audit found 41 such sources; this step keeps the count
       # at zero. Script: .github/scripts/verify_content_hash.py.
+      # Product-text fallback regression (incl. corrupted product_en
+      # negative case), pinned toolchain manifest, evidence v0 gates.
+      - name: Product text + toolchain + evidence v0 checks
+        run: |
+          python3 tools/test_product_text.py
+          python3 tools/check_toolchain.py
+          python3 tools/evidence_v0_check.py
+          python3 -m pytest evidence/v0/test_evidence_v0.py -q || python3 -c "import sys; sys.path.insert(0,'evidence/v0'); import test_evidence_v0 as t; [getattr(t,n)() for n in dir(t) if n.startswith('test_')]; print('evidence v0 tests ok')"
+
       - name: Verify content_sha256 seals
         run: python3 .github/scripts/verify_content_hash.py
 
@@ -320,8 +329,8 @@ jobs:
               m = yaml.safe_load(meta_path.read_text(encoding="utf-8"))
               if not isinstance(m, dict):
                   continue
-              en = str(m.get("product_en") or m.get("product")
-                       or "").strip()
+              en = (str(m.get("product_en") or "").strip()
+                    or str(m.get("product") or "").strip())
               zh = str(m.get("product_zh_tw") or en).strip()
               prod = i.get("product") or {}
               if prod.get("en") != en or prod.get("zh-TW") != zh:
