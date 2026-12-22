@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (861)
+# Runtime / Framework / Browser (863)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (861)
+### Runtime / Framework / Browser (863)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -867,3 +867,5 @@
 | [GHSA-7h7w-9fhx-4c82](../entries/ghsa/GHSA-7h7w-9fhx-4c82) 🦠 📄 | test-forge-utils-helper (npm) | unknown | test-forge-utils-helper = 1.0.4 | 無修復版 |
 | [GHSA-842v-4vjp-h8gp](../entries/ghsa/GHSA-842v-4vjp-h8gp) 🦠 📄 | arslanmd-baileys (npm) | unknown | arslanmd-baileys >= 0 | 無修復版 |
 | [CVE-2022-48503](../entries/2022/040000/CVE-2022-48503) 🔥 📄 | Apple JavaScriptCore | 3.1 8.8 (NVD Primary（CISA-ADP 與 GHSA 同分同向量；Apple CNA 無分數）) | macOS 12.5 之前、iOS／iPadOS 15.6 之前、tvOS 15.6 之前、watchOS 8.7 之前、Safari 15.6 之前（Apple CNA／NVD CPE 口徑） | macOS Monterey 12.5、iOS／iPadOS 15.6、tvOS 15.6、watchOS 8.7、Safari 15.6；KEV 註明受影響產品可能已終止支援，應停止使用 |
+| [CVE-2010-3765](../entries/2010/000000/CVE-2010-3765) 🔥 📄 | Mozilla Firefox, SeaMonkey and Thunderbird | 3.1 9.8 (CISA ADP（GHSA 同分；GHSA severity 欄位寫 high，並列；CNA 無分）) | Firefox 3.5.x 至 3.5.14、3.6.x 至 3.6.11、Thunderbird 3.1.6 之前與 3.0.x 3.0.10 之前、SeaMonkey 2.x 2.0.10 之前（CVE 記錄口徑） | 升級至 Firefox 3.5.15／3.6.12、SeaMonkey 2.0.10、Thunderbird 3.0.10／3.1.6 或更高版本（MFSA2010-73；今皆已終止支援，應停用舊版） |
+| [CVE-2026-157914](../entries/2026/150000/CVE-2026-157914) 📄 | Lucee | 3.1 9.8 (VulnCheck CNA); 4.0 9.3 (VulnCheck CNA) | Lucee 5.4.4.22 之前與 6.0 至 6.0.1.1 之前（CVE 記錄口徑） | 升級 Lucee 至 5.4.4.22、6.0.1.1 或更高版本 |

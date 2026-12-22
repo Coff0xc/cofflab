@@ -1,8 +1,8 @@
-# Web / CMS (749)
+# Web / CMS (754)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (749)
+### Web / CMS (754)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -755,3 +755,8 @@
 | [CVE-2021-43798](../entries/2021/040000/CVE-2021-43798) 🔥 📄 | Grafana | 3.1 7.5 (GHSA（NVD Secondary 同分；GHSA 全球庫向量另帶 E:H 後綴並列）) | Grafana 8.0.0-beta1 至 8.3.0（已修補版除外）；Grafana Cloud 從未受影響（廠商 GHSA 原文） | 升級至 Grafana 8.0.7／8.1.8／8.2.7／8.3.1 或更新版本 |
 | [CVE-2025-27915](../entries/2025/020000/CVE-2025-27915) 🔥 📄 | Zimbra Collaboration Suite Classic Web Client | 3.1 5.4 (CISA-ADP（GHSA 同分同向量）) | Zimbra Collaboration Suite 9.0、10.0、10.1 Classic Web Client | 升級至 9.0.0 Patch 44、10.0.13、10.1.5 或更新版本（2025-01-27 發布；Zimbra wiki 發布頁本次抓取無可擷取文字，inconclusive，修復版以 NVD 引用與二手報導交叉確認） |
 | [CVE-2025-54253](../entries/2025/050000/CVE-2025-54253) 🔥 📄 | Adobe Experience Manager Forms on JEE | 3.1 10.0 (Adobe CNA（GHSA 同分同向量；NVD 無 Primary 分數）) | Adobe Experience Manager Forms on JEE 6.5.23.0 及更早版本（全平臺，廠商通告 APSB25-82 口徑；CNA 容器寫 Adobe Experience Manager 6.5.23 及更早，口徑略寬並列） | 更新至 AEM Forms on JEE 6.5.0-0108（APSB25-82） |
+| [CVE-2025-61882](../entries/2025/060000/CVE-2025-61882) 🔥 📄 | Oracle E-Business Suite (BI Publisher Integration) | 3.1 9.8 (Oracle CNA（GHSA 同分同向量）) | Oracle E-Business Suite 12.2.3–12.2.14（廠商 CNA 口徑） | 套用 Oracle Security Alert CVE-2025-61882 更新（前提為 October 2023 Critical Patch Update；具體補丁號需支援帳號查 Patch Availability Document，inconclusive） |
+| [CVE-2026-155820](../entries/2026/150000/CVE-2026-155820) 📄 | StudERP | 3.1 8.8 (VulnCheck CNA); 4.0 8.7 (VulnCheck CNA) | StudERP 17.1.1（CVE 記錄口徑） | 無修復版本資料（CVE 記錄未載修復版） |
+| [CVE-2026-157907](../entries/2026/150000/CVE-2026-157907) 📄 | PiGallery2 | 4.0 9.2 (VulnCheck CNA（4.0 口徑達門檻）); 3.1 8.1 (VulnCheck CNA（3.1 口徑低於門檻，並列）) | PiGallery2 3.5.2 至 4.0.0 之前（CVE 記錄口徑） | 升級 PiGallery2 至 4.0.0 或更高版本 |
+| [CVE-2026-157915](../entries/2026/150000/CVE-2026-157915) 📄 | Ikaros | 4.0 8.8 (VulnCheck CNA（4.0 口徑達門檻）); 3.1 8.2 (VulnCheck CNA（3.1 口徑低於門檻，並列）) | Ikaros 1.2.1 至 1.2.7 之前（CVE 記錄口徑） | 升級 Ikaros 至 1.2.7 或更高版本 |
+| [CVE-2026-7369](../entries/2026/000000/CVE-2026-7369) 📄 | PHP HR | 3.1 8.8 (VulnCheck CNA); 4.0 8.7 (VulnCheck CNA) | PHP HR 13.7.9（CVE 記錄口徑） | 無修復版本資料（CVE 記錄未載修復版） |

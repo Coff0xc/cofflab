@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（267）
+# 作業系統 / 系統 / DevOps（272）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (267)
+### 作業系統 / 系統 / DevOps (272)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -273,3 +273,8 @@
 | [CVE-2025-24990](../entries/2025/020000/CVE-2025-24990) 🔥 📄 | Microsoft Windows Agere Modem Driver | 3.1 7.8 (Microsoft CNA（GHSA 同分同向量；MSRC temporal 7.2）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2／25H2 與多個 Windows Server 版本（x64，建置號低於 2025 年 10 月累積更新界線者；傳真數據機未實際使用亦可受影響，MSRC FAQ 原文） | 廠商不修補、直接移除驅動程式：套用 2025 年 10 月累積更新移除 ltmdm64.sys（MSRC 原文） |
 | [CVE-2025-47827](../entries/2025/040000/CVE-2025-47827) 🔥 📄 | IGEL OS | 3.1 4.6 (Microsoft MSRC（CISA-ADP 同分同向量；temporal 4.3）); 3.1 8.4 (GHSA（來源未標明，與 MSRC／CISA-ADP 口徑衝突並列）) | IGEL OS 10（廠商口徑，已停止維護）；NVD CPE 寫 IGEL OS 11.01.100 之前，口徑並列 | 升級至仍在維護的 IGEL OS 11／12（廠商原文）；OS 10 無修復版。Windows 側另有 MSRC 所列 2025 年 10 月 Secure Boot 相關更新，三方表述並列、不合併為單一修復版 |
 | [CVE-2025-59230](../entries/2025/050000/CVE-2025-59230) 🔥 📄 | Microsoft Windows Remote Access Connection Manager | 3.1 7.8 (Microsoft CNA（GHSA 同分同向量；CNA temporal 7.2）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2／25H2 與多個 Windows Server 版本，建置號低於 2025 年 10 月累積更新界線者（MSRC／NVD 配置清單口徑） | 安裝 2025 年 10 月累積更新至 MSRC 所列建置號或更高（各版 KB 編號未逐版核實，inconclusive，不寫死） |
+| [CVE-2011-3402](../entries/2011/000000/CVE-2011-3402) 🔥 📄 | Microsoft Windows (win32k.sys TrueType) | 3.1 8.8 (CISA ADP（GHSA 同分同向量；CNA 無分）) | Windows XP SP2／SP3、Server 2003 SP2、Vista SP2、Server 2008 SP2／R2／R2 SP1、Windows 7 Gold／SP1（CVE 記錄口徑） | 安裝 MS11-087（2639417）安全更新；已終止支援的系統應停用（KEV requiredAction 同旨） |
+| [CVE-2013-3918](../entries/2013/000000/CVE-2013-3918) 🔥 📄 | Microsoft Windows InformationCardSigninHelper ActiveX (icardie.dll) | 3.1 8.8 (CISA ADP（GHSA 同分同向量；CNA 無分）) | Windows XP SP2／SP3、Server 2003 SP2、Vista SP2、Server 2008 SP2／R2 SP1、Win7 SP1、Win8、Win8.1、Server 2012／R2、Windows RT／8.1（CVE 記錄與 MS13-090 口徑；Server Core 不受影響） | 套用 MS13-090 KB2900986 ActiveX Kill Bits 更新；已終止支援的系統應停用或升級（KEV 原文） |
+| [CVE-2021-22555](../entries/2021/020000/CVE-2021-22555) 🔥 📄 | Linux Kernel (netfilter x_tables) | 3.1 8.3 (Google CNA) | Linux Kernel v2.6.19-rc1 起受影響（Google CNA 口徑；修復版號 CNA 未載） | 升級至含修復 commit b29c457a6511435960115c0f548c4360d5f4801d 的 kernel 或發行版更新（2021-04-13 修復） |
+| [CVE-2021-43226](../entries/2021/040000/CVE-2021-43226) 🔥 📄 | Microsoft Windows Common Log File System Driver | 3.1 7.8 (Microsoft CNA（GHSA 同分；低於 8.5 靠 KEV 入列）) | Windows 10 1809／Server 2019 早於 10.0.17763.2366、1909 早於 10.0.18363.1977、2004 早於 10.0.19041.1415、20H2 早於 10.0.19042.1415、21H1 早於 10.0.19043.1415、21H2 早於 10.0.19044.1415、Win11 21H2 早於 10.0.22000.376、Server 2022 早於 10.0.20348.405，另含 1507／1607／Win7／Win8.1／Server 2008–2012 各修復 build 之前（廠商 CNA 口徑） | 安裝 2021-12 Microsoft 安全更新至各版本修復 build 或更高（MSRC 通告） |
+| [CVE-2025-21043](../entries/2025/020000/CVE-2025-21043) 🔥 📄 | Samsung Mobile Devices (libimagecodec.quram.so) | 3.1 8.8 (Samsung CNA（GHSA 同分同向量；廠商 Severity 標 Critical，並列）) | Android 13、14、15、16，SMR Sep-2025 Release 1 之前（廠商 SMR 口徑，SVE-2025-1702） | 安裝 SMR Sep-2025 Release 1 或之後的 Samsung 安全更新（SVE-2025-1702） |

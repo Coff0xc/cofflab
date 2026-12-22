@@ -1,8 +1,8 @@
-# 網路與安全（702）
+# 網路與安全（707）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (702)
+### 網路與安全 (707)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -708,3 +708,8 @@
 | [CVE-2026-156354](../entries/2026/150000/CVE-2026-156354) 📄 | D-Link DCS-933L | 3.1 10.0 (VulDB CNA（NVD Primary 同分）); 4.0 10.0 (VulDB CNA) | D-Link DCS-933L 1.14.11（CVE 記錄口徑） | 無修復版本資料（CVE 記錄未載修復版） |
 | [CVE-2025-61932](../entries/2025/060000/CVE-2025-61932) 🔥 📄 | Motex LANSCOPE Endpoint Manager (On-Premises) | 4.0 9.3 (JPCERT/CC CNA（NVD Secondary）); 3.0 9.8 (JPCERT/CC CNA（NVD Secondary 與 GHSA 同分同向量）) | LANSCOPE Endpoint Manager (On-Premises) Ver.9.4.7.1 及更早版本之 Client program (MR) 與 Detection agent (DA)；Cloud 版不受影響（JVN 原文） | 更新至廠商修復版（JVN 未列版號；NVD CPE 區間上界為 9.3.2.7／9.3.3.9／9.4.0.5／9.4.1.5／9.4.2.6／9.4.3.8／9.4.4.6／9.4.5.4，修復版號 inconclusive） |
 | [CVE-2016-7836](../entries/2016/000000/CVE-2016-7836) 🔥 📄 | SKYSEA Client View | 3.1 9.8 (NVD Primary（CISA-ADP 同分同向量）); 3.0 9.8 (GHSA／JVN（版本標示 3.0，與 NVD 3.1 口徑並列）) | SKYSEA Client View Ver.11.221.03 及更早版本（JVN／NVD 一致） | 升級至 SKYSEA Client View Ver.11.300.08h（JVN 原文；廠商頁載明出荷版 Ver.11.3 已套用對策修補） |
+| [CVE-2025-4008](../entries/2025/000000/CVE-2025-4008) 🔥 📄 | Smartbedded Meteobridge | 4.0 8.7 (ONEKEY CNA); 3.1 8.8 (GHSA（與 CNA 4.0 口徑並列）) | Meteobridge 6.1 或更早（ONEKEY CNA 口徑） | 升級 Meteobridge 至 6.2（2025-05-13 發佈，廠商原文） |
+| [CVE-2026-156910](../entries/2026/150000/CVE-2026-156910) 📄 | Edimax IC-5150W / IC-5160GC / IC-7113W / IC-3140W | 3.1 9.9 (VulDB CNA); 4.0 9.4 (VulDB CNA) | Edimax IC-5150W、IC-5160GC、IC-7113W、IC-3140W 3.10 或更早（CVE 記錄口徑） | 無修復版本資料（CVE 記錄稱廠商已聯絡、回應未載） |
+| [CVE-2026-156911](../entries/2026/150000/CVE-2026-156911) 📄 | Edimax BR-6428nS | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | Edimax BR-6428nS 1.16（CVE 記錄口徑） | 無修復版本資料（CVE 記錄稱廠商未回應揭露） |
+| [CVE-2026-156912](../entries/2026/150000/CVE-2026-156912) 📄 | Edimax BR-6428NS | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | Edimax BR-6428NS 1.16（CVE 記錄口徑） | 無修復版本資料（CVE 記錄稱廠商未回應揭露） |
+| [CVE-2026-157999](../entries/2026/150000/CVE-2026-157999) 📄 | fabric-testbed AMHandlers | 4.0 9.4 (GitHub CNA（僅 4.0 口徑）) | AMHandlers 1.5.0 至 2.1.0 之前（CVE 記錄口徑，含 2.0.2） | 升級 AMHandlers 至 2.1.0 或更高版本（修復 PR #171） |

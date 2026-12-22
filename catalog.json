@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-22T16:51:22Z",
+  "generated": "2026-12-22T17:48:57Z",
   "kev_catalog_version": "2026.12.22",
-  "entries": 2844,
+  "entries": 2861,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 11.0,
-    "kev_disclosed_to_added_n": 458,
-    "kev_population": 458,
+    "kev_disclosed_to_added_median_days": 12.5,
+    "kev_disclosed_to_added_n": 466,
+    "kev_population": 466,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 17,
     "wild_reported_to_ingested_n": 167,
-    "wild_population": 417,
-    "wild_missing_dates": 250
+    "wild_population": 425,
+    "wild_missing_dates": 258
   },
   "items": [
     {
@@ -71099,6 +71099,442 @@
       },
       "buildable": true,
       "env_ref": "adobe-experience-manager-forms-on-jee"
+    },
+    {
+      "id": "CVE-2025-61882",
+      "product": {
+        "en": "Oracle E-Business Suite (BI Publisher Integration)",
+        "zh-TW": "Oracle E-Business Suite (BI Publisher Integration)"
+      },
+      "score": "3.1 9.8 (Oracle CNA（GHSA 同分同向量）)",
+      "affected": "Oracle E-Business Suite 12.2.3–12.2.14（廠商 CNA 口徑）",
+      "fixed": "套用 Oracle Security Alert CVE-2025-61882 更新（前提為 October 2023 Critical Patch Update；具體補丁號需支援帳號查 Patch Availability Document，inconclusive）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Oracle CNA（GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/060000/CVE-2025-61882",
+      "mitigation": {
+        "patch": "套用 Oracle Security Alert CVE-2025-61882 更新，前提為已套用 October 2023 Critical Patch Update（廠商原文）；補丁號見 support.oracle.com 的 Patch Availability Document。",
+        "workaround": "廠商通告未載 workaround；依前置條件推導（非廠商原文）：修補前限制或下線 EBS 對外 HTTP 存取，並以 WAF 攔截異常請求。",
+        "detection": "廠商通告 IOC：IP 200[.]107[.]207[.]26 與 185[.]181[.]60[.]11 的 GET／POST 活動、反向 shell 命令、以及三個 SHA256（76b6d36e…31235d、aa0d3859…41121、6fd538e4…82c1b，全文見通告）；通告稱 IOC 代表已觀察到的活動（不限於本條）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-10-05",
+        "kev_added": "2025-10-06",
+        "kev_due": "2025-10-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "oracle-ebs-cve-2025-61882",
+          "upstream": "https://www.oracle.com/security-alerts/alert-cve-2025-61882.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Oracle CNA（GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "oracle-e-business-suite-bi-publisher-integration"
+    },
+    {
+      "id": "CVE-2026-155820",
+      "product": {
+        "en": "StudERP",
+        "zh-TW": "StudERP"
+      },
+      "score": "3.1 8.8 (VulnCheck CNA); 4.0 8.7 (VulnCheck CNA)",
+      "affected": "StudERP 17.1.1（CVE 記錄口徑）",
+      "fixed": "無修復版本資料（CVE 記錄未載修復版）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck CNA"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-155820",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/studerp-17.1.1-unrestricted-file-upload-via-teacher-profile-photo",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "studerp"
+    },
+    {
+      "id": "CVE-2026-157907",
+      "product": {
+        "en": "PiGallery2",
+        "zh-TW": "PiGallery2"
+      },
+      "score": "4.0 9.2 (VulnCheck CNA（4.0 口徑達門檻）); 3.1 8.1 (VulnCheck CNA（3.1 口徑低於門檻，並列）)",
+      "affected": "PiGallery2 3.5.2 至 4.0.0 之前（CVE 記錄口徑）",
+      "fixed": "升級 PiGallery2 至 4.0.0 或更高版本",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck CNA（4.0 口徑達門檻）"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck CNA（3.1 口徑低於門檻，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-157907",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/bpatrik/pigallery2/security/advisories/GHSA-9h9r-9997-89pw",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.2,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "source": "VulnCheck CNA（4.0 口徑達門檻）",
+          "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "VulnCheck CNA（3.1 口徑低於門檻，並列）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.2 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "pigallery2"
+    },
+    {
+      "id": "CVE-2026-157915",
+      "product": {
+        "en": "Ikaros",
+        "zh-TW": "Ikaros"
+      },
+      "score": "4.0 8.8 (VulnCheck CNA（4.0 口徑達門檻）); 3.1 8.2 (VulnCheck CNA（3.1 口徑低於門檻，並列）)",
+      "affected": "Ikaros 1.2.1 至 1.2.7 之前（CVE 記錄口徑）",
+      "fixed": "升級 Ikaros 至 1.2.7 或更高版本",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N",
+          "source": "VulnCheck CNA（4.0 口徑達門檻）"
+        },
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+          "source": "VulnCheck CNA（3.1 口徑低於門檻，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-157915",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-3r9c-8pcx-4j9m",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "source": "VulnCheck CNA（4.0 口徑達門檻）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "source": "VulnCheck CNA（3.1 口徑低於門檻，並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ikaros"
+    },
+    {
+      "id": "CVE-2026-7369",
+      "product": {
+        "en": "PHP HR",
+        "zh-TW": "PHP HR"
+      },
+      "score": "3.1 8.8 (VulnCheck CNA); 4.0 8.7 (VulnCheck CNA)",
+      "affected": "PHP HR 13.7.9（CVE 記錄口徑）",
+      "fixed": "無修復版本資料（CVE 記錄未載修復版）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck CNA"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/000000/CVE-2026-7369",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/php-hr-13.7.9-unrestricted-file-upload-via-profile-picture",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "php-hr"
     },
     {
       "id": "CVE-2026-40217",
@@ -155345,6 +155781,449 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2025-4008",
+      "product": {
+        "en": "Smartbedded Meteobridge",
+        "zh-TW": "Smartbedded Meteobridge"
+      },
+      "score": "4.0 8.7 (ONEKEY CNA); 3.1 8.8 (GHSA（與 CNA 4.0 口徑並列）)",
+      "affected": "Meteobridge 6.1 或更早（ONEKEY CNA 口徑）",
+      "fixed": "升級 Meteobridge 至 6.2（2025-05-13 發佈，廠商原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "ONEKEY CNA"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA（與 CNA 4.0 口徑並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/000000/CVE-2025-4008",
+      "mitigation": {
+        "patch": "升級 Meteobridge 至 6.2：選 newest on boot 後重啟，更新支援期外設備以非 use installed version 設定重啟亦可套用修復（廠商原文）。",
+        "workaround": "不把 Meteobridge 暴露到網際網路、僅 LAN 內運行，關閉遠端登入與連接埠轉發（廠商原文）。",
+        "detection": "無廠商 IOC；依機制推導（非原文）：排查 template.cgi 異常請求與設備未知程序或出站連線。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-05-21",
+        "kev_added": "2025-10-02",
+        "kev_due": "2025-10-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "smartbedded-meteobridge-cve-2025-4008",
+          "upstream": "https://www.onekey.com/resource/security-advisory-remote-command-execution-on-smartbedded-meteobridge-cve-2025-4008",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "ONEKEY CNA",
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA（與 CNA 4.0 口徑並列）",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-156910",
+      "product": {
+        "en": "Edimax IC-5150W / IC-5160GC / IC-7113W / IC-3140W",
+        "zh-TW": "Edimax IC-5150W / IC-5160GC / IC-7113W / IC-3140W"
+      },
+      "score": "3.1 9.9 (VulDB CNA); 4.0 9.4 (VulDB CNA)",
+      "affected": "Edimax IC-5150W、IC-5160GC、IC-7113W、IC-3140W 3.10 或更早（CVE 記錄口徑）",
+      "fixed": "無修復版本資料（CVE 記錄稱廠商已聯絡、回應未載）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB CNA"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-156910",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "edimax-camera-cve-2026-156910",
+          "upstream": "https://github.com/vuln-1/vuln/blob/main/Edimax/IC-5150W_V3.10/report-1.md",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "VulDB CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "source": "VulDB CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-156911",
+      "product": {
+        "en": "Edimax BR-6428nS",
+        "zh-TW": "Edimax BR-6428nS"
+      },
+      "score": "3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA)",
+      "affected": "Edimax BR-6428nS 1.16（CVE 記錄口徑）",
+      "fixed": "無修復版本資料（CVE 記錄稱廠商未回應揭露）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB CNA"
+        },
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-347",
+        "CWE-345"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-156911",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "edimax-br-6428ns-cve-2026-156911",
+          "upstream": "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F1",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "VulDB CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "source": "VulDB CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-156912",
+      "product": {
+        "en": "Edimax BR-6428NS",
+        "zh-TW": "Edimax BR-6428NS"
+      },
+      "score": "3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA)",
+      "affected": "Edimax BR-6428NS 1.16（CVE 記錄口徑）",
+      "fixed": "無修復版本資料（CVE 記錄稱廠商未回應揭露）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB CNA"
+        },
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-156912",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "edimax-br-6428ns-cve-2026-156912",
+          "upstream": "https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F2",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "VulDB CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "source": "VulDB CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-157999",
+      "product": {
+        "en": "fabric-testbed AMHandlers",
+        "zh-TW": "fabric-testbed AMHandlers"
+      },
+      "score": "4.0 9.4 (GitHub CNA（僅 4.0 口徑）)",
+      "affected": "AMHandlers 1.5.0 至 2.1.0 之前（CVE 記錄口徑，含 2.0.2）",
+      "fixed": "升級 AMHandlers 至 2.1.0 或更高版本（修復 PR #171）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "GitHub CNA（僅 4.0 口徑）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-157999",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-10",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/fabric-testbed/AMHandlers/security/advisories/GHSA-29qx-3cjq-jm47",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.4,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "source": "GitHub CNA（僅 4.0 口徑）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.4 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -220481,6 +221360,175 @@
       "env_ref": "apple-javascriptcore"
     },
     {
+      "id": "CVE-2010-3765",
+      "product": {
+        "en": "Mozilla Firefox, SeaMonkey and Thunderbird",
+        "zh-TW": "Mozilla Firefox, SeaMonkey and Thunderbird"
+      },
+      "score": "3.1 9.8 (CISA ADP（GHSA 同分；GHSA severity 欄位寫 high，並列；CNA 無分）)",
+      "affected": "Firefox 3.5.x 至 3.5.14、3.6.x 至 3.6.11、Thunderbird 3.1.6 之前與 3.0.x 3.0.10 之前、SeaMonkey 2.x 2.0.10 之前（CVE 記錄口徑）",
+      "fixed": "升級至 Firefox 3.5.15／3.6.12、SeaMonkey 2.0.10、Thunderbird 3.0.10／3.1.6 或更高版本（MFSA2010-73；今皆已終止支援，應停用舊版）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA ADP（GHSA 同分；GHSA severity 欄位寫 high，並列；CNA 無分）"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2010/000000/CVE-2010-3765",
+      "mitigation": {
+        "patch": "升級至 Firefox 3.5.15／3.6.12、SeaMonkey 2.0.10、Thunderbird 3.0.10／3.1.6 或更高版本（MFSA2010-73 原文）；舊版皆已終止支援，應停用。",
+        "workaround": "通告未載 workaround；依前置條件推導（非原文）：舊版停用 JavaScript。",
+        "detection": "通告未載 IOC；依機制推導（非原文）：排查舊版瀏覽器異常崩潰與可疑頁面。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2025-10-06",
+        "kev_due": "2025-10-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "mozilla-firefox-cve-2010-3765",
+          "upstream": "https://www.mozilla.org/en-US/security/advisories/mfsa2010-73",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CISA ADP（GHSA 同分；GHSA severity 欄位寫 high，並列；CNA 無分）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "mozilla-firefox-seamonkey-and-thunderbird"
+    },
+    {
+      "id": "CVE-2026-157914",
+      "product": {
+        "en": "Lucee",
+        "zh-TW": "Lucee"
+      },
+      "score": "3.1 9.8 (VulnCheck CNA); 4.0 9.3 (VulnCheck CNA)",
+      "affected": "Lucee 5.4.4.22 之前與 6.0 至 6.0.1.1 之前（CVE 記錄口徑）",
+      "fixed": "升級 Lucee 至 5.4.4.22、6.0.1.1 或更高版本",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck CNA"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-157914",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory",
+          "upstream": "https://www.vulncheck.com/advisories/lucee-before-5.4.4.22-and-6.0-before-6.0.1.1-unauthenticated-rce-via-admin-cfc-invoke",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "lucee"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -251052,6 +252100,410 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2011-3402",
+      "product": {
+        "en": "Microsoft Windows (win32k.sys TrueType)",
+        "zh-TW": "Microsoft Windows (win32k.sys TrueType)"
+      },
+      "score": "3.1 8.8 (CISA ADP（GHSA 同分同向量；CNA 無分）)",
+      "affected": "Windows XP SP2／SP3、Server 2003 SP2、Vista SP2、Server 2008 SP2／R2／R2 SP1、Windows 7 Gold／SP1（CVE 記錄口徑）",
+      "fixed": "安裝 MS11-087（2639417）安全更新；已終止支援的系統應停用（KEV requiredAction 同旨）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA ADP（GHSA 同分同向量；CNA 無分）"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2011/000000/CVE-2011-3402",
+      "mitigation": {
+        "patch": "安裝 MS11-087（2639417）安全更新；受影響版本皆已終止支援，應停用或升級。",
+        "workaround": "拒絕存取 T2EMBED.DLL（Microsoft Security Advisory 2639658 原文；安裝更新後應撤銷）。",
+        "detection": "通告未載 IOC（Duqu IOC 見 Symantec 白皮書，未核實）；依機制推導（非原文）：排查含嵌入 TrueType 字型的可疑 Word 檔案與網頁、win32k 異常崩潰。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2025-10-06",
+        "kev_due": "2025-10-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-cve-2011-3402",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-087",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "CISA ADP（GHSA 同分同向量；CNA 無分）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2013-3918",
+      "product": {
+        "en": "Microsoft Windows InformationCardSigninHelper ActiveX (icardie.dll)",
+        "zh-TW": "Microsoft Windows InformationCardSigninHelper ActiveX (icardie.dll)"
+      },
+      "score": "3.1 8.8 (CISA ADP（GHSA 同分同向量；CNA 無分）)",
+      "affected": "Windows XP SP2／SP3、Server 2003 SP2、Vista SP2、Server 2008 SP2／R2 SP1、Win7 SP1、Win8、Win8.1、Server 2012／R2、Windows RT／8.1（CVE 記錄與 MS13-090 口徑；Server Core 不受影響）",
+      "fixed": "套用 MS13-090 KB2900986 ActiveX Kill Bits 更新；已終止支援的系統應停用或升級（KEV 原文）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA ADP（GHSA 同分同向量；CNA 無分）"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2013/000000/CVE-2013-3918",
+      "mitigation": {
+        "patch": "套用 MS13-090 KB2900986 kill bits 更新，使三個 icardie.dll CLSID 控制項不在 IE 運行；已終止支援的系統停用或升級。",
+        "workaround": "手動以 registry 為三個 CLSID 設定 kill bit（Compatibility Flags=dword:04000400，含 Wow6432Node），重啟 IE 生效（MS13-090 原文）。",
+        "detection": "通告未載 IOC；依機制推導（非原文）：核查三個 CLSID 的 Compatibility Flags，並查 IE 載入 icardie.dll 的記錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2025-10-06",
+        "kev_due": "2025-10-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-cve-2013-3918",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-090",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "CISA ADP（GHSA 同分同向量；CNA 無分）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-22555",
+      "product": {
+        "en": "Linux Kernel (netfilter x_tables)",
+        "zh-TW": "Linux Kernel (netfilter x_tables)"
+      },
+      "score": "3.1 8.3 (Google CNA)",
+      "affected": "Linux Kernel v2.6.19-rc1 起受影響（Google CNA 口徑；修復版號 CNA 未載）",
+      "fixed": "升級至含修復 commit b29c457a6511435960115c0f548c4360d5f4801d 的 kernel 或發行版更新（2021-04-13 修復）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.3,
+          "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Google CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2021/020000/CVE-2021-22555",
+      "mitigation": {
+        "patch": "升級至含修復 commit b29c457a6511435960115c0f548c4360d5f4801d 的 kernel 或發行版更新。",
+        "workaround": "通告未載 workaround；依前置條件推導（非原文）：限制非特權 user namespace（如 kernel.unprivileged_userns_clone=0，發行版而異）。",
+        "detection": "無公開 IOC 資料；通告原文崩潰簽名為 KASAN slab-out-of-bounds in xt_compat_target_from_user，可據此狩獵核心日誌。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2021-07-07",
+        "kev_added": "2025-10-06",
+        "kev_due": "2025-10-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/google/security-research/security/advisories/GHSA-xxx5-8mvq-3528",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.3,
+          "source": "Google CNA",
+          "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-43226",
+      "product": {
+        "en": "Microsoft Windows Common Log File System Driver",
+        "zh-TW": "Microsoft Windows Common Log File System Driver"
+      },
+      "score": "3.1 7.8 (Microsoft CNA（GHSA 同分；低於 8.5 靠 KEV 入列）)",
+      "affected": "Windows 10 1809／Server 2019 早於 10.0.17763.2366、1909 早於 10.0.18363.1977、2004 早於 10.0.19041.1415、20H2 早於 10.0.19042.1415、21H1 早於 10.0.19043.1415、21H2 早於 10.0.19044.1415、Win11 21H2 早於 10.0.22000.376、Server 2022 早於 10.0.20348.405，另含 1507／1607／Win7／Win8.1／Server 2008–2012 各修復 build 之前（廠商 CNA 口徑）",
+      "fixed": "安裝 2021-12 Microsoft 安全更新至各版本修復 build 或更高（MSRC 通告）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft CNA（GHSA 同分；低於 8.5 靠 KEV 入列）"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2021/040000/CVE-2021-43226",
+      "mitigation": {
+        "patch": "安裝 2021-12 Microsoft 安全更新，使各版本達到或高於修復 build（MSRC CVE-2021-43226）。",
+        "workaround": "廠商通告未載 workaround；依前置條件推導（非廠商原文）：限制低權限本地登入並落實最小權限原則。",
+        "detection": "無公開 IOC 資料（廠商通告未提供）；盤點版本是否低於修復 build。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2021-12-16",
+        "kev_added": "2025-10-06",
+        "kev_due": "2025-10-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-clfs-cve-2021-43226",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-43226",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Microsoft CNA（GHSA 同分；低於 8.5 靠 KEV 入列）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-21043",
+      "product": {
+        "en": "Samsung Mobile Devices (libimagecodec.quram.so)",
+        "zh-TW": "Samsung Mobile Devices (libimagecodec.quram.so)"
+      },
+      "score": "3.1 8.8 (Samsung CNA（GHSA 同分同向量；廠商 Severity 標 Critical，並列）)",
+      "affected": "Android 13、14、15、16，SMR Sep-2025 Release 1 之前（廠商 SMR 口徑，SVE-2025-1702）",
+      "fixed": "安裝 SMR Sep-2025 Release 1 或之後的 Samsung 安全更新（SVE-2025-1702）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Samsung CNA（GHSA 同分同向量；廠商 Severity 標 Critical，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/020000/CVE-2025-21043",
+      "mitigation": {
+        "patch": "安裝 SMR Sep-2025 Release 1 或之後的 Samsung 安全更新（SVE-2025-1702），並以設備安全修補級別核對達 2025-09 或之後。",
+        "workaround": "通告未載 workaround；依前置條件推導（非原文）：更新前不開啟來路不明的圖像或媒體檔案。",
+        "detection": "通告未載 IOC；依機制推導（非原文）：排查媒體解析程序異常崩潰。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-09-12",
+        "kev_added": "2025-10-02",
+        "kev_due": "2025-10-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "samsung-mobile-cve-2025-21043",
+          "upstream": "https://security.samsungmobile.com/securityUpdate.smsb?year=2025&month=09",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Samsung CNA（GHSA 同分同向量；廠商 Severity 標 Critical，並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

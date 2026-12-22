@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2844 entries, 2935 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2861 entries, 2952 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -33,9 +33,15 @@ CVE-2010-0249
 CVE-2010-0806
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-018
+CVE-2010-3765
+  sources/mozilla-firefox-cve-2010-3765  license unknown
+                                https://www.mozilla.org/en-US/security/advisories/mfsa2010-73
 CVE-2010-3962
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2011-3402
+  sources/microsoft-windows-cve-2011-3402  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-087
 CVE-2012-1854
   sources/microsoft-ms12-046    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-046
@@ -48,6 +54,9 @@ CVE-2012-4969
 CVE-2013-2597
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2013-3918
+  sources/microsoft-windows-cve-2013-3918  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-090
 CVE-2014-3120
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -162,6 +171,9 @@ CVE-2021-22054
 CVE-2021-22175
   sources/gitlab-ce-ee-cve-2021-22175  license unknown
                                 https://gitlab.com/gitlab-org/cves/-/blob/master/2021/CVE-2021-22175.json
+CVE-2021-22555
+  sources/ghsa-advisory         license unknown
+                                https://github.com/google/security-research/security/advisories/GHSA-xxx5-8mvq-3528
 CVE-2021-22681
   sources/rockwell-logix-cve-2021-22681  license unknown
                                 https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.PN1550.html
@@ -189,6 +201,9 @@ CVE-2021-3199
 CVE-2021-39935
   sources/gitlab-ce-ee-cve-2021-39935  license unknown
                                 https://about.gitlab.com/releases/2021/12/06/security-release-gitlab-14-5-2-released/
+CVE-2021-43226
+  sources/microsoft-windows-clfs-cve-2021-43226  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-43226
 CVE-2021-43798
   sources/grafana-ghsa-advisory  license unknown
                                 https://github.com/grafana/grafana/security/advisories/GHSA-8pjx-jj86-j47p
@@ -414,6 +429,9 @@ CVE-2025-20393
 CVE-2025-21042
   sources/samsung-mobile-cve-2025-21042  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb?year=2025&month=04
+CVE-2025-21043
+  sources/samsung-mobile-cve-2025-21043  license unknown
+                                https://security.samsungmobile.com/securityUpdate.smsb?year=2025&month=09
 CVE-2025-22224
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -486,6 +504,9 @@ CVE-2025-39682
 CVE-2025-39964
   sources/linux-advisory        license unknown
                                 https://git.kernel.org/stable/c/0f28c4adbc4a97437874c9b669fd7958a8c6d6ce
+CVE-2025-4008
+  sources/smartbedded-meteobridge-cve-2025-4008  license unknown
+                                https://www.onekey.com/resource/security-advisory-remote-command-execution-on-smartbedded-meteobridge-cve-2025-4008
 CVE-2025-40536
   sources/solarwinds-whd-cve-2025-40536  license unknown
                                 https://www.solarwinds.com/trust-center/security-advisories/CVE-2025-40536
@@ -603,6 +624,9 @@ CVE-2025-61624
 CVE-2025-61757
   sources/oracle-identity-manager-cve-2025-61757  license unknown
                                 https://www.oracle.com/security-alerts/cpuoct2025.html
+CVE-2025-61882
+  sources/oracle-ebs-cve-2025-61882  license unknown
+                                https://www.oracle.com/security-alerts/alert-cve-2025-61882.html
 CVE-2025-61884
   sources/oracle-ebs-cve-2025-61884  license unknown
                                 https://www.oracle.com/security-alerts/alert-cve-2025-61884.html
@@ -4313,6 +4337,9 @@ CVE-2026-155441
 CVE-2026-155815
   sources/teycir-mcp-python-interpreter-cve  license unknown
                                 https://github.com/yzfly/mcp-python-interpreter
+CVE-2026-155820
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/studerp-17.1.1-unrestricted-file-upload-via-teacher-profile-photo
 CVE-2026-155911
   sources/quarkslab-linkpi-enc1  license unknown
                                 https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html
@@ -4505,6 +4532,15 @@ CVE-2026-156833
 CVE-2026-156903
   sources/pantacro4life-qihoo-cve-2026-156903  license unknown
                                 https://github.com/PantACRO4life/advisories/blob/main/2026/NFIT-2026-001-360-s5-usb-command-injection.md
+CVE-2026-156910
+  sources/edimax-camera-cve-2026-156910  license unknown
+                                https://github.com/vuln-1/vuln/blob/main/Edimax/IC-5150W_V3.10/report-1.md
+CVE-2026-156911
+  sources/edimax-br-6428ns-cve-2026-156911  license unknown
+                                https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F1
+CVE-2026-156912
+  sources/edimax-br-6428ns-cve-2026-156912  license unknown
+                                https://github.com/ruanyi101/router-firmware-security-advisories/tree/main/edimax/br-6428ns_v2/1.16/BR6428NSV2-F2
 CVE-2026-156925
   sources/ikaros-ghsa           license unknown
                                 https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-8wch-8qwh-4r87
@@ -4574,6 +4610,18 @@ CVE-2026-157865
 CVE-2026-157866
   sources/libvnc-cve-2026-157866  license unknown
                                 https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4
+CVE-2026-157907
+  sources/ghsa-advisory         license unknown
+                                https://github.com/bpatrik/pigallery2/security/advisories/GHSA-9h9r-9997-89pw
+CVE-2026-157914
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/lucee-before-5.4.4.22-and-6.0-before-6.0.1.1-unauthenticated-rce-via-admin-cfc-invoke
+CVE-2026-157915
+  sources/ghsa-advisory         license unknown
+                                https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-3r9c-8pcx-4j9m
+CVE-2026-157999
+  sources/ghsa-advisory         license unknown
+                                https://github.com/fabric-testbed/AMHandlers/security/advisories/GHSA-29qx-3cjq-jm47
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5903,6 +5951,9 @@ CVE-2026-73678
 CVE-2026-73680
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-7369
+  sources/vulncheck-advisory    license unknown
+                                https://www.vulncheck.com/advisories/php-hr-13.7.9-unrestricted-file-upload-via-profile-picture
 CVE-2026-73695
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2m4-55x5-x967
