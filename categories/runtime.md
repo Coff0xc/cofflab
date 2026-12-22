@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (831)
+# Runtime / Framework / Browser (832)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (831)
+### Runtime / Framework / Browser (832)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -837,3 +837,4 @@
 | [GHSA-7342-cxmc-g356](../entries/ghsa/GHSA-7342-cxmc-g356) 🦠 📄 | raster-svg (= 1.0.0) | unknown | raster-svg = 1.0.0 | 無修復版 |
 | [GHSA-7xj8-45vp-43j4](../entries/ghsa/GHSA-7xj8-45vp-43j4) 🦠 📄 | raster-decode (= 1.0.0) | unknown | raster-decode = 1.0.0 | 無修復版 |
 | [CVE-2026-2441](../entries/2026/000000/CVE-2026-2441) 🔥 📄 | Google Chrome (Chromium CSS) | 3.1 8.8 (NVD（GHSA-xpp8-qpcr-c3rg 一致）) | Google Chrome 145.0.7632.75 之前（Windows／Mac）、144.0.7559.75 之前（Linux）；Chromium 衍生瀏覽器見各自通告 | 升級至 Chrome 145.0.7632.75／.76（Windows／Mac）、144.0.7559.75（Linux）或以後 |
+| [CVE-2025-15556](../entries/2025/010000/CVE-2025-15556) 🔥 📄 | Notepad++ (WinGUp updater) | 4.0 7.7 (VulnCheck CNA); 3.1 7.5 (NVD Primary（GHSA-cqx4-h5ph-3xj9 同值）) | Notepad++ 8.8.9 之前版本（使用 WinGUp 更新程式時；NVD CPE versionEndExcluding 8.8.9） | v8.8.9 起 WinGUp 驗證下載安裝包憑證與簽章，強制驗證自 v8.9.2 起；廠商建議手動下載安裝 v8.9.1 或以後 |

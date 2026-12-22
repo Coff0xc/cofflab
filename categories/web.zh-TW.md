@@ -1,8 +1,8 @@
-# Web / CMS（723）
+# Web / CMS（725）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (723)
+### Web / CMS (725)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -729,3 +729,5 @@
 | [CVE-2025-49113](../entries/2025/040000/CVE-2025-49113) 🔥 📄 | Roundcube Webmail | 3.1 9.9 (MITRE CNA（GHSA-8j8w-wwqc-x596 一致）); 3.1 8.8 (NVD Primary（與 CNA 差在 Scope 口徑）) | Roundcube Webmail 1.5.10 之前、1.6.0 至 1.6.11 之前（EOL 的 1.4／1.3／1.2 無修復版） | 升級至 1.5.10 或 1.6.11 |
 | [CVE-2025-68461](../entries/2025/060000/CVE-2025-68461) 🔥 📄 | Roundcube Webmail | 3.1 7.2 (MITRE CNA（GHSA-qqrg-hpxx-mmvw 一致）); 3.1 6.1 (NVD Primary（與 CNA 差在 UI 口徑）) | Roundcube Webmail 1.5.12 之前、1.6.0 至 1.6.12 之前 | 升級至 1.5.12 或 1.6.12 |
 | [CVE-2026-25108](../entries/2026/020000/CVE-2026-25108) 🔥 📄 | Soliton FileZen | 3.1 8.8 (NVD Primary); 4.0 8.7 (JPCERT/CC CNA（另有 3.0 8.8 同向量，GHSA 記 3.0 8.8）) | FileZen V4.2.1 至 V5.0.10，且 Antivirus Check Option 啟用（FileZen S 不受影響） | 升級至 5.0.11 或以後 |
+| [CVE-2020-7796](../entries/2020/000000/CVE-2020-7796) 🔥 📄 | Synacor Zimbra Collaboration Suite (ZCS) | 3.1 9.8 (NVD Primary（CISA-ADP 與 GHSA-qfxw-56c6-7pjg 同分同向量；GHSA severity 欄位誤標 medium，不採）) | Zimbra Collaboration Suite 8.8.15 Patch 7 之前版本，且須 WebEx zimlet 已安裝、zimlet JSP 已啟用（NVD 描述與廠商 wiki Security Fixes 表一致） | 升級至 8.8.15 Patch 7（8.8.15p7）或以後 |
+| [CVE-2025-40536](../entries/2025/040000/CVE-2025-40536) 🔥 📄 | SolarWinds Web Help Desk | 3.1 8.1 (SolarWinds CNA（廠商評分，GHSA-m83h-48rr-jcrh 同值）); 3.1 9.8 (NVD Primary（與廠商差在 AC:L 對 AC:H，雙口徑並列）) | SolarWinds Web Help Desk 12.8.8 HF1 及之前全部版本（廠商通告原文；NVD CPE versionEndExcluding 2026.1 一致） | 升級至 Web Help Desk 2026.1 或以後（同版亦修 CVE-2025-26399、CVE-2025-40551） |

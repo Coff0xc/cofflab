@@ -1,8 +1,8 @@
-# OS / System / DevOps (240)
+# OS / System / DevOps (244)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (240)
+### OS / System / DevOps (244)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -246,3 +246,7 @@
 | [CVE-2026-22719](../entries/2026/020000/CVE-2026-22719) 🔥 📄 | Broadcom VMware Aria Operations | 3.1 8.1 (VMware CNA（GHSA-2hp7-6cr6-jvxh 一致；NVD 無 Primary 分）) | VMware Aria Operations 8.18.x（<8.18.6）、VMware Cloud Foundation Operations 9.0（<9.0.2）及 4.0 至 <5.2.3、Telco Cloud Platform／Infrastructure 對應版本 | 升級 Aria Operations 至 8.18.6、Cloud Foundation Operations 至 9.0.2 或 5.2.3、Telco Cloud 至 5.2.3 |
 | [CVE-2026-145459](../entries/2026/140000/CVE-2026-145459) 🔥 📄 | Apple iOS and iPadOS | 3.1 7.0 (CISA-ADP Vulnrichment（NVD Secondary；GHSA-c7wr-6357-x3m7 一致，Apple 官方不給分）) | iOS 27.3 之前版本（Apple 官方在野表述口徑）；官方頁未單列受影響版本範圍，勿擴寫為 <27.3.1 | 升級至 iOS 27.3.1 與 iPadOS 27.3.1（2026-12-21 發布） |
 | [CVE-2026-22769](../entries/2026/020000/CVE-2026-22769) 🔥 📄 | Dell RecoverPoint for Virtual Machines | 3.1 10.0 (Dell CNA（NVD 與 GHSA-c56r-fcf4-6rp2 一致）) | Dell RecoverPoint for Virtual Machines 6.0.3.1 HF1 之前（5.3 線須先遷移 6.0 SP3 再打 HF1；RecoverPoint Classic 不受影響） | 升級至 6.0.3.1 HF1，或執行 Dell remediation script（KB 000426742） |
+| [CVE-2008-0015](../entries/2008/000000/CVE-2008-0015) 🔥 📄 | Microsoft Windows Video ActiveX Control (msvidctl.dll) | 3.1 8.8 (CISA-ADP（NVD 無 3.1 Primary 分；GHSA-h58h-8g45-v677 同分同向量）) | 依廠商 MS09-032 表格：Windows XP SP2／SP3 與 XP Professional x64 SP2（Critical）、Windows Server 2003 SP2 含 x64／Itanium（Moderate）；Windows 2000 SP4、Vista 與 Server 2008 為 None，廠商原文稱 Vista／Server 2008 因 IE 傳資料給該控制項受限而不受影響——NVD 描述把 Vista／Server 2008 列入受影響系統，與廠商表格矛盾，以廠商為準 | 安裝 MS09-032（KB973346，ActiveX Kill Bits 累積更新）或以後，kill bit 使該控制項不在 Internet Explorer 中運行 |
+| [CVE-2024-43468](../entries/2024/040000/CVE-2024-43468) 🔥 📄 | Microsoft Configuration Manager | 3.1 9.8 (Microsoft CNA（NVD 無 Primary 分；GHSA-m786-h9gp-8q53 同值；SSVC automatable=yes）) | Microsoft Configuration Manager 2403／2309／2303（MSRC affectedProduct 原文；NVD CPE 列 2403／2409／2503，與 MSRC 不一致，以 MSRC 為準並註明差異） | 安裝 in-console update KB29166583（2403 fixedBuild 5.00.9128、2309 5.00.9122、2303 5.00.9106，無需重開機） |
+| [CVE-2026-20700](../entries/2026/020000/CVE-2026-20700) 🔥 📄 | Apple iOS/iPadOS/macOS/tvOS/watchOS/visionOS (dyld) | 3.1 7.8 (CISA-ADP（Apple CNA 與 NVD 均無評分，唯一評分；GHSA-j5x8-2r52-c3ff 同值；低於 8.5 靠 KEV 入列）) | iOS／iPadOS、macOS、tvOS、visionOS、watchOS 均早於 26.3（CNA affected 五產品 lessThan 26.3，NVD CPE 一致）；Apple 頁列 iPhone 11 及更新、Apple Watch Series 6 及更新等 | 升級至 iOS 26.3／iPadOS 26.3、macOS Tahoe 26.3、tvOS 26.3、visionOS 26.3、watchOS 26.3 或以後 |
+| [CVE-2026-21533](../entries/2026/020000/CVE-2026-21533) 🔥 📄 | Microsoft Windows Remote Desktop Services | 3.1 7.8 (Microsoft CNA（NVD 無 Primary 分；GHSA-qppx-835v-jvwp 同值；MSRC temporal 含 E:F）) | Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2012／2012 R2（ESU）／2016／2019／2022／2022 23H2／2025 含 Server Core（MSRC affectedProduct 共 31 列） | 安裝 2026 年 2 月月度更新（例：Win11 24H2／25H2 KB5077212、Win11 23H2 KB5075941、Win10 21H2／22H2 KB5075912、Server 2022 KB5075943、Server 2025 KB5075942，各版本 KB 見 MSRC 通告） |

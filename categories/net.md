@@ -1,8 +1,8 @@
-# Network & Security (677)
+# Network & Security (678)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (677)
+### Network & Security (678)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -683,3 +683,4 @@
 | [CVE-2026-156605](../entries/2026/150000/CVE-2026-156605) 📄 | TOTOLINK A3700R | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | TOTOLINK A3700R 9.1.2u.6322_20220609 | 無公開修復版（通告未載修復版本） |
 | [CVE-2022-20775](../entries/2022/020000/CVE-2022-20775) 🔥 📄 | Cisco Catalyst SD-WAN Manager / vBond / vSmart / vEdge | 3.1 7.8 (Cisco CNA（NVD Primary 與 GHSA-x65r-rvgh-v43v 一致）) | Cisco Catalyst SD-WAN Manager、vBond Orchestrator、vSmart 與 vEdge，20.6.3／20.7.2／20.8.1 之前版本（20.9 不受影響，IOS XE SD-WAN 不受影響） | 升級至 20.6.3、20.7.2、20.8.1 或 20.9 |
 | [CVE-2024-7694](../entries/2024/000000/CVE-2024-7694) 🔥 📄 | TeamT5 ThreatSonar Anti-Ransomware | 3.1 7.2 (TWCERT/CC CNA（GHSA-22f5-q5gp-64wx 一致；NVD 無 Primary 分）) | TeamT5 ThreatSonar Anti-Ransomware 3.5.0 之前（記錄口徑 3.4.5 及以前） | 升級至 3.5.0 或以後，或安裝 Hotfix-20240715 |
+| [CVE-2026-1731](../entries/2026/000000/CVE-2026-1731) 🔥 📄 | BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) | 4.0 9.9 (BeyondTrust CNA); 3.1 9.8 (NVD Primary（GHSA-p5wr-5p37-2wm6 同分同向量）) | BeyondTrust Remote Support 25.3.1 及之前、Privileged Remote Access 24.3.4 及之前（CNA 原文口徑；NVD CPE 為 RS <25.3.2、PRA <25.1，PRA 界限與二手修復版 25.1.1 不一致，並列註明） | 升級至 RS 25.3.2 或以後、PRA 25.1.1 或以後（BT26-02 補丁，二手口徑：廠商通告頁被 Cloudflare 攔截、原文未直達；SaaS 雲實例據 GreyNoise 於 2026-02-02 已自動修補） |

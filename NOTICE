@@ -1,11 +1,14 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2730 entries, 2821 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2738 entries, 2829 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
 are listed as "license unknown".
 
+CVE-2008-0015
+  sources/microsoft-windows-cve-2008-0015  license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-032
 CVE-2008-4128
   sources/cisco-ios-eol-notice  license unknown
                                 https://www.cisco.com/c/en/us/obsolete/ios-nx-os-software/cisco-ios-software-releases-12-4-mainline.html
@@ -129,6 +132,9 @@ CVE-2020-6819
 CVE-2020-6820
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2020-7796
+  sources/synacor-zimbra-cve-2020-7796  license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Releases/8.8.15/P7
 CVE-2020-9715
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb20-48.html
@@ -306,6 +312,9 @@ CVE-2024-37152
 CVE-2024-38474
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x6g9-g4wf-qrf7
+CVE-2024-43468
+  sources/microsoft-configmgr-cve-2024-43468  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43468
 CVE-2024-50498
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-36p8-9jxx-p4v9
@@ -333,6 +342,9 @@ CVE-2024-7399
 CVE-2024-7694
   sources/teamt5-threatsonar-cve-2024-7694  license unknown
                                 https://teamt5.org/en/posts/vulnerability-notice-threat-sonar-anti-ransomware-20240715/
+CVE-2025-15556
+  sources/notepad-plus-plus-cve-2025-15556  license unknown
+                                https://notepad-plus-plus.org/news/hijacked-incident-info-update/
 CVE-2025-22224
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -378,6 +390,9 @@ CVE-2025-39682
 CVE-2025-39964
   sources/linux-advisory        license unknown
                                 https://git.kernel.org/stable/c/0f28c4adbc4a97437874c9b669fd7958a8c6d6ce
+CVE-2025-40536
+  sources/solarwinds-whd-cve-2025-40536  license unknown
+                                https://www.solarwinds.com/trust-center/security-advisories/CVE-2025-40536
 CVE-2025-4123
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-q53q-gxq9-mgrj
@@ -4391,6 +4406,9 @@ CVE-2026-17223
 CVE-2026-17299
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-17299
+CVE-2026-1731
+  sources/beyondtrust-rs-pra-cve-2026-1731  license unknown
+                                https://www.beyondtrust.com/trust-center/security-advisories/bt26-02
 CVE-2026-17342
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-17342
@@ -4543,12 +4561,18 @@ CVE-2026-20320
 CVE-2026-20349
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-dos-dzv4mQFF
+CVE-2026-20700
+  sources/apple-multiple-cve-2026-20700  license unknown
+                                https://support.apple.com/en-us/126346
 CVE-2026-20963
   sources/microsoft-msrc-cve-2026-20963  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20963
 CVE-2026-21385
   sources/qualcomm-chipset-cve-2026-21385  license unknown
                                 https://docs.qualcomm.com/product/publicresources/securitybulletin/march-2026-bulletin.html
+CVE-2026-21533
+  sources/microsoft-windows-cve-2026-21533  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21533
 CVE-2026-21589
   sources/atlassian-advisory    license unknown
                                 https://confluence.atlassian.com/security/cve-2026-21589-arbitrary-file-access-vulnerability-impacts-multiple-products-1870495748.html
