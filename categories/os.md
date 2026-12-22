@@ -1,8 +1,8 @@
-# OS / System / DevOps (264)
+# OS / System / DevOps (267)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (264)
+### OS / System / DevOps (267)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -270,3 +270,6 @@
 | [CVE-2025-33073](../entries/2025/030000/CVE-2025-33073) 🔥 📄 | Microsoft Windows SMB Client | 3.1 8.8 (Microsoft CNA（NVD Secondary 與 GHSA 同分同向量）) | Windows 10 1507／1607／1809／21H2／22H2 等多版本（NVD CPE 口徑，修復 build 見 CPE versionEndExcluding） | 安裝 2025-06 Microsoft 安全更新至各版本 fixed build 或更高（MSRC 通告；KB 號 CVE 記錄未載，inconclusive） |
 | [CVE-2025-59287](../entries/2025/050000/CVE-2025-59287) 🔥 📄 | Microsoft Windows Server Update Service (WSUS) | 3.1 9.8 (Microsoft CNA（NVD Secondary 與 GHSA 同分同向量）) | Windows Server 2012／2012 R2／2016／2019／2022／2022 23H2／2025 上啟用 WSUS 伺服器角色者（NVD CPE 口徑；WSUS 角色預設未啟用，未啟用者不受影響，廠商原文） | 安裝 2025-10-23 帶外更新（hotpatch 註冊伺服器安裝 2025-10-24 帶外獨立更新），安裝後需重新開機（MSRC 通告） |
 | [CVE-2026-156903](../entries/2026/150000/CVE-2026-156903) 📄 | Qihoo 360 S5 Robot Vacuum | 3.1 8.8 (VulDB CNA（NVD Primary）); 4.0 8.5 (VulDB CNA（NVD Secondary）); 3.1 6.8 (研究員報告自評（AV:P，與 CNA 的 AV:L／PR:L／S:C 口徑不一致並列）) | 360 S5 掃地機器人韌體 1.4.1.1170／1.8.2.2363／1.8.5.2515／1.8.5.2570／1.8.7.2770／1.8.9.2976（研究員報告口徑；NVD 寫 1.8.9.2976 及更早） | 無修復版（研究員 2026-11-23 通報廠商，報告稱廠商未回應、無修復可用） |
+| [CVE-2025-24990](../entries/2025/020000/CVE-2025-24990) 🔥 📄 | Microsoft Windows Agere Modem Driver | 3.1 7.8 (Microsoft CNA（GHSA 同分同向量；MSRC temporal 7.2）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2／25H2 與多個 Windows Server 版本（x64，建置號低於 2025 年 10 月累積更新界線者；傳真數據機未實際使用亦可受影響，MSRC FAQ 原文） | 廠商不修補、直接移除驅動程式：套用 2025 年 10 月累積更新移除 ltmdm64.sys（MSRC 原文） |
+| [CVE-2025-47827](../entries/2025/040000/CVE-2025-47827) 🔥 📄 | IGEL OS | 3.1 4.6 (Microsoft MSRC（CISA-ADP 同分同向量；temporal 4.3）); 3.1 8.4 (GHSA（來源未標明，與 MSRC／CISA-ADP 口徑衝突並列）) | IGEL OS 10（廠商口徑，已停止維護）；NVD CPE 寫 IGEL OS 11.01.100 之前，口徑並列 | 升級至仍在維護的 IGEL OS 11／12（廠商原文）；OS 10 無修復版。Windows 側另有 MSRC 所列 2025 年 10 月 Secure Boot 相關更新，三方表述並列、不合併為單一修復版 |
+| [CVE-2025-59230](../entries/2025/050000/CVE-2025-59230) 🔥 📄 | Microsoft Windows Remote Access Connection Manager | 3.1 7.8 (Microsoft CNA（GHSA 同分同向量；CNA temporal 7.2）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2／25H2 與多個 Windows Server 版本，建置號低於 2025 年 10 月累積更新界線者（MSRC／NVD 配置清單口徑） | 安裝 2025 年 10 月累積更新至 MSRC 所列建置號或更高（各版 KB 編號未逐版核實，inconclusive，不寫死） |

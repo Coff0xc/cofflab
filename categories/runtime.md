@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (860)
+# Runtime / Framework / Browser (861)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (860)
+### Runtime / Framework / Browser (861)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -866,3 +866,4 @@
 | [GHSA-4ccm-9m53-2cp9](../entries/ghsa/GHSA-4ccm-9m53-2cp9) 🦠 📄 | @lexzytechasia/baileys (npm) | unknown | @lexzytechasia/baileys >= 0 | 無修復版 |
 | [GHSA-7h7w-9fhx-4c82](../entries/ghsa/GHSA-7h7w-9fhx-4c82) 🦠 📄 | test-forge-utils-helper (npm) | unknown | test-forge-utils-helper = 1.0.4 | 無修復版 |
 | [GHSA-842v-4vjp-h8gp](../entries/ghsa/GHSA-842v-4vjp-h8gp) 🦠 📄 | arslanmd-baileys (npm) | unknown | arslanmd-baileys >= 0 | 無修復版 |
+| [CVE-2022-48503](../entries/2022/040000/CVE-2022-48503) 🔥 📄 | Apple JavaScriptCore | 3.1 8.8 (NVD Primary（CISA-ADP 與 GHSA 同分同向量；Apple CNA 無分數）) | macOS 12.5 之前、iOS／iPadOS 15.6 之前、tvOS 15.6 之前、watchOS 8.7 之前、Safari 15.6 之前（Apple CNA／NVD CPE 口徑） | macOS Monterey 12.5、iOS／iPadOS 15.6、tvOS 15.6、watchOS 8.7、Safari 15.6；KEV 註明受影響產品可能已終止支援，應停止使用 |

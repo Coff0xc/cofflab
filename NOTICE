@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2836 entries, 2927 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2844 entries, 2935 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -66,6 +66,9 @@ CVE-2015-5477
 CVE-2016-3081
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2016-3081
+CVE-2016-7836
+  sources/skysea-vendor-advisory  license unknown
+                                https://www.skyseaclientview.net/news/161221/
 CVE-2017-0143
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -186,6 +189,9 @@ CVE-2021-3199
 CVE-2021-39935
   sources/gitlab-ce-ee-cve-2021-39935  license unknown
                                 https://about.gitlab.com/releases/2021/12/06/security-release-gitlab-14-5-2-released/
+CVE-2021-43798
+  sources/grafana-ghsa-advisory  license unknown
+                                https://github.com/grafana/grafana/security/advisories/GHSA-8pjx-jj86-j47p
 CVE-2021-48023
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -228,6 +234,9 @@ CVE-2022-37055
 CVE-2022-41082
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-48503
+  sources/apple-ht213341        license unknown
+                                https://support.apple.com/en-us/HT213341
 CVE-2023-21529
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21529
@@ -414,6 +423,9 @@ CVE-2025-23209
 CVE-2025-24893
   sources/xwiki-platform-cve-2025-24893  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rr6p-3pfg-562j
+CVE-2025-24990
+  sources/microsoft-msrc-cve-2025-24990  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24990
 CVE-2025-25249
   sources/fortiguard-fg-ir-25-084  license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-25-084
@@ -429,6 +441,9 @@ CVE-2025-2747
 CVE-2025-2749
   sources/kentico-advisory      license unknown
                                 https://devnet.kentico.com/download/hotfixes
+CVE-2025-27915
+  sources/strikeready-ics-report  license unknown
+                                https://strikeready.com/blog/0day-ics-attack-in-the-wild/
 CVE-2025-29635
   sources/dlink-advisory        license unknown
                                 https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10469
@@ -513,6 +528,9 @@ CVE-2025-46337
 CVE-2025-47813
   sources/wingftp-serverhistory  license unknown
                                 https://www.wftpserver.com/serverhistory.htm
+CVE-2025-47827
+  sources/igel-isn-2025-22      license unknown
+                                https://kb.igel.com/en/security-safety/current/isn-2025-22-statement-on-cve-2025-47827-in-igel-os
 CVE-2025-48572
   sources/ghsa-4rw8-q5j6-vc96   license unknown
                                 https://github.com/advisories/GHSA-4rw8-q5j6-vc96
@@ -546,6 +564,9 @@ CVE-2025-54236
 CVE-2025-54249
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6jw2-rv23-6vmg
+CVE-2025-54253
+  sources/adobe-apsb25-82       license unknown
+                                https://helpx.adobe.com/security/products/aem-forms/apsb25-82.html
 CVE-2025-54313
   sources/prettier-eslint-config-prettier-cve-2025-54313  license unknown
                                 https://github.com/advisories/GHSA-f29h-pxvx-f335
@@ -558,6 +579,9 @@ CVE-2025-58034
 CVE-2025-58360
   sources/osgeo-geoserver-cve-2025-58360  license unknown
                                 https://github.com/geoserver/geoserver/security/advisories/GHSA-fjf5-xgmq-5525
+CVE-2025-59230
+  sources/microsoft-msrc-cve-2025-59230  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-59230
 CVE-2025-59287
   sources/microsoft-wsus-cve-2025-59287  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-59287
