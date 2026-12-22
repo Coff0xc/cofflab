@@ -1,0 +1,9 @@
+services:
+  target:
+    image: wordpress:6.9
+    ports:
+      - "127.0.0.1:18080:80"
+    networks: [isolated]
+networks:
+  isolated:
+    internal: true
