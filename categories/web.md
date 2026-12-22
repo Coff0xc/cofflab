@@ -1,8 +1,8 @@
-# Web / CMS (730)
+# Web / CMS (732)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (730)
+### Web / CMS (732)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -736,3 +736,5 @@
 | [CVE-2021-39935](../entries/2021/030000/CVE-2021-39935) 🔥 📄 | GitLab Community and Enterprise Editions | 3.1 7.5 (NVD（Primary；低於 8.5 靠 KEV 入列）); 3.1 6.8 (GitLab CNA（AC:H／S:C 口徑，向量全文未核得）) | 10.5–<14.3.6、14.4–<14.4.4、14.5–<14.5.2 | 升級至 14.3.6／14.4.4／14.5.2 或更新版本 |
 | [CVE-2025-40551](../entries/2025/040000/CVE-2025-40551) 🔥 📄 | SolarWinds Web Help Desk | 3.1 9.8 (SolarWinds CNA（NVD Secondary，唯一評分）) | Web Help Desk 12.8.8 HF1 及之前版本（NVD CPE <2026.1） | 升級至 2026.1（移除 JABSORB 相依） |
 | [CVE-2026-23760](../entries/2026/020000/CVE-2026-23760) 🔥 📄 | SmarterTools SmarterMail | 3.1 9.8 (NVD（Primary）); 4.0 9.3 (VulnCheck（向量全文未核得）) | SmarterMail build 9511 之前 | 升級至 build 9511 或更新版本（2026-01-15 發布） |
+| [CVE-2025-68645](../entries/2025/060000/CVE-2025-68645) 🔥 📄 | Zimbra Collaboration Suite (ZCS) Webmail Classic UI | 3.1 8.8 (CISA ADP（NVD Secondary，NVD 無 Primary；GHSA 同分同向量）) | ZCS 10.0.0–10.0.17 與 10.1.0–10.1.12 的 Webmail Classic UI（廠商 release 頁與 Fortinet 引述口徑；NVD 描述僅載 10.0 與 10.1，affected 結構化欄位為 n/a） | 升級至 ZCS 10.0.18 或 10.1.13（廠商 release 頁 Security Fixes 均列本 CVE；10.0.18 頁載明 2025-11-06） |
+| [CVE-2025-8110](../entries/2025/000000/CVE-2025-8110) 🔥 📄 | Gogs | 3.1 8.8 (NVD（Primary）); 4.0 8.7 (CNA（NVD Secondary）) | Gogs <=0.13.3（GHSA vulnerable_version_range；NVD CPE versionEndIncluding 0.13.3）；具倉庫建立權限的已驗證使用者可利用，開放註冊為預設設定（Wiz 原文） | 升級至 v0.13.4 或更新（Wiz 2026-01-23 更新原文；修復 commit 553707f3fd5f68f47f531cfcff56aa3ec294c6f6，PR gogs/gogs#8078；GHSA first_patched_version 為 null，兩口徑並列） |

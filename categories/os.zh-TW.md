@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（249）
+# 作業系統 / 系統 / DevOps（252）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (249)
+### 作業系統 / 系統 / DevOps (252)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -255,3 +255,6 @@
 | [CVE-2026-21519](../entries/2026/020000/CVE-2026-21519) 🔥 📄 | Microsoft Windows Desktop Window Manager (DWM) | 3.1 7.8 (Microsoft CNA（NVD 無 Primary 分；GHSA-h77q-4hph-8vf3 同值；CNA 向量含 /E:F/RL:O/RC:C，temporal 7.2；低於 8.5 靠 KEV 入列）) | Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2016／2019／2022／2022 23H2／2025（MSRC affectedProduct 共 27 項，不含 Server 2012／2012 R2；CNA lessThan 例：Win11 24H2 10.0.26100.7840、Server 2025 10.0.26100.32370；第二 KB／較低 fixedBuildNumber 性質未核實 inconclusive，以 CNA 為準） | 安裝 2026 年 2 月累積更新（例：Win11 24H2／25H2 KB5077181、Win10 21H2／22H2 KB5075912、Win11 23H2 KB5075941、Server 2025 KB5075899、Server 2022 KB5075906，各版本 KB 見 MSRC 通告） |
 | [CVE-2026-21525](../entries/2026/020000/CVE-2026-21525) 🔥 📄 | Microsoft Windows Remote Access Connection Manager | 3.1 6.2 (Microsoft CNA（NVD 無 Primary 分、僅 Secondary；GHSA-cf8p-vhmm-h7g6 同值；CNA 向量含 /E:F/RL:O/RC:C，temporal 5.8；低於 8.5 靠 KEV 入列）) | Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2012／2012 R2／2016／2019／2022／2022 23H2／2025 含 Server Core（MSRC affectedProduct 共 31 項；CNA lessThan 例：Win11 24H2 10.0.26100.7840、Win10 22H2 10.0.19045.6937、Server 2025 10.0.26100.32370；部分產品 MSRC 另列第二 KB 與較低 fixedBuildNumber，性質未核實 inconclusive，以 CNA 上界為準） | 安裝 2026 年 2 月累積更新（例：Win11 24H2／25H2 KB5077181、Win10 21H2／22H2 KB5075912、Win11 23H2 KB5075941、Server 2025 KB5075899、Server 2022 KB5075906，各版本 KB 見 MSRC 通告） |
 | [CVE-2018-14634](../entries/2018/010000/CVE-2018-14634) 🔥 📄 | Linux Kernel | 3.0 7.8 (NVD（Primary；Red Hat 同分；低於 8.5 靠 KEV 入列）) | Linux 核心 2.6.x／3.10.x／4.14.x 受影響分支（各發行版與設備廠商口徑不一） | 上游修復 commit da029c11e6b1（2017-07-07）；發行版示例：RHEL 7 kernel 3.10.0-862.14.4.el7 起、RHEL 6 kernel 2.6.32-754.6.3.el6 起（RHSA-2018:3540） |
+| [CVE-2024-37079](../entries/2024/030000/CVE-2024-37079) 🔥 📄 | VMware vCenter Server | 3.1 9.8 (NVD（Primary；CNA 與 GHSA 同分同向量）) | vCenter Server 8.0 早於 8.0 U2d、8.0 U1 分支早於 8.0 U1e、7.0 早於 7.0 U3r；VMware Cloud Foundation 5.x 與 4.x 亦受影響（NVD CPE 口徑另載 Cloud Foundation 4.0 至未滿 5.2，兩口徑並列） | 升級至 vCenter Server 8.0 U2d、8.0 U1e（U1 分支）或 7.0 U3r（VMSA-2024-0012）；Cloud Foundation 依 Broadcom 通告套用對應修復（KB88287 引述未自通告原文核實，inconclusive） |
+| [CVE-2025-37164](../entries/2025/030000/CVE-2025-37164) 🔥 📄 | HPE OneView | 3.1 10.0 (HPE CNA（NVD Secondary；GHSA 同分同向量）); 3.1 9.8 (NVD（Primary，差異在 Scope）) | HPE OneView <=10.20.00（NVD CPE versionEndIncluding 10.20.00，無下限版本；廠商通告頁為 JS 空殼、原文未能抓取） | 升級至 OneView v11.00 或更高，或對 5.20–10.20 套用 HPE security hotfix 並注意升級／reimage 後重套條件（比利時 CCB 引 HPE 原文；hotfix 覆蓋範圍二手來源矛盾，inconclusive） |
+| [CVE-2026-20805](../entries/2026/020000/CVE-2026-20805) 🔥 📄 | Microsoft Windows Desktop Window Manager | 3.1 5.5 (Microsoft CNA（NVD Secondary，NVD 無 Primary；GHSA 同分同向量）) | Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2、Windows Server 2012／2012 R2／2016／2019／2022／2022 23H2／2025（NVD CPE 口徑）；低權限已授權本機攻擊者可洩漏敏感資訊 | 安裝 2026-01-13 累積更新至修復 build：Win10 1607／Server 2016 10.0.14393.8783、Win10 1809／Server 2019 10.0.17763.8276、Win10 21H2 10.0.19044.6809、Win10 22H2 10.0.19045.6809、Win11 23H2 10.0.22631.6491、Win11 24H2 10.0.26100.7623、Win11 25H2 10.0.26200.7623、Server 2022 10.0.20348.4648、Server 2022 23H2 10.0.25398.2092、Server 2025 10.0.26100.32230（NVD CPE versionEndExcluding；Server 2012／2012 R2 修復 build 在 NVD CPE 缺值，inconclusive） |

@@ -1,8 +1,8 @@
-# 網路與安全（681）
+# 網路與安全（684）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (681)
+### 網路與安全 (684)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -687,3 +687,6 @@
 | [CVE-2025-64328](../entries/2025/060000/CVE-2025-64328) 🔥 📄 | Sangoma FreePBX (filestore module) | 4.0 8.6 (GitHub CNA（GHSA cvss_severities 同；GHSA 另給 BTES 補充評分 6.1／0.9，非 base 不採）); 3.1 7.2 (NVD Primary（低於 8.5 靠 KEV 入列）) | FreePBX filestore 模組 >=17.0.2.36, <17.0.3（CNA／GHSA／NVD CPE 一致；KEV shortDescription 稱 Endpoint Manager，CNA／GHSA 原文稱管理介面 filestore 模組，以 CNA 為準並註明措辭差異） | 更新 filestore 模組至 17.0.3 或最新版本 |
 | [CVE-2026-1281](../entries/2026/000000/CVE-2026-1281) 🔥 📄 | Ivanti Endpoint Manager Mobile (EPMM) | 3.1 9.8 (Ivanti CNA（NVD Secondary，唯一評分）) | EPMM 12.5.0.0 及之前、12.6.0.0 及之前、12.7.0.0 及之前 | 升級至 12.6.1.1／12.7.0.1／12.8.0.1 或套用 RPM 安全更新 |
 | [CVE-2026-24858](../entries/2026/020000/CVE-2026-24858) 🔥 📄 | Fortinet Multiple Products (FortiCloud SSO) | 3.1 9.8 (Fortinet CNA（NVD Secondary）) | 啟用 FortiCloud SSO 管理登入的 FortiAnalyzer／FortiManager／FortiNAC-F／FortiOS／FortiProxy／FortiSwitchManager／FortiWeb 脆弱版本（逐產品上限以 FG-IR-26-060 表為準；NVD CPE 個別上限與廠商表差一位） | FortiAnalyzer／FortiManager 7.6.6／7.4.10／7.2.12、FortiNAC-F 7.6.6、FortiOS 7.6.6／7.4.11／7.2.13、FortiProxy 7.6.5／7.4.13／7.2.16／7.0.23、FortiSwitchManager 7.2.9／7.0.8、FortiWeb 8.0.4／7.6.7／7.4.12（FG-IR-26-060） |
+| [CVE-2025-34026](../entries/2025/030000/CVE-2025-34026) 🔥 📄 | Versa Concerto | 4.0 9.2 (VulnCheck CNA（NVD Secondary；GHSA 同載）); 3.1 7.5 (NVD（Primary）) | Concerto 12.1.2 至 12.2.0，其他版本可能亦受影響（NVD／VulnCheck 口徑）；Tenable 引述廠商通告口徑另含 11.4.x、12.1.1 與 hotfix 前的 12.1.2，兩口徑並列 | 升級至 Concerto 12.2.1 或更新（CCB Belgium 引述 Versa 表示 12.2.1 GA 於 2025-04-16 發布並已修復）；12.1.2 分支套用廠商 hotfix（日期口徑衝突：Tenable 稱 2025-01-24，ProjectDiscovery 時間線稱 2025-03-07） |
+| [CVE-2026-125632](../entries/2026/120000/CVE-2026-125632) 📄 | Samba | 3.1 9.8 (Samba Team（廠商通告 CVSSv3 計算）) | Samba 3.4.0 起全部版本（廠商通告原文；獨立伺服器、網域成員、NT4 式網域控制器與 Active Directory 網域控制器均受影響） | 升級至 Samba 4.25.4、4.24.11 或 4.23.15（2026-12-17 安全發行），或套用廠商修補程式 |
+| [CVE-2026-156833](../entries/2026/150000/CVE-2026-156833) 📄 | D-Link DIR-882 | 3.1 10.0 (VulDB CNA（NVD Primary）); 4.0 9.3 (VulDB CNA（NVD Secondary）) | D-Link DIR-882 韌體 4.0.1（TR-069 CWMP Client /sbin/tr069 的 stun_udp_conn_req_handle 函數；VulDB CNA 口徑） | 無公開修復版本資料（VulDB／NVD 記錄未載修復版，廠商通告未核得） |

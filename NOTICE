@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2760 entries, 2851 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2770 entries, 2861 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -315,6 +315,9 @@ CVE-2024-35233
 CVE-2024-36401
   sources/wtfwhoyouare-poc      license unknown
                                 https://github.com/wtfwhoyouare/GeoServer-CVE-2024-36401-Unauthenticated-RCE
+CVE-2024-37079
+  sources/broadcom-vcenter-cve-2024-37079  license unknown
+                                https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/24453
 CVE-2024-37152
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-87p9-x75h-p4j2
@@ -378,6 +381,9 @@ CVE-2025-29635
 CVE-2025-29927
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f82v-jwr5-mffw
+CVE-2025-31125
+  sources/vite-cve-2025-31125   license unknown
+                                https://github.com/advisories/GHSA-4r4m-qw57-chr8
 CVE-2025-31277
   sources/apple-124147          license unknown
                                 https://support.apple.com/en-us/124147
@@ -390,12 +396,18 @@ CVE-2025-32660
 CVE-2025-32975
   sources/quest-advisory        license unknown
                                 https://support.quest.com/kb/4379499/quest-response-to-kace-sma-vulnerabilities-cve-2025-32975-cve-2025-32976-cve-2025-32977-cve-2025-32978
+CVE-2025-34026
+  sources/versa-concerto-cve-2025-34026  license unknown
+                                https://security-portal.versa-networks.com/emailbulletins/6830f94328defa375486ff2e
 CVE-2025-34028
   sources/commvault-cv-2025-04-1  license unknown
                                 https://documentation.commvault.com/securityadvisories/CV_2025_04_1.html
 CVE-2025-34291
   sources/obsidian-research     license unknown
                                 https://www.obsidiansecurity.com/blog/cve-2025-34291-critical-account-takeover-and-rce-vulnerability-in-the-langflow-ai-agent-workflow-platform
+CVE-2025-37164
+  sources/hpe-oneview-cve-2025-37164  license unknown
+                                https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbgn04985en_us&docLocale=en_US
 CVE-2025-39682
   sources/linux-advisory        license unknown
                                 https://git.kernel.org/stable/c/2902c3ebcca52ca845c03182000e8d71d3a5196f
@@ -462,6 +474,9 @@ CVE-2025-54236
 CVE-2025-54249
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6jw2-rv23-6vmg
+CVE-2025-54313
+  sources/prettier-eslint-config-prettier-cve-2025-54313  license unknown
+                                https://github.com/advisories/GHSA-f29h-pxvx-f335
 CVE-2025-55182
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fv66-9v8q-g76r
@@ -498,6 +513,9 @@ CVE-2025-68461
 CVE-2025-68613
   sources/n8n-ghsa-v98v-ff95-f3cp  license unknown
                                 https://github.com/n8n-io/n8n/security/advisories/GHSA-v98v-ff95-f3cp
+CVE-2025-68645
+  sources/synacor-zimbra-cve-2025-68645  license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Releases/10.0.18
 CVE-2025-68686
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-25-934
@@ -507,6 +525,9 @@ CVE-2025-69828
 CVE-2025-71481
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3qwq-px66-7vhq
+CVE-2025-8110
+  sources/gogs-cve-2025-8110    license unknown
+                                https://www.wiz.io/blog/wiz-research-gogs-cve-2025-8110-rce-exploit
 CVE-2026-0257
   sources/paloalto-advisory     license unknown
                                 https://security.paloaltonetworks.com/CVE-2026-0257
@@ -1631,6 +1652,9 @@ CVE-2026-125423
 CVE-2026-125615
   sources/sixapart-advisory     license unknown
                                 https://www.sixapart.jp/movabletype/news/2026/12/01-1100.html
+CVE-2026-125632
+  sources/samba-cve-2026-125632  license unknown
+                                https://www.samba.org/samba/security/CVE-2026-125632.html
 CVE-2026-125682
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4313,6 +4337,9 @@ CVE-2026-156777
 CVE-2026-156789
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/interceptor-before-2.1.2-missing-websocket-origin-validation-via-daemon-control-port
+CVE-2026-156833
+  sources/vuldb-advisory        license unknown
+                                https://vuldb.com/vuln/462785
 CVE-2026-156925
   sources/ikaros-ghsa           license unknown
                                 https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-8wch-8qwh-4r87
@@ -4585,6 +4612,9 @@ CVE-2026-20349
 CVE-2026-20700
   sources/apple-multiple-cve-2026-20700  license unknown
                                 https://support.apple.com/en-us/126346
+CVE-2026-20805
+  sources/microsoft-windows-cve-2026-20805  license unknown
+                                https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-20805
 CVE-2026-20963
   sources/microsoft-msrc-cve-2026-20963  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20963

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (841)
+# Runtime / Framework / Browser (843)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (841)
+### Runtime / Framework / Browser (843)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -847,3 +847,5 @@
 | [GHSA-gqqj-m359-r25p](../entries/ghsa/GHSA-gqqj-m359-r25p) 🦠 📄 | pyxcp (PyPI) | unknown | pyxcp = 0.31.1 | 無修復版 |
 | [GHSA-rhmm-j729-c237](../entries/ghsa/GHSA-rhmm-j729-c237) 🦠 📄 | my-lib-management (PyPI) | unknown | my-lib-management = 1.2.0、= 1.2.1 | 無修復版 |
 | [GHSA-x37h-jxrv-6p2v](../entries/ghsa/GHSA-x37h-jxrv-6p2v) 🦠 📄 | pure-bigint-internal (crates.io) | unknown | pure-bigint-internal = 1.150.0 | 無修復版 |
+| [CVE-2025-31125](../entries/2025/030000/CVE-2025-31125) 🔥 📄 | Vite | 3.1 7.5 (NVD（Primary）); 3.1 5.3 (GitHub Security Advisories（Secondary）) | 僅明確以 --host 或 server.host 將 Vite dev server 暴露至網路的應用受影響；受影響範圍 <4.5.11、>=5.0.0 <5.4.16、>=6.0.0 <6.0.13、>=6.1.0 <6.1.3、>=6.2.0 <6.2.4（GHSA vulnerabilities 欄位） | 升級至 6.2.4、6.1.3、6.0.13、5.4.16 或 4.5.11（依分支）；修復 commit 59673137c45ac2bcfad1170d954347c1a17ab949 |
+| [CVE-2025-54313](../entries/2025/050000/CVE-2025-54313) 🔥 🦠 📄 | eslint-config-prettier | 3.1 7.5 (cve@mitre.org（NVD Secondary，NVD 無 Primary；GHSA 同分同向量）) | 惡意版本 eslint-config-prettier 8.10.1、9.1.1、10.1.6、10.1.7（NVD／GHSA 一致）；GHSA 同批另涉 eslint-plugin-prettier 4.2.2–4.2.3、synckit 0.11.9、@pkgr/core 0.2.8、napi-postinstall 0.3.1、got-fetch 5.1.11–5.1.12，本條以 eslint-config-prettier 為主 | 移除惡意版本並升級至 eslint-config-prettier 8.10.2、9.1.2 或 10.1.8；同批其他套件升級至 eslint-plugin-prettier 4.2.4、synckit 0.11.10、@pkgr/core 0.2.9、napi-postinstall 0.3.2、got-fetch 6.0.0（GHSA first_patched_version） |
