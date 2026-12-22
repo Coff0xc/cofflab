@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（843）
+# 運行環境 / 框架 / 瀏覽器（845）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (843)
+### 運行環境 / 框架 / 瀏覽器 (845)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -849,3 +849,5 @@
 | [GHSA-x37h-jxrv-6p2v](../entries/ghsa/GHSA-x37h-jxrv-6p2v) 🦠 📄 | pure-bigint-internal (crates.io) | unknown | pure-bigint-internal = 1.150.0 | 無修復版 |
 | [CVE-2025-31125](../entries/2025/030000/CVE-2025-31125) 🔥 📄 | Vite | 3.1 7.5 (NVD（Primary）); 3.1 5.3 (GitHub Security Advisories（Secondary）) | 僅明確以 --host 或 server.host 將 Vite dev server 暴露至網路的應用受影響；受影響範圍 <4.5.11、>=5.0.0 <5.4.16、>=6.0.0 <6.0.13、>=6.1.0 <6.1.3、>=6.2.0 <6.2.4（GHSA vulnerabilities 欄位） | 升級至 6.2.4、6.1.3、6.0.13、5.4.16 或 4.5.11（依分支）；修復 commit 59673137c45ac2bcfad1170d954347c1a17ab949 |
 | [CVE-2025-54313](../entries/2025/050000/CVE-2025-54313) 🔥 🦠 📄 | eslint-config-prettier | 3.1 7.5 (cve@mitre.org（NVD Secondary，NVD 無 Primary；GHSA 同分同向量）) | 惡意版本 eslint-config-prettier 8.10.1、9.1.1、10.1.6、10.1.7（NVD／GHSA 一致）；GHSA 同批另涉 eslint-plugin-prettier 4.2.2–4.2.3、synckit 0.11.9、@pkgr/core 0.2.8、napi-postinstall 0.3.1、got-fetch 5.1.11–5.1.12，本條以 eslint-config-prettier 為主 | 移除惡意版本並升級至 eslint-config-prettier 8.10.2、9.1.2 或 10.1.8；同批其他套件升級至 eslint-plugin-prettier 4.2.4、synckit 0.11.10、@pkgr/core 0.2.9、napi-postinstall 0.3.2、got-fetch 6.0.0（GHSA first_patched_version） |
+| [CVE-2009-0556](../entries/2009/000000/CVE-2009-0556) 🔥 📄 | Microsoft Office PowerPoint | 2.0 9.3 (NVD（Primary）); 3.1 8.8 (NVD Secondary（GHSA 同分同向量）) | Microsoft Office PowerPoint 2000 SP3、2002 SP3、2003 SP3，及 Microsoft Office 2004 for Mac 中的 PowerPoint（NVD／GHSA 描述口徑） | 套用 Microsoft 安全公告 MS09-017（KB967340）之安全更新；逐產品修復版號通告原文未載，inconclusive |
+| [CVE-2026-138046](../entries/2026/130000/CVE-2026-138046) 📄 | Apache Tomcat | 3.1 9.8 (CNA（NVD Secondary，NVD 無 Primary、Awaiting Analysis；GHSA 同分同向量）) | Apache Tomcat 11.0.1–11.0.29、10.1.32–10.1.62、9.0.97–9.0.124（GHSA／NVD 描述原文） | 升級至 Apache Tomcat 11.0.30、10.1.63 或 9.0.125（依所在分支） |

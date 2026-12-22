@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（252）
+# 作業系統 / 系統 / DevOps（253）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (252)
+### 作業系統 / 系統 / DevOps (253)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -258,3 +258,4 @@
 | [CVE-2024-37079](../entries/2024/030000/CVE-2024-37079) 🔥 📄 | VMware vCenter Server | 3.1 9.8 (NVD（Primary；CNA 與 GHSA 同分同向量）) | vCenter Server 8.0 早於 8.0 U2d、8.0 U1 分支早於 8.0 U1e、7.0 早於 7.0 U3r；VMware Cloud Foundation 5.x 與 4.x 亦受影響（NVD CPE 口徑另載 Cloud Foundation 4.0 至未滿 5.2，兩口徑並列） | 升級至 vCenter Server 8.0 U2d、8.0 U1e（U1 分支）或 7.0 U3r（VMSA-2024-0012）；Cloud Foundation 依 Broadcom 通告套用對應修復（KB88287 引述未自通告原文核實，inconclusive） |
 | [CVE-2025-37164](../entries/2025/030000/CVE-2025-37164) 🔥 📄 | HPE OneView | 3.1 10.0 (HPE CNA（NVD Secondary；GHSA 同分同向量）); 3.1 9.8 (NVD（Primary，差異在 Scope）) | HPE OneView <=10.20.00（NVD CPE versionEndIncluding 10.20.00，無下限版本；廠商通告頁為 JS 空殼、原文未能抓取） | 升級至 OneView v11.00 或更高，或對 5.20–10.20 套用 HPE security hotfix 並注意升級／reimage 後重套條件（比利時 CCB 引 HPE 原文；hotfix 覆蓋範圍二手來源矛盾，inconclusive） |
 | [CVE-2026-20805](../entries/2026/020000/CVE-2026-20805) 🔥 📄 | Microsoft Windows Desktop Window Manager | 3.1 5.5 (Microsoft CNA（NVD Secondary，NVD 無 Primary；GHSA 同分同向量）) | Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2、Windows Server 2012／2012 R2／2016／2019／2022／2022 23H2／2025（NVD CPE 口徑）；低權限已授權本機攻擊者可洩漏敏感資訊 | 安裝 2026-01-13 累積更新至修復 build：Win10 1607／Server 2016 10.0.14393.8783、Win10 1809／Server 2019 10.0.17763.8276、Win10 21H2 10.0.19044.6809、Win10 22H2 10.0.19045.6809、Win11 23H2 10.0.22631.6491、Win11 24H2 10.0.26100.7623、Win11 25H2 10.0.26200.7623、Server 2022 10.0.20348.4648、Server 2022 23H2 10.0.25398.2092、Server 2025 10.0.26100.32230（NVD CPE versionEndExcluding；Server 2012／2012 R2 修復 build 在 NVD CPE 缺值，inconclusive） |
+| [CVE-2025-59374](../entries/2025/050000/CVE-2025-59374) 🔥 🦠 📄 | ASUS Live Update | 3.1 9.8 (NVD（Primary；GHSA cvss_v3 同分同向量）); 4.0 9.3 (ASUS CNA（NVD Secondary；GHSA cvss_v4 同分同向量）) | ASUS Live Update 用戶端特定版本經供應鏈入侵散佈未授權修改版本（CVE 描述原文）；影響版口徑並列：NVD CPE versionEndExcluding 3.6.8，CNA 二手摘錄 before 3.6.6；僅符合特定目標條件且安裝受汙染版本之裝置受影響 | 依 ASUS FAQ 原文更新至 V3.6.8 或更高版本；產品已達支援終止，KEV 要求依廠商指示緩解或停用產品 |

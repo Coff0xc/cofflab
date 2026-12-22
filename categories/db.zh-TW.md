@@ -1,8 +1,8 @@
-# 資料庫（66）
+# 資料庫（67）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (66)
+### 資料庫 (67)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -72,3 +72,4 @@
 | [CVE-2026-20253](../entries/2026/020000/CVE-2026-20253) 🔥 📄 | Splunk Enterprise | 3.1 9.8 (CNA (Cisco, psirt@cisco.com)；GHSA、NVD Secondary 與廠商通告同值，NVD 無 Primary 評分) | Splunk Enterprise 10.2 版 < 10.2.4、10.0 版 < 10.0.7；9.4 及更早版本不受影響（廠商通告與 CNA 一致） | 升級至 Splunk Enterprise 10.2.4 或 10.0.7 或以上（依所在版本線） |
 | [CVE-2026-156777](../entries/2026/150000/CVE-2026-156777) 📄 | db-pgsql | 4.0 8.6 (VulnCheck (disclosure@vulncheck.com)); 3.1 8.1 (VulnCheck (disclosure@vulncheck.com)) | >= 2.0.0, <= 2.0.1（倉庫級通告）；CNA 記錄寫 2.0.0 至 < 2.1.0 | 2.1.0 |
 | [CVE-2026-157031](../entries/2026/150000/CVE-2026-157031) 📄 | redis-commander | 3.1 9.8 (VulnCheck CNA（經 NVD）；GHSA-59pm-w6r9-r9qm 同分同向量); 4.0 9.3 (VulnCheck CNA（經 NVD）); 3.1 8.1 (上游倉庫級通告 GHSA-ffqj-cp2f-gx9w 自評（AC 為 H，與 CNA 的 AC:L 衝突並列）) | redis-commander >= 0.7.0, < 1.0.2，僅設定 SSO JWT 登入而未設靜態 HTTP Basic 憑證的部署可利用（上游通告口徑）。 | 升級 redis-commander 至 1.0.2 或更高版本。 |
+| [CVE-2025-14847](../entries/2025/010000/CVE-2025-14847) 🔥 📄 | MongoDB Server | 4.0 8.7 (MongoDB CNA（NVD Secondary，NVD 無 Primary）); 3.1 7.5 (MongoDB CNA（NVD Secondary；GHSA 同分同向量）) | MongoDB 8.2.0–8.2.2、8.0.0–8.0.16、7.0.0–7.0.26、6.0.0–6.0.26、5.0.0–5.0.31、4.4.0–4.4.29，及全部 v4.2／v4.0／v3.6（廠商 Jira 原文；NVD／GHSA 描述寫 7.0 prior to 7.0.28，邊界表述並列） | 升級至 MongoDB 8.2.3、8.0.17、7.0.28、6.0.27、5.0.32 或 4.4.30（廠商原文）；v4.2／v4.0／v3.6 無修復版號列出 |
