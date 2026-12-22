@@ -1,8 +1,8 @@
-# AI / LLM（197）
+# AI / LLM（198）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (197)
+### AI / LLM (198)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -203,3 +203,4 @@
 | [CVE-2026-157279](../entries/2026/150000/CVE-2026-157279) 📄 | mcp-memory-service | 3.1 9.4 (VulnCheck CNA（NVD Primary 同分）); 4.0 9.3 (VulnCheck CNA); 3.1 8.1 (倉庫 GHSA（AC:H 口徑，與 CNA 不一致並列）) | mcp-memory-service 11.15.0 之前（CVE 記錄與倉庫 GHSA 口徑） | 升級 mcp-memory-service 至 11.15.0 或更高版本 |
 | [CVE-2026-157282](../entries/2026/150000/CVE-2026-157282) 📄 | mcp-memory-service | 4.0 8.7 (VulnCheck CNA（4.0 口徑達門檻）); 3.1 8.3 (VulnCheck CNA（NVD Primary 同分）); 3.1 8.1 (倉庫 GHSA（A:N 口徑，與 CNA 不一致並列）) | mcp-memory-service 12.10.0 之前（CVE 記錄與倉庫 GHSA 口徑） | 升級 mcp-memory-service 至 12.10.0 或更高版本 |
 | [CVE-2026-157289](../entries/2026/150000/CVE-2026-157289) 📄 | mcp-memory-service | 3.1 8.8 (VulnCheck CNA（NVD Primary 同分；倉庫 GHSA 未給分）); 4.0 8.7 (VulnCheck CNA) | mcp-memory-service 12.6.0 之前（CVE 記錄口徑；倉庫 GHSA 列 12.5.0 或更早） | 升級 mcp-memory-service 至 12.6.0 或更高版本 |
+| [CVE-2026-157865](../entries/2026/150000/CVE-2026-157865) 📄 | Arize Phoenix | 3.1 8.8 (VulnCheck CNA（NVD Primary；研究員自評同分同向量）); 4.0 8.7 (VulnCheck CNA（NVD Secondary）) | Arize Phoenix 5.0.0 至 23.2.0（啟用認證、設定 SMTP 且未設定 PHOENIX_CSRF_TRUSTED_ORIGINS 時；研究員報告口徑） | 無修復版（研究員報告稱無修復釋出；設定 PHOENIX_CSRF_TRUSTED_ORIGINS 為使用者存取位址並重新啟動可阻斷，報告於 23.2.0 實測） |

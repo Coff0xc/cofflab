@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（856）
+# 運行環境 / 框架 / 瀏覽器（860）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (856)
+### 運行環境 / 框架 / 瀏覽器 (860)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -862,3 +862,7 @@
 | [CVE-2025-13223](../entries/2025/010000/CVE-2025-13223) 🔥 📄 | Google Chrome (V8) | 3.1 8.8 (CISA ADP（NVD Secondary 與 GHSA 同分；Chrome CNA 未給分）) | Chrome 142.0.7444.175 之前（CVE 記錄 lessThan 口徑；NVD CPE 另列 Siemens CADRA 為下游受影響產品） | 升級 Chrome 至 142.0.7444.175／.176（Windows）、142.0.7444.176（Mac）、142.0.7444.175（Linux）或更新版本 |
 | [GHSA-c9x9-3w2v-42hv](../entries/ghsa/GHSA-c9x9-3w2v-42hv) 🦠 📄 | dsh-meeting-plugin (npm) | unknown | dsh-meeting-plugin = 0.9.0 | 無修復版 |
 | [CVE-2026-135639](../entries/2026/130000/CVE-2026-135639) 📄 | elixir-plug plug (plug_multipart) | 4.0 8.7 (EEF CNA（倉庫 GHSA 未給分；僅 4.0 口徑達門檻）) | plug 1.4.0-rc.0 至 1.20.5 之前（倉庫 GHSA 與 CVE 記錄口徑） | 升級 plug 至 1.20.5 或更高版本 |
+| [CVE-2026-157866](../entries/2026/150000/CVE-2026-157866) 📄 | LibVNCServer | 3.1 9.8 (VulnCheck CNA（NVD Primary）); 4.0 9.3 (VulnCheck CNA（NVD Secondary）) | LibVNCServer 0.9.15 及更早版本（廠商 GHSA 口徑寫 0.9.15） | 升級至含修復 commit 1183e8a628afaaf74ff9cb8f613352b6e3584f15 的版本（廠商 GHSA patched_versions 口徑；修復釋出版號 inconclusive） |
+| [GHSA-4ccm-9m53-2cp9](../entries/ghsa/GHSA-4ccm-9m53-2cp9) 🦠 📄 | @lexzytechasia/baileys (npm) | unknown | @lexzytechasia/baileys >= 0 | 無修復版 |
+| [GHSA-7h7w-9fhx-4c82](../entries/ghsa/GHSA-7h7w-9fhx-4c82) 🦠 📄 | test-forge-utils-helper (npm) | unknown | test-forge-utils-helper = 1.0.4 | 無修復版 |
+| [GHSA-842v-4vjp-h8gp](../entries/ghsa/GHSA-842v-4vjp-h8gp) 🦠 📄 | arslanmd-baileys (npm) | unknown | arslanmd-baileys >= 0 | 無修復版 |

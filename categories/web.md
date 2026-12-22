@@ -1,8 +1,8 @@
-# Web / CMS (741)
+# Web / CMS (746)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (741)
+### Web / CMS (746)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -747,3 +747,8 @@
 | [CVE-2025-24893](../entries/2025/020000/CVE-2025-24893) 🔥 📄 | XWiki Platform | 3.1 9.8 (GitHub CNA（NVD Primary 與 GHSA 同分同向量）) | XWiki Platform 5.3-milestone-2 至 15.10.11 之前、16.0.0-rc-1 至 16.4.1 之前（廠商 GHSA 與 CVE 記錄口徑；NVD CPE 起點略有出入，以廠商為準） | 升級 XWiki 至 15.10.11、16.4.1 或 16.5.0RC1 以上（廠商 GHSA-rr6p-3pfg-562j） |
 | [CVE-2025-48703](../entries/2025/040000/CVE-2025-48703) 🔥 📄 | CWP Control Web Panel | 3.1 9.0 (MITRE CNA（NVD Secondary 與 GHSA 同分同向量）) | CWP 早於 0.9.8.1205（CVE 記錄與 NVD CPE 一致；實測受影響 0.9.8.1204 與 0.9.8.1188，Fenrisk 原文） | 升級 CWP 至 0.9.8.1205 或更高版本（Fenrisk 時間線 2025-06-18 patch available；廠商 changelog 未載該版條目，inconclusive） |
 | [CVE-2026-157268](../entries/2026/150000/CVE-2026-157268) 📄 | rConfig Core and Pro | 3.1 8.8 (VulnCheck CNA（NVD Primary 同分）); 4.0 8.7 (VulnCheck CNA); 3.1 7.5 (倉庫 GHSA（AC:H 口徑，與 CNA 不一致並列）) | rConfig Core 8.0.0 至 8.3.7 之前、Pro 8.0.0 至 8.5.1 之前（CVE 記錄口徑；倉庫 GHSA vulnerabilities 只列 Core 8.0.0–8.3.6，並列） | 升級 rConfig Core 至 8.3.7、Pro 至 8.5.1 或更高版本 |
+| [CVE-2025-2746](../entries/2025/000000/CVE-2025-2746) 🔥 📄 | Kentico Xperience CMS | 3.1 9.8 (VulnCheck CNA（NVD Secondary 與 GHSA 同分同向量）) | Kentico Xperience 13.0.172 及更早版本（啟用 Staging Sync Server 且使用使用者名稱／密碼認證時；VulnCheck CNA 口徑） | 套用 Kentico hotfix 13.0.173 或更高版本（watchTowr 時間線：2025-01-30 廠商釋出 hotfix 13.0.173） |
+| [CVE-2025-2747](../entries/2025/000000/CVE-2025-2747) 🔥 📄 | Kentico Xperience CMS | 3.1 9.8 (VulnCheck CNA（NVD Secondary 與 GHSA 同分同向量）) | Kentico Xperience 13.0.178 及更早版本（啟用 Staging Sync Server 且使用使用者名稱／密碼認證時；VulnCheck CNA 口徑） | 套用 Kentico hotfix 至 13.0.178 之後版本（watchTowr 稱 WT-2025-0011 於 13.0.178 修復，與 CNA 影響上界 13.0.178 不一致並列，修復版號 inconclusive） |
+| [CVE-2025-61884](../entries/2025/060000/CVE-2025-61884) 🔥 📄 | Oracle E-Business Suite (Oracle Configurator) | 3.1 7.5 (Oracle CNA（NVD Secondary 與 GHSA 同分同向量；低於 8.5 靠 KEV 入列）) | Oracle Configurator 12.2.3–12.2.14（Oracle E-Business Suite，Runtime UI 元件；廠商 CNA 口徑） | 依 Oracle Security Alert CVE-2025-61884 的 Patch Availability Document（My Oracle Support 文件 3107176.1）套用修復；通告未公開修復版號 |
+| [CVE-2025-6204](../entries/2025/000000/CVE-2025-6204) 🔥 📄 | Dassault Systèmes DELMIA Apriso | 3.1 8.0 (Dassault Systèmes CNA（NVD Secondary 與 GHSA 同分同向量）) | DELMIA Apriso Release 2020 至 Release 2025（廠商 CNA 口徑） | 廠商通告未列修復版，修復資訊經支援知識庫 QA00000424401 提供（需支援帳號，inconclusive） |
+| [CVE-2025-6205](../entries/2025/000000/CVE-2025-6205) 🔥 📄 | Dassault Systèmes DELMIA Apriso | 3.1 9.1 (Dassault Systèmes CNA（NVD Secondary 與 GHSA 同分同向量）) | DELMIA Apriso Release 2020 至 Release 2025（廠商 CNA 口徑） | 廠商通告未列修復版，修復資訊經支援知識庫 QA00000424104 提供（需支援帳號，inconclusive） |

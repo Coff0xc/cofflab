@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（261）
+# 作業系統 / 系統 / DevOps（264）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (261)
+### 作業系統 / 系統 / DevOps (264)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -267,3 +267,6 @@
 | [CVE-2026-157310](../entries/2026/150000/CVE-2026-157310) 📄 | Proxmox VE vncterm | 3.1 9.1 (VulnCheck CNA（NVD Primary 同分）); 4.0 8.5 (VulnCheck CNA) | vncterm 1.9.3 之前（CVE 記錄口徑） | 升級 vncterm 至 1.9.3 或更高版本（Proxmox 修復 commit 已發布） |
 | [CVE-2026-157311](../entries/2026/150000/CVE-2026-157311) 📄 | Proxmox VE spiceterm | 3.1 9.1 (VulnCheck CNA（NVD Primary 同分）); 4.0 8.5 (VulnCheck CNA) | spiceterm 3.4.3 之前（CVE 記錄口徑） | 升級 spiceterm 至 3.4.3 或更高版本（Proxmox 修復 commit 已發布） |
 | [CVE-2026-157312](../entries/2026/150000/CVE-2026-157312) 📄 | Proxmox VE spiceterm | 3.1 9.9 (VulnCheck CNA（NVD Primary 同分）); 4.0 9.4 (VulnCheck CNA) | spiceterm 3.4.3 之前（CVE 記錄口徑） | 升級 spiceterm 至 3.4.3 或更高版本（Proxmox 修復 commit 已發布） |
+| [CVE-2025-33073](../entries/2025/030000/CVE-2025-33073) 🔥 📄 | Microsoft Windows SMB Client | 3.1 8.8 (Microsoft CNA（NVD Secondary 與 GHSA 同分同向量）) | Windows 10 1507／1607／1809／21H2／22H2 等多版本（NVD CPE 口徑，修復 build 見 CPE versionEndExcluding） | 安裝 2025-06 Microsoft 安全更新至各版本 fixed build 或更高（MSRC 通告；KB 號 CVE 記錄未載，inconclusive） |
+| [CVE-2025-59287](../entries/2025/050000/CVE-2025-59287) 🔥 📄 | Microsoft Windows Server Update Service (WSUS) | 3.1 9.8 (Microsoft CNA（NVD Secondary 與 GHSA 同分同向量）) | Windows Server 2012／2012 R2／2016／2019／2022／2022 23H2／2025 上啟用 WSUS 伺服器角色者（NVD CPE 口徑；WSUS 角色預設未啟用，未啟用者不受影響，廠商原文） | 安裝 2025-10-23 帶外更新（hotpatch 註冊伺服器安裝 2025-10-24 帶外獨立更新），安裝後需重新開機（MSRC 通告） |
+| [CVE-2026-156903](../entries/2026/150000/CVE-2026-156903) 📄 | Qihoo 360 S5 Robot Vacuum | 3.1 8.8 (VulDB CNA（NVD Primary）); 4.0 8.5 (VulDB CNA（NVD Secondary）); 3.1 6.8 (研究員報告自評（AV:P，與 CNA 的 AV:L／PR:L／S:C 口徑不一致並列）) | 360 S5 掃地機器人韌體 1.4.1.1170／1.8.2.2363／1.8.5.2515／1.8.5.2570／1.8.7.2770／1.8.9.2976（研究員報告口徑；NVD 寫 1.8.9.2976 及更早） | 無修復版（研究員 2026-11-23 通報廠商，報告稱廠商未回應、無修復可用） |

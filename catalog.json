@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-22T14:51:48Z",
-  "kev_catalog_version": "2026.12.18",
-  "entries": 2822,
+  "generated": "2026-12-22T15:51:11Z",
+  "kev_catalog_version": "2026.12.22",
+  "entries": 2836,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 10.0,
-    "kev_disclosed_to_added_n": 442,
-    "kev_population": 442,
+    "kev_disclosed_to_added_n": 450,
+    "kev_population": 450,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 17,
     "wild_reported_to_ingested_n": 167,
-    "wild_population": 401,
-    "wild_missing_dates": 234
+    "wild_population": 409,
+    "wild_missing_dates": 242
   },
   "items": [
     {
@@ -70439,6 +70439,419 @@
       "env_ref": "rconfig-core-and-pro"
     },
     {
+      "id": "CVE-2025-2746",
+      "product": {
+        "en": "Kentico Xperience CMS",
+        "zh-TW": "Kentico Xperience CMS"
+      },
+      "score": "3.1 9.8 (VulnCheck CNA（NVD Secondary 與 GHSA 同分同向量）)",
+      "affected": "Kentico Xperience 13.0.172 及更早版本（啟用 Staging Sync Server 且使用使用者名稱／密碼認證時；VulnCheck CNA 口徑）",
+      "fixed": "套用 Kentico hotfix 13.0.173 或更高版本（watchTowr 時間線：2025-01-30 廠商釋出 hotfix 13.0.173）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck CNA（NVD Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/000000/CVE-2025-2746",
+      "mitigation": {
+        "patch": "套用 Kentico hotfix 13.0.173 或更高版本（hotfix 下載頁 devnet.kentico.com/download/hotfixes）。",
+        "workaround": "停用 Staging（Sync）Service，或改用 X.509 憑證認證取代使用者名稱／密碼認證（watchTowr 原文指出受影響配置條件）。",
+        "detection": "無公開 IOC；稽核 Staging Sync Server 端點的未認證請求與管理員物件異動記錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-03-24",
+        "kev_added": "2025-10-20",
+        "kev_due": "2025-11-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "watchtowr-kentico-cve-2025-2746",
+          "upstream": "https://labs.watchtowr.com/bypassing-authentication-like-its-the-90s-pre-auth-rce-chain-s-in-kentico-xperience-cms/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck CNA（NVD Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "kentico-xperience-cms"
+    },
+    {
+      "id": "CVE-2025-2747",
+      "product": {
+        "en": "Kentico Xperience CMS",
+        "zh-TW": "Kentico Xperience CMS"
+      },
+      "score": "3.1 9.8 (VulnCheck CNA（NVD Secondary 與 GHSA 同分同向量）)",
+      "affected": "Kentico Xperience 13.0.178 及更早版本（啟用 Staging Sync Server 且使用使用者名稱／密碼認證時；VulnCheck CNA 口徑）",
+      "fixed": "套用 Kentico hotfix 至 13.0.178 之後版本（watchTowr 稱 WT-2025-0011 於 13.0.178 修復，與 CNA 影響上界 13.0.178 不一致並列，修復版號 inconclusive）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck CNA（NVD Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/000000/CVE-2025-2747",
+      "mitigation": {
+        "patch": "套用 Kentico 官方 hotfix 至修復版本（hotfix 下載頁 devnet.kentico.com/download/hotfixes；修復版號見條目 fixed 並列說明）。",
+        "workaround": "停用 Staging（Sync）Service，或改用 X.509 憑證認證取代使用者名稱／密碼認證（watchTowr 原文指出受影響配置條件）。",
+        "detection": "無公開 IOC；稽核 Staging Sync Server 端點的未認證請求與管理員物件異動記錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-03-24",
+        "kev_added": "2025-10-20",
+        "kev_due": "2025-11-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "watchtowr-kentico-cve-2025-2747",
+          "upstream": "https://labs.watchtowr.com/bypassing-authentication-like-its-the-90s-pre-auth-rce-chain-s-in-kentico-xperience-cms/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck CNA（NVD Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "kentico-xperience-cms"
+    },
+    {
+      "id": "CVE-2025-61884",
+      "product": {
+        "en": "Oracle E-Business Suite (Oracle Configurator)",
+        "zh-TW": "Oracle E-Business Suite (Oracle Configurator)"
+      },
+      "score": "3.1 7.5 (Oracle CNA（NVD Secondary 與 GHSA 同分同向量；低於 8.5 靠 KEV 入列）)",
+      "affected": "Oracle Configurator 12.2.3–12.2.14（Oracle E-Business Suite，Runtime UI 元件；廠商 CNA 口徑）",
+      "fixed": "依 Oracle Security Alert CVE-2025-61884 的 Patch Availability Document（My Oracle Support 文件 3107176.1）套用修復；通告未公開修復版號",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Oracle CNA（NVD Secondary 與 GHSA 同分同向量；低於 8.5 靠 KEV 入列）"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/060000/CVE-2025-61884",
+      "mitigation": {
+        "patch": "依 Oracle Security Alert CVE-2025-61884 與 My Oracle Support 文件 3107176.1 套用修復，並維持在 Premier／Extended Support 版本（廠商原文）。",
+        "workaround": "E-Business Suite 不直接對網際網路開放，經反向代理限制 Configurator Runtime UI 的存取來源，並封鎖應用伺服器對內部管理介面的出站連線。",
+        "detection": "無公開 IOC；稽核 E-Business Suite 存取日誌中未認證存取 Configurator Runtime UI 與伺服器發起的異常內部請求。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-10-12",
+        "kev_added": "2025-10-20",
+        "kev_due": "2025-11-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "oracle-ebs-cve-2025-61884",
+          "upstream": "https://www.oracle.com/security-alerts/alert-cve-2025-61884.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Oracle CNA（NVD Secondary 與 GHSA 同分同向量；低於 8.5 靠 KEV 入列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "oracle-e-business-suite-oracle-configurator"
+    },
+    {
+      "id": "CVE-2025-6204",
+      "product": {
+        "en": "Dassault Systèmes DELMIA Apriso",
+        "zh-TW": "Dassault Systèmes DELMIA Apriso"
+      },
+      "score": "3.1 8.0 (Dassault Systèmes CNA（NVD Secondary 與 GHSA 同分同向量）)",
+      "affected": "DELMIA Apriso Release 2020 至 Release 2025（廠商 CNA 口徑）",
+      "fixed": "廠商通告未列修復版，修復資訊經支援知識庫 QA00000424401 提供（需支援帳號，inconclusive）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Dassault Systèmes CNA（NVD Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/000000/CVE-2025-6204",
+      "mitigation": {
+        "patch": "依廠商支援知識庫 QA00000424401 的修復資訊升級或套用修復（通告頁未公開修復版號）；無法取得修復時依 KEV 要求停用產品。",
+        "workaround": "DELMIA Apriso 介面不對網際網路開放，僅允許受信任生產網段存取，並收緊高權限帳號的發放與使用範圍。",
+        "detection": "無公開 IOC；稽核 Apriso 應用程式日誌與主機程序，留意應用程式衍生的異常子程序與程式碼產生行為。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-08-04",
+        "kev_added": "2025-10-28",
+        "kev_due": "2025-11-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "dassault-delmia-cve-2025-6204",
+          "upstream": "https://www.3ds.com/trust-center/security/security-advisories/cve-2025-6204",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "source": "Dassault Systèmes CNA（NVD Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "dassault-syst-mes-delmia-apriso"
+    },
+    {
+      "id": "CVE-2025-6205",
+      "product": {
+        "en": "Dassault Systèmes DELMIA Apriso",
+        "zh-TW": "Dassault Systèmes DELMIA Apriso"
+      },
+      "score": "3.1 9.1 (Dassault Systèmes CNA（NVD Secondary 與 GHSA 同分同向量）)",
+      "affected": "DELMIA Apriso Release 2020 至 Release 2025（廠商 CNA 口徑）",
+      "fixed": "廠商通告未列修復版，修復資訊經支援知識庫 QA00000424104 提供（需支援帳號，inconclusive）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "Dassault Systèmes CNA（NVD Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/000000/CVE-2025-6205",
+      "mitigation": {
+        "patch": "依廠商支援知識庫 QA00000424104 的修復資訊升級或套用修復（通告頁未公開修復版號）；無法取得修復時依 KEV 要求停用產品。",
+        "workaround": "DELMIA Apriso 介面不對網際網路開放，僅允許受信任生產網段存取，並以反向代理／防火牆限制來源位址。",
+        "detection": "無公開 IOC；稽核 Apriso 應用程式日誌中未認證或異常權限提升的存取記錄，並核對管理員權限異動。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-08-04",
+        "kev_added": "2025-10-28",
+        "kev_due": "2025-11-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "dassault-delmia-cve-2025-6205",
+          "upstream": "https://www.3ds.com/trust-center/security/security-advisories/cve-2025-6205",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "Dassault Systèmes CNA（NVD Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "dassault-syst-mes-delmia-apriso"
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -89099,6 +89512,94 @@
       },
       "buildable": true,
       "env_ref": "mcp-memory-service"
+    },
+    {
+      "id": "CVE-2026-157865",
+      "product": {
+        "en": "Arize Phoenix",
+        "zh-TW": "Arize Phoenix"
+      },
+      "score": "3.1 8.8 (VulnCheck CNA（NVD Primary；研究員自評同分同向量）); 4.0 8.7 (VulnCheck CNA（NVD Secondary）)",
+      "affected": "Arize Phoenix 5.0.0 至 23.2.0（啟用認證、設定 SMTP 且未設定 PHOENIX_CSRF_TRUSTED_ORIGINS 時；研究員報告口徑）",
+      "fixed": "無修復版（研究員報告稱無修復釋出；設定 PHOENIX_CSRF_TRUSTED_ORIGINS 為使用者存取位址並重新啟動可阻斷，報告於 23.2.0 實測）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck CNA（NVD Primary；研究員自評同分同向量）"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck CNA（NVD Secondary）"
+        }
+      ],
+      "cwe": [
+        "CWE-640"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-157865",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "prismiq-arize-cve-2026-157865",
+          "upstream": "https://prismiqsecurity.com.au/research/arize-phoenix-password-reset-poisoning/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck CNA（NVD Primary；研究員自評同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck CNA（NVD Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "arize-phoenix"
     },
     {
       "id": "CVE-2026-95645",
@@ -154406,6 +154907,100 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2025-61932",
+      "product": {
+        "en": "Motex LANSCOPE Endpoint Manager (On-Premises)",
+        "zh-TW": "Motex LANSCOPE Endpoint Manager (On-Premises)"
+      },
+      "score": "4.0 9.3 (JPCERT/CC CNA（NVD Secondary）); 3.0 9.8 (JPCERT/CC CNA（NVD Secondary 與 GHSA 同分同向量）)",
+      "affected": "LANSCOPE Endpoint Manager (On-Premises) Ver.9.4.7.1 及更早版本之 Client program (MR) 與 Detection agent (DA)；Cloud 版不受影響（JVN 原文）",
+      "fixed": "更新至廠商修復版（JVN 未列版號；NVD CPE 區間上界為 9.3.2.7／9.3.3.9／9.4.0.5／9.4.1.5／9.4.2.6／9.4.3.8／9.4.4.6／9.4.5.4，修復版號 inconclusive）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "JPCERT/CC CNA（NVD Secondary）"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "JPCERT/CC CNA（NVD Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-940"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/060000/CVE-2025-61932",
+      "mitigation": {
+        "patch": "依廠商 2025-10-20 重要通知更新 LANSCOPE Endpoint Manager (On-Premises) 至修復版（JVN 未列版號，見廠商通知）。",
+        "workaround": "更新前依廠商通知套用 workaround（JVN 原文建議；廠商頁直拉 403，細節 inconclusive），並限制 MR／DA 通訊僅來自受信任管理網段。",
+        "detection": "廠商已確認有客戶收到疑似針對本條的惡意封包（JVN 原文）；稽核端點上 MR／DA 程序的異常子程序與來自非管理伺服器的入站封包。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-10-20",
+        "kev_added": "2025-10-22",
+        "kev_due": "2025-11-12",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "motex-lanscope-cve-2025-61932",
+          "upstream": "https://jvn.jp/en/jp/JVN86318557/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "JPCERT/CC CNA（NVD Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "JPCERT/CC CNA（NVD Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -219177,6 +219772,289 @@
       "env_ref": "elixir-plug-plug-plug-multipart"
     },
     {
+      "id": "CVE-2026-157866",
+      "product": {
+        "en": "LibVNCServer",
+        "zh-TW": "LibVNCServer"
+      },
+      "score": "3.1 9.8 (VulnCheck CNA（NVD Primary）); 4.0 9.3 (VulnCheck CNA（NVD Secondary）)",
+      "affected": "LibVNCServer 0.9.15 及更早版本（廠商 GHSA 口徑寫 0.9.15）",
+      "fixed": "升級至含修復 commit 1183e8a628afaaf74ff9cb8f613352b6e3584f15 的版本（廠商 GHSA patched_versions 口徑；修復釋出版號 inconclusive）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck CNA（NVD Primary）"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck CNA（NVD Secondary）"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-157866",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "libvnc-cve-2026-157866",
+          "upstream": "https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck CNA（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck CNA（NVD Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "libvncserver"
+    },
+    {
+      "id": "GHSA-4ccm-9m53-2cp9",
+      "product": {
+        "en": "@lexzytechasia/baileys (npm)",
+        "zh-TW": "@lexzytechasia/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@lexzytechasia/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-4ccm-9m53-2cp9",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40lexzytechasia/baileys"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-4ccm-9m53-2cp9",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "lexzytechasia-baileys-npm"
+    },
+    {
+      "id": "GHSA-7h7w-9fhx-4c82",
+      "product": {
+        "en": "test-forge-utils-helper (npm)",
+        "zh-TW": "test-forge-utils-helper (npm)"
+      },
+      "score": "unknown",
+      "affected": "test-forge-utils-helper = 1.0.4",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-7h7w-9fhx-4c82",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/test-forge-utils-helper"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7h7w-9fhx-4c82",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "test-forge-utils-helper-npm"
+    },
+    {
+      "id": "GHSA-842v-4vjp-h8gp",
+      "product": {
+        "en": "arslanmd-baileys (npm)",
+        "zh-TW": "arslanmd-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "arslanmd-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-842v-4vjp-h8gp",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/arslanmd-baileys"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-842v-4vjp-h8gp",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "arslanmd-baileys-npm"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -249224,6 +250102,272 @@
       ],
       "priority": "P2",
       "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-33073",
+      "product": {
+        "en": "Microsoft Windows SMB Client",
+        "zh-TW": "Microsoft Windows SMB Client"
+      },
+      "score": "3.1 8.8 (Microsoft CNA（NVD Secondary 與 GHSA 同分同向量）)",
+      "affected": "Windows 10 1507／1607／1809／21H2／22H2 等多版本（NVD CPE 口徑，修復 build 見 CPE versionEndExcluding）",
+      "fixed": "安裝 2025-06 Microsoft 安全更新至各版本 fixed build 或更高（MSRC 通告；KB 號 CVE 記錄未載，inconclusive）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft CNA（NVD Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/030000/CVE-2025-33073",
+      "mitigation": {
+        "patch": "安裝 2025-06 Microsoft 安全更新至各版本 fixed build 或更高，見 MSRC 通告 CVE-2025-33073。",
+        "workaround": "封鎖工作站對不受信任網路的出站 SMB（TCP 445）連線，避免被誘導連回攻擊者控制的 SMB 伺服器。",
+        "detection": "無公開 IOC；稽核端點出站 SMB 連線至陌生外部伺服器與 NTLM 認證回連行為。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-06-10",
+        "kev_added": "2025-10-20",
+        "kev_due": "2025-11-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-smb-cve-2025-33073",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-33073",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Microsoft CNA（NVD Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-59287",
+      "product": {
+        "en": "Microsoft Windows Server Update Service (WSUS)",
+        "zh-TW": "Microsoft Windows Server Update Service (WSUS)"
+      },
+      "score": "3.1 9.8 (Microsoft CNA（NVD Secondary 與 GHSA 同分同向量）)",
+      "affected": "Windows Server 2012／2012 R2／2016／2019／2022／2022 23H2／2025 上啟用 WSUS 伺服器角色者（NVD CPE 口徑；WSUS 角色預設未啟用，未啟用者不受影響，廠商原文）",
+      "fixed": "安裝 2025-10-23 帶外更新（hotpatch 註冊伺服器安裝 2025-10-24 帶外獨立更新），安裝後需重新開機（MSRC 通告）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft CNA（NVD Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/050000/CVE-2025-59287",
+      "mitigation": {
+        "patch": "安裝 2025-10-23 帶外更新（hotpatch 伺服器安裝 2025-10-24 帶外獨立更新）並重新開機，見 MSRC 通告 CVE-2025-59287。",
+        "workaround": "無法立即安裝更新時，停用 WSUS 伺服器角色，或在主機防火牆封鎖入站 8530／8531 連接埠（廠商原文）；安裝更新前不要撤除此阻斷。",
+        "detection": "無公開 IOC；稽核 WSUS 伺服器 8530／8531 連接埠的異常外部連線與 WSUS 服務程序衍生的異常子程序。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-10-14",
+        "kev_added": "2025-10-24",
+        "kev_due": "2025-11-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-wsus-cve-2025-59287",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-59287",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Microsoft CNA（NVD Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-156903",
+      "product": {
+        "en": "Qihoo 360 S5 Robot Vacuum",
+        "zh-TW": "Qihoo 360 S5 Robot Vacuum"
+      },
+      "score": "3.1 8.8 (VulDB CNA（NVD Primary）); 4.0 8.5 (VulDB CNA（NVD Secondary）); 3.1 6.8 (研究員報告自評（AV:P，與 CNA 的 AV:L／PR:L／S:C 口徑不一致並列）)",
+      "affected": "360 S5 掃地機器人韌體 1.4.1.1170／1.8.2.2363／1.8.5.2515／1.8.5.2570／1.8.7.2770／1.8.9.2976（研究員報告口徑；NVD 寫 1.8.9.2976 及更早）",
+      "fixed": "無修復版（研究員 2026-11-23 通報廠商，報告稱廠商未回應、無修復可用）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "VulDB CNA（NVD Primary）"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "VulDB CNA（NVD Secondary）"
+        },
+        {
+          "version": "3.1",
+          "score": 6.8,
+          "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "研究員報告自評（AV:P，與 CNA 的 AV:L／PR:L／S:C 口徑不一致並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-156903",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "pantacro4life-qihoo-cve-2026-156903",
+          "upstream": "https://github.com/PantACRO4life/advisories/blob/main/2026/NFIT-2026-001-360-s5-usb-command-injection.md",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulDB CNA（NVD Primary）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "source": "VulDB CNA（NVD Secondary）",
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        },
+        {
+          "version": "3.1",
+          "score": 6.8,
+          "source": "研究員報告自評（AV:P，與 CNA 的 AV:L／PR:L／S:C 口徑不一致並列）",
+          "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

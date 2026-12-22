@@ -1,8 +1,8 @@
-# Network & Security (700)
+# Network & Security (701)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (700)
+### Network & Security (701)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -706,3 +706,4 @@
 | [CVE-2026-156254](../entries/2026/150000/CVE-2026-156254) 📄 | Linksys Velop LN1100 | 3.1 9.1 (VulDB CNA（NVD Primary 同分）); 4.0 9.4 (VulDB CNA；NVD Secondary 4.0 口徑為 8.5，並列) | Linksys Velop LN1100 1.0.9.216616（CVE 記錄口徑） | 無修復版本資料（CVE 記錄稱廠商未回應揭露） |
 | [CVE-2026-156339](../entries/2026/150000/CVE-2026-156339) 📄 | TOTOLINK A950RG | 3.1 9.1 (VulDB CNA（NVD Primary 同分）); 4.0 9.4 (VulDB CNA；NVD Secondary 4.0 口徑為 8.5，並列) | TOTOLINK A950RG 4.1.2cu.5268_B20221104（CVE 記錄口徑） | 無修復版本資料（CVE 記錄未載修復版） |
 | [CVE-2026-156354](../entries/2026/150000/CVE-2026-156354) 📄 | D-Link DCS-933L | 3.1 10.0 (VulDB CNA（NVD Primary 同分）); 4.0 10.0 (VulDB CNA) | D-Link DCS-933L 1.14.11（CVE 記錄口徑） | 無修復版本資料（CVE 記錄未載修復版） |
+| [CVE-2025-61932](../entries/2025/060000/CVE-2025-61932) 🔥 📄 | Motex LANSCOPE Endpoint Manager (On-Premises) | 4.0 9.3 (JPCERT/CC CNA（NVD Secondary）); 3.0 9.8 (JPCERT/CC CNA（NVD Secondary 與 GHSA 同分同向量）) | LANSCOPE Endpoint Manager (On-Premises) Ver.9.4.7.1 及更早版本之 Client program (MR) 與 Detection agent (DA)；Cloud 版不受影響（JVN 原文） | 更新至廠商修復版（JVN 未列版號；NVD CPE 區間上界為 9.3.2.7／9.3.3.9／9.4.0.5／9.4.1.5／9.4.2.6／9.4.3.8／9.4.4.6／9.4.5.4，修復版號 inconclusive） |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2822 entries, 2913 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2836 entries, 2927 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -420,6 +420,12 @@ CVE-2025-25249
 CVE-2025-26399
   sources/solarwinds-whd-cve-2025-26399  license unknown
                                 https://www.solarwinds.com/trust-center/security-advisories/cve-2025-26399
+CVE-2025-2746
+  sources/watchtowr-kentico-cve-2025-2746  license unknown
+                                https://labs.watchtowr.com/bypassing-authentication-like-its-the-90s-pre-auth-rce-chain-s-in-kentico-xperience-cms/
+CVE-2025-2747
+  sources/watchtowr-kentico-cve-2025-2747  license unknown
+                                https://labs.watchtowr.com/bypassing-authentication-like-its-the-90s-pre-auth-rce-chain-s-in-kentico-xperience-cms/
 CVE-2025-2749
   sources/kentico-advisory      license unknown
                                 https://devnet.kentico.com/download/hotfixes
@@ -444,6 +450,9 @@ CVE-2025-32660
 CVE-2025-32975
   sources/quest-advisory        license unknown
                                 https://support.quest.com/kb/4379499/quest-response-to-kace-sma-vulnerabilities-cve-2025-32975-cve-2025-32976-cve-2025-32977-cve-2025-32978
+CVE-2025-33073
+  sources/microsoft-windows-smb-cve-2025-33073  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-33073
 CVE-2025-34026
   sources/versa-concerto-cve-2025-34026  license unknown
                                 https://security-portal.versa-networks.com/emailbulletins/6830f94328defa375486ff2e
@@ -549,6 +558,9 @@ CVE-2025-58034
 CVE-2025-58360
   sources/osgeo-geoserver-cve-2025-58360  license unknown
                                 https://github.com/geoserver/geoserver/security/advisories/GHSA-fjf5-xgmq-5525
+CVE-2025-59287
+  sources/microsoft-wsus-cve-2025-59287  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-59287
 CVE-2025-59374
   sources/asus-live-update-cve-2025-59374  license unknown
                                 https://www.asus.com/support/faq/1018727/
@@ -567,6 +579,18 @@ CVE-2025-61624
 CVE-2025-61757
   sources/oracle-identity-manager-cve-2025-61757  license unknown
                                 https://www.oracle.com/security-alerts/cpuoct2025.html
+CVE-2025-61884
+  sources/oracle-ebs-cve-2025-61884  license unknown
+                                https://www.oracle.com/security-alerts/alert-cve-2025-61884.html
+CVE-2025-61932
+  sources/motex-lanscope-cve-2025-61932  license unknown
+                                https://jvn.jp/en/jp/JVN86318557/
+CVE-2025-6204
+  sources/dassault-delmia-cve-2025-6204  license unknown
+                                https://www.3ds.com/trust-center/security/security-advisories/cve-2025-6204
+CVE-2025-6205
+  sources/dassault-delmia-cve-2025-6205  license unknown
+                                https://www.3ds.com/trust-center/security/security-advisories/cve-2025-6205
 CVE-2025-6218
   sources/rarlab-winrar-cve-2025-6218  license unknown
                                 https://www.zerodayinitiative.com/advisories/ZDI-25-409/
@@ -4454,6 +4478,9 @@ CVE-2026-156789
 CVE-2026-156833
   sources/vuldb-advisory        license unknown
                                 https://vuldb.com/vuln/462785
+CVE-2026-156903
+  sources/pantacro4life-qihoo-cve-2026-156903  license unknown
+                                https://github.com/PantACRO4life/advisories/blob/main/2026/NFIT-2026-001-360-s5-usb-command-injection.md
 CVE-2026-156925
   sources/ikaros-ghsa           license unknown
                                 https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-8wch-8qwh-4r87
@@ -4517,6 +4544,12 @@ CVE-2026-157311
 CVE-2026-157312
   sources/johnjean-proxmox-cve-2026-157312  license unknown
                                 https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/
+CVE-2026-157865
+  sources/prismiq-arize-cve-2026-157865  license unknown
+                                https://prismiqsecurity.com.au/research/arize-phoenix-password-reset-poisoning/
+CVE-2026-157866
+  sources/libvnc-cve-2026-157866  license unknown
+                                https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -7194,6 +7227,9 @@ GHSA-47hc-75vj-4mpm
 GHSA-47hg-cf9v-c8wx
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-47hg-cf9v-c8wx
+GHSA-4ccm-9m53-2cp9
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-4ccm-9m53-2cp9
 GHSA-4cpj-9v67-fvh8
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4cpj-9v67-fvh8
@@ -7488,6 +7524,9 @@ GHSA-78g5-56hv-jxrw
 GHSA-79hv-3v56-f349
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-79hv-3v56-f349
+GHSA-7h7w-9fhx-4c82
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-7h7w-9fhx-4c82
 GHSA-7hf4-j55r-44p2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7hf4-j55r-44p2
@@ -7554,6 +7593,9 @@ GHSA-837v-qmhq-c88q
 GHSA-83pf-r3jc-hp3m
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-83pf-r3jc-hp3m
+GHSA-842v-4vjp-h8gp
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-842v-4vjp-h8gp
 GHSA-8554-wm92-m9hf
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8554-wm92-m9hf
