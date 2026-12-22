@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（903）
+# 運行環境 / 框架 / 瀏覽器（906）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (903)
+### 運行環境 / 框架 / 瀏覽器 (906)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -909,3 +909,6 @@
 | [GHSA-rwjg-p9hw-fpm3](../entries/ghsa/GHSA-rwjg-p9hw-fpm3) 🦠 📄 | chrome-dvtools-mcp (npm) | unknown | chrome-dvtools-mcp >= 0 | 無修復版 |
 | [GHSA-rxxh-6vjg-g4p5](../entries/ghsa/GHSA-rxxh-6vjg-g4p5) 🦠 📄 | hrome-devtools-mcp (npm) | unknown | hrome-devtools-mcp >= 0 | 無修復版 |
 | [GHSA-vrjp-v9qf-4rf6](../entries/ghsa/GHSA-vrjp-v9qf-4rf6) 🦠 📄 | @modelcontextprotcol/serve (npm) | unknown | @modelcontextprotcol/serve >= 0 | 無修復版 |
+| [CVE-2025-48384](../entries/2025/040000/CVE-2025-48384) 🔥 📄 | Git | 3.1 8.0 (security-advisories@github.com（NVD Secondary，NVD 無 Primary 分）) | Git v2.50.0、v2.49.0、v2.48.0 至 v2.48.1、v2.47.0 至 v2.47.2、v2.46.0 至 v2.46.3、v2.45.0 至 v2.45.3、v2.44.0 至 v2.44.3、v2.43.6 及更早（廠商 GHSA 原文） | 升級至 v2.43.7、v2.44.4、v2.45.4、v2.46.4、v2.47.3、v2.48.2、v2.49.1 或 v2.50.1（依分支）或更新版本 |
+| [CVE-2026-150361](../entries/2026/150000/CVE-2026-150361) 📄 | zeep (Python SOAP client) | 4.0 8.7 (GHSA); 4.0 8.2 (disclosure@vulncheck.com（NVD Secondary，AC／AT 口徑與 GHSA 不同，並列不合併）); 3.1 5.9 (disclosure@vulncheck.com（NVD Secondary）) | zeep 0.26.0 起至 5.0.0 之前 | 升級至 zeep 5.0.0 或更新版本 |
+| [CVE-2026-77229](../entries/2026/070000/CVE-2026-77229) 📄 | Camunda 8 Zeebe | 4.0 9.2 (disclosure@vulncheck.com（NVD Secondary）); 3.1 8.1 (disclosure@vulncheck.com（NVD Primary，並列不合併）) | Camunda 8.9.0 起至 8.9.18 之前、8.10.0-alpha4 至 8.10.0-alpha5（Zeebe cluster transport） | 升級至 Camunda 8.9.18 或 8.10.0 或更新版本 |

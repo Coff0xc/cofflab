@@ -1,8 +1,8 @@
-# Web / CMS（760）
+# Web / CMS（762）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (760)
+### Web / CMS (762)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -766,3 +766,5 @@
 | [CVE-2026-102659](../entries/2026/100000/CVE-2026-102659) 📄 | Pheditor | 3.1 10.0 (GHSA) | Pheditor ≤2.0.1（仍使用預設管理員密碼的實例） | 升級至 Pheditor 2.0.8（修復 commit 0978bcda644832b67357340e2f271e32d86fdf86） |
 | [CVE-2025-5086](../entries/2025/000000/CVE-2025-5086) 🔥 📄 | Dassault Systèmes DELMIA Apriso | 3.1 9.0 (3DS CNA); 3.1 10.0 (GHSA（AC 口徑與 CNA 不同，並列不合併）) | DELMIA Apriso Release 2020 至 Release 2025（各 SP 範圍見 CVE 記錄） | 依 3DS remediation 資訊修補（具體修復版廠商頁未載，inconclusive） |
 | [CVE-2025-53690](../entries/2025/050000/CVE-2025-53690) 🔥 📄 | Sitecore XM / XP / XC / Managed Cloud | 3.1 9.0 (Wiz CNA（GHSA 同分同向量）) | 依 XP 9.0 或更早及 Active Directory 1.4 或更早部署說明使用樣本 machine key 的 Sitecore XM／XP（CVE 記錄至 9.0）；廠商通告稱多實例靜態 key 下所有版本 XM／XP／XC 及 Managed Cloud 拓撲皆可能受影響，兩口徑並列 | 依 Sitecore KB1003865 輪換 web.config machine key 並加密 machineKey 元素（無單一修復版號） |
+| [CVE-2026-77208](../entries/2026/070000/CVE-2026-77208) 📄 | Flowable (REST API) | 3.1 8.8 (disclosure@vulncheck.com（NVD Primary）); 4.0 8.7 (disclosure@vulncheck.com（NVD Secondary，並列不合併）) | Flowable 8.0.0 及之前版本（process／case／task variable REST endpoints） | 依上游修復提交升級至修復版（CVE 記錄引 flowable-engine 修復提交，修復版號未載，inconclusive） |
+| [CVE-2026-77209](../entries/2026/070000/CVE-2026-77209) 📄 | Flowable (REST API) | 3.1 8.8 (disclosure@vulncheck.com（NVD Primary）); 4.0 8.7 (disclosure@vulncheck.com（NVD Secondary，並列不合併）) | Flowable 8.0.0 及之前版本（management table data REST endpoint） | 依上游修復提交升級至修復版（CVE 記錄引 flowable-engine 修復提交，修復版號未載，inconclusive） |

@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-22T19:50:30Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-22T20:52:25Z</updated>
+<entry><title>CVE-2026-77209 Flowable (REST API)</title><id>urn:cofflab:CVE-2026-77209</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-77209"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-77208 Flowable (REST API)</title><id>urn:cofflab:CVE-2026-77208</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-77208"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-7369 PHP HR</title><id>urn:cofflab:CVE-2026-7369</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-7369"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-32201 Microsoft SharePoint Server</title><id>urn:cofflab:CVE-2026-32201</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-32201"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-25108 Soliton FileZen</title><id>urn:cofflab:CVE-2026-25108</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-25108"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-150277 Reitti</title><id>urn:cofflab:CVE-2026-150277</id><updated>2026-12-21T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-150277"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-12569 PTC Windchill PDMLink / FlexPLM</title><id>urn:cofflab:CVE-2026-12569</id><updated>2026-12-21T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-12569"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2025-48700 Zimbra Collaboration Suite (ZCS)</title><id>urn:cofflab:CVE-2025-48700</id><updated>2026-12-21T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-48700"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2025-32432 Craft CMS</title><id>urn:cofflab:CVE-2025-32432</id><updated>2026-12-21T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-32432"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2024-7399 Samsung MagicINFO 9 Server</title><id>urn:cofflab:CVE-2024-7399</id><updated>2026-12-21T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2024-7399"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 </feed>

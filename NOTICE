@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2917 entries, 3008 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2929 entries, 3020 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -156,6 +156,9 @@ CVE-2020-16846
 CVE-2020-17526
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7mx5-x372-xh87
+CVE-2020-24363
+  sources/ghsa-339j-xv49-q5p7   license unknown
+                                https://github.com/advisories/GHSA-339j-xv49-q5p7
 CVE-2020-25592
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-29j3-2446-5j4w
@@ -300,6 +303,9 @@ CVE-2023-45648
 CVE-2023-49105
   sources/owncloud-advisory     license unknown
                                 https://owncloud.com/security-advisories/webdav-api-authentication-bypass-using-pre-signed-urls/
+CVE-2023-50224
+  sources/tp-link-faq-5058      license unknown
+                                https://www.tp-link.com/us/support/faq/5058/
 CVE-2023-51409
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -408,6 +414,12 @@ CVE-2024-7399
 CVE-2024-7694
   sources/teamt5-threatsonar-cve-2024-7694  license unknown
                                 https://teamt5.org/en/posts/vulnerability-notice-threat-sonar-anti-ransomware-20240715/
+CVE-2024-8068
+  sources/citrix-ctx691941      license unknown
+                                https://support.citrix.com/s/article/CTX691941-citrix-session-recording-security-bulletin-for-cve20248068-and-cve20248069?language=en_US
+CVE-2024-8069
+  sources/citrix-ctx691941      license unknown
+                                https://support.citrix.com/s/article/CTX691941-citrix-session-recording-security-bulletin-for-cve20248068-and-cve20248069?language=en_US
 CVE-2025-10035
   sources/fortra-fi-2025-012    license unknown
                                 https://www.fortra.com/security/advisories/product-security/fi-2025-012
@@ -585,6 +597,9 @@ CVE-2025-47813
 CVE-2025-47827
   sources/igel-isn-2025-22      license unknown
                                 https://kb.igel.com/en/security-safety/current/isn-2025-22-statement-on-cve-2025-47827-in-igel-os
+CVE-2025-48384
+  sources/git-ghsa-vwqx-4fm8-6qc9  license unknown
+                                https://github.com/git/git/security/advisories/GHSA-vwqx-4fm8-6qc9
 CVE-2025-48543
   sources/android-bulletin-2025-09  license unknown
                                 https://source.android.com/docs/security/bulletin/2025-09-01
@@ -633,9 +648,15 @@ CVE-2025-54253
 CVE-2025-54313
   sources/prettier-eslint-config-prettier-cve-2025-54313  license unknown
                                 https://github.com/advisories/GHSA-f29h-pxvx-f335
+CVE-2025-55177
+  sources/meta-whatsapp-advisory  license unknown
+                                https://www.facebook.com/security/advisories/cve-2025-55177
 CVE-2025-55182
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fv66-9v8q-g76r
+CVE-2025-57819
+  sources/freepbx-ghsa-m42g-xg4c-5f3h  license unknown
+                                https://github.com/FreePBX/security-reporting/security/advisories/GHSA-m42g-xg4c-5f3h
 CVE-2025-58034
   sources/fortinet-fortiweb-cve-2025-58034  license unknown
                                 https://fortiguard.fortiguard.com/psirt/FG-IR-25-513
@@ -735,6 +756,9 @@ CVE-2025-69828
 CVE-2025-71481
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3qwq-px66-7vhq
+CVE-2025-7775
+  sources/citrix-ctx694938      license unknown
+                                https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX694938
 CVE-2025-8110
   sources/gogs-cve-2025-8110    license unknown
                                 https://www.wiz.io/blog/wiz-research-gogs-cve-2025-8110-rce-exploit
@@ -4109,6 +4133,9 @@ CVE-2026-150277
 CVE-2026-150304
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/AzuraCast/AzuraCast/security-advisories/GHSA-3j87-7pwq-q255
+CVE-2026-150361
+  sources/ghsa-26xg-pprf-xrpv   license unknown
+                                https://github.com/advisories/GHSA-26xg-pprf-xrpv
 CVE-2026-150421
   sources/levi-5002-advisory    license unknown
                                 https://github.com/levi-5002/wavlink-firstlogin-auth-bypass
@@ -6166,6 +6193,15 @@ CVE-2026-7700
 CVE-2026-77087
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-77087
+CVE-2026-77208
+  sources/codeant-article       license unknown
+                                https://codeant.ai/security-research/cve-2026-77208-flowable-rest-serializable-variable-deserialization
+CVE-2026-77209
+  sources/codeant-article       license unknown
+                                https://codeant.ai/security-research/cve-2026-77209-flowable-rest-sql-injection-table-sort
+CVE-2026-77229
+  sources/codeant-article       license unknown
+                                https://codeant.ai/security-research/cve-2026-77229-camunda-zeebe-kryo-deserialization
 CVE-2026-77230
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-77230

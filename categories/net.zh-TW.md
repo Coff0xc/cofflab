@@ -1,8 +1,8 @@
-# 網路與安全（713）
+# 網路與安全（720）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (713)
+### 網路與安全 (720)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -719,3 +719,10 @@
 | [CVE-2025-20333](../entries/2025/020000/CVE-2025-20333) 🔥 📄 | Cisco Secure Firewall ASA / FTD (VPN Web Server) | 3.1 9.9 (Cisco CNA（GHSA 同分同向量）) | Cisco ASA Software 9.8.1 起至 9.22.1.2 多個版本、FTD Software 6.2.3 起至 7.6.0 多個版本（CVE 記錄逐版列舉），且 VPN web services 已啟用 | 升級至通告 Fixed Software（ASA 9.12 線 9.12.4.72、9.14 線 9.14.4.28，其餘平臺以 Cisco Software Checker 查 First Fixed），並依 CISA ED 25-03 排查攻陷 |
 | [CVE-2025-20362](../entries/2025/020000/CVE-2025-20362) 🔥 📄 | Cisco Secure Firewall ASA / FTD (VPN Web Server) | 3.1 6.5 (Cisco CNA（GHSA 同分同向量；低於 8.5 靠 KEV 入列）) | Cisco ASA Software 9.8.1 起至 9.23.1.13 多個版本、FTD Software 6.2.3 起至 7.7.10 多個版本（CVE 記錄逐版列舉），且 VPN web services 已啟用 | 升級至通告 Fixed Software（ASA 9.12 線 9.12.4.72、9.14 線 9.14.4.28，其餘平臺以 Cisco Software Checker 查 First Fixed），並依 CISA ED 25-03 排查攻陷 |
 | [CVE-2025-9377](../entries/2025/000000/CVE-2025-9377) 🔥 📄 | TP-Link Archer C7(EU) V2 / TL-WR841N/ND(MS) V9 | 4.0 8.6 (TP-Link CNA); 3.1 7.2 (GHSA（並列不合併）) | Archer C7(EU) V2 與 TL-WR841N/ND(MS) V9，241108 之前版本（兩產品皆已 EOL／EOS） | 安裝 241108 修補韌體，或更換 EOL／EOS 新硬體（KEV requiredAction 同旨停用） |
+| [CVE-2020-24363](../entries/2020/020000/CVE-2020-24363) 🔥 📄 | TP-Link TL-WA855RE | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | TP-Link TL-WA855RE V5，固件 200731 之前（CVE 記錄點名 20200415-rel37464） | 升級至 200731 或更新固件（NVD CPE versionEndExcluding 口徑；產品可能已 EoL／EoS，KEV 原文稱應停止使用） |
+| [CVE-2023-50224](../entries/2023/050000/CVE-2023-50224) 🔥 📄 | TP-Link TL-WR841N | 3.1 6.5 (zdi-disclosures@trendmicro.com（NVD Secondary；GHSA 同分、向量標 3.0）) | TP-Link TL-WR841N（NVD CPE：硬體 v8／v9／v10 固件全版本、v11 固件 11_150616 至 11_211209 之前、v12 固件 12_160624 至 12_230317 之前；廠商 FAQ 5058 另列多款 legacy 路由器與存取點產品） | 依廠商 FAQ 5058 與對應機型固件下載頁更新；產品多已 EoL／EoS，KEV 原文稱應停止使用 |
+| [CVE-2024-8068](../entries/2024/000000/CVE-2024-8068) 🔥 📄 | Citrix Session Recording | 3.1 8.0 (nvd@nist.gov（NVD Primary）); 4.0 5.1 (secure@citrix.com（NVD Secondary；廠商通告表向量 SC／SI／SA 為 L，口徑不一致並列註明）) | Citrix Session Recording CR 2407 hotfix 24.5.200.8 之前、1912 LTSR CU9 hotfix 19.12.9100.6 之前、2203 LTSR CU5 hotfix 22.03.5100.11 之前、2402 LTSR CU1 hotfix 24.02.1200.16 之前 | 安裝 CR 2407 hotfix 24.5.200.8、1912 LTSR CU9 hotfix 19.12.9100.6、2203 LTSR CU5 hotfix 22.03.5100.11 或 2402 LTSR CU1 hotfix 24.02.1200.16 或更新版本 |
+| [CVE-2024-8069](../entries/2024/000000/CVE-2024-8069) 🔥 📄 | Citrix Session Recording | 3.1 8.0 (nvd@nist.gov（NVD Primary）); 4.0 5.1 (secure@citrix.com（NVD Secondary，與廠商通告表一致）); 3.1 8.8 (GHSA（AV 口徑與 NVD 不同，並列不合併）) | Citrix Session Recording CR 2407 hotfix 24.5.200.8 之前、1912 LTSR CU9 hotfix 19.12.9100.6 之前、2203 LTSR CU5 hotfix 22.03.5100.11 之前、2402 LTSR CU1 hotfix 24.02.1200.16 之前 | 安裝 CR 2407 hotfix 24.5.200.8、1912 LTSR CU9 hotfix 19.12.9100.6、2203 LTSR CU5 hotfix 22.03.5100.11 或 2402 LTSR CU1 hotfix 24.02.1200.16 或更新版本 |
+| [CVE-2025-55177](../entries/2025/050000/CVE-2025-55177) 🔥 📄 | Meta WhatsApp (iOS / Mac) | 3.1 5.4 (cve-assign@fb.com（NVD Secondary）); 3.1 8.0 (GHSA（UI 與影響口徑與 CNA 不同，並列不合併）) | WhatsApp for iOS 2.25.21.73 之前、WhatsApp Business for iOS 2.25.21.78 之前、WhatsApp for Mac 2.25.21.78 之前 | 升級至 WhatsApp for iOS 2.25.21.73、WhatsApp Business for iOS 2.25.21.78、WhatsApp for Mac 2.25.21.78 或更新版本 |
+| [CVE-2025-57819](../entries/2025/050000/CVE-2025-57819) 🔥 📄 | Sangoma FreePBX (endpoint module) | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 4.0 10.0 (security-advisories@github.com（NVD Secondary，並列不合併）) | FreePBX 15 endpoint 15.0.66 之前、16 endpoint 16.0.89 之前、17 endpoint 17.0.3 之前 | 升級 endpoint 模組至 15.0.66、16.0.89 或 17.0.3（依主版本）或更新版本 |
+| [CVE-2025-7775](../entries/2025/000000/CVE-2025-7775) 🔥 📄 | Citrix NetScaler ADC / Gateway | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 4.0 9.2 (secure@citrix.com（NVD Secondary，並列不合併）) | NetScaler ADC／Gateway 配置為 Gateway（VPN 虛擬伺服器、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器，或 13.1／14.1／13.1-FIPS／NDcPP 的 LB 虛擬伺服器（HTTP／SSL／HTTP_QUIC）綁 IPv6 服務等情形（CVE 記錄原文）；NVD CPE：ADC／Gateway 13.1 13.1-59.22 之前、14.1 14.1-47.48 之前，FIPS／NDcPP 12.1 12.1-55.330 之前、13.1 13.1-37.241 之前 | 升級至 13.1-59.22、14.1-47.48（ADC／Gateway）或 12.1-55.330、13.1-37.241（FIPS／NDcPP）或更新版本（NVD CPE 口徑，廠商 CTX694938 原文） |
