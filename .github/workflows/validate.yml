@@ -89,6 +89,19 @@ jobs:
         with:
           fetch-depth: 0
 
+      # Dangling workflow -> tools/ references must fail here, not in
+      # production: on 2026-12-22 a catalog sync deleted tools/*.py
+      # (rm -rf tools during generator cleanup) while kev-sync.yml and
+      # epss-refresh.yml still invoked them. Any tools/<script> path
+      # named by a workflow must exist in the tree.
+      - name: Workflow tools references exist
+        run: |
+          missing=0
+          for ref in $(grep -rhoE 'tools/[A-Za-z0-9_.-]+\.py' .github/workflows/ | sort -u); do
+            if [ ! -f "$ref" ]; then echo "MISSING: $ref referenced by a workflow"; missing=1; fi
+          done
+          exit $missing
+
       - name: Set up Python
         uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:

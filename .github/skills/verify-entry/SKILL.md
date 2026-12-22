@@ -38,7 +38,9 @@
    BLOCK（不在 registry 上、或 OSV 有 MAL-* 記錄）與 UNVERIFIED 一律不入庫；
    結果原樣貼進 `SOURCE.yaml review.notes`。**沒跑 check_deps 就不許寫“無外聯”。**
 5. **佈局**：跑 `python tools/check_layout.py`（檢查時臨時拷進倉庫 `tools/`、
-   跑完立即 `rm -rf tools`、提交前 `git status` 確認乾淨）；退出碼非 0 不準 commit。
+   跑完按白名單逐檔刪除拷入的臨時檔、絕不刪整個 `tools/` 目錄
+   （內有已入庫腳本，見 `tools/README.md`）、提交前 `git status` 確認乾淨）；
+   退出碼非 0 不準 commit。
 6. **目錄同步**：跑 `gen_catalog.py` 同步兩份根 README（英文 + 繁體中文），
    絕不手改表；兩份錶行數與順序一致。新條目須在 `meta.yaml` 寫好
    `category` 欄位再跑——`gen_catalog.py` 已無 `CATEGORY_OF` 對照表

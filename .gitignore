@@ -28,3 +28,4 @@ docs/*
 !/tools/kev_sync.py
 !/tools/wild_candidates.py
 !/tools/epss_refresh.py
+!/tools/README.md
