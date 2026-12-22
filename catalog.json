@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-22T05:03:10Z",
+  "generated": "2026-12-22T05:13:24Z",
   "kev_catalog_version": "2026.12.18",
   "entries": 2722,
   "timeline_metrics": {
@@ -146759,8 +146759,7 @@
         }
       ],
       "cwe": [
-        "CWE-862",
-        "NVD-CWE-noinfo"
+        "CWE-862"
       ],
       "demonstrated": [],
       "public_rce": false,
@@ -208674,9 +208673,7 @@
           "version": "3.1"
         }
       ],
-      "cwe": [
-        "廠商未公佈（CVE 記錄 CNA problemTypes 僅有文字描述、無 CWE 編號；KEV cwes 為空陣列；GHSA 亦無 CWE）"
-      ],
+      "cwe": [],
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
