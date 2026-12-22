@@ -19,7 +19,12 @@ Slice contents:
 - wild.json          full catalog records, in_the_wild == true only
 - category-<cat>.json slim records for one category
 - stats.json         counts (entries, kev, wild, malware, repro,
-  category) plus generation metadata
+  category, purl coverage, P0 two-caliber counts) plus metadata
+- p0.json            P0 KEV caliber: kev && code_available &&
+  fix_status != patched
+- kev-not-wild.json  P0 KEV caliber minus confirmed in-the-wild:
+  the priority hunt queue (KEV-listed, code collected, not
+  patched, not yet wild-flagged)
 - badge-*.json       shields.io endpoint payloads for dynamic badges
 - index.json         manifest: every slice, record count, byte size
 
@@ -82,6 +87,23 @@ def _doc(doc, kind, items):
 ECO={"npm":"npm","pypi":"PyPI","gem":"RubyGems","cargo":"crates.io","golang":"Go","maven":"Maven","nuget":"NuGet"}
 def _p0(items):
     return [i for i in items if i.get("kev") and i.get("code_available") and i.get("fix_status")!="patched"]
+def _p0_wild(items):
+    return [i for i in items if i.get("in_the_wild") and i.get("code_available") and i.get("fix_status")!="patched"]
+def p0_calibers(items):
+    """Both P0 calibers and their explicit set difference.
+
+    KEV caliber (p0.json): kev && code_available && fix_status
+    != patched. Wild caliber: same with in_the_wild in place of
+    kev. The wild caliber is not a subset of the KEV caliber, so
+    kev_only is computed as a set difference, never as a count
+    subtraction.
+    """
+    kev=_p0(items); wild=_p0_wild(items)
+    wild_ids={i["id"] for i in wild}; kev_ids={i["id"] for i in kev}
+    return {"kev":kev,"wild":wild,
+            "intersection":[i for i in kev if i["id"] in wild_ids],
+            "kev_only":[i for i in kev if i["id"] not in wild_ids],
+            "wild_only":[i for i in wild if i["id"] not in kev_ids]}
 def _updates(doc, old_slim=None, old_updates=None):
     items=doc["items"]; today=str(doc["generated"])[:10]
     days={}
@@ -172,14 +194,25 @@ def build_slice_docs(doc, old_slim=None, old_updates=None):
         "category": {c: sum(1 for i in items if i["category"] == c)
                      for c in CATEGORIES},
     }
-    p0=_p0(items)
-    out["p0.json"]={**_doc(doc,"p0",p0),"note":"P0 view: kev && code_available && fix_status != patched (fix_status derived from fixed text; see dataset SCHEMA.md)."}
+    cal=p0_calibers(items); p0=cal["kev"]
+    out["p0.json"]={**_doc(doc,"p0",p0),"note":"P0 view (KEV caliber): kev && code_available && fix_status != patched (fix_status derived from fixed text; see dataset SCHEMA.md). Wild caliber and the set difference are in kev-not-wild.json and the recon report."}
+    out["kev-not-wild.json"]={**_doc(doc,"kev-not-wild",cal["kev_only"]),
+        "note":"Priority hunt queue: P0 KEV caliber (kev && code_available && fix_status != patched) minus confirmed in-the-wild. Hunt these first for reproduction and wild-status verification: CISA says exploited, code is collected, no patch is recorded, and no in-the-wild report is curated yet. Counts are set differences; the wild caliber is not a subset of the KEV caliber.",
+        "definitions":{"kev_caliber":"kev && code_available && fix_status != patched","wild_caliber":"in_the_wild && code_available && fix_status != patched","kev_not_wild":"kev_caliber minus wild_caliber (set difference)"},
+        "counts":{"kev_caliber":len(cal["kev"]),"wild_caliber":len(cal["wild"]),"intersection":len(cal["intersection"]),"kev_only":len(cal["kev_only"]),"wild_only":len(cal["wild_only"])},
+        "kev_caliber_ids":[i["id"] for i in cal["kev"]],
+        "wild_caliber_ids":[i["id"] for i in cal["wild"]],
+        "intersection_ids":[i["id"] for i in cal["intersection"]],
+        "wild_only_ids":[i["id"] for i in cal["wild_only"]]}
     out["updates.json"]=_updates(doc,old_slim,old_updates)
     out["osv.json"]=_osv(doc)
     out["feed.atom"]=_atom(doc,items,"cofflab latest entries")
     for cat in CATEGORIES:
         out[f"feed-{cat}.atom"]=_atom(doc,[i for i in items if i["category"]==cat],f"cofflab {cat} entries")
     stats["p0"]=len(p0)
+    stats["p0_calibers"]={"kev":len(cal["kev"]),"wild":len(cal["wild"]),"intersection":len(cal["intersection"]),"kev_only":len(cal["kev_only"]),"wild_only":len(cal["wild_only"])}
+    _purl_n=sum(1 for i in items if i.get("purl"))
+    stats["purl"]={"entries_with_purl":_purl_n,"entries":len(items),"coverage_pct":round(100*_purl_n/len(items),2) if items else 0}
     stats["priority"]={p:sum(1 for i in items if i.get("priority")==p) for p in ("P0","P1","P2","P3")}
     stats["fix_status"]={p:sum(1 for i in items if i.get("fix_status")==p) for p in ("patched","unpatched","wontfix","unknown")}
     out["stats.json"] = stats

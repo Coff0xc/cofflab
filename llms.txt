@@ -40,7 +40,7 @@ In-repository equivalents, when you already have the tree:
 
 - [catalog.slim.json](catalog.slim.json): same slim index as the
   Pages slice. Filter it locally.
-- [catalog.json](catalog.json): canonical full catalog (schema 1.4).
+- [catalog.json](catalog.json): canonical full catalog (schema 1.5).
   Per entry: CVSS scores with version and source, affected/fixed,
   CWE, demonstrated impact, `public_rce`, reproduction verdict,
   KEV / in-the-wild / malware / code_available flags, EPSS,
@@ -97,8 +97,18 @@ catalog records; it is authoritative.
 - [METHODOLOGY.md](METHODOLOGY.md): curation and reproduction rules.
 - [CONTRIBUTING.md](CONTRIBUTING.md): how entries are added.
 - Filter site: https://coff0xc.github.io/cofflab/
-- https://coff0xc.github.io/cofflab/data/p0.json — P0 view:
-  KEV + code_available + fix_status != patched (derived).
+- https://coff0xc.github.io/cofflab/data/p0.json — P0 view
+  (KEV caliber): KEV + code_available + fix_status != patched
+  (derived).
+- https://coff0xc.github.io/cofflab/data/kev-not-wild.json —
+  priority hunt queue: the P0 KEV caliber minus confirmed
+  in-the-wild (set difference; the wild caliber,
+  in_the_wild + code_available + fix_status != patched, is not
+  a subset of the KEV caliber). Hunt these first for
+  reproduction and wild-status verification: CISA lists them
+  as exploited, code is collected, no patch is recorded, and
+  no in-the-wild report is curated yet. The file carries both
+  calibers' ID lists, the intersection, and the counts.
 - https://coff0xc.github.io/cofflab/data/updates.json — daily delta
   (added / state_flipped / new_kev, last 90 days).
 - https://coff0xc.github.io/cofflab/data/osv.json — OSV records for

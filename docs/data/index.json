@@ -52,7 +52,12 @@
     "p0.json": {
       "url": "https://coff0xc.github.io/cofflab/data/p0.json",
       "entries": 16,
-      "bytes": 35865
+      "bytes": 35962
+    },
+    "kev-not-wild.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/kev-not-wild.json",
+      "entries": 14,
+      "bytes": 31954
     },
     "updates.json": {
       "url": "https://coff0xc.github.io/cofflab/data/updates.json",
@@ -102,7 +107,7 @@
     "stats.json": {
       "url": "https://coff0xc.github.io/cofflab/data/stats.json",
       "entries": 2722,
-      "bytes": 632
+      "bytes": 841
     },
     "badge-entries.json": {
       "url": "https://coff0xc.github.io/cofflab/data/badge-entries.json",

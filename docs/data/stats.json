@@ -23,6 +23,18 @@
     "os": 239
   },
   "p0": 16,
+  "p0_calibers": {
+    "kev": 16,
+    "wild": 3,
+    "intersection": 2,
+    "kev_only": 14,
+    "wild_only": 1
+  },
+  "purl": {
+    "entries_with_purl": 520,
+    "entries": 2722,
+    "coverage_pct": 19.1
+  },
   "priority": {
     "P0": 4,
     "P1": 438,
