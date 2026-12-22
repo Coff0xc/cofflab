@@ -25,8 +25,8 @@
 | [CVE-2026-128046](../entries/2026/120000/CVE-2026-128046) | OpenMage LTS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenMage magento-lts 20.17.0 before 20.18.2 and 21.0.0-beta1 before 21.0.0-beta3 | 20.18.2 / 21.0.0-beta3 |
 | [CVE-2026-69157](../entries/2026/060000/CVE-2026-69157) | atomic-server | 3.1 9.8 (GHSA) | atomic-server 0.29.0-0.40.1 (GHSA; NVD says to 0.40.2) |  |
 | [CVE-2026-130648](../entries/2026/130000/CVE-2026-130648) | WWBN AVideo | 3.1 8.7 (GHSA); 4.0 9.3 (NVD) | WWBN AVideo from 6.5 (GHSA; no fixed version listed) |  |
-| [CVE-2026-69158](../entries/2026/060000/CVE-2026-69158) | atomic-server | 3.1 8.6 (GHSA) | atomic-server <= 0.40.1 |  |
-| [CVE-2026-69156](../entries/2026/060000/CVE-2026-69156) | atomic-server | 3.1 8.1 (GHSA) | atomic-server 0.30.0-0.40.1 |  |
+| [CVE-2026-69158](../entries/2026/060000/CVE-2026-69158) | atomic-server | 3.1 8.6 (GHSA) | atomic-server <= 0.40.1 | 升級至 0.40.3 或更新版本（CVE 記錄 CNA 描述載明 fixed in 0.40.3，2026-12-22 重跑核對） |
+| [CVE-2026-69156](../entries/2026/060000/CVE-2026-69156) | atomic-server | 3.1 8.1 (GHSA) | atomic-server 0.30.0-0.40.1 | 升級至 0.40.3 或更新版本（CVE 記錄 CNA 描述載明 fixed in 0.40.3，2026-12-22 重跑核對） |
 | [CVE-2026-100397](../entries/2026/100000/CVE-2026-100397) | Rucio | 3.1 9.8 (GHSA) | Rucio server < 36.4.1 (per PoC; GHSA lists branch fixes 35.9.1 / 38.6.1 / 40.4.2 / 41.1.1) | 36.4.1 (per PoC); GHSA branches 35.9.1 / 38.6.1 / 40.4.2 / 41.1.1 |
 | [CVE-2026-126967](../entries/2026/120000/CVE-2026-126967) | SmarterMail | 3.0 8.8 (GHSA) | SmarterMail all builds < 9735 | Build 9735 |
 | [CVE-2026-71481](../entries/2026/070000/CVE-2026-71481) | altcha | 3.1 7.5 (GHSA) | altcha-org/altcha (Composer) >= 2.0.0, < 2.0.3 (GHSA; PoC claims altcha-lib <= 0.5.x) | 2.0.3 (GHSA); v0.6.0 (per PoC) |
@@ -136,10 +136,10 @@
 | [CVE-2026-134316](../entries/2026/130000/CVE-2026-134316) | @better-auth/electron | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 1.5.0-beta.12 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 | 1.7.16 / 1.8.0-beta.5 |
 | [CVE-2026-134322](../entries/2026/130000/CVE-2026-134322) | better-auth | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | 0.4.12-beta.7 before 1.7.16 and 1.8.0-beta.0 before 1.8.0-beta.5 | 1.7.16 / 1.8.0-beta.5 |
 | [CVE-2026-134654](../entries/2026/130000/CVE-2026-134654) | Mailflare | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Mailflare before 48957fb | 48957fb |
-| [CVE-2026-129024](../entries/2026/120000/CVE-2026-129024) | Everest Forms | 3.1 8.6 (Patchstack) | Everest Forms through 3.6.4 |  |
-| [CVE-2026-131701](../entries/2026/130000/CVE-2026-131701) | WP Media Folder | 3.1 8.5 (Patchstack) | WP Media Folder through 6.2.8 |  |
-| [CVE-2026-131705](../entries/2026/130000/CVE-2026-131705) | ProfileGrid | 3.1 8.5 (Patchstack) | ProfileGrid through 6.0.0.6 |  |
-| [CVE-2026-131750](../entries/2026/130000/CVE-2026-131750) | Everest Forms | 3.1 8.6 (Patchstack) | Everest Forms through 3.6.4 |  |
+| [CVE-2026-129024](../entries/2026/120000/CVE-2026-129024) | Everest Forms | 3.1 8.6 (Patchstack) | Everest Forms through 3.6.4 | 升級至 3.6.5 或更新版本（CVE 記錄 CNA solutions 原文，2026-12-22 重跑核對） |
+| [CVE-2026-131701](../entries/2026/130000/CVE-2026-131701) | WP Media Folder | 3.1 8.5 (Patchstack) | WP Media Folder through 6.2.8 | 升級至 6.3.0 或更新版本（CVE 記錄 CNA solutions 原文，2026-12-22 重跑核對） |
+| [CVE-2026-131705](../entries/2026/130000/CVE-2026-131705) | ProfileGrid | 3.1 8.5 (Patchstack) | ProfileGrid through 6.0.0.6 | 升級至 6.0.0.7 或更新版本（CVE 記錄 CNA solutions 原文，2026-12-22 重跑核對） |
+| [CVE-2026-131750](../entries/2026/130000/CVE-2026-131750) | Everest Forms | 3.1 8.6 (Patchstack) | Everest Forms through 3.6.4 | 升級至 3.6.5 或更新版本（CVE 記錄 CNA solutions 原文，2026-12-22 重跑核對） |
 | [CVE-2026-134836](../entries/2026/130000/CVE-2026-134836) | Dashy | 3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck) | Dashy 4.0.0 before 4.9.12 | 4.9.12 |
 | [CVE-2026-135157](../entries/2026/130000/CVE-2026-135157) | Future AGI | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Future AGI before 1.51.0 | 1.51.0 |
 | [CVE-2026-135161](../entries/2026/130000/CVE-2026-135161) | Interstellar | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | Interstellar before 6.3.0 | 6.3.0 |
@@ -203,7 +203,7 @@
 | [CVE-2026-119145](../entries/2026/110000/CVE-2026-119145) 📄 | Frappe Framework | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Frappe < 15.121.0；16.x < 16.34.0 | 15.121.0 / 16.34.0 |
 | [CVE-2026-58443](../entries/2026/050000/CVE-2026-58443) 📄 | Gitea | 3.1 9.6 (GHSA); 3.1 9.1 (NVD) | Gitea ≤ 1.26.4 | 1.27.0 |
 | [GHSA-5rq2-4mjm-m7q2](../entries/ghsa/GHSA-5rq2-4mjm-m7q2) 📄 | Budibase | 3.1 9.1 (GHSA) | @budibase/server < 4.0.0 | 4.0.0 |
-| [GHSA-g9x9-q7qj-6mv5](../entries/ghsa/GHSA-g9x9-q7qj-6mv5) 📄 | AVideo | 3.1 8.1 (GHSA) | AVideo ≤ 29.0 |  |
+| [GHSA-g9x9-q7qj-6mv5](../entries/ghsa/GHSA-g9x9-q7qj-6mv5) 📄 | AVideo | 3.1 8.1 (GHSA) | AVideo ≤ 29.0 | 升級至 29.1.0 或更新版本（GHSA first_patched_version，2026-12-22 重跑核對） |
 | [GHSA-r2q3-7m4h-63qg](../entries/ghsa/GHSA-r2q3-7m4h-63qg) 📄 | Budibase | 3.1 7.7 (GHSA) | @budibase/server < 4.0.0 | 3.50.0 / 4.0.0 |
 | [GHSA-vwqr-4mjv-ffrm](../entries/ghsa/GHSA-vwqr-4mjv-ffrm) 🔥 📄 | Frappe Framework | 3.1 8.5 (GHSA) | Frappe Framework < 15.127.1；16.0.0–< 16.60.1 | 15.127.1 / 16.60.1 |
 | [CVE-2026-135279](../entries/2026/130000/CVE-2026-135279) 📄 | @fastify/express | 3.1 9.1 (GHSA) | @fastify/express < 4.0.14 | 4.0.14 |
@@ -231,7 +231,7 @@
 | [CVE-2026-133939](../entries/2026/130000/CVE-2026-133939) 📄 | JTL-Shop | 4.0 8.6 (JTL); 3.1 9.3 (JTL) | JTL-Shop 5.0.0–5.8.4（5.0.x–5.4.x 已停更、無修補） | 5.8.5；5.7.7；5.6.7；5.5.6 |
 | [CVE-2026-133941](../entries/2026/130000/CVE-2026-133941) 📄 | JTL-Shop | 4.0 8.6 (JTL); 3.1 9.3 (JTL) | JTL-Shop 5.6.0–5.8.4（5.5.x 及更早不受影響） | 5.8.5；5.7.7；5.6.7 |
 | [CVE-2026-59103](../entries/2026/050000/CVE-2026-59103) 📄 | MONEO ERP | 4.0 9.3 (OffSeq); 3.1 9.8 (OffSeq) | MONEO ERP ≤ 1.8.45.6（於 1.8.45.6 確認） | 2026-08-03 發布版 |
-| [CVE-2026-126984](../entries/2026/120000/CVE-2026-126984) | pulp_python | 3.1 10.0 (GHSA) | pulp_python 啟用 pull-through caching 的 Python distribution（有 remote 者） |  |
+| [CVE-2026-126984](../entries/2026/120000/CVE-2026-126984) | pulp_python | 3.1 10.0 (GHSA) | pulp_python 啟用 pull-through caching 的 Python distribution（有 remote 者） | 升級至 3.11.10／3.12.11／3.13.9／3.19.8／3.27.10／3.36.7／3.38.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [cacti-core-2026-unauthenticated-rce](../entries/misc/cacti-core-2026-unauthenticated-rce) 🔥 📄 | Cacti | 3.1 8.8 (GHSA) | Cacti Core 1.2.31（guest 帳號啟用時） | 1.2.32（未發佈；修復已合入 1.2.31 分支，commit 8910e2a，2026-11-28） |
 | [CVE-2026-114607](../entries/2026/110000/CVE-2026-114607) 📄 | better-auth | 3.1 9.1 (GHSA) | better-auth 1.4.0-beta.18 起，1.7.7 之前（須啟用 Magic Link 與 social 或 Generic OAuth 登入） | 1.7.7 |
 | [CVE-2026-134963](../entries/2026/130000/CVE-2026-134963) 📄 | WPMasterToolKit | 3.1 9.9 (Patchstack) | WPMasterToolKit through 2.26.1 | 2.26.2 |
@@ -274,26 +274,26 @@
 | [CVE-2026-118762](../entries/2026/110000/CVE-2026-118762) 📄 | Monkeytype | 3.1 9.3 (GHSA) | Monkeytype < 26.43.0 | 26.43.0 |
 | [CVE-2026-119075](../entries/2026/110000/CVE-2026-119075) 📄 | Registration Form for WooCommerce | 3.1 9.8 (Wordfence) | Registration Form for WooCommerce ≤ 1.1.4 | 1.1.5 |
 | [CVE-2026-119506](../entries/2026/110000/CVE-2026-119506) 📄 | Frontend Admin by DynamiApps | 3.1 9.1 (Patchstack) | Frontend Admin by DynamiApps ≤ 3.30.1 | 3.30.2 |
-| [CVE-2026-120844](../entries/2026/120000/CVE-2026-120844) 📄 | miniOrange OAuth Single Sign On – SSO (OAuth Client) | 3.1 9.8 (Patchstack) | miniOrange OAuth Single Sign On – SSO (OAuth Client) ≤ 7.1.3 | unknown |
+| [CVE-2026-120844](../entries/2026/120000/CVE-2026-120844) 📄 | miniOrange OAuth Single Sign On – SSO (OAuth Client) | 3.1 9.8 (Patchstack) | miniOrange OAuth Single Sign On – SSO (OAuth Client) ≤ 7.1.3 | 升級至 7.1.4 或更新版本（CVE 記錄 CNA solutions 原文，2026-12-22 重跑核對） |
 | [CVE-2026-138119](../entries/2026/130000/CVE-2026-138119) 📄 | Kestra | 3.1 8.8 (GHSA); 4.0 8.7 (NVD) | Kestra before 1.3.36 | 1.3.36 |
 | [CVE-2026-12591](../entries/2026/010000/CVE-2026-12591) 📄 | ManageEngine M365 Manager Plus | 3.1 9.9 (GHSA) | M365 Manager Plus below 4818 | 4818 |
 | [CVE-2026-125160](../entries/2026/120000/CVE-2026-125160) 🔥 📄 | TYPO3 CMS | 4.0 6.3 (TYPO3) | TYPO3 CMS 10.0.0-10.4.62, 11.0.0-11.5.56, 12.0.0-12.4.51, 13.0.0-13.4.39, 14.0.0-14.3.11 | 10.4.63 ELTS, 11.5.57 ELTS, 12.4.52 ELTS, 13.4.40 LTS, 14.3.12 LTS |
 | [CVE-2026-135402](../entries/2026/130000/CVE-2026-135402) 📄 | Ever Gauzy | 3.1 8.6 (GHSA) | Ever Gauzy < 111.42.13（GitHub 整合 webhook 未驗證 x-hub-signature-256） | 111.42.13 |
-| [CVE-2026-17032](../entries/2026/010000/CVE-2026-17032) 📄 | Supsystic Pro plugins | 3.1 9.8 (WPScan) | Supsystic Pro 外掛（經受損更新伺服器散佈的含惡意代碼版本） | unknown |
+| [CVE-2026-17032](../entries/2026/010000/CVE-2026-17032) 📄 | Supsystic Pro plugins | 3.1 9.8 (WPScan) | Supsystic Pro 外掛（經受損更新伺服器散佈的含惡意代碼版本） | 升級至 1.10.1／1.7.0／2.11.1 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-18438](../entries/2026/010000/CVE-2026-18438) 📄 | Templately (WordPress plugin) | 3.1 8.8 (Wordfence) | Templately WordPress 外掛 3.7.1 及之前版本 | 3.7.2 |
-| [CVE-2026-18452](../entries/2026/010000/CVE-2026-18452) 📄 | DMS+ (Non-Mobile) | 3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT) | DMS+（Non-Mobile），版本未註明 | unknown |
+| [CVE-2026-18452](../entries/2026/010000/CVE-2026-18452) 📄 | DMS+ (Non-Mobile) | 3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT) | DMS+（Non-Mobile），版本未註明 | 依 CVE 記錄 CNA solutions：Please update to version 5.64 or larer.（2026-12-22 重跑核對） |
 | [CVE-2026-18949](../entries/2026/010000/CVE-2026-18949) 📄 | odh-dashboard (Open Data Hub) | 3.1 8.8 (Red Hat) | odh-dashboard（Open Data Hub） | unknown |
 | [CVE-2018-11776](../entries/2018/010000/CVE-2018-11776) | Apache Struts | 3.1 8.1 (NVD) | Apache Struts 2.3–2.3.34、2.5–2.5.16 | Struts 2.3.35、2.5.17 |
 | [CVE-2018-15133](../entries/2018/010000/CVE-2018-15133) | Laravel Framework | 3.1 8.1 (NVD) | Laravel Framework 5.5.40 之前、5.6.x–5.6.29 | Laravel 5.5.41、5.6.30 |
 | [CVE-2019-11581](../entries/2019/010000/CVE-2019-11581) | Jira Server and Data Center | 3.1 9.8 (NVD) | Jira Server／Data Center 4.4.0–7.6.13、7.7.0–7.13.4、8.0.0–8.0.2、8.1.0–8.1.1、8.2.0–8.2.2 | 7.6.14、7.13.5、8.0.3、8.1.2、8.2.3 |
-| [CVE-2022-41082](../entries/2022/040000/CVE-2022-41082) | Microsoft Exchange Server | 3.1 8.0 (Microsoft) | Microsoft Exchange Server 2013 CU23、2016 CU22／CU23、2019 CU11／CU12 |  |
+| [CVE-2022-41082](../entries/2022/040000/CVE-2022-41082) | Microsoft Exchange Server | 3.1 8.0 (Microsoft) | Microsoft Exchange Server 2013 CU23、2016 CU22／CU23、2019 CU11／CU12 | 升級至 15.00.1497.044／15.01.2375.037／15.01.2507.016／15.02.0986.036／15.02.1118.020 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2024-56145](../entries/2024/050000/CVE-2024-56145) | Craft CMS | 4.0 9.3 (GitHub); 3.1 9.8 (NVD) | Craft CMS 3.0.0–3.9.13、4.0.0-RC1–4.13.1、5.0.0-RC1–5.5.1（php.ini 開啟 register_argc_argv 時） | 3.9.14、4.13.2、5.5.2 |
 | [CVE-2025-23209](../entries/2025/020000/CVE-2025-23209) | Craft CMS | 3.1 8.1 (GitHub) | Craft CMS 4.0.0-RC1–4.13.7、5.0.0-RC1–5.5.4（安全金鑰已外洩時） | 4.13.8、5.5.5 |
-| [CVE-2025-52691](../entries/2025/050000/CVE-2025-52691) | SmarterMail | 3.1 10.0 (CSA) | SmarterMail Build 9406 及更早版本 |  |
+| [CVE-2025-52691](../entries/2025/050000/CVE-2025-52691) | SmarterMail | 3.1 10.0 (CSA) | SmarterMail Build 9406 及更早版本 | 依 CVE 記錄 CNA solutions：Users and administrators of affected product versions are advised to update to SmarterMail version Build 9413 immediately.（2026-12-22 重跑核對） |
 | [CVE-2025-54236](../entries/2025/050000/CVE-2025-54236) | Adobe Commerce | 3.1 9.1 (Adobe) | Adobe Commerce 2.4.9-alpha2、2.4.8-p2、2.4.7-p7、2.4.6-p12、2.4.5-p14、2.4.4-p15 及更早版本 |  |
 | [CVE-2026-124450](../entries/2026/120000/CVE-2026-124450) 🔥 | OpenEMR | 4.0 9.3 (VulnCheck); 3.1 9.9 (VulnCheck) | OpenEMR 8.3.0 之前 | 8.3.0 |
 | [CVE-2026-15014](../entries/2026/010000/CVE-2026-15014) | SMS Alert | 3.1 9.8 (Wordfence) | SMS Alert ≤3.9.7 |  |
-| [CVE-2026-108390](../entries/2026/100000/CVE-2026-108390) 📄 | Hestia Control Panel | 3.1 9.9 (GitHub_M) | Hestia Control Panel 1.9.7 至 1.10.4 |  |
+| [CVE-2026-108390](../entries/2026/100000/CVE-2026-108390) 📄 | Hestia Control Panel | 3.1 9.9 (GitHub_M) | Hestia Control Panel 1.9.7 至 1.10.4 | 升級至 1.10.5 或更新版本（CVE 記錄 CNA 描述載明 fixed in 1.10.5，2026-12-22 重跑核對） |
 | [CVE-2026-109218](../entries/2026/100000/CVE-2026-109218) 📄 | Contact Manager | 3.1 9.8 (Wordfence) | Contact Manager ≤ 9.1.2 | 9.1.3 |
 | [CVE-2026-110002](../entries/2026/110000/CVE-2026-110002) 📄 | Snazzy Social Media Feed | 3.1 9.8 (Wordfence) | Snazzy Social Media Feed ≤ 2.5 |  |
 | [CVE-2026-110392](../entries/2026/110000/CVE-2026-110392) 📄 | QA-Board | 3.1 9.8 (samsung.tv_appliance) | QA-Board（影響版本見通告） |  |
@@ -306,11 +306,11 @@
 | [CVE-2026-54384](../entries/2026/050000/CVE-2026-54384) 📄 | VitaFit | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | VitaFit 雲端 API（2026-10-30 之前） | 2026-10-30 之後已修復（雲端） |
 | [CVE-2026-54856](../entries/2026/050000/CVE-2026-54856) 📄 | RexCoin | 3.1 9.8 (Patchstack) | RexCoin ≤ 1.2.6 |  |
 | [CVE-2026-106621](../entries/2026/100000/CVE-2026-106621) 📄 | Adobe ColdFusion | 3.1 9.1 (Adobe) | Adobe ColdFusion（APSB26-144） | unknown |
-| [CVE-2026-13716](../entries/2026/010000/CVE-2026-13716) 📄 | Crafty Controller | 3.1 9.1 (GitLab) | Crafty Controller | unknown |
+| [CVE-2026-13716](../entries/2026/010000/CVE-2026-13716) 📄 | Crafty Controller | 3.1 9.1 (GitLab) | Crafty Controller | 依 CVE 記錄 CNA solutions：Upgrade to version 4.10.8（2026-12-22 重跑核對） |
 | [CVE-2026-129167](../entries/2026/120000/CVE-2026-129167) | SeaDoc converter | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | SeaDoc converter 2.0.4 before 2.0.11, 3.0.0 before 3.0.8 | 2.0.11 / 3.0.8 |
 | [CVE-2026-130747](../entries/2026/130000/CVE-2026-130747) | Grav | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | Grav before 1.7.53.7, 2.x before 2.2.18 | 1.7.53.7 / 2.2.18 |
 | [CVE-2026-134173](../entries/2026/130000/CVE-2026-134173) | File Upload plugin | 3.1 9.1 (Wordfence) | WordPress File Upload plugin up to 5.3.1 | unknown |
-| [CVE-2023-51409](../entries/2023/050000/CVE-2023-51409) | AI Engine: ChatGPT Chatbot | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | AI Engine ≤ 1.9.98 | unknown |
+| [CVE-2023-51409](../entries/2023/050000/CVE-2023-51409) | AI Engine: ChatGPT Chatbot | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | AI Engine ≤ 1.9.98 | 依 CVE 記錄 CNA solutions：Update to 1.9.99 or a higher version.（2026-12-22 重跑核對） |
 | [CVE-2024-50498](../entries/2024/050000/CVE-2024-50498) 📄 | WP Query Console | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | WP Query Console ≤ 1.0 | unknown |
 | [CVE-2026-55681](../entries/2026/050000/CVE-2026-55681) | WeGIA | 3.1 8.8 (GitHub_M) | WeGIA < 3.8.6 | 3.8.6 |
 | [CVE-2026-138445](../entries/2026/130000/CVE-2026-138445) | Umami | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Umami ≤ 3.5.0 | 3.5.0 之後（修復提交 98937e71） |
@@ -333,7 +333,7 @@
 | [CVE-2026-76913](../entries/2026/070000/CVE-2026-76913) 📄 | NotrinosERP | 3.1 8.8 (GitHub_M) | NotrinosERP 1.0.0 至 1.1.0 之前版本 | 1.1.0 |
 | [CVE-2026-76981](../entries/2026/070000/CVE-2026-76981) 📄 | ManageEngine ADAudit Plus | 3.1 8.8 (Zohocorp) | ADAudit Plus 8711 之前版本 | 8711 |
 | [CVE-2026-77931](../entries/2026/070000/CVE-2026-77931) 📄 | MoviePilot | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | MoviePilot 至 3.1.5 | unknown |
-| [CVE-2026-78262](../entries/2026/070000/CVE-2026-78262) 📄 | WP Project Manager (WordPress plugin) | 3.1 9.8 (Patchstack) | WP Project Manager ≤ 4.0.6 | unknown |
+| [CVE-2026-78262](../entries/2026/070000/CVE-2026-78262) 📄 | WP Project Manager (WordPress plugin) | 3.1 9.8 (Patchstack) | WP Project Manager ≤ 4.0.6 | 升級至 4.0.7 或更新版本（CVE 記錄 CNA solutions 原文，2026-12-22 重跑核對） |
 | [CVE-2026-79774](../entries/2026/070000/CVE-2026-79774) 📄 | Winter CMS | 4.0 9.3 (VulnCheck); 3.1 8.4 (VulnCheck) | Winter CMS 1.2.13 之前版本 | 1.2.13 |
 | [CVE-2026-81534](../entries/2026/080000/CVE-2026-81534) 📄 | Email Customizer for WooCommerce (Pro) | 3.1 8.8 (Wordfence) | Email Customizer for WooCommerce (Pro) ≤ 3.9.5 | unknown |
 | [CVE-2026-82026](../entries/2026/080000/CVE-2026-82026) 📄 | Radar | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Radar 1.12.2 之前版本 | 1.12.2 |
@@ -354,9 +354,9 @@
 | [CVE-2026-139990](../entries/2026/130000/CVE-2026-139990) 📄 | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |
 | [CVE-2026-89435](../entries/2026/080000/CVE-2026-89435) 📄 | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
 | [CVE-2026-9273](../entries/2026/000000/CVE-2026-9273) 📄 | Kadence Memberships | 3.1 9.3 (Wordfence) | Kadence Memberships（WordPress）4.0.0 及之前版本 | 4.0.1 |
-| [CVE-2026-93584](../entries/2026/090000/CVE-2026-93584) 📄 | OTRS | 3.1 8.6 (OTRS) | OTRS 2024.3.1–2026.8.1（Survey 元件） | unknown |
+| [CVE-2026-93584](../entries/2026/090000/CVE-2026-93584) 📄 | OTRS | 3.1 8.6 (OTRS) | OTRS 2024.3.1–2026.8.1（Survey 元件） | 升級至 2026.8.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-96408](../entries/2026/090000/CVE-2026-96408) 📄 | Movable Type | 4.0 9.3 (JPCERT); 3.0 9.4 (JPCERT) | Movable Type（升級腳本） | unknown |
-| [CVE-2026-97291](../entries/2026/090000/CVE-2026-97291) | Schema & Structured Data for WP & AMP | 3.1 8.8 (Patchstack) | Schema & Structured Data for WP & AMP ≤ 1.66 | unknown |
+| [CVE-2026-97291](../entries/2026/090000/CVE-2026-97291) | Schema & Structured Data for WP & AMP | 3.1 8.8 (Patchstack) | Schema & Structured Data for WP & AMP ≤ 1.66 | 升級至 1.67 或更新版本（CVE 記錄 CNA solutions 原文，2026-12-22 重跑核對） |
 | [CVE-2026-97657](../entries/2026/090000/CVE-2026-97657) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (Wordfence) | Abandoned Cart Pro for WooCommerce ≤ 10.8.0 | unknown |
 | [CVE-2026-30956](../entries/2026/030000/CVE-2026-30956) 📄 | OneUptime | 3.1 9.9 (GHSA) | OneUptime 10.0.21 之前版本 | 10.0.21 |
 | [CVE-2026-125855](../entries/2026/120000/CVE-2026-125855) 📄 | ELEX WordPress HelpDesk & Customer Ticketing System | 3.1 9.8 (Patchstack) | ELEX WordPress HelpDesk & Customer Ticketing System ≤ 3.3.9 | 3.4.0 |
@@ -410,7 +410,7 @@
 | [CVE-2026-142239](../entries/2026/140000/CVE-2026-142239) 📄 | SimpleSAMLphp SAML2 | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | SimpleSAMLphp SAML2 library before 5.0.14, 6.1.11, 6.2.9, 6.3.5, 7.0.0-rc6 | 5.0.14 / 6.1.11 / 6.2.9 / 6.3.5 / 7.0.0-rc6 |
 | [CVE-2026-142241](../entries/2026/140000/CVE-2026-142241) 📄 | Mljar Mercury | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Mercury 3.0.1 before 3.2.12（> 3.0, <= 3.2.11） | 3.2.12 |
 | [CVE-2026-142489](../entries/2026/140000/CVE-2026-142489) | Weborf | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Weborf < 1.8 | 1.8 |
-| [CVE-2026-122067](../entries/2026/120000/CVE-2026-122067) 📄 | Drupal REST & JSON API Authentication | 3.1 8.6 (Drupal) | REST & JSON API Authentication through 3.2.1 | unknown |
+| [CVE-2026-122067](../entries/2026/120000/CVE-2026-122067) 📄 | Drupal REST & JSON API Authentication | 3.1 8.6 (Drupal) | REST & JSON API Authentication through 3.2.1 | 升級至 3.2.1 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-133342](../entries/2026/130000/CVE-2026-133342) 🔥 📄 | Events Booking (Joomla extension) | 4.0 8.7 (Joomla) | Events Booking < 5.12.0（5.x）；< 4.9.7（Joomla 3，4.x） | 5.12.0 / 4.9.7 |
 | [CVE-2026-142275](../entries/2026/140000/CVE-2026-142275) | Filestash | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Filestash before commit a634722 | commit a634722 |
 | [CVE-2026-142278](../entries/2026/140000/CVE-2026-142278) | Papermerge Core | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Papermerge Core 3.6.0a5 through 3.6.0a16 | unknown |
@@ -550,7 +550,7 @@
 | [CVE-2026-118423](../entries/2026/110000/CVE-2026-118423) 📄 | WP Libre Form | 3.1 10.0 (contact@wpscan.com) | ≤ 1.5.0.1 |  |
 | [CVE-2026-120171](../entries/2026/120000/CVE-2026-120171) 📄 | SAP Commerce Cloud | 3.1 10.0 (SAP) | SAP Commerce Cloud（受影響部署；配置問題致 HAC 元件未授權外部可達，影響版本見 SAP Note 3847861） | unknown |
 | [CVE-2026-142119](../entries/2026/140000/CVE-2026-142119) 📄 | ONLYOFFICE Workspace | 3.1 9.8 (cert@airbus.com) | Workspace 1.0–12.8.0（Mono／Linux） | 12.9.0 |
-| [CVE-2026-137167](../entries/2026/130000/CVE-2026-137167) 📄 | JMA Standard Receipt Software WebORCA On-Premises Edition | 4.0 8.7 (JPCERT/CC); 3.0 8.8 (JPCERT/CC) | JMA Standard Receipt Software WebORCA On-Premises Edition |  |
+| [CVE-2026-137167](../entries/2026/130000/CVE-2026-137167) 📄 | JMA Standard Receipt Software WebORCA On-Premises Edition | 4.0 8.7 (JPCERT/CC); 3.0 8.8 (JPCERT/CC) | JMA Standard Receipt Software WebORCA On-Premises Edition | 升級至 November 25, 2026 version 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-144158](../entries/2026/140000/CVE-2026-144158) 📄 | Seriously Simple Podcasting | 3.1 8.8 (Patchstack) | Seriously Simple Podcasting: n/a 至 3.18.0 之前 | 3.18.0 |
 | [CVE-2026-144487](../entries/2026/140000/CVE-2026-144487) 📄 | Vendure | 4.0 8.6 (NVD); 3.1 8.1 (GHSA) | Vendure < 3.7.3 | 3.7.3（Admin API 不再返回 token；3.8.0 停止寫入 job data） |
 | [CVE-2026-144014](../entries/2026/140000/CVE-2026-144014) 📄 | Breeze | 3.1 8.8 (Patchstack) | Breeze < 2.6.6 | 2.6.6 |

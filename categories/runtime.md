@@ -101,7 +101,7 @@
 | [CVE-2026-104846](../entries/2026/100000/CVE-2026-104846) 📄 | Seroval | 3.1 9.8 (GitHub) | Seroval 0.12.0–1.6.2 | 1.6.2（NVD 記錄稱此版本已修復） |
 | [CVE-2026-110641](../entries/2026/110000/CVE-2026-110641) 📄 | @runnerty/executor-decompress | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | @runnerty/executor-decompress through 3.1.1 | unknown |
 | [CVE-2026-110879](../entries/2026/110000/CVE-2026-110879) 📄 | jackson-databind | 3.1 9.8 (HeroDevs) | jackson-databind 2.10.0–<2.18.12 / 2.19.0–<2.21.8 / 2.22.0–<2.22.4 / 3.0.0–<3.1.8 / 3.2.0–<3.2.4 | 2.18.12 / 2.21.8 / 2.22.4 / 3.1.8 / 3.2.4 |
-| [CVE-2026-112732](../entries/2026/110000/CVE-2026-112732) 📄 | Microsoft Office Visio | 3.1 9.8 (Microsoft) | Microsoft Office Visio | unknown |
+| [CVE-2026-112732](../entries/2026/110000/CVE-2026-112732) 📄 | Microsoft Office Visio | 3.1 9.8 (Microsoft) | Microsoft Office Visio | 升級至 16.0.14334.21048／16.0.17932.21140／https://aka.ms/OfficeSecurityReleases 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-118636](../entries/2026/110000/CVE-2026-118636) 📄 | Apache MINA | 3.1 9.8 (Apache) | Apache MINA 3.0.0 分支（JavaNativeMessageDecoder） | 無修復；建議遷移至 MINA 2.2.x |
 | [CVE-2026-120931](../entries/2026/120000/CVE-2026-120931) 📄 | Google Chrome (Android) | 3.1 9.6 (Google) | Google Chrome on Android < 156.0.8078.47 | 156.0.8078.47 |
 | [CVE-2026-59273](../entries/2026/050000/CVE-2026-59273) | Spring Security | 3.1 9.8 (Spring) | Spring Security 7.1.0–7.1.2、7.0.0–7.0.8、6.5.0–6.5.12、6.4.0–6.4.19、5.8.0–5.8.28、5.7.26 及更早 | 7.1.3 / 7.0.9（OSS）；6.5.13、6.4.20、5.8.29、5.7.27（Enterprise Support Only） |
@@ -111,7 +111,7 @@
 | [CVE-2020-6819](../entries/2020/000000/CVE-2020-6819) 🔥 | Thunderbird／Firefox | 3.1 8.1 (NVD) | Thunderbird 68.7.0 之前、Firefox 74.0.1 之前、Firefox ESR 68.6.1 之前 | Thunderbird 68.7.0、Firefox 74.0.1、Firefox ESR 68.6.1 |
 | [CVE-2020-6820](../entries/2020/000000/CVE-2020-6820) 🔥 | Thunderbird／Firefox | 3.1 8.1 (NVD) | Thunderbird 68.7.0 之前、Firefox 74.0.1 之前、Firefox ESR 68.6.1 之前 | Thunderbird 68.7.0、Firefox 74.0.1、Firefox ESR 68.6.1 |
 | [CVE-2022-26485](../entries/2022/020000/CVE-2022-26485) 🔥 | Firefox／Thunderbird | 3.1 8.8 (NVD) | Firefox 97.0.2 之前、Firefox ESR 91.6.1 之前、Firefox for Android 97.3.0 之前、Thunderbird 91.6.2 之前 | Firefox 97.0.2、Firefox ESR 91.6.1、Firefox for Android 97.3.0、Thunderbird 91.6.2 |
-| [CVE-2025-22224](../entries/2025/020000/CVE-2025-22224) | VMware ESXi／Workstation | 3.1 9.3 (VMware) | VMware ESXi 7.0／8.0、Workstation 17.x、Cloud Foundation 5.x／4.5.x |  |
+| [CVE-2025-22224](../entries/2025/020000/CVE-2025-22224) | VMware ESXi／Workstation | 3.1 9.3 (VMware) | VMware ESXi 7.0／8.0、Workstation 17.x、Cloud Foundation 5.x／4.5.x | 升級至 17.6.3／ESXi70U3s-24585291／ESXi80U2d-24585300／ESXi80U3d-24585383 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2025-6554](../entries/2025/000000/CVE-2025-6554) | Google Chrome | 3.1 8.1 (NVD) | Google Chrome 138.0.7204.96 之前版本 | Chrome 138.0.7204.96 |
 | [CVE-2026-58192](../entries/2026/050000/CVE-2026-58192) 📄 | @appium/storage-plugin | 3.1 8.6 (GHSA); 3.1 10.0 (NVD) | @appium/storage-plugin 1.1.6 之前 | 1.1.6 |
 | [CVE-2026-55107](../entries/2026/050000/CVE-2026-55107) 📄 | Kobako | 3.1 10.0 (GitHub_M) | Kobako 0.1.0 至 0.9.1 之前 | 0.9.1 |
@@ -136,11 +136,11 @@
 | [CVE-2026-77649](../entries/2026/070000/CVE-2026-77649) 🦠 📄 | internment | 3.1 9.8 (MITRE) | internment 0.8.7 | unknown |
 | [CVE-2026-77650](../entries/2026/070000/CVE-2026-77650) 🦠 📄 | append-only-vec (Rust crate) | 3.1 9.8 (MITRE) | append-only-vec 0.1.9 | unknown |
 | [CVE-2026-77651](../entries/2026/070000/CVE-2026-77651) 🦠 📄 | arrayref (Rust crate) | 3.1 9.8 (MITRE) | arrayref 0.3.10 | unknown |
-| [CVE-2026-78376](../entries/2026/070000/CVE-2026-78376) 📄 | WebKitGTK | 3.1 8.8 (Red Hat) | WebKitGTK（受影響版本見 Red Hat 通告 RHSA-2026:69098 等） | unknown |
+| [CVE-2026-78376](../entries/2026/070000/CVE-2026-78376) 📄 | WebKitGTK | 3.1 8.8 (Red Hat) | WebKitGTK（受影響版本見 Red Hat 通告 RHSA-2026:69098 等） | 升級至 * 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-78675](../entries/2026/070000/CVE-2026-78675) 📄 | GitPython | 4.0 8.6 (VulnCheck); 3.1 8.4 (VulnCheck); 3.1 7.8 (NVD) | GitPython 3.1.59 之前版本 | 3.1.59 |
 | [CVE-2026-83379](../entries/2026/080000/CVE-2026-83379) 📄 | Oracle WebLogic Server Proxy Plug-in | 3.1 8.7 (Oracle) | Oracle WebLogic Server Proxy Plug-in 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0 | unknown |
 | [CVE-2026-83399](../entries/2026/080000/CVE-2026-83399) 📄 | Oracle WebLogic Server | 3.1 9.8 (Oracle) | Oracle WebLogic Server 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0、15.1.1.0.0（Core 元件） | unknown |
-| [CVE-2026-83831](../entries/2026/080000/CVE-2026-83831) 📄 | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心，受影響版本見 MSRC） | unknown |
+| [CVE-2026-83831](../entries/2026/080000/CVE-2026-83831) 📄 | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心，受影響版本見 MSRC） | 升級至 154.0.4258.48 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-85890](../entries/2026/080000/CVE-2026-85890) 📄 | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本 | 154.0.4258.37 |
 | [CVE-2026-85897](../entries/2026/080000/CVE-2026-85897) 📄 | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心）154.0.4258.37 之前版本 | 154.0.4258.37 |
 | [CVE-2026-86567](../entries/2026/080000/CVE-2026-86567) 📄 | DPDK lib/vhost | 3.1 8.8 (Red Hat) | DPDK lib/vhost（VDUSE 處理器，IOTLB 失效時未使 vring 指標失效） | unknown |
@@ -177,7 +177,7 @@
 | [CVE-2026-87397](../entries/2026/080000/CVE-2026-87397) 📄 | Oracle Outside In Technology | 3.1 8.8 (Oracle) | Oracle Outside In Technology 8.5.8（Outside In Core 元件） | unknown |
 | [CVE-2026-87419](../entries/2026/080000/CVE-2026-87419) 📄 | Oracle Service Bus | 3.1 8.8 (Oracle) | Oracle Service Bus 12.2.1.4.0、14.1.2.0.0（Core 元件） | unknown |
 | [CVE-2026-87420](../entries/2026/080000/CVE-2026-87420) 📄 | Oracle Service Bus | 3.1 8.8 (Oracle) | Oracle Service Bus 14.1.2.0.0（Core 元件） | unknown |
-| [CVE-2026-88077](../entries/2026/080000/CVE-2026-88077) 📄 | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心） | unknown |
+| [CVE-2026-88077](../entries/2026/080000/CVE-2026-88077) 📄 | Microsoft Edge (Chromium-based) | 3.1 8.8 (Microsoft) | Microsoft Edge（Chromium 核心） | 升級至 154.0.4258.62 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-91211](../entries/2026/090000/CVE-2026-91211) 📄 | Oracle Identity Manager Connector | 3.1 8.7 (Oracle) | Oracle Identity Manager Connector 12.2.1.4.0、14.1.2.1.0（Connectors and Connector Server 元件） | unknown |
 | [CVE-2026-91259](../entries/2026/090000/CVE-2026-91259) 📄 | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件） | unknown |
 | [CVE-2026-91265](../entries/2026/090000/CVE-2026-91265) 📄 | JD Edwards EnterpriseOne Tools | 3.1 9.1 (Oracle) | JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Enterprise Infrastructure SEC 元件） | unknown |
@@ -262,7 +262,7 @@
 | [CVE-2026-145801](../entries/2026/140000/CVE-2026-145801) 📄 | gensio | 3.1 8.2 (disclosure@vulncheck.com); 4.0 8.8 (disclosure@vulncheck.com) | 2.1.2 至 2.8.15；3.0.0 至 3.0.5 之前 | 3.0.5 |
 | [CVE-2026-125742](../entries/2026/120000/CVE-2026-125742) 📄 | 7-Zip | 3.1 7.8 (VulnCheck); 4.0 8.5 (VulnCheck) | < 26.06 | 26.06 |
 | [CVE-2026-146705](../entries/2026/140000/CVE-2026-146705) 📄 | basesec | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | before 0.2.1 | 0.2.1 |
-| [CVE-2026-144223](../entries/2026/140000/CVE-2026-144223) | Autodesk Fusion | 3.1 8.6 (Autodesk) | Autodesk Fusion（內嵌 WebView 除錯介面） | unknown |
+| [CVE-2026-144223](../entries/2026/140000/CVE-2026-144223) | Autodesk Fusion | 3.1 8.6 (Autodesk) | Autodesk Fusion（內嵌 WebView 除錯介面） | 升級至 2707.1.23 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-33453](../entries/2026/030000/CVE-2026-33453) | Apache Camel | 3.1 10.0 (GHSA) | Camel 4.14.0–4.14.5、4.15.0–4.18.0 | 4.14.6 / 4.18.1 / 4.19.0 |
 | [CVE-2026-142748](../entries/2026/140000/CVE-2026-142748) 🔥 📄 | .NET Framework (ASP.NET) | 3.1 9.8 (NVD) | .NET Framework 3.5、4.6.2–4.8.1（classic ASP.NET on IIS；Windows Server 2012–2025） | 2026-12-08 .NET Framework 安全性更新（須重啟；Server 2012 無修復版） |
 | [CVE-2026-85282](../entries/2026/080000/CVE-2026-85282) 📄 | enclave-vm | 3.1 10.0 (GHSA) | enclave-vm < 2.15.0 | 2.15.0 |
