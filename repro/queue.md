@@ -3,6 +3,8 @@
 No target entries: 944; buildable-path heuristic: 507.
 Claim an environment below, add `repro/envs/<env_ref>/` fixture + verify script, open a PR.
 
+Existing fixtures under `repro/envs/` (`drupal-core`, `wordpress`, `geoserver`, `berriai-litellm`) are under an execution freeze (2026-12-22): not executed; not evidence for the historical Full verdicts in the catalog. See `repro/envs/README.md`.
+
 ## Environments by entry leverage (greedy order)
 
 - `adobe-connect`: 17 entries
@@ -17,7 +19,7 @@ Claim an environment below, add `repro/envs/<env_ref>/` fixture + verify script,
 - `oracle-essbase`: 6 entries
 - `adobe-experience-manager`: 5 entries
 - `ibm-langflow`: 5 entries
-- `geoserver`: 4 entries
+- `geoserver`: 4 entries (existing fixture `repro/envs/geoserver/`: not executed; not evidence for the historical Full verdict)
 - `budibase`: 4 entries
 - `oracle-identity-manager`: 4 entries
 - `oracle-business-intelligence-enterprise-edition`: 4 entries
@@ -31,7 +33,7 @@ Claim an environment below, add `repro/envs/<env_ref>/` fixture + verify script,
 - `frappe-framework`: 3 entries
 - `craft-cms`: 3 entries
 - `oracle-bi-publisher`: 3 entries
-- `litellm`: 3 entries
+- `litellm`: 3 entries (existing fixture `repro/envs/berriai-litellm/`: not executed; not evidence for the historical Full verdict)
 - `langflow-oss`: 3 entries
 - `php`: 3 entries
 - `apache-tomcat`: 3 entries
