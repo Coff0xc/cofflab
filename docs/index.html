@@ -183,8 +183,10 @@ footer{border-top:1px solid var(--line);margin-top:26px;padding-top:12px;color:v
 <script>
 "use strict";
 var REPO = "https://github.com/Coff0xc/cofflab";
-var CATALOG_URLS = ["../catalog.json",
-  "https://raw.githubusercontent.com/Coff0xc/cofflab/main/catalog.json"];
+var CATALOG_URLS = location.hostname.endsWith("github.io")
+  ? ["https://raw.githubusercontent.com/Coff0xc/cofflab/main/catalog.json"]
+  : ["../catalog.json",
+     "https://raw.githubusercontent.com/Coff0xc/cofflab/main/catalog.json"];
 var PAGE = 200;
 var T = {
   en: {
@@ -196,7 +198,7 @@ var T = {
     sortScore:"sort: CVSS", sortEpss:"sort: EPSS", sortDisc:"sort: disclosed",
     sortColl:"sort: collected", sortDue:"sort: KEV due", sortId:"sort: ID",
     chipKev:"KEV", chipWild:"IN THE WILD", chipMal:"MALWARE", chipCode:"HAS CODE",
-    chipRce:"PUBLIC RCE", chipEpss:"EPSS ≥ 0.5", clear:"clear all",
+    chipRce:"PUBLIC RCE", chipEpss:"EPSS ≥ 0.5", chipP0:"P0 UNPATCHED KEV+CODE", clear:"clear all",
     showing:function(n,t){return "<b>"+n.toLocaleString()+"</b> / "+t.toLocaleString()+" entries";},
     hint:"click a row for detail",
     cols:{id:"ID",prod:"Product",cvss:"CVSS",epss:"EPSS",cat:"Cat",repro:"Repro",disc:"Disclosed",coll:"Collected"},
@@ -205,7 +207,7 @@ var T = {
     failed:"catalog failed to load. Raw data: ",
     sideToggle:"distributions / KEV deadlines / latest wild ▾",
     secCat:"Category", secScore:"CVSS band", secRepro:"Reproduction", secYear:"CVE year",
-    secDue:"KEV deadlines", secWild:"Latest in the wild", secEpss:"High EPSS, not full repro",
+    secP0:"P0: KEV + code + unpatched", p0Note:"derived: kev && code_available && fix_status != patched; endpoint data/p0.json", secDue:"KEV deadlines", secWild:"Latest in the wild", secEpss:"High EPSS, not full repro",
     dueNote:"federal remediation due date; overdue first",
     wildNote:"by first-reported exploitation date",
     epssNote:"EPSS ≥ 0.5 and repro not Full — verification queue",
@@ -230,7 +232,7 @@ var T = {
     sortScore:"排序：CVSS", sortEpss:"排序：EPSS", sortDisc:"排序：披露日",
     sortColl:"排序：收錄日", sortDue:"排序：KEV 期限", sortId:"排序：編號",
     chipKev:"KEV", chipWild:"在野利用", chipMal:"惡意包", chipCode:"有代碼",
-    chipRce:"公開 RCE", chipEpss:"EPSS ≥ 0.5", clear:"清除全部",
+    chipRce:"公開 RCE", chipEpss:"EPSS ≥ 0.5", chipP0:"P0 未修補 KEV+程式碼", clear:"清除全部",
     showing:function(n,t){return "<b>"+n.toLocaleString()+"</b> / "+t.toLocaleString()+" 條";},
     hint:"點列看詳情",
     cols:{id:"編號",prod:"產品",cvss:"CVSS",epss:"EPSS",cat:"分類",repro:"復現",disc:"披露",coll:"收錄"},
@@ -256,7 +258,7 @@ var T = {
   }
 };
 var lang = "en", items = [], meta = {}, shown = PAGE, current = [];
-var flags = { kev:false, wild:false, malware:false, code:false, rce:false, epss:false };
+var flags = {kev:false,wild:false,malware:false,code:false,rce:false,epss:false,p0:false};
 var bandSel = null, yearSel = null;
 function el(id){ return document.getElementById(id); }
 function t(){ return T[lang]; }
@@ -289,15 +291,16 @@ function filtered(){
     if(flags.code && !it.code_available) return false;
     if(flags.rce && !it.public_rce) return false;
     if(flags.epss && !(epss(it)!==null && epss(it)>=0.5)) return false;
+    if(flags.p0 && !(it.kev && it.code_available && it.fix_status!=="patched")) return false;
     var c = bestCvss(it), s = c?c.score:null;
     if(!isNaN(min) && (s===null || s<min)) return false;
     if(bandSel && bandOf(s)!==bandSel) return false;
     if(yearSel && yearOf(it)!==yearSel) return false;
     if(q){
       var hay = (it.id+" "+prod(it)+" "+(it.product?it.product.en:"")+" "+
-        (it.affected||"")+" "+(it.cwe||[]).join(" ")+" "+(it.tags||[]).join(" ")+
+        (it.affected||"")+" "+(it.fixed||"")+" "+(it.cwe||[]).join(" ")+" "+(it.tags||[]).join(" ")+
         " "+(it.category||"")).toLowerCase();
-      if(hay.indexOf(q)===-1) return false;
+      var toks=q.split(/\s+/).filter(Boolean); for(var ti=0;ti<toks.length;ti++) if(hay.indexOf(toks[ti])===-1) return false;
     }
     return true;
   });
@@ -357,7 +360,9 @@ function renderSidebar(){
     .sort(function(a,b){ return epss(b)-epss(a); }).slice(0,8);
   var yOrder = {"2026":0,"2025":1,"2024":2,"2023":3,"≤2022":4,"non-CVE":5};
   var years = countBy(yearOf).sort(function(a,b){ return (yOrder[a[0]]||9)-(yOrder[b[0]]||9); });
+  var p0 = items.filter(function(it){return it.kev && it.code_available && it.fix_status!=="patched";});
   el("sidebar").innerHTML =
+    miniList(t().secP0||"P0", t().p0Note||"kev && code_available && fix_status != patched", p0, function(it){return '<span class="due-over">'+esc(it.fix_status||"")+"</span>";}) +
     bars(t().secCat, countBy(function(it){return it.category||"—";}), el("category").value||null, "cat") +
     bars(t().secScore, ["9.0–10","7.0–8.9","4.0–6.9","0–3.9","none"].map(function(b){
       return [b, items.filter(function(it){
@@ -448,14 +453,15 @@ function render(){
 }
 function renderChips(){
   var defs = [["kev",t().chipKev],["wild",t().chipWild],["malware",t().chipMal],
-              ["code",t().chipCode],["rce",t().chipRce],["epss",t().chipEpss]];
+              ["code",t().chipCode],["rce",t().chipRce],["epss",t().chipEpss],["p0",t().chipP0]];
   var counts = {
     kev: items.filter(function(i){return i.kev;}).length,
     wild: items.filter(function(i){return i.in_the_wild;}).length,
     malware: items.filter(function(i){return i.malware;}).length,
     code: items.filter(function(i){return i.code_available;}).length,
     rce: items.filter(function(i){return i.public_rce;}).length,
-    epss: items.filter(function(i){return epss(i)!==null && epss(i)>=0.5;}).length
+    epss: items.filter(function(i){return epss(i)!==null && epss(i)>=0.5;}).length,
+    p0: items.filter(function(i){return i.kev && i.code_available && i.fix_status!=="patched";}).length
   };
   el("chips").innerHTML = defs.map(function(d){
     return '<button type="button" class="chip'+(flags[d[0]]?" on":"")+'" data-flag="'+d[0]+'">'+
