@@ -1,0 +1,26 @@
+id: GHSA-7h7w-9fhx-4c82
+category: runtime
+aliases: []
+product: test-forge-utils-helper (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: test-forge-utils-helper = 1.0.4
+fixed: 無修復版
+advisory:
+- name: GHSA-7h7w-9fhx-4c82
+  url: https://github.com/advisories/GHSA-7h7w-9fhx-4c82
+  published: '2026-12-22'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告原文（來源 amazon-inspector）：postinstall
+  生命週期指令碼於 npm install 時自動執行，讀取安裝專案的 package.json 並 POST 至硬編碼外部端點 sniff.requestcatcher.com，可洩漏私有依賴名稱與內部專案中繼資料；無揭露、同意提示或退出機制。通告無修復版本。本倉未執行任何包代碼，僅收
+  GHSA 通告快照。 Repro 2026-12-22：通告快照核對吻合（type=malware、CWE-506、test-forge-utils-helper
+  = 1.0.4、無修復版），判 Partial；惡意包未執行。
+purl:
+- pkg:npm/test-forge-utils-helper
+collected: '2026-12-22'
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
