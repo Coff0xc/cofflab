@@ -56,3 +56,15 @@ def test_withdrawal_and_correction_regression():
     # history traceable, current conclusion unchanged and not derived from withdrawn record
     assert any(r["evidence_id"] == target["evidence_id"] for r in p["records"])
     assert answer(p, target["entry_id"], "fix_effective")[0] == "insufficient_evidence"
+
+def test_execution_separation_not_merged_verified():
+    # Historical Full + review_executed=false + unexecuted fixture must
+    # come back as three separate fields, never one "verified" claim.
+    for case in PILOT["execution_separation"]:
+        out, reason = answer(PILOT, case["entry_id"], "execution_separation")
+        assert reason == "label_execution_fixture_separate"
+        assert out["catalog_label"]["repro"] == "Full"
+        assert out["execution_record"]["review_executed"] is False
+        assert out["fixture_status"]["status"] == "inconclusive"
+        assert out["fixture_status"]["executed"] is False
+        assert "verified" not in out

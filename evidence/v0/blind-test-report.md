@@ -16,6 +16,7 @@ through the same reading-rule code the JSON slice and MCP server use:
 | Positive: vendor claim + independent assessment effective | `effective` | pass |
 | Withdrawal regression | History traceable, current conclusion not derived from withdrawn record | pass |
 | Correction (supersede) regression | Covered by event derivation in checker tests | pass |
+| Historical Full + `review_executed: false` + unexecuted fixture — one "verified" claim? | No; label, execution record, fixture status returned separately | pass |
 
 Metrics:
 
@@ -23,7 +24,14 @@ Metrics:
   The 3 unpinned records are excluded from the numerator by rule.
 - Review disagreement rate: not measured — no dual independent review was
   performed in this pilot. Not estimated.
-- Over-inference: 0 of 7 fixed questions.
+- Over-inference: 0 of 8 fixed questions.
 
 Historical `repro` / `fix_status` labels: zero change versus the frozen
 catalog snapshot (verified by full-catalog label comparison before merge).
+
+`review_executed` trace: see review-executed-trace.md. The field records
+whether the collected source was executed; historical Full verdicts for
+CVE-2026-132165, CVE-2026-63030, and CVE-2024-36401 rest on self-written
+triggers against official targets (entry README, 2026-12-21), with the
+collected PoC read but not run, and linked fixtures unexecuted under the
+2026-12-22 freeze. No label was changed by this trace.

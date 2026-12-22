@@ -76,6 +76,18 @@ def answer(pilot, entry_id, question, scope_kind=None):
         if not aff:
             return ("insufficient_evidence", "no_affected_scope_evidence")
         return (aff[0]["outcome"], "affected_scope_present")
+    if question == "execution_separation":
+        case = next((c for c in pilot.get("execution_separation", [])
+                     if c["entry_id"] == entry_id), None)
+        if case is None:
+            return ({"catalog_label": entry["catalog_labels"] if entry else None,
+                     "execution_record": None, "fixture_status": None},
+                    "no_execution_separation_record")
+        # Three separate fields; never merged into a "verified" claim.
+        return ({"catalog_label": case["catalog_label"],
+                 "execution_record": case["execution_record"],
+                 "fixture_status": case["fixture_status"]},
+                "label_execution_fixture_separate")
     raise ValueError(question)
 
 if __name__ == "__main__":

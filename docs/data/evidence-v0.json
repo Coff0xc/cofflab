@@ -2265,5 +2265,58 @@
    "outcome": "fix_available"
   }
  ],
- "events": []
+ "events": [],
+ "execution_separation": [
+  {
+   "entry_id": "CVE-2026-132165",
+   "catalog_label": {
+    "repro": "Full"
+   },
+   "execution_record": {
+    "review_executed": false,
+    "meaning": "collected source not executed; static review only",
+    "basis": "entry README Reproduction 2026-12-21, self-written trigger on official target"
+   },
+   "fixture_status": {
+    "env_ref": "drupal-core",
+    "status": "inconclusive",
+    "executed": false,
+    "note": "not executed; not evidence for the historical Full verdict"
+   }
+  },
+  {
+   "entry_id": "CVE-2026-63030",
+   "catalog_label": {
+    "repro": "Full"
+   },
+   "execution_record": {
+    "review_executed": false,
+    "meaning": "collected source not executed; static review only",
+    "basis": "entry README Reproduction 2026-12-21, self-written trigger on official target"
+   },
+   "fixture_status": {
+    "env_ref": "wordpress",
+    "status": "inconclusive",
+    "executed": false,
+    "note": "not executed; not evidence for the historical Full verdict"
+   }
+  },
+  {
+   "entry_id": "CVE-2024-36401",
+   "catalog_label": {
+    "repro": "Full"
+   },
+   "execution_record": {
+    "review_executed": false,
+    "meaning": "collected source not executed; static review only",
+    "basis": "entry README Reproduction 2026-12-21, self-written trigger on official target"
+   },
+   "fixture_status": {
+    "env_ref": "geoserver",
+    "status": "inconclusive",
+    "executed": false,
+    "note": "not executed; not evidence for the historical Full verdict"
+   }
+  }
+ ]
 }
