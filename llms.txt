@@ -97,3 +97,11 @@ catalog records; it is authoritative.
 - [METHODOLOGY.md](METHODOLOGY.md): curation and reproduction rules.
 - [CONTRIBUTING.md](CONTRIBUTING.md): how entries are added.
 - Filter site: https://coff0xc.github.io/cofflab/
+- https://coff0xc.github.io/cofflab/data/p0.json — P0 view:
+  KEV + code_available + fix_status != patched (derived).
+- https://coff0xc.github.io/cofflab/data/updates.json — daily delta
+  (added / state_flipped / new_kev, last 90 days).
+- https://coff0xc.github.io/cofflab/data/osv.json — OSV records for
+  entries with a recorded purl only.
+- https://coff0xc.github.io/cofflab/data/feed.atom — Atom feed
+  (per-category: feed-<cat>.atom).
