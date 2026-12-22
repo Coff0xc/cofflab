@@ -1,0 +1,23 @@
+id: GHSA-jv2r-5m9v-mx4f
+category: runtime
+aliases: []
+product: '@modelcontextprotcol/nod (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@modelcontextprotcol/nod >= 0'
+fixed: 無修復版
+advisory:
+- name: GHSA-jv2r-5m9v-mx4f
+  url: https://github.com/advisories/GHSA-jv2r-5m9v-mx4f
+  published: '2026-12-22'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告原文首段：Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside e 通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-22：通告快照核對吻合（type=malware、CWE-506、@modelcontextprotcol/nod >= 0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-22'
+purl:
+- pkg:npm/@modelcontextprotcol/nod
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
