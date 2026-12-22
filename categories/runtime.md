@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (906)
+# Runtime / Framework / Browser (910)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (906)
+### Runtime / Framework / Browser (910)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -912,3 +912,7 @@
 | [CVE-2025-48384](../entries/2025/040000/CVE-2025-48384) 🔥 📄 | Git | 3.1 8.0 (security-advisories@github.com（NVD Secondary，NVD 無 Primary 分）) | Git v2.50.0、v2.49.0、v2.48.0 至 v2.48.1、v2.47.0 至 v2.47.2、v2.46.0 至 v2.46.3、v2.45.0 至 v2.45.3、v2.44.0 至 v2.44.3、v2.43.6 及更早（廠商 GHSA 原文） | 升級至 v2.43.7、v2.44.4、v2.45.4、v2.46.4、v2.47.3、v2.48.2、v2.49.1 或 v2.50.1（依分支）或更新版本 |
 | [CVE-2026-150361](../entries/2026/150000/CVE-2026-150361) 📄 | zeep (Python SOAP client) | 4.0 8.7 (GHSA); 4.0 8.2 (disclosure@vulncheck.com（NVD Secondary，AC／AT 口徑與 GHSA 不同，並列不合併）); 3.1 5.9 (disclosure@vulncheck.com（NVD Secondary）) | zeep 0.26.0 起至 5.0.0 之前 | 升級至 zeep 5.0.0 或更新版本 |
 | [CVE-2026-77229](../entries/2026/070000/CVE-2026-77229) 📄 | Camunda 8 Zeebe | 4.0 9.2 (disclosure@vulncheck.com（NVD Secondary）); 3.1 8.1 (disclosure@vulncheck.com（NVD Primary，並列不合併）) | Camunda 8.9.0 起至 8.9.18 之前、8.10.0-alpha4 至 8.10.0-alpha5（Zeebe cluster transport） | 升級至 Camunda 8.9.18 或 8.10.0 或更新版本 |
+| [CVE-2007-0671](../entries/2007/000000/CVE-2007-0671) 🔥 📄 | Microsoft Office Excel | 3.1 8.8 (CISA vulnrichment（NVD Secondary；GHSA 同口徑）) | Microsoft Office 2000 SP3、Office XP SP3、Office 2003 SP2、Office 2004 for Mac（MS07-015 表格口徑；2007 Microsoft Office System 不受影響） | 安裝 MS07-015 更新 KB929062／KB929063／KB929064／KB932185（依版本）；產品已 EoL |
+| [CVE-2013-3893](../entries/2013/000000/CVE-2013-3893) 🔥 📄 | Microsoft Internet Explorer | 3.1 8.8 (CISA vulnrichment（NVD Secondary；GHSA 同口徑）) | Internet Explorer 6 至 11（MS13-080 表格口徑；Win7 SP1 上 IE11 不受影響） | 安裝 MS13-080 累積更新 2879017（IE11 on Win8.1／RT 8.1／Server 2012 R2 為 2884101）；產品已 EoL，KEV 原文稱應停止使用 |
+| [CVE-2025-8088](../entries/2025/000000/CVE-2025-8088) 🔥 📄 | RARLAB WinRAR (Windows) | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同口徑）); 4.0 8.4 (security@eset.com（NVD Secondary，並列不合併）) | Windows 版 WinRAR 7.13 之前版本（RAR／UnRAR、UnRAR.dll 與 portable UnRAR Windows 版同受影響；Linux／Unix 與 RAR for Android 不受影響，廠商新聞原文） | 升級至 WinRAR 7.13 或更新版本；依賴 UnRAR.dll 的產品須同步更新 |
+| [GHSA-6276-97vr-ffc6](../entries/ghsa/GHSA-6276-97vr-ffc6) 🦠 📄 | assets-sync (PyPI) | unknown | assets-sync = 0.1.0（pip） | 無修復版 |

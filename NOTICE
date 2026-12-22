@@ -1,11 +1,14 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2929 entries, 3020 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2939 entries, 3030 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
 are listed as "license unknown".
 
+CVE-2007-0671
+  sources/microsoft-ms07-015    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2007/ms07-015
 CVE-2008-0015
   sources/microsoft-windows-cve-2008-0015  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-032
@@ -54,6 +57,9 @@ CVE-2012-4969
 CVE-2013-2597
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2013-3893
+  sources/microsoft-ms13-080    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-080
 CVE-2013-3918
   sources/microsoft-windows-cve-2013-3918  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-090
@@ -261,6 +267,9 @@ CVE-2022-32793
 CVE-2022-37055
   sources/d-link-go-rt-ac750-cve-2022-37055  license unknown
                                 https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10308
+CVE-2022-40799
+  sources/ghsa-xh8c-gmc9-9v6x   license unknown
+                                https://github.com/advisories/GHSA-xh8c-gmc9-9v6x
 CVE-2022-41082
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -573,6 +582,9 @@ CVE-2025-41450
 CVE-2025-42884
   sources/cisa-kev              license unknown
                                 https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+CVE-2025-43300
+  sources/apple-support-124925  license unknown
+                                https://support.apple.com/en-us/124925
 CVE-2025-43510
   sources/apple-125632          license unknown
                                 https://support.apple.com/en-us/125632
@@ -648,6 +660,9 @@ CVE-2025-54253
 CVE-2025-54313
   sources/prettier-eslint-config-prettier-cve-2025-54313  license unknown
                                 https://github.com/advisories/GHSA-f29h-pxvx-f335
+CVE-2025-54948
+  sources/trendmicro-ka-0020652  license unknown
+                                https://success.trendmicro.com/en-US/solution/KA-0020652
 CVE-2025-55177
   sources/meta-whatsapp-advisory  license unknown
                                 https://www.facebook.com/security/advisories/cve-2025-55177
@@ -759,9 +774,18 @@ CVE-2025-71481
 CVE-2025-7775
   sources/citrix-ctx694938      license unknown
                                 https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX694938
+CVE-2025-8088
+  sources/rarlab-winrar-713-news  license unknown
+                                https://www.win-rar.com/singlenewsview.html?&L=0&tx_ttnews%5Btt_news%5D=283&cHash=a64b4a8f662d3639dec8d65f47bc93c5
 CVE-2025-8110
   sources/gogs-cve-2025-8110    license unknown
                                 https://www.wiz.io/blog/wiz-research-gogs-cve-2025-8110-rce-exploit
+CVE-2025-8875
+  sources/n-able-2025-3-1-ga    license unknown
+                                https://status.n-able.com/2025/08/13/announcing-the-ga-of-n-central-2025-3-1/
+CVE-2025-8876
+  sources/n-able-2025-3-1-ga    license unknown
+                                https://status.n-able.com/2025/08/13/announcing-the-ga-of-n-central-2025-3-1/
 CVE-2025-9242
   sources/watchguard-firebox-cve-2025-9242  license unknown
                                 https://www.watchguard.com/wgrd-psirt/advisory/wgsa-2025-00015
@@ -948,6 +972,9 @@ CVE-2026-102659
 CVE-2026-102667
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-102667
+CVE-2026-102738
+  sources/npmplus-ghsa-wj85-328x-ww6r  license unknown
+                                https://github.com/ZoeyVid/NPMplus/security/advisories/GHSA-wj85-328x-ww6r
 CVE-2026-102764
   sources/jheysel-msf           MSF_LICENSE
                                 https://github.com/rapid7/metasploit-framework
@@ -7584,6 +7611,9 @@ GHSA-5x2f-2vr8-542m
 GHSA-5x3f-wfm5-m2cq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5x3f-wfm5-m2cq
+GHSA-6276-97vr-ffc6
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-6276-97vr-ffc6
 GHSA-627f-w35h-g27p
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-627f-w35h-g27p

@@ -1,8 +1,8 @@
-# Network & Security (720)
+# Network & Security (724)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (720)
+### Network & Security (724)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -726,3 +726,7 @@
 | [CVE-2025-55177](../entries/2025/050000/CVE-2025-55177) 🔥 📄 | Meta WhatsApp (iOS / Mac) | 3.1 5.4 (cve-assign@fb.com（NVD Secondary）); 3.1 8.0 (GHSA（UI 與影響口徑與 CNA 不同，並列不合併）) | WhatsApp for iOS 2.25.21.73 之前、WhatsApp Business for iOS 2.25.21.78 之前、WhatsApp for Mac 2.25.21.78 之前 | 升級至 WhatsApp for iOS 2.25.21.73、WhatsApp Business for iOS 2.25.21.78、WhatsApp for Mac 2.25.21.78 或更新版本 |
 | [CVE-2025-57819](../entries/2025/050000/CVE-2025-57819) 🔥 📄 | Sangoma FreePBX (endpoint module) | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 4.0 10.0 (security-advisories@github.com（NVD Secondary，並列不合併）) | FreePBX 15 endpoint 15.0.66 之前、16 endpoint 16.0.89 之前、17 endpoint 17.0.3 之前 | 升級 endpoint 模組至 15.0.66、16.0.89 或 17.0.3（依主版本）或更新版本 |
 | [CVE-2025-7775](../entries/2025/000000/CVE-2025-7775) 🔥 📄 | Citrix NetScaler ADC / Gateway | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 4.0 9.2 (secure@citrix.com（NVD Secondary，並列不合併）) | NetScaler ADC／Gateway 配置為 Gateway（VPN 虛擬伺服器、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器，或 13.1／14.1／13.1-FIPS／NDcPP 的 LB 虛擬伺服器（HTTP／SSL／HTTP_QUIC）綁 IPv6 服務等情形（CVE 記錄原文）；NVD CPE：ADC／Gateway 13.1 13.1-59.22 之前、14.1 14.1-47.48 之前，FIPS／NDcPP 12.1 12.1-55.330 之前、13.1 13.1-37.241 之前 | 升級至 13.1-59.22、14.1-47.48（ADC／Gateway）或 12.1-55.330、13.1-37.241（FIPS／NDcPP）或更新版本（NVD CPE 口徑，廠商 CTX694938 原文） |
+| [CVE-2022-40799](../entries/2022/040000/CVE-2022-40799) 🔥 📄 | D-Link DNR-322L | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同口徑）) | D-Link DNR-322L 固件 2.60B15 及更早版本（NVD 描述與 CPE 口徑） | 通告未載修復固件；產品已 End of Sale（2021-09-19 phased out，廠商產品頁原文），KEV 原文稱應停止使用 |
+| [CVE-2025-54948](../entries/2025/050000/CVE-2025-54948) 🔥 📄 | Trend Micro Apex One (on-premise) Management Console | 3.1 9.4 (security@trendmicro.com（NVD Secondary；GHSA 同口徑）); 3.1 9.8 (nvd@nist.gov（NVD Primary，I 口徑與廠商不同，並列不合併）) | Trend Micro Apex One（on-premise）2019 Management Server Version 14039 及更早（Windows）；Apex One as a Service 與 Trend Vision One Endpoint Security 廠商通告標 N/A | 套用 SP1 CP B14081，或先套用 FixTool_Aug2025 短期緩解（廠商通告 KA-0020652 原文） |
+| [CVE-2025-8875](../entries/2025/000000/CVE-2025-8875) 🔥 📄 | N-able N-central | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同口徑）); 4.0 9.4 (N-able CNA（NVD Secondary，AV 口徑與 NVD 衝突，並列不合併）) | N-able N-central 2025.3.1 之前版本（利用需認證，廠商公告原文） | 升級 on-premises N-central 至 2025.3.1 或更新版本 |
+| [CVE-2025-8876](../entries/2025/000000/CVE-2025-8876) 🔥 📄 | N-able N-central | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同口徑）); 4.0 9.4 (N-able CNA（NVD Secondary，並列不合併）) | N-able N-central 2025.3.1 之前版本（利用需認證，廠商公告原文） | 升級 on-premises N-central 至 2025.3.1 或更新版本 |

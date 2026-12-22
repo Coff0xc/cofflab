@@ -1,8 +1,8 @@
-# Web / CMS (762)
+# Web / CMS (763)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (762)
+### Web / CMS (763)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -768,3 +768,4 @@
 | [CVE-2025-53690](../entries/2025/050000/CVE-2025-53690) 🔥 📄 | Sitecore XM / XP / XC / Managed Cloud | 3.1 9.0 (Wiz CNA（GHSA 同分同向量）) | 依 XP 9.0 或更早及 Active Directory 1.4 或更早部署說明使用樣本 machine key 的 Sitecore XM／XP（CVE 記錄至 9.0）；廠商通告稱多實例靜態 key 下所有版本 XM／XP／XC 及 Managed Cloud 拓撲皆可能受影響，兩口徑並列 | 依 Sitecore KB1003865 輪換 web.config machine key 並加密 machineKey 元素（無單一修復版號） |
 | [CVE-2026-77208](../entries/2026/070000/CVE-2026-77208) 📄 | Flowable (REST API) | 3.1 8.8 (disclosure@vulncheck.com（NVD Primary）); 4.0 8.7 (disclosure@vulncheck.com（NVD Secondary，並列不合併）) | Flowable 8.0.0 及之前版本（process／case／task variable REST endpoints） | 依上游修復提交升級至修復版（CVE 記錄引 flowable-engine 修復提交，修復版號未載，inconclusive） |
 | [CVE-2026-77209](../entries/2026/070000/CVE-2026-77209) 📄 | Flowable (REST API) | 3.1 8.8 (disclosure@vulncheck.com（NVD Primary）); 4.0 8.7 (disclosure@vulncheck.com（NVD Secondary，並列不合併）) | Flowable 8.0.0 及之前版本（management table data REST endpoint） | 依上游修復提交升級至修復版（CVE 記錄引 flowable-engine 修復提交，修復版號未載，inconclusive） |
+| [CVE-2026-102738](../entries/2026/100000/CVE-2026-102738) 📄 | NPMplus | 3.1 10.0 (security-advisories@github.com（CVE 記錄 CNA 口徑）) | NPMplus 2025-12-29-b1 起至 2026-07-23-r1 之前版本 | 升級至 NPMplus 2026-07-23-r1 或更新版本 |
