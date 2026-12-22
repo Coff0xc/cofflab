@@ -57,7 +57,7 @@ is collected and changes only when a later round updates the entry
 | --- | --- | --- | --- | --- |
 | id | string | CVE or GHSA identifier, or descriptive slug; also the entry directory name | meta.yaml `id` | never |
 | category | string | one of web, ai, net, runtime, db, os | meta.yaml `category` | at intake; corrected on review |
-| product | object {en, zh-TW} | product name, English and Traditional Chinese | catalog tables / meta.yaml | at intake; corrected on review |
+| product | object {en, zh-TW} | product name, English and Traditional Chinese | meta.yaml `product_en` / `product_zh_tw` overrides, falling back to `product` | at intake; corrected on review |
 | score | string | CVSS scores, `version score (source)` joined by `; `, or `unknown` | meta.yaml `cvss` | with `cvss` |
 | affected | string | affected versions | meta.yaml `affected` | at intake; updated when the advisory changes |
 | fixed | string | fixed versions, or that no fix exists | meta.yaml `fixed` | at intake; updated when a fix ships |

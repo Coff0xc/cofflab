@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-22T05:23:12Z",
+  "generated": "2026-12-22T05:49:08Z",
   "kev_catalog_version": "2026.12.18",
   "entries": 2722,
   "timeline_metrics": {
@@ -19135,7 +19135,7 @@
       "path": "entries/ghsa/GHSA-g9x9-q7qj-6mv5",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-11-30",
+      "updated": "2026-12-22",
       "timeline": {
         "disclosed": "2026-07-01",
         "kev_added": null,

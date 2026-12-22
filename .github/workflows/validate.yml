@@ -26,15 +26,18 @@
 #      matching missed 129 multi-line demonstrated values in this repo);
 #      SOURCE.yaml required keys; review.executed must exist; drop-listed files;
 #      entry READMEs must not copy broken http://exploit/ links.
-#   B. Catalog consistency: README.md (EN) and README.zh-TW.md (Traditional
-#      Chinese) must agree in line count, order, and ID set, and match the entry
-#      directories on disk; the ID / Score / Affected / Fixed cells must be
-#      identical in both tables (Product differs by language by design);
-#      score cells must carry version + source (no bare numbers); unknown is
-#      written as unknown.
-#   D. Language (Traditional Chinese check step): the Traditional Chinese
-#      table cells and meta.yaml text must carry no simplified glyphs, and
-#      the English table's Product column must carry no CJK at all.
+#   B. Catalog consistency: catalog.json must cover exactly the entry
+#      directories on disk, and every record's bilingual Product must
+#      match meta.yaml (product_en / product_zh_tw overrides over
+#      `product`, migrated out of the root README tables 2026-12-22;
+#      the root tables are no longer a data source). Score must carry
+#      version + source (no bare numbers); unknown is written as
+#      unknown. Category pages must list exactly their category's
+#      catalog entries, both languages, in catalog order.
+#   D. Language (Traditional Chinese check step): meta.yaml text
+#      (product / product_zh_tw / affected / fixed / notes) must carry
+#      no simplified glyphs, and the effective English product
+#      (product_en, else product) must carry no CJK at all.
 #   C. Dependencies (changed entries only): requirements*.txt / package.json /
 #      pyproject.toml / go.mod / Cargo.toml; registry 404 blocks, OSV MAL-*
 #      hits block; if registry or OSV cannot be reached, fail closed (retry,
@@ -275,67 +278,80 @@ jobs:
                           errors.append(f"{p}: curator README copied a "
                                       "broken upstream link")
 
-          def parse_table(path):
-              rows = []
-              if not Path(path).is_file():
-                  errors.append(f"missing root catalog {path}")
-                  return rows
-              for line in Path(path).read_text(encoding="utf-8").splitlines():
-                  if not line.startswith("| ["):
-                      continue
-                  cells = [c.strip() for c in line.strip().strip("|").split("|")]
-                  rows.append(cells)
-              return rows
-
-          en = parse_table("README.md")
-          tw = parse_table("README.zh-TW.md")
-          if len(en) != len(tw):
-              errors.append(f"catalog row count differs: EN {len(en)} "
-                            f"vs ZH-TW {len(tw)}")
-          en_ids = [re.search(r"\[([^\]]+)\]", r[0]).group(1)
-                    for r in en if r]
-          tw_ids = [re.search(r"\[([^\]]+)\]", r[0]).group(1)
-                    for r in tw if r]
-          if en_ids != tw_ids:
-              errors.append("catalog ID order differs between README.md "
-                            "and README.zh-TW.md")
-          # Cell contents, not just row counts and ID order (2026-12-01):
-          # ID / Score / Affected / Fixed must be identical in both
-          # tables. Product is excluded on purpose: it differs by
-          # language by design (curated English vs Traditional Chinese).
-          for i, (r_en, r_tw) in enumerate(zip(en, tw)):
-              for col, name in ((0, "ID"), (2, "Score"),
-                                (3, "Affected"), (4, "Fixed")):
-                  if len(r_en) <= col or len(r_tw) <= col:
-                      continue
-                  if r_en[col] != r_tw[col]:
-                      errors.append(f"catalog cell differs EN vs ZH-TW "
-                                    f"row {i} col {name}: "
-                                    f"{r_en[col][:60]!r} vs {r_tw[col][:60]!r}")
+          # Catalog consistency (2026-12-22): catalog.json is checked
+          # against the entry dirs and meta.yaml, not against the root
+          # README tables. A stale catalog (entry added without
+          # regeneration) or a Product edited only in a table fails
+          # here; meta.yaml product_en / product_zh_tw is the source.
+          import json
+          try:
+              catalog = json.loads(Path("catalog.json").read_text(
+                  encoding="utf-8"))
+          except Exception as e:
+              errors.append(f"catalog.json unreadable: {e}")
+              catalog = {}
+          items = catalog.get("items") or []
+          cat_ids = [i.get("id") for i in items]
+          if len(cat_ids) != len(set(cat_ids)):
+              errors.append("catalog.json has duplicate entry IDs")
           on_disk = sorted(p.name for p in (ROOT / "entries").rglob("*")
                            if p.is_dir() and (p / "meta.yaml").is_file())
-          if sorted(en_ids) != on_disk:
-              missing = sorted(set(on_disk) - set(en_ids))[:5]
-              extra = sorted(set(en_ids) - set(on_disk))[:5]
+          if sorted(cat_ids) != on_disk:
+              missing = sorted(set(on_disk) - set(cat_ids))[:5]
+              extra = sorted(set(cat_ids) - set(on_disk))[:5]
               errors.append(f"catalog IDs != entry dirs on disk "
-                            f"(catalog {len(en_ids)}, dirs {len(on_disk)}): "
+                            f"(catalog {len(cat_ids)}, dirs {len(on_disk)}): "
                             f"missing from catalog {missing}, "
                             f"in catalog but no dir {extra}")
-          for path, rows in (("README.md", en), ("README.zh-TW.md", tw)):
-              for r in rows:
-                  if len(r) < 3:
-                      errors.append(f"{path}: row too short: {r}")
+          for i in items:
+              score = i.get("score") or ""
+              if not score:
+                  errors.append(f"catalog.json {i.get('id')}: empty score")
+              elif re.fullmatch(r"\d+(\.\d+)?", score):
+                  errors.append(f"catalog.json {i.get('id')}: bare score "
+                                f"{score!r} (needs version+source)")
+              elif (score.lower() != "unknown"
+                    and not re.search(r"\d\.\d", score)):
+                  errors.append(f"catalog.json {i.get('id')}: score "
+                                f"{score!r} has no CVSS version")
+              meta_path = Path(i.get("path") or "") / "meta.yaml"
+              if not meta_path.is_file():
+                  continue  # slim-index step reports the broken path
+              m = yaml.safe_load(meta_path.read_text(encoding="utf-8"))
+              if not isinstance(m, dict):
+                  continue
+              en = str(m.get("product_en") or m.get("product")
+                       or "").strip()
+              zh = str(m.get("product_zh_tw") or en).strip()
+              prod = i.get("product") or {}
+              if prod.get("en") != en or prod.get("zh-TW") != zh:
+                  errors.append(
+                      f"{i.get('id')}: catalog product {prod!r} != "
+                      f"meta.yaml product_en/product_zh_tw "
+                      f"{{'en': {en!r}, 'zh-TW': {zh!r}}}")
+          # Category pages are the retained human-readable tables:
+          # each must list exactly its category's catalog entries,
+          # both languages, in catalog order.
+          for cat in ("web", "ai", "net", "runtime", "db", "os"):
+              want = [i["id"] for i in items
+                      if i.get("category") == cat]
+              for suffix in ("", ".zh-TW"):
+                  page = ROOT / "categories" / f"{cat}{suffix}.md"
+                  if not page.is_file():
+                      errors.append(f"missing category page {page}")
                       continue
-                  score = r[2]
-                  if not score:
-                      errors.append(f"{path}: {r[0]} empty score")
-                  elif re.fullmatch(r"\d+(\.\d+)?", score):
-                      errors.append(f"{path}: {r[0]} bare score {score!r} "
-                                  "(needs version+source)")
-                  elif (score.lower() != "unknown"
-                        and not re.search(r"\d\.\d", score)):
-                      errors.append(f"{path}: {r[0]} score {score!r} "
-                                  "has no CVSS version")
+                  got = []
+                  for line in page.read_text(
+                          encoding="utf-8").splitlines():
+                      if line.startswith("| ["):
+                          mm = re.search(r"\[([^\]]+)\]", line)
+                          if mm:
+                              got.append(mm.group(1))
+                  if got != want:
+                      errors.append(
+                          f"{page}: {len(got)} rows, catalog expects "
+                          f"{len(want)} for category {cat} "
+                          f"(set or order differs)")
 
           if errors:
               print("LAYOUT/CATALOG FAIL")
@@ -343,7 +359,7 @@ jobs:
                   print(f"  {e}")
               sys.exit(1)
           print(f"LAYOUT/CATALOG OK ({len(changed)} changed entries, "
-                f"{len(en)} catalog rows)")
+                f"{len(items)} catalog records)")
           PYEOF
 
       - name: Slim index check
@@ -512,8 +528,10 @@ jobs:
         # Finding #1 (2026-12-01): the zh-TW catalog carried 19 product
         # cells in Simplified Chinese. The rule is enforced here (CI) and
         # in the local generator (check_language): no simplified-only glyph
-        # in the Traditional Chinese table cells or in meta.yaml text, and
-        # no CJK at all in the English table's Product column. The
+        # in meta.yaml text (product / product_zh_tw / affected / fixed /
+        # notes; Product migrated into meta.yaml 2026-12-22), and no CJK
+        # at all in the effective English product (product_en, else
+        # product). The
         # character set is derived at runtime from OpenCC's single-char
         # s2t mapping, minus characters that are valid Traditional in
         # their own right (游, 台, 准, 干, 余, 冲, 叶, 范, 钟, 咸, 划, 征)
@@ -545,33 +563,16 @@ jobs:
                    "其余", "公布")
           CJK = re.compile(r"[\u4e00-\u9fff]")
 
-          def table_rows(path):
-              rows = []
-              for line in Path(path).read_text(encoding="utf-8").splitlines():
-                  if line.startswith("| ["):
-                      rows.append([c.strip() for c in
-                                   line.strip().strip("|").split("|")])
-              return rows
-
           errors = []
-          for r in table_rows("README.md"):
-              if len(r) > 1 and CJK.search(r[1]):
-                  errors.append(f"README.md {r[0]}: Product has CJK: {r[1]!r}")
-          for r in table_rows("README.zh-TW.md"):
-              for col in (1, 3, 4):
-                  if len(r) <= col:
-                      continue
-                  v = r[col]
-                  hits = sorted({c for c in v if c in strict})
-                  words = [w for w in WORDS if w in v]
-                  if hits or words:
-                      errors.append(f"README.zh-TW.md {r[0]} col {col}: "
-                                    f"simplified {hits + words}: {v!r}")
           for p in sorted(Path("entries").rglob("meta.yaml")):
               m = yaml.safe_load(p.read_text(encoding="utf-8"))
               if not isinstance(m, dict):
                   continue
-              for f in ("product", "affected", "fixed", "notes"):
+              en = m.get("product_en") or m.get("product")
+              if isinstance(en, str) and CJK.search(en):
+                  errors.append(f"{p}: product_en has CJK: {en!r}")
+              for f in ("product", "product_zh_tw", "affected",
+                        "fixed", "notes"):
                   v = m.get(f)
                   if not isinstance(v, str) or not v:
                       continue
