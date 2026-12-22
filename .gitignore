@@ -33,3 +33,4 @@ docs/*
 !docs/watchlist.md
 !docs/withdraw.md
 !/tools/recon.py
+!/tools/check_osv_export.py

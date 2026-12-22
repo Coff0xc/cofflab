@@ -1,0 +1,50 @@
+# osv-export.yml — parse-check the OSV export with osv-scanner.
+#
+# docs/data/osv.json is generated from catalog purls; nothing
+# downstream validates it today, so a name/version encoding
+# drift would ship silently. This workflow installs a pinned
+# osv-scanner (checksum-verified) and runs
+# tools/check_osv_export.py, which repackages every record
+# into osv-scanner's offline database layout and matches a
+# probe SBOM built from the recorded vulnerable versions.
+name: osv-export
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/data/osv.json"
+      - "tools/check_osv_export.py"
+      - ".github/workflows/osv-export.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "docs/data/osv.json"
+      - "tools/check_osv_export.py"
+      - ".github/workflows/osv-export.yml"
+  schedule:
+    - cron: "41 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  osv-export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned osv-scanner (checksum verified)
+        run: |
+          version=v2.8.0
+          sha256=8ef2f8645e489d8801cfa658c6e7baca2a51e8972170a09e80bedd4ccb768494
+          curl -fsSL -o osv-scanner \
+            "https://github.com/google/osv-scanner/releases/download/${version}/osv-scanner_linux_amd64"
+          echo "${sha256}  osv-scanner" | sha256sum -c -
+          chmod +x osv-scanner
+          ./osv-scanner --version
+      - name: Parse-check OSV export against osv-scanner
+        run: python3 tools/check_osv_export.py --repo . --osv-scanner ./osv-scanner

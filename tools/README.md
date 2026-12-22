@@ -12,6 +12,8 @@ them. Do not repeat that.
 - `kev_sync.py` — daily CISA KEV flag sync (`kev-sync.yml`).
 - `epss_refresh.py` — weekly EPSS refresh (`epss-refresh.yml`).
 - `wild_candidates.py` — in-the-wild candidate query helper.
+- `check_osv_export.py` — osv-scanner parse-check of
+  `docs/data/osv.json` (`osv-export.yml`).
 - `recon.py` — weekly reconciliation report (`recon.yml`):
   KEV feed diff, both P0 calibers with the explicit set
   difference, source-health sample. Report-only.
