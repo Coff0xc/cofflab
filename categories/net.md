@@ -1,8 +1,8 @@
-# Network & Security (696)
+# Network & Security (700)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (696)
+### Network & Security (700)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -702,3 +702,7 @@
 | [CVE-2022-37055](../entries/2022/030000/CVE-2022-37055) 🔥 📄 | D-Link GO-RT-AC750 Router | 3.1 9.8 (NVD（Primary，GHSA 與 CISA ADP 同分同向量）) | GO-RT-AC750 revA 韌體 1.01b03 與 revB 韌體 2.00b02（CVE 記錄／NVD CPE 口徑）；廠商 SAP10308 寫全硬體版本、全韌體版本、全區域 | 無修復韌體（SAP10308：Fixed Firmware Not Available）；產品 2020-02-29 已 End of Service Life，廠商建議退役更換 |
 | [CVE-2025-58034](../entries/2025/050000/CVE-2025-58034) 🔥 📄 | Fortinet FortiWeb | 3.1 7.2 (Fortinet PSIRT（NVD Secondary 與 GHSA 同分；低於 8.5 靠 KEV 入列，CNA 6.7 為含時間因子的 Temporal Score）) | FortiWeb 8.0.0–8.0.1、7.6.0–7.6.5、7.4.0–7.4.10、7.2.0–7.2.11、7.0.0–7.0.11（PSIRT 表格口徑；CNA 結構化 affected 欄位與 PSIRT 不一致，以 PSIRT 為準；FortiAppSec Cloud 與 6.4 不受影響） | 升級至 FortiWeb 8.0.2／7.6.6／7.4.11／7.2.12／7.0.12 或更新版本（FG-IR-25-513） |
 | [CVE-2025-64446](../entries/2025/060000/CVE-2025-64446) 🔥 📄 | Fortinet FortiWeb | 3.1 9.8 (Fortinet PSIRT（NVD Secondary 與 GHSA 同分；CNA 9.4 為含時間因子的 Temporal Score）) | FortiWeb 8.0.0–8.0.1、7.6.0–7.6.4、7.4.0–7.4.9、7.2.0–7.2.11、7.0.0–7.0.11（PSIRT／CNA／NVD CPE 一致；FortiAppSec Cloud 與 6.4 不受影響） | 升級至 FortiWeb 8.0.2／7.6.5／7.4.10／7.2.12／7.0.12 或更新版本（FG-IR-25-910）；注意 7.6.5／7.4.10 仍在 CVE-2025-58034 受影響範圍，須升至 7.6.6／7.4.11 |
+| [CVE-2025-9242](../entries/2025/000000/CVE-2025-9242) 🔥 📄 | WatchGuard Firebox (Fireware OS iked) | 4.0 9.3 (WatchGuard CNA); 3.1 9.8 (NVD Primary（GHSA 同分同向量）) | Default 平臺 Fireware OS 11.0–11.12.4+541730、12.0–12.11.4 之前、2025.0–2025.1.1 之前；FIPS 12.0–12.3.1+722811 之前；T15／T35 12.0–12.5.13 之前（廠商 CNA 口徑；NVD CPE 的 11.x 起點寫 11.10.2，與 CNA 不一致，以 CNA 為準） | 升級至 Fireware OS 2025.1.1、12.11.4（Default）、12.5.13（T15／T35）或 12.3.1+722811（FIPS）（WGSA-2025-00015）；11.x 無修復版列出 |
+| [CVE-2026-156254](../entries/2026/150000/CVE-2026-156254) 📄 | Linksys Velop LN1100 | 3.1 9.1 (VulDB CNA（NVD Primary 同分）); 4.0 9.4 (VulDB CNA；NVD Secondary 4.0 口徑為 8.5，並列) | Linksys Velop LN1100 1.0.9.216616（CVE 記錄口徑） | 無修復版本資料（CVE 記錄稱廠商未回應揭露） |
+| [CVE-2026-156339](../entries/2026/150000/CVE-2026-156339) 📄 | TOTOLINK A950RG | 3.1 9.1 (VulDB CNA（NVD Primary 同分）); 4.0 9.4 (VulDB CNA；NVD Secondary 4.0 口徑為 8.5，並列) | TOTOLINK A950RG 4.1.2cu.5268_B20221104（CVE 記錄口徑） | 無修復版本資料（CVE 記錄未載修復版） |
+| [CVE-2026-156354](../entries/2026/150000/CVE-2026-156354) 📄 | D-Link DCS-933L | 3.1 10.0 (VulDB CNA（NVD Primary 同分）); 4.0 10.0 (VulDB CNA) | D-Link DCS-933L 1.14.11（CVE 記錄口徑） | 無修復版本資料（CVE 記錄未載修復版） |

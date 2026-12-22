@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（255）
+# 作業系統 / 系統 / DevOps（261）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (255)
+### 作業系統 / 系統 / DevOps (261)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -261,3 +261,9 @@
 | [CVE-2025-59374](../entries/2025/050000/CVE-2025-59374) 🔥 🦠 📄 | ASUS Live Update | 3.1 9.8 (NVD（Primary；GHSA cvss_v3 同分同向量）); 4.0 9.3 (ASUS CNA（NVD Secondary；GHSA cvss_v4 同分同向量）) | ASUS Live Update 用戶端特定版本經供應鏈入侵散佈未授權修改版本（CVE 描述原文）；影響版口徑並列：NVD CPE versionEndExcluding 3.6.8，CNA 二手摘錄 before 3.6.6；僅符合特定目標條件且安裝受汙染版本之裝置受影響 | 依 ASUS FAQ 原文更新至 V3.6.8 或更高版本；產品已達支援終止，KEV 要求依廠商指示緩解或停用產品 |
 | [CVE-2025-62221](../entries/2025/060000/CVE-2025-62221) 🔥 📄 | Microsoft Windows (Cloud Files Mini Filter Driver) | 3.1 7.8 (Microsoft CNA（NVD Secondary，唯一評分；低於 8.5 靠 KEV 入列）) | Windows 10 1809／21H2／22H2 等多個 Windows 版本的修復 build 之前（逐版上限以 MSRC affected 表為準） | 安裝 2025-12 安全更新至各版本修復 build（MSRC 通告） |
 | [CVE-2025-48633](../entries/2025/040000/CVE-2025-48633) 🔥 📄 | Google Android Framework (DevicePolicyManagerService) | 3.1 5.5 (NVD（Primary，CISA ADP 同分；低於 8.5 靠 KEV 入列）); 3.1 7.8 (GHSA（I／A 口徑與 NVD 不一致，並列）) | Android 13、14、15、16（CVE 記錄 affected 表，defaultStatus=unaffected） | 更新至 2025-12-05 或更新的安全修補等級（2025 年 12 月 Android 安全公告） |
+| [CVE-2025-21042](../entries/2025/020000/CVE-2025-21042) 🔥 📄 | Samsung Mobile Devices (libimagecodec.quram.so) | 3.1 8.8 (Samsung CNA（GHSA 同分，UI:R）); 3.1 9.8 (NVD Primary（UI:N，與 CNA 不一致並列）) | Android 13、14、15，SMR Apr-2025 Release 1 之前（廠商 SMR 口徑，SVE-2024-1969；廠商受影響機型清單未列，inconclusive） | 安裝 SMR Apr-2025 Release 1 或之後的 Samsung 安全更新（SVE-2024-1969） |
+| [CVE-2025-41244](../entries/2025/040000/CVE-2025-41244) 🔥 📄 | Broadcom VMware Aria Operations and VMware Tools | 3.1 7.8 (Broadcom CNA（NVD Secondary 與 GHSA 同分；低於 8.5 靠 KEV 入列）) | VCF／vSphere Foundation Operations 9.x、VMware Tools 13.x 與 12.x／11.x、Aria Operations 8.x（廠商 Response Matrix 口徑） | 依 VMSA-2025-0015 升級：Aria Operations 8.18.5、VMware Tools 13.0.5.0／12.5.4、VCF Operations 9.0.1.0；open-vm-tools 用 Linux 發行商修復包 |
+| [CVE-2025-62215](../entries/2025/060000/CVE-2025-62215) 🔥 📄 | Microsoft Windows Kernel | 3.1 7.0 (Microsoft CNA（NVD Secondary 與 GHSA 同分；低於 8.5 靠 KEV 入列）) | Windows 10 1809／Server 2019 早於 10.0.17763.8027、Win10 21H2 早於 10.0.19044.6575、Win10 22H2 早於 10.0.19045.6575、Win11 23H2 早於 10.0.22631.6199、Win11 24H2／Server 2025 早於 10.0.26100.7171、Win11 25H2 早於 10.0.26200.7171、Server 2022 早於 10.0.20348.4405（廠商 CNA 口徑） | 安裝 2025-11 Microsoft 安全更新至各版本 fixed build 或更高（MSRC 通告；KB 號 CVE 記錄未載，inconclusive） |
+| [CVE-2026-157310](../entries/2026/150000/CVE-2026-157310) 📄 | Proxmox VE vncterm | 3.1 9.1 (VulnCheck CNA（NVD Primary 同分）); 4.0 8.5 (VulnCheck CNA) | vncterm 1.9.3 之前（CVE 記錄口徑） | 升級 vncterm 至 1.9.3 或更高版本（Proxmox 修復 commit 已發布） |
+| [CVE-2026-157311](../entries/2026/150000/CVE-2026-157311) 📄 | Proxmox VE spiceterm | 3.1 9.1 (VulnCheck CNA（NVD Primary 同分）); 4.0 8.5 (VulnCheck CNA) | spiceterm 3.4.3 之前（CVE 記錄口徑） | 升級 spiceterm 至 3.4.3 或更高版本（Proxmox 修復 commit 已發布） |
+| [CVE-2026-157312](../entries/2026/150000/CVE-2026-157312) 📄 | Proxmox VE spiceterm | 3.1 9.9 (VulnCheck CNA（NVD Primary 同分）); 4.0 9.4 (VulnCheck CNA) | spiceterm 3.4.3 之前（CVE 記錄口徑） | 升級 spiceterm 至 3.4.3 或更高版本（Proxmox 修復 commit 已發布） |

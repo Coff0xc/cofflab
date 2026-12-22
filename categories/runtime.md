@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (855)
+# Runtime / Framework / Browser (856)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (855)
+### Runtime / Framework / Browser (856)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -861,3 +861,4 @@
 | [GHSA-xx4x-jfg7-8xpf](../entries/ghsa/GHSA-xx4x-jfg7-8xpf) 🦠 📄 | forge-webapp-helpers (npm) | unknown | forge-webapp-helpers = 1.0.8、= 1.0.7、= 1.0.0 | 無修復版 |
 | [CVE-2025-13223](../entries/2025/010000/CVE-2025-13223) 🔥 📄 | Google Chrome (V8) | 3.1 8.8 (CISA ADP（NVD Secondary 與 GHSA 同分；Chrome CNA 未給分）) | Chrome 142.0.7444.175 之前（CVE 記錄 lessThan 口徑；NVD CPE 另列 Siemens CADRA 為下游受影響產品） | 升級 Chrome 至 142.0.7444.175／.176（Windows）、142.0.7444.176（Mac）、142.0.7444.175（Linux）或更新版本 |
 | [GHSA-c9x9-3w2v-42hv](../entries/ghsa/GHSA-c9x9-3w2v-42hv) 🦠 📄 | dsh-meeting-plugin (npm) | unknown | dsh-meeting-plugin = 0.9.0 | 無修復版 |
+| [CVE-2026-135639](../entries/2026/130000/CVE-2026-135639) 📄 | elixir-plug plug (plug_multipart) | 4.0 8.7 (EEF CNA（倉庫 GHSA 未給分；僅 4.0 口徑達門檻）) | plug 1.4.0-rc.0 至 1.20.5 之前（倉庫 GHSA 與 CVE 記錄口徑） | 升級 plug 至 1.20.5 或更高版本 |

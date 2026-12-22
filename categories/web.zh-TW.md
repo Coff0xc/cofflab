@@ -1,8 +1,8 @@
-# Web / CMS（736）
+# Web / CMS（741）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (736)
+### Web / CMS (741)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -742,3 +742,8 @@
 | [CVE-2025-58360](../entries/2025/050000/CVE-2025-58360) 🔥 📄 | OSGeo GeoServer | 3.1 9.8 (NVD（Primary）); 3.1 8.2 (GitHub CNA（I:N／A:L 口徑，與 NVD 並列）) | GeoServer 2.26.0 至 2.26.2 之前與 2.25.6 之前（CVE 記錄口徑） | 升級至 GeoServer 2.25.6／2.26.3／2.27.0（CVE 記錄修復表；影響上限 2.26.2 與修復版 2.26.3 之間的版本狀態記錄未述） |
 | [CVE-2026-144980](../entries/2026/140000/CVE-2026-144980) 🔥 📄 | Movable Type / Movable Type Premium (Data API) | 4.0 8.7 (JVN#87281170（唯一評分出處，CVE 記錄與 NVD 尚未同步）); 3.0 7.5 (JVN#87281170（低於 8.5，靠在野確認入列）) | Movable Type 9.3.2／9.0.12／8.8.8 及以前（含 Advanced）與全部 EOL 版本（廠商原文：5.1 以降全部）；Premium 9.3.2／9.0.12／2.20 及以前與 1 系、2 系、9 系全部；Cloud 版受影響已修復，MovableType.net 不受影響（廠商原文） | 升級至 Movable Type 9.3.3／9.0.13／8.8.9，Premium 9.3.3／9.0.13／2.21；Cloud 版已於 2026-12-22 維護中修復 |
 | [CVE-2025-61757](../entries/2025/060000/CVE-2025-61757) 🔥 📄 | Oracle Identity Manager (Fusion Middleware) | 3.1 9.8 (Oracle CNA（NVD Secondary 與 GHSA 同分同向量）) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（REST WebServices 元件，HTTP 協定） | 套用 2025 年 10 月 Critical Patch Update（修復版號未公佈，修補經 My Oracle Support 取得） |
+| [CVE-2025-11371](../entries/2025/010000/CVE-2025-11371) 🔥 📄 | Gladinet CentreStack and Triofox | 3.1 7.5 (CISA ADP（NVD Secondary 同分；低於 8.5 靠 KEV 入列）); 3.1 6.1 (GHSA（本地低權限口徑，與 CISA 不一致並列）) | CentreStack 與 Triofox 16.7.10368.56560 或更早（CVE 記錄口徑；NVD CPE 另列 CentreStack 早於 16.10.10408.56683，並列保留） | CentreStack 升級至 16.10.10408.56683 或更高版本（Gladinet 2025-10-14 發布，Huntress 原文轉述）；Triofox 修復版未公開核實（廠商頁需登入，inconclusive） |
+| [CVE-2025-12480](../entries/2025/010000/CVE-2025-12480) 🔥 📄 | Gladinet Triofox | 3.1 9.1 (Mandiant CNA（NVD Secondary 與 GHSA 同分同向量）) | Triofox 早於 16.7.10368.56560（CVE 記錄、Mandiant MNDT-2025-0008、NVD CPE 一致；被利用實例為 16.4.10317.56372） | 升級 Triofox 至 16.7.10368.56560 或更高版本（廠商 release 日期 inconclusive） |
+| [CVE-2025-24893](../entries/2025/020000/CVE-2025-24893) 🔥 📄 | XWiki Platform | 3.1 9.8 (GitHub CNA（NVD Primary 與 GHSA 同分同向量）) | XWiki Platform 5.3-milestone-2 至 15.10.11 之前、16.0.0-rc-1 至 16.4.1 之前（廠商 GHSA 與 CVE 記錄口徑；NVD CPE 起點略有出入，以廠商為準） | 升級 XWiki 至 15.10.11、16.4.1 或 16.5.0RC1 以上（廠商 GHSA-rr6p-3pfg-562j） |
+| [CVE-2025-48703](../entries/2025/040000/CVE-2025-48703) 🔥 📄 | CWP Control Web Panel | 3.1 9.0 (MITRE CNA（NVD Secondary 與 GHSA 同分同向量）) | CWP 早於 0.9.8.1205（CVE 記錄與 NVD CPE 一致；實測受影響 0.9.8.1204 與 0.9.8.1188，Fenrisk 原文） | 升級 CWP 至 0.9.8.1205 或更高版本（Fenrisk 時間線 2025-06-18 patch available；廠商 changelog 未載該版條目，inconclusive） |
+| [CVE-2026-157268](../entries/2026/150000/CVE-2026-157268) 📄 | rConfig Core and Pro | 3.1 8.8 (VulnCheck CNA（NVD Primary 同分）); 4.0 8.7 (VulnCheck CNA); 3.1 7.5 (倉庫 GHSA（AC:H 口徑，與 CNA 不一致並列）) | rConfig Core 8.0.0 至 8.3.7 之前、Pro 8.0.0 至 8.5.1 之前（CVE 記錄口徑；倉庫 GHSA vulnerabilities 只列 Core 8.0.0–8.3.6，並列） | 升級 rConfig Core 至 8.3.7、Pro 至 8.5.1 或更高版本 |
