@@ -7,12 +7,12 @@ and is not a basis for automatic determination. There is no external
 team; external adoption is unverified, and the checks below are
 cross-validation by the same team, not independent-user acceptance.
 
-Data revision: `evidence-v0.1-r2-2026-12-22`. Catalog snapshot:
+Data revision: `evidence-v0.1-r3-2026-12-22`. Catalog snapshot:
 `catalog-2026-12-22T05:23:12Z-2722-schema-1.5`. Corrected records keep
 their old evidence ID as superseded/withdrawn history with the revision
 reason and replacement record named in `events`; the same ID never
-points at a different claim. Current records: 49. Historical records
-retained: 30 (19 superseded, 11 withdrawn lab records with no
+points at a different claim. Current records: 60. Historical records
+retained: 43 (32 superseded, 11 withdrawn lab records with no
 experiment record).
 
 Fixed questions, answered from structured fields only (no free text),
@@ -47,20 +47,21 @@ outcome was corrected from `fix_available` to `no_fix_planned`
 (vendor end-of-support notice) under a new record ID. The checker now
 rejects these attribution errors semantically, with negative tests.
 
-Metrics (denominator: 49 current records; each record's original was
+Metrics (denominator: 60 current records; each record's original was
 checked on 2026-12-22, basis recorded per record in `source_check`):
 
-- Fixed reference: 49/49 (100%) carry a pinned snapshot reference.
-- Original retrievable: 46/49 (93.9%) — `source_ref.url` fetched
-  HTTP 200. Not retrieved: the Cisco end-of-support page (HTTP 403,
+- Fixed reference: 60/60 (100%) carry a pinned snapshot reference
+  (citation snapshots under `evidence/v0/snapshots/` for records added
+  in the gap fill, pinned in-repository snapshots for earlier records).
+- Original retrievable: 57/60 (95.0%) — original page opened on
+  2026-12-22. Not retrieved: the Cisco end-of-support page (HTTP 403,
   CVE-2008-4128 vendor record) and the archived Adobe APSB09-15 page
   (connection closed, CVE-2009-3459 vendor and wild records).
-- Original supports the claim: 48/49 (98.0%) — fetched original
-  and/or pinned in-repository snapshot text checked against the claim.
-  The one unsupported record is CVE-2008-4128 `no_fix_planned`: the
-  vendor page could not be retrieved and the pinned snapshot contains
-  no end-of-support text, so that claim is marked unverified in
-  `source_check` rather than counted as supported.
+- Original supports the claim: 59/60 (98.3%) — opened original checked
+  against the claim. The one unsupported record is CVE-2008-4128
+  `no_fix_planned`: the vendor page could not be retrieved, so that
+  claim is marked unverified in `source_check` rather than counted as
+  supported.
 - Review disagreement rate: not measured — no dual independent review
   was performed in this pilot. Not estimated.
 - Over-inference: 0 of 12 fixed questions. This is a same-team fixed
@@ -82,3 +83,37 @@ CVE-2026-132165, CVE-2026-63030, and CVE-2024-36401 rest on self-written
 triggers against official targets (entry README, 2026-12-21), with the
 collected PoC read but not run, and linked fixtures unexecuted under the
 2026-12-22 freeze. No label was changed by this trace.
+
+Gap fill (2026-12-22, revision r3, sample unchanged): vendor advisory
+originals were located and opened for 12 of the 18 catalog restatements
+(ISC BIND, GeoServer, Grafana, GPUStack, Paymenter, ThinkPHP,
+Elasticsearch, MS10-090, MS12-063, Apache Struts S2-032, MS17-010 for
+both SMB entries), plus the GPUStack affected range from its vendor
+GHSA; those 13 restatements are superseded by vendor statement records.
+Five restatements remain, each with a named gap in
+`gap_fill_audit.remaining_catalog_restatements`: GeoServer affected
+ranges and Paymenter affected range are not stated in the fetched
+vendor text; the Dell DSA-2026-451 remediation table could not be
+retrieved in text form, so fixed 4.6.1 rests on third-party citation
+only; ProFTPD has no single vendor advisory naming the CVE and both
+fixed versions (1.3.6rc1 direct, 1.3.5a indirect). One correction:
+ThinkPHP's restated "No known patch" is contradicted by the vendor's
+2012-03-23 patch page; the vendor record is registered and catalog
+labels are unchanged, with 3.0 Lite coverage still unverified.
+
+Independent fix assessments were registered only where public evidence
+exists: 11 records over 10 entries. Effective, build-scoped:
+GeoServer 2.25.2 and 2.23.6 (runtime negative controls; 2.22.6 and
+2.24.4 untested), Grafana 13.2.5 (runtime negative control for this
+CVE chain only), MS08-067 (runtime retest via hotpatch, build
+unspecified), MS10-002 and MS10-018 (code-level binary verification).
+Inconclusive by design: ThinkPHP and Elasticsearch (code-level /
+discloser statement, no fixed-build retest), Adobe Reader 9.2
+(one-line module test note), and both MS17-010 entries (bulletin-level
+assessment that does not establish single-CVE effectiveness). The
+remaining 14 entries have no public independent assessment and stay
+`insufficient_evidence`; no assessment was fabricated and no fixture
+or PoC was executed for this fill. Query regressions cover the new
+scope rules: assessed builds answer `effective`, unassessed fixed
+builds of the same entry answer `insufficient_evidence`, and the
+inconclusive group never answers `effective`.

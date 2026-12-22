@@ -127,9 +127,9 @@
     "evidence-v0.json": {
       "url": "https://coff0xc.github.io/cofflab/data/evidence-v0.json",
       "entries": 24,
-      "bytes": 134236,
+      "bytes": 182588,
       "status": "experimental",
-      "data_revision": "evidence-v0.1-r2-2026-12-22",
+      "data_revision": "evidence-v0.1-r3-2026-12-22",
       "note": "Experimental pilot slice; not a basis for automatic determination."
     }
   }

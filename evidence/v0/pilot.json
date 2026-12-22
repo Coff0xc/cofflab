@@ -1,6 +1,6 @@
 {
  "pilot_version": "evidence-v0.1",
- "generated": "2026-12-22T05:53:58Z",
+ "generated": "2026-12-22T06:50:00Z",
  "catalog_snapshot": {
   "generated": "2026-12-22T05:23:12Z",
   "entries": 2722,
@@ -3644,6 +3644,1119 @@
    "evidence_id": "ev-v0-cve-2017-0148-vendor_fix_claim",
    "claim_type": "vendor_fix_claim",
    "outcome": "fix_available"
+  },
+  {
+   "entry_id": "CVE-2015-5477",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "ISC BIND",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2015-5477-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "ISC",
+   "evidence_id": "ev-v0-cve-2015-5477-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor advisory AA-01272 v2.2, 2015-07-28. Affected 9.1.0-9.8.x, 9.9.0-9.9.7-P1, 9.10.0-9.10.2-P2; no fix stated for 9.1-9.8 branch.",
+   "source_ref": {
+    "url": "https://kb.isc.org/docs/aa-01272",
+    "accessed": "2026-12-22",
+    "publisher": "isc",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:b927745d74257014c94a63f50c6e78f3053a96f58632a043bbd0c36c9ed4608d",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2015-5477-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2024-36401",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "GeoServer",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2024-36401-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "GeoServer project",
+   "evidence_id": "ev-v0-cve-2024-36401-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor statement lists the four fixed releases matching the restated value. Companion GHSA-6jj6-gm7p-fcvv. Affected ranges were not in the fetched vendor text, so the affected restatement is retained.",
+   "source_ref": {
+    "url": "https://geoserver.org/vulnerability/2024/09/12/cve-2024-36401.html",
+    "accessed": "2026-12-22",
+    "publisher": "geoserver-project",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:6d162cb925fc6f8a4f328074427454a5e162f8ed8e59a3bba583eb0d91e6a7ae",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2024-36401-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2026-100105",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Grafana",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2026-100105-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Grafana Labs",
+   "evidence_id": "ev-v0-cve-2026-100105-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor advisory published 2026-10-27. Versions before 12.4.0 are outside the affected range.",
+   "source_ref": {
+    "url": "https://grafana.com/security/security-advisories/cve-2026-100105/",
+    "accessed": "2026-12-22",
+    "publisher": "grafana-labs",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:e071bec28bc4cc464fe13a6bd960b029b8fafcb378c004841b8a63b3a76969f9",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2026-100105-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2026-102895",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "GPUStack",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2026-102895-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "GPUStack maintainers",
+   "evidence_id": "ev-v0-cve-2026-102895-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor GHSA. Note: a sibling SAML issue CVE-2026-102894 is fixed only in 2.2.2, so 2.2.0 is not a complete safe upgrade target.",
+   "source_ref": {
+    "url": "https://github.com/gpustack/gpustack/security/advisories/GHSA-gj9m-f8ph-pmhr",
+    "accessed": "2026-12-22",
+    "publisher": "gpustack",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:b3825aba96f9d5a77eff2f4dbfbf8d9ccd4ffd298f71608bc9a4c767591a2667",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2026-102895-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2026-103026",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Paymenter",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2026-103026-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Paymenter project",
+   "evidence_id": "ev-v0-cve-2026-103026-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor GHSA plus official v1.5.7 release page naming the fix.",
+   "source_ref": {
+    "url": "https://github.com/Paymenter/Paymenter/security/advisories/GHSA-prhx-9q2h-ph2x",
+    "accessed": "2026-12-22",
+    "publisher": "paymenter-project",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:9c5832093c0ff5de778ca7c0ef1c441e5cf59a5c4764f50223902c2e0cc9f88b",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2026-103026-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2012-20007",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "ThinkPHP",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2012-20007-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "ThinkPHP official site",
+   "evidence_id": "ev-v0-cve-2012-20007-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Corrects the catalog restatement 'No known patch': the vendor published a patch package (Dispatcher.class.php replacement) in 2012, before CVE assignment. Coverage of 3.0 Lite mode is not stated on the vendor page and remains unverified.",
+   "source_ref": {
+    "url": "https://www.thinkphp.cn/info/55.html",
+    "accessed": "2026-12-22",
+    "publisher": "thinkphp",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:5e1b6c3a8509c4d0fdec310ed9cb920020456375055c6b271ac5b8e563591363",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2012-20007-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2014-3120",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Elasticsearch",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2014-3120-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Elastic",
+   "evidence_id": "ev-v0-cve-2014-3120-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor page supports the 1.2 boundary; the CVE ID is named on the vendor Logstash 1.4.3 release page. Two vendor pages combined.",
+   "source_ref": {
+    "url": "https://www.elastic.co/blog/scripting-security",
+    "accessed": "2026-12-22",
+    "publisher": "elastic",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:1e18811fc71c1872b7cf5c502d8f6356c454624360770ba567dc7d56a6233202",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2014-3120-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2010-3962",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Internet Explorer",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2010-3962-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Microsoft",
+   "evidence_id": "ev-v0-cve-2010-3962-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor advisory naming both the CVE and the fixing bulletin.",
+   "source_ref": {
+    "url": "https://learn.microsoft.com/en-us/security-updates/securityadvisories/2010/2458511",
+    "accessed": "2026-12-22",
+    "publisher": "microsoft",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:5ef5f4083dda135f61a675eb4ae1bbfc7554c549118050de66ec70a004da9c83",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2010-3962-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2012-4969",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Internet Explorer",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2012-4969-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Microsoft",
+   "evidence_id": "ev-v0-cve-2012-4969-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor bulletin published 2012-09-21; IE 6-9 affected, IE 10 not affected.",
+   "source_ref": {
+    "url": "http://technet.microsoft.com/en-us/security/Bulletin/MS12-063",
+    "accessed": "2026-12-22",
+    "publisher": "microsoft",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:77f992ef42c91b395abbbf065378e81db965cdfb14d13b6a428140c51869d0b8",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2012-4969-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2016-3081",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Apache Struts",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2016-3081-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Apache Struts project",
+   "evidence_id": "ev-v0-cve-2016-3081-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor advisory single page; affected 2.3.20-2.3.28 except the fixed point releases.",
+   "source_ref": {
+    "url": "https://struts.apache.org/docs/s2-032.html",
+    "accessed": "2026-12-22",
+    "publisher": "apache-struts",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:1273eceb835a88addb4adb4f1ff57b67fd10696178b459e72c16d8352ebd6891",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2016-3081-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2017-0143",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Windows SMBv1",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2017-0143-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Microsoft",
+   "evidence_id": "ev-v0-cve-2017-0143-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor bulletin published 2017-03-14.",
+   "source_ref": {
+    "url": "https://learn.microsoft.com/en-us/security-updates/SecurityBulletins/2017/ms17-010?redirectedfrom=MSDN",
+    "accessed": "2026-12-22",
+    "publisher": "microsoft",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:1899951118ffca86793cad84bdf5e8b782eb62a441d8cb20d217d23fedee3e6c",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2017-0143-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2017-0148",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Windows SMBv1",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2017-0148-catalog_restatement-fixed"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Microsoft",
+   "evidence_id": "ev-v0-cve-2017-0148-vendor_fix_claim-r3",
+   "claim_type": "vendor_fix_claim",
+   "outcome": "fix_available",
+   "attribution": "vendor_statement",
+   "note": "Vendor bulletin published 2017-03-14.",
+   "source_ref": {
+    "url": "https://learn.microsoft.com/en-us/security-updates/SecurityBulletins/2017/ms17-010?redirectedfrom=MSDN",
+    "accessed": "2026-12-22",
+    "publisher": "microsoft",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:fedd458e5beab4ae7c5ea598036af4b30ef08d66ac57bb06d58a70981c879edc",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2017-0148-vendor_fix_claim-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2026-102895",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "GPUStack",
+    "version_selector": {
+     "kind": "range",
+     "fixed": "2.2.0"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": [
+     "ev-v0-cve-2026-102895-catalog_restatement-affected"
+    ]
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "GPUStack maintainers",
+   "evidence_id": "ev-v0-cve-2026-102895-affected_scope-r3",
+   "claim_type": "affected_scope",
+   "outcome": "affected",
+   "attribution": "vendor_statement",
+   "note": "Affected range before 2.2.0 per vendor GHSA.",
+   "source_ref": {
+    "url": "https://github.com/gpustack/gpustack/security/advisories/GHSA-gj9m-f8ph-pmhr",
+    "accessed": "2026-12-22",
+    "publisher": "gpustack",
+    "source_kind": "vendor_advisory",
+    "pinned": true,
+    "pin": "snapshot-sha256:47db64c89046ba4a0e2973475216b8e30bf2e5ddf6a04fd57da8c0f12f3dc84b",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2026-102895-affected_scope-r3.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2024-36401",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "GeoServer",
+    "version_selector": {
+     "kind": "exact",
+     "build": "2.25.2"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "basesixtythree",
+   "evidence_id": "ev-v0-cve-2024-36401-fix_assessment-basesixtythree-2_25_2",
+   "claim_type": "fix_assessment",
+   "outcome": "effective",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": true,
+   "note": "Runtime negative control on pinned official images: 2.25.1 exploitable, 2.25.2 not. Covers 2.25.2 only in this record.",
+   "source_ref": {
+    "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BASESIXTYTHREE-B63-POC-CVE-2024-36401",
+    "accessed": "2026-12-22",
+    "publisher": "basesixtythree",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:df823150c492c98fabeb7c0bf9836a5f6594d0a57609210199a696577c15973c",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2024-36401-fix_assessment-basesixtythree-2_25_2.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2024-36401",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "GeoServer",
+    "version_selector": {
+     "kind": "exact",
+     "build": "2.23.6"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "basesixtythree",
+   "evidence_id": "ev-v0-cve-2024-36401-fix_assessment-basesixtythree-2_23_6",
+   "claim_type": "fix_assessment",
+   "outcome": "effective",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": true,
+   "note": "Runtime negative control. Covers 2.23.6 only in this record; 2.22.6 and 2.24.4 have no independent retest.",
+   "source_ref": {
+    "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-BASESIXTYTHREE-B63-POC-CVE-2024-36401",
+    "accessed": "2026-12-22",
+    "publisher": "basesixtythree",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:bd76769aa15e77584152a973c64cbf926254bd21ea5a5f6b904ca3548d3b54a1",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2024-36401-fix_assessment-basesixtythree-2_23_6.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2026-100105",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Grafana",
+    "version_selector": {
+     "kind": "exact",
+     "build": "13.2.5"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "googlesky",
+   "evidence_id": "ev-v0-cve-2026-100105-fix_assessment-googlesky-13_2_5",
+   "claim_type": "fix_assessment",
+   "outcome": "effective",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": true,
+   "note": "Runtime negative control covers 13.2.5 only; other fixed lines were not shown retested. The same research reports separate unreported authorization weaknesses on 13.2.5, so this record covers only the CVE-2026-100105 chain.",
+   "source_ref": {
+    "url": "https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-GOOGLESKY-CVE-2026-100105",
+    "accessed": "2026-12-22",
+    "publisher": "googlesky",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:ddad19c980548202a09bd9571872ecaad15de42ef201d54921f7f43da83b28c2",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2026-100105-fix_assessment-googlesky-13_2_5.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2008-4250",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Microsoft Windows",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Nynaeve",
+   "evidence_id": "ev-v0-cve-2008-4250-fix_assessment-nynaeve",
+   "claim_type": "fix_assessment",
+   "outcome": "effective",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": true,
+   "note": "Runtime retest via injected hotpatch, not a normal update install; x64 patched netapi32.dll, exact Windows/DLL version not stated, one PoC only.",
+   "source_ref": {
+    "url": "http://www.nynaeve.net/?cat=3",
+    "accessed": "2026-12-22",
+    "publisher": "nynaeve",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:5b8439df2e50f45c7cf3792adb1b406d8dcf77a25a0cf56195ce274e0c7ec40b",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2008-4250-fix_assessment-nynaeve.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2010-0249",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Microsoft Internet Explorer",
+    "version_selector": {
+     "kind": "exact",
+     "build": "7.0.6000.16982"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Geoff Chappell",
+   "evidence_id": "ev-v0-cve-2010-0249-fix_assessment-geoffchappell-7_0_6000_16982",
+   "claim_type": "fix_assessment",
+   "outcome": "effective",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": false,
+   "note": "Code-level binary verification, no runtime retest; Windows Vista x86 IE7, MSHTML.DLL 7.0.6000.16982 vs 7.0.6000.16386; conclusion assumes the new function is used exclusively for the EVENTPARAM node pointer.",
+   "source_ref": {
+    "url": "https://geoffchappell.com/notes/security/aurora/index.htm",
+    "accessed": "2026-12-22",
+    "publisher": "geoffchappell",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:e95d1fa821ddcbef8a6e0b7c5fafb01a14f155c0f5115dd754095df1b03fbe9c",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2010-0249-fix_assessment-geoffchappell-7_0_6000_16982.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2010-0806",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Internet Explorer",
+    "version_selector": {
+     "kind": "exact",
+     "build": "7.0.6000.17023"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Jeongwook Oh (WebSense)",
+   "evidence_id": "ev-v0-cve-2010-0806-fix_assessment-blackhat-7_0_6000_17023",
+   "claim_type": "fix_assessment",
+   "outcome": "effective",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": false,
+   "note": "Code-level binary diffing (Windows XP IE7, KB980182, iepeers.dll 7.0.6000.17023); no test log, not a full runtime retest record.",
+   "source_ref": {
+    "url": "http://media.blackhat.com/bh-us-10/whitepapers/Jeongwook_Oh/BlackHat-USA-2010-Jeongwook-Oh-ExploitSpotting-Locating-Vulnerabilities-Out-Of-Vendor-Patches-Automatically-wp.pdf",
+    "accessed": "2026-12-22",
+    "publisher": "blackhat-2010",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:db1811775a99629f6f0867380b90caf61493d9be0830d75498deeb358d543c7e",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2010-0806-fix_assessment-blackhat-7_0_6000_17023.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2012-20007",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "ThinkPHP",
+    "version_selector": {
+     "kind": "exact",
+     "build": "3.2"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "ZeroPath",
+   "evidence_id": "ev-v0-cve-2012-20007-fix_assessment-zeropath-3_2",
+   "claim_type": "fix_assessment",
+   "outcome": "inconclusive",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": false,
+   "note": "Code-level assessment only, no runtime retest on a fixed build; registered inconclusive. 3.0 Lite coverage unverified.",
+   "source_ref": {
+    "url": "https://zeropath.com/blog/cve-2012-20007-thinkphp-dispatcher-rce",
+    "accessed": "2026-12-22",
+    "publisher": "zeropath",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:5e215856ebccdfda88a7f1becdb8949a4b2bd94016513170d950c285b4d925bb",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2012-20007-fix_assessment-zeropath-3_2.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2014-3120",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Elasticsearch",
+    "version_selector": {
+     "kind": "exact",
+     "build": "1.2"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "bou.ke",
+   "evidence_id": "ev-v0-cve-2014-3120-fix_assessment-bouke-1_2",
+   "claim_type": "fix_assessment",
+   "outcome": "inconclusive",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": false,
+   "note": "Discloser statement about the then-unreleased 1.2; PoC was run on 1.1.1, no retest on 1.2 recorded; registered inconclusive.",
+   "source_ref": {
+    "url": "https://bou.ke/blog/elasticsearch-rce/",
+    "accessed": "2026-12-22",
+    "publisher": "bouke",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:ca3ceadc4ca8336be1e62a1c60a1a01297e5d680e432e17416593215315d1a56",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2014-3120-fix_assessment-bouke-1_2.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2009-3459",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Adobe Reader",
+    "version_selector": {
+     "kind": "exact",
+     "build": "9.2"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "Metasploit module authors jduck, jabra",
+   "evidence_id": "ev-v0-cve-2009-3459-fix_assessment-metasploit-9_2",
+   "claim_type": "fix_assessment",
+   "outcome": "inconclusive",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": false,
+   "note": "Weak evidence: one-line test comment, no method record; 7.1.4 and 8.1.7 fix lines untested; registered inconclusive, not effective.",
+   "source_ref": {
+    "url": "https://git.ustc.edu.cn/cwzsquare/metasploit-framework/-/blame/4.17.33/modules/exploits/windows/browser/adobe_flatedecode_predictor02.rb",
+    "accessed": "2026-12-22",
+    "publisher": "metasploit-framework",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:cd7f0578e87c3408b31b8991d1fe6c6a7457374f47e0a5b6fb3087b245298dd3",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2009-3459-fix_assessment-metasploit-9_2.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2017-0143",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Windows SMBv1",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "RiskSense Threat Research",
+   "evidence_id": "ev-v0-cve-2017-0143-fix_assessment-risksense",
+   "claim_type": "fix_assessment",
+   "outcome": "inconclusive",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": false,
+   "note": "Bulletin/EternalBlue code-path level assessment; the paper lists the six MS17-010 CVEs but states it is unclear which one EternalBlue corresponds to, so single-CVE effectiveness is not established; registered inconclusive for this CVE.",
+   "source_ref": {
+    "url": "https://doc.dustri.org/exploitation/windows/EternalBlue/White-Paper_Eternal-Blue.pdf",
+    "accessed": "2026-12-22",
+    "publisher": "risksense",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:6888cd7889a3372444ff162d0d24777461d315c0fe639183390e9a4257b0ef11",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2017-0143-fix_assessment-risksense.txt"
+   }
+  },
+  {
+   "entry_id": "CVE-2017-0148",
+   "recorded_at": "2026-12-22T06:50:00Z",
+   "recorded_by": "cofflab-pilot-v0-gapfill",
+   "ai_disclosure": "unknown",
+   "scope": {
+    "product": "Windows SMBv1",
+    "version_selector": {
+     "kind": "unknown"
+    },
+    "configuration": "unknown"
+   },
+   "relations": {
+    "supports": [],
+    "contradicts": [],
+    "supersedes": []
+   },
+   "review": {
+    "source_checked": true,
+    "independently_reviewed": false
+   },
+   "source_check": {
+    "checked_at": "2026-12-22",
+    "url_status": 200,
+    "original_retrievable": true,
+    "supports_claim": true,
+    "basis": "original_page_opened_and_citation_snapshot"
+   },
+   "claimant": "RiskSense Threat Research",
+   "evidence_id": "ev-v0-cve-2017-0148-fix_assessment-risksense",
+   "claim_type": "fix_assessment",
+   "outcome": "inconclusive",
+   "attribution": "independent_assessment",
+   "independent": true,
+   "observation_conditions_confirmed": false,
+   "note": "Bulletin/EternalBlue code-path level assessment; single-CVE effectiveness not established; registered inconclusive for this CVE.",
+   "source_ref": {
+    "url": "https://doc.dustri.org/exploitation/windows/EternalBlue/White-Paper_Eternal-Blue.pdf",
+    "accessed": "2026-12-22",
+    "publisher": "risksense",
+    "source_kind": "independent_report",
+    "pinned": true,
+    "pin": "snapshot-sha256:c66791aa4a51315a83dc6a880e956e622fa87f7de571b834bf56640d17f0bb25",
+    "snapshot_path": "evidence/v0/snapshots/ev-v0-cve-2017-0148-fix_assessment-risksense.txt"
+   }
   }
  ],
  "events": [
@@ -3905,6 +5018,123 @@
    "at": "2026-12-22T06:15:00Z",
    "reason": "vendor_fix_claim was attributed from the catalog label / a non-vendor source; only the old catalog label was found, so it is kept as a catalog restatement",
    "citation": "evidence/v0/field-dictionary.md attribution rules"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2015-5477-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2015-5477-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://kb.isc.org/docs/aa-01272"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2024-36401-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2024-36401-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://geoserver.org/vulnerability/2024/09/12/cve-2024-36401.html"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2026-100105-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2026-100105-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://grafana.com/security/security-advisories/cve-2026-100105/"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2026-102895-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2026-102895-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://github.com/gpustack/gpustack/security/advisories/GHSA-gj9m-f8ph-pmhr"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2026-103026-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2026-103026-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://github.com/Paymenter/Paymenter/security/advisories/GHSA-prhx-9q2h-ph2x"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2012-20007-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2012-20007-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://www.thinkphp.cn/info/55.html"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2014-3120-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2014-3120-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://www.elastic.co/blog/scripting-security"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2010-3962-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2010-3962-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://learn.microsoft.com/en-us/security-updates/securityadvisories/2010/2458511"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2012-4969-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2012-4969-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "http://technet.microsoft.com/en-us/security/Bulletin/MS12-063"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2016-3081-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2016-3081-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://struts.apache.org/docs/s2-032.html"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2017-0143-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2017-0143-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://learn.microsoft.com/en-us/security-updates/SecurityBulletins/2017/ms17-010?redirectedfrom=MSDN"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2017-0148-catalog_restatement-fixed",
+   "replacement": "ev-v0-cve-2017-0148-vendor_fix_claim-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor advisory original located and opened 2026-12-22; catalog restatement upgraded to a vendor statement record",
+   "citation": "https://learn.microsoft.com/en-us/security-updates/SecurityBulletins/2017/ms17-010?redirectedfrom=MSDN"
+  },
+  {
+   "type": "supersede",
+   "target": "ev-v0-cve-2026-102895-catalog_restatement-affected",
+   "replacement": "ev-v0-cve-2026-102895-affected_scope-r3",
+   "actor": "cofflab-pilot-v0-gapfill",
+   "at": "2026-12-22T06:50:00Z",
+   "reason": "vendor GHSA states the affected range; restatement upgraded to vendor affected_scope",
+   "citation": "https://github.com/gpustack/gpustack/security/advisories/GHSA-gj9m-f8ph-pmhr"
   }
  ],
  "execution_separation": [
@@ -3960,9 +5190,9 @@
    }
   }
  ],
- "data_revision": "evidence-v0.1-r2-2026-12-22",
+ "data_revision": "evidence-v0.1-r3-2026-12-22",
  "status": "experimental",
- "revision": "v0.1 attribution and query-rule repair, 2026-12-22; sample unchanged (24 entries)",
+ "revision": "v0.1 gap fill 2026-12-22: vendor originals located for 12 of 18 catalog restatements plus 1 affected scope; independent fix assessments registered where public evidence exists; sample unchanged (24 entries), experimental, not for automatic determination",
  "attribution_audit": {
   "date": "2026-12-22",
   "rule": "Only an old catalog label found: keep a catalog restatement. No experiment record: no lab_observation record is generated.",
@@ -3986,10 +5216,54 @@
  },
  "source_audit": {
   "date": "2026-12-22",
-  "current_records": 49,
-  "fixed_reference": 49,
-  "original_retrievable": 46,
-  "original_supports_claim": 48,
-  "note": "Per current record. Retrievable means source_ref.url fetched HTTP 200 on 2026-12-22. Supports means the fetched original and/or the pinned in-repository snapshot text was checked against the claim; basis is recorded per record in source_check."
+  "current_records": 60,
+  "fixed_reference": 60,
+  "original_retrievable": 57,
+  "original_supports_claim": 59,
+  "note": "Per current record. Fixed reference means a pinned citation snapshot in evidence/v0/snapshots or a pinned in-repository snapshot. Retrievable means the original page was opened on 2026-12-22. Supports means the opened original was checked against the claim; basis per record in source_check."
+ },
+ "gap_fill_audit": {
+  "date": "2026-12-22",
+  "catalog_restatements_before": 18,
+  "upgraded_to_vendor_statement": 13,
+  "remaining_catalog_restatements": [
+   {
+    "evidence_id": "ev-v0-cve-2024-36401-catalog_restatement-affected",
+    "gap": "vendor pages list fixed releases; affected ranges not in fetched vendor text"
+   },
+   {
+    "evidence_id": "ev-v0-cve-2026-101218-catalog_restatement-fixed",
+    "gap": "Dell DSA-2026-451 located but remediation table not retrievable in text fetch; fixed 4.6.1 only corroborated by third-party citation"
+   },
+   {
+    "evidence_id": "ev-v0-cve-2026-101218-catalog_restatement-affected",
+    "gap": "same Dell table retrieval gap"
+   },
+   {
+    "evidence_id": "ev-v0-cve-2026-103026-catalog_restatement-affected",
+    "gap": "vendor GHSA does not state affected version range in fetched text"
+   },
+   {
+    "evidence_id": "ev-v0-cve-2015-3306-catalog_restatement-fixed",
+    "gap": "no single vendor advisory naming CVE and both fixed versions; vendor record chain supports 1.3.6rc1 directly and 1.3.5a only indirectly"
+   }
+  ],
+  "fix_assessment_records_added": 11,
+  "fix_assessment_effective_entries": [
+   "CVE-2024-36401",
+   "CVE-2026-100105",
+   "CVE-2008-4250",
+   "CVE-2010-0249",
+   "CVE-2010-0806"
+  ],
+  "fix_assessment_inconclusive_entries": [
+   "CVE-2012-20007",
+   "CVE-2014-3120",
+   "CVE-2009-3459",
+   "CVE-2017-0143",
+   "CVE-2017-0148"
+  ],
+  "entries_without_public_independent_assessment": 14,
+  "correction": "CVE-2012-20007 catalog restatement 'No known patch' contradicted by the vendor 2012 patch page; vendor record registered, catalog labels unchanged"
  }
 }

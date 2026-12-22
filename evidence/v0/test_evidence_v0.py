@@ -94,7 +94,9 @@ def _assessment(p, eid="ev-synth-assess2", outcome="effective", build="2.0.0", *
 def test_attribution_semantics_negative():
     # Third-party PoC publisher cannot carry a vendor fix claim.
     p = copy.deepcopy(PILOT)
-    r = next(x for x in p["records"] if x["claim_type"] == "catalog_restatement")
+    dead = {ev["target"] for ev in p["events"]}
+    r = next(x for x in p["records"] if x["claim_type"] == "catalog_restatement"
+             and x["evidence_id"] not in dead)
     r.update(claim_type="vendor_fix_claim", outcome="fix_available",
              attribution="vendor_statement")
     r["source_ref"] = dict(r["source_ref"], publisher="someone-poc",
@@ -107,7 +109,9 @@ def test_attribution_semantics_negative():
     assert any("experiment_ref" in e for e in check(p)), check(p)
     # Catalog restatement cannot masquerade with a vendor claimant.
     p = copy.deepcopy(PILOT)
-    r = next(x for x in p["records"] if x["claim_type"] == "catalog_restatement")
+    dead = {ev["target"] for ev in p["events"]}
+    r = next(x for x in p["records"] if x["claim_type"] == "catalog_restatement"
+             and x["evidence_id"] not in dead)
     r["attribution"] = "vendor_statement"
     assert any("catalog_restatement" in e for e in check(p)), check(p)
 
@@ -118,10 +122,14 @@ def test_pilot_attribution_invariants():
         if r["evidence_id"] in withdrawn:
             continue
         by.setdefault(r["entry_id"], []).append(r)
-    # GeoServer / Grafana: third-party PoC source is not a vendor statement.
+    # GeoServer / Grafana: vendor originals located 2026-12-22, so the
+    # current vendor claim must rest on a vendor source, never the PoC repo.
     for eid in ("CVE-2024-36401", "CVE-2026-100105"):
-        assert not [r for r in by[eid] if r["claim_type"] == "vendor_fix_claim"]
-        assert [r for r in by[eid] if r["claim_type"] == "catalog_restatement"]
+        claims = [r for r in by[eid] if r["claim_type"] == "vendor_fix_claim"]
+        assert claims and all(
+            r["source_ref"]["source_kind"] == "vendor_advisory"
+            and not r["source_ref"]["publisher"].endswith("-poc")
+            for r in claims)
     # DirectX No target: no experiment, so no lab record at all.
     assert not [r for r in by["CVE-2009-1537"]
                 if r["claim_type"] == "lab_observation"]
@@ -215,3 +223,31 @@ def test_corrected_records_keep_old_id_traceable():
     assert old["claim_type"] == "vendor_fix_claim"
     assert any(ev["target"] == old["evidence_id"] and ev["type"] == "supersede"
                for ev in PILOT["events"])
+
+
+def test_gap_fill_vendor_and_assessment_scope():
+    # Independent assessment answers only for the build it covered.
+    assert answer(PILOT, "CVE-2024-36401", "fix_effective",
+                  version="2.25.2")[0] == "effective"
+    assert answer(PILOT, "CVE-2024-36401", "fix_effective",
+                  version="2.23.6")[0] == "effective"
+    out, reason = answer(PILOT, "CVE-2024-36401", "fix_effective",
+                         version="2.24.4")
+    assert (out, reason) == ("insufficient_evidence",
+                             "no_assessment_for_requested_version")
+    assert answer(PILOT, "CVE-2026-100105", "fix_effective",
+                  version="13.2.5")[0] == "effective"
+    assert answer(PILOT, "CVE-2026-100105", "fix_effective",
+                  version="12.4.14")[0] == "insufficient_evidence"
+    # Bulletin-level / code-level / weak evidence stays inconclusive,
+    # never upgraded to effective for a single CVE or build.
+    for eid in ("CVE-2017-0143", "CVE-2017-0148", "CVE-2012-20007",
+                "CVE-2014-3120", "CVE-2009-3459"):
+        assert answer(PILOT, eid, "fix_effective")[0] == "inconclusive", eid
+    # Remaining restatements are exactly the documented gaps.
+    dead = {ev["target"] for ev in PILOT["events"]}
+    rest = {r["evidence_id"] for r in PILOT["records"]
+            if r["claim_type"] == "catalog_restatement"
+            and r["evidence_id"] not in dead}
+    assert rest == {g["evidence_id"] for g in
+                    PILOT["gap_fill_audit"]["remaining_catalog_restatements"]}
