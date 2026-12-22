@@ -54,17 +54,17 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 <!-- categories:start -->
 ## 分類
 
-- [Web / CMS (713)](categories/web.zh-TW.md)
+- [Web / CMS (718)](categories/web.zh-TW.md)
 - [AI / LLM (193)](categories/ai.zh-TW.md)
-- [網路與安全 (669)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (822)](categories/runtime.zh-TW.md)
-- [資料庫 (65)](categories/db.zh-TW.md)
+- [網路與安全 (671)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (826)](categories/runtime.zh-TW.md)
+- [資料庫 (66)](categories/db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (235)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 ## 目錄
 
-### Web / CMS (713)
+### Web / CMS (718)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -781,6 +781,11 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2025-2749](entries/2025/000000/CVE-2025-2749) 🔥 📄 | Kentico Xperience | 3.1 7.2 (CNA VulnCheck；NVD Secondary (disclosure@vulncheck.com)；NVD 無 Primary 評分；GHSA-g53h-cfhr-24hw) | Kentico Xperience 13.0.178 及更早版本、Staging 模組（CNA VulnCheck 原文）；廠商 hotfix 頁同項寫 Found in version 13.0.177 and lower，兩口徑衝突並列 | 廠商 hotfix 頁：13.0.178（Fixed date 2025-03-06，Post-auth remote code execution 項）；CNA 稱受影響至 13.0.178，與廠商口徑衝突，建議安裝最新 hotfix（廠商原文 Recommendation） |
 | [CVE-2026-32201](entries/2026/030000/CVE-2026-32201) 🔥 📄 | Microsoft SharePoint Server | 3.1 6.5 (NVD Primary（nvd@nist.gov）；NVD Secondary（secure@microsoft.com）；GHSA-jmj9-qm9w-hrqj（severity medium）); 3.1 6.5 (Microsoft CNA 記錄（含時間性指標 E:F／RL:O／RC:C）) | Microsoft SharePoint Enterprise Server 2016（x64，16.0.0 至低於 16.0.5548.1003）、SharePoint Server 2019（x64，16.0.0 至低於 16.0.10417.20114）、SharePoint Server Subscription Edition（x64，16.0.0 至低於 16.0.19725.20210），依 CNA affected 欄。 | CNA affected 欄 lessThan 界線即修復版下限：Enterprise Server 2016 升至 16.0.5548.1003、Server 2019 升至 16.0.10417.20114、Subscription Edition 升至 16.0.19725.20210 或更新版；MSRC 通告頁本次直拉僅回 JavaScript 空殼，修復版未能以通告原文逐字核對。 |
 | [CVE-2025-54068](entries/2025/050000/CVE-2025-54068) 🔥 📄 | Laravel Livewire v3 | 4.0 9.2 (GitHub CNA（security-advisories@github.com，NVD Secondary；倉庫級 GHSA cvss_v4 同值）); 3.1 9.8 (NVD Primary；全球 Advisory API 亦回此 3.1 分數，與倉庫級 GHSA 4.0 口徑不同並列) | Livewire >= 3.0.0-beta.1 且 < 3.6.4（GHSA vulnerable_version_range；通告內文寫 v3 至 3.6.3 含，僅 v3、不影響更早大版本）；利用不需認證與使用者互動，但需元件以特定方式掛載設定。 | Livewire v3.6.4 或更高版本（廠商通告 GHSA-29cq-5w36-x7w3）。 |
+| [CVE-2025-26399](entries/2025/020000/CVE-2025-26399) 🔥 📄 | SolarWinds Web Help Desk (WHD) | 3.1 9.8 (SolarWinds CNA（NVD Secondary）；NVD Primary 與 GHSA-vfrj-f292-3f24 三口徑一致) | SolarWinds Web Help Desk 12.8.7 及所有先前版本（廠商通告口徑；NVD CPE 為 <= 12.8.6 及 12.8.7 基礎版，口徑一致）。本條為 CVE-2024-28988 的修補繞過，後者又為 CVE-2024-28986 的修補繞過；與 CVE-2026-28333 為不同條目。 | 升級 WHD 至 12.8.7 Hotfix 1 或更高版本；已安裝 12.8.7 者亦須安裝 Hotfix 1。 |
+| [CVE-2025-66376](entries/2025/060000/CVE-2025-66376) 🔥 📄 | Synacor Zimbra Collaboration Suite (ZCS) Classic UI | 3.1 7.2 (MITRE CNA（NVD Secondary）；GHSA-h7wg-85fj-3c6g 同分同向量); 3.1 6.1 (NVD Primary（UI 為 R，與 CNA／GHSA 的 UI:N 衝突並列）) | Zimbra Collaboration Suite 10 早於 10.0.18、10.1 早於 10.1.13，僅 Classic UI 暴露（NVD 描述、CNA affected、NVD CPE 三口徑一致；廠商 wiki 安全通告頁內文已核，通告日期欄為 TBD）。廠商稱修復於 2025-11 發布（CISA AA26-204A 轉述），與 CVE 發布日 2026-01-05 的先後關係並列記錄。 | 升級 ZCS 至 10.0.18 或 10.1.13 以後（依分支）。 |
+| [CVE-2025-68613](entries/2025/060000/CVE-2025-68613) 🔥 📄 | n8n | 3.1 9.9 (GitHub CNA（NVD Secondary）；全球 GHSA 同值); 3.1 8.8 (NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）) | n8n 0.211.0 起、1.120.4／1.121.1／1.122.0 之前版本（廠商通告口徑經 NVD 轉述；全球 GHSA 範圍為 >= 0.211.0, < 1.120.4 與 >= 1.121.0, < 1.121.1；NVD CPE 為 0.211.0 至 < 1.120.4 及 1.121.0 單版，三口徑並列）。 | 升級 n8n 至 1.120.4、1.121.1 或 1.122.0 或更高版本（依分支）。 |
+| [CVE-2026-20963](entries/2026/020000/CVE-2026-20963) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (Microsoft CNA（NVD Secondary）); 3.1 8.8 (GHSA-5vr8-9cf6-r7px（PR 為 L，與 CNA 的 PR:N 衝突並列；CERT-EU 稱 MSRC 於 2026-03-17 上調分數並改為未授權可利用，GHSA 疑為更新前口徑）) | 地端 SharePoint Enterprise Server 2016 早於 16.0.5535.1001、SharePoint Server 2019 早於 16.0.10417.20083、SharePoint Server Subscription Edition 早於 16.0.19127.20442（CVE 記錄 CNA affected 與 NVD CPE 一致，加拿大 Cyber Centre AL26-005 表格同口徑）；廠商 MSRC 頁直拉僅 JS 載入殼、內文未取得，SharePoint Online 不受影響為二手轉述、未親核廠商原文。 | 依分支升級至 16.0.5535.1001（2016）、16.0.10417.20083（2019）或 16.0.19127.20442（Subscription Edition）以後。 |
+| [CVE-2026-157027](entries/2026/150000/CVE-2026-157027) 📄 | ViniPlay | 3.1 8.8 (VulnCheck CNA（經 NVD）；GHSA-cqp7-67x6-xxj7 同分同向量); 4.0 8.7 (VulnCheck CNA（經 NVD）) | ViniPlay 早於 0.12.0（上游通告 vulnerabilities 口徑）。 | 升級 ViniPlay 至 0.12.0 或更高版本。 |
 
 ### AI / LLM (193)
 
@@ -980,7 +985,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2025-34291](entries/2025/030000/CVE-2025-34291) 🔥 📄 | Langflow | 4.0 9.4 (CNA (VulnCheck)；GHSA cvss_v4 同值); 3.1 8.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | Langflow 1.6.9 及以下版本（CNA affected 與 GHSA vulnerable_version_range 一致）；前提為受害者已登入且造訪攻擊者控制的惡意網頁，實例即使非公開對外、僅內網部署亦可經受害者瀏覽器利用（研究員文章原文） | 升級至 Langflow 1.7.0 或以上（GHSA first_patched_version=1.7.0；研究員文章發表時最新版仍為 1.6.9、1.7 尚未發布並稱預設設定下仍可利用，KEV notes 另引 v1.9.3 發行頁，該版為後續安全發行、非首個修復版，口徑並列） |
 | [CVE-2026-42208](entries/2026/040000/CVE-2026-42208) 🔥 📄 | BerriAI LiteLLM Proxy | 4.0 9.3 (GitHub_M CNA); 3.1 9.8 (GHSA；與 CNA 4.0 9.3 口徑不同，兩口徑並列) | litellm >= 1.81.16, < 1.83.7（CVE affected 與 GHSA vulnerable_version_range 一致） | 升級至 1.83.7 或以上（GHSA first_patched_version 1.83.7） |
 
-### 網路與安全 (669)
+### 網路與安全 (671)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1653,8 +1658,10 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2026-3055](entries/2026/000000/CVE-2026-3055) 🔥 📄 | Citrix NetScaler ADC / Gateway | 4.0 9.3 (Citrix CNA（NVD Secondary）); 3.1 9.8 (NVD Primary；GHSA-wv7p-q4p2-p6pf 同分同向量) | Citrix NetScaler ADC／Gateway（含 ADC FIPS 與 NDcPP）設定為 SAML 身分提供者時可利用；版本界線衝突並列：廠商通告口徑（經二手轉述，廠商頁直拉僅 JS 載入殼、內文未取得）14.1 早於 14.1-60.58、13.1 早於 13.1-62.23、13.1-FIPS／NDcPP 早於 13.1-37.262；CNA affected 14.1 界線較寬，寫早於 66.59；NVD CPE 採 14.1 早於 14.1-60.58。 | 14.1-60.58 或 14.1-66.59 以後、13.1-62.23 以後、13.1-FIPS／NDcPP 13.1-37.262 以後（廠商口徑經二手轉述，廠商原文未親核）。 |
 | [CVE-2026-156590](entries/2026/150000/CVE-2026-156590) 📄 | D-Link DIR-868L | 3.1 10.0 (VulDB CNA（CVE 記錄，NVD Primary）); 4.0 9.3 (VulDB CNA（CVE 記錄，NVD Secondary）); 2.0 10.0 (VulDB CNA（CVE 記錄）) | D-Link DIR-868L 韌體 2.03B01／2.05B02（CVE 記錄口徑）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 | [CVE-2026-156591](entries/2026/150000/CVE-2026-156591) 📄 | D-Link DCS-1100 / DCS-1130L | 3.1 9.9 (VulDB CNA（CVE 記錄，NVD Primary）); 4.0 8.6 (VulDB CNA（CVE 記錄，NVD Secondary）); 2.0 9.0 (VulDB CNA（CVE 記錄）) | D-Link DCS-1100／DCS-1130L 韌體 1.08.8707（CVE 記錄口徑）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
+| [CVE-2025-47813](entries/2025/040000/CVE-2025-47813) 🔥 📄 | Wing FTP Server | 3.1 4.3 (MITRE CNA（NVD Secondary）；GHSA-2vvg-j984-hh8p 同分同向量；NVD 無 Primary 分；分數低於 8.5，靠 KEV 在列入庫) | Wing FTP Server 早於 7.4.4（NVD 描述、CNA affected、NVD CPE 一致；廠商版本歷史頁內文已核）；利用前提須已登入工作階段（廠商原文與 CVSS PR:L 一致），KEV 短描述未提登入前提，兩口徑並列。 | 升級 Wing FTP Server 至 7.4.4 以後（2025-05-14 發布，同版一併修復 CVE-2025-47812 RCE）。 |
+| [CVE-2026-1603](entries/2026/000000/CVE-2026-1603) 🔥 📄 | Ivanti Endpoint Manager (EPM) | 3.1 8.6 (Ivanti CNA（NVD Secondary）；GHSA-2j3g-j6qj-x9q2 同值); 3.1 7.5 (NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）) | Ivanti Endpoint Manager 2024 SU5 之前版本（CNA 描述與 CVE 記錄 affected 口徑；NVD CPE 列 2024 之前及 2024 基礎版、SU1 至 SU4 等）；廠商通告頁直拉僅 JS 載入殼、原文未核得，上述依 CNA／NVD 口徑。CWE 口徑並列：KEV／CNA／GHSA 為 CWE-288，NVD Primary 與 GHSA 另列 CWE-306。 | 升級 Ivanti Endpoint Manager 至 2024 SU5 或更高版本（CNA／NVD 口徑，廠商通告原文未核得）。 |
 
-### 運行環境 / 框架 / 瀏覽器 (822)
+### 運行環境 / 框架 / 瀏覽器 (826)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2480,8 +2487,12 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2025-31277](entries/2025/030000/CVE-2025-31277) 🔥 📄 | Apple WebKit / JavaScriptCore | 3.1 8.8 (CISA-ADP Secondary、Red Hat Secondary、GHSA 三口徑一致；NVD 無 Primary 分) | 修復版之前的 Safari、iOS／iPadOS、macOS、tvOS、visionOS、watchOS（WebKit 元件）；NVD CPE 另含 WebKitGTK／WPE WebKit 早於 2.50.0。CWE 口徑並列：KEV／GHSA／CISA-ADP 列 CWE-119，另有 CWE-120 口徑。 | Safari 18.6、iOS 18.6 與 iPadOS 18.6、macOS Sequoia 15.6、tvOS 18.6、visionOS 2.6、watchOS 11.6 或更高版本（Apple 通告經 NVD 轉述；Apple 124147 頁實測 200，2025-07-29 發布）。 |
 | [CVE-2026-5281](entries/2026/000000/CVE-2026-5281) 🔥 📄 | Google Chrome (Dawn) | 3.1 8.8 (CISA ADP（NVD Secondary）；GHSA-xf76-839h-pfpm 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High) | Google Chrome 早於 146.0.7680.178（CNA affected 與 GHSA 口徑）；NVD CPE 界線寫 146.0.7680.177，廠商通告列 Windows／Mac 146.0.7680.177/178 並行，三口徑差一號並列。KEV 註記可能波及 Edge、Opera 等 Chromium 系產品，各家修復版未核實。 | Chrome 146.0.7680.178 或更新版本（廠商通告 Stable Channel Update，2026-03-31）。 |
 | [GHSA-8p3v-m52w-32qj](entries/ghsa/GHSA-8p3v-m52w-32qj) 🦠 📄 | @cynb666/taffy-ver (= 1.0.8 / = 1.0.9 / = 1.0.10) | unknown | @cynb666/taffy-ver = 1.0.8、= 1.0.9、= 1.0.10 | 無修復版 |
+| [CVE-2026-3909](entries/2026/000000/CVE-2026-3909) 🔥 📄 | Google Chrome (Skia) | 3.1 8.8 (NVD Primary；CISA ADP 與 GHSA-vmc5-xpp6-2j82 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High) | 版本界線衝突並列：CNA 描述為 Chrome 早於 146.0.7680.75；NVD CPE 為 Chrome 早於 146.0.7680.80；廠商通告稱 Stable 更新至 146.0.7680.80（Windows／Mac／Linux）。KEV 稱亦影響 ChromeOS、Android、Flutter 及可能其他產品，各家修復版未核實。 | Chrome 146.0.7680.80 或更新版本（廠商通告 Stable Channel Update，2026-03-13）；CNA 界線 146.0.7680.75 與廠商更新版號並列。 |
+| [CVE-2026-3910](entries/2026/000000/CVE-2026-3910) 🔥 📄 | Google Chrome (V8) | 3.1 8.8 (NVD Primary；CISA ADP 與 GHSA-69wh-543j-25h6 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High) | Google Chrome 早於 146.0.7680.75（NVD 描述、CNA affected 與 NVD CPE 一致；廠商通告內文已核，Stable 更新至 Windows／Mac 146.0.7680.75/76、Linux 146.0.7680.75）。KEV 註記可能波及 Edge、Opera 等 Chromium 系產品，各家修復版未核實。CWE 口徑衝突並列：NVD Primary 為 CWE-94、CISA ADP 與 KEV 為 CWE-119。 | Chrome 146.0.7680.75 或更新版本（廠商通告 Stable Channel Update，2026-03-12）。 |
+| [GHSA-7r3g-m845-wvxj](entries/ghsa/GHSA-7r3g-m845-wvxj) 🦠 📄 | b4n1-secrets (= 0.1.5) | unknown | b4n1-secrets = 0.1.5 | 無修復版 |
+| [GHSA-f7h8-ccf5-65gg](entries/ghsa/GHSA-f7h8-ccf5-65gg) 🦠 📄 | @startvibecoding/vibe-browser-win32-x64 (= 0.1.6) | unknown | @startvibecoding/vibe-browser-win32-x64 = 0.1.6 | 無修復版 |
 
-### 資料庫 (65)
+### 資料庫 (66)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -2550,6 +2561,7 @@ AI agent 不應整倉 clone 或全量掃描本庫。先讀 [`llms.txt`](llms.txt
 | [CVE-2019-1068](entries/2019/000000/CVE-2019-1068) 🔥 📄 | Microsoft SQL Server | 3.1 8.8 (NVD) | MSRC 記載受影響產品線：SQL Server 2014 Service Pack 2（GDR 與 CU）、2014 Service Pack 3（GDR 與 CU）、2016 Service Pack 1（GDR 與 CU）、2016 Service Pack 2（GDR 與 CU）、2017（GDR 與 CU）。NVD CPE 另給建置編號範圍，如 2016 SP1 13.0.4001.0 至 13.0.4259.0 之前與 13.0.4411.0 至 13.0.4604.0 之前、2017 14.0.1000.169 至 14.0.2027.2 之前與 14.0.3006.16 至 14.0.3192.2 之前。CWE 口徑衝突並列：CISA-ADP 記載 CWE-20，NVD Primary 為 NVD-CWE-noinfo，MSRC cweList 為空。 | 2019 年 7 月安全更新（MSRC releaseDate 2019-07-09）：KB4505217／KB4505419（2014 SP2 GDR／CU）、KB4505218／KB4505422（2014 SP3 GDR／CU）、KB4505219／KB4505221（2016 SP1 GDR／CU）、KB4505220／KB4505222（2016 SP2 GDR／CU）、KB4505224／KB4505225（2017 GDR／CU）。公開整理列首個修復建置編號：2014 SP2 GDR 12.0.5223.6／CU 12.0.5659.1、2014 SP3 GDR 12.0.6108.1／CU 12.0.6293.0、2016 SP1 GDR 13.0.4259.0／CU 13.0.4604.0、2016 SP2 GDR 13.0.5101.9／CU 13.0.5366.0、2017 GDR 14.0.2027.2／CU 14.0.3192.2；MSRC 原文以更新編號與適用版本範圍為準，建置編號表為二手整理，入庫時應註明來源層級。 |
 | [CVE-2026-20253](entries/2026/020000/CVE-2026-20253) 🔥 📄 | Splunk Enterprise | 3.1 9.8 (CNA (Cisco, psirt@cisco.com)；GHSA、NVD Secondary 與廠商通告同值，NVD 無 Primary 評分) | Splunk Enterprise 10.2 版 < 10.2.4、10.0 版 < 10.0.7；9.4 及更早版本不受影響（廠商通告與 CNA 一致） | 升級至 Splunk Enterprise 10.2.4 或 10.0.7 或以上（依所在版本線） |
 | [CVE-2026-156777](entries/2026/150000/CVE-2026-156777) 📄 | db-pgsql | 4.0 8.6 (VulnCheck (disclosure@vulncheck.com)); 3.1 8.1 (VulnCheck (disclosure@vulncheck.com)) | >= 2.0.0, <= 2.0.1（倉庫級通告）；CNA 記錄寫 2.0.0 至 < 2.1.0 | 2.1.0 |
+| [CVE-2026-157031](entries/2026/150000/CVE-2026-157031) 📄 | redis-commander | 3.1 9.8 (VulnCheck CNA（經 NVD）；GHSA-59pm-w6r9-r9qm 同分同向量); 4.0 9.3 (VulnCheck CNA（經 NVD）); 3.1 8.1 (上游倉庫級通告 GHSA-ffqj-cp2f-gx9w 自評（AC 為 H，與 CNA 的 AC:L 衝突並列）) | redis-commander >= 0.7.0, < 1.0.2，僅設定 SSO JWT 登入而未設靜態 HTTP Basic 憑證的部署可利用（上游通告口徑）。 | 升級 redis-commander 至 1.0.2 或更高版本。 |
 
 ### 作業系統 / 系統 / DevOps (235)
 

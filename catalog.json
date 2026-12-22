@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-22T02:54:24Z",
+  "generated": "2026-12-22T03:52:45Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2697,
+  "entries": 2709,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 9.0,
-    "kev_disclosed_to_added_n": 354,
-    "kev_population": 354,
+    "kev_disclosed_to_added_n": 362,
+    "kev_population": 362,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 19,
     "wild_reported_to_ingested_n": 165,
-    "wild_population": 311,
-    "wild_missing_dates": 146
+    "wild_population": 319,
+    "wild_missing_dates": 154
   },
   "items": [
     {
@@ -46094,6 +46094,335 @@
         {
           "id": "livewire-ghsa-29cq-5w36-x7w3",
           "upstream": "https://github.com/livewire/livewire/security/advisories/GHSA-29cq-5w36-x7w3",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-26399",
+      "product": {
+        "en": "SolarWinds Web Help Desk (WHD)",
+        "zh-TW": "SolarWinds Web Help Desk (WHD)"
+      },
+      "score": "3.1 9.8 (SolarWinds CNA（NVD Secondary）；NVD Primary 與 GHSA-vfrj-f292-3f24 三口徑一致)",
+      "affected": "SolarWinds Web Help Desk 12.8.7 及所有先前版本（廠商通告口徑；NVD CPE 為 <= 12.8.6 及 12.8.7 基礎版，口徑一致）。本條為 CVE-2024-28988 的修補繞過，後者又為 CVE-2024-28986 的修補繞過；與 CVE-2026-28333 為不同條目。",
+      "fixed": "升級 WHD 至 12.8.7 Hotfix 1 或更高版本；已安裝 12.8.7 者亦須安裝 Hotfix 1。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "SolarWinds CNA（NVD Secondary）；NVD Primary 與 GHSA-vfrj-f292-3f24 三口徑一致",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/020000/CVE-2025-26399",
+      "mitigation": {
+        "patch": "升級 WHD 至 12.8.7 Hotfix 1 或更高版本（廠商通告；已安裝 12.8.7 者亦須安裝 Hotfix 1）。",
+        "workaround": "廠商 workaround 未核得；非廠商原文建議（Microsoft）：移除管理路徑的公開存取並加強 AjaxProxy 日誌，效果未經廠商確認。",
+        "detection": "檢視 WHD 服務行程衍生 PowerShell／BITS 下載、ToolsIQ.exe 等未授權 RMM 元件與 TPMProfiler 排程工作，並輪換 WHD 可達的服務與管理員憑證（Microsoft 建議要點）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-09-23",
+        "kev_added": "2026-03-09",
+        "kev_due": "2026-03-12",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "solarwinds-whd-cve-2025-26399",
+          "upstream": "https://www.solarwinds.com/trust-center/security-advisories/cve-2025-26399",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-66376",
+      "product": {
+        "en": "Synacor Zimbra Collaboration Suite (ZCS) Classic UI",
+        "zh-TW": "Synacor Zimbra Collaboration Suite (ZCS) Classic UI"
+      },
+      "score": "3.1 7.2 (MITRE CNA（NVD Secondary）；GHSA-h7wg-85fj-3c6g 同分同向量); 3.1 6.1 (NVD Primary（UI 為 R，與 CNA／GHSA 的 UI:N 衝突並列）)",
+      "affected": "Zimbra Collaboration Suite 10 早於 10.0.18、10.1 早於 10.1.13，僅 Classic UI 暴露（NVD 描述、CNA affected、NVD CPE 三口徑一致；廠商 wiki 安全通告頁內文已核，通告日期欄為 TBD）。廠商稱修復於 2025-11 發布（CISA AA26-204A 轉述），與 CVE 發布日 2026-01-05 的先後關係並列記錄。",
+      "fixed": "升級 ZCS 至 10.0.18 或 10.1.13 以後（依分支）。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 7.2,
+          "source": "MITRE CNA（NVD Secondary）；GHSA-h7wg-85fj-3c6g 同分同向量",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+          "version": "3.1"
+        },
+        {
+          "score": 6.1,
+          "source": "NVD Primary（UI 為 R，與 CNA／GHSA 的 UI:N 衝突並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/060000/CVE-2025-66376",
+      "mitigation": {
+        "patch": "升級 ZCS 至 10.0.18 或 10.1.13 以後（依分支）。",
+        "workaround": "廠商 workaround 未核得（二手稱無廠商 workaround，僅修復版）；非廠商原文建議：未修復前停用 Classic UI、改用 Modern UI，效果未經廠商確認。",
+        "detection": "盤點 ZCS 版本與 Classic UI 是否啟用；依 CISA AA26-204A 的 STIX IOC 清單核查郵件與外連紀錄，留意異常郵件檢視後的大量郵件外洩跡象；具體 IOC 本次未核得。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-01-05",
+        "kev_added": "2026-03-18",
+        "kev_due": "2026-04-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "zimbra-security-advisories",
+          "upstream": "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2025-68613",
+      "product": {
+        "en": "n8n",
+        "zh-TW": "n8n"
+      },
+      "score": "3.1 9.9 (GitHub CNA（NVD Secondary）；全球 GHSA 同值); 3.1 8.8 (NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）)",
+      "affected": "n8n 0.211.0 起、1.120.4／1.121.1／1.122.0 之前版本（廠商通告口徑經 NVD 轉述；全球 GHSA 範圍為 >= 0.211.0, < 1.120.4 與 >= 1.121.0, < 1.121.1；NVD CPE 為 0.211.0 至 < 1.120.4 及 1.121.0 單版，三口徑並列）。",
+      "fixed": "升級 n8n 至 1.120.4、1.121.1 或 1.122.0 或更高版本（依分支）。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.9,
+          "source": "GitHub CNA（NVD Secondary）；全球 GHSA 同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 8.8,
+          "source": "NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-913"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/060000/CVE-2025-68613",
+      "mitigation": {
+        "patch": "升級 n8n 至 1.120.4、1.121.1 或 1.122.0 或更高版本（廠商通告）。",
+        "workaround": "廠商原文要點：將工作流建立與編輯權限限於完全受信任使用者，並／或於受限作業系統權限與網路存取的強化環境部署 n8n；廠商明言此為短期措施、不能完全消除風險。",
+        "detection": "檢視 n8n 工作流執行紀錄中的異常表達式與系統指令執行痕跡，盤點對外暴露且未達修復版本的 n8n 實例（非廠商建議）；可比對 Akamai 公布的 Zerobot IOC（tol.sh、zerobotv9、0bot.qzz[.]io）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-12-22",
+        "kev_added": "2026-03-11",
+        "kev_due": "2026-03-25",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "n8n-ghsa-v98v-ff95-f3cp",
+          "upstream": "https://github.com/n8n-io/n8n/security/advisories/GHSA-v98v-ff95-f3cp",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-20963",
+      "product": {
+        "en": "Microsoft SharePoint Server",
+        "zh-TW": "Microsoft SharePoint Server"
+      },
+      "score": "3.1 9.8 (Microsoft CNA（NVD Secondary）); 3.1 8.8 (GHSA-5vr8-9cf6-r7px（PR 為 L，與 CNA 的 PR:N 衝突並列；CERT-EU 稱 MSRC 於 2026-03-17 上調分數並改為未授權可利用，GHSA 疑為更新前口徑）)",
+      "affected": "地端 SharePoint Enterprise Server 2016 早於 16.0.5535.1001、SharePoint Server 2019 早於 16.0.10417.20083、SharePoint Server Subscription Edition 早於 16.0.19127.20442（CVE 記錄 CNA affected 與 NVD CPE 一致，加拿大 Cyber Centre AL26-005 表格同口徑）；廠商 MSRC 頁直拉僅 JS 載入殼、內文未取得，SharePoint Online 不受影響為二手轉述、未親核廠商原文。",
+      "fixed": "依分支升級至 16.0.5535.1001（2016）、16.0.10417.20083（2019）或 16.0.19127.20442（Subscription Edition）以後。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "Microsoft CNA（NVD Secondary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 8.8,
+          "source": "GHSA-5vr8-9cf6-r7px（PR 為 L，與 CNA 的 PR:N 衝突並列；CERT-EU 稱 MSRC 於 2026-03-17 上調分數並改為未授權可利用，GHSA 疑為更新前口徑）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/020000/CVE-2026-20963",
+      "mitigation": {
+        "patch": "依分支升級至 16.0.5535.1001（2016）、16.0.10417.20083（2019）或 16.0.19127.20442（Subscription Edition）以後，優先處理對外暴露的 SharePoint 伺服器。",
+        "workaround": "廠商 workaround 未核得（MSRC 內文未取得，二手稱廠商未提供 workaround）；非廠商原文建議：未修復前限制 SharePoint 對外存取範圍並啟用 AMSI Full Mode 與 EDR（CERT-EU 建議），效果未經廠商確認。",
+        "detection": "盤點地端 SharePoint 版本是否早於各分支修復 build；廠商未提供 IOC，未核得可用的入侵指標；曾跑受影響版者建議輪換 ASP.NET machine keys 並重啟 IIS（CERT-EU 預防性建議）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-01-13",
+        "kev_added": "2026-03-18",
+        "kev_due": "2026-03-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-cve-2026-20963",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-20963",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-157027",
+      "product": {
+        "en": "ViniPlay",
+        "zh-TW": "ViniPlay"
+      },
+      "score": "3.1 8.8 (VulnCheck CNA（經 NVD）；GHSA-cqp7-67x6-xxj7 同分同向量); 4.0 8.7 (VulnCheck CNA（經 NVD）)",
+      "affected": "ViniPlay 早於 0.12.0（上游通告 vulnerabilities 口徑）。",
+      "fixed": "升級 ViniPlay 至 0.12.0 或更高版本。",
+      "category": "web",
+      "cvss": [
+        {
+          "score": 8.8,
+          "source": "VulnCheck CNA（經 NVD）；GHSA-cqp7-67x6-xxj7 同分同向量",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 8.7,
+          "source": "VulnCheck CNA（經 NVD）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-352"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce",
+        "csrf"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-157027",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/ardoviniandrea/ViniPlay/security/advisories/GHSA-xvhh-w5pr-jqc5",
           "license": "unknown"
         }
       ]
@@ -102426,6 +102755,136 @@
       ]
     },
     {
+      "id": "CVE-2025-47813",
+      "product": {
+        "en": "Wing FTP Server",
+        "zh-TW": "Wing FTP Server"
+      },
+      "score": "3.1 4.3 (MITRE CNA（NVD Secondary）；GHSA-2vvg-j984-hh8p 同分同向量；NVD 無 Primary 分；分數低於 8.5，靠 KEV 在列入庫)",
+      "affected": "Wing FTP Server 早於 7.4.4（NVD 描述、CNA affected、NVD CPE 一致；廠商版本歷史頁內文已核）；利用前提須已登入工作階段（廠商原文與 CVSS PR:L 一致），KEV 短描述未提登入前提，兩口徑並列。",
+      "fixed": "升級 Wing FTP Server 至 7.4.4 以後（2025-05-14 發布，同版一併修復 CVE-2025-47812 RCE）。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 4.3,
+          "source": "MITRE CNA（NVD Secondary）；GHSA-2vvg-j984-hh8p 同分同向量；NVD 無 Primary 分；分數低於 8.5，靠 KEV 在列入庫",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-209"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/040000/CVE-2025-47813",
+      "mitigation": {
+        "patch": "升級 Wing FTP Server 至 7.4.4 以後（同版一併修復 CVE-2025-47812 RCE）。",
+        "workaround": "廠商 workaround 未核得；非廠商原文建議：未修復前限制 Wing FTP Server Web 介面的網路存取範圍並稽核低權限帳號，效果未經廠商確認。",
+        "detection": "檢視 loginok.html 的異常請求，特別是 UID cookie 值異常過長者；一併稽核 CVE-2025-47812 的利用跡象；具體 IOC 未核得。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-07-10",
+        "kev_added": "2026-03-16",
+        "kev_due": "2026-03-30",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "wingftp-serverhistory",
+          "upstream": "https://www.wftpserver.com/serverhistory.htm",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-1603",
+      "product": {
+        "en": "Ivanti Endpoint Manager (EPM)",
+        "zh-TW": "Ivanti Endpoint Manager (EPM)"
+      },
+      "score": "3.1 8.6 (Ivanti CNA（NVD Secondary）；GHSA-2j3g-j6qj-x9q2 同值); 3.1 7.5 (NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）)",
+      "affected": "Ivanti Endpoint Manager 2024 SU5 之前版本（CNA 描述與 CVE 記錄 affected 口徑；NVD CPE 列 2024 之前及 2024 基礎版、SU1 至 SU4 等）；廠商通告頁直拉僅 JS 載入殼、原文未核得，上述依 CNA／NVD 口徑。CWE 口徑並列：KEV／CNA／GHSA 為 CWE-288，NVD Primary 與 GHSA 另列 CWE-306。",
+      "fixed": "升級 Ivanti Endpoint Manager 至 2024 SU5 或更高版本（CNA／NVD 口徑，廠商通告原文未核得）。",
+      "category": "net",
+      "cvss": [
+        {
+          "score": 8.6,
+          "source": "Ivanti CNA（NVD Secondary）；GHSA-2j3g-j6qj-x9q2 同值",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+          "version": "3.1"
+        },
+        {
+          "score": 7.5,
+          "source": "NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-288",
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/000000/CVE-2026-1603",
+      "mitigation": {
+        "patch": "升級 Ivanti Endpoint Manager 至 2024 SU5 或更高版本（CNA／NVD 口徑，廠商通告原文未核得）。",
+        "workaround": "廠商 workaround 未核得（通告頁僅 JS 載入殼）；非廠商原文建議：限制 EPM 核心伺服器僅可由受信任管理網段存取、移除網際網路暴露，並輪換 EPM 儲存的憑證，效果未經廠商確認。",
+        "detection": "盤點未達 2024 SU5 的 EPM 核心伺服器並檢視認證紀錄中的異常存取（非廠商建議）；具體 IOC 未核得。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-02-10",
+        "kev_added": "2026-03-09",
+        "kev_due": "2026-03-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ivanti-epm-2026-02-advisory",
+          "upstream": "https://hub.ivanti.com/s/article/Security-Advisory-EPM-February-2026-for-EPM-2024?language=en_US",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -148697,6 +149156,232 @@
       ]
     },
     {
+      "id": "CVE-2026-3909",
+      "product": {
+        "en": "Google Chrome (Skia)",
+        "zh-TW": "Google Chrome (Skia)"
+      },
+      "score": "3.1 8.8 (NVD Primary；CISA ADP 與 GHSA-vmc5-xpp6-2j82 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High)",
+      "affected": "版本界線衝突並列：CNA 描述為 Chrome 早於 146.0.7680.75；NVD CPE 為 Chrome 早於 146.0.7680.80；廠商通告稱 Stable 更新至 146.0.7680.80（Windows／Mac／Linux）。KEV 稱亦影響 ChromeOS、Android、Flutter 及可能其他產品，各家修復版未核實。",
+      "fixed": "Chrome 146.0.7680.80 或更新版本（廠商通告 Stable Channel Update，2026-03-13）；CNA 界線 146.0.7680.75 與廠商更新版號並列。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 8.8,
+          "source": "NVD Primary；CISA ADP 與 GHSA-vmc5-xpp6-2j82 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/000000/CVE-2026-3909",
+      "mitigation": {
+        "patch": "將 Chrome 升級至 146.0.7680.80 或更新版本；ChromeOS、Android、Flutter 等受影響產品依各自廠商通告更新（KEV 提醒查各廠商修補狀態，各家修復版號未核實）。",
+        "workaround": "廠商 workaround 未核得；非廠商原文建議：無法立即升級時避免開啟來源不明網頁並啟用瀏覽器自動更新，效果未經廠商確認。",
+        "detection": "盤點未達修復版本的 Chrome 與內嵌 Skia 產品版本，監看渲染行程異常崩潰（非廠商建議）；廠商未提供 IOC，未核得可用的入侵指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-03-13",
+        "kev_added": "2026-03-13",
+        "kev_due": "2026-03-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-releases-20260313",
+          "upstream": "https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_13.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-3910",
+      "product": {
+        "en": "Google Chrome (V8)",
+        "zh-TW": "Google Chrome (V8)"
+      },
+      "score": "3.1 8.8 (NVD Primary；CISA ADP 與 GHSA-69wh-543j-25h6 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High)",
+      "affected": "Google Chrome 早於 146.0.7680.75（NVD 描述、CNA affected 與 NVD CPE 一致；廠商通告內文已核，Stable 更新至 Windows／Mac 146.0.7680.75/76、Linux 146.0.7680.75）。KEV 註記可能波及 Edge、Opera 等 Chromium 系產品，各家修復版未核實。CWE 口徑衝突並列：NVD Primary 為 CWE-94、CISA ADP 與 KEV 為 CWE-119。",
+      "fixed": "Chrome 146.0.7680.75 或更新版本（廠商通告 Stable Channel Update，2026-03-12）。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "score": 8.8,
+          "source": "NVD Primary；CISA ADP 與 GHSA-69wh-543j-25h6 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/000000/CVE-2026-3910",
+      "mitigation": {
+        "patch": "將 Chrome 升級至 146.0.7680.75 或更新版本；Edge、Opera 等 Chromium 系瀏覽器同步升級至各自含此修復的版本（各家修復版號未核實）。",
+        "workaround": "廠商 workaround 未核得；非廠商原文建議：無法立即升級時避免開啟不受信任的網頁內容，並啟用瀏覽器自動更新，效果未經廠商確認。",
+        "detection": "盤點終端 Chrome 版本是否早於 146.0.7680.75；廠商未提供 IOC，未核得可用的入侵指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-03-13",
+        "kev_added": "2026-03-13",
+        "kev_due": "2026-03-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-releases",
+          "upstream": "https://chromereleases.googleblog.com/2026/03/stable-channel-update-for-desktop_12.html",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-7r3g-m845-wvxj",
+      "product": {
+        "en": "b4n1-secrets (= 0.1.5)",
+        "zh-TW": "b4n1-secrets (= 0.1.5)"
+      },
+      "score": "unknown",
+      "affected": "b4n1-secrets = 0.1.5",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-7r3g-m845-wvxj",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/b4n1-secrets@0.1.5"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7r3g-m845-wvxj",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "GHSA-f7h8-ccf5-65gg",
+      "product": {
+        "en": "@startvibecoding/vibe-browser-win32-x64 (= 0.1.6)",
+        "zh-TW": "@startvibecoding/vibe-browser-win32-x64 (= 0.1.6)"
+      },
+      "score": "unknown",
+      "affected": "@startvibecoding/vibe-browser-win32-x64 = 0.1.6",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-f7h8-ccf5-65gg",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/%40startvibecoding/vibe-browser-win32-x64@0.1.6"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-f7h8-ccf5-65gg",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -152851,6 +153536,75 @@
         {
           "id": "yiisoft-db-pgsql-ghsa-vg8m-wx3q-gxx9",
           "upstream": "https://github.com/yiisoft/db-pgsql",
+          "license": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "CVE-2026-157031",
+      "product": {
+        "en": "redis-commander",
+        "zh-TW": "redis-commander"
+      },
+      "score": "3.1 9.8 (VulnCheck CNA（經 NVD）；GHSA-59pm-w6r9-r9qm 同分同向量); 4.0 9.3 (VulnCheck CNA（經 NVD）); 3.1 8.1 (上游倉庫級通告 GHSA-ffqj-cp2f-gx9w 自評（AC 為 H，與 CNA 的 AC:L 衝突並列）)",
+      "affected": "redis-commander >= 0.7.0, < 1.0.2，僅設定 SSO JWT 登入而未設靜態 HTTP Basic 憑證的部署可利用（上游通告口徑）。",
+      "fixed": "升級 redis-commander 至 1.0.2 或更高版本。",
+      "category": "db",
+      "cvss": [
+        {
+          "score": 9.8,
+          "source": "VulnCheck CNA（經 NVD）；GHSA-59pm-w6r9-r9qm 同分同向量",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        },
+        {
+          "score": 9.3,
+          "source": "VulnCheck CNA（經 NVD）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "version": "4.0"
+        },
+        {
+          "score": 8.1,
+          "source": "上游倉庫級通告 GHSA-ffqj-cp2f-gx9w 自評（AC 為 H，與 CNA 的 AC:L 衝突並列）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "version": "3.1"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/150000/CVE-2026-157031",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/joeferner/redis-commander/security/advisories/GHSA-ffqj-cp2f-gx9w",
           "license": "unknown"
         }
       ]

@@ -1,8 +1,8 @@
-# Web / CMS（713）
+# Web / CMS（718）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (713)
+### Web / CMS (718)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -719,3 +719,8 @@
 | [CVE-2025-2749](../entries/2025/000000/CVE-2025-2749) 🔥 📄 | Kentico Xperience | 3.1 7.2 (CNA VulnCheck；NVD Secondary (disclosure@vulncheck.com)；NVD 無 Primary 評分；GHSA-g53h-cfhr-24hw) | Kentico Xperience 13.0.178 及更早版本、Staging 模組（CNA VulnCheck 原文）；廠商 hotfix 頁同項寫 Found in version 13.0.177 and lower，兩口徑衝突並列 | 廠商 hotfix 頁：13.0.178（Fixed date 2025-03-06，Post-auth remote code execution 項）；CNA 稱受影響至 13.0.178，與廠商口徑衝突，建議安裝最新 hotfix（廠商原文 Recommendation） |
 | [CVE-2026-32201](../entries/2026/030000/CVE-2026-32201) 🔥 📄 | Microsoft SharePoint Server | 3.1 6.5 (NVD Primary（nvd@nist.gov）；NVD Secondary（secure@microsoft.com）；GHSA-jmj9-qm9w-hrqj（severity medium）); 3.1 6.5 (Microsoft CNA 記錄（含時間性指標 E:F／RL:O／RC:C）) | Microsoft SharePoint Enterprise Server 2016（x64，16.0.0 至低於 16.0.5548.1003）、SharePoint Server 2019（x64，16.0.0 至低於 16.0.10417.20114）、SharePoint Server Subscription Edition（x64，16.0.0 至低於 16.0.19725.20210），依 CNA affected 欄。 | CNA affected 欄 lessThan 界線即修復版下限：Enterprise Server 2016 升至 16.0.5548.1003、Server 2019 升至 16.0.10417.20114、Subscription Edition 升至 16.0.19725.20210 或更新版；MSRC 通告頁本次直拉僅回 JavaScript 空殼，修復版未能以通告原文逐字核對。 |
 | [CVE-2025-54068](../entries/2025/050000/CVE-2025-54068) 🔥 📄 | Laravel Livewire v3 | 4.0 9.2 (GitHub CNA（security-advisories@github.com，NVD Secondary；倉庫級 GHSA cvss_v4 同值）); 3.1 9.8 (NVD Primary；全球 Advisory API 亦回此 3.1 分數，與倉庫級 GHSA 4.0 口徑不同並列) | Livewire >= 3.0.0-beta.1 且 < 3.6.4（GHSA vulnerable_version_range；通告內文寫 v3 至 3.6.3 含，僅 v3、不影響更早大版本）；利用不需認證與使用者互動，但需元件以特定方式掛載設定。 | Livewire v3.6.4 或更高版本（廠商通告 GHSA-29cq-5w36-x7w3）。 |
+| [CVE-2025-26399](../entries/2025/020000/CVE-2025-26399) 🔥 📄 | SolarWinds Web Help Desk (WHD) | 3.1 9.8 (SolarWinds CNA（NVD Secondary）；NVD Primary 與 GHSA-vfrj-f292-3f24 三口徑一致) | SolarWinds Web Help Desk 12.8.7 及所有先前版本（廠商通告口徑；NVD CPE 為 <= 12.8.6 及 12.8.7 基礎版，口徑一致）。本條為 CVE-2024-28988 的修補繞過，後者又為 CVE-2024-28986 的修補繞過；與 CVE-2026-28333 為不同條目。 | 升級 WHD 至 12.8.7 Hotfix 1 或更高版本；已安裝 12.8.7 者亦須安裝 Hotfix 1。 |
+| [CVE-2025-66376](../entries/2025/060000/CVE-2025-66376) 🔥 📄 | Synacor Zimbra Collaboration Suite (ZCS) Classic UI | 3.1 7.2 (MITRE CNA（NVD Secondary）；GHSA-h7wg-85fj-3c6g 同分同向量); 3.1 6.1 (NVD Primary（UI 為 R，與 CNA／GHSA 的 UI:N 衝突並列）) | Zimbra Collaboration Suite 10 早於 10.0.18、10.1 早於 10.1.13，僅 Classic UI 暴露（NVD 描述、CNA affected、NVD CPE 三口徑一致；廠商 wiki 安全通告頁內文已核，通告日期欄為 TBD）。廠商稱修復於 2025-11 發布（CISA AA26-204A 轉述），與 CVE 發布日 2026-01-05 的先後關係並列記錄。 | 升級 ZCS 至 10.0.18 或 10.1.13 以後（依分支）。 |
+| [CVE-2025-68613](../entries/2025/060000/CVE-2025-68613) 🔥 📄 | n8n | 3.1 9.9 (GitHub CNA（NVD Secondary）；全球 GHSA 同值); 3.1 8.8 (NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）) | n8n 0.211.0 起、1.120.4／1.121.1／1.122.0 之前版本（廠商通告口徑經 NVD 轉述；全球 GHSA 範圍為 >= 0.211.0, < 1.120.4 與 >= 1.121.0, < 1.121.1；NVD CPE 為 0.211.0 至 < 1.120.4 及 1.121.0 單版，三口徑並列）。 | 升級 n8n 至 1.120.4、1.121.1 或 1.122.0 或更高版本（依分支）。 |
+| [CVE-2026-20963](../entries/2026/020000/CVE-2026-20963) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (Microsoft CNA（NVD Secondary）); 3.1 8.8 (GHSA-5vr8-9cf6-r7px（PR 為 L，與 CNA 的 PR:N 衝突並列；CERT-EU 稱 MSRC 於 2026-03-17 上調分數並改為未授權可利用，GHSA 疑為更新前口徑）) | 地端 SharePoint Enterprise Server 2016 早於 16.0.5535.1001、SharePoint Server 2019 早於 16.0.10417.20083、SharePoint Server Subscription Edition 早於 16.0.19127.20442（CVE 記錄 CNA affected 與 NVD CPE 一致，加拿大 Cyber Centre AL26-005 表格同口徑）；廠商 MSRC 頁直拉僅 JS 載入殼、內文未取得，SharePoint Online 不受影響為二手轉述、未親核廠商原文。 | 依分支升級至 16.0.5535.1001（2016）、16.0.10417.20083（2019）或 16.0.19127.20442（Subscription Edition）以後。 |
+| [CVE-2026-157027](../entries/2026/150000/CVE-2026-157027) 📄 | ViniPlay | 3.1 8.8 (VulnCheck CNA（經 NVD）；GHSA-cqp7-67x6-xxj7 同分同向量); 4.0 8.7 (VulnCheck CNA（經 NVD）) | ViniPlay 早於 0.12.0（上游通告 vulnerabilities 口徑）。 | 升級 ViniPlay 至 0.12.0 或更高版本。 |

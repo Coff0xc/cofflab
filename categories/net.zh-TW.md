@@ -1,8 +1,8 @@
-# 網路與安全（669）
+# 網路與安全（671）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (669)
+### 網路與安全 (671)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -675,3 +675,5 @@
 | [CVE-2026-3055](../entries/2026/000000/CVE-2026-3055) 🔥 📄 | Citrix NetScaler ADC / Gateway | 4.0 9.3 (Citrix CNA（NVD Secondary）); 3.1 9.8 (NVD Primary；GHSA-wv7p-q4p2-p6pf 同分同向量) | Citrix NetScaler ADC／Gateway（含 ADC FIPS 與 NDcPP）設定為 SAML 身分提供者時可利用；版本界線衝突並列：廠商通告口徑（經二手轉述，廠商頁直拉僅 JS 載入殼、內文未取得）14.1 早於 14.1-60.58、13.1 早於 13.1-62.23、13.1-FIPS／NDcPP 早於 13.1-37.262；CNA affected 14.1 界線較寬，寫早於 66.59；NVD CPE 採 14.1 早於 14.1-60.58。 | 14.1-60.58 或 14.1-66.59 以後、13.1-62.23 以後、13.1-FIPS／NDcPP 13.1-37.262 以後（廠商口徑經二手轉述，廠商原文未親核）。 |
 | [CVE-2026-156590](../entries/2026/150000/CVE-2026-156590) 📄 | D-Link DIR-868L | 3.1 10.0 (VulDB CNA（CVE 記錄，NVD Primary）); 4.0 9.3 (VulDB CNA（CVE 記錄，NVD Secondary）); 2.0 10.0 (VulDB CNA（CVE 記錄）) | D-Link DIR-868L 韌體 2.03B01／2.05B02（CVE 記錄口徑）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 | [CVE-2026-156591](../entries/2026/150000/CVE-2026-156591) 📄 | D-Link DCS-1100 / DCS-1130L | 3.1 9.9 (VulDB CNA（CVE 記錄，NVD Primary）); 4.0 8.6 (VulDB CNA（CVE 記錄，NVD Secondary）); 2.0 9.0 (VulDB CNA（CVE 記錄）) | D-Link DCS-1100／DCS-1130L 韌體 1.08.8707（CVE 記錄口徑）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
+| [CVE-2025-47813](../entries/2025/040000/CVE-2025-47813) 🔥 📄 | Wing FTP Server | 3.1 4.3 (MITRE CNA（NVD Secondary）；GHSA-2vvg-j984-hh8p 同分同向量；NVD 無 Primary 分；分數低於 8.5，靠 KEV 在列入庫) | Wing FTP Server 早於 7.4.4（NVD 描述、CNA affected、NVD CPE 一致；廠商版本歷史頁內文已核）；利用前提須已登入工作階段（廠商原文與 CVSS PR:L 一致），KEV 短描述未提登入前提，兩口徑並列。 | 升級 Wing FTP Server 至 7.4.4 以後（2025-05-14 發布，同版一併修復 CVE-2025-47812 RCE）。 |
+| [CVE-2026-1603](../entries/2026/000000/CVE-2026-1603) 🔥 📄 | Ivanti Endpoint Manager (EPM) | 3.1 8.6 (Ivanti CNA（NVD Secondary）；GHSA-2j3g-j6qj-x9q2 同值); 3.1 7.5 (NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）) | Ivanti Endpoint Manager 2024 SU5 之前版本（CNA 描述與 CVE 記錄 affected 口徑；NVD CPE 列 2024 之前及 2024 基礎版、SU1 至 SU4 等）；廠商通告頁直拉僅 JS 載入殼、原文未核得，上述依 CNA／NVD 口徑。CWE 口徑並列：KEV／CNA／GHSA 為 CWE-288，NVD Primary 與 GHSA 另列 CWE-306。 | 升級 Ivanti Endpoint Manager 至 2024 SU5 或更高版本（CNA／NVD 口徑，廠商通告原文未核得）。 |

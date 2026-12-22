@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（822）
+# 運行環境 / 框架 / 瀏覽器（826）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (822)
+### 運行環境 / 框架 / 瀏覽器 (826)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -828,3 +828,7 @@
 | [CVE-2025-31277](../entries/2025/030000/CVE-2025-31277) 🔥 📄 | Apple WebKit / JavaScriptCore | 3.1 8.8 (CISA-ADP Secondary、Red Hat Secondary、GHSA 三口徑一致；NVD 無 Primary 分) | 修復版之前的 Safari、iOS／iPadOS、macOS、tvOS、visionOS、watchOS（WebKit 元件）；NVD CPE 另含 WebKitGTK／WPE WebKit 早於 2.50.0。CWE 口徑並列：KEV／GHSA／CISA-ADP 列 CWE-119，另有 CWE-120 口徑。 | Safari 18.6、iOS 18.6 與 iPadOS 18.6、macOS Sequoia 15.6、tvOS 18.6、visionOS 2.6、watchOS 11.6 或更高版本（Apple 通告經 NVD 轉述；Apple 124147 頁實測 200，2025-07-29 發布）。 |
 | [CVE-2026-5281](../entries/2026/000000/CVE-2026-5281) 🔥 📄 | Google Chrome (Dawn) | 3.1 8.8 (CISA ADP（NVD Secondary）；GHSA-xf76-839h-pfpm 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High) | Google Chrome 早於 146.0.7680.178（CNA affected 與 GHSA 口徑）；NVD CPE 界線寫 146.0.7680.177，廠商通告列 Windows／Mac 146.0.7680.177/178 並行，三口徑差一號並列。KEV 註記可能波及 Edge、Opera 等 Chromium 系產品，各家修復版未核實。 | Chrome 146.0.7680.178 或更新版本（廠商通告 Stable Channel Update，2026-03-31）。 |
 | [GHSA-8p3v-m52w-32qj](../entries/ghsa/GHSA-8p3v-m52w-32qj) 🦠 📄 | @cynb666/taffy-ver (= 1.0.8 / = 1.0.9 / = 1.0.10) | unknown | @cynb666/taffy-ver = 1.0.8、= 1.0.9、= 1.0.10 | 無修復版 |
+| [CVE-2026-3909](../entries/2026/000000/CVE-2026-3909) 🔥 📄 | Google Chrome (Skia) | 3.1 8.8 (NVD Primary；CISA ADP 與 GHSA-vmc5-xpp6-2j82 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High) | 版本界線衝突並列：CNA 描述為 Chrome 早於 146.0.7680.75；NVD CPE 為 Chrome 早於 146.0.7680.80；廠商通告稱 Stable 更新至 146.0.7680.80（Windows／Mac／Linux）。KEV 稱亦影響 ChromeOS、Android、Flutter 及可能其他產品，各家修復版未核實。 | Chrome 146.0.7680.80 或更新版本（廠商通告 Stable Channel Update，2026-03-13）；CNA 界線 146.0.7680.75 與廠商更新版號並列。 |
+| [CVE-2026-3910](../entries/2026/000000/CVE-2026-3910) 🔥 📄 | Google Chrome (V8) | 3.1 8.8 (NVD Primary；CISA ADP 與 GHSA-69wh-543j-25h6 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High) | Google Chrome 早於 146.0.7680.75（NVD 描述、CNA affected 與 NVD CPE 一致；廠商通告內文已核，Stable 更新至 Windows／Mac 146.0.7680.75/76、Linux 146.0.7680.75）。KEV 註記可能波及 Edge、Opera 等 Chromium 系產品，各家修復版未核實。CWE 口徑衝突並列：NVD Primary 為 CWE-94、CISA ADP 與 KEV 為 CWE-119。 | Chrome 146.0.7680.75 或更新版本（廠商通告 Stable Channel Update，2026-03-12）。 |
+| [GHSA-7r3g-m845-wvxj](../entries/ghsa/GHSA-7r3g-m845-wvxj) 🦠 📄 | b4n1-secrets (= 0.1.5) | unknown | b4n1-secrets = 0.1.5 | 無修復版 |
+| [GHSA-f7h8-ccf5-65gg](../entries/ghsa/GHSA-f7h8-ccf5-65gg) 🦠 📄 | @startvibecoding/vibe-browser-win32-x64 (= 0.1.6) | unknown | @startvibecoding/vibe-browser-win32-x64 = 0.1.6 | 無修復版 |
