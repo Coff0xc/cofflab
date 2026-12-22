@@ -1,8 +1,8 @@
-# Web / CMS（732）
+# Web / CMS（736）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (732)
+### Web / CMS (736)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -738,3 +738,7 @@
 | [CVE-2026-23760](../entries/2026/020000/CVE-2026-23760) 🔥 📄 | SmarterTools SmarterMail | 3.1 9.8 (NVD（Primary）); 4.0 9.3 (VulnCheck（向量全文未核得）) | SmarterMail build 9511 之前 | 升級至 build 9511 或更新版本（2026-01-15 發布） |
 | [CVE-2025-68645](../entries/2025/060000/CVE-2025-68645) 🔥 📄 | Zimbra Collaboration Suite (ZCS) Webmail Classic UI | 3.1 8.8 (CISA ADP（NVD Secondary，NVD 無 Primary；GHSA 同分同向量）) | ZCS 10.0.0–10.0.17 與 10.1.0–10.1.12 的 Webmail Classic UI（廠商 release 頁與 Fortinet 引述口徑；NVD 描述僅載 10.0 與 10.1，affected 結構化欄位為 n/a） | 升級至 ZCS 10.0.18 或 10.1.13（廠商 release 頁 Security Fixes 均列本 CVE；10.0.18 頁載明 2025-11-06） |
 | [CVE-2025-8110](../entries/2025/000000/CVE-2025-8110) 🔥 📄 | Gogs | 3.1 8.8 (NVD（Primary）); 4.0 8.7 (CNA（NVD Secondary）) | Gogs <=0.13.3（GHSA vulnerable_version_range；NVD CPE versionEndIncluding 0.13.3）；具倉庫建立權限的已驗證使用者可利用，開放註冊為預設設定（Wiz 原文） | 升級至 v0.13.4 或更新（Wiz 2026-01-23 更新原文；修復 commit 553707f3fd5f68f47f531cfcff56aa3ec294c6f6，PR gogs/gogs#8078；GHSA first_patched_version 為 null，兩口徑並列） |
+| [CVE-2025-14611](../entries/2025/010000/CVE-2025-14611) 🔥 📄 | Gladinet CentreStack and TrioFox | 3.1 9.8 (NVD（Primary）); 4.0 7.1 (Huntress CNA（AC:H／E:A 口徑，與 NVD 並列）) | CentreStack／TrioFox 16.12.10420.56791 之前版本 | 升級至 16.12.10420.56791 或更新版本，並輪換 web.config 中的 machine key |
+| [CVE-2025-58360](../entries/2025/050000/CVE-2025-58360) 🔥 📄 | OSGeo GeoServer | 3.1 9.8 (NVD（Primary）); 3.1 8.2 (GitHub CNA（I:N／A:L 口徑，與 NVD 並列）) | GeoServer 2.26.0 至 2.26.2 之前與 2.25.6 之前（CVE 記錄口徑） | 升級至 GeoServer 2.25.6／2.26.3／2.27.0（CVE 記錄修復表；影響上限 2.26.2 與修復版 2.26.3 之間的版本狀態記錄未述） |
+| [CVE-2026-144980](../entries/2026/140000/CVE-2026-144980) 🔥 📄 | Movable Type / Movable Type Premium (Data API) | 4.0 8.7 (JVN#87281170（唯一評分出處，CVE 記錄與 NVD 尚未同步）); 3.0 7.5 (JVN#87281170（低於 8.5，靠在野確認入列）) | Movable Type 9.3.2／9.0.12／8.8.8 及以前（含 Advanced）與全部 EOL 版本（廠商原文：5.1 以降全部）；Premium 9.3.2／9.0.12／2.20 及以前與 1 系、2 系、9 系全部；Cloud 版受影響已修復，MovableType.net 不受影響（廠商原文） | 升級至 Movable Type 9.3.3／9.0.13／8.8.9，Premium 9.3.3／9.0.13／2.21；Cloud 版已於 2026-12-22 維護中修復 |
+| [CVE-2025-61757](../entries/2025/060000/CVE-2025-61757) 🔥 📄 | Oracle Identity Manager (Fusion Middleware) | 3.1 9.8 (Oracle CNA（NVD Secondary 與 GHSA 同分同向量）) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（REST WebServices 元件，HTTP 協定） | 套用 2025 年 10 月 Critical Patch Update（修復版號未公佈，修補經 My Oracle Support 取得） |

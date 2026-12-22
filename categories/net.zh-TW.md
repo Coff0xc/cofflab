@@ -1,8 +1,8 @@
-# 網路與安全（689）
+# 網路與安全（696）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (689)
+### 網路與安全 (696)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -695,3 +695,10 @@
 | [CVE-2025-20393](../entries/2025/020000/CVE-2025-20393) 🔥 📄 | Cisco AsyncOS (Secure Email Gateway / Secure Email and Web Manager) | 3.1 10.0 (Cisco CNA（NVD Secondary，NVD 無 Primary；廠商通告與 GHSA 同分同向量）) | Cisco Secure Email Gateway 與 Secure Email and Web Manager（實體與虛擬設備）運行受影響 AsyncOS、已設定 Spam Quarantine 且該功能暴露並可由網際網路存取者（廠商通告原文；Spam Quarantine 非預設啟用） | Secure Email Gateway 升級至 15.0.5-016／15.5.4-012／16.0.4-016，Secure Email and Web Manager 升級至 15.0.2-007／15.5.4-007／16.0.4-010（依所在分支，廠商通告 Fixed Software 原文） |
 | [CVE-2025-40602](../entries/2025/040000/CVE-2025-40602) 🔥 📄 | SonicWall SMA1000 | 3.1 6.6 (CISA ADP（NVD Secondary，NVD 無 Primary；GHSA 同分同向量；低於 8.5 靠 KEV 入列；二手摘錄稱廠商通告為 CVSS v3.0 6.6，版本衝突待原文）) | SMA1000 設備（SMA6200／6210／7200／7210 與 SMA8200v）韌體低於 12.4.3-03245，或 12.5.0 起低於 12.5.0-02283（NVD CPE 口徑）；廠商通告原文未取得，影響版二手摘錄口徑並列見 notes | 升級至 12.4.3-03245 或 12.5.0-02283 或更高版本（依所在分支，NVD CPE 修復口徑）；廠商 hotfix 細節待通告原文核實 |
 | [CVE-2025-59718](../entries/2025/050000/CVE-2025-59718) 🔥 📄 | Fortinet FortiOS / FortiProxy / FortiSwitchManager (FortiCloud SSO) | 3.1 9.8 (Fortinet CNA（NVD Secondary，NVD 無 Primary；廠商通告 CVSSv3 9.8、Temporal 9.1；GHSA 同分同向量）) | 啟用 FortiCloud SSO 登入的 FortiOS 7.6.0–7.6.3、7.4.0–7.4.8、7.2.0–7.2.11；FortiProxy 7.6.0–7.6.3、7.4.0–7.4.10、7.2.0–7.2.14、7.0.0–7.0.21；FortiSwitchManager 7.2.0–7.2.6、7.0.0–7.0.5（廠商通告 FG-IR-25-647 表格原文；FortiOS 7.0.0–7.0.17 另見 NVD／Arctic Wolf 口徑，廠商現版表格未列，兩口徑並列；同通告 FortiWeb 列屬 CVE-2025-59719，不在本條範圍） | FortiOS 升級至 7.6.4／7.4.9／7.2.12 或更高，FortiProxy 至 7.6.4／7.4.11／7.2.15／7.0.22 或更高，FortiSwitchManager 至 7.2.7／7.0.6 或更高（依所在分支，廠商通告原文）；同通告 CVE-2025-59719 修補須一併套用 |
+| [CVE-2018-4063](../entries/2018/000000/CVE-2018-4063) 🔥 📄 | Sierra Wireless AirLink ALEOS (ES450/GX450) | 3.1 8.8 (NVD（Primary）); 3.0 9.1 (CISA ICS 通告（PR:H／S:C 口徑，與 NVD 並列）) | LS300／GX400／GX440／ES440 的 ALEOS 4.4.9 之前、GX450／ES450 的 4.9.4 之前、MP70／MP70E／RV50／RV50X／LX40／LX60 的 4.12 之前（ICSA-19-122-03；Talos 原報告為 ES450 FW 4.9.3） | 升級 ALEOS 至 4.4.9（LS300 系）／4.9.4.p09（GX450、ES450）／4.12（MP70 系）或更新版本；產品可能已 EoL／EoS，KEV 建議停用 |
+| [CVE-2025-66644](../entries/2025/060000/CVE-2025-66644) 🔥 📄 | Array Networks ArrayOS AG | 3.1 9.8 (NVD（Primary，PR:N 口徑）); 3.1 7.2 (MITRE CNA（PR:H 口徑，與 NVD 並列）) | ArrayOS AG 9.4.5.8 及以前且 DesktopDirect 功能啟用時（JPCERT 口徑；CVE 記錄寫 9.4.5.9 之前） | 升級 ArrayOS AG 至 9.4.5.9 或更新版本（2025-05 發布，當時未賦 CVE 編號） |
+| [CVE-2021-26828](../entries/2021/020000/CVE-2021-26828) 🔥 📄 | OpenPLC ScadaBR | 3.1 8.8 (NVD（Primary，GHSA 與 CISA ADP 同分同向量）); 2.0 6.5 (NVD（Primary）) | Linux 版 0.9.1（含）以前、Windows 版 1.12.4（含）以前 | ScadaBR 廠商修復版號無公開資料；後繼專案 SCADA-LTS PR #2174（2022-04-27 合併）含上傳過濾修復，未對應 ScadaBR 發行版號 |
+| [CVE-2021-26829](../entries/2021/020000/CVE-2021-26829) 🔥 📄 | OpenPLC ScadaBR | 3.1 5.4 (NVD（Primary，GHSA 與 CISA ADP 同分；低於 8.5 靠 KEV 入列）); 2.0 3.5 (NVD（Primary）) | Linux 版 0.9.1（含）以前、Windows 版 1.12.4（含）以前 | ScadaBR 廠商修復版號無公開資料；後繼專案 SCADA-LTS PR #3211（2025-10-31 合併）含 system settings 緩解，未對應發行版號 |
+| [CVE-2022-37055](../entries/2022/030000/CVE-2022-37055) 🔥 📄 | D-Link GO-RT-AC750 Router | 3.1 9.8 (NVD（Primary，GHSA 與 CISA ADP 同分同向量）) | GO-RT-AC750 revA 韌體 1.01b03 與 revB 韌體 2.00b02（CVE 記錄／NVD CPE 口徑）；廠商 SAP10308 寫全硬體版本、全韌體版本、全區域 | 無修復韌體（SAP10308：Fixed Firmware Not Available）；產品 2020-02-29 已 End of Service Life，廠商建議退役更換 |
+| [CVE-2025-58034](../entries/2025/050000/CVE-2025-58034) 🔥 📄 | Fortinet FortiWeb | 3.1 7.2 (Fortinet PSIRT（NVD Secondary 與 GHSA 同分；低於 8.5 靠 KEV 入列，CNA 6.7 為含時間因子的 Temporal Score）) | FortiWeb 8.0.0–8.0.1、7.6.0–7.6.5、7.4.0–7.4.10、7.2.0–7.2.11、7.0.0–7.0.11（PSIRT 表格口徑；CNA 結構化 affected 欄位與 PSIRT 不一致，以 PSIRT 為準；FortiAppSec Cloud 與 6.4 不受影響） | 升級至 FortiWeb 8.0.2／7.6.6／7.4.11／7.2.12／7.0.12 或更新版本（FG-IR-25-513） |
+| [CVE-2025-64446](../entries/2025/060000/CVE-2025-64446) 🔥 📄 | Fortinet FortiWeb | 3.1 9.8 (Fortinet PSIRT（NVD Secondary 與 GHSA 同分；CNA 9.4 為含時間因子的 Temporal Score）) | FortiWeb 8.0.0–8.0.1、7.6.0–7.6.4、7.4.0–7.4.9、7.2.0–7.2.11、7.0.0–7.0.11（PSIRT／CNA／NVD CPE 一致；FortiAppSec Cloud 與 6.4 不受影響） | 升級至 FortiWeb 8.0.2／7.6.5／7.4.10／7.2.12／7.0.12 或更新版本（FG-IR-25-910）；注意 7.6.5／7.4.10 仍在 CVE-2025-58034 受影響範圍，須升至 7.6.6／7.4.11 |

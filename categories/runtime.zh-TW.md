@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（845）
+# 運行環境 / 框架 / 瀏覽器（855）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (845)
+### 運行環境 / 框架 / 瀏覽器 (855)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -851,3 +851,13 @@
 | [CVE-2025-54313](../entries/2025/050000/CVE-2025-54313) 🔥 🦠 📄 | eslint-config-prettier | 3.1 7.5 (cve@mitre.org（NVD Secondary，NVD 無 Primary；GHSA 同分同向量）) | 惡意版本 eslint-config-prettier 8.10.1、9.1.1、10.1.6、10.1.7（NVD／GHSA 一致）；GHSA 同批另涉 eslint-plugin-prettier 4.2.2–4.2.3、synckit 0.11.9、@pkgr/core 0.2.8、napi-postinstall 0.3.1、got-fetch 5.1.11–5.1.12，本條以 eslint-config-prettier 為主 | 移除惡意版本並升級至 eslint-config-prettier 8.10.2、9.1.2 或 10.1.8；同批其他套件升級至 eslint-plugin-prettier 4.2.4、synckit 0.11.10、@pkgr/core 0.2.9、napi-postinstall 0.3.2、got-fetch 6.0.0（GHSA first_patched_version） |
 | [CVE-2009-0556](../entries/2009/000000/CVE-2009-0556) 🔥 📄 | Microsoft Office PowerPoint | 2.0 9.3 (NVD（Primary）); 3.1 8.8 (NVD Secondary（GHSA 同分同向量）) | Microsoft Office PowerPoint 2000 SP3、2002 SP3、2003 SP3，及 Microsoft Office 2004 for Mac 中的 PowerPoint（NVD／GHSA 描述口徑） | 套用 Microsoft 安全公告 MS09-017（KB967340）之安全更新；逐產品修復版號通告原文未載，inconclusive |
 | [CVE-2026-138046](../entries/2026/130000/CVE-2026-138046) 📄 | Apache Tomcat | 3.1 9.8 (CNA（NVD Secondary，NVD 無 Primary、Awaiting Analysis；GHSA 同分同向量）) | Apache Tomcat 11.0.1–11.0.29、10.1.32–10.1.62、9.0.97–9.0.124（GHSA／NVD 描述原文） | 升級至 Apache Tomcat 11.0.30、10.1.63 或 9.0.125（依所在分支） |
+| [CVE-2025-14174](../entries/2025/010000/CVE-2025-14174) 🔥 📄 | Google Chrome (ANGLE) | 3.1 8.8 (CISA ADP（NVD Secondary，唯一評分；Chrome CNA 未給分）) | Mac 版 Chrome 143.0.7499.110 之前（CVE 記錄口徑；Chromium 系瀏覽器均可能受影響，KEV notes） | 升級 Chrome 至 143.0.7499.110 或更新版本（Stable Channel Update 2025-12-10） |
+| [CVE-2025-43529](../entries/2025/040000/CVE-2025-43529) 🔥 📄 | Apple Safari / iOS / iPadOS / macOS / tvOS / visionOS / watchOS (WebKit) | 3.1 8.8 (CISA ADP（NVD Secondary，唯一評分；Apple CNA 未給分）) | Safari 26.2 之前、iOS／iPadOS 18.7.3 與 26.2 之前、macOS Tahoe 26.2／tvOS 26.2／visionOS 26.2／watchOS 26.2 之前（CVE 記錄 affected 表） | 升級至 Safari 26.2、iOS／iPadOS 18.7.3 或 26.2、macOS Tahoe 26.2、tvOS 26.2、visionOS 26.2、watchOS 26.2 |
+| [CVE-2025-6218](../entries/2025/000000/CVE-2025-6218) 🔥 📄 | RARLAB WinRAR (Windows) | 3.0 7.8 (ZDI CNA（NVD Secondary，唯一評分；低於 8.5 靠 KEV 入列）) | Windows 版 WinRAR 7.12 之前（含 Windows 版 RAR、UnRAR、UnRAR.dll；Unix／Android 版不受影響，廠商口徑；CVE 記錄列 7.11 64-bit） | 升級 WinRAR 至 7.12 或更新版本（2025-06 發布） |
+| [GHSA-3qrm-jmpj-x547](../entries/ghsa/GHSA-3qrm-jmpj-x547) 🦠 📄 | pymilvus (PyPI) | unknown | pymilvus = 3.0.6 | 無修復版 |
+| [GHSA-6vxf-36jm-44c8](../entries/ghsa/GHSA-6vxf-36jm-44c8) 🦠 📄 | supunfernando-baileys (npm) | unknown | supunfernando-baileys = 0.0.16 | 無修復版 |
+| [GHSA-j2mh-f68w-mjv4](../entries/ghsa/GHSA-j2mh-f68w-mjv4) 🦠 📄 | paraglide (npm) | unknown | paraglide >= 0 | 無修復版 |
+| [GHSA-qpvq-hcp2-hv96](../entries/ghsa/GHSA-qpvq-hcp2-hv96) 🦠 📄 | @xzipss/baileys (npm) | unknown | @xzipss/baileys = 1.0.0 | 無修復版 |
+| [GHSA-xx4x-jfg7-8xpf](../entries/ghsa/GHSA-xx4x-jfg7-8xpf) 🦠 📄 | forge-webapp-helpers (npm) | unknown | forge-webapp-helpers = 1.0.8、= 1.0.7、= 1.0.0 | 無修復版 |
+| [CVE-2025-13223](../entries/2025/010000/CVE-2025-13223) 🔥 📄 | Google Chrome (V8) | 3.1 8.8 (CISA ADP（NVD Secondary 與 GHSA 同分；Chrome CNA 未給分）) | Chrome 142.0.7444.175 之前（CVE 記錄 lessThan 口徑；NVD CPE 另列 Siemens CADRA 為下游受影響產品） | 升級 Chrome 至 142.0.7444.175／.176（Windows）、142.0.7444.176（Mac）、142.0.7444.175（Linux）或更新版本 |
+| [GHSA-c9x9-3w2v-42hv](../entries/ghsa/GHSA-c9x9-3w2v-42hv) 🦠 📄 | dsh-meeting-plugin (npm) | unknown | dsh-meeting-plugin = 0.9.0 | 無修復版 |

@@ -1,8 +1,8 @@
-# OS / System / DevOps (253)
+# OS / System / DevOps (255)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (253)
+### OS / System / DevOps (255)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -259,3 +259,5 @@
 | [CVE-2025-37164](../entries/2025/030000/CVE-2025-37164) 🔥 📄 | HPE OneView | 3.1 10.0 (HPE CNA（NVD Secondary；GHSA 同分同向量）); 3.1 9.8 (NVD（Primary，差異在 Scope）) | HPE OneView <=10.20.00（NVD CPE versionEndIncluding 10.20.00，無下限版本；廠商通告頁為 JS 空殼、原文未能抓取） | 升級至 OneView v11.00 或更高，或對 5.20–10.20 套用 HPE security hotfix 並注意升級／reimage 後重套條件（比利時 CCB 引 HPE 原文；hotfix 覆蓋範圍二手來源矛盾，inconclusive） |
 | [CVE-2026-20805](../entries/2026/020000/CVE-2026-20805) 🔥 📄 | Microsoft Windows Desktop Window Manager | 3.1 5.5 (Microsoft CNA（NVD Secondary，NVD 無 Primary；GHSA 同分同向量）) | Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2、Windows Server 2012／2012 R2／2016／2019／2022／2022 23H2／2025（NVD CPE 口徑）；低權限已授權本機攻擊者可洩漏敏感資訊 | 安裝 2026-01-13 累積更新至修復 build：Win10 1607／Server 2016 10.0.14393.8783、Win10 1809／Server 2019 10.0.17763.8276、Win10 21H2 10.0.19044.6809、Win10 22H2 10.0.19045.6809、Win11 23H2 10.0.22631.6491、Win11 24H2 10.0.26100.7623、Win11 25H2 10.0.26200.7623、Server 2022 10.0.20348.4648、Server 2022 23H2 10.0.25398.2092、Server 2025 10.0.26100.32230（NVD CPE versionEndExcluding；Server 2012／2012 R2 修復 build 在 NVD CPE 缺值，inconclusive） |
 | [CVE-2025-59374](../entries/2025/050000/CVE-2025-59374) 🔥 🦠 📄 | ASUS Live Update | 3.1 9.8 (NVD（Primary；GHSA cvss_v3 同分同向量）); 4.0 9.3 (ASUS CNA（NVD Secondary；GHSA cvss_v4 同分同向量）) | ASUS Live Update 用戶端特定版本經供應鏈入侵散佈未授權修改版本（CVE 描述原文）；影響版口徑並列：NVD CPE versionEndExcluding 3.6.8，CNA 二手摘錄 before 3.6.6；僅符合特定目標條件且安裝受汙染版本之裝置受影響 | 依 ASUS FAQ 原文更新至 V3.6.8 或更高版本；產品已達支援終止，KEV 要求依廠商指示緩解或停用產品 |
+| [CVE-2025-62221](../entries/2025/060000/CVE-2025-62221) 🔥 📄 | Microsoft Windows (Cloud Files Mini Filter Driver) | 3.1 7.8 (Microsoft CNA（NVD Secondary，唯一評分；低於 8.5 靠 KEV 入列）) | Windows 10 1809／21H2／22H2 等多個 Windows 版本的修復 build 之前（逐版上限以 MSRC affected 表為準） | 安裝 2025-12 安全更新至各版本修復 build（MSRC 通告） |
+| [CVE-2025-48633](../entries/2025/040000/CVE-2025-48633) 🔥 📄 | Google Android Framework (DevicePolicyManagerService) | 3.1 5.5 (NVD（Primary，CISA ADP 同分；低於 8.5 靠 KEV 入列）); 3.1 7.8 (GHSA（I／A 口徑與 NVD 不一致，並列）) | Android 13、14、15、16（CVE 記錄 affected 表，defaultStatus=unaffected） | 更新至 2025-12-05 或更新的安全修補等級（2025 年 12 月 Android 安全公告） |
