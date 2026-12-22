@@ -151,7 +151,7 @@
 | [CVE-2026-19586](../entries/2026/010000/CVE-2026-19586) 📄 | TP-Link Omada Gateways | 4.0 9.3 (CNA); 3.1 9.8 (NVD) | Omada gateways with the SSL VPN (OpenVPN) server enabled; shared checkpsw.sh authentication code across the Omada gateway range | Fixed firmware per model (TP-Link FAQ 5256; 19 models, e.g. ER605 V2 2.4.4 Build 20260630 Rel.14398, ER7406 V1 1.3.4 Build 20260625 Rel.43136) |
 | [CVE-2026-24061](../entries/2026/020000/CVE-2026-24061) 🔥 📄 | GNU InetUtils telnetd | 3.1 9.8 (MITRE) | GNU InetUtils telnetd through 2.7 | Upstream fix commit ccba9f748aa8d50a38d7748e2e60362edd6a32cc |
 | [CVE-2026-84869](../entries/2026/080000/CVE-2026-84869) 🔥 📄 | ScreenConnect | 3.1 9.9 (ConnectWise) | ScreenConnect client before 26.6.5 (Client Support and Access sessions, cloud and on-premise; servers not impacted) | 26.6.5 |
-| [CVE-2026-136126](../entries/2026/130000/CVE-2026-136126) 📄 | c-icap-server | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | c-icap-server through 0.5.15 and 0.6.5 | unknown |
+| [CVE-2026-136126](../entries/2026/130000/CVE-2026-136126) 📄 | c-icap-server | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | c-icap-server through 0.5.15 and 0.6.5 | 升級至 0.5.16／0.6.6 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-136404](../entries/2026/130000/CVE-2026-136404) 📄 | n2n | 4.0 9.3 (VulnCheck); 3.1 9.8 (GHSA) | n2n 3.0 through 3.1.1 | No fixed release yet |
 | [CVE-2026-136547](../entries/2026/130000/CVE-2026-136547) 📄 | RX3 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Tenda RX3 firmware V16.03.13.11_multi | unknown |
 | [CVE-2026-111214](../entries/2026/110000/CVE-2026-111214) | pfSense | 4.0 8.6 (VulnCheck); 3.1 7.2 (VulnCheck) | pfSense CE 2.7.0 through 2.9.0; pfSense Plus through 26.07 | 2.9.1 / 26.07.1 |
@@ -270,15 +270,15 @@
 | [CVE-2026-17561](../entries/2026/010000/CVE-2026-17561) 📄 | Logsign SIEM | 3.1 9.8 (USOM) | Logsign SIEM 6.4.115 之前版本 | 6.4.115 |
 | [CVE-2026-18199](../entries/2026/010000/CVE-2026-18199) 📄 | ManageEngine Password Manager Pro / PAM360 | 3.1 8.8 (ManageEngine) | Password Manager Pro 13236 之前版本、PAM360 8601 之前版本 | Password Manager Pro 13236、PAM360 8601 |
 | [CVE-2026-138290](../entries/2026/130000/CVE-2026-138290) 📄 | D-Link DSL-2640B | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link DSL-2640B 3.0.6.0.41 | unknown |
-| [CVE-2026-17299](../entries/2026/010000/CVE-2026-17299) 📄 | IBM API Connect | 3.1 9.6 (IBM); 3.1 8.1 (NVD) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | unknown |
-| [CVE-2026-17342](../entries/2026/010000/CVE-2026-17342) 📄 | IBM API Connect | 3.1 9.9 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | unknown |
-| [CVE-2026-17359](../entries/2026/010000/CVE-2026-17359) 📄 | IBM API Connect | 3.1 9.9 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | unknown |
-| [CVE-2026-17403](../entries/2026/010000/CVE-2026-17403) 📄 | IBM API Connect | 3.1 9.0 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | unknown |
-| [CVE-2026-17407](../entries/2026/010000/CVE-2026-17407) 📄 | IBM API Connect | 3.1 8.5 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | unknown |
+| [CVE-2026-17299](../entries/2026/010000/CVE-2026-17299) 📄 | IBM API Connect | 3.1 9.6 (IBM); 3.1 8.1 (NVD) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | 依 CVE 記錄 CNA solutions：IBM strongly recommends addressing the vulnerability now by upgrading to v12.1.1.3 Fix Central Link: https://www.ibm.com/support/pages/node/7290205 IBM strongly recommends addressi（2026-12-22 重跑核對） |
+| [CVE-2026-17342](../entries/2026/010000/CVE-2026-17342) 📄 | IBM API Connect | 3.1 9.9 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | 依 CVE 記錄 CNA solutions：IBM strongly recommends addressing the vulnerability now by upgrading to v12.1.1.3 Fix Central Link: https://www.ibm.com/support/pages/node/7290205 IBM strongly recommends addressi（2026-12-22 重跑核對） |
+| [CVE-2026-17359](../entries/2026/010000/CVE-2026-17359) 📄 | IBM API Connect | 3.1 9.9 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | 依 CVE 記錄 CNA solutions：IBM strongly recommends addressing the vulnerability now by upgrading to v12.1.1.3 Fix Central Link: https://www.ibm.com/support/pages/node/7290205 IBM strongly recommends addressi（2026-12-22 重跑核對） |
+| [CVE-2026-17403](../entries/2026/010000/CVE-2026-17403) 📄 | IBM API Connect | 3.1 9.0 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | 依 CVE 記錄 CNA solutions：IBM strongly recommends addressing the vulnerability now by upgrading to v12.1.1.3 Fix Central Link: https://www.ibm.com/support/pages/node/7290205 IBM strongly recommends addressi（2026-12-22 重跑核對） |
+| [CVE-2026-17407](../entries/2026/010000/CVE-2026-17407) 📄 | IBM API Connect | 3.1 8.5 (IBM) | IBM API Connect 10.0.8.0–10.0.8.12、12.1.0.0–12.1.1.2 | 依 CVE 記錄 CNA solutions：IBM strongly recommends addressing the vulnerability now by upgrading to v12.1.1.3 Fix Central Link: https://www.ibm.com/support/pages/node/7290205 IBM strongly recommends addressi（2026-12-22 重跑核對） |
 | [CVE-2026-18607](../entries/2026/010000/CVE-2026-18607) 📄 | Wavlink WN572 / WN570H / WN573 / WN529 / WN530 / WN531 / WN535 / WN536 / WN551 / WN557 / NU516 | 3.1 8.8 (VulDB); 4.0 7.4 (VulDB) | Wavlink WN572、WN570H、WN573、WN529、WN530、WN531、WN535、WN536、WN551、WN557、NU516，韌體至 20260609 | unknown |
 | [CVE-2026-18615](../entries/2026/010000/CVE-2026-18615) 📄 | GL-iNet GL-MT3000 | 3.1 9.8 (VulDB); 4.0 8.9 (VulDB) | GL-iNet GL-MT3000 4.4.5 及之前版本 | unknown |
-| [CVE-2026-19291](../entries/2026/010000/CVE-2026-19291) 📄 | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
-| [CVE-2026-19292](../entries/2026/010000/CVE-2026-19292) 📄 | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | unknown |
+| [CVE-2026-19291](../entries/2026/010000/CVE-2026-19291) 📄 | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | 升級至 2.14.0／4.1.0 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
+| [CVE-2026-19292](../entries/2026/010000/CVE-2026-19292) 📄 | Silicon Labs RS9116W / SiWx91x | 3.1 8.8 (Silicon Labs) | Silicon Labs RS9116W、SiWx91x | 升級至 2.14.0／4.1.0 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-138294](../entries/2026/130000/CVE-2026-138294) | GPAC | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GPAC before 26.07.0 (httpout read-only server) | 26.07.0 |
 | [CVE-2026-138099](../entries/2026/130000/CVE-2026-138099) | AC10U | 4.0 8.7 (VulDB); 3.1 7.5 (VulDB) | AC10U V1.0，韌體 V15.03.06.48_multi_TDE01 | unknown |
 | [CVE-2026-19811](../entries/2026/010000/CVE-2026-19811) 📄 | A800R | 4.0 8.7 (VulDB); 3.1 8.8 (VulDB) | A800R 4.1.2cu.5137_B20200730 | unknown |
@@ -289,7 +289,7 @@
 | [CVE-2017-0148](../entries/2017/000000/CVE-2017-0148) 📄 | Windows SMBv1 | 3.1 8.1 (NVD) | Windows Vista SP2、Server 2008 SP2／R2 SP1、Windows 7 SP1、8.1、Server 2012／R2、RT 8.1、Windows 10 Gold／1511／1607、Server 2016 的 SMBv1 伺服器 | MS17-010（2017-03-14） |
 | [CVE-2019-3929](../entries/2019/000000/CVE-2019-3929) | Barco／Crestron 無線投影設備 | 3.1 9.8 (NVD) | Crestron AM-100／AM-101、Barco wePresent WiPG-1000P／WiPG-1600W、Extron ShareLink 200／250、Teq AV IT WIPS710、SHARP PN-L703WA、Optoma WPS-Pro、Blackbox HD WPS、InFocus LiteShow3／4（見 Tenable TRA-2019-20） |  |
 | [CVE-2021-27876](../entries/2021/020000/CVE-2021-27876) | Veritas Backup Exec | 3.1 8.1 (MITRE) | Veritas Backup Exec 21.2 之前版本 | Veritas Backup Exec 21.2 |
-| [CVE-2023-6549](../entries/2023/000000/CVE-2023-6549) | NetScaler ADC／Gateway | 3.1 8.2 (Citrix) | NetScaler ADC／Gateway 12.1、12.1-FIPS、12.1-NDcPP、13.0、13.1、13.1-FIPS、14.1 |  |
+| [CVE-2023-6549](../entries/2023/000000/CVE-2023-6549) | NetScaler ADC／Gateway | 3.1 8.2 (Citrix) | NetScaler ADC／Gateway 12.1、12.1-FIPS、12.1-NDcPP、13.0、13.1、13.1-FIPS、14.1 | 升級至 12.35／37.176／51.15／55.302／92.21 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2024-12356](../entries/2024/010000/CVE-2024-12356) | BeyondTrust Remote Support／Privileged Remote Access | 3.1 9.8 (BeyondTrust) | BeyondTrust Privileged Remote Access（PRA）、Remote Support（RS） |  |
 | [CVE-2024-12987](../entries/2024/010000/CVE-2024-12987) | DrayTek Vigor2960／Vigor300B | 4.0 6.9 (VulDB); 3.1 7.3 (VulDB); 3.1 9.8 (NVD) | DrayTek Vigor2960／Vigor300B 1.5.1.4 |  |
 | [CVE-2024-21887](../entries/2024/020000/CVE-2024-21887) | Ivanti Connect Secure／Policy Secure | 3.0 9.1 (HackerOne); 3.1 9.1 (NVD) | Ivanti Connect Secure 9.x、22.x、Policy Secure 9.x、22.x（9.1R18、22.6R2／22.6R1） |  |
@@ -298,7 +298,7 @@
 | [CVE-2026-120281](../entries/2026/120000/CVE-2026-120281) | WAVLINK WN536AX6-A | 4.0 10.0 (VulDB); 3.1 10.0 (VulDB) | WN536AX6-A V260507 |  |
 | [CVE-2026-121597](../entries/2026/120000/CVE-2026-121597) | TOTOLINK A950RG | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | A950RG 4.1.2cu.5268_B20221104 |  |
 | [CVE-2026-123957](../entries/2026/120000/CVE-2026-123957) | TOTOLINK CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.9 (VulDB) | CA300-PoE 6.2c.884 |  |
-| [CVE-2026-102159](../entries/2026/100000/CVE-2026-102159) 📄 | CloudVision CUE | 3.1 9.8 (Arista); 4.0 9.3 (Arista) | CloudVision CUE 2022.3.0 至 2026.2.0 |  |
+| [CVE-2026-102159](../entries/2026/100000/CVE-2026-102159) 📄 | CloudVision CUE | 3.1 9.8 (Arista); 4.0 9.3 (Arista) | CloudVision CUE 2022.3.0 至 2026.2.0 | 依 CVE 記錄 CNA solutions：CVE-2026-102159 has been fixed in the following releases: - 2026.2.1 and later releases（2026-12-22 重跑核對） |
 | [CVE-2026-123959](../entries/2026/120000/CVE-2026-123959) 📄 | CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB); 3.0 9.1 (VulDB) | TOTOLINK CA300-PoE 6.2c.884 |  |
 | [CVE-2026-124058](../entries/2026/120000/CVE-2026-124058) 📄 | CA300-PoE | 4.0 9.4 (VulDB); 3.1 9.1 (VulDB); 3.0 9.1 (VulDB) | TOTOLINK CA300-PoE 6.2c.884 |  |
 | [CVE-2026-33789](../entries/2026/030000/CVE-2026-33789) 📄 | Junos OS / Junos OS Evolved | 3.1 9.8 (juniper); 4.0 9.2 (juniper) | Junos OS / Junos OS Evolved 多分支（修復版見通告） | 23.2R2-S7.7 / 23.4R2-S8.13 / 24.2R2-S5.5 / 24.4R2-S5 / 25.2R2-S2 / 25.4R1-S3 / 26.2R1-S2（各分支，Evolved 版號加 -EVO） |
@@ -314,7 +314,7 @@
 | [CVE-2026-138365](../entries/2026/130000/CVE-2026-138365) 📄 | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，is_session_valid 函式） | unknown |
 | [CVE-2026-138366](../entries/2026/130000/CVE-2026-138366) 📄 | D-Link R18 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | D-Link R18 A1 1.20.B01（/bin/httpd，GetDeviceSettings_put 函式，Target 參數） | unknown |
 | [CVE-2026-124007](../entries/2026/120000/CVE-2026-124007) | XWEB EVO | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | XWEB EVO before 5.6.2 | 5.6.2 |
-| [CVE-2026-126251](../entries/2026/120000/CVE-2026-126251) | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0 through 8.0.3, 6.6.0 through 6.6.10 | unknown |
+| [CVE-2026-126251](../entries/2026/120000/CVE-2026-126251) | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0 through 8.0.3, 6.6.0 through 6.6.10 | 依 CVE 記錄 CNA solutions：Upgrade to FortiAuthenticator version 8.0.4 or above Upgrade to FortiAuthenticator version 6.6.11 or above（2026-12-22 重跑核對） |
 | [CVE-2026-138391](../entries/2026/130000/CVE-2026-138391) 📄 | DI-8100 | 4.0 9.3 (cna@vuldb.com); 3.1 10.0 (cna@vuldb.com) | D-Link DI-8100 16.07.26A1 | unknown |
 | [CVE-2026-67191](../entries/2026/060000/CVE-2026-67191) | Xlight FTP Server | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Xlight FTP Server < 3.9.5 | 3.9.5 |
 | [CVE-2026-121606](../entries/2026/120000/CVE-2026-121606) 📄 | D621-2 / D603-2 / D600-2 / D619 / D606-6 / D706 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 D621-2、D603-2、D600-2、D619、D606-6、D706 up to 6.4.9 | unknown |
@@ -348,7 +348,7 @@
 | [CVE-2026-77915](../entries/2026/070000/CVE-2026-77915) 📄 | rConfig Core | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | rConfig Core 8.0.0 至 8.2.10 之前版本 | 8.2.10 |
 | [CVE-2026-79614](../entries/2026/070000/CVE-2026-79614) 📄 | Zyxel DX3301-T0 / EX3301-T0 | 3.1 9.8 (Zyxel) | Zyxel DX3301-T0 / EX3301-T0 韌體至 5.50(ABVY.8.3)C0 | unknown |
 | [CVE-2026-79800](../entries/2026/070000/CVE-2026-79800) 📄 | HPE ClearPass Policy Manager | 3.1 8.8 (HPE) | HPE ClearPass Policy Manager（CLI；受影響版本見 HPESBNW05158） | unknown |
-| [CVE-2026-82391](../entries/2026/080000/CVE-2026-82391) 📄 | Zephyr HTTP Server | 3.1 9.1 (Zephyr) | Zephyr HTTP Server（啟用 CONFIG_HTTP_SERVER_VERSION_2 與靜態檔案系統資源的應用） | unknown |
+| [CVE-2026-82391](../entries/2026/080000/CVE-2026-82391) 📄 | Zephyr HTTP Server | 3.1 9.1 (Zephyr) | Zephyr HTTP Server（啟用 CONFIG_HTTP_SERVER_VERSION_2 與靜態檔案系統資源的應用） | 升級至 4.3.2／4.5.0 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-85101](../entries/2026/080000/CVE-2026-85101) 📄 | DiskStation Manager (DSM) | 3.1 8.6 (Synology) | DSM 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 之前版本 | 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 |
 | [CVE-2026-138436](../entries/2026/130000/CVE-2026-138436) 📄 | TRENDnet TEW-824DRU | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | TRENDnet TEW-824DRU 1.00b18 | unknown |
 | [CVE-2026-90865](../entries/2026/090000/CVE-2026-90865) 📄 | WS_FTP Server | 3.1 9.0 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
@@ -356,9 +356,9 @@
 | [CVE-2026-90868](../entries/2026/090000/CVE-2026-90868) 📄 | WS_FTP Server | 3.1 9.9 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 | [CVE-2026-91671](../entries/2026/090000/CVE-2026-91671) 📄 | Oracle Access Manager | 3.1 8.5 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine 元件） | unknown |
 | [CVE-2026-92372](../entries/2026/090000/CVE-2026-92372) 📄 | TeamViewer | 3.1 8.8 (TeamViewer) | TeamViewer Full Client for Linux／macOS 15.83 之前版本 | 15.83 |
-| [CVE-2026-93479](../entries/2026/090000/CVE-2026-93479) 📄 | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Plus、NGINX Open Source（map 指令正則匹配且 root 或 access log 引用 capture 變數） | unknown |
-| [CVE-2026-94591](../entries/2026/090000/CVE-2026-94591) 📄 | Armatura One | 4.0 8.6 (ICS-CERT); 3.1 8.4 (ICS-CERT) | Armatura One（安裝設定檔以 AES-128-CBC 加密儲存憑證） | unknown |
-| [CVE-2026-97205](../entries/2026/090000/CVE-2026-97205) | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5); 3.1 9.8 (NVD) | NGINX Plus、NGINX Open Source（開啟 AIO 且處理含「include virtual」的 SSI 頁面） | unknown |
+| [CVE-2026-93479](../entries/2026/090000/CVE-2026-93479) 📄 | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Plus、NGINX Open Source（map 指令正則匹配且 root 或 access log 引用 capture 變數） | 升級至 *／1.30.6／1.31.7／37.0.5.1／37.1.0.1 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
+| [CVE-2026-94591](../entries/2026/090000/CVE-2026-94591) 📄 | Armatura One | 4.0 8.6 (ICS-CERT); 3.1 8.4 (ICS-CERT) | Armatura One（安裝設定檔以 AES-128-CBC 加密儲存憑證） | 升級至 4.6.1／4.7.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
+| [CVE-2026-97205](../entries/2026/090000/CVE-2026-97205) | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5); 3.1 9.8 (NVD) | NGINX Plus、NGINX Open Source（開啟 AIO 且處理含「include virtual」的 SSI 頁面） | 升級至 *／1.30.6／1.31.7／37.0.5.1／37.1.0.1 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-121966](../entries/2026/120000/CVE-2026-121966) 📄 | Traefik | 3.1 8.7 (VulnCheck); 4.0 7.0 (VulnCheck) | Traefik v2 < 2.11.60、v3 < 3.7.16（v3.0–3.6 已 EOL 不修補） | 2.11.60／3.7.16 |
 | [CVE-2026-106173](../entries/2026/100000/CVE-2026-106173) 📄 | FortiSIEM | 3.1 9.4 (Fortinet); 3.1 9.8 (NVD) | FortiSIEM 7.5.0（Fortinet 通告；NVD 另列 7.0–7.4 全版本） | 7.5.1 或以上；7.0–7.4 無修復版本，須遷移或限制 TCP 27918；7.6 不受影響 |
 | [CVE-2026-126969](../entries/2026/120000/CVE-2026-126969) 📄 | SmarterMail | 3.0 9.1 (ZDI) | SmarterTools SmarterMail Build 9735 之前版本 | Build 9735 |
@@ -464,17 +464,17 @@
 | [CVE-2026-131530](../entries/2026/130000/CVE-2026-131530) 🔥 📄 | Cisco Secure Email Gateway | 3.1 6.5 (Cisco) | AsyncOS 13.0–16.5（Anti-Spam 引擎 < 3.13.3-118）；任何配置均受影響 | Anti-Spam 引擎 3.13.3-118 或更高（無需升級重啟）；思科雲網關已由思科直接修好 |
 | [CVE-2026-145717](../entries/2026/140000/CVE-2026-145717) 🔥 📄 | BIG-IP APM | 3.1 9.8 (F5); 4.0 9.3 (F5) | BIG-IP APM 21.1.0；17.5.0–17.5.1、17.1.0–17.1.3（已配 VDI profile） | 工程熱修復 21.1.0.4.0.48.3-EHF、17.5.1.11.0.177.12／17.5.1.10.0.104.35-EHF、17.1.3.7.0.57.4／17.1.3.6.0.17.20-EHF |
 | [CVE-2026-23871](../entries/2026/020000/CVE-2026-23871) 📄 | WhatsApp for Android | 3.1 3.5 (Meta) | WhatsApp for Android 與 WhatsApp Business for Android 2.20.198.3 至 2.26.17.4 之前 | 2.26.17.4 |
-| [CVE-2026-149136](../entries/2026/140000/CVE-2026-149136) 📄 | FortiAnalyzer / FortiManager | 3.1 9.1 (Fortinet) | FortiAnalyzer 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0 |  |
-| [CVE-2026-149137](../entries/2026/140000/CVE-2026-149137) 📄 | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12（含 Cloud 版） |  |
-| [CVE-2026-149138](../entries/2026/140000/CVE-2026-149138) 📄 | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0–8.0.4, 6.6.0–6.6.11 |  |
+| [CVE-2026-149136](../entries/2026/140000/CVE-2026-149136) 📄 | FortiAnalyzer / FortiManager | 3.1 9.1 (Fortinet) | FortiAnalyzer 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0 | 依 CVE 記錄 CNA solutions：Upgrade to FortiAnalyzer version 8.0.1 or above Upgrade to FortiAnalyzer version 7.6.8 or above Upgrade to FortiAnalyzer version 7.4.12 or above Upgrade to FortiAnalyzer version 7.（2026-12-22 重跑核對） |
+| [CVE-2026-149137](../entries/2026/140000/CVE-2026-149137) 📄 | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12；FortiManager 8.0.0–8.0.1, 7.6.0–7.6.7, 7.4.0–7.4.11, 7.2.0–7.2.12（含 Cloud 版） | 依 CVE 記錄 CNA solutions：Upgrade to FortiAnalyzer version 8.0.2 or above Upgrade to FortiAnalyzer version 7.6.8 or above Upgrade to FortiAnalyzer version 7.4.12 or above Upgrade to FortiAnalyzer version 7.（2026-12-22 重跑核對） |
+| [CVE-2026-149138](../entries/2026/140000/CVE-2026-149138) 📄 | FortiAuthenticator | 3.1 9.1 (Fortinet) | FortiAuthenticator 8.0.0–8.0.4, 6.6.0–6.6.11 | 依 CVE 記錄 CNA solutions：Upgrade to FortiAuthenticator version 8.0.5 or above Upgrade to FortiAuthenticator version 6.6.12 or above（2026-12-22 重跑核對） |
 | [CVE-2026-125690](../entries/2026/120000/CVE-2026-125690) 📄 | TeamViewer Remote / Tensor / ONE | 3.1 10.0 (TeamViewer) | TeamViewer Remote / Tensor / ONE < 15.84.7 | 15.84.7 |
-| [CVE-2026-129557](../entries/2026/120000/CVE-2026-129557) 📄 | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
-| [CVE-2026-133570](../entries/2026/130000/CVE-2026-133570) 📄 | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
+| [CVE-2026-129557](../entries/2026/120000/CVE-2026-129557) 📄 | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric | 升級至 2.9.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
+| [CVE-2026-133570](../entries/2026/130000/CVE-2026-133570) 📄 | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric | 升級至 2.9.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-142383](../entries/2026/140000/CVE-2026-142383) 🔥 📄 | FortiWeb | 3.1 9.8 (Fortinet) | FortiWeb 8.0.2–8.0.5, 7.6.5–7.6.9, 7.4.10–7.4.12, 7.2.12 | FortiWeb 8.0.6, 7.6.10, 7.4.14, 7.2.13 |
-| [CVE-2026-142388](../entries/2026/140000/CVE-2026-142388) 📄 | FortiSIEM | 3.1 8.8 (Fortinet) | FortiSIEM 7.5.0 |  |
-| [CVE-2026-144316](../entries/2026/140000/CVE-2026-144316) 📄 | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric |  |
+| [CVE-2026-142388](../entries/2026/140000/CVE-2026-142388) 📄 | FortiSIEM | 3.1 8.8 (Fortinet) | FortiSIEM 7.5.0 | 依 CVE 記錄 CNA solutions：Upgrade to FortiSIEM version 7.5.1 or above（2026-12-22 重跑核對） |
+| [CVE-2026-144316](../entries/2026/140000/CVE-2026-144316) 📄 | NGINX Gateway Fabric | 4.0 8.7 (F5); 3.1 8.8 (F5) | NGINX Gateway Fabric | 升級至 2.9.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-147482](../entries/2026/140000/CVE-2026-147482) 📄 | ABUS Secvest | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | ABUS Secvest firmware up to and including 3.01.31 | 3.01.32 |
-| [CVE-2026-147577](../entries/2026/140000/CVE-2026-147577) 🔥 📄 | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.1–8.0.2, 7.6.8; FortiAnalyzer Cloud 8.0.1–8.0.2, 7.6.8; FortiManager 8.0.1–8.0.2, 7.6.8; FortiManager Cloud 8.0.1–8.0.2, 7.6.8 |  |
+| [CVE-2026-147577](../entries/2026/140000/CVE-2026-147577) 🔥 📄 | FortiAnalyzer / FortiManager | 3.1 9.8 (Fortinet) | FortiAnalyzer 8.0.1–8.0.2, 7.6.8; FortiAnalyzer Cloud 8.0.1–8.0.2, 7.6.8; FortiManager 8.0.1–8.0.2, 7.6.8; FortiManager Cloud 8.0.1–8.0.2, 7.6.8 | 依 CVE 記錄 CNA solutions：Upgrade to FortiAnalyzer version 8.0.3 or above Upgrade to FortiAnalyzer version 7.6.9 or above Upgrade to FortiAnalyzer Cloud version 8.0.3 or above Upgrade to FortiAnalyzer Cloud（2026-12-22 重跑核對） |
 | [CVE-2026-149030](../entries/2026/140000/CVE-2026-149030) 📄 | D-Link DSL-224 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | D-Link DSL-224 firmware 2.5.0–3.0.10 |  |
 | [CVE-2026-148954](../entries/2026/140000/CVE-2026-148954) 📄 | D-Link DIR-816 | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | D-Link DIR-816 A1（CN），韌體 1.01CNB04 |  |
 | [CVE-2026-148955](../entries/2026/140000/CVE-2026-148955) 📄 | D-Link DIR-2150 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link DIR-2150 A1，韌體 1.06B01 |  |
@@ -488,9 +488,9 @@
 | [CVE-2026-149309](../entries/2026/140000/CVE-2026-149309) 📄 | D-Link DIR-868L | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | DIR-868L 2.03b01 | No fixed release yet |
 | [CVE-2026-130900](../entries/2026/130000/CVE-2026-130900) 📄 | Lenovo Emulator Application | 3.1 8.8 (psirt@lenovo.com); 4.0 8.7 (psirt@lenovo.com) | Lenovo Emulator Application（僅中國市場發售；通告未列明確受影響版本範圍） | 9.2.8.2 |
 | [CVE-2026-149771](../entries/2026/140000/CVE-2026-149771) 📄 | OpenNMS Meridian and Horizon | 3.1 9.8 (GHSA) | OpenNMS Meridian and Horizon with Hawtio console (opennms-webapp-hawtio) installed, prior to fixed versions | Meridian 2024.3.16 / 2025.0.13 / 2026.0.3; Horizon 37.0.0 |
-| [CVE-2026-100284](../entries/2026/100000/CVE-2026-100284) 📄 | My Cloud OS 3 | 4.0 9.3 (NVD); 3.1 9.8 (GHSA) | My Cloud OS 3 |  |
+| [CVE-2026-100284](../entries/2026/100000/CVE-2026-100284) 📄 | My Cloud OS 3 | 4.0 9.3 (NVD); 3.1 9.8 (GHSA) | My Cloud OS 3 | 廠商不會發布修復：My Cloud OS 3 已於 2022 年結束支援，Western Digital 明言不為本漏洞發布修復（CVE 記錄 CNA solutions 原文，2026-12-22 重跑核對） |
 | [CVE-2026-129519](../entries/2026/120000/CVE-2026-129519) 📄 | Malcolm | 4.0 9.3 (CISA); 3.1 9.3 (CISA) | Malcolm ≤ v26.10.0 | v26.11.0 |
-| [CVE-2026-135497](../entries/2026/130000/CVE-2026-135497) 📄 | Mi Router 3 / Pro / HD / 3C | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Mi Router 3（R3）< 2.26.41、2.27.120；Pro（R3P）< 2.16.31；HD（R3D）≤ 2.29.5；3C（R3L）≤ 2.14.46 |  |
+| [CVE-2026-135497](../entries/2026/130000/CVE-2026-135497) 📄 | Mi Router 3 / Pro / HD / 3C | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Mi Router 3（R3）< 2.26.41、2.27.120；Pro（R3P）< 2.16.31；HD（R3D）≤ 2.29.5；3C（R3L）≤ 2.14.46 | 升級至 2.16.31／2.26.41 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-142347](../entries/2026/140000/CVE-2026-142347) 📄 | IR302 / IR305 / IR315 | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | IR302 < 3.5.120；IR305 / IR315 < 1.0.130 | IR302 3.5.120；IR305 / IR315 1.0.130 |
 | [CVE-2026-150421](../entries/2026/150000/CVE-2026-150421) 📄 | WAVLINK WL-WN570HA1-B / WL-WN570HA2 | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | WAVLINK WL-WN570HA1-B / WL-WN570HA2 firmware M_V260622, FirstLogin=1 | unknown |
 | [CVE-2026-150457](../entries/2026/150000/CVE-2026-150457) | BlackVue DR590X-2CH | 4.0 8.5 (VulDB); 3.1 8.8 (VulDB) | BlackVue DR590X-2CH firmware 1.010 | unknown |

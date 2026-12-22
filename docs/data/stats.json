@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-22T05:03:10Z",
+  "generated": "2026-12-22T05:23:12Z",
   "kev_catalog_version": "2026.12.18",
   "entries": 2722,
   "kev": 370,
@@ -22,12 +22,12 @@
     "db": 66,
     "os": 239
   },
-  "p0": 16,
+  "p0": 5,
   "p0_calibers": {
-    "kev": 16,
+    "kev": 5,
     "wild": 3,
     "intersection": 2,
-    "kev_only": 14,
+    "kev_only": 3,
     "wild_only": 1
   },
   "purl": {
@@ -36,15 +36,15 @@
     "coverage_pct": 19.1
   },
   "priority": {
-    "P0": 4,
-    "P1": 438,
+    "P0": 3,
+    "P1": 439,
     "P2": 1057,
     "P3": 1223
   },
   "fix_status": {
-    "patched": 2177,
-    "unpatched": 49,
-    "wontfix": 12,
-    "unknown": 484
+    "patched": 2274,
+    "unpatched": 51,
+    "wontfix": 13,
+    "unknown": 384
   }
 }

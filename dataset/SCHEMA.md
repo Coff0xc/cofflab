@@ -81,7 +81,7 @@ is collected and changes only when a later round updates the entry
 | updated | string (date, UTC) or null | date of the last git commit touching the entry directory; catalog-only sync commits do not move it. Falls back to `collected` when git history has no commit for the directory (for example a shallow clone) | git history; meta.yaml `collected` fallback | every regeneration |
 | timeline | object | structured threat-tracking dates (see Timeline); every subfield is a date or null | see Timeline | every regeneration |
 | ranges | list | OSV-style structured ranges parsed from affected/fixed text; empty when unparseable (unknown, never guessed) | derived | every regeneration |
-| fix_status | string | patched, unpatched, wontfix, or unknown | derived from `fixed` | every regeneration |
+| fix_status | string | patched, unpatched, wontfix, or unknown | derived from `fixed`; when `fixed` is empty/unknown, explicit evidence in `affected` (before-version bound, no-fixed-version statement) and `mitigation.patch` (named upgrade/patch action) decides; a bare <= bound stays unknown | every regeneration |
 | normalized_score | number or null | highest CVSS score across authorities | derived from `cvss` | every regeneration |
 | scores | list | per-authority CVSS provenance (version, score, source, vector) | meta.yaml `cvss` | at intake |
 | priority | string | P0 kev+wild+unpatched; P1 kev or wild; P2 EPSS>=0.5 or CVSS>=9; else P3 | derived | every regeneration |
