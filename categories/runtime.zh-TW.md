@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（801）
+# 運行環境 / 框架 / 瀏覽器（816）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (801)
+### 運行環境 / 框架 / 瀏覽器 (816)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -807,3 +807,18 @@
 | [GHSA-vg6f-4w53-vjq6](../entries/ghsa/GHSA-vg6f-4w53-vjq6) 🦠 📄 | @xzips/baileyz (>= 0) | unknown | @xzips/baileyz >= 0 | 無修復版 |
 | [GHSA-xmrh-94gc-c422](../entries/ghsa/GHSA-xmrh-94gc-c422) 🦠 📄 | supun-ai (>= 0) | unknown | supun-ai >= 0 | 無修復版 |
 | [CVE-2026-39987](../entries/2026/030000/CVE-2026-39987) 🔥 📄 | Marimo | 4.0 9.3 (CNA GitHub_M / GHSA); 3.1 9.8 (NVD Primary / GHSA cvss_v3) | marimo 小於 0.23.0（CNA 與 GHSA vulnerabilities 欄）；GHSA description 內文另寫 Marimo <= 0.20.4，兩口徑衝突並列 | 0.23.0（GHSA-2679-6mx9-h9xc first_patched_version，修復 commit c24d4806398f30be6b12acd6c60d1d7c68cfd12a，PR #9098） |
+| [CVE-2009-0238](../entries/2009/000000/CVE-2009-0238) 🔥 📄 | Microsoft Office Excel | 2.0 9.3 (NVD Primary（nvd@nist.gov）); 3.1 8.8 (CISA-ADP（CVE 記錄 ADP 欄；NVD Secondary 同分同向量）；GHSA-qw7j-w352-g8m7（severity high）) | Microsoft Office Excel 2000 SP3、2002 SP3、2003 SP3、2007 SP1；Excel Viewer 2003 Gold 與 SP3 及 Excel Viewer；Word／Excel／PowerPoint 2007 檔案格式相容性套件 SP1；Mac 版 Office 2004 與 2008 的 Excel，依 CNA 正文與 NVD CPE。 | Microsoft Security Bulletin MS09-009（2009-04-14 發布、2009-04-22 更新至版本 1.1）修復更新：Excel 2000 SP3 KB959964、Excel 2002 SP3 KB959988、Excel 2003 SP3 KB959995、Excel 2007 SP1 KB959997（另須裝相容性套件 KB960003）、Office 2004 for Mac KB968695、Office 2008 for Mac KB968694、Excel Viewer 2003 SP3 KB959993、Excel Viewer KB960000、相容性套件 SP1 KB960003；通告稱更新藉改變 Excel 開啟檔案方式移除漏洞。上述版本皆已逾支援生命週期，現行環境應改用受支援版本。 |
+| [CVE-2026-34621](../entries/2026/030000/CVE-2026-34621) 🔥 📄 | Adobe Acrobat and Reader | 3.1 8.6 (Adobe CNA 記錄（psirt@adobe.com，NVD Secondary 同分同向量）); 3.1 9.6 (GHSA-vcqh-932g-m3qj（severity critical；AV:N 與 CNA 的 AV:L 衝突並列）) | Acrobat DC 與 Acrobat Reader DC 26.001.21367 及更早版；Acrobat 2024（classic）24.001.30356 及更早版，依 CNA affected 欄；CNA 正文以 Acrobat Reader 版本 24.001.30356、26.001.21367 及更早版概括。 | CNA affected 欄 unaffected 版本即修復版：Acrobat DC／Reader DC 26.001.21411、Acrobat 2024 Windows 24.001.30362、Mac 24.001.30360；Adobe 通告 APSB26-43 本次直拉回 403 Access Denied，修復版未能以通告原文逐字核對。 |
+| [CVE-2026-156932](../entries/2026/150000/CVE-2026-156932) 📄 | pywatershed | 4.0 8.5 (VulnCheck CNA（CVE 記錄）); 3.1 7.8 (VulnCheck CNA（CVE 記錄）；GHSA-wcrp-h87q-w9mj) | pywatershed 3.0.0 及更早版本（CVE 記錄載 through 3.0.0）。 | 無修復版（CVE 記錄未載修復版本，僅引用修復 commit；issue 建議改用 yaml.safe_load）。 |
+| [CVE-2026-156933](../entries/2026/150000/CVE-2026-156933) 📄 | cif2ice | 4.0 8.5 (VulnCheck CNA（CVE 記錄）); 3.1 7.8 (VulnCheck CNA（CVE 記錄）；GHSA-cxg6-9jhv-3cjv) | cif2ice 0.4.2 之前版本（CVE 記錄；issue 載 <= 0.4.1）。 | 升級至 cif2ice 0.4.2（CVE 記錄載修復版；issue 報告當時載無修復版）。 |
+| [CVE-2026-156934](../entries/2026/150000/CVE-2026-156934) 📄 | Crystals | 4.0 8.5 (VulnCheck CNA（CVE 記錄）); 3.1 7.8 (VulnCheck CNA（CVE 記錄）；GHSA-p9q7-45jr-q9qc) | Crystals 1.7.0 及更早版本（CVE 記錄載 through 1.7.0；issue 載 <= 1.7.0 及 master）。 | 無修復版（CVE 記錄未載修復版本，僅引用修復 commit；issue 仍 open、載無修復版）。 |
+| [CVE-2026-156935](../entries/2026/150000/CVE-2026-156935) 📄 | SModelS | 4.0 9.3 (VulnCheck CNA（CVE 記錄）); 3.1 9.8 (VulnCheck CNA（CVE 記錄）；GHSA-p6rw-cmqg-2qh7) | SModelS 3.3.0 之前版本（CVE 記錄；issue 載 <= 3.2.1）。 | 升級至 SModelS 3.3.0（CVE 記錄載修復版並引用 3.3.0 release；issue 報告當時載無修復版）。 |
+| [CVE-2026-156936](../entries/2026/150000/CVE-2026-156936) 📄 | liquidpy | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 8.8 (VulnCheck CNA（CVE 記錄）；GHSA-3c59-hjj5-76xg) | liquidpy 0.10.0 起、0.10.4 之前版本（CVE 記錄與 issue 一致）。 | 升級至 liquidpy 0.10.4（CVE 記錄載修復版並引用 0.10.4 release；issue 報告當時載無修復版）。 |
+| [CVE-2026-156937](../entries/2026/150000/CVE-2026-156937) 📄 | cmaqsatproc | 4.0 8.5 (VulnCheck CNA（CVE 記錄）); 3.1 7.8 (VulnCheck CNA（CVE 記錄）；GHSA-xm4h-j3r3-qr58) | cmaqsatproc 0.5.3 之前版本（CVE 記錄；issue 載 <= 0.5.2）。 | 升級至 cmaqsatproc 0.5.3（CVE 記錄載修復版；issue 報告當時載無修復版）。 |
+| [CVE-2026-156938](../entries/2026/150000/CVE-2026-156938) 📄 | FinalCif | 4.0 8.5 (VulnCheck CNA（CVE 記錄）); 3.1 7.8 (VulnCheck CNA（CVE 記錄）；GHSA-4cj2-gp4h-vwrq) | FinalCif 182 及更早版本（CVE 記錄載 through 182；issue 載 <= 182）。 | 無修復版（CVE 記錄未載修復版本，僅引用修復 commit；issue 載無修復版）。 |
+| [CVE-2026-156939](../entries/2026/150000/CVE-2026-156939) 📄 | Cogent3 | 4.0 8.5 (VulnCheck CNA（CVE 記錄）); 3.1 7.8 (VulnCheck CNA（CVE 記錄）；GHSA-9w2v-pqrm-qj6x) | Cogent3 2026.12.11 及更早版本（CVE 記錄載 through 2026.12.11；issue 載 2026.12.11 及 develop，更早版未測）。 | 無修復版（CVE 記錄未載修復版本，僅引用修復 commit；issue 載無修復版）。 |
+| [GHSA-3rx2-6f79-8xgr](../entries/ghsa/GHSA-3rx2-6f79-8xgr) 🦠 📄 | @bebiks-npmreg-org/test-mxss-small (= 1.0.2, = 1.0.3) | unknown | @bebiks-npmreg-org/test-mxss-small = 1.0.2, = 1.0.3 | 無修復版 |
+| [GHSA-79hv-3v56-f349](../entries/ghsa/GHSA-79hv-3v56-f349) 🦠 📄 | reindiandikarc-baileys (= 7.0.0-rc13.2) | unknown | reindiandikarc-baileys = 7.0.0-rc13.2 | 無修復版 |
+| [GHSA-8h6m-467c-5fwg](../entries/ghsa/GHSA-8h6m-467c-5fwg) 🦠 📄 | @bebiks-npmweb-org/test-npm-xss-meta (= 1.0.0, = 1.0.2) | unknown | @bebiks-npmweb-org/test-npm-xss-meta = 1.0.0, = 1.0.2 | 無修復版 |
+| [GHSA-p83j-w48m-vh72](../entries/ghsa/GHSA-p83j-w48m-vh72) 🦠 📄 | @bebiks-npmreg-org/test-mxss-1 (= 1.0.1) | unknown | @bebiks-npmreg-org/test-mxss-1 = 1.0.1 | 無修復版 |
+| [GHSA-r7p3-62ff-cjv8](../entries/ghsa/GHSA-r7p3-62ff-cjv8) 🦠 📄 | dopplerlaziza (= 1.0.0) | unknown | dopplerlaziza = 1.0.0 | 無修復版 |

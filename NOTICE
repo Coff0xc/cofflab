@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-21): 2649 entries, 2740 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2673 entries, 2764 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -12,6 +12,9 @@ CVE-2008-4128
 CVE-2008-4250
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-067
+CVE-2009-0238
+  sources/microsoft-ms09-009    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-009
 CVE-2009-1537
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-028
@@ -180,6 +183,9 @@ CVE-2023-25914
 CVE-2023-25915
   sources/divd-2023-00025       license unknown
                                 https://csirt.divd.nl/cases/DIVD-2023-00025/
+CVE-2023-27351
+  sources/papercut-advisory     license unknown
+                                https://www.papercut.com/kb/Main/PO-1216-and-PO-1219
 CVE-2023-4346
   sources/cisa-ics-advisory     license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-23-236-01
@@ -237,6 +243,9 @@ CVE-2024-21887
 CVE-2024-25608
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-548x-j6x6-hcv4
+CVE-2024-27199
+  sources/jetbrains-advisory    license unknown
+                                https://blog.jetbrains.com/teamcity/2024/03/additional-critical-security-issues-affecting-teamcity-on-premises-cve-2024-27198-and-cve-2024-27199-update-to-2023-11-4-now/
 CVE-2024-27834
   sources/whw0x455-gist-analysis  license unknown
                                 https://gist.github.com/WHW0x455/3c21930d916c74733e8701f397c5660d
@@ -294,6 +303,9 @@ CVE-2025-23209
 CVE-2025-25249
   sources/fortiguard-fg-ir-25-084  license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-25-084
+CVE-2025-2749
+  sources/kentico-advisory      license unknown
+                                https://devnet.kentico.com/download/hotfixes
 CVE-2025-29635
   sources/dlink-advisory        license unknown
                                 https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10469
@@ -306,6 +318,9 @@ CVE-2025-32432
 CVE-2025-32660
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2025-32975
+  sources/quest-advisory        license unknown
+                                https://support.quest.com/kb/4379499/quest-response-to-kace-sma-vulnerabilities-cve-2025-32975-cve-2025-32976-cve-2025-32977-cve-2025-32978
 CVE-2025-34028
   sources/commvault-cv-2025-04-1  license unknown
                                 https://documentation.commvault.com/securityadvisories/CV_2025_04_1.html
@@ -4136,6 +4151,15 @@ CVE-2026-156555
 CVE-2026-156561
   sources/testing399445-envkit-issue-265  license unknown
                                 https://github.com/Env-Kit/envkit-releases/issues/265
+CVE-2026-156581
+  sources/totolink-report       license unknown
+                                https://hackmd.io/4EsG11U6RaSRQ78oIWnIsQ
+CVE-2026-156583
+  sources/totolink-report       license unknown
+                                https://hackmd.io/RatEQrZ3RNixYRpp8OwNfQ
+CVE-2026-156584
+  sources/totolink-report       license unknown
+                                https://hackmd.io/gHDvo4JITzubiwHsBoi5Ng
 CVE-2026-156669
   sources/ghsa-wc83-j7p2-6rv9   license unknown
                                 https://github.com/elysiajs/elysia/security/advisories/GHSA-wc83-j7p2-6rv9
@@ -4154,6 +4178,30 @@ CVE-2026-156925
 CVE-2026-156926
   sources/ikaros-ghsa           license unknown
                                 https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-2467-f7jf-w4hj
+CVE-2026-156932
+  sources/pywatershed-issue     license unknown
+                                https://github.com/DOI-USGS/pywatershed/issues/428
+CVE-2026-156933
+  sources/cif2ice-issue         license unknown
+                                https://github.com/vitroid/cif2ice/issues/1
+CVE-2026-156934
+  sources/crystals-issue        license unknown
+                                https://github.com/LaurentRDC/crystals/issues/22
+CVE-2026-156935
+  sources/smodels-issue         license unknown
+                                https://github.com/SModelS/smodels/issues/58
+CVE-2026-156936
+  sources/liquidpy-issue        license unknown
+                                https://github.com/pwwang/liquidpy/issues/71
+CVE-2026-156937
+  sources/cmaqsatproc-issue     license unknown
+                                https://github.com/barronh/cmaqsatproc/issues/15
+CVE-2026-156938
+  sources/finalcif-issue        license unknown
+                                https://github.com/dkratzert/FinalCif/issues/135
+CVE-2026-156939
+  sources/cogent3-issue         license unknown
+                                https://github.com/cogent3/cogent3/issues/2873
 CVE-2026-156952
   sources/semantic-mediawiki-ghsa  license unknown
                                 https://github.com/SemanticMediaWiki/SemanticMediaWiki/security/advisories/GHSA-wfh3-jq6q-369q
@@ -4390,6 +4438,9 @@ CVE-2026-21606
 CVE-2026-21607
   sources/atlassian-advisory    license unknown
                                 https://confluence.atlassian.com/pages/viewpage.action?pageId=1874690748
+CVE-2026-21643
+  sources/fortinet-fg-ir-25-1142  license unknown
+                                https://fortiguard.fortinet.com/psirt/FG-IR-25-1142
 CVE-2026-21962
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4465,6 +4516,9 @@ CVE-2026-30956
 CVE-2026-31431
   sources/linux-advisory        license unknown
                                 http://www.openwall.com/lists/oss-security/2026/04/29/23
+CVE-2026-32201
+  sources/microsoft-msrc        license unknown
+                                https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-32201
 CVE-2026-32202
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-32202
@@ -4564,6 +4618,9 @@ CVE-2026-34197
 CVE-2026-34486
   sources/apache-advisory       license unknown
                                 https://tomcat.apache.org/security-11.html
+CVE-2026-34621
+  sources/adobe-apsb26-43       license unknown
+                                https://helpx.adobe.com/security/products/acrobat/apsb26-43.html
 CVE-2026-34908
   sources/ubiquiti-advisory     license unknown
                                 https://community.ui.com/releases/Security-Advisory-Bulletin-064-064/84811c09-4cf4-42ab-bd61-cc994445963b
@@ -6693,6 +6750,9 @@ GHSA-3qrx-gggc-6rv4
 GHSA-3r6q-99q5-gx6g
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3r6q-99q5-gx6g
+GHSA-3rx2-6f79-8xgr
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-3rx2-6f79-8xgr
 GHSA-3vrg-7qqp-h2cj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3vrg-7qqp-h2cj
@@ -7014,6 +7074,9 @@ GHSA-783c-g97w-mq7q
 GHSA-78g5-56hv-jxrw
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-78g5-56hv-jxrw
+GHSA-79hv-3v56-f349
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-79hv-3v56-f349
 GHSA-7hf4-j55r-44p2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7hf4-j55r-44p2
@@ -7107,6 +7170,9 @@ GHSA-89qp-88x4-cpfx
 GHSA-8cc3-grv8-gq4f
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8cc3-grv8-gq4f
+GHSA-8h6m-467c-5fwg
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-8h6m-467c-5fwg
 GHSA-8hf7-4246-ggxg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8hf7-4246-ggxg
@@ -7686,6 +7752,9 @@ GHSA-p7hw-whq9-gg28
 GHSA-p82x-7j5h-fh84
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-p82x-7j5h-fh84
+GHSA-p83j-w48m-vh72
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-p83j-w48m-vh72
 GHSA-p8c6-v276-v8x5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-p8c6-v276-v8x5
@@ -7821,6 +7890,9 @@ GHSA-r74c-fw8r-gpv8
 GHSA-r7jc-4vrw-rj3g
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r7jc-4vrw-rj3g
+GHSA-r7p3-62ff-cjv8
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-r7p3-62ff-cjv8
 GHSA-r85w-r35h-r7xg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r85w-r35h-r7xg

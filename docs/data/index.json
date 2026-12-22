@@ -1,28 +1,28 @@
 {
   "schema_version": "1.4",
-  "generated": "2026-12-21T23:58:53Z",
+  "generated": "2026-12-22T00:47:45Z",
   "kev_catalog_version": "2026.12.18",
   "base_url": "https://coff0xc.github.io/cofflab/data/",
   "slices": {
     "catalog.slim.json": {
       "url": "https://coff0xc.github.io/cofflab/data/catalog.slim.json",
-      "entries": 2649,
-      "bytes": 772516
+      "entries": 2673,
+      "bytes": 779705
     },
     "kev.json": {
       "url": "https://coff0xc.github.io/cofflab/data/kev.json",
-      "entries": 330,
-      "bytes": 646319
+      "entries": 338,
+      "bytes": 665585
     },
     "wild.json": {
       "url": "https://coff0xc.github.io/cofflab/data/wild.json",
-      "entries": 287,
-      "bytes": 550148
+      "entries": 295,
+      "bytes": 569414
     },
     "category-web.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-web.json",
-      "entries": 710,
-      "bytes": 198584
+      "entries": 712,
+      "bytes": 199146
     },
     "category-ai.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-ai.json",
@@ -31,13 +31,13 @@
     },
     "category-net.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-net.json",
-      "entries": 652,
-      "bytes": 185232
+      "entries": 658,
+      "bytes": 186931
     },
     "category-runtime.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-runtime.json",
-      "entries": 801,
-      "bytes": 253796
+      "entries": 816,
+      "bytes": 258457
     },
     "category-db.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-db.json",
@@ -46,12 +46,12 @@
     },
     "category-os.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-os.json",
-      "entries": 228,
-      "bytes": 64161
+      "entries": 229,
+      "bytes": 64428
     },
     "stats.json": {
       "url": "https://coff0xc.github.io/cofflab/data/stats.json",
-      "entries": 2649,
+      "entries": 2673,
       "bytes": 437
     },
     "badge-entries.json": {

@@ -1,8 +1,8 @@
-# Web / CMS（710）
+# Web / CMS（712）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (710)
+### Web / CMS (712)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -716,3 +716,5 @@
 | [CVE-2026-156925](../entries/2026/150000/CVE-2026-156925) 📄 | Ikaros | 3.1 9.8 (VulnCheck CNA（CVE 記錄）；GHSA-8wch-8qwh-4r87); 4.0 9.3 (VulnCheck CNA（CVE 記錄）); 3.1 8.2 (GHSA-xpr3-8792-cff9（同根因重複通告，範圍較寬）); 3.1 7.3 (GHSA-fc3f-ghww-2r4r（同根因重複通告，評分較低）) | Ikaros 0.11.0 起、1.2.7 之前版本（CVE 記錄）；主通告 GHSA-8wch-8qwh-4r87 載受影響範圍為 >= 0.11.5、>= 1.2.6，兩者起始版本不一致，並列保留。 | 升級至 Ikaros 1.2.7（CVE 記錄與三條 GHSA 一致載明修復版為 1.2.7）。 |
 | [CVE-2026-156926](../entries/2026/150000/CVE-2026-156926) 📄 | Ikaros | 3.1 8.8 (VulnCheck CNA（CVE 記錄）；GHSA-2467-f7jf-w4hj；GHSA-9qc7-hcv9-c5jf（同根因重複通告）); 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 9.9 (GHSA-6p9m-2fww-fq67（同根因重複通告，作用域變更評分較高）) | Ikaros 0.13.0 起、1.2.7 之前版本（CVE 記錄）；三條 GHSA 分別載 >= 1.0.0 至 <= 1.2.6、>= 1.2.0 至 <= 1.2.6、v1.2.6，起始版本不一致，並列保留。 | 升級至 Ikaros 1.2.7（CVE 記錄與三條 GHSA 一致載明修復版為 1.2.7）。 |
 | [CVE-2026-156952](../entries/2026/150000/CVE-2026-156952) 📄 | Semantic MediaWiki | 4.0 8.7 (VulnCheck CNA（CVE 記錄）); 3.1 7.5 (VulnCheck CNA（CVE 記錄）；GHSA-wfh3-jq6q-369q) | Semantic MediaWiki 2.5.0 起、7.5.0 之前版本（CVE 記錄與 GHSA 一致；套件 mediawiki/semantic-media-wiki）。 | 升級至 Semantic MediaWiki 7.5.0（CVE 記錄與 GHSA 一致載明修復版為 7.5.0）。 |
+| [CVE-2025-2749](../entries/2025/000000/CVE-2025-2749) 🔥 📄 | Kentico Xperience | 3.1 7.2 (CNA VulnCheck；NVD Secondary (disclosure@vulncheck.com)；NVD 無 Primary 評分；GHSA-g53h-cfhr-24hw) | Kentico Xperience 13.0.178 及更早版本、Staging 模組（CNA VulnCheck 原文）；廠商 hotfix 頁同項寫 Found in version 13.0.177 and lower，兩口徑衝突並列 | 廠商 hotfix 頁：13.0.178（Fixed date 2025-03-06，Post-auth remote code execution 項）；CNA 稱受影響至 13.0.178，與廠商口徑衝突，建議安裝最新 hotfix（廠商原文 Recommendation） |
+| [CVE-2026-32201](../entries/2026/030000/CVE-2026-32201) 🔥 📄 | Microsoft SharePoint Server | 3.1 6.5 (NVD Primary（nvd@nist.gov）；NVD Secondary（secure@microsoft.com）；GHSA-jmj9-qm9w-hrqj（severity medium）); 3.1 6.5 (Microsoft CNA 記錄（含時間性指標 E:F／RL:O／RC:C）) | Microsoft SharePoint Enterprise Server 2016（x64，16.0.0 至低於 16.0.5548.1003）、SharePoint Server 2019（x64，16.0.0 至低於 16.0.10417.20114）、SharePoint Server Subscription Edition（x64，16.0.0 至低於 16.0.19725.20210），依 CNA affected 欄。 | CNA affected 欄 lessThan 界線即修復版下限：Enterprise Server 2016 升至 16.0.5548.1003、Server 2019 升至 16.0.10417.20114、Subscription Edition 升至 16.0.19725.20210 或更新版；MSRC 通告頁本次直拉僅回 JavaScript 空殼，修復版未能以通告原文逐字核對。 |
