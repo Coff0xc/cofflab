@@ -176,7 +176,10 @@ the defensive side only; it does not include exploitation steps.
   score carries its version, value, and source; none is invented,
   and entries without a scored source show `unknown`.
 - **EPSS lags.** Entries the FIRST model has not scored yet carry
-  `epss: null`. EPSS is refreshed manually, on no fixed cycle.
+  `epss: null`. EPSS is refreshed weekly (`epss-refresh.yml`,
+  Mondays 04:23 UTC), so a score can be up to a week behind the
+  FIRST model; KEV flags sync daily (`kev-sync.yml`, 03:17 UTC).
+  Read the `epss.date` on each record, not the catalog date.
 - **Source concentration.** A large share of PoC sources point at a
   small number of upstream PoC collections. Every such source is
   hash-sealed, but the concentration is a limitation, not a feature.

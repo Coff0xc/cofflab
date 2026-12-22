@@ -72,7 +72,7 @@ is collected and changes only when a later round updates the entry
 | in_the_wild | bool | confirmed exploited in the wild per the curated exploitation-reports record | exploitation-reports record | when a new exploitation report is curated |
 | malware | bool | malicious package (embedded malicious code), tracked separately from vulnerabilities | meta.yaml `cwe` contains CWE-506 | at intake |
 | code_available | bool | the entry's `sources/` tree contains collected executable PoC code (a file with a code extension: py, sh, ps1, js, ts, rb, go, c, java, cs, php, and similar); false means advisory/report material only — snapshots (.json/.html/.txt), reports, and lab scaffolding (Dockerfile, compose files) do not count. Catalog tables mark false entries 📄 | derived from entry directory file names | every regeneration |
-| epss | object {score, percentile, date} or null | FIRST EPSS score at last writeback; null when none — never an invented score | FIRST EPSS API writeback | manual refresh; no fixed cycle |
+| epss | object {score, percentile, date} or null | FIRST EPSS score at last writeback; null when none — never an invented score | FIRST EPSS API writeback | weekly refresh (epss-refresh workflow, Mondays 04:23 UTC); KEV flags sync daily (kev-sync workflow, 03:17 UTC) |
 | tags | list of string | category + kev / in-the-wild / malware + CWE-derived type tags (derived, advisory only) | derived | derived |
 | collected | string (date, UTC) | date the entry was collected | meta.yaml `collected` | never |
 | path | string | repository-relative entry directory (for example `entries/2026/150000/CVE-2026-154269`); consumers must use this instead of reconstructing the shard layout | derived from `id` | never |
