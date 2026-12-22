@@ -38,3 +38,8 @@ docs/*
 !docs/reproduction-status/index.html
 !/tools/recon.py
 !/tools/check_osv_export.py
+!/tools/evidence_v0_check.py
+!/evidence/v0/*.md
+!/evidence/v0/*.json
+!/evidence/v0/*.py
+!/docs/data/evidence-v0.json
