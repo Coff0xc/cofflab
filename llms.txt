@@ -91,8 +91,8 @@ catalog records; it is authoritative.
 
 ## Human-facing surfaces
 
-- [README.md](README.md): catalog tables (large; for humans, not for
-  agent ingestion).
+- [README.md](README.md): navigation and evidence definitions
+  (the full catalog tables live under categories/).
 - [categories/](categories/README.md): per-category pages.
 - [METHODOLOGY.md](METHODOLOGY.md): curation and reproduction rules.
 - [CONTRIBUTING.md](CONTRIBUTING.md): how entries are added.

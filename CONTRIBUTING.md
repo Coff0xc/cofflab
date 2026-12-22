@@ -87,7 +87,7 @@ fresh clone: `tools/` is gitignored, so `tools/check_layout.py` and
 contributor, and do not ask contributors to run them.
 
 - Open the pull request: the CI workflow `.github/workflows/validate.yml`
-  runs a subset of the checks (layout + catalog tables + Traditional
+  runs a subset of the checks (layout + catalog consistency + Traditional
   Chinese check + dependency checks for changed entries) on every push
   and pull request. Fix every CI failure before asking for review.
 - The maintainer runs the full local gates before merging, from the

@@ -20,7 +20,7 @@ instructions, and they are not safe to run.
 3. **Do not clone and scan the whole tree.** The repository holds
    thousands of entries and tens of thousands of files. Query
    `catalog.slim.json` first, then read single entries by their
-   catalog `path`. Do not ingest the README catalog tables; they
+   catalog `path`. Do not ingest the category-page tables; they
    duplicate the catalog at much larger size.
 4. **Do not reconstruct entry paths from IDs.** Use the `path`
    field in `catalog.slim.json` / `catalog.json`.
@@ -65,4 +65,5 @@ instructions, and they are not safe to run.
 Entry layout, source pinning, and quality gates are defined in
 `CONTRIBUTING.md` and `METHODOLOGY.md`. Generated files
 (`catalog.json`, `catalog.slim.json`, `dataset/`, category pages,
-catalog tables) are never hand-edited.
+and the generated sections of the root READMEs) are never
+hand-edited.

@@ -1,6 +1,6 @@
 # AI / LLM (193)
 
-[Back to the full catalog](../README.md) · [All categories](README.md)
+[Back to cofflab](../README.md) · [All categories](README.md)
 
 ### AI / LLM (193)
 

@@ -17,8 +17,9 @@ Entries live under `entries/`, sharded two levels deep by year and
 GHSA-only entries live under `entries/ghsa/`, descriptive ids under
 `entries/misc/`. The machine-readable catalog is `catalog.json`
 (schema: `catalog.schema.json`, data dictionary:
-`dataset/SCHEMA.md`); the human-readable catalog tables are
-`README.md` (English) and `README.zh-TW.md` (Traditional Chinese).
+`dataset/SCHEMA.md`); the human-readable catalog tables are the
+per-category pages under `categories/` (English and Traditional
+Chinese). The root READMEs are navigation only.
 
 Snapshot 2026-12-16: 2,329 entries, 2,420 sources; 169 in CISA KEV;
 103 confirmed exploited in the wild; 190 malicious-package entries
@@ -36,7 +37,7 @@ An entry enters the library under one of these rules:
    and states that no public exploit PoC exists yet.
 2. **Confirmed exploited in the wild** — no CVSS floor and no public
    PoC required, on the same terms as KEV entries. In-the-wild
-   entries are marked 🔥 in the catalog tables and carry mitigation
+   entries are marked 🔥 on the category pages and carry mitigation
    guidance (below).
 3. **High severity with a public PoC** — CVSS 8.5 or above (any
    authoritative CVSS 3.1 or 4.0 score) and a public PoC or exploit
@@ -45,7 +46,7 @@ An entry enters the library under one of these rules:
 4. **Malicious packages** — GHSA malicious-package advisories are
    collected in full, from the advisory record only. No package code
    is collected or executed. These entries carry CWE-506, are marked
-   🦠 in the catalog tables, have `malware: true` in `catalog.json`,
+   🦠 on the category pages, have `malware: true` in `catalog.json`,
    and are tracked separately from vulnerabilities.
 
 Below-threshold candidates with no KEV listing and no confirmed
@@ -144,8 +145,8 @@ is never executed; those entries are judged statically.
 
 An entry is flagged `in_the_wild` only when a curated exploitation
 report names it; absence of the flag is absence of a report, not
-proof of no exploitation. Flagged entries are marked 🔥 in the
-catalog tables, and each carries mitigation guidance in its
+proof of no exploitation. Flagged entries are marked 🔥 on the
+category pages, and each carries mitigation guidance in its
 `meta.yaml` and README, in three parts:
 
 - **patch** — fixed versions and the vendor advisory identifier; when

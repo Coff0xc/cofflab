@@ -6,4 +6,4 @@
 - [資料庫 (66)](db.zh-TW.md)
 - [作業系統 / 系統 / DevOps (239)](os.zh-TW.md)
 
-[回到完整目錄](../README.zh-TW.md)
+[回到 cofflab 首頁](../README.zh-TW.md)
