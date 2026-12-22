@@ -1,8 +1,8 @@
-# Network & Security (707)
+# Network & Security (710)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (707)
+### Network & Security (710)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -713,3 +713,6 @@
 | [CVE-2026-156911](../entries/2026/150000/CVE-2026-156911) 📄 | Edimax BR-6428nS | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | Edimax BR-6428nS 1.16（CVE 記錄口徑） | 無修復版本資料（CVE 記錄稱廠商未回應揭露） |
 | [CVE-2026-156912](../entries/2026/150000/CVE-2026-156912) 📄 | Edimax BR-6428NS | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | Edimax BR-6428NS 1.16（CVE 記錄口徑） | 無修復版本資料（CVE 記錄稱廠商未回應揭露） |
 | [CVE-2026-157999](../entries/2026/150000/CVE-2026-157999) 📄 | fabric-testbed AMHandlers | 4.0 9.4 (GitHub CNA（僅 4.0 口徑）) | AMHandlers 1.5.0 至 2.1.0 之前（CVE 記錄口徑，含 2.0.2） | 升級 AMHandlers 至 2.1.0 或更高版本（修復 PR #171） |
+| [CVE-2015-7755](../entries/2015/000000/CVE-2015-7755) 🔥 📄 | Juniper ScreenOS | 3.1 9.8 (NVD（GHSA 同分同向量）) | ScreenOS 6.2.0r15–r18、6.3.0r12–r20 各未打 b 後綴版（NVD 逐版列明） | 升級至對應 rXXb 版（6.3.0r20 線為 6.3.0r21，廠商 JSA10713） |
+| [CVE-2025-20352](../entries/2025/020000/CVE-2025-20352) 🔥 📄 | Cisco IOS and IOS XE Software (SNMP) | 3.1 7.7 (Cisco PSIRT（GHSA 同分；向量僅計 DoS，root 執行需高權限）) | Cisco IOS 與 IOS XE SNMP 子系統（全 SNMP 版本；逐 train 影響見廠商通告） | 依 Cisco 通告 cisco-sa-snmp-x4LPhte 逐 train 升級至修復版（完整修復版表以通告 #fs 節為準，本輪未逐版擷取，inconclusive） |
+| [CVE-2025-59689](../entries/2025/050000/CVE-2025-59689) 🔥 📄 | Libraesva Email Security Gateway | 3.1 6.1 (MITRE CNA（GHSA 同分；NVD 無 Primary 評分）) | Libraesva ESG 4.5–5.5.x（廠商通告口徑） | 升級至 5.0.31／5.1.20／5.2.31／5.3.16／5.4.8／5.5.7 或更新版本 |

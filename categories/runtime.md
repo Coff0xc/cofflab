@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (863)
+# Runtime / Framework / Browser (884)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (863)
+### Runtime / Framework / Browser (884)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -869,3 +869,24 @@
 | [CVE-2022-48503](../entries/2022/040000/CVE-2022-48503) 🔥 📄 | Apple JavaScriptCore | 3.1 8.8 (NVD Primary（CISA-ADP 與 GHSA 同分同向量；Apple CNA 無分數）) | macOS 12.5 之前、iOS／iPadOS 15.6 之前、tvOS 15.6 之前、watchOS 8.7 之前、Safari 15.6 之前（Apple CNA／NVD CPE 口徑） | macOS Monterey 12.5、iOS／iPadOS 15.6、tvOS 15.6、watchOS 8.7、Safari 15.6；KEV 註明受影響產品可能已終止支援，應停止使用 |
 | [CVE-2010-3765](../entries/2010/000000/CVE-2010-3765) 🔥 📄 | Mozilla Firefox, SeaMonkey and Thunderbird | 3.1 9.8 (CISA ADP（GHSA 同分；GHSA severity 欄位寫 high，並列；CNA 無分）) | Firefox 3.5.x 至 3.5.14、3.6.x 至 3.6.11、Thunderbird 3.1.6 之前與 3.0.x 3.0.10 之前、SeaMonkey 2.x 2.0.10 之前（CVE 記錄口徑） | 升級至 Firefox 3.5.15／3.6.12、SeaMonkey 2.0.10、Thunderbird 3.0.10／3.1.6 或更高版本（MFSA2010-73；今皆已終止支援，應停用舊版） |
 | [CVE-2026-157914](../entries/2026/150000/CVE-2026-157914) 📄 | Lucee | 3.1 9.8 (VulnCheck CNA); 4.0 9.3 (VulnCheck CNA) | Lucee 5.4.4.22 之前與 6.0 至 6.0.1.1 之前（CVE 記錄口徑） | 升級 Lucee 至 5.4.4.22、6.0.1.1 或更高版本 |
+| [CVE-2026-93603](../entries/2026/090000/CVE-2026-93603) 📄 | vm2 (npm) | 3.1 10.0 (GHSA) | npm vm2 ≤3.12.0（宿主暴露非嚴格模式函數時） | 升級至 vm2 3.12.1 |
+| [CVE-2026-93606](../entries/2026/090000/CVE-2026-93606) 📄 | vm2 (npm) | 3.1 10.0 (GHSA) | npm vm2 ≤3.12.0 | 升級至 vm2 3.12.1 |
+| [GHSA-3699-w6cw-grw9](../entries/ghsa/GHSA-3699-w6cw-grw9) 🦠 📄 | @modelcontextprotcol/util10 (npm) | unknown | @modelcontextprotcol/util10 >= 0 | 無修復版 |
+| [GHSA-4c67-mc88-6h92](../entries/ghsa/GHSA-4c67-mc88-6h92) 🦠 📄 | @modelcontextprotcol/util2 (npm) | unknown | @modelcontextprotcol/util2 >= 0 | 無修復版 |
+| [GHSA-5p2q-vjvc-587g](../entries/ghsa/GHSA-5p2q-vjvc-587g) 🦠 📄 | @modelcontextprotcol/util13 (npm) | unknown | @modelcontextprotcol/util13 >= 0 | 無修復版 |
+| [GHSA-8vhg-gvpg-pwqg](../entries/ghsa/GHSA-8vhg-gvpg-pwqg) 🦠 📄 | @modelcontextprotcol/util4 (npm) | unknown | @modelcontextprotcol/util4 >= 0 | 無修復版 |
+| [GHSA-8wfw-w79q-229p](../entries/ghsa/GHSA-8wfw-w79q-229p) 🦠 📄 | @modelcontextprotcol/util3 (npm) | unknown | @modelcontextprotcol/util3 >= 0 | 無修復版 |
+| [GHSA-9w88-2mmj-gq7x](../entries/ghsa/GHSA-9w88-2mmj-gq7x) 🦠 📄 | @modelcontextprotcol/util1 (npm) | unknown | @modelcontextprotcol/util1 >= 0 | 無修復版 |
+| [GHSA-f5mc-xq5w-qfwc](../entries/ghsa/GHSA-f5mc-xq5w-qfwc) 🦠 📄 | @modelcontextprotcol/util11 (npm) | unknown | @modelcontextprotcol/util11 >= 0 | 無修復版 |
+| [GHSA-fmpf-w73p-9qj2](../entries/ghsa/GHSA-fmpf-w73p-9qj2) 🦠 📄 | @modelcontextprotcol/ext-app (npm) | unknown | @modelcontextprotcol/ext-app >= 0 | 無修復版 |
+| [GHSA-h2p8-q934-vx7h](../entries/ghsa/GHSA-h2p8-q934-vx7h) 🦠 📄 | @modelcontextprotcol/util15 (npm) | unknown | @modelcontextprotcol/util15 >= 0 | 無修復版 |
+| [GHSA-j6mf-mcwv-pg7x](../entries/ghsa/GHSA-j6mf-mcwv-pg7x) 🦠 📄 | @modelcontextprotcol/util14 (npm) | unknown | @modelcontextprotcol/util14 >= 0 | 無修復版 |
+| [GHSA-j7g6-2chx-2x6v](../entries/ghsa/GHSA-j7g6-2chx-2x6v) 🦠 📄 | hardhat-chainkit (npm) | unknown | hardhat-chainkit = 2.3.0 | 無修復版 |
+| [GHSA-mgp8-5cpg-vwcq](../entries/ghsa/GHSA-mgp8-5cpg-vwcq) 🦠 📄 | @modelcontextprotcol/util8 (npm) | unknown | @modelcontextprotcol/util8 >= 0 | 無修復版 |
+| [GHSA-mhfg-p54r-q2vr](../entries/ghsa/GHSA-mhfg-p54r-q2vr) 🦠 📄 | @modelcontextprotcol/util18 (npm) | unknown | @modelcontextprotcol/util18 >= 0 | 無修復版 |
+| [GHSA-ph5r-c3jh-q9qp](../entries/ghsa/GHSA-ph5r-c3jh-q9qp) 🦠 📄 | @modelcontextprotcol/util9 (npm) | unknown | @modelcontextprotcol/util9 >= 0 | 無修復版 |
+| [GHSA-qv7p-hhrw-jfxw](../entries/ghsa/GHSA-qv7p-hhrw-jfxw) 🦠 📄 | @modelcontextprotcol/util12 (npm) | unknown | @modelcontextprotcol/util12 >= 0 | 無修復版 |
+| [GHSA-rccw-f685-fp9g](../entries/ghsa/GHSA-rccw-f685-fp9g) 🦠 📄 | @modelcontextprotcol/util17 (npm) | unknown | @modelcontextprotcol/util17 >= 0 | 無修復版 |
+| [GHSA-rw2j-pqm3-8g8c](../entries/ghsa/GHSA-rw2j-pqm3-8g8c) 🦠 📄 | @modelcontextprotcol/util7 (npm) | unknown | @modelcontextprotcol/util7 >= 0 | 無修復版 |
+| [GHSA-w87j-h5mp-7cw6](../entries/ghsa/GHSA-w87j-h5mp-7cw6) 🦠 📄 | @modelcontextprotcol/util6 (npm) | unknown | @modelcontextprotcol/util6 >= 0 | 無修復版 |
+| [GHSA-wfp4-qvwv-wff5](../entries/ghsa/GHSA-wfp4-qvwv-wff5) 🦠 📄 | @modelcontextprotcol/util16 (npm) | unknown | @modelcontextprotcol/util16 >= 0 | 無修復版 |

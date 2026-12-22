@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-22T17:48:57Z",
+  "generated": "2026-12-22T18:50:04Z",
   "kev_catalog_version": "2026.12.22",
-  "entries": 2861,
+  "entries": 2891,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 12.5,
-    "kev_disclosed_to_added_n": 466,
-    "kev_population": 466,
+    "kev_disclosed_to_added_n": 476,
+    "kev_population": 476,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 17,
     "wild_reported_to_ingested_n": 167,
-    "wild_population": 425,
-    "wild_missing_dates": 258
+    "wild_population": 433,
+    "wild_missing_dates": 266
   },
   "items": [
     {
@@ -71537,6 +71537,393 @@
       "env_ref": "php-hr"
     },
     {
+      "id": "CVE-2017-1000353",
+      "product": {
+        "en": "Jenkins",
+        "zh-TW": "Jenkins"
+      },
+      "score": "3.1 9.8 (NVD)",
+      "affected": "Jenkins ≤2.56、LTS ≤2.46.1（GHSA 口徑）",
+      "fixed": "升級至 Jenkins 2.57 或 LTS 2.46.2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2017/1000000/CVE-2017-1000353",
+      "mitigation": {
+        "patch": "升級至 Jenkins 2.57 或 LTS 2.46.2（廠商通告 2017-04-26）。",
+        "workaround": "廠商通告未載 workaround；修補前停用 Jenkins CLI 或限制其網路可達來源（暴露面縮減，非廠商原文）。",
+        "detection": "無公開 IOC；查 Jenkins CLI 異常連線與未認證反序列化請求、異常程序與新增管理員帳號。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2025-10-02",
+        "kev_due": "2025-10-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "jenkins-advisory-cve-2017-1000353",
+          "upstream": "https://www.jenkins.io/security/advisory/2017-04-26/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.56"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "jenkins"
+    },
+    {
+      "id": "CVE-2021-21311",
+      "product": {
+        "en": "Adminer",
+        "zh-TW": "Adminer"
+      },
+      "score": "3.1 7.2 (NVD)",
+      "affected": "Adminer 4.0.0–<4.7.9（全驅動打包版，如 adminer.php）",
+      "fixed": "升級至 Adminer 4.7.9 或更新版本",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2021/020000/CVE-2021-21311",
+      "mitigation": {
+        "patch": "升級至 Adminer 4.7.9 或更新版本（廠商 GHSA）。",
+        "workaround": "修補前限制 Adminer 對外可達與其出站連線（暴露面縮減，非廠商原文）。",
+        "detection": "無公開 IOC；查 Adminer 伺服器對內網位址的異常出站連線。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2021-02-10",
+        "kev_added": "2025-09-29",
+        "kev_due": "2025-10-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "adminer-ghsa-x5r2-hj5c-8jx6",
+          "upstream": "https://github.com/vrana/adminer/security/advisories/GHSA-x5r2-hj5c-8jx6",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.7.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "adminer"
+    },
+    {
+      "id": "CVE-2025-10035",
+      "product": {
+        "en": "Fortra GoAnywhere MFT",
+        "zh-TW": "Fortra GoAnywhere MFT"
+      },
+      "score": "3.1 10.0 (Fortra（GHSA 同分同向量）); 3.1 9.8 (NVD)",
+      "affected": "GoAnywhere MFT <7.6.3 及 7.7.0–<7.8.4（廠商通告口徑）",
+      "fixed": "升級至 7.8.4 或 Sustain 7.6.3（廠商通告 FI-2025-012）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Fortra（GHSA 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-502",
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/010000/CVE-2025-10035",
+      "mitigation": {
+        "patch": "升級至 GoAnywhere MFT 7.8.4 或 Sustain 7.6.3（廠商通告 FI-2025-012）。",
+        "workaround": "修補前限制 License Servlet／管理介面對外可達（暴露面縮減，非廠商原文）。",
+        "detection": "無公開 IOC；查 GoAnywhere 異常 license 請求、異常子程序與新增管理員帳號。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-09-19",
+        "kev_added": "2025-09-29",
+        "kev_due": "2025-10-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "fortra-fi-2025-012",
+          "upstream": "https://www.fortra.com/security/advisories/product-security/fi-2025-012",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.6.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "Fortra（GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "fortra-goanywhere-mft"
+    },
+    {
+      "id": "CVE-2026-102659",
+      "product": {
+        "en": "Pheditor",
+        "zh-TW": "Pheditor"
+      },
+      "score": "3.1 10.0 (GHSA)",
+      "affected": "Pheditor ≤2.0.1（仍使用預設管理員密碼的實例）",
+      "fixed": "升級至 Pheditor 2.0.8（修復 commit 0978bcda644832b67357340e2f271e32d86fdf86）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-1392"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/100000/CVE-2026-102659",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-07-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/pheditor/pheditor/security/advisories/GHSA-f25v-x6vr-962g",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.0.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "pheditor"
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -88367,7 +88754,7 @@
       "review_executed": false,
       "repro": "No target",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "malware": false,
       "code_available": false,
@@ -88378,6 +88765,7 @@
       },
       "tags": [
         "ai",
+        "kev",
         "in-the-wild"
       ],
       "collected": "2026-12-18",
@@ -88391,8 +88779,8 @@
       "updated": "2026-12-22",
       "timeline": {
         "disclosed": "2026-12-17",
-        "kev_added": null,
-        "kev_due": null,
+        "kev_added": "2026-12-22",
+        "kev_due": "2026-12-25",
         "wild_first_reported": null,
         "patch_available": null,
         "ingested": "2026-12-18"
@@ -88416,7 +88804,7 @@
         }
       ],
       "priority": "P1",
-      "rationale": "confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -156224,6 +156612,254 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2015-7755",
+      "product": {
+        "en": "Juniper ScreenOS",
+        "zh-TW": "Juniper ScreenOS"
+      },
+      "score": "3.1 9.8 (NVD（GHSA 同分同向量）)",
+      "affected": "ScreenOS 6.2.0r15–r18、6.3.0r12–r20 各未打 b 後綴版（NVD 逐版列明）",
+      "fixed": "升級至對應 rXXb 版（6.3.0r20 線為 6.3.0r21，廠商 JSA10713）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD（GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2015/000000/CVE-2015-7755",
+      "mitigation": {
+        "patch": "升級至廠商 JSA10713 列明的對應 rXXb 版（6.3.0r20 線為 6.3.0r21）。",
+        "workaround": "修補前限制 SSH／Telnet 管理介面可達來源、停用 Telnet（暴露面縮減，非廠商原文）。",
+        "detection": "無公開 IOC；查 ScreenOS 管理登入日誌中異常來源與未指定帳號登入、設定變更。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2025-10-02",
+        "kev_due": "2025-10-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "juniper-jsa10713",
+          "upstream": "https://supportportal.juniper.net/s/article/2015-12-Out-of-Cycle-Security-Bulletin-ScreenOS-Multiple-Security-issues-with-ScreenOS-CVE-2015-7755-CVE-2015-7756",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD（GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-20352",
+      "product": {
+        "en": "Cisco IOS and IOS XE Software (SNMP)",
+        "zh-TW": "Cisco IOS and IOS XE Software (SNMP)"
+      },
+      "score": "3.1 7.7 (Cisco PSIRT（GHSA 同分；向量僅計 DoS，root 執行需高權限）)",
+      "affected": "Cisco IOS 與 IOS XE SNMP 子系統（全 SNMP 版本；逐 train 影響見廠商通告）",
+      "fixed": "依 Cisco 通告 cisco-sa-snmp-x4LPhte 逐 train 升級至修復版（完整修復版表以通告 #fs 節為準，本輪未逐版擷取，inconclusive）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Cisco PSIRT（GHSA 同分；向量僅計 DoS，root 執行需高權限）"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/020000/CVE-2025-20352",
+      "mitigation": {
+        "patch": "依 Cisco 通告 cisco-sa-snmp-x4LPhte 逐 train 升級至修復版，以 Cisco Software Checker 確認。",
+        "workaround": "依廠商通告緩解節限制 SNMP 可達來源並使用 SNMPv3 認證（以通告原文為準）。",
+        "detection": "無公開 IOC；查設備 SNMP 異常請求、重載與 crash 記錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-09-24",
+        "kev_added": "2025-09-29",
+        "kev_due": "2025-10-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "cisco-sa-snmp-x4lphte",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmp-x4LPhte",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.7,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.7,
+          "source": "Cisco PSIRT（GHSA 同分；向量僅計 DoS，root 執行需高權限）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-59689",
+      "product": {
+        "en": "Libraesva Email Security Gateway",
+        "zh-TW": "Libraesva Email Security Gateway"
+      },
+      "score": "3.1 6.1 (MITRE CNA（GHSA 同分；NVD 無 Primary 評分）)",
+      "affected": "Libraesva ESG 4.5–5.5.x（廠商通告口徑）",
+      "fixed": "升級至 5.0.31／5.1.20／5.2.31／5.3.16／5.4.8／5.5.7 或更新版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "MITRE CNA（GHSA 同分；NVD 無 Primary 評分）"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/050000/CVE-2025-59689",
+      "mitigation": {
+        "patch": "升級至 5.0.31／5.1.20／5.2.31／5.3.16／5.4.8／5.5.7 或更新版本（廠商通告）。",
+        "workaround": "廠商通告未載 workaround；修補前限制壓縮附件處理或加強附件過濾（暴露面縮減，非廠商原文）。",
+        "detection": "無公開 IOC；查 ESG 上含壓縮附件的異常郵件與閘道異常子程序。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-09-19",
+        "kev_added": "2025-09-29",
+        "kev_due": "2025-10-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "libraesva-advisory-cve-2025-59689",
+          "upstream": "https://docs.libraesva.com/knowledgebase/security-advisory-command-injection-vulnerability-cve-2025-59689/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "MITRE CNA（GHSA 同分；NVD 無 Primary 評分）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -221529,6 +222165,1420 @@
       "env_ref": "lucee"
     },
     {
+      "id": "CVE-2026-93603",
+      "product": {
+        "en": "vm2 (npm)",
+        "zh-TW": "vm2 (npm)"
+      },
+      "score": "3.1 10.0 (GHSA)",
+      "affected": "npm vm2 ≤3.12.0（宿主暴露非嚴格模式函數時）",
+      "fixed": "升級至 vm2 3.12.1",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-913"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/090000/CVE-2026-93603",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/patriksimek/vm2/security/advisories/GHSA-j89j-5m6r-cr2q",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.12.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "vm2-npm"
+    },
+    {
+      "id": "CVE-2026-93606",
+      "product": {
+        "en": "vm2 (npm)",
+        "zh-TW": "vm2 (npm)"
+      },
+      "score": "3.1 10.0 (GHSA)",
+      "affected": "npm vm2 ≤3.12.0",
+      "fixed": "升級至 vm2 3.12.1",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-693",
+        "CWE-913"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/090000/CVE-2026-93606",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/patriksimek/vm2/security/advisories/GHSA-6454-5x88-m6jw",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.12.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "vm2-npm"
+    },
+    {
+      "id": "GHSA-3699-w6cw-grw9",
+      "product": {
+        "en": "@modelcontextprotcol/util10 (npm)",
+        "zh-TW": "@modelcontextprotcol/util10 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util10 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-3699-w6cw-grw9",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util10"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-3699-w6cw-grw9",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util10-npm"
+    },
+    {
+      "id": "GHSA-4c67-mc88-6h92",
+      "product": {
+        "en": "@modelcontextprotcol/util2 (npm)",
+        "zh-TW": "@modelcontextprotcol/util2 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util2 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-4c67-mc88-6h92",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util2"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-4c67-mc88-6h92",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util2-npm"
+    },
+    {
+      "id": "GHSA-5p2q-vjvc-587g",
+      "product": {
+        "en": "@modelcontextprotcol/util13 (npm)",
+        "zh-TW": "@modelcontextprotcol/util13 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util13 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-5p2q-vjvc-587g",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util13"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-5p2q-vjvc-587g",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util13-npm"
+    },
+    {
+      "id": "GHSA-8vhg-gvpg-pwqg",
+      "product": {
+        "en": "@modelcontextprotcol/util4 (npm)",
+        "zh-TW": "@modelcontextprotcol/util4 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util4 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-8vhg-gvpg-pwqg",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util4"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-8vhg-gvpg-pwqg",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util4-npm"
+    },
+    {
+      "id": "GHSA-8wfw-w79q-229p",
+      "product": {
+        "en": "@modelcontextprotcol/util3 (npm)",
+        "zh-TW": "@modelcontextprotcol/util3 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util3 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-8wfw-w79q-229p",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util3"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-8wfw-w79q-229p",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util3-npm"
+    },
+    {
+      "id": "GHSA-9w88-2mmj-gq7x",
+      "product": {
+        "en": "@modelcontextprotcol/util1 (npm)",
+        "zh-TW": "@modelcontextprotcol/util1 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util1 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-9w88-2mmj-gq7x",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util1"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-9w88-2mmj-gq7x",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util1-npm"
+    },
+    {
+      "id": "GHSA-f5mc-xq5w-qfwc",
+      "product": {
+        "en": "@modelcontextprotcol/util11 (npm)",
+        "zh-TW": "@modelcontextprotcol/util11 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util11 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-f5mc-xq5w-qfwc",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util11"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-f5mc-xq5w-qfwc",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util11-npm"
+    },
+    {
+      "id": "GHSA-fmpf-w73p-9qj2",
+      "product": {
+        "en": "@modelcontextprotcol/ext-app (npm)",
+        "zh-TW": "@modelcontextprotcol/ext-app (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/ext-app >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-fmpf-w73p-9qj2",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/ext-app"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-fmpf-w73p-9qj2",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-ext-app-npm"
+    },
+    {
+      "id": "GHSA-h2p8-q934-vx7h",
+      "product": {
+        "en": "@modelcontextprotcol/util15 (npm)",
+        "zh-TW": "@modelcontextprotcol/util15 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util15 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-h2p8-q934-vx7h",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util15"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-h2p8-q934-vx7h",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util15-npm"
+    },
+    {
+      "id": "GHSA-j6mf-mcwv-pg7x",
+      "product": {
+        "en": "@modelcontextprotcol/util14 (npm)",
+        "zh-TW": "@modelcontextprotcol/util14 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util14 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-j6mf-mcwv-pg7x",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util14"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-j6mf-mcwv-pg7x",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util14-npm"
+    },
+    {
+      "id": "GHSA-j7g6-2chx-2x6v",
+      "product": {
+        "en": "hardhat-chainkit (npm)",
+        "zh-TW": "hardhat-chainkit (npm)"
+      },
+      "score": "unknown",
+      "affected": "hardhat-chainkit = 2.3.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-j7g6-2chx-2x6v",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/hardhat-chainkit"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-j7g6-2chx-2x6v",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "hardhat-chainkit-npm"
+    },
+    {
+      "id": "GHSA-mgp8-5cpg-vwcq",
+      "product": {
+        "en": "@modelcontextprotcol/util8 (npm)",
+        "zh-TW": "@modelcontextprotcol/util8 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util8 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-mgp8-5cpg-vwcq",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util8"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-mgp8-5cpg-vwcq",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util8-npm"
+    },
+    {
+      "id": "GHSA-mhfg-p54r-q2vr",
+      "product": {
+        "en": "@modelcontextprotcol/util18 (npm)",
+        "zh-TW": "@modelcontextprotcol/util18 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util18 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-mhfg-p54r-q2vr",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util18"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-mhfg-p54r-q2vr",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util18-npm"
+    },
+    {
+      "id": "GHSA-ph5r-c3jh-q9qp",
+      "product": {
+        "en": "@modelcontextprotcol/util9 (npm)",
+        "zh-TW": "@modelcontextprotcol/util9 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util9 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-ph5r-c3jh-q9qp",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util9"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-ph5r-c3jh-q9qp",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util9-npm"
+    },
+    {
+      "id": "GHSA-qv7p-hhrw-jfxw",
+      "product": {
+        "en": "@modelcontextprotcol/util12 (npm)",
+        "zh-TW": "@modelcontextprotcol/util12 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util12 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-qv7p-hhrw-jfxw",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util12"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-qv7p-hhrw-jfxw",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util12-npm"
+    },
+    {
+      "id": "GHSA-rccw-f685-fp9g",
+      "product": {
+        "en": "@modelcontextprotcol/util17 (npm)",
+        "zh-TW": "@modelcontextprotcol/util17 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util17 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-rccw-f685-fp9g",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util17"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-rccw-f685-fp9g",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util17-npm"
+    },
+    {
+      "id": "GHSA-rw2j-pqm3-8g8c",
+      "product": {
+        "en": "@modelcontextprotcol/util7 (npm)",
+        "zh-TW": "@modelcontextprotcol/util7 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util7 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-rw2j-pqm3-8g8c",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util7"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-rw2j-pqm3-8g8c",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util7-npm"
+    },
+    {
+      "id": "GHSA-w87j-h5mp-7cw6",
+      "product": {
+        "en": "@modelcontextprotcol/util6 (npm)",
+        "zh-TW": "@modelcontextprotcol/util6 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util6 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-w87j-h5mp-7cw6",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util6"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-w87j-h5mp-7cw6",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util6-npm"
+    },
+    {
+      "id": "GHSA-wfp4-qvwv-wff5",
+      "product": {
+        "en": "@modelcontextprotcol/util16 (npm)",
+        "zh-TW": "@modelcontextprotcol/util16 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@modelcontextprotcol/util16 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-wfp4-qvwv-wff5",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@modelcontextprotcol/util16"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-wfp4-qvwv-wff5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "modelcontextprotcol-util16-npm"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -249582,13 +251632,14 @@
       "review_executed": false,
       "repro": "No target",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "malware": false,
       "code_available": false,
       "epss": null,
       "tags": [
         "os",
+        "kev",
         "in-the-wild"
       ],
       "collected": "2026-12-22",
@@ -249602,8 +251653,8 @@
       "updated": "2026-12-22",
       "timeline": {
         "disclosed": "2026-12-21",
-        "kev_added": null,
-        "kev_due": null,
+        "kev_added": "2026-12-22",
+        "kev_due": "2026-12-25",
         "wild_first_reported": "2026-12-21",
         "patch_available": null,
         "ingested": "2026-12-22"
@@ -249639,7 +251690,7 @@
         }
       ],
       "priority": "P1",
-      "rationale": "confirmed in-the-wild exploitation",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -252504,6 +254555,183 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2014-6278",
+      "product": {
+        "en": "GNU Bash",
+        "zh-TW": "GNU Bash"
+      },
+      "score": "3.1 8.8 (GHSA（NVD Secondary 同分；NVD Primary 為 v2 10.0，並列）)",
+      "affected": "GNU Bash 至 4.3 bash43-026（CVE-2014-6271／7169／6277 不完整修復）",
+      "fixed": "套用 bash43-027 補丁或升級至含該補丁的發行版套件",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA（NVD Secondary 同分；NVD Primary 為 v2 10.0，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2014/000000/CVE-2014-6278",
+      "mitigation": {
+        "patch": "套用 bash43-027 補丁，或升級至發行版含 Shellshock 全套修復的 Bash 套件。",
+        "workaround": "修補前避免 CGI 等將外部輸入放入環境變數的 Bash 呼叫路徑（暴露面縮減，非廠商原文）。",
+        "detection": "無公開 IOC；查 web 伺服器日誌中函數定義形狀的 User-Agent／標頭與異常子程序。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2025-10-02",
+        "kev_due": "2025-10-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "gnu-bash43-027",
+          "upstream": "http://ftp.gnu.org/gnu/bash/bash-4.3-patches/bash43-027",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA（NVD Secondary 同分；NVD Primary 為 v2 10.0，並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-32463",
+      "product": {
+        "en": "Sudo",
+        "zh-TW": "Sudo"
+      },
+      "score": "3.1 7.8 (NVD); 3.1 9.3 (MITRE CNA（GHSA 同分同向量）)",
+      "affected": "Sudo 1.9.14–1.9.17（1.9.17p1 之前，廠商通告口徑）",
+      "fixed": "升級至 Sudo 1.9.17p1 或更新版本",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "MITRE CNA（GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-829"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/030000/CVE-2025-32463",
+      "mitigation": {
+        "patch": "升級至 Sudo 1.9.17p1 或更新版本（廠商通告）。",
+        "workaround": "修補前限制非特權使用者執行 sudo --chroot（暴露面縮減，非廠商原文）。",
+        "detection": "無公開 IOC；查 sudo 日誌中 --chroot／-R 參數與異常 root 程序。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2025-06-30",
+        "kev_added": "2025-09-29",
+        "kev_due": "2025-10-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "sudo-chroot-advisory",
+          "upstream": "https://www.sudo.ws/security/advisories/chroot_bug/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "source": "MITRE CNA（GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

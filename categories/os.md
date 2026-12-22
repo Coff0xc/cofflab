@@ -1,8 +1,8 @@
-# OS / System / DevOps (272)
+# OS / System / DevOps (274)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (272)
+### OS / System / DevOps (274)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -278,3 +278,5 @@
 | [CVE-2021-22555](../entries/2021/020000/CVE-2021-22555) 🔥 📄 | Linux Kernel (netfilter x_tables) | 3.1 8.3 (Google CNA) | Linux Kernel v2.6.19-rc1 起受影響（Google CNA 口徑；修復版號 CNA 未載） | 升級至含修復 commit b29c457a6511435960115c0f548c4360d5f4801d 的 kernel 或發行版更新（2021-04-13 修復） |
 | [CVE-2021-43226](../entries/2021/040000/CVE-2021-43226) 🔥 📄 | Microsoft Windows Common Log File System Driver | 3.1 7.8 (Microsoft CNA（GHSA 同分；低於 8.5 靠 KEV 入列）) | Windows 10 1809／Server 2019 早於 10.0.17763.2366、1909 早於 10.0.18363.1977、2004 早於 10.0.19041.1415、20H2 早於 10.0.19042.1415、21H1 早於 10.0.19043.1415、21H2 早於 10.0.19044.1415、Win11 21H2 早於 10.0.22000.376、Server 2022 早於 10.0.20348.405，另含 1507／1607／Win7／Win8.1／Server 2008–2012 各修復 build 之前（廠商 CNA 口徑） | 安裝 2021-12 Microsoft 安全更新至各版本修復 build 或更高（MSRC 通告） |
 | [CVE-2025-21043](../entries/2025/020000/CVE-2025-21043) 🔥 📄 | Samsung Mobile Devices (libimagecodec.quram.so) | 3.1 8.8 (Samsung CNA（GHSA 同分同向量；廠商 Severity 標 Critical，並列）) | Android 13、14、15、16，SMR Sep-2025 Release 1 之前（廠商 SMR 口徑，SVE-2025-1702） | 安裝 SMR Sep-2025 Release 1 或之後的 Samsung 安全更新（SVE-2025-1702） |
+| [CVE-2014-6278](../entries/2014/000000/CVE-2014-6278) 🔥 📄 | GNU Bash | 3.1 8.8 (GHSA（NVD Secondary 同分；NVD Primary 為 v2 10.0，並列）) | GNU Bash 至 4.3 bash43-026（CVE-2014-6271／7169／6277 不完整修復） | 套用 bash43-027 補丁或升級至含該補丁的發行版套件 |
+| [CVE-2025-32463](../entries/2025/030000/CVE-2025-32463) 🔥 📄 | Sudo | 3.1 7.8 (NVD); 3.1 9.3 (MITRE CNA（GHSA 同分同向量）) | Sudo 1.9.14–1.9.17（1.9.17p1 之前，廠商通告口徑） | 升級至 Sudo 1.9.17p1 或更新版本 |

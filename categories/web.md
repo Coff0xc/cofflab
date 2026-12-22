@@ -1,8 +1,8 @@
-# Web / CMS (754)
+# Web / CMS (758)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (754)
+### Web / CMS (758)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -760,3 +760,7 @@
 | [CVE-2026-157907](../entries/2026/150000/CVE-2026-157907) 📄 | PiGallery2 | 4.0 9.2 (VulnCheck CNA（4.0 口徑達門檻）); 3.1 8.1 (VulnCheck CNA（3.1 口徑低於門檻，並列）) | PiGallery2 3.5.2 至 4.0.0 之前（CVE 記錄口徑） | 升級 PiGallery2 至 4.0.0 或更高版本 |
 | [CVE-2026-157915](../entries/2026/150000/CVE-2026-157915) 📄 | Ikaros | 4.0 8.8 (VulnCheck CNA（4.0 口徑達門檻）); 3.1 8.2 (VulnCheck CNA（3.1 口徑低於門檻，並列）) | Ikaros 1.2.1 至 1.2.7 之前（CVE 記錄口徑） | 升級 Ikaros 至 1.2.7 或更高版本 |
 | [CVE-2026-7369](../entries/2026/000000/CVE-2026-7369) 📄 | PHP HR | 3.1 8.8 (VulnCheck CNA); 4.0 8.7 (VulnCheck CNA) | PHP HR 13.7.9（CVE 記錄口徑） | 無修復版本資料（CVE 記錄未載修復版） |
+| [CVE-2017-1000353](../entries/2017/1000000/CVE-2017-1000353) 🔥 📄 | Jenkins | 3.1 9.8 (NVD) | Jenkins ≤2.56、LTS ≤2.46.1（GHSA 口徑） | 升級至 Jenkins 2.57 或 LTS 2.46.2 |
+| [CVE-2021-21311](../entries/2021/020000/CVE-2021-21311) 🔥 📄 | Adminer | 3.1 7.2 (NVD) | Adminer 4.0.0–<4.7.9（全驅動打包版，如 adminer.php） | 升級至 Adminer 4.7.9 或更新版本 |
+| [CVE-2025-10035](../entries/2025/010000/CVE-2025-10035) 🔥 📄 | Fortra GoAnywhere MFT | 3.1 10.0 (Fortra（GHSA 同分同向量）); 3.1 9.8 (NVD) | GoAnywhere MFT <7.6.3 及 7.7.0–<7.8.4（廠商通告口徑） | 升級至 7.8.4 或 Sustain 7.6.3（廠商通告 FI-2025-012） |
+| [CVE-2026-102659](../entries/2026/100000/CVE-2026-102659) 📄 | Pheditor | 3.1 10.0 (GHSA) | Pheditor ≤2.0.1（仍使用預設管理員密碼的實例） | 升級至 Pheditor 2.0.8（修復 commit 0978bcda644832b67357340e2f271e32d86fdf86） |
