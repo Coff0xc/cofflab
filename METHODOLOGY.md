@@ -161,9 +161,11 @@ the defensive side only; it does not include exploitation steps.
 
 ## Known limitations
 
-- **Reproduction coverage is incomplete.** At the snapshot above,
-  1,894 of 2,329 entries (81%) are still `Pending`; 113 are `Full`,
-  186 `Partial`, 136 `No target`. Ingestion outpaces reproduction,
+- **Reproduction coverage is incomplete.** Historical snapshot
+  2026-12-16: 1,894 of 2,329 entries (81%) were `Pending`; 113 were
+  `Full`, 186 `Partial`, 136 `No target`. Current coverage is in
+  the live stats (https://coff0xc.github.io/cofflab/data/stats.json);
+  do not cite the historical snapshot as current. Ingestion outpaces reproduction,
   and the verdict distribution in `catalog.json` is the honest
   state, updated as batches complete. An entry's presence means its
   material passed intake verification, not that it was executed.
@@ -205,4 +207,4 @@ CVSS ≥8.5 且有公開 PoC；CISA KEV 在列與已確認在野利用者免分�
 一律拒收並記錄理由。復現只在隔離環境進行，裁定分為 Full／Partial／
 No target／Pending，`review_executed` 如實記錄。在野條目以 🔥 標記並附
 patch／workaround／detection 三項緩解方案，無公開資料處明言缺項。
-已知局限：復現 Pending 占比仍高、EPSS 滯後、單人策展，詳見上文英文版。
+已知局限：復現覆蓋仍不完整（歷史快照見上文英文版，即時覆蓋見 stats.json）、EPSS 覆蓋不完整、單人策展，詳見上文英文版。
