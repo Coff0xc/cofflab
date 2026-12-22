@@ -1,10 +1,10 @@
 {
-  "toolchain_version": "2026-12-22.2",
+  "toolchain_version": "2026-12-22.3",
   "note": "External generator/checker copies are pinned by sha256. Local regen must run tools/check_toolchain.py --local-dir <tools dir> first; mismatch means local rules and CI rules may have drifted. Update tool and pin in the same commit.",
   "tools": {
     "gen_catalog.py": {
       "location": "external",
-      "sha256": "ccf15b5e4645f90767b26ae7a99a39b1e8504082d5d2d7e07a7e49aca4a3c7ec"
+      "sha256": "e00f7cb3fb4515040696b48b61c9e300c731fe08eff1107d8c0965326697a654"
     },
     "catalog_json.py": {
       "location": "external",
