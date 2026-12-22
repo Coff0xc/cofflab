@@ -1,8 +1,8 @@
-# Web / CMS（718）
+# Web / CMS（719）
 
 [回到完整目錄](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (718)
+### Web / CMS (719)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -724,3 +724,4 @@
 | [CVE-2025-68613](../entries/2025/060000/CVE-2025-68613) 🔥 📄 | n8n | 3.1 9.9 (GitHub CNA（NVD Secondary）；全球 GHSA 同值); 3.1 8.8 (NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）) | n8n 0.211.0 起、1.120.4／1.121.1／1.122.0 之前版本（廠商通告口徑經 NVD 轉述；全球 GHSA 範圍為 >= 0.211.0, < 1.120.4 與 >= 1.121.0, < 1.121.1；NVD CPE 為 0.211.0 至 < 1.120.4 及 1.121.0 單版，三口徑並列）。 | 升級 n8n 至 1.120.4、1.121.1 或 1.122.0 或更高版本（依分支）。 |
 | [CVE-2026-20963](../entries/2026/020000/CVE-2026-20963) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (Microsoft CNA（NVD Secondary）); 3.1 8.8 (GHSA-5vr8-9cf6-r7px（PR 為 L，與 CNA 的 PR:N 衝突並列；CERT-EU 稱 MSRC 於 2026-03-17 上調分數並改為未授權可利用，GHSA 疑為更新前口徑）) | 地端 SharePoint Enterprise Server 2016 早於 16.0.5535.1001、SharePoint Server 2019 早於 16.0.10417.20083、SharePoint Server Subscription Edition 早於 16.0.19127.20442（CVE 記錄 CNA affected 與 NVD CPE 一致，加拿大 Cyber Centre AL26-005 表格同口徑）；廠商 MSRC 頁直拉僅 JS 載入殼、內文未取得，SharePoint Online 不受影響為二手轉述、未親核廠商原文。 | 依分支升級至 16.0.5535.1001（2016）、16.0.10417.20083（2019）或 16.0.19127.20442（Subscription Edition）以後。 |
 | [CVE-2026-157027](../entries/2026/150000/CVE-2026-157027) 📄 | ViniPlay | 3.1 8.8 (VulnCheck CNA（經 NVD）；GHSA-cqp7-67x6-xxj7 同分同向量); 4.0 8.7 (VulnCheck CNA（經 NVD）) | ViniPlay 早於 0.12.0（上游通告 vulnerabilities 口徑）。 | 升級 ViniPlay 至 0.12.0 或更高版本。 |
+| [CVE-2021-22054](../entries/2021/020000/CVE-2021-22054) 🔥 📄 | Omnissa Workspace ONE UEM Console | 3.1 7.5 (NVD Primary（CISA-ADP 與 GHSA-xqxh-cq77-r6qh 一致）) | Workspace ONE UEM console 20.0.8（<20.0.8.37）、20.11.0（<20.11.0.40）、21.2.0（<21.2.0.27）、21.5.0（<21.5.0.37）；20.0.8 分支修復 build 另有 <20.0.8.36 口徑，兩口徑並列 | 升級至各分支修復 build（20.0.8.37／20.11.0.40／21.2.0.27／21.5.0.37 或更高）；20.0.8 分支 .36／.37 口徑衝突須先與廠商確認 |

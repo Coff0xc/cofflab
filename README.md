@@ -54,17 +54,17 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 <!-- categories:start -->
 ## Categories
 
-- [Web / CMS (718)](categories/web.md)
+- [Web / CMS (719)](categories/web.md)
 - [AI / LLM (193)](categories/ai.md)
-- [Network & Security (671)](categories/net.md)
-- [Runtime / Framework / Browser (826)](categories/runtime.md)
+- [Network & Security (675)](categories/net.md)
+- [Runtime / Framework / Browser (830)](categories/runtime.md)
 - [Database (66)](categories/db.md)
-- [OS / System / DevOps (235)](categories/os.md)
+- [OS / System / DevOps (239)](categories/os.md)
 <!-- categories:end -->
 
 ## Catalog
 
-### Web / CMS (718)
+### Web / CMS (719)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -786,6 +786,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2025-68613](entries/2025/060000/CVE-2025-68613) 🔥 📄 | n8n | 3.1 9.9 (GitHub CNA（NVD Secondary）；全球 GHSA 同值); 3.1 8.8 (NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）) | n8n 0.211.0 起、1.120.4／1.121.1／1.122.0 之前版本（廠商通告口徑經 NVD 轉述；全球 GHSA 範圍為 >= 0.211.0, < 1.120.4 與 >= 1.121.0, < 1.121.1；NVD CPE 為 0.211.0 至 < 1.120.4 及 1.121.0 單版，三口徑並列）。 | 升級 n8n 至 1.120.4、1.121.1 或 1.122.0 或更高版本（依分支）。 |
 | [CVE-2026-20963](entries/2026/020000/CVE-2026-20963) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (Microsoft CNA（NVD Secondary）); 3.1 8.8 (GHSA-5vr8-9cf6-r7px（PR 為 L，與 CNA 的 PR:N 衝突並列；CERT-EU 稱 MSRC 於 2026-03-17 上調分數並改為未授權可利用，GHSA 疑為更新前口徑）) | 地端 SharePoint Enterprise Server 2016 早於 16.0.5535.1001、SharePoint Server 2019 早於 16.0.10417.20083、SharePoint Server Subscription Edition 早於 16.0.19127.20442（CVE 記錄 CNA affected 與 NVD CPE 一致，加拿大 Cyber Centre AL26-005 表格同口徑）；廠商 MSRC 頁直拉僅 JS 載入殼、內文未取得，SharePoint Online 不受影響為二手轉述、未親核廠商原文。 | 依分支升級至 16.0.5535.1001（2016）、16.0.10417.20083（2019）或 16.0.19127.20442（Subscription Edition）以後。 |
 | [CVE-2026-157027](entries/2026/150000/CVE-2026-157027) 📄 | ViniPlay | 3.1 8.8 (VulnCheck CNA（經 NVD）；GHSA-cqp7-67x6-xxj7 同分同向量); 4.0 8.7 (VulnCheck CNA（經 NVD）) | ViniPlay 早於 0.12.0（上游通告 vulnerabilities 口徑）。 | 升級 ViniPlay 至 0.12.0 或更高版本。 |
+| [CVE-2021-22054](entries/2021/020000/CVE-2021-22054) 🔥 📄 | Omnissa Workspace ONE UEM Console | 3.1 7.5 (NVD Primary（CISA-ADP 與 GHSA-xqxh-cq77-r6qh 一致）) | Workspace ONE UEM console 20.0.8（<20.0.8.37）、20.11.0（<20.11.0.40）、21.2.0（<21.2.0.27）、21.5.0（<21.5.0.37）；20.0.8 分支修復 build 另有 <20.0.8.36 口徑，兩口徑並列 | 升級至各分支修復 build（20.0.8.37／20.11.0.40／21.2.0.27／21.5.0.37 或更高）；20.0.8 分支 .36／.37 口徑衝突須先與廠商確認 |
 
 ### AI / LLM (193)
 
@@ -985,7 +986,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2025-34291](entries/2025/030000/CVE-2025-34291) 🔥 📄 | Langflow | 4.0 9.4 (CNA (VulnCheck)；GHSA cvss_v4 同值); 3.1 8.8 (GHSA cvss_v3（CNA 未給 3.1，兩口徑並列）) | Langflow 1.6.9 及以下版本（CNA affected 與 GHSA vulnerable_version_range 一致）；前提為受害者已登入且造訪攻擊者控制的惡意網頁，實例即使非公開對外、僅內網部署亦可經受害者瀏覽器利用（研究員文章原文） | 升級至 Langflow 1.7.0 或以上（GHSA first_patched_version=1.7.0；研究員文章發表時最新版仍為 1.6.9、1.7 尚未發布並稱預設設定下仍可利用，KEV notes 另引 v1.9.3 發行頁，該版為後續安全發行、非首個修復版，口徑並列） |
 | [CVE-2026-42208](entries/2026/040000/CVE-2026-42208) 🔥 📄 | BerriAI LiteLLM Proxy | 4.0 9.3 (GitHub_M CNA); 3.1 9.8 (GHSA；與 CNA 4.0 9.3 口徑不同，兩口徑並列) | litellm >= 1.81.16, < 1.83.7（CVE affected 與 GHSA vulnerable_version_range 一致） | 升級至 1.83.7 或以上（GHSA first_patched_version 1.83.7） |
 
-### Network & Security (671)
+### Network & Security (675)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1660,8 +1661,12 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-156591](entries/2026/150000/CVE-2026-156591) 📄 | D-Link DCS-1100 / DCS-1130L | 3.1 9.9 (VulDB CNA（CVE 記錄，NVD Primary）); 4.0 8.6 (VulDB CNA（CVE 記錄，NVD Secondary）); 2.0 9.0 (VulDB CNA（CVE 記錄）) | D-Link DCS-1100／DCS-1130L 韌體 1.08.8707（CVE 記錄口徑）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 | [CVE-2025-47813](entries/2025/040000/CVE-2025-47813) 🔥 📄 | Wing FTP Server | 3.1 4.3 (MITRE CNA（NVD Secondary）；GHSA-2vvg-j984-hh8p 同分同向量；NVD 無 Primary 分；分數低於 8.5，靠 KEV 在列入庫) | Wing FTP Server 早於 7.4.4（NVD 描述、CNA affected、NVD CPE 一致；廠商版本歷史頁內文已核）；利用前提須已登入工作階段（廠商原文與 CVSS PR:L 一致），KEV 短描述未提登入前提，兩口徑並列。 | 升級 Wing FTP Server 至 7.4.4 以後（2025-05-14 發布，同版一併修復 CVE-2025-47812 RCE）。 |
 | [CVE-2026-1603](entries/2026/000000/CVE-2026-1603) 🔥 📄 | Ivanti Endpoint Manager (EPM) | 3.1 8.6 (Ivanti CNA（NVD Secondary）；GHSA-2j3g-j6qj-x9q2 同值); 3.1 7.5 (NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）) | Ivanti Endpoint Manager 2024 SU5 之前版本（CNA 描述與 CVE 記錄 affected 口徑；NVD CPE 列 2024 之前及 2024 基礎版、SU1 至 SU4 等）；廠商通告頁直拉僅 JS 載入殼、原文未核得，上述依 CNA／NVD 口徑。CWE 口徑並列：KEV／CNA／GHSA 為 CWE-288，NVD Primary 與 GHSA 另列 CWE-306。 | 升級 Ivanti Endpoint Manager 至 2024 SU5 或更高版本（CNA／NVD 口徑，廠商通告原文未核得）。 |
+| [CVE-2017-7921](entries/2017/000000/CVE-2017-7921) 🔥 📄 | Hikvision IP Cameras | 3.1 9.8 (NVD Primary（CISA-ADP 一致）); 3.0 10.0 (GHSA-82r9-7ww3-jr86（S:C 口徑，與 NVD 並列）) | Hikvision 多系列 IP 攝影機 2014–2016 年韌體（7 個系列，如 DS-2CD2xx2F-I V5.2.0 build 140721 至 V5.4.0 build 160530，逐系列範圍見 NVD 描述） | 按系列刷修復韌體 V5.4.41 build 170309／170310 及以後（DS-2DEx／DS-2DFx 為 V5.4.71 build 170309 及以後）；CISA ICSA-17-124-01 北美修復 build 為 V5.4.5／V5.4.9 系列，地區口徑並列 |
+| [CVE-2021-22681](entries/2021/020000/CVE-2021-22681) 🔥 📄 | Rockwell Automation Logix Controllers | 3.1 9.8 (NVD Primary（CISA-ADP 與 GHSA-pvh9-p4pw-h78q 一致）); 3.1 10.0 (CISA ICS 通告與 Rockwell（S:C 口徑，與 NVD 並列）) | RSLogix 5000 v16–20、Studio 5000 Logix Designer v21 及以後、FactoryTalk Security v2.10 及以後（若部署），及 CompactLogix／ControlLogix／DriveLogix／GuardLogix／SoftLogix 多系列控制器 | 無修復版本（廠商通告 Corrected: No）；須以 CIP Security 等緩解措施處置 |
+| [CVE-2026-156603](entries/2026/150000/CVE-2026-156603) 📄 | TOTOLINK X6000R | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | TOTOLINK X6000R 9.4.0cu.1360_B20241207 | 無公開修復版（通告未載修復版本） |
+| [CVE-2026-156605](entries/2026/150000/CVE-2026-156605) 📄 | TOTOLINK A3700R | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | TOTOLINK A3700R 9.1.2u.6322_20220609 | 無公開修復版（通告未載修復版本） |
 
-### Runtime / Framework / Browser (826)
+### Runtime / Framework / Browser (830)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2491,6 +2496,10 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-3910](entries/2026/000000/CVE-2026-3910) 🔥 📄 | Google Chrome (V8) | 3.1 8.8 (NVD Primary；CISA ADP 與 GHSA-69wh-543j-25h6 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High) | Google Chrome 早於 146.0.7680.75（NVD 描述、CNA affected 與 NVD CPE 一致；廠商通告內文已核，Stable 更新至 Windows／Mac 146.0.7680.75/76、Linux 146.0.7680.75）。KEV 註記可能波及 Edge、Opera 等 Chromium 系產品，各家修復版未核實。CWE 口徑衝突並列：NVD Primary 為 CWE-94、CISA ADP 與 KEV 為 CWE-119。 | Chrome 146.0.7680.75 或更新版本（廠商通告 Stable Channel Update，2026-03-12）。 |
 | [GHSA-7r3g-m845-wvxj](entries/ghsa/GHSA-7r3g-m845-wvxj) 🦠 📄 | b4n1-secrets (= 0.1.5) | unknown | b4n1-secrets = 0.1.5 | 無修復版 |
 | [GHSA-f7h8-ccf5-65gg](entries/ghsa/GHSA-f7h8-ccf5-65gg) 🦠 📄 | @startvibecoding/vibe-browser-win32-x64 (= 0.1.6) | unknown | @startvibecoding/vibe-browser-win32-x64 = 0.1.6 | 無修復版 |
+| [CVE-2021-30952](entries/2021/030000/CVE-2021-30952) 🔥 📄 | Apple WebKit | 3.1 7.8 (NVD Primary); 3.1 8.8 (CISA-ADP（攻擊向量口徑與 NVD Primary 不同，兩口徑並列）) | iOS／iPadOS／tvOS 15.2、macOS Monterey 12.1、watchOS 8.3、Safari 15.2 之前版本；GTIG 稱 Coruna 套件針對 iOS 13–15.1.1 | 升級至 iOS／iPadOS／tvOS 15.2、macOS Monterey 12.1、watchOS 8.3、Safari 15.2 或更高；Linux 側 WebKitGTK 2.34.4 以上 |
+| [CVE-2023-43000](entries/2023/040000/CVE-2023-43000) 🔥 📄 | Apple WebKit | 3.1 8.8 (NVD Primary（CISA-ADP 與 GHSA-96ff-3rwm-724g 一致）) | macOS Ventura 13.5、iOS／iPadOS 16.6、Safari 16.6 之前版本；GTIG 稱 Coruna 套件針對 iOS 16.2–16.5.1 | 升級至 macOS Ventura 13.5、iOS／iPadOS 16.6、Safari 16.6 或更高；舊裝置回補 iOS／iPadOS 15.8.7（2026-03-11） |
+| [GHSA-7342-cxmc-g356](entries/ghsa/GHSA-7342-cxmc-g356) 🦠 📄 | raster-svg (= 1.0.0) | unknown | raster-svg = 1.0.0 | 無修復版 |
+| [GHSA-7xj8-45vp-43j4](entries/ghsa/GHSA-7xj8-45vp-43j4) 🦠 📄 | raster-decode (= 1.0.0) | unknown | raster-decode = 1.0.0 | 無修復版 |
 
 ### Database (66)
 
@@ -2563,7 +2572,7 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2026-156777](entries/2026/150000/CVE-2026-156777) 📄 | db-pgsql | 4.0 8.6 (VulnCheck (disclosure@vulncheck.com)); 3.1 8.1 (VulnCheck (disclosure@vulncheck.com)) | >= 2.0.0, <= 2.0.1（倉庫級通告）；CNA 記錄寫 2.0.0 至 < 2.1.0 | 2.1.0 |
 | [CVE-2026-157031](entries/2026/150000/CVE-2026-157031) 📄 | redis-commander | 3.1 9.8 (VulnCheck CNA（經 NVD）；GHSA-59pm-w6r9-r9qm 同分同向量); 4.0 9.3 (VulnCheck CNA（經 NVD）); 3.1 8.1 (上游倉庫級通告 GHSA-ffqj-cp2f-gx9w 自評（AC 為 H，與 CNA 的 AC:L 衝突並列）) | redis-commander >= 0.7.0, < 1.0.2，僅設定 SSO JWT 登入而未設靜態 HTTP Basic 憑證的部署可利用（上游通告口徑）。 | 升級 redis-commander 至 1.0.2 或更高版本。 |
 
-### OS / System / DevOps (235)
+### OS / System / DevOps (239)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -2802,6 +2811,10 @@ Representative entries (confirmed in-the-wild and CISA KEV first):
 | [CVE-2025-43520](entries/2025/040000/CVE-2025-43520) 🔥 📄 | Apple Kernel (iOS / iPadOS / macOS) | 3.1 5.5 (NVD Primary 與 CISA-ADP Secondary 及 GHSA 三口徑一致；Apple CNA 未給分) | 修復版之前的 iOS／iPadOS／macOS／tvOS／visionOS／watchOS（Kernel 元件）；CWE 口徑並列：KEV／NVD CISA-ADP 列 CWE-120，GHSA 另列 CWE-787。 | iOS 18.7.2 與 iPadOS 18.7.2、iOS 26.1 與 iPadOS 26.1、macOS Sequoia 15.7.2、macOS Sonoma 14.8.2、macOS Tahoe 26.1、tvOS 26.1、visionOS 26.1、watchOS 26.1 或更高版本（Apple 通告，經 NVD 記錄轉述；Apple 125632 頁實測 200，本 CVE 條目 2025-12-12 加入）。 |
 | [CVE-2026-23240](entries/2026/020000/CVE-2026-23240) 📄 | Linux kernel (net/tls) | 3.1 9.8 (Linux kernel CNA（NVD Secondary）；GHSA-c96v-vvf3-2p7r 同分同向量) | Linux kernel 5.3 至 6.12.74（kernelCTF metadata 口徑）；CNA affected 載 5.3 受影響、早於 5.3 不受影響，6.12.75／6.18.16／6.19.6 起各分支不受影響，7.0 為原始修復提交；需 CONFIG_TLS。 | 6.12.75、6.18.16、6.19.6 以後各分支版本，或含修復提交 7bb09315f93dce6acc54bf59e5a95ba7365c2be4 的核心。 |
 | [CVE-2026-33634](entries/2026/030000/CVE-2026-33634) 🔥 🦠 📄 | Aqua Security Trivy | 4.0 9.4 (GitHub CNA（security-advisories@github.com，NVD Secondary）；GHSA severity critical、無分數); 3.1 8.8 (NVD Primary) | trivy v0.69.4（Go／容器映像，含 Docker Hub v0.69.5、v0.69.6 惡意映像）、trivy-action 0.0.1–0.34.2、setup-trivy v0.2.0–v0.2.6（廠商 GHSA 通告與 NVD CNA affected 一致）；NVD affected 另列 LiteLLM 1.82.7–1.82.8 與 telnyx 4.87.1–4.87.2 為同波供應鏈波及，非 Trivy 本體受影響版，歸屬並列載明。 | trivy 0.69.2／0.69.3、trivy-action 0.35.0、setup-trivy 0.2.6（重建後安全版）。 |
+| [CVE-2023-41974](entries/2023/040000/CVE-2023-41974) 🔥 📄 | Apple iOS and iPadOS Kernel | 3.1 7.8 (NVD Primary（CISA-ADP 與 GHSA-58c3-hjfx-2gmq 一致）) | iOS／iPadOS 17 之前版本；GTIG 稱 Coruna 套件針對 iOS 16.4–16.7 | 升級至 iOS／iPadOS 17 或更高；舊裝置回補 iOS／iPadOS 15.8.7（2026-03-11） |
+| [CVE-2026-21385](entries/2026/020000/CVE-2026-21385) 🔥 📄 | Qualcomm Chipsets (Graphics KGSL) | 3.1 7.8 (Qualcomm CNA（GHSA-wwwq-962j-m7x8 一致；NVD 無 Primary 分）) | 200 餘款 Qualcomm 晶片組（Snapdragon 8／7／6／4 系列、888／865／778G 及運算、汽車、XR、穿戴、網路平臺，完整清單見廠商公告） | 裝置升級至 Android 安全補丁級別 2026-03-05 或以後（OEM 推送為準）；修復 2026-01 已提供給 OEM |
+| [CVE-2026-22719](entries/2026/020000/CVE-2026-22719) 🔥 📄 | Broadcom VMware Aria Operations | 3.1 8.1 (VMware CNA（GHSA-2hp7-6cr6-jvxh 一致；NVD 無 Primary 分）) | VMware Aria Operations 8.18.x（<8.18.6）、VMware Cloud Foundation Operations 9.0（<9.0.2）及 4.0 至 <5.2.3、Telco Cloud Platform／Infrastructure 對應版本 | 升級 Aria Operations 至 8.18.6、Cloud Foundation Operations 至 9.0.2 或 5.2.3、Telco Cloud 至 5.2.3 |
+| [CVE-2026-145459](entries/2026/140000/CVE-2026-145459) 🔥 📄 | Apple iOS and iPadOS | 3.1 7.0 (CISA-ADP Vulnrichment（NVD Secondary；GHSA-c7wr-6357-x3m7 一致，Apple 官方不給分）) | iOS 27.3 之前版本（Apple 官方在野表述口徑）；官方頁未單列受影響版本範圍，勿擴寫為 <27.3.1 | 升級至 iOS 27.3.1 與 iPadOS 27.3.1（2026-12-21 發布） |
 
 
 See each CVE directory for details and references.

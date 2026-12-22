@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (826)
+# Runtime / Framework / Browser (830)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (826)
+### Runtime / Framework / Browser (830)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -832,3 +832,7 @@
 | [CVE-2026-3910](../entries/2026/000000/CVE-2026-3910) 🔥 📄 | Google Chrome (V8) | 3.1 8.8 (NVD Primary；CISA ADP 與 GHSA-69wh-543j-25h6 同分同向量；Google CNA 未給分，廠商通告僅標 Chromium severity High) | Google Chrome 早於 146.0.7680.75（NVD 描述、CNA affected 與 NVD CPE 一致；廠商通告內文已核，Stable 更新至 Windows／Mac 146.0.7680.75/76、Linux 146.0.7680.75）。KEV 註記可能波及 Edge、Opera 等 Chromium 系產品，各家修復版未核實。CWE 口徑衝突並列：NVD Primary 為 CWE-94、CISA ADP 與 KEV 為 CWE-119。 | Chrome 146.0.7680.75 或更新版本（廠商通告 Stable Channel Update，2026-03-12）。 |
 | [GHSA-7r3g-m845-wvxj](../entries/ghsa/GHSA-7r3g-m845-wvxj) 🦠 📄 | b4n1-secrets (= 0.1.5) | unknown | b4n1-secrets = 0.1.5 | 無修復版 |
 | [GHSA-f7h8-ccf5-65gg](../entries/ghsa/GHSA-f7h8-ccf5-65gg) 🦠 📄 | @startvibecoding/vibe-browser-win32-x64 (= 0.1.6) | unknown | @startvibecoding/vibe-browser-win32-x64 = 0.1.6 | 無修復版 |
+| [CVE-2021-30952](../entries/2021/030000/CVE-2021-30952) 🔥 📄 | Apple WebKit | 3.1 7.8 (NVD Primary); 3.1 8.8 (CISA-ADP（攻擊向量口徑與 NVD Primary 不同，兩口徑並列）) | iOS／iPadOS／tvOS 15.2、macOS Monterey 12.1、watchOS 8.3、Safari 15.2 之前版本；GTIG 稱 Coruna 套件針對 iOS 13–15.1.1 | 升級至 iOS／iPadOS／tvOS 15.2、macOS Monterey 12.1、watchOS 8.3、Safari 15.2 或更高；Linux 側 WebKitGTK 2.34.4 以上 |
+| [CVE-2023-43000](../entries/2023/040000/CVE-2023-43000) 🔥 📄 | Apple WebKit | 3.1 8.8 (NVD Primary（CISA-ADP 與 GHSA-96ff-3rwm-724g 一致）) | macOS Ventura 13.5、iOS／iPadOS 16.6、Safari 16.6 之前版本；GTIG 稱 Coruna 套件針對 iOS 16.2–16.5.1 | 升級至 macOS Ventura 13.5、iOS／iPadOS 16.6、Safari 16.6 或更高；舊裝置回補 iOS／iPadOS 15.8.7（2026-03-11） |
+| [GHSA-7342-cxmc-g356](../entries/ghsa/GHSA-7342-cxmc-g356) 🦠 📄 | raster-svg (= 1.0.0) | unknown | raster-svg = 1.0.0 | 無修復版 |
+| [GHSA-7xj8-45vp-43j4](../entries/ghsa/GHSA-7xj8-45vp-43j4) 🦠 📄 | raster-decode (= 1.0.0) | unknown | raster-decode = 1.0.0 | 無修復版 |

@@ -1,8 +1,8 @@
-# Network & Security (671)
+# Network & Security (675)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### Network & Security (671)
+### Network & Security (675)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -677,3 +677,7 @@
 | [CVE-2026-156591](../entries/2026/150000/CVE-2026-156591) 📄 | D-Link DCS-1100 / DCS-1130L | 3.1 9.9 (VulDB CNA（CVE 記錄，NVD Primary）); 4.0 8.6 (VulDB CNA（CVE 記錄，NVD Secondary）); 2.0 9.0 (VulDB CNA（CVE 記錄）) | D-Link DCS-1100／DCS-1130L 韌體 1.08.8707（CVE 記錄口徑）。 | 無修復版（CVE 記錄與報告皆未載修復韌體版本）。 |
 | [CVE-2025-47813](../entries/2025/040000/CVE-2025-47813) 🔥 📄 | Wing FTP Server | 3.1 4.3 (MITRE CNA（NVD Secondary）；GHSA-2vvg-j984-hh8p 同分同向量；NVD 無 Primary 分；分數低於 8.5，靠 KEV 在列入庫) | Wing FTP Server 早於 7.4.4（NVD 描述、CNA affected、NVD CPE 一致；廠商版本歷史頁內文已核）；利用前提須已登入工作階段（廠商原文與 CVSS PR:L 一致），KEV 短描述未提登入前提，兩口徑並列。 | 升級 Wing FTP Server 至 7.4.4 以後（2025-05-14 發布，同版一併修復 CVE-2025-47812 RCE）。 |
 | [CVE-2026-1603](../entries/2026/000000/CVE-2026-1603) 🔥 📄 | Ivanti Endpoint Manager (EPM) | 3.1 8.6 (Ivanti CNA（NVD Secondary）；GHSA-2j3g-j6qj-x9q2 同值); 3.1 7.5 (NVD Primary（S 為 U，與 CNA 的 S:C 衝突並列）) | Ivanti Endpoint Manager 2024 SU5 之前版本（CNA 描述與 CVE 記錄 affected 口徑；NVD CPE 列 2024 之前及 2024 基礎版、SU1 至 SU4 等）；廠商通告頁直拉僅 JS 載入殼、原文未核得，上述依 CNA／NVD 口徑。CWE 口徑並列：KEV／CNA／GHSA 為 CWE-288，NVD Primary 與 GHSA 另列 CWE-306。 | 升級 Ivanti Endpoint Manager 至 2024 SU5 或更高版本（CNA／NVD 口徑，廠商通告原文未核得）。 |
+| [CVE-2017-7921](../entries/2017/000000/CVE-2017-7921) 🔥 📄 | Hikvision IP Cameras | 3.1 9.8 (NVD Primary（CISA-ADP 一致）); 3.0 10.0 (GHSA-82r9-7ww3-jr86（S:C 口徑，與 NVD 並列）) | Hikvision 多系列 IP 攝影機 2014–2016 年韌體（7 個系列，如 DS-2CD2xx2F-I V5.2.0 build 140721 至 V5.4.0 build 160530，逐系列範圍見 NVD 描述） | 按系列刷修復韌體 V5.4.41 build 170309／170310 及以後（DS-2DEx／DS-2DFx 為 V5.4.71 build 170309 及以後）；CISA ICSA-17-124-01 北美修復 build 為 V5.4.5／V5.4.9 系列，地區口徑並列 |
+| [CVE-2021-22681](../entries/2021/020000/CVE-2021-22681) 🔥 📄 | Rockwell Automation Logix Controllers | 3.1 9.8 (NVD Primary（CISA-ADP 與 GHSA-pvh9-p4pw-h78q 一致）); 3.1 10.0 (CISA ICS 通告與 Rockwell（S:C 口徑，與 NVD 並列）) | RSLogix 5000 v16–20、Studio 5000 Logix Designer v21 及以後、FactoryTalk Security v2.10 及以後（若部署），及 CompactLogix／ControlLogix／DriveLogix／GuardLogix／SoftLogix 多系列控制器 | 無修復版本（廠商通告 Corrected: No）；須以 CIP Security 等緩解措施處置 |
+| [CVE-2026-156603](../entries/2026/150000/CVE-2026-156603) 📄 | TOTOLINK X6000R | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | TOTOLINK X6000R 9.4.0cu.1360_B20241207 | 無公開修復版（通告未載修復版本） |
+| [CVE-2026-156605](../entries/2026/150000/CVE-2026-156605) 📄 | TOTOLINK A3700R | 3.1 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA) | TOTOLINK A3700R 9.1.2u.6322_20220609 | 無公開修復版（通告未載修復版本） |

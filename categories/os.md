@@ -1,8 +1,8 @@
-# OS / System / DevOps (235)
+# OS / System / DevOps (239)
 
 [Back to the full catalog](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (235)
+### OS / System / DevOps (239)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -241,3 +241,7 @@
 | [CVE-2025-43520](../entries/2025/040000/CVE-2025-43520) 🔥 📄 | Apple Kernel (iOS / iPadOS / macOS) | 3.1 5.5 (NVD Primary 與 CISA-ADP Secondary 及 GHSA 三口徑一致；Apple CNA 未給分) | 修復版之前的 iOS／iPadOS／macOS／tvOS／visionOS／watchOS（Kernel 元件）；CWE 口徑並列：KEV／NVD CISA-ADP 列 CWE-120，GHSA 另列 CWE-787。 | iOS 18.7.2 與 iPadOS 18.7.2、iOS 26.1 與 iPadOS 26.1、macOS Sequoia 15.7.2、macOS Sonoma 14.8.2、macOS Tahoe 26.1、tvOS 26.1、visionOS 26.1、watchOS 26.1 或更高版本（Apple 通告，經 NVD 記錄轉述；Apple 125632 頁實測 200，本 CVE 條目 2025-12-12 加入）。 |
 | [CVE-2026-23240](../entries/2026/020000/CVE-2026-23240) 📄 | Linux kernel (net/tls) | 3.1 9.8 (Linux kernel CNA（NVD Secondary）；GHSA-c96v-vvf3-2p7r 同分同向量) | Linux kernel 5.3 至 6.12.74（kernelCTF metadata 口徑）；CNA affected 載 5.3 受影響、早於 5.3 不受影響，6.12.75／6.18.16／6.19.6 起各分支不受影響，7.0 為原始修復提交；需 CONFIG_TLS。 | 6.12.75、6.18.16、6.19.6 以後各分支版本，或含修復提交 7bb09315f93dce6acc54bf59e5a95ba7365c2be4 的核心。 |
 | [CVE-2026-33634](../entries/2026/030000/CVE-2026-33634) 🔥 🦠 📄 | Aqua Security Trivy | 4.0 9.4 (GitHub CNA（security-advisories@github.com，NVD Secondary）；GHSA severity critical、無分數); 3.1 8.8 (NVD Primary) | trivy v0.69.4（Go／容器映像，含 Docker Hub v0.69.5、v0.69.6 惡意映像）、trivy-action 0.0.1–0.34.2、setup-trivy v0.2.0–v0.2.6（廠商 GHSA 通告與 NVD CNA affected 一致）；NVD affected 另列 LiteLLM 1.82.7–1.82.8 與 telnyx 4.87.1–4.87.2 為同波供應鏈波及，非 Trivy 本體受影響版，歸屬並列載明。 | trivy 0.69.2／0.69.3、trivy-action 0.35.0、setup-trivy 0.2.6（重建後安全版）。 |
+| [CVE-2023-41974](../entries/2023/040000/CVE-2023-41974) 🔥 📄 | Apple iOS and iPadOS Kernel | 3.1 7.8 (NVD Primary（CISA-ADP 與 GHSA-58c3-hjfx-2gmq 一致）) | iOS／iPadOS 17 之前版本；GTIG 稱 Coruna 套件針對 iOS 16.4–16.7 | 升級至 iOS／iPadOS 17 或更高；舊裝置回補 iOS／iPadOS 15.8.7（2026-03-11） |
+| [CVE-2026-21385](../entries/2026/020000/CVE-2026-21385) 🔥 📄 | Qualcomm Chipsets (Graphics KGSL) | 3.1 7.8 (Qualcomm CNA（GHSA-wwwq-962j-m7x8 一致；NVD 無 Primary 分）) | 200 餘款 Qualcomm 晶片組（Snapdragon 8／7／6／4 系列、888／865／778G 及運算、汽車、XR、穿戴、網路平臺，完整清單見廠商公告） | 裝置升級至 Android 安全補丁級別 2026-03-05 或以後（OEM 推送為準）；修復 2026-01 已提供給 OEM |
+| [CVE-2026-22719](../entries/2026/020000/CVE-2026-22719) 🔥 📄 | Broadcom VMware Aria Operations | 3.1 8.1 (VMware CNA（GHSA-2hp7-6cr6-jvxh 一致；NVD 無 Primary 分）) | VMware Aria Operations 8.18.x（<8.18.6）、VMware Cloud Foundation Operations 9.0（<9.0.2）及 4.0 至 <5.2.3、Telco Cloud Platform／Infrastructure 對應版本 | 升級 Aria Operations 至 8.18.6、Cloud Foundation Operations 至 9.0.2 或 5.2.3、Telco Cloud 至 5.2.3 |
+| [CVE-2026-145459](../entries/2026/140000/CVE-2026-145459) 🔥 📄 | Apple iOS and iPadOS | 3.1 7.0 (CISA-ADP Vulnrichment（NVD Secondary；GHSA-c7wr-6357-x3m7 一致，Apple 官方不給分）) | iOS 27.3 之前版本（Apple 官方在野表述口徑）；官方頁未單列受影響版本範圍，勿擴寫為 <27.3.1 | 升級至 iOS 27.3.1 與 iPadOS 27.3.1（2026-12-21 發布） |
