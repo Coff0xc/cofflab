@@ -1,8 +1,8 @@
-# Network & Security (710)
+# Network & Security (713)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (710)
+### Network & Security (713)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -716,3 +716,6 @@
 | [CVE-2015-7755](../entries/2015/000000/CVE-2015-7755) 🔥 📄 | Juniper ScreenOS | 3.1 9.8 (NVD（GHSA 同分同向量）) | ScreenOS 6.2.0r15–r18、6.3.0r12–r20 各未打 b 後綴版（NVD 逐版列明） | 升級至對應 rXXb 版（6.3.0r20 線為 6.3.0r21，廠商 JSA10713） |
 | [CVE-2025-20352](../entries/2025/020000/CVE-2025-20352) 🔥 📄 | Cisco IOS and IOS XE Software (SNMP) | 3.1 7.7 (Cisco PSIRT（GHSA 同分；向量僅計 DoS，root 執行需高權限）) | Cisco IOS 與 IOS XE SNMP 子系統（全 SNMP 版本；逐 train 影響見廠商通告） | 依 Cisco 通告 cisco-sa-snmp-x4LPhte 逐 train 升級至修復版（完整修復版表以通告 #fs 節為準，本輪未逐版擷取，inconclusive） |
 | [CVE-2025-59689](../entries/2025/050000/CVE-2025-59689) 🔥 📄 | Libraesva Email Security Gateway | 3.1 6.1 (MITRE CNA（GHSA 同分；NVD 無 Primary 評分）) | Libraesva ESG 4.5–5.5.x（廠商通告口徑） | 升級至 5.0.31／5.1.20／5.2.31／5.3.16／5.4.8／5.5.7 或更新版本 |
+| [CVE-2025-20333](../entries/2025/020000/CVE-2025-20333) 🔥 📄 | Cisco Secure Firewall ASA / FTD (VPN Web Server) | 3.1 9.9 (Cisco CNA（GHSA 同分同向量）) | Cisco ASA Software 9.8.1 起至 9.22.1.2 多個版本、FTD Software 6.2.3 起至 7.6.0 多個版本（CVE 記錄逐版列舉），且 VPN web services 已啟用 | 升級至通告 Fixed Software（ASA 9.12 線 9.12.4.72、9.14 線 9.14.4.28，其餘平臺以 Cisco Software Checker 查 First Fixed），並依 CISA ED 25-03 排查攻陷 |
+| [CVE-2025-20362](../entries/2025/020000/CVE-2025-20362) 🔥 📄 | Cisco Secure Firewall ASA / FTD (VPN Web Server) | 3.1 6.5 (Cisco CNA（GHSA 同分同向量；低於 8.5 靠 KEV 入列）) | Cisco ASA Software 9.8.1 起至 9.23.1.13 多個版本、FTD Software 6.2.3 起至 7.7.10 多個版本（CVE 記錄逐版列舉），且 VPN web services 已啟用 | 升級至通告 Fixed Software（ASA 9.12 線 9.12.4.72、9.14 線 9.14.4.28，其餘平臺以 Cisco Software Checker 查 First Fixed），並依 CISA ED 25-03 排查攻陷 |
+| [CVE-2025-9377](../entries/2025/000000/CVE-2025-9377) 🔥 📄 | TP-Link Archer C7(EU) V2 / TL-WR841N/ND(MS) V9 | 4.0 8.6 (TP-Link CNA); 3.1 7.2 (GHSA（並列不合併）) | Archer C7(EU) V2 與 TL-WR841N/ND(MS) V9，241108 之前版本（兩產品皆已 EOL／EOS） | 安裝 241108 修補韌體，或更換 EOL／EOS 新硬體（KEV requiredAction 同旨停用） |

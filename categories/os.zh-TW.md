@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（274）
+# 作業系統 / 系統 / DevOps（276）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (274)
+### 作業系統 / 系統 / DevOps (276)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -280,3 +280,5 @@
 | [CVE-2025-21043](../entries/2025/020000/CVE-2025-21043) 🔥 📄 | Samsung Mobile Devices (libimagecodec.quram.so) | 3.1 8.8 (Samsung CNA（GHSA 同分同向量；廠商 Severity 標 Critical，並列）) | Android 13、14、15、16，SMR Sep-2025 Release 1 之前（廠商 SMR 口徑，SVE-2025-1702） | 安裝 SMR Sep-2025 Release 1 或之後的 Samsung 安全更新（SVE-2025-1702） |
 | [CVE-2014-6278](../entries/2014/000000/CVE-2014-6278) 🔥 📄 | GNU Bash | 3.1 8.8 (GHSA（NVD Secondary 同分；NVD Primary 為 v2 10.0，並列）) | GNU Bash 至 4.3 bash43-026（CVE-2014-6271／7169／6277 不完整修復） | 套用 bash43-027 補丁或升級至含該補丁的發行版套件 |
 | [CVE-2025-32463](../entries/2025/030000/CVE-2025-32463) 🔥 📄 | Sudo | 3.1 7.8 (NVD); 3.1 9.3 (MITRE CNA（GHSA 同分同向量）) | Sudo 1.9.14–1.9.17（1.9.17p1 之前，廠商通告口徑） | 升級至 Sudo 1.9.17p1 或更新版本 |
+| [CVE-2025-38352](../entries/2025/030000/CVE-2025-38352) 🔥 📄 | Linux Kernel (posix-cpu-timers) | 3.1 7.8 (Linux CNA); 3.1 7.4 (GHSA（AC／PR 口徑與 CNA 不同，並列不合併）) | Linux kernel 2.6.36 起（semver 口徑），kernel/time/posix-cpu-timers.c；CONFIG_POSIX_CPU_TIMERS_TASK_WORK=y 組態不需修復 | 升級至含修復提交的 stable kernel（5.4.295／5.10.239／5.15.186／6.1.142／6.6.94／6.12.34／6.15.3／6.16 或更新）或 Android 安全修補層級 2025-09-05 或更新 |
+| [CVE-2025-48543](../entries/2025/040000/CVE-2025-48543) 🔥 📄 | Android Runtime (ART) | 3.1 8.8 (CISA-ADP（GHSA 同分同向量；Google CNA 無分）) | Android 13、14、15、16（CVE 記錄口徑） | 更新至 Android 安全修補層級 2025-09-01 或更新（建議 2025-09-05 或更新） |

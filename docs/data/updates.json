@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-22T18:50:04Z",
+  "generated": "2026-12-22T19:50:30Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -3743,7 +3743,33 @@
         "GHSA-w87j-h5mp-7cw6",
         "GHSA-wfp4-qvwv-wff5",
         "CVE-2014-6278",
-        "CVE-2025-32463"
+        "CVE-2025-32463",
+        "CVE-2025-5086",
+        "CVE-2025-53690",
+        "CVE-2025-20333",
+        "CVE-2025-20362",
+        "CVE-2025-9377",
+        "CVE-2025-10585",
+        "GHSA-37wm-g9fh-8gr2",
+        "GHSA-39pp-2rrv-37ff",
+        "GHSA-48jw-8v46-cm5w",
+        "GHSA-4j77-w8g7-rcmh",
+        "GHSA-5g4h-6x93-jj5x",
+        "GHSA-66qc-42g5-rm2w",
+        "GHSA-8c9h-f7f3-mmqf",
+        "GHSA-cp3p-p22x-ghq3",
+        "GHSA-fx76-vj6p-f95r",
+        "GHSA-g3vp-842p-q43j",
+        "GHSA-jv2r-5m9v-mx4f",
+        "GHSA-jx74-4gwh-3gw5",
+        "GHSA-m7wr-jgc2-9px8",
+        "GHSA-pqmp-55j9-g48f",
+        "GHSA-pqp7-pwv2-frmm",
+        "GHSA-rwjg-p9hw-fpm3",
+        "GHSA-rxxh-6vjg-g4p5",
+        "GHSA-vrjp-v9qf-4rf6",
+        "CVE-2025-38352",
+        "CVE-2025-48543"
       ],
       "state_flipped": [
         {

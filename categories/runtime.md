@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (884)
+# Runtime / Framework / Browser (903)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (884)
+### Runtime / Framework / Browser (903)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -890,3 +890,22 @@
 | [GHSA-rw2j-pqm3-8g8c](../entries/ghsa/GHSA-rw2j-pqm3-8g8c) 🦠 📄 | @modelcontextprotcol/util7 (npm) | unknown | @modelcontextprotcol/util7 >= 0 | 無修復版 |
 | [GHSA-w87j-h5mp-7cw6](../entries/ghsa/GHSA-w87j-h5mp-7cw6) 🦠 📄 | @modelcontextprotcol/util6 (npm) | unknown | @modelcontextprotcol/util6 >= 0 | 無修復版 |
 | [GHSA-wfp4-qvwv-wff5](../entries/ghsa/GHSA-wfp4-qvwv-wff5) 🦠 📄 | @modelcontextprotcol/util16 (npm) | unknown | @modelcontextprotcol/util16 >= 0 | 無修復版 |
+| [CVE-2025-10585](../entries/2025/010000/CVE-2025-10585) 🔥 📄 | Google Chrome (Chromium V8) | 3.1 8.8 (CISA-ADP（GHSA 同分同向量；Chrome CNA 無分）) | Google Chrome 140.0.7339.185 之前版本 | 升級至 Chrome 140.0.7339.185／.186（Windows／Mac）或 140.0.7339.185（Linux）或更新版本 |
+| [GHSA-37wm-g9fh-8gr2](../entries/ghsa/GHSA-37wm-g9fh-8gr2) 🦠 📄 | mpc-handler (npm) | unknown | mpc-handler >= 0 | 無修復版 |
+| [GHSA-39pp-2rrv-37ff](../entries/ghsa/GHSA-39pp-2rrv-37ff) 🦠 📄 | chrome-devtools-mp (npm) | unknown | chrome-devtools-mp >= 0 | 無修復版 |
+| [GHSA-48jw-8v46-cm5w](../entries/ghsa/GHSA-48jw-8v46-cm5w) 🦠 📄 | simple-timer-util (npm) | unknown | simple-timer-util >= 0 | 無修復版 |
+| [GHSA-4j77-w8g7-rcmh](../entries/ghsa/GHSA-4j77-w8g7-rcmh) 🦠 📄 | @modelcontextprotcol/cor (npm) | unknown | @modelcontextprotcol/cor >= 0 | 無修復版 |
+| [GHSA-5g4h-6x93-jj5x](../entries/ghsa/GHSA-5g4h-6x93-jj5x) 🦠 📄 | chroe-devtools-mcp (npm) | unknown | chroe-devtools-mcp >= 0 | 無修復版 |
+| [GHSA-66qc-42g5-rm2w](../entries/ghsa/GHSA-66qc-42g5-rm2w) 🦠 📄 | mpc-remote (npm) | unknown | mpc-remote >= 0 | 無修復版 |
+| [GHSA-8c9h-f7f3-mmqf](../entries/ghsa/GHSA-8c9h-f7f3-mmqf) 🦠 📄 | chrrome-devtools-mcp (npm) | unknown | chrrome-devtools-mcp >= 0 | 無修復版 |
+| [GHSA-cp3p-p22x-ghq3](../entries/ghsa/GHSA-cp3p-p22x-ghq3) 🦠 📄 | tiny-json-format (npm) | unknown | tiny-json-format >= 0 | 無修復版 |
+| [GHSA-fx76-vj6p-f95r](../entries/ghsa/GHSA-fx76-vj6p-f95r) 🦠 📄 | @modelcontextprotcol/clien (npm) | unknown | @modelcontextprotcol/clien >= 0 | 無修復版 |
+| [GHSA-g3vp-842p-q43j](../entries/ghsa/GHSA-g3vp-842p-q43j) 🦠 📄 | chrome-devtoosl-mcp (npm) | unknown | chrome-devtoosl-mcp >= 0 | 無修復版 |
+| [GHSA-jv2r-5m9v-mx4f](../entries/ghsa/GHSA-jv2r-5m9v-mx4f) 🦠 📄 | @modelcontextprotcol/nod (npm) | unknown | @modelcontextprotcol/nod >= 0 | 無修復版 |
+| [GHSA-jx74-4gwh-3gw5](../entries/ghsa/GHSA-jx74-4gwh-3gw5) 🦠 📄 | @modelcontextprotcol/sever (npm) | unknown | @modelcontextprotcol/sever >= 0 | 無修復版 |
+| [GHSA-m7wr-jgc2-9px8](../entries/ghsa/GHSA-m7wr-jgc2-9px8) 🦠 📄 | @modelcontextprotcol/cleint (npm) | unknown | @modelcontextprotcol/cleint >= 0 | 無修復版 |
+| [GHSA-pqmp-55j9-g48f](../entries/ghsa/GHSA-pqmp-55j9-g48f) 🦠 📄 | dsh-native-uia (npm) | unknown | dsh-native-uia = 0.10.4、= 0.10.5、= 0.10.6 | 無修復版 |
+| [GHSA-pqp7-pwv2-frmm](../entries/ghsa/GHSA-pqp7-pwv2-frmm) 🦠 📄 | @modelcontextprotcol/util5 (npm) | unknown | @modelcontextprotcol/util5 >= 0 | 無修復版 |
+| [GHSA-rwjg-p9hw-fpm3](../entries/ghsa/GHSA-rwjg-p9hw-fpm3) 🦠 📄 | chrome-dvtools-mcp (npm) | unknown | chrome-dvtools-mcp >= 0 | 無修復版 |
+| [GHSA-rxxh-6vjg-g4p5](../entries/ghsa/GHSA-rxxh-6vjg-g4p5) 🦠 📄 | hrome-devtools-mcp (npm) | unknown | hrome-devtools-mcp >= 0 | 無修復版 |
+| [GHSA-vrjp-v9qf-4rf6](../entries/ghsa/GHSA-vrjp-v9qf-4rf6) 🦠 📄 | @modelcontextprotcol/serve (npm) | unknown | @modelcontextprotcol/serve >= 0 | 無修復版 |
