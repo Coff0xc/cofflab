@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-22T07:52:50Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-22T08:53:38Z</updated>
 <entry><title>CVE-2026-32201 Microsoft SharePoint Server</title><id>urn:cofflab:CVE-2026-32201</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-32201"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-25108 Soliton FileZen</title><id>urn:cofflab:CVE-2026-25108</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-25108"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2026-24423 SmarterTools SmarterMail</title><id>urn:cofflab:CVE-2026-24423</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-24423"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-20963 Microsoft SharePoint Server</title><id>urn:cofflab:CVE-2026-20963</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-20963"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2026-157027 ViniPlay</title><id>urn:cofflab:CVE-2026-157027</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-157027"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2025-68613 n8n</title><id>urn:cofflab:CVE-2025-68613</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-68613"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-150515 hacdias WebDAV</title><id>urn:cofflab:CVE-2026-150515</id><updated>2026-12-12T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-150515"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-150511 Wiki.js</title><id>urn:cofflab:CVE-2026-150511</id><updated>2026-12-12T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-150511"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-150505 Cockpit CMS</title><id>urn:cofflab:CVE-2026-150505</id><updated>2026-12-12T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-150505"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
-<entry><title>CVE-2026-150504 Wizarr</title><id>urn:cofflab:CVE-2026-150504</id><updated>2026-12-12T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-150504"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

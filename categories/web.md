@@ -1,8 +1,8 @@
-# Web / CMS (725)
+# Web / CMS (726)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (725)
+### Web / CMS (726)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -731,3 +731,4 @@
 | [CVE-2026-25108](../entries/2026/020000/CVE-2026-25108) 🔥 📄 | Soliton FileZen | 3.1 8.8 (NVD Primary); 4.0 8.7 (JPCERT/CC CNA（另有 3.0 8.8 同向量，GHSA 記 3.0 8.8）) | FileZen V4.2.1 至 V5.0.10，且 Antivirus Check Option 啟用（FileZen S 不受影響） | 升級至 5.0.11 或以後 |
 | [CVE-2020-7796](../entries/2020/000000/CVE-2020-7796) 🔥 📄 | Synacor Zimbra Collaboration Suite (ZCS) | 3.1 9.8 (NVD Primary（CISA-ADP 與 GHSA-qfxw-56c6-7pjg 同分同向量；GHSA severity 欄位誤標 medium，不採）) | Zimbra Collaboration Suite 8.8.15 Patch 7 之前版本，且須 WebEx zimlet 已安裝、zimlet JSP 已啟用（NVD 描述與廠商 wiki Security Fixes 表一致） | 升級至 8.8.15 Patch 7（8.8.15p7）或以後 |
 | [CVE-2025-40536](../entries/2025/040000/CVE-2025-40536) 🔥 📄 | SolarWinds Web Help Desk | 3.1 8.1 (SolarWinds CNA（廠商評分，GHSA-m83h-48rr-jcrh 同值）); 3.1 9.8 (NVD Primary（與廠商差在 AC:L 對 AC:H，雙口徑並列）) | SolarWinds Web Help Desk 12.8.8 HF1 及之前全部版本（廠商通告原文；NVD CPE versionEndExcluding 2026.1 一致） | 升級至 Web Help Desk 2026.1 或以後（同版亦修 CVE-2025-26399、CVE-2025-40551） |
+| [CVE-2026-24423](../entries/2026/020000/CVE-2026-24423) 🔥 📄 | SmarterTools SmarterMail | 4.0 9.3 (VulnCheck CNA); 3.1 9.8 (NVD Primary（GHSA-7jpw-fm5p-f98m 雙版本同值）) | SmarterMail Build 9511 之前全部建置（<100.0.9511，CNA affected 與 NVD CPE 一致） | 更新至 Build 9511 或更新版本（首修，廠商發行說明僅稱 Critical security fixes 未點名 CVE）；廠商強烈建議 Build 9518 以上（二手稱 patched in 9518 的口徑與 CNA 首修 9511 並列註明） |

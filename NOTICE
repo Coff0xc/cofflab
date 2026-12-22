@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2738 entries, 2829 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2746 entries, 2837 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -342,6 +342,9 @@ CVE-2024-7399
 CVE-2024-7694
   sources/teamt5-threatsonar-cve-2024-7694  license unknown
                                 https://teamt5.org/en/posts/vulnerability-notice-threat-sonar-anti-ransomware-20240715/
+CVE-2025-11953
+  sources/react-native-community-cli-cve-2025-11953  license unknown
+                                https://jfrog.com/blog/cve-2025-11953-critical-react-native-community-cli-vulnerability
 CVE-2025-15556
   sources/notepad-plus-plus-cve-2025-15556  license unknown
                                 https://notepad-plus-plus.org/news/hijacked-incident-info-update/
@@ -462,6 +465,9 @@ CVE-2025-61624
 CVE-2025-62593
   sources/ghsa-advisory         license unknown
                                 https://github.com/ray-project/ray/security/advisories/GHSA-q279-jhrf-cc6v
+CVE-2025-64328
+  sources/sangoma-freepbx-cve-2025-64328  license unknown
+                                https://github.com/FreePBX/security-reporting/security/advisories/GHSA-vm9p-46mv-5xvw
 CVE-2025-6554
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -4570,6 +4576,21 @@ CVE-2026-20963
 CVE-2026-21385
   sources/qualcomm-chipset-cve-2026-21385  license unknown
                                 https://docs.qualcomm.com/product/publicresources/securitybulletin/march-2026-bulletin.html
+CVE-2026-21510
+  sources/microsoft-windows-cve-2026-21510  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21510
+CVE-2026-21513
+  sources/microsoft-windows-cve-2026-21513  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21513
+CVE-2026-21514
+  sources/microsoft-office-cve-2026-21514  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21514
+CVE-2026-21519
+  sources/microsoft-windows-cve-2026-21519  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21519
+CVE-2026-21525
+  sources/microsoft-windows-cve-2026-21525  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21525
 CVE-2026-21533
   sources/microsoft-windows-cve-2026-21533  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21533
@@ -4630,6 +4651,9 @@ CVE-2026-24061
 CVE-2026-2441
   sources/google-chrome-cve-2026-2441  license unknown
                                 https://chromereleases.googleblog.com/2026/02/stable-channel-update-for-desktop_13.html
+CVE-2026-24423
+  sources/smartertools-smartermail-cve-2026-24423  license unknown
+                                https://www.smartertools.com/smartermail/release-notes/current
 CVE-2026-24849
   sources/ghsa-advisory         license unknown
                                 https://github.com/openemr/openemr/security/advisories/GHSA-w6vc-hx2x-48pc

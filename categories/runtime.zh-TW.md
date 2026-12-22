@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（832）
+# 運行環境 / 框架 / 瀏覽器（834）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (832)
+### 運行環境 / 框架 / 瀏覽器 (834)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -838,3 +838,5 @@
 | [GHSA-7xj8-45vp-43j4](../entries/ghsa/GHSA-7xj8-45vp-43j4) 🦠 📄 | raster-decode (= 1.0.0) | unknown | raster-decode = 1.0.0 | 無修復版 |
 | [CVE-2026-2441](../entries/2026/000000/CVE-2026-2441) 🔥 📄 | Google Chrome (Chromium CSS) | 3.1 8.8 (NVD（GHSA-xpp8-qpcr-c3rg 一致）) | Google Chrome 145.0.7632.75 之前（Windows／Mac）、144.0.7559.75 之前（Linux）；Chromium 衍生瀏覽器見各自通告 | 升級至 Chrome 145.0.7632.75／.76（Windows／Mac）、144.0.7559.75（Linux）或以後 |
 | [CVE-2025-15556](../entries/2025/010000/CVE-2025-15556) 🔥 📄 | Notepad++ (WinGUp updater) | 4.0 7.7 (VulnCheck CNA); 3.1 7.5 (NVD Primary（GHSA-cqx4-h5ph-3xj9 同值）) | Notepad++ 8.8.9 之前版本（使用 WinGUp 更新程式時；NVD CPE versionEndExcluding 8.8.9） | v8.8.9 起 WinGUp 驗證下載安裝包憑證與簽章，強制驗證自 v8.9.2 起；廠商建議手動下載安裝 v8.9.1 或以後 |
+| [CVE-2025-11953](../entries/2025/010000/CVE-2025-11953) 🔥 📄 | React Native Community CLI (Metro Development Server) | 3.1 9.8 (JFrog CNA（NVD 無 Primary 分；GHSA-399j-vxmf-hjvr 同值）) | @react-native-community/cli-server-api 4.8.0 至 <20.0.0（CNA 口徑；GHSA 兩套件三段：>=20.0.0-alpha.0 <20.0.0、>=19.0.0-alpha.0 <19.1.2、>=18.0.0 <18.0.1；JFrog 原文 4.8.0–20.0.0-alpha.2，4.8.0 至 17.0.0 僅能執行本機既有執行檔、17.0.0 起完整命令執行；三口徑並列） | 更新 @react-native-community/cli-server-api 至 20.0.0 或更新（JFrog 原文）；或依 GHSA 各線升至 18.0.1／19.1.2／20.0.0 |
+| [CVE-2026-21514](../entries/2026/020000/CVE-2026-21514) 🔥 📄 | Microsoft Office Word (Microsoft 365 Apps / Office LTSC) | 3.1 7.8 (Microsoft CNA（NVD 無 Primary 分；GHSA-cjj3-m869-748g 同值；CNA 向量含 /E:F/RL:O/RC:C，temporal 7.2；低於 8.5 靠 KEV 入列）) | Microsoft 365 Apps for Enterprise（32／64 位）、Office LTSC 2021（32／64 位）、Office LTSC 2024（32／64 位）、Office LTSC for Mac 2021／2024（MSRC affectedProduct 共 8 項；Windows 版 CNA lessThan 指向 aka.ms/OfficeSecurityReleases 無固定版號，Mac 版 lessThan 16.106.26020821） | 更新至 2026 年 2 月安全版：Windows 版經 Click-to-Run 更新（無 KB 號，具體修復版號廠商未列明 inconclusive）；Mac 版 16.106.26020821 或以後 |
