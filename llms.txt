@@ -35,6 +35,10 @@ matches the question:
   `db`, `os`).
 - https://coff0xc.github.io/cofflab/data/stats.json — counts only
   (entries, KEV, in-the-wild, malware, repro and category splits).
+- https://coff0xc.github.io/cofflab/data/evidence-v0.json —
+  experimental evidence-layer pilot slice (24 entries, data revision
+  in the file). Experimental: not a basis for automatic determination;
+  catalog restatements in it are labels, not evidence.
 
 In-repository equivalents, when you already have the tree:
 

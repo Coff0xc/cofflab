@@ -17,6 +17,8 @@ them. Do not repeat that.
 - `recon.py` — weekly reconciliation report (`recon.yml`):
   KEV feed diff, both P0 calibers with the explicit set
   difference, source-health sample. Report-only.
+- `evidence_v0_check.py` — evidence v0 pilot checker and reading rules.
+- `evidence_cross_check.py` — cross-validation client: public JSON vs MCP.
 - `README.md` — this file.
 
 `.gitignore` ignores `/tools/*` and then re-includes each tracked

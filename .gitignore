@@ -47,3 +47,4 @@ docs/*
 !/tools/test_product_text.py
 !/tools/check_toolchain.py
 !/tools/TOOLCHAIN.json
+!/tools/evidence_cross_check.py

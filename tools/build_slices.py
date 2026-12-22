@@ -26,6 +26,8 @@ Slice contents:
   the priority hunt queue (KEV-listed, code collected, not
   patched, not yet wild-flagged)
 - badge-*.json       shields.io endpoint payloads for dynamic badges
+- evidence-v0.json   experimental evidence-layer pilot slice (24 entries;
+                     not a basis for automatic determination)
 - index.json         manifest: every slice, record count, byte size
 
 Files are rewritten only when their data changes (the `generated`
@@ -165,7 +167,7 @@ def _atom(doc, items, title):
         entries+=f"<entry><title>{xml_escape(i['id'])} {xml_escape((i.get('product') or {}).get('en',''))}</title><id>urn:cofflab:{xml_escape(i['id'])}</id><updated>{date}T00:00:00Z</updated><link href=\"https://coff0xc.github.io/cofflab/#{xml_escape(i['id'])}\"/><summary>KEV={i.get('kev')} wild={i.get('in_the_wild')} repro={xml_escape(str(i.get('repro')))} priority={xml_escape(str(i.get('priority')))}</summary></entry>\n"
     return f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>{xml_escape(title)}</title><id>urn:cofflab:feed:{xml_escape(title)}</id><updated>{doc["generated"]}</updated>\n{entries}</feed>\n'
 
-def build_slice_docs(doc, old_slim=None, old_updates=None):
+def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
     """Return {filename: payload} for every slice, from a catalog doc."""
     items = doc["items"]
     slim = [_slim_record(i) for i in items]
@@ -223,6 +225,8 @@ def build_slice_docs(doc, old_slim=None, old_updates=None):
              stats["in_the_wild"], "orange")):
         out[name] = {"schemaVersion": 1, "label": label,
                      "message": str(value), "color": color}
+    if evidence is not None:
+        out["evidence-v0.json"] = evidence
     manifest = {
         "schema_version": doc["schema_version"],
         "generated": doc["generated"],
@@ -232,11 +236,20 @@ def build_slice_docs(doc, old_slim=None, old_updates=None):
     }
     for name, payload in out.items():
         text = _render(payload)
-        manifest["slices"][name] = {
+        entry = {
             "url": PAGES_BASE + name,
-            "entries": payload.get("entries") if isinstance(payload,dict) else None,
+            "entries": (len(payload["entries"])
+                        if name == "evidence-v0.json"
+                        else payload.get("entries") if isinstance(payload, dict)
+                        else None),
             "bytes": len(text.encode("utf-8")),
         }
+        if name == "evidence-v0.json":
+            entry["status"] = "experimental"
+            entry["data_revision"] = payload.get("data_revision")
+            entry["note"] = ("Experimental pilot slice; not a basis for "
+                             "automatic determination.")
+        manifest["slices"][name] = entry
     out["index.json"] = manifest
     return out
 
@@ -285,7 +298,12 @@ def write_slices(repo, doc, dry_run=False):
         f=data_dir/name
         try: return json.loads(f.read_text(encoding="utf-8")) if f.is_file() else None
         except Exception: return None
-    for name, payload in build_slice_docs(doc,_load("catalog.slim.json"),_load("updates.json")).items():
+    evidence_path = Path(repo) / "evidence" / "v0" / "pilot.json"
+    evidence = (json.loads(evidence_path.read_text(encoding="utf-8"))
+                if evidence_path.is_file() else None)
+    for name, payload in build_slice_docs(
+            doc, _load("catalog.slim.json"), _load("updates.json"),
+            evidence=evidence).items():
         path = data_dir / name
         if path.is_file() and _same_data(
                 path.read_text(encoding="utf-8"), payload):
