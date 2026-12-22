@@ -1,8 +1,8 @@
-# Web / CMS (726)
+# Web / CMS (730)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (726)
+### Web / CMS (730)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -732,3 +732,7 @@
 | [CVE-2020-7796](../entries/2020/000000/CVE-2020-7796) 🔥 📄 | Synacor Zimbra Collaboration Suite (ZCS) | 3.1 9.8 (NVD Primary（CISA-ADP 與 GHSA-qfxw-56c6-7pjg 同分同向量；GHSA severity 欄位誤標 medium，不採）) | Zimbra Collaboration Suite 8.8.15 Patch 7 之前版本，且須 WebEx zimlet 已安裝、zimlet JSP 已啟用（NVD 描述與廠商 wiki Security Fixes 表一致） | 升級至 8.8.15 Patch 7（8.8.15p7）或以後 |
 | [CVE-2025-40536](../entries/2025/040000/CVE-2025-40536) 🔥 📄 | SolarWinds Web Help Desk | 3.1 8.1 (SolarWinds CNA（廠商評分，GHSA-m83h-48rr-jcrh 同值）); 3.1 9.8 (NVD Primary（與廠商差在 AC:L 對 AC:H，雙口徑並列）) | SolarWinds Web Help Desk 12.8.8 HF1 及之前全部版本（廠商通告原文；NVD CPE versionEndExcluding 2026.1 一致） | 升級至 Web Help Desk 2026.1 或以後（同版亦修 CVE-2025-26399、CVE-2025-40551） |
 | [CVE-2026-24423](../entries/2026/020000/CVE-2026-24423) 🔥 📄 | SmarterTools SmarterMail | 4.0 9.3 (VulnCheck CNA); 3.1 9.8 (NVD Primary（GHSA-7jpw-fm5p-f98m 雙版本同值）) | SmarterMail Build 9511 之前全部建置（<100.0.9511，CNA affected 與 NVD CPE 一致） | 更新至 Build 9511 或更新版本（首修，廠商發行說明僅稱 Critical security fixes 未點名 CVE）；廠商強烈建議 Build 9518 以上（二手稱 patched in 9518 的口徑與 CNA 首修 9511 並列註明） |
+| [CVE-2019-19006](../entries/2019/010000/CVE-2019-19006) 🔥 📄 | Sangoma FreePBX (framework module) | 3.1 9.8 (NVD（Primary）) | framework 模組 13.0.0.0–13.0.197.13、14.0.0.0–14.0.13.11、15.0.0.0–15.0.16.26（NVD 描述誤寫 115.0.16.26，以廠商口徑為準） | 升級 framework 模組至 13.0.197.14／14.0.13.12／15.0.16.27 或更新版本（SEC-2019-001） |
+| [CVE-2021-39935](../entries/2021/030000/CVE-2021-39935) 🔥 📄 | GitLab Community and Enterprise Editions | 3.1 7.5 (NVD（Primary；低於 8.5 靠 KEV 入列）); 3.1 6.8 (GitLab CNA（AC:H／S:C 口徑，向量全文未核得）) | 10.5–<14.3.6、14.4–<14.4.4、14.5–<14.5.2 | 升級至 14.3.6／14.4.4／14.5.2 或更新版本 |
+| [CVE-2025-40551](../entries/2025/040000/CVE-2025-40551) 🔥 📄 | SolarWinds Web Help Desk | 3.1 9.8 (SolarWinds CNA（NVD Secondary，唯一評分）) | Web Help Desk 12.8.8 HF1 及之前版本（NVD CPE <2026.1） | 升級至 2026.1（移除 JABSORB 相依） |
+| [CVE-2026-23760](../entries/2026/020000/CVE-2026-23760) 🔥 📄 | SmarterTools SmarterMail | 3.1 9.8 (NVD（Primary）); 4.0 9.3 (VulnCheck（向量全文未核得）) | SmarterMail build 9511 之前 | 升級至 build 9511 或更新版本（2026-01-15 發布） |

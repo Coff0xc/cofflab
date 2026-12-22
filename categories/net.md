@@ -1,8 +1,8 @@
-# Network & Security (679)
+# Network & Security (681)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (679)
+### Network & Security (681)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -685,3 +685,5 @@
 | [CVE-2024-7694](../entries/2024/000000/CVE-2024-7694) 🔥 📄 | TeamT5 ThreatSonar Anti-Ransomware | 3.1 7.2 (TWCERT/CC CNA（GHSA-22f5-q5gp-64wx 一致；NVD 無 Primary 分）) | TeamT5 ThreatSonar Anti-Ransomware 3.5.0 之前（記錄口徑 3.4.5 及以前） | 升級至 3.5.0 或以後，或安裝 Hotfix-20240715 |
 | [CVE-2026-1731](../entries/2026/000000/CVE-2026-1731) 🔥 📄 | BeyondTrust Remote Support (RS) and Privileged Remote Access (PRA) | 4.0 9.9 (BeyondTrust CNA); 3.1 9.8 (NVD Primary（GHSA-p5wr-5p37-2wm6 同分同向量）) | BeyondTrust Remote Support 25.3.1 及之前、Privileged Remote Access 24.3.4 及之前（CNA 原文口徑；NVD CPE 為 RS <25.3.2、PRA <25.1，PRA 界限與二手修復版 25.1.1 不一致，並列註明） | 升級至 RS 25.3.2 或以後、PRA 25.1.1 或以後（BT26-02 補丁，二手口徑：廠商通告頁被 Cloudflare 攔截、原文未直達；SaaS 雲實例據 GreyNoise 於 2026-02-02 已自動修補） |
 | [CVE-2025-64328](../entries/2025/060000/CVE-2025-64328) 🔥 📄 | Sangoma FreePBX (filestore module) | 4.0 8.6 (GitHub CNA（GHSA cvss_severities 同；GHSA 另給 BTES 補充評分 6.1／0.9，非 base 不採）); 3.1 7.2 (NVD Primary（低於 8.5 靠 KEV 入列）) | FreePBX filestore 模組 >=17.0.2.36, <17.0.3（CNA／GHSA／NVD CPE 一致；KEV shortDescription 稱 Endpoint Manager，CNA／GHSA 原文稱管理介面 filestore 模組，以 CNA 為準並註明措辭差異） | 更新 filestore 模組至 17.0.3 或最新版本 |
+| [CVE-2026-1281](../entries/2026/000000/CVE-2026-1281) 🔥 📄 | Ivanti Endpoint Manager Mobile (EPMM) | 3.1 9.8 (Ivanti CNA（NVD Secondary，唯一評分）) | EPMM 12.5.0.0 及之前、12.6.0.0 及之前、12.7.0.0 及之前 | 升級至 12.6.1.1／12.7.0.1／12.8.0.1 或套用 RPM 安全更新 |
+| [CVE-2026-24858](../entries/2026/020000/CVE-2026-24858) 🔥 📄 | Fortinet Multiple Products (FortiCloud SSO) | 3.1 9.8 (Fortinet CNA（NVD Secondary）) | 啟用 FortiCloud SSO 管理登入的 FortiAnalyzer／FortiManager／FortiNAC-F／FortiOS／FortiProxy／FortiSwitchManager／FortiWeb 脆弱版本（逐產品上限以 FG-IR-26-060 表為準；NVD CPE 個別上限與廠商表差一位） | FortiAnalyzer／FortiManager 7.6.6／7.4.10／7.2.12、FortiNAC-F 7.6.6、FortiOS 7.6.6／7.4.11／7.2.13、FortiProxy 7.6.5／7.4.13／7.2.16／7.0.23、FortiSwitchManager 7.2.9／7.0.8、FortiWeb 8.0.4／7.6.7／7.4.12（FG-IR-26-060） |

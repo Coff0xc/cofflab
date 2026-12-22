@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (834)
+# Runtime / Framework / Browser (841)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (834)
+### Runtime / Framework / Browser (841)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -840,3 +840,10 @@
 | [CVE-2025-15556](../entries/2025/010000/CVE-2025-15556) 🔥 📄 | Notepad++ (WinGUp updater) | 4.0 7.7 (VulnCheck CNA); 3.1 7.5 (NVD Primary（GHSA-cqx4-h5ph-3xj9 同值）) | Notepad++ 8.8.9 之前版本（使用 WinGUp 更新程式時；NVD CPE versionEndExcluding 8.8.9） | v8.8.9 起 WinGUp 驗證下載安裝包憑證與簽章，強制驗證自 v8.9.2 起；廠商建議手動下載安裝 v8.9.1 或以後 |
 | [CVE-2025-11953](../entries/2025/010000/CVE-2025-11953) 🔥 📄 | React Native Community CLI (Metro Development Server) | 3.1 9.8 (JFrog CNA（NVD 無 Primary 分；GHSA-399j-vxmf-hjvr 同值）) | @react-native-community/cli-server-api 4.8.0 至 <20.0.0（CNA 口徑；GHSA 兩套件三段：>=20.0.0-alpha.0 <20.0.0、>=19.0.0-alpha.0 <19.1.2、>=18.0.0 <18.0.1；JFrog 原文 4.8.0–20.0.0-alpha.2，4.8.0 至 17.0.0 僅能執行本機既有執行檔、17.0.0 起完整命令執行；三口徑並列） | 更新 @react-native-community/cli-server-api 至 20.0.0 或更新（JFrog 原文）；或依 GHSA 各線升至 18.0.1／19.1.2／20.0.0 |
 | [CVE-2026-21514](../entries/2026/020000/CVE-2026-21514) 🔥 📄 | Microsoft Office Word (Microsoft 365 Apps / Office LTSC) | 3.1 7.8 (Microsoft CNA（NVD 無 Primary 分；GHSA-cjj3-m869-748g 同值；CNA 向量含 /E:F/RL:O/RC:C，temporal 7.2；低於 8.5 靠 KEV 入列）) | Microsoft 365 Apps for Enterprise（32／64 位）、Office LTSC 2021（32／64 位）、Office LTSC 2024（32／64 位）、Office LTSC for Mac 2021／2024（MSRC affectedProduct 共 8 項；Windows 版 CNA lessThan 指向 aka.ms/OfficeSecurityReleases 無固定版號，Mac 版 lessThan 16.106.26020821） | 更新至 2026 年 2 月安全版：Windows 版經 Click-to-Run 更新（無 KB 號，具體修復版號廠商未列明 inconclusive）；Mac 版 16.106.26020821 或以後 |
+| [CVE-2026-21509](../entries/2026/020000/CVE-2026-21509) 🔥 📄 | Microsoft Office | 3.1 7.8 (Microsoft CNA（NVD Secondary；低於 8.5 靠 KEV 入列）) | Microsoft 365 Apps／Office 2021 及以後（服務端自動保護）、Office 2016、Office 2019；部分產品已 EoL／EoS（KEV notes） | Office 2016 build 16.0.5539.1001、Office 2019 build 16.0.10417.20095（2026-01-26 發布）；Microsoft 365 Apps／Office 2021 及以後服務端自動保護，須重啟 Office 生效 |
+| [GHSA-22v3-c7vq-hxhc](../entries/ghsa/GHSA-22v3-c7vq-hxhc) 🦠 📄 | pyapi (crates.io) | unknown | pyapi = 0.1.1 | 無修復版 |
+| [GHSA-2f99-7qgp-xf63](../entries/ghsa/GHSA-2f99-7qgp-xf63) 🦠 📄 | fs-pwn-meeb322k (npm) | unknown | fs-pwn-meeb322k = 1.0.0 | 無修復版 |
+| [GHSA-7p5p-ghm7-fchg](../entries/ghsa/GHSA-7p5p-ghm7-fchg) 🦠 📄 | warm-cache (crates.io) | unknown | warm-cache = 0.1.0 | 無修復版 |
+| [GHSA-gqqj-m359-r25p](../entries/ghsa/GHSA-gqqj-m359-r25p) 🦠 📄 | pyxcp (PyPI) | unknown | pyxcp = 0.31.1 | 無修復版 |
+| [GHSA-rhmm-j729-c237](../entries/ghsa/GHSA-rhmm-j729-c237) 🦠 📄 | my-lib-management (PyPI) | unknown | my-lib-management = 1.2.0、= 1.2.1 | 無修復版 |
+| [GHSA-x37h-jxrv-6p2v](../entries/ghsa/GHSA-x37h-jxrv-6p2v) 🦠 📄 | pure-bigint-internal (crates.io) | unknown | pure-bigint-internal = 1.150.0 | 無修復版 |

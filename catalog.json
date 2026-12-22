@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-22T08:53:38Z",
+  "generated": "2026-12-22T09:45:15Z",
   "kev_catalog_version": "2026.12.18",
-  "entries": 2746,
+  "entries": 2760,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 10.0,
-    "kev_disclosed_to_added_n": 394,
-    "kev_population": 394,
+    "kev_disclosed_to_added_median_days": 9.5,
+    "kev_disclosed_to_added_n": 402,
+    "kev_population": 402,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 18.0,
     "wild_reported_to_ingested_n": 166,
-    "wild_population": 352,
-    "wild_missing_dates": 186
+    "wild_population": 360,
+    "wild_missing_dates": 194
   },
   "items": [
     {
@@ -69058,6 +69058,385 @@
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": "2026-12-21"
+      },
+      "buildable": true,
+      "env_ref": "smartertools-smartermail"
+    },
+    {
+      "id": "CVE-2019-19006",
+      "product": {
+        "en": "Sangoma FreePBX (framework module)",
+        "zh-TW": "Sangoma FreePBX (framework module)"
+      },
+      "score": "3.1 9.8 (NVD（Primary）)",
+      "affected": "framework 模組 13.0.0.0–13.0.197.13、14.0.0.0–14.0.13.11、15.0.0.0–15.0.16.26（NVD 描述誤寫 115.0.16.26，以廠商口徑為準）",
+      "fixed": "升級 framework 模組至 13.0.197.14／14.0.13.12／15.0.16.27 或更新版本（SEC-2019-001）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD（Primary）"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2019/010000/CVE-2019-19006",
+      "mitigation": {
+        "patch": "升級 framework 模組至 13.0.197.14／14.0.13.12／15.0.16.27 或更新版本，以 fwconsole ma list 核版本。",
+        "workaround": "廠商通告無公開 workaround 條目；依前置條件推導（非廠商原文）：管理 GUI 不暴露於公網，僅允許內網或 VPN 存取。",
+        "detection": "審計管理員與分機帳號及話單，查 web 根目錄異常 PHP（如 admin/views/config.php），重置 SIP 憑證並清除 PHP session（Check Point INJ3CTOR3 報告處置建議）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2026-02-03",
+        "kev_due": "2026-02-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "sangoma-freepbx-cve-2019-19006",
+          "upstream": "https://community.freepbx.org/t/freepbx-security-vulnerability-sec-2019-001/62772",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD（Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "sangoma-freepbx-framework-module"
+    },
+    {
+      "id": "CVE-2021-39935",
+      "product": {
+        "en": "GitLab Community and Enterprise Editions",
+        "zh-TW": "GitLab Community and Enterprise Editions"
+      },
+      "score": "3.1 7.5 (NVD（Primary；低於 8.5 靠 KEV 入列）); 3.1 6.8 (GitLab CNA（AC:H／S:C 口徑，向量全文未核得）)",
+      "affected": "10.5–<14.3.6、14.4–<14.4.4、14.5–<14.5.2",
+      "fixed": "升級至 14.3.6／14.4.4／14.5.2 或更新版本",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD（Primary；低於 8.5 靠 KEV 入列）"
+        },
+        {
+          "version": "3.1",
+          "score": 6.8,
+          "vector": "",
+          "source": "GitLab CNA（AC:H／S:C 口徑，向量全文未核得）"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2021/030000/CVE-2021-39935",
+      "mitigation": {
+        "patch": "升級 GitLab 至 14.3.6／14.4.4／14.5.2 或更新版本。",
+        "workaround": "廠商通告無公開 workaround 條目；依前置條件推導（非廠商原文）：以反向代理／防火牆限制未認證存取 CI Lint 端點，GitLab 伺服器出站封鎖雲端中繼資料與內網管理段。",
+        "detection": "查 CI Lint 呼叫引發的指向回環、內網或 169.254.169.254 的出站請求日誌；廠商無公開 IOC 資料。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2021-12-14",
+        "kev_added": "2026-02-03",
+        "kev_due": "2026-02-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "gitlab-ce-ee-cve-2021-39935",
+          "upstream": "https://about.gitlab.com/releases/2021/12/06/security-release-gitlab-14-5-2-released/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "14.3.6"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "NVD（Primary；低於 8.5 靠 KEV 入列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 6.8,
+          "source": "GitLab CNA（AC:H／S:C 口徑，向量全文未核得）",
+          "vector": ""
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "gitlab-community-and-enterprise-editions"
+    },
+    {
+      "id": "CVE-2025-40551",
+      "product": {
+        "en": "SolarWinds Web Help Desk",
+        "zh-TW": "SolarWinds Web Help Desk"
+      },
+      "score": "3.1 9.8 (SolarWinds CNA（NVD Secondary，唯一評分）)",
+      "affected": "Web Help Desk 12.8.8 HF1 及之前版本（NVD CPE <2026.1）",
+      "fixed": "升級至 2026.1（移除 JABSORB 相依）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "SolarWinds CNA（NVD Secondary，唯一評分）"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2025/040000/CVE-2025-40551",
+      "mitigation": {
+        "patch": "升級 Web Help Desk 至 2026.1。",
+        "workaround": "廠商通告無公開 workaround 條目；依前置條件推導（非廠商原文）：限制 Web Help Desk 對網際網路暴露，管理介面僅允許內網存取。",
+        "detection": "查 WebHelpDesk 日誌目錄 whd_yyyy-mm-dd.txt 中 OAST 外連紀錄與 access log 中 bogus／badparam=/ajax/ 請求；廠商列可疑 IP 178.128.210.172、137.184.229.230。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-01-28",
+        "kev_added": "2026-02-03",
+        "kev_due": "2026-02-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "solarwinds-web-help-desk-cve-2025-40551",
+          "upstream": "https://www.solarwinds.com/trust-center/security-advisories/CVE-2025-40551",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2026.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "SolarWinds CNA（NVD Secondary，唯一評分）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "solarwinds-web-help-desk"
+    },
+    {
+      "id": "CVE-2026-23760",
+      "product": {
+        "en": "SmarterTools SmarterMail",
+        "zh-TW": "SmarterTools SmarterMail"
+      },
+      "score": "3.1 9.8 (NVD（Primary）); 4.0 9.3 (VulnCheck（向量全文未核得）)",
+      "affected": "SmarterMail build 9511 之前",
+      "fixed": "升級至 build 9511 或更新版本（2026-01-15 發布）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD（Primary）"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "",
+          "source": "VulnCheck（向量全文未核得）"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/020000/CVE-2026-23760",
+      "mitigation": {
+        "patch": "升級 SmarterMail 至 build 9511 或更新版本。",
+        "workaround": "廠商未給正式 workaround（inconclusive）；依前置條件推導（非廠商原文）：限制 SmarterMail 管理與 API 連接埠對公網暴露。",
+        "detection": "查日誌中 force-reset-password 匿名請求、管理員密碼被改紀錄與 Volume Mounts 命令設定。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-01-22",
+        "kev_added": "2026-01-26",
+        "kev_due": "2026-02-16",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "smartertools-smartermail-cve-2026-23760",
+          "upstream": "https://labs.watchtowr.com/attackers-with-decompilers-strike-again-smartertools-smartermail-wt-2026-0001-auth-bypass/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD（Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck（向量全文未核得）",
+          "vector": ""
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
       },
       "buildable": true,
       "env_ref": "smartertools-smartermail"
@@ -150776,6 +151155,171 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2026-1281",
+      "product": {
+        "en": "Ivanti Endpoint Manager Mobile (EPMM)",
+        "zh-TW": "Ivanti Endpoint Manager Mobile (EPMM)"
+      },
+      "score": "3.1 9.8 (Ivanti CNA（NVD Secondary，唯一評分）)",
+      "affected": "EPMM 12.5.0.0 及之前、12.6.0.0 及之前、12.7.0.0 及之前",
+      "fixed": "升級至 12.6.1.1／12.7.0.1／12.8.0.1 或套用 RPM 安全更新",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Ivanti CNA（NVD Secondary，唯一評分）"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/000000/CVE-2026-1281",
+      "mitigation": {
+        "patch": "升級 EPMM 至 12.6.1.1／12.7.0.1／12.8.0.1 或套用廠商 RPM 安全更新。",
+        "workaround": "廠商最保守建議：重建 EPMM 並遷移資料、輪換 EPMM 裝置憑證；未修補前限制 EPMM 對網際網路暴露。",
+        "detection": "執行廠商 Exploitation Detection RPM 與 Technical Analysis IoC 檢查（廠商明示無 IoC 不等於未遭入侵）；KEV notes 要求查所有網際網路可達 Ivanti 產品入侵跡象。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-01-30",
+        "kev_added": "2026-01-29",
+        "kev_due": "2026-02-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ivanti-epmm-cve-2026-1281",
+          "upstream": "https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-Endpoint-Manager-Mobile-EPMM-CVE-2026-1281-CVE-2026-1340",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Ivanti CNA（NVD Secondary，唯一評分）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-24858",
+      "product": {
+        "en": "Fortinet Multiple Products (FortiCloud SSO)",
+        "zh-TW": "Fortinet Multiple Products (FortiCloud SSO)"
+      },
+      "score": "3.1 9.8 (Fortinet CNA（NVD Secondary）)",
+      "affected": "啟用 FortiCloud SSO 管理登入的 FortiAnalyzer／FortiManager／FortiNAC-F／FortiOS／FortiProxy／FortiSwitchManager／FortiWeb 脆弱版本（逐產品上限以 FG-IR-26-060 表為準；NVD CPE 個別上限與廠商表差一位）",
+      "fixed": "FortiAnalyzer／FortiManager 7.6.6／7.4.10／7.2.12、FortiNAC-F 7.6.6、FortiOS 7.6.6／7.4.11／7.2.13、FortiProxy 7.6.5／7.4.13／7.2.16／7.0.23、FortiSwitchManager 7.2.9／7.0.8、FortiWeb 8.0.4／7.6.7／7.4.12（FG-IR-26-060）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Fortinet CNA（NVD Secondary）"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/020000/CVE-2026-24858",
+      "mitigation": {
+        "patch": "依 FG-IR-26-060 逐產品升級至修復版本；FortiCloud 側已於 2026-01-26 停用、01-27 恢復且不再支援脆弱版登入。",
+        "workaround": "關閉 FortiCloud SSO 管理登入：FortiOS／FortiProxy 執行 set admin-forticloud-sso-login disable，FortiManager／FortiAnalyzer 執行 set forticloud-sso disable（廠商原文）。",
+        "detection": "查 SSO 登入帳號（廠商列 cloud-noc@mail.io 等 4 個）、異常新建本地管理員（audit／backup／itadmin 等名稱）與設定下載紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-01-27",
+        "kev_added": "2026-01-27",
+        "kev_due": "2026-01-30",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "fortinet-forticloud-sso-cve-2026-24858",
+          "upstream": "https://fortiguard.fortinet.com/psirt/FG-IR-26-060",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Fortinet CNA（NVD Secondary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -213913,6 +214457,478 @@
       "env_ref": "microsoft-office-word-microsoft-365-apps-office-ltsc"
     },
     {
+      "id": "CVE-2026-21509",
+      "product": {
+        "en": "Microsoft Office",
+        "zh-TW": "Microsoft Office"
+      },
+      "score": "3.1 7.8 (Microsoft CNA（NVD Secondary；低於 8.5 靠 KEV 入列）)",
+      "affected": "Microsoft 365 Apps／Office 2021 及以後（服務端自動保護）、Office 2016、Office 2019；部分產品已 EoL／EoS（KEV notes）",
+      "fixed": "Office 2016 build 16.0.5539.1001、Office 2019 build 16.0.10417.20095（2026-01-26 發布）；Microsoft 365 Apps／Office 2021 及以後服務端自動保護，須重啟 Office 生效",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Microsoft CNA（NVD Secondary；低於 8.5 靠 KEV 入列）"
+        }
+      ],
+      "cwe": [
+        "CWE-807"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/020000/CVE-2026-21509",
+      "mitigation": {
+        "patch": "Office 2016／2019 安裝安全更新至修復 build；Microsoft 365 Apps／Office 2021 及以後重啟 Office 使服務端保護生效。",
+        "workaround": "註冊表 COM Compatibility 下新增 {EAB22AC3-30C1-11CF-A7EB-0000C05BAE0B} 並設 Compatibility Flags=400（kill-bit，廠商緩解）。",
+        "detection": "查上述註冊表項與 Office build 版本，及惡意文件投遞紀錄；預覽窗格非攻擊向量（廠商口徑）。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-01-26",
+        "kev_added": "2026-01-26",
+        "kev_due": "2026-02-16",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "microsoft-office-cve-2026-21509",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21509",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Microsoft CNA（NVD Secondary；低於 8.5 靠 KEV 入列）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-office"
+    },
+    {
+      "id": "GHSA-22v3-c7vq-hxhc",
+      "product": {
+        "en": "pyapi (crates.io)",
+        "zh-TW": "pyapi (crates.io)"
+      },
+      "score": "unknown",
+      "affected": "pyapi = 0.1.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-22v3-c7vq-hxhc",
+      "mitigation": null,
+      "purl": [
+        "pkg:cargo/pyapi"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-22v3-c7vq-hxhc",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "pyapi-crates-io"
+    },
+    {
+      "id": "GHSA-2f99-7qgp-xf63",
+      "product": {
+        "en": "fs-pwn-meeb322k (npm)",
+        "zh-TW": "fs-pwn-meeb322k (npm)"
+      },
+      "score": "unknown",
+      "affected": "fs-pwn-meeb322k = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-2f99-7qgp-xf63",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/fs-pwn-meeb322k"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-2f99-7qgp-xf63",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "fs-pwn-meeb322k-npm"
+    },
+    {
+      "id": "GHSA-7p5p-ghm7-fchg",
+      "product": {
+        "en": "warm-cache (crates.io)",
+        "zh-TW": "warm-cache (crates.io)"
+      },
+      "score": "unknown",
+      "affected": "warm-cache = 0.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-7p5p-ghm7-fchg",
+      "mitigation": null,
+      "purl": [
+        "pkg:cargo/warm-cache"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-7p5p-ghm7-fchg",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "warm-cache-crates-io"
+    },
+    {
+      "id": "GHSA-gqqj-m359-r25p",
+      "product": {
+        "en": "pyxcp (PyPI)",
+        "zh-TW": "pyxcp (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "pyxcp = 0.31.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-gqqj-m359-r25p",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/pyxcp"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-gqqj-m359-r25p",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "pyxcp-pypi"
+    },
+    {
+      "id": "GHSA-rhmm-j729-c237",
+      "product": {
+        "en": "my-lib-management (PyPI)",
+        "zh-TW": "my-lib-management (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "my-lib-management = 1.2.0、= 1.2.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-rhmm-j729-c237",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/my-lib-management"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-rhmm-j729-c237",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "my-lib-management-pypi"
+    },
+    {
+      "id": "GHSA-x37h-jxrv-6p2v",
+      "product": {
+        "en": "pure-bigint-internal (crates.io)",
+        "zh-TW": "pure-bigint-internal (crates.io)"
+      },
+      "score": "unknown",
+      "affected": "pure-bigint-internal = 1.150.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/ghsa/GHSA-x37h-jxrv-6p2v",
+      "mitigation": null,
+      "purl": [
+        "pkg:cargo/pure-bigint-internal"
+      ],
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-x37h-jxrv-6p2v",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "pure-bigint-internal-crates-io"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -242700,6 +243716,88 @@
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": "2026-12-21"
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-14634",
+      "product": {
+        "en": "Linux Kernel",
+        "zh-TW": "Linux Kernel"
+      },
+      "score": "3.0 7.8 (NVD（Primary；Red Hat 同分；低於 8.5 靠 KEV 入列）)",
+      "affected": "Linux 核心 2.6.x／3.10.x／4.14.x 受影響分支（各發行版與設備廠商口徑不一）",
+      "fixed": "上游修復 commit da029c11e6b1（2017-07-07）；發行版示例：RHEL 7 kernel 3.10.0-862.14.4.el7 起、RHEL 6 kernel 2.6.32-754.6.3.el6 起（RHSA-2018:3540）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD（Primary；Red Hat 同分；低於 8.5 靠 KEV 入列）"
+        }
+      ],
+      "cwe": [
+        "CWE-190"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2018/010000/CVE-2018-14634",
+      "mitigation": {
+        "patch": "升級至發行版修復核心並重啟；逐一查設備廠商（PAN-OS／F5／NetApp 等）通告修復狀態（KEV notes）。",
+        "workaround": "Red Hat SystemTap 降低堆疊上限方案（需 debuginfo、重啟後重新載入，廠商原文）。",
+        "detection": "盤點仍在受影響核心分支的老設備，查 SUID 程式異常執行；廠商無公開 IOC 資料。"
+      },
+      "purl": null,
+      "updated": "2026-12-22",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2026-01-26",
+        "kev_due": "2026-02-16",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "linux-kernel-cve-2018-14634",
+          "upstream": "https://access.redhat.com/errata/RHSA-2018:3540",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "NVD（Primary；Red Hat 同分；低於 8.5 靠 KEV 入列）",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
       },
       "buildable": false,
       "env_ref": null

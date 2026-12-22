@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（248）
+# 作業系統 / 系統 / DevOps（249）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (248)
+### 作業系統 / 系統 / DevOps (249)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -254,3 +254,4 @@
 | [CVE-2026-21513](../entries/2026/020000/CVE-2026-21513) 🔥 📄 | Microsoft Windows MSHTML Framework | 3.1 8.8 (Microsoft CNA（NVD 無 Primary 分；GHSA-rqf6-jf48-p6rm 同值；CNA 向量含 /E:F/RL:O/RC:C，temporal 8.2）) | Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2012／2012 R2／2016／2019／2022／2022 23H2／2025 含 Server Core（MSRC affectedProduct 共 31 項；CNA lessThan 例：Win11 24H2 10.0.26100.7840、Server 2025 10.0.26100.32370；第二 KB 性質未核實 inconclusive，以 CNA 為準） | 安裝 2026 年 2 月累積更新（例：Win11 24H2／25H2 KB5077181、Win10 21H2／22H2 KB5075912、Win11 23H2 KB5075941、Server 2025 KB5075899、Server 2022 KB5075906，各版本 KB 見 MSRC 通告） |
 | [CVE-2026-21519](../entries/2026/020000/CVE-2026-21519) 🔥 📄 | Microsoft Windows Desktop Window Manager (DWM) | 3.1 7.8 (Microsoft CNA（NVD 無 Primary 分；GHSA-h77q-4hph-8vf3 同值；CNA 向量含 /E:F/RL:O/RC:C，temporal 7.2；低於 8.5 靠 KEV 入列）) | Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2016／2019／2022／2022 23H2／2025（MSRC affectedProduct 共 27 項，不含 Server 2012／2012 R2；CNA lessThan 例：Win11 24H2 10.0.26100.7840、Server 2025 10.0.26100.32370；第二 KB／較低 fixedBuildNumber 性質未核實 inconclusive，以 CNA 為準） | 安裝 2026 年 2 月累積更新（例：Win11 24H2／25H2 KB5077181、Win10 21H2／22H2 KB5075912、Win11 23H2 KB5075941、Server 2025 KB5075899、Server 2022 KB5075906，各版本 KB 見 MSRC 通告） |
 | [CVE-2026-21525](../entries/2026/020000/CVE-2026-21525) 🔥 📄 | Microsoft Windows Remote Access Connection Manager | 3.1 6.2 (Microsoft CNA（NVD 無 Primary 分、僅 Secondary；GHSA-cf8p-vhmm-h7g6 同值；CNA 向量含 /E:F/RL:O/RC:C，temporal 5.8；低於 8.5 靠 KEV 入列）) | Windows 10 1607／1809／21H2／22H2、Windows 11 23H2／24H2／25H2／26H1、Windows Server 2012／2012 R2／2016／2019／2022／2022 23H2／2025 含 Server Core（MSRC affectedProduct 共 31 項；CNA lessThan 例：Win11 24H2 10.0.26100.7840、Win10 22H2 10.0.19045.6937、Server 2025 10.0.26100.32370；部分產品 MSRC 另列第二 KB 與較低 fixedBuildNumber，性質未核實 inconclusive，以 CNA 上界為準） | 安裝 2026 年 2 月累積更新（例：Win11 24H2／25H2 KB5077181、Win10 21H2／22H2 KB5075912、Win11 23H2 KB5075941、Server 2025 KB5075899、Server 2022 KB5075906，各版本 KB 見 MSRC 通告） |
+| [CVE-2018-14634](../entries/2018/010000/CVE-2018-14634) 🔥 📄 | Linux Kernel | 3.0 7.8 (NVD（Primary；Red Hat 同分；低於 8.5 靠 KEV 入列）) | Linux 核心 2.6.x／3.10.x／4.14.x 受影響分支（各發行版與設備廠商口徑不一） | 上游修復 commit da029c11e6b1（2017-07-07）；發行版示例：RHEL 7 kernel 3.10.0-862.14.4.el7 起、RHEL 6 kernel 2.6.32-754.6.3.el6 起（RHSA-2018:3540） |
