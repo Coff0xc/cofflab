@@ -29,3 +29,7 @@ docs/*
 !/tools/wild_candidates.py
 !/tools/epss_refresh.py
 !/tools/README.md
+!docs/data/*.atom
+!docs/watchlist.md
+!docs/withdraw.md
+!/tools/recon.py
