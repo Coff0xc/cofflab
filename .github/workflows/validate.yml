@@ -413,6 +413,33 @@ jobs:
           print(f"SLIM OK ({len(slim_items)} entries, paths verified)")
           PYEOF
 
+      - name: CWE format check
+        # catalog.schema.json pins every cwe item to ^CWE-[0-9]+$, but
+        # nothing enforced it: CVE-2024-57726 carried the NVD
+        # placeholder NVD-CWE-noinfo and CVE-2024-21182 carried prose
+        # in cwe (both fixed 2026-12-22). Full-catalog check, not
+        # changed-entries only, so old debt cannot hide.
+        run: |
+          python3 - <<'PYEOF'
+          import json, re, sys
+          from pathlib import Path
+
+          full = json.loads(Path("catalog.json").read_text(
+              encoding="utf-8"))
+          bad = [(i.get("id"), c) for i in full.get("items") or []
+                 for c in i.get("cwe") or []
+                 if not re.fullmatch(r"CWE-[0-9]+", str(c))]
+          if bad:
+              print("CWE FAIL")
+              for entry_id, c in bad[:20]:
+                  print(f"  {entry_id}: cwe {c!r} does not match "
+                        "^CWE-[0-9]+$ (use [] and put the explanation "
+                        "in meta.yaml notes)")
+              sys.exit(1)
+          print(f"CWE OK ({len(full.get('items') or [])} entries, "
+                "all cwe match ^CWE-[0-9]+$)")
+          PYEOF
+
       - name: Pages slices check
         # docs/data/* are the static JSON slices served on GitHub
         # Pages (optimization item 4, 2026-12-21): the cheap path
