@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3020 entries, 3111 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3028 entries, 3119 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -468,6 +468,9 @@ CVE-2024-57726
 CVE-2024-57728
   sources/simplehelp-advisory   license unknown
                                 https://simple-help.com/kb---security-vulnerabilities-01-2025#security-vulnerabilities-in-simplehelp-5-5-7-and-earlier
+CVE-2024-6047
+  sources/geovision-advisory    license unknown
+                                https://dlcdn.geovision.com.tw/TechNotice/CyberSecurity/Security_Advisory_IP_Device_2024-11.pdf
 CVE-2024-6387
   sources/zgzhang-regresshion   license unknown
                                 https://github.com/zgzhang/cve-2024-6387-poc
@@ -600,6 +603,12 @@ CVE-2025-29635
 CVE-2025-29927
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f82v-jwr5-mffw
+CVE-2025-30397
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-30397
+CVE-2025-30400
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-30400
 CVE-2025-31125
   sources/vite-cve-2025-31125   license unknown
                                 https://github.com/advisories/GHSA-4r4m-qw57-chr8
@@ -618,6 +627,18 @@ CVE-2025-32463
 CVE-2025-32660
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2025-32701
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32701
+CVE-2025-32706
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32706
+CVE-2025-32709
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32709
+CVE-2025-32756
+  sources/fortinet-advisory     license unknown
+                                https://fortiguard.fortinet.com/psirt/FG-IR-25-254
 CVE-2025-32975
   sources/quest-advisory        license unknown
                                 https://support.quest.com/kb/4379499/quest-response-to-kace-sma-vulnerabilities-cve-2025-32975-cve-2025-32976-cve-2025-32977-cve-2025-32978
@@ -714,6 +735,9 @@ CVE-2025-4632
 CVE-2025-46337
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8x27-jwjr-8545
+CVE-2025-47729
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-h5qv-qcjq-wcff
 CVE-2025-47812
   sources/wing-ftp-advisory     license unknown
                                 https://www.wftpserver.com/serverhistory.htm

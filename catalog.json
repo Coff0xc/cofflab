@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T03:48:47Z",
+  "generated": "2026-12-23T04:48:58Z",
   "kev_catalog_version": "2026.12.22",
-  "entries": 3020,
+  "entries": 3028,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 14.0,
-    "kev_disclosed_to_added_n": 548,
-    "kev_population": 548,
+    "kev_disclosed_to_added_median_days": 13.0,
+    "kev_disclosed_to_added_n": 556,
+    "kev_population": 556,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 169,
-    "wild_population": 507,
-    "wild_missing_dates": 338
+    "wild_population": 515,
+    "wild_missing_dates": 346
   },
   "items": [
     {
@@ -162347,6 +162347,265 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2024-6047",
+      "product": {
+        "en": "GeoVision Multiple Devices",
+        "zh-TW": "GeoVision Multiple Devices"
+      },
+      "score": "3.1 9.8 (twcert@cert.org.tw（NVD Secondary，無 NVD Primary；GHSA-w8wf-rhcx-wvhg 同分同向量）)",
+      "affected": "20 款 EOL 固件設備：GV-DSP LPR、GV-BX130、GV-BX1500、GV-CB220、GV-EBL1100、GV-EFD1100、GV-FD2410、GV-FD3400、GV-FE3401、GV-FE420、GV-GM8186 VS14、GV-VS14、GV-VS03、GV-VS2410、GV-VS21600、GV-VS04A、GV-VS04H、GVLX 4、GV-VS2800、GV-VS2820（NVD CPE 41 條含硬體配對，全為 EOL、無版本上限）",
+      "fixed": "無修復版（EOL／EoS 設備）；KEV 口徑為停用或更換設備，廠商 2024-11 安全通告 PDF 緩解細節未核原文 inconclusive",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "twcert@cert.org.tw（NVD Secondary，無 NVD Primary；GHSA-w8wf-rhcx-wvhg 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/000000/CVE-2024-6047",
+      "mitigation": {
+        "patch": "無修復版（EOL 設備）；依 KEV 口徑停用或更換受影響 GeoVision 設備，勿繼續暴露於網路。",
+        "workaround": "無法立即更換時，設備不得直連公網、管理面只放可信網段或 VPN、關閉遠端存取，屬一般性建議，非廠商原文（廠商 PDF 未核原文）。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料。檢查設備異常出站流量（Mirai 掃描／C2 模式）、未授權命令注入請求日誌與設備程序異常，屬一般性建議；Akamai 報告載 Mirai 在野利用細節。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-06-17",
+        "kev_added": "2025-05-07",
+        "kev_due": "2025-05-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "geovision-advisory",
+          "upstream": "https://dlcdn.geovision.com.tw/TechNotice/CyberSecurity/Security_Advisory_IP_Device_2024-11.pdf",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "wontfix",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "twcert@cert.org.tw（NVD Secondary，無 NVD Primary；GHSA-w8wf-rhcx-wvhg 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-32756",
+      "product": {
+        "en": "Fortinet FortiMail / FortiNDR / FortiRecorder / FortiVoice / FortiCamera",
+        "zh-TW": "Fortinet FortiMail / FortiNDR / FortiRecorder / FortiVoice / FortiCamera"
+      },
+      "score": "3.1 9.8 (psirt@fortinet.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-fcpx-h44g-vx2x 同分同向量）)",
+      "affected": "FortiMail 7.0.0–7.0.8、7.2.0–7.2.7、7.4.0–7.4.4、7.6.0–7.6.2；FortiNDR 7.0.0–7.0.6、7.2.0–7.2.4、7.4.0–7.4.7、7.6.0（NVD 另列 1.1.0–1.5.0 與 7.1.x 單版本）；FortiRecorder 6.4.0–6.4.5、7.0.0–7.0.5、7.2.0–7.2.3；FortiVoice 6.4.0–6.4.10、7.0.0–7.0.6、7.2.0；FortiCamera 韌體 1.1.0–1.1.5、2.0.0–2.1.3（廠商 Solution 與 NVD CPE 界線一致；KEV 簡述另提 FortiFone，廠商受影響表未列，inconclusive，以廠商表為準）",
+      "fixed": "FortiMail 升至 7.0.9／7.2.8／7.4.5／7.6.3 或更新；FortiNDR 升至 7.0.7／7.2.5／7.4.8／7.6.1 或更新；FortiRecorder 升至 6.4.6／7.0.6／7.2.4 或更新；FortiVoice 升至 6.4.11／7.0.7／7.2.1 或更新；FortiCamera 2.1 升至 2.1.4 或更新，2.0／1.1 全版本遷移至修復版（廠商 FG-IR-25-254）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@fortinet.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-fcpx-h44g-vx2x 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/030000/CVE-2025-32756",
+      "mitigation": {
+        "patch": "依產品線升至修復版：FortiMail 7.0.9／7.2.8／7.4.5／7.6.3、FortiNDR 7.0.7／7.2.5／7.4.8／7.6.1、FortiRecorder 6.4.6／7.0.6／7.2.4、FortiVoice 6.4.11／7.0.7／7.2.1、FortiCamera 2.1.4 或更新（2.0／1.1 遷移至修復版），詳見 FG-IR-25-254。",
+        "workaround": "廠商 workaround 原文：禁用 HTTP/HTTPS 管理與 portal 介面（Disable HTTP/HTTPS administrative and portal interface）。",
+        "detection": "廠商 IoC：httpd trace-log 中 mod_fcgid 讀取資料錯誤與 admin.fe 訊號 11 退出、fcgi 除錯 general to-file 被啟用（非預設）、新增檔案 /bin/wpad_ac_helper、/bin/busybox、/lib/libfmlogin.so、/bin/fmtest 及 crontab／httpd.conf 篡改，威脅 IP 與雜湊見 FG-IR-25-254 原文。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-05-13",
+        "kev_added": "2025-05-14",
+        "kev_due": "2025-06-04",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "fortinet-advisory",
+          "upstream": "https://fortiguard.fortinet.com/psirt/FG-IR-25-254",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "psirt@fortinet.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-fcpx-h44g-vx2x 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-47729",
+      "product": {
+        "en": "TeleMessage TM SGNL",
+        "zh-TW": "TeleMessage TM SGNL"
+      },
+      "score": "3.1 1.9 (cve@mitre.org（NVD Secondary；GHSA-h5qv-qcjq-wcff 同分同向量）); 3.1 4.9 (nvd@nist.gov（NVD Primary，與 MITRE 口徑衝突並列）)",
+      "affected": "TeleMessage 歸檔後端（TM SGNL／Archive Signal 用戶訊息）2025-05-05 及以前版本（NVD CPE versionEndIncluding=2025-05-05）",
+      "fixed": "無修復版記錄，inconclusive；KEV 口徑為無廠商緩解指示時停用產品，服務於 2025-05 被攻破後暫停營運（二手報導）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 1.9,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:L/I:N/A:N",
+          "source": "cve@mitre.org（NVD Secondary；GHSA-h5qv-qcjq-wcff 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 4.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary，與 MITRE 口徑衝突並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-912"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/040000/CVE-2025-47729",
+      "mitigation": {
+        "patch": "無修復版（inconclusive）；依 KEV 口徑停用 TM SGNL 產品，勿再以其歸檔敏感訊息。",
+        "workaround": "停用 TM SGNL，並將 2025-05-05 前歸檔訊息按明文已暴露處置、輪換相關憑證，屬一般性建議，非廠商原文（廠商未公佈緩解指示）。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料。稽核歸檔後端存取日誌與異常匯出、清查明文儲存副本，屬一般性建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-05-08",
+        "kev_added": "2025-05-12",
+        "kev_due": "2025-06-02",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-h5qv-qcjq-wcff",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 4.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 1.9,
+          "source": "cve@mitre.org（NVD Secondary；GHSA-h5qv-qcjq-wcff 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 4.9,
+          "source": "nvd@nist.gov（NVD Primary，與 MITRE 口徑衝突並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -265222,6 +265481,416 @@
           "score": 7.5,
           "source": "Qualcomm CNA（NVD Secondary 與 GHSA-h454-pc9h-rvh2 同分同向量；通告 Access Vector 欄作 Local、與其 CVSS 向量 AV:N 衝突並列，向量照 CVSS 字串）",
           "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-30397",
+      "product": {
+        "en": "Microsoft Windows Scripting Engine",
+        "zh-TW": "Microsoft Windows Scripting Engine"
+      },
+      "score": "3.1 7.5 (secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-r7hj-5f27-q8xw 同分同向量）)",
+      "affected": "Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025（修復 build 見修復欄，NVD CPE 界線）；Server 2008 SP2／2008 R2 SP1／2012／2012 R2 亦受影響（NVD CPE 無版本上限、修復版 inconclusive）",
+      "fixed": "安裝 2025-05 累積更新升至 Windows 10 10.0.10240.21014／10.0.14393.8066／10.0.17763.7314／10.0.19044.5854／10.0.19045.5854、Windows 11 10.0.22621.5335／10.0.22631.5335／10.0.26100.3981、Server 10.0.14393.8066／10.0.17763.7314／10.0.20348.3692／10.0.25398.1611／10.0.26100.3981 或更高 build；Server 2008／2012 系修復版 inconclusive；各版本 KB 號 inconclusive",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-r7hj-5f27-q8xw 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-843"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/030000/CVE-2025-30397",
+      "mitigation": {
+        "patch": "安裝 2025-05 累積更新升至修復 build 或更高（見修復欄）。",
+        "workaround": "廠商未公佈替代緩解措施，無公開資料（Vicarius 緩解頁為第三方素材、未核內容）。禁用或限制 Edge IE 模式與舊 Scripting Engine 暴露面屬一般性建議，非廠商原文。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料（Vicarius 偵測頁為第三方素材、未核內容）。盤點未達修復 build 的 Windows 主機，並稽核 IE 模式程序的異常子程序，屬一般性建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-05-13",
+        "kev_added": "2025-05-13",
+        "kev_due": "2025-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-30397",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-r7hj-5f27-q8xw 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-30400",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-vvr8-g6jj-jwrw 同分同向量）)",
+      "affected": "Windows 10 1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2019／2022／2022 23H2／2025（修復 build 見修復欄，NVD CPE 界線）",
+      "fixed": "安裝 2025-05 累積更新升至 Windows 10 10.0.17763.7314／10.0.19044.5854／10.0.19045.5854、Windows 11 10.0.22621.5335／10.0.22631.5335／10.0.26100.3981、Server 10.0.17763.7314／10.0.20348.3692／10.0.25398.1611／10.0.26100.3981 或更高 build；各版本 KB 號 inconclusive",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-vvr8-g6jj-jwrw 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/030000/CVE-2025-30400",
+      "mitigation": {
+        "patch": "安裝 2025-05 累積更新升至修復 build 或更高（見修復欄）。",
+        "workaround": "廠商未公佈替代緩解措施，無公開資料。限制本地低權限帳號面屬一般性建議，非廠商原文。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料。盤點未達修復 build 的 Windows 主機，並稽核 DWM 相關異常提權與 SYSTEM 程序鏈，屬一般性建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-05-13",
+        "kev_added": "2025-05-13",
+        "kev_due": "2025-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-30400",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-vvr8-g6jj-jwrw 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-32701",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-8h2p-ffrc-w7hm 同分同向量）)",
+      "affected": "Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025（修復 build 見修復欄，NVD CPE 界線）；Server 2008 SP2／2008 R2 SP1／2012／2012 R2 亦受影響（NVD CPE 無版本上限）",
+      "fixed": "安裝 2025-05 累積更新升至 Windows 10 10.0.10240.21014／10.0.14393.8066／10.0.17763.7314／10.0.19044.5854／10.0.19045.5854、Windows 11 10.0.22621.5335／10.0.22631.5335／10.0.26100.3981、Server 10.0.14393.8066／10.0.17763.7314／10.0.20348.3692／10.0.25398.1611／10.0.26100.3981 或更高 build；各版本 KB 號 inconclusive",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-8h2p-ffrc-w7hm 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/030000/CVE-2025-32701",
+      "mitigation": {
+        "patch": "安裝 2025-05 累積更新升至修復 build 或更高（見修復欄）。",
+        "workaround": "廠商未公佈替代緩解措施，無公開資料。限制本地低權限帳號面屬一般性建議，非廠商原文。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料。盤點未達修復 build 的 Windows 主機，並稽核本地提權至 SYSTEM 的異常，屬一般性建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-05-13",
+        "kev_added": "2025-05-13",
+        "kev_due": "2025-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32701",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-8h2p-ffrc-w7hm 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-32706",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-7492-x955-c45q 同分同向量）)",
+      "affected": "Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025（修復 build 見修復欄，NVD CPE 界線）；Server 2008 SP2／2008 R2 SP1／2012 R2 亦受影響（NVD CPE 無版本上限，NVD 未列 Server 2012 本體）",
+      "fixed": "安裝 2025-05 累積更新升至 Windows 10 10.0.10240.21014／10.0.14393.8066／10.0.17763.7314／10.0.19044.5854／10.0.19045.5854、Windows 11 10.0.22621.5335／10.0.22631.5335／10.0.26100.3981、Server 10.0.14393.8066／10.0.17763.7314／10.0.20348.3692／10.0.25398.1611／10.0.26100.3981 或更高 build；各版本 KB 號 inconclusive",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-7492-x955-c45q 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/030000/CVE-2025-32706",
+      "mitigation": {
+        "patch": "安裝 2025-05 累積更新升至修復 build 或更高（見修復欄）。",
+        "workaround": "廠商未公佈替代緩解措施，無公開資料（Vicarius 緩解腳本為第三方素材、未核內容）。限制本地低權限帳號面屬一般性建議，非廠商原文。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料（Vicarius 偵測腳本為第三方素材、未核內容）。盤點未達修復 build 的 Windows 主機，並稽核本地提權至 SYSTEM 的異常，屬一般性建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-05-13",
+        "kev_added": "2025-05-13",
+        "kev_due": "2025-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32706",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-7492-x955-c45q 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-32709",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-jwq6-vvcv-h2px 同分同向量）)",
+      "affected": "Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025（修復 build 見修復欄，NVD CPE 界線）；Server 2008 SP2／2008 R2 SP1／2012／2012 R2 亦受影響（NVD CPE 無版本上限）",
+      "fixed": "安裝 2025-05 累積更新升至 Windows 10 10.0.10240.21014／10.0.14393.8066／10.0.17763.7314／10.0.19044.5854／10.0.19045.5854、Windows 11 10.0.22621.5335／10.0.22631.5335／10.0.26100.3981、Server 10.0.14393.8066／10.0.17763.7314／10.0.20348.3692／10.0.25398.1611／10.0.26100.3981 或更高 build；Server 2008／2008 R2 的 2025-05 月度更新不含本修復，須另裝 OOB：2008 R2 KB5061195／KB5061196、2008 KB5061197／KB5061198（MSRC 2025-05-15 修訂）；其餘版本 KB 號 inconclusive",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-jwq6-vvcv-h2px 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/030000/CVE-2025-32709",
+      "mitigation": {
+        "patch": "安裝 2025-05 累積更新升至修復 build 或更高（見修復欄）；Server 2008／2008 R2 另裝 OOB KB5061195–KB5061198 對應項。",
+        "workaround": "廠商未公佈替代緩解措施，無公開資料。限制本地低權限帳號面屬一般性建議，非廠商原文。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料。盤點未達修復 build 的 Windows 主機，並稽核本地提權至 administrator 的異常，屬一般性建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-05-13",
+        "kev_added": "2025-05-13",
+        "kev_due": "2025-06-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-32709",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD Secondary，無 NVD Primary；GHSA-jwq6-vvcv-h2px 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
       "priority": "P1",
