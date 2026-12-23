@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T18:50:16Z",
+  "generated": "2026-12-23T18:52:45Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3167,
   "kev": 672,
@@ -46,5 +46,31 @@
     "unpatched": 51,
     "wontfix": 33,
     "unknown": 384
+  },
+  "repro_by_kind": {
+    "malware": {
+      "Full": 0,
+      "Partial": 622,
+      "No target": 6,
+      "Pending": 0
+    },
+    "vulnerability": {
+      "Full": 193,
+      "Partial": 1268,
+      "No target": 1078,
+      "Pending": 0
+    }
+  },
+  "ranges": {
+    "entries_with_ranges": 1229,
+    "entries": 3167,
+    "coverage_pct": 38.81
+  },
+  "evidence_high_value": {
+    "p0_kev_caliber": 5,
+    "p0_wild_caliber": 3,
+    "wild_with_code": 34,
+    "kev_new_7d": 41,
+    "unique_entries": 77
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T18:50:16Z",
+  "generated": "2026-12-23T18:52:45Z",
   "kev_catalog_version": "2026.12.23",
   "base_url": "https://coff0xc.github.io/cofflab/data/",
   "slices": {
@@ -12,12 +12,12 @@
     "kev.json": {
       "url": "https://coff0xc.github.io/cofflab/data/kev.json",
       "entries": 672,
-      "bytes": 1701004
+      "bytes": 1717228
     },
     "wild.json": {
       "url": "https://coff0xc.github.io/cofflab/data/wild.json",
       "entries": 627,
-      "bytes": 1585008
+      "bytes": 1599946
     },
     "category-web.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-web.json",
@@ -52,7 +52,7 @@
     "p0.json": {
       "url": "https://coff0xc.github.io/cofflab/data/p0.json",
       "entries": 5,
-      "bytes": 12259
+      "bytes": 12261
     },
     "kev-not-wild.json": {
       "url": "https://coff0xc.github.io/cofflab/data/kev-not-wild.json",
@@ -107,7 +107,7 @@
     "stats.json": {
       "url": "https://coff0xc.github.io/cofflab/data/stats.json",
       "entries": 3167,
-      "bytes": 841
+      "bytes": 1341
     },
     "badge-entries.json": {
       "url": "https://coff0xc.github.io/cofflab/data/badge-entries.json",
@@ -130,6 +130,14 @@
       "bytes": 182588,
       "status": "experimental",
       "data_revision": "evidence-v0.1-r3-2026-12-22",
+      "note": "Experimental pilot slice; not a basis for automatic determination."
+    },
+    "evidence-high-value.json": {
+      "url": "https://coff0xc.github.io/cofflab/data/evidence-high-value.json",
+      "entries": 77,
+      "bytes": 55431,
+      "status": "experimental",
+      "data_revision": "evidence-high-value-r1-2026-12-24",
       "note": "Experimental pilot slice; not a basis for automatic determination."
     }
   }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T18:50:16Z",
+  "generated": "2026-12-23T18:52:45Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3167,
   "timeline_metrics": {
@@ -262,7 +262,30 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "4.18.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "last_affected": "5.11.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -363,7 +386,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "6.1.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -756,7 +791,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.0"
+            },
+            {
+              "last_affected": "1.3.7"
+            }
+          ]
+        }
+      ],
       "fix_status": "wontfix",
       "normalized_score": 9.3,
       "scores": [
@@ -2206,7 +2253,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9735"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -2481,7 +2540,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.7"
+            },
+            {
+              "last_affected": "2.6.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "unpatched",
       "normalized_score": 8.7,
       "scores": [
@@ -2563,7 +2634,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.0"
+            },
+            {
+              "last_affected": "1.9.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "unpatched",
       "normalized_score": 8.7,
       "scores": [
@@ -2646,7 +2729,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.7"
+            },
+            {
+              "last_affected": "2.6.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "unpatched",
       "normalized_score": 5.3,
       "scores": [
@@ -2811,7 +2906,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.0"
+            },
+            {
+              "last_affected": "4.1.11"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 6.9,
       "scores": [
@@ -3710,7 +3817,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.4.0"
+            },
+            {
+              "last_affected": "12.4.13"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.0.0"
+            },
+            {
+              "last_affected": "13.0.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.1.0"
+            },
+            {
+              "last_affected": "13.1.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.2.0"
+            },
+            {
+              "last_affected": "13.2.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.7,
       "scores": [
@@ -4709,7 +4861,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "2.0.0"
             },
             {
               "last_affected": "3.9.20"
@@ -7946,7 +8098,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.0"
+            },
+            {
+              "last_affected": "2.3.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
@@ -10456,7 +10620,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "3.x"
             },
             {
               "last_affected": "4.6.01"
@@ -10646,7 +10810,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "4.5.08"
             },
             {
               "last_affected": "4.5.12"
@@ -10930,7 +11094,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "8.2.0"
             },
             {
               "last_affected": "8.6.5"
@@ -12557,7 +12721,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "48957"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
@@ -13777,7 +13953,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "2.9.0"
             },
             {
               "last_affected": "2.12.1"
@@ -13884,7 +14060,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "3.0.0"
             },
             {
               "last_affected": "3.5.3"
@@ -14475,7 +14651,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "379"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -14562,7 +14750,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "7.1.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.1,
       "scores": [
@@ -14650,7 +14850,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2026"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.1,
       "scores": [
@@ -15205,7 +15417,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.19.5"
+            },
+            {
+              "last_affected": "4.20.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
@@ -15574,7 +15798,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "5.4.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.2.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.2,
       "scores": [
@@ -16651,7 +16898,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "5.4.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.1.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -16746,7 +17016,74 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.111.4"
+            },
+            {
+              "last_affected": "7.111.20"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.117.0"
+            },
+            {
+              "last_affected": "7.117.27"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.125.0"
+            },
+            {
+              "last_affected": "7.125.19"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.133.0"
+            },
+            {
+              "last_affected": "7.133.28"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.146.0"
+            },
+            {
+              "last_affected": "7.146.36"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.161.0"
+            },
+            {
+              "last_affected": "7.161.19"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -16834,7 +17171,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.19"
+            },
+            {
+              "last_affected": "2.3.20.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.21"
+            },
+            {
+              "last_affected": "2.3.24.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.25"
+            },
+            {
+              "last_affected": "2.3.28"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.1,
       "scores": [
@@ -17015,7 +17386,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.1"
+            },
+            {
+              "last_affected": "4.5.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.2,
       "scores": [
@@ -17114,7 +17497,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.3.0"
+            },
+            {
+              "last_affected": "6.5.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.1.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -17769,7 +18175,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.53"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.5,
       "scores": [
@@ -18254,10 +18672,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "2.0.0"
             },
             {
-              "fixed": "1.3.3"
+              "last_affected": "2.1.1"
             }
           ]
         }
@@ -18349,7 +18767,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.2.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -18646,7 +19076,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "3.0.1"
             },
             {
               "last_affected": "3.2.11"
@@ -21524,7 +21954,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "2.5.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -21615,7 +22057,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.2.3"
+            },
+            {
+              "last_affected": "5.8.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.2.3"
+            },
+            {
+              "last_affected": "5.4.x"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "last_affected": "5.2.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
@@ -21710,7 +22186,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "last_affected": "5.8.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.x"
+            },
+            {
+              "last_affected": "5.4.x"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
@@ -21805,7 +22304,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.6.0"
+            },
+            {
+              "last_affected": "5.8.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
@@ -23852,7 +24363,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.1.0"
+            },
+            {
+              "last_affected": "24.1.21"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.2.0"
+            },
+            {
+              "last_affected": "24.2.20"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "26.1.0"
+            },
+            {
+              "last_affected": "26.1.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -23935,7 +24480,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.3"
+            },
+            {
+              "last_affected": "12.2.15"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -24018,7 +24575,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.3"
+            },
+            {
+              "last_affected": "12.2.15"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -26303,7 +26872,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4818"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
@@ -26924,7 +27505,30 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3"
+            },
+            {
+              "last_affected": "2.3.34"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.5"
+            },
+            {
+              "last_affected": "2.5.16"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.1,
       "scores": [
@@ -27012,7 +27616,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.6.x"
+            },
+            {
+              "last_affected": "5.6.29"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.1,
       "scores": [
@@ -27099,7 +27715,63 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.4.0"
+            },
+            {
+              "last_affected": "7.6.13"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.7.0"
+            },
+            {
+              "last_affected": "7.13.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.1.0"
+            },
+            {
+              "last_affected": "8.1.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.2.0"
+            },
+            {
+              "last_affected": "8.2.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -27281,7 +27953,41 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.9.13"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0-RC1"
+            },
+            {
+              "last_affected": "4.13.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0-RC1"
+            },
+            {
+              "last_affected": "5.5.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -27375,7 +28081,30 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0-RC1"
+            },
+            {
+              "last_affected": "4.13.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0-RC1"
+            },
+            {
+              "last_affected": "5.5.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.1,
       "scores": [
@@ -30255,7 +30984,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "last_affected": "2.3.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.2,
       "scores": [
@@ -32034,7 +32775,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.3"
+            },
+            {
+              "last_affected": "12.2.15"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -32116,7 +32869,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.3"
+            },
+            {
+              "last_affected": "12.2.15"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.5,
       "scores": [
@@ -33249,7 +34014,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0.0"
+            },
+            {
+              "last_affected": "11.0.8"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
@@ -33502,7 +34279,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2024.3.1"
+            },
+            {
+              "last_affected": "2026.8.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
@@ -36019,7 +36808,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2026"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -36113,7 +36914,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2026"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -36207,7 +37020,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2026"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -36598,7 +37423,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "4.18.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "last_affected": "5.11.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -37344,7 +38192,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.5.1"
+            },
+            {
+              "last_affected": "4.8.9"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
@@ -38888,7 +39748,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "3.6.0a5"
             },
             {
               "last_affected": "3.6.0a16"
@@ -39487,7 +40347,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "5.4.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.2.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.9,
       "scores": [
@@ -39568,7 +40451,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "5.6.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.2.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
@@ -40352,7 +41258,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "24.0.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.2,
       "scores": [
@@ -40441,7 +41359,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0"
+            },
+            {
+              "last_affected": "3.0.1.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -40530,7 +41460,30 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.x"
+            },
+            {
+              "last_affected": "5.7.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.x"
+            },
+            {
+              "last_affected": "6.2.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -41056,7 +42009,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.8.0"
+            },
+            {
+              "last_affected": "2.8.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -42501,7 +43466,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.16"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.6,
       "scores": [
@@ -42582,7 +43559,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.16"
+            },
+            {
+              "last_affected": "10.1.20"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -42663,7 +43652,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.3,
       "scores": [
@@ -42744,7 +43745,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.3,
       "scores": [
@@ -42825,7 +43838,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.3,
       "scores": [
@@ -42906,7 +43931,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.3,
       "scores": [
@@ -42992,7 +44029,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.3,
       "scores": [
@@ -43073,7 +44122,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.7,
       "scores": [
@@ -43159,7 +44220,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.7,
       "scores": [
@@ -43245,7 +44318,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.7,
       "scores": [
@@ -43331,7 +44416,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.7,
       "scores": [
@@ -43493,7 +44590,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.20"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
@@ -43736,7 +44845,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.16"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -43898,7 +45019,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.22"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -43980,7 +45113,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.8.1"
+            },
+            {
+              "last_affected": "1.72.x"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -44063,7 +45208,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.26.0"
+            },
+            {
+              "last_affected": "1.72.x"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
@@ -44543,7 +45700,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.5.5"
+            },
+            {
+              "last_affected": "1.6"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -46050,7 +47219,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.22.0-rc.2"
+            },
+            {
+              "last_affected": "0.27.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.2,
       "scores": [
@@ -46233,7 +47414,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "24.0.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
@@ -47791,10 +48984,21 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "20.19.0"
             },
             {
-              "last_affected": "20.18.5"
+              "last_affected": "20.19.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "21.0.0-beta1"
+            },
+            {
+              "last_affected": "21.0.0-beta6"
             }
           ]
         }
@@ -47992,7 +49196,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.6.0"
+            },
+            {
+              "last_affected": "6.8.6"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": null,
       "scores": [],
@@ -48165,7 +49381,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.40"
+            },
+            {
+              "last_affected": "2.1.83"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -48543,7 +49771,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.18.0"
+            },
+            {
+              "last_affected": "1.18.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
@@ -48637,7 +49877,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "22.0.0"
+            },
+            {
+              "last_affected": "24.0.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
@@ -49016,7 +50268,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.7.0"
+            },
+            {
+              "last_affected": "8.7.x"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
@@ -49680,7 +50944,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "0.25.39"
             },
             {
               "last_affected": "1.11.0"
@@ -49787,7 +51051,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "5.2.0"
             },
             {
               "last_affected": "6.0.0"
@@ -49894,7 +51158,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "4.4.2"
             },
             {
               "last_affected": "6.0.0"
@@ -50001,7 +51265,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "0.4.0"
             },
             {
               "last_affected": "1.11.0"
@@ -51443,7 +52707,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0"
+            },
+            {
+              "last_affected": "12.8.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -52188,10 +53464,32 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "2.23.0"
             },
             {
-              "fixed": "2.22.6"
+              "last_affected": "2.23.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.24.0"
+            },
+            {
+              "last_affected": "2.24.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.25.0"
+            },
+            {
+              "last_affected": "2.25.1"
             }
           ]
         }
@@ -53691,7 +54989,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.7.1"
+            },
+            {
+              "last_affected": "7.3.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
@@ -54209,7 +55519,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "0.1.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
@@ -56172,7 +57494,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.17"
+            },
+            {
+              "last_affected": "2.4.71"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -57235,7 +58569,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.1"
+            },
+            {
+              "last_affected": "1.6.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -57326,7 +58672,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "1.9.0"
             },
             {
               "last_affected": "1.17.0"
@@ -60559,7 +61905,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "2.1.1"
             },
             {
               "last_affected": "2.1.9"
@@ -61122,7 +62468,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.4.3.18"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 6.1,
       "scores": [
@@ -61375,7 +62733,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.3.131"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2024.Q4.0"
+            },
+            {
+              "last_affected": "2024.Q4.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": null,
       "scores": [],
@@ -61448,7 +62829,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.3.133"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2025.Q1.0"
+            },
+            {
+              "last_affected": "2025.Q1.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": null,
       "scores": [],
@@ -63895,7 +65299,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.6.0"
+            },
+            {
+              "last_affected": "10.13.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -69126,7 +70542,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.0.0.0"
+            },
+            {
+              "last_affected": "13.0.197.13"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "14.0.0.0"
+            },
+            {
+              "last_affected": "14.0.13.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.0.0.0"
+            },
+            {
+              "last_affected": "15.0.16.26"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -69504,7 +70954,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.0.0"
+            },
+            {
+              "last_affected": "10.0.17"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0"
+            },
+            {
+              "last_affected": "10.1.12"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -70408,7 +71881,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.3.6"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -70667,7 +72152,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.3"
+            },
+            {
+              "last_affected": "12.2.14"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.5,
       "scores": [
@@ -71162,7 +72659,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.3"
+            },
+            {
+              "last_affected": "12.2.14"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -77120,7 +78629,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "26.1.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
@@ -78353,7 +79874,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "0.7.0"
             },
             {
               "last_affected": "0.8.6"
@@ -78448,7 +79969,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "0.6.26"
             },
             {
               "last_affected": "0.7.4"
@@ -78732,7 +80253,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.0"
+            },
+            {
+              "last_affected": "1.1.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "last_affected": "2.0.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -79729,7 +81284,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.12.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -80025,7 +81592,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.12.0rc0"
+            },
+            {
+              "last_affected": "3.17.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -83284,7 +84863,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.10.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -83367,7 +84958,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.12.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
@@ -83455,7 +85058,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.12.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -83644,10 +85259,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "1.0.4"
             },
             {
-              "fixed": "2.0.2"
+              "last_affected": "2.0.1"
             }
           ]
         }
@@ -83739,7 +85354,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.12.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -83826,7 +85453,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.12.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -84193,7 +85832,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.5.8"
+            },
+            {
+              "last_affected": "0.5.21"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
@@ -84577,7 +86228,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "last_affected": "2.0.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.0"
+            },
+            {
+              "last_affected": "1.1.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.10"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -85957,7 +87642,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2026.5.14-beta.1"
+            },
+            {
+              "last_affected": "2026.5.27"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -86562,7 +88259,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.3.2"
+            },
+            {
+              "last_affected": "0.9.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
@@ -86655,7 +88364,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.11"
+            },
+            {
+              "last_affected": "0.4.7"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.2,
       "scores": [
@@ -87027,7 +88748,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.6.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
@@ -87407,7 +89140,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.21.1"
+            },
+            {
+              "last_affected": "0.28.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
@@ -87979,7 +89724,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "0.2.4"
             },
             {
               "last_affected": "0.2.30"
@@ -88549,7 +90294,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.9.0"
+            },
+            {
+              "last_affected": "0.18.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.8,
       "scores": [
@@ -88939,7 +90696,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.0"
+            },
+            {
+              "last_affected": "1.8.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
@@ -89032,7 +90801,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.102.0"
+            },
+            {
+              "last_affected": "10.160.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
@@ -94046,7 +95827,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "1.0.0"
             },
             {
               "last_affected": "1.11.5"
@@ -94909,7 +96690,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.4"
+            },
+            {
+              "last_affected": "12.11.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.4,
       "scores": [
@@ -95568,7 +97361,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6500"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -95940,7 +97745,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.9.5"
+            },
+            {
+              "last_affected": "1.30.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.31.0"
+            },
+            {
+              "last_affected": "1.31.8"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.2,
       "scores": [
@@ -96420,7 +98248,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "last_affected": "5.0.19"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -97033,7 +98873,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.2.7"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
@@ -97228,7 +99080,30 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.55"
+            },
+            {
+              "last_affected": "2.4.70"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.8"
+            },
+            {
+              "last_affected": "2.0.42"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -97954,7 +99829,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0"
+            },
+            {
+              "last_affected": "2.1.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -98992,7 +100879,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.15.2"
+            },
+            {
+              "last_affected": "1.31.8"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 5.3,
       "scores": [
@@ -99074,7 +100973,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.31.4"
+            },
+            {
+              "last_affected": "1.31.8"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 5.3,
       "scores": [
@@ -99156,7 +101067,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.9.6"
+            },
+            {
+              "last_affected": "1.31.8"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 5.3,
       "scores": [
@@ -99238,7 +101161,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.25.5"
+            },
+            {
+              "last_affected": "1.31.8"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 4.8,
       "scores": [
@@ -99784,7 +101719,52 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.9"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -99867,7 +101847,30 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.6"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -100134,7 +102137,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.0"
+            },
+            {
+              "last_affected": "0.46.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 6.9,
       "scores": [
@@ -100447,7 +102462,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "5.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -102169,7 +104196,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "5.2.7"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -106715,7 +108754,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "4.3.0"
             },
             {
               "last_affected": "5.8.8"
@@ -106921,7 +108960,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "4.20.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
@@ -107021,7 +109072,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "4.20.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -108246,7 +110309,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.5p1"
+            },
+            {
+              "last_affected": "9.7p1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.1,
       "scores": [
@@ -109184,7 +111259,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "3.0"
             },
             {
               "last_affected": "3.1.1"
@@ -109396,7 +111471,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "2.7.0"
             },
             {
               "last_affected": "2.9.0"
@@ -109991,7 +112066,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "0.6.27"
             },
             {
               "last_affected": "1.30.0"
@@ -110622,7 +112697,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.2.6"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.1,
       "scores": [
@@ -111089,10 +113176,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "1.1.0"
             },
             {
-              "last_affected": "4.9.0"
+              "last_affected": "3.9.9"
             }
           ]
         }
@@ -113438,7 +115525,85 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.6"
+            },
+            {
+              "last_affected": "1.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.6"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 6.5,
       "scores": [
@@ -113532,7 +115697,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.9"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -114104,7 +116314,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "0.5.0"
             },
             {
               "last_affected": "0.75.1"
@@ -114205,7 +116415,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "1.2.54"
+              "last_affected": "1.0"
             }
           ]
         }
@@ -114758,10 +116968,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "3.0"
             },
             {
-              "fixed": "2.11.62"
+              "last_affected": "3.6"
             }
           ]
         }
@@ -115102,7 +117312,63 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.4.0"
+            },
+            {
+              "last_affected": "7.19.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.4.0"
+            },
+            {
+              "last_affected": "8.6.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.4.0"
+            },
+            {
+              "last_affected": "7.18.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.7.0"
+            },
+            {
+              "last_affected": "4.9.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.5.0"
+            },
+            {
+              "last_affected": "4.9.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -120414,10 +122680,21 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "10.0.8.0"
             },
             {
-              "fixed": "12.1.1.3"
+              "last_affected": "10.0.8.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.1.0.0"
+            },
+            {
+              "last_affected": "12.1.1.2"
             }
           ]
         }
@@ -120515,10 +122792,21 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "10.0.8.0"
             },
             {
-              "fixed": "12.1.1.3"
+              "last_affected": "10.0.8.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.1.0.0"
+            },
+            {
+              "last_affected": "12.1.1.2"
             }
           ]
         }
@@ -120610,10 +122898,21 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "10.0.8.0"
             },
             {
-              "fixed": "12.1.1.3"
+              "last_affected": "10.0.8.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.1.0.0"
+            },
+            {
+              "last_affected": "12.1.1.2"
             }
           ]
         }
@@ -120705,10 +123004,21 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "10.0.8.0"
             },
             {
-              "fixed": "12.1.1.3"
+              "last_affected": "10.0.8.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.1.0.0"
+            },
+            {
+              "last_affected": "12.1.1.2"
             }
           ]
         }
@@ -120800,10 +123110,21 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "10.0.8.0"
             },
             {
-              "fixed": "12.1.1.3"
+              "last_affected": "10.0.8.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.1.0.0"
+            },
+            {
+              "last_affected": "12.1.1.2"
             }
           ]
         }
@@ -124621,10 +126942,21 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "8.0.0"
             },
             {
               "last_affected": "8.0.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.6.0"
+            },
+            {
+              "last_affected": "6.6.10"
             }
           ]
         }
@@ -128806,7 +131138,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "last_affected": "7.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -129073,7 +131417,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "last_affected": "3.1.13"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -129155,7 +131511,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.5"
+            },
+            {
+              "last_affected": "5.2.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -129234,7 +131602,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.3.3"
+            },
+            {
+              "last_affected": "4.3.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.2.9"
+            },
+            {
+              "last_affected": "4.2.12"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -130597,7 +132988,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.17"
+            },
+            {
+              "last_affected": "4.23"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
@@ -130786,7 +133189,41 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.1.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.0"
+            },
+            {
+              "last_affected": "9.2.14"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.0.0"
+            },
+            {
+              "last_affected": "10.1.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -130964,7 +133401,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.1.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.0"
+            },
+            {
+              "last_affected": "9.2.14"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.0.0"
+            },
+            {
+              "last_affected": "10.1.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
@@ -131519,10 +133990,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "2.1.0"
             },
             {
-              "fixed": "3.1.14"
+              "last_affected": "2.2.12"
             }
           ]
         }
@@ -133605,7 +136076,63 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.1.0"
+            },
+            {
+              "last_affected": "8.1.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.5.0"
+            },
+            {
+              "last_affected": "7.5.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.3.0"
+            },
+            {
+              "last_affected": "7.3.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
@@ -133685,7 +136212,96 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.1.0"
+            },
+            {
+              "last_affected": "8.1.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.5.0"
+            },
+            {
+              "last_affected": "7.5.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.3.0"
+            },
+            {
+              "last_affected": "7.3.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.1.0"
+            },
+            {
+              "last_affected": "7.1.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
@@ -133934,7 +136550,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "2.0.8-20241129"
             },
             {
               "last_affected": "2.2.5-20260422"
@@ -134504,7 +137120,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.30.0"
+            },
+            {
+              "last_affected": "1.30.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "37.0.0.1"
+            },
+            {
+              "last_affected": "37.0.2.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.2,
       "scores": [
@@ -136412,7 +139051,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "1.13.0"
             },
             {
               "last_affected": "2.3.4"
@@ -136977,7 +139616,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -137059,7 +139710,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -138156,10 +140819,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "13.0"
             },
             {
-              "fixed": "3.13.3-118"
+              "last_affected": "16.5"
             }
           ]
         }
@@ -138256,7 +140919,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.5.0"
+            },
+            {
+              "last_affected": "17.5.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.1.0"
+            },
+            {
+              "last_affected": "17.1.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -138436,10 +141122,54 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "7.6.0"
             },
             {
-              "fixed": "8.0.1"
+              "last_affected": "7.6.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.11"
             }
           ]
         }
@@ -138531,10 +141261,87 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "8.0.0"
             },
             {
-              "fixed": "8.0.2"
+              "last_affected": "8.0.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.12"
             }
           ]
         }
@@ -138623,10 +141430,21 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "8.0.0"
             },
             {
-              "fixed": "8.0.5"
+              "last_affected": "8.0.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.6.0"
+            },
+            {
+              "last_affected": "6.6.11"
             }
           ]
         }
@@ -138994,7 +141812,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.2"
+            },
+            {
+              "last_affected": "8.0.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.5"
+            },
+            {
+              "last_affected": "7.6.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.10"
+            },
+            {
+              "last_affected": "7.4.12"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -139379,10 +142231,43 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "8.0.1"
             },
             {
-              "fixed": "8.0.3"
+              "last_affected": "8.0.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.1"
+            },
+            {
+              "last_affected": "8.0.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.1"
+            },
+            {
+              "last_affected": "8.0.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.1"
+            },
+            {
+              "last_affected": "8.0.2"
             }
           ]
         }
@@ -139474,7 +142359,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.5.0"
+            },
+            {
+              "last_affected": "3.0.10"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.2,
       "scores": [
@@ -145165,7 +148062,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.16"
+            },
+            {
+              "last_affected": "9.24"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "last_affected": "10.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -145419,7 +148339,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.20"
+            },
+            {
+              "last_affected": "4.70"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.50"
+            },
+            {
+              "last_affected": "5.20"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.32"
+            },
+            {
+              "last_affected": "5.20"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.30"
+            },
+            {
+              "last_affected": "5.20"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -146342,7 +149307,96 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.1.0"
+            },
+            {
+              "last_affected": "7.1.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.3.0"
+            },
+            {
+              "last_affected": "7.3.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.5.0"
+            },
+            {
+              "last_affected": "7.5.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.1.0"
+            },
+            {
+              "last_affected": "8.1.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.5,
       "scores": [
@@ -147043,7 +150097,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "4.9.x"
             },
             {
               "last_affected": "4.13.3"
@@ -147392,7 +150446,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.0.9-5"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
@@ -148500,7 +151566,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.18.0"
+            },
+            {
+              "last_affected": "1.26.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.27.0"
+            },
+            {
+              "last_affected": "1.27.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.28.0"
+            },
+            {
+              "last_affected": "1.28.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
@@ -148589,10 +151689,21 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "1.27.0"
             },
             {
-              "fixed": "1.26.3"
+              "last_affected": "1.27.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.28.0"
+            },
+            {
+              "last_affected": "1.28.1"
             }
           ]
         }
@@ -150275,7 +153386,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.2.0"
+            },
+            {
+              "last_affected": "5.2.3.15"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.1.0"
+            },
+            {
+              "last_affected": "6.1.3.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.4.0"
+            },
+            {
+              "last_affected": "6.4.2.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.0.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -151675,7 +154831,74 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.17"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.4,
       "scores": [
@@ -151847,7 +155070,74 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0"
+            },
+            {
+              "last_affected": "7.0.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2"
+            },
+            {
+              "last_affected": "7.2.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4"
+            },
+            {
+              "last_affected": "7.4.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6"
+            },
+            {
+              "last_affected": "7.6.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.7"
+            },
+            {
+              "last_affected": "7.7.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.0"
+            },
+            {
+              "last_affected": "10.0.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -152594,7 +155884,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "45724"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.1,
       "scores": [
@@ -157630,7 +160932,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.5.0"
+            },
+            {
+              "last_affected": "17.5.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.1.0"
+            },
+            {
+              "last_affected": "17.1.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "16.1.0"
+            },
+            {
+              "last_affected": "16.1.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.1.0"
+            },
+            {
+              "last_affected": "15.1.10"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -159538,10 +162885,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "11.10.2"
             },
             {
-              "fixed": "2025.1.4"
+              "last_affected": "11.12.4+541730"
             }
           ]
         }
@@ -159799,7 +163146,118 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.14"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.21"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.17"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -160344,7 +163802,63 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.11"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.2,
       "scores": [
@@ -160427,7 +163941,63 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.11"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -160515,7 +164085,63 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0"
+            },
+            {
+              "last_affected": "11.12.4+541730"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.0"
+            },
+            {
+              "last_affected": "12.11.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2025.0"
+            },
+            {
+              "last_affected": "2025.1.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.0"
+            },
+            {
+              "last_affected": "12.3.1+722811"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.0"
+            },
+            {
+              "last_affected": "12.5.13"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -161670,7 +165296,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.5"
+            },
+            {
+              "last_affected": "5.5.x"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 6.1,
       "scores": [
@@ -163665,7 +167303,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.10"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -164225,7 +167908,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.0.6"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 6.5,
       "scores": [
@@ -165289,7 +168984,173 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "last_affected": "7.6.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.0"
+            },
+            {
+              "last_affected": "1.5.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.4.0"
+            },
+            {
+              "last_affected": "6.4.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.4.0"
+            },
+            {
+              "last_affected": "6.4.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.1.0"
+            },
+            {
+              "last_affected": "1.1.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "last_affected": "2.1.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -166244,7 +170105,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.16"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.19"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.1,
       "scores": [
@@ -169649,7 +173544,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.0-milestone-05"
+            },
+            {
+              "last_affected": "2.0.0-milestone-12"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.0,
       "scores": [
@@ -169889,7 +173796,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "1.x"
             },
             {
               "last_affected": "1.4"
@@ -170077,7 +173984,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.0.0"
+            },
+            {
+              "last_affected": "19.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "16.0.0"
+            },
+            {
+              "last_affected": "16.4.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.5,
       "scores": [
@@ -170657,7 +174587,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.4.0"
+            },
+            {
+              "last_affected": "15.5.23"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "16.0.0"
+            },
+            {
+              "last_affected": "16.3.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.0,
       "scores": [
@@ -171326,7 +175279,63 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.2.x"
+            },
+            {
+              "last_affected": "5.3.49"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.x"
+            },
+            {
+              "last_affected": "6.0.30"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.1.x"
+            },
+            {
+              "last_affected": "6.1.28"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.2.x"
+            },
+            {
+              "last_affected": "6.2.19"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.8"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -171409,7 +175418,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.03.0"
+            },
+            {
+              "last_affected": "26.11.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "unpatched",
       "normalized_score": 5.7,
       "scores": [
@@ -171491,7 +175512,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2023.1"
+            },
+            {
+              "last_affected": "2026.1.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 6.9,
       "scores": [
@@ -171673,10 +175706,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "6.16"
             },
             {
-              "last_affected": "2.0.3"
+              "last_affected": "6.18"
             }
           ]
         }
@@ -171776,7 +175809,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "1.1.11"
+              "fixed": "2026"
             }
           ]
         }
@@ -176638,7 +180671,19 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.2.92"
+            },
+            {
+              "last_affected": "0.2.97"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 6.8,
       "scores": [
@@ -177599,7 +181644,74 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.2.5.RELEASE"
+            },
+            {
+              "last_affected": "5.2.25.RELEASE"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.3.0"
+            },
+            {
+              "last_affected": "5.3.49"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.0.30"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.1.0"
+            },
+            {
+              "last_affected": "6.1.28"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.2.0"
+            },
+            {
+              "last_affected": "6.2.19"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.8"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -177788,7 +181900,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.0"
+            },
+            {
+              "last_affected": "2.3.34"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -178282,7 +182406,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "26810491"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
@@ -178371,7 +182507,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "4.5.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -178453,7 +182601,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.12.0"
+            },
+            {
+              "last_affected": "1.6.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -178999,7 +183159,63 @@
           "license": "AGPL-3.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.1.0"
+            },
+            {
+              "last_affected": "7.1.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.5.0"
+            },
+            {
+              "last_affected": "6.5.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.4.0"
+            },
+            {
+              "last_affected": "6.4.19"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.8.0"
+            },
+            {
+              "last_affected": "5.8.28"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -180312,7 +184528,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.6.0"
+            },
+            {
+              "last_affected": "3.8.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
@@ -180608,7 +184836,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.4.19"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.2.17"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.8,
       "scores": [
@@ -180796,7 +185047,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.2.17"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "4.4.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.8,
       "scores": [
@@ -180878,7 +185152,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.2.17"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.5,
       "scores": [
@@ -180960,7 +185246,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.2.17"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.4,
       "scores": [
@@ -181331,7 +185629,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.2.19"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.6,
       "scores": [
@@ -181515,7 +185825,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.8.0"
+            },
+            {
+              "last_affected": "8.8.47"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.9.0"
+            },
+            {
+              "last_affected": "8.9.29"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.10.0"
+            },
+            {
+              "last_affected": "8.10.10"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.2,
       "scores": [
@@ -182786,7 +187130,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0.0"
+            },
+            {
+              "last_affected": "9.2.26.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -182869,7 +187225,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0.0"
+            },
+            {
+              "last_affected": "9.2.26.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -184779,7 +189147,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.1.0.0.0"
+            },
+            {
+              "last_affected": "19.32.0.0.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "21.3"
+            },
+            {
+              "last_affected": "21.23"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "23.4"
+            },
+            {
+              "last_affected": "23.26.3.0.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -185522,7 +189924,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0.0"
+            },
+            {
+              "last_affected": "9.2.26.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.1,
       "scores": [
@@ -185605,7 +190019,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0.0"
+            },
+            {
+              "last_affected": "9.2.26.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.6,
       "scores": [
@@ -185687,7 +190113,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0.0"
+            },
+            {
+              "last_affected": "9.2.26.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -185770,7 +190208,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0.0"
+            },
+            {
+              "last_affected": "9.2.26.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -185853,7 +190303,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0.0"
+            },
+            {
+              "last_affected": "9.2.26.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -185935,7 +190397,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0.0"
+            },
+            {
+              "last_affected": "9.2.26.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -186018,7 +190492,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0.0"
+            },
+            {
+              "last_affected": "9.2.26.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -186184,7 +190670,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.2.0.0"
+            },
+            {
+              "last_affected": "9.2.26.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -186348,7 +190846,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.3"
+            },
+            {
+              "last_affected": "12.2.15"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.5,
       "scores": [
@@ -186679,7 +191189,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.0"
+            },
+            {
+              "last_affected": "26.9"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.7,
       "scores": [
@@ -186762,7 +191284,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.0"
+            },
+            {
+              "last_affected": "26.9"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -187176,7 +191710,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.3"
+            },
+            {
+              "last_affected": "12.2.15"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -187506,7 +192052,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.2.0"
+            },
+            {
+              "last_affected": "26.2.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -187678,7 +192236,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.1.0"
+            },
+            {
+              "last_affected": "8.1.54"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -187772,7 +192342,63 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "6.4.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.3.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.1.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.2.0"
+            },
+            {
+              "last_affected": "8.2.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.3.0"
+            },
+            {
+              "last_affected": "8.3.6"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -188106,10 +192732,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "39.0"
             },
             {
-              "fixed": "4.111.0"
+              "last_affected": "4.110.0"
             }
           ]
         }
@@ -189258,7 +193884,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.0"
+            },
+            {
+              "last_affected": "4.1.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "4.0.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.3.0"
+            },
+            {
+              "last_affected": "3.3.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.0"
+            },
+            {
+              "last_affected": "3.2.19"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.4,
       "scores": [
@@ -189339,7 +194010,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.0"
+            },
+            {
+              "last_affected": "4.1.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "4.0.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.5.0"
+            },
+            {
+              "last_affected": "3.5.17"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -189419,7 +194124,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1.0"
+            },
+            {
+              "last_affected": "4.1.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "4.0.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.5.0"
+            },
+            {
+              "last_affected": "3.5.17"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.4.18"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -190467,7 +195217,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.4"
+            },
+            {
+              "last_affected": "8.1.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -191957,7 +196719,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.8.9"
+            },
+            {
+              "last_affected": "3.0.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
@@ -192052,7 +196826,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.15.0"
+            },
+            {
+              "last_affected": "0.17.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.2,
       "scores": [
@@ -192344,7 +197130,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.12.0"
+            },
+            {
+              "last_affected": "0.14.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -192534,7 +197332,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.0.0"
+            },
+            {
+              "last_affected": "12.9.x"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -193106,7 +197916,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.14.0"
+            },
+            {
+              "last_affected": "4.14.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.15.0"
+            },
+            {
+              "last_affected": "4.18.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -193200,7 +198033,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.6.2"
+            },
+            {
+              "last_affected": "4.8.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -193858,7 +198703,96 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "26.2.5.3"
+            },
+            {
+              "last_affected": "27.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "27.1"
+            },
+            {
+              "last_affected": "27.3.4.21"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "28.0"
+            },
+            {
+              "last_affected": "28.5.0.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "29.0"
+            },
+            {
+              "last_affected": "29.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "14.2.5.3"
+            },
+            {
+              "last_affected": "15.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.1"
+            },
+            {
+              "last_affected": "15.2.7.16"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "16.0"
+            },
+            {
+              "last_affected": "16.4.0.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.0"
+            },
+            {
+              "last_affected": "17.1.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.2,
       "scores": [
@@ -194157,7 +199091,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "0.3.0"
             },
             {
               "last_affected": "0.4.0"
@@ -207626,7 +212560,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0.0-M1"
+            },
+            {
+              "last_affected": "11.0.0-M11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.0-M1"
+            },
+            {
+              "last_affected": "10.1.13"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.0-M1"
+            },
+            {
+              "last_affected": "9.0.80"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.5.0"
+            },
+            {
+              "last_affected": "8.5.93"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 5.3,
       "scores": [
@@ -208901,7 +213880,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.0.M1"
+            },
+            {
+              "last_affected": "9.0.0.17"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.5.0"
+            },
+            {
+              "last_affected": "8.5.39"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.93"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 6.1,
       "scores": [
@@ -208992,7 +214005,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.13"
+            },
+            {
+              "last_affected": "3.2.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "last_affected": "3.2.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.13"
+            },
+            {
+              "last_affected": "1.28.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -211424,7 +216471,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "26.0.0"
+            },
+            {
+              "last_affected": "26.15.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -232189,7 +237248,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "16.2"
+            },
+            {
+              "last_affected": "16.5.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -232609,10 +237680,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "4.8.0"
             },
             {
-              "fixed": "20.0.0"
+              "last_affected": "20.0.0-alpha.2"
             }
           ]
         }
@@ -233365,7 +238436,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.2.2"
+            },
+            {
+              "last_affected": "4.2.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.1.11"
+            },
+            {
+              "last_affected": "5.1.12"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.5,
       "scores": [
@@ -233540,7 +238634,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.0.1"
+            },
+            {
+              "last_affected": "11.0.29"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.1.32"
+            },
+            {
+              "last_affected": "10.1.62"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.97"
+            },
+            {
+              "last_affected": "9.0.124"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -240099,7 +245227,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "last_affected": "4.2.11.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "last_affected": "5.0.7.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.1.0"
+            },
+            {
+              "last_affected": "5.1.6.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.2.0"
+            },
+            {
+              "last_affected": "5.2.2.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.5,
       "scores": [
@@ -240944,7 +246117,30 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.10"
+            },
+            {
+              "last_affected": "7.50"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.40"
+            },
+            {
+              "last_affected": "7.02"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.7,
       "scores": [
@@ -241038,7 +246234,74 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.8"
+            },
+            {
+              "last_affected": "15.8.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "16.7"
+            },
+            {
+              "last_affected": "16.7.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.0"
+            },
+            {
+              "last_affected": "18.3.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.0"
+            },
+            {
+              "last_affected": "17.7.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "18.0"
+            },
+            {
+              "last_affected": "18.3.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.0"
+            },
+            {
+              "last_affected": "15.3.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -243336,7 +248599,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.10.0"
+            },
+            {
+              "last_affected": "8.19.23"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.0"
+            },
+            {
+              "last_affected": "9.4.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.5.0"
+            },
+            {
+              "last_affected": "9.5.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.5,
       "scores": [
@@ -244359,10 +249656,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "7.6.0"
             },
             {
-              "fixed": "10.6.1"
+              "last_affected": "10.6.1"
             }
           ]
         }
@@ -244913,7 +250210,63 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0"
+            },
+            {
+              "last_affected": "1.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1"
+            },
+            {
+              "last_affected": "2.15"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.1"
+            },
+            {
+              "last_affected": "3.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0"
+            },
+            {
+              "last_affected": "4.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.1"
+            },
+            {
+              "last_affected": "5.4"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -245795,7 +251148,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "23.4.0"
+            },
+            {
+              "last_affected": "23.26.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.5,
       "scores": [
@@ -246244,7 +251609,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "23.4.0"
+            },
+            {
+              "last_affected": "23.26.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -246326,7 +251703,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.3"
+            },
+            {
+              "last_affected": "19.32"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "21.3"
+            },
+            {
+              "last_affected": "21.23"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "23.4.0"
+            },
+            {
+              "last_affected": "23.26.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -247245,7 +252656,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.1.0"
+            },
+            {
+              "last_affected": "9.1.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -247421,7 +252844,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -247514,7 +252949,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "25.4.0"
             },
             {
               "last_affected": "25.5.1"
@@ -248178,7 +253613,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.3"
+            },
+            {
+              "last_affected": "19.32"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "21.3"
+            },
+            {
+              "last_affected": "21.24"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "23.4.0"
+            },
+            {
+              "last_affected": "23.26.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -248770,10 +254239,65 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "8.2.0"
             },
             {
-              "fixed": "7.0.28"
+              "last_affected": "8.2.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.0.16"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.26"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.0.26"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "last_affected": "5.0.31"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.4.0"
+            },
+            {
+              "last_affected": "4.4.29"
             }
           ]
         }
@@ -248953,7 +254477,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.2.4"
+            },
+            {
+              "last_affected": "7.2.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -250782,7 +256318,41 @@
           "license": "MIT"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.14"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.4.0"
+            },
+            {
+              "last_affected": "7.4.7"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
@@ -254393,7 +259963,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.11"
+            },
+            {
+              "last_affected": "7.0.5"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -255109,7 +260691,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.10.0"
+            },
+            {
+              "last_affected": "2.95.x"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 4.4,
       "scores": [
@@ -255652,7 +261246,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.7.1.0"
+            },
+            {
+              "last_affected": "8.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.13.1.0"
+            },
+            {
+              "last_affected": "7.13.1.80"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.3.1.0"
+            },
+            {
+              "last_affected": "8.3.1.40"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.6.1.0"
+            },
+            {
+              "last_affected": "8.6.1.20"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -256042,7 +261681,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.0.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
@@ -256136,7 +261787,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "3.0.0"
             },
             {
               "last_affected": "3.1.1"
@@ -257859,7 +263510,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.38.0"
+            },
+            {
+              "last_affected": "11.38.19"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
@@ -258457,7 +264120,30 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.1.0.0"
+            },
+            {
+              "last_affected": "8.1.0.23"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0.0.0"
+            },
+            {
+              "last_affected": "9.0.0.6"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -259515,7 +265201,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.3"
+            },
+            {
+              "last_affected": "19.32"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "21.3"
+            },
+            {
+              "last_affected": "21.23"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "23.4.0"
+            },
+            {
+              "last_affected": "23.26.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.6,
       "scores": [
@@ -259597,7 +265317,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.3"
+            },
+            {
+              "last_affected": "19.32"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "21.3"
+            },
+            {
+              "last_affected": "21.23"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "23.4.0"
+            },
+            {
+              "last_affected": "23.26.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 9.6,
       "scores": [
@@ -260508,7 +266262,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.7.1.0"
+            },
+            {
+              "last_affected": "8.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.13.1.0"
+            },
+            {
+              "last_affected": "7.13.1.80"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.3.1.0"
+            },
+            {
+              "last_affected": "8.3.1.40"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.6.1.0"
+            },
+            {
+              "last_affected": "8.6.1.20"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -260591,7 +266390,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.7.1.0"
+            },
+            {
+              "last_affected": "8.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.13.1.0"
+            },
+            {
+              "last_affected": "7.13.1.80"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.3.1.0"
+            },
+            {
+              "last_affected": "8.3.1.40"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.6.1.0"
+            },
+            {
+              "last_affected": "8.6.1.20"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -260935,7 +266779,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.2.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
@@ -261266,7 +267122,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.13.0"
+            },
+            {
+              "last_affected": "0.13.17"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.14.0"
+            },
+            {
+              "last_affected": "0.14.12"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.15.0"
+            },
+            {
+              "last_affected": "0.15.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.16.0"
+            },
+            {
+              "last_affected": "0.16.3"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
@@ -261527,7 +267428,19 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.12.0"
+            },
+            {
+              "last_affected": "1.13.1"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
@@ -261616,7 +267529,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.2.3"
+            },
+            {
+              "last_affected": "5.7.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "wontfix",
       "normalized_score": 9.8,
       "scores": [
@@ -262515,7 +268440,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "8.3.0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -265189,7 +271126,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.5"
+            },
+            {
+              "last_affected": "6.19"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.8,
       "scores": [
@@ -265450,7 +271399,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "18.1"
+            },
+            {
+              "last_affected": "19.4.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.5"
+            },
+            {
+              "last_affected": "19.5.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.6"
+            },
+            {
+              "last_affected": "19.6.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
@@ -266376,7 +272359,41 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.9.3"
+            },
+            {
+              "last_affected": "2.9.16"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.10.0"
+            },
+            {
+              "last_affected": "2.10.11"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.11.0"
+            },
+            {
+              "last_affected": "2.11.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 5.3,
       "scores": [
@@ -266823,7 +272840,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2025"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.8,
       "scores": [
@@ -270274,7 +276303,52 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.0.1"
+            },
+            {
+              "last_affected": "0.34.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0"
+            },
+            {
+              "last_affected": "0.2.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.82.7"
+            },
+            {
+              "last_affected": "1.82.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.87.1"
+            },
+            {
+              "last_affected": "4.87.2"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.4,
       "scores": [
@@ -270366,7 +276440,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "16.4"
+            },
+            {
+              "last_affected": "16.7"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 7.8,
       "scores": [
@@ -273678,7 +279764,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.9.14"
+            },
+            {
+              "last_affected": "1.9.17"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [

@@ -1,6 +1,6 @@
 # Reproduction queue (public, claimable)
 
-No target entries: 1081; buildable-path heuristic: 541.
+No target entries: 1084; buildable-path heuristic: 543.
 Claim an environment below, add `repro/envs/<env_ref>/` fixture + verify script, open a PR.
 
 Existing fixtures under `repro/envs/` (`drupal-core`, `wordpress`, `geoserver`, `berriai-litellm`) are under an execution freeze (2026-12-22): not executed; not evidence for the historical Full verdicts in the catalog. See `repro/envs/README.md`.
@@ -68,4 +68,4 @@ Existing fixtures under `repro/envs/` (`drupal-core`, `wordpress`, `geoserver`, 
 - `thunderbird-firefox`: 2 entries
 - `oracle-weblogic-server-proxy-plug-in`: 2 entries
 
-Environments total: 357 (top 60 shown). Regenerated 2026-12-24 from catalog snapshot (3157 entries).
+Environments total: 357 (top 60 shown). Regenerated 2026-12-24 from catalog snapshot (3167 entries).
