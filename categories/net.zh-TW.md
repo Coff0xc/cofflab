@@ -1,8 +1,8 @@
-# 網路與安全（750）
+# 網路與安全（753）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (750)
+### 網路與安全 (753)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -756,3 +756,6 @@
 | [CVE-2024-6047](../entries/2024/000000/CVE-2024-6047) 🔥 📄 | GeoVision Multiple Devices | 3.1 9.8 (twcert@cert.org.tw（NVD Secondary，無 NVD Primary；GHSA-w8wf-rhcx-wvhg 同分同向量）) | 20 款 EOL 固件設備：GV-DSP LPR、GV-BX130、GV-BX1500、GV-CB220、GV-EBL1100、GV-EFD1100、GV-FD2410、GV-FD3400、GV-FE3401、GV-FE420、GV-GM8186 VS14、GV-VS14、GV-VS03、GV-VS2410、GV-VS21600、GV-VS04A、GV-VS04H、GVLX 4、GV-VS2800、GV-VS2820（NVD CPE 41 條含硬體配對，全為 EOL、無版本上限） | 無修復版（EOL／EoS 設備）；KEV 口徑為停用或更換設備，廠商 2024-11 安全通告 PDF 緩解細節未核原文 inconclusive |
 | [CVE-2025-32756](../entries/2025/030000/CVE-2025-32756) 🔥 📄 | Fortinet FortiMail / FortiNDR / FortiRecorder / FortiVoice / FortiCamera | 3.1 9.8 (psirt@fortinet.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-fcpx-h44g-vx2x 同分同向量）) | FortiMail 7.0.0–7.0.8、7.2.0–7.2.7、7.4.0–7.4.4、7.6.0–7.6.2；FortiNDR 7.0.0–7.0.6、7.2.0–7.2.4、7.4.0–7.4.7、7.6.0（NVD 另列 1.1.0–1.5.0 與 7.1.x 單版本）；FortiRecorder 6.4.0–6.4.5、7.0.0–7.0.5、7.2.0–7.2.3；FortiVoice 6.4.0–6.4.10、7.0.0–7.0.6、7.2.0；FortiCamera 韌體 1.1.0–1.1.5、2.0.0–2.1.3（廠商 Solution 與 NVD CPE 界線一致；KEV 簡述另提 FortiFone，廠商受影響表未列，inconclusive，以廠商表為準） | FortiMail 升至 7.0.9／7.2.8／7.4.5／7.6.3 或更新；FortiNDR 升至 7.0.7／7.2.5／7.4.8／7.6.1 或更新；FortiRecorder 升至 6.4.6／7.0.6／7.2.4 或更新；FortiVoice 升至 6.4.11／7.0.7／7.2.1 或更新；FortiCamera 2.1 升至 2.1.4 或更新，2.0／1.1 全版本遷移至修復版（廠商 FG-IR-25-254） |
 | [CVE-2025-47729](../entries/2025/040000/CVE-2025-47729) 🔥 📄 | TeleMessage TM SGNL | 3.1 1.9 (cve@mitre.org（NVD Secondary；GHSA-h5qv-qcjq-wcff 同分同向量）); 3.1 4.9 (nvd@nist.gov（NVD Primary，與 MITRE 口徑衝突並列）) | TeleMessage 歸檔後端（TM SGNL／Archive Signal 用戶訊息）2025-05-05 及以前版本（NVD CPE versionEndIncluding=2025-05-05） | 無修復版記錄，inconclusive；KEV 口徑為無廠商緩解指示時停用產品，服務於 2025-05 被攻破後暫停營運（二手報導） |
+| [CVE-2023-44221](../entries/2023/040000/CVE-2023-44221) 🔥 📄 | SonicWall SMA100 Appliances | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA-q6mf-v98h-w783 同分同向量）); 3.0 7.2 (SonicWall SNWLID-2023-0018（分數一致、向量版本口徑並列）) | SonicWall SMA 200／210／400／410／500v firmware 10.2.1.9-57sv 及以前（NVD CPE versionEndIncluding） | 升級至 10.2.1.10-62sv 或更新（二手口徑，廠商頁抽取未含版號 inconclusive） |
+| [CVE-2024-11120](../entries/2024/010000/CVE-2024-11120) 🔥 📄 | GeoVision Multiple Devices | 3.1 9.8 (twcert@cert.org.tw（NVD Secondary；nvd@nist.gov Primary 與 GHSA-hq2j-jpv4-q865 同分同向量）) | EOL 設備 GV-DSP LPR V3、GV-VS12、GV-VS11、GVLX 4 V2、GVLX 4 V3（廠商通告 GV-IP-2024-11-1 受影響表；NVD CPE 無版本界線） | 無修復版（EOL／EoS 設備）；廠商 Resolution 要求停用並汰換受影響設備 |
+| [CVE-2026-158145](../entries/2026/150000/CVE-2026-158145) 📄 | Panabit Smart Application Gateway | 3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 8.6 (cna@vuldb.com（NVD Secondary，E:P）); 2.0 9.0 (cna@vuldb.com（NVD Secondary）) | Panabit Smart Application Gateway TANGr7p10（admin/cgi-bin/system/ajax_terminal，NVD 描述口徑；其他版本受影響與否無公開資料 inconclusive） | 無修復版記錄，inconclusive；NVD 記廠商經早期聯繫未回應 |

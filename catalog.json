@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T04:48:58Z",
+  "generated": "2026-12-23T05:49:31Z",
   "kev_catalog_version": "2026.12.22",
-  "entries": 3028,
+  "entries": 3037,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 13.0,
-    "kev_disclosed_to_added_n": 556,
-    "kev_population": 556,
+    "kev_disclosed_to_added_median_days": 13.5,
+    "kev_disclosed_to_added_n": 564,
+    "kev_population": 564,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 169,
-    "wild_population": 515,
-    "wild_missing_dates": 346
+    "wild_population": 523,
+    "wild_missing_dates": 354
   },
   "items": [
     {
@@ -73957,6 +73957,289 @@
       "env_ref": "samsung-magicinfo-9-server"
     },
     {
+      "id": "CVE-2024-38475",
+      "product": {
+        "en": "Apache HTTP Server",
+        "zh-TW": "Apache HTTP Server"
+      },
+      "score": "3.1 9.1 (nvd@nist.gov（NVD Primary；GHSA-pf44-j75v-mhr8 同分同向量）); 3.0 9.8 (SonicWall SNWLID-2024-0018（A:H 與 NVD 的 A:N 不同，並列；CWE 口徑 SonicWall 作 CWE-35、Apache 與 KEV 作 CWE-116）)",
+      "affected": "Apache HTTP Server 2.4.0 至 2.4.59（server context 中以 backreference／變數作 substitution 首段的 RewriteRule）；SonicWall SMA 200／210／400／410／500v firmware 10.2.1.14-75sv 以前（NVD CPE 界線）",
+      "fixed": "升級 Apache HTTP Server 至 2.4.60 或更新（或發行版回移修復）；SonicWall SMA100 升至 10.2.1.14-75sv 或更新（二手口徑，廠商頁抽取未含版號 inconclusive）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "nvd@nist.gov（NVD Primary；GHSA-pf44-j75v-mhr8 同分同向量）"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "SonicWall SNWLID-2024-0018（A:H 與 NVD 的 A:N 不同，並列；CWE 口徑 SonicWall 作 CWE-35、Apache 與 KEV 作 CWE-116）"
+        }
+      ],
+      "cwe": [
+        "CWE-116"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/030000/CVE-2024-38475",
+      "mitigation": {
+        "patch": "升級 Apache HTTP Server 至 2.4.60 或更新；SonicWall SMA100 升至 10.2.1.14-75sv 或更新。",
+        "workaround": "廠商未公佈獨立替代緩解措施（SonicWall Workaround=false；Apache 僅 UnsafePrefixStat opt-back-in 說明、非緩解）。收緊 server-context RewriteRule 首段 backreference／變數屬推導建議，須標非廠商原文。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料。SonicWall 二手口徑建議核查未授權登入（標注二手）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-07-01",
+        "kev_added": "2025-05-01",
+        "kev_due": "2025-05-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "apache-advisory",
+          "upstream": "https://httpd.apache.org/security/vulnerabilities_24.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "nvd@nist.gov（NVD Primary；GHSA-pf44-j75v-mhr8 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "SonicWall SNWLID-2024-0018（A:H 與 NVD 的 A:N 不同，並列；CWE 口徑 SonicWall 作 CWE-35、Apache 與 KEV 作 CWE-116）",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-http-server"
+    },
+    {
+      "id": "CVE-2025-31324",
+      "product": {
+        "en": "SAP NetWeaver Visual Composer",
+        "zh-TW": "SAP NetWeaver Visual Composer"
+      },
+      "score": "3.1 10.0 (cna@sap.com（NVD Secondary；GHSA-7w9p-pr7x-mjw2 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，Scope 口徑與 SAP 分歧並列）)",
+      "affected": "SAP NetWeaver Visual Composer Metadata Uploader（NVD CPE 僅 netweaver 7.50 單條、無版本界線；Onapsis 口徑為 NetWeaver 7.1x 及以上 Java stack 啟用 Visual Composer 者，標注研究員口徑）",
+      "fixed": "套用 SAP Security Note 3594142 並累積套用 Note 3604119（修根因 CVE-2025-42999，Onapsis 轉述 SAP 引文；廠商 Note 權限牆原文 inconclusive）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "cna@sap.com（NVD Secondary；GHSA-7w9p-pr7x-mjw2 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary，Scope 口徑與 SAP 分歧並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/030000/CVE-2025-31324",
+      "mitigation": {
+        "patch": "套用 SAP Security Note 3594142，並依 SAP 引文累積套用 Note 3604119（Onapsis 轉述，廠商原文 inconclusive）。",
+        "workaround": "Note 3593336 Option 0 完整移除 sap.com/devserver_metadataupload_ear application（Onapsis 轉述為推薦項）；Option 1／2 已被 SAP 廢棄標 Do Not Use，勿用。",
+        "detection": "Onapsis／SAP Note 3596125 轉述 IoC：irjroot／irjwork／irjworksync 目錄下陌生 .jsp／.java／.class 檔案，webshell 名 helper.jsp、cache.jsp、forwardsap.jsp、coresap.jsp、webhelp.jsp、usage.jsp 等與隨機 8 字元 .jsp，樣本 SHA256 見 Onapsis 原文；另查 Java trace 日誌未授權反序列化與 SecStore.properties 異常存取。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-04-24",
+        "kev_added": "2025-04-29",
+        "kev_due": "2025-05-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "sap-advisory",
+          "upstream": "https://me.sap.com/notes/3594142",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "cna@sap.com（NVD Secondary；GHSA-7w9p-pr7x-mjw2 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary，Scope 口徑與 SAP 分歧並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "sap-netweaver-visual-composer"
+    },
+    {
+      "id": "CVE-2025-42599",
+      "product": {
+        "en": "Qualitia Active! mail 6",
+        "zh-TW": "Qualitia Active! mail 6"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 9.8 (vultures@jpcert.or.jp（NVD Secondary；GHSA-wvvm-3j2m-8rj3 同分同向量）)",
+      "affected": "Active! mail 6 BuildInfo 6.60.05008561 及以前全版本、全對應 OS（廠商通告原文）",
+      "fixed": "升級至 Active! mail 6 最新版本 BuildInfo 6.60.06008562（廠商與 JVN 原文；NVD CPE 界線字面作 6.60.05008562，與修復號字面不同並列照錄）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "vultures@jpcert.or.jp（NVD Secondary；GHSA-wvvm-3j2m-8rj3 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/040000/CVE-2025-42599",
+      "mitigation": {
+        "patch": "升級至 Active! mail 6 BuildInfo 6.60.06008562 或更新。",
+        "workaround": "廠商未公佈替代緩解措施，無公開資料（僅升級）。",
+        "detection": "廠商未公開自查步驟（稱侵害檢測方法已確認但手續繁雜、難以公開為客戶自完結步驟，攻擊調查由 support center 受理），IOC 未公佈。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-04-18",
+        "kev_added": "2025-04-28",
+        "kev_due": "2025-05-19",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "qualitia-advisory",
+          "upstream": "https://www.qualitia.com/jp/news/2025/04/18_1030.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "vultures@jpcert.or.jp（NVD Secondary；GHSA-wvvm-3j2m-8rj3 同分同向量）",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "qualitia-active-mail-6"
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -92706,6 +92989,103 @@
       },
       "buildable": true,
       "env_ref": "arize-phoenix"
+    },
+    {
+      "id": "CVE-2025-3248",
+      "product": {
+        "en": "Langflow",
+        "zh-TW": "Langflow"
+      },
+      "score": "3.1 9.8 (disclosure@vulncheck.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-c995-4fw3-j39m 同分同向量；GHSA-rvqx-wpfh-mfx7 分數為 null 不採用）)",
+      "affected": "Langflow 1.3.0 以前版本（pip langflow <1.3.0、langflow-base <0.3.0，GHSA 包口徑）",
+      "fixed": "升級 langflow 至 1.3.0 或更新（langflow-base 至 0.3.0 或更新）；修復 PR langflow-ai/langflow#6911",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "disclosure@vulncheck.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-c995-4fw3-j39m 同分同向量；GHSA-rvqx-wpfh-mfx7 分數為 null 不採用）"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "kev",
+        "in-the-wild",
+        "auth-bypass",
+        "rce"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/000000/CVE-2025-3248",
+      "mitigation": {
+        "patch": "升級 langflow 至 1.3.0 或更新（langflow-base 至 0.3.0 或更新）。",
+        "workaround": "廠商未公佈正式替代緩解措施，無公開資料。實例不暴露公網、閘道層攔截未授權存取 /api/v1/validate/code，屬一般性建議，非廠商原文。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料。監測 /api/v1/validate/code 未授權 POST 與異常子程序／外連，屬一般性建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-06-17",
+        "kev_added": "2025-05-05",
+        "kev_due": "2025-05-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-rvqx-wpfh-mfx7",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "disclosure@vulncheck.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-c995-4fw3-j39m 同分同向量；GHSA-rvqx-wpfh-mfx7 分數為 null 不採用）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "langflow"
     },
     {
       "id": "CVE-2026-95645",
@@ -162596,6 +162976,286 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-44221",
+      "product": {
+        "en": "SonicWall SMA100 Appliances",
+        "zh-TW": "SonicWall SMA100 Appliances"
+      },
+      "score": "3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA-q6mf-v98h-w783 同分同向量）); 3.0 7.2 (SonicWall SNWLID-2023-0018（分數一致、向量版本口徑並列）)",
+      "affected": "SonicWall SMA 200／210／400／410／500v firmware 10.2.1.9-57sv 及以前（NVD CPE versionEndIncluding）",
+      "fixed": "升級至 10.2.1.10-62sv 或更新（二手口徑，廠商頁抽取未含版號 inconclusive）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；GHSA-q6mf-v98h-w783 同分同向量）"
+        },
+        {
+          "version": "3.0",
+          "score": 7.2,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "SonicWall SNWLID-2023-0018（分數一致、向量版本口徑並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2023/040000/CVE-2023-44221",
+      "mitigation": {
+        "patch": "升級 SMA100 系列至 10.2.1.10-62sv 或更新（二手口徑，須回廠商頁複核原文）。",
+        "workaround": "廠商明示無替代緩解措施（Workaround=false）。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料。二手口徑建議核查未授權登入（標注二手）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2023-12-05",
+        "kev_added": "2025-05-01",
+        "kev_due": "2025-05-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "sonicwall-advisory",
+          "upstream": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2023-0018",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "nvd@nist.gov（NVD Primary；GHSA-q6mf-v98h-w783 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.2,
+          "source": "SonicWall SNWLID-2023-0018（分數一致、向量版本口徑並列）",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2024-11120",
+      "product": {
+        "en": "GeoVision Multiple Devices",
+        "zh-TW": "GeoVision Multiple Devices"
+      },
+      "score": "3.1 9.8 (twcert@cert.org.tw（NVD Secondary；nvd@nist.gov Primary 與 GHSA-hq2j-jpv4-q865 同分同向量）)",
+      "affected": "EOL 設備 GV-DSP LPR V3、GV-VS12、GV-VS11、GVLX 4 V2、GVLX 4 V3（廠商通告 GV-IP-2024-11-1 受影響表；NVD CPE 無版本界線）",
+      "fixed": "無修復版（EOL／EoS 設備）；廠商 Resolution 要求停用並汰換受影響設備",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "twcert@cert.org.tw（NVD Secondary；nvd@nist.gov Primary 與 GHSA-hq2j-jpv4-q865 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/010000/CVE-2024-11120",
+      "mitigation": {
+        "patch": "無修復版（EOL 設備）；依廠商 Resolution 與 KEV 口徑停用並汰換受影響 GeoVision 設備，勿繼續暴露於網路。",
+        "workaround": "廠商未公佈替代緩解措施，無公開資料。無法立即汰換時，設備不得直連公網、管理面只放可信網段或 VPN，屬一般性建議，非廠商原文。",
+        "detection": "Akamai IoC：C2／分發 IP 209.141.44.28、51.38.137.114、176.65.144.253、176.65.144.232、198.23.212.246，C2 域名 connect.antiwifi.dev，另有 23 個 SHA256 樣本雜湊與 Snort／Yara 規則見 Akamai 報告；監測 /DateSetting.cgi 異常請求。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-11-15",
+        "kev_added": "2025-05-07",
+        "kev_due": "2025-05-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "geovision-advisory",
+          "upstream": "https://dlcdn.geovision.com.tw/TechNotice/CyberSecurity/Security_Advisory_IP_Device_2024-11.pdf",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "wontfix",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "twcert@cert.org.tw（NVD Secondary；nvd@nist.gov Primary 與 GHSA-hq2j-jpv4-q865 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-158145",
+      "product": {
+        "en": "Panabit Smart Application Gateway",
+        "zh-TW": "Panabit Smart Application Gateway"
+      },
+      "score": "3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 8.6 (cna@vuldb.com（NVD Secondary，E:P）); 2.0 9.0 (cna@vuldb.com（NVD Secondary）)",
+      "affected": "Panabit Smart Application Gateway TANGr7p10（admin/cgi-bin/system/ajax_terminal，NVD 描述口徑；其他版本受影響與否無公開資料 inconclusive）",
+      "fixed": "無修復版記錄，inconclusive；NVD 記廠商經早期聯繫未回應",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "cna@vuldb.com（NVD Primary）"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "cna@vuldb.com（NVD Secondary，E:P）"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+          "source": "cna@vuldb.com（NVD Secondary）"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2026/150000/CVE-2026-158145",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2026-11-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "nenghun-writeup",
+          "upstream": "https://github.com/nenghun/IoT/blob/main/Panabit/WRITE/Panabit_ajax_terminal_runcmd_rce.md",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "cna@vuldb.com（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "source": "cna@vuldb.com（NVD Secondary，E:P）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "source": "cna@vuldb.com（NVD Secondary）",
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -233452,6 +234112,194 @@
       },
       "buildable": true,
       "env_ref": "termtint-npm"
+    },
+    {
+      "id": "CVE-2024-58136",
+      "product": {
+        "en": "Yii Framework",
+        "zh-TW": "Yii Framework"
+      },
+      "score": "3.1 9.0 (cve@mitre.org（NVD Secondary；GHSA-ggwg-cmwp-46r5 同分、向量另帶 E:H）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與 MITRE 口徑衝突並列）)",
+      "affected": "Yii 2 2.0.52 以前版本（composer yiisoft/yii2 <2.0.52）；下游 Craft CMS 亦受影響（鏈上 CVE-2025-32432）",
+      "fixed": "升級 yiisoft/yii2 至 2.0.52 或更新；Craft CMS 同步升至其修復版（3.9.15／4.14.15／5.6.17 為搜尋摘要口徑、未核 Craft 原文 inconclusive）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "cve@mitre.org（NVD Secondary；GHSA-ggwg-cmwp-46r5 同分、向量另帶 E:H）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary，與 MITRE 口徑衝突並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-424"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/050000/CVE-2024-58136",
+      "mitigation": {
+        "patch": "升級 yiisoft/yii2 至 2.0.52 或更新；Craft CMS 部署同步升至其修復版。",
+        "workaround": "廠商未公佈替代緩解措施，無公開資料。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料（SensePost 報告稱含完整 IoC，未取原文 inconclusive）。檢查 web root 新增 PHP 檔案與異常 POST，屬一般性建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-04-10",
+        "kev_added": "2025-05-02",
+        "kev_due": "2025-05-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "yiiframework-advisory",
+          "upstream": "https://www.yiiframework.com/news/709/please-upgrade-to-yii-2-0-52",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.52"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "source": "cve@mitre.org（NVD Secondary；GHSA-ggwg-cmwp-46r5 同分、向量另帶 E:H）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary，與 MITRE 口徑衝突並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "yii-framework"
+    },
+    {
+      "id": "CVE-2025-27363",
+      "product": {
+        "en": "FreeType",
+        "zh-TW": "FreeType"
+      },
+      "score": "3.1 8.1 (cve-assign@fb.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-g8qj-jv5h-78cp 同分同向量）)",
+      "affected": "FreeType 2.13.0 及以前版本（NVD CPE versionEndIncluding=2.13.0；Debian 11 亦列）",
+      "fixed": "升級至 2.13.0 之後版本（首個修復版號 NVD 未明示，inconclusive，只寫界線）；Android 2025-05-01 及以後安全補丁級別修復（AOSP 13／14）；修復 commit ef636696524b081f1b8819eb0c6a0b932d35757d（oss-security 轉述）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "cve-assign@fb.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-g8qj-jv5h-78cp 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-27363",
+      "mitigation": {
+        "patch": "升級 FreeType 至 2.13.0 之後版本，或套用各發行版更新；Android 裝置升至 2025-05-01 及以後安全補丁級別。",
+        "workaround": "廠商未公佈替代緩解措施，無公開資料。管控不可信字型檔案來源屬一般性建議，非廠商原文。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料。盤點內嵌 FreeType 2.13.0 及以前版本的應用與裝置，屬一般性建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-03-11",
+        "kev_added": "2025-05-06",
+        "kev_due": "2025-05-27",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-g8qj-jv5h-78cp",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "cve-assign@fb.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-g8qj-jv5h-78cp 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "freetype"
     },
     {
       "id": "CVE-2026-118383",

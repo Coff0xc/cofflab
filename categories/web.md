@@ -1,8 +1,8 @@
-# Web / CMS (781)
+# Web / CMS (784)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (781)
+### Web / CMS (784)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -787,3 +787,6 @@
 | [CVE-2024-27443](../entries/2024/020000/CVE-2024-27443) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 6.1 (nvd@nist.gov（NVD Primary；CISA-ADP、GHSA-qrvg-mg33-q843 與 Zimbra wiki 同分）) | Zimbra Collaboration 10.0.0 至低於 10.0.7；9.0.0 P39 以前修補層級；8.8.15 P46 以前（8.8.15 範圍據 KEV 註記連結與 wiki 頁，NVD CPE 未列 8.8.15，兩說並列） | 更新至 10.0.7、9.0.0 P39 或 8.8.15 P46（依所屬版本線）或更新版本（Zimbra wiki 三條版本線修復清單，ZBUG-3730）；上游已於 2024-03-01 修復；wiki 發布頁日期本輪未擷取 inconclusive |
 | [CVE-2025-42999](../entries/2025/040000/CVE-2025-42999) 🔥 📄 | SAP NetWeaver Visual Composer | 3.1 9.1 (SAP CNA（NVD Secondary；GHSA-rgq9-rg7j-xm4x 同分同向量；NVD 記錄無 Primary 分數）) | SAP NetWeaver Visual Composer 開發伺服器，元件 VCFRAMEWORK 7.50（CNA 記錄，NVD CPE 作 netweaver 7.5、無範圍）；其他 NetWeaver Java 版本適用範圍因 SAP Note 登入牆 inconclusive | 套用 SAP Security Note 3604119（2025-05-13 發佈，須 SAP 帳戶登入取得）；確切修補層級因登入牆 inconclusive；同時須套用 Note 3594142（CVE-2025-31324）才完全封閉利用鏈（Onapsis） |
 | [CVE-2025-4632](../entries/2025/000000/CVE-2025-4632) 🔥 📄 | Samsung MagicINFO 9 Server | 3.1 9.8 (Samsung PSIRT CNA（NVD Primary 與 GHSA-cmww-723f-496g 同分同向量）) | Samsung MagicINFO 9 Server 低於 21.1052（CNA 與 NVD CPE 界線，含修復 CVE-2024-7399 的 21.1050）；Huntress 另稱 v8 至 v9 21.1050.0 亦受影響，v8 範圍為研究員說法、與 CNA 僅 MagicINFO 9 Server 的範圍並列 | 更新至 21.1052 或更新版本（Samsung SVP-MAY-2025，SVE-2025-50001）；21.1052 為 hotfix，須先安裝 21.1050 再更新；發佈日期二手報導 2025-05-08 與 2025-05-14 兩說並列，廠商頁未明載確切日期 inconclusive |
+| [CVE-2024-38475](../entries/2024/030000/CVE-2024-38475) 🔥 📄 | Apache HTTP Server | 3.1 9.1 (nvd@nist.gov（NVD Primary；GHSA-pf44-j75v-mhr8 同分同向量）); 3.0 9.8 (SonicWall SNWLID-2024-0018（A:H 與 NVD 的 A:N 不同，並列；CWE 口徑 SonicWall 作 CWE-35、Apache 與 KEV 作 CWE-116）) | Apache HTTP Server 2.4.0 至 2.4.59（server context 中以 backreference／變數作 substitution 首段的 RewriteRule）；SonicWall SMA 200／210／400／410／500v firmware 10.2.1.14-75sv 以前（NVD CPE 界線） | 升級 Apache HTTP Server 至 2.4.60 或更新（或發行版回移修復）；SonicWall SMA100 升至 10.2.1.14-75sv 或更新（二手口徑，廠商頁抽取未含版號 inconclusive） |
+| [CVE-2025-31324](../entries/2025/030000/CVE-2025-31324) 🔥 📄 | SAP NetWeaver Visual Composer | 3.1 10.0 (cna@sap.com（NVD Secondary；GHSA-7w9p-pr7x-mjw2 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，Scope 口徑與 SAP 分歧並列）) | SAP NetWeaver Visual Composer Metadata Uploader（NVD CPE 僅 netweaver 7.50 單條、無版本界線；Onapsis 口徑為 NetWeaver 7.1x 及以上 Java stack 啟用 Visual Composer 者，標注研究員口徑） | 套用 SAP Security Note 3594142 並累積套用 Note 3604119（修根因 CVE-2025-42999，Onapsis 轉述 SAP 引文；廠商 Note 權限牆原文 inconclusive） |
+| [CVE-2025-42599](../entries/2025/040000/CVE-2025-42599) 🔥 📄 | Qualitia Active! mail 6 | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 9.8 (vultures@jpcert.or.jp（NVD Secondary；GHSA-wvvm-3j2m-8rj3 同分同向量）) | Active! mail 6 BuildInfo 6.60.05008561 及以前全版本、全對應 OS（廠商通告原文） | 升級至 Active! mail 6 最新版本 BuildInfo 6.60.06008562（廠商與 JVN 原文；NVD CPE 界線字面作 6.60.05008562，與修復號字面不同並列照錄） |

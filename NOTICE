@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3028 entries, 3119 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3037 entries, 3128 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -345,6 +345,9 @@ CVE-2023-4346
 CVE-2023-43472
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wqxf-447m-6f5f
+CVE-2023-44221
+  sources/sonicwall-advisory    license unknown
+                                https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2023-0018
 CVE-2023-45648
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r6j3-px5g-cq3x
@@ -381,6 +384,9 @@ CVE-2024-0769
 CVE-2024-10441
   sources/ntn10                 license unknown
                                 https://github.com/Ntn10/cve-2024-10441-synology-rce
+CVE-2024-11120
+  sources/geovision-advisory    license unknown
+                                https://dlcdn.geovision.com.tw/TechNotice/CyberSecurity/Security_Advisory_IP_Device_2024-11.pdf
 CVE-2024-11182
   sources/mdaemon-advisory      license unknown
                                 https://mdaemon.com/pages/downloads-critical-updates
@@ -441,6 +447,9 @@ CVE-2024-37152
 CVE-2024-38474
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x6g9-g4wf-qrf7
+CVE-2024-38475
+  sources/apache-advisory       license unknown
+                                https://httpd.apache.org/security/vulnerabilities_24.html
 CVE-2024-42009
   sources/roundcube-advisory    license unknown
                                 https://roundcube.net/news/2024/08/04/security-updates-1.6.8-and-1.5.8
@@ -468,6 +477,9 @@ CVE-2024-57726
 CVE-2024-57728
   sources/simplehelp-advisory   license unknown
                                 https://simple-help.com/kb---security-vulnerabilities-01-2025#security-vulnerabilities-in-simplehelp-5-5-7-and-earlier
+CVE-2024-58136
+  sources/yiiframework-advisory  license unknown
+                                https://www.yiiframework.com/news/709/please-upgrade-to-yii-2-0-52
 CVE-2024-6047
   sources/geovision-advisory    license unknown
                                 https://dlcdn.geovision.com.tw/TechNotice/CyberSecurity/Security_Advisory_IP_Device_2024-11.pdf
@@ -576,6 +588,9 @@ CVE-2025-26399
 CVE-2025-27038
   sources/qualcomm-advisory     license unknown
                                 https://docs.qualcomm.com/product/publicresources/securitybulletin/june-2025-bulletin.html
+CVE-2025-27363
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-g8qj-jv5h-78cp
 CVE-2025-2746
   sources/watchtowr-kentico-cve-2025-2746  license unknown
                                 https://labs.watchtowr.com/bypassing-authentication-like-its-the-90s-pre-auth-rce-chain-s-in-kentico-xperience-cms/
@@ -615,6 +630,9 @@ CVE-2025-31125
 CVE-2025-31277
   sources/apple-124147          license unknown
                                 https://support.apple.com/en-us/124147
+CVE-2025-31324
+  sources/sap-advisory          license unknown
+                                https://me.sap.com/notes/3594142
 CVE-2025-32432
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f3gw-9ww9-jmc3
@@ -624,6 +642,9 @@ CVE-2025-32433
 CVE-2025-32463
   sources/sudo-chroot-advisory  license unknown
                                 https://www.sudo.ws/security/advisories/chroot_bug/
+CVE-2025-3248
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rvqx-wpfh-mfx7
 CVE-2025-32660
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -696,6 +717,9 @@ CVE-2025-41244
 CVE-2025-41450
   sources/danfoss-dsa-2025-03-01  license unknown
                                 https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/dsa-2025-03-01
+CVE-2025-42599
+  sources/qualitia-advisory     license unknown
+                                https://www.qualitia.com/jp/news/2025/04/18_1030.html
 CVE-2025-42884
   sources/cisa-kev              license unknown
                                 https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
@@ -4901,6 +4925,9 @@ CVE-2026-157915
 CVE-2026-157999
   sources/ghsa-advisory         license unknown
                                 https://github.com/fabric-testbed/AMHandlers/security/advisories/GHSA-29qx-3cjq-jm47
+CVE-2026-158145
+  sources/nenghun-writeup       license unknown
+                                https://github.com/nenghun/IoT/blob/main/Panabit/WRITE/Panabit_ajax_terminal_runcmd_rce.md
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (943)
+# Runtime / Framework / Browser (945)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (943)
+### Runtime / Framework / Browser (945)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -949,3 +949,5 @@
 | [CVE-2025-32433](../entries/2025/030000/CVE-2025-32433) 🔥 📄 | Erlang/OTP SSH Server | 3.1 10.0 (security-advisories@github.com（GitHub CNA，NVD Secondary；倉庫級 GHSA 同分同向量）); 3.0 10.0 (Tenable Nessus plugin 611631（3.0 基礎分，另帶時間分 9.5，非基礎分衝突）) | OTP 低於 25.3.2.20（25 分支）、26.0 至低於 26.2.5.11（26 分支）、27.0 至低於 27.3.3（27 分支）（NVD CPE 範圍）；倉庫級 GHSA 範圍作 OTP 17.0 起、ssh 應用 3.0.1 起，修復 ssh 應用版 5.2.10／5.1.4.8／4.15.3.12 對應 OTP-27.3.3／26.2.5.11／25.3.2.20；下游 Cisco、NetApp、SUSE 等內嵌 OTP 產品各有修復版，僅實際運行 Erlang/OTP SSH 伺服器者暴露 | 升級至 OTP-27.3.3、OTP-26.2.5.11 或 OTP-25.3.2.20 或更新版本；內嵌 OTP 的下游產品依各廠商修復版（Cisco、NetApp ntap-20250425-0001 等） |
 | [CVE-2025-5419](../entries/2025/000000/CVE-2025-5419) 🔥 📄 | Chromium V8 (Google Chrome / Microsoft Edge) | 3.1 8.8 (CISA-ADP（NVD Secondary；GHSA-x828-wp24-7h9m 同分同向量；Google 僅給 Chromium 嚴重程度 High、無 CVSS 分數）) | Google Chrome 低於 137.0.7151.68；Microsoft Edge（Chromium）低於 137.0.3296.62（NVD CPE 口徑，MSRC 頁本輪未直拉）；Opera 等其他 Chromium 瀏覽器 KEV 泛稱受影響、無版本界線一手來源，不臆測 | 更新 Chrome 至 137.0.7151.68（Linux）或 137.0.7151.68/.69（Windows、Mac）或更新版本（Chrome Releases 2025-06-02）；Edge 更新至 137.0.3296.62 或更新版本（NVD CPE）；Google 已於 2025-05-28 以設定變更推送 Stable 全平臺緩解 |
 | [GHSA-rjhg-9q87-5vf8](../entries/ghsa/GHSA-rjhg-9q87-5vf8) 🦠 📄 | termtint (npm) | unknown | termtint = 1.0.0、= 1.0.1、= 1.0.2（npm） | 無修復版 |
+| [CVE-2024-58136](../entries/2024/050000/CVE-2024-58136) 🔥 📄 | Yii Framework | 3.1 9.0 (cve@mitre.org（NVD Secondary；GHSA-ggwg-cmwp-46r5 同分、向量另帶 E:H）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與 MITRE 口徑衝突並列）) | Yii 2 2.0.52 以前版本（composer yiisoft/yii2 <2.0.52）；下游 Craft CMS 亦受影響（鏈上 CVE-2025-32432） | 升級 yiisoft/yii2 至 2.0.52 或更新；Craft CMS 同步升至其修復版（3.9.15／4.14.15／5.6.17 為搜尋摘要口徑、未核 Craft 原文 inconclusive） |
+| [CVE-2025-27363](../entries/2025/020000/CVE-2025-27363) 🔥 📄 | FreeType | 3.1 8.1 (cve-assign@fb.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-g8qj-jv5h-78cp 同分同向量）) | FreeType 2.13.0 及以前版本（NVD CPE versionEndIncluding=2.13.0；Debian 11 亦列） | 升級至 2.13.0 之後版本（首個修復版號 NVD 未明示，inconclusive，只寫界線）；Android 2025-05-01 及以後安全補丁級別修復（AOSP 13／14）；修復 commit ef636696524b081f1b8819eb0c6a0b932d35757d（oss-security 轉述） |
