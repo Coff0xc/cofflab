@@ -1,8 +1,8 @@
-# Web / CMS (777)
+# Web / CMS (781)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (777)
+### Web / CMS (781)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -783,3 +783,7 @@
 | [CVE-2024-42009](../entries/2024/040000/CVE-2024-42009) 🔥 📄 | Roundcube Webmail | 3.1 9.3 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同分同向量，無 v4 評分）) | Roundcube 1.5.7 及更舊（1.5 LTS 分支）與 1.6.0 至 1.6.7（1.6 分支）（NVD CPE：低於 1.5.8、1.6.0 至低於 1.6.8） | 升級至 1.6.8（1.6 分支）或 1.5.8（1.5 LTS 分支）或更新版本（廠商通告原文；CERT Polska 2025 年 6 月建議更新至當時現行版 1.6.11／1.5.10） |
 | [CVE-2025-35939](../entries/2025/030000/CVE-2025-35939) 🔥 📄 | Craft CMS | 3.1 5.3 (nvd@nist.gov（NVD Primary 與 Secondary CNA 同分同向量；GHSA-7vrx-9684-xrf2 同基礎分、另帶時間分 E:H）); 4.0 6.9 (CNA（NVD Secondary）) | Craft CMS 4.x 低於 4.15.3；5.0.0-alpha.1 至低於 5.7.5（GHSA 範圍；NVD CPE 作 5.0.0 至低於 5.7.5，alpha 下限兩口徑並列） | 升級至 Craft CMS 5.7.5（5.x）或 4.15.3（4.x）或更新版本（GHSA first_patched_version；修復 PR craftcms/cms#17220，2025-05-05 合併） |
 | [forgejo-actions-2026-unpatched-authenticated-exploit](../entries/misc/forgejo-actions-2026-unpatched-authenticated-exploit) 🔥 📄 | Forgejo (Actions) | unknown | Forgejo 實例（經 Forgejo Actions 利用，攻擊者須已登入；影響版本範圍官方未公佈，inconclusive。二手轉述攻擊者聲稱影響每個版本，官方帖無版本範圍，不合併） | 暫無修復版；2026-12-22 最新發布 v17.0.4 與 v15.0.14 不修此漏洞，官方修復發布後立即升級 |
+| [CVE-2023-38950](../entries/2023/030000/CVE-2023-38950) 🔥 📄 | ZKTeco BioTime | 3.1 7.5 (nvd@nist.gov（NVD Primary；CISA-ADP 與 GHSA-27mv-5vpc-8g53 同分同向量；無廠商分數）) | ZKTeco BioTime v8.5.5 及更早版本（廠商 2025-05-12 安全公告，經二手報導轉述、廠商頁面直拉 403 未能讀取原文核實）；NVD CPE 範圍為低於 9.0.1，較廠商說法寬，兩說並列、應以安裝 build 為準 | 更新至 ZKBioTime 9.0.1（build 20240617.19506）或更新版本；中東版部署更新至 8.5.5.2944（廠商公告二手轉述）；NVD 描述作 9.0.120240617.19506，build 寫法差異並列 |
+| [CVE-2024-27443](../entries/2024/020000/CVE-2024-27443) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 6.1 (nvd@nist.gov（NVD Primary；CISA-ADP、GHSA-qrvg-mg33-q843 與 Zimbra wiki 同分）) | Zimbra Collaboration 10.0.0 至低於 10.0.7；9.0.0 P39 以前修補層級；8.8.15 P46 以前（8.8.15 範圍據 KEV 註記連結與 wiki 頁，NVD CPE 未列 8.8.15，兩說並列） | 更新至 10.0.7、9.0.0 P39 或 8.8.15 P46（依所屬版本線）或更新版本（Zimbra wiki 三條版本線修復清單，ZBUG-3730）；上游已於 2024-03-01 修復；wiki 發布頁日期本輪未擷取 inconclusive |
+| [CVE-2025-42999](../entries/2025/040000/CVE-2025-42999) 🔥 📄 | SAP NetWeaver Visual Composer | 3.1 9.1 (SAP CNA（NVD Secondary；GHSA-rgq9-rg7j-xm4x 同分同向量；NVD 記錄無 Primary 分數）) | SAP NetWeaver Visual Composer 開發伺服器，元件 VCFRAMEWORK 7.50（CNA 記錄，NVD CPE 作 netweaver 7.5、無範圍）；其他 NetWeaver Java 版本適用範圍因 SAP Note 登入牆 inconclusive | 套用 SAP Security Note 3604119（2025-05-13 發佈，須 SAP 帳戶登入取得）；確切修補層級因登入牆 inconclusive；同時須套用 Note 3594142（CVE-2025-31324）才完全封閉利用鏈（Onapsis） |
+| [CVE-2025-4632](../entries/2025/000000/CVE-2025-4632) 🔥 📄 | Samsung MagicINFO 9 Server | 3.1 9.8 (Samsung PSIRT CNA（NVD Primary 與 GHSA-cmww-723f-496g 同分同向量）) | Samsung MagicINFO 9 Server 低於 21.1052（CNA 與 NVD CPE 界線，含修復 CVE-2024-7399 的 21.1050）；Huntress 另稱 v8 至 v9 21.1050.0 亦受影響，v8 範圍為研究員說法、與 CNA 僅 MagicINFO 9 Server 的範圍並列 | 更新至 21.1052 或更新版本（Samsung SVP-MAY-2025，SVE-2025-50001）；21.1052 為 hotfix，須先安裝 21.1050 再更新；發佈日期二手報導 2025-05-08 與 2025-05-14 兩說並列，廠商頁未明載確切日期 inconclusive |

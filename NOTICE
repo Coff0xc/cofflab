@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3002 entries, 3093 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3020 entries, 3111 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -240,6 +240,9 @@ CVE-2021-30952
 CVE-2021-3199
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2021-3199
+CVE-2021-32030
+  sources/asus-advisory         license unknown
+                                https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/
 CVE-2021-39935
   sources/gitlab-ce-ee-cve-2021-39935  license unknown
                                 https://about.gitlab.com/releases/2021/12/06/security-release-gitlab-14-5-2-released/
@@ -324,6 +327,12 @@ CVE-2023-33538
 CVE-2023-36424
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36424
+CVE-2023-38950
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-27mv-5vpc-8g53
+CVE-2023-39780
+  sources/asus-advisory         license unknown
+                                https://www.asus.com/content/asus-product-security-advisory/
 CVE-2023-41974
   sources/apple-ios-kernel-cve-2023-41974  license unknown
                                 https://support.apple.com/en-us/126632
@@ -372,6 +381,9 @@ CVE-2024-0769
 CVE-2024-10441
   sources/ntn10                 license unknown
                                 https://github.com/Ntn10/cve-2024-10441-synology-rce
+CVE-2024-11182
+  sources/mdaemon-advisory      license unknown
+                                https://mdaemon.com/pages/downloads-critical-updates
 CVE-2024-12356
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -399,6 +411,9 @@ CVE-2024-25608
 CVE-2024-27199
   sources/jetbrains-advisory    license unknown
                                 https://blog.jetbrains.com/teamcity/2024/03/additional-critical-security-issues-affecting-teamcity-on-premises-cve-2024-27198-and-cve-2024-27199-update-to-2023-11-4-now/
+CVE-2024-27443
+  sources/zimbra-advisory       license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Releases/10.0.7#Security_Fixes
 CVE-2024-27834
   sources/whw0x455-gist-analysis  license unknown
                                 https://gist.github.com/WHW0x455/3c21930d916c74733e8701f397c5660d
@@ -525,6 +540,12 @@ CVE-2025-21042
 CVE-2025-21043
   sources/samsung-mobile-cve-2025-21043  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb?year=2025&month=09
+CVE-2025-21479
+  sources/qualcomm-advisory     license unknown
+                                https://docs.qualcomm.com/product/publicresources/securitybulletin/june-2025-bulletin.html
+CVE-2025-21480
+  sources/qualcomm-advisory     license unknown
+                                https://docs.qualcomm.com/product/publicresources/securitybulletin/june-2025-bulletin.html
 CVE-2025-22224
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -549,6 +570,9 @@ CVE-2025-25257
 CVE-2025-26399
   sources/solarwinds-whd-cve-2025-26399  license unknown
                                 https://www.solarwinds.com/trust-center/security-advisories/cve-2025-26399
+CVE-2025-27038
+  sources/qualcomm-advisory     license unknown
+                                https://docs.qualcomm.com/product/publicresources/securitybulletin/june-2025-bulletin.html
 CVE-2025-2746
   sources/watchtowr-kentico-cve-2025-2746  license unknown
                                 https://labs.watchtowr.com/bypassing-authentication-like-its-the-90s-pre-auth-rce-chain-s-in-kentico-xperience-cms/
@@ -567,6 +591,9 @@ CVE-2025-2776
 CVE-2025-27915
   sources/strikeready-ics-report  license unknown
                                 https://strikeready.com/blog/0day-ics-attack-in-the-wild/
+CVE-2025-27920
+  sources/srimax-advisory       license unknown
+                                https://www.outputmessenger.com/cve-2025-27920/
 CVE-2025-29635
   sources/dlink-advisory        license unknown
                                 https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10469
@@ -609,12 +636,18 @@ CVE-2025-34028
 CVE-2025-34291
   sources/obsidian-research     license unknown
                                 https://www.obsidiansecurity.com/blog/cve-2025-34291-critical-account-takeover-and-rce-vulnerability-in-the-langflow-ai-agent-workflow-platform
+CVE-2025-35939
+  sources/craftcms-advisory     license unknown
+                                https://github.com/advisories/GHSA-7vrx-9684-xrf2
 CVE-2025-37164
   sources/hpe-oneview-cve-2025-37164  license unknown
                                 https://support.hpe.com/hpesc/public/docDisplay?docId=hpesbgn04985en_us&docLocale=en_US
 CVE-2025-38352
   sources/ghsa-mr4j-mh66-4679   license unknown
                                 https://github.com/advisories/GHSA-mr4j-mh66-4679
+CVE-2025-3935
+  sources/connectwise-advisory  license unknown
+                                https://www.connectwise.com/company/trust/security-bulletins/screenconnect-security-patch-2025.4
 CVE-2025-39682
   sources/linux-advisory        license unknown
                                 https://git.kernel.org/stable/c/2902c3ebcca52ca845c03182000e8d71d3a5196f
@@ -645,6 +678,9 @@ CVE-2025-41450
 CVE-2025-42884
   sources/cisa-kev              license unknown
                                 https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+CVE-2025-42999
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rgq9-rg7j-xm4x
 CVE-2025-43200
   sources/apple-advisory        license unknown
                                 https://support.apple.com/en-us/122174
@@ -663,9 +699,18 @@ CVE-2025-43529
 CVE-2025-4388
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-p2f8-vq4r-gqg3
+CVE-2025-4427
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-9wcp-q959-7mq8
+CVE-2025-4428
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-g4m9-9h4j-22xx
 CVE-2025-4576
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6qcg-28jh-hm7r
+CVE-2025-4632
+  sources/samsung-advisory      license unknown
+                                https://security.samsungtv.com/securityUpdates#SVP-MAY-2025
 CVE-2025-46337
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8x27-jwjr-8545
@@ -732,6 +777,9 @@ CVE-2025-53770
 CVE-2025-54068
   sources/livewire-ghsa-29cq-5w36-x7w3  license unknown
                                 https://github.com/livewire/livewire/security/advisories/GHSA-29cq-5w36-x7w3
+CVE-2025-5419
+  sources/google-chrome-advisory  license unknown
+                                https://chromereleases.googleblog.com/2025/06/stable-channel-update-for-desktop.html
 CVE-2025-54236
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -8874,6 +8922,9 @@ GHSA-rj48-wfrv-qxh9
 GHSA-rj59-9f77-mvg5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/tastyigniter/tastyigniter/security-advisories/GHSA-rj59-9f77-mvg5
+GHSA-rjhg-9q87-5vf8
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rjhg-9q87-5vf8
 GHSA-rjxw-9grg-5jqr
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rjxw-9grg-5jqr
@@ -9182,6 +9233,9 @@ d-link-dap-1350-2026-unauth-root-rce
 discourse-mcp-2026-dns-rebinding
   sources/hackerone-report      license unknown
                                 https://bugbounty.wiki/r/discourse-dns-rebinding-in-discourse-mcp-allows-use-of-server-held-discourse-api
+forgejo-actions-2026-unpatched-authenticated-exploit
+  sources/codeberg-advisory     license unknown
+                                https://social.anoxinon.de/@Codeberg/117831508891479730
 microsoft-power-bi-report-server-2026-viewstate-rce
   sources/zscaler-threatlabz    license unknown
                                 https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack
