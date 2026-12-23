@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (974)
+# Runtime / Framework / Browser (988)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (974)
+### Runtime / Framework / Browser (988)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -980,3 +980,17 @@
 | [GHSA-97vc-v8xc-g89f](../entries/ghsa/GHSA-97vc-v8xc-g89f) 🦠 📄 | @xzipss/baileys (npm) | unknown | @xzipss/baileys >= 0 | 無修復版 |
 | [GHSA-v384-jxxm-qj8c](../entries/ghsa/GHSA-v384-jxxm-qj8c) 🦠 📄 | test-forge-utils-helper (npm) | unknown | test-forge-utils-helper >= 0 | 無修復版 |
 | [GHSA-vjxg-5m5g-7rq5](../entries/ghsa/GHSA-vjxg-5m5g-7rq5) 🦠 📄 | supunfernando-baileys (npm) | unknown | supunfernando-baileys >= 0 | 無修復版 |
+| [CVE-2024-9680](../entries/2024/000000/CVE-2024-9680) 🔥 📄 | Firefox | 3.1 9.8 (NVD (Primary)／GHSA-hm3j-qgpw-pj98（Mozilla MFSA 僅標示 Impact critical，未公佈 CVSS 向量）) | Firefox 131.0.2 之前、Firefox ESR 128.3.1 之前、Firefox ESR 115.16.1 之前；NVD 描述另列 Thunderbird 131.0.1 之前、128.3.1 之前與 115.16.0 之前 | Firefox 131.0.2、Firefox ESR 128.3.1、Firefox ESR 115.16.1（MFSA 2024-51）；Thunderbird 修復版本見 NVD 描述所列門檻 |
+| [GHSA-2qqc-p8vh-g66q](../entries/ghsa/GHSA-2qqc-p8vh-g66q) 🦠 📄 | lane-m2-snackager-probe (npm) | unknown | lane-m2-snackager-probe >= 0 | 無修復版 |
+| [GHSA-49x2-mxjf-856f](../entries/ghsa/GHSA-49x2-mxjf-856f) 🦠 📄 | quiet-lantern-ae19c5 (npm) | unknown | quiet-lantern-ae19c5 >= 0 | 無修復版 |
+| [GHSA-5hcg-vc96-fxcf](../entries/ghsa/GHSA-5hcg-vc96-fxcf) 🦠 📄 | lane-m-ws-be8706 (npm) | unknown | lane-m-ws-be8706 >= 0 | 無修復版 |
+| [GHSA-8p5g-2jx8-x9j8](../entries/ghsa/GHSA-8p5g-2jx8-x9j8) 🦠 📄 | lane-m-snackager-probe (npm) | unknown | lane-m-snackager-probe >= 0 | 無修復版 |
+| [GHSA-92v7-9cq7-pjcw](../entries/ghsa/GHSA-92v7-9cq7-pjcw) 🦠 📄 | quiet-lantern-a88c (npm) | unknown | quiet-lantern-a88c >= 0 | 無修復版 |
+| [GHSA-9wfr-68rm-xr48](../entries/ghsa/GHSA-9wfr-68rm-xr48) 🦠 📄 | claudeeyes (PyPI) | unknown | claudeeyes = 1.0.4、= 1.0.5、= 1.1.0、= 1.2.0（PyPI） | 無修復版 |
+| [GHSA-cfcf-pm7c-67pf](../entries/ghsa/GHSA-cfcf-pm7c-67pf) 🦠 📄 | lane-m-snackager-clean2 (npm) | unknown | lane-m-snackager-clean2 >= 0 | 無修復版 |
+| [GHSA-cvpm-m95p-8g2v](../entries/ghsa/GHSA-cvpm-m95p-8g2v) 🦠 📄 | quiet-lantern-e9db (npm) | unknown | quiet-lantern-e9db >= 0 | 無修復版 |
+| [GHSA-m7qj-jjq2-f352](../entries/ghsa/GHSA-m7qj-jjq2-f352) 🦠 📄 | lane-m-snackager-clean (npm) | unknown | lane-m-snackager-clean >= 0 | 無修復版 |
+| [GHSA-p483-fx22-3h75](../entries/ghsa/GHSA-p483-fx22-3h75) 🦠 📄 | quiet-lantern-741e (npm) | unknown | quiet-lantern-741e >= 0 | 無修復版 |
+| [GHSA-r7w7-6qc2-5rw4](../entries/ghsa/GHSA-r7w7-6qc2-5rw4) 🦠 📄 | quiet-lantern-b4f6 (npm) | unknown | quiet-lantern-b4f6 >= 0 | 無修復版 |
+| [GHSA-rf83-2f8x-62v5](../entries/ghsa/GHSA-rf83-2f8x-62v5) 🦠 📄 | tiny-redwood-ae19c5 (npm) | unknown | tiny-redwood-ae19c5 >= 0 | 無修復版 |
+| [GHSA-w6g2-xchc-xq77](../entries/ghsa/GHSA-w6g2-xchc-xq77) 🦠 📄 | lane-m2-probe-late (npm) | unknown | lane-m2-probe-late >= 0 | 無修復版 |

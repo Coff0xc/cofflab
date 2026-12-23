@@ -1,8 +1,8 @@
-# Network & Security (806)
+# Network & Security (809)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (806)
+### Network & Security (809)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -812,3 +812,6 @@
 | [CVE-2024-5910](../entries/2024/000000/CVE-2024-5910) 🔥 📄 | Expedition | 4.0 9.3 (Palo Alto Networks PSIRT (vendor advisory; NVD Secondary 載完整向量)); 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA-px3f-fc5j-2fqv) | Palo Alto Networks Expedition 1.2 系列 1.2.92 以下版本（NVD CPE 為 1.2.0 起、1.2.92 以下） | Expedition 1.2.92 及更新版本 |
 | [CVE-2024-8956](../entries/2024/000000/CVE-2024-8956) 🔥 📄 | PT30X-SDI/NDI Cameras | 3.1 9.1 (NVD Primary); 3.1 9.1 (VulnCheck (NVD Secondary)); 3.1 9.1 (GHSA-58rw-8pf6-2mgq) | PTZOptics PT30X-SDI 與 PT30X-NDI-xx（G2）攝影機韌體 6.3.40 以下版本 | 韌體 6.3.40 或更新版本（廠商韌體更新紀錄頁現回 404，修復版口徑出自 NVD／VulnCheck 記錄） |
 | [CVE-2024-8957](../entries/2024/000000/CVE-2024-8957) 🔥 📄 | PT30X-SDI/NDI Cameras | 3.1 7.2 (NVD Primary); 3.1 7.2 (VulnCheck (NVD Secondary)); 3.1 7.2 (GHSA-9cx9-7v8g-h36v) | PTZOptics PT30X-SDI 與 PT30X-NDI-xx（G2）攝影機韌體 6.3.40 以下版本 | 韌體 6.3.40 或更新版本（廠商韌體更新紀錄頁現回 404，修復版口徑出自 NVD／VulnCheck 記錄） |
+| [CVE-2024-20481](../entries/2024/020000/CVE-2024-20481) 🔥 📄 | Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 3.1 5.8 (Cisco PSIRT（廠商通告；NVD 記錄同分同向量）) | 啟用 RAVPN（遠端存取 VPN）服務且運行受影響 ASA／FTD 軟體版本的裝置；確切受影響版本須以廠商通告 Fixed Software 節與 Cisco Software Checker 核對，本次抓取正文未列出逐版清單（inconclusive） | 升級至 Cisco Software Checker 所示 First Fixed 或 Combined First Fixed 版本；逐版首修版本本次未取得（inconclusive），不編造 |
+| [CVE-2024-47575](../entries/2024/040000/CVE-2024-47575) 🔥 📄 | Fortinet FortiManager | 3.1 9.8 (Fortinet PSIRT（廠商通告；NVD 記錄同分同向量）) | FortiManager 7.6.0、7.4.0–7.4.4、7.2.0–7.2.7、7.0.0–7.0.12、6.4.0–6.4.14、6.2.0–6.2.12，及 FortiManager Cloud 對應受影響版本；啟用 FortiManager 功能之部分舊款 FortiAnalyzer 型號亦受影響 | FortiManager 升級至 7.6.1、7.4.5、7.2.8、7.0.13、6.4.15、6.2.13 或以上（依分支）；FortiManager Cloud 升級至對應修復版或遷移至已修復版本 |
+| [CVE-2024-9537](../entries/2024/000000/CVE-2024-9537) 🔥 📄 | ScienceLogic SL1 | 3.1 9.8 (GHSA-qm34-9r78-66cq（NVD 記錄 CNA 評分同分同向量）); 4.0 9.3 (NVD 記錄 CNA 評分（與 3.1 版並列，版本不同非衝突）) | ScienceLogic SL1（原 EM7）隨附未明示第三方元件受影響之版本；NVD CPE 範圍含 10.1.0 起至 12.1.3 前、12.2.0 至 12.2.3 前，廠商另對 10.1.x、10.2.x、11.1.x、11.2.x、11.3.x 提供修復 | SL1 12.1.3+、12.2.3+、12.3+ 已處理；舊版線 10.1.x、10.2.x、11.1.x、11.2.x、11.3.x 亦有修復可得（確切修復版號公開資料未明示，inconclusive） |

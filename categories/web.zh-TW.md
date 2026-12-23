@@ -1,8 +1,8 @@
-# Web / CMS（814）
+# Web / CMS（817）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (814)
+### Web / CMS (817)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -820,3 +820,6 @@
 | [CVE-2019-16278](../entries/2019/010000/CVE-2019-16278) 🔥 📄 | nostromo nhttpd | 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA-495x-r3cr-6rgx); 2.0 7.5 (NVD Primary (CVSS v2)) | nostromo nhttpd 1.9.6 及更早版本（NVD CPE 為 1.9.7 以下），且以非 chroot 方式運行時 | nostromo 1.9.7（廠商 ChangeLog 載明修復 CVE-2019-16278，libmy 更新至 1.8） |
 | [CVE-2024-37383](../entries/2024/030000/CVE-2024-37383) 🔥 📄 | Roundcube Webmail | 3.1 6.1 (NVD Primary); 3.1 6.1 (GHSA-8j3w-26mp-75xh) | Roundcube Webmail 1.5.7 以下版本，以及 1.6.x 之 1.6.7 以下版本 | Roundcube Webmail 1.5.7 或 1.6.7（依所用分支）及更新版本 |
 | [CVE-2024-51567](../entries/2024/050000/CVE-2024-51567) 🔥 📄 | CyberPanel | 3.1 9.8 (NVD Primary); 3.1 10.0 (MITRE CNA (NVD Secondary, cve@mitre.org)); 3.1 10.0 (GHSA-w6g2-qqv5-83qj) | CyberPanel 2.3.6 及更早版本，以及未修補之 2.3.7（修復提交 5b08cd6 之前）；NVD CPE 口徑為 2.3.8 以下 | CyberPanel 2.3.8 或更新版本（含修復提交 5b08cd6） |
+| [CVE-2024-28987](../entries/2024/020000/CVE-2024-28987) 🔥 📄 | Web Help Desk | 3.1 9.1 (SolarWinds (NVD Secondary, psirt@solarwinds.com)／NVD (Primary)／GHSA-4jq7-4qmf-m333 一致) | SolarWinds Web Help Desk (WHD) 12.8.3 HF1 及所有更早版本 | SolarWinds Web Help Desk 12.8.3 HF2 |
+| [CVE-2024-38094](../entries/2024/030000/CVE-2024-38094) 🔥 📄 | Microsoft SharePoint Server | 3.1 7.2 (Microsoft MSRC（廠商通告）) | Microsoft SharePoint Server Subscription Edition、SharePoint Server 2019、SharePoint Enterprise Server 2016（2024 年 7 月修補前版本） | 2024 年 7 月安全更新：Subscription Edition KB5002606（修復組建 16.0.17328.20424）、2019 KB5002615（16.0.10412.20001）、2016 KB5002618（組建號本次未完整取得，inconclusive） |
+| [CVE-2026-157272](../entries/2026/150000/CVE-2026-157272) | CMSSW ECAL CondDB | 3.1 9.8 (GHSA-9h5f-pj4q-hh8g); 4.0 9.3 (GHSA-9h5f-pj4q-hh8g) | CMSSW 至 CMSSW_20_0_0_patch2 之 ECAL CondDB web 應用 plot.php | 通告未載修復版（inconclusive）；PoC 作者稱截至 2026-12-22 未修補 |
