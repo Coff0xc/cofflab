@@ -1,8 +1,8 @@
-# 網路與安全（772）
+# 網路與安全（778）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (772)
+### 網路與安全 (778)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -778,3 +778,9 @@
 | [CVE-2020-29574](../entries/2020/020000/CVE-2020-29574) 🔥 📄 | Sophos CyberoamOS (CROS) | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量；NVD 另有 CVSS 2.0 7.5 Primary 見 notes）) | 全部 Cyberoam OS 裝置（廠商通告口徑）；NVD CPE 為 CyberoamOS 2020-12-04 及更早 | 廠商自 2020-12-04 起向受支援裝置派送 hotfix，另派送至已終止支援的 10.6.2 及更新版本；產品已終止支援，KEV 要求停用（廠商通告與 KEV 口徑） |
 | [CVE-2022-23748](../entries/2022/020000/CVE-2022-23748) 🔥 📄 | Audinate Dante Discovery (Dante Application Library for Windows) | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量）) | Dante Application Library for Windows v1.2.0 及更早（內含 mDNSResponder.exe v1.3.1 及更早，經第三方產品散播；廠商通告與 CVE 記錄口徑） | Dante Application Library for Windows v1.2.1（mDNSResponder.exe v1.3.2），或 v1.2.0 及更早的獨立安全修補程式（廠商公佈） |
 | [CVE-2026-158533](../entries/2026/150000/CVE-2026-158533) 📄 | TOTOLINK N350RT | 3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 9.4 (VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 8.6 見 notes）) | TOTOLINK N350RT 韌體 9.3.5u.6466_B20250825（CNA 明載一版，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
+| [CVE-2018-19410](../entries/2018/010000/CVE-2018-19410) 🔥 📄 | Paessler PRTG Network Monitor | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA-ADP 同分同向量，GHSA 以 3.0 同向量同分）) | Paessler PRTG Network Monitor 18.2.40.1683 之前（NVD 與 CVE 記錄口徑） | Paessler PRTG Network Monitor 18.2.40.1683（NVD 口徑；KEV 引廠商版本歷史 18.2.41.1652，兩口徑並列） |
+| [CVE-2018-9276](../entries/2018/000000/CVE-2018-9276) 🔥 📄 | Paessler PRTG Network Monitor | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量）) | Paessler PRTG Network Monitor 18.2.39 之前（NVD 與 CVE 記錄口徑） | Paessler PRTG Network Monitor 18.2.39（廠商版本歷史口徑） |
+| [CVE-2024-50603](../entries/2024/050000/CVE-2024-50603) 🔥 📄 | Aviatrix Controller | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 10.0 (cve@mitre.org（NVD Secondary；GHSA 同分同向量）) | Aviatrix Controller 7.1.4191 之前、7.2.x 至 7.2.4996 之前（CVE 記錄口徑） | Aviatrix Controller 7.1.4191／7.2.4996（CVE 記錄界線口徑） |
+| [CVE-2025-23006](../entries/2025/020000/CVE-2025-23006) 🔥 📄 | SonicWall SMA1000 (AMC / CMC) | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量）) | SonicWall SMA1000 12.4.3-02804（platform-hotfix）及更早版本（SonicWall CNA 口徑） | 廠商通告 SNWLID-2025-0002 修復版號未取得（廠商頁殼頁原文 inconclusive，截至 2026-12-23） |
+| [CVE-2026-158534](../entries/2026/150000/CVE-2026-158534) 📄 | TOTOLINK N350RT | 3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 9.4 (VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 8.6 見 notes）) | TOTOLINK N350RT 韌體 9.3.5u.6466_B20250825（CNA 明載一版，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
+| [CVE-2026-158535](../entries/2026/150000/CVE-2026-158535) 📄 | TOTOLINK N350RT | 3.1 10.0 (cna@vuldb.com（NVD Primary）); 4.0 10.0 (VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 9.3 見 notes）) | TOTOLINK N350RT 韌體 9.3.5u.6466_B20250825／9.3.5u.6468_84ad6c0_B20250827（CNA 明載兩版，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |

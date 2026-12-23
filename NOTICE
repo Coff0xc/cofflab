@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3109 entries, 3200 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3119 entries, 3210 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -132,6 +132,9 @@ CVE-2018-14634
 CVE-2018-15133
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2018-19410
+  sources/paessler-prtg-cve-2018-19410  license unknown
+                                https://www.paessler.com/prtg/history/prtg-18#18.2.41.1652
 CVE-2018-25443
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -141,6 +144,9 @@ CVE-2018-4063
 CVE-2018-8639
   sources/microsoft-msrc-cve-2018-8639  license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-8639
+CVE-2018-9276
+  sources/paessler-prtg-cve-2018-9276  license unknown
+                                https://www.paessler.com/prtg/history/prtg-18#18.2.39
 CVE-2019-0221
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jjpq-gp5q-8q6w
@@ -186,6 +192,9 @@ CVE-2019-9875
 CVE-2020-10547
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2x2-97x9-744w
+CVE-2020-11023
+  sources/jquery-ghsa-jpcq-cgw6-v4j6  license unknown
+                                https://github.com/jquery/jquery/security/advisories/GHSA-jpcq-cgw6-v4j6
 CVE-2020-15069
   sources/sophos-xg-cve-2020-15069  license unknown
                                 https://community.sophos.com/b/security-blog/posts/advisory-buffer-overflow-vulnerability-in-user-portal
@@ -483,6 +492,9 @@ CVE-2024-27834
 CVE-2024-27923
   sources/ghsa-advisory         license unknown
                                 https://github.com/getgrav/grav/security/advisories/GHSA-f6g2-h7qv-3m5v
+CVE-2024-29059
+  sources/microsoft-msrc-cve-2024-29059  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-29059
 CVE-2024-2928
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-j46q-5pxx-8vmw
@@ -522,6 +534,9 @@ CVE-2024-42009
 CVE-2024-43468
   sources/microsoft-configmgr-cve-2024-43468  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43468
+CVE-2024-45195
+  sources/apache-ofbiz-cve-2024-45195  license unknown
+                                https://ofbiz.apache.org/security.html
 CVE-2024-48248
   sources/nakivo-release-notes  license unknown
                                 https://helpcenter.nakivo.com/Release-Notes/Content/Release-Notes.htm
@@ -537,6 +552,9 @@ CVE-2024-50302
 CVE-2024-50498
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-36p8-9jxx-p4v9
+CVE-2024-50603
+  sources/aviatrix-psirt-cve-2024-50603  license unknown
+                                https://docs.aviatrix.com/documentation/latest/release-notices/psirt-advisories/psirt-advisories.html?expand=true#remote-code-execution-vulnerability-in-aviatrix-controllers
 CVE-2024-53104
   sources/linux-kernel-cve-2024-53104  license unknown
                                 https://lore.kernel.org/linux-cve-announce/2024120232-CVE-2024-53104-d781@gregkh/
@@ -690,6 +708,9 @@ CVE-2025-22226
 CVE-2025-22457
   sources/ivanti-advisory       license unknown
                                 https://forums.ivanti.com/s/article/April-Security-Advisory-Ivanti-Connect-Secure-Policy-Secure-ZTA-Gateways-CVE-2025-22457
+CVE-2025-23006
+  sources/sonicwall-snwlid-2025-0002  license unknown
+                                https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2025-0002
 CVE-2025-23209
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -699,6 +720,9 @@ CVE-2025-24016
 CVE-2025-24054
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24054
+CVE-2025-24085
+  sources/apple-advisory-cve-2025-24085  license unknown
+                                https://support.apple.com/en-us/122066
 CVE-2025-24200
   sources/apple-advisory        license unknown
                                 https://support.apple.com/en-us/122173
@@ -5129,6 +5153,12 @@ CVE-2026-158271
 CVE-2026-158533
   sources/vuldb-cve-2026-158533  license unknown
                                 https://vuldb.com/cve/CVE-2026-158533
+CVE-2026-158534
+  sources/vuldb-cve-2026-158534  license unknown
+                                https://vuldb.com/cve/CVE-2026-158534
+CVE-2026-158535
+  sources/vuldb-cve-2026-158535  license unknown
+                                https://vuldb.com/cve/CVE-2026-158535
 CVE-2026-15969
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-fpcf-r8v9-57v9

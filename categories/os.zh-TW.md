@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（315）
+# 作業系統 / 系統 / DevOps（316）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (315)
+### 作業系統 / 系統 / DevOps (316)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -321,3 +321,4 @@
 | [CVE-2024-53104](../entries/2024/050000/CVE-2024-53104) 🔥 📄 | Linux Kernel (uvcvideo USB Video Class driver) | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量）) | Linux kernel 2.6.26 起至各穩定分支修復版之前（4.19.324、5.4.286、5.10.230、5.15.172、6.1.117、6.6.61、6.11.8、6.12.1 之前；Linux CNA 與 NVD CPE 口徑） | Linux kernel 4.19.324／5.4.286／5.10.230／5.15.172／6.1.117／6.6.61／6.11.8／6.12.1 及 6.13（Linux CNA 口徑）；Android 安全修補等級 2025-02-05（Google 2025 年 2 月公告口徑） |
 | [CVE-2025-0411](../entries/2025/000000/CVE-2025-0411) 🔥 📄 | 7-Zip | 3.1 7.0 (nvd@nist.gov（NVD Primary；ZDI CNA 為 3.0 7.0 同向量，GHSA 同分同向量，見 notes）) | 7-Zip 24.08 (x64)（ZDI CNA 明載受測版本；更早版本 CNA 未逐版列明，defaultStatus=unknown） | 7-Zip 24.09（ZDI 載明 Fixed in 7-Zip version 24.09；7-zip.org history 載 24.09 於 2024-11-29 發布） |
 | [CVE-2025-21391](../entries/2025/020000/CVE-2025-21391) 🔥 📄 | Windows Storage | 3.1 7.1 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／22H3／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025（各版修復界線見 CVE 記錄 affected） | 安裝 2025-02 或更新的 Windows 累積更新（界線如 Win11 24H2 10.0.26100.3194、Win10 22H2 10.0.19045.5487）（Microsoft CNA 口徑） |
+| [CVE-2025-24085](../entries/2025/020000/CVE-2025-24085) 🔥 📄 | Apple iOS / iPadOS / macOS / tvOS / visionOS / watchOS | 3.1 10.0 (nvd@nist.gov（NVD Primary；CISA-ADP 同分同向量）); 3.1 7.8 (GHSA) | Apple iOS／iPadOS 18.3 之前、iPadOS 17.7.6 之前、macOS Sequoia 15.3／Sonoma 14.7.5／Ventura 13.7.5 之前、tvOS 18.3 之前、visionOS 2.3 之前、watchOS 11.3 之前（Apple CNA 口徑） | iOS 18.3／iPadOS 18.3／iPadOS 17.7.6／macOS Sequoia 15.3／macOS Sonoma 14.7.5／macOS Ventura 13.7.5／tvOS 18.3／visionOS 2.3／watchOS 11.3（Apple CNA 口徑） |

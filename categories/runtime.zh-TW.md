@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（956）
+# 運行環境 / 框架 / 瀏覽器（958）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (956)
+### 運行環境 / 框架 / 瀏覽器 (958)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -962,3 +962,5 @@
 | [GHSA-9w5f-hpwj-gvm2](../entries/ghsa/GHSA-9w5f-hpwj-gvm2) 🦠 📄 | tg-sync-flash-91 (pip) | unknown | tg-sync-flash-91 = 0.1.0（pip） | 無修復版 |
 | [GHSA-q453-hx77-6q57](../entries/ghsa/GHSA-q453-hx77-6q57) 🦠 📄 | tg-sync-flash-93 (pip) | unknown | tg-sync-flash-93 = 0.1.0（pip） | 無修復版 |
 | [CVE-2024-21413](../entries/2024/020000/CVE-2024-21413) 🔥 📄 | Microsoft Outlook | 3.1 9.8 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數）) | Microsoft 365 Apps for Enterprise、Microsoft Office 2016（16.0.0 至 16.0.5435.1001 之前）、Microsoft Office 2019、Microsoft Office LTSC 2021（其餘界線 CNA 以 aka.ms/OfficeSecurityReleases 指向，未給版號） | 安裝 2024-02 或更新的 Office 安全更新（Office 2016 界線 16.0.5435.1001；其餘產品版號見 aka.ms/OfficeSecurityReleases）（Microsoft CNA 口徑） |
+| [CVE-2020-11023](../entries/2020/010000/CVE-2020-11023) 🔥 📄 | jQuery | 3.1 6.1 (nvd@nist.gov（NVD Primary）); 3.1 6.9 (security-advisories@github.com（NVD Secondary；GHSA 向量另含 E:H）) | jQuery 1.0.3 至 3.5.0 之前（GitHub CNA 口徑） | jQuery 3.5.0（GitHub CNA 口徑） |
+| [CVE-2024-29059](../entries/2024/020000/CVE-2024-29059) 🔥 📄 | Microsoft .NET Framework | 3.1 7.5 (secure@microsoft.com（NVD Secondary，僅 Microsoft 口徑；GHSA 同分同向量）) | Microsoft .NET Framework 4.8.0 至 4.8.04690.02 之前、4.7.0 至 4.7.04081.03 之前（Microsoft CNA 受影響建置號口徑，涵蓋 3.5／4.6.2／4.7／4.7.1／4.7.2／4.8 組合） | Microsoft .NET Framework 4.8.04690.02／4.7.04081.03 建置（Microsoft CNA lessThan 界線口徑；逐 KB 編號未取） |

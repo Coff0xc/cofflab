@@ -1,8 +1,8 @@
-# Web / CMS (799)
+# Web / CMS (800)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (799)
+### Web / CMS (800)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -805,3 +805,4 @@
 | [CVE-2024-49035](../entries/2024/040000/CVE-2024-49035) 🔥 📄 | Microsoft Partner Center (Partner.Microsoft.com) | 3.1 9.8 (nvd@nist.gov（NVD Primary，並列不合併）); 3.1 8.7 (Microsoft（NVD Secondary；GHSA 同分同向量，CNA 向量另含 temporal E:U/RL:O/RC:C）) | Partner.Microsoft.com 線上服務（CVE 記錄版本 N/A，無版本界線） | 廠商線上服務端修復，客戶無需動作（MSRC customerActionRequired=false；FAQ 稱 Power Apps 線上版自動分批推出，與 Partner Center 標稱不一致，inconclusive） |
 | [CVE-2025-24989](../entries/2025/020000/CVE-2025-24989) 🔥 📄 | Microsoft Power Pages | 3.1 9.8 (nvd@nist.gov（NVD Primary，並列不合併）); 3.1 8.2 (Microsoft（secure@microsoft.com，NVD Secondary；GHSA 同分同向量，MSRC 向量另含 E:U/RL:O/RC:C 時間指標）) | Microsoft Power Pages 雲端服務（廠商未公佈版本範圍，CVE 記錄版本欄為 -；受影響客戶已由廠商逐一通知） | 廠商已在服務端緩解並通知受影響客戶檢視站點與清理（MSRC 原文；無客戶端修復版本號） |
 | [CVE-2025-0994](../entries/2025/000000/CVE-2025-0994) 🔥 📄 | Trimble Cityworks | 4.0 8.6 (ics-cert@hq.dhs.gov（CISA ICS CNA；NVD Secondary）); 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Cityworks 15.8.9 之前版本、Cityworks with office companion 23.10 之前版本 | Cityworks 15.8.9（2025-01-28 提供）或 Cityworks 23.10（2025-01-29 提供）；Cityworks Online（CWOL）自動套用（Trimble／CISA ICS 通告口徑） |
+| [CVE-2024-45195](../entries/2024/040000/CVE-2024-45195) 🔥 📄 | Apache OFBiz | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 9.8 (CISA-ADP（NVD Secondary）) | Apache OFBiz 18.12.16 之前（Apache CNA 口徑） | Apache OFBiz 18.12.16（Apache CNA 口徑） |
