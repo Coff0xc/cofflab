@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T02:07:48Z",
+  "generated": "2026-12-23T02:55:34Z",
   "kev_catalog_version": "2026.12.22",
-  "entries": 3002,
+  "entries": 3012,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 14.0,
-    "kev_disclosed_to_added_n": 532,
-    "kev_population": 532,
+    "kev_disclosed_to_added_n": 540,
+    "kev_population": 540,
     "kev_missing_dates": 0,
-    "wild_reported_to_ingested_median_days": 16.5,
-    "wild_reported_to_ingested_n": 168,
-    "wild_population": 490,
-    "wild_missing_dates": 322
+    "wild_reported_to_ingested_median_days": 16,
+    "wild_reported_to_ingested_n": 169,
+    "wild_population": 499,
+    "wild_missing_dates": 330
   },
   "items": [
     {
@@ -73452,6 +73452,177 @@
       },
       "buildable": true,
       "env_ref": "roundcube-webmail"
+    },
+    {
+      "id": "CVE-2025-35939",
+      "product": {
+        "en": "Craft CMS",
+        "zh-TW": "Craft CMS"
+      },
+      "score": "3.1 5.3 (nvd@nist.gov（NVD Primary 與 Secondary CNA 同分同向量；GHSA-7vrx-9684-xrf2 同基礎分、另帶時間分 E:H）); 4.0 6.9 (CNA（NVD Secondary）)",
+      "affected": "Craft CMS 4.x 低於 4.15.3；5.0.0-alpha.1 至低於 5.7.5（GHSA 範圍；NVD CPE 作 5.0.0 至低於 5.7.5，alpha 下限兩口徑並列）",
+      "fixed": "升級至 Craft CMS 5.7.5（5.x）或 4.15.3（4.x）或更新版本（GHSA first_patched_version；修復 PR craftcms/cms#17220，2025-05-05 合併）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+          "source": "nvd@nist.gov（NVD Primary 與 Secondary CNA 同分同向量；GHSA-7vrx-9684-xrf2 同基礎分、另帶時間分 E:H）"
+        },
+        {
+          "version": "4.0",
+          "score": 6.9,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "CNA（NVD Secondary）"
+        }
+      ],
+      "cwe": [
+        "CWE-472"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/030000/CVE-2025-35939",
+      "mitigation": {
+        "patch": "升級至 Craft CMS 5.7.5（5.x）或 4.15.3（4.x）或更新版本（GHSA 與 NVD 原文）。",
+        "workaround": "廠商未發布 workaround，無公開資料；未升級前網際網路-facing Craft CMS 應視為暴露，尤其與利用鏈 CVE-2025-32432 並存時，屬依 KEV 利用鏈註記的防禦推論；邊緣限制控制臺／登入路由存取屬營運補償控制、非廠商指引。",
+        "detection": "清查 Craft CMS 版本對照 4.15.3／5.7.5；稽核網頁日誌中未授權請求登入保護路由且帶異常 return URL 參數者，並檢查 PHP 工作階段檔案有無非工作階段內容（依 NVD／GHSA 機制描述推導，無廠商偵測規則）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-05-08",
+        "kev_added": "2025-06-02",
+        "kev_due": "2025-06-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "craftcms-advisory",
+          "upstream": "https://github.com/advisories/GHSA-7vrx-9684-xrf2",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "source": "nvd@nist.gov（NVD Primary 與 Secondary CNA 同分同向量；GHSA-7vrx-9684-xrf2 同基礎分、另帶時間分 E:H）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "version": "4.0",
+          "score": 6.9,
+          "source": "CNA（NVD Secondary）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "craft-cms"
+    },
+    {
+      "id": "forgejo-actions-2026-unpatched-authenticated-exploit",
+      "product": {
+        "en": "Forgejo (Actions)",
+        "zh-TW": "Forgejo (Actions)"
+      },
+      "score": "unknown",
+      "affected": "Forgejo 實例（經 Forgejo Actions 利用，攻擊者須已登入；影響版本範圍官方未公佈，inconclusive。二手轉述攻擊者聲稱影響每個版本，官方帖無版本範圍，不合併）",
+      "fixed": "暫無修復版；2026-12-22 最新發布 v17.0.4 與 v15.0.14 不修此漏洞，官方修復發布後立即升級",
+      "category": "web",
+      "cvss": [],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/misc/forgejo-actions-2026-unpatched-authenticated-exploit",
+      "mitigation": {
+        "patch": "暫無修復版，官方修復發布後立即升級；現行 v17.0.4／v15.0.14 不修此漏洞。",
+        "workaround": "app.ini 的 [actions] 節設 ENABLED=false 並重新啟動，公開實例優先（Codeberg 已臨時禁用 Forgejo Actions 並建議自託管公開實例照做，官方原文）；關閉開放註冊／清理陌生帳號屬二手建議，非官方指引。",
+        "detection": "官方未公佈 IOC 或排查方法，inconclusive；查未授權提交、倉庫檔案異常變更、新註冊帳號與異常 Actions 運行紀錄屬推斷建議，非官方指引。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2026-12-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-22",
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "codeberg-advisory",
+          "upstream": "https://social.anoxinon.de/@Codeberg/117831508891479730",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "17.0.4"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "forgejo-actions"
     },
     {
       "id": "CVE-2026-40217",
@@ -161141,6 +161312,281 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2021-32030",
+      "product": {
+        "en": "ASUS GT-AC2900 / Lyra Mini Routers",
+        "zh-TW": "ASUS GT-AC2900 / Lyra Mini Routers"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA-mmm5-f82c-58j8 同分同向量）); 2.0 7.5 (nvd@nist.gov（NVD Primary，舊口徑並列）)",
+      "affected": "ASUS ROG Rapture GT-AC2900 韌體低於 3.0.0.4.386.42643；Lyra Mini 低於 3.0.0.4_384_46630（NVD CPE 界線），但 ASUS 支援頁明言 Lyra Mini 全版本已結束生命週期、不再有韌體更新且受本條影響，兩說並列",
+      "fixed": "GT-AC2900 更新至韌體 3.0.0.4.386.42643 或更新版本（NVD CPE 界線）；Lyra Mini 無支援修復路徑，結束生命週期應停用（KEV 與 ASUS 支援頁原文），46630 不作 Lyra Mini 乾淨修復版宣稱",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA-mmm5-f82c-58j8 同分同向量）"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "nvd@nist.gov（NVD Primary，舊口徑並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2021/030000/CVE-2021-32030",
+      "mitigation": {
+        "patch": "GT-AC2900 更新至韌體 3.0.0.4.386.42643 或更新版本、宜取現行韌體；Lyra Mini 無韌體修復，結束生命週期應停用（KEV 與 ASUS 支援頁原文）。",
+        "workaround": "停用 WAN 遠端存取功能（NVD 消費者緩解與 ASUS Lyra Mini 支援頁建議原文，參照 ASUS FAQ 1039292）。",
+        "detection": "廠商未公布偵測規則，無公開資料；清查 GT-AC2900／Lyra Mini 裝置與韌體版本、稽核管理介面是否 WAN 可達、檢視暴露裝置設定（DNS、連接埠轉送、DDNS、VPN、遠端存取）有無未授權變更，屬營運清查建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2025-06-02",
+        "kev_due": "2025-06-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "asus-advisory",
+          "upstream": "https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA-mmm5-f82c-58j8 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "nvd@nist.gov（NVD Primary，舊口徑並列）",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-39780",
+      "product": {
+        "en": "ASUS RT-AX55 Routers",
+        "zh-TW": "ASUS RT-AX55 Routers"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary；MITRE Secondary 與 GHSA-6m5p-5ccp-c8p3 同分同向量）)",
+      "affected": "ASUS RT-AX55 韌體 3.0.0.4.386.51598（NVD CPE 僅列此版、無範圍）；同族交叉引用 CVE-2023-41345／41346／41347／41348，KEV 作以 CVE-2023-41346 表示",
+      "fixed": "更新 RT-AX55 至 ASUS 官方下載頁最新韌體；本條首個修復韌體版本號一手來源未明載（ASUS 2023-11-03 公告針對 CVE-2023-41345 至 41348 家族，GreyNoise 稱 ASUS 已於近期韌體更新修復本條、未載版本號），inconclusive，不臆測",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；MITRE Secondary 與 GHSA-6m5p-5ccp-c8p3 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2023/030000/CVE-2023-39780",
+      "mitigation": {
+        "patch": "更新 RT-AX55 至 ASUS 官方下載頁最新韌體（KEV 註記連結；首個修復版本號一手來源未明載，inconclusive）。",
+        "workaround": "未能更新韌體者，停用網際網路-facing 服務：WAN 遠端存取、連接埠轉送、DDNS、VPN 伺服器、DMZ、連接埠觸發（ASUS 通告指引）。",
+        "detection": "檢查 TCP/53282 SSH 存取與 authorized_keys 有無未授權項目；疑似失陷者完整恢復原廠設定並手動重新設定，僅升級韌體不能移除 NVRAM 儲存的後門（GreyNoise 建議原文）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2023-09-11",
+        "kev_added": "2025-06-02",
+        "kev_due": "2025-06-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "asus-advisory",
+          "upstream": "https://www.asus.com/content/asus-product-security-advisory/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary；MITRE Secondary 與 GHSA-6m5p-5ccp-c8p3 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-3935",
+      "product": {
+        "en": "ConnectWise ScreenConnect",
+        "zh-TW": "ConnectWise ScreenConnect"
+      },
+      "score": "3.1 8.1 (ConnectWise 廠商通告（GHSA-qjrp-xr9r-wmrg 與 NVD Secondary CNA 同分同向量）); 3.1 7.2 (nvd@nist.gov（NVD Primary，PR:H 反映特權前置條件，與廠商口徑衝突並列）)",
+      "affected": "ScreenConnect 25.2.3 及更舊版本（NVD CPE 低於 25.2.4）；Linux／Mac 伺服器版不受支援、無後續更新（廠商通告原文）",
+      "fixed": "升級至 25.2.4（2025.4 修補，停用 ViewState 並移除其依賴）；雲端實例廠商已更新；23.9 起選定舊版有免費安全修補（2025-04-22 或之後發布）（廠商通告原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "ConnectWise 廠商通告（GHSA-qjrp-xr9r-wmrg 與 NVD Secondary CNA 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary，PR:H 反映特權前置條件，與廠商口徑衝突並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass",
+        "deserialization"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/000000/CVE-2025-3935",
+      "mitigation": {
+        "patch": "地端 ScreenConnect 升級至 25.2.4 或對應版本修補版（免費修補回溯至 23.9、2025-04-22 或之後發布）；雲端無須動作（廠商通告原文）。",
+        "workaround": "未能立即修補者，依廠商通告連結的 Microsoft ASP.NET 機器金鑰緩解指引處理；不受支援的 Linux／Mac 伺服器安裝遷移至 Windows 25.2.4 或廠商雲端（廠商通告原文）。",
+        "detection": "升級期間與重新上線前評估系統受影響跡象，檢視有存取權的使用者、移除不明使用者、變更密碼、啟用 MFA、檢視稽核日誌（廠商通告原文）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-04-25",
+        "kev_added": "2025-06-02",
+        "kev_due": "2025-06-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "connectwise-advisory",
+          "upstream": "https://www.connectwise.com/company/trust/security-bulletins/screenconnect-security-patch-2025.4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "ConnectWise 廠商通告（GHSA-qjrp-xr9r-wmrg 與 NVD Secondary CNA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "nvd@nist.gov（NVD Primary，PR:H 反映特權前置條件，與廠商口徑衝突並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -231841,6 +232287,154 @@
       "env_ref": "erlang-otp-ssh-server"
     },
     {
+      "id": "CVE-2025-5419",
+      "product": {
+        "en": "Chromium V8 (Google Chrome / Microsoft Edge)",
+        "zh-TW": "Chromium V8 (Google Chrome / Microsoft Edge)"
+      },
+      "score": "3.1 8.8 (CISA-ADP（NVD Secondary；GHSA-x828-wp24-7h9m 同分同向量；Google 僅給 Chromium 嚴重程度 High、無 CVSS 分數）)",
+      "affected": "Google Chrome 低於 137.0.7151.68；Microsoft Edge（Chromium）低於 137.0.3296.62（NVD CPE 口徑，MSRC 頁本輪未直拉）；Opera 等其他 Chromium 瀏覽器 KEV 泛稱受影響、無版本界線一手來源，不臆測",
+      "fixed": "更新 Chrome 至 137.0.7151.68（Linux）或 137.0.7151.68/.69（Windows、Mac）或更新版本（Chrome Releases 2025-06-02）；Edge 更新至 137.0.3296.62 或更新版本（NVD CPE）；Google 已於 2025-05-28 以設定變更推送 Stable 全平臺緩解",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP（NVD Secondary；GHSA-x828-wp24-7h9m 同分同向量；Google 僅給 Chromium 嚴重程度 High、無 CVSS 分數）"
+        }
+      ],
+      "cwe": [
+        "CWE-125",
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/000000/CVE-2025-5419",
+      "mitigation": {
+        "patch": "更新 Chrome 至 137.0.7151.68/.69 或更新版本、Edge 至 137.0.3296.62 或更新版本；其他 Chromium 瀏覽器取含 V8 修復的廠商更新（KEV 範圍）。",
+        "workaround": "廠商未發布使用者側 workaround；Google 已於 2025-05-28 以設定變更推送 Stable 全平臺緩解（廠商側措施，非使用者動作）。未更新前避免開啟不可信頁面屬一般建議。",
+        "detection": "廠商未公布偵測指引或 IOC，無公開資料；清查低於修復界線的瀏覽器版本屬一般清查建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-06-03",
+        "kev_added": "2025-06-05",
+        "kev_due": "2025-06-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-advisory",
+          "upstream": "https://chromereleases.googleblog.com/2025/06/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "CISA-ADP（NVD Secondary；GHSA-x828-wp24-7h9m 同分同向量；Google 僅給 Chromium 嚴重程度 High、無 CVSS 分數）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chromium-v8-google-chrome-microsoft-edge"
+    },
+    {
+      "id": "GHSA-rjhg-9q87-5vf8",
+      "product": {
+        "en": "termtint (npm)",
+        "zh-TW": "termtint (npm)"
+      },
+      "score": "unknown",
+      "affected": "termtint = 1.0.0、= 1.0.1、= 1.0.2（npm）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/ghsa/GHSA-rjhg-9q87-5vf8",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/termtint"
+      ],
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2026-12-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-rjhg-9q87-5vf8",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "termtint-npm"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -263620,6 +264214,254 @@
           "score": 4.8,
           "source": "GHSA-whff-4x34-r5vx（UI:N 與 CISA ADP 口徑衝突並列）",
           "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-21479",
+      "product": {
+        "en": "Qualcomm Multiple Chipsets (Graphics)",
+        "zh-TW": "Qualcomm Multiple Chipsets (Graphics)"
+      },
+      "score": "3.1 8.6 (Qualcomm CNA（NVD Secondary 與 GHSA-vmqr-hrfr-7527 同分同向量；Qualcomm 安全評級與 Android 通告嚴重程度均作 Critical、CVSS 評級 High，標籤並列）)",
+      "affected": "Qualcomm 2025 年 6 月通告所列 75 款晶片／平臺（CNA 記錄與通告表，與 CVE-2025-21480 清單相同但少 SC8380XP，集合差驗證；通告註明清單可能不完整）；無韌體版本界線公佈",
+      "fixed": "無修復版本號公佈；Qualcomm 2025 年 5 月已向 OEM 提供修補，終端經 OEM 更新取得；Android 2025-08-05 修補層級涵蓋本條（2025 年 8 月 Android 通告，Qualcomm 封閉原始碼元件，嚴重程度 Critical）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "Qualcomm CNA（NVD Secondary 與 GHSA-vmqr-hrfr-7527 同分同向量；Qualcomm 安全評級與 Android 通告嚴重程度均作 Critical、CVSS 評級 High，標籤並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-21479",
+      "mitigation": {
+        "patch": "安裝含 2025 年 5 月 Qualcomm 修補的 OEM 更新（通告原文，KEV 註明向 OEM 確認）；Android 裝置修補層級 2025-08-05 或更新涵蓋本條。",
+        "workaround": "廠商未發布 workaround，無公開資料；限制安裝不可信應用程式屬一般建議（CVSS 攻擊向量為本機）。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料；清查 75 款所列晶片裝置與 OEM／Android 修補層級屬一般清查建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-06-03",
+        "kev_added": "2025-06-03",
+        "kev_due": "2025-06-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "qualcomm-advisory",
+          "upstream": "https://docs.qualcomm.com/product/publicresources/securitybulletin/june-2025-bulletin.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Qualcomm CNA（NVD Secondary 與 GHSA-vmqr-hrfr-7527 同分同向量；Qualcomm 安全評級與 Android 通告嚴重程度均作 Critical、CVSS 評級 High，標籤並列）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-21480",
+      "product": {
+        "en": "Qualcomm Multiple Chipsets (Graphics Windows)",
+        "zh-TW": "Qualcomm Multiple Chipsets (Graphics Windows)"
+      },
+      "score": "3.1 8.6 (Qualcomm CNA（NVD Secondary 與 GHSA-gj4f-pc42-qxg8 同分同向量；Qualcomm 安全評級 Critical、CVSS 評級 High，兩標籤並列）)",
+      "affected": "Qualcomm 2025 年 6 月通告所列 76 款晶片／平臺（CNA 記錄與通告表，含 SC8380XP、Snapdragon 8 Gen 2／8 Gen 3 等；通告註明清單可能不完整）；無韌體版本界線公佈。與 CVE-2025-21479 描述文字相同但技術領域為 Graphics Windows、晶片清單多 SC8380XP 一款（集合差驗證 76 對 75），不合併",
+      "fixed": "無修復版本號公佈；Qualcomm 2025 年 5 月已向 OEM 提供修補，終端經 OEM 更新取得；本條不在 2025 年 8 月 Android 通告內（僅 21479 與 27038 列入），無 Android 修補層級可引，Windows on Snapdragon 裝置取 OEM 驅動程式更新",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "Qualcomm CNA（NVD Secondary 與 GHSA-gj4f-pc42-qxg8 同分同向量；Qualcomm 安全評級 Critical、CVSS 評級 High，兩標籤並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-21480",
+      "mitigation": {
+        "patch": "安裝含 2025 年 5 月 Qualcomm 修補的 OEM 更新（通告原文，KEV 註明向 OEM 確認）；本條無 Android 修補層級，Windows on Snapdragon 裝置取 OEM 驅動程式更新。",
+        "workaround": "廠商未發布 workaround，無公開資料。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料；清查 76 款所列晶片（含 SC8380XP）裝置與 OEM 驅動程式狀態屬一般清查建議。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-06-03",
+        "kev_added": "2025-06-03",
+        "kev_due": "2025-06-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "qualcomm-advisory",
+          "upstream": "https://docs.qualcomm.com/product/publicresources/securitybulletin/june-2025-bulletin.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Qualcomm CNA（NVD Secondary 與 GHSA-gj4f-pc42-qxg8 同分同向量；Qualcomm 安全評級 Critical、CVSS 評級 High，兩標籤並列）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-27038",
+      "product": {
+        "en": "Qualcomm Multiple Chipsets (Adreno GPU)",
+        "zh-TW": "Qualcomm Multiple Chipsets (Adreno GPU)"
+      },
+      "score": "3.1 7.5 (Qualcomm CNA（NVD Secondary 與 GHSA-h454-pc9h-rvh2 同分同向量；通告 Access Vector 欄作 Local、與其 CVSS 向量 AV:N 衝突並列，向量照 CVSS 字串）)",
+      "affected": "Qualcomm 2025 年 6 月通告所列 44 款晶片／平臺（CNA 記錄與通告表，含 Snapdragon 4 Gen 2、6 Gen 1、680 4G、685 4G 等；通告註明清單可能不完整）；無韌體版本界線公佈",
+      "fixed": "無修復版本號公佈；Qualcomm 2025 年 5 月已向 OEM 提供 Adreno GPU 驅動程式修補，終端經 OEM 更新取得；Android 2025-08-05 修補層級涵蓋本條（2025 年 8 月 Android 通告，Qualcomm Display 元件）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Qualcomm CNA（NVD Secondary 與 GHSA-h454-pc9h-rvh2 同分同向量；通告 Access Vector 欄作 Local、與其 CVSS 向量 AV:N 衝突並列，向量照 CVSS 字串）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-27038",
+      "mitigation": {
+        "patch": "安裝含 2025 年 5 月 Qualcomm Adreno 驅動程式修補的 OEM 更新（通告原文，KEV 註明向 OEM 確認修補狀態）；Android 裝置修補層級 2025-08-05 或更新涵蓋本條。",
+        "workaround": "廠商未發布 workaround，無公開資料；更新 Chrome 不能修復驅動程式漏洞，不作緩解宣稱。",
+        "detection": "廠商未公佈偵測指引或 IOC，無公開資料；清查 44 款所列晶片裝置與 OEM 修補層級屬一般清查建議（通告註明晶片清單可能不完整）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-06-03",
+        "kev_added": "2025-06-03",
+        "kev_due": "2025-06-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "qualcomm-advisory",
+          "upstream": "https://docs.qualcomm.com/product/publicresources/securitybulletin/june-2025-bulletin.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Qualcomm CNA（NVD Secondary 與 GHSA-h454-pc9h-rvh2 同分同向量；通告 Access Vector 欄作 Local、與其 CVSS 向量 AV:N 衝突並列，向量照 CVSS 字串）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
         }
       ],
       "priority": "P1",

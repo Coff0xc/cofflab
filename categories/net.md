@@ -1,8 +1,8 @@
-# Network & Security (740)
+# Network & Security (743)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (740)
+### Network & Security (743)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -746,3 +746,6 @@
 | [CVE-2019-6693](../entries/2019/000000/CVE-2019-6693) 🔥 📄 | FortiOS (FortiGate) | 3.1 6.5 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同分同向量）); 2.0 4.0 (nvd@nist.gov（NVD Primary）) | FortiOS 6.2.0、6.0.0–6.0.6、5.6.10 及更舊版本（廠商通告 FG-IR-19-007 與 NVD CPE 口徑）；CNA 記錄口徑較窄，為 FortiGate 5.6.9 及更舊、6.0.5 及更舊、6.2.0，兩口徑衝突並列；FIPS-CC 設備不受影響 | 升級至 FortiOS 5.6.11、6.0.7 或 6.2.1 或更新版本，並啟用 private-data-encryption 並設定管理員自訂密碼／金鑰；僅升級未啟用該設定不能移除硬編碼金鑰風險（廠商通告原文） |
 | [CVE-2023-33538](../entries/2023/030000/CVE-2023-33538) 🔥 📄 | TP-Link Multiple Routers | 3.1 8.8 (nvd@nist.gov（NVD Primary；CISA ADP 與 GHSA 同分同向量）) | TL-WR940N V2／V4、TL-WR841N V8／V10、TL-WR740N V1／V2（硬體版本）；韌體版本範圍 NVD 與 CNA 均未載明；全部受影響型號已結束生命週期／結束服務 | 無修復版，廠商無修復計畫；更換為仍受支援的硬體（TP-Link 經 Unit 42 引述原文，KEV 口徑為停用產品） |
 | [CVE-2025-24016](../entries/2025/020000/CVE-2025-24016) 🔥 📄 | Wazuh Server | 3.1 9.9 (security-advisories@github.com（GitHub CNA，NVD Secondary）); 3.1 9.9 (GHSA-hcrc-79hj-m3qh 全球記錄（同基礎分，另帶時間指標 E:H）); 3.1 9.0 (wazuh/wazuh 倉庫級 GHSA-hcrc-79hj-m3qh（PR:H，與廠商管理員憑證口徑一致，衝突並列）) | Wazuh 4.4.0 至低於 4.9.1（NVD CPE 與全球 GHSA 範圍，first_patched_version 4.9.1）；觸發前提有爭議：GHSA／NVD 作具 API 存取者即可觸發（遭入侵的儀表板／叢集伺服器，特定設定下含遭入侵的 agent），Wazuh 部落格作須有效管理員 API 憑證加 API 存取，兩口徑並列 | 升級 Wazuh server／manager 至 4.9.1 或更新版本（修復於 2024 年 10 月出貨，早於 2025 年 2 月 CVE 揭露，廠商部落格原文） |
+| [CVE-2021-32030](../entries/2021/030000/CVE-2021-32030) 🔥 📄 | ASUS GT-AC2900 / Lyra Mini Routers | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA-mmm5-f82c-58j8 同分同向量）); 2.0 7.5 (nvd@nist.gov（NVD Primary，舊口徑並列）) | ASUS ROG Rapture GT-AC2900 韌體低於 3.0.0.4.386.42643；Lyra Mini 低於 3.0.0.4_384_46630（NVD CPE 界線），但 ASUS 支援頁明言 Lyra Mini 全版本已結束生命週期、不再有韌體更新且受本條影響，兩說並列 | GT-AC2900 更新至韌體 3.0.0.4.386.42643 或更新版本（NVD CPE 界線）；Lyra Mini 無支援修復路徑，結束生命週期應停用（KEV 與 ASUS 支援頁原文），46630 不作 Lyra Mini 乾淨修復版宣稱 |
+| [CVE-2023-39780](../entries/2023/030000/CVE-2023-39780) 🔥 📄 | ASUS RT-AX55 Routers | 3.1 8.8 (nvd@nist.gov（NVD Primary；MITRE Secondary 與 GHSA-6m5p-5ccp-c8p3 同分同向量）) | ASUS RT-AX55 韌體 3.0.0.4.386.51598（NVD CPE 僅列此版、無範圍）；同族交叉引用 CVE-2023-41345／41346／41347／41348，KEV 作以 CVE-2023-41346 表示 | 更新 RT-AX55 至 ASUS 官方下載頁最新韌體；本條首個修復韌體版本號一手來源未明載（ASUS 2023-11-03 公告針對 CVE-2023-41345 至 41348 家族，GreyNoise 稱 ASUS 已於近期韌體更新修復本條、未載版本號），inconclusive，不臆測 |
+| [CVE-2025-3935](../entries/2025/000000/CVE-2025-3935) 🔥 📄 | ConnectWise ScreenConnect | 3.1 8.1 (ConnectWise 廠商通告（GHSA-qjrp-xr9r-wmrg 與 NVD Secondary CNA 同分同向量）); 3.1 7.2 (nvd@nist.gov（NVD Primary，PR:H 反映特權前置條件，與廠商口徑衝突並列）) | ScreenConnect 25.2.3 及更舊版本（NVD CPE 低於 25.2.4）；Linux／Mac 伺服器版不受支援、無後續更新（廠商通告原文） | 升級至 25.2.4（2025.4 修補，停用 ViewState 並移除其依賴）；雲端實例廠商已更新；23.9 起選定舊版有免費安全修補（2025-04-22 或之後發布）（廠商通告原文） |

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T02:04:49Z",
+  "generated": "2026-12-23T02:55:34Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -3868,7 +3868,17 @@
         "CVE-2025-32433",
         "CVE-2023-0386",
         "CVE-2025-33053",
-        "CVE-2025-43200"
+        "CVE-2025-43200",
+        "CVE-2025-35939",
+        "forgejo-actions-2026-unpatched-authenticated-exploit",
+        "CVE-2021-32030",
+        "CVE-2023-39780",
+        "CVE-2025-3935",
+        "CVE-2025-5419",
+        "GHSA-rjhg-9q87-5vf8",
+        "CVE-2025-21479",
+        "CVE-2025-21480",
+        "CVE-2025-27038"
       ],
       "state_flipped": [],
       "new_kev": []

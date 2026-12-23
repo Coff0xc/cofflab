@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-23T02:04:49Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-23T02:55:34Z</updated>
+<entry><title>GHSA-rjhg-9q87-5vf8 termtint (npm)</title><id>urn:cofflab:GHSA-rjhg-9q87-5vf8</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-rjhg-9q87-5vf8"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-h78j-2w5m-fgmj wsebetvsex (PyPI)</title><id>urn:cofflab:GHSA-h78j-2w5m-fgmj</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-h78j-2w5m-fgmj"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2025-5419 Chromium V8 (Google Chrome / Microsoft Edge)</title><id>urn:cofflab:CVE-2025-5419</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-5419"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2025-32433 Erlang/OTP SSH Server</title><id>urn:cofflab:CVE-2025-32433</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-32433"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2019-5418 Ruby on Rails (Action View)</title><id>urn:cofflab:CVE-2019-5418</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-5418"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2016-10033 PHPMailer</title><id>urn:cofflab:CVE-2016-10033</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-10033"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-77229 Camunda 8 Zeebe</title><id>urn:cofflab:CVE-2026-77229</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-77229"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-5281 Google Chrome (Dawn)</title><id>urn:cofflab:CVE-2026-5281</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-5281"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2026-3910 Google Chrome (V8)</title><id>urn:cofflab:CVE-2026-3910</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-3910"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2026-3909 Google Chrome (Skia)</title><id>urn:cofflab:CVE-2026-3909</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-3909"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2026-3502 TrueConf Client</title><id>urn:cofflab:CVE-2026-3502</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-3502"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 </feed>
