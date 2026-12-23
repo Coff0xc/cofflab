@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T02:04:49Z",
+  "generated": "2026-12-23T02:07:48Z",
   "kev_catalog_version": "2026.12.22",
   "entries": 3002,
   "timeline_metrics": {
@@ -263584,7 +263584,7 @@
       "collected": "2026-12-23",
       "path": "entries/2025/040000/CVE-2025-43200",
       "mitigation": {
-        "patch": "更新至各平台修復版本或更新版本：iOS／iPadOS 18.3.1、17.7.5、16.7.11、15.8.4，macOS 15.3.1、14.7.4、13.7.4，watchOS 11.3.1，visionOS 2.3.1（Apple 通告原文）。",
+        "patch": "更新至各平臺修復版本或更新版本：iOS／iPadOS 18.3.1、17.7.5、16.7.11、15.8.4，macOS 15.3.1、14.7.4、13.7.4，watchOS 11.3.1，visionOS 2.3.1（Apple 通告原文）。",
         "workaround": "Apple 未發布本條專屬 workaround，無公開資料；Lockdown Mode 為 Apple 對傭兵間諜軟體風險的一般指引，非本條通告原文，僅作一般建議。",
         "detection": "Apple 通告未提供 IOC 或偵測規則；Apple 威脅通知為廠商偵測管道，Citizen Lab 報告載有鑑識痕跡，應參照該報告原文，不在此複製指標。"
       },
