@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3084 entries, 3175 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3092 entries, 3183 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -114,6 +114,9 @@ CVE-2017-20291
 CVE-2017-20292
   sources/exploitdb-42079       license unknown
                                 https://www.exploit-db.com/exploits/42079
+CVE-2017-3066
+  sources/ghsa-7cc9-8vjg-gpp8   license unknown
+                                https://github.com/advisories/GHSA-7cc9-8vjg-gpp8
 CVE-2017-5982
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4x55-4hhv-gr9v
@@ -135,6 +138,9 @@ CVE-2018-25443
 CVE-2018-4063
   sources/sierra-wireless-airlink-cve-2018-4063  license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-19-122-03
+CVE-2018-8639
+  sources/microsoft-msrc-cve-2018-8639  license unknown
+                                https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-8639
 CVE-2019-0221
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jjpq-gp5q-8q6w
@@ -309,6 +315,9 @@ CVE-2022-40799
 CVE-2022-41082
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-43769
+  sources/pentaho-support-14455561548301  license unknown
+                                https://support.pentaho.com/hc/en-us/articles/14455561548301--Resolved-Pentaho-BA-Server-Failure-to-Sanitize-Special-Elements-into-a-Different-Plane-Special-Element-Injection-Versions-before-9-4-0-1-and-9-3-0-2-Impacted-CVE-2022-43769
 CVE-2022-43939
   sources/pentaho-support-14455394120333  license unknown
                                 https://support.pentaho.com/hc/en-us/articles/14455394120333--Resolved-Pentaho-BA-Server-Use-of-Non-Canonical-URL-Paths-for-Authorization-Decisions-Versions-before-9-4-0-1-and-9-3-0-2-including-8-3-x-Impacted-CVE-2022-43939-
@@ -342,6 +351,9 @@ CVE-2023-27351
 CVE-2023-33538
   sources/unit42-report         license unknown
                                 https://unit42.paloaltonetworks.com/exploitation-of-cve-2023-33538/
+CVE-2023-34192
+  sources/zimbra-security-advisories  license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
 CVE-2023-36424
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36424
@@ -429,6 +441,9 @@ CVE-2024-1708
 CVE-2024-20439
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cslu-7gHMzWmw
+CVE-2024-20953
+  sources/oracle-cpujan2024     license unknown
+                                https://www.oracle.com/security-alerts/cpujan2024.html
 CVE-2024-21182
   sources/oracle-cpu-advisory   license unknown
                                 https://www.oracle.com/security-alerts/cpujul2024.html
@@ -492,6 +507,9 @@ CVE-2024-48248
 CVE-2024-4885
   sources/progress-bulletin-2024-06  license unknown
                                 https://community.progress.com/s/article/WhatsUp-Gold-Security-Bulletin-June-2024
+CVE-2024-49035
+  sources/microsoft-msrc-cve-2024-49035  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49035
 CVE-2024-50302
   sources/android-bulletin-2025-03  license unknown
                                 https://source.android.com/docs/security/bulletin/2025-03-01
@@ -540,6 +558,9 @@ CVE-2024-8068
 CVE-2024-8069
   sources/citrix-ctx691941      license unknown
                                 https://support.citrix.com/s/article/CTX691941-citrix-session-recording-security-bulletin-for-cve20248068-and-cve20248069?language=en_US
+CVE-2025-0111
+  sources/paloalto-cve-2025-0111  license unknown
+                                https://security.paloaltonetworks.com/CVE-2025-0111
 CVE-2025-10035
   sources/fortra-fi-2025-012    license unknown
                                 https://www.fortra.com/security/advisories/product-security/fi-2025-012
@@ -654,6 +675,9 @@ CVE-2025-24984
 CVE-2025-24985
   sources/microsoft-msrc        license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24985
+CVE-2025-24989
+  sources/microsoft-msrc-cve-2025-24989  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24989
 CVE-2025-24990
   sources/microsoft-msrc-cve-2025-24990  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24990

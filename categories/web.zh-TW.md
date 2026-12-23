@@ -1,8 +1,8 @@
-# Web / CMS（792）
+# Web / CMS（798）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (792)
+### Web / CMS (798)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -798,3 +798,9 @@
 | [CVE-2024-57968](../entries/2024/050000/CVE-2024-57968) 🔥 📄 | Advantive VeraCore | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 9.9 (cve@mitre.org（NVD Secondary；GHSA 同分同向量，差異僅 Scope，並列不合併）) | Advantive VeraCore 早於 2024.4.2.1（NVD 描述與 CPE 界線口徑） | 升級 VeraCore 至 2024.4.2.1 或更高版本，並確認上傳功能頁面已移除（移除口徑為搜尋摘要，核廠商原文 inconclusive；廠商原文登入牆未取） |
 | [CVE-2025-25181](../entries/2025/020000/CVE-2025-25181) 🔥 📄 | Advantive VeraCore | 3.1 7.5 (nvd@nist.gov（NVD Primary）); 3.1 5.8 (cve@mitre.org（NVD Secondary；GHSA 同分同向量，差異在 Scope 與機密性影響，並列不合併）) | Advantive VeraCore 2025.1.0 及更早版本（NVD 描述口徑；CPE 界線早於 2025.1.1.3） | 升級 VeraCore 至 2025.1.1.3 或更高版本（CPE 界線與 KEV 所載廠商發布說明標題口徑；廠商原文登入牆未取 inconclusive） |
 | [CVE-2022-43939](../entries/2022/040000/CVE-2022-43939) 🔥 📄 | Hitachi Vantara Pentaho Business Analytics (BA) Server | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 8.6 (Hitachi Vantara（NVD Secondary，並列不合併）) | Pentaho BA Server 早於 9.3.0.2（含 8.3.x）及 9.4.0.0（早於 9.4.0.1）（NVD 與 GHSA 描述口徑；廠商公告抓取文字未見 8.3.x 字樣） | 9.3 線升 Service Pack 9.3.0.2 或更高、9.4 線升 9.4.0.1 或更高，廠商建議升 9.5 或更高（廠商公告原文，JIRA PPP-4794） |
+| [CVE-2017-3066](../entries/2017/000000/CVE-2017-3066) 🔥 📄 | Adobe ColdFusion | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量）); 2.0 10.0 (nvd@nist.gov（NVD Primary，CVSS v2 並列不合併）) | ColdFusion 2016 Update 3 及更早、ColdFusion 11 Update 11 及更早、ColdFusion 10 Update 22 及更早（NVD 與 GHSA 口徑） | ColdFusion 2016 Update 4、ColdFusion 11 Update 12、ColdFusion 10 Update 23（APSB17-14 歷史修復版，二手摘要口徑；廠商頁抓取 403 未取原文） |
+| [CVE-2022-43769](../entries/2022/040000/CVE-2022-43769) 🔥 📄 | Hitachi Vantara Pentaho Business Analytics (BA) Server | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 8.8 (Hitachi Vantara（NVD Secondary，並列不合併）) | Pentaho BA Server 早於 9.4.0.1 及 9.3.0.2（含 8.3.x，NVD 與 GHSA 描述口徑；廠商公告標題與正文未見 8.3.x 字樣） | 9.3 線升 Service Pack 9.3.0.2 或更高、9.4 線升 9.4.0.1 或更高，廠商建議升 9.5 或更高（廠商公告原文，JIRA PPP-4791） |
+| [CVE-2023-34192](../entries/2023/030000/CVE-2023-34192) 🔥 📄 | Synacor Zimbra Collaboration Suite (ZCS) | 3.1 9.0 (nvd@nist.gov（NVD Primary；GHSA、CISA-ADP 與廠商頁同分）) | Zimbra ZCS 8.8.15（NVD 描述與 CPE 口徑，含 8.8.15 多個 patch 水準；其他分支是否受影響未在材料中，inconclusive） | 8.8.15 Patch 40（廠商 Zimbra Security Advisories 頁原文；其他分支修復版未列） |
+| [CVE-2024-20953](../entries/2024/020000/CVE-2024-20953) 🔥 📄 | Oracle Agile Product Lifecycle Management (PLM) | 3.1 8.8 (Oracle（secalert_us@oracle.com，NVD Secondary；GHSA 同分同向量）) | Oracle Agile PLM 9.3.6（Export 元件，Oracle CPU January 2024 與 NVD 口徑；支援版本中受影響者） | 套用 Oracle Critical Patch Update January 2024 對 Agile PLM 9.3.6 的修補（廠商公告未給修復版本號） |
+| [CVE-2024-49035](../entries/2024/040000/CVE-2024-49035) 🔥 📄 | Microsoft Partner Center (Partner.Microsoft.com) | 3.1 9.8 (nvd@nist.gov（NVD Primary，並列不合併）); 3.1 8.7 (Microsoft（NVD Secondary；GHSA 同分同向量，CNA 向量另含 temporal E:U/RL:O/RC:C）) | Partner.Microsoft.com 線上服務（CVE 記錄版本 N/A，無版本界線） | 廠商線上服務端修復，客戶無需動作（MSRC customerActionRequired=false；FAQ 稱 Power Apps 線上版自動分批推出，與 Partner Center 標稱不一致，inconclusive） |
+| [CVE-2025-24989](../entries/2025/020000/CVE-2025-24989) 🔥 📄 | Microsoft Power Pages | 3.1 9.8 (nvd@nist.gov（NVD Primary，並列不合併）); 3.1 8.2 (Microsoft（secure@microsoft.com，NVD Secondary；GHSA 同分同向量，MSRC 向量另含 E:U/RL:O/RC:C 時間指標）) | Microsoft Power Pages 雲端服務（廠商未公佈版本範圍，CVE 記錄版本欄為 -；受影響客戶已由廠商逐一通知） | 廠商已在服務端緩解並通知受影響客戶檢視站點與清理（MSRC 原文；無客戶端修復版本號） |

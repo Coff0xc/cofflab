@@ -1,8 +1,8 @@
-# 網路與安全（761）
+# 網路與安全（762）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (761)
+### 網路與安全 (762)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -767,3 +767,4 @@
 | [CVE-2025-24472](../entries/2025/020000/CVE-2025-24472) 🔥 📄 | Fortinet FortiOS and FortiProxy | 3.1 8.1 (psirt@fortinet.com（NVD Secondary；GHSA 同分同向量，NVD Primary 無分）) | FortiOS 7.0.0–7.0.16、FortiProxy 7.2.0–7.2.12 與 7.0.0–7.0.19，且 Security Fabric 已啟用、攻擊者預知上下游設備序號（NVD 描述原文） | 升級 FortiOS 至 7.0.17、FortiProxy 至 7.0.20 或 7.2.13 或更高版本（依分支，NVD CPE 界線） |
 | [CVE-2023-20118](../entries/2023/020000/CVE-2023-20118) 🔥 📄 | Cisco Small Business RV016/RV042/RV042G/RV082/RV320/RV325 Routers | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 6.5 (psirt@cisco.com（NVD Secondary；廠商通告 SIR Medium，差在 A:N，並列不合併）) | RV016／RV042／RV042G／RV082／RV320／RV325 全部軟體版本（廠商通告原文；RV160／260／340／345 家族確認不受影響） | 無修復版、廠商永不發布（產品已 EOL）；廠商建議遷移 Meraki 或 Cisco 1000 Series ISR（廠商通告原文） |
 | [CVE-2024-4885](../entries/2024/000000/CVE-2024-4885) 🔥 📄 | Progress WhatsUp Gold | 3.1 9.8 (nvd@nist.gov（NVD Primary；Progress Secondary 與 GHSA 同分同向量）) | WhatsUp Gold 23.1.2 及更舊版本（廠商公告原文；NVD 描述寫 2023.1.3 之前、CPE 界線 <23.1.3，版號兩寫法並列不合併） | 升級 WhatsUp Gold 至 23.1.3 或更高版本（廠商公告原文，23.1.3 於 2024-05-24 發布） |
+| [CVE-2025-0111](../entries/2025/000000/CVE-2025-0111) 🔥 📄 | Palo Alto Networks PAN-OS | 4.0 7.1 (Palo Alto Networks（psirt@paloaltonetworks.com，NVD Secondary；管理介面對外情境，廠商另給 jump box 情境 CVSS-B 5.9 並列見 notes）); 3.1 6.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量，並列不合併）) | PAN-OS 10.1 <10.1.14-h9、10.2 各線低於對應 hotfix（10.2.7-h24／10.2.8-h21／10.2.9-h21／10.2.10-h14／10.2.11-h12／10.2.12-h6／10.2.13-h3）、11.1 <11.1.2-h18／<11.1.4-h13／<11.1.6-h1、11.2 <11.2.4-h4／<11.2.5；11.0 與更舊 EoL 版推定受影響；Cloud NGFW 與 Prisma Access 不受影響（廠商公告原文） | 升 10.1.14-h9、10.2.13-h3（或各線對應 hotfix）、11.1.6-h1（或 11.1.2-h18／11.1.4-h13）、11.2.4-h4 或 11.2.5 或更高；EoL 版升受支援修復版（廠商公告原文，PAN-273994） |

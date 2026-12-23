@@ -1,8 +1,8 @@
-# OS / System / DevOps (309)
+# OS / System / DevOps (310)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (309)
+### OS / System / DevOps (310)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -315,3 +315,4 @@
 | [CVE-2024-50302](../entries/2024/050000/CVE-2024-50302) 🔥 📄 | Linux Kernel (HID core) | 3.1 5.5 (nvd@nist.gov（NVD Primary；CISA-ADP 同分同向量）); 3.1 5.5 (GHSA（同分不同向量，A:H 對 C:H，並列不合併）) | Linux 核心 3.12–<4.19.324／4.20–<5.4.286／5.5–<5.10.230／5.11–<5.15.172／5.16–<6.1.117／6.2–<6.6.61／6.7–<6.11.8／6.12 rc1–rc6（NVD CPE 口徑）；Android patch level 早於 2025-03-05 | 各分支升至 4.19.324／5.4.286／5.10.230／5.15.172／6.1.117／6.6.61／6.11.8／6.12 或更高；Android 2025-03-05 patch level 或更新（廠商公告原文） |
 | [CVE-2025-22225](../entries/2025/020000/CVE-2025-22225) 🔥 📄 | VMware ESXi | 3.1 8.2 (security@vmware.com 與 nvd@nist.gov（Secondary 與 Primary 同分同向量；GHSA 同）) | ESXi 7.0／8.0（修復 build 之前）、Cloud Foundation 5.x／4.5.x、Telco Cloud Platform／Infrastructure（廠商 VMSA-2025-0004 矩陣口徑；無 Workstation／Fusion） | ESXi 8.0 升 ESXi80U3d-24585383 或 ESXi80U2d-24585300、ESXi 7.0 升 ESXi70U3s-24585291；Cloud Foundation 與 Telco 依廠商 async patch 與 KB389385（廠商通告原文） |
 | [CVE-2025-22226](../entries/2025/020000/CVE-2025-22226) 🔥 📄 | VMware ESXi, Workstation, and Fusion | 3.1 7.1 (security@vmware.com（NVD Secondary；GHSA 同分同向量）); 3.1 6.0 (nvd@nist.gov（NVD Primary，差在 PR:H 對 PR:N，並列不合併）) | ESXi 7.0／8.0（修復 build 之前）、Workstation 17.x 早於 17.6.3、Fusion 13.x 早於 13.6.3、Cloud Foundation 5.x／4.5.x、Telco Cloud Platform／Infrastructure（廠商 VMSA-2025-0004 矩陣口徑） | ESXi 8.0 升 ESXi80U3d-24585383 或 ESXi80U2d-24585300、ESXi 7.0 升 ESXi70U3s-24585291、Workstation 17.6.3、Fusion 13.6.3；Cloud Foundation 與 Telco 依廠商 async patch 與 KB389385（廠商通告原文） |
+| [CVE-2018-8639](../entries/2018/000000/CVE-2018-8639) 🔥 📄 | Microsoft Windows Win32k | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 為 3.0 7.8 同向量，並列不合併）); 3.1 8.4 (CISA-ADP（NVD Secondary，並列不合併）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列不合併）) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019（NVD 描述口徑；MSRC 快照未逐版列 KB） | 2018 年 12 月月度更新修正 Win32k 物件記憶體處理（MSRC 2018-12-11 發佈；各版本 KB 編號未在快照中，inconclusive） |
