@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3157 entries, 3248 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3167 entries, 3258 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -384,6 +384,9 @@ CVE-2023-25915
 CVE-2023-27351
   sources/papercut-advisory     license unknown
                                 https://www.papercut.com/kb/Main/PO-1216-and-PO-1219
+CVE-2023-28461
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-pj35-hgmm-7fgg
 CVE-2023-33538
   sources/unit42-report         license unknown
                                 https://unit42.paloaltonetworks.com/exploitation-of-cve-2023-33538/
@@ -417,6 +420,9 @@ CVE-2023-44221
 CVE-2023-45648
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r6j3-px5g-cq3x
+CVE-2023-45727
+  sources/northgrid-proself-xxe-advisory  license unknown
+                                https://www.proself.jp/information/153/
 CVE-2023-48365
   sources/qlik-sense-security-fixes  license unknown
                                 https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/tac-p/2120510
@@ -498,6 +504,9 @@ CVE-2024-20953
 CVE-2024-21182
   sources/oracle-cpu-advisory   license unknown
                                 https://www.oracle.com/security-alerts/cpujul2024.html
+CVE-2024-21287
+  sources/oracle-agile-plm-cve-2024-21287  license unknown
+                                https://www.oracle.com/security-alerts/alert-cve-2024-21287.html
 CVE-2024-21413
   sources/microsoft-msrc-cve-2024-21413  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21413
@@ -558,6 +567,12 @@ CVE-2024-38474
 CVE-2024-38475
   sources/apache-advisory       license unknown
                                 https://httpd.apache.org/security/vulnerabilities_24.html
+CVE-2024-38812
+  sources/broadcom-vcenter-cve-2024-38812  license unknown
+                                https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/24968
+CVE-2024-38813
+  sources/broadcom-vcenter-cve-2024-38813  license unknown
+                                https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/24968
 CVE-2024-40890
   sources/zyxel-advisory-2025-02-04  license unknown
                                 https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-command-injection-and-insecure-default-credentials-vulnerabilities-in-certain-legacy-dsl-cpe-02-04-2025
@@ -576,6 +591,12 @@ CVE-2024-42009
 CVE-2024-43468
   sources/microsoft-configmgr-cve-2024-43468  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43468
+CVE-2024-44308
+  sources/apple-safari-18-1-1-security-content  license unknown
+                                https://support.apple.com/en-us/121756
+CVE-2024-44309
+  sources/apple-safari-18-1-1-security-content  license unknown
+                                https://support.apple.com/en-us/121756
 CVE-2024-45195
   sources/apache-ofbiz-cve-2024-45195  license unknown
                                 https://ofbiz.apache.org/security.html
@@ -666,6 +687,9 @@ CVE-2024-8068
 CVE-2024-8069
   sources/citrix-ctx691941      license unknown
                                 https://support.citrix.com/s/article/CTX691941-citrix-session-recording-security-bulletin-for-cve20248068-and-cve20248069?language=en_US
+CVE-2024-9474
+  sources/paloaltonetworks-cve-2024-9474  license unknown
+                                https://security.paloaltonetworks.com/CVE-2024-9474
 CVE-2025-0108
   sources/paloalto-cve-2025-0108  license unknown
                                 https://security.paloaltonetworks.com/CVE-2025-0108
@@ -5072,6 +5096,9 @@ CVE-2026-156555
 CVE-2026-156561
   sources/testing399445-envkit-issue-265  license unknown
                                 https://github.com/Env-Kit/envkit-releases/issues/265
+CVE-2026-156569
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-jm36-574g-7jfh
 CVE-2026-156581
   sources/totolink-report       license unknown
                                 https://hackmd.io/4EsG11U6RaSRQ78oIWnIsQ
@@ -9303,6 +9330,9 @@ GHSA-rccw-f685-fp9g
 GHSA-rcg9-h69w-6rfw
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rcg9-h69w-6rfw
+GHSA-rf2j-px52-5wjx
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rf2j-px52-5wjx
 GHSA-rgcv-53h9-7vrj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rgcv-53h9-7vrj

@@ -1,8 +1,8 @@
-# 網路與安全（794）
+# 網路與安全（796）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (794)
+### 網路與安全 (796)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -800,3 +800,5 @@
 | [CVE-2026-158539](../entries/2026/150000/CVE-2026-158539) 📄 | D-Link DIR-823X | 3.1 10.0 (cna@vuldb.com（NVD Primary）); 4.0 9.3 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照，另有 2.0 10.0 同源）) | D-Link DIR-823X 250416（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
 | [CVE-2026-158540](../entries/2026/150000/CVE-2026-158540) 📄 | Tenda AC8 | 3.1 10.0 (cna@vuldb.com（NVD Primary）); 4.0 9.3 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照，另有 2.0 10.0 同源）) | Tenda AC8 02.03.01.90_multi（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
 | [CVE-2026-158544](../entries/2026/150000/CVE-2026-158544) 📄 | TOTOLINK A950RG | 3.1 9.1 (cna@vuldb.com（NVD Primary）); 4.0 8.5 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照，另有 2.0 8.3 同源）) | TOTOLINK A950RG 4.1.2cu.5268_B20221104（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
+| [CVE-2023-28461](../entries/2023/020000/CVE-2023-28461) 🔥 📄 | Array AG／vxAG ArrayOS AG | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA 與 GHSA 同分同向量）) | ArrayOS AG 9.4.0.481 以下 | 9.4.0.484（二手一致口徑，廠商通告 PDF 在登入牆後未能直讀原文，inconclusive） |
+| [CVE-2024-9474](../entries/2024/000000/CVE-2024-9474) 🔥 📄 | PAN-OS | 4.0 6.9 (psirt@paloaltonetworks.com（Palo Alto Networks CNA，NVD Secondary；GHSA 同分）); 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | PAN-OS 10.1、10.2、11.0、11.1、11.2 各分支於修復版之前（PA-Series、VM-Series、CN-Series、Panorama、WildFire；Cloud NGFW 與 Prisma Access 不受影響） | PAN-OS 10.1.14-h6、10.2.12-h2、11.0.6-h1、11.1.5-h1、11.2.4-h1 及更新版本（hotfix 層級，基礎版號不算修復） |

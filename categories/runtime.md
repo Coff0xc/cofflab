@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (968)
+# Runtime / Framework / Browser (971)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (968)
+### Runtime / Framework / Browser (971)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -974,3 +974,6 @@
 | [GHSA-cx4f-xhjc-wpv6](../entries/ghsa/GHSA-cx4f-xhjc-wpv6) 🦠 📄 | orbitron-tui (npm) | unknown | orbitron-tui >= 0 | 無修復版 |
 | [GHSA-jx33-532g-92jj](../entries/ghsa/GHSA-jx33-532g-92jj) 🦠 📄 | agent-free (npm) | unknown | agent-free >= 0 | 無修復版 |
 | [GHSA-x82r-vw2x-767r](../entries/ghsa/GHSA-x82r-vw2x-767r) 🦠 📄 | codebuff-cli (npm) | unknown | codebuff-cli >= 0 | 無修復版 |
+| [CVE-2024-44308](../entries/2024/040000/CVE-2024-44308) 🔥 📄 | Safari／WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary；CNA 與 GHSA 同分同向量）) | Safari 18.1.1 之前；iOS／iPadOS 17.7.2 之前及 18.0 至 18.1.1 之前；macOS 15.0 至 15.1.1 之前；visionOS 2.1.1 之前 | Safari 18.1.1；iOS／iPadOS 17.7.2 與 18.1.1；macOS Sequoia 15.1.1；visionOS 2.1.1 |
+| [CVE-2024-44309](../entries/2024/040000/CVE-2024-44309) 🔥 📄 | Safari／WebKit | 3.1 6.3 (nvd@nist.gov（NVD Primary；CNA 與 GHSA 同分同向量）) | Safari 18.1.1 之前；iOS／iPadOS 17.7.2 之前及 18.0 至 18.1.1 之前；macOS 15.0 至 15.1.1 之前；visionOS 2.1.1 之前 | Safari 18.1.1；iOS／iPadOS 17.7.2 與 18.1.1；macOS Sequoia 15.1.1；visionOS 2.1.1 |
+| [GHSA-rf2j-px52-5wjx](../entries/ghsa/GHSA-rf2j-px52-5wjx) 🦠 📄 | @dcdavidev/thehouse-win32-x64 (npm) | unknown | @dcdavidev/thehouse-win32-x64 = 2.9.1 | 無修復版 |

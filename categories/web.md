@@ -1,8 +1,8 @@
-# Web / CMS (807)
+# Web / CMS (809)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (807)
+### Web / CMS (809)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -813,3 +813,5 @@
 | [CVE-2024-11680](../entries/2024/010000/CVE-2024-11680) 🔥 📄 | ProjectSend | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA、NVD Secondary 與 GHSA 四方同分同向量）) | ProjectSend r1720 之前版本（NVD／CNA 描述口徑 prior to r1720） | r1720（CNA timeline 載明 2024-08-03 官方修補於 r1720 發布；修復 commit 193367d937b1a59ed5b68dd4e60bd53317473744） |
 | [CVE-2024-20767](../entries/2024/020000/CVE-2024-20767) 🔥 📄 | Adobe ColdFusion | 3.1 7.4 (psirt@adobe.com（CNA 與 NVD Secondary；GHSA 評 3.1 8.2 AC:L/I:L 並列見 notes）) | Adobe ColdFusion 2023.6、2021.12 及更早版本（NVD／CNA 描述口徑；觸發條件為管理面板暴露於網際網路） | 無公開修復版本號（NVD／CNA／GHSA 僅載受影響上界，APSB24-14 正文未在本輪親讀，inconclusive；不得猜測版本號） |
 | [CVE-2024-51378](../entries/2024/050000/CVE-2024-51378) 🔥 📄 | CyberPanel | 3.1 10.0 (cve@mitre.org（NVD Secondary；CNA 與 GHSA 同分同向量，NVD Primary 評 3.1 9.8 S:U 並列見 notes）) | CyberPanel 2.3.6 及未修補之 2.3.7、修復 commit 1c0c6cb 之前版本（NVD／CNA 描述口徑） | 修復 commit 1c0c6cbcf71abe573da0b5fddfb9603e7477f683（廠商原文口徑）；NVD CPE 口徑 versionEndExcluding=2.3.8，版本號非廠商原文，兩口徑並列 |
+| [CVE-2023-45727](../entries/2023/040000/CVE-2023-45727) 🔥 📄 | Proself | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 與 JVN v3.0 同分，JVN 另有 v2 5.0）) | Proself Enterprise／Standard Ver5.62 以下、Gateway Ver1.65 以下、Mail Sanitize Ver1.08 以下 | Ver5.63／Gateway 1.66／Mail Sanitize 1.09 |
+| [CVE-2024-21287](../entries/2024/020000/CVE-2024-21287) 🔥 📄 | Oracle Agile PLM Framework | 3.1 7.5 (secalert_us@oracle.com（Oracle CNA，NVD Secondary；GHSA 同分同向量，NVD 無 Primary 分）) | Oracle Agile PLM Framework 9.3.6（舊版未測試，廠商稱較早版本很可能同樣受影響） | 套用 Oracle Security Alert CVE-2024-21287 更新（具體修補版號公開通告未載，inconclusive） |

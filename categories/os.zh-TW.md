@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（321）
+# 作業系統 / 系統 / DevOps（324）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (321)
+### 作業系統 / 系統 / DevOps (324)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -327,3 +327,6 @@
 | [CVE-2025-21335](../entries/2025/020000/CVE-2025-21335) 🔥 📄 | Microsoft Windows Hyper-V NT Kernel Integration VSP | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 21H2 建置 10.0.19044.5371 之前、10 22H2 建置 10.0.19045.5371 之前、11 22H2 建置 10.0.22621.4751 之前、11 23H2 建置 10.0.22631.4751 之前、11 24H2 建置 10.0.26100.2894 之前、Server 2022 23H2 建置 10.0.25398.1369 之前、Server 2025 建置 10.0.26100.2894 之前（Microsoft CNA 口徑） | 2025 年 1 月累積更新建置 10.0.19044.5371／10.0.19045.5371／10.0.22621.4751／10.0.22631.4751／10.0.26100.2894／10.0.25398.1369（Microsoft CNA 界線口徑） |
 | [CVE-2024-35250](../entries/2024/030000/CVE-2024-35250) 🔥 📄 | Microsoft Windows Kernel-Mode Driver | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008 SP2 至 2022 23H2 各低於 CNA lessThan 門檻之版本（逐產品門檻見快照 CNA affected 全文） | 各產品 CNA lessThan 門檻版本（MSRC 通告對應更新；Server 2022 門檻 CNA 寫 10.0.20348.2527、NVD CPE 寫 10.0.20348.2522，兩口徑並列） |
 | [CVE-2024-49138](../entries/2024/040000/CVE-2024-49138) 🔥 📄 | Microsoft Windows Common Log File System (CLFS) Driver | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2008 SP2 至 2025 各低於 CNA lessThan 門檻之版本（逐產品門檻見快照 CNA affected 全文） | 各產品 CNA lessThan 門檻版本（MSRC 通告對應更新；具體 KB 編號記錄未載，inconclusive） |
+| [CVE-2024-38812](../entries/2024/030000/CVE-2024-38812) 🔥 📄 | VMware vCenter Server | 3.1 9.8 (security@vmware.com（VMware CNA，NVD Secondary；NVD Primary 與 GHSA 同分同向量）) | vCenter Server 8.0 與 7.0；VMware Cloud Foundation 5.x、5.1.x、4.x | vCenter Server 8.0 U3d、8.0 U2e、7.0 U3t（2024-09-17 舊修補未完全處理，須升級至此） |
+| [CVE-2024-38813](../entries/2024/030000/CVE-2024-38813) 🔥 📄 | VMware vCenter Server | 3.1 7.5 (security@vmware.com（VMware CNA，NVD Secondary；GHSA 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與廠商口徑在 AC 與 PR 上不同，兩口徑並列）) | vCenter Server 8.0 與 7.0；VMware Cloud Foundation 5.x、5.1.x、4.x | vCenter Server 8.0 U3d、8.0 U2e、7.0 U3t；Cloud Foundation 依 VMSA-2024-0019.3 非同步修補 |
+| [CVE-2026-156569](../entries/2026/150000/CVE-2026-156569) 📄 | Webmin | 3.1 9.8 (GHSA); 4.0 9.3 (disclosure@vulncheck.com（NVD Secondary）) | Webmin 2.680 以下，且同時開啟非預設設定 pam_conv=1 與 pamany（預設安裝不受影響） | 上游修復提交已公開，正式修復版發布物未見（最新正式發布仍為 2.680，inconclusive） |
