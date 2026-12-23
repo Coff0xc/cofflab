@@ -1,8 +1,8 @@
-# OS / System / DevOps (295)
+# OS / System / DevOps (298)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (295)
+### OS / System / DevOps (298)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -301,3 +301,6 @@
 | [CVE-2025-31201](../entries/2025/030000/CVE-2025-31201) 🔥 📄 | Apple Multiple Products (RPAC) | 3.1 9.8 (CISA-ADP（NVD Secondary，NVD 記錄內唯一 CVSS）); 3.1 6.8 (GHSA-q4hh-vrvh-r4h7（媒體亦引 6.8，與 CISA-ADP 口徑差異大並列）) | iOS／iPadOS 18.4.1 以前、macOS Sequoia 15.4.1 以前（15.0 起）、tvOS 18.4.1 以前、visionOS 2.4.1 以前（NVD CPE 界線） | 升級 iOS／iPadOS 至 18.4.1、macOS Sequoia 至 15.4.1、tvOS 至 18.4.1、visionOS 至 2.4.1 或更新 |
 | [CVE-2024-20439](../entries/2024/020000/CVE-2024-20439) 🔥 📄 | Cisco Smart Licensing Utility | 3.1 9.8 (psirt@cisco.com（NVD Secondary；GHSA-mcxm-8hr3-frmx 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與 Cisco 口徑一致）) | Cisco Smart Licensing Utility（CSLU）2.0.0、2.1.0、2.2.0（NVD CPE 界線 2.0.0 至 <2.3.0）；僅 CSLU 被使用者啟動且運行中時可利用（通告轉述口徑） | 升級 CSLU 至 2.3.0 或更新，或移除不必要的 CSLU 安裝 |
 | [CVE-2025-30154](../entries/2025/030000/CVE-2025-30154) 🔥 🦠 📄 | reviewdog/action-setup GitHub Action | 3.1 8.6 (security-advisories@github.com（NVD Secondary；GHSA-qmg3-hpqr-gqvc 同分同向量另帶 E:H）); 3.1 8.6 (nvd@nist.gov（NVD Primary，與 Secondary 口徑一致）) | reviewdog/action-setup@v1 於 2025-03-11 18:42 至 20:31 UTC 被投毒；下游 action-shellcheck、action-composite-template、action-staticcheck、action-ast-grep、action-typos 不論版本與釘法同受影響（GHSA 與 NVD 原文）；CPE 版本界線與投毒時間窗口雙口徑並列，見 notes | 無修復版號（GHSA first_patched_version 為 null，fix／retag commit 恢復 v1 tag）；下游五 action 升級至 CPE 修復界線或更高並釘全長 commit SHA，窗口內暴露 secrets 一律輪換 |
+| [CVE-2024-48248](../entries/2024/040000/CVE-2024-48248) 🔥 📄 | NAKIVO Backup & Replication | 3.1 8.6 (cve@mitre.org（NVD Secondary；GHSA 同分同向量）); 3.1 8.6 (nvd@nist.gov（NVD Primary，與 Secondary 口徑一致）) | NAKIVO Backup & Replication Director 早於 11.0.0.88174（NVD CPE 口徑） | 升級至 11.0.0.88174 或更高版本（NVD CPE 界線；廠商 Release Notes 原文未取，固定版條目為二手口徑 inconclusive） |
+| [CVE-2025-26633](../entries/2025/020000/CVE-2025-26633) 🔥 📄 | Microsoft Windows Management Console (MMC) | 3.1 7.0 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量，NVD Primary 無分）) | Windows 10／11 與 Windows Server 多版本早於 2025 年 3 月累積更新修復構建（NVD CPE 口徑；Server 2008／2012 界線 inconclusive） | 安裝 2025 年 3 月累積更新或更高版本（修復構建依版本：Windows 11 24H2 10.0.26100.3403、23H2 10.0.22631.5039、22H2 10.0.22621.5039，Windows 10 22H2 10.0.19045.5608 等；逐 KB 核 MSRC 原文 inconclusive） |
+| [CVE-2025-30066](../entries/2025/030000/CVE-2025-30066) 🔥 🦠 📄 | tj-actions/changed-files GitHub Action | 3.1 8.6 (cve@mitre.org（NVD Secondary；GHSA 同分同向量另帶 E:H）); 3.1 8.6 (nvd@nist.gov（NVD Primary，與 Secondary 口徑一致）) | tj-actions/changed-files 標籤 v1 至 v45.0.7 於 2025-03-14 至 03-15 被改指向惡意提交（NVD 描述與 GHSA 原文） | 升級至 46.0.1（全球 GHSA first_patched_version 與 CISA 警報口徑；倉庫 GHSA patched 46.0.0 口徑並列），第三方 Action 釘完整提交雜湊 |

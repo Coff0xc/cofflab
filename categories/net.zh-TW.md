@@ -1,8 +1,8 @@
-# 網路與安全（756）
+# 網路與安全（759）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (756)
+### 網路與安全 (759)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -762,3 +762,6 @@
 | [CVE-2021-20035](../entries/2021/020000/CVE-2021-20035) 🔥 📄 | SonicWall SMA100 Appliances | 3.1 6.5 (nvd@nist.gov（NVD Primary；GHSA-g24w-7v2m-52xh 同分同向量）); 2.0 6.8 (nvd@nist.gov（NVD Primary）) | SonicWall SMA 200／210／400／410 與 SMA 500v：firmware 9.0.0.11-31sv 以前、10.2.0.0 至 10.2.0.8-37sv 以前、10.2.1.0 至 10.2.1.1-19sv 以前（NVD CPE 界線） | 按分支升級至 9.0.0.11-31sv、10.2.0.8-37sv 或 10.2.1.1-19sv 或更新（9.0.0 分支支援已結束為摘要口徑） |
 | [CVE-2025-1976](../entries/2025/000000/CVE-2025-1976) 🔥 📄 | Broadcom Brocade Fabric OS | 4.0 8.6 (sirt@brocade.com（NVD Secondary）); 3.1 6.7 (nvd@nist.gov（NVD Primary；GHSA-73hp-3m9v-h54h 同分同向量）) | Brocade Fabric OS 9.1.0 至 9.1.1d6（NVD CPE 界線 9.1.0 ≤ v < 9.1.1d7） | 升級 Fabric OS 至 9.1.1d7 或更新；9.2.0 及以後、Brocade ASCG、SANnav 不受影響（轉述口徑，與 NVD CPE 界線一致） |
 | [CVE-2025-22457](../entries/2025/020000/CVE-2025-22457) 🔥 📄 | Ivanti Connect Secure, Policy Secure, and ZTA Gateways | 3.1 9.0 (Ivanti（NVD Secondary；GHSA-jjr5-fpcg-gc53 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與廠商口徑衝突並列）) | Ivanti Connect Secure 22.7R2.5 及更早、Policy Secure 22.7R1.3 及更早、ZTA Gateways 22.8R2.1 及更早（NVD CPE 界線）；EOL 的 Pulse／ICS 9.x 亦被在野利用（Mandiant 口徑），NVD CPE 未列 9.x 界線，並列 | 升級 Connect Secure 至 22.7R2.6、Policy Secure 至 22.7R1.4、ZTA Gateways 至 22.8R2.2 或更新；9.x 已 EOL 無修復版，須退役遷移 |
+| [CVE-2025-1316](../entries/2025/000000/CVE-2025-1316) 🔥 📄 | Edimax IC-7100 IP Camera | 3.1 9.8 (ics-cert@hq.dhs.gov（NVD Secondary；GHSA 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與 Secondary 口徑一致）); 4.0 9.3 (ics-cert@hq.dhs.gov（NVD Secondary，4.0 口徑並列）) | Edimax IC-7100 全版本（CISA ICS 通告與 NVD CPE 口徑；Akamai 稱受影響範圍可能超出單一型號，未確認清單 inconclusive） | 無修復版：廠商 2025-03-10 聲明明示產品停產逾十年、支援與韌體維護終止、無補丁或韌體更新可提供；KEV 口徑停用產品 |
+| [CVE-2025-21590](../entries/2025/020000/CVE-2025-21590) 🔥 📄 | Juniper Junos OS | 3.1 4.4 (sirt@juniper.net（NVD Secondary；GHSA 同分同向量，NVD Primary 無分）); 4.0 6.7 (sirt@juniper.net（NVD Secondary，4.0 口徑並列）) | Junos OS 早於 21.2R3-S9、21.4 早於 21.4R3-S10、22.2 早於 22.2R3-S6、22.4 早於 22.4R3-S6、23.2 早於 23.2R2-S3、23.4 早於 23.4R2-S4、24.2 早於 24.2R1-S2 與 24.2R2（NVD 描述口徑；逐平臺界線 inconclusive） | 依分支升至 21.2R3-S9、21.4R3-S10、22.2R3-S6、22.4R3-S6、23.2R2-S3、23.4R2-S4、24.2R1-S2 之後或 24.4R1 或更高版本（逐平臺界線核 JSA93446 原文表格 inconclusive） |
+| [CVE-2025-24472](../entries/2025/020000/CVE-2025-24472) 🔥 📄 | Fortinet FortiOS and FortiProxy | 3.1 8.1 (psirt@fortinet.com（NVD Secondary；GHSA 同分同向量，NVD Primary 無分）) | FortiOS 7.0.0–7.0.16、FortiProxy 7.2.0–7.2.12 與 7.0.0–7.0.19，且 Security Fabric 已啟用、攻擊者預知上下游設備序號（NVD 描述原文） | 升級 FortiOS 至 7.0.17、FortiProxy 至 7.0.20 或 7.2.13 或更高版本（依分支，NVD CPE 界線） |

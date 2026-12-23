@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (948)
+# Runtime / Framework / Browser (950)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (948)
+### Runtime / Framework / Browser (950)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -954,3 +954,5 @@
 | [GHSA-vxqq-g3f3-8mrm](../entries/ghsa/GHSA-vxqq-g3f3-8mrm) 🦠 📄 | @vinzzstarid/baileys (npm) | unknown | @vinzzstarid/baileys = 7.0.4（npm） | 無修復版 |
 | [CVE-2025-24813](../entries/2025/020000/CVE-2025-24813) 🔥 📄 | Apache Tomcat | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA-83qj-6fr2-vhqg 同分同向量另帶 E:H）); 3.1 10.0 (CISA-ADP（NVD Secondary，與 Primary 口徑衝突並列）) | Apache Tomcat 11.0.0-M1 至 11.0.2、10.1.0-M1 至 10.1.34、9.0.0.M1 至 9.0.98，EOL 的 8.5.0 至 8.5.100 已知受影響（NVD 描述原文）；利用前置條件苛刻，見 notes | 升級至 Tomcat 11.0.3、10.1.35 或 9.0.99 或更新；8.5 已 EOL 無修復版，遷移至支援線 |
 | [CVE-2025-2783](../entries/2025/000000/CVE-2025-2783) 🔥 📄 | Google Chrome (Chromium Mojo) | 3.1 8.3 (CISA-ADP（NVD Secondary；GHSA-hfqm-jfc6-rh2f 同分同向量，NVD Primary 分數缺失）) | Google Chrome on Windows 134.0.6998.177 以前（NVD CPE 界線 <134.0.6998.177 且運行於 Windows）；KEV 稱可能影響其他 Chromium 瀏覽器（Edge、Opera 等），各廠修復版號 inconclusive | 升級 Chrome on Windows 至 134.0.6998.177／.178 或更新；其他 Chromium 瀏覽器升級至各自含修復的建置（版號 inconclusive） |
+| [CVE-2017-12637](../entries/2017/010000/CVE-2017-12637) 🔥 📄 | SAP NetWeaver Application Server Java | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 7.7 (Onapsis 報告口徑（搜尋摘要，向量未取 inconclusive，與 NVD 7.5 並列不合併）) | SAP NetWeaver AS Java 7.50（NVD CPE 單版列舉）；二手口徑另列 ENGINEAPI 7.10–7.50、SAP-JEECOR 6.40–7.02 與 SAP CPS 8.0，並列不合併 | 無單一修復版號：依 SAP Security Note 2486657 套用補丁，並依 Note 3476549 核查殘留舊元件、升級至 BPA V9 或停用元件（Note 原文登入牆未取，二手口徑 inconclusive） |
+| [CVE-2025-24201](../entries/2025/020000/CVE-2025-24201) 🔥 📄 | Apple WebKit (iOS, iPadOS, macOS, Safari, visionOS, watchOS) | 3.1 10.0 (nvd@nist.gov（NVD Primary）); 3.1 7.1 (GHSA-2j99-5q75-3f57（前提與 NVD 口徑不同，並列不合併）) | Safari 早於 18.3.1、iOS／iPadOS 15.8–15.8.4 之前、16.7–16.7.11 之前、iOS 17.0–18.3.2 之前、iPadOS 17.0–17.7.6 之前與 18.0–18.3.2 之前、macOS 15.0–15.3.2 之前、visionOS 早於 2.3.2、watchOS 早於 11.4（NVD CPE 口徑） | 依裝置升至 Safari 18.3.1、iOS／iPadOS 15.8.4、16.7.11、18.3.2、iPadOS 17.7.6、macOS Sequoia 15.3.2、visionOS 2.3.2、watchOS 11.4 或更高版本（Apple 通告口徑） |

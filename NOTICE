@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3054 entries, 3145 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3062 entries, 3153 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -105,6 +105,9 @@ CVE-2017-0148
 CVE-2017-1000353
   sources/jenkins-advisory-cve-2017-1000353  license unknown
                                 https://www.jenkins.io/security/advisory/2017-04-26/
+CVE-2017-12637
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-5p56-56jf-wfv2
 CVE-2017-20291
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2017-20291
@@ -468,6 +471,9 @@ CVE-2024-42009
 CVE-2024-43468
   sources/microsoft-configmgr-cve-2024-43468  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43468
+CVE-2024-48248
+  sources/nakivo-release-notes  license unknown
+                                https://helpcenter.nakivo.com/Release-Notes/Content/Release-Notes.htm
 CVE-2024-50498
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-36p8-9jxx-p4v9
@@ -525,6 +531,9 @@ CVE-2025-11953
 CVE-2025-12480
   sources/gladinet-triofox-cve-2025-12480  license unknown
                                 https://cloud.google.com/blog/topics/threat-intelligence/triofox-vulnerability-cve-2025-12480
+CVE-2025-1316
+  sources/edimax-statement      license unknown
+                                https://www.edimax.com/edimax/post/post/data/edimax/global/press_releases/4801/
 CVE-2025-13223
   sources/google-chrome-v8-cve-2025-13223  license unknown
                                 https://chromereleases.googleblog.com/2025/11/stable-channel-update-for-desktop_17.html
@@ -576,6 +585,9 @@ CVE-2025-21479
 CVE-2025-21480
   sources/qualcomm-advisory     license unknown
                                 https://docs.qualcomm.com/product/publicresources/securitybulletin/june-2025-bulletin.html
+CVE-2025-21590
+  sources/juniper-jsa93446      license unknown
+                                https://supportportal.juniper.net/s/article/2025-03-Out-of-Cycle-Security-Bulletin-Junos-OS-A-local-attacker-with-shell-access-can-execute-arbitrary-code-CVE-2025-21590?language=en_US
 CVE-2025-22224
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -591,6 +603,12 @@ CVE-2025-24016
 CVE-2025-24054
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24054
+CVE-2025-24201
+  sources/apple-support-122281  license unknown
+                                https://support.apple.com/en-us/122281
+CVE-2025-24472
+  sources/fortinet-fg-ir-24-535  license unknown
+                                https://fortiguard.fortinet.com/psirt/FG-IR-24-535
 CVE-2025-24813
   sources/apache-advisory       license unknown
                                 https://lists.apache.org/thread/j5fkjv2k477os90nczf2v9l61fb0kkgq
@@ -609,6 +627,9 @@ CVE-2025-25257
 CVE-2025-26399
   sources/solarwinds-whd-cve-2025-26399  license unknown
                                 https://www.solarwinds.com/trust-center/security-advisories/cve-2025-26399
+CVE-2025-26633
+  sources/microsoft-msrc        license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-26633
 CVE-2025-27038
   sources/qualcomm-advisory     license unknown
                                 https://docs.qualcomm.com/product/publicresources/securitybulletin/june-2025-bulletin.html
@@ -648,6 +669,9 @@ CVE-2025-29824
 CVE-2025-29927
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f82v-jwr5-mffw
+CVE-2025-30066
+  sources/tj-actions-ghsa       license unknown
+                                https://github.com/tj-actions/changed-files/security/advisories/GHSA-mw4p-6x4p-x5m5
 CVE-2025-30154
   sources/reviewdog-ghsa        license unknown
                                 https://github.com/reviewdog/reviewdog/security/advisories/GHSA-qmg3-hpqr-gqvc
