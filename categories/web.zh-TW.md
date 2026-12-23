@@ -1,8 +1,8 @@
-# Web / CMS（802）
+# Web / CMS（804）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (802)
+### Web / CMS (804)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -808,3 +808,5 @@
 | [CVE-2024-45195](../entries/2024/040000/CVE-2024-45195) 🔥 📄 | Apache OFBiz | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 9.8 (CISA-ADP（NVD Secondary）) | Apache OFBiz 18.12.16 之前（Apache CNA 口徑） | Apache OFBiz 18.12.16（Apache CNA 口徑） |
 | [CVE-2023-48365](../entries/2023/040000/CVE-2023-48365) 🔥 📄 | Qlik Sense Enterprise for Windows | 3.1 9.9 (nvd@nist.gov（NVD Primary）); 3.1 9.6 (cve@mitre.org CNA（GHSA 同分同向量）) | Qlik Sense Enterprise for Windows August 2023 Patch 2 之前及各分支舊 Patch 之前（NVD 描述與 CPE 口徑） | August 2023 Patch 2、May 2023 Patch 6、February 2023 Patch 10、November 2022 Patch 12、August 2022 Patch 14、May 2022 Patch 16、February 2022 Patch 15、November 2021 Patch 17 或更新版本（NVD 口徑，廠商頁未親讀） |
 | [CVE-2024-55550](../entries/2024/050000/CVE-2024-55550) 🔥 📄 | Mitel MiCollab | 3.1 2.7 (nvd@nist.gov（NVD Primary；廠商通告同分同向量）); 3.1 4.4 (CISA-ADP（NVD Secondary；GHSA 同分同向量）) | Mitel MiCollab 9.8 SP1 FP2（9.8.1.201）及更早版本（廠商通告 MISA-2024-0029 原文口徑） | Mitel MiCollab 9.8 SP2（9.8.2.12）或更新版本僅大幅緩解、徹底修復待後續版本，或打 6.0+ 補丁（廠商通告 MISA-2024-0029 原文口徑） |
+| [CVE-2021-44207](../entries/2021/040000/CVE-2021-44207) 🔥 📄 | Acclaim Systems USAHERDS | 3.1 8.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Acclaim USAHERDS 7.4.0.1 及更早版本（NVD 描述口徑 through 7.4.0.1） | 無公開修復版本（KEV 指引聯絡開發者取得緩解；截至 2026-12-23 未見廠商修復版公告） |
+| [CVE-2024-41713](../entries/2024/040000/CVE-2024-41713) 🔥 📄 | Mitel MiCollab | 3.1 9.1 (nvd@nist.gov（NVD Primary；GHSA 評 3.1 7.5 C:H/I:N/A:N 並列見 notes）) | Mitel MiCollab 9.8 SP1 FP2（9.8.1.201）及更早版本（NVD 描述口徑 through 9.8 SP1 FP2） | Mitel MiCollab 9.8 SP2（9.8.2.12）或更新版本僅大幅緩解、徹底修復待後續版本，或打 6.0+ 補丁（廠商通告 MISA-2024-0029 原文口徑，與 CVE-2024-55550 同通告） |

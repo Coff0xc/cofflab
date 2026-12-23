@@ -1,8 +1,8 @@
-# 網路與安全（782）
+# 網路與安全（788）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (782)
+### 網路與安全 (788)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -788,3 +788,9 @@
 | [CVE-2024-55591](../entries/2024/050000/CVE-2024-55591) 🔥 📄 | Fortinet FortiOS / FortiProxy | 3.1 9.8 (nvd@nist.gov（NVD Primary；Fortinet Secondary 與 GHSA 同分同向量）) | FortiOS 7.0.0 至 7.0.16、FortiProxy 7.2.0 至 7.2.12、FortiProxy 7.0.0 至 7.0.19（廠商通告 FG-IR-24-535 原文口徑） | FortiOS 7.0.17、FortiProxy 7.2.13／7.0.20 或更新版本（廠商通告 FG-IR-24-535 原文口徑） |
 | [CVE-2025-0282](../entries/2025/000000/CVE-2025-0282) 🔥 📄 | Ivanti Connect Secure / Policy Secure / Neurons for ZTA Gateways | 3.1 9.0 (nvd@nist.gov（NVD Primary；Ivanti CNA 與 GHSA 同分同向量）) | Ivanti Connect Secure 22.7R2.5 之前、Policy Secure 22.7R1.2 之前、Neurons for ZTA Gateways 22.7R2.3 之前（NVD 描述口徑，版本口徑衝突見 notes） | Connect Secure 22.7R2.5（Policy Secure 與 ZTA 依廠商通告表，口徑衝突見 notes） |
 | [CVE-2026-158536](../entries/2026/150000/CVE-2026-158536) 📄 | TOTOLINK N300RT | 3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 9.4 (VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 8.6 見 notes）) | TOTOLINK N300RT 韌體 V3.4.0-B20201026.2033／V3.4.0-B20250430.1049（CNA 明載兩版，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
+| [CVE-2018-14933](../entries/2018/010000/CVE-2018-14933) 🔥 📄 | NUUO NVRmini | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | NUUO NVRmini（NVD 描述未明載版本範圍，其餘型號 inconclusive） | 無修復版本（產品已 EoL／EoS，KEV requiredAction 為停用產品） |
+| [CVE-2019-11001](../entries/2019/010000/CVE-2019-11001) 🔥 📄 | Reolink RLC-410W / C1 Pro / C2 Pro / RLC-422W / RLC-511W | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Reolink RLC-410W、C1 Pro、C2 Pro、RLC-422W、RLC-511W 1.0.227 及更早版本（NVD 描述口徑 through 1.0.227） | 無公開修復版本（KEV 稱產品可能 EoL／EoS，無緩解時停用；廠商下載中心見 KEV notes） |
+| [CVE-2021-40407](../entries/2021/040000/CVE-2021-40407) 🔥 📄 | Reolink RLC-410W | 3.1 7.2 (nvd@nist.gov（NVD Primary；Talos CNA 評 3.0 9.1 S:C、GHSA 評 3.1 9.8 PR:N，並列見 notes）) | Reolink RLC-410W v3.0.0.136_20121102（NVD 描述明載版本，其餘版本 inconclusive） | 無公開修復版本（KEV 稱產品可能 EoL／EoS，無緩解時停用；廠商下載中心見 KEV notes） |
+| [CVE-2022-23227](../entries/2022/020000/CVE-2022-23227) 🔥 📄 | NUUO NVRmini2 | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | NUUO NVRmini2 3.11 及更早版本（NVD 描述口徑 through 3.11） | 無修復版本（產品已 EoL／EoS，KEV requiredAction 為停用產品） |
+| [CVE-2024-3393](../entries/2024/000000/CVE-2024-3393) 🔥 📄 | Palo Alto Networks PAN-OS | 4.0 8.7 (psirt@paloaltonetworks.com（廠商 CNA，NVD Secondary 轉載）); 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | PAN-OS 10.1／10.2／11.0／11.1／11.2 受影響版本（啟用 DNS Security 功能；CNA affected 明細見快照，Cloud NGFW 不受影響） | PAN-OS 10.1.14-h8、10.2.10-h12、11.1.5、11.2.3 及後續版本（廠商 solutions 原文；11.0 已 EOL 不提供修復） |
+| [CVE-2026-158537](../entries/2026/150000/CVE-2026-158537) 📄 | Tenda FH1201 | 3.1 10.0 (cna@vuldb.com（NVD Primary）); 4.0 9.3 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照）) | Tenda FH1201 1.2.0.19(946)（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |

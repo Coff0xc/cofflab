@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（959）
+# 運行環境 / 框架 / 瀏覽器（963）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (959)
+### 運行環境 / 框架 / 瀏覽器 (963)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -965,3 +965,7 @@
 | [CVE-2020-11023](../entries/2020/010000/CVE-2020-11023) 🔥 📄 | jQuery | 3.1 6.1 (nvd@nist.gov（NVD Primary）); 3.1 6.9 (security-advisories@github.com（NVD Secondary；GHSA 向量另含 E:H）) | jQuery 1.0.3 至 3.5.0 之前（GitHub CNA 口徑） | jQuery 3.5.0（GitHub CNA 口徑） |
 | [CVE-2024-29059](../entries/2024/020000/CVE-2024-29059) 🔥 📄 | Microsoft .NET Framework | 3.1 7.5 (secure@microsoft.com（NVD Secondary，僅 Microsoft 口徑；GHSA 同分同向量）) | Microsoft .NET Framework 4.8.0 至 4.8.04690.02 之前、4.7.0 至 4.7.04081.03 之前（Microsoft CNA 受影響建置號口徑，涵蓋 3.5／4.6.2／4.7／4.7.1／4.7.2／4.8 組合） | Microsoft .NET Framework 4.8.04690.02／4.7.04081.03 建置（Microsoft CNA lessThan 界線口徑；逐 KB 編號未取） |
 | [GHSA-mfvx-x53p-mrpm](../entries/ghsa/GHSA-mfvx-x53p-mrpm) 🦠 📄 | orbitron-cli (npm) | unknown | orbitron-cli = 1.0.1 | 無修復版 |
+| [CVE-2020-2883](../entries/2020/000000/CVE-2020-2883) 🔥 📄 | Oracle WebLogic Server | 3.1 9.8 (nvd@nist.gov（NVD Primary；Oracle CNA 評 3.0 9.8 同向量，GHSA 同分同向量）) | Oracle WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0（Oracle CNA 明載四版） | Oracle Critical Patch Update April 2020 對應補丁（廠商通告 cpuapr2020；具體 patch 編號通告頁未在本輪親讀，inconclusive） |
+| [GHSA-23q5-m4gh-xvv5](../entries/ghsa/GHSA-23q5-m4gh-xvv5) 🦠 📄 | @notrainer/nobtrainer-sdk (npm) | unknown | @notrainer/nobtrainer-sdk >= 0 | 無修復版 |
+| [GHSA-j2p6-333w-vpwg](../entries/ghsa/GHSA-j2p6-333w-vpwg) 🦠 📄 | rapyd-client (npm) | unknown | rapyd-client = 1.0.0 | 無修復版 |
+| [GHSA-pv96-mh9f-g53v](../entries/ghsa/GHSA-pv96-mh9f-g53v) 🦠 📄 | @johnruff215-dev/solana-wallet-tracker (npm) | unknown | @johnruff215-dev/solana-wallet-tracker >= 0 | 無修復版 |
