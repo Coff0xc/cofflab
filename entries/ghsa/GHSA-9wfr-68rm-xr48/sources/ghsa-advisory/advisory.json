@@ -1,0 +1,88 @@
+{
+  "ghsa_id": "GHSA-9wfr-68rm-xr48",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-9wfr-68rm-xr48",
+  "html_url": "https://github.com/advisories/GHSA-9wfr-68rm-xr48",
+  "summary": "Malicious code in claudeeyes (PyPI)",
+  "description": "## Source: kam193 (655865faa5b8fda12dbee6f07bca0912fedafb9f27deff64b65236565aa7322d)\nImporting the package exfiltrates credentials, sensitive files, SSH keys. Code also establishes persistence and polls for commands to execute.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-claudeeyes\n\n\nReasons (based on the campaign):\n\n\n - obfuscation\n\n\n - The package contains code to detect if it is running in a sandbox environment.\n\n\n - abuses-pth\n\n\n - exfiltration-credentials\n\n\n - exfiltration-ssh-keys\n\n\n - files-exfiltration\n\n\n - persistence\n\n\n - rat\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/1e22aa9b2d0b74c4ef936e988554c755879c18cd/osv/malicious/pypi/claudeeyes/MAL-2026-22305.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-9wfr-68rm-xr48",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/claudeeyes",
+    "https://github.com/ossf/malicious-packages/blob/1e22aa9b2d0b74c4ef936e988554c755879c18cd/osv/malicious/pypi/claudeeyes/MAL-2026-22305.json",
+    "https://github.com/advisories/GHSA-9wfr-68rm-xr48"
+  ],
+  "published_at": "2026-12-23T21:30:29Z",
+  "updated_at": "2026-12-23T21:30:32Z",
+  "github_reviewed_at": "2026-12-23T21:30:29Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "claudeeyes"
+      },
+      "vulnerable_version_range": "= 1.0.4",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "claudeeyes"
+      },
+      "vulnerable_version_range": "= 1.0.5",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "claudeeyes"
+      },
+      "vulnerable_version_range": "= 1.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "claudeeyes"
+      },
+      "vulnerable_version_range": "= 1.2.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
