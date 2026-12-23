@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-v384-jxxm-qj8c
+commit: n/a
+content_sha256: e4769aa290a646433e94fc3b0980ba422c60aeae6b6bbd4d5517f3f86a5a7a92
+collected: '2026-12-23'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 通告快照（LF）；惡意包代碼未收、未執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; malicious package code not included'
+dropped: []
+maturity: exploit-unverified
