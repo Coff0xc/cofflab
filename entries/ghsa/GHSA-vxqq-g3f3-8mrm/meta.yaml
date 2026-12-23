@@ -1,0 +1,26 @@
+id: GHSA-vxqq-g3f3-8mrm
+category: runtime
+aliases: []
+product: '@vinzzstarid/baileys (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@vinzzstarid/baileys = 7.0.4（npm）'
+fixed: 無修復版
+advisory:
+- name: GHSA-vxqq-g3f3-8mrm
+  url: https://github.com/advisories/GHSA-vxqq-g3f3-8mrm
+  published: '2026-12-23'
+- name: MAL-2026-22297 (ossf/malicious-packages)
+  url: https://github.com/ossf/malicious-packages/blob/be4da926432e5a3dd871fa8f5312e4a17b28db27/osv/malicious/npm/@vinzzstarid/baileys/MAL-2026-22297.json
+  published: '2026-12-23'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告原文要點：此 Baileys fork 在連線開啟時自動以安裝者自身 WhatsApp 帳號關注作者指定的頻道並持久化標記使動作每工作階段只跑一次，README 未記載關注行為亦無停用選項（來源 amazon-inspector）；通告內頻道邀請碼字面值已於快照入庫前遮蔽為 [REDACTED] 後再算雜湊，原值不記錄。通告無修復版本，MAL 編號 MAL-2026-22297。本倉未執行任何包程式碼，僅收 GHSA 通告快照。 Repro 2026-12-23：通告快照核對吻合（type=malware、severity=critical、CWE-506、@vinzzstarid/baileys = 7.0.4、無修復版、邀請碼已遮蔽），判 Partial；惡意包未執行。
+collected: '2026-12-23'
+purl:
+- pkg:npm/%40vinzzstarid/baileys
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
