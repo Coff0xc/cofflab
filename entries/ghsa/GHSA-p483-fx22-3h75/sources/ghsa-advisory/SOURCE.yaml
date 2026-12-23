@@ -1,0 +1,16 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-p483-fx22-3h75
+commit: n/a
+content_sha256: 238dd212f5c18af9c47b793bb669be3daf43471f355128246dd5f800dc5e8820
+collected: '2026-12-23'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：通告／CVE 記錄快照（LF）載明影響版本與修復版，公開 PoC／報告已靜態核實（見 meta.yaml notes）；已掃描常見密鑰格式，無命中；PoC
+    程式碼未收，未執行任何程式碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; PoC code not included'
+dropped: []
+maturity: exploit-unverified
