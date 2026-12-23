@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T08:47:05Z",
+  "generated": "2026-12-23T09:46:11Z",
   "kev_catalog_version": "2026.12.22",
-  "entries": 3062,
+  "entries": 3075,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 13.0,
-    "kev_disclosed_to_added_n": 588,
-    "kev_population": 588,
+    "kev_disclosed_to_added_n": 596,
+    "kev_population": 596,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 169,
-    "wild_population": 547,
-    "wild_missing_dates": 378
+    "wild_population": 555,
+    "wild_missing_dates": 386
   },
   "items": [
     {
@@ -74749,6 +74749,196 @@
       },
       "buildable": true,
       "env_ref": "crushftp"
+    },
+    {
+      "id": "CVE-2024-57968",
+      "product": {
+        "en": "Advantive VeraCore",
+        "zh-TW": "Advantive VeraCore"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 9.9 (cve@mitre.org（NVD Secondary；GHSA 同分同向量，差異僅 Scope，並列不合併）)",
+      "affected": "Advantive VeraCore 早於 2024.4.2.1（NVD 描述與 CPE 界線口徑）",
+      "fixed": "升級 VeraCore 至 2024.4.2.1 或更高版本，並確認上傳功能頁面已移除（移除口徑為搜尋摘要，核廠商原文 inconclusive；廠商原文登入牆未取）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "cve@mitre.org（NVD Secondary；GHSA 同分同向量，差異僅 Scope，並列不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/050000/CVE-2024-57968",
+      "mitigation": {
+        "patch": "升級 VeraCore 至 2024.4.2.1 或更高版本，並確認上傳功能頁面已移除（移除口徑為搜尋摘要，核廠商原文；廠商原文登入牆未取須標註）。",
+        "workaround": "廠商原文未取得（登入牆），如實標註；通用建議為限制上傳端點至可信網路或停用該功能（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC（原文未取得），如實標註；通用建議為稽核可瀏覽資料夾內異常上傳檔案與 webshell 痕跡（非廠商公佈；Intezer 與 Solis 報告 IoC 未取原文 inconclusive）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-02-03",
+        "kev_added": "2025-03-10",
+        "kev_due": "2025-03-31",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-gx78-3r6j-qx7f",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "cve@mitre.org（NVD Secondary；GHSA 同分同向量，差異僅 Scope，並列不合併）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "advantive-veracore"
+    },
+    {
+      "id": "CVE-2025-25181",
+      "product": {
+        "en": "Advantive VeraCore",
+        "zh-TW": "Advantive VeraCore"
+      },
+      "score": "3.1 7.5 (nvd@nist.gov（NVD Primary）); 3.1 5.8 (cve@mitre.org（NVD Secondary；GHSA 同分同向量，差異在 Scope 與機密性影響，並列不合併）)",
+      "affected": "Advantive VeraCore 2025.1.0 及更早版本（NVD 描述口徑；CPE 界線早於 2025.1.1.3）",
+      "fixed": "升級 VeraCore 至 2025.1.1.3 或更高版本（CPE 界線與 KEV 所載廠商發布說明標題口徑；廠商原文登入牆未取 inconclusive）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 5.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N",
+          "source": "cve@mitre.org（NVD Secondary；GHSA 同分同向量，差異在 Scope 與機密性影響，並列不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-25181",
+      "mitigation": {
+        "patch": "升級 VeraCore 至 2025.1.1.3 或更高版本（CPE 界線口徑，核廠商發布說明原文；廠商原文登入牆未取須標註）。",
+        "workaround": "廠商原文未取得（登入牆），如實標註；通用建議為限制 VeraCore Web 應用網際網路暴露（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC（原文未取得），如實標註；通用建議為稽核 timeoutWarning.asp 異常 PmSess1 參數請求、SQL 錯誤與 webshell 痕跡（非廠商公佈；Intezer 與 Solis 報告 IoC 未取原文 inconclusive）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-02-03",
+        "kev_added": "2025-03-10",
+        "kev_due": "2025-03-31",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-6g37-4665-5v4w",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 5.8,
+          "source": "cve@mitre.org（NVD Secondary；GHSA 同分同向量，差異在 Scope 與機密性影響，並列不合併）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "advantive-veracore"
     },
     {
       "id": "CVE-2026-40217",
@@ -235837,6 +236027,331 @@
       "env_ref": "apple-webkit-ios-ipados-macos-safari-visionos-watchos"
     },
     {
+      "id": "GHSA-287c-4cf4-7w7f",
+      "product": {
+        "en": "tg-sync-flash-90 (pip)",
+        "zh-TW": "tg-sync-flash-90 (pip)"
+      },
+      "score": "unknown",
+      "affected": "tg-sync-flash-90 = 0.1.0、= 0.1.1（pip）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/ghsa/GHSA-287c-4cf4-7w7f",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-sync-flash-90"
+      ],
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2026-12-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-287c-4cf4-7w7f",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-sync-flash-90-pip"
+    },
+    {
+      "id": "GHSA-7hhp-qcp9-2jph",
+      "product": {
+        "en": "tg-sync-flash-88 (pip)",
+        "zh-TW": "tg-sync-flash-88 (pip)"
+      },
+      "score": "unknown",
+      "affected": "tg-sync-flash-88 = 1.0.0（pip）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/ghsa/GHSA-7hhp-qcp9-2jph",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-sync-flash-88"
+      ],
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2026-12-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-7hhp-qcp9-2jph",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-sync-flash-88-pip"
+    },
+    {
+      "id": "GHSA-8w3v-p3hv-vh7p",
+      "product": {
+        "en": "tg-host-helper-99 (pip)",
+        "zh-TW": "tg-host-helper-99 (pip)"
+      },
+      "score": "unknown",
+      "affected": "tg-host-helper-99 = 0.2.1、= 0.2.2、= 0.2.3、= 0.2.4、= 0.2.5（pip）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/ghsa/GHSA-8w3v-p3hv-vh7p",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-host-helper-99"
+      ],
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2026-12-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-8w3v-p3hv-vh7p",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-host-helper-99-pip"
+    },
+    {
+      "id": "GHSA-9w5f-hpwj-gvm2",
+      "product": {
+        "en": "tg-sync-flash-91 (pip)",
+        "zh-TW": "tg-sync-flash-91 (pip)"
+      },
+      "score": "unknown",
+      "affected": "tg-sync-flash-91 = 0.1.0（pip）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/ghsa/GHSA-9w5f-hpwj-gvm2",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-sync-flash-91"
+      ],
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2026-12-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-9w5f-hpwj-gvm2",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-sync-flash-91-pip"
+    },
+    {
+      "id": "GHSA-q453-hx77-6q57",
+      "product": {
+        "en": "tg-sync-flash-93 (pip)",
+        "zh-TW": "tg-sync-flash-93 (pip)"
+      },
+      "score": "unknown",
+      "affected": "tg-sync-flash-93 = 0.1.0（pip）",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/ghsa/GHSA-q453-hx77-6q57",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-sync-flash-93"
+      ],
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2026-12-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-q453-hx77-6q57",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-sync-flash-93-pip"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -269117,6 +269632,523 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; malicious package; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2024-13161",
+      "product": {
+        "en": "Ivanti Endpoint Manager (EPM)",
+        "zh-TW": "Ivanti Endpoint Manager (EPM)"
+      },
+      "score": "3.1 7.5 (nvd@nist.gov（NVD Primary，僅機密性影響）); 3.1 9.8 (Ivanti CNA（NVD Secondary；GHSA 同分同向量，全影響）); 3.0 9.8 (Ivanti 廠商通告原文（版本 3.0 對 3.1、分數同為 9.8，三口徑並列不合併）)",
+      "affected": "Ivanti EPM 2024 November security update 及更早、2022 SU6 November security update 及更早（廠商通告原文口徑；NVD CPE 把 2022 SU6 本身列為受影響且含 2022 之前版本、範圍較寬，並列不合併）",
+      "fixed": "EPM 2024 套用 January-2025 Security Update（V2 熱補丁）、EPM 2022 SU6 套用 January-2025 Security Update（V2 熱補丁），套用於 Core server 與 remote consoles（廠商通告原文）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary，僅機密性影響）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Ivanti CNA（NVD Secondary；GHSA 同分同向量，全影響）"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Ivanti 廠商通告原文（版本 3.0 對 3.1、分數同為 9.8，三口徑並列不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-36"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/010000/CVE-2024-13161",
+      "mitigation": {
+        "patch": "EPM 2024 套用 January-2025 Security Update（V2 熱補丁）、EPM 2022 SU6 套用 January-2025 Security Update（V2 熱補丁），套用於 Core server 與 remote consoles（廠商原文；原版補丁有已知問題須疊加 V2）。",
+        "workaround": "廠商未公佈 workaround（通告原文無此節），如實標註；通用建議為限制 EPM Core 管理介面暴露至可信網路（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC（通告 FAQ 原文），如實標註；通用建議為稽核 EPM 機器帳號向未知主機的 SMB／HTTP 認證嘗試與目錄服務異常機器帳號建立（非廠商公佈；Horizon3 報告指標未取原文 inconclusive，憑證字面值不抄錄）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-01-14",
+        "kev_added": "2025-03-10",
+        "kev_due": "2025-03-31",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ivanti-epm-jan-2025",
+          "upstream": "https://forums.ivanti.com/s/article/Security-Advisory-EPM-January-2025-for-EPM-2024-and-EPM-2022-SU6?language=en_US",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "nvd@nist.gov（NVD Primary，僅機密性影響）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Ivanti CNA（NVD Secondary；GHSA 同分同向量，全影響）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "Ivanti 廠商通告原文（版本 3.0 對 3.1、分數同為 9.8，三口徑並列不合併）",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-24983",
+      "product": {
+        "en": "Microsoft Windows Win32 Kernel Subsystem",
+        "zh-TW": "Microsoft Windows Win32 Kernel Subsystem"
+      },
+      "score": "3.1 7.0 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 6.5 帶 E:F、嚴重度標 Important 與 CVSS HIGH 並列；NVD Primary 無分）)",
+      "affected": "Windows 10 1507 早於 10.0.10240.20947、1607 早於 10.0.14393.7876，Server 2016 早於 10.0.14393.7876（NVD CPE 口徑）；Server 2008／2012 四組 CPE 無版本界線（修復構建 inconclusive）；NVD CPE 無 Windows 8.1 與 Windows 10 1809 分支，與 ESET 受影響及在野目標範圍口徑並列（搜尋摘要口徑，MSRC 產品表原文未取 inconclusive）",
+      "fixed": "安裝 2025 年 3 月累積更新或更高版本（修復構建依版本：Windows 10 1507 10.0.10240.20947、1607 與 Server 2016 10.0.14393.7876，NVD CPE 界線；逐 KB 與停支援版本路徑核 MSRC 原文 inconclusive）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 6.5 帶 E:F、嚴重度標 Important 與 CVSS HIGH 並列；NVD Primary 無分）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-24983",
+      "mitigation": {
+        "patch": "安裝 2025 年 3 月累積更新或更高版本（修復構建依版本：Windows 10 1507 10.0.10240.20947、1607 與 Server 2016 10.0.14393.7876；逐 KB 與停支援版本路徑核 MSRC 原文）。",
+        "workaround": "廠商未公佈 workaround（抓取原文未見，核原文後定稿），如實標註；通用建議為限制本機與遠端桌面登入（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為稽核低權限程序異常提權至 SYSTEM、未知服務與排程任務建立痕跡（非廠商公佈；ESET 報告 IoC 未取原文 inconclusive）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-03-11",
+        "kev_added": "2025-03-11",
+        "kev_due": "2025-04-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24983",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "source": "secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 6.5 帶 E:F、嚴重度標 Important 與 CVSS HIGH 並列；NVD Primary 無分）",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-24984",
+      "product": {
+        "en": "Microsoft Windows NTFS",
+        "zh-TW": "Microsoft Windows NTFS"
+      },
+      "score": "3.1 4.6 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 4.3 帶 E:F；NVD Primary 無分）)",
+      "affected": "Windows 10 1507 早於 10.0.10240.20947、1607 早於 10.0.14393.7876、1809 早於 10.0.17763.7009、21H2 早於 10.0.19044.5608、22H2 早於 10.0.19045.5608；Windows 11 22H2 早於 10.0.22621.5039、23H2 早於 10.0.22631.5039、24H2 早於 10.0.26100.3403；Server 2016／2019／2022／2022 23H2／2025 早於各自修復構建（NVD CPE 口徑）；Server 2012／2012 R2 無修復界線、本條 CPE 無 Server 2008 條目（inconclusive，勿推斷不受影響或已修復）",
+      "fixed": "安裝 2025 年 3 月累積更新至各版本修復構建或更高（Windows 11 24H2 依 NVD 界線 10.0.26100.3403，第三方聚合頁 10.0.26100.3476 口徑並列註明 inconclusive；逐 KB 未取 inconclusive；Server 2012／2012 R2 無修復界線須標註）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 4.6,
+          "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 4.3 帶 E:F；NVD Primary 無分）"
+        }
+      ],
+      "cwe": [
+        "CWE-532"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-24984",
+      "mitigation": {
+        "patch": "安裝 2025 年 3 月累積更新至各版本修復構建或更高（Windows 11 24H2 依 NVD 界線 10.0.26100.3403，第三方 3476 口徑並列註明；Server 2012／2012 R2 無修復界線須標註）。",
+        "workaround": "廠商未公佈 workaround，如實標註；通用建議為限制不可信 USB 儲存裝置接入（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為監控異常 USB 儲存裝置接入與掛載（非廠商公佈；IoC 未取原文 inconclusive）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-03-11",
+        "kev_added": "2025-03-11",
+        "kev_due": "2025-04-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24984",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 4.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 4.6,
+          "source": "secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 4.3 帶 E:F；NVD Primary 無分）",
+          "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-24985",
+      "product": {
+        "en": "Microsoft Windows Fast FAT File System Driver",
+        "zh-TW": "Microsoft Windows Fast FAT File System Driver"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 7.2 帶 E:F；NVD Primary 無分）)",
+      "affected": "Windows 10 1507 早於 10.0.10240.20947、1607 早於 10.0.14393.7876、1809 早於 10.0.17763.7009、21H2 早於 10.0.19044.5608、22H2 早於 10.0.19045.5608；Windows 11 22H2 早於 10.0.22621.5039、23H2 早於 10.0.22631.5039、24H2 早於 10.0.26100.3403；Server 2016／2019／2022／2022 23H2／2025 早於各自修復構建（NVD CPE 口徑）；Server 2008／2012 五條 CPE 無修復界線（inconclusive）",
+      "fixed": "安裝 2025 年 3 月累積更新至各版本修復構建或更高（Windows 11 24H2 10.0.26100.3403 等，NVD CPE 界線；逐 KB 未取 inconclusive；Server 2008／2012 無修復界線須標註）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 7.2 帶 E:F；NVD Primary 無分）"
+        }
+      ],
+      "cwe": [
+        "CWE-190",
+        "CWE-122"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-24985",
+      "mitigation": {
+        "patch": "安裝 2025 年 3 月累積更新至各版本修復構建或更高（Windows 11 24H2 10.0.26100.3403 等，NVD CPE 界線；Server 2008／2012 無修復界線須標註）。",
+        "workaround": "廠商未公佈 workaround，如實標註；通用建議為不掛載不可信來源的 VHD／VHDX 檔案（非廠商公佈；第三方 mitigation 文未讀 inconclusive，不作廠商 workaround）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為監控不可信 VHD 掛載（非廠商公佈；第三方偵測倉與偵測文僅為線索、未取原文 inconclusive）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-03-11",
+        "kev_added": "2025-03-11",
+        "kev_due": "2025-04-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24985",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 7.2 帶 E:F；NVD Primary 無分）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-24991",
+      "product": {
+        "en": "Microsoft Windows NTFS",
+        "zh-TW": "Microsoft Windows NTFS"
+      },
+      "score": "3.1 5.5 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 5.1 帶 E:F；NVD Primary 無分）)",
+      "affected": "Windows 10／11 與 Server 2016／2019／2022／2022 23H2／2025 早於 2025 年 3 月累積更新修復構建（界線同 CVE-2025-24993：Windows 11 24H2 10.0.26100.3403、Windows 10 22H2 10.0.19045.5608 等，NVD CPE 口徑）；Server 2008／2012 五條 CPE 無修復界線（inconclusive）",
+      "fixed": "安裝 2025 年 3 月累積更新至各版本修復構建或更高（界線同 CVE-2025-24993，NVD CPE 口徑；逐 KB 未取 inconclusive；Server 2008／2012 無修復界線須標註）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+          "source": "secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 5.1 帶 E:F；NVD Primary 無分）"
+        }
+      ],
+      "cwe": [
+        "CWE-125"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-24991",
+      "mitigation": {
+        "patch": "安裝 2025 年 3 月累積更新至各版本修復構建或更高（界線同 CVE-2025-24993，NVD CPE 口徑；Server 2008／2012 無修復界線須標註）。",
+        "workaround": "廠商未公佈 workaround，如實標註；通用建議為不掛載不可信來源的 VHD／VHDX 檔案（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為監控不可信 VHD 掛載（非廠商公佈；IoC 未取原文 inconclusive）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-03-11",
+        "kev_added": "2025-03-11",
+        "kev_due": "2025-04-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24991",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 5.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "source": "secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 5.1 帶 E:F；NVD Primary 無分）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-24993",
+      "product": {
+        "en": "Microsoft Windows NTFS",
+        "zh-TW": "Microsoft Windows NTFS"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 7.2 帶 E:F；NVD Primary 無分）)",
+      "affected": "Windows 10 1507 早於 10.0.10240.20947、1607 早於 10.0.14393.7876、1809 早於 10.0.17763.7009、21H2 早於 10.0.19044.5608、22H2 早於 10.0.19045.5608；Windows 11 22H2 早於 10.0.22621.5039、23H2 早於 10.0.22631.5039、24H2 早於 10.0.26100.3403；Server 2016／2019／2022／2022 23H2／2025 早於各自修復構建（NVD CPE 口徑）；Server 2008／2012 五條 CPE 無修復界線（EOL 口徑 inconclusive）",
+      "fixed": "安裝 2025 年 3 月累積更新至各版本修復構建或更高（Windows 11 24H2 10.0.26100.3403、23H2 10.0.22631.5039、Windows 10 22H2 10.0.19045.5608 等，NVD CPE 界線；逐 KB 未取 inconclusive；Server 2008／2012 無修復界線須標註）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 7.2 帶 E:F；NVD Primary 無分）"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-24993",
+      "mitigation": {
+        "patch": "安裝 2025 年 3 月累積更新至各版本修復構建或更高（Windows 11 24H2 10.0.26100.3403、23H2 10.0.22631.5039、Windows 10 22H2 10.0.19045.5608 等，NVD CPE 界線；Server 2008／2012 無修復界線須標註）。",
+        "workaround": "廠商未公佈 workaround，如實標註；通用建議為不掛載不可信來源的 VHD／VHDX 檔案（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為監控不可信 VHD 掛載與檔案系統驅動異常（非廠商公佈；IoC 未取原文 inconclusive）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-03-11",
+        "kev_added": "2025-03-11",
+        "kev_due": "2025-04-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24993",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD Secondary；GHSA 同分同向量；MSRC 原文另載時間分 7.2 帶 E:F；NVD Primary 無分）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (950)
+# Runtime / Framework / Browser (955)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (950)
+### Runtime / Framework / Browser (955)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -956,3 +956,8 @@
 | [CVE-2025-2783](../entries/2025/000000/CVE-2025-2783) 🔥 📄 | Google Chrome (Chromium Mojo) | 3.1 8.3 (CISA-ADP（NVD Secondary；GHSA-hfqm-jfc6-rh2f 同分同向量，NVD Primary 分數缺失）) | Google Chrome on Windows 134.0.6998.177 以前（NVD CPE 界線 <134.0.6998.177 且運行於 Windows）；KEV 稱可能影響其他 Chromium 瀏覽器（Edge、Opera 等），各廠修復版號 inconclusive | 升級 Chrome on Windows 至 134.0.6998.177／.178 或更新；其他 Chromium 瀏覽器升級至各自含修復的建置（版號 inconclusive） |
 | [CVE-2017-12637](../entries/2017/010000/CVE-2017-12637) 🔥 📄 | SAP NetWeaver Application Server Java | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 7.7 (Onapsis 報告口徑（搜尋摘要，向量未取 inconclusive，與 NVD 7.5 並列不合併）) | SAP NetWeaver AS Java 7.50（NVD CPE 單版列舉）；二手口徑另列 ENGINEAPI 7.10–7.50、SAP-JEECOR 6.40–7.02 與 SAP CPS 8.0，並列不合併 | 無單一修復版號：依 SAP Security Note 2486657 套用補丁，並依 Note 3476549 核查殘留舊元件、升級至 BPA V9 或停用元件（Note 原文登入牆未取，二手口徑 inconclusive） |
 | [CVE-2025-24201](../entries/2025/020000/CVE-2025-24201) 🔥 📄 | Apple WebKit (iOS, iPadOS, macOS, Safari, visionOS, watchOS) | 3.1 10.0 (nvd@nist.gov（NVD Primary）); 3.1 7.1 (GHSA-2j99-5q75-3f57（前提與 NVD 口徑不同，並列不合併）) | Safari 早於 18.3.1、iOS／iPadOS 15.8–15.8.4 之前、16.7–16.7.11 之前、iOS 17.0–18.3.2 之前、iPadOS 17.0–17.7.6 之前與 18.0–18.3.2 之前、macOS 15.0–15.3.2 之前、visionOS 早於 2.3.2、watchOS 早於 11.4（NVD CPE 口徑） | 依裝置升至 Safari 18.3.1、iOS／iPadOS 15.8.4、16.7.11、18.3.2、iPadOS 17.7.6、macOS Sequoia 15.3.2、visionOS 2.3.2、watchOS 11.4 或更高版本（Apple 通告口徑） |
+| [GHSA-287c-4cf4-7w7f](../entries/ghsa/GHSA-287c-4cf4-7w7f) 🦠 📄 | tg-sync-flash-90 (pip) | unknown | tg-sync-flash-90 = 0.1.0、= 0.1.1（pip） | 無修復版 |
+| [GHSA-7hhp-qcp9-2jph](../entries/ghsa/GHSA-7hhp-qcp9-2jph) 🦠 📄 | tg-sync-flash-88 (pip) | unknown | tg-sync-flash-88 = 1.0.0（pip） | 無修復版 |
+| [GHSA-8w3v-p3hv-vh7p](../entries/ghsa/GHSA-8w3v-p3hv-vh7p) 🦠 📄 | tg-host-helper-99 (pip) | unknown | tg-host-helper-99 = 0.2.1、= 0.2.2、= 0.2.3、= 0.2.4、= 0.2.5（pip） | 無修復版 |
+| [GHSA-9w5f-hpwj-gvm2](../entries/ghsa/GHSA-9w5f-hpwj-gvm2) 🦠 📄 | tg-sync-flash-91 (pip) | unknown | tg-sync-flash-91 = 0.1.0（pip） | 無修復版 |
+| [GHSA-q453-hx77-6q57](../entries/ghsa/GHSA-q453-hx77-6q57) 🦠 📄 | tg-sync-flash-93 (pip) | unknown | tg-sync-flash-93 = 0.1.0（pip） | 無修復版 |
