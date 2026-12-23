@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-8rc7-cm2r-2xgp
+commit: n/a
+content_sha256: e17cbc69d29cf09c2d41383a73fd46d30e70a34fd0799e02e5050832de6cbf5a
+collected: '2026-12-23'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照（LF）核對包名與版本吻合；已掃描常見密鑰格式，無命中；惡意包代碼未收、未執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; PoC code not included'
+dropped: []
+maturity: exploit-unverified
