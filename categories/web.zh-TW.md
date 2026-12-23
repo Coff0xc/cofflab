@@ -1,8 +1,8 @@
-# Web / CMS（809）
+# Web / CMS（811）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (809)
+### Web / CMS (811)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -815,3 +815,5 @@
 | [CVE-2024-51378](../entries/2024/050000/CVE-2024-51378) 🔥 📄 | CyberPanel | 3.1 10.0 (cve@mitre.org（NVD Secondary；CNA 與 GHSA 同分同向量，NVD Primary 評 3.1 9.8 S:U 並列見 notes）) | CyberPanel 2.3.6 及未修補之 2.3.7、修復 commit 1c0c6cb 之前版本（NVD／CNA 描述口徑） | 修復 commit 1c0c6cbcf71abe573da0b5fddfb9603e7477f683（廠商原文口徑）；NVD CPE 口徑 versionEndExcluding=2.3.8，版本號非廠商原文，兩口徑並列 |
 | [CVE-2023-45727](../entries/2023/040000/CVE-2023-45727) 🔥 📄 | Proself | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 與 JVN v3.0 同分，JVN 另有 v2 5.0）) | Proself Enterprise／Standard Ver5.62 以下、Gateway Ver1.65 以下、Mail Sanitize Ver1.08 以下 | Ver5.63／Gateway 1.66／Mail Sanitize 1.09 |
 | [CVE-2024-21287](../entries/2024/020000/CVE-2024-21287) 🔥 📄 | Oracle Agile PLM Framework | 3.1 7.5 (secalert_us@oracle.com（Oracle CNA，NVD Secondary；GHSA 同分同向量，NVD 無 Primary 分）) | Oracle Agile PLM Framework 9.3.6（舊版未測試，廠商稱較早版本很可能同樣受影響） | 套用 Oracle Security Alert CVE-2024-21287 更新（具體修補版號公開通告未載，inconclusive） |
+| [CVE-2021-26086](../entries/2021/020000/CVE-2021-26086) 🔥 📄 | Jira Server and Data Center | 3.1 5.3 (nvd@nist.gov（NVD Primary；GHSA 與廠商工單同分）) | 版本 8.5.14 之前、8.6.0 至 8.13.6 之前、8.14.0 至 8.16.1 之前 | 8.5.14、8.13.6、8.16.1、8.17.0 |
+| [CVE-2021-41277](../entries/2021/040000/CVE-2021-41277) 🔥 📄 | Metabase | 3.1 9.9 (GHSA 倉庫通告（廠商口徑）); 3.1 10.0 (GitHub 通告口徑（NVD Secondary）); 3.1 7.5 (nvd@nist.gov（NVD Primary，三口徑分歧並列）) | Metabase 0.40.0 至 0.40.4、enterprise 1.40.0 至 1.40.2 | 0.40.5、1.40.5 及之後版本 |

@@ -1,8 +1,8 @@
-# Network & Security (796)
+# Network & Security (803)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (796)
+### Network & Security (803)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -802,3 +802,10 @@
 | [CVE-2026-158544](../entries/2026/150000/CVE-2026-158544) 📄 | TOTOLINK A950RG | 3.1 9.1 (cna@vuldb.com（NVD Primary）); 4.0 8.5 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照，另有 2.0 8.3 同源）) | TOTOLINK A950RG 4.1.2cu.5268_B20221104（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
 | [CVE-2023-28461](../entries/2023/020000/CVE-2023-28461) 🔥 📄 | Array AG／vxAG ArrayOS AG | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA 與 GHSA 同分同向量）) | ArrayOS AG 9.4.0.481 以下 | 9.4.0.484（二手一致口徑，廠商通告 PDF 在登入牆後未能直讀原文，inconclusive） |
 | [CVE-2024-9474](../entries/2024/000000/CVE-2024-9474) 🔥 📄 | PAN-OS | 4.0 6.9 (psirt@paloaltonetworks.com（Palo Alto Networks CNA，NVD Secondary；GHSA 同分）); 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | PAN-OS 10.1、10.2、11.0、11.1、11.2 各分支於修復版之前（PA-Series、VM-Series、CN-Series、Panorama、WildFire；Cloud NGFW 與 Prisma Access 不受影響） | PAN-OS 10.1.14-h6、10.2.12-h2、11.0.6-h1、11.1.5-h1、11.2.4-h1 及更新版本（hotfix 層級，基礎版號不算修復） |
+| [CVE-2014-2120](../entries/2014/000000/CVE-2014-2120) 🔥 📄 | Adaptive Security Appliance (ASA) | 3.1 6.1 (nvd@nist.gov（NVD Primary）); 3.1 5.4 (NVD Secondary（GHSA 同分；分歧在 PR:N 與 PR:L，兩口徑並列）) | Cisco ASA Software WebVPN 登入頁面（廠商通告未列版本清單，具體版本 inconclusive） | 經 Cisco 支援管道升級至含修復之 ASA 軟體版本（廠商通告未列固定版本號） |
+| [CVE-2024-0012](../entries/2024/000000/CVE-2024-0012) 🔥 📄 | PAN-OS | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 4.0 9.3 (Palo Alto Networks PSIRT（NVD Secondary；GHSA 同分）) | PAN-OS 10.2／11.0／11.1／11.2 受影響維護版（PA-Series、VM-Series、CN-Series 防火牆與 Panorama）；Cloud NGFW、Prisma Access、PAN-OS 10.1 不受影響 | PAN-OS 10.2.12-h2、11.0.6-h1、11.1.5-h1、11.2.4-h1 及之後版本（另有各維護線熱修版，見廠商通告） |
+| [CVE-2024-1212](../entries/2024/000000/CVE-2024-1212) 🔥 📄 | Kemp LoadMaster | 3.1 10.0 (Progress（NVD Secondary；GHSA 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，分歧在 Scope 是否改變，兩口徑並列）) | LoadMaster 7.2.48.1 至 7.2.48.10 之前、7.2.54.0 至 7.2.54.8 之前、7.2.55.0 至 7.2.59.2 之前 | 7.2.48.10、7.2.54.8、7.2.59.2 或之後版本（廠商社群頁正文未渲染，inconclusive） |
+| [CVE-2024-9463](../entries/2024/000000/CVE-2024-9463) 🔥 📄 | Expedition | 4.0 9.9 (Palo Alto Networks PSIRT（NVD Secondary；GHSA 同分，廠商通告標 CRITICAL）); 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量，兩口徑差距大並列）) | Expedition 1.2.0 至 1.2.96 之前 | Expedition 1.2.96 及之後版本；升級後輪換 Expedition 與其處理過的防火牆使用者名稱、密碼與 API 金鑰 |
+| [CVE-2024-9465](../entries/2024/000000/CVE-2024-9465) 🔥 📄 | Expedition | 3.1 9.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 4.0 9.2 (Palo Alto Networks PSIRT（NVD Secondary；GHSA 同分）) | Expedition 1.2.0 至 1.2.96 之前；PAN-OS、Panorama、Prisma Access、Cloud NGFW 不受影響 | Expedition 1.2.96 及之後版本；升級後輪換 Expedition 與其處理過的防火牆使用者名稱、密碼與 API 金鑰 |
+| [CVE-2026-155818](../entries/2026/150000/CVE-2026-155818) 🔥 📄 | Zbtlink WG3526／Z8103AX | 3.1 9.8 (disclosure@vulncheck.com（VulnCheck，NVD Primary）); 4.0 9.3 (disclosure@vulncheck.com（VulnCheck，NVD Secondary）) | WG3526 韌體 26.08.08、Z8103AX 韌體 26.08.06 | 無修復版資訊（通告未載修復韌體，inconclusive） |
+| [CVE-2026-158545](../entries/2026/150000/CVE-2026-158545) 📄 | TOTOLINK A950RG | 3.1 9.6 (cna@vuldb.com（VulDB，NVD Primary）); 4.0 8.6 (cna@vuldb.com（VulDB，NVD Secondary）) | A950RG 4.1.2cu.5268_B20221104 及之前（雲端更新元件） | 無修復版資訊（引用僅廠商官網，inconclusive） |

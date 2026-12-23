@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（971）
+# 運行環境 / 框架 / 瀏覽器（974）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (971)
+### 運行環境 / 框架 / 瀏覽器 (974)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -977,3 +977,6 @@
 | [CVE-2024-44308](../entries/2024/040000/CVE-2024-44308) 🔥 📄 | Safari／WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary；CNA 與 GHSA 同分同向量）) | Safari 18.1.1 之前；iOS／iPadOS 17.7.2 之前及 18.0 至 18.1.1 之前；macOS 15.0 至 15.1.1 之前；visionOS 2.1.1 之前 | Safari 18.1.1；iOS／iPadOS 17.7.2 與 18.1.1；macOS Sequoia 15.1.1；visionOS 2.1.1 |
 | [CVE-2024-44309](../entries/2024/040000/CVE-2024-44309) 🔥 📄 | Safari／WebKit | 3.1 6.3 (nvd@nist.gov（NVD Primary；CNA 與 GHSA 同分同向量）) | Safari 18.1.1 之前；iOS／iPadOS 17.7.2 之前及 18.0 至 18.1.1 之前；macOS 15.0 至 15.1.1 之前；visionOS 2.1.1 之前 | Safari 18.1.1；iOS／iPadOS 17.7.2 與 18.1.1；macOS Sequoia 15.1.1；visionOS 2.1.1 |
 | [GHSA-rf2j-px52-5wjx](../entries/ghsa/GHSA-rf2j-px52-5wjx) 🦠 📄 | @dcdavidev/thehouse-win32-x64 (npm) | unknown | @dcdavidev/thehouse-win32-x64 = 2.9.1 | 無修復版 |
+| [GHSA-97vc-v8xc-g89f](../entries/ghsa/GHSA-97vc-v8xc-g89f) 🦠 📄 | @xzipss/baileys (npm) | unknown | @xzipss/baileys >= 0 | 無修復版 |
+| [GHSA-v384-jxxm-qj8c](../entries/ghsa/GHSA-v384-jxxm-qj8c) 🦠 📄 | test-forge-utils-helper (npm) | unknown | test-forge-utils-helper >= 0 | 無修復版 |
+| [GHSA-vjxg-5m5g-7rq5](../entries/ghsa/GHSA-vjxg-5m5g-7rq5) 🦠 📄 | supunfernando-baileys (npm) | unknown | supunfernando-baileys >= 0 | 無修復版 |
