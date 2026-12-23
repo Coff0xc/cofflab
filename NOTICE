@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3100 entries, 3191 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3109 entries, 3200 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -186,6 +186,9 @@ CVE-2019-9875
 CVE-2020-10547
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2x2-97x9-744w
+CVE-2020-15069
+  sources/sophos-xg-cve-2020-15069  license unknown
+                                https://community.sophos.com/b/security-blog/posts/advisory-buffer-overflow-vulnerability-in-user-portal
 CVE-2020-16846
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-qr38-h96j-2j3w
@@ -204,6 +207,9 @@ CVE-2020-25079
 CVE-2020-25592
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-29j3-2446-5j4w
+CVE-2020-29574
+  sources/sophos-cyberoamos-cve-2020-29574  license unknown
+                                https://community.sophos.com/b/security-blog/posts/advisory-resolved-sql-injection-in-cyberoam-os-webadmin-cve-2020-29574
 CVE-2020-6819
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -288,6 +294,9 @@ CVE-2022-0995
 CVE-2022-20775
   sources/cisco-sd-wan-cve-2022-20775  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sd-wan-priv-E6e8tEdF
+CVE-2022-23748
+  sources/audinate-dante-cve-2022-23748  license unknown
+                                https://www.getdante.com/support/faq/audinate-response-to-dante-discovery-mdnsresponder-exe-security-issue-cve-2022-23748/
 CVE-2022-23944
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6v39-p2xq-g5c3
@@ -447,6 +456,9 @@ CVE-2024-20953
 CVE-2024-21182
   sources/oracle-cpu-advisory   license unknown
                                 https://www.oracle.com/security-alerts/cpujul2024.html
+CVE-2024-21413
+  sources/microsoft-msrc-cve-2024-21413  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21413
 CVE-2024-21576
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -525,6 +537,9 @@ CVE-2024-50302
 CVE-2024-50498
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-36p8-9jxx-p4v9
+CVE-2024-53104
+  sources/linux-kernel-cve-2024-53104  license unknown
+                                https://lore.kernel.org/linux-cve-announce/2024120232-CVE-2024-53104-d781@gregkh/
 CVE-2024-53150
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -579,6 +594,12 @@ CVE-2025-0108
 CVE-2025-0111
   sources/paloalto-cve-2025-0111  license unknown
                                 https://security.paloaltonetworks.com/CVE-2025-0111
+CVE-2025-0411
+  sources/zdi-25-045-cve-2025-0411  license unknown
+                                https://www.zerodayinitiative.com/advisories/ZDI-25-045/
+CVE-2025-0994
+  sources/trimble-cityworks-cve-2025-0994  license unknown
+                                https://learn.assetlifecycle.trimble.com/i/1532182-cityworks-customer-communication-2025-02-05-docx/0
 CVE-2025-10035
   sources/fortra-fi-2025-012    license unknown
                                 https://www.fortra.com/security/advisories/product-security/fi-2025-012
@@ -642,6 +663,9 @@ CVE-2025-21042
 CVE-2025-21043
   sources/samsung-mobile-cve-2025-21043  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb?year=2025&month=09
+CVE-2025-21391
+  sources/microsoft-msrc-cve-2025-21391  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21391
 CVE-2025-21418
   sources/microsoft-msrc-cve-2025-21418  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21418
@@ -5102,6 +5126,9 @@ CVE-2026-15826
 CVE-2026-158271
   sources/ghsa-advisory         license unknown
                                 https://github.com/rconfig/rconfig/security/advisories/GHSA-57fp-gf7r-fv4m
+CVE-2026-158533
+  sources/vuldb-cve-2026-158533  license unknown
+                                https://vuldb.com/cve/CVE-2026-158533
 CVE-2026-15969
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-fpcf-r8v9-57v9

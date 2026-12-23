@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（955）
+# 運行環境 / 框架 / 瀏覽器（956）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (955)
+### 運行環境 / 框架 / 瀏覽器 (956)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -961,3 +961,4 @@
 | [GHSA-8w3v-p3hv-vh7p](../entries/ghsa/GHSA-8w3v-p3hv-vh7p) 🦠 📄 | tg-host-helper-99 (pip) | unknown | tg-host-helper-99 = 0.2.1、= 0.2.2、= 0.2.3、= 0.2.4、= 0.2.5（pip） | 無修復版 |
 | [GHSA-9w5f-hpwj-gvm2](../entries/ghsa/GHSA-9w5f-hpwj-gvm2) 🦠 📄 | tg-sync-flash-91 (pip) | unknown | tg-sync-flash-91 = 0.1.0（pip） | 無修復版 |
 | [GHSA-q453-hx77-6q57](../entries/ghsa/GHSA-q453-hx77-6q57) 🦠 📄 | tg-sync-flash-93 (pip) | unknown | tg-sync-flash-93 = 0.1.0（pip） | 無修復版 |
+| [CVE-2024-21413](../entries/2024/020000/CVE-2024-21413) 🔥 📄 | Microsoft Outlook | 3.1 9.8 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數）) | Microsoft 365 Apps for Enterprise、Microsoft Office 2016（16.0.0 至 16.0.5435.1001 之前）、Microsoft Office 2019、Microsoft Office LTSC 2021（其餘界線 CNA 以 aka.ms/OfficeSecurityReleases 指向，未給版號） | 安裝 2024-02 或更新的 Office 安全更新（Office 2016 界線 16.0.5435.1001；其餘產品版號見 aka.ms/OfficeSecurityReleases）（Microsoft CNA 口徑） |

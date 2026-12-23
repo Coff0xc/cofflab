@@ -1,8 +1,8 @@
-# OS / System / DevOps (312)
+# OS / System / DevOps (315)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (312)
+### OS / System / DevOps (315)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -318,3 +318,6 @@
 | [CVE-2018-8639](../entries/2018/000000/CVE-2018-8639) 🔥 📄 | Microsoft Windows Win32k | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 為 3.0 7.8 同向量，並列不合併）); 3.1 8.4 (CISA-ADP（NVD Secondary，並列不合併）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列不合併）) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019（NVD 描述口徑；MSRC 快照未逐版列 KB） | 2018 年 12 月月度更新修正 Win32k 物件記憶體處理（MSRC 2018-12-11 發佈；各版本 KB 編號未在快照中，inconclusive） |
 | [CVE-2025-21418](../entries/2025/020000/CVE-2025-21418) 🔥 📄 | Windows Ancillary Function Driver for WinSock | 3.1 7.8 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數，MSRC 時間分數 7.2 見 notes）) | Windows 10 1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025（修復界線見 NVD CPE），另 Server 2008 SP2／2008 R2 SP1／2012／2012 R2 | 安裝 2025-02 或更新的 Windows 累積更新（各版本界線如 Win11 24H2 10.0.26100.3107）（MSRC 與 NVD CPE 口徑） |
 | [CVE-2025-24200](../entries/2025/020000/CVE-2025-24200) 🔥 📄 | iOS and iPadOS | 3.1 6.1 (nvd@nist.gov（NVD Primary 與 Secondary 一致，實體存取）); 3.1 7.5 (GHSA（向量寫 AV:N，與實體攻擊口徑衝突，並列不合併）) | iOS／iPadOS 18.3.1、iPadOS 17.7.5、iOS／iPadOS 16.7.11、15.8.4 之前對應分支版本（NVD CPE 與廠商支援文件口徑） | iOS／iPadOS 18.3.1、iPadOS 17.7.5、iOS／iPadOS 16.7.11、15.8.4（廠商支援文件原文） |
+| [CVE-2024-53104](../entries/2024/050000/CVE-2024-53104) 🔥 📄 | Linux Kernel (uvcvideo USB Video Class driver) | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量）) | Linux kernel 2.6.26 起至各穩定分支修復版之前（4.19.324、5.4.286、5.10.230、5.15.172、6.1.117、6.6.61、6.11.8、6.12.1 之前；Linux CNA 與 NVD CPE 口徑） | Linux kernel 4.19.324／5.4.286／5.10.230／5.15.172／6.1.117／6.6.61／6.11.8／6.12.1 及 6.13（Linux CNA 口徑）；Android 安全修補等級 2025-02-05（Google 2025 年 2 月公告口徑） |
+| [CVE-2025-0411](../entries/2025/000000/CVE-2025-0411) 🔥 📄 | 7-Zip | 3.1 7.0 (nvd@nist.gov（NVD Primary；ZDI CNA 為 3.0 7.0 同向量，GHSA 同分同向量，見 notes）) | 7-Zip 24.08 (x64)（ZDI CNA 明載受測版本；更早版本 CNA 未逐版列明，defaultStatus=unknown） | 7-Zip 24.09（ZDI 載明 Fixed in 7-Zip version 24.09；7-zip.org history 載 24.09 於 2024-11-29 發布） |
+| [CVE-2025-21391](../entries/2025/020000/CVE-2025-21391) 🔥 📄 | Windows Storage | 3.1 7.1 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／22H3／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025（各版修復界線見 CVE 記錄 affected） | 安裝 2025-02 或更新的 Windows 累積更新（界線如 Win11 24H2 10.0.26100.3194、Win10 22H2 10.0.19045.5487）（Microsoft CNA 口徑） |

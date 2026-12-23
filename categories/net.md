@@ -1,8 +1,8 @@
-# Network & Security (768)
+# Network & Security (772)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (768)
+### Network & Security (772)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -774,3 +774,7 @@
 | [CVE-2024-53704](../entries/2024/050000/CVE-2024-53704) 🔥 📄 | SonicOS | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 8.2 (NVD Secondary（廠商口徑，彙整另標版本 3.0，並列不合併）) | SonicOS 7.1.1-7058 及更舊 7.1.x、7.1.2-7019（Gen 7 硬體與 NSv）；TZ80 8.0.0-8035（NVD CPE 口徑） | Gen 7 硬體與 NSv 升 7.1.3-7015 以上、TZ80 升 8.0.0-8037 以上（二手彙整引述廠商通告口徑，廠商原文未取，見 notes） |
 | [CVE-2024-57727](../entries/2024/050000/CVE-2024-57727) 🔥 📄 | SimpleHelp | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 9.1 (NVD Secondary（並列不合併）) | SimpleHelp 5.5.7 及之前版本（含內嵌／綁定於第三方軟體的部署）（廠商 KB 與 NVD 口徑） | v5.5 升 5.5.8 以上；v5.4.10／v5.3.9 套廠商專用 patch（廠商 KB 原文） |
 | [CVE-2025-0108](../entries/2025/000000/CVE-2025-0108) 🔥 📄 | PAN-OS | 4.0 8.8 (Palo Alto Networks（NVD Secondary）); 3.1 9.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量，並列不合併）) | PAN-OS 11.2 早於 11.2.4-h4、11.1 早於 11.1.6-h1、10.2 早於 10.2.13-h3、10.1 早於 10.1.14-h9（各維護版 hotfix 界線見廠商矩陣）；11.0 及更舊已 EoL、推定受影響；Cloud NGFW／Prisma Access 不受影響（廠商通告原文） | 11.2 升 11.2.4-h4 或 11.2.5 以上、11.1 升 11.1.6-h1（11.1.2→11.1.2-h18、11.1.4→11.1.4-h13）、10.2 升 10.2.13-h3、10.1 升 10.1.14-h9 或以上（廠商通告原文） |
+| [CVE-2020-15069](../entries/2020/010000/CVE-2020-15069) 🔥 📄 | Sophos XG Firewall | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量；NVD 另有 CVSS 2.0 7.5 Primary 見 notes）) | Sophos XG Firewall 17.x 至 v17.5 MR12（CVE 記錄口徑；NVD CPE 為 17.0 至 17.5 MR12） | Hotfix HF062020.1（廠商為全部 v17.x 防火牆公佈，CVE 記錄口徑） |
+| [CVE-2020-29574](../entries/2020/020000/CVE-2020-29574) 🔥 📄 | Sophos CyberoamOS (CROS) | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量；NVD 另有 CVSS 2.0 7.5 Primary 見 notes）) | 全部 Cyberoam OS 裝置（廠商通告口徑）；NVD CPE 為 CyberoamOS 2020-12-04 及更早 | 廠商自 2020-12-04 起向受支援裝置派送 hotfix，另派送至已終止支援的 10.6.2 及更新版本；產品已終止支援，KEV 要求停用（廠商通告與 KEV 口徑） |
+| [CVE-2022-23748](../entries/2022/020000/CVE-2022-23748) 🔥 📄 | Audinate Dante Discovery (Dante Application Library for Windows) | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量）) | Dante Application Library for Windows v1.2.0 及更早（內含 mDNSResponder.exe v1.3.1 及更早，經第三方產品散播；廠商通告與 CVE 記錄口徑） | Dante Application Library for Windows v1.2.1（mDNSResponder.exe v1.3.2），或 v1.2.0 及更早的獨立安全修補程式（廠商公佈） |
+| [CVE-2026-158533](../entries/2026/150000/CVE-2026-158533) 📄 | TOTOLINK N350RT | 3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 9.4 (VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 8.6 見 notes）) | TOTOLINK N350RT 韌體 9.3.5u.6466_B20250825（CNA 明載一版，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
