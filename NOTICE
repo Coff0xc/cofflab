@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3119 entries, 3210 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3129 entries, 3220 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -399,6 +399,9 @@ CVE-2023-44221
 CVE-2023-45648
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r6j3-px5g-cq3x
+CVE-2023-48365
+  sources/qlik-sense-security-fixes  license unknown
+                                https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/tac-p/2120510
 CVE-2023-49105
   sources/owncloud-advisory     license unknown
                                 https://owncloud.com/security-advisories/webdav-api-authentication-bypass-using-pre-signed-urls/
@@ -441,6 +444,9 @@ CVE-2024-11182
 CVE-2024-12356
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2024-12686
+  sources/beyondtrust-bt24-11   license unknown
+                                https://www.beyondtrust.com/trust-center/security-advisories/bt24-11
 CVE-2024-12987
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -570,6 +576,12 @@ CVE-2024-53704
 CVE-2024-54085
   sources/ami-advisory          license unknown
                                 https://go.ami.com/hubfs/Security%20Advisories/2025/AMI-SA-2025003.pdf
+CVE-2024-55550
+  sources/mitel-misa-2024-0029  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2024-0029
+CVE-2024-55591
+  sources/fortinet-fg-ir-24-535  license unknown
+                                https://fortiguard.fortinet.com/psirt/FG-IR-24-535
 CVE-2024-56145
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -612,6 +624,9 @@ CVE-2025-0108
 CVE-2025-0111
   sources/paloalto-cve-2025-0111  license unknown
                                 https://security.paloaltonetworks.com/CVE-2025-0111
+CVE-2025-0282
+  sources/ivanti-security-advisory-cve-2025-0282  license unknown
+                                https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-Policy-Secure-ZTA-Gateways-CVE-2025-0282-CVE-2025-0283
 CVE-2025-0411
   sources/zdi-25-045-cve-2025-0411  license unknown
                                 https://www.zerodayinitiative.com/advisories/ZDI-25-045/
@@ -681,6 +696,15 @@ CVE-2025-21042
 CVE-2025-21043
   sources/samsung-mobile-cve-2025-21043  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb?year=2025&month=09
+CVE-2025-21333
+  sources/microsoft-msrc-cve-2025-21333  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21333
+CVE-2025-21334
+  sources/microsoft-msrc-cve-2025-21334  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21334
+CVE-2025-21335
+  sources/microsoft-msrc-cve-2025-21335  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21335
 CVE-2025-21391
   sources/microsoft-msrc-cve-2025-21391  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21391
@@ -5159,6 +5183,9 @@ CVE-2026-158534
 CVE-2026-158535
   sources/vuldb-cve-2026-158535  license unknown
                                 https://vuldb.com/cve/CVE-2026-158535
+CVE-2026-158536
+  sources/vuldb-cve-2026-158536  license unknown
+                                https://vuldb.com/cve/CVE-2026-158536
 CVE-2026-15969
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-fpcf-r8v9-57v9
@@ -8952,6 +8979,9 @@ GHSA-mcrx-f8qh-m42q
 GHSA-mfg3-4hmp-q22h
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-mfg3-4hmp-q22h
+GHSA-mfvx-x53p-mrpm
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-mfvx-x53p-mrpm
 GHSA-mgp8-5cpg-vwcq
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-mgp8-5cpg-vwcq

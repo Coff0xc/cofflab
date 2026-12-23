@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T14:45:40Z",
+  "generated": "2026-12-23T15:48:46Z",
   "kev_catalog_version": "2026.12.22",
-  "entries": 3119,
+  "entries": 3129,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 14.0,
-    "kev_disclosed_to_added_n": 636,
-    "kev_population": 636,
+    "kev_disclosed_to_added_n": 644,
+    "kev_population": 644,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 169,
-    "wild_population": 595,
-    "wild_missing_dates": 426
+    "wild_population": 603,
+    "wild_missing_dates": 434
   },
   "items": [
     {
@@ -75767,6 +75767,195 @@
       },
       "buildable": true,
       "env_ref": "apache-ofbiz"
+    },
+    {
+      "id": "CVE-2023-48365",
+      "product": {
+        "en": "Qlik Sense Enterprise for Windows",
+        "zh-TW": "Qlik Sense Enterprise for Windows"
+      },
+      "score": "3.1 9.9 (nvd@nist.gov（NVD Primary）); 3.1 9.6 (cve@mitre.org CNA（GHSA 同分同向量）)",
+      "affected": "Qlik Sense Enterprise for Windows August 2023 Patch 2 之前及各分支舊 Patch 之前（NVD 描述與 CPE 口徑）",
+      "fixed": "August 2023 Patch 2、May 2023 Patch 6、February 2023 Patch 10、November 2022 Patch 12、August 2022 Patch 14、May 2022 Patch 16、February 2022 Patch 15、November 2021 Patch 17 或更新版本（NVD 口徑，廠商頁未親讀）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "cve@mitre.org CNA（GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-444"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2023/040000/CVE-2023-48365",
+      "mitigation": {
+        "patch": "升級至各分支修復 Patch 或更新版本（NVD 口徑，廠商通告頁未親讀）。",
+        "workaround": "廠商未公佈 workaround，如實標註；通用建議為未修補前 Qlik Sense 不對外開放、僅內網可達（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為監控異常 HTTP header 隧道請求與後端 repository 伺服器子程序（非廠商公佈）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2023-11-16",
+        "kev_added": "2025-01-13",
+        "kev_due": "2025-02-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "qlik-sense-security-fixes",
+          "upstream": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/tac-p/2120510",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "source": "cve@mitre.org CNA（GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "qlik-sense-enterprise-for-windows"
+    },
+    {
+      "id": "CVE-2024-55550",
+      "product": {
+        "en": "Mitel MiCollab",
+        "zh-TW": "Mitel MiCollab"
+      },
+      "score": "3.1 2.7 (nvd@nist.gov（NVD Primary；廠商通告同分同向量）); 3.1 4.4 (CISA-ADP（NVD Secondary；GHSA 同分同向量）)",
+      "affected": "Mitel MiCollab 9.8 SP1 FP2（9.8.1.201）及更早版本（廠商通告 MISA-2024-0029 原文口徑）",
+      "fixed": "Mitel MiCollab 9.8 SP2（9.8.2.12）或更新版本僅大幅緩解、徹底修復待後續版本，或打 6.0+ 補丁（廠商通告 MISA-2024-0029 原文口徑）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 2.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary；廠商通告同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 4.4,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+          "source": "CISA-ADP（NVD Secondary；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/050000/CVE-2024-55550",
+      "mitigation": {
+        "patch": "升級至 MiCollab 9.8 SP2（9.8.2.12）或更新版本，或打 6.0+ 補丁；本條在 9.8 SP2 僅大幅緩解、徹底修復待後續版本（廠商通告 MISA-2024-0029）。",
+        "workaround": "廠商未公佈其他 workaround，如實標註；通用建議為未修補前 MiCollab 管理介面僅管理網段可達（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為稽核管理員路徑穿越讀檔請求（非廠商公佈）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-12-10",
+        "kev_added": "2025-01-07",
+        "kev_due": "2025-01-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "mitel-misa-2024-0029",
+          "upstream": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2024-0029",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 4.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 2.7,
+          "source": "nvd@nist.gov（NVD Primary；廠商通告同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 4.4,
+          "source": "CISA-ADP（NVD Secondary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "mitel-micollab"
     },
     {
       "id": "CVE-2026-40217",
@@ -167206,6 +167395,355 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2024-12686",
+      "product": {
+        "en": "BeyondTrust Privileged Remote Access / Remote Support",
+        "zh-TW": "BeyondTrust Privileged Remote Access / Remote Support"
+      },
+      "score": "3.1 7.2 (nvd@nist.gov（NVD Primary）); 3.1 6.6 (BeyondTrust CNA（GHSA 同分同向量）)",
+      "affected": "BeyondTrust Privileged Remote Access（PRA）與 Remote Support（RS）24.3.1 及更早版本（NVD CPE 口徑）",
+      "fixed": "廠商通告 BT24-11 補丁（補丁編號未直讀核實，廠商頁 Cloudflare 403，截至 2026-12-23 inconclusive）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 6.6,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "BeyondTrust CNA（GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/010000/CVE-2024-12686",
+      "mitigation": {
+        "patch": "依廠商通告 BT24-11 套用 on-prem 補丁（補丁編號未直讀核實、廠商頁 Cloudflare 403，inconclusive）。",
+        "workaround": "廠商未公佈 workaround，如實標註；通用建議為未修補前收緊 PRA／RS 管理員帳號與上傳功能（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為稽核管理員上傳檔案與 site user 身份子程序（非廠商公佈）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-12-18",
+        "kev_added": "2025-01-13",
+        "kev_due": "2025-02-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "beyondtrust-bt24-11",
+          "upstream": "https://www.beyondtrust.com/trust-center/security-advisories/bt24-11",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 6.6,
+          "source": "BeyondTrust CNA（GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2024-55591",
+      "product": {
+        "en": "Fortinet FortiOS / FortiProxy",
+        "zh-TW": "Fortinet FortiOS / FortiProxy"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；Fortinet Secondary 與 GHSA 同分同向量）)",
+      "affected": "FortiOS 7.0.0 至 7.0.16、FortiProxy 7.2.0 至 7.2.12、FortiProxy 7.0.0 至 7.0.19（廠商通告 FG-IR-24-535 原文口徑）",
+      "fixed": "FortiOS 7.0.17、FortiProxy 7.2.13／7.0.20 或更新版本（廠商通告 FG-IR-24-535 原文口徑）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Fortinet Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/050000/CVE-2024-55591",
+      "mitigation": {
+        "patch": "升級至 FortiOS 7.0.17、FortiProxy 7.2.13／7.0.20 或更新版本（廠商通告 FG-IR-24-535）。",
+        "workaround": "廠商 workaround：停用 HTTP／HTTPS 管理介面，或以 local-in policy 限制可達管理介面的 IP（廠商明言優於 trusthost）；非標準不可猜 admin 使用者名稱有一定防護（廠商原文）。",
+        "detection": "廠商 IoC：Admin login successful 日誌出現 ui=jsconsole、method=jsconsole、profile=super_admin；ui=jsconsole(127.0.0.1) 建立隨機名 admin 帳號；隨機名 admin／local 使用者與 sslvpn 使用者組新增；攻擊者 IP 示例 45.55.158.47、87.249.138.47、155.133.4.175 等，1.1.1.1／127.0.0.1 等為攻擊者任意填參數、不可用於封禁（廠商原文）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-01-14",
+        "kev_added": "2025-01-14",
+        "kev_due": "2025-01-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "fortinet-fg-ir-24-535",
+          "upstream": "https://fortiguard.fortinet.com/psirt/FG-IR-24-535",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；Fortinet Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-0282",
+      "product": {
+        "en": "Ivanti Connect Secure / Policy Secure / Neurons for ZTA Gateways",
+        "zh-TW": "Ivanti Connect Secure / Policy Secure / Neurons for ZTA Gateways"
+      },
+      "score": "3.1 9.0 (nvd@nist.gov（NVD Primary；Ivanti CNA 與 GHSA 同分同向量）)",
+      "affected": "Ivanti Connect Secure 22.7R2.5 之前、Policy Secure 22.7R1.2 之前、Neurons for ZTA Gateways 22.7R2.3 之前（NVD 描述口徑，版本口徑衝突見 notes）",
+      "fixed": "Connect Secure 22.7R2.5（Policy Secure 與 ZTA 依廠商通告表，口徑衝突見 notes）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Ivanti CNA 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-121"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/000000/CVE-2025-0282",
+      "mitigation": {
+        "patch": "升級 Connect Secure 至 22.7R2.5，Policy Secure 與 ZTA 依廠商通告表升級（版本口徑衝突見 notes）。",
+        "workaround": "廠商處置：以外部 Integrity Checker Tool（ICT）掃描，乾淨亦建議 factory reset 後再上修復版，ICT 檢出入侵跡象必須 factory reset 再以修復版回生產（廠商原文口徑）。",
+        "detection": "廠商 ICT 內外掃描（廠商明言 ICT 為快照、不能保證檢出已清理痕跡的活動，須配合其他監控；IoC 僅向確認受影響客戶提供）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-01-09",
+        "kev_added": "2025-01-08",
+        "kev_due": "2025-01-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ivanti-security-advisory-cve-2025-0282",
+          "upstream": "https://forums.ivanti.com/s/article/Security-Advisory-Ivanti-Connect-Secure-Policy-Secure-ZTA-Gateways-CVE-2025-0282-CVE-2025-0283",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "source": "nvd@nist.gov（NVD Primary；Ivanti CNA 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-158536",
+      "product": {
+        "en": "TOTOLINK N300RT",
+        "zh-TW": "TOTOLINK N300RT"
+      },
+      "score": "3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 9.4 (VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 8.6 見 notes）)",
+      "affected": "TOTOLINK N300RT 韌體 V3.4.0-B20201026.2033／V3.4.0-B20250430.1049（CNA 明載兩版，其餘版本 inconclusive）",
+      "fixed": "無修復版本公佈（截至 2026-12-23）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "cna@vuldb.com（NVD Primary）"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P",
+          "source": "VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 8.6 見 notes）"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2026/150000/CVE-2026-158536",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2026-12-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "vuldb-cve-2026-158536",
+          "upstream": "https://vuldb.com/cve/CVE-2026-158536",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "cna@vuldb.com（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "source": "VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 8.6 見 notes）",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -239269,6 +239807,71 @@
       "env_ref": "microsoft-net-framework"
     },
     {
+      "id": "GHSA-mfvx-x53p-mrpm",
+      "product": {
+        "en": "orbitron-cli (npm)",
+        "zh-TW": "orbitron-cli (npm)"
+      },
+      "score": "unknown",
+      "affected": "orbitron-cli = 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/ghsa/GHSA-mfvx-x53p-mrpm",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/orbitron-cli"
+      ],
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2026-12-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-mfvx-x53p-mrpm",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "orbitron-cli-npm"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -274197,6 +274800,252 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-21333",
+      "product": {
+        "en": "Microsoft Windows Hyper-V NT Kernel Integration VSP",
+        "zh-TW": "Microsoft Windows Hyper-V NT Kernel Integration VSP"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）)",
+      "affected": "Windows 10 21H2 建置 10.0.19044.5371 之前、10 22H2 建置 10.0.19045.5371 之前、11 22H2 建置 10.0.22621.4751 之前、11 23H2 建置 10.0.22631.4751 之前、11 24H2 建置 10.0.26100.2894 之前、Server 2022 23H2 建置 10.0.25398.1369 之前、Server 2025 建置 10.0.26100.2894 之前（Microsoft CNA 口徑）",
+      "fixed": "2025 年 1 月累積更新建置 10.0.19044.5371／10.0.19045.5371／10.0.22621.4751／10.0.22631.4751／10.0.26100.2894／10.0.25398.1369（Microsoft CNA 界線口徑）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-21333",
+      "mitigation": {
+        "patch": "安裝 2025 年 1 月累積更新至修復建置或更新版本（Microsoft CNA 界線口徑）。",
+        "workaround": "廠商未公佈 workaround，如實標註；通用建議為未修補前限制低權限本機登入（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為核對 Windows 建置號是否低於修復下限（非廠商公佈）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-01-14",
+        "kev_added": "2025-01-14",
+        "kev_due": "2025-02-04",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-cve-2025-21333",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21333",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-21334",
+      "product": {
+        "en": "Microsoft Windows Hyper-V NT Kernel Integration VSP",
+        "zh-TW": "Microsoft Windows Hyper-V NT Kernel Integration VSP"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）)",
+      "affected": "Windows 10 21H2 建置 10.0.19044.5371 之前、10 22H2 建置 10.0.19045.5371 之前、11 22H2 建置 10.0.22621.4751 之前、11 23H2 建置 10.0.22631.4751 之前、11 24H2 建置 10.0.26100.2894 之前、Server 2022 23H2 建置 10.0.25398.1369 之前、Server 2025 建置 10.0.26100.2894 之前（Microsoft CNA 口徑）",
+      "fixed": "2025 年 1 月累積更新建置 10.0.19044.5371／10.0.19045.5371／10.0.22621.4751／10.0.22631.4751／10.0.26100.2894／10.0.25398.1369（Microsoft CNA 界線口徑）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-21334",
+      "mitigation": {
+        "patch": "安裝 2025 年 1 月累積更新至修復建置或更新版本（Microsoft CNA 界線口徑）。",
+        "workaround": "廠商未公佈 workaround，如實標註；通用建議為未修補前限制低權限本機登入（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為核對 Windows 建置號是否低於修復下限（非廠商公佈）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-01-14",
+        "kev_added": "2025-01-14",
+        "kev_due": "2025-02-04",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-cve-2025-21334",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21334",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2025-21335",
+      "product": {
+        "en": "Microsoft Windows Hyper-V NT Kernel Integration VSP",
+        "zh-TW": "Microsoft Windows Hyper-V NT Kernel Integration VSP"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）)",
+      "affected": "Windows 10 21H2 建置 10.0.19044.5371 之前、10 22H2 建置 10.0.19045.5371 之前、11 22H2 建置 10.0.22621.4751 之前、11 23H2 建置 10.0.22631.4751 之前、11 24H2 建置 10.0.26100.2894 之前、Server 2022 23H2 建置 10.0.25398.1369 之前、Server 2025 建置 10.0.26100.2894 之前（Microsoft CNA 口徑）",
+      "fixed": "2025 年 1 月累積更新建置 10.0.19044.5371／10.0.19045.5371／10.0.22621.4751／10.0.22631.4751／10.0.26100.2894／10.0.25398.1369（Microsoft CNA 界線口徑）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2025/020000/CVE-2025-21335",
+      "mitigation": {
+        "patch": "安裝 2025 年 1 月累積更新至修復建置或更新版本（Microsoft CNA 界線口徑）。",
+        "workaround": "廠商未公佈 workaround，如實標註；通用建議為未修補前限制低權限本機登入（非廠商公佈）。",
+        "detection": "廠商未公佈 IoC，如實標註；通用建議為核對 Windows 建置號是否低於修復下限（非廠商公佈）。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2025-01-14",
+        "kev_added": "2025-01-14",
+        "kev_due": "2025-02-04",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-cve-2025-21335",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21335",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

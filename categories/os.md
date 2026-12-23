@@ -1,8 +1,8 @@
-# OS / System / DevOps (316)
+# OS / System / DevOps (319)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (316)
+### OS / System / DevOps (319)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -322,3 +322,6 @@
 | [CVE-2025-0411](../entries/2025/000000/CVE-2025-0411) 🔥 📄 | 7-Zip | 3.1 7.0 (nvd@nist.gov（NVD Primary；ZDI CNA 為 3.0 7.0 同向量，GHSA 同分同向量，見 notes）) | 7-Zip 24.08 (x64)（ZDI CNA 明載受測版本；更早版本 CNA 未逐版列明，defaultStatus=unknown） | 7-Zip 24.09（ZDI 載明 Fixed in 7-Zip version 24.09；7-zip.org history 載 24.09 於 2024-11-29 發布） |
 | [CVE-2025-21391](../entries/2025/020000/CVE-2025-21391) 🔥 📄 | Windows Storage | 3.1 7.1 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／22H3／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025（各版修復界線見 CVE 記錄 affected） | 安裝 2025-02 或更新的 Windows 累積更新（界線如 Win11 24H2 10.0.26100.3194、Win10 22H2 10.0.19045.5487）（Microsoft CNA 口徑） |
 | [CVE-2025-24085](../entries/2025/020000/CVE-2025-24085) 🔥 📄 | Apple iOS / iPadOS / macOS / tvOS / visionOS / watchOS | 3.1 10.0 (nvd@nist.gov（NVD Primary；CISA-ADP 同分同向量）); 3.1 7.8 (GHSA) | Apple iOS／iPadOS 18.3 之前、iPadOS 17.7.6 之前、macOS Sequoia 15.3／Sonoma 14.7.5／Ventura 13.7.5 之前、tvOS 18.3 之前、visionOS 2.3 之前、watchOS 11.3 之前（Apple CNA 口徑） | iOS 18.3／iPadOS 18.3／iPadOS 17.7.6／macOS Sequoia 15.3／macOS Sonoma 14.7.5／macOS Ventura 13.7.5／tvOS 18.3／visionOS 2.3／watchOS 11.3（Apple CNA 口徑） |
+| [CVE-2025-21333](../entries/2025/020000/CVE-2025-21333) 🔥 📄 | Microsoft Windows Hyper-V NT Kernel Integration VSP | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 21H2 建置 10.0.19044.5371 之前、10 22H2 建置 10.0.19045.5371 之前、11 22H2 建置 10.0.22621.4751 之前、11 23H2 建置 10.0.22631.4751 之前、11 24H2 建置 10.0.26100.2894 之前、Server 2022 23H2 建置 10.0.25398.1369 之前、Server 2025 建置 10.0.26100.2894 之前（Microsoft CNA 口徑） | 2025 年 1 月累積更新建置 10.0.19044.5371／10.0.19045.5371／10.0.22621.4751／10.0.22631.4751／10.0.26100.2894／10.0.25398.1369（Microsoft CNA 界線口徑） |
+| [CVE-2025-21334](../entries/2025/020000/CVE-2025-21334) 🔥 📄 | Microsoft Windows Hyper-V NT Kernel Integration VSP | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 21H2 建置 10.0.19044.5371 之前、10 22H2 建置 10.0.19045.5371 之前、11 22H2 建置 10.0.22621.4751 之前、11 23H2 建置 10.0.22631.4751 之前、11 24H2 建置 10.0.26100.2894 之前、Server 2022 23H2 建置 10.0.25398.1369 之前、Server 2025 建置 10.0.26100.2894 之前（Microsoft CNA 口徑） | 2025 年 1 月累積更新建置 10.0.19044.5371／10.0.19045.5371／10.0.22621.4751／10.0.22631.4751／10.0.26100.2894／10.0.25398.1369（Microsoft CNA 界線口徑） |
+| [CVE-2025-21335](../entries/2025/020000/CVE-2025-21335) 🔥 📄 | Microsoft Windows Hyper-V NT Kernel Integration VSP | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 21H2 建置 10.0.19044.5371 之前、10 22H2 建置 10.0.19045.5371 之前、11 22H2 建置 10.0.22621.4751 之前、11 23H2 建置 10.0.22631.4751 之前、11 24H2 建置 10.0.26100.2894 之前、Server 2022 23H2 建置 10.0.25398.1369 之前、Server 2025 建置 10.0.26100.2894 之前（Microsoft CNA 口徑） | 2025 年 1 月累積更新建置 10.0.19044.5371／10.0.19045.5371／10.0.22621.4751／10.0.22631.4751／10.0.26100.2894／10.0.25398.1369（Microsoft CNA 界線口徑） |

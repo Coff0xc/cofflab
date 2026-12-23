@@ -1,8 +1,8 @@
-# Web / CMS（800）
+# Web / CMS（802）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (800)
+### Web / CMS (802)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -806,3 +806,5 @@
 | [CVE-2025-24989](../entries/2025/020000/CVE-2025-24989) 🔥 📄 | Microsoft Power Pages | 3.1 9.8 (nvd@nist.gov（NVD Primary，並列不合併）); 3.1 8.2 (Microsoft（secure@microsoft.com，NVD Secondary；GHSA 同分同向量，MSRC 向量另含 E:U/RL:O/RC:C 時間指標）) | Microsoft Power Pages 雲端服務（廠商未公佈版本範圍，CVE 記錄版本欄為 -；受影響客戶已由廠商逐一通知） | 廠商已在服務端緩解並通知受影響客戶檢視站點與清理（MSRC 原文；無客戶端修復版本號） |
 | [CVE-2025-0994](../entries/2025/000000/CVE-2025-0994) 🔥 📄 | Trimble Cityworks | 4.0 8.6 (ics-cert@hq.dhs.gov（CISA ICS CNA；NVD Secondary）); 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Cityworks 15.8.9 之前版本、Cityworks with office companion 23.10 之前版本 | Cityworks 15.8.9（2025-01-28 提供）或 Cityworks 23.10（2025-01-29 提供）；Cityworks Online（CWOL）自動套用（Trimble／CISA ICS 通告口徑） |
 | [CVE-2024-45195](../entries/2024/040000/CVE-2024-45195) 🔥 📄 | Apache OFBiz | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 9.8 (CISA-ADP（NVD Secondary）) | Apache OFBiz 18.12.16 之前（Apache CNA 口徑） | Apache OFBiz 18.12.16（Apache CNA 口徑） |
+| [CVE-2023-48365](../entries/2023/040000/CVE-2023-48365) 🔥 📄 | Qlik Sense Enterprise for Windows | 3.1 9.9 (nvd@nist.gov（NVD Primary）); 3.1 9.6 (cve@mitre.org CNA（GHSA 同分同向量）) | Qlik Sense Enterprise for Windows August 2023 Patch 2 之前及各分支舊 Patch 之前（NVD 描述與 CPE 口徑） | August 2023 Patch 2、May 2023 Patch 6、February 2023 Patch 10、November 2022 Patch 12、August 2022 Patch 14、May 2022 Patch 16、February 2022 Patch 15、November 2021 Patch 17 或更新版本（NVD 口徑，廠商頁未親讀） |
+| [CVE-2024-55550](../entries/2024/050000/CVE-2024-55550) 🔥 📄 | Mitel MiCollab | 3.1 2.7 (nvd@nist.gov（NVD Primary；廠商通告同分同向量）); 3.1 4.4 (CISA-ADP（NVD Secondary；GHSA 同分同向量）) | Mitel MiCollab 9.8 SP1 FP2（9.8.1.201）及更早版本（廠商通告 MISA-2024-0029 原文口徑） | Mitel MiCollab 9.8 SP2（9.8.2.12）或更新版本僅大幅緩解、徹底修復待後續版本，或打 6.0+ 補丁（廠商通告 MISA-2024-0029 原文口徑） |

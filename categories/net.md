@@ -1,8 +1,8 @@
-# Network & Security (778)
+# Network & Security (782)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (778)
+### Network & Security (782)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -784,3 +784,7 @@
 | [CVE-2025-23006](../entries/2025/020000/CVE-2025-23006) 🔥 📄 | SonicWall SMA1000 (AMC / CMC) | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量）) | SonicWall SMA1000 12.4.3-02804（platform-hotfix）及更早版本（SonicWall CNA 口徑） | 廠商通告 SNWLID-2025-0002 修復版號未取得（廠商頁殼頁原文 inconclusive，截至 2026-12-23） |
 | [CVE-2026-158534](../entries/2026/150000/CVE-2026-158534) 📄 | TOTOLINK N350RT | 3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 9.4 (VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 8.6 見 notes）) | TOTOLINK N350RT 韌體 9.3.5u.6466_B20250825（CNA 明載一版，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
 | [CVE-2026-158535](../entries/2026/150000/CVE-2026-158535) 📄 | TOTOLINK N350RT | 3.1 10.0 (cna@vuldb.com（NVD Primary）); 4.0 10.0 (VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 9.3 見 notes）) | TOTOLINK N350RT 韌體 9.3.5u.6466_B20250825／9.3.5u.6468_84ad6c0_B20250827（CNA 明載兩版，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
+| [CVE-2024-12686](../entries/2024/010000/CVE-2024-12686) 🔥 📄 | BeyondTrust Privileged Remote Access / Remote Support | 3.1 7.2 (nvd@nist.gov（NVD Primary）); 3.1 6.6 (BeyondTrust CNA（GHSA 同分同向量）) | BeyondTrust Privileged Remote Access（PRA）與 Remote Support（RS）24.3.1 及更早版本（NVD CPE 口徑） | 廠商通告 BT24-11 補丁（補丁編號未直讀核實，廠商頁 Cloudflare 403，截至 2026-12-23 inconclusive） |
+| [CVE-2024-55591](../entries/2024/050000/CVE-2024-55591) 🔥 📄 | Fortinet FortiOS / FortiProxy | 3.1 9.8 (nvd@nist.gov（NVD Primary；Fortinet Secondary 與 GHSA 同分同向量）) | FortiOS 7.0.0 至 7.0.16、FortiProxy 7.2.0 至 7.2.12、FortiProxy 7.0.0 至 7.0.19（廠商通告 FG-IR-24-535 原文口徑） | FortiOS 7.0.17、FortiProxy 7.2.13／7.0.20 或更新版本（廠商通告 FG-IR-24-535 原文口徑） |
+| [CVE-2025-0282](../entries/2025/000000/CVE-2025-0282) 🔥 📄 | Ivanti Connect Secure / Policy Secure / Neurons for ZTA Gateways | 3.1 9.0 (nvd@nist.gov（NVD Primary；Ivanti CNA 與 GHSA 同分同向量）) | Ivanti Connect Secure 22.7R2.5 之前、Policy Secure 22.7R1.2 之前、Neurons for ZTA Gateways 22.7R2.3 之前（NVD 描述口徑，版本口徑衝突見 notes） | Connect Secure 22.7R2.5（Policy Secure 與 ZTA 依廠商通告表，口徑衝突見 notes） |
+| [CVE-2026-158536](../entries/2026/150000/CVE-2026-158536) 📄 | TOTOLINK N300RT | 3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 9.4 (VulDB CNA（CVE 記錄口徑；NVD Secondary 轉載 8.6 見 notes）) | TOTOLINK N300RT 韌體 V3.4.0-B20201026.2033／V3.4.0-B20250430.1049（CNA 明載兩版，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
