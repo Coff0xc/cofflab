@@ -1,8 +1,8 @@
-# OS / System / DevOps (310)
+# OS / System / DevOps (312)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (310)
+### OS / System / DevOps (312)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -316,3 +316,5 @@
 | [CVE-2025-22225](../entries/2025/020000/CVE-2025-22225) 🔥 📄 | VMware ESXi | 3.1 8.2 (security@vmware.com 與 nvd@nist.gov（Secondary 與 Primary 同分同向量；GHSA 同）) | ESXi 7.0／8.0（修復 build 之前）、Cloud Foundation 5.x／4.5.x、Telco Cloud Platform／Infrastructure（廠商 VMSA-2025-0004 矩陣口徑；無 Workstation／Fusion） | ESXi 8.0 升 ESXi80U3d-24585383 或 ESXi80U2d-24585300、ESXi 7.0 升 ESXi70U3s-24585291；Cloud Foundation 與 Telco 依廠商 async patch 與 KB389385（廠商通告原文） |
 | [CVE-2025-22226](../entries/2025/020000/CVE-2025-22226) 🔥 📄 | VMware ESXi, Workstation, and Fusion | 3.1 7.1 (security@vmware.com（NVD Secondary；GHSA 同分同向量）); 3.1 6.0 (nvd@nist.gov（NVD Primary，差在 PR:H 對 PR:N，並列不合併）) | ESXi 7.0／8.0（修復 build 之前）、Workstation 17.x 早於 17.6.3、Fusion 13.x 早於 13.6.3、Cloud Foundation 5.x／4.5.x、Telco Cloud Platform／Infrastructure（廠商 VMSA-2025-0004 矩陣口徑） | ESXi 8.0 升 ESXi80U3d-24585383 或 ESXi80U2d-24585300、ESXi 7.0 升 ESXi70U3s-24585291、Workstation 17.6.3、Fusion 13.6.3；Cloud Foundation 與 Telco 依廠商 async patch 與 KB389385（廠商通告原文） |
 | [CVE-2018-8639](../entries/2018/000000/CVE-2018-8639) 🔥 📄 | Microsoft Windows Win32k | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 為 3.0 7.8 同向量，並列不合併）); 3.1 8.4 (CISA-ADP（NVD Secondary，並列不合併）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列不合併）) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019（NVD 描述口徑；MSRC 快照未逐版列 KB） | 2018 年 12 月月度更新修正 Win32k 物件記憶體處理（MSRC 2018-12-11 發佈；各版本 KB 編號未在快照中，inconclusive） |
+| [CVE-2025-21418](../entries/2025/020000/CVE-2025-21418) 🔥 📄 | Windows Ancillary Function Driver for WinSock | 3.1 7.8 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數，MSRC 時間分數 7.2 見 notes）) | Windows 10 1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025（修復界線見 NVD CPE），另 Server 2008 SP2／2008 R2 SP1／2012／2012 R2 | 安裝 2025-02 或更新的 Windows 累積更新（各版本界線如 Win11 24H2 10.0.26100.3107）（MSRC 與 NVD CPE 口徑） |
+| [CVE-2025-24200](../entries/2025/020000/CVE-2025-24200) 🔥 📄 | iOS and iPadOS | 3.1 6.1 (nvd@nist.gov（NVD Primary 與 Secondary 一致，實體存取）); 3.1 7.5 (GHSA（向量寫 AV:N，與實體攻擊口徑衝突，並列不合併）) | iOS／iPadOS 18.3.1、iPadOS 17.7.5、iOS／iPadOS 16.7.11、15.8.4 之前對應分支版本（NVD CPE 與廠商支援文件口徑） | iOS／iPadOS 18.3.1、iPadOS 17.7.5、iOS／iPadOS 16.7.11、15.8.4（廠商支援文件原文） |

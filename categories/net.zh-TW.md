@@ -1,8 +1,8 @@
-# 網路與安全（762）
+# 網路與安全（768）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (762)
+### 網路與安全 (768)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -768,3 +768,9 @@
 | [CVE-2023-20118](../entries/2023/020000/CVE-2023-20118) 🔥 📄 | Cisco Small Business RV016/RV042/RV042G/RV082/RV320/RV325 Routers | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 6.5 (psirt@cisco.com（NVD Secondary；廠商通告 SIR Medium，差在 A:N，並列不合併）) | RV016／RV042／RV042G／RV082／RV320／RV325 全部軟體版本（廠商通告原文；RV160／260／340／345 家族確認不受影響） | 無修復版、廠商永不發布（產品已 EOL）；廠商建議遷移 Meraki 或 Cisco 1000 Series ISR（廠商通告原文） |
 | [CVE-2024-4885](../entries/2024/000000/CVE-2024-4885) 🔥 📄 | Progress WhatsUp Gold | 3.1 9.8 (nvd@nist.gov（NVD Primary；Progress Secondary 與 GHSA 同分同向量）) | WhatsUp Gold 23.1.2 及更舊版本（廠商公告原文；NVD 描述寫 2023.1.3 之前、CPE 界線 <23.1.3，版號兩寫法並列不合併） | 升級 WhatsUp Gold 至 23.1.3 或更高版本（廠商公告原文，23.1.3 於 2024-05-24 發布） |
 | [CVE-2025-0111](../entries/2025/000000/CVE-2025-0111) 🔥 📄 | Palo Alto Networks PAN-OS | 4.0 7.1 (Palo Alto Networks（psirt@paloaltonetworks.com，NVD Secondary；管理介面對外情境，廠商另給 jump box 情境 CVSS-B 5.9 並列見 notes）); 3.1 6.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量，並列不合併）) | PAN-OS 10.1 <10.1.14-h9、10.2 各線低於對應 hotfix（10.2.7-h24／10.2.8-h21／10.2.9-h21／10.2.10-h14／10.2.11-h12／10.2.12-h6／10.2.13-h3）、11.1 <11.1.2-h18／<11.1.4-h13／<11.1.6-h1、11.2 <11.2.4-h4／<11.2.5；11.0 與更舊 EoL 版推定受影響；Cloud NGFW 與 Prisma Access 不受影響（廠商公告原文） | 升 10.1.14-h9、10.2.13-h3（或各線對應 hotfix）、11.1.6-h1（或 11.1.2-h18／11.1.4-h13）、11.2.4-h4 或 11.2.5 或更高；EoL 版升受支援修復版（廠商公告原文，PAN-273994） |
+| [CVE-2024-40890](../entries/2024/040000/CVE-2024-40890) 🔥 📄 | Zyxel Legacy DSL CPE | 3.1 8.8 (security@zyxel.com.tw（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數，不補造）) | 舊型 DSL CPE VMG1312-B10A／B10B／B10E、VMG3312-B10A、VMG3313-B10A、VMG3926-B10B、VMG4325-B10A、VMG4380-B10A、VMG8324-B10A、VMG8924-B10A、SBG3300、SBG3500，EOL 全部韌體（廠商通告與 NVD CPE 口徑；UNSUPPORTED WHEN ASSIGNED） | 無修復版（產品已 EOL，廠商強烈建議換新一代產品；經 ISP 取得者洽 ISP）（廠商通告原文） |
+| [CVE-2024-40891](../entries/2024/040000/CVE-2024-40891) 🔥 📄 | Zyxel Legacy DSL CPE | 3.1 8.8 (security@zyxel.com.tw（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數，不補造）) | 舊型 DSL CPE VMG1312-B10A／B10B／B10E、VMG3312-B10A、VMG3313-B10A、VMG3926-B10B、VMG4325-B10A、VMG4380-B10A、VMG8324-B10A、VMG8924-B10A、SBG3300、SBG3500，EOL 全部韌體（廠商通告與 NVD CPE 口徑；UNSUPPORTED WHEN ASSIGNED） | 無修復版（產品已 EOL，廠商強烈建議換新一代產品；經 ISP 取得者洽 ISP）（廠商通告原文） |
+| [CVE-2024-41710](../entries/2024/040000/CVE-2024-41710) 🔥 📄 | Mitel 6800/6900/6900w Series SIP Phones and 6970 Conference Unit | 3.1 7.2 (nvd@nist.gov（NVD Primary）); 3.1 6.8 (CISA-ADP（NVD Secondary；GHSA 同分同向量，差在 AV:A 對 AV:N，並列不合併）) | Mitel 6800／6900／6900w 系列 SIP 電話與 6970 Conference Unit，R6.4.0.HF1（R6.4.0.136）及更舊版（廠商通告與 NVD CPE 口徑） | 升級至最新版（廠商通告原文）；修復版號 R6.4.0.HF2（R6.4.0.137）或更新為二手引述口徑，廠商 PDF 原文未取 inconclusive |
+| [CVE-2024-53704](../entries/2024/050000/CVE-2024-53704) 🔥 📄 | SonicOS | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 8.2 (NVD Secondary（廠商口徑，彙整另標版本 3.0，並列不合併）) | SonicOS 7.1.1-7058 及更舊 7.1.x、7.1.2-7019（Gen 7 硬體與 NSv）；TZ80 8.0.0-8035（NVD CPE 口徑） | Gen 7 硬體與 NSv 升 7.1.3-7015 以上、TZ80 升 8.0.0-8037 以上（二手彙整引述廠商通告口徑，廠商原文未取，見 notes） |
+| [CVE-2024-57727](../entries/2024/050000/CVE-2024-57727) 🔥 📄 | SimpleHelp | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 9.1 (NVD Secondary（並列不合併）) | SimpleHelp 5.5.7 及之前版本（含內嵌／綁定於第三方軟體的部署）（廠商 KB 與 NVD 口徑） | v5.5 升 5.5.8 以上；v5.4.10／v5.3.9 套廠商專用 patch（廠商 KB 原文） |
+| [CVE-2025-0108](../entries/2025/000000/CVE-2025-0108) 🔥 📄 | PAN-OS | 4.0 8.8 (Palo Alto Networks（NVD Secondary）); 3.1 9.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量，並列不合併）) | PAN-OS 11.2 早於 11.2.4-h4、11.1 早於 11.1.6-h1、10.2 早於 10.2.13-h3、10.1 早於 10.1.14-h9（各維護版 hotfix 界線見廠商矩陣）；11.0 及更舊已 EoL、推定受影響；Cloud NGFW／Prisma Access 不受影響（廠商通告原文） | 11.2 升 11.2.4-h4 或 11.2.5 以上、11.1 升 11.1.6-h1（11.1.2→11.1.2-h18、11.1.4→11.1.4-h13）、10.2 升 10.2.13-h3、10.1 升 10.1.14-h9 或以上（廠商通告原文） |

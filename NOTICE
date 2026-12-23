@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3092 entries, 3183 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3100 entries, 3191 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -495,6 +495,15 @@ CVE-2024-38474
 CVE-2024-38475
   sources/apache-advisory       license unknown
                                 https://httpd.apache.org/security/vulnerabilities_24.html
+CVE-2024-40890
+  sources/zyxel-advisory-2025-02-04  license unknown
+                                https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-command-injection-and-insecure-default-credentials-vulnerabilities-in-certain-legacy-dsl-cpe-02-04-2025
+CVE-2024-40891
+  sources/zyxel-advisory-2025-02-04  license unknown
+                                https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-command-injection-and-insecure-default-credentials-vulnerabilities-in-certain-legacy-dsl-cpe-02-04-2025
+CVE-2024-41710
+  sources/mitel-bulletin-24-0019  license unknown
+                                https://www.mitel.com/-/media/mitel/file/pdf/support/security-advisories/security-bulletin_24-0019-001-v2.pdf
 CVE-2024-42009
   sources/roundcube-advisory    license unknown
                                 https://roundcube.net/news/2024/08/04/security-updates-1.6.8-and-1.5.8
@@ -522,6 +531,9 @@ CVE-2024-53150
 CVE-2024-53197
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2024-53704
+  sources/ghsa-rwgq-wj29-fx3r   license unknown
+                                https://github.com/advisories/GHSA-rwgq-wj29-fx3r
 CVE-2024-54085
   sources/ami-advisory          license unknown
                                 https://go.ami.com/hubfs/Security%20Advisories/2025/AMI-SA-2025003.pdf
@@ -531,6 +543,9 @@ CVE-2024-56145
 CVE-2024-57726
   sources/simplehelp-advisory   license unknown
                                 https://simple-help.com/kb---security-vulnerabilities-01-2025#security-vulnerabilities-in-simplehelp-5-5-7-and-earlier
+CVE-2024-57727
+  sources/simplehelp-advisory   license unknown
+                                https://simple-help.com/kb---security-vulnerabilities-01-2025
 CVE-2024-57728
   sources/simplehelp-advisory   license unknown
                                 https://simple-help.com/kb---security-vulnerabilities-01-2025#security-vulnerabilities-in-simplehelp-5-5-7-and-earlier
@@ -558,6 +573,9 @@ CVE-2024-8068
 CVE-2024-8069
   sources/citrix-ctx691941      license unknown
                                 https://support.citrix.com/s/article/CTX691941-citrix-session-recording-security-bulletin-for-cve20248068-and-cve20248069?language=en_US
+CVE-2025-0108
+  sources/paloalto-cve-2025-0108  license unknown
+                                https://security.paloaltonetworks.com/CVE-2025-0108
 CVE-2025-0111
   sources/paloalto-cve-2025-0111  license unknown
                                 https://security.paloaltonetworks.com/CVE-2025-0111
@@ -624,6 +642,9 @@ CVE-2025-21042
 CVE-2025-21043
   sources/samsung-mobile-cve-2025-21043  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb?year=2025&month=09
+CVE-2025-21418
+  sources/microsoft-msrc-cve-2025-21418  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21418
 CVE-2025-21479
   sources/qualcomm-advisory     license unknown
                                 https://docs.qualcomm.com/product/publicresources/securitybulletin/june-2025-bulletin.html
@@ -654,6 +675,9 @@ CVE-2025-24016
 CVE-2025-24054
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24054
+CVE-2025-24200
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/122173
 CVE-2025-24201
   sources/apple-support-122281  license unknown
                                 https://support.apple.com/en-us/122281
