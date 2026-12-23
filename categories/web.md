@@ -1,8 +1,8 @@
-# Web / CMS (791)
+# Web / CMS (792)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (791)
+### Web / CMS (792)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -797,3 +797,4 @@
 | [CVE-2025-31161](../entries/2025/030000/CVE-2025-31161) 🔥 📄 | CrushFTP | 3.1 9.8 (cve@mitre.org（NVD Secondary；GHSA-c57h-rx24-vf52 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與 MITRE 口徑一致）) | CrushFTP 10.0.0 至 10.8.3、11.0.0 至 11.3.0（NVD CPE 界線 10 < 10.8.4、11 < 11.3.1）；使用 DMZ proxy 實例的部署不受影響（NVD 描述原文） | 升級至 CrushFTP 10.8.4 或 11.3.1 或更新 |
 | [CVE-2024-57968](../entries/2024/050000/CVE-2024-57968) 🔥 📄 | Advantive VeraCore | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 9.9 (cve@mitre.org（NVD Secondary；GHSA 同分同向量，差異僅 Scope，並列不合併）) | Advantive VeraCore 早於 2024.4.2.1（NVD 描述與 CPE 界線口徑） | 升級 VeraCore 至 2024.4.2.1 或更高版本，並確認上傳功能頁面已移除（移除口徑為搜尋摘要，核廠商原文 inconclusive；廠商原文登入牆未取） |
 | [CVE-2025-25181](../entries/2025/020000/CVE-2025-25181) 🔥 📄 | Advantive VeraCore | 3.1 7.5 (nvd@nist.gov（NVD Primary）); 3.1 5.8 (cve@mitre.org（NVD Secondary；GHSA 同分同向量，差異在 Scope 與機密性影響，並列不合併）) | Advantive VeraCore 2025.1.0 及更早版本（NVD 描述口徑；CPE 界線早於 2025.1.1.3） | 升級 VeraCore 至 2025.1.1.3 或更高版本（CPE 界線與 KEV 所載廠商發布說明標題口徑；廠商原文登入牆未取 inconclusive） |
+| [CVE-2022-43939](../entries/2022/040000/CVE-2022-43939) 🔥 📄 | Hitachi Vantara Pentaho Business Analytics (BA) Server | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 8.6 (Hitachi Vantara（NVD Secondary，並列不合併）) | Pentaho BA Server 早於 9.3.0.2（含 8.3.x）及 9.4.0.0（早於 9.4.0.1）（NVD 與 GHSA 描述口徑；廠商公告抓取文字未見 8.3.x 字樣） | 9.3 線升 Service Pack 9.3.0.2 或更高、9.4 線升 9.4.0.1 或更高，廠商建議升 9.5 或更高（廠商公告原文，JIRA PPP-4794） |

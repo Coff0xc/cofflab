@@ -1,8 +1,8 @@
-# Network & Security (759)
+# Network & Security (761)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (759)
+### Network & Security (761)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -765,3 +765,5 @@
 | [CVE-2025-1316](../entries/2025/000000/CVE-2025-1316) 🔥 📄 | Edimax IC-7100 IP Camera | 3.1 9.8 (ics-cert@hq.dhs.gov（NVD Secondary；GHSA 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與 Secondary 口徑一致）); 4.0 9.3 (ics-cert@hq.dhs.gov（NVD Secondary，4.0 口徑並列）) | Edimax IC-7100 全版本（CISA ICS 通告與 NVD CPE 口徑；Akamai 稱受影響範圍可能超出單一型號，未確認清單 inconclusive） | 無修復版：廠商 2025-03-10 聲明明示產品停產逾十年、支援與韌體維護終止、無補丁或韌體更新可提供；KEV 口徑停用產品 |
 | [CVE-2025-21590](../entries/2025/020000/CVE-2025-21590) 🔥 📄 | Juniper Junos OS | 3.1 4.4 (sirt@juniper.net（NVD Secondary；GHSA 同分同向量，NVD Primary 無分）); 4.0 6.7 (sirt@juniper.net（NVD Secondary，4.0 口徑並列）) | Junos OS 早於 21.2R3-S9、21.4 早於 21.4R3-S10、22.2 早於 22.2R3-S6、22.4 早於 22.4R3-S6、23.2 早於 23.2R2-S3、23.4 早於 23.4R2-S4、24.2 早於 24.2R1-S2 與 24.2R2（NVD 描述口徑；逐平臺界線 inconclusive） | 依分支升至 21.2R3-S9、21.4R3-S10、22.2R3-S6、22.4R3-S6、23.2R2-S3、23.4R2-S4、24.2R1-S2 之後或 24.4R1 或更高版本（逐平臺界線核 JSA93446 原文表格 inconclusive） |
 | [CVE-2025-24472](../entries/2025/020000/CVE-2025-24472) 🔥 📄 | Fortinet FortiOS and FortiProxy | 3.1 8.1 (psirt@fortinet.com（NVD Secondary；GHSA 同分同向量，NVD Primary 無分）) | FortiOS 7.0.0–7.0.16、FortiProxy 7.2.0–7.2.12 與 7.0.0–7.0.19，且 Security Fabric 已啟用、攻擊者預知上下游設備序號（NVD 描述原文） | 升級 FortiOS 至 7.0.17、FortiProxy 至 7.0.20 或 7.2.13 或更高版本（依分支，NVD CPE 界線） |
+| [CVE-2023-20118](../entries/2023/020000/CVE-2023-20118) 🔥 📄 | Cisco Small Business RV016/RV042/RV042G/RV082/RV320/RV325 Routers | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 6.5 (psirt@cisco.com（NVD Secondary；廠商通告 SIR Medium，差在 A:N，並列不合併）) | RV016／RV042／RV042G／RV082／RV320／RV325 全部軟體版本（廠商通告原文；RV160／260／340／345 家族確認不受影響） | 無修復版、廠商永不發布（產品已 EOL）；廠商建議遷移 Meraki 或 Cisco 1000 Series ISR（廠商通告原文） |
+| [CVE-2024-4885](../entries/2024/000000/CVE-2024-4885) 🔥 📄 | Progress WhatsUp Gold | 3.1 9.8 (nvd@nist.gov（NVD Primary；Progress Secondary 與 GHSA 同分同向量）) | WhatsUp Gold 23.1.2 及更舊版本（廠商公告原文；NVD 描述寫 2023.1.3 之前、CPE 界線 <23.1.3，版號兩寫法並列不合併） | 升級 WhatsUp Gold 至 23.1.3 或更高版本（廠商公告原文，23.1.3 於 2024-05-24 發布） |
