@@ -1,8 +1,8 @@
-# Web / CMS (804)
+# Web / CMS (807)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (804)
+### Web / CMS (807)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -810,3 +810,6 @@
 | [CVE-2024-55550](../entries/2024/050000/CVE-2024-55550) 🔥 📄 | Mitel MiCollab | 3.1 2.7 (nvd@nist.gov（NVD Primary；廠商通告同分同向量）); 3.1 4.4 (CISA-ADP（NVD Secondary；GHSA 同分同向量）) | Mitel MiCollab 9.8 SP1 FP2（9.8.1.201）及更早版本（廠商通告 MISA-2024-0029 原文口徑） | Mitel MiCollab 9.8 SP2（9.8.2.12）或更新版本僅大幅緩解、徹底修復待後續版本，或打 6.0+ 補丁（廠商通告 MISA-2024-0029 原文口徑） |
 | [CVE-2021-44207](../entries/2021/040000/CVE-2021-44207) 🔥 📄 | Acclaim Systems USAHERDS | 3.1 8.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Acclaim USAHERDS 7.4.0.1 及更早版本（NVD 描述口徑 through 7.4.0.1） | 無公開修復版本（KEV 指引聯絡開發者取得緩解；截至 2026-12-23 未見廠商修復版公告） |
 | [CVE-2024-41713](../entries/2024/040000/CVE-2024-41713) 🔥 📄 | Mitel MiCollab | 3.1 9.1 (nvd@nist.gov（NVD Primary；GHSA 評 3.1 7.5 C:H/I:N/A:N 並列見 notes）) | Mitel MiCollab 9.8 SP1 FP2（9.8.1.201）及更早版本（NVD 描述口徑 through 9.8 SP1 FP2） | Mitel MiCollab 9.8 SP2（9.8.2.12）或更新版本僅大幅緩解、徹底修復待後續版本，或打 6.0+ 補丁（廠商通告 MISA-2024-0029 原文口徑，與 CVE-2024-55550 同通告） |
+| [CVE-2024-11680](../entries/2024/010000/CVE-2024-11680) 🔥 📄 | ProjectSend | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA、NVD Secondary 與 GHSA 四方同分同向量）) | ProjectSend r1720 之前版本（NVD／CNA 描述口徑 prior to r1720） | r1720（CNA timeline 載明 2024-08-03 官方修補於 r1720 發布；修復 commit 193367d937b1a59ed5b68dd4e60bd53317473744） |
+| [CVE-2024-20767](../entries/2024/020000/CVE-2024-20767) 🔥 📄 | Adobe ColdFusion | 3.1 7.4 (psirt@adobe.com（CNA 與 NVD Secondary；GHSA 評 3.1 8.2 AC:L/I:L 並列見 notes）) | Adobe ColdFusion 2023.6、2021.12 及更早版本（NVD／CNA 描述口徑；觸發條件為管理面板暴露於網際網路） | 無公開修復版本號（NVD／CNA／GHSA 僅載受影響上界，APSB24-14 正文未在本輪親讀，inconclusive；不得猜測版本號） |
+| [CVE-2024-51378](../entries/2024/050000/CVE-2024-51378) 🔥 📄 | CyberPanel | 3.1 10.0 (cve@mitre.org（NVD Secondary；CNA 與 GHSA 同分同向量，NVD Primary 評 3.1 9.8 S:U 並列見 notes）) | CyberPanel 2.3.6 及未修補之 2.3.7、修復 commit 1c0c6cb 之前版本（NVD／CNA 描述口徑） | 修復 commit 1c0c6cbcf71abe573da0b5fddfb9603e7477f683（廠商原文口徑）；NVD CPE 口徑 versionEndExcluding=2.3.8，版本號非廠商原文，兩口徑並列 |

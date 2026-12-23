@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（963）
+# 運行環境 / 框架 / 瀏覽器（968）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (963)
+### 運行環境 / 框架 / 瀏覽器 (968)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -969,3 +969,8 @@
 | [GHSA-23q5-m4gh-xvv5](../entries/ghsa/GHSA-23q5-m4gh-xvv5) 🦠 📄 | @notrainer/nobtrainer-sdk (npm) | unknown | @notrainer/nobtrainer-sdk >= 0 | 無修復版 |
 | [GHSA-j2p6-333w-vpwg](../entries/ghsa/GHSA-j2p6-333w-vpwg) 🦠 📄 | rapyd-client (npm) | unknown | rapyd-client = 1.0.0 | 無修復版 |
 | [GHSA-pv96-mh9f-g53v](../entries/ghsa/GHSA-pv96-mh9f-g53v) 🦠 📄 | @johnruff215-dev/solana-wallet-tracker (npm) | unknown | @johnruff215-dev/solana-wallet-tracker >= 0 | 無修復版 |
+| [GHSA-4g63-ffv8-j9xh](../entries/ghsa/GHSA-4g63-ffv8-j9xh) 🦠 📄 | replit-agent (npm) | unknown | replit-agent >= 0 | 無修復版 |
+| [GHSA-8rc7-cm2r-2xgp](../entries/ghsa/GHSA-8rc7-cm2r-2xgp) 🦠 📄 | prime-coding-agent (npm) | unknown | prime-coding-agent >= 0 | 無修復版 |
+| [GHSA-cx4f-xhjc-wpv6](../entries/ghsa/GHSA-cx4f-xhjc-wpv6) 🦠 📄 | orbitron-tui (npm) | unknown | orbitron-tui >= 0 | 無修復版 |
+| [GHSA-jx33-532g-92jj](../entries/ghsa/GHSA-jx33-532g-92jj) 🦠 📄 | agent-free (npm) | unknown | agent-free >= 0 | 無修復版 |
+| [GHSA-x82r-vw2x-767r](../entries/ghsa/GHSA-x82r-vw2x-767r) 🦠 📄 | codebuff-cli (npm) | unknown | codebuff-cli >= 0 | 無修復版 |

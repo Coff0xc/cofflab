@@ -1,8 +1,8 @@
-# 網路與安全（788）
+# 網路與安全（794）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (788)
+### 網路與安全 (794)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -794,3 +794,9 @@
 | [CVE-2022-23227](../entries/2022/020000/CVE-2022-23227) 🔥 📄 | NUUO NVRmini2 | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | NUUO NVRmini2 3.11 及更早版本（NVD 描述口徑 through 3.11） | 無修復版本（產品已 EoL／EoS，KEV requiredAction 為停用產品） |
 | [CVE-2024-3393](../entries/2024/000000/CVE-2024-3393) 🔥 📄 | Palo Alto Networks PAN-OS | 4.0 8.7 (psirt@paloaltonetworks.com（廠商 CNA，NVD Secondary 轉載）); 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | PAN-OS 10.1／10.2／11.0／11.1／11.2 受影響版本（啟用 DNS Security 功能；CNA affected 明細見快照，Cloud NGFW 不受影響） | PAN-OS 10.1.14-h8、10.2.10-h12、11.1.5、11.2.3 及後續版本（廠商 solutions 原文；11.0 已 EOL 不提供修復） |
 | [CVE-2026-158537](../entries/2026/150000/CVE-2026-158537) 📄 | Tenda FH1201 | 3.1 10.0 (cna@vuldb.com（NVD Primary）); 4.0 9.3 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照）) | Tenda FH1201 1.2.0.19(946)（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
+| [CVE-2024-11667](../entries/2024/010000/CVE-2024-11667) 🔥 📄 | Zyxel ATP / USG FLEX / USG FLEX 50(W) / USG20(W)-VPN firewalls | 3.1 7.5 (security@zyxel.com.tw（廠商 CNA，NVD Secondary；NVD Primary 評 3.1 9.8 C:H/I:H/A:H 並列見 notes）) | Zyxel ATP series firmware V5.00 至 V5.38、USG FLEX series V5.00 至 V5.38、USG FLEX 50(W) series V5.10 至 V5.38、USG20(W)-VPN series V5.10 至 V5.38（NVD／CNA 描述口徑） | 無公開修復韌體版本號（NVD／CNA 記錄未載，須查 Zyxel 通告原文，inconclusive；不得推測版本號） |
+| [CVE-2024-50623](../entries/2024/050000/CVE-2024-50623) 🔥 📄 | Cleo Harmony / VLTrader / LexiCom | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 評 3.1 8.8 UI:R 並列見 notes）) | Cleo Harmony、VLTrader、LexiCom 5.8.0.21 之前版本（NVD／CNA 描述與 CPE 口徑；GHSA 寫 5.8.0.20 之前，兩口徑並列） | 5.8.0.21（NVD 口徑首個不受影響版本；GHSA 口徑為 5.8.0.20，廠商首修版 inconclusive；後續 CVE-2024-55956 修復上界為 5.8.0.24，勿混寫） |
+| [CVE-2024-55956](../entries/2024/050000/CVE-2024-55956) 🔥 📄 | Cleo Harmony / VLTrader / LexiCom | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量）) | Cleo Harmony、VLTrader、LexiCom 5.8.0.24 之前版本（NVD 描述與 CPE versionEndExcluding=5.8.0.24 口徑） | 5.8.0.24（首個不受影響版本，NVD 口徑；廠商通告 references 未載單獨 fixed-in 原文） |
+| [CVE-2026-158539](../entries/2026/150000/CVE-2026-158539) 📄 | D-Link DIR-823X | 3.1 10.0 (cna@vuldb.com（NVD Primary）); 4.0 9.3 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照，另有 2.0 10.0 同源）) | D-Link DIR-823X 250416（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
+| [CVE-2026-158540](../entries/2026/150000/CVE-2026-158540) 📄 | Tenda AC8 | 3.1 10.0 (cna@vuldb.com（NVD Primary）); 4.0 9.3 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照，另有 2.0 10.0 同源）) | Tenda AC8 02.03.01.90_multi（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
+| [CVE-2026-158544](../entries/2026/150000/CVE-2026-158544) 📄 | TOTOLINK A950RG | 3.1 9.1 (cna@vuldb.com（NVD Primary）); 4.0 8.5 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照，另有 2.0 8.3 同源）) | TOTOLINK A950RG 4.1.2cu.5268_B20221104（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |

@@ -1,26 +1,26 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T16:49:19Z",
+  "generated": "2026-12-23T17:50:18Z",
   "kev_catalog_version": "2026.12.22",
-  "entries": 3141,
-  "kev": 652,
-  "in_the_wild": 611,
-  "malware": 622,
+  "entries": 3157,
+  "kev": 660,
+  "in_the_wild": 619,
+  "malware": 627,
   "code_available": 635,
   "public_rce": 22,
   "repro": {
     "Full": 193,
-    "Partial": 1867,
+    "Partial": 1883,
     "No target": 1081,
     "Pending": 0
   },
   "category": {
-    "web": 804,
+    "web": 807,
     "ai": 200,
-    "net": 788,
-    "runtime": 963,
+    "net": 794,
+    "runtime": 968,
     "db": 67,
-    "os": 319
+    "os": 321
   },
   "p0": 5,
   "p0_calibers": {
@@ -31,18 +31,18 @@
     "wild_only": 1
   },
   "purl": {
-    "entries_with_purl": 612,
-    "entries": 3141,
-    "coverage_pct": 19.48
+    "entries_with_purl": 617,
+    "entries": 3157,
+    "coverage_pct": 19.54
   },
   "priority": {
     "P0": 23,
-    "P1": 702,
-    "P2": 1089,
-    "P3": 1327
+    "P1": 710,
+    "P2": 1092,
+    "P3": 1332
   },
   "fix_status": {
-    "patched": 2673,
+    "patched": 2689,
     "unpatched": 51,
     "wontfix": 33,
     "unknown": 384

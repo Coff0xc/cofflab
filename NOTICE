@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3141 entries, 3232 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3157 entries, 3248 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -459,6 +459,12 @@ CVE-2024-11120
 CVE-2024-11182
   sources/mdaemon-advisory      license unknown
                                 https://mdaemon.com/pages/downloads-critical-updates
+CVE-2024-11667
+  sources/zyxel-firewall-threats-advisory  license unknown
+                                https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-protecting-against-recent-firewall-threats-11-27-2024
+CVE-2024-11680
+  sources/vulncheck-projectsend-bypass  license unknown
+                                https://vulncheck.com/advisories/projectsend-bypass
 CVE-2024-12356
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -483,6 +489,9 @@ CVE-2024-1708
 CVE-2024-20439
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cslu-7gHMzWmw
+CVE-2024-20767
+  sources/adobe-apsb24-14       license unknown
+                                https://helpx.adobe.com/security/products/coldfusion/apsb24-14.html
 CVE-2024-20953
   sources/oracle-cpujan2024     license unknown
                                 https://www.oracle.com/security-alerts/cpujan2024.html
@@ -531,6 +540,9 @@ CVE-2024-3393
 CVE-2024-35233
   sources/ghsa-advisory         license unknown
                                 https://github.com/geoserver/geoserver/security/advisories/GHSA-hw87-7mx2-47cw
+CVE-2024-35250
+  sources/microsoft-msrc-cve-2024-35250  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-35250
 CVE-2024-36401
   sources/wtfwhoyouare-poc      license unknown
                                 https://github.com/wtfwhoyouare/GeoServer-CVE-2024-36401-Unauthenticated-RCE
@@ -576,6 +588,9 @@ CVE-2024-4885
 CVE-2024-49035
   sources/microsoft-msrc-cve-2024-49035  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49035
+CVE-2024-49138
+  sources/microsoft-msrc-cve-2024-49138  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49138
 CVE-2024-50302
   sources/android-bulletin-2025-03  license unknown
                                 https://source.android.com/docs/security/bulletin/2025-03-01
@@ -585,6 +600,12 @@ CVE-2024-50498
 CVE-2024-50603
   sources/aviatrix-psirt-cve-2024-50603  license unknown
                                 https://docs.aviatrix.com/documentation/latest/release-notices/psirt-advisories/psirt-advisories.html?expand=true#remote-code-execution-vulnerability-in-aviatrix-controllers
+CVE-2024-50623
+  sources/cleo-product-security-advisory  license unknown
+                                https://support.cleo.com/hc/en-us/articles/27140294267799-Cleo-Product-Security-Advisory
+CVE-2024-51378
+  sources/cyberpanel-security-fix-blog  license unknown
+                                https://cyberpanel.net/blog/detials-and-fix-of-recent-security-issue-and-patch-of-cyberpanel
 CVE-2024-53104
   sources/linux-kernel-cve-2024-53104  license unknown
                                 https://lore.kernel.org/linux-cve-announce/2024120232-CVE-2024-53104-d781@gregkh/
@@ -606,6 +627,9 @@ CVE-2024-55550
 CVE-2024-55591
   sources/fortinet-fg-ir-24-535  license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-24-535
+CVE-2024-55956
+  sources/cleo-product-security-update  license unknown
+                                https://support.cleo.com/hc/en-us/articles/28408134019735-Cleo-Product-Security-Update
 CVE-2024-56145
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5213,6 +5237,15 @@ CVE-2026-158536
 CVE-2026-158537
   sources/vuldb-cve-2026-158537  license unknown
                                 https://vuldb.com/cve/CVE-2026-158537
+CVE-2026-158539
+  sources/vuldb-464265          license unknown
+                                https://vuldb.com/vuln/464265
+CVE-2026-158540
+  sources/vuldb-464266          license unknown
+                                https://vuldb.com/vuln/464266
+CVE-2026-158544
+  sources/vuldb-464285          license unknown
+                                https://vuldb.com/vuln/464285
 CVE-2026-15969
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-fpcf-r8v9-57v9
@@ -7953,6 +7986,9 @@ GHSA-4f89-p7cx-r9x8
 GHSA-4fpv-pphj-4c89
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4fpv-pphj-4c89
+GHSA-4g63-ffv8-j9xh
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-4g63-ffv8-j9xh
 GHSA-4hcp-53vx-xh2v
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4hcp-53vx-xh2v
@@ -8418,6 +8454,9 @@ GHSA-8qxf-9pw6-hhvc
 GHSA-8r33-8vmg-g3c8
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8r33-8vmg-g3c8
+GHSA-8rc7-cm2r-2xgp
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-8rc7-cm2r-2xgp
 GHSA-8rvr-83wp-c889
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8rvr-83wp-c889
@@ -8604,6 +8643,9 @@ GHSA-crfc-frhg-46rx
 GHSA-cv8m-9hj3-7qxc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-cv8m-9hj3-7qxc
+GHSA-cx4f-xhjc-wpv6
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-cx4f-xhjc-wpv6
 GHSA-cx58-w74r-xjfw
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-cx58-w74r-xjfw
@@ -8964,6 +9006,9 @@ GHSA-jwg2-86fv-xwx9
 GHSA-jwx2-pc3f-r3r5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jwx2-pc3f-r3r5
+GHSA-jx33-532g-92jj
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-jx33-532g-92jj
 GHSA-jx74-4gwh-3gw5
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-jx74-4gwh-3gw5
@@ -9534,6 +9579,9 @@ GHSA-x6v4-xgh7-xv9p
 GHSA-x74q-3hfh-q3hm
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x74q-3hfh-q3hm
+GHSA-x82r-vw2x-767r
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-x82r-vw2x-767r
 GHSA-x8h3-hqjj-246x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x8h3-hqjj-246x

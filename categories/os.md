@@ -1,8 +1,8 @@
-# OS / System / DevOps (319)
+# OS / System / DevOps (321)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (319)
+### OS / System / DevOps (321)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -325,3 +325,5 @@
 | [CVE-2025-21333](../entries/2025/020000/CVE-2025-21333) 🔥 📄 | Microsoft Windows Hyper-V NT Kernel Integration VSP | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 21H2 建置 10.0.19044.5371 之前、10 22H2 建置 10.0.19045.5371 之前、11 22H2 建置 10.0.22621.4751 之前、11 23H2 建置 10.0.22631.4751 之前、11 24H2 建置 10.0.26100.2894 之前、Server 2022 23H2 建置 10.0.25398.1369 之前、Server 2025 建置 10.0.26100.2894 之前（Microsoft CNA 口徑） | 2025 年 1 月累積更新建置 10.0.19044.5371／10.0.19045.5371／10.0.22621.4751／10.0.22631.4751／10.0.26100.2894／10.0.25398.1369（Microsoft CNA 界線口徑） |
 | [CVE-2025-21334](../entries/2025/020000/CVE-2025-21334) 🔥 📄 | Microsoft Windows Hyper-V NT Kernel Integration VSP | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 21H2 建置 10.0.19044.5371 之前、10 22H2 建置 10.0.19045.5371 之前、11 22H2 建置 10.0.22621.4751 之前、11 23H2 建置 10.0.22631.4751 之前、11 24H2 建置 10.0.26100.2894 之前、Server 2022 23H2 建置 10.0.25398.1369 之前、Server 2025 建置 10.0.26100.2894 之前（Microsoft CNA 口徑） | 2025 年 1 月累積更新建置 10.0.19044.5371／10.0.19045.5371／10.0.22621.4751／10.0.22631.4751／10.0.26100.2894／10.0.25398.1369（Microsoft CNA 界線口徑） |
 | [CVE-2025-21335](../entries/2025/020000/CVE-2025-21335) 🔥 📄 | Microsoft Windows Hyper-V NT Kernel Integration VSP | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 21H2 建置 10.0.19044.5371 之前、10 22H2 建置 10.0.19045.5371 之前、11 22H2 建置 10.0.22621.4751 之前、11 23H2 建置 10.0.22631.4751 之前、11 24H2 建置 10.0.26100.2894 之前、Server 2022 23H2 建置 10.0.25398.1369 之前、Server 2025 建置 10.0.26100.2894 之前（Microsoft CNA 口徑） | 2025 年 1 月累積更新建置 10.0.19044.5371／10.0.19045.5371／10.0.22621.4751／10.0.22631.4751／10.0.26100.2894／10.0.25398.1369（Microsoft CNA 界線口徑） |
+| [CVE-2024-35250](../entries/2024/030000/CVE-2024-35250) 🔥 📄 | Microsoft Windows Kernel-Mode Driver | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008 SP2 至 2022 23H2 各低於 CNA lessThan 門檻之版本（逐產品門檻見快照 CNA affected 全文） | 各產品 CNA lessThan 門檻版本（MSRC 通告對應更新；Server 2022 門檻 CNA 寫 10.0.20348.2527、NVD CPE 寫 10.0.20348.2522，兩口徑並列） |
+| [CVE-2024-49138](../entries/2024/040000/CVE-2024-49138) 🔥 📄 | Microsoft Windows Common Log File System (CLFS) Driver | 3.1 7.8 (secure@microsoft.com（NVD Secondary；CNA 與 GHSA 同分同向量，NVD 無 Primary）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2008 SP2 至 2025 各低於 CNA lessThan 門檻之版本（逐產品門檻見快照 CNA affected 全文） | 各產品 CNA lessThan 門檻版本（MSRC 通告對應更新；具體 KB 編號記錄未載，inconclusive） |
