@@ -1,8 +1,8 @@
-# Web / CMS（786）
+# Web / CMS（789）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (786)
+### Web / CMS (789)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -792,3 +792,6 @@
 | [CVE-2025-42599](../entries/2025/040000/CVE-2025-42599) 🔥 📄 | Qualitia Active! mail 6 | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 9.8 (vultures@jpcert.or.jp（NVD Secondary；GHSA-wvvm-3j2m-8rj3 同分同向量）) | Active! mail 6 BuildInfo 6.60.05008561 及以前全版本、全對應 OS（廠商通告原文） | 升級至 Active! mail 6 最新版本 BuildInfo 6.60.06008562（廠商與 JVN 原文；NVD CPE 界線字面作 6.60.05008562，與修復號字面不同並列照錄） |
 | [CVE-2025-30406](../entries/2025/030000/CVE-2025-30406) 🔥 📄 | Gladinet CentreStack and Triofox | 3.1 9.0 (cve@mitre.org（NVD Secondary；GHSA-hgp9-3v5v-223j 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與 MITRE 口徑衝突並列）) | Gladinet CentreStack 16.1.10296.56315 及以前（NVD 描述口徑；CPE 界線 v < 16.4.10315.56368）；Triofox 受影響至 16.4.10317.56372 為 Huntress 摘要口徑，Triofox 無 CPE 條目 inconclusive | 升級 CentreStack 至 16.4.10315.56368 或更新；Triofox 升級至廠商修復版（版號待核 Triofox 通告 PDF 原文 inconclusive） |
 | [CVE-2025-3928](../entries/2025/000000/CVE-2025-3928) 🔥 📄 | Commvault Web Server | 4.0 8.7 (Commvault CNA（NVD Secondary）); 3.1 8.8 (Commvault CNA（NVD Secondary；nvd@nist.gov Primary 與 GHSA-wqxv-v2vg-q37x 同分同向量）) | Commvault 11.36.0 至 11.36.45、11.32.0 至 11.32.88、11.28.0 至 11.28.140、11.20.0 至 11.20.216（Windows 與 Linux，廠商通告口徑） | 按發布線升級至 11.36.46、11.32.89、11.28.141 或 11.20.217 或更新（CommServe、Web Servers、Command Center；用戶端不受影響，SaaS 由 Commvault 自動部署） |
+| [CVE-2019-9874](../entries/2019/000000/CVE-2019-9874) 🔥 📄 | Sitecore CMS and Experience Platform (XP) | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA-ADP 同分同向量，GHSA-wfwm-vf76-3692 同分但向量標 CVSS:3.0 並列）); 2.0 7.5 (nvd@nist.gov（NVD Primary）) | Sitecore CMS 6.6.3 至 XP 8.2.7（廠商 KB0334035 口徑，所有模式與伺服器角色）；NVD CPE 作 CMS 7.0 至 7.2、XP 7.5 至 8.2 較窄，兩口徑並列以廠商 KB 為準 | 按版本安裝 SC Hotfix 313001-1 對應包，或升級至 XP 9.0.0 或更新；注意 9.0 至 9.1 Initial 仍受 CVE-2019-9875 影響，升至 9.1 Update-1 或更新才兩條全清 |
+| [CVE-2019-9875](../entries/2019/000000/CVE-2019-9875) 🔥 📄 | Sitecore CMS and Experience Platform (XP) | 3.1 8.8 (nvd@nist.gov（NVD Primary；CISA-ADP 同分同向量，GHSA-7gvq-j6pg-875g 同分但向量標 CVSS:3.0 並列）); 2.0 6.5 (nvd@nist.gov（NVD Primary）) | Sitecore XP 9.1 Initial Release、9.0 Update-2、9.0 Update-1、9.0 Initial Release（廠商 KB0038556 口徑）；NVD CPE 作 sitecore:cms ≤9.1 更寬，兩口徑並列以廠商 KB 為準 | 安裝 SC Hotfix 313001-2 Security.AntiCsrf 1.1.1（含 Sitecore.Xaml.AntiCsrf.config）或升級至 XP 9.1 Update-1 或更新 |
+| [CVE-2025-31161](../entries/2025/030000/CVE-2025-31161) 🔥 📄 | CrushFTP | 3.1 9.8 (cve@mitre.org（NVD Secondary；GHSA-c57h-rx24-vf52 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與 MITRE 口徑一致）) | CrushFTP 10.0.0 至 10.8.3、11.0.0 至 11.3.0（NVD CPE 界線 10 < 10.8.4、11 < 11.3.1）；使用 DMZ proxy 實例的部署不受影響（NVD 描述原文） | 升級至 CrushFTP 10.8.4 或 11.3.1 或更新 |

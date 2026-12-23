@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3046 entries, 3137 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3054 entries, 3145 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -168,6 +168,12 @@ CVE-2019-6693
 CVE-2019-9621
   sources/zimbra-advisory       license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
+CVE-2019-9874
+  sources/sitecore-kb0334035    license unknown
+                                https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0334035
+CVE-2019-9875
+  sources/sitecore-kb0038556    license unknown
+                                https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0038556
 CVE-2020-10547
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2x2-97x9-744w
@@ -402,6 +408,9 @@ CVE-2024-12987
 CVE-2024-1708
   sources/connectwise-advisory  license unknown
                                 https://www.connectwise.com/company/trust/security-bulletins/connectwise-screenconnect-23.9.8
+CVE-2024-20439
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-cslu-7gHMzWmw
 CVE-2024-21182
   sources/oracle-cpu-advisory   license unknown
                                 https://www.oracle.com/security-alerts/cpujul2024.html
@@ -570,6 +579,9 @@ CVE-2025-21480
 CVE-2025-22224
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2025-22457
+  sources/ivanti-advisory       license unknown
+                                https://forums.ivanti.com/s/article/April-Security-Advisory-Ivanti-Connect-Secure-Policy-Secure-ZTA-Gateways-CVE-2025-22457
 CVE-2025-23209
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -579,6 +591,9 @@ CVE-2025-24016
 CVE-2025-24054
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24054
+CVE-2025-24813
+  sources/apache-advisory       license unknown
+                                https://lists.apache.org/thread/j5fkjv2k477os90nczf2v9l61fb0kkgq
 CVE-2025-24893
   sources/xwiki-platform-cve-2025-24893  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rr6p-3pfg-562j
@@ -615,6 +630,9 @@ CVE-2025-2775
 CVE-2025-2776
   sources/sysaid-advisory       license unknown
                                 https://documentation.sysaid.com/docs/24-40-60
+CVE-2025-2783
+  sources/google-chrome-release  license unknown
+                                https://chromereleases.googleblog.com/2025/03/stable-channel-update-for-desktop_25.html
 CVE-2025-27915
   sources/strikeready-ics-report  license unknown
                                 https://strikeready.com/blog/0day-ics-attack-in-the-wild/
@@ -630,6 +648,9 @@ CVE-2025-29824
 CVE-2025-29927
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f82v-jwr5-mffw
+CVE-2025-30154
+  sources/reviewdog-ghsa        license unknown
+                                https://github.com/reviewdog/reviewdog/security/advisories/GHSA-qmg3-hpqr-gqvc
 CVE-2025-30397
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-30397
@@ -642,6 +663,9 @@ CVE-2025-30406
 CVE-2025-31125
   sources/vite-cve-2025-31125   license unknown
                                 https://github.com/advisories/GHSA-4r4m-qw57-chr8
+CVE-2025-31161
+  sources/crushftp-advisory     license unknown
+                                https://crushftp.com/crush11wiki/Wiki.jsp?page=Update#section-Update-VulnerabilityInfo
 CVE-2025-31200
   sources/apple-advisory        license unknown
                                 https://support.apple.com/en-us/122282

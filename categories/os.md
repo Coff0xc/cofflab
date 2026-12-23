@@ -1,8 +1,8 @@
-# OS / System / DevOps (293)
+# OS / System / DevOps (295)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (293)
+### OS / System / DevOps (295)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -299,3 +299,5 @@
 | [CVE-2025-29824](../entries/2025/020000/CVE-2025-29824) 🔥 📄 | Microsoft Windows Common Log File System (CLFS) Driver | 3.1 7.8 (secure@microsoft.com（NVD Secondary；GHSA-74mq-6c57-fxpx 同分同向量；NVD Primary CVSS 未給出 inconclusive）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025 等修復 build 以前版本（NVD CPE 界線）；Server 2008 SP2、2008 R2 SP1、2012、2012 R2 無修復界線，是否 EOL 無補丁 inconclusive | 安裝 2025 年 4 月 Microsoft 安全更新至各版本修復 build（NVD CPE 界線，如 Windows 11 24H2 10.0.26100.3775） |
 | [CVE-2025-31200](../entries/2025/030000/CVE-2025-31200) 🔥 📄 | Apple Multiple Products (CoreAudio) | 3.1 9.8 (CISA-ADP（NVD Secondary）); 3.1 7.5 (GHSA-8f6m-fvf9-6397（NVD Primary CVSS 未給出 inconclusive，與 CISA-ADP 口徑並列）) | iOS／iPadOS 18.4.1 以前、macOS Sequoia 15.0 至 15.4.1 以前、tvOS 18.4.1 以前、visionOS 2.4.1 以前、watchOS 11.5 以前（NVD CPE 界線） | 升級 iOS／iPadOS 至 18.4.1、macOS Sequoia 至 15.4.1、tvOS 至 18.4.1、visionOS 至 2.4.1、watchOS 至 11.5 或更新 |
 | [CVE-2025-31201](../entries/2025/030000/CVE-2025-31201) 🔥 📄 | Apple Multiple Products (RPAC) | 3.1 9.8 (CISA-ADP（NVD Secondary，NVD 記錄內唯一 CVSS）); 3.1 6.8 (GHSA-q4hh-vrvh-r4h7（媒體亦引 6.8，與 CISA-ADP 口徑差異大並列）) | iOS／iPadOS 18.4.1 以前、macOS Sequoia 15.4.1 以前（15.0 起）、tvOS 18.4.1 以前、visionOS 2.4.1 以前（NVD CPE 界線） | 升級 iOS／iPadOS 至 18.4.1、macOS Sequoia 至 15.4.1、tvOS 至 18.4.1、visionOS 至 2.4.1 或更新 |
+| [CVE-2024-20439](../entries/2024/020000/CVE-2024-20439) 🔥 📄 | Cisco Smart Licensing Utility | 3.1 9.8 (psirt@cisco.com（NVD Secondary；GHSA-mcxm-8hr3-frmx 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與 Cisco 口徑一致）) | Cisco Smart Licensing Utility（CSLU）2.0.0、2.1.0、2.2.0（NVD CPE 界線 2.0.0 至 <2.3.0）；僅 CSLU 被使用者啟動且運行中時可利用（通告轉述口徑） | 升級 CSLU 至 2.3.0 或更新，或移除不必要的 CSLU 安裝 |
+| [CVE-2025-30154](../entries/2025/030000/CVE-2025-30154) 🔥 🦠 📄 | reviewdog/action-setup GitHub Action | 3.1 8.6 (security-advisories@github.com（NVD Secondary；GHSA-qmg3-hpqr-gqvc 同分同向量另帶 E:H）); 3.1 8.6 (nvd@nist.gov（NVD Primary，與 Secondary 口徑一致）) | reviewdog/action-setup@v1 於 2025-03-11 18:42 至 20:31 UTC 被投毒；下游 action-shellcheck、action-composite-template、action-staticcheck、action-ast-grep、action-typos 不論版本與釘法同受影響（GHSA 與 NVD 原文）；CPE 版本界線與投毒時間窗口雙口徑並列，見 notes | 無修復版號（GHSA first_patched_version 為 null，fix／retag commit 恢復 v1 tag）；下游五 action 升級至 CPE 修復界線或更高並釘全長 commit SHA，窗口內暴露 secrets 一律輪換 |

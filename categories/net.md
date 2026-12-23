@@ -1,8 +1,8 @@
-# Network & Security (755)
+# Network & Security (756)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (755)
+### Network & Security (756)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -761,3 +761,4 @@
 | [CVE-2026-158145](../entries/2026/150000/CVE-2026-158145) 📄 | Panabit Smart Application Gateway | 3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 8.6 (cna@vuldb.com（NVD Secondary，E:P）); 2.0 9.0 (cna@vuldb.com（NVD Secondary）) | Panabit Smart Application Gateway TANGr7p10（admin/cgi-bin/system/ajax_terminal，NVD 描述口徑；其他版本受影響與否無公開資料 inconclusive） | 無修復版記錄，inconclusive；NVD 記廠商經早期聯繫未回應 |
 | [CVE-2021-20035](../entries/2021/020000/CVE-2021-20035) 🔥 📄 | SonicWall SMA100 Appliances | 3.1 6.5 (nvd@nist.gov（NVD Primary；GHSA-g24w-7v2m-52xh 同分同向量）); 2.0 6.8 (nvd@nist.gov（NVD Primary）) | SonicWall SMA 200／210／400／410 與 SMA 500v：firmware 9.0.0.11-31sv 以前、10.2.0.0 至 10.2.0.8-37sv 以前、10.2.1.0 至 10.2.1.1-19sv 以前（NVD CPE 界線） | 按分支升級至 9.0.0.11-31sv、10.2.0.8-37sv 或 10.2.1.1-19sv 或更新（9.0.0 分支支援已結束為摘要口徑） |
 | [CVE-2025-1976](../entries/2025/000000/CVE-2025-1976) 🔥 📄 | Broadcom Brocade Fabric OS | 4.0 8.6 (sirt@brocade.com（NVD Secondary）); 3.1 6.7 (nvd@nist.gov（NVD Primary；GHSA-73hp-3m9v-h54h 同分同向量）) | Brocade Fabric OS 9.1.0 至 9.1.1d6（NVD CPE 界線 9.1.0 ≤ v < 9.1.1d7） | 升級 Fabric OS 至 9.1.1d7 或更新；9.2.0 及以後、Brocade ASCG、SANnav 不受影響（轉述口徑，與 NVD CPE 界線一致） |
+| [CVE-2025-22457](../entries/2025/020000/CVE-2025-22457) 🔥 📄 | Ivanti Connect Secure, Policy Secure, and ZTA Gateways | 3.1 9.0 (Ivanti（NVD Secondary；GHSA-jjr5-fpcg-gc53 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與廠商口徑衝突並列）) | Ivanti Connect Secure 22.7R2.5 及更早、Policy Secure 22.7R1.3 及更早、ZTA Gateways 22.8R2.1 及更早（NVD CPE 界線）；EOL 的 Pulse／ICS 9.x 亦被在野利用（Mandiant 口徑），NVD CPE 未列 9.x 界線，並列 | 升級 Connect Secure 至 22.7R2.6、Policy Secure 至 22.7R1.4、ZTA Gateways 至 22.8R2.2 或更新；9.x 已 EOL 無修復版，須退役遷移 |
