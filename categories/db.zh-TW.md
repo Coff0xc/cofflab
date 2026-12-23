@@ -1,8 +1,8 @@
-# 資料庫（67）
+# 資料庫（68）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (67)
+### 資料庫 (68)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -73,3 +73,4 @@
 | [CVE-2026-156777](../entries/2026/150000/CVE-2026-156777) 📄 | db-pgsql | 4.0 8.6 (VulnCheck (disclosure@vulncheck.com)); 3.1 8.1 (VulnCheck (disclosure@vulncheck.com)) | >= 2.0.0, <= 2.0.1（倉庫級通告）；CNA 記錄寫 2.0.0 至 < 2.1.0 | 2.1.0 |
 | [CVE-2026-157031](../entries/2026/150000/CVE-2026-157031) 📄 | redis-commander | 3.1 9.8 (VulnCheck CNA（經 NVD）；GHSA-59pm-w6r9-r9qm 同分同向量); 4.0 9.3 (VulnCheck CNA（經 NVD）); 3.1 8.1 (上游倉庫級通告 GHSA-ffqj-cp2f-gx9w 自評（AC 為 H，與 CNA 的 AC:L 衝突並列）) | redis-commander >= 0.7.0, < 1.0.2，僅設定 SSO JWT 登入而未設靜態 HTTP Basic 憑證的部署可利用（上游通告口徑）。 | 升級 redis-commander 至 1.0.2 或更高版本。 |
 | [CVE-2025-14847](../entries/2025/010000/CVE-2025-14847) 🔥 📄 | MongoDB Server | 4.0 8.7 (MongoDB CNA（NVD Secondary，NVD 無 Primary）); 3.1 7.5 (MongoDB CNA（NVD Secondary；GHSA 同分同向量）) | MongoDB 8.2.0–8.2.2、8.0.0–8.0.16、7.0.0–7.0.26、6.0.0–6.0.26、5.0.0–5.0.31、4.4.0–4.4.29，及全部 v4.2／v4.0／v3.6（廠商 Jira 原文；NVD／GHSA 描述寫 7.0 prior to 7.0.28，邊界表述並列） | 升級至 MongoDB 8.2.3、8.0.17、7.0.28、6.0.27、5.0.32 或 4.4.30（廠商原文）；v4.2／v4.0／v3.6 無修復版號列出 |
+| [CVE-2026-155101](../entries/2026/150000/CVE-2026-155101) 📄 | MongoDB Ops Manager | 3.1 9.8 (MongoDB CNA（NVD Secondary；GHSA 同分同向量）); 4.0 9.3 (MongoDB CNA（NVD Secondary）) | MongoDB Ops Manager 自助註冊開啟（預設）之安裝；NVD／GHSA 未載逐版範圍（inconclusive），PoC 作者實測 8.0.28／9.0.2 易受攻擊 | PoC 作者實測 8.0.29／9.0.3 不受攻擊，9.0.3 發行說明列此 CVE 已修復；權威修復範圍以 MongoDB 通告為準（inconclusive） |

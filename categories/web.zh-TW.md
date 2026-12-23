@@ -1,8 +1,8 @@
-# Web / CMS（817）
+# Web / CMS（818）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (817)
+### Web / CMS (818)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -823,3 +823,4 @@
 | [CVE-2024-28987](../entries/2024/020000/CVE-2024-28987) 🔥 📄 | Web Help Desk | 3.1 9.1 (SolarWinds (NVD Secondary, psirt@solarwinds.com)／NVD (Primary)／GHSA-4jq7-4qmf-m333 一致) | SolarWinds Web Help Desk (WHD) 12.8.3 HF1 及所有更早版本 | SolarWinds Web Help Desk 12.8.3 HF2 |
 | [CVE-2024-38094](../entries/2024/030000/CVE-2024-38094) 🔥 📄 | Microsoft SharePoint Server | 3.1 7.2 (Microsoft MSRC（廠商通告）) | Microsoft SharePoint Server Subscription Edition、SharePoint Server 2019、SharePoint Enterprise Server 2016（2024 年 7 月修補前版本） | 2024 年 7 月安全更新：Subscription Edition KB5002606（修復組建 16.0.17328.20424）、2019 KB5002615（16.0.10412.20001）、2016 KB5002618（組建號本次未完整取得，inconclusive） |
 | [CVE-2026-157272](../entries/2026/150000/CVE-2026-157272) | CMSSW ECAL CondDB | 3.1 9.8 (GHSA-9h5f-pj4q-hh8g); 4.0 9.3 (GHSA-9h5f-pj4q-hh8g) | CMSSW 至 CMSSW_20_0_0_patch2 之 ECAL CondDB web 應用 plot.php | 通告未載修復版（inconclusive）；PoC 作者稱截至 2026-12-22 未修補 |
+| [CVE-2024-45519](../entries/2024/040000/CVE-2024-45519) 🔥 📄 | Synacor Zimbra Collaboration Suite (ZCS) | 3.1 9.8 (NVD Primary（廠商 Security Advisories 頁同標 9.8）); 3.1 10.0 (MITRE CNA（NVD Secondary；GHSA 採此分，Scope Changed 與 NVD Primary 並列不合併）) | Zimbra Collaboration（ZCS）8.8.15 Patch 46 之前、9.0.0 Patch 41 之前、10.0.9 之前、10.1.1 之前之 postjournal 服務（NVD 描述） | 升級至 8.8.15 Patch 46、9.0.0 Patch 41、10.0.9 或 10.1.1（依分支；廠商 Security Advisories 頁同列此四修復版） |

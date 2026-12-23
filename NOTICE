@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3210 entries, 3301 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3219 entries, 3310 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -540,6 +540,9 @@ CVE-2024-21577
 CVE-2024-21887
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2024-23113
+  sources/vendor-advisory       license unknown
+                                https://www.fortiguard.com/psirt/FG-IR-24-029
 CVE-2024-25608
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-548x-j6x6-hcv4
@@ -564,6 +567,9 @@ CVE-2024-29059
 CVE-2024-2928
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-j46q-5pxx-8vmw
+CVE-2024-29824
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-qr27-wgh8-6hcg
 CVE-2024-30088
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2024-30088
@@ -624,6 +630,9 @@ CVE-2024-41713
 CVE-2024-42009
   sources/roundcube-advisory    license unknown
                                 https://roundcube.net/news/2024/08/04/security-updates-1.6.8-and-1.5.8
+CVE-2024-43047
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-36wv-6w83-xmqr
 CVE-2024-43093
   sources/android-advisory      license unknown
                                 https://source.android.com/security/bulletin/2025-03-01
@@ -633,6 +642,12 @@ CVE-2024-43451
 CVE-2024-43468
   sources/microsoft-configmgr-cve-2024-43468  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43468
+CVE-2024-43572
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43572
+CVE-2024-43573
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43573
 CVE-2024-44308
   sources/apple-safari-18-1-1-security-content  license unknown
                                 https://support.apple.com/en-us/121756
@@ -642,6 +657,9 @@ CVE-2024-44309
 CVE-2024-45195
   sources/apache-ofbiz-cve-2024-45195  license unknown
                                 https://ofbiz.apache.org/security.html
+CVE-2024-45519
+  sources/vendor-advisory       license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
 CVE-2024-47575
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-24-423
@@ -747,6 +765,12 @@ CVE-2024-8956
 CVE-2024-8957
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-9cx9-7v8g-h36v
+CVE-2024-9379
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-cp43-973g-2qqg
+CVE-2024-9380
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-v7hg-q674-723g
 CVE-2024-9463
   sources/paloaltonetworks-pan-sa-2024-0010  license unknown
                                 https://security.paloaltonetworks.com/PAN-SA-2024-0010
@@ -4979,6 +5003,9 @@ CVE-2026-154860
 CVE-2026-154918
   sources/ghsa-5j7h-5248-vqpc   license unknown
                                 https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/security/advisories/GHSA-5j7h-5248-vqpc
+CVE-2026-155101
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-mp2w-7fjw-9q57
 CVE-2026-155111
   sources/mitel-misa-2026-0015  license unknown
                                 https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015

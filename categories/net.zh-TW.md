@@ -1,8 +1,8 @@
-# 網路與安全（809）
+# 網路與安全（813）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (809)
+### 網路與安全 (813)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -815,3 +815,7 @@
 | [CVE-2024-20481](../entries/2024/020000/CVE-2024-20481) 🔥 📄 | Cisco Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 3.1 5.8 (Cisco PSIRT（廠商通告；NVD 記錄同分同向量）) | 啟用 RAVPN（遠端存取 VPN）服務且運行受影響 ASA／FTD 軟體版本的裝置；確切受影響版本須以廠商通告 Fixed Software 節與 Cisco Software Checker 核對，本次抓取正文未列出逐版清單（inconclusive） | 升級至 Cisco Software Checker 所示 First Fixed 或 Combined First Fixed 版本；逐版首修版本本次未取得（inconclusive），不編造 |
 | [CVE-2024-47575](../entries/2024/040000/CVE-2024-47575) 🔥 📄 | Fortinet FortiManager | 3.1 9.8 (Fortinet PSIRT（廠商通告；NVD 記錄同分同向量）) | FortiManager 7.6.0、7.4.0–7.4.4、7.2.0–7.2.7、7.0.0–7.0.12、6.4.0–6.4.14、6.2.0–6.2.12，及 FortiManager Cloud 對應受影響版本；啟用 FortiManager 功能之部分舊款 FortiAnalyzer 型號亦受影響 | FortiManager 升級至 7.6.1、7.4.5、7.2.8、7.0.13、6.4.15、6.2.13 或以上（依分支）；FortiManager Cloud 升級至對應修復版或遷移至已修復版本 |
 | [CVE-2024-9537](../entries/2024/000000/CVE-2024-9537) 🔥 📄 | ScienceLogic SL1 | 3.1 9.8 (GHSA-qm34-9r78-66cq（NVD 記錄 CNA 評分同分同向量）); 4.0 9.3 (NVD 記錄 CNA 評分（與 3.1 版並列，版本不同非衝突）) | ScienceLogic SL1（原 EM7）隨附未明示第三方元件受影響之版本；NVD CPE 範圍含 10.1.0 起至 12.1.3 前、12.2.0 至 12.2.3 前，廠商另對 10.1.x、10.2.x、11.1.x、11.2.x、11.3.x 提供修復 | SL1 12.1.3+、12.2.3+、12.3+ 已處理；舊版線 10.1.x、10.2.x、11.1.x、11.2.x、11.3.x 亦有修復可得（確切修復版號公開資料未明示，inconclusive） |
+| [CVE-2024-23113](../entries/2024/020000/CVE-2024-23113) 🔥 📄 | Fortinet FortiOS / FortiPAM / FortiProxy / FortiSwitchManager | 3.1 9.8 (Fortinet PSIRT（廠商通告；NVD Primary 與 GHSA 同分同向量）) | 廠商通告 FG-IR-24-029（2024-10-17 更新）：FortiOS 7.4.0–7.4.2、7.2.0–7.2.6、7.0.0–7.0.13（6.x 不受影響）；FortiPAM 1.2／1.1／1.0 全版本（1.3 不受影響）；FortiProxy 7.4.0–7.4.2、7.2.0–7.2.8、7.0.0–7.0.15；FortiSwitchManager 7.2.0–7.2.3、7.0.0–7.0.3。衝突並列：NVD 描述 FortiProxy 7.0 僅至 7.0.14、FortiPAM 僅 1.2.0／1.1.0–1.1.2／1.0.0–1.0.3，與廠商更新版不一致，以廠商版為準並註明差異；KEV product 列含 FortiWeb，廠商通告正文未列 FortiWeb（inconclusive） | FortiOS 升至 7.4.3／7.2.7／7.0.14 或以上；FortiProxy 升至 7.4.3／7.2.9／7.0.16 或以上；FortiSwitchManager 升至 7.2.4／7.0.4 或以上；FortiPAM 1.0–1.2 遷移至已修復版本（廠商未在正文逐版列明首修版號） |
+| [CVE-2024-29824](../entries/2024/020000/CVE-2024-29824) 🔥 📄 | Ivanti Endpoint Manager (EPM) | 3.1 8.8 (NVD Primary); 3.0 9.6 (HackerOne CNA（NVD Secondary；GHSA 採此分，Scope Changed 與 NVD Primary 並列不合併）) | Ivanti EPM 2022 SU5 及更早版本之 Core server（NVD 描述與 CPE：2022 SU1–SU5 及 2022 以前）；EPM 2024 是否受影響本次廠商原文未取得，inconclusive | 廠商 2024 年 5 月 Security Advisory 之修補（論壇頁 JS 渲染、curl 未取得正文，inconclusive）；二手報導並列兩說：2022 SU5 專用 hot patch（套用後重啟 Core server 或 IISRESET），及升級 2022 SU6／2024 SU1——何者對應本 CVE 須以廠商原文核對，不合併斷言 |
+| [CVE-2024-9379](../entries/2024/000000/CVE-2024-9379) 🔥 📄 | Ivanti Cloud Services Appliance (CSA) | 3.1 6.5 (CNA Secondary／GHSA（廠商口徑）); 3.1 7.2 (NVD Primary（與廠商口徑衝突，並列不合併）) | Ivanti CSA 5.0.2 之前版本（NVD CPE <5.0.2）；KEV 另指出 CSA 4.6.x 已達生命週期終止 | 升級至 CSA 5.0.2 或之後版本；4.6.x 已 EOL，KEV 要求移除使用或升級至 5.0.x 或之後支援版本 |
+| [CVE-2024-9380](../entries/2024/000000/CVE-2024-9380) 🔥 📄 | Ivanti Cloud Services Appliance (CSA) | 3.1 7.2 (NVD Primary（CNA Secondary 與 GHSA 同分同向量）) | Ivanti CSA 5.0.2 之前版本（NVD CPE：endpoint_manager_cloud_services_appliance <5.0.2）；KEV 另指出 CSA 4.6.x 已達生命週期終止。CWE 並列：KEV／CNA 記 CWE-77，NVD Primary 記 CWE-78 | 升級至 CSA 5.0.2 或之後版本；4.6.x 已 EOL，KEV 要求移除使用或升級至 5.0.x 或之後支援版本 |
