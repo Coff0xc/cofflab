@@ -1,8 +1,8 @@
-# 網路與安全（803）
+# 網路與安全（806）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (803)
+### 網路與安全 (806)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -809,3 +809,6 @@
 | [CVE-2024-9465](../entries/2024/000000/CVE-2024-9465) 🔥 📄 | Expedition | 3.1 9.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 4.0 9.2 (Palo Alto Networks PSIRT（NVD Secondary；GHSA 同分）) | Expedition 1.2.0 至 1.2.96 之前；PAN-OS、Panorama、Prisma Access、Cloud NGFW 不受影響 | Expedition 1.2.96 及之後版本；升級後輪換 Expedition 與其處理過的防火牆使用者名稱、密碼與 API 金鑰 |
 | [CVE-2026-155818](../entries/2026/150000/CVE-2026-155818) 🔥 📄 | Zbtlink WG3526／Z8103AX | 3.1 9.8 (disclosure@vulncheck.com（VulnCheck，NVD Primary）); 4.0 9.3 (disclosure@vulncheck.com（VulnCheck，NVD Secondary）) | WG3526 韌體 26.08.08、Z8103AX 韌體 26.08.06 | 無修復版資訊（通告未載修復韌體，inconclusive） |
 | [CVE-2026-158545](../entries/2026/150000/CVE-2026-158545) 📄 | TOTOLINK A950RG | 3.1 9.6 (cna@vuldb.com（VulDB，NVD Primary）); 4.0 8.6 (cna@vuldb.com（VulDB，NVD Secondary）) | A950RG 4.1.2cu.5268_B20221104 及之前（雲端更新元件） | 無修復版資訊（引用僅廠商官網，inconclusive） |
+| [CVE-2024-5910](../entries/2024/000000/CVE-2024-5910) 🔥 📄 | Expedition | 4.0 9.3 (Palo Alto Networks PSIRT (vendor advisory; NVD Secondary 載完整向量)); 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA-px3f-fc5j-2fqv) | Palo Alto Networks Expedition 1.2 系列 1.2.92 以下版本（NVD CPE 為 1.2.0 起、1.2.92 以下） | Expedition 1.2.92 及更新版本 |
+| [CVE-2024-8956](../entries/2024/000000/CVE-2024-8956) 🔥 📄 | PT30X-SDI/NDI Cameras | 3.1 9.1 (NVD Primary); 3.1 9.1 (VulnCheck (NVD Secondary)); 3.1 9.1 (GHSA-58rw-8pf6-2mgq) | PTZOptics PT30X-SDI 與 PT30X-NDI-xx（G2）攝影機韌體 6.3.40 以下版本 | 韌體 6.3.40 或更新版本（廠商韌體更新紀錄頁現回 404，修復版口徑出自 NVD／VulnCheck 記錄） |
+| [CVE-2024-8957](../entries/2024/000000/CVE-2024-8957) 🔥 📄 | PT30X-SDI/NDI Cameras | 3.1 7.2 (NVD Primary); 3.1 7.2 (VulnCheck (NVD Secondary)); 3.1 7.2 (GHSA-9cx9-7v8g-h36v) | PTZOptics PT30X-SDI 與 PT30X-NDI-xx（G2）攝影機韌體 6.3.40 以下版本 | 韌體 6.3.40 或更新版本（廠商韌體更新紀錄頁現回 404，修復版口徑出自 NVD／VulnCheck 記錄） |

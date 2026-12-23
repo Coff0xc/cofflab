@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3180 entries, 3271 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3188 entries, 3279 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -171,6 +171,9 @@ CVE-2019-11581
 CVE-2019-1297
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2019-16278
+  sources/nostromo-advisory     license unknown
+                                https://www.nazgul.ch/dev/nostromo_cl.txt
 CVE-2019-19006
   sources/sangoma-freepbx-cve-2019-19006  license unknown
                                 https://community.freepbx.org/t/freepbx-security-vulnerability-sec-2019-001/62772
@@ -576,6 +579,9 @@ CVE-2024-37079
 CVE-2024-37152
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-87p9-x75h-p4j2
+CVE-2024-37383
+  sources/roundcube-advisory    license unknown
+                                https://github.com/roundcube/roundcubemail/releases/tag/1.6.7
 CVE-2024-38474
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x6g9-g4wf-qrf7
@@ -603,6 +609,9 @@ CVE-2024-41713
 CVE-2024-42009
   sources/roundcube-advisory    license unknown
                                 https://roundcube.net/news/2024/08/04/security-updates-1.6.8-and-1.5.8
+CVE-2024-43093
+  sources/android-advisory      license unknown
+                                https://source.android.com/security/bulletin/2025-03-01
 CVE-2024-43451
   sources/microsoft-msrc        license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43451
@@ -627,6 +636,9 @@ CVE-2024-4885
 CVE-2024-49035
   sources/microsoft-msrc-cve-2024-49035  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49035
+CVE-2024-49039
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49039
 CVE-2024-49138
   sources/microsoft-msrc-cve-2024-49138  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49138
@@ -644,6 +656,9 @@ CVE-2024-50623
                                 https://support.cleo.com/hc/en-us/articles/27140294267799-Cleo-Product-Security-Advisory
 CVE-2024-51378
   sources/cyberpanel-security-fix-blog  license unknown
+                                https://cyberpanel.net/blog/detials-and-fix-of-recent-security-issue-and-patch-of-cyberpanel
+CVE-2024-51567
+  sources/cyberpanel-advisory   license unknown
                                 https://cyberpanel.net/blog/detials-and-fix-of-recent-security-issue-and-patch-of-cyberpanel
 CVE-2024-53104
   sources/linux-kernel-cve-2024-53104  license unknown
@@ -687,6 +702,9 @@ CVE-2024-57968
 CVE-2024-58136
   sources/yiiframework-advisory  license unknown
                                 https://www.yiiframework.com/news/709/please-upgrade-to-yii-2-0-52
+CVE-2024-5910
+  sources/paloaltonetworks-advisory  license unknown
+                                https://security.paloaltonetworks.com/CVE-2024-5910
 CVE-2024-6047
   sources/geovision-advisory    license unknown
                                 https://dlcdn.geovision.com.tw/TechNotice/CyberSecurity/Security_Advisory_IP_Device_2024-11.pdf
@@ -705,6 +723,12 @@ CVE-2024-8068
 CVE-2024-8069
   sources/citrix-ctx691941      license unknown
                                 https://support.citrix.com/s/article/CTX691941-citrix-session-recording-security-bulletin-for-cve20248068-and-cve20248069?language=en_US
+CVE-2024-8956
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-58rw-8pf6-2mgq
+CVE-2024-8957
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-9cx9-7v8g-h36v
 CVE-2024-9463
   sources/paloaltonetworks-pan-sa-2024-0010  license unknown
                                 https://security.paloaltonetworks.com/PAN-SA-2024-0010

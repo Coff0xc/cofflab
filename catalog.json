@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T19:51:43Z",
+  "generated": "2026-12-23T20:46:26Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3180,
+  "entries": 3188,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 14.0,
-    "kev_disclosed_to_added_n": 680,
-    "kev_population": 680,
+    "kev_disclosed_to_added_n": 688,
+    "kev_population": 688,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 169,
-    "wild_population": 636,
-    "wild_missing_dates": 467
+    "wild_population": 644,
+    "wild_missing_dates": 475
   },
   "items": [
     {
@@ -78264,6 +78264,316 @@
       },
       "buildable": true,
       "env_ref": "metabase"
+    },
+    {
+      "id": "CVE-2019-16278",
+      "product": {
+        "en": "nostromo nhttpd",
+        "zh-TW": "nostromo nhttpd"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA-495x-r3cr-6rgx); 2.0 7.5 (NVD Primary (CVSS v2))",
+      "affected": "nostromo nhttpd 1.9.6 及更早版本（NVD CPE 為 1.9.7 以下），且以非 chroot 方式運行時",
+      "fixed": "nostromo 1.9.7（廠商 ChangeLog 載明修復 CVE-2019-16278，libmy 更新至 1.8）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA-495x-r3cr-6rgx"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary (CVSS v2)"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2019/010000/CVE-2019-16278",
+      "mitigation": {
+        "patch": "升級 nostromo 至 1.9.7 或更新版本（並確保 libmy 1.8 以上）。",
+        "workaround": "修補前以 chroot 方式運行 nhttpd，或停止對外提供該服務。",
+        "detection": "盤點對外 nhttpd 版本是否低於 1.9.7，並檢視存取紀錄中異常路徑遍歷請求；無公開 IOC，不編造指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2024-11-07",
+        "kev_due": "2024-11-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "nostromo-advisory",
+          "upstream": "https://www.nazgul.ch/dev/nostromo_cl.txt",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA-495x-r3cr-6rgx",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD Primary (CVSS v2)",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "nostromo-nhttpd"
+    },
+    {
+      "id": "CVE-2024-37383",
+      "product": {
+        "en": "Roundcube Webmail",
+        "zh-TW": "Roundcube Webmail"
+      },
+      "score": "3.1 6.1 (NVD Primary); 3.1 6.1 (GHSA-8j3w-26mp-75xh)",
+      "affected": "Roundcube Webmail 1.5.7 以下版本，以及 1.6.x 之 1.6.7 以下版本",
+      "fixed": "Roundcube Webmail 1.5.7 或 1.6.7（依所用分支）及更新版本",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "GHSA-8j3w-26mp-75xh"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/030000/CVE-2024-37383",
+      "mitigation": {
+        "patch": "升級 Roundcube Webmail 至 1.5.7 或 1.6.7（依分支）及更新版本，套件安裝者同步更新發行版套件。",
+        "workaround": "無公開廠商替代緩解措施；修補前提醒使用者勿開啟來源不明之 HTML 郵件，或暫以純文字模式檢視郵件。",
+        "detection": "盤點 Roundcube 版本是否低於修復版，並檢視郵件紀錄中含 SVG 內容之異常來信；無公開 IOC，不編造指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-06-07",
+        "kev_added": "2024-10-24",
+        "kev_due": "2024-11-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "roundcube-advisory",
+          "upstream": "https://github.com/roundcube/roundcubemail/releases/tag/1.6.7",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "GHSA-8j3w-26mp-75xh",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "roundcube-webmail"
+    },
+    {
+      "id": "CVE-2024-51567",
+      "product": {
+        "en": "CyberPanel",
+        "zh-TW": "CyberPanel"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 10.0 (MITRE CNA (NVD Secondary, cve@mitre.org)); 3.1 10.0 (GHSA-w6g2-qqv5-83qj)",
+      "affected": "CyberPanel 2.3.6 及更早版本，以及未修補之 2.3.7（修復提交 5b08cd6 之前）；NVD CPE 口徑為 2.3.8 以下",
+      "fixed": "CyberPanel 2.3.8 或更新版本（含修復提交 5b08cd6）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "MITRE CNA (NVD Secondary, cve@mitre.org)"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA-w6g2-qqv5-83qj"
+        }
+      ],
+      "cwe": [
+        "CWE-276",
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/050000/CVE-2024-51567",
+      "mitigation": {
+        "patch": "依廠商升級指南將 CyberPanel 更新至 2.3.8 或更新版本，曾暴露於網際網路者應先視為可能已遭入侵並調查。",
+        "workaround": "修補前以防火牆限制管理介面僅允許受信任來源位址存取，勿直接暴露於網際網路。",
+        "detection": "檢視面板存取紀錄中對 MySQL 升級狀態端點之未驗證請求與異常 root 程序；無公開 IOC 清單，不編造指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-10-30",
+        "kev_added": "2024-11-07",
+        "kev_due": "2024-11-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "cyberpanel-advisory",
+          "upstream": "https://cyberpanel.net/blog/detials-and-fix-of-recent-security-issue-and-patch-of-cyberpanel",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "MITRE CNA (NVD Secondary, cve@mitre.org)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "GHSA-w6g2-qqv5-83qj",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "cyberpanel"
     },
     {
       "id": "CVE-2026-40217",
@@ -174323,6 +174633,328 @@
       ],
       "priority": "P2",
       "rationale": "CVSS 9.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2024-5910",
+      "product": {
+        "en": "Expedition",
+        "zh-TW": "Expedition"
+      },
+      "score": "4.0 9.3 (Palo Alto Networks PSIRT (vendor advisory; NVD Secondary 載完整向量)); 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA-px3f-fc5j-2fqv)",
+      "affected": "Palo Alto Networks Expedition 1.2 系列 1.2.92 以下版本（NVD CPE 為 1.2.0 起、1.2.92 以下）",
+      "fixed": "Expedition 1.2.92 及更新版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+          "source": "Palo Alto Networks PSIRT (vendor advisory; NVD Secondary 載完整向量)"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA-px3f-fc5j-2fqv"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/000000/CVE-2024-5910",
+      "mitigation": {
+        "patch": "升級 Expedition 至 1.2.92 或更新版本，並輪換曾匯入之設定機密與憑證。",
+        "workaround": "依廠商通告將 Expedition 網路存取限制於授權使用者、主機或網路。",
+        "detection": "檢視 Expedition 管理員帳戶異動與異常登入紀錄，並盤點版本是否低於 1.2.92；無公開 IOC，不編造指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-07-10",
+        "kev_added": "2024-11-07",
+        "kev_due": "2024-11-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "paloaltonetworks-advisory",
+          "upstream": "https://security.paloaltonetworks.com/CVE-2024-5910",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "Palo Alto Networks PSIRT (vendor advisory; NVD Secondary 載完整向量)",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA-px3f-fc5j-2fqv",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2024-8956",
+      "product": {
+        "en": "PT30X-SDI/NDI Cameras",
+        "zh-TW": "PT30X-SDI/NDI Cameras"
+      },
+      "score": "3.1 9.1 (NVD Primary); 3.1 9.1 (VulnCheck (NVD Secondary)); 3.1 9.1 (GHSA-58rw-8pf6-2mgq)",
+      "affected": "PTZOptics PT30X-SDI 與 PT30X-NDI-xx（G2）攝影機韌體 6.3.40 以下版本",
+      "fixed": "韌體 6.3.40 或更新版本（廠商韌體更新紀錄頁現回 404，修復版口徑出自 NVD／VulnCheck 記錄）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "VulnCheck (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "GHSA-58rw-8pf6-2mgq"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/000000/CVE-2024-8956",
+      "mitigation": {
+        "patch": "將攝影機韌體升級至 6.3.40 或更新版本，廠商頁不可達時聯繫 PTZOptics 支援取得韌體。",
+        "workaround": "修補前將攝影機移至隔離網段，禁止網際網路直接存取其管理介面。",
+        "detection": "盤點 PT30X 系列攝影機韌體版本是否低於 6.3.40，並檢視對設定 CGI 之未驗證請求紀錄；無公開 IOC，不編造指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-09-17",
+        "kev_added": "2024-11-04",
+        "kev_due": "2024-11-25",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-58rw-8pf6-2mgq",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "VulnCheck (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "GHSA-58rw-8pf6-2mgq",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.1 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2024-8957",
+      "product": {
+        "en": "PT30X-SDI/NDI Cameras",
+        "zh-TW": "PT30X-SDI/NDI Cameras"
+      },
+      "score": "3.1 7.2 (NVD Primary); 3.1 7.2 (VulnCheck (NVD Secondary)); 3.1 7.2 (GHSA-9cx9-7v8g-h36v)",
+      "affected": "PTZOptics PT30X-SDI 與 PT30X-NDI-xx（G2）攝影機韌體 6.3.40 以下版本",
+      "fixed": "韌體 6.3.40 或更新版本（廠商韌體更新紀錄頁現回 404，修復版口徑出自 NVD／VulnCheck 記錄）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA-9cx9-7v8g-h36v"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/000000/CVE-2024-8957",
+      "mitigation": {
+        "patch": "將攝影機韌體升級至 6.3.40 或更新版本，一併修復 CVE-2024-8956，廠商頁不可達時聯繫 PTZOptics 支援。",
+        "workaround": "修補前將攝影機移至隔離網段，禁止網際網路直接存取其管理介面，並限制管理員帳戶使用。",
+        "detection": "盤點韌體版本是否低於 6.3.40，並檢視攝影機設定異動與異常外連紀錄；無公開 IOC，不編造指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-09-17",
+        "kev_added": "2024-11-04",
+        "kev_due": "2024-11-25",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-9cx9-7v8g-h36v",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "VulnCheck (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "GHSA-9cx9-7v8g-h36v",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -285374,6 +286006,195 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2024-43093",
+      "product": {
+        "en": "Android Framework",
+        "zh-TW": "Android Framework"
+      },
+      "score": "3.1 7.3 (NVD Primary); 3.1 7.8 (GHSA-9g9p-59w9-vqqc（PR:N 與 NVD 之 PR:L 衝突）)",
+      "affected": "Android 12、12L、13、14、15 之 Framework（ExternalStorageProvider／Documents UI），安全修補層級未達修復層級者",
+      "fixed": "inconclusive：2024 年 11 月公報原列此項（修補層級 2024-11-01），惟現行該公報頁已不列此 CVE；2025 年 3 月公報（2025-03-20 更新）於修補層級 2025-03-01 重新列入，NVD 參照亦指向 2025-03-01 公報，故以 2025-03-01 或更新層級為準較穩妥",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA-9g9p-59w9-vqqc（PR:N 與 NVD 之 PR:L 衝突）"
+        }
+      ],
+      "cwe": [
+        "CWE-176"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/040000/CVE-2024-43093",
+      "mitigation": {
+        "patch": "將裝置更新至安全修補層級 2025-03-01 或更新，並套用 Google Play 系統更新（Documents UI）。",
+        "workaround": "無公開廠商替代緩解措施；修補前僅安裝受信任來源應用程式並啟用 Google Play Protect。",
+        "detection": "盤點 Android 12 至 15 裝置之安全修補層級，低於 2025-03-01 者列為待修補；無公開 IOC，不編造指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-11-13",
+        "kev_added": "2024-11-07",
+        "kev_due": "2024-11-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "android-advisory",
+          "upstream": "https://source.android.com/security/bulletin/2025-03-01",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA-9g9p-59w9-vqqc（PR:N 與 NVD 之 PR:L 衝突）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2024-49039",
+      "product": {
+        "en": "Windows Task Scheduler",
+        "zh-TW": "Windows Task Scheduler"
+      },
+      "score": "3.1 8.8 (Microsoft (MSRC, NVD Secondary)); 3.1 8.8 (GHSA-jmf3-9f5j-cpjh)",
+      "affected": "Windows 10（1507、1607、1809、21H2、22H2）、Windows 11（22H2、23H2、24H2）及 Windows Server 2016、2019、2022、2022 23H2、2025 之 2024 年 11 月安全更新前版本（各版修復組建號見 fixed_zh_tw）",
+      "fixed": "2024 年 11 月安全更新；例如 Windows 11 24H2／Server 2025 為 10.0.26100.2314、Windows 10 22H2 為 10.0.19045.5131、Server 2022 為 10.0.20348.2849 或更新版本（NVD CPE versionEndExcluding 口徑）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Microsoft (MSRC, NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA-jmf3-9f5j-cpjh"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-23",
+      "path": "entries/2024/040000/CVE-2024-49039",
+      "mitigation": {
+        "patch": "安裝 2024 年 11 月或更新之 Windows 累積安全更新，並確認組建號達修復版本以上。",
+        "workaround": "無公開廠商替代緩解措施；修補前限制不受信任本機應用程式於 AppContainer 內執行並套用最小權限原則。",
+        "detection": "盤點未達修復組建號之 Windows 主機，並檢視工作排程器與 RPC 相關異常本機程序行為；無公開 IOC，不編造指標。"
+      },
+      "purl": null,
+      "updated": "2026-12-23",
+      "timeline": {
+        "disclosed": "2024-11-12",
+        "kev_added": "2024-11-12",
+        "kev_due": "2024-12-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-23"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49039",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Microsoft (MSRC, NVD Secondary)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA-jmf3-9f5j-cpjh",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

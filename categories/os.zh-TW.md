@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（325）
+# 作業系統 / 系統 / DevOps（327）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (325)
+### 作業系統 / 系統 / DevOps (327)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -331,3 +331,5 @@
 | [CVE-2024-38813](../entries/2024/030000/CVE-2024-38813) 🔥 📄 | VMware vCenter Server | 3.1 7.5 (security@vmware.com（VMware CNA，NVD Secondary；GHSA 同分同向量）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與廠商口徑在 AC 與 PR 上不同，兩口徑並列）) | vCenter Server 8.0 與 7.0；VMware Cloud Foundation 5.x、5.1.x、4.x | vCenter Server 8.0 U3d、8.0 U2e、7.0 U3t；Cloud Foundation 依 VMSA-2024-0019.3 非同步修補 |
 | [CVE-2026-156569](../entries/2026/150000/CVE-2026-156569) 📄 | Webmin | 3.1 9.8 (GHSA); 4.0 9.3 (disclosure@vulncheck.com（NVD Secondary）) | Webmin 2.680 以下，且同時開啟非預設設定 pam_conv=1 與 pamany（預設安裝不受影響） | 上游修復提交已公開，正式修復版發布物未見（最新正式發布仍為 2.680，inconclusive） |
 | [CVE-2024-43451](../entries/2024/040000/CVE-2024-43451) 🔥 📄 | Windows | 3.1 6.5 (Microsoft（NVD Secondary；GHSA 同分同向量，NVD 無 Primary 分）) | 多個 Windows 10／11 與 Server 版本（完整清單以 MSRC 為準，MSRC 正文未渲染 inconclusive） | 2024 年 11 月 Microsoft 安全更新或之後累積更新（KB 編號未查得，不編造） |
+| [CVE-2024-43093](../entries/2024/040000/CVE-2024-43093) 🔥 📄 | Android Framework | 3.1 7.3 (NVD Primary); 3.1 7.8 (GHSA-9g9p-59w9-vqqc（PR:N 與 NVD 之 PR:L 衝突）) | Android 12、12L、13、14、15 之 Framework（ExternalStorageProvider／Documents UI），安全修補層級未達修復層級者 | inconclusive：2024 年 11 月公報原列此項（修補層級 2024-11-01），惟現行該公報頁已不列此 CVE；2025 年 3 月公報（2025-03-20 更新）於修補層級 2025-03-01 重新列入，NVD 參照亦指向 2025-03-01 公報，故以 2025-03-01 或更新層級為準較穩妥 |
+| [CVE-2024-49039](../entries/2024/040000/CVE-2024-49039) 🔥 📄 | Windows Task Scheduler | 3.1 8.8 (Microsoft (MSRC, NVD Secondary)); 3.1 8.8 (GHSA-jmf3-9f5j-cpjh) | Windows 10（1507、1607、1809、21H2、22H2）、Windows 11（22H2、23H2、24H2）及 Windows Server 2016、2019、2022、2022 23H2、2025 之 2024 年 11 月安全更新前版本（各版修復組建號見 fixed_zh_tw） | 2024 年 11 月安全更新；例如 Windows 11 24H2／Server 2025 為 10.0.26100.2314、Windows 10 22H2 為 10.0.19045.5131、Server 2022 為 10.0.20348.2849 或更新版本（NVD CPE versionEndExcluding 口徑） |
