@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3037 entries, 3128 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3046 entries, 3137 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -201,6 +201,9 @@ CVE-2020-7796
 CVE-2020-9715
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb20-48.html
+CVE-2021-20035
+  sources/sonicwall-advisory    license unknown
+                                https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2021-0022
 CVE-2021-21311
   sources/adminer-ghsa-x5r2-hj5c-8jx6  license unknown
                                 https://github.com/vrana/adminer/security/advisories/GHSA-x5r2-hj5c-8jx6
@@ -531,6 +534,9 @@ CVE-2025-14847
 CVE-2025-15556
   sources/notepad-plus-plus-cve-2025-15556  license unknown
                                 https://notepad-plus-plus.org/news/hijacked-incident-info-update/
+CVE-2025-1976
+  sources/broadcom-advisory     license unknown
+                                https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/25602
 CVE-2025-20281
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-unauth-rce-ZAd2GnJ6
@@ -570,6 +576,9 @@ CVE-2025-23209
 CVE-2025-24016
   sources/wazuh-advisory        license unknown
                                 https://github.com/wazuh/wazuh/security/advisories/GHSA-hcrc-79hj-m3qh
+CVE-2025-24054
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-24054
 CVE-2025-24893
   sources/xwiki-platform-cve-2025-24893  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rr6p-3pfg-562j
@@ -615,6 +624,9 @@ CVE-2025-27920
 CVE-2025-29635
   sources/dlink-advisory        license unknown
                                 https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10469
+CVE-2025-29824
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2025-29824
 CVE-2025-29927
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f82v-jwr5-mffw
@@ -624,9 +636,18 @@ CVE-2025-30397
 CVE-2025-30400
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-30400
+CVE-2025-30406
+  sources/gladinet-advisory     license unknown
+                                https://gladinetsupport.s3.us-east-1.amazonaws.com/gladinet/securityadvisory-cve-2005.pdf
 CVE-2025-31125
   sources/vite-cve-2025-31125   license unknown
                                 https://github.com/advisories/GHSA-4r4m-qw57-chr8
+CVE-2025-31200
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/122282
+CVE-2025-31201
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/122282
 CVE-2025-31277
   sources/apple-124147          license unknown
                                 https://support.apple.com/en-us/124147
@@ -687,6 +708,9 @@ CVE-2025-37164
 CVE-2025-38352
   sources/ghsa-mr4j-mh66-4679   license unknown
                                 https://github.com/advisories/GHSA-mr4j-mh66-4679
+CVE-2025-3928
+  sources/commvault-advisory    license unknown
+                                https://documentation.commvault.com/securityadvisories/CV_2025_03_1.html
 CVE-2025-3935
   sources/connectwise-advisory  license unknown
                                 https://www.connectwise.com/company/trust/security-bulletins/screenconnect-security-patch-2025.4
@@ -9096,6 +9120,9 @@ GHSA-vx6j-8mr9-37j9
 GHSA-vx92-2fxx-7p3j
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vx92-2fxx-7p3j
+GHSA-vxqq-g3f3-8mrm
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-vxqq-g3f3-8mrm
 GHSA-w255-xfx8-f3hr
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-w255-xfx8-f3hr

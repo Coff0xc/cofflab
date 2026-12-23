@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-23T05:49:31Z",
+  "generated": "2026-12-23T07:28:53Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -3903,7 +3903,16 @@
         "CVE-2024-11120",
         "CVE-2026-158145",
         "CVE-2024-58136",
-        "CVE-2025-27363"
+        "CVE-2025-27363",
+        "CVE-2025-30406",
+        "CVE-2025-3928",
+        "CVE-2021-20035",
+        "CVE-2025-1976",
+        "GHSA-vxqq-g3f3-8mrm",
+        "CVE-2025-24054",
+        "CVE-2025-29824",
+        "CVE-2025-31200",
+        "CVE-2025-31201"
       ],
       "state_flipped": [],
       "new_kev": []

@@ -1,8 +1,8 @@
-# Network & Security (753)
+# Network & Security (755)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (753)
+### Network & Security (755)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -759,3 +759,5 @@
 | [CVE-2023-44221](../entries/2023/040000/CVE-2023-44221) 🔥 📄 | SonicWall SMA100 Appliances | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA-q6mf-v98h-w783 同分同向量）); 3.0 7.2 (SonicWall SNWLID-2023-0018（分數一致、向量版本口徑並列）) | SonicWall SMA 200／210／400／410／500v firmware 10.2.1.9-57sv 及以前（NVD CPE versionEndIncluding） | 升級至 10.2.1.10-62sv 或更新（二手口徑，廠商頁抽取未含版號 inconclusive） |
 | [CVE-2024-11120](../entries/2024/010000/CVE-2024-11120) 🔥 📄 | GeoVision Multiple Devices | 3.1 9.8 (twcert@cert.org.tw（NVD Secondary；nvd@nist.gov Primary 與 GHSA-hq2j-jpv4-q865 同分同向量）) | EOL 設備 GV-DSP LPR V3、GV-VS12、GV-VS11、GVLX 4 V2、GVLX 4 V3（廠商通告 GV-IP-2024-11-1 受影響表；NVD CPE 無版本界線） | 無修復版（EOL／EoS 設備）；廠商 Resolution 要求停用並汰換受影響設備 |
 | [CVE-2026-158145](../entries/2026/150000/CVE-2026-158145) 📄 | Panabit Smart Application Gateway | 3.1 9.9 (cna@vuldb.com（NVD Primary）); 4.0 8.6 (cna@vuldb.com（NVD Secondary，E:P）); 2.0 9.0 (cna@vuldb.com（NVD Secondary）) | Panabit Smart Application Gateway TANGr7p10（admin/cgi-bin/system/ajax_terminal，NVD 描述口徑；其他版本受影響與否無公開資料 inconclusive） | 無修復版記錄，inconclusive；NVD 記廠商經早期聯繫未回應 |
+| [CVE-2021-20035](../entries/2021/020000/CVE-2021-20035) 🔥 📄 | SonicWall SMA100 Appliances | 3.1 6.5 (nvd@nist.gov（NVD Primary；GHSA-g24w-7v2m-52xh 同分同向量）); 2.0 6.8 (nvd@nist.gov（NVD Primary）) | SonicWall SMA 200／210／400／410 與 SMA 500v：firmware 9.0.0.11-31sv 以前、10.2.0.0 至 10.2.0.8-37sv 以前、10.2.1.0 至 10.2.1.1-19sv 以前（NVD CPE 界線） | 按分支升級至 9.0.0.11-31sv、10.2.0.8-37sv 或 10.2.1.1-19sv 或更新（9.0.0 分支支援已結束為摘要口徑） |
+| [CVE-2025-1976](../entries/2025/000000/CVE-2025-1976) 🔥 📄 | Broadcom Brocade Fabric OS | 4.0 8.6 (sirt@brocade.com（NVD Secondary）); 3.1 6.7 (nvd@nist.gov（NVD Primary；GHSA-73hp-3m9v-h54h 同分同向量）) | Brocade Fabric OS 9.1.0 至 9.1.1d6（NVD CPE 界線 9.1.0 ≤ v < 9.1.1d7） | 升級 Fabric OS 至 9.1.1d7 或更新；9.2.0 及以後、Brocade ASCG、SANnav 不受影響（轉述口徑，與 NVD CPE 界線一致） |

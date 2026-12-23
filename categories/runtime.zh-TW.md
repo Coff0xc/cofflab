@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（945）
+# 運行環境 / 框架 / 瀏覽器（946）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (945)
+### 運行環境 / 框架 / 瀏覽器 (946)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -951,3 +951,4 @@
 | [GHSA-rjhg-9q87-5vf8](../entries/ghsa/GHSA-rjhg-9q87-5vf8) 🦠 📄 | termtint (npm) | unknown | termtint = 1.0.0、= 1.0.1、= 1.0.2（npm） | 無修復版 |
 | [CVE-2024-58136](../entries/2024/050000/CVE-2024-58136) 🔥 📄 | Yii Framework | 3.1 9.0 (cve@mitre.org（NVD Secondary；GHSA-ggwg-cmwp-46r5 同分、向量另帶 E:H）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與 MITRE 口徑衝突並列）) | Yii 2 2.0.52 以前版本（composer yiisoft/yii2 <2.0.52）；下游 Craft CMS 亦受影響（鏈上 CVE-2025-32432） | 升級 yiisoft/yii2 至 2.0.52 或更新；Craft CMS 同步升至其修復版（3.9.15／4.14.15／5.6.17 為搜尋摘要口徑、未核 Craft 原文 inconclusive） |
 | [CVE-2025-27363](../entries/2025/020000/CVE-2025-27363) 🔥 📄 | FreeType | 3.1 8.1 (cve-assign@fb.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-g8qj-jv5h-78cp 同分同向量）) | FreeType 2.13.0 及以前版本（NVD CPE versionEndIncluding=2.13.0；Debian 11 亦列） | 升級至 2.13.0 之後版本（首個修復版號 NVD 未明示，inconclusive，只寫界線）；Android 2025-05-01 及以後安全補丁級別修復（AOSP 13／14）；修復 commit ef636696524b081f1b8819eb0c6a0b932d35757d（oss-security 轉述） |
+| [GHSA-vxqq-g3f3-8mrm](../entries/ghsa/GHSA-vxqq-g3f3-8mrm) 🦠 📄 | @vinzzstarid/baileys (npm) | unknown | @vinzzstarid/baileys = 7.0.4（npm） | 無修復版 |
