@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (940)
+# Runtime / Framework / Browser (941)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (940)
+### Runtime / Framework / Browser (941)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -946,3 +946,4 @@
 | [CVE-2016-10033](../entries/2016/010000/CVE-2016-10033) 🔥 📄 | PHPMailer | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同分，GHSA 另帶 E:H）); 2.0 7.5 (nvd@nist.gov（NVD Primary）) | PHPMailer 5.2.18 之前版本（GHSA 範圍 5.0.0 至 5.2.18 之前；NVD CPE 另列 WordPress 4.7 及更舊內附副本）；條件為預設 mail() 傳輸、From 來自使用者輸入、未明確設定 Sender 且非 Postfix MTA（廠商 wiki 原文） | 升級至 5.2.20 或更新版本（同時涵蓋繞過 CVE-2016-10045；GHSA／NVD 載 5.2.18 修復本條，廠商 wiki 明言穩健的寄件者限制在 5.2.20 落地，優先採現行支援版本） |
 | [CVE-2019-5418](../entries/2019/000000/CVE-2019-5418) 🔥 📄 | Ruby on Rails (Action View) | 3.1 7.5 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同分，GHSA 另帶 E:H）); 2.0 5.0 (nvd@nist.gov（NVD Primary）) | actionview 4.0.0–4.2.11.0、5.0.0–5.0.7.1、5.1.0–5.1.6.1、5.2.0–5.2.2.0；僅未指定 format 的 render file 呼叫受影響，一般範本渲染不受影響（廠商通告原文） | 升級至 4.2.11.1、5.0.7.2、5.1.6.2 或 5.2.2.1 或更新版本（各分支對應；6.0.0.beta3 亦列為修復發布） |
 | [GHSA-h78j-2w5m-fgmj](../entries/ghsa/GHSA-h78j-2w5m-fgmj) 🦠 📄 | wsebetvsex (PyPI) | unknown | wsebetvsex = 1.2.0（PyPI） | 無修復版 |
+| [CVE-2025-32433](../entries/2025/030000/CVE-2025-32433) 🔥 📄 | Erlang/OTP SSH Server | 3.1 10.0 (security-advisories@github.com（GitHub CNA，NVD Secondary；倉庫級 GHSA 同分同向量）); 3.0 10.0 (Tenable Nessus plugin 611631（3.0 基礎分，另帶時間分 9.5，非基礎分衝突）) | OTP 低於 25.3.2.20（25 分支）、26.0 至低於 26.2.5.11（26 分支）、27.0 至低於 27.3.3（27 分支）（NVD CPE 範圍）；倉庫級 GHSA 範圍作 OTP 17.0 起、ssh 應用 3.0.1 起，修復 ssh 應用版 5.2.10／5.1.4.8／4.15.3.12 對應 OTP-27.3.3／26.2.5.11／25.3.2.20；下游 Cisco、NetApp、SUSE 等內嵌 OTP 產品各有修復版，僅實際運行 Erlang/OTP SSH 伺服器者暴露 | 升級至 OTP-27.3.3、OTP-26.2.5.11 或 OTP-25.3.2.20 或更新版本；內嵌 OTP 的下游產品依各廠商修復版（Cisco、NetApp ntap-20250425-0001 等） |

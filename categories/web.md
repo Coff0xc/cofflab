@@ -1,8 +1,8 @@
-# Web / CMS (774)
+# Web / CMS (775)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (774)
+### Web / CMS (775)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -780,3 +780,4 @@
 | [CVE-2026-158271](../entries/2026/150000/CVE-2026-158271) 📄 | rConfig Core / Pro | 4.0 9.3 (disclosure@vulncheck.com（NVD Secondary）); 3.1 9.3 (disclosure@vulncheck.com（NVD Primary）); 3.1 8.7 (GHSA-57fp-gf7r-fv4m（倉庫級通告，PR 口徑與 NVD 不同，並列不合併）) | rConfig Core 8.0.0 至 8.3.10 之前、rConfig Pro 8.0.0 至 8.5.1 之前（倉庫級通告套件口徑 rconfig/rconfig 8.3.9 及更舊） | 升級至 rConfig Core 8.3.10、rConfig Pro 8.5.1 或更新版本 |
 | [CVE-2025-48927](../entries/2025/040000/CVE-2025-48927) 🔥 📄 | TeleMessage TM SGNL | 3.1 5.3 (MITRE CNA（GHSA 同口徑）) | TeleMessage 服務（2025-05-05 及之前）；Spring Boot Actuator 堆積轉儲端點未授權暴露（CVE 記錄原文） | 無公開修復版號；廠商稱 2025 年 5 月初已在 SaaS 側集中修復、客戶無須動作（GreyNoise 引廠商說法），服務曾於 2025-05-01 全面暫停 |
 | [CVE-2025-48928](../entries/2025/040000/CVE-2025-48928) 🔥 📄 | TeleMessage TM SGNL | 3.1 4.0 (MITRE CNA（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）) | TeleMessage 服務（2025-05-05 及之前）；JSP 應用堆積內容約等同 core dump，先前經 HTTP 傳送的密碼亦在其中（CVE 記錄原文） | 無公開修復版號；廠商 2025 年 5 月曾暫停全部 TeleMessage 服務調查，恢復使用前須取得廠商修復確認，否則停用（KEV notes 口徑） |
+| [CVE-2024-42009](../entries/2024/040000/CVE-2024-42009) 🔥 📄 | Roundcube Webmail | 3.1 9.3 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同分同向量，無 v4 評分）) | Roundcube 1.5.7 及更舊（1.5 LTS 分支）與 1.6.0 至 1.6.7（1.6 分支）（NVD CPE：低於 1.5.8、1.6.0 至低於 1.6.8） | 升級至 1.6.8（1.6 分支）或 1.5.8（1.5 LTS 分支）或更新版本（廠商通告原文；CERT Polska 2025 年 6 月建議更新至當時現行版 1.6.11／1.5.10） |

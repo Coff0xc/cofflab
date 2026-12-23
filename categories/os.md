@@ -1,8 +1,8 @@
-# OS / System / DevOps (278)
+# OS / System / DevOps (281)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (278)
+### OS / System / DevOps (281)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -284,3 +284,6 @@
 | [CVE-2025-48543](../entries/2025/040000/CVE-2025-48543) 🔥 📄 | Android Runtime (ART) | 3.1 8.8 (CISA-ADP（GHSA 同分同向量；Google CNA 無分）) | Android 13、14、15、16（CVE 記錄口徑） | 更新至 Android 安全修補層級 2025-09-01 或更新（建議 2025-09-05 或更新） |
 | [CVE-2025-43300](../entries/2025/040000/CVE-2025-43300) 🔥 📄 | Apple iOS / iPadOS / macOS (ImageIO) | 3.1 8.8 (GHSA); 3.1 10.0 (CISA vulnrichment（NVD Secondary，UI／S 口徑與 GHSA 不同，並列不合併；Apple CNA 未給分）) | iOS／iPadOS 15.8.5 之前、16.0 至 16.7.12 之前、iPadOS 17.0 至 17.7.10 之前、18.0 至 18.6.2 之前；macOS Ventura 13.0 至 13.7.8 之前、Sonoma 14.0 至 14.7.8 之前、Sequoia 15.0 至 15.6.1 之前（Apple 通告與 NVD CPE 口徑） | 升級至 iOS／iPadOS 15.8.5、16.7.12、18.6.2，iPadOS 17.7.10，macOS Ventura 13.7.8、Sonoma 14.7.8、Sequoia 15.6.1 或更新版本 |
 | [CVE-2024-54085](../entries/2024/050000/CVE-2024-54085) 🔥 📄 | AMI MegaRAC SPx | 4.0 10.0 (AMI CNA); 3.1 9.8 (nvd@nist.gov（NVD Primary，與廠商 4.0 口徑衝突並列）) | MegaRAC SPx 12.0 至 12.7 之前、13.0 至 13.5 之前；另涉內附該韌體的 NetApp 多型號（AMI-SA-2025003 與 NetApp 通告原文） | 經 OEM／伺服器廠商韌體升級至含 SPx 12.7 或 13.5 或更新版本；NetApp 依 ntap-20250328-0003 修復韌體 |
+| [CVE-2023-0386](../entries/2023/000000/CVE-2023-0386) 🔥 📄 | Linux Kernel (OverlayFS) | 3.1 7.8 (nvd@nist.gov（NVD Primary；CISA ADP 與 GHSA 同分同向量）); 3.1 7.0 (Red Hat CNA（AC:H 與 NVD 口徑衝突並列）) | 上游核心 5.11 至低於 5.15.91、5.16 至低於 6.1.9、6.2-rc1 至 rc5（NVD CPE 範圍）；CNA 記錄僅列 Linux kernel 6.2-rc6，完整度不及 NVD，兩口徑並列以 NVD 範圍為準；發行版含 Debian 10.0、Ubuntu 18.04／20.04／22.04 LTS 與 NetApp 多型號韌體，RHEL 自 8.6 引入、8.4 及更舊不受影響 | 升級至上游修復提交 4f11ada10d0ad3fd53e2bd67806351de63a4f9c3 之後版本，穩定分支下限 5.15.91 與 6.1.9（6.2 於正式發布前已修復，確切修復版號本輪來源未載，不臆測）；發行版依 Debian DSA-5402、Red Hat errata 或 NetApp NTAP-20230420-0004 修復版 |
+| [CVE-2025-33053](../entries/2025/030000/CVE-2025-33053) 🔥 📄 | Microsoft Windows (Internet Shortcut / WebDAV) | 3.1 8.8 (secure@microsoft.com（Microsoft CNA，NVD Secondary；GHSA 同分同向量，無 v4 評分）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 22H2／23H2／24H2、Windows Server 2016／2019／2022／2022 23H2／2025，低於 2025 年 6 月修復組建（NVD CPE 上限例：Win10 22H2 低於 10.0.19045.5965、Win11 24H2 與 Server 2025 低於 10.0.26100.4270、Server 2022 低於 10.0.20348.3745、Server 2019 低於 10.0.17763.7434、Server 2016 與 Win10 1607 低於 10.0.14393.8148）；NVD 另列 Server 2008 SP2／R2 SP1 與 Server 2012／2012 R2 而未載修復組建上限，該分支修復組建未核實 | 安裝 2025 年 6 月 Patch Tuesday 累積更新（2025-06-10）或更新版本，並核對組建已達所屬分支修復組建 |
+| [CVE-2025-43200](../entries/2025/040000/CVE-2025-43200) 🔥 📄 | Apple Multiple Products (Messages / iCloud Link) | 3.1 4.2 (CISA ADP Secondary（NVD 記錄唯一評分，無 NVD Primary）); 3.1 4.8 (GHSA-whff-4x34-r5vx（UI:N 與 CISA ADP 口徑衝突並列）) | iOS／iPadOS 低於 15.8.4、16.x 低於 16.7.11、iPadOS 17.x 低於 17.7.5、iOS／iPadOS 18.x 低於 18.3.1；macOS Ventura 低於 13.7.4、Sonoma 低於 14.7.4、Sequoia 低於 15.3.1；visionOS 低於 2.3.1；watchOS 低於 11.3.1（Apple 通告與 CNA 記錄口徑，NVD CPE 對 16.x／17.x 列法有異，以 Apple 原文為準） | 更新至 iOS／iPadOS 18.3.1、iPadOS 17.7.5、iOS／iPadOS 16.7.11 或 15.8.4、macOS Sequoia 15.3.1、Sonoma 14.7.4 或 Ventura 13.7.4、watchOS 11.3.1、visionOS 2.3.1 或更新版本（Apple 通告原文） |

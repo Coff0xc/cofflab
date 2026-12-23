@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 2994 entries, 3085 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3002 entries, 3093 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -162,6 +162,9 @@ CVE-2019-3929
 CVE-2019-5418
   sources/rails-advisory        license unknown
                                 https://github.com/advisories/GHSA-86g5-2wh3-gc9j
+CVE-2019-6693
+  sources/fortinet-advisory     license unknown
+                                https://fortiguard.com/advisory/FG-IR-19-007
 CVE-2019-9621
   sources/zimbra-advisory       license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
@@ -294,6 +297,9 @@ CVE-2022-41082
 CVE-2022-48503
   sources/apple-ht213341        license unknown
                                 https://support.apple.com/en-us/HT213341
+CVE-2023-0386
+  sources/redhat-advisory       license unknown
+                                https://access.redhat.com/security/cve/cve-2023-0386
 CVE-2023-21529
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21529
@@ -312,6 +318,9 @@ CVE-2023-25915
 CVE-2023-27351
   sources/papercut-advisory     license unknown
                                 https://www.papercut.com/kb/Main/PO-1216-and-PO-1219
+CVE-2023-33538
+  sources/unit42-report         license unknown
+                                https://unit42.paloaltonetworks.com/exploitation-of-cve-2023-33538/
 CVE-2023-36424
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36424
@@ -417,6 +426,9 @@ CVE-2024-37152
 CVE-2024-38474
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x6g9-g4wf-qrf7
+CVE-2024-42009
+  sources/roundcube-advisory    license unknown
+                                https://roundcube.net/news/2024/08/04/security-updates-1.6.8-and-1.5.8
 CVE-2024-43468
   sources/microsoft-configmgr-cve-2024-43468  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43468
@@ -519,6 +531,9 @@ CVE-2025-22224
 CVE-2025-23209
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2025-24016
+  sources/wazuh-advisory        license unknown
+                                https://github.com/wazuh/wazuh/security/advisories/GHSA-hcrc-79hj-m3qh
 CVE-2025-24893
   sources/xwiki-platform-cve-2025-24893  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rr6p-3pfg-562j
@@ -567,6 +582,9 @@ CVE-2025-31277
 CVE-2025-32432
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f3gw-9ww9-jmc3
+CVE-2025-32433
+  sources/erlang-advisory       license unknown
+                                https://github.com/erlang/otp/security/advisories/GHSA-37cp-fgq5-7wc2
 CVE-2025-32463
   sources/sudo-chroot-advisory  license unknown
                                 https://www.sudo.ws/security/advisories/chroot_bug/
@@ -576,6 +594,9 @@ CVE-2025-32660
 CVE-2025-32975
   sources/quest-advisory        license unknown
                                 https://support.quest.com/kb/4379499/quest-response-to-kace-sma-vulnerabilities-cve-2025-32975-cve-2025-32976-cve-2025-32977-cve-2025-32978
+CVE-2025-33053
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-33053
 CVE-2025-33073
   sources/microsoft-windows-smb-cve-2025-33073  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-33073
@@ -624,6 +645,9 @@ CVE-2025-41450
 CVE-2025-42884
   sources/cisa-kev              license unknown
                                 https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
+CVE-2025-43200
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/122174
 CVE-2025-43300
   sources/apple-support-124925  license unknown
                                 https://support.apple.com/en-us/124925

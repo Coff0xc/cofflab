@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-23T00:52:55Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-23T02:04:49Z</updated>
 <entry><title>GHSA-h78j-2w5m-fgmj wsebetvsex (PyPI)</title><id>urn:cofflab:GHSA-h78j-2w5m-fgmj</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-h78j-2w5m-fgmj"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2025-32433 Erlang/OTP SSH Server</title><id>urn:cofflab:CVE-2025-32433</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-32433"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2019-5418 Ruby on Rails (Action View)</title><id>urn:cofflab:CVE-2019-5418</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-5418"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2016-10033 PHPMailer</title><id>urn:cofflab:CVE-2016-10033</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-10033"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>GHSA-xx4x-jfg7-8xpf forge-webapp-helpers (npm)</title><id>urn:cofflab:GHSA-xx4x-jfg7-8xpf</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-xx4x-jfg7-8xpf"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-3910 Google Chrome (V8)</title><id>urn:cofflab:CVE-2026-3910</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-3910"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2026-3909 Google Chrome (Skia)</title><id>urn:cofflab:CVE-2026-3909</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-3909"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-3502 TrueConf Client</title><id>urn:cofflab:CVE-2026-3502</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-3502"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2026-34621 Adobe Acrobat and Reader</title><id>urn:cofflab:CVE-2026-34621</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-34621"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 </feed>

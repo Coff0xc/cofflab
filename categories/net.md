@@ -1,8 +1,8 @@
-# Network & Security (737)
+# Network & Security (740)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (737)
+### Network & Security (740)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -743,3 +743,6 @@
 | [CVE-2014-3931](../entries/2014/000000/CVE-2014-3931) 🔥 📄 | Multi-Router Looking Glass (MRLG) | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 同分同向量）); 3.0 9.8 (GHSA-vwmm-77c8-pxrj（版本口徑 3.0 與 NVD 3.1 衝突，同分並列）); 2.0 7.5 (nvd@nist.gov（NVD Primary）) | MRLG 5.5.0 之前版本（NVD CPE 最後受影響版 5.4.1；fastping ping 工具含漏洞，廠商頁原文） | 升級至 MRLG 5.5.0（2014-09-27 發布，廠商頁原文）；無法確認版本者移除或更換部署（KEV 停用後備口徑） |
 | [CVE-2024-0769](../entries/2024/000000/CVE-2024-0769) 🔥 📄 | D-Link DIR-859 | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 5.3 (cna@vuldb.com（VulDB CNA，與 NVD 口徑衝突並列）) | DIR-859 韌體 1.06B01（CVE 記錄口徑）；D-Link SAP10371 涵蓋全部硬體版本與韌體，產品已 EOL（2020-12-10 結束支援） | 無修復版；退役並更換設備（D-Link SAP10371 與 KEV 口徑） |
 | [CVE-2025-6543](../entries/2025/000000/CVE-2025-6543) 🔥 📄 | Citrix NetScaler ADC and Gateway | 4.0 9.2 (secure@citrix.com（Citrix CNA）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與廠商 4.0 口徑衝突並列）) | NetScaler ADC／Gateway 14.1 低於 14.1-47.46、13.1 低於 13.1-59.19、13.1-FIPS／NDcPP 低於 13.1-37.236；12.1／13.0 已 EOL 且受影響，12.1-FIPS 不受影響；且設定為 Gateway（VPN 虛擬伺服器、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器（廠商通告原文） | 升級至 14.1-47.46、13.1-59.19 或 13.1-FIPS／NDcPP 13.1-37.236 或更新版本；EOL 分支移至支援分支（廠商通告 CTX694788 原文） |
+| [CVE-2019-6693](../entries/2019/000000/CVE-2019-6693) 🔥 📄 | FortiOS (FortiGate) | 3.1 6.5 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 與 GHSA 同分同向量）); 2.0 4.0 (nvd@nist.gov（NVD Primary）) | FortiOS 6.2.0、6.0.0–6.0.6、5.6.10 及更舊版本（廠商通告 FG-IR-19-007 與 NVD CPE 口徑）；CNA 記錄口徑較窄，為 FortiGate 5.6.9 及更舊、6.0.5 及更舊、6.2.0，兩口徑衝突並列；FIPS-CC 設備不受影響 | 升級至 FortiOS 5.6.11、6.0.7 或 6.2.1 或更新版本，並啟用 private-data-encryption 並設定管理員自訂密碼／金鑰；僅升級未啟用該設定不能移除硬編碼金鑰風險（廠商通告原文） |
+| [CVE-2023-33538](../entries/2023/030000/CVE-2023-33538) 🔥 📄 | TP-Link Multiple Routers | 3.1 8.8 (nvd@nist.gov（NVD Primary；CISA ADP 與 GHSA 同分同向量）) | TL-WR940N V2／V4、TL-WR841N V8／V10、TL-WR740N V1／V2（硬體版本）；韌體版本範圍 NVD 與 CNA 均未載明；全部受影響型號已結束生命週期／結束服務 | 無修復版，廠商無修復計畫；更換為仍受支援的硬體（TP-Link 經 Unit 42 引述原文，KEV 口徑為停用產品） |
+| [CVE-2025-24016](../entries/2025/020000/CVE-2025-24016) 🔥 📄 | Wazuh Server | 3.1 9.9 (security-advisories@github.com（GitHub CNA，NVD Secondary）); 3.1 9.9 (GHSA-hcrc-79hj-m3qh 全球記錄（同基礎分，另帶時間指標 E:H）); 3.1 9.0 (wazuh/wazuh 倉庫級 GHSA-hcrc-79hj-m3qh（PR:H，與廠商管理員憑證口徑一致，衝突並列）) | Wazuh 4.4.0 至低於 4.9.1（NVD CPE 與全球 GHSA 範圍，first_patched_version 4.9.1）；觸發前提有爭議：GHSA／NVD 作具 API 存取者即可觸發（遭入侵的儀表板／叢集伺服器，特定設定下含遭入侵的 agent），Wazuh 部落格作須有效管理員 API 憑證加 API 存取，兩口徑並列 | 升級 Wazuh server／manager 至 4.9.1 或更新版本（修復於 2024 年 10 月出貨，早於 2025 年 2 月 CVE 揭露，廠商部落格原文） |
