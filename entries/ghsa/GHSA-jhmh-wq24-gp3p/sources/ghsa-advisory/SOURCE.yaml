@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://github.com/vercel/eve/security/advisories/GHSA-jhmh-wq24-gp3p
+commit: n/a
+content_sha256: 7a4c064e6cd35738f9986dc642bde26f59b13c786dbf25df8c0648c640f5c0f1
+collected: '2026-12-23'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：通告／CVE 記錄快照（LF）載明影響版本與修復版，公開 PoC／報告已靜態核實（見 meta.yaml notes）；已掃描常見密鑰格式，無命中；PoC 程式碼未收，未執行任何程式碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; PoC code not included'
+dropped: []
+maturity: exploit-unverified
