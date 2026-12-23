@@ -37,7 +37,7 @@ def p0_calibers(items):
     }
 
 def main():
-    ap=argparse.ArgumentParser(); ap.add_argument("--repo",default="."); ap.add_argument("--source-limit",type=int,default=50); ap.add_argument("--out",default="")
+    ap=argparse.ArgumentParser(); ap.add_argument("--repo",default="."); ap.add_argument("--source-limit",type=int,default=50); ap.add_argument("--out",default=""); ap.add_argument("--unknown-baseline",type=int,default=384)
     a=ap.parse_args(); repo=Path(a.repo)
     doc=json.loads((repo/"catalog.json").read_text()); items={i["id"]:i for i in doc["items"]}
     kev=json.load(urllib.request.urlopen("https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",timeout=60))
@@ -57,7 +57,13 @@ def main():
             except Exception as e: health.append({"url":u,"status":str(e)[:120]})
         if len(health)>=a.source_limit: break
     p0=p0_calibers(doc["items"])
-    report={"kev_feed_version":kev.get("catalogVersion"),"kev_feed_count":len(kev_ids),
+    unk=[i["id"] for i in doc["items"] if i.get("fix_status")=="unknown"]
+    unknown={"count":len(unk),"baseline":a.unknown_baseline,
+             "delta_vs_baseline":len(unk)-a.unknown_baseline,
+             "alert":len(unk)>a.unknown_baseline,
+             "note":"fix_status unknown must not regrow; new unknowns are checked against CNA/GHSA fixed fields before staying unknown.",
+             "ids":unk}
+    report={"fix_status_unknown":unknown,"kev_feed_version":kev.get("catalogVersion"),"kev_feed_count":len(kev_ids),
             "catalog_entries":len(items),"missing":missing,"missing_count":len(missing),
             "stale":stale,"stale_count":len(stale),"p0_calibers":p0,
             "source_health_sample":health,
@@ -69,5 +75,6 @@ def main():
     print(f"p0 kev_caliber={c['kev_caliber']} wild_caliber={c['wild_caliber']} intersection={c['intersection']} kev_only={c['kev_only']} wild_only={c['wild_only']}")
     print("kev_only: "+" ".join(p0["kev_only"]))
     print("wild_only: "+" ".join(p0["wild_only"]))
+    print(f"fix_status_unknown={unknown['count']} baseline={unknown['baseline']} delta={unknown['delta_vs_baseline']}" + (" ALERT regrowth" if unknown["alert"] else ""))
     return 0
 if __name__=="__main__": raise SystemExit(main())

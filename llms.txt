@@ -39,6 +39,11 @@ matches the question:
   experimental evidence-layer pilot slice (24 entries, data revision
   in the file). Experimental: not a basis for automatic determination;
   catalog restatements in it are labels, not evidence.
+- https://coff0xc.github.io/cofflab/data/evidence-high-value.json —
+  experimental evidence skeleton for high-value cohorts (P0 both
+  calibers, in-the-wild with code, KEV added in the last 7 days);
+  catalog restatements only, gaps explicit, not for automatic
+  determination.
 
 In-repository equivalents, when you already have the tree:
 

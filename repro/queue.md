@@ -1,6 +1,6 @@
 # Reproduction queue (public, claimable)
 
-No target entries: 944; buildable-path heuristic: 507.
+No target entries: 1081; buildable-path heuristic: 541.
 Claim an environment below, add `repro/envs/<env_ref>/` fixture + verify script, open a PR.
 
 Existing fixtures under `repro/envs/` (`drupal-core`, `wordpress`, `geoserver`, `berriai-litellm`) are under an execution freeze (2026-12-22): not executed; not evidence for the historical Full verdicts in the catalog. See `repro/envs/README.md`.
@@ -18,12 +18,12 @@ Existing fixtures under `repro/envs/` (`drupal-core`, `wordpress`, `geoserver`, 
 - `kiteworks-core`: 6 entries
 - `oracle-essbase`: 6 entries
 - `adobe-experience-manager`: 5 entries
+- `microsoft-sharepoint-server`: 5 entries
 - `ibm-langflow`: 5 entries
 - `geoserver`: 4 entries (existing fixture `repro/envs/geoserver/`: not executed; not evidence for the historical Full verdict)
 - `budibase`: 4 entries
 - `oracle-identity-manager`: 4 entries
 - `oracle-business-intelligence-enterprise-edition`: 4 entries
-- `microsoft-sharepoint-server`: 4 entries
 - `oracle-helidon`: 4 entries
 - `microsoft-edge-chromium-based`: 4 entries
 - `oracle-outside-in-technology`: 4 entries
@@ -33,110 +33,39 @@ Existing fixtures under `repro/envs/` (`drupal-core`, `wordpress`, `geoserver`, 
 - `frappe-framework`: 3 entries
 - `craft-cms`: 3 entries
 - `oracle-bi-publisher`: 3 entries
+- `dassault-syst-mes-delmia-apriso`: 3 entries
 - `litellm`: 3 entries (existing fixture `repro/envs/berriai-litellm/`: not executed; not evidence for the historical Full verdict)
 - `langflow-oss`: 3 entries
 - `php`: 3 entries
 - `apache-tomcat`: 3 entries
+- `microsoft-office-excel`: 3 entries
+- `smartermail`: 2 entries
+- `joomla-cms`: 2 entries
+- `itg-vsrm`: 2 entries
+- `apache-struts`: 2 entries
+- `avideo`: 2 entries
+- `webmin`: 2 entries
+- `n8n`: 2 entries
+- `adobe-campaign-classic`: 2 entries
+- `microsoft-exchange-server`: 2 entries
+- `movable-type`: 2 entries
+- `abandoned-cart-pro-for-woocommerce`: 2 entries
+- `coolify`: 2 entries
+- `veeam-service-provider-console`: 2 entries
+- `onlyoffice-workspace`: 2 entries
+- `jira-software-data-center-jira-service-management-data-cente`: 2 entries
+- `quantum-catdv-server`: 2 entries
+- `zimbra-collaboration-suite-zcs`: 2 entries
+- `telemessage-tm-sgnl`: 2 entries
+- `langflow`: 2 entries
+- `mcp-atlassian`: 2 entries
+- `lm-studio`: 2 entries
+- `mlflow`: 2 entries
+- `fastify-express`: 2 entries
+- `google-chrome`: 2 entries
+- `helidon`: 2 entries
+- `internet-explorer`: 2 entries
+- `thunderbird-firefox`: 2 entries
+- `oracle-weblogic-server-proxy-plug-in`: 2 entries
 
-## Buildable No-target entries (first 100)
-
-- CVE-2026-126473 OpenEMR env=`openemr` priority=P2
-- CVE-2026-126173 AutomatorWP Pro Webhooks env=`automatorwp-pro-webhooks` priority=P2
-- CVE-2026-110447 Collabora Online CODE Server env=`collabora-online-code-server` priority=P1
-- CVE-2026-48907 Joomla! JCE env=`joomla-jce` priority=P1
-- CVE-2026-69157 atomic-server env=`atomic-server` priority=P2
-- CVE-2026-100397 Rucio env=`rucio` priority=P2
-- CVE-2026-126967 SmarterMail env=`smartermail` priority=P3
-- CVE-2026-129493 Bolo (bolo-solo) env=`bolo-bolo-solo` priority=P3
-- CVE-2026-129494 CloudPaste env=`cloudpaste` priority=P3
-- CVE-2026-133117 Product Feed for WooCommerce env=`product-feed-for-woocommerce` priority=P3
-- CVE-2026-133017 TeamCity env=`teamcity` priority=P3
-- CVE-2026-72898 Metabase env=`metabase` priority=P1
-- CVE-2026-21962 Oracle HTTP Server env=`oracle-http-server` priority=P1
-- CVE-2026-123058 JTL-Shop env=`jtl-shop` priority=P2
-- CVE-2026-133476 Dolibarr env=`dolibarr` priority=P3
-- CVE-2026-15826 User Profile Builder env=`user-profile-builder` priority=P2
-- CVE-2026-129043 Newsletters env=`newsletters` priority=P2
-- CVE-2025-42884 SAP NetWeaver Enterprise Portal env=`sap-netweaver-enterprise-portal` priority=P1
-- CVE-2026-126380 Vvveb CMS env=`vvveb-cms` priority=P2
-- CVE-2026-129175 Unstable Slope Management Program env=`unstable-slope-management-program` priority=P2
-- CVE-2026-134250 Grav Form plugin env=`grav-form-plugin` priority=P3
-- CVE-2026-135164 Formance Ledger env=`formance-ledger` priority=P3
-- CVE-2026-135174 Softaculous Virtualizor env=`softaculous-virtualizor` priority=P2
-- CVE-2026-133469 Xen Orchestra env=`xen-orchestra` priority=P1
-- CVE-2026-135436 KindleEar env=`kindleear` priority=P3
-- CVE-2026-129514 hexpm env=`hexpm` priority=P1
-- CVE-2026-87902 WordPress Core env=`wordpress-core` priority=P1
-- CVE-2026-132224 Web Experimentation env=`web-experimentation` priority=P1
-- CVE-2026-129242 GeoServer env=`geoserver` priority=P1
-- CVE-2026-107904 Easy File Uploader (Joomla extension) env=`easy-file-uploader-joomla-extension` priority=P2
-- CVE-2026-135175 ZITADEL env=`zitadel` priority=P3
-- CVE-2026-133335 VirtueMart env=`virtuemart` priority=P2
-- CVE-2026-129968 LiteSpeed Cache Plugin for PrestaShop env=`litespeed-cache-plugin-for-prestashop` priority=P1
-- CVE-2026-35273 Oracle PeopleSoft Enterprise PeopleTools env=`oracle-peoplesoft-enterprise-peopletools` priority=P1
-- CVE-2026-123214 Joomla! CMS env=`joomla-cms` priority=P2
-- CVE-2026-21589 Atlassian Data Center env=`atlassian-data-center` priority=P1
-- CVE-2026-49952 Discuz! X5.0 env=`discuz-x5-0` priority=P2
-- CVE-2026-75650 Adobe Commerce / Magento Open Source env=`adobe-commerce-magento-open-source` priority=P1
-- CVE-2026-136716 Drupal core env=`drupal-core` priority=P1
-- CVE-2026-117593 ITG vSRM env=`itg-vsrm` priority=P2
-- CVE-2026-119582 ITG vSRM env=`itg-vsrm` priority=P2
-- CVE-2026-73373 Joomla! CMS env=`joomla-cms` priority=P2
-- CVE-2026-82329 JFrog Artifactory env=`jfrog-artifactory` priority=P1
-- CVE-2016-3081 Apache Struts env=`apache-struts` priority=P1
-- CVE-2021-3199 ONLYOFFICE Document Server env=`onlyoffice-document-server` priority=P1
-- CVE-2023-22894 Strapi env=`strapi` priority=P1
-- CVE-2026-102489 Zammad env=`zammad` priority=P1
-- CVE-2026-133336 ChronoForms env=`chronoforms` priority=P2
-- CVE-2026-63305 AVideo env=`avideo` priority=P2
-- CVE-2026-64855 soapbar env=`soapbar` priority=P3
-- CVE-2026-77806 SPIP env=`spip` priority=P1
-- CVE-2026-59191 TwigView env=`twigview` priority=P3
-- CVE-2026-61500 Rejetto HFS env=`rejetto-hfs` priority=P1
-- CVE-2026-119145 Frappe Framework env=`frappe-framework` priority=P2
-- GHSA-g9x9-q7qj-6mv5 AVideo env=`avideo` priority=P3
-- GHSA-vwqr-4mjv-ffrm Frappe Framework env=`frappe-framework` priority=P1
-- CVE-2026-129243 GeoServer env=`geoserver` priority=P1
-- CVE-2026-129245 GeoServer env=`geoserver` priority=P1
-- CVE-2026-76904 GeoServer env=`geoserver` priority=P1
-- CVE-2026-134447 Webmin env=`webmin` priority=P1
-- CVE-2026-134643 Webmin env=`webmin` priority=P1
-- CVE-2026-73695 Control Web Panel (CWP) env=`control-web-panel-cwp` priority=P1
-- CVE-2026-137491 Budibase env=`budibase` priority=P3
-- CVE-2026-137493 Budibase env=`budibase` priority=P3
-- CVE-2026-137494 Budibase env=`budibase` priority=P2
-- CVE-2026-137499 Budibase env=`budibase` priority=P2
-- cacti-core-2026-unauthenticated-rce Cacti env=`cacti` priority=P1
-- CVE-2026-134963 WPMasterToolKit env=`wpmastertoolkit` priority=P2
-- CVE-2026-135930 Amelia env=`amelia` priority=P2
-- CVE-2026-135933 WebinarIgnition env=`webinarignition` priority=P2
-- CVE-2026-134987 WordPress File Upload env=`wordpress-file-upload` priority=P3
-- CVE-2026-134994 Revertix env=`revertix` priority=P2
-- CVE-2026-135009 Media Library Assistant env=`media-library-assistant` priority=P2
-- CVE-2026-135048 WP ERP env=`wp-erp` priority=P3
-- CVE-2026-137957 n8n env=`n8n` priority=P3
-- CVE-2026-137959 n8n env=`n8n` priority=P3
-- CVE-2026-137964 ToolJet env=`tooljet` priority=P2
-- CVE-2026-135968 theMarketer env=`themarketer` priority=P3
-- CVE-2026-136692 XunRuiCMS env=`xunruicms` priority=P3
-- CVE-2026-101499 WebCenter Sites env=`webcenter-sites` priority=P2
-- CVE-2026-101521 APEX env=`apex` priority=P2
-- CVE-2026-101767 Application Object Library env=`application-object-library` priority=P2
-- CVE-2026-101808 Product Workbench env=`product-workbench` priority=P2
-- CVE-2026-102435 Ultra Addons for Contact Form 7 env=`ultra-addons-for-contact-form-7` priority=P2
-- CVE-2026-103039 Gravity Forms env=`gravity-forms` priority=P2
-- CVE-2026-104351 Adobe Campaign Classic env=`adobe-campaign-classic` priority=P2
-- CVE-2026-105780 Adobe Campaign Classic env=`adobe-campaign-classic` priority=P2
-- CVE-2026-105859 Payload CMS env=`payload-cms` priority=P2
-- CVE-2026-110863 Better Auth @better-auth/sso env=`better-auth-better-auth-sso` priority=P3
-- CVE-2026-113580 Adobe Experience Manager env=`adobe-experience-manager` priority=P2
-- CVE-2026-114371 Adobe Experience Manager env=`adobe-experience-manager` priority=P2
-- CVE-2026-119017 Adobe Experience Manager env=`adobe-experience-manager` priority=P2
-- CVE-2026-116386 SMS Alert Order Notifications env=`sms-alert-order-notifications` priority=P2
-- CVE-2026-116852 Widget Options env=`widget-options` priority=P2
-- CVE-2026-119506 Frontend Admin by DynamiApps env=`frontend-admin-by-dynamiapps` priority=P2
-- CVE-2026-120844 miniOrange OAuth Single Sign On – SSO (OAuth Client) env=`miniorange-oauth-single-sign-on-sso-oauth-client` priority=P2
-- CVE-2026-12591 ManageEngine M365 Manager Plus env=`manageengine-m365-manager-plus` priority=P2
-- CVE-2026-125160 TYPO3 CMS env=`typo3-cms` priority=P1
-- CVE-2026-17032 Supsystic Pro plugins env=`supsystic-pro-plugins` priority=P2
-- CVE-2026-18452 DMS+ (Non-Mobile) env=`dms-non-mobile` priority=P2
+Environments total: 357 (top 60 shown). Regenerated 2026-12-24 from catalog snapshot (3157 entries).

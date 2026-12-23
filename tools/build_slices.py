@@ -167,6 +167,58 @@ def _atom(doc, items, title):
         entries+=f"<entry><title>{xml_escape(i['id'])} {xml_escape((i.get('product') or {}).get('en',''))}</title><id>urn:cofflab:{xml_escape(i['id'])}</id><updated>{date}T00:00:00Z</updated><link href=\"https://coff0xc.github.io/cofflab/#{xml_escape(i['id'])}\"/><summary>KEV={i.get('kev')} wild={i.get('in_the_wild')} repro={xml_escape(str(i.get('repro')))} priority={xml_escape(str(i.get('priority')))}</summary></entry>\n"
     return f'<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom"><title>{xml_escape(title)}</title><id>urn:cofflab:feed:{xml_escape(title)}</id><updated>{doc["generated"]}</updated>\n{entries}</feed>\n'
 
+def _evidence_high_value(doc, items):
+    """Experimental evidence skeleton for high-value cohorts.
+
+    Cohorts: P0 both calibers, in-the-wild with code, KEV added in
+    the 7 days before the catalog snapshot. Records are catalog
+    restatements only: no vendor claim is inferred from a catalog
+    label, no lab observation is generated without an experiment
+    record, and gaps stay explicit. Not for automatic determination.
+    """
+    from datetime import date, timedelta
+    gen = (doc.get("generated") or "")[:10]
+    try:
+        cutoff = (date.fromisoformat(gen) - timedelta(days=7)).isoformat()
+    except Exception:
+        cutoff = "9999-12-31"
+    cohorts = {}
+    def add(name, pred):
+        cohorts[name] = [i for i in items if pred(i)]
+    add("p0_kev_caliber", lambda i: i.get("kev") and i.get("code_available") and i.get("fix_status") != "patched")
+    add("p0_wild_caliber", lambda i: i.get("in_the_wild") and i.get("code_available") and i.get("fix_status") != "patched")
+    add("wild_with_code", lambda i: i.get("in_the_wild") and i.get("code_available"))
+    add("kev_new_7d", lambda i: bool((i.get("timeline") or {}).get("kev_added")) and i["timeline"]["kev_added"] >= cutoff)
+    seen = {}
+    for name, lst in cohorts.items():
+        for i in lst:
+            seen.setdefault(i["id"], (i, []))[1].append(name)
+    records = []
+    for eid in sorted(seen):
+        i, names = seen[eid]
+        records.append({
+            "evidence_id": f"ev-hv-{eid}", "entry_id": eid,
+            "cohorts": names, "claim_type": "catalog_restatement",
+            "catalog_label": {"repro": i.get("repro"), "fix_status": i.get("fix_status"),
+                              "kev": bool(i.get("kev")), "in_the_wild": bool(i.get("in_the_wild")),
+                              "code_available": bool(i.get("code_available"))},
+            "scope": {"product": (i.get("product") or {}).get("en", ""),
+                      "affected": i.get("affected") or "", "ranges": i.get("ranges") or []},
+            "source_refs": [{"id": s.get("id"), "upstream": s.get("upstream"),
+                             "pinned": False} for s in (i.get("sources") or [])],
+            "gaps": ["vendor_fix_claim_not_verified",
+                     "independent_fix_assessment_missing"],
+            "status": "experimental"})
+    counts = {k: len(v) for k, v in cohorts.items()}
+    counts["unique_entries"] = len(records)
+    return {"schema_version": doc["schema_version"], "generated": doc["generated"],
+            "slice": "evidence-high-value", "status": "experimental",
+            "data_revision": "evidence-high-value-r1-2026-12-24",
+            "note": "Experimental evidence skeleton for high-value cohorts; catalog restatements only, not a basis for automatic determination.",
+            "kev_new_cutoff": cutoff, "counts": counts,
+            "entries": len(records), "items": records}
+
+
 def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
     """Return {filename: payload} for every slice, from a catalog doc."""
     items = doc["items"]
@@ -217,6 +269,17 @@ def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
     stats["purl"]={"entries_with_purl":_purl_n,"entries":len(items),"coverage_pct":round(100*_purl_n/len(items),2) if items else 0}
     stats["priority"]={p:sum(1 for i in items if i.get("priority")==p) for p in ("P0","P1","P2","P3")}
     stats["fix_status"]={p:sum(1 for i in items if i.get("fix_status")==p) for p in ("patched","unpatched","wontfix","unknown")}
+    # Partial denominator split: malicious-package records are not
+    # vulnerability reproductions; report repro by kind so consumers
+    # do not read the blended Partial count as verification depth.
+    stats["repro_by_kind"]={
+        kind:{r:sum(1 for i in items if bool(i.get("malware"))==(kind=="malware") and i["repro"]==r)
+              for r in ("Full","Partial","No target","Pending")}
+        for kind in ("malware","vulnerability")}
+    _rng=sum(1 for i in items if i.get("ranges"))
+    stats["ranges"]={"entries_with_ranges":_rng,"entries":len(items),
+                     "coverage_pct":round(100*_rng/len(items),2) if items else 0}
+    stats["evidence_high_value"]=_evidence_high_value(doc,items)["counts"]
     out["stats.json"] = stats
     for name, label, value, color in (
             ("badge-entries.json", "entries", stats["entries"], "blue"),
@@ -227,6 +290,7 @@ def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
                      "message": str(value), "color": color}
     if evidence is not None:
         out["evidence-v0.json"] = evidence
+    out["evidence-high-value.json"]=_evidence_high_value(doc,items)
     manifest = {
         "schema_version": doc["schema_version"],
         "generated": doc["generated"],
@@ -244,7 +308,7 @@ def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
                         else None),
             "bytes": len(text.encode("utf-8")),
         }
-        if name == "evidence-v0.json":
+        if name in ("evidence-v0.json","evidence-high-value.json"):
             entry["status"] = "experimental"
             entry["data_revision"] = payload.get("data_revision")
             entry["note"] = ("Experimental pilot slice; not a basis for "
