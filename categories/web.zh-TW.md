@@ -1,8 +1,8 @@
-# Web / CMS（772）
+# Web / CMS（774）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (772)
+### Web / CMS (774)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -778,3 +778,5 @@
 | [CVE-2025-49704](../entries/2025/040000/CVE-2025-49704) 🔥 📄 | Microsoft SharePoint Server (on-premises) | 3.1 8.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）) | SharePoint Server 2016 Enterprise、SharePoint Server 2019（NVD CPE 無版本上界）；已達 EOL／EOS 的公開 SharePoint Server（2013 及更早）依 KEV 須斷開公開存取 | 套用 Microsoft 安全更新，且 CVE-2025-53770 的更新保護更完整（KEV 明言）；具體版本號 inconclusive（MSRC 正文抓不到） |
 | [CVE-2025-53770](../entries/2025/050000/CVE-2025-53770) 🔥 📄 | Microsoft SharePoint Server (on-premises) | 3.1 9.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）) | 地端 SharePoint Server Subscription 版低於 16.0.18526.20508、SharePoint Server 2016 Enterprise、SharePoint Server 2019（未認證） | Subscription 版升級至 16.0.18526.20508 或更新版本（NVD CPE 口徑）；2016／2019 套用 Microsoft 安全更新，版本號 inconclusive（MSRC 正文抓不到） |
 | [CVE-2026-158271](../entries/2026/150000/CVE-2026-158271) 📄 | rConfig Core / Pro | 4.0 9.3 (disclosure@vulncheck.com（NVD Secondary）); 3.1 9.3 (disclosure@vulncheck.com（NVD Primary）); 3.1 8.7 (GHSA-57fp-gf7r-fv4m（倉庫級通告，PR 口徑與 NVD 不同，並列不合併）) | rConfig Core 8.0.0 至 8.3.10 之前、rConfig Pro 8.0.0 至 8.5.1 之前（倉庫級通告套件口徑 rconfig/rconfig 8.3.9 及更舊） | 升級至 rConfig Core 8.3.10、rConfig Pro 8.5.1 或更新版本 |
+| [CVE-2025-48927](../entries/2025/040000/CVE-2025-48927) 🔥 📄 | TeleMessage TM SGNL | 3.1 5.3 (MITRE CNA（GHSA 同口徑）) | TeleMessage 服務（2025-05-05 及之前）；Spring Boot Actuator 堆積轉儲端點未授權暴露（CVE 記錄原文） | 無公開修復版號；廠商稱 2025 年 5 月初已在 SaaS 側集中修復、客戶無須動作（GreyNoise 引廠商說法），服務曾於 2025-05-01 全面暫停 |
+| [CVE-2025-48928](../entries/2025/040000/CVE-2025-48928) 🔥 📄 | TeleMessage TM SGNL | 3.1 4.0 (MITRE CNA（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）) | TeleMessage 服務（2025-05-05 及之前）；JSP 應用堆積內容約等同 core dump，先前經 HTTP 傳送的密碼亦在其中（CVE 記錄原文） | 無公開修復版號；廠商 2025 年 5 月曾暫停全部 TeleMessage 服務調查，恢復使用前須取得廠商修復確認，否則停用（KEV notes 口徑） |

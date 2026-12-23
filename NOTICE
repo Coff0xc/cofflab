@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-22): 2985 entries, 3076 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 2994 entries, 3085 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -66,6 +66,9 @@ CVE-2013-3918
 CVE-2014-3120
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2014-3931
+  sources/mrlg-advisory         license unknown
+                                https://mrlg.op-sec.us/
 CVE-2014-6278
   sources/gnu-bash43-027        license unknown
                                 http://ftp.gnu.org/gnu/bash/bash-4.3-patches/bash43-027
@@ -84,6 +87,9 @@ CVE-2015-5477
 CVE-2015-7755
   sources/juniper-jsa10713      license unknown
                                 https://supportportal.juniper.net/s/article/2015-12-Out-of-Cycle-Security-Bulletin-ScreenOS-Multiple-Security-issues-with-ScreenOS-CVE-2015-7755-CVE-2015-7756
+CVE-2016-10033
+  sources/phpmailer-advisory    license unknown
+                                https://github.com/PHPMailer/PHPMailer/wiki/About-the-CVE-2016-10033-and-CVE-2016-10045-vulnerabilities
 CVE-2016-3081
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2016-3081
@@ -153,6 +159,9 @@ CVE-2019-25782
 CVE-2019-3929
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2019-5418
+  sources/rails-advisory        license unknown
+                                https://github.com/advisories/GHSA-86g5-2wh3-gc9j
 CVE-2019-9621
   sources/zimbra-advisory       license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
@@ -348,6 +357,9 @@ CVE-2023-54425
 CVE-2023-6549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2024-0769
+  sources/dlink-advisory        license unknown
+                                https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10371
 CVE-2024-10441
   sources/ntn10                 license unknown
                                 https://github.com/Ntn10/cve-2024-10441-synology-rce
@@ -417,6 +429,9 @@ CVE-2024-53150
 CVE-2024-53197
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2024-54085
+  sources/ami-advisory          license unknown
+                                https://go.ami.com/hubfs/Security%20Advisories/2025/AMI-SA-2025003.pdf
 CVE-2024-56145
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -660,6 +675,12 @@ CVE-2025-48700
 CVE-2025-48703
   sources/cwp-control-web-panel-cve-2025-48703  license unknown
                                 https://fenrisk.com/rce-centos-webpanel
+CVE-2025-48927
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-vg5q-95gg-rqfg
+CVE-2025-48928
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-54mq-99qq-7hr5
 CVE-2025-49113
   sources/roundcube-webmail-cve-2025-49113  license unknown
                                 https://roundcube.net/news/2025/06/01/security-updates-1.6.11-and-1.5.10
@@ -783,6 +804,9 @@ CVE-2025-64328
 CVE-2025-64446
   sources/fortinet-fortiweb-cve-2025-64446  license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-25-910
+CVE-2025-6543
+  sources/citrix-advisory       license unknown
+                                https://support.citrix.com/external/article/694788/netscaler-adc-and-netscaler-gateway-secu.html
 CVE-2025-6554
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -8352,6 +8376,9 @@ GHSA-h72f-jjc7-p3q3
 GHSA-h782-p36q-v9cj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-h782-p36q-v9cj
+GHSA-h78j-2w5m-fgmj
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-h78j-2w5m-fgmj
 GHSA-h89w-2wv3-jr5c
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-h89w-2wv3-jr5c

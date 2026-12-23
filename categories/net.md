@@ -1,8 +1,8 @@
-# Network & Security (734)
+# Network & Security (737)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (734)
+### Network & Security (737)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -740,3 +740,6 @@
 | [CVE-2025-25257](../entries/2025/020000/CVE-2025-25257) 🔥 📄 | Fortinet FortiWeb | 3.1 9.8 (nvd@nist.gov（NVD Primary；Fortinet Secondary 與 GHSA 同分同向量；廠商 Temporal 9.6 僅記 notes）) | FortiWeb 7.6.0–7.6.3、7.4.0–7.4.7、7.2.0–7.2.10、7.0.0–7.0.10；6.4 不受影響（廠商通告原文） | 升級至 7.6.4、7.4.8、7.2.11 或 7.0.11 或更新版本（各分支對應，廠商通告原文） |
 | [CVE-2025-47812](../entries/2025/040000/CVE-2025-47812) 🔥 📄 | Wing FTP Server | 3.1 10.0 (cve@mitre.org（NVD Secondary，NVD 無 Primary 評分；GHSA 同口徑）) | Wing FTP Server 7.4.4 之前版本（使用者與管理員 Web 介面；匿名 FTP 帳號亦可利用） | 升級至 7.4.4 或更新版本 |
 | [CVE-2025-5777](../entries/2025/000000/CVE-2025-5777) 🔥 📄 | Citrix NetScaler ADC and Gateway | 4.0 9.3 (secure@citrix.com（NVD Secondary）); 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分但 severity 標 critical 與分數不一致，並列照錄）) | NetScaler ADC／Gateway 13.1 低於 13.1-58.32、14.1 低於 14.1-43.56；FIPS 版 12.1 低於 12.1-55.328、13.1 低於 13.1-37.235；NDcPP 版 13.1 低於 13.1-37.235；且設定為 Gateway（VPN 虛擬伺服器、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器（NVD CPE 口徑） | 升級至 13.1-58.32、14.1-43.56（FIPS／NDcPP 13.1-37.235、FIPS 12.1-55.328）；來源 NVD CPE，廠商公佈文本 inconclusive |
+| [CVE-2014-3931](../entries/2014/000000/CVE-2014-3931) 🔥 📄 | Multi-Router Looking Glass (MRLG) | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 同分同向量）); 3.0 9.8 (GHSA-vwmm-77c8-pxrj（版本口徑 3.0 與 NVD 3.1 衝突，同分並列）); 2.0 7.5 (nvd@nist.gov（NVD Primary）) | MRLG 5.5.0 之前版本（NVD CPE 最後受影響版 5.4.1；fastping ping 工具含漏洞，廠商頁原文） | 升級至 MRLG 5.5.0（2014-09-27 發布，廠商頁原文）；無法確認版本者移除或更換部署（KEV 停用後備口徑） |
+| [CVE-2024-0769](../entries/2024/000000/CVE-2024-0769) 🔥 📄 | D-Link DIR-859 | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 5.3 (cna@vuldb.com（VulDB CNA，與 NVD 口徑衝突並列）) | DIR-859 韌體 1.06B01（CVE 記錄口徑）；D-Link SAP10371 涵蓋全部硬體版本與韌體，產品已 EOL（2020-12-10 結束支援） | 無修復版；退役並更換設備（D-Link SAP10371 與 KEV 口徑） |
+| [CVE-2025-6543](../entries/2025/000000/CVE-2025-6543) 🔥 📄 | Citrix NetScaler ADC and Gateway | 4.0 9.2 (secure@citrix.com（Citrix CNA）); 3.1 9.8 (nvd@nist.gov（NVD Primary，與廠商 4.0 口徑衝突並列）) | NetScaler ADC／Gateway 14.1 低於 14.1-47.46、13.1 低於 13.1-59.19、13.1-FIPS／NDcPP 低於 13.1-37.236；12.1／13.0 已 EOL 且受影響，12.1-FIPS 不受影響；且設定為 Gateway（VPN 虛擬伺服器、ICA Proxy、CVPN、RDP Proxy）或 AAA 虛擬伺服器（廠商通告原文） | 升級至 14.1-47.46、13.1-59.19 或 13.1-FIPS／NDcPP 13.1-37.236 或更新版本；EOL 分支移至支援分支（廠商通告 CTX694788 原文） |

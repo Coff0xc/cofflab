@@ -1,8 +1,8 @@
-# OS / System / DevOps (277)
+# OS / System / DevOps (278)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (277)
+### OS / System / DevOps (278)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -283,3 +283,4 @@
 | [CVE-2025-38352](../entries/2025/030000/CVE-2025-38352) 🔥 📄 | Linux Kernel (posix-cpu-timers) | 3.1 7.8 (Linux CNA); 3.1 7.4 (GHSA（AC／PR 口徑與 CNA 不同，並列不合併）) | Linux kernel 2.6.36 起（semver 口徑），kernel/time/posix-cpu-timers.c；CONFIG_POSIX_CPU_TIMERS_TASK_WORK=y 組態不需修復 | 升級至含修復提交的 stable kernel（5.4.295／5.10.239／5.15.186／6.1.142／6.6.94／6.12.34／6.15.3／6.16 或更新）或 Android 安全修補層級 2025-09-05 或更新 |
 | [CVE-2025-48543](../entries/2025/040000/CVE-2025-48543) 🔥 📄 | Android Runtime (ART) | 3.1 8.8 (CISA-ADP（GHSA 同分同向量；Google CNA 無分）) | Android 13、14、15、16（CVE 記錄口徑） | 更新至 Android 安全修補層級 2025-09-01 或更新（建議 2025-09-05 或更新） |
 | [CVE-2025-43300](../entries/2025/040000/CVE-2025-43300) 🔥 📄 | Apple iOS / iPadOS / macOS (ImageIO) | 3.1 8.8 (GHSA); 3.1 10.0 (CISA vulnrichment（NVD Secondary，UI／S 口徑與 GHSA 不同，並列不合併；Apple CNA 未給分）) | iOS／iPadOS 15.8.5 之前、16.0 至 16.7.12 之前、iPadOS 17.0 至 17.7.10 之前、18.0 至 18.6.2 之前；macOS Ventura 13.0 至 13.7.8 之前、Sonoma 14.0 至 14.7.8 之前、Sequoia 15.0 至 15.6.1 之前（Apple 通告與 NVD CPE 口徑） | 升級至 iOS／iPadOS 15.8.5、16.7.12、18.6.2，iPadOS 17.7.10，macOS Ventura 13.7.8、Sonoma 14.7.8、Sequoia 15.6.1 或更新版本 |
+| [CVE-2024-54085](../entries/2024/050000/CVE-2024-54085) 🔥 📄 | AMI MegaRAC SPx | 4.0 10.0 (AMI CNA); 3.1 9.8 (nvd@nist.gov（NVD Primary，與廠商 4.0 口徑衝突並列）) | MegaRAC SPx 12.0 至 12.7 之前、13.0 至 13.5 之前；另涉內附該韌體的 NetApp 多型號（AMI-SA-2025003 與 NetApp 通告原文） | 經 OEM／伺服器廠商韌體升級至含 SPx 12.7 或 13.5 或更新版本；NetApp 依 ntap-20250328-0003 修復韌體 |

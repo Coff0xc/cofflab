@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-22T23:48:31Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-23T00:52:55Z</updated>
+<entry><title>CVE-2025-48928 TeleMessage TM SGNL</title><id>urn:cofflab:CVE-2025-48928</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-48928"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2025-48927 TeleMessage TM SGNL</title><id>urn:cofflab:CVE-2025-48927</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-48927"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>GHSA-h42g-x9f9-rgvr Nu HTML Checker (vnu)</title><id>urn:cofflab:GHSA-h42g-x9f9-rgvr</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-h42g-x9f9-rgvr"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-77209 Flowable (REST API)</title><id>urn:cofflab:CVE-2026-77209</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-77209"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-77208 Flowable (REST API)</title><id>urn:cofflab:CVE-2026-77208</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-77208"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-156925 Ikaros</title><id>urn:cofflab:CVE-2026-156925</id><updated>2026-12-21T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156925"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-156555 WGDashboard</title><id>urn:cofflab:CVE-2026-156555</id><updated>2026-12-21T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156555"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-156535 OpenPanel</title><id>urn:cofflab:CVE-2026-156535</id><updated>2026-12-21T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156535"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
-<entry><title>CVE-2026-156533 fastapi-guard</title><id>urn:cofflab:CVE-2026-156533</id><updated>2026-12-21T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156533"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
-<entry><title>CVE-2026-156530 OpenPanel</title><id>urn:cofflab:CVE-2026-156530</id><updated>2026-12-21T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156530"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>
