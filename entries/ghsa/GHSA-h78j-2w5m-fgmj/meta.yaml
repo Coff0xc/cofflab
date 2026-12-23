@@ -1,0 +1,23 @@
+id: GHSA-h78j-2w5m-fgmj
+category: runtime
+aliases: []
+product: wsebetvsex (PyPI)
+vendor: PyPI
+cwe:
+- CWE-506
+affected: wsebetvsex = 1.2.0（PyPI）
+fixed: 無修復版
+advisory:
+- name: GHSA-h78j-2w5m-fgmj
+  url: https://github.com/advisories/GHSA-h78j-2w5m-fgmj
+  published: '2026-12-23'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依使用者 2026-12-13 惡意包先例入庫，PoC 程式碼不收。通告原文要點：wsebetvsex = 1.2.0 為憑證／錢包竊取類惡意包（OpenSSF MAL-2026-22269），無修復版本；已安裝者應移除該包、輪換受影響機器上保存的瀏覽器憑證與錢包材料並稽核外傳痕跡。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-23：通告快照核對吻合（type=malware、CWE-506、wsebetvsex = 1.2.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-23'
+purl:
+- pkg:pypi/wsebetvsex
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
