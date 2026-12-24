@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-gv39-x2v4-573g",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-gv39-x2v4-573g",
+  "html_url": "https://github.com/advisories/GHSA-gv39-x2v4-573g",
+  "summary": "Malicious code in newrelic_nsq_plugin (RubyGems)",
+  "description": "## Source: amazon-inspector (6d4ed316310a52688ae66316cbfb3457e30bfa49126382a92921375390fc9681)\nThe gem's native-extension build script runs automatically during `gem install` / `bundle install` and, before any compilation, collects host and CI/CD identifiers and POSTs them to a hardcoded third-party endpoint at https://ntfy.sh/uken410depconf1798. The collected fields include hostname, uid, the USER environment variable, the current working directory, and continuous-integration variables such as GITHUB_REPOSITORY, GITHUB_ACTOR, BUILDKITE_REPO, and CI_PROJECT_PATH, serialized into a payload string (\"gem-installed-i410... host=... user=... env=[...]\") and sent via an HTTP POST. The gem's advertised purpose is exposing NSQ stats to NewRelic; the collection and the outbound callback are undisclosed and the installer does not configure the destination. No native source tree accompanies the extension, and mkmf is invoked only after the beacon fires. The version 9.9.9 and placeholder maintainer metadata are consistent with a dependency-confusion lure.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/8d4e934420403f5ae0f26d72230a7821ac4ede69/osv/malicious/rubygems/newrelic_nsq_plugin/MAL-2026-22314.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-gv39-x2v4-573g",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/8d4e934420403f5ae0f26d72230a7821ac4ede69/osv/malicious/rubygems/newrelic_nsq_plugin/MAL-2026-22314.json",
+    "https://github.com/advisories/GHSA-gv39-x2v4-573g"
+  ],
+  "published_at": "2026-12-24T12:30:34Z",
+  "updated_at": "2026-12-24T12:30:43Z",
+  "github_reviewed_at": "2026-12-24T12:30:34Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "rubygems",
+        "name": "newrelic_nsq_plugin"
+      },
+      "vulnerable_version_range": "= 9.9.9",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
