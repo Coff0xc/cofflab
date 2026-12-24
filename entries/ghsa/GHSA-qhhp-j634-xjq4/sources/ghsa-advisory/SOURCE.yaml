@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-qhhp-j634-xjq4
+commit: n/a
+content_sha256: 80d8c34426968189b62d72fe034ae311fb7ec7eb7d335ec2c99dec3486f29a03
+collected: '2026-12-24'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照（LF）核對包名與版本吻合；已掃描常見密鑰格式，無命中；惡意包代碼未收、未執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; malicious package code not included'
+dropped: []
+maturity: exploit-unverified
