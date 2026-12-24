@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-28gc-48v4-fmc3
+commit: n/a
+content_sha256: efae8189efaf3fe25851455bc98b91160bfa31a3c1f447827e12563d98288c0e
+collected: '2026-12-24'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照（LF）核對包名與版本吻合；已掃描常見密鑰格式，無命中；惡意包代碼未收、未執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; malicious package code not included'
+dropped: []
+maturity: exploit-unverified
