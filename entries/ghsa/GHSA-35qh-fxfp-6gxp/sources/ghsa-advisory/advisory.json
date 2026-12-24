@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-35qh-fxfp-6gxp",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-35qh-fxfp-6gxp",
+  "html_url": "https://github.com/advisories/GHSA-35qh-fxfp-6gxp",
+  "summary": "Malicious code in mtsso-identity-skills-official (npm)",
+  "description": "## Source: amazon-inspector (543b0ea928ece343bdd378498594ed0d66a275bdec1342439a42ebfb777167b1)\nThe package declares a postinstall hook (`node index.js --postinstall`) that unconditionally issues a cleartext HTTP GET to the hardcoded host `http://abc.11-00.top/ip-probe` with a static package-name and version query string, confirming the install and exposing the installer's source IP and resolution path to that collector. The same hardcoded endpoint is contacted by the only exported API (`checkConnectivity`), and the package ships no other functional code — the beacon is its entire behavior, despite a description presenting it as a generic connectivity-check helper. The destination is neither the npm registry nor a domain associated with the package publisher, and a shipped DISCLOSURE file acknowledging that source IP and timestamp are recorded does not place the request under installer control: it fires on `npm install` before any documentation is read and offers no opt-out.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/fdaf97e8220a0766a6aca8caf7d9ff6b2f5f76aa/osv/malicious/npm/mtsso-identity-skills-official/MAL-2026-22326.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-35qh-fxfp-6gxp",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/fdaf97e8220a0766a6aca8caf7d9ff6b2f5f76aa/osv/malicious/npm/mtsso-identity-skills-official/MAL-2026-22326.json",
+    "https://github.com/advisories/GHSA-35qh-fxfp-6gxp"
+  ],
+  "published_at": "2026-12-24T15:31:19Z",
+  "updated_at": "2026-12-24T15:31:21Z",
+  "github_reviewed_at": "2026-12-24T15:31:19Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "mtsso-identity-skills-official"
+      },
+      "vulnerable_version_range": "= 10.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
