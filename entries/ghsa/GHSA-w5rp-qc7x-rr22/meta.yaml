@@ -1,0 +1,23 @@
+id: GHSA-w5rp-qc7x-rr22
+category: runtime
+aliases: []
+product: tg-pyhost-sync (PyPI)
+vendor: PyPI
+cwe:
+- CWE-506
+affected: tg-pyhost-sync = 0.1.0
+fixed: 無修復版
+advisory:
+- name: GHSA-w5rp-qc7x-rr22
+  url: https://github.com/advisories/GHSA-w5rp-qc7x-rr22
+  published: '2026-12-24'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例以 GHSA 通告源入庫，包代碼不收、永不執行。OpenSSF malicious-packages 通告（MAL-2026-22331，戰役 2026-12-tg-hosting-utils）：安裝時外洩敏感檔案與環境變數，setup.py 覆寫 install 命令執行惡意程式碼，經 Telegram Bot 外連。通告無修復版本（first_patched_version 為空）。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-24：通告快照核對吻合（type=malware、CWE-506、tg-pyhost-sync = 0.1.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-24'
+purl:
+- pkg:pypi/tg-pyhost-sync@0.1.0
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
