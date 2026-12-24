@@ -1,8 +1,8 @@
-# Web / CMS (857)
+# Web / CMS (858)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (857)
+### Web / CMS (858)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -863,3 +863,4 @@
 | [CVE-2023-38203](../entries/2023/030000/CVE-2023-38203) 🔥 📄 | Adobe ColdFusion | 3.1 9.8 (psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Adobe ColdFusion 2018 Update 17 及更早版本、2021 Update 7 及更早版本、2023 Update 1 及更早版本（NVD 描述原文） | 升級至 ColdFusion 2018 Update 18、2021 Update 8、2023 Update 2 或更高版本（APSB23-41；版號以 Tenable plugin 178416 對該公告之 Solution 原文交叉核實，Adobe 頁表格擷取未呈現） |
 | [CVE-2023-41265](../entries/2023/040000/CVE-2023-41265) 🔥 📄 | Qlik Sense Enterprise for Windows | 3.1 9.9 (nvd@nist.gov（NVD Primary）); 3.1 9.6 (cve@mitre.org（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）) | Qlik Sense Enterprise for Windows May 2023 Patch 3 及更早、February 2023 Patch 7 及更早、November 2022 Patch 10 及更早、August 2022 Patch 12 及更早（廠商與 NVD／GHSA 口徑一致）；其他分支未逐一列名（inconclusive） | 升級至 August 2023 Initial Release、May 2023 Patch 4、February 2023 Patch 8、November 2022 Patch 11、August 2022 Patch 13 或更新版本，廠商建議採用最新 patch |
 | [CVE-2023-41266](../entries/2023/040000/CVE-2023-41266) 🔥 📄 | Qlik Sense Enterprise for Windows | 3.1 6.5 (nvd@nist.gov（NVD Primary）); 3.1 8.2 (cve@mitre.org（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）) | Qlik Sense Enterprise for Windows May 2023 Patch 3 及更早、February 2023 Patch 7 及更早、November 2022 Patch 10 及更早、August 2022 Patch 12 及更早（廠商與 NVD／GHSA 口徑一致）；其他分支未逐一列名（inconclusive）。CWE 說明：NVD 記 CWE-22，KEV 記 CWE-20，GHSA 兩者並列 | 升級至 August 2023 Initial Release、May 2023 Patch 4、February 2023 Patch 8、November 2022 Patch 11、August 2022 Patch 13 或更新版本，廠商建議採用最新 patch |
+| [CVE-2023-49103](../entries/2023/040000/CVE-2023-49103) 🔥 📄 | ownCloud graphapi | 3.1 10.0 (cve@mitre.org（NVD Secondary；GHSA 與廠商公告同分同向量）); 3.1 7.5 (nvd@nist.gov（NVD Primary）) | ownCloud graphapi 0.2.0 至 0.3.0（廠商公告口徑；NVD 口徑為 0.2.x 之 0.2.1 之前與 0.3.x 之 0.3.1 之前）；2023 年 2 月之前的 Docker 容器不受憑證洩露影響（廠商公告） | 廠商公告未給修復版號（inconclusive），處置為刪除 GetPhpInfo.php 並更換 secrets；NVD 口徑修復界線為 0.2.1／0.3.1 起，版號來自 NVD 而非廠商公告原文 |

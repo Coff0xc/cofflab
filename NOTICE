@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3380 entries, 3471 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3390 entries, 3481 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -279,6 +279,9 @@ CVE-2020-25078
 CVE-2020-25079
   sources/dlink-sap10180        license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10180
+CVE-2020-2551
+  sources/oracle-advisory       license unknown
+                                https://www.oracle.com/security-alerts/cpujan2020.html
 CVE-2020-25592
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-29j3-2446-5j4w
@@ -417,6 +420,9 @@ CVE-2022-20775
 CVE-2022-21445
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-7f3x-fvqf-q6q5
+CVE-2022-22071
+  sources/qualcomm-bulletin     license unknown
+                                https://www.qualcomm.com/company/product-security/bulletins/may-2022-bulletin
 CVE-2022-22948
   sources/vmware-advisory       license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2022-0009.html
@@ -477,6 +483,9 @@ CVE-2022-48618
 CVE-2023-0386
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/cve-2023-0386
+CVE-2023-1671
+  sources/sophos-advisory       license unknown
+                                https://www.sophos.com/en-us/security-advisories/sophos-sa-20230404-swa-rce
 CVE-2023-20118
   sources/cisco-sa-sbr042       license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sbr042-multi-vuln-ej76Pke5
@@ -528,6 +537,9 @@ CVE-2023-29357
 CVE-2023-29360
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-29360
+CVE-2023-33063
+  sources/qualcomm-bulletin     license unknown
+                                https://www.qualcomm.com/company/product-security/bulletins/december-2023-bulletin
 CVE-2023-33106
   sources/qualcomm-bulletin     license unknown
                                 https://www.qualcomm.com/company/product-security/bulletins/december-2023-bulletin
@@ -549,6 +561,9 @@ CVE-2023-35082
 CVE-2023-36424
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36424
+CVE-2023-36584
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36584
 CVE-2023-38203
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/coldfusion/apsb23-41.html
@@ -570,6 +585,12 @@ CVE-2023-41974
 CVE-2023-41990
   sources/apple-advisory        license unknown
                                 https://support.apple.com/en-us/HT213606
+CVE-2023-42916
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/HT214031
+CVE-2023-42917
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/HT214031
 CVE-2023-43000
   sources/apple-webkit-cve-2023-43000  license unknown
                                 https://support.apple.com/en-us/126632
@@ -612,9 +633,15 @@ CVE-2023-48365
 CVE-2023-48788
   sources/fortinet-advisory     license unknown
                                 https://www.fortiguard.com/psirt/FG-IR-24-007
+CVE-2023-49103
+  sources/owncloud-advisory     license unknown
+                                https://owncloud.com/security-advisories/disclosure-of-sensitive-credentials-and-configuration-in-containerized-deployments/
 CVE-2023-49105
   sources/owncloud-advisory     license unknown
                                 https://owncloud.com/security-advisories/webdav-api-authentication-bypass-using-pre-signed-urls/
+CVE-2023-4911
+  sources/debian-advisory       license unknown
+                                https://www.debian.org/security/2023/dsa-5514
 CVE-2023-49897
   sources/fxc-advisory          license unknown
                                 https://www.fxc.jp/news/20231206
@@ -639,6 +666,9 @@ CVE-2023-54424
 CVE-2023-54425
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-54425
+CVE-2023-6345
+  sources/google-advisory       license unknown
+                                https://chromereleases.googleblog.com/2023/11/stable-channel-update-for-desktop_28.html
 CVE-2023-6448
   sources/unitronics-advisory   license unknown
                                 https://downloads.unitronicsplc.com/Sites/plc/Technical_Library/Unitronics-Cybersecurity-Advisory-2023-001-CVE-2023-6448.pdf

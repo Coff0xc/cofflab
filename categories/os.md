@@ -1,8 +1,8 @@
-# OS / System / DevOps (372)
+# OS / System / DevOps (376)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (372)
+### OS / System / DevOps (376)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -378,3 +378,7 @@
 | [CVE-2023-33106](../entries/2023/030000/CVE-2023-33106) 🔥 📄 | Qualcomm Multiple Chipsets | 3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (product-security@qualcomm.com（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）) | 廠商 December 2023 公告所列大量晶片，含 Snapdragon 多代行動平臺、FastConnect、QCS／QCM／SA／SM 等系列（清單過長未逐一轉錄，公告註明清單可能不完整）；無軟體版本界線（inconclusive），修補狀態依各 OEM 釋出為準。CWE 說明：廠商、NVD Secondary 與 KEV 記 CWE-823，NVD Primary 記 CWE-119，GHSA 另加 CWE-416 並列 | 無統一修復版號；套用廠商公告所列開源核心修補 commit 1e46e81dbeb69aafd5842ce779f07e617680fd58，並由 OEM 部署至裝置，使用者向裝置製造商確認修補狀態 |
 | [CVE-2023-33107](../entries/2023/030000/CVE-2023-33107) 🔥 📄 | Qualcomm Multiple Chipsets | 3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (product-security@qualcomm.com（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）) | 廠商 December 2023 公告所列大量晶片，含 Snapdragon 多代行動平臺、FastConnect、QCS／QCM／SA／SM 等系列（清單過長未逐一轉錄，公告註明清單可能不完整）；無軟體版本界線（inconclusive），修補狀態依各 OEM 釋出為準 | 無統一修復版號；套用廠商公告所列開源核心修補 commit d66b799c804083ea5226cfffac6d6c4e7ad4968b，並由 OEM 部署至裝置，使用者向裝置製造商確認修補狀態 |
 | [CVE-2023-6448](../entries/2023/000000/CVE-2023-6448) 🔥 📄 | Unitronics Vision and Samba PLC/HMI | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | 以 VisiLogic 9.9.00 以前版本程式設計、且仍使用預設管理員密碼的 Vision 與 Samba 系列 PLC／HMI；廠商公告另列 OS 低於 12.38，NVD 描述只寫 VisiLogic 界線、OS 界線僅見廠商公告與 NVD CPE，並列以廠商為準。CWE 說明：NVD Primary 記 CWE-798，CNA 與 KEV 記 CWE-1188，GHSA 兩者並列 | 更新至 VisiLogic 9.9.00 以上與 OS 12.38 以上；修復版強制變更預設管理員密碼、為啟用 PCOM 的 socket 設定密碼，並以 SDW10 角色控制允許的遠端 PCOM 操作 |
+| [CVE-2022-22071](../entries/2022/020000/CVE-2022-22071) 🔥 📄 | Qualcomm Multiple Chipsets | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 8.4 (product-security@qualcomm.com（NVD Secondary，廠商口徑）) | NVD 所列 Snapdragon Auto、Compute、Connectivity、Consumer IoT、Industrial IoT、Mobile、Voice & Music 系列晶片（90 個 vulnerable CPE、無版本範圍）；廠商 May 2022 公告頁正文抓取 inconclusive，影響清單以 NVD CPE 為準 | 無統一修復版號；套用 KEV 所列開源核心修補 commit 586840fde350d7b8563df9889c8ce397e2c20dda（msm-5.4），並由 OEM 部署至裝置 |
+| [CVE-2023-33063](../entries/2023/030000/CVE-2023-33063) 🔥 📄 | Qualcomm Multiple Chipsets | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | 廠商 December 2023 公告所列大量晶片（公告註明清單可能不完整）；NVD 有 281 個 vulnerable CPE（均為 qualcomm firmware、無版本範圍），無軟體版本界線 | 無統一修復版號；套用廠商公告所列開源核心修補 commit 2643808ddbedfaabbb334741873fb2857f78188a（msm-5.15）與 d43222efda5a01c9804d74a541e3c1be9b7fe110（msm-4.14），並由 OEM 部署至裝置 |
+| [CVE-2023-36584](../entries/2023/030000/CVE-2023-36584) 🔥 📄 | Microsoft Windows | 3.1 5.4 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數）) | Windows 10 1507／1809／21H1／22H2、Windows 11 21H2／22H2、Windows Server 2016／2019／2022 各修復 build 之前，及 Server 2008／2012 系列（NVD CPE 口徑；MSRC 未載受影響清單，inconclusive）。CWE 說明：各源均未給 CWE 編號 | 以 NVD CPE versionEndExcluding 為修復門檻（逐版 build 號見 NVD 記錄）；MSRC 未給 KB／build（inconclusive），門檻來自 NVD CPE 而非 MSRC 原文 |
+| [CVE-2023-4911](../entries/2023/000000/CVE-2023-4911) 🔥 📄 | GNU C Library | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | glibc 2.34 起、2.39 之前（NVD CPE 口徑）；下游含 Fedora、RHEL、Ubuntu、Debian 等發行版（NVD 列名） | Debian bullseye 升級至 2.31-13+deb11u7、bookworm 升級至 2.36-9+deb12u3（DSA-5514-1）；上游 2.39 起不在影響範圍（NVD CPE 口徑）；RHEL 修復套件版號 inconclusive |

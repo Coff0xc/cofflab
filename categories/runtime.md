@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1031)
+# Runtime / Framework / Browser (1035)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1031)
+### Runtime / Framework / Browser (1035)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1037,3 +1037,7 @@
 | [GHSA-qf95-46mw-m9xh](../entries/ghsa/GHSA-qf95-46mw-m9xh) 🦠 📄 | tg-flash-cloud-101 (PyPI) | unknown | tg-flash-cloud-101 = 0.1.0 | 無修復版 |
 | [CVE-2023-7024](../entries/2023/000000/CVE-2023-7024) 🔥 📄 | Google Chromium WebRTC | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | Google Chrome 120.0.6099.129 之前版本中的 WebRTC（NVD CPE versionEndExcluding 120.0.6099.129）；KEV 註記使用 WebRTC 的瀏覽器均可能受影響，不限於 Chrome | 升級至 Chrome 120.0.6099.129 或更新版本（Mac、Linux 120.0.6099.129；Windows 120.0.6099.129/130） |
 | [CVE-2023-7101](../entries/2023/000000/CVE-2023-7101) 🔥 📄 | Spreadsheet::ParseExcel | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | Spreadsheet::ParseExcel 0.65 及更早版本（NVD CPE versionEndIncluding 0.65；oss-security 公告與 CPANSec 文章同口徑；Mandiant 揭露僅寫 0.65）；依賴並使用該模組的產品（如 Spreadsheet::ParseXLSX）亦在 Mandiant 揭露所列範圍 | 升級至 Spreadsheet::ParseExcel 0.66（oss-security 公告）；Mandiant 揭露撰寫時載明尚未修補，屬較早口徑，並列 |
+| [CVE-2020-2551](../entries/2020/000000/CVE-2020-2551) 🔥 📄 | Oracle Fusion Middleware | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.0 9.8 (secalert_us@oracle.com（NVD Secondary，廠商口徑）) | Oracle WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0（WLS Core Components，廠商公告與 NVD 一致）。CWE 說明：各源均未給 CWE 編號 | 廠商公告未給修復版號（inconclusive）；套用 2020 年 1 月 Critical Patch Update 修補，patch availability 文件在 My Oracle Support |
+| [CVE-2023-42916](../entries/2023/040000/CVE-2023-42916) 🔥 📄 | Apple Multiple Products | 3.1 6.5 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | iPhone OS／iPadOS 15.8.1 之前、16.0 至 16.7.3 之前、17.0 至 17.1.2 之前；macOS 14.0 至 14.1.2 之前；Safari 17.1.2 之前；WebKitGTK+ 2.42.3 之前（NVD CPE 口徑） | 升級至 iOS／iPadOS 17.1.2、macOS Sonoma 14.1.2、Safari 17.1.2（廠商公告 HT214031／HT214032／HT214033，2023-11-30 釋出）；舊分支修復界線 15.8.1／16.7.3 見 NVD CPE |
+| [CVE-2023-42917](../entries/2023/040000/CVE-2023-42917) 🔥 📄 | Apple Multiple Products | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | iPhone OS／iPadOS 15.8.1 之前、16.0 至 16.7.3 之前、17.0 至 17.1.2 之前；macOS 14.0 至 14.1.2 之前；Safari 17.1.2 之前；WebKitGTK+ 2.42.3 之前（NVD CPE 口徑） | 升級至 iOS／iPadOS 17.1.2、macOS Sonoma 14.1.2、Safari 17.1.2（廠商公告 HT214031／HT214032／HT214033，2023-11-30 釋出）；舊分支修復界線 15.8.1／16.7.3 見 NVD CPE |
+| [CVE-2023-6345](../entries/2023/000000/CVE-2023-6345) 🔥 📄 | Google Chromium Skia | 3.1 9.6 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | Google Chrome 119.0.6045.199 之前版本中的 Skia；Microsoft Edge Chromium 119.0.2151.97 之前；KEV 註記 ChromeOS、Android、Flutter 等使用 Skia 的產品亦可能受影響 | 升級至 Chrome 119.0.6045.199（Windows 119.0.6045.199／.200）或更新版本；Edge 升級至 119.0.2151.97 或更新版本（版本界線以 NVD 為據，廠商公告正文抓取 inconclusive） |

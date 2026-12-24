@@ -1,8 +1,8 @@
-# 網路與安全（849）
+# 網路與安全（850）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (849)
+### 網路與安全 (850)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -855,3 +855,4 @@
 | [CVE-2016-20017](../entries/2016/020000/CVE-2016-20017) 🔥 📄 | DSL-2750B | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | 韌體 1.05 之前（NVD／GHSA 口徑）；D-Link 公告口徑較窄：僅非美國 D-Link 品牌 Dx 硬體修訂版 v1.04.xx 及更舊受影響，T1/T2（Verizon & D-Link）、DSL-2750B-SG T1、DSL-2750B-US T1 及非美國 Ax/Bx/Cx/Ex/Fx/Tx 均載明不受影響，並列不合併 | Dx 修訂版升級至 EU v1.05；其餘上列修訂版公告載明無需修復 |
 | [CVE-2023-47565](../entries/2023/040000/CVE-2023-47565) 🔥 📄 | QNAP VioStor NVR | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 8.0 (security@qnapsecurity.com.tw（NVD Secondary；GHSA 同分同向量）) | 舊款 QNAP VioStor NVR 型號所跑 QVR Firmware 4.x（NVD CPE 為 4.0.0 起、5.0.0 之前） | 更新 QVR 至 5.x 及更高版本（廠商公告載明已於 2014-06-21 在 5.0.0 修復） |
 | [CVE-2023-49897](../entries/2023/040000/CVE-2023-49897) 🔥 📄 | FXC AE1021 and AE1021PE | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）); 3.1 8.0 (CISA ICS 通告 ICSA-23-355-01（JVN 3.0 同向量同分）) | AE1021 與 AE1021PE 韌體 2.0.9 及更早版本（NVD CPE versionEndExcluding 2.0.10；FXC、JVN、CISA 口徑一致） | 升級韌體至 2.0.10 |
+| [CVE-2023-1671](../entries/2023/000000/CVE-2023-1671) 🔥 📄 | Sophos Web Appliance | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | Sophos Web Appliance 4.3.10.4 之前版本（NVD 口徑） | 升級至 Sophos Web Appliance 4.3.10.4，廠商稱更新預設自動安裝、客戶無需動作；產品已於 2023-07-20 結束生命週期 |
