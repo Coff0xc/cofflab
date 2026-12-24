@@ -1,8 +1,8 @@
-# Web / CMS（848）
+# Web / CMS（850）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (848)
+### Web / CMS (850)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -854,3 +854,5 @@
 | [CVE-2026-15748](../entries/2026/010000/CVE-2026-15748) 🔥 📄 | Forminator Forms | 3.1 9.8 (security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | WordPress 外掛 Forminator Forms 1.56.1 及以前全部版本 | 1.56.2 或之後版本（Censys 報告口徑：受檢站點中 1.56.2 或之後列為已修復版本；NVD／GHSA 未載版號） |
 | [CVE-2026-5718](../entries/2026/000000/CVE-2026-5718) 🔥 📄 | Drag and Drop Multiple File Upload for Contact Form 7 | 3.1 8.1 (security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | WordPress 外掛 Drag and Drop Multiple File Upload for Contact Form 7 1.3.9.7 及以前（自訂黑名單設定時觸發；1.3.9.7 為部分修復，後被繞過） | 修復版號 inconclusive（NVD／GHSA 未載完整修復版，僅載 1.3.9.7 部分修復遭繞過，不編造） |
 | [CVE-2026-81780](../entries/2026/080000/CVE-2026-81780) 📄 | Hash Form | 3.1 10.0 (audit@patchstack.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | WordPress 外掛 Hash Form 1.4.2 及以前版本 | 1.4.3 或之後版本（Patchstack 原文） |
+| [CVE-2023-22527](../entries/2023/020000/CVE-2023-22527) 🔥 📄 | Atlassian Confluence Data Center and Server | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (security@atlassian.com（NVD Secondary）；GHSA 同分同向量) | Confluence Data Center and Server 8.0.x／8.1.x／8.2.x 等過期版本（廠商通告原文；NVD CPE 載 8.0.0 起至 8.5.4 之前，另列 8.7.0 一項，兩說並列）；7.19.x LTS 不受影響，Atlassian Cloud 不受影響（廠商通告原文） | 升級至最新版本（廠商通告原文建議）；NVD CPE 修復邊界為 8.5.4，逐分支修復版號以廠商通告為準 |
+| [CVE-2023-43770](../entries/2023/040000/CVE-2023-43770) 🔥 📄 | Roundcube Webmail | 3.1 6.1 (nvd@nist.gov（NVD Primary）；GHSA 同分同向量) | Roundcube 1.4.14 之前、1.5.x 1.5.4 之前、1.6.x 1.6.3 之前（NVD 描述原文） | 升級至 Roundcube 1.4.14／1.5.4／1.6.3 或之後版本（修復 commit e92ec206a886461245e1672d8530cc93c618a49b，NVD 引用） |

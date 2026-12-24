@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3338 entries, 3429 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3348 entries, 3439 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -468,6 +468,9 @@ CVE-2022-43939
 CVE-2022-48503
   sources/apple-ht213341        license unknown
                                 https://support.apple.com/en-us/HT213341
+CVE-2022-48618
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/HT213530
 CVE-2023-0386
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/cve-2023-0386
@@ -480,6 +483,9 @@ CVE-2023-21237
 CVE-2023-21529
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21529
+CVE-2023-22527
+  sources/atlassian-advisory    license unknown
+                                https://confluence.atlassian.com/security/cve-2023-22527-rce-remote-code-execution-vulnerability-in-confluence-data-center-and-confluence-server-1333990257.html
 CVE-2023-22894
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-22894
@@ -510,6 +516,9 @@ CVE-2023-29360
 CVE-2023-33538
   sources/unit42-report         license unknown
                                 https://unit42.paloaltonetworks.com/exploitation-of-cve-2023-33538/
+CVE-2023-34048
+  sources/vmware-advisory       license unknown
+                                https://www.vmware.com/security/advisories/VMSA-2023-0023.html
 CVE-2023-34192
   sources/zimbra-security-advisories  license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
@@ -537,6 +546,9 @@ CVE-2023-4346
 CVE-2023-43472
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wqxf-447m-6f5f
+CVE-2023-43770
+  sources/roundcube-advisory    license unknown
+                                https://roundcube.net/news/2023/09/15/security-update-1.6.3-released
 CVE-2023-44221
   sources/sonicwall-advisory    license unknown
                                 https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2023-0018
@@ -549,6 +561,9 @@ CVE-2023-45648
 CVE-2023-45727
   sources/northgrid-proself-xxe-advisory  license unknown
                                 https://www.proself.jp/information/153/
+CVE-2023-4762
+  sources/google-advisory       license unknown
+                                https://chromereleases.googleblog.com/2023/09/stable-channel-update-for-desktop.html
 CVE-2023-48365
   sources/qlik-sense-security-fixes  license unknown
                                 https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/tac-p/2120510
@@ -666,9 +681,15 @@ CVE-2024-21287
 CVE-2024-21338
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21338
+CVE-2024-21351
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21351
 CVE-2024-21410
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21410
+CVE-2024-21412
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21412
 CVE-2024-21413
   sources/microsoft-msrc-cve-2024-21413  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21413
@@ -678,12 +699,21 @@ CVE-2024-21576
 CVE-2024-21577
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2024-21762
+  sources/fortinet-advisory     license unknown
+                                https://fortiguard.fortinet.com/psirt/FG-IR-24-015
 CVE-2024-21887
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2024-21893
+  sources/ivanti-advisory       license unknown
+                                https://forums.ivanti.com/s/article/KB-CVE-2023-46805-Authentication-Bypass-CVE-2024-21887-Command-Injection-for-Ivanti-Connect-Secure-and-Ivanti-Policy-Secure-Gateways?language=en_US
 CVE-2024-23113
   sources/vendor-advisory       license unknown
                                 https://www.fortiguard.com/psirt/FG-IR-24-029
+CVE-2024-23222
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/118479
 CVE-2024-23225
   sources/apple-advisory        license unknown
                                 https://support.apple.com/en-us/HT214081

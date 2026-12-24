@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（362）
+# 作業系統 / 系統 / DevOps（368）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (362)
+### 作業系統 / 系統 / DevOps (368)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -368,3 +368,9 @@
 | [CVE-2024-29748](../entries/2024/020000/CVE-2024-29748) 🔥 📄 | Android Pixel | 3.1 7.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）) | 受支援之 Google Pixel 裝置，安全修補級別低於 2024-04-05（Pixel Firmware 元件，bug A-318507188）。CWE 並列說明：NVD Primary 記 CWE-755，CNA Secondary 與 KEV 記 CWE-280，GHSA 並列兩者 | 安全修補級別 2024-04-05 或更高（Pixel 2024 年 4 月安全公告原文） |
 | [CVE-2023-29360](../entries/2023/020000/CVE-2023-29360) 🔥 📄 | Microsoft Streaming Service | 3.1 8.4 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數）); 3.1 7.8 (GHSA（PR:L 口徑，並列不合併）) | Windows 10 1607／1809／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2022 之修復前建置（完整清單以 MSRC CVRF 2023-Jun 為準）。CWE 說明：Microsoft Secondary 與 GHSA 記 CWE-822，NVD Primary 記 NVD-CWE-noinfo；GHSA 標題作 Windows TPM Device Driver，與 NVD／MSRC 之 Streaming Service 並列不合併 | 安裝 2023 年 6 月更新至各版修復建置以上（如 Windows 10 22H2 KB5027215／10.0.19045.3086、Windows 11 22H2 KB5027231／10.0.22621.1848、Server 2022 KB5027225／10.0.20348.1787）（MSRC CVRF 原文） |
 | [CVE-2024-21338](../entries/2024/020000/CVE-2024-21338) 🔥 📄 | Windows Kernel | 3.1 7.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2022 之修復前建置（完整清單以 MSRC CVRF 2024-Feb 為準）。CWE 說明：Microsoft Secondary 與 GHSA 記 CWE-822，NVD Primary 記 NVD-CWE-noinfo | 安裝 2024 年 2 月更新：KB5034768（10.0.17763.5458）、KB5034763（10.0.19044.4046／19045.4046）、KB5034766（10.0.22000.2777）、KB5034765（10.0.22621.3155）、KB5034770（Server 2022，10.0.20348.2322）（MSRC CVRF 原文） |
+| [CVE-2022-48618](../entries/2022/040000/CVE-2022-48618) 🔥 📄 | Apple iOS / iPadOS / macOS / tvOS / watchOS | 3.1 7.0 (nvd@nist.gov（NVD Primary）); 3.1 7.8 (GHSA（GHSA-v2rr-hhf4-8739）) | iOS／iPadOS 16.2 之前、macOS Ventura 13.0–13.0.x、tvOS 16.2 之前、watchOS 9.2 之前（NVD CPE 列舉） | 升級至 iOS／iPadOS 16.2、macOS Ventura 13.1、tvOS 16.2、watchOS 9.2 或之後版本（廠商通告原文） |
+| [CVE-2023-34048](../entries/2023/030000/CVE-2023-34048) 🔥 📄 | VMware vCenter Server | 3.1 9.8 (security@vmware.com（NVD Secondary）；GHSA 同分同向量) | VMware vCenter Server 8.0／7.0 受影響版本（廠商通告 VMSA-2023-0023 Response Matrix；NVD CPE 逐版列舉含 5.5 以下舊版） | 升級至 vCenter Server 8.0U2（8.0 分支另載 8.0U1d）／7.0U3o 或之後版本（廠商通告 Response Matrix 原文） |
+| [CVE-2023-4762](../entries/2023/000000/CVE-2023-4762) 🔥 📄 | Google Chrome / Chromium V8 | 3.1 8.8 (nvd@nist.gov（NVD Primary）；GHSA 同分同向量) | Google Chrome 116.0.5845.179 之前；Microsoft Edge Chromium 116.0.1938.76 之前（NVD CPE 列舉） | 升級至 Chrome 116.0.5845.179 或 Edge 116.0.1938.76 或之後版本（NVD CPE 修復邊界） |
+| [CVE-2024-21351](../entries/2024/020000/CVE-2024-21351) 🔥 📄 | Microsoft Windows | 3.1 7.6 (secure@microsoft.com（NVD Secondary）；GHSA 同分同向量) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2016／2019／2022／2022 23H2 之修復前組建（NVD CPE 列舉） | 套用 Microsoft 2024 年 2 月安全更新至各版修復組建以上（如 Windows 11 23H2 10.0.22631.3155、Windows 10 22H2 10.0.19045.4046、Server 2022 10.0.20348.2322，NVD CPE versionEndExcluding；Server 2016 修復組建 NVD 未載 inconclusive） |
+| [CVE-2024-21412](../entries/2024/020000/CVE-2024-21412) 🔥 📄 | Microsoft Windows | 3.1 8.1 (secure@microsoft.com（NVD Secondary）；GHSA 同分同向量) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2019／2022／2022 23H2 之修復前組建（NVD CPE 列舉） | 套用 Microsoft 2024 年 2 月安全更新至各版修復組建以上（如 Windows 11 23H2 10.0.22631.3155、Windows 10 22H2 10.0.19045.4046、Server 2022 10.0.20348.2322，NVD CPE versionEndExcluding） |
+| [CVE-2024-23222](../entries/2024/020000/CVE-2024-23222) 🔥 📄 | Apple Safari / WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary）；GHSA 同分同向量) | Safari 17.3 之前、iOS／iPadOS 15.8.7／16.7.5／17.3 之前、macOS Monterey 12.7.3／Ventura 13.6.4／Sonoma 14.3 之前、tvOS 17.3 之前、visionOS 1.0.2 之前（廠商通告原文） | 升級至 Safari 17.3、iOS／iPadOS 15.8.7／16.7.5／17.3、macOS 12.7.3／13.6.4／14.3、tvOS 17.3、visionOS 1.0.2 或之後版本（廠商通告原文） |

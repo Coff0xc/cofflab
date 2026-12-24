@@ -1,8 +1,8 @@
-# Network & Security (841)
+# Network & Security (843)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (841)
+### Network & Security (843)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -847,3 +847,5 @@
 | [CVE-2023-48788](../entries/2023/040000/CVE-2023-48788) 🔥 📄 | Fortinet FortiClientEMS | 3.1 9.8 (nvd@nist.gov（NVD Primary；psirt@fortinet.com Secondary 與 GHSA 同分同向量）) | FortiClientEMS 7.2.0 至 7.2.2 與 7.0.1 至 7.0.10；6.4 不受影響（廠商公告 FG-IR-24-007 原文） | 升級至 FortiClientEMS 7.2.3 或 7.0.11 或之後版本；FortiSASE 生產環境已於 2024-03-05 修復（廠商公告原文） |
 | [CVE-2020-3259](../entries/2020/000000/CVE-2020-3259) 🔥 📄 | Cisco ASA and FTD | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.0 7.5 (psirt@cisco.com（NVD Secondary）); 2.0 5.0 (nvd@nist.gov（NVD Primary）) | Cisco ASA 9.8／9.9／9.10／9.12／9.13 與 FTD 6.2.3／6.3.0／6.4.0／6.5.0 之修復前版本（NVD CPE 列舉）。CWE 說明：Cisco Secondary 與 GHSA 記 CWE-200，NVD Primary 記 NVD-CWE-noinfo | 升級至 ASA 9.8.4.20／9.9.2.67／9.10.1.40／9.12.3.9／9.13.1.10 或 FTD 6.2.3.16／6.3.0.6／6.4.0.9／6.5.0.5 或之後版本（NVD CPE 修復邊界；廠商公告原頁本次直抓連線中斷，版號以 NVD 為準） |
 | [CVE-2021-36380](../entries/2021/030000/CVE-2021-36380) 🔥 📄 | SureLine | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA CNA Secondary 與 GHSA 同分同向量）); 2.0 10.0 (nvd@nist.gov（NVD Primary）) | Sunhillo SureLine 8.7.0 及以前版本（廠商 Field Bulletin FB011 原文） | 升級至 v8.7.0.1.1（分支）或 v8.7.1 及之後版本（廠商 FB011 原文） |
+| [CVE-2024-21762](../entries/2024/020000/CVE-2024-21762) 🔥 📄 | Fortinet FortiOS / FortiProxy | 3.1 9.8 (psirt@fortinet.com（NVD Secondary）；GHSA 同分同向量) | FortiOS 7.4.0–7.4.2、7.2.0–7.2.6、7.0.0–7.0.13、6.4.0–6.4.14、6.2.0–6.2.15、6.0 全版；FortiProxy 7.4.0–7.4.2、7.2.0–7.2.8、7.0.0–7.0.14、2.0.0–2.0.13、1.2／1.1／1.0 全版（廠商通告 FG-IR-24-015 原文） | 升級至 FortiOS 7.4.3／7.2.7／7.0.14／6.4.15／6.2.16／6.0.18 或 FortiProxy 7.4.3／7.2.9／7.0.15／2.0.14 或之後版本（NVD CPE 修復邊界，廠商通告載明 Upgrade to 7.4.3 or above） |
+| [CVE-2024-21893](../entries/2024/020000/CVE-2024-21893) 🔥 📄 | Ivanti Connect Secure / Policy Secure / Neurons | 3.1 8.2 (nvd@nist.gov（NVD Primary）); 3.0 8.2 (support@hackerone.com（NVD Secondary）；GHSA 同分同向量) | Ivanti Connect Secure 9.x／22.x、Policy Secure 9.x／22.x、Neurons for ZTA（NVD 描述原文；NVD CPE 逐版列舉 118 項） | 依廠商指示套用修復（KEV requiredAction 原文）；逐版修復版號本次未自廠商頁核得，inconclusive，不編造 |
