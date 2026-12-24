@@ -1,8 +1,8 @@
-# Web / CMS（867）
+# Web / CMS（870）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (867)
+### Web / CMS (870)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -873,3 +873,6 @@
 | [CVE-2023-24489](../entries/2023/020000/CVE-2023-24489) 🔥 📄 | Content Collaboration (ShareFile Storage Zones Controller) | 3.1 9.8 (nvd@nist.gov（NVD Primary；secure@citrix.com Secondary 同分同向量）) | 客戶自管 ShareFile storage zones controller <5.11.24（NVD CPE versionEndExcluding 5.11.24；Citrix 雲端儲存區不受影響為二級來源口徑） | 5.11.24 及更新（CVE record／二級來源引 CTX559517；廠商頁現為 Broken Link，NVD 亦標 Broken Link） |
 | [CVE-2023-37580](../entries/2023/030000/CVE-2023-37580) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 6.1 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）) | Zimbra Collaboration (ZCS) 8，8.8.15 Patch 41 之前，Classic Web Client（NVD 描述原文；NVD CPE 列 8.8.0–<8.8.15 及 8.8.15 p3–p40 多個 patch level） | 8.8.15 Patch 41 及更新（NVD 描述口徑；廠商 Security Center 僅索引頁、專屬公告頁未查到，inconclusive） |
 | [papercut-ng-mf-2026-ai-exploit-chain](../entries/misc/papercut-ng-mf-2026-ai-exploit-chain) 🔥 📄 | PaperCut NG/MF | unknown | PaperCut NG/MF 可由網際網路連及之伺服器（含現行 26.0.7 與 25.0.14，廠商明載兩者皆未含即將發布之全部修復、仍須升級）；精確影響範圍廠商未公開；24 版及更早無法回補（廠商原文 not technically feasible），建議先升級至 26 再套用安全更新；未使用某功能不構成保護；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響（廠商原文） | 26.0.8／25.0.15，定 2026-12-29 10:00 AEDT（2026-12-28T23:00Z）發布，尚未發布（廠商預告原文）；經產品內 check for upgrades 提供，安全公告將於發布時連結於同一頁 |
+| [CVE-2020-12641](../entries/2020/010000/CVE-2020-12641) 🔥 📄 | Roundcube Webmail | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；廠商未給 CVSS 分數、定性 minor，與 NVD 分衝突並列）); 2.0 7.5 (nvd@nist.gov（NVD Primary v2，並列）) | 1.4.4 之前（NVD 口徑，CPE 分支：1.2.0–<1.2.10、1.3.0–<1.3.11、1.4.0–<1.4.4）；廠商原文限定僅影響 installer 對外公開存取的安裝，廠商稱生產部署中罕見至幾乎不存在（限定保留） | 1.4.4、1.3.11、1.2.10（廠商新聞頁） |
+| [CVE-2020-35730](../entries/2020/030000/CVE-2020-35730) 🔥 📄 | Roundcube Webmail | 3.1 6.1 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量，severity medium；廠商未給自評 inconclusive）); 2.0 4.3 (nvd@nist.gov（NVD Primary v2，並列）) | 1.2.13 之前、1.3.x 1.3.16 之前、1.4.x 1.4.10 之前（NVD 口徑）；廠商新聞頁載 stable 1.4 與 LTS 1.3／1.2 三支修復 stored XSS，未逐 CVE 點名（頁面未出現 CVE 編號） | 1.4.10、1.3.16、1.2.13（廠商新聞頁標題與內文） |
+| [CVE-2021-44026](../entries/2021/040000/CVE-2021-44026) 🔥 📄 | Roundcube Webmail | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；廠商新聞頁未給 CVSS 自評 inconclusive）); 2.0 7.5 (nvd@nist.gov（NVD Primary v2，並列）) | 1.3.17 之前及 1.4.x 1.4.12 之前（NVD 口徑，CPE：<1.3.17、1.4.0–<1.4.12）；廠商新聞頁只載 LTS 1.4 與 1.3 兩支修復 SQL injection 與 XSS 兩漏洞，未逐 CVE 對應版本（該部分 inconclusive） | 1.4.12 與 1.3.17（廠商新聞頁標題與內文） |

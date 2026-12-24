@@ -1,26 +1,26 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T22:55:08Z",
+  "generated": "2026-12-24T23:49:41Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3488,
-  "kev": 928,
-  "in_the_wild": 891,
+  "entries": 3498,
+  "kev": 938,
+  "in_the_wild": 901,
   "malware": 676,
   "code_available": 636,
   "public_rce": 22,
   "repro": {
     "Full": 193,
-    "Partial": 2019,
-    "No target": 1276,
+    "Partial": 2022,
+    "No target": 1283,
     "Pending": 0
   },
   "category": {
-    "web": 867,
+    "web": 870,
     "ai": 201,
-    "net": 878,
-    "runtime": 1068,
+    "net": 881,
+    "runtime": 1070,
     "db": 71,
-    "os": 403
+    "os": 405
   },
   "p0": 5,
   "p0_calibers": {
@@ -32,19 +32,19 @@
   },
   "purl": {
     "entries_with_purl": 669,
-    "entries": 3488,
-    "coverage_pct": 19.18
+    "entries": 3498,
+    "coverage_pct": 19.13
   },
   "priority": {
-    "P0": 32,
-    "P1": 973,
+    "P0": 33,
+    "P1": 982,
     "P2": 1101,
     "P3": 1382
   },
   "fix_status": {
-    "patched": 3011,
+    "patched": 3020,
     "unpatched": 51,
-    "wontfix": 42,
+    "wontfix": 43,
     "unknown": 384
   },
   "repro_by_kind": {
@@ -56,15 +56,15 @@
     },
     "vulnerability": {
       "Full": 193,
-      "Partial": 1349,
-      "No target": 1270,
+      "Partial": 1352,
+      "No target": 1277,
       "Pending": 0
     }
   },
   "ranges": {
-    "entries_with_ranges": 1830,
-    "entries": 3488,
-    "coverage_pct": 52.47
+    "entries_with_ranges": 1839,
+    "entries": 3498,
+    "coverage_pct": 52.57
   },
   "evidence_high_value": {
     "p0_kev_caliber": 5,
@@ -74,27 +74,27 @@
     "unique_entries": 55
   },
   "remediation": {
-    "unique_entries": 1005,
-    "kev": 928,
-    "in_the_wild": 891,
-    "p1": 973,
+    "unique_entries": 1015,
+    "kev": 938,
+    "in_the_wild": 901,
+    "p1": 982,
     "head_with_script": 37,
     "head_cohort": 37,
     "p0_kev_caliber": 5,
     "p0_wild_caliber": 3,
     "wild_with_code": 34,
     "benign_poc_kinds": {
-      "benign_probe": 222,
-      "config_check": 156,
-      "inventory_check": 136,
-      "version_fingerprint": 491
+      "benign_probe": 225,
+      "config_check": 157,
+      "inventory_check": 138,
+      "version_fingerprint": 495
     },
-    "with_workaround": 1005,
-    "with_detection": 1005,
-    "with_fixed_version": 996,
+    "with_workaround": 1015,
+    "with_detection": 1015,
+    "with_fixed_version": 1006,
     "gaps": {
       "no_fixed_version_recorded": 9,
-      "ranges_missing": 418
+      "ranges_missing": 419
     },
     "head_static_consistency": {
       "consistent": 14,
@@ -108,27 +108,27 @@
     "executed": 0
   },
   "remediation_pilot": {
-    "unique_entries": 1005,
-    "kev": 928,
-    "in_the_wild": 891,
-    "p1": 973,
+    "unique_entries": 1015,
+    "kev": 938,
+    "in_the_wild": 901,
+    "p1": 982,
     "head_with_script": 37,
     "head_cohort": 37,
     "p0_kev_caliber": 5,
     "p0_wild_caliber": 3,
     "wild_with_code": 34,
     "benign_poc_kinds": {
-      "benign_probe": 222,
-      "config_check": 156,
-      "inventory_check": 136,
-      "version_fingerprint": 491
+      "benign_probe": 225,
+      "config_check": 157,
+      "inventory_check": 138,
+      "version_fingerprint": 495
     },
-    "with_workaround": 1005,
-    "with_detection": 1005,
-    "with_fixed_version": 996,
+    "with_workaround": 1015,
+    "with_detection": 1015,
+    "with_fixed_version": 1006,
     "gaps": {
       "no_fixed_version_recorded": 9,
-      "ranges_missing": 418
+      "ranges_missing": 419
     },
     "head_static_consistency": {
       "consistent": 14,

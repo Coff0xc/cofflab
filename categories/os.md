@@ -1,8 +1,8 @@
-# OS / System / DevOps (403)
+# OS / System / DevOps (405)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (403)
+### OS / System / DevOps (405)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -409,3 +409,5 @@
 | [CVE-2021-25489](../entries/2021/020000/CVE-2021-25489) 🔥 📄 | Mobile Devices | 3.1 5.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 3.3 (mobile.security@samsung.com（NVD Secondary 廠商自評，A 口徑與 Primary 衝突並列）); 2.0 4.9 (nvd@nist.gov（NVD Primary v2，並列）) | Samsung 行動裝置 modem interface driver，SMR Oct-2021 Release 1 之前；廠商表列 O(8.1)、P(9.0)、Q(10.0)、R(11.0) Exynos 裝置，SVE-2021-22667，Severity Low（廠商原文） | SMR Oct-2021 Release 1 及更新（廠商 prior to 口徑；廠商原文僅稱 The patch addressed the issue） |
 | [CVE-2021-29256](../entries/2021/020000/CVE-2021-29256) 🔥 📄 | Mali Graphics Processing Unit (GPU) | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）); 2.0 9.0 (nvd@nist.gov（NVD Primary v2，並列）) | Arm Mali GPU kernel driver：Bifrost r16p0–r29p0、Valhall r19p0–r29p0、Midgard r28p0–r30p0（NVD 描述原文） | Bifrost／Valhall r30p0 及更新、Midgard r31p0 及更新（NVD 描述 before r30p0 與 CPE versionEndExcluding r30p0／r31p0 口徑；廠商頁本輪 403 未直讀，inconclusive） |
 | [CVE-2023-36874](../entries/2023/030000/CVE-2023-36874) 🔥 📄 | Windows | 3.1 7.8 (secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量，MSRC severity Important）) | Windows 10 1507–22H2、Windows 11 21H2／22H2、Windows Server 2008–2022 等（NVD CPE 口徑，含各版 build 上界） | 2023-07 更新 build，如 Win10 22H2 10.0.19045.3208、Win10 21H2 10.0.19044.3208、Win11 22H2 10.0.22621.1992、Server 2019 10.0.17763.4645、Server 2022 10.0.20348.1850 等（MSRC CVRF Remediations FixedBuild 原文核實） |
+| [CVE-2023-20867](../entries/2023/020000/CVE-2023-20867) 🔥 📄 | VMware Tools | 3.1 3.9 (security@vmware.com（廠商 CNA Secondary；NVD Primary 與 GHSA 同分同向量，severity low）) | 廠商 Response Matrix：VMware Tools 12.x.x、11.x.x、10.3.x（Any）；10.3.x（Linux）。NVD CPE：10.3.0–<12.2.5 | 12.2.5（通告註：12.2.0 升 12.2.5 在 Windows VM 有已知問題 KB 93823，建議升 12.2.6）；Linux 舊版 10.3.26（僅適用舊 Linux 發行版） |
+| [CVE-2023-32434](../entries/2023/030000/CVE-2023-32434) 🔥 📄 | Kernel (iOS/iPadOS/macOS/watchOS) | 3.1 7.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；Apple 通告未給 CVSS 自評 inconclusive）) | iPadOS／iPhone OS <15.7.7 及 16.0–<16.5.1、macOS 11.0–<11.7.8／12.0.0–<12.6.7／13.0–<13.4.1、watchOS <8.8.1 及 9.0–<9.5.2（NVD CPE 口徑） | watchOS 9.5.2、macOS Big Sur 11.7.8、iOS 15.7.7／iPadOS 15.7.7、macOS Monterey 12.6.7、watchOS 8.8.1、iOS 16.5.1／iPadOS 16.5.1、macOS Ventura 13.4.1（NVD 描述；HT213811／HT213813 原文核實其中 iOS 15.7.7 與 macOS Ventura 13.4.1 兩支，其餘分支通告頁未逐頁直讀 inconclusive） |

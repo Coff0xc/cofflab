@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1068)
+# Runtime / Framework / Browser (1070)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1068)
+### Runtime / Framework / Browser (1070)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1074,3 +1074,5 @@
 | [GHSA-8q9j-6cc6-cp69](../entries/ghsa/GHSA-8q9j-6cc6-cp69) 🦠 📄 | grayswan-forge-debug-utils (npm) | unknown | grayswan-forge-debug-utils = 1.0.3 | 無修復版 |
 | [GHSA-9x4v-2x99-mx7c](../entries/ghsa/GHSA-9x4v-2x99-mx7c) 🦠 📄 | sophia-ctf-probe-7f3c (npm) | unknown | sophia-ctf-probe-7f3c = 1.0.0 | 無修復版 |
 | [GHSA-gfgj-gxx9-389p](../entries/ghsa/GHSA-gfgj-gxx9-389p) 🦠 📄 | mtsso-moa-feature-probe (npm) | unknown | mtsso-moa-feature-probe = 10.1.0 | 無修復版 |
+| [CVE-2023-32435](../entries/2023/030000/CVE-2023-32435) 🔥 📄 | WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；Apple 通告未給 CVSS 自評 inconclusive）) | Safari <16.4、iPadOS／iPhone OS <15.7.7 及 16.0–<16.4、macOS 13.0–<13.3（NVD CPE 口徑）；Apple HT213670（macOS Ventura 13.3，條目 2023-06-21 加入、2023-08-01 更新）與 HT213811（iOS 15.7.7／iPadOS 15.7.7）均載本 CVE | macOS Ventura 13.3、Safari 16.4、iOS 16.4／iPadOS 16.4、iOS 15.7.7／iPadOS 15.7.7（NVD 描述） |
+| [CVE-2023-32439](../entries/2023/030000/CVE-2023-32439) 🔥 📄 | WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；Apple 通告未給 CVSS 自評 inconclusive）) | Safari <16.5.1、iPadOS／iPhone OS <15.7.7 及 16.0–<16.5.1、macOS 13.0–<13.4.1（NVD CPE 口徑，另有其他分支配置見 NVD 原文）；Apple HT213813（macOS Ventura 13.4.1）與 HT213811（iOS 15.7.7／iPadOS 15.7.7）均載本 CVE | iOS 16.5.1／iPadOS 16.5.1、iOS 15.7.7／iPadOS 15.7.7、macOS Ventura 13.4.1、Safari 16.5.1（NVD 描述／Apple 通告） |

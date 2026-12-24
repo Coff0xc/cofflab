@@ -1,8 +1,8 @@
-# 網路與安全（878）
+# 網路與安全（881）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (878)
+### 網路與安全 (881)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -884,3 +884,6 @@
 | [CVE-2023-3519](../entries/2023/000000/CVE-2023-3519) 🔥 📄 | NetScaler ADC and NetScaler Gateway | 3.1 9.8 (nvd@nist.gov（NVD Primary；secure@citrix.com Secondary 同分同向量）) | NetScaler ADC／Gateway 13.1 <13.1-49.13、13.0 <13.0-91.13、ADC 13.1-FIPS <13.1-37.159、12.1-FIPS／12.1-NDcPP <12.1-55.297、12.1 已 EOL（CISA AA23-201A 引廠商公告與 NVD CPE 口徑）；須設定為 Gateway（VPN／ICA Proxy／CVPN／RDP Proxy）或 AAA virtual server 才可利用（CISA 原文）；14.1 版號二級來源口徑不一（inconclusive，不載） | 13.1-49.13／13.0-91.13／13.1-FIPS 37.159／12.1-FIPS 與 NDcPP 55.297 及更新（同上口徑；廠商頁 JS 未直讀） |
 | [CVE-2019-20500](../entries/2019/020000/CVE-2019-20500) 🔥 📄 | DWL-2600AP Access Point | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量；AV:L 與 Web 介面描述口徑不一，並列不改）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）) | D-Link DWL-2600AP Revision A，韌體 4.2.0.15 及更舊（廠商 SAP10113 原文表列；NVD 描述作 4.2.0.15 Rev A，CPE versionEndIncluding 4.2.0.15） | Patch/Beta FW v4.2.0.15b001c、Full Release FW v4.2.0.17（廠商 SAP10113 表格原文，Last Updated 03/09/2020 原樣抄錄不解讀日期格式） |
 | [CVE-2022-31199](../entries/2022/030000/CVE-2022-31199) 🔥 📄 | Auditor | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）); 3.1 10.0 (Netwrix ADV-2022-003（廠商表列 base 10.0／temporal 9.0，向量廠商頁未載故 vector 留空不編造；與 NVD 9.8 衝突並列，不合併）) | Netwrix Auditor User Activity Video Recording 元件，支援中 10.5 之前版本，影響 Auditor 伺服器與受監控系統上之 agent；須能連及 9004/TCP（KEV 原文稱該埠通常被企業防火牆阻擋，限定保留；廠商與 Bishop Fox 原文一致） | 10.5.10977.0（廠商 ADV-2022-003 原文：已發布該版並建議儘速更新；Bishop Fox 載 10.5 於 2022-06-06 發布；NVD CPE 上界 10.5） |
+| [CVE-2019-17621](../entries/2019/010000/CVE-2019-17621) 🔥 📄 | DIR-859 Router | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；廠商通告未給 CVSS 自評 inconclusive）); 2.0 10.0 (nvd@nist.gov（NVD Primary v2，並列）) | 廠商 SAP10147 表列（Affected FW 及更舊）：DIR-818Lx Bx v2.05b03_Beta08、DIR-822 Bx v2.03b01／Cx v3.12b04、DIR-823 Ax v1.00b06_Beta、DIR-859 Ax v1.06b01Beta01（CVE 描述為 1.05 與 1.06B01 Beta01）、DIR-865L Ax v1.07b01、DIR-868L Ax v1.12b04／Bx v2.05b02、DIR-869 Ax v1.03b02Beta02、DIR-880L Ax v1.08b04、DIR-890L/R Ax v1.11b01_Beta01、DIR-885L/R Ax v1.12b05、DIR-895L/R Ax v1.12b10。通告標題同時涵蓋 CVE-2019-20213／20215／20216／20217，表列範圍為整組通告範圍，逐機型與本 CVE 的對應以通告原文為準，不逐一拆分斷言 | SAP10147 表列 Fixed FW：DIR-818Lx v2.06b02 Hotfix、DIR-822 Bx v2.04b02beta01 Hotfix／Cx v3.15b03 Hotfix、DIR-823 v1.03b03betab01 Hotfix、DIR-859 v1.07b03 beta Hotfix、DIR-868L Ax v1.20b07 Hotfix／Bx v2.20b02beta01 Hotfix、DIR-869 v1.04b03beta01 Hotfix、DIR-880L v1.20b03beta01 Hotfix、DIR-890L/R v1.21b04_Hotfix、DIR-885L/R v1.21b03_Hotfix、DIR-895L/R v1.21b05_Hotfix；DIR-865L Ax 為 EOL／Not Supported，無修復版。部分機型須兩段式更新（通告 Note） |
+| [CVE-2023-20887](../entries/2023/020000/CVE-2023-20887) 🔥 📄 | Aria Operations for Networks | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；廠商通告自評 maximum CVSSv3 9.8 critical、未載向量）) | 廠商 Response Matrix：Aria Operations for Networks 6.x（Any）；NVD CPE：6.2.0–6.10.0（含） | 廠商通告 Fixed Version 欄只給 KB92684 連結，未在通告頁載明確切修復版號（inconclusive，須查 KB92684 原文，不編版號） |
+| [CVE-2023-27992](../entries/2023/020000/CVE-2023-27992) 🔥 📄 | NAS326／NAS540／NAS542 | 3.1 9.8 (security@zyxel.com.tw（廠商 CNA Secondary，NVD 無 Primary 3.1 分；GHSA 同分同向量）) | 廠商通告表列：NAS326 V5.21(AAZF.13)C0 及更早、NAS540 V5.21(AATB.10)C0 及更早、NAS542 V5.21(ABAG.10)C0 及更早（通告限 within their vulnerability support period 產品） | NAS326 V5.21(AAZF.14)C0、NAS540 V5.21(AATB.11)C0、NAS542 V5.21(ABAG.11)C0（廠商通告 Patch availability 欄） |
