@@ -1,8 +1,8 @@
-# Network & Security (865)
+# Network & Security (868)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (865)
+### Network & Security (868)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -871,3 +871,6 @@
 | [CVE-2023-4966](../entries/2023/000000/CVE-2023-4966) 🔥 📄 | NetScaler ADC and NetScaler Gateway | 3.1 9.4 (secure@citrix.com（NVD Secondary／廠商口徑；GHSA 同分同向量）); 3.1 7.5 (nvd@nist.gov（NVD Primary，與廠商 9.4 衝突並列）) | 配置為 Gateway（VPN virtual server、ICA Proxy、CVPN、RDP Proxy）或 AAA virtual server 的 NetScaler ADC／Gateway 14.1<14.1-8.50／13.1<13.1-49.15／13.0<13.0-92.19／13.1-FIPS<13.1-37.164／12.1-FIPS 與 12.1-NDcPP<12.1-55.300，標準 12.1 已 EOL 仍受影響（廠商公告 CTX579459 原文；Citrix 管理雲端服務不受影響，SDX 硬體本身不受影響、須升級其上 VPX） | 升級至 14.1-8.50／13.1-49.15／13.0-92.19／13.1-FIPS 13.1-37.164／12.1-55.300（FIPS／NDcPP）；標準 12.1 無修復版、須升級至受支援版本（廠商公告原文） |
 | [CVE-2023-20109](../entries/2023/020000/CVE-2023-20109) 🔥 📄 | IOS and IOS XE | 3.1 6.6 (nvd@nist.gov（NVD Primary；廠商 Secondary 與 GHSA 同分同向量）) | 啟用 GDOI 或 G-IKEv2（GET VPN）的 Cisco IOS／IOS XE 受影響版本（NVD affectedData 列 IOS 674 版、IOS XE 364 版逐版受影響、無單一 lessThan 界線，個別 release 以 Cisco Software Checker 為準；二手轉述稱 IOS XR、Meraki、NX-OS 不受影響，廠商原文待直讀） | 升級至廠商公告所列 First Fixed／Combined First Fixed release（以 Cisco Software Checker 核查；本輪廠商頁主體未直讀，逐版修復表 inconclusive） |
 | [CVE-2023-40044](../entries/2023/040000/CVE-2023-40044) 🔥 📄 | WS_FTP Server | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 10.0 (security@progress.com（NVD Secondary／廠商口徑；GHSA 同分同向量、severity 標 high）) | WS_FTP Server Ad Hoc Transfer 模組：8.7.0–<8.7.4／8.8.0–<8.8.2（NVD affectedData 口徑；廠商公告另稱 all versions Ad hoc module affected，兩口徑並列） | 全量安裝升級至 8.7.4／8.8.2（廠商強推 8.8.2，升級期間停機，廠商公告原文） |
+| [CVE-2014-8361](../entries/2014/000000/CVE-2014-8361) 🔥 📄 | SDK | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量，GHSA severity 卻標 high 並列）); 3.0 8.8 (JVN（NEC Aterm 口徑，AV:A 與 NVD AV:N 衝突並列）) | Realtek SDK miniigd SOAP service（下游 D-Link DIR 系列、NEC Aterm 多型號固件，界線見 NVD CPE 與 JVN#67456944；Realtek 本體無版本界線） | Realtek 本體無 patch（ZDI 口徑：廠商無回應）；下游逐型號固件更新、部分型號無更新計畫（JVN 口徑），D-Link 修復版 inconclusive（SAP10055 存檔原文未取得） |
+| [CVE-2017-6884](../entries/2017/000000/CVE-2017-6884) 🔥 📄 | EMG2926 | 3.1 8.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；GHSA 為 CVSS 3.0 同向量 8.8；廠商未自評分）) | Zyxel EMG2926（廠商口徑 customized EMG2926-Q10A，兩口徑並列）firmware V1.00(AAQT.4)b8 | 廠商稱 2017 年已提供 patch、修復固件版本號 inconclusive；產品已 EOL／end-of-support，廠商強烈建議換新一代產品（廠商公告原文） |
+| [CVE-2023-41179](../entries/2023/040000/CVE-2023-41179) 🔥 📄 | Apex One and Worry-Free Business Security | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分）); 3.1 9.1 (Trend Micro（廠商自評，S:C 口徑與 NVD S:U 衝突並列；JVN 同 9.1）) | Apex One 2019（on-prem）<SP1 Patch 1 B12380、Apex One SaaS agent <14.0.12637、Worry-Free Business Security 10.0 SP1 <Patch 2495、WFBSS agent <6.7.3578／14.3.1105（廠商公告原文） | 升級至 Apex One SP1 Patch 1 B12380、SaaS agent 14.0.12637、WFBS Patch 2495、WFBSS agent 6.7.3578／14.3.1105 及更新（廠商公告原文） |

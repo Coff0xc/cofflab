@@ -1,8 +1,8 @@
-# Web / CMS (863)
+# Web / CMS (864)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (863)
+### Web / CMS (864)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -869,3 +869,4 @@
 | [CVE-2023-5631](../entries/2023/000000/CVE-2023-5631) 🔥 📄 | Roundcube Webmail | 3.1 5.4 (nvd@nist.gov（NVD Primary）); 3.1 6.1 (security@eset.com（NVD Secondary；GHSA 同分同向量，PR 口徑與 Primary 衝突並列；廠商公告未載 CVSS）) | Roundcube Webmail <1.4.15／1.5.0–<1.5.5／1.6.0–<1.6.4（NVD 描述／CPE 口徑；廠商公告僅載修復發布、未明載受影響下界，下界以 NVD 口徑為準並註明） | 升級至 1.6.4／1.5.5／1.4.15（廠商公告 2023-10-16；1.4 線不再發布） |
 | [CVE-2023-22515](../entries/2023/020000/CVE-2023-22515) 🔥 📄 | Confluence Data Center and Server | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (security@atlassian.com（NVD Secondary／廠商口徑；GHSA 同分同向量）) | Confluence Data Center and Server 8.0.0–<8.3.3、8.4.0–<8.4.3、8.5.0–<8.5.2（NVD CPE 連續區間口徑；廠商逐版本表含 8.0.4／8.1.0／8.1.1 且無 8.1.2，兩口徑並列；<8.0.0 與 Atlassian Cloud 不受影響） | 升級至 8.3.3／8.4.3／8.5.2（LTS）或更新（廠商公告原文） |
 | [CVE-2023-42793](../entries/2023/040000/CVE-2023-42793) 🔥 📄 | TeamCity | 3.1 9.8 (nvd@nist.gov（NVD Primary；廠商 Secondary 與 GHSA 同分同向量）) | TeamCity On-Premises <2023.05.4 全部版本（廠商公告原文；TeamCity Cloud 不受影響） | 升級至 2023.05.4（廠商不做 backport，公告原文） |
+| [CVE-2021-3129](../entries/2021/000000/CVE-2021-3129) 🔥 📄 | Ignition | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量，GHSA 向量含 E:H；廠商未自評分）) | Facade Ignition <2.5.2（分支線 <2.4.2／<1.16.14／<1.6.15，GHSA 口徑）；Laravel debug mode 站點可利用（NVD 稱 Laravel before 8.4.2、研究員標題稱 <=8.4.2，方向衝突並列；KEV vendorProject 記 Laravel） | 升級 Ignition 至 2.5.2（分支線 2.4.2／1.16.14／1.6.15）（廠商 release 原文） |

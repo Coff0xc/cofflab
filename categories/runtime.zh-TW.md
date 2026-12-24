@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1049）
+# 運行環境 / 框架 / 瀏覽器（1053）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1049)
+### 運行環境 / 框架 / 瀏覽器 (1053)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1055,3 +1055,7 @@
 | [CVE-2023-5217](../entries/2023/000000/CVE-2023-5217) 🔥 📄 | Chromium libvpx | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Google；GHSA 同分）) | Google Chrome <117.0.5938.132 與 libvpx <1.13.1（NVD affectedData 口徑；CPE 另擴 Edge／Firefox／Thunderbird／Apple／Debian／Fedora／RHEL 等下游，GHSA 口徑為 Electron 五段 npm 範圍，下游口徑並列） | 升級至 Chrome 117.0.5938.132／libvpx 1.13.1，下游產品升級至各廠商修復版（廠商公告原文） |
 | [GHSA-6cvj-q4mm-j86v](../entries/ghsa/GHSA-6cvj-q4mm-j86v) 🦠 📄 | dsh-plugin-realtime-agent (npm) | unknown | dsh-plugin-realtime-agent = 0.0.3 | 無修復版 |
 | [GHSA-h5mm-c65m-7jjg](../entries/ghsa/GHSA-h5mm-c65m-7jjg) 🦠 📄 | @khafaxyz2010/baileys (npm) | unknown | @khafaxyz2010/baileys >= 0 | 無修復版 |
+| [CVE-2018-14667](../entries/2018/010000/CVE-2018-14667) 🔥 📄 | JBoss RichFaces Framework | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 9.8 (secalert@redhat.com（NVD Secondary／廠商口徑；GHSA 同 9.8 向量含 E:H）) | RichFaces 3.X–3.3.4（NVD／廠商口徑 through 3.3.4；GHSA maven 口徑 org.richfaces:richfaces-core <3.3.4、first patched 3.3.4，衝突並列） | 套用 RHSA-2018:3517／3518（JBoss EAP 5.2.0）、RHSA-2018:3519（SOA Platform 5.3.1）、RHSA-2018:3581（BRMS 5.3.1）更新（廠商公告原文） |
+| [CVE-2023-41993](../entries/2023/040000/CVE-2023-41993) 🔥 📄 | WebKit (iOS/iPadOS/macOS/Safari) | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple）); 3.1 9.8 (GHSA（UI:N 口徑，與 NVD UI:R 衝突並列）) | iOS／iPadOS <16.7 與 17.0–<17.0.1、Safari <16.6.1（macOS Big Sur／Monterey）、macOS <14.0（Sonoma 線）；下游 WebKit 產品（WebKitGTK+ <2.42.2 等）亦受影響（廠商四頁與 NVD CPE 口徑） | 升級至 iOS／iPadOS 16.7 或 17.0.1、Safari 16.6.1、macOS Sonoma 14 及更新（廠商 HT213926／HT213927／HT213930／HT213940 原文；GHSA 另稱 Ventura 13.6，廠商 HT213931 未載本條，衝突並列） |
+| [GHSA-rq64-rj34-7hc2](../entries/ghsa/GHSA-rq64-rj34-7hc2) 🦠 📄 | tg-pyhost-sync-2 (PyPI) | unknown | tg-pyhost-sync-2 = 0.1.0 | 無修復版 |
+| [GHSA-w5rp-qc7x-rr22](../entries/ghsa/GHSA-w5rp-qc7x-rr22) 🦠 📄 | tg-pyhost-sync (PyPI) | unknown | tg-pyhost-sync = 0.1.0 | 無修復版 |

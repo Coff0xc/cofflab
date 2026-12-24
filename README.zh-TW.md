@@ -54,12 +54,12 @@ CISA KEV 收錄、在野利用報告與 cofflab 的復現判定是三個分開�
 <!-- categories:start -->
 ## 瀏覽分類
 
-- [Web / CMS (863)](categories/web.zh-TW.md)
+- [Web / CMS (864)](categories/web.zh-TW.md)
 - [AI / LLM (201)](categories/ai.zh-TW.md)
-- [網路與安全 (865)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (1049)](categories/runtime.zh-TW.md)
-- [資料庫 (70)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (383)](categories/os.zh-TW.md)
+- [網路與安全 (868)](categories/net.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (1053)](categories/runtime.zh-TW.md)
+- [資料庫 (71)](categories/db.zh-TW.md)
+- [作業系統 / 系統 / DevOps (386)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 <!-- ai-spotlight:start -->
