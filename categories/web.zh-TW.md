@@ -1,8 +1,8 @@
-# Web / CMS（825）
+# Web / CMS（832）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (825)
+### Web / CMS (832)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -831,3 +831,10 @@
 | [CVE-2021-31196](../entries/2021/030000/CVE-2021-31196) 🔥 📄 | Microsoft Exchange Server | 3.1 7.2 (NVD Secondary（Microsoft secure@microsoft.com 與 NVD 兩筆 Secondary 同分同向量，NVD 無 Primary v3.1 分數）); 2.0 6.5 (NVD Primary（CVSS v2 口徑，與 v3.1 之影響口徑分歧，並列不合併）) | Microsoft Exchange Server 2013 Cumulative Update 23、2016 CU20／CU21、2019 CU9／CU10（NVD CPE 列示，修復前建置）。CWE 並列說明：NVD Primary 記 NVD-CWE-noinfo，KEV cwes 為空，無具體 CWE 資料（inconclusive） | 套用 Microsoft 2021 年 7 月修復更新至各 Exchange 版修復建置以上（廠商通告／NVD CPE）；確切修復建置號本次未讀到通告正文（inconclusive），以 MSRC 通告為準 |
 | [CVE-2024-23897](../entries/2024/020000/CVE-2024-23897) 🔥 📄 | Jenkins Command Line Interface (CLI) | 3.1 9.8 (NVD Primary（Secondary 同分同向量；GHSA 同分，向量另帶 E:H）) | Jenkins 2.441 及更早、LTS 2.426.2 及更早（NVD 描述；NVD CPE 列 LTS 2.426.3 之前與主線 2.442 之前，GHSA 另列 2.427 至 2.440.1 之前分支修復於 LTS 2.440.1）。具 Overall/Read 權限者可讀完整檔案，無此權限者可讀檔案前數行（廠商通告）。CWE 並列：NVD Primary 記 CWE-22，Secondary 與 KEV 記 CWE-27，GHSA 兩者並列 | 升級至 Jenkins 2.442、LTS 2.426.3 或 LTS 2.440.1（廠商通告 SECURITY-3314，停用 CLI 命令解析器之 @檔案展開功能） |
 | [CVE-2024-28986](../entries/2024/020000/CVE-2024-28986) 🔥 📄 | SolarWinds Web Help Desk | 3.1 9.8 (NVD Secondary（psirt@solarwinds.com；NVD 無 Primary 分數，GHSA 同分同向量；PR:N 與廠商無法無認證重現之說法並列）) | SolarWinds Web Help Desk 12.8.2 及更早，以及 12.8.3 本體（NVD CPE versionEndIncluding 12.8.2 與 12.8.3 條目，修復以 Hotfix 形式提供）。認證口徑並列不選邊：通報為未授權漏洞，SolarWinds 稱經徹底測試無法在無認證下重現（NVD 描述原文）。CWE 各源一致記 CWE-502（NVD 僅 Secondary，無 Primary） | 套用廠商修補程式（NVD references 列 WHD 12.8.3 Hotfix 1，惟該連結標示 Broken Link）；廠商通告頁本次回 403 未讀到正文，確切修復版號 inconclusive，以廠商通告為準 |
+| [CVE-2024-32113](../entries/2024/030000/CVE-2024-32113) 🔥 📄 | Apache OFBiz | 3.1 9.8 (NVD Primary（nvd@nist.gov）); 3.1 9.1 (NVD Secondary（GHSA 同分同向量）) | Apache OFBiz 18.12.13 之前（NVD 描述與 CPE versionEndExcluding 18.12.13 列示） | 升級至 Apache OFBiz 18.12.13（NVD 描述載明該版修復本問題） |
+| [CVE-2024-4879](../entries/2024/000000/CVE-2024-4879) 🔥 📄 | ServiceNow Now Platform | 3.1 9.8 (NVD Primary（nvd@nist.gov；廠商 Secondary 同分同向量，另有 CVSS 4.0 9.3，GHSA 同分）) | ServiceNow Now Platform Utah、Vancouver、Washington DC 版本；NVD affected 列 Utah Patch 10 Hot Fix 3、Utah Patch 10a Hot Fix 2、Vancouver Patch 6 Hot Fix 2／7 Hot Fix 3b／8 Hot Fix 4／9／10、Washington DC Patch 1 Hot Fix 2b／2 Hot Fix 2／3 Hot Fix 1／4 之前。CWE 並列：NVD Primary 記 NVD-CWE-Other，Secondary（ServiceNow）與 KEV、GHSA 記 CWE-1287 | 套用廠商修復 patch／hot fix，達 NVD affected 列示門檻以上（Utah Patch 10 Hot Fix 3 等，依分支）；廠商稱已對託管實例套用更新，自架與合作夥伴須自行套用，KB 正文本次未讀到，細節以廠商通告為準 |
+| [CVE-2024-5217](../entries/2024/000000/CVE-2024-5217) 🔥 📄 | ServiceNow Now Platform | 3.1 9.8 (NVD Primary（nvd@nist.gov；廠商 Secondary 同分同向量，另有 CVSS 4.0 9.2，GHSA 同分）) | ServiceNow Now Platform Washington DC、Vancouver 及更早版本（KEV 另列 Utah）；NVD affected 列 Utah Patch 10 Hot Fix 3、Utah Patch 10a Hot Fix 2、Utah Patch 10b Hot Fix 1、Vancouver Patch 6 Hot Fix 2／7 Hot Fix 3b／8 Hot Fix 4／9 Hot Fix 1／10、Washington DC Patch 1 Hot Fix 3b／2 Hot Fix 2／3 Hot Fix 2／4／5 之前 | 套用 2024 年 6 月修補週期之修復 patch／hot fix，達 NVD affected 列示門檻以上（Utah Patch 10 Hot Fix 3 等，依分支）；廠商 KB 正文本次未讀到，細節以廠商通告為準 |
+| [CVE-2026-158987](../entries/2026/150000/CVE-2026-158987) 📄 | goshs | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA) | goshs >= 2.0.0, < 2.1.9（basic auth 憑據為空的配置） | 2.1.9 |
+| [CVE-2026-62261](../entries/2026/060000/CVE-2026-62261) 📄 | OpenAM | 3.1 9.9 (GHSA) | OpenAM <= 16.1.1（org.openidentityplatform.openam:openam-scripting） | 16.1.2 |
+| [CVE-2026-63468](../entries/2026/060000/CVE-2026-63468) 📄 | OpenAM | 3.1 9.1 (GHSA) | OpenAM <= 16.1.1（org.openidentityplatform.openam:openam-entitlements） | 16.1.2 |
+| [CVE-2026-63488](../entries/2026/060000/CVE-2026-63488) 📄 | OpenAM | 3.1 8.6 (GHSA) | OpenAM <= 16.1.1（org.openidentityplatform.openam:openam-core） | 16.1.2 |

@@ -54,16 +54,16 @@ CISA KEV 收錄、在野利用報告與 cofflab 的復現判定是三個分開�
 <!-- categories:start -->
 ## 瀏覽分類
 
-- [Web / CMS (825)](categories/web.zh-TW.md)
-- [AI / LLM (200)](categories/ai.zh-TW.md)
+- [Web / CMS (832)](categories/web.zh-TW.md)
+- [AI / LLM (201)](categories/ai.zh-TW.md)
 - [網路與安全 (825)](categories/net.zh-TW.md)
-- [運行環境 / 框架 / 瀏覽器 (1002)](categories/runtime.zh-TW.md)
+- [運行環境 / 框架 / 瀏覽器 (1004)](categories/runtime.zh-TW.md)
 - [資料庫 (70)](categories/db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (339)](categories/os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (344)](categories/os.zh-TW.md)
 <!-- categories:end -->
 
 <!-- ai-spotlight:start -->
-**AI / Agent 安全：**200 條策展條目涵蓋 LLM 應用、MCP 伺服器與 agent 框架，包括提示詞注入、工具投毒與 agent 利用面。完整清單：[AI / LLM（200）](categories/ai.zh-TW.md)。
+**AI / Agent 安全：**201 條策展條目涵蓋 LLM 應用、MCP 伺服器與 agent 框架，包括提示詞注入、工具投毒與 agent 利用面。完整清單：[AI / LLM（201）](categories/ai.zh-TW.md)。
 <!-- ai-spotlight:end -->
 
 ## 方法、引用與更正

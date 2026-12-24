@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T03:49:08Z",
+  "generated": "2026-12-24T04:49:40Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -4157,7 +4157,22 @@
         "GHSA-pqpg-737m-7q87",
         "CVE-2022-0185",
         "CVE-2024-38193",
-        "CVE-2024-38213"
+        "CVE-2024-38213",
+        "CVE-2024-32113",
+        "CVE-2024-4879",
+        "CVE-2024-5217",
+        "CVE-2026-158987",
+        "CVE-2026-62261",
+        "CVE-2026-63468",
+        "CVE-2026-63488",
+        "CVE-2026-100580",
+        "CVE-2018-0824",
+        "CVE-2024-38178",
+        "CVE-2023-45249",
+        "CVE-2024-36971",
+        "CVE-2024-37085",
+        "CVE-2024-38106",
+        "CVE-2024-38107"
       ],
       "state_flipped": [],
       "new_kev": []

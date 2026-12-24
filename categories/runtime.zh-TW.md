@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1002）
+# 運行環境 / 框架 / 瀏覽器（1004）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1002)
+### 運行環境 / 框架 / 瀏覽器 (1004)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1008,3 +1008,5 @@
 | [CVE-2024-38189](../entries/2024/030000/CVE-2024-38189) 🔥 📄 | Microsoft Project | 3.1 8.8 (NVD Secondary（Microsoft secure@microsoft.com；NVD 無 Primary 分數，GHSA 同分同向量）) | Microsoft 365 Apps（enterprise）、Office 2019（x64／x86）、Office 長期服務通道 2021（x64／x86）、Project 2016 16.0.5461.1001 之前（NVD CPE 列示，除 Project 2016 外未列版本門檻）。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary（Microsoft）與 KEV、GHSA 記 CWE-20 | 套用 Microsoft 修復更新（Project 2016 達 16.0.5461.1001 以上，NVD CPE versionEndExcluding；其餘版本修復建置 MSRC 正文本次為 JS 殼頁未讀到，inconclusive，以廠商通告為準） |
 | [GHSA-gw7q-q6vp-4mpx](../entries/ghsa/GHSA-gw7q-q6vp-4mpx) 🦠 📄 | @invulnerabile/baileys (npm) | unknown | @invulnerabile/baileys = 1.0.0 | 無修復版 |
 | [GHSA-pqpg-737m-7q87](../entries/ghsa/GHSA-pqpg-737m-7q87) 🦠 📄 | mzazibaileys (npm) | unknown | mzazibaileys = 2.3.0 / = 2.3.1 / = 2.3.2 | 無修復版 |
+| [CVE-2018-0824](../entries/2018/000000/CVE-2018-0824) 🔥 📄 | Microsoft COM for Windows | 3.1 8.8 (NVD Primary（nvd@nist.gov；Secondary 與 GHSA 為 7.5，AC:H）) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10 1507／1607／1703／1709／1803、Windows Server 2008 SP2、Windows Server 2008 R2 SP1、Windows Server 2012、Windows Server 2012 R2、Windows Server 2016、Windows Server 1709／1803（NVD CPE 列示，未列版本門檻） | 套用 Microsoft 修復更新（MSRC 通告正文本次未讀到，各版本修復建置 inconclusive，以廠商通告為準） |
+| [CVE-2024-38178](../entries/2024/030000/CVE-2024-38178) 🔥 📄 | Microsoft Windows Scripting Engine | 3.1 7.5 (NVD Secondary（Microsoft secure@microsoft.com；NVD 無 Primary 分數，GHSA 同分同向量）) | Windows 10 1507（10.0.10240.20751 之前）、1607（10.0.14393.7259 之前）、1809（10.0.17763.6189 之前）、21H2（10.0.19044.4780 之前）、22H2（10.0.19045.4780 之前）、Windows 11 21H2（10.0.22000.3147 之前）、22H2（10.0.22621.4037 之前）、23H2（10.0.22631.4037 之前）、24H2（10.0.26100.1457 之前）、Windows Server 2016（10.0.14393.7259 之前）、2019（10.0.17763.6189 之前）、2022（10.0.20348.2655 之前）、2022 23H2（10.0.25398.1085 之前）（NVD CPE versionEndExcluding 列示）、Windows Server 2012 R2（NVD CPE 未列版本門檻）。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary（Microsoft）與 KEV、GHSA 記 CWE-843 | 套用 Microsoft 修復更新至各分支上述門檻建置以上（NVD CPE versionEndExcluding）；各 KB 編號 MSRC 正文本次為 JS 殼頁未讀到，inconclusive，以廠商通告為準 |

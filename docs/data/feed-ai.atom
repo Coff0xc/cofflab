@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-23T10:47:19Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-24T04:49:40Z</updated>
+<entry><title>CVE-2026-100580 OpenClaw</title><id>urn:cofflab:CVE-2026-100580</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-100580"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-jhmh-wq24-gp3p eve (npm)</title><id>urn:cofflab:GHSA-jhmh-wq24-gp3p</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-jhmh-wq24-gp3p"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2025-3248 Langflow</title><id>urn:cofflab:CVE-2025-3248</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-3248"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-157865 Arize Phoenix</title><id>urn:cofflab:CVE-2026-157865</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-157865"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-118743 Microsoft Copilot</title><id>urn:cofflab:CVE-2026-118743</id><updated>2026-12-04T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-118743"/><summary>KEV=False wild=False repro=No target priority=P2</summary></entry>
 <entry><title>CVE-2026-76099 Docker MCP Gateway</title><id>urn:cofflab:CVE-2026-76099</id><updated>2026-12-03T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-76099"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-76092 Docker MCP Gateway</title><id>urn:cofflab:CVE-2026-76092</id><updated>2026-12-03T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-76092"/><summary>KEV=False wild=False repro=Full priority=P2</summary></entry>
-<entry><title>CVE-2026-63378 TAKO AI Agent for Okta</title><id>urn:cofflab:CVE-2026-63378</id><updated>2026-12-03T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-63378"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 </feed>

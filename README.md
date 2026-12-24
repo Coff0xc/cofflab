@@ -64,16 +64,16 @@ they are not repeated here by hand.
 <!-- categories:start -->
 ## Browse by category
 
-- [Web / CMS (825)](categories/web.md)
-- [AI / LLM (200)](categories/ai.md)
+- [Web / CMS (832)](categories/web.md)
+- [AI / LLM (201)](categories/ai.md)
 - [Network & Security (825)](categories/net.md)
-- [Runtime / Framework / Browser (1002)](categories/runtime.md)
+- [Runtime / Framework / Browser (1004)](categories/runtime.md)
 - [Database (70)](categories/db.md)
-- [OS / System / DevOps (339)](categories/os.md)
+- [OS / System / DevOps (344)](categories/os.md)
 <!-- categories:end -->
 
 <!-- ai-spotlight:start -->
-**AI / Agent Security:** 200 curated entries cover LLM applications, MCP servers, and agent frameworks — prompt injection, tool poisoning, and agent exploitation surfaces. Full list: [AI / LLM (200)](categories/ai.md).
+**AI / Agent Security:** 201 curated entries cover LLM applications, MCP servers, and agent frameworks — prompt injection, tool poisoning, and agent exploitation surfaces. Full list: [AI / LLM (201)](categories/ai.md).
 <!-- ai-spotlight:end -->
 
 ## Method, citation, and corrections
