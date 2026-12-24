@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T16:47:19Z",
+  "generated": "2026-12-24T17:43:55Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3419,
   "kev": 868,
@@ -62,9 +62,9 @@
     }
   },
   "ranges": {
-    "entries_with_ranges": 1255,
+    "entries_with_ranges": 1795,
     "entries": 3419,
-    "coverage_pct": 36.71
+    "coverage_pct": 52.5
   },
   "evidence_high_value": {
     "p0_kev_caliber": 5,
@@ -74,64 +74,70 @@
     "unique_entries": 55
   },
   "remediation": {
-    "unique_entries": 876,
+    "unique_entries": 944,
     "kev": 868,
+    "in_the_wild": 830,
+    "p1": 914,
+    "head_with_script": 37,
     "head_cohort": 37,
     "p0_kev_caliber": 5,
     "p0_wild_caliber": 3,
     "wild_with_code": 34,
     "benign_poc_kinds": {
-      "benign_probe": 182,
-      "config_check": 137,
-      "inventory_check": 113,
-      "version_fingerprint": 444
+      "benign_probe": 217,
+      "config_check": 151,
+      "inventory_check": 121,
+      "version_fingerprint": 455
     },
-    "with_workaround": 876,
-    "with_detection": 876,
-    "with_fixed_version": 867,
+    "with_workaround": 944,
+    "with_detection": 944,
+    "with_fixed_version": 935,
     "gaps": {
       "no_fixed_version_recorded": 9,
-      "ranges_missing": 646
+      "ranges_missing": 392
     },
     "head_static_consistency": {
-      "consistent": 11,
-      "consistent_with_gaps": 26
+      "consistent": 14,
+      "consistent_with_gaps": 23
     },
     "head_static_issues": {
       "fixed_field_is_no_fix_instruction": 2,
-      "range_has_no_fixed_event": 12,
-      "ranges_missing": 14
+      "range_has_no_fixed_event": 16,
+      "ranges_missing": 7
     },
     "executed": 0
   },
   "remediation_pilot": {
-    "unique_entries": 876,
+    "unique_entries": 944,
     "kev": 868,
+    "in_the_wild": 830,
+    "p1": 914,
+    "head_with_script": 37,
     "head_cohort": 37,
     "p0_kev_caliber": 5,
     "p0_wild_caliber": 3,
     "wild_with_code": 34,
     "benign_poc_kinds": {
-      "benign_probe": 182,
-      "config_check": 137,
-      "inventory_check": 113,
-      "version_fingerprint": 444
+      "benign_probe": 217,
+      "config_check": 151,
+      "inventory_check": 121,
+      "version_fingerprint": 455
     },
-    "with_workaround": 876,
-    "with_detection": 876,
-    "with_fixed_version": 867,
+    "with_workaround": 944,
+    "with_detection": 944,
+    "with_fixed_version": 935,
     "gaps": {
       "no_fixed_version_recorded": 9,
-      "ranges_missing": 646
+      "ranges_missing": 392
     },
     "head_static_consistency": {
-      "consistent": 11,
-      "consistent_with_gaps": 26
+      "consistent": 14,
+      "consistent_with_gaps": 23
     },
     "head_static_issues": {
       "fixed_field_is_no_fix_instruction": 2,
-      "range_has_no_fixed_event": 12,
-      "ranges_missing": 14
+      "range_has_no_fixed_event": 16,
+      "ranges_missing": 7
     },
     "executed": 0
   }

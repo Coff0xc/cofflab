@@ -35,11 +35,16 @@ def test_kev_full_plus_head_union():
     items = [
         _entry("CVE-SYNTH-KEV", kev=True),
         _entry("CVE-SYNTH-HEAD", in_the_wild=True, code_available=True),
-        _entry("CVE-SYNTH-OUT"),
+        _entry("CVE-SYNTH-WILD", in_the_wild=True),
+        _entry("CVE-SYNTH-P1", priority="P1"),
+        _entry("CVE-SYNTH-OUT", priority="P3"),
     ]
     out = _remediation(_doc(items), items)
     ids = {r["entry_id"] for r in out["items"]}
-    assert ids == {"CVE-SYNTH-KEV", "CVE-SYNTH-HEAD"}
+    assert ids == {"CVE-SYNTH-KEV", "CVE-SYNTH-HEAD",
+                   "CVE-SYNTH-WILD", "CVE-SYNTH-P1"}
+    assert out["counts"]["in_the_wild"] == 2
+    assert out["counts"]["p1"] == 1
     assert out["counts"]["kev"] == 1
     assert out["counts"]["head_cohort"] == 1
     assert out["counts"]["executed"] == 0
@@ -77,6 +82,22 @@ def test_gaps_explicit_not_filled():
     assert "ranges_missing" in rec["gaps"]
     assert "workaround_missing" in rec["gaps"]
     assert rec["temporary_fix"]["workaround"] == ""
+
+
+def test_head_script_and_snippet_unexecuted():
+    items = [_entry("CVE-SYNTH-HEAD", in_the_wild=True,
+                    code_available=True),
+             _entry("CVE-SYNTH-KEV", kev=True)]
+    out = _remediation(_doc(items), items)
+    head = [r for r in out["items"] if r["head_cohort"]][0]
+    script = head["benign_poc"]["script"]
+    assert script["executed"] is False
+    assert script["status"] == "inconclusive"
+    assert "not executed" in script["code"]
+    assert head["temporary_fix"]["config_snippet"]["snippet"]
+    assert out["counts"]["head_with_script"] == 1
+    non_head = [r for r in out["items"] if not r["head_cohort"]][0]
+    assert "script" not in non_head["benign_poc"]
 
 
 if __name__ == "__main__":

@@ -46,11 +46,12 @@ matches the question:
   determination.
 - https://coff0xc.github.io/cofflab/data/remediation-pilot.json —
   experimental benign-check / temporary-fix / patch-guidance slice
-  (all KEV entries plus P0 / in-the-wild-with-code head cohorts;
+  (all KEV, in-the-wild, and P1 entries plus head cohorts;
   pilot-era filename kept for URL stability). Benign checks are
   presence/version/configuration determinations only, not executed,
-  inconclusive; head static_consistency is catalog-field agreement
-  only; not for automatic determination.
+  inconclusive; head records carry a benign-check script template
+  and an interim-control snippet; head static_consistency is
+  catalog-field agreement only; not for automatic determination.
 
 In-repository equivalents, when you already have the tree:
 

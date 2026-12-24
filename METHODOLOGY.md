@@ -163,9 +163,14 @@ the defensive side only; it does not include exploitation steps.
 ## Benign checks, temporary fixes, and patch guidance
 
 `docs/data/remediation-pilot.json` is an experimental slice covering
-every KEV entry plus the head cohorts (P0 both calibers and
-in-the-wild entries with code, so non-KEV head entries stay covered);
-the pilot-era filename is kept for URL stability. Each record
+every KEV entry, every in-the-wild entry, and every P1 entry, plus
+the head cohorts (P0 both calibers and in-the-wild entries with
+code); the pilot-era filename is kept for URL stability. Head-cohort
+records additionally carry a readable benign-check script template
+(placeholders filled from the operator's own inventory; not executed)
+and a generic interim-control snippet (access restriction / WAF /
+disable-feature template with placeholders, not a vendor-issued
+rule; the curated workaround text governs). Each record
 carries three parts:
 
 - **benign_poc** — a harmless presence check only: version

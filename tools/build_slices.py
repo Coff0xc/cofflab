@@ -29,8 +29,8 @@ Slice contents:
 - evidence-v0.json   experimental evidence-layer pilot slice (24 entries;
                      not a basis for automatic determination)
 - remediation-pilot.json  experimental benign-check / temporary-fix /
-                     patch-guidance slice (all KEV entries plus the
-                     P0 / in-the-wild-with-code head cohorts; filename
+                     patch-guidance slice (all KEV, in-the-wild, and
+                     P1 entries plus head cohorts; filename
                      kept from the pilot for URL stability; checks not
                      executed, inconclusive)
 - index.json         manifest: every slice, record count, byte size
@@ -295,11 +295,90 @@ def _static_consistency(i, fixed, mit):
                      "evidence.")}
 
 
+def _benign_script(kind, product, ranges, fixed):
+    """Readable, self-written benign-check snippet for head records.
+
+    Presence/version/configuration determination only. The snippet is
+    a template for the operator's own asset: placeholders must be
+    filled from local inventory, it sends no exploit payload, runs no
+    collected code, and was not executed for this slice (the record
+    stays executed=false / inconclusive).
+    """
+    rng = repr(ranges or [])
+    head = (
+        "# Benign presence check for " + product + " (template, not executed)\n"
+        "# Fill placeholders from your own inventory. No exploit payload,\n"
+        "# no collected PoC code, no state change on the target.\n"
+        "RANGES = " + rng + "\n"
+        "FIXED = " + repr(fixed or "") + "\n")
+    if kind == "benign_probe":
+        body = (
+            "import http.client\n"
+            "HOST = '<host-from-your-inventory>'\n"
+            "MARKER_PATH = '/<self-chosen-benign-marker>'\n"
+            "conn = http.client.HTTPSConnection(HOST, timeout=5)\n"
+            "conn.request('HEAD', MARKER_PATH)  # marker only, no payload\n"
+            "resp = conn.getresponse(); resp.read()\n"
+            "print('status', resp.status, 'server', resp.getheader('Server'))\n"
+            "# Compare the served version against RANGES / FIXED above.\n")
+    elif kind == "config_check":
+        body = (
+            "CHECKLIST = {\n"
+            "    'affected_version_present': None,  # from inventory\n"
+            "    'vulnerable_surface_enabled': None,  # from config audit\n"
+            "    'reachable_without_credentials': None,  # from network policy\n"
+            "}\n"
+            "print(CHECKLIST)\n"
+            "# All three True = affected configuration present.\n"
+            "# Any None = inconclusive; do not guess.\n")
+    else:
+        body = (
+            "INSTALLED = '<version-from-package-or-banner>'\n"
+            "def key(v):\n"
+            "    return tuple(int(x) if x.isdigit() else x\n"
+            "                 for x in v.replace('-', '.').split('.'))\n"
+            "for r in RANGES:\n"
+            "    ev = {list(e)[0]: list(e.values())[0] for e in r['events']}\n"
+            "    lo = ev.get('introduced', '0')\n"
+            "    if 'fixed' in ev:\n"
+            "        print('affected' if key(lo) <= key(INSTALLED) < key(ev['fixed']) else 'not-in-range')\n"
+            "    elif 'last_affected' in ev:\n"
+            "        print('affected' if key(lo) <= key(INSTALLED) <= key(ev['last_affected']) else 'not-in-range')\n"
+            "if not RANGES:\n"
+            "    print('inconclusive: no structured range recorded')\n")
+    return {"language": "python", "code": head + body,
+            "executed": False, "status": "inconclusive",
+            "boundary": ("Template for the operator's own asset; "
+                         "placeholders filled from local inventory; "
+                         "presence/version/configuration only.")}
+
+
+def _temp_fix_snippet(product):
+    """Generic interim-control template; adapt, do not deploy blind."""
+    return {
+        "kind": "access_restriction_template",
+        "snippet": (
+            "# Interim control template for " + product + " -- adapt to\n"
+            "# your stack and the workaround text in this record.\n"
+            "# 1) Restrict the affected surface to a management allowlist:\n"
+            "#    nginx:  location <affected-path> { allow <mgmt-cidr>; deny all; }\n"
+            "#    WAF:    block untrusted sources on <affected-path> until patched\n"
+            "# 2) Disable the named feature if the workaround offers it.\n"
+            "# 3) Keep the detection guidance on until the fixed release\n"
+            "#    is deployed and the benign check reads not-in-range.\n"),
+        "boundary": ("Generic template with placeholders, not a "
+                     "vendor-issued rule; the curated workaround "
+                     "text in this record governs.")}
+
+
+
 def _remediation(doc, items):
     """Benign-check + temporary-fix + patch-guidance slice.
 
-    Cohort: every KEV entry, plus the head cohorts (P0 both calibers
-    and in-the-wild with code) so non-KEV head entries stay covered.
+    Cohort: every KEV entry, every in-the-wild entry, and every P1
+    entry, plus the head cohorts (P0 both calibers and in-the-wild
+    with code). Head records also carry a readable benign-check
+    script template and a generic interim-control snippet.
     Benign checks are presence/version/configuration determinations
     and benign-marker readback descriptions only -- never weaponized
     exploitation, never collected PoC code. Nothing here was
@@ -318,6 +397,8 @@ def _remediation(doc, items):
         for i in lst:
             cohorts.setdefault(i["id"], (i, []))[1].append(name)
     add("kev", [i for i in items if i.get("kev")])
+    add("in_the_wild", [i for i in items if i.get("in_the_wild")])
+    add("p1", [i for i in items if i.get("priority") == "P1"])
     add("p0_kev_caliber", cal["kev"])
     add("p0_wild_caliber", cal["wild"])
     add("wild_with_code",
@@ -400,11 +481,16 @@ def _remediation(doc, items):
                                     "no state change on the target."),
                 "executed": False, "status": "inconclusive",
                 "basis": (["affected", "category", "cwe"]
-                          + (["ranges"] if i.get("ranges") else []))},
+                          + (["ranges"] if i.get("ranges") else [])),
+                **({"script": _benign_script(
+                    kind, product, i.get("ranges") or [], fixed)}
+                   if is_head else {})},
             "temporary_fix": {
                 "workaround": mit.get("workaround") or "",
                 "detection": mit.get("detection") or "",
-                "source": "catalog_mitigation"},
+                "source": "catalog_mitigation",
+                **({"config_snippet": _temp_fix_snippet(product)}
+                   if is_head else {})},
             "patch_guidance": {
                 "fixed": fixed,
                 "patch": mit.get("patch") or "",
@@ -434,6 +520,10 @@ def _remediation(doc, items):
     counts = {
         "unique_entries": len(records),
         "kev": sum(1 for i in items if i.get("kev")),
+        "in_the_wild": sum(1 for i in items if i.get("in_the_wild")),
+        "p1": sum(1 for i in items if i.get("priority") == "P1"),
+        "head_with_script": sum(
+            1 for r in head if r["benign_poc"].get("script")),
         "head_cohort": len(head),
         "p0_kev_caliber": len(cal["kev"]),
         "p0_wild_caliber": len(cal["wild"]),
@@ -454,10 +544,12 @@ def _remediation(doc, items):
     return {"schema_version": doc["schema_version"],
             "generated": doc["generated"], "slice": "remediation",
             "status": "experimental",
-            "data_revision": "remediation-r2-2026-12-24",
+            "data_revision": "remediation-r3-2026-12-25",
             "note": ("Experimental benign-check, temporary-fix, and "
-                     "patch-guidance slice for all KEV entries plus "
-                     "the P0 / in-the-wild-with-code head cohorts "
+                     "patch-guidance slice for all KEV, in-the-wild, "
+                     "and P1 entries plus the head cohorts; head "
+                     "records carry a benign-check script template "
+                     "and an interim-control snippet "
                      "(filename kept from the pilot for URL "
                      "stability). Benign checks are presence/version/"
                      "configuration determinations only, were not "
