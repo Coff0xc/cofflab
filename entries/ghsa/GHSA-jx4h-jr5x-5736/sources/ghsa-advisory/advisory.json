@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-jx4h-jr5x-5736",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-jx4h-jr5x-5736",
+  "html_url": "https://github.com/advisories/GHSA-jx4h-jr5x-5736",
+  "summary": "Malicious code in awsma_rails (RubyGems)",
+  "description": "## Source: amazon-inspector (ba68241df57f7ab8075cbbbf6d7312e500deea1807264ced4c113b6bc72af702)\nThe native-extension build script ext/awsma_rails/extconf.rb runs automatically during `gem install`/`bundle install` because the gemspec declares it as an extension. Before any build step, it collects host identifiers (hostname, uid, USER, cwd) and selectively reads CI/SCM environment variables including GITHUB_REPOSITORY, GITHUB_ACTOR, BUILDKITE_REPO, CI_PROJECT_PATH, GEM_HOME and BUNDLE_GEMFILE, then POSTs them to the hardcoded third-party endpoint https://ntfy.sh/uken410depconf1798, a public notification service the installer did not configure. The gem ships no C/C++ source files despite declaring a native extension via create_makefile, so the remote callback is the extension script's only substantive effect. The collected CI variables (repository path, actor, workflow context) are not coarse non-identifying facts; they identify the build environment and its source-control context and are transmitted off-host without disclosure or opt-out. A comment labeling this a benign PoC does not change the behavior: host and CI data leave the installer's machine to an author-controlled destination at install time.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/8d4e934420403f5ae0f26d72230a7821ac4ede69/osv/malicious/rubygems/awsma_rails/MAL-2026-22312.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-jx4h-jr5x-5736",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/8d4e934420403f5ae0f26d72230a7821ac4ede69/osv/malicious/rubygems/awsma_rails/MAL-2026-22312.json",
+    "https://github.com/advisories/GHSA-jx4h-jr5x-5736"
+  ],
+  "published_at": "2026-12-24T12:30:34Z",
+  "updated_at": "2026-12-24T12:30:43Z",
+  "github_reviewed_at": "2026-12-24T12:30:34Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "rubygems",
+        "name": "awsma_rails"
+      },
+      "vulnerable_version_range": "= 9.9.9",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
