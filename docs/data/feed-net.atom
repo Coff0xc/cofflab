@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-24T00:47:44Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-24T01:49:21Z</updated>
+<entry><title>CVE-2024-8190 Ivanti Cloud Services Appliance (CSA)</title><id>urn:cofflab:CVE-2024-8190</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2024-8190"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2024-6670 Progress WhatsUp Gold</title><id>urn:cofflab:CVE-2024-6670</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2024-6670"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2026-158545 TOTOLINK A950RG</title><id>urn:cofflab:CVE-2026-158545</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-158545"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-158544 TOTOLINK A950RG</title><id>urn:cofflab:CVE-2026-158544</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-158544"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-158540 Tenda AC8</title><id>urn:cofflab:CVE-2026-158540</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-158540"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-156603 TOTOLINK X6000R</title><id>urn:cofflab:CVE-2026-156603</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156603"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-156591 D-Link DCS-1100 / DCS-1130L</title><id>urn:cofflab:CVE-2026-156591</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156591"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-156590 D-Link DIR-868L</title><id>urn:cofflab:CVE-2026-156590</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156590"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-156589 TRENDnet TV-IP751WIC</title><id>urn:cofflab:CVE-2026-156589</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156589"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-156588 TRENDnet TEW-751DR</title><id>urn:cofflab:CVE-2026-156588</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-156588"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

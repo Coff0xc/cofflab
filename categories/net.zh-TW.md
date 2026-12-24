@@ -1,8 +1,8 @@
-# 網路與安全（817）
+# 網路與安全（819）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (817)
+### 網路與安全 (819)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -823,3 +823,5 @@
 | [CVE-2023-25280](../entries/2023/020000/CVE-2023-25280) 🔥 📄 | D-Link DIR-820 (DIR-820L A1) | 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA-3pm3-vpvc-2wpp（與 NVD Primary／Secondary 同分同向量，並列照錄）) | D-Link DIR820LA1_FW105B03（NVD 描述；CPE：DIR-820L firmware 1.05b03）；KEV 產品名作 DIR-820 Router，型號口徑並列不合併 | 無修復版：KEV requiredAction 指產品已 EoL／EoS，應停用；KEV 連結之 D-Link SAP10358 為 Mirai 變種與其他 CVE 之公告，未提本 CVE，廠商對本 CVE 之修復說明 inconclusive |
 | [CVE-2024-7593](../entries/2024/000000/CVE-2024-7593) 🔥 📄 | Ivanti Virtual Traffic Manager (vTM) | 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA-8j5m-w2v7-mx38（與 NVD Primary／CNA Secondary 同分同向量，並列照錄）) | Ivanti vTM 非 22.2R1／22.7R2 之版本（NVD 描述）；NVD CPE 列 22.2、22.3、22.3R2、22.5R1、22.6R1、22.7R1 | 升級至 22.2R1 或 22.7R2（NVD 描述）；NVD affectedData 另以 lessThan 界定 22.3R3／22.5R2／22.6R2 等分支修復界線，廠商通告頁 JS 渲染、curl 未取得正文核對，兩口徑並列不合併，inconclusive |
 | [CVE-2024-8963](../entries/2024/000000/CVE-2024-8963) 🔥 📄 | Ivanti Cloud Services Appliance (CSA) | 3.1 9.1 (NVD Primary); 3.1 9.4 (CNA（NVD Secondary；GHSA 採此分，可用性衝擊口徑與 NVD Primary 並列不合併）) | Ivanti CSA 4.6 Patch 519 以前版本（NVD 描述與 CPE：4.6、4.6 Patch 512、4.6 Patch 518）；CSA 5.0.x 是否受影響，KEV 要求升級至 5.0.x 線，廠商原文未取得，inconclusive | 升級至 4.6 Patch 519（NVD 描述「before 4.6 Patch 519」）；KEV 指出 CSA 4.6.x 已達生命週期結束（End-of-Life），要求移除 4.6.x 或升級至受支援之 5.0.x 線，4.6.x 後續漏洞未必再有安全更新。廠商通告正文 JS 渲染、curl 未取得，inconclusive |
+| [CVE-2024-6670](../entries/2024/000000/CVE-2024-6670) 🔥 📄 | Progress WhatsUp Gold | 3.1 9.8 (NVD Primary（CNA Secondary security@progress.com 與 GHSA 同分同向量）) | WhatsUp Gold 2024.0.0 之前版本（NVD 描述；NVD CPE versionEndExcluding 24.0，兩種版號寫法並列）；KEV 另指出應用程式僅設定單一使用者時可取得該使用者加密密碼 | 升級至 2024.0.0 或之後版本（依 NVD 描述推定首修門檻；廠商公告正文本次 curl 僅得 JS 頁面、未讀到逐版修復表，inconclusive） |
+| [CVE-2024-8190](../entries/2024/000000/CVE-2024-8190) 🔥 📄 | Ivanti Cloud Services Appliance (CSA) | 3.1 7.2 (NVD Primary（CNA Secondary 與 GHSA 同分同向量）) | Ivanti CSA 4.6 Patch 518 及之前版本（NVD 描述與 CPE）；KEV 指出 CSA 4.6.x 已達生命週期終止 | KEV requiredAction：移除 CSA 4.6.x 使用或升級至 5.0.x 支援版本線，因 4.6.x 後續漏洞 unlikely 再獲安全更新；廠商公告正文本次 curl 僅得 JS 頁面、未讀到修復補丁版號（inconclusive） |

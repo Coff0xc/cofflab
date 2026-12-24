@@ -1,8 +1,8 @@
-# Database (69)
+# Database (70)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Database (69)
+### Database (70)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -75,3 +75,4 @@
 | [CVE-2025-14847](../entries/2025/010000/CVE-2025-14847) 🔥 📄 | MongoDB Server | 4.0 8.7 (MongoDB CNA（NVD Secondary，NVD 無 Primary）); 3.1 7.5 (MongoDB CNA（NVD Secondary；GHSA 同分同向量）) | MongoDB 8.2.0–8.2.2、8.0.0–8.0.16、7.0.0–7.0.26、6.0.0–6.0.26、5.0.0–5.0.31、4.4.0–4.4.29，及全部 v4.2／v4.0／v3.6（廠商 Jira 原文；NVD／GHSA 描述寫 7.0 prior to 7.0.28，邊界表述並列） | 升級至 MongoDB 8.2.3、8.0.17、7.0.28、6.0.27、5.0.32 或 4.4.30（廠商原文）；v4.2／v4.0／v3.6 無修復版號列出 |
 | [CVE-2026-155101](../entries/2026/150000/CVE-2026-155101) 📄 | MongoDB Ops Manager | 3.1 9.8 (MongoDB CNA（NVD Secondary；GHSA 同分同向量）); 4.0 9.3 (MongoDB CNA（NVD Secondary）) | MongoDB Ops Manager 自助註冊開啟（預設）之安裝；NVD／GHSA 未載逐版範圍（inconclusive），PoC 作者實測 8.0.28／9.0.2 易受攻擊 | PoC 作者實測 8.0.29／9.0.3 不受攻擊，9.0.3 發行說明列此 CVE 已修復；權威修復範圍以 MongoDB 通告為準（inconclusive） |
 | [CVE-2020-0618](../entries/2020/000000/CVE-2020-0618) 🔥 📄 | Microsoft SQL Server Reporting Services | 3.1 8.8 (NVD Primary（GHSA 採此分）); 3.1 9.8 (CNA（NVD Secondary；PR:N 與 NVD Primary 之 PR:L 並列不合併）) | Microsoft SQL Server Reporting Services（SSRS）；NVD CPE 列 SQL Server 2012 SP4、2014 SP3、2016 SP2（x64）；完整受影響版本清單以 MSRC 通告為準，本次通告頁 JS 渲染、curl 未取得正文，inconclusive | 套用 Microsoft 2020 年 2 月安全更新（MSRC 通告 CVE-2020-0618）；確切 KB 編號與修復版本通告正文未取得，不編造，inconclusive |
+| [CVE-2024-27348](../entries/2024/020000/CVE-2024-27348) 🔥 📄 | Apache HugeGraph-Server | 3.1 9.8 (NVD Primary（Secondary 同分同向量；GHSA 同分，向量另帶 E:H）) | Apache HugeGraph-Server 1.0.0 至 1.3.0 之前版本（Java 8 與 Java 11；NVD CPE 1.0.0 ≤ 版本 < 1.3.0）。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary 與 KEV 記 CWE-284，GHSA 另記 CWE-77 與 CWE-284 | 升級至 1.3.0（Java 11）並啟用驗證（Auth）系統，依廠商通告建議 |

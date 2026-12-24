@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab db entries</title><id>urn:cofflab:feed:cofflab db entries</id><updated>2026-12-24T00:47:44Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab db entries</title><id>urn:cofflab:feed:cofflab db entries</id><updated>2026-12-24T01:49:21Z</updated>
+<entry><title>CVE-2024-27348 Apache HugeGraph-Server</title><id>urn:cofflab:CVE-2024-27348</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2024-27348"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-155101 MongoDB Ops Manager</title><id>urn:cofflab:CVE-2026-155101</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-155101"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2020-0618 Microsoft SQL Server Reporting Services</title><id>urn:cofflab:CVE-2020-0618</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-0618"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2026-157031 redis-commander</title><id>urn:cofflab:CVE-2026-157031</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-157031"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3229 entries, 3320 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3239 entries, 3330 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -54,6 +54,12 @@ CVE-2012-20007
 CVE-2012-4969
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2013-0643
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rv96-qgg3-4gv7
+CVE-2013-0648
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-5m8p-88m5-5qqp
 CVE-2013-2597
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -63,6 +69,12 @@ CVE-2013-3893
 CVE-2013-3918
   sources/microsoft-windows-cve-2013-3918  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-090
+CVE-2014-0497
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-qx9j-q623-p5fh
+CVE-2014-0502
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-955p-xvq6-xggj
 CVE-2014-2120
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-CVE-2014-2120
@@ -567,6 +579,9 @@ CVE-2024-25608
 CVE-2024-27199
   sources/jetbrains-advisory    license unknown
                                 https://blog.jetbrains.com/teamcity/2024/03/additional-critical-security-issues-affecting-teamcity-on-premises-cve-2024-27198-and-cve-2024-27199-update-to-2023-11-4-now/
+CVE-2024-27348
+  sources/apache-advisory       license unknown
+                                https://lists.apache.org/thread/nx6g6htyhpgtzsocybm242781o8w5kq9
 CVE-2024-27443
   sources/zimbra-advisory       license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Releases/10.0.7#Security_Fixes
@@ -618,6 +633,12 @@ CVE-2024-37383
 CVE-2024-38094
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38094
+CVE-2024-38217
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38217
+CVE-2024-38226
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38226
 CVE-2024-38474
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x6g9-g4wf-qrf7
@@ -657,6 +678,9 @@ CVE-2024-43093
 CVE-2024-43451
   sources/microsoft-msrc        license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43451
+CVE-2024-43461
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43461
 CVE-2024-43468
   sources/microsoft-configmgr-cve-2024-43468  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43468
@@ -765,6 +789,9 @@ CVE-2024-6047
 CVE-2024-6387
   sources/zgzhang-regresshion   license unknown
                                 https://github.com/zgzhang/cve-2024-6387-poc
+CVE-2024-6670
+  sources/vendor-advisory       license unknown
+                                https://community.progress.com/s/article/WhatsUp-Gold-Security-Bulletin-August-2024
 CVE-2024-7399
   sources/samsung-advisory      license unknown
                                 https://security.samsungtv.com/securityUpdates
@@ -780,6 +807,9 @@ CVE-2024-8068
 CVE-2024-8069
   sources/citrix-ctx691941      license unknown
                                 https://support.citrix.com/s/article/CTX691941-citrix-session-recording-security-bulletin-for-cve20248068-and-cve20248069?language=en_US
+CVE-2024-8190
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-qjx2-rcx8-qr2r
 CVE-2024-8956
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-58rw-8pf6-2mgq
@@ -5411,6 +5441,9 @@ CVE-2026-159152
 CVE-2026-159153
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-v5qq-wcp7-pcpj
+CVE-2026-159194
+  sources/codeberg-advisory     license unknown
+                                https://social.anoxinon.de/@Codeberg/117831508891479730
 CVE-2026-15969
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-fpcf-r8v9-57v9
@@ -9860,9 +9893,6 @@ d-link-dap-1350-2026-unauth-root-rce
 discourse-mcp-2026-dns-rebinding
   sources/hackerone-report      license unknown
                                 https://bugbounty.wiki/r/discourse-dns-rebinding-in-discourse-mcp-allows-use-of-server-held-discourse-api
-forgejo-actions-2026-unpatched-authenticated-exploit
-  sources/codeberg-advisory     license unknown
-                                https://social.anoxinon.de/@Codeberg/117831508891479730
 microsoft-power-bi-report-server-2026-viewstate-rce
   sources/zscaler-threatlabz    license unknown
                                 https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack

@@ -1,8 +1,8 @@
-# OS / System / DevOps (332)
+# OS / System / DevOps (334)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (332)
+### OS / System / DevOps (334)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -338,3 +338,5 @@
 | [CVE-2024-43047](../entries/2024/040000/CVE-2024-43047) 🔥 📄 | Qualcomm Multiple Chipsets (DSP Service / FastRPC driver) | 3.1 7.8 (Qualcomm CNA（NVD Secondary；GHSA 同分同向量，NVD 無 Primary 分數）) | Qualcomm 多款晶片組韌體共 64 項（NVD CPE）：FastConnect 6700／6800／6900／7800、QCA／QCS／SA／SD／SG／SW／SXR／WCD／WCN／WSA 系列、Snapdragon 660／680 4G／685 4G／865／865+／870／888／888+／8 Gen 1、Snapdragon Auto 5G Modem-RF（Gen 2）、X55、XR2 等；NVD CPE 未列版本範圍 | Qualcomm 已向 OEM 提供 FASTRPC 驅動修補（2024 年 9 月起），終端裝置須待裝置製造商推送更新；KEV notes 連結 CodeLinaro dsp-kernel 修補 commit 0e27b6c7d2bd8d0453e4465ac2ca49a8f8c440e2；逐裝置修復版本本次未取得（廠商公告頁為 JS 渲染、curl 僅得空殼，inconclusive） |
 | [CVE-2024-43572](../entries/2024/040000/CVE-2024-43572) 🔥 📄 | Microsoft Windows Management Console (MMC) | 3.1 7.8 (Microsoft MSRC（廠商通告；GHSA 同分同向量，NVD 僅列此 CNA 分數）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2／24H2、Windows Server 2008 SP2／2008 R2 SP1／2012／2012 R2／2016／2019／2022／2022 23H2 之修補前組建（NVD CPE 列 25 項，各分支修復組建見 fixed 欄；Server 2008／2012 系列 NVD 未列 versionEndExcluding） | 2024 年 10 月安全更新，修復組建下限（NVD versionEndExcluding）：Win10 1507 10.0.10240.20796、1607／Server 2016 10.0.14393.7428、1809／Server 2019 10.0.17763.6414、21H2 10.0.19044.5011、22H2 10.0.19045.5011、Win11 21H2 10.0.22000.3260、22H2 10.0.22621.4317、23H2 10.0.22631.4317、24H2 10.0.26100.2033、Server 2022 10.0.20348.2762、Server 2022 23H2 10.0.25398.1189；Server 2008／2012 系列修復組建本次未取得（inconclusive） |
 | [CVE-2024-43573](../entries/2024/040000/CVE-2024-43573) 🔥 📄 | Microsoft Windows MSHTML Platform | 3.1 6.5 (Microsoft MSRC（廠商口徑，GHSA 同分同向量；MSRC 另標 temporal 6.0、E:F/RL:O/RC:C）); 3.1 8.1 (NVD Primary（與廠商口徑衝突，並列不合併）) | 受支援的 Microsoft Windows 版本（MSRC FAQ：除 Windows Server 2008／2008 R2／2012 外之受支援 Windows；Server 2012 R2 另有 IE 累積更新）；NVD CPE 列 Windows 10 1507／1607／1809／21H2／22H2 等多版逐版修復門檻，完整逐版清單以 MSRC 安全更新表為準，本次未逐版抄錄（inconclusive 逐版） | 安裝 2024 年 10 月 Microsoft 安全更新（含 IE 累積更新：MSHTML 平臺仍受支援，僅裝 Security Only 者建議一併裝 IE 累積更新，MSRC FAQ 原文）；逐版 KB／建置號本次未取得，不編造 |
+| [CVE-2024-38217](../entries/2024/030000/CVE-2024-38217) 🔥 📄 | Microsoft Windows Mark of the Web (MOTW) | 3.1 5.4 (Microsoft MSRC CNA Secondary（GHSA 同分同向量；MSRC 另標 temporal 5.0、E:F/RL:O/RC:C；NVD 無 Primary 分數）) | 受支援的 Microsoft Windows 版本（NVD CPE 列 Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2 等逐版修復門檻，完整逐版清單以 MSRC 安全更新表為準，本次未逐版抄錄）。CWE 並列：廠商／KEV 記 CWE-693，NVD Primary 記 NVD-CWE-noinfo | 安裝 2024 年 9 月 Microsoft 安全更新（MSRC releaseNumber 2024-Sep）；逐版 KB／建置號本次未取得，不編造 |
+| [CVE-2024-43461](../entries/2024/040000/CVE-2024-43461) 🔥 📄 | Microsoft Windows MSHTML Platform | 3.1 8.8 (Microsoft MSRC CNA Secondary（GHSA 同分同向量；MSRC 另標 temporal 8.2、E:F/RL:O/RC:C；NVD 無 Primary 分數）) | 受支援的 Microsoft Windows 版本（MSRC FAQ：所有受支援 Windows；IE 累積更新另涵蓋 Server 2008／2008 R2／2012／2012 R2）；NVD CPE 列 Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2 等逐版修復門檻，完整逐版清單以 MSRC 安全更新表為準，本次未逐版抄錄。CWE 並列：廠商／KEV 記 CWE-451，NVD Primary 記 NVD-CWE-Other | 安裝 2024 年 9 月 Microsoft 安全更新（含 IE 累積更新：MSHTML 平臺仍受支援，MSRC FAQ 原文）；逐版 KB／建置號本次未取得，不編造 |

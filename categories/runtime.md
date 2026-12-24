@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (990)
+# Runtime / Framework / Browser (995)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (990)
+### Runtime / Framework / Browser (995)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -996,3 +996,8 @@
 | [GHSA-w6g2-xchc-xq77](../entries/ghsa/GHSA-w6g2-xchc-xq77) 🦠 📄 | lane-m2-probe-late (npm) | unknown | lane-m2-probe-late >= 0 | 無修復版 |
 | [CVE-2020-14644](../entries/2020/010000/CVE-2020-14644) 🔥 📄 | Oracle WebLogic Server | 3.1 9.8 (Oracle CNA（NVD Secondary；GHSA 採此分）); 3.1 9.8 (NVD Primary（與 Oracle CNA 同分同向量，並列不合併）) | Oracle WebLogic Server 12.2.1.3.0、12.2.1.4.0、14.1.1.0.0（Oracle Fusion Middleware，Core 元件；NVD 描述、CPE 與 Oracle 2020 年 7 月 CPU 風險矩陣一致） | 套用 Oracle Critical Patch Update July 2020 之修補（廠商通告原文已讀：風險矩陣列本 CVE 於 WebLogic Server Core，協定 IIOP、T3）；確切 patch 編號通告頁未列，須依 Oracle 支援文件核對，inconclusive |
 | [CVE-2022-21445](../entries/2022/020000/CVE-2022-21445) 🔥 📄 | Oracle ADF Faces | 3.1 9.8 (Oracle CNA（NVD Secondary；GHSA 採此分。NVD Primary 僅有 CVSS 2.0 之 7.5，未並列）) | Oracle Application Development Framework (ADF) 12.2.1.3.0、12.2.1.4.0（ADF Faces 元件，經 Oracle JDeveloper 散佈；NVD 描述、CPE 與 Oracle 2022 年 4 月 CPU 風險矩陣一致） | 套用 Oracle Critical Patch Update April 2022 之修補（廠商通告原文已讀：風險矩陣列本 CVE 於 ADF Faces，協定 HTTP，註記 See Note 1）；確切 patch 編號通告頁未列，須依 Fusion Middleware Patch Advisor 核對，inconclusive |
+| [CVE-2013-0643](../entries/2013/000000/CVE-2013-0643) 🔥 📄 | Adobe Flash Player | 3.1 8.8 (NVD Primary（Secondary 與 GHSA 同分同向量）); 2.0 9.3 (NVD Primary（CVSS v2 口徑，並列不合併）) | Flash Player 10.3.183.67 之前與 11.x 之 11.6.602.171 之前（Windows／Mac OS X）、10.3.183.67 之前與 11.x 之 11.2.202.273 之前（Linux）。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary 與 GHSA 記 CWE-269，KEV 記 CWE-264 | 歷史修復版為 Flash Player 10.3.183.67／11.6.602.171／11.2.202.273；產品已達生命週期終止，KEV 要求停止使用 |
+| [CVE-2013-0648](../entries/2013/000000/CVE-2013-0648) 🔥 📄 | Adobe Flash Player | 3.1 8.8 (NVD Primary（Secondary 與 GHSA 同分同向量）); 2.0 9.3 (NVD Primary（CVSS v2 口徑，並列不合併）) | Flash Player 10.3.183.67 之前與 11.x 之 11.6.602.171 之前（Windows／Mac OS X）、10.3.183.67 之前與 11.x 之 11.2.202.273 之前（Linux）。CWE 無資料：NVD Primary 記 NVD-CWE-noinfo，GHSA 與 KEV 均未列 CWE | 歷史修復版為 Flash Player 10.3.183.67／11.6.602.171／11.2.202.273；產品已達生命週期終止，KEV 要求停止使用 |
+| [CVE-2014-0497](../entries/2014/000000/CVE-2014-0497) 🔥 📄 | Adobe Flash Player | 3.1 9.8 (NVD Primary); 3.1 8.8 (NVD Secondary／GHSA（與 Primary 之 UI 口徑衝突，並列不合併）); 2.0 10.0 (NVD Primary（CVSS v2 口徑，並列不合併）) | Flash Player 11.7.700.261 之前與 11.8.x 至 12.0.x 之 12.0.0.44 之前（Windows／Mac OS X）、11.2.202.336 之前（Linux）；NVD CPE 另列 Chrome 32.0.1700.107 之前 | 歷史修復版為 Flash Player 11.7.700.261／12.0.0.44／11.2.202.336；產品已達生命週期終止，KEV 要求停止使用 |
+| [CVE-2014-0502](../entries/2014/000000/CVE-2014-0502) 🔥 📄 | Adobe Flash Player / Adobe AIR | 3.1 8.8 (NVD Primary（Secondary 與 GHSA 同分同向量）); 2.0 10.0 (NVD Primary（CVSS v2 口徑，並列不合併）) | Flash Player 11.7.700.269 之前與 11.8.x 至 12.0.x 之 12.0.0.70 之前（Windows／Mac OS X）、11.2.202.341 之前（Linux）；Adobe AIR、AIR SDK 與 AIR SDK & Compiler 4.0.0.1628 之前。CWE 衝突並列：NVD Primary／Secondary 與 GHSA 記 CWE-415，KEV 記 CWE-399 | 歷史修復版為 Flash Player 11.7.700.269／12.0.0.70／11.2.202.341 與 AIR 4.0.0.1628；產品已達生命週期終止，KEV 要求停止使用 |
+| [CVE-2024-38226](../entries/2024/030000/CVE-2024-38226) 🔥 📄 | Microsoft Publisher | 3.1 7.3 (Microsoft MSRC CNA Secondary（GHSA 同分同向量；MSRC 另標 temporal 6.8、E:F/RL:O/RC:C；NVD 無 Primary 分數）) | Microsoft Publisher 2016、Office 2019、Office LTSC 2021（NVD CPE 列示，含 x64／x86）；完整受影響版本以 MSRC 安全更新表為準，本次未逐版抄錄。CWE 並列：廠商／KEV 記 CWE-693，NVD Primary 記 NVD-CWE-noinfo | 安裝 2024 年 9 月 Microsoft 安全更新（MSRC releaseNumber 2024-Sep）；逐版 KB／建置號本次未取得，不編造 |
