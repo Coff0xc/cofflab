@@ -1,8 +1,8 @@
-# OS / System / DevOps (351)
+# OS / System / DevOps (353)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (351)
+### OS / System / DevOps (353)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -357,3 +357,5 @@
 | [CVE-2024-26169](../entries/2024/020000/CVE-2024-26169) 🔥 📄 | Microsoft Windows Error Reporting Service | 3.1 7.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | 多個 Windows 10／11 與 Server 版本之修復前建置（完整清單以 MSRC CVRF 為準）。CWE 並列說明：Microsoft Secondary 與 KEV 記 CWE-269，NVD Primary 記 NVD-CWE-noinfo | 套用 Microsoft 2024 年 3 月修復更新（MSRC CVRF 原文，如 Windows 10 21H2／22H2 KB5035845 至 10.0.19044.4170／10.0.19045.4170、Windows 11 22H2／23H2 KB5035853 至 10.0.22621.3296／10.0.22631.3296、Windows Server 2022 KB5035857 至 10.0.20348.2340） |
 | [CVE-2024-32896](../entries/2024/030000/CVE-2024-32896) 🔥 📄 | Android Pixel | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 8.1 (CISA Secondary（AV:N／AC:H 口徑，並列不合併）) | Android Pixel 韌體（安全補丁級別 2024-06-05 之前）。CWE 並列說明：NVD Primary 記 CWE-670，CISA Secondary 與 KEV 記 CWE-783 | 安全補丁級別 2024-06-05 或更高（Google Pixel 安全公告原文） |
 | [CVE-2024-4610](../entries/2024/000000/CVE-2024-4610) 🔥 📄 | Arm Mali GPU Kernel Driver | 3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 7.4 (CISA Secondary（AC:H／PR:N 口徑，並列不合併）); 3.1 5.5 (GHSA（影響口徑分歧，並列不合併）) | Arm Bifrost 與 Valhall GPU 核心驅動 r34p0 至 r40p0 | Bifrost 與 Valhall GPU 核心驅動 r41p0（廠商公告搜尋索引摘錄；廠商頁直抓 403，inconclusive） |
+| [CVE-2024-30040](../entries/2024/030000/CVE-2024-30040) 🔥 📄 | Microsoft Windows MSHTML Platform | 3.1 8.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；CISA Secondary 與 GHSA 同分同向量）) | 多個 Windows 10／11 與 Server 版本之修復前建置（完整清單以 MSRC CVRF 為準）。CWE 並列說明：Microsoft Secondary 與 KEV 記 CWE-20，NVD Secondary 記 NVD-CWE-noinfo | 套用 Microsoft 2024 年 5 月修復更新（MSRC CVRF 原文，如 Windows 10 1809 KB5037765 至 10.0.17763.5820） |
+| [CVE-2024-30051](../entries/2024/030000/CVE-2024-30051) 🔥 📄 | Microsoft Windows DWM Core Library | 3.1 7.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | 多個 Windows 10／11 與 Server 版本之修復前建置（完整清單以 MSRC CVRF 為準）。CWE 並列說明：Microsoft Secondary 與 KEV 記 CWE-122，NVD Primary 記 CWE-787 | 套用 Microsoft 2024 年 5 月修復更新（MSRC CVRF 原文，如 Windows 10 1809 KB5037765 至 10.0.17763.5820、Windows 10 21H2／22H2 至 10.0.19044.4412／10.0.19045.4412） |

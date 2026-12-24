@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1008）
+# 運行環境 / 框架 / 瀏覽器（1013）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1008)
+### 運行環境 / 框架 / 瀏覽器 (1013)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1014,3 +1014,8 @@
 | [CVE-2024-38112](../entries/2024/030000/CVE-2024-38112) 🔥 📄 | Microsoft Windows MSHTML Platform | 3.1 7.5 (NVD Secondary（secure@microsoft.com，NVD 無 Primary 分數）) | Microsoft Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008／2012／2016／2019／2022／2022 23H2 之修復前建置（NVD CPE 列示，如 Windows 10 22H2 低於 10.0.19045.4651、Windows 11 23H2 低於 10.0.22631.3880）。CWE 並列：Microsoft Secondary 與 KEV 記 CWE-451，GHSA 另記 CWE-668，NVD Primary 記 NVD-CWE-Other，不選邊 | 套用 Microsoft 2024 年 7 月修復更新至各版修復建置以上（MSRC CVRF 原文，如 Windows 10 22H2 KB5040427／10.0.19045.4651、Windows 11 23H2 KB5040442／10.0.22631.3880，餘版見 NVD CPE versionEndExcluding 門檻） |
 | [CVE-2022-24816](../entries/2022/020000/CVE-2022-24816) 🔥 📄 | JAI-EXT | 3.1 10.0 (nvd@nist.gov（NVD Primary；GHSA 記 9.8、S:U 並列）); 2.0 7.5 (nvd@nist.gov（NVD Primary）) | jt-jiffle 與 jt-jiffle-language 1.1.22 之前（GHSA vulnerabilities 列示），下游 GeoServer 受影響；GHSA／NVD 描述正文寫「Version 1.2.22 will contain a patch」，與 GHSA 套件欄位及 KEV 之 1.1.22 不一致，兩說並列 | JAI-EXT 1.1.22（GHSA first_patched_version、KEV notes 與 NVD CPE versionEndExcluding 一致；描述正文之 1.2.22 說法見影響版本欄並列） |
 | [CVE-2024-4577](../entries/2024/000000/CVE-2024-4577) 🔥 📄 | PHP-CGI | 3.1 9.8 (nvd@nist.gov（NVD Primary；security@php.net Secondary 與 GHSA 同分同向量）) | PHP 8.1.* 8.1.29 之前、8.2.* 8.2.20 之前、8.3.* 8.3.8 之前，Windows 上 Apache 加 PHP-CGI 且系統使用特定字碼頁之部署；為 CVE-2012-1823 修補繞過 | PHP 8.1.29／8.2.20／8.3.8 或之後版本（php-src GHSA-3qgc-jrrr-25jv 與 php.net ChangeLog 原文） |
+| [CVE-2020-17519](../entries/2020/010000/CVE-2020-17519) 🔥 📄 | Apache Flink | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分、向量另帶 E:H）); 3.1 9.1 (CISA Secondary（A:H 口徑，並列不合併）); 2.0 5.0 (nvd@nist.gov（NVD Primary）) | Apache Flink 1.11.0 至 1.11.2（NVD CPE 1.11.0 起、1.11.3 之前；1.11.0 引入之變更） | Apache Flink 1.11.3 或 1.12.0（NVD 描述原文；修復 commit b561010b0ee741543c3953306037f00d7a9f0801；GHSA first_patched_version 1.11.3） |
+| [CVE-2024-4761](../entries/2024/000000/CVE-2024-4761) 🔥 📄 | Google Chrome (Chromium V8) | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 8.3 (CISA Secondary（AC:H／S:C 口徑，並列不合併）) | Google Chrome 124.0.6367.207 之前（NVD CPE versionEndExcluding 124.0.6367.207；KEV 載明可影響使用 Chromium 之多款瀏覽器） | Chrome 124.0.6367.207/.208（Mac／Windows）／124.0.6367.207（Linux）或之後版本（Chrome Releases 原文） |
+| [CVE-2024-4947](../entries/2024/000000/CVE-2024-4947) 🔥 📄 | Google Chrome (Chromium V8) | 3.1 9.6 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）); 3.1 8.8 (GHSA（S:U 口徑，並列不合併）) | Google Chrome 125.0.6422.60 之前（NVD CPE versionEndExcluding 125.0.6422.60） | Chrome 125.0.6422.60（Linux）／125.0.6422.60/.61（Windows／Mac）或之後版本（Chrome Releases 原文） |
+| [CVE-2024-4978](../entries/2024/000000/CVE-2024-4978) 🔥 🦠 📄 | JAVS Viewer | 3.1 8.4 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）); 4.0 8.7 (CNA Secondary（4.0 口徑，並列不合併）) | JAVS Viewer Setup 8.3.7.250-1（NVD CPE javs_viewer 8.3.7.250；Rapid7 原文：Viewer v8.3.7 安裝程式遭植入後門）。CWE 並列說明：KEV 與 CNA Secondary 記 CWE-506，NVD Primary 記 NVD-CWE-Other | 升級 JAVS Viewer 至 8.3.9 或更高版本（Rapid7 轉載廠商建議原文）；Rapid7 另建議受影響端點完整重灌、升級前重設該機用過之密碼並全機防毒掃描 |
+| [CVE-2024-5274](../entries/2024/000000/CVE-2024-5274) 🔥 📄 | Google Chrome (Chromium V8) | 3.1 9.6 (nvd@nist.gov（NVD Primary）); 3.1 8.3 (CISA Secondary（AC:H 口徑，並列不合併）) | Google Chrome 125.0.6422.112 之前（NVD CPE versionEndExcluding 125.0.6422.112；KEV 載明可影響使用 Chromium 之多款瀏覽器） | Chrome 125.0.6422.112/.113（Windows／Mac）／125.0.6422.112（Linux）或之後版本（Chrome Releases 原文） |

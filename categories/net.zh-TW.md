@@ -1,8 +1,8 @@
-# 網路與安全（829）
+# 網路與安全（831）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (829)
+### 網路與安全 (831)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -835,3 +835,5 @@
 | [CVE-2024-28995](../entries/2024/020000/CVE-2024-28995) 🔥 📄 | Serv-U | 3.1 8.6 (NVD Secondary（psirt@solarwinds.com，S:C 口徑；GHSA 同分同向量）); 3.1 7.5 (NVD Primary（S:U 口徑分歧，並列不合併）) | SolarWinds Serv-U 15.4.2 HF 1 及更早版本（廠商通告原文；NVD CPE 列 15.4.2 之前及 15.4.2、15.4.2 hotfix1）。CWE 各源一致記 CWE-22（NVD Primary、Secondary 與 KEV） | 升級至 SolarWinds Serv-U 15.4.2 HF 2（廠商通告原文） |
 | [CVE-2024-39891](../entries/2024/030000/CVE-2024-39891) 🔥 📄 | Authy | 3.1 5.3 (NVD Primary（Secondary cve@mitre.org 同分同向量）) | Twilio Authy API，經 Authy Android 25.1.0 之前與 Authy iOS 26.1.0 之前存取（NVD CPE versionEndExcluding 門檻）。CWE 各源一致記 CWE-203（NVD Primary、Secondary 與 KEV） | 廠商已封鎖該端點之未認證請求（廠商通告原文）；使用者應更新至 Authy Android 25.1.0／iOS 26.1.0 以上 |
 | [CVE-2024-24919](../entries/2024/020000/CVE-2024-24919) 🔥 📄 | Check Point Quantum Security Gateways | 3.1 8.6 (nvd@nist.gov（NVD Primary；cve@checkpoint.com Secondary 同分同向量）) | Quantum Security Gateway／CloudGuard Network R80.40、R81、R81.10、R81.20 與 Quantum Spark R80.20／R80.40／R81／R81.10（NVD CPE），且啟用 IPSec VPN（Remote Access VPN 社群）或 Mobile Access 之網際網路連接閘道。CWE 並列說明：Check Point Secondary 與 KEV 記 CWE-200，NVD Primary 記 NVD-CWE-noinfo | Check Point R82 起含修復；或 Jumbo Hotfix Accumulator R81.20 Take 65／R81.10 Take 150／R81 Take 99（sk182336 搜尋索引摘錄；廠商頁直抓為 JS 空殼，inconclusive） |
+| [CVE-2014-100005](../entries/2014/100000/CVE-2014-100005) 🔥 📄 | D-Link DIR-600 Router | 3.1 8.0 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）); 2.0 6.8 (nvd@nist.gov（NVD Primary）) | D-Link DIR-600（rev. Bx）韌體 2.17b02 之前（NVD 描述；CPE 記 dir-600_firmware versionEndIncluding 2.16ww，版本口徑並列） | 韌體 2.17b02（NVD 描述口徑）；惟 KEV requiredAction 載明相關硬體修訂版已達 EOL／EOS、應退役更換，兩說並列（廠商 legacy 頁直抓 200、未擷取修復版號，inconclusive） |
+| [CVE-2021-40655](../entries/2021/040000/CVE-2021-40655) 🔥 📄 | D-Link DIR-605 Router | 3.1 7.5 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）); 2.0 5.0 (nvd@nist.gov（NVD Primary）) | D-Link DIR-605 B2 韌體 2.01MT（NVD 描述；CPE 記 dir-605l_firmware 2.01mt 與硬體 dir-605l b2，型號寫法並列） | 無修復版：KEV requiredAction 載明相關硬體修訂版已達 EOL／EOS，應依廠商指示退役更換（廠商 legacy 頁直抓 200、未擷取修復版號，inconclusive） |

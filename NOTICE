@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3296 entries, 3387 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3306 entries, 3397 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -78,6 +78,9 @@ CVE-2014-0497
 CVE-2014-0502
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-955p-xvq6-xggj
+CVE-2014-100005
+  sources/dlink-advisory        license unknown
+                                https://legacy.us.dlink.com/pages/product.aspx?id=4587b63118524aec911191cc81605283
 CVE-2014-2120
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-CVE-2014-2120
@@ -255,6 +258,9 @@ CVE-2020-15415
 CVE-2020-16846
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-qr38-h96j-2j3w
+CVE-2020-17519
+  sources/apache-advisory       license unknown
+                                https://lists.apache.org/thread/typ0h03zyfrzjqlnb7plh64df1g2383d
 CVE-2020-17526
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7mx5-x372-xh87
@@ -357,6 +363,9 @@ CVE-2021-39935
 CVE-2021-40407
   sources/talos-2021-1424       license unknown
                                 https://talosintelligence.com/vulnerability_reports/TALOS-2021-1424
+CVE-2021-40655
+  sources/dlink-advisory        license unknown
+                                https://legacy.us.dlink.com/pages/product.aspx?id=2b09e95d90ff4cb38830ecc04c89cee5
 CVE-2021-41277
   sources/metabase-ghsa         license unknown
                                 https://github.com/metabase/metabase/security/advisories/GHSA-w73v-6p7p-fpfr
@@ -495,6 +504,9 @@ CVE-2023-41974
 CVE-2023-43000
   sources/apple-webkit-cve-2023-43000  license unknown
                                 https://support.apple.com/en-us/126632
+CVE-2023-43208
+  sources/nextgen-advisory      license unknown
+                                https://github.com/nextgenhealthcare/connect/wiki/4.4.1---What%27s-New
 CVE-2023-4346
   sources/cisa-ics-advisory     license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-23-236-01
@@ -675,6 +687,12 @@ CVE-2024-2928
 CVE-2024-29824
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-qr27-wgh8-6hcg
+CVE-2024-30040
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-30040
+CVE-2024-30051
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-30051
 CVE-2024-30088
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2024-30088
@@ -840,6 +858,9 @@ CVE-2024-4610
 CVE-2024-47575
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-24-423
+CVE-2024-4761
+  sources/google-advisory       license unknown
+                                https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_13.html
 CVE-2024-48248
   sources/nakivo-release-notes  license unknown
                                 https://helpcenter.nakivo.com/Release-Notes/Content/Release-Notes.htm
@@ -858,6 +879,12 @@ CVE-2024-49039
 CVE-2024-49138
   sources/microsoft-msrc-cve-2024-49138  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-49138
+CVE-2024-4947
+  sources/google-advisory       license unknown
+                                https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_15.html
+CVE-2024-4978
+  sources/rapid7-advisory       license unknown
+                                https://www.rapid7.com/blog/post/2024/05/23/cve-2024-4978-backdoored-justice-av-solutions-viewer-software-used-in-apparent-supply-chain-attack/
 CVE-2024-50302
   sources/android-bulletin-2025-03  license unknown
                                 https://source.android.com/docs/security/bulletin/2025-03-01
@@ -879,6 +906,9 @@ CVE-2024-51567
 CVE-2024-5217
   sources/servicenow-advisory   license unknown
                                 https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB1648313
+CVE-2024-5274
+  sources/google-advisory       license unknown
+                                https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_23.html
 CVE-2024-53104
   sources/linux-kernel-cve-2024-53104  license unknown
                                 https://lore.kernel.org/linux-cve-announce/2024120232-CVE-2024-53104-d781@gregkh/

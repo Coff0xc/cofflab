@@ -1,8 +1,8 @@
-# Web / CMS (837)
+# Web / CMS (838)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (837)
+### Web / CMS (838)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -843,3 +843,4 @@
 | [CVE-2017-3506](../entries/2017/000000/CVE-2017-3506) 🔥 📄 | Oracle WebLogic Server | 3.1 7.4 (nvd@nist.gov（NVD Primary；GHSA 記 3.0 同分並列）); 2.0 5.8 (nvd@nist.gov（NVD Primary）) | Oracle WebLogic Server 10.3.6.0、12.1.3.0、12.2.1.0、12.2.1.1、12.2.1.2（Fusion Middleware，Web Services 子元件）。CWE 並列說明：CISA Secondary 與 KEV 記 CWE-78，NVD Primary 記 NVD-CWE-noinfo | 套用 Oracle Critical Patch Update April 2017 之 WebLogic 修補（廠商 CPU 頁原文；摘錄未載修復版本號，inconclusive） |
 | [CVE-2020-13965](../entries/2020/010000/CVE-2020-13965) 🔥 📄 | Roundcube Webmail | 3.1 6.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 6.3 (CISA Secondary（S:U 口徑，並列不合併）); 2.0 4.3 (nvd@nist.gov（NVD Primary）) | Roundcube Webmail 1.3.12 之前與 1.4.x 1.4.5 之前。CWE 並列說明：NVD Primary 記 CWE-79，CISA Secondary 與 KEV 記 CWE-80 | Roundcube 1.4.5 與 1.3.12（廠商通告原文） |
 | [CVE-2024-4358](../entries/2024/000000/CVE-2024-4358) 🔥 📄 | Telerik Report Server | 3.1 9.8 (nvd@nist.gov（NVD Primary；Progress Secondary 同分同向量）) | Progress Telerik Report Server 2024 Q1（10.0.24.305）及之前版本，IIS 部署 | Telerik Report Server 2024 Q2（10.1.24.514）或之後版本（廠商知識庫原文） |
+| [CVE-2023-43208](../entries/2023/040000/CVE-2023-43208) 🔥 📄 | NextGen Healthcare Mirth Connect | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）) | Mirth Connect Core 4.4.0 及之前版本（廠商 wiki 原文；NVD CPE versionEndExcluding 4.4.1），為 CVE-2023-37679 修補不完整所致。CWE 並列說明：NVD Primary 記 CWE-78，CISA Secondary 記 CWE-78 與 CWE-502，KEV 記 CWE-502 | Mirth Connect 4.4.1 或之後版本（廠商 wiki：XStream 改用 allowlist 取代 denylist） |
