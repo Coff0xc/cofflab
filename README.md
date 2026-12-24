@@ -66,10 +66,10 @@ they are not repeated here by hand.
 
 - [Web / CMS (864)](categories/web.md)
 - [AI / LLM (201)](categories/ai.md)
-- [Network & Security (868)](categories/net.md)
-- [Runtime / Framework / Browser (1053)](categories/runtime.md)
+- [Network & Security (869)](categories/net.md)
+- [Runtime / Framework / Browser (1058)](categories/runtime.md)
 - [Database (71)](categories/db.md)
-- [OS / System / DevOps (386)](categories/os.md)
+- [OS / System / DevOps (390)](categories/os.md)
 <!-- categories:end -->
 
 <!-- ai-spotlight:start -->

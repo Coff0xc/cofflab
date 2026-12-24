@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3443 entries, 3534 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3453 entries, 3544 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -510,6 +510,9 @@ CVE-2023-20118
 CVE-2023-20198
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z
+CVE-2023-20269
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-ravpn-auth-8LyfCkeC
 CVE-2023-20273
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z
@@ -552,6 +555,9 @@ CVE-2023-25914
 CVE-2023-25915
   sources/divd-2023-00025       license unknown
                                 https://csirt.divd.nl/cases/DIVD-2023-00025/
+CVE-2023-26369
+  sources/adobe-advisory        license unknown
+                                https://helpx.adobe.com/security/products/acrobat/apsb23-34.html
 CVE-2023-27351
   sources/papercut-advisory     license unknown
                                 https://www.papercut.com/kb/Main/PO-1216-and-PO-1219
@@ -588,6 +594,9 @@ CVE-2023-33106
 CVE-2023-33107
   sources/qualcomm-bulletin     license unknown
                                 https://www.qualcomm.com/company/product-security/bulletins/december-2023-bulletin
+CVE-2023-33246
+  sources/apache-rocketmq-advisory  license unknown
+                                https://lists.apache.org/thread/1s8j2c8kogthtpv3060yddk03zq0pxyp
 CVE-2023-33538
   sources/unit42-report         license unknown
                                 https://unit42.paloaltonetworks.com/exploitation-of-cve-2023-33538/
@@ -600,6 +609,9 @@ CVE-2023-34192
 CVE-2023-35082
   sources/ivanti-advisory       license unknown
                                 https://forums.ivanti.com/s/article/CVE-2023-35082-Remote-Unauthenticated-API-Access-Vulnerability-in-MobileIron-Core-11-2-and-older?language=en_US
+CVE-2023-35674
+  sources/android-advisory      license unknown
+                                https://source.android.com/docs/security/bulletin/2023-09-01
 CVE-2023-36025
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36025
@@ -618,6 +630,12 @@ CVE-2023-36563
 CVE-2023-36584
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36584
+CVE-2023-36761
+  sources/microsoft-msrc-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36761
+CVE-2023-36802
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36802
 CVE-2023-36844
   sources/juniper-advisory      license unknown
                                 https://supportportal.juniper.net/JSA72300
@@ -636,6 +654,9 @@ CVE-2023-36851
 CVE-2023-38203
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/coldfusion/apsb23-41.html
+CVE-2023-38831
+  sources/winrar-release-advisory  license unknown
+                                https://www.win-rar.com/singlenewsview.html?&L=0&tx_ttnews%5Btt_news%5D=232&cHash=c5bf79590657e32554c6683296a8e8aa
 CVE-2023-38950
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-27mv-5vpc-8g53
@@ -645,6 +666,12 @@ CVE-2023-39780
 CVE-2023-40044
   sources/progress-advisory     license unknown
                                 https://community.progress.com/s/article/WS-FTP-Server-Critical-Vulnerability-September-2023
+CVE-2023-41061
+  sources/apple-ht213905-advisory  license unknown
+                                https://support.apple.com/en-us/HT213905
+CVE-2023-41064
+  sources/apple-ht213905-advisory  license unknown
+                                https://support.apple.com/en-us/HT213905
 CVE-2023-41179
   sources/trendmicro-advisory   license unknown
                                 https://success.trendmicro.com/en-US/solution/KA-0015332
@@ -741,6 +768,9 @@ CVE-2023-4762
 CVE-2023-48365
   sources/qlik-sense-security-fixes  license unknown
                                 https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/tac-p/2120510
+CVE-2023-4863
+  sources/google-advisory       license unknown
+                                https://chromereleases.googleblog.com/2023/09/stable-channel-update-for-desktop_11.html
 CVE-2023-48788
   sources/fortinet-advisory     license unknown
                                 https://www.fortiguard.com/psirt/FG-IR-24-007

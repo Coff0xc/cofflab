@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1053)
+# Runtime / Framework / Browser (1058)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1053)
+### Runtime / Framework / Browser (1058)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1059,3 +1059,8 @@
 | [CVE-2023-41993](../entries/2023/040000/CVE-2023-41993) 🔥 📄 | WebKit (iOS/iPadOS/macOS/Safari) | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple）); 3.1 9.8 (GHSA（UI:N 口徑，與 NVD UI:R 衝突並列）) | iOS／iPadOS <16.7 與 17.0–<17.0.1、Safari <16.6.1（macOS Big Sur／Monterey）、macOS <14.0（Sonoma 線）；下游 WebKit 產品（WebKitGTK+ <2.42.2 等）亦受影響（廠商四頁與 NVD CPE 口徑） | 升級至 iOS／iPadOS 16.7 或 17.0.1、Safari 16.6.1、macOS Sonoma 14 及更新（廠商 HT213926／HT213927／HT213930／HT213940 原文；GHSA 另稱 Ventura 13.6，廠商 HT213931 未載本條，衝突並列） |
 | [GHSA-rq64-rj34-7hc2](../entries/ghsa/GHSA-rq64-rj34-7hc2) 🦠 📄 | tg-pyhost-sync-2 (PyPI) | unknown | tg-pyhost-sync-2 = 0.1.0 | 無修復版 |
 | [GHSA-w5rp-qc7x-rr22](../entries/ghsa/GHSA-w5rp-qc7x-rr22) 🦠 📄 | tg-pyhost-sync (PyPI) | unknown | tg-pyhost-sync = 0.1.0 | 無修復版 |
+| [CVE-2023-26369](../entries/2023/020000/CVE-2023-26369) 🔥 📄 | Acrobat and Reader | 3.1 7.8 (psirt@adobe.com（NVD 僅 Secondary 廠商自評、無 Primary；通告 Severity 另標 Critical 並列）) | Acrobat／Reader DC Continuous 23.003.20284 及更早、Acrobat／Reader 2020 Classic 20.005.30516（Mac）／20.005.30514（Win）及更早，Windows 與 macOS（廠商 APSB23-34 原文） | 更新至 Continuous 23.006.20320 或 Classic 2020 20.005.30524 及更新（廠商公告原文） |
+| [CVE-2023-33246](../entries/2023/030000/CVE-2023-33246) 🔥 📄 | RocketMQ | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量，GHSA 向量含 E:H；廠商 severity moderate 無分、落差並列）) | Apache RocketMQ 5.1.0 及之前（5.0.0–<5.1.1、<4.9.6 分支線；NameServer／Broker／Controller 暴露於外網且缺權限驗證時，廠商公告原文） | 升級至 5.1.1（5.x）／4.9.6（4.x）及更新（廠商公告原文） |
+| [CVE-2023-36761](../entries/2023/030000/CVE-2023-36761) 🔥 📄 | Word | 3.1 6.5 (nvd@nist.gov（NVD Primary；Microsoft Secondary 同分同向量，temporal 5.9）); 3.1 6.2 (GHSA（AV:L／UI:N 口徑，與 NVD AV:N／UI:R 衝突並列）) | Microsoft 365 Apps、Office 2019、Office LTSC 2021、Word 2013 SP1、Word 2016（2023 年 9 月更新前，NVD CPE 口徑） | 安裝 2023 年 9 月或更新 Microsoft Office／Word 安全更新（KB 號 inconclusive） |
+| [CVE-2023-38831](../entries/2023/030000/CVE-2023-38831) 🔥 📄 | WinRAR | 3.1 7.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；廠商稱 Critical Bug 未自評分並列）) | RARLAB WinRAR <6.23（ZIP 內與良性檔案同名資料夾機制，NVD 口徑） | 升級至 WinRAR 6.23 及更新（Beta 2023-07-20、正式版 2023-08-02，廠商 release notes 原文） |
+| [CVE-2023-4863](../entries/2023/000000/CVE-2023-4863) 🔥 📄 | Chromium WebP (libwebp) | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Google；Google 僅定性 Critical）) | Google Chrome <116.0.5845.187、libwebp <1.3.2，及一切內嵌 libwebp 的應用（Firefox／Edge／Electron／Pillow 等下游，NVD CPE 與 GHSA 包表口徑） | Chrome 更新至 116.0.5845.187／.188 及更新、libwebp 更新至 1.3.2 及更新，下游應用按各自修復版更新（廠商公告與 NVD 口徑；libwebp 修復 commit 902bc9190331） |

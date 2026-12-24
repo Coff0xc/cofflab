@@ -1,8 +1,8 @@
-# Network & Security (868)
+# Network & Security (869)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (868)
+### Network & Security (869)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -874,3 +874,4 @@
 | [CVE-2014-8361](../entries/2014/000000/CVE-2014-8361) 🔥 📄 | SDK | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量，GHSA severity 卻標 high 並列）); 3.0 8.8 (JVN（NEC Aterm 口徑，AV:A 與 NVD AV:N 衝突並列）) | Realtek SDK miniigd SOAP service（下游 D-Link DIR 系列、NEC Aterm 多型號固件，界線見 NVD CPE 與 JVN#67456944；Realtek 本體無版本界線） | Realtek 本體無 patch（ZDI 口徑：廠商無回應）；下游逐型號固件更新、部分型號無更新計畫（JVN 口徑），D-Link 修復版 inconclusive（SAP10055 存檔原文未取得） |
 | [CVE-2017-6884](../entries/2017/000000/CVE-2017-6884) 🔥 📄 | EMG2926 | 3.1 8.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；GHSA 為 CVSS 3.0 同向量 8.8；廠商未自評分）) | Zyxel EMG2926（廠商口徑 customized EMG2926-Q10A，兩口徑並列）firmware V1.00(AAQT.4)b8 | 廠商稱 2017 年已提供 patch、修復固件版本號 inconclusive；產品已 EOL／end-of-support，廠商強烈建議換新一代產品（廠商公告原文） |
 | [CVE-2023-41179](../entries/2023/040000/CVE-2023-41179) 🔥 📄 | Apex One and Worry-Free Business Security | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分）); 3.1 9.1 (Trend Micro（廠商自評，S:C 口徑與 NVD S:U 衝突並列；JVN 同 9.1）) | Apex One 2019（on-prem）<SP1 Patch 1 B12380、Apex One SaaS agent <14.0.12637、Worry-Free Business Security 10.0 SP1 <Patch 2495、WFBSS agent <6.7.3578／14.3.1105（廠商公告原文） | 升級至 Apex One SP1 Patch 1 B12380、SaaS agent 14.0.12637、WFBS Patch 2495、WFBSS agent 6.7.3578／14.3.1105 及更新（廠商公告原文） |
+| [CVE-2023-20269](../entries/2023/020000/CVE-2023-20269) 🔥 📄 | Adaptive Security Appliance and Firepower Threat Defense | 3.1 9.1 (nvd@nist.gov（NVD Primary）); 3.1 5.0 (psirt@cisco.com（廠商自評、公告 SIR Medium，與 NVD 衝突極大並列；GHSA score 5.0 而 severity 欄寫 critical 亦並列）) | 受影響 ASA／FTD 版本且滿足通告條件：LOCAL 資料庫有設密碼用戶或 HTTPS 管理認證指向有效 AAA 伺服器，且至少一介面啟用 SSL VPN 或 IKEv2 VPN；未授權 clientless SSL VPN 會話路限 ASA 9.16 及更早（廠商公告原文；NVD CPE 列 ASA 9.8.1–9.19.1.18 一帶與 FTD 6.2.3–7.4.0 精確版本） | 升級至 Cisco 公告修復版（First Fixed 版本公告未直列，須經 Cisco Software Checker 按版本確認，inconclusive 不編造） |

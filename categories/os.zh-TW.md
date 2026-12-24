@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（386）
+# 作業系統 / 系統 / DevOps（390）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (386)
+### 作業系統 / 系統 / DevOps (390)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -392,3 +392,7 @@
 | [CVE-2022-22265](../entries/2022/020000/CVE-2022-22265) 🔥 📄 | Samsung Mobile Devices | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分）); 3.1 5.0 (mobile.security@samsung.com（NVD Secondary／廠商口徑，Severity Moderate，與 Primary 衝突並列）) | Samsung Mobile Devices（selected Exynos，Android P(9.0)–S(12.0)，SMR Jan-2022 Release 1 之前；NVD affectedData 另含 O(8.x)、CPE 為 Android 9–12，三口徑並列） | 升級至 SMR Jan-2022 Release 1 及更新（廠商 SMR 公告原文，SVE-2021-23365） |
 | [CVE-2023-41991](../entries/2023/040000/CVE-2023-41991) 🔥 📄 | iOS/iPadOS/macOS/watchOS | 3.1 5.5 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple；GHSA 同分）) | iOS／iPadOS <16.7 與 17.0、macOS Ventura <13.6、watchOS <9.6.3 與 10.0–<10.0.1（廠商五頁口徑；NVD 未載 watchOS 與 17.0.1 線，並列註明；Monterey 不涉本條） | 升級至 iOS／iPadOS 16.7 或 17.0.1、macOS Ventura 13.6、watchOS 9.6.3 或 10.0.1 及更新（廠商五頁原文） |
 | [CVE-2023-41992](../entries/2023/040000/CVE-2023-41992) 🔥 📄 | iOS/iPadOS/macOS/watchOS Kernel | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple；GHSA 同分）) | iOS／iPadOS <16.7 與 17.0、macOS Monterey <12.7、Ventura <13.6、watchOS <9.6.3 與 10.0–<10.0.1（廠商六頁口徑；NVD CPE／affectedData 未載 watchOS 與 17.0.1 線，並列註明） | 升級至 iOS／iPadOS 16.7 或 17.0.1、macOS Monterey 12.7、Ventura 13.6、watchOS 9.6.3 或 10.0.1 及更新（廠商六頁原文） |
+| [CVE-2023-35674](../entries/2023/030000/CVE-2023-35674) 🔥 📄 | Android Framework | 3.1 7.8 (nvd@nist.gov（NVD Primary，S:U 口徑）); 3.1 8.8 (CISA（NVD Secondary，S:C 口徑，與 Primary 衝突並列；廠商僅定性 High）) | Android 11、12、12L、13（2023-09-01 security patch level 之前；廠商公告原文，KEV vendorProject 記 Android） | 更新至 2023-09-01 或更新 security patch level（廠商公告原文；AOSP 修復 commit 7428962d3b06） |
+| [CVE-2023-36802](../entries/2023/030000/CVE-2023-36802) 🔥 📄 | Streaming Service Proxy (Windows) | 3.1 7.8 (secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；MSRC severity 另標 Important）) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2019／2022（修復 build 之前，NVD CPE 口徑） | 套用 2023-09 更新至 10.0.17763.4851／19044.3448／19045.3448／22000.2416／22621.2275／20348.1970 及更新（按版本對應，NVD CPE 上界口徑） |
+| [CVE-2023-41061](../entries/2023/040000/CVE-2023-41061) 🔥 📄 | iOS, iPadOS, and watchOS (Wallet) | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple；Apple 未自評分）) | iOS／iPadOS <16.6.1、watchOS <9.6.2（Wallet，廠商公告與 NVD CPE 口徑） | 升級至 iOS／iPadOS 16.6.1、watchOS 9.6.2 及更新（廠商 HT213905／HT213907 原文） |
+| [CVE-2023-41064](../entries/2023/040000/CVE-2023-41064) 🔥 📄 | iOS, iPadOS, and macOS (ImageIO) | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple；Apple 未自評分）) | iOS／iPadOS <16.6.1 及 <15.7.9 分支、macOS Ventura <13.5.2、Monterey <12.6.9、Big Sur <11.7.10（ImageIO，廠商公告與 NVD CPE 口徑） | 升級至 iOS／iPadOS 16.6.1（15.7.9）、macOS Ventura 13.5.2、Monterey 12.6.9、Big Sur 11.7.10 及更新（廠商 HT213905／HT213906 原文） |
