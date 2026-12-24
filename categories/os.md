@@ -1,8 +1,8 @@
-# OS / System / DevOps (390)
+# OS / System / DevOps (392)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (390)
+### OS / System / DevOps (392)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -396,3 +396,5 @@
 | [CVE-2023-36802](../entries/2023/030000/CVE-2023-36802) 🔥 📄 | Streaming Service Proxy (Windows) | 3.1 7.8 (secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；MSRC severity 另標 Important）) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2019／2022（修復 build 之前，NVD CPE 口徑） | 套用 2023-09 更新至 10.0.17763.4851／19044.3448／19045.3448／22000.2416／22621.2275／20348.1970 及更新（按版本對應，NVD CPE 上界口徑） |
 | [CVE-2023-41061](../entries/2023/040000/CVE-2023-41061) 🔥 📄 | iOS, iPadOS, and watchOS (Wallet) | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple；Apple 未自評分）) | iOS／iPadOS <16.6.1、watchOS <9.6.2（Wallet，廠商公告與 NVD CPE 口徑） | 升級至 iOS／iPadOS 16.6.1、watchOS 9.6.2 及更新（廠商 HT213905／HT213907 原文） |
 | [CVE-2023-41064](../entries/2023/040000/CVE-2023-41064) 🔥 📄 | iOS, iPadOS, and macOS (ImageIO) | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple；Apple 未自評分）) | iOS／iPadOS <16.6.1 及 <15.7.9 分支、macOS Ventura <13.5.2、Monterey <12.6.9、Big Sur <11.7.10（ImageIO，廠商公告與 NVD CPE 口徑） | 升級至 iOS／iPadOS 16.6.1（15.7.9）、macOS Ventura 13.5.2、Monterey 12.6.9、Big Sur 11.7.10 及更新（廠商 HT213905／HT213906 原文） |
+| [CVE-2023-27532](../entries/2023/020000/CVE-2023-27532) 🔥 📄 | Backup & Replication | 3.1 7.5 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）) | Veeam Backup & Replication Cloud Connect 元件，12（<12.0.0.1420 P20230223）／11a（<11.0.1.1261 P20230227）及所有更早版本（廠商 KB4424 原文） | 12 build 12.0.0.1420 P20230223／11a build 11.0.1.1261 P20230227 及更新；20230223（V12）／20230227（V11a）後 ISO 新部署不受影響（廠商原文） |
+| [CVE-2023-38606](../entries/2023/030000/CVE-2023-38606) 🔥 📄 | Multiple Products (kernel) | 3.1 5.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 5.5 (CISA（NVD Secondary，PR／UI 口徑與 Primary 衝突並列）) | iOS／iPadOS <15.7.8 與 16.0–<16.6、macOS Big Sur <11.7.9／Monterey <12.6.8／Ventura <13.5、tvOS <16.6、watchOS <9.6（NVD CPE 與廠商公告口徑） | iOS／iPadOS 15.7.8 與 16.6、macOS 11.7.9／12.6.8／13.5、tvOS 16.6、watchOS 9.6 及更新（廠商 HT213841 等原文） |

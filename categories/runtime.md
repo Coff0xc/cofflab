@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1058)
+# Runtime / Framework / Browser (1060)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1058)
+### Runtime / Framework / Browser (1060)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1064,3 +1064,5 @@
 | [CVE-2023-36761](../entries/2023/030000/CVE-2023-36761) 🔥 📄 | Word | 3.1 6.5 (nvd@nist.gov（NVD Primary；Microsoft Secondary 同分同向量，temporal 5.9）); 3.1 6.2 (GHSA（AV:L／UI:N 口徑，與 NVD AV:N／UI:R 衝突並列）) | Microsoft 365 Apps、Office 2019、Office LTSC 2021、Word 2013 SP1、Word 2016（2023 年 9 月更新前，NVD CPE 口徑） | 安裝 2023 年 9 月或更新 Microsoft Office／Word 安全更新（KB 號 inconclusive） |
 | [CVE-2023-38831](../entries/2023/030000/CVE-2023-38831) 🔥 📄 | WinRAR | 3.1 7.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；廠商稱 Critical Bug 未自評分並列）) | RARLAB WinRAR <6.23（ZIP 內與良性檔案同名資料夾機制，NVD 口徑） | 升級至 WinRAR 6.23 及更新（Beta 2023-07-20、正式版 2023-08-02，廠商 release notes 原文） |
 | [CVE-2023-4863](../entries/2023/000000/CVE-2023-4863) 🔥 📄 | Chromium WebP (libwebp) | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Google；Google 僅定性 Critical）) | Google Chrome <116.0.5845.187、libwebp <1.3.2，及一切內嵌 libwebp 的應用（Firefox／Edge／Electron／Pillow 等下游，NVD CPE 與 GHSA 包表口徑） | Chrome 更新至 116.0.5845.187／.188 及更新、libwebp 更新至 1.3.2 及更新，下游應用按各自修復版更新（廠商公告與 NVD 口徑；libwebp 修復 commit 902bc9190331） |
+| [CVE-2023-26359](../entries/2023/020000/CVE-2023-26359) 🔥 📄 | ColdFusion | 3.1 9.8 (psirt@adobe.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量）) | Adobe ColdFusion 2018 Update 15 及更早、2021 Update 5 及更早（廠商 APSB23-25／NVD 口徑） | 2018 Update 16／2021 Update 6 及更新（搜尋摘要引廠商公告，廠商頁 403 未直讀，inconclusive；另須同步更新 JDK／JRE，同為摘要口徑） |
+| [CVE-2023-38180](../entries/2023/030000/CVE-2023-38180) 🔥 📄 | .NET Core and Visual Studio | 3.1 7.5 (secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；MSRC severity Important，temporal 6.7，GHSA 向量另含 E:H）) | .NET 6.0.0–<6.0.21、7.0.0–<7.0.10、ASP.NET Core 2.1–<2.1.40、Visual Studio 2022 17.2.0–<17.2.18／17.4.0–<17.4.10／17.6.0–<17.6.6（NVD CPE 口徑） | .NET 6.0.21／7.0.10、ASP.NET Core 2.1.40、VS2022 17.2.18／17.4.10／17.6.6 及更新（GHSA first_patched_version 與 NVD CPE 上界口徑） |

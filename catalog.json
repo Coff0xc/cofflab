@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T19:52:05Z",
+  "generated": "2026-12-24T20:48:56Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3453,
+  "entries": 3463,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 14.0,
-    "kev_disclosed_to_added_n": 898,
-    "kev_population": 898,
+    "kev_disclosed_to_added_n": 908,
+    "kev_population": 908,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 173,
-    "wild_population": 860,
-    "wild_missing_dates": 687
+    "wild_population": 870,
+    "wild_missing_dates": 697
   },
   "items": [
     {
@@ -85797,6 +85797,195 @@
       },
       "buildable": true,
       "env_ref": "ignition"
+    },
+    {
+      "id": "CVE-2023-24489",
+      "product": {
+        "en": "Content Collaboration (ShareFile Storage Zones Controller)",
+        "zh-TW": "Content Collaboration (ShareFile Storage Zones Controller)"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；secure@citrix.com Secondary 同分同向量）)",
+      "affected": "客戶自管 ShareFile storage zones controller <5.11.24（NVD CPE versionEndExcluding 5.11.24；Citrix 雲端儲存區不受影響為二級來源口徑）",
+      "fixed": "5.11.24 及更新（CVE record／二級來源引 CTX559517；廠商頁現為 Broken Link，NVD 亦標 Broken Link）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；secure@citrix.com Secondary 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/020000/CVE-2023-24489",
+      "mitigation": {
+        "patch": "升級至 5.11.24 及更新；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商未載替代緩解（inconclusive，廠商頁 Broken Link 未直讀）；限制僅可信網路存取為一般防禦面建議，非廠商口徑",
+        "detection": "無廠商偵測指標資料（inconclusive）；查 controller webroot 未知檔案與未授權上傳日誌，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-07-11",
+        "kev_added": "2023-08-16",
+        "kev_due": "2023-09-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "citrix-ctx559517-advisory",
+          "upstream": "https://support.citrix.com/article/CTX559517/sharefile-storagezones-controller-security-update-for-cve202324489",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.11.24"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；secure@citrix.com Secondary 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "content-collaboration-sharefile-storage-zones-controller"
+    },
+    {
+      "id": "CVE-2023-37580",
+      "product": {
+        "en": "Zimbra Collaboration Suite (ZCS)",
+        "zh-TW": "Zimbra Collaboration Suite (ZCS)"
+      },
+      "score": "3.1 6.1 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）)",
+      "affected": "Zimbra Collaboration (ZCS) 8，8.8.15 Patch 41 之前，Classic Web Client（NVD 描述原文；NVD CPE 列 8.8.0–<8.8.15 及 8.8.15 p3–p40 多個 patch level）",
+      "fixed": "8.8.15 Patch 41 及更新（NVD 描述口徑；廠商 Security Center 僅索引頁、專屬公告頁未查到，inconclusive）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-37580",
+      "mitigation": {
+        "patch": "升級至 8.8.15 Patch 41 及更新；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商未載替代緩解（inconclusive）；提醒用戶勿點擊不可信連結為一般防禦面建議",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 ZCS patch level，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-07-31",
+        "kev_added": "2023-07-27",
+        "kev_due": "2023-08-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "zimbra-security-center-advisory",
+          "upstream": "https://wiki.zimbra.com/wiki/Security_Center",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.8.15"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 6.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "zimbra-collaboration-suite-zcs"
     },
     {
       "id": "CVE-2026-40217",
@@ -193376,6 +193565,410 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2017-18368",
+      "product": {
+        "en": "P660HN-T1A Routers",
+        "zh-TW": "P660HN-T1A Routers"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；GHSA 向量為 3.0 版同分）); 2.0 10.0 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Zyxel P660HN-T1A v1／v2 韌體 7.3.15.0（TrueOnline 客製，3.40(ULM.0)b31；廠商公告另載 3.40(ULM.0)b3，版號口徑差異並列）；NVD CPE 另列 Billion 5200W-T 7.3.8.0",
+      "fixed": "廠商稱 2017 年已提供客製版 patch（版號未載，inconclusive）；最新通用韌體 3.40(BYF.11) 廠商稱不受 CVE-2017-18363 影響（原文寫 18363 非本條，疑筆誤、保留原文）；產品已 EOL，廠商建議更換新一代產品（廠商公告原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；GHSA 向量為 3.0 版同分）"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2017/010000/CVE-2017-18368",
+      "mitigation": {
+        "patch": "套用 2017 年客製 patch 或更換 EOL 設備（廠商原文）；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商未載替代緩解（inconclusive）；ISP 取得設備者聯繫 ISP（廠商原文）；勿暴露管理介面至網際網路為一般防禦面建議",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 P660HN-T1A 韌體版號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2023-08-07",
+        "kev_due": "2023-08-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "zyxel-p660hn-advisory",
+          "upstream": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-command-injection-vulnerability-in-p660hn-t1a-dsl-cpe",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "wontfix",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；GHSA 向量為 3.0 版同分）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-32315",
+      "product": {
+        "en": "Openfire",
+        "zh-TW": "Openfire"
+      },
+      "score": "3.1 8.6 (security-advisories@github.com（NVD Secondary，GHSA 同分、向量另含 E:H）); 3.1 7.5 (nvd@nist.gov（NVD Primary，與 Secondary 衝突並列）)",
+      "affected": "Openfire 3.10.0–<4.6.8 與 4.7.0–<4.7.5（2015-04 起所有版本，NVD／GHSA 口徑；Admin Console setup environment）",
+      "fixed": "升級至 4.6.8／4.7.5，4.8.0 含進一步改進（廠商 GHSA 原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+          "source": "security-advisories@github.com（NVD Secondary，GHSA 同分、向量另含 E:H）"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary，與 Secondary 衝突並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-32315",
+      "mitigation": {
+        "patch": "升級至 4.6.8／4.7.5（4.8.0 更佳）；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "限制 Admin Console 網路存取（ACL／防火牆／VPN，9090／9091 僅 loopback 或可信 IP，Docker 綁 127.0.0.1）；或改 plugins/admin/webapp/WEB-INF/web.xml runtime 設定（廠商 GHSA 原文，插件可能降低效果）",
+        "detection": "無廠商偵測指標資料（inconclusive）；查 Admin Console 未授權存取與 setup 頁面存取日誌，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-05-23",
+        "kev_added": "2023-08-24",
+        "kev_due": "2023-09-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ignite-realtime-openfire-advisory",
+          "upstream": "https://github.com/igniterealtime/Openfire/security/advisories/GHSA-gw42-f939-fhvm",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.6.8"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "security-advisories@github.com（NVD Secondary，GHSA 同分、向量另含 E:H）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "nvd@nist.gov（NVD Primary，與 Secondary 衝突並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-35081",
+      "product": {
+        "en": "Endpoint Manager Mobile (EPMM)",
+        "zh-TW": "Endpoint Manager Mobile (EPMM)"
+      },
+      "score": "3.1 7.2 (nvd@nist.gov（NVD Primary）); 3.0 7.2 (support@hackerone.com（NVD Secondary，GHSA 同為 3.0 向量）)",
+      "affected": "Ivanti EPMM 11.10.x <11.10.0.3、11.9.x <11.9.1.2、11.8.x <11.8.1.2（NVD／GHSA 口徑）",
+      "fixed": "11.10.0.3／11.9.1.2／11.8.1.2 及更新（NVD CPE 上界與 GHSA 摘要口徑；廠商頁 JS 未直讀）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.0",
+          "score": 7.2,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "support@hackerone.com（NVD Secondary，GHSA 同為 3.0 向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-35081",
+      "mitigation": {
+        "patch": "升級至 11.10.0.3／11.9.1.2／11.8.1.2 及更新；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商未載替代緩解（inconclusive，廠商頁未直讀）；限制管理介面存取為一般防禦面建議",
+        "detection": "無廠商偵測指標資料（inconclusive）；查 EPMM 未知檔案寫入與管理員異常操作日誌，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-08-03",
+        "kev_added": "2023-07-31",
+        "kev_due": "2023-08-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ivanti-epmm-advisory",
+          "upstream": "https://forums.ivanti.com/s/article/CVE-2023-35081-Arbitrary-File-Write?language=en_US",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11.10.0.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.2,
+          "source": "support@hackerone.com（NVD Secondary，GHSA 同為 3.0 向量）",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-38035",
+      "product": {
+        "en": "Sentry",
+        "zh-TW": "Sentry"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；廠商公告同分同向量）)",
+      "affected": "Ivanti Sentry（原 MobileIron Sentry）9.18.0 及以下，支援中 9.18／9.17／9.16 均受影響，舊版亦然（廠商公告／NVD 口徑；MICS Admin Portal port 8443）",
+      "fixed": "無單一新版，廠商按版本提供 RPM scripts（支援版）；二級來源載 mi-mics 升至 9.18.0a／9.17.0a／9.16.0a，廠商原文 JS 頁未直讀到 a 版號（inconclusive）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；廠商公告同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-38035",
+      "mitigation": {
+        "patch": "套用對應版本 RPM script（用錯版本可能無法修復或系統不穩，廠商原文）；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "限制 MICS（8443）僅內部管理網路、勿暴露網際網路（廠商原文；未暴露者廠商稱風險低）",
+        "detection": "無廠商偵測指標資料（inconclusive）；查 8443 未授權存取與設定變更日誌，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-08-21",
+        "kev_added": "2023-08-22",
+        "kev_due": "2023-09-12",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ivanti-sentry-advisory",
+          "upstream": "https://forums.ivanti.com/s/article/CVE-2023-38035-API-Authentication-Bypass-on-Sentry-Administrator-Interface?language=en_US",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "9.18.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；廠商公告同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -276527,6 +277120,184 @@
       "env_ref": "chromium-webp-libwebp"
     },
     {
+      "id": "CVE-2023-26359",
+      "product": {
+        "en": "ColdFusion",
+        "zh-TW": "ColdFusion"
+      },
+      "score": "3.1 9.8 (psirt@adobe.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量）)",
+      "affected": "Adobe ColdFusion 2018 Update 15 及更早、2021 Update 5 及更早（廠商 APSB23-25／NVD 口徑）",
+      "fixed": "2018 Update 16／2021 Update 6 及更新（搜尋摘要引廠商公告，廠商頁 403 未直讀，inconclusive；另須同步更新 JDK／JRE，同為摘要口徑）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@adobe.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/020000/CVE-2023-26359",
+      "mitigation": {
+        "patch": "更新至 2018 Update 16／2021 Update 6 並同步 JDK 更新（見修復版本限定）；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "Java EE 安裝可設 JVM serial filter 排除特定類別（二級摘要引廠商公告，原文未直讀 inconclusive，不編造細節）",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 ColdFusion Update 版號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-03-23",
+        "kev_added": "2023-08-21",
+        "kev_due": "2023-09-11",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "adobe-apsb23-25-advisory",
+          "upstream": "https://helpx.adobe.com/security/products/coldfusion/apsb23-25.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "psirt@adobe.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "coldfusion"
+    },
+    {
+      "id": "CVE-2023-38180",
+      "product": {
+        "en": ".NET Core and Visual Studio",
+        "zh-TW": ".NET Core and Visual Studio"
+      },
+      "score": "3.1 7.5 (secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；MSRC severity Important，temporal 6.7，GHSA 向量另含 E:H）)",
+      "affected": ".NET 6.0.0–<6.0.21、7.0.0–<7.0.10、ASP.NET Core 2.1–<2.1.40、Visual Studio 2022 17.2.0–<17.2.18／17.4.0–<17.4.10／17.6.0–<17.6.6（NVD CPE 口徑）",
+      "fixed": ".NET 6.0.21／7.0.10、ASP.NET Core 2.1.40、VS2022 17.2.18／17.4.10／17.6.6 及更新（GHSA first_patched_version 與 NVD CPE 上界口徑）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；MSRC severity Important，temporal 6.7，GHSA 向量另含 E:H）"
+        }
+      ],
+      "cwe": [
+        "CWE-400"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "dos"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-38180",
+      "mitigation": {
+        "patch": "套用 2023-08 更新至修復版；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商未載替代緩解（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 .NET／VS 版號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-08-09",
+        "kev_added": "2023-08-09",
+        "kev_due": "2023-08-30",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-38180",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.0.21"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；MSRC severity Important，temporal 6.7，GHSA 向量另含 E:H）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "net-core-and-visual-studio"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -321090,6 +321861,205 @@
           "score": 7.8,
           "source": "nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple；Apple 未自評分）",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-27532",
+      "product": {
+        "en": "Backup & Replication",
+        "zh-TW": "Backup & Replication"
+      },
+      "score": "3.1 7.5 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）)",
+      "affected": "Veeam Backup & Replication Cloud Connect 元件，12（<12.0.0.1420 P20230223）／11a（<11.0.1.1261 P20230227）及所有更早版本（廠商 KB4424 原文）",
+      "fixed": "12 build 12.0.0.1420 P20230223／11a build 11.0.1.1261 P20230227 及更新；20230223（V12）／20230227（V11a）後 ISO 新部署不受影響（廠商原文）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/020000/CVE-2023-27532",
+      "mitigation": {
+        "patch": "升級至修復 build，patch 裝於 Backup & Replication server；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "all-in-one appliance 且無遠端備份基礎設施元件時，暫時於備份伺服器防火牆封鎖 TCP 9401 外部連線（廠商原文，temporary remediation）",
+        "detection": "無廠商偵測指標資料（inconclusive）；查 9401 異常連線與憑證存取日誌，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-03-11",
+        "kev_added": "2023-08-22",
+        "kev_due": "2023-09-12",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "veeam-kb4424-advisory",
+          "upstream": "https://www.veeam.com/kb4424",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "12.0.0.1420"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-38606",
+      "product": {
+        "en": "Multiple Products (kernel)",
+        "zh-TW": "Multiple Products (kernel)"
+      },
+      "score": "3.1 5.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 5.5 (CISA（NVD Secondary，PR／UI 口徑與 Primary 衝突並列）)",
+      "affected": "iOS／iPadOS <15.7.8 與 16.0–<16.6、macOS Big Sur <11.7.9／Monterey <12.6.8／Ventura <13.5、tvOS <16.6、watchOS <9.6（NVD CPE 與廠商公告口徑）",
+      "fixed": "iOS／iPadOS 15.7.8 與 16.6、macOS 11.7.9／12.6.8／13.5、tvOS 16.6、watchOS 9.6 及更新（廠商 HT213841 等原文）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+          "source": "CISA（NVD Secondary，PR／UI 口徑與 Primary 衝突並列）"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-38606",
+      "mitigation": {
+        "patch": "升級至修復版；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商公告未載替代緩解（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點各平臺版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-07-27",
+        "kev_added": "2023-07-26",
+        "kev_due": "2023-08-16",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "apple-ht213841-advisory",
+          "upstream": "https://support.apple.com/en-us/HT213841",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "15.7.8"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 5.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "source": "CISA（NVD Secondary，PR／UI 口徑與 Primary 衝突並列）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N"
         }
       ],
       "priority": "P1",

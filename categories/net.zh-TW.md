@@ -1,8 +1,8 @@
-# 網路與安全（869）
+# 網路與安全（873）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (869)
+### 網路與安全 (873)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -875,3 +875,7 @@
 | [CVE-2017-6884](../entries/2017/000000/CVE-2017-6884) 🔥 📄 | EMG2926 | 3.1 8.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；GHSA 為 CVSS 3.0 同向量 8.8；廠商未自評分）) | Zyxel EMG2926（廠商口徑 customized EMG2926-Q10A，兩口徑並列）firmware V1.00(AAQT.4)b8 | 廠商稱 2017 年已提供 patch、修復固件版本號 inconclusive；產品已 EOL／end-of-support，廠商強烈建議換新一代產品（廠商公告原文） |
 | [CVE-2023-41179](../entries/2023/040000/CVE-2023-41179) 🔥 📄 | Apex One and Worry-Free Business Security | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分）); 3.1 9.1 (Trend Micro（廠商自評，S:C 口徑與 NVD S:U 衝突並列；JVN 同 9.1）) | Apex One 2019（on-prem）<SP1 Patch 1 B12380、Apex One SaaS agent <14.0.12637、Worry-Free Business Security 10.0 SP1 <Patch 2495、WFBSS agent <6.7.3578／14.3.1105（廠商公告原文） | 升級至 Apex One SP1 Patch 1 B12380、SaaS agent 14.0.12637、WFBS Patch 2495、WFBSS agent 6.7.3578／14.3.1105 及更新（廠商公告原文） |
 | [CVE-2023-20269](../entries/2023/020000/CVE-2023-20269) 🔥 📄 | Adaptive Security Appliance and Firepower Threat Defense | 3.1 9.1 (nvd@nist.gov（NVD Primary）); 3.1 5.0 (psirt@cisco.com（廠商自評、公告 SIR Medium，與 NVD 衝突極大並列；GHSA score 5.0 而 severity 欄寫 critical 亦並列）) | 受影響 ASA／FTD 版本且滿足通告條件：LOCAL 資料庫有設密碼用戶或 HTTPS 管理認證指向有效 AAA 伺服器，且至少一介面啟用 SSL VPN 或 IKEv2 VPN；未授權 clientless SSL VPN 會話路限 ASA 9.16 及更早（廠商公告原文；NVD CPE 列 ASA 9.8.1–9.19.1.18 一帶與 FTD 6.2.3–7.4.0 精確版本） | 升級至 Cisco 公告修復版（First Fixed 版本公告未直列，須經 Cisco Software Checker 按版本確認，inconclusive 不編造） |
+| [CVE-2017-18368](../entries/2017/010000/CVE-2017-18368) 🔥 📄 | P660HN-T1A Routers | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；GHSA 向量為 3.0 版同分）); 2.0 10.0 (nvd@nist.gov（NVD Primary v2，並列）) | Zyxel P660HN-T1A v1／v2 韌體 7.3.15.0（TrueOnline 客製，3.40(ULM.0)b31；廠商公告另載 3.40(ULM.0)b3，版號口徑差異並列）；NVD CPE 另列 Billion 5200W-T 7.3.8.0 | 廠商稱 2017 年已提供客製版 patch（版號未載，inconclusive）；最新通用韌體 3.40(BYF.11) 廠商稱不受 CVE-2017-18363 影響（原文寫 18363 非本條，疑筆誤、保留原文）；產品已 EOL，廠商建議更換新一代產品（廠商公告原文） |
+| [CVE-2023-32315](../entries/2023/030000/CVE-2023-32315) 🔥 📄 | Openfire | 3.1 8.6 (security-advisories@github.com（NVD Secondary，GHSA 同分、向量另含 E:H）); 3.1 7.5 (nvd@nist.gov（NVD Primary，與 Secondary 衝突並列）) | Openfire 3.10.0–<4.6.8 與 4.7.0–<4.7.5（2015-04 起所有版本，NVD／GHSA 口徑；Admin Console setup environment） | 升級至 4.6.8／4.7.5，4.8.0 含進一步改進（廠商 GHSA 原文） |
+| [CVE-2023-35081](../entries/2023/030000/CVE-2023-35081) 🔥 📄 | Endpoint Manager Mobile (EPMM) | 3.1 7.2 (nvd@nist.gov（NVD Primary）); 3.0 7.2 (support@hackerone.com（NVD Secondary，GHSA 同為 3.0 向量）) | Ivanti EPMM 11.10.x <11.10.0.3、11.9.x <11.9.1.2、11.8.x <11.8.1.2（NVD／GHSA 口徑） | 11.10.0.3／11.9.1.2／11.8.1.2 及更新（NVD CPE 上界與 GHSA 摘要口徑；廠商頁 JS 未直讀） |
+| [CVE-2023-38035](../entries/2023/030000/CVE-2023-38035) 🔥 📄 | Sentry | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；廠商公告同分同向量）) | Ivanti Sentry（原 MobileIron Sentry）9.18.0 及以下，支援中 9.18／9.17／9.16 均受影響，舊版亦然（廠商公告／NVD 口徑；MICS Admin Portal port 8443） | 無單一新版，廠商按版本提供 RPM scripts（支援版）；二級來源載 mi-mics 升至 9.18.0a／9.17.0a／9.16.0a，廠商原文 JS 頁未直讀到 a 版號（inconclusive） |

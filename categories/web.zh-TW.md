@@ -1,8 +1,8 @@
-# Web / CMS（864）
+# Web / CMS（866）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (864)
+### Web / CMS (866)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -870,3 +870,5 @@
 | [CVE-2023-22515](../entries/2023/020000/CVE-2023-22515) 🔥 📄 | Confluence Data Center and Server | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (security@atlassian.com（NVD Secondary／廠商口徑；GHSA 同分同向量）) | Confluence Data Center and Server 8.0.0–<8.3.3、8.4.0–<8.4.3、8.5.0–<8.5.2（NVD CPE 連續區間口徑；廠商逐版本表含 8.0.4／8.1.0／8.1.1 且無 8.1.2，兩口徑並列；<8.0.0 與 Atlassian Cloud 不受影響） | 升級至 8.3.3／8.4.3／8.5.2（LTS）或更新（廠商公告原文） |
 | [CVE-2023-42793](../entries/2023/040000/CVE-2023-42793) 🔥 📄 | TeamCity | 3.1 9.8 (nvd@nist.gov（NVD Primary；廠商 Secondary 與 GHSA 同分同向量）) | TeamCity On-Premises <2023.05.4 全部版本（廠商公告原文；TeamCity Cloud 不受影響） | 升級至 2023.05.4（廠商不做 backport，公告原文） |
 | [CVE-2021-3129](../entries/2021/000000/CVE-2021-3129) 🔥 📄 | Ignition | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量，GHSA 向量含 E:H；廠商未自評分）) | Facade Ignition <2.5.2（分支線 <2.4.2／<1.16.14／<1.6.15，GHSA 口徑）；Laravel debug mode 站點可利用（NVD 稱 Laravel before 8.4.2、研究員標題稱 <=8.4.2，方向衝突並列；KEV vendorProject 記 Laravel） | 升級 Ignition 至 2.5.2（分支線 2.4.2／1.16.14／1.6.15）（廠商 release 原文） |
+| [CVE-2023-24489](../entries/2023/020000/CVE-2023-24489) 🔥 📄 | Content Collaboration (ShareFile Storage Zones Controller) | 3.1 9.8 (nvd@nist.gov（NVD Primary；secure@citrix.com Secondary 同分同向量）) | 客戶自管 ShareFile storage zones controller <5.11.24（NVD CPE versionEndExcluding 5.11.24；Citrix 雲端儲存區不受影響為二級來源口徑） | 5.11.24 及更新（CVE record／二級來源引 CTX559517；廠商頁現為 Broken Link，NVD 亦標 Broken Link） |
+| [CVE-2023-37580](../entries/2023/030000/CVE-2023-37580) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 6.1 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）) | Zimbra Collaboration (ZCS) 8，8.8.15 Patch 41 之前，Classic Web Client（NVD 描述原文；NVD CPE 列 8.8.0–<8.8.15 及 8.8.15 p3–p40 多個 patch level） | 8.8.15 Patch 41 及更新（NVD 描述口徑；廠商 Security Center 僅索引頁、專屬公告頁未查到，inconclusive） |
