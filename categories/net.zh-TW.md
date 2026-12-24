@@ -1,8 +1,8 @@
-# 網路與安全（831）
+# 網路與安全（836）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (831)
+### 網路與安全 (836)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -837,3 +837,8 @@
 | [CVE-2024-24919](../entries/2024/020000/CVE-2024-24919) 🔥 📄 | Check Point Quantum Security Gateways | 3.1 8.6 (nvd@nist.gov（NVD Primary；cve@checkpoint.com Secondary 同分同向量）) | Quantum Security Gateway／CloudGuard Network R80.40、R81、R81.10、R81.20 與 Quantum Spark R80.20／R80.40／R81／R81.10（NVD CPE），且啟用 IPSec VPN（Remote Access VPN 社群）或 Mobile Access 之網際網路連接閘道。CWE 並列說明：Check Point Secondary 與 KEV 記 CWE-200，NVD Primary 記 NVD-CWE-noinfo | Check Point R82 起含修復；或 Jumbo Hotfix Accumulator R81.20 Take 65／R81.10 Take 150／R81 Take 99（sk182336 搜尋索引摘錄；廠商頁直抓為 JS 空殼，inconclusive） |
 | [CVE-2014-100005](../entries/2014/100000/CVE-2014-100005) 🔥 📄 | D-Link DIR-600 Router | 3.1 8.0 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）); 2.0 6.8 (nvd@nist.gov（NVD Primary）) | D-Link DIR-600（rev. Bx）韌體 2.17b02 之前（NVD 描述；CPE 記 dir-600_firmware versionEndIncluding 2.16ww，版本口徑並列） | 韌體 2.17b02（NVD 描述口徑）；惟 KEV requiredAction 載明相關硬體修訂版已達 EOL／EOS、應退役更換，兩說並列（廠商 legacy 頁直抓 200、未擷取修復版號，inconclusive） |
 | [CVE-2021-40655](../entries/2021/040000/CVE-2021-40655) 🔥 📄 | D-Link DIR-605 Router | 3.1 7.5 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）); 2.0 5.0 (nvd@nist.gov（NVD Primary）) | D-Link DIR-605 B2 韌體 2.01MT（NVD 描述；CPE 記 dir-605l_firmware 2.01mt 與硬體 dir-605l b2，型號寫法並列） | 無修復版：KEV requiredAction 載明相關硬體修訂版已達 EOL／EOS，應依廠商指示退役更換（廠商 legacy 頁直抓 200、未擷取修復版號，inconclusive） |
+| [CVE-2024-20353](../entries/2024/020000/CVE-2024-20353) 🔥 📄 | Cisco ASA / FTD | 3.1 8.6 (nvd@nist.gov（NVD Primary；Cisco Secondary 與 GHSA 同分同向量）) | Cisco ASA／FTD 軟體具備易受攻擊設定（管理或 VPN Web 伺服器啟用 SSL 監聽；FMC 確認不受影響）之版本（廠商通告 cisco-sa-asaftd-websrvs-dos-X8gNucD2；NVD CPE 列舉 187 個 ASA 與 80 個 FTD 版本條目） | 修復版號 inconclusive（通告僅稱已發布軟體更新、須以 Cisco Software Checker 查 First Fixed，未在抓取原文列出修復版號） |
+| [CVE-2024-20359](../entries/2024/020000/CVE-2024-20359) 🔥 📄 | Cisco ASA / FTD | 3.1 6.0 (nvd@nist.gov（NVD Primary；Cisco Secondary 與 GHSA 同分同向量）) | Cisco ASA Software 與 FTD Software 受影響版本（無特定組態要求；FMC 不受影響，廠商通告 cisco-sa-asaftd-persist-rce-FLsNXF4h 原文） | 修復版號 inconclusive（通告靜態原文未列 First Fixed 版本表，須以 Cisco Software Checker 依平臺／版本查詢；通告載明已發布修復軟體） |
+| [CVE-2024-3272](../entries/2024/000000/CVE-2024-3272) 🔥 📄 | D-Link NAS Devices | 3.1 9.8 (nvd@nist.gov（NVD Primary；VulDB Secondary 與 GHSA 同分同向量）); 2.0 10.0 (cna@vuldb.com（NVD Secondary）) | D-Link DNS-320L、DNS-325、DNS-327L、DNS-340L（20240403 前韌體）及 SAP10383 表列全部 20 型號 EOL／EOS NAS 裝置；硬編碼憑證（user=messagebus，NVD 描述） | 無修復版（全型號 EOL／EOS，不再提供韌體與安全修補，須退役更換；廠商通告 SAP10383 原文） |
+| [CVE-2024-3273](../entries/2024/000000/CVE-2024-3273) 🔥 📄 | D-Link NAS Devices | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 7.3 (cna@vuldb.com（NVD Secondary；GHSA 同分同向量，並列不合併）); 2.0 7.5 (cna@vuldb.com（NVD Secondary）) | D-Link DNS-320L、DNS-325、DNS-327L、DNS-340L（20240403 前韌體）及 SAP10383 表列全部 20 型號 EOL／EOS NAS 裝置（廠商通告原文） | 無修復版（全型號 EOL／EOS，不再提供韌體與安全修補，須退役更換；廠商通告 SAP10383 原文） |
+| [CVE-2024-3400](../entries/2024/000000/CVE-2024-3400) 🔥 📄 | Palo Alto Networks PAN-OS | 3.1 10.0 (nvd@nist.gov（NVD Primary；Palo Alto Secondary 同分同向量）); 3.1 9.8 (GHSA（S:U 口徑，並列不合併）); 4.0 10.0 (Palo Alto Networks 通告（4.0 口徑，並列不合併）) | PAN-OS 10.2／11.0／11.1 且設定 GlobalProtect gateway 或 portal、未達各分支修復版者（廠商通告 PAN-252214；Cloud NGFW、Panorama、Prisma Access 與 PAN-OS 10.1 以下不受影響）。CWE 並列說明：NVD Primary 記 CWE-77，Palo Alto Secondary 與 KEV 記 CWE-20 與 CWE-77 | PAN-OS 10.2.9-h1、11.0.4-h1、11.1.2-h3 及之後所有版本（各維護分支另有 hotfix，廠商通告原文） |

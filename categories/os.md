@@ -1,8 +1,8 @@
-# OS / System / DevOps (353)
+# OS / System / DevOps (355)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (353)
+### OS / System / DevOps (355)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -359,3 +359,5 @@
 | [CVE-2024-4610](../entries/2024/000000/CVE-2024-4610) 🔥 📄 | Arm Mali GPU Kernel Driver | 3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 7.4 (CISA Secondary（AC:H／PR:N 口徑，並列不合併）); 3.1 5.5 (GHSA（影響口徑分歧，並列不合併）) | Arm Bifrost 與 Valhall GPU 核心驅動 r34p0 至 r40p0 | Bifrost 與 Valhall GPU 核心驅動 r41p0（廠商公告搜尋索引摘錄；廠商頁直抓 403，inconclusive） |
 | [CVE-2024-30040](../entries/2024/030000/CVE-2024-30040) 🔥 📄 | Microsoft Windows MSHTML Platform | 3.1 8.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；CISA Secondary 與 GHSA 同分同向量）) | 多個 Windows 10／11 與 Server 版本之修復前建置（完整清單以 MSRC CVRF 為準）。CWE 並列說明：Microsoft Secondary 與 KEV 記 CWE-20，NVD Secondary 記 NVD-CWE-noinfo | 套用 Microsoft 2024 年 5 月修復更新（MSRC CVRF 原文，如 Windows 10 1809 KB5037765 至 10.0.17763.5820） |
 | [CVE-2024-30051](../entries/2024/030000/CVE-2024-30051) 🔥 📄 | Microsoft Windows DWM Core Library | 3.1 7.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | 多個 Windows 10／11 與 Server 版本之修復前建置（完整清單以 MSRC CVRF 為準）。CWE 並列說明：Microsoft Secondary 與 KEV 記 CWE-122，NVD Primary 記 CWE-787 | 套用 Microsoft 2024 年 5 月修復更新（MSRC CVRF 原文，如 Windows 10 1809 KB5037765 至 10.0.17763.5820、Windows 10 21H2／22H2 至 10.0.19044.4412／10.0.19045.4412） |
+| [CVE-2022-38028](../entries/2022/030000/CVE-2022-38028) 🔥 📄 | Microsoft Windows Print Spooler | 3.1 7.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Windows 8.1／RT 8.1、Windows 10 1507／1607／1809／20H2／21H1／21H2、Windows 11 21H2／22H2、Windows Server 2012／2012 R2／2016／2019／2022 之修復前建置（完整清單以 MSRC CVRF 為準）。CWE 說明：NVD Primary 記 NVD-CWE-noinfo，KEV 未載 CWE，故 cwe 留空不編造 | 套用 Microsoft 2022 年 10 月修復更新（MSRC CVRF 原文：KB5018419 至 10.0.17763.3532、KB5018410 至 10.0.19042.2130／19043.2130／19044.2130、KB5018421 至 10.0.20348.1129、KB5018418 至 10.0.22000.1098、KB5018427 至 10.0.22621.674、KB5018425 至 10.0.10240.19507、KB5018411 至 10.0.14393.5427、KB5018474／KB5018476 至 6.3.9600.20625、KB5018457／KB5018478 至 6.2.9200.23920） |
+| [CVE-2024-29988](../entries/2024/020000/CVE-2024-29988) 🔥 📄 | Microsoft SmartScreen Prompt | 3.1 8.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2019／2022／2022 23H2 之修復前建置（SmartScreen／Mark of the Web，完整清單以 MSRC CVRF 為準）。CWE 並列說明：Microsoft Secondary 與 KEV 記 CWE-693，NVD Primary 記 NVD-CWE-noinfo | 套用 Microsoft 2024 年 4 月修復更新（MSRC CVRF 原文：KB5036896 至 17763.5696、KB5036892 至 19044.4291／19045.4291、KB5036894 至 22000.2899、KB5036893 至 22621.3447／22631.3447、KB5036909 至 20348.2402、KB5036910 至 25398.830） |

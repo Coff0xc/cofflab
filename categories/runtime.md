@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1013)
+# Runtime / Framework / Browser (1014)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1013)
+### Runtime / Framework / Browser (1014)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1019,3 +1019,4 @@
 | [CVE-2024-4947](../entries/2024/000000/CVE-2024-4947) 🔥 📄 | Google Chrome (Chromium V8) | 3.1 9.6 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）); 3.1 8.8 (GHSA（S:U 口徑，並列不合併）) | Google Chrome 125.0.6422.60 之前（NVD CPE versionEndExcluding 125.0.6422.60） | Chrome 125.0.6422.60（Linux）／125.0.6422.60/.61（Windows／Mac）或之後版本（Chrome Releases 原文） |
 | [CVE-2024-4978](../entries/2024/000000/CVE-2024-4978) 🔥 🦠 📄 | JAVS Viewer | 3.1 8.4 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）); 4.0 8.7 (CNA Secondary（4.0 口徑，並列不合併）) | JAVS Viewer Setup 8.3.7.250-1（NVD CPE javs_viewer 8.3.7.250；Rapid7 原文：Viewer v8.3.7 安裝程式遭植入後門）。CWE 並列說明：KEV 與 CNA Secondary 記 CWE-506，NVD Primary 記 NVD-CWE-Other | 升級 JAVS Viewer 至 8.3.9 或更高版本（Rapid7 轉載廠商建議原文）；Rapid7 另建議受影響端點完整重灌、升級前重設該機用過之密碼並全機防毒掃描 |
 | [CVE-2024-5274](../entries/2024/000000/CVE-2024-5274) 🔥 📄 | Google Chrome (Chromium V8) | 3.1 9.6 (nvd@nist.gov（NVD Primary）); 3.1 8.3 (CISA Secondary（AC:H 口徑，並列不合併）) | Google Chrome 125.0.6422.112 之前（NVD CPE versionEndExcluding 125.0.6422.112；KEV 載明可影響使用 Chromium 之多款瀏覽器） | Chrome 125.0.6422.112/.113（Windows／Mac）／125.0.6422.112（Linux）或之後版本（Chrome Releases 原文） |
+| [CVE-2024-4671](../entries/2024/000000/CVE-2024-4671) 🔥 📄 | Google Chrome (Chromium Visuals) | 3.1 9.6 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）) | Google Chrome 124.0.6367.201 之前版本（Visuals 元件；KEV 載明可影響使用 Chromium 之多款瀏覽器） | Chrome 124.0.6367.201（Linux／Extended Stable Mac/Windows）／124.0.6367.202（Mac/Windows Stable）或之後版本（Chrome Releases 原文） |

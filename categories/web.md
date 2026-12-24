@@ -1,8 +1,8 @@
-# Web / CMS (838)
+# Web / CMS (840)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (838)
+### Web / CMS (840)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -844,3 +844,5 @@
 | [CVE-2020-13965](../entries/2020/010000/CVE-2020-13965) 🔥 📄 | Roundcube Webmail | 3.1 6.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 6.3 (CISA Secondary（S:U 口徑，並列不合併）); 2.0 4.3 (nvd@nist.gov（NVD Primary）) | Roundcube Webmail 1.3.12 之前與 1.4.x 1.4.5 之前。CWE 並列說明：NVD Primary 記 CWE-79，CISA Secondary 與 KEV 記 CWE-80 | Roundcube 1.4.5 與 1.3.12（廠商通告原文） |
 | [CVE-2024-4358](../entries/2024/000000/CVE-2024-4358) 🔥 📄 | Telerik Report Server | 3.1 9.8 (nvd@nist.gov（NVD Primary；Progress Secondary 同分同向量）) | Progress Telerik Report Server 2024 Q1（10.0.24.305）及之前版本，IIS 部署 | Telerik Report Server 2024 Q2（10.1.24.514）或之後版本（廠商知識庫原文） |
 | [CVE-2023-43208](../entries/2023/040000/CVE-2023-43208) 🔥 📄 | NextGen Healthcare Mirth Connect | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）) | Mirth Connect Core 4.4.0 及之前版本（廠商 wiki 原文；NVD CPE versionEndExcluding 4.4.1），為 CVE-2023-37679 修補不完整所致。CWE 並列說明：NVD Primary 記 CWE-78，CISA Secondary 記 CWE-78 與 CWE-502，KEV 記 CWE-502 | Mirth Connect 4.4.1 或之後版本（廠商 wiki：XStream 改用 allowlist 取代 denylist） |
+| [CVE-2023-7028](../entries/2023/000000/CVE-2023-7028) 🔥 📄 | GitLab CE/EE | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 10.0 (cve@gitlab.com（NVD Secondary；GHSA 同分同向量）) | GitLab CE/EE 16.1 至 16.1.5、16.2 至 16.2.8、16.3 至 16.3.6、16.4 至 16.4.4、16.5 至 16.5.5、16.6 至 16.6.3、16.7 至 16.7.1（NVD 描述）。CWE 並列說明：NVD Primary／Secondary 記 CWE-640，KEV 記 CWE-284 | GitLab 16.1.6、16.2.9、16.3.7、16.4.5、16.5.6、16.6.4、16.7.2 或之後版本（廠商通告；廠商另建議因資料庫 migration 升至 16.7.3／16.6.5／16.5.7 或更新） |
+| [CVE-2024-4040](../entries/2024/000000/CVE-2024-4040) 🔥 📄 | CrushFTP | 3.1 10.0 (nvd@nist.gov（NVD Primary）); 3.1 9.8 (CISA Secondary（S:U 口徑，並列不合併）); 3.1 7.7 (GHSA（PR:L 口徑，並列不合併）) | CrushFTP 10.7.1 之前與 11.1.0 之前之全平臺版本（NVD 描述）。CWE 並列說明：NVD Primary 記 CWE-94，CISA Secondary 與 KEV 記 CWE-1336 | CrushFTP 10.7.1 或 11.1.0 或之後版本（NVD 描述；廠商 Update 頁直抓僅確認 v11 低於 11.1 已於 11.1.0 修補，10.7.1 未在該頁原文出現，兩說並列） |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3306 entries, 3397 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3316 entries, 3407 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -438,6 +438,9 @@ CVE-2022-32793
 CVE-2022-37055
   sources/d-link-go-rt-ac750-cve-2022-37055  license unknown
                                 https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10308
+CVE-2022-38028
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-38028
 CVE-2022-40799
   sources/ghsa-xh8c-gmc9-9v6x   license unknown
                                 https://github.com/advisories/GHSA-xh8c-gmc9-9v6x
@@ -555,6 +558,9 @@ CVE-2023-54425
 CVE-2023-6549
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2023-7028
+  sources/gitlab-advisory       license unknown
+                                https://about.gitlab.com/releases/2024/01/11/critical-security-release-gitlab-16-7-2-released/
 CVE-2024-0012
   sources/paloaltonetworks-advisory  license unknown
                                 https://security.paloaltonetworks.com/CVE-2024-0012
@@ -603,6 +609,12 @@ CVE-2024-13161
 CVE-2024-1708
   sources/connectwise-advisory  license unknown
                                 https://www.connectwise.com/company/trust/security-bulletins/connectwise-screenconnect-23.9.8
+CVE-2024-20353
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-websrvs-dos-X8gNucD2
+CVE-2024-20359
+  sources/cisco-advisory        license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-persist-rce-FLsNXF4h
 CVE-2024-20399
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nxos-cmd-injection-xD9OhyOP
@@ -687,6 +699,9 @@ CVE-2024-2928
 CVE-2024-29824
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-qr27-wgh8-6hcg
+CVE-2024-29988
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-29988
 CVE-2024-30040
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-30040
@@ -702,12 +717,21 @@ CVE-2024-3157
 CVE-2024-32113
   sources/apache-advisory       license unknown
                                 https://issues.apache.org/jira/browse/OFBIZ-13006
+CVE-2024-3272
+  sources/dlink-advisory        license unknown
+                                https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10383
+CVE-2024-3273
+  sources/dlink-advisory        license unknown
+                                https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10383
 CVE-2024-32896
   sources/google-advisory       license unknown
                                 https://source.android.com/docs/security/bulletin/pixel/2024-06-01
 CVE-2024-3393
   sources/paloaltonetworks-cve-2024-3393  license unknown
                                 https://security.paloaltonetworks.com/CVE-2024-3393
+CVE-2024-3400
+  sources/paloalto-advisory     license unknown
+                                https://security.paloaltonetworks.com/CVE-2024-3400
 CVE-2024-34102
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/magento/apsb24-40.html
@@ -792,6 +816,9 @@ CVE-2024-39717
 CVE-2024-39891
   sources/twilio-advisory       license unknown
                                 https://www.twilio.com/en-us/changelog/Security_Alert_Authy_App_Android_iOS
+CVE-2024-4040
+  sources/crushftp-advisory     license unknown
+                                https://www.crushftp.com/crush11wiki/Wiki.jsp?page=Update&version=34
 CVE-2024-40711
   sources/veeam-advisory        license unknown
                                 https://www.veeam.com/kb4649
@@ -855,6 +882,9 @@ CVE-2024-4577
 CVE-2024-4610
   sources/arm-advisory          license unknown
                                 https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
+CVE-2024-4671
+  sources/google-advisory       license unknown
+                                https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_9.html
 CVE-2024-47575
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-24-423
