@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-g7ph-x62r-933q",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-g7ph-x62r-933q",
+  "html_url": "https://github.com/advisories/GHSA-g7ph-x62r-933q",
+  "summary": "Malicious code in chemtrails (RubyGems)",
+  "description": "## Source: amazon-inspector (2d80a499100c6ebc38dc40613b69f75e223bbd791cc537505b28201e9d0ff8a5)\nThe native-extension build script ext/chemtrails/extconf.rb runs automatically during `gem install`/`bundle install` and, before any build step, collects host identifiers — hostname, process uid, the USER environment variable, and the current working directory — and POSTs them to a hardcoded non-publisher endpoint at https://ntfy.sh/chemtrails4071798106691. It also writes a marker file under /tmp. The POST destination is an author-chosen ntfy.sh topic, unrelated to any build toolchain, publisher domain, or source mirror; nothing in the mkmf/create_makefile native build requires this network call. The gem advertises itself as a Spring Cloud Config integration helper for Rails, but lib/chemtrails.rb only defines a VERSION constant, and an in-source comment self-labels the package as a dependency-confusion marker. The sole functional behavior is the install-time beacon, which fires with no opt-in the moment the gem is installed.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/8d4e934420403f5ae0f26d72230a7821ac4ede69/osv/malicious/rubygems/chemtrails/MAL-2026-22313.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-g7ph-x62r-933q",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/8d4e934420403f5ae0f26d72230a7821ac4ede69/osv/malicious/rubygems/chemtrails/MAL-2026-22313.json",
+    "https://github.com/advisories/GHSA-g7ph-x62r-933q"
+  ],
+  "published_at": "2026-12-24T12:30:34Z",
+  "updated_at": "2026-12-24T12:30:43Z",
+  "github_reviewed_at": "2026-12-24T12:30:34Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "rubygems",
+        "name": "chemtrails"
+      },
+      "vulnerable_version_range": "= 9.9.9",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
