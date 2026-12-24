@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1042)
+# Runtime / Framework / Browser (1045)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1042)
+### Runtime / Framework / Browser (1045)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1048,3 +1048,6 @@
 | [GHSA-m6hf-p459-vfxw](../entries/ghsa/GHSA-m6hf-p459-vfxw) 🦠 📄 | oa-skill (npm) | unknown | oa-skill = 10.1.0 | 無修復版 |
 | [GHSA-r73q-5p9x-2p74](../entries/ghsa/GHSA-r73q-5p9x-2p74) 🦠 📄 | mtsso-introspect-token (npm) | unknown | mtsso-introspect-token = 10.1.0 | 無修復版 |
 | [GHSA-rxgr-jgf7-rfvp](../entries/ghsa/GHSA-rxgr-jgf7-rfvp) 🦠 📄 | tg-cyber-token-get (PyPI) | unknown | tg-cyber-token-get = 0.1.0 | 無修復版 |
+| [CVE-2023-46604](../entries/2023/040000/CVE-2023-46604) 🔥 📄 | Apache ActiveMQ | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 10.0 (security@apache.org（NVD Secondary；GHSA 同分同向量另含 E:H；廠商公告 txt 未載 CVSS）) | Apache ActiveMQ 5.18.0–<5.18.3／5.17.0–<5.17.6／5.16.0–<5.16.7／<5.15.16；Legacy OpenWire Module 同三段及 5.8.0–<5.15.16（廠商公告原文） | 升級至 5.15.16／5.16.7／5.17.6／5.18.3（broker 與 client 均升，廠商公告原文） |
+| [GHSA-qhhp-j634-xjq4](../entries/ghsa/GHSA-qhhp-j634-xjq4) 🦠 📄 | @vantaloom/plugin-conversations (npm) | unknown | @vantaloom/plugin-conversations = 3.3.0-win32-x64 | 無修復版 |
+| [GHSA-xq7x-pqmx-c786](../entries/ghsa/GHSA-xq7x-pqmx-c786) 🦠 📄 | dsh-whaley (npm) | unknown | dsh-whaley = 0.6.1、= 0.6.0 | 無修復版 |

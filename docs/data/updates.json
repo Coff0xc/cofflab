@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T15:46:41Z",
+  "generated": "2026-12-24T16:47:19Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -4303,7 +4303,19 @@
         "GHSA-rxgr-jgf7-rfvp",
         "CVE-2023-36025",
         "CVE-2023-36033",
-        "CVE-2023-36036"
+        "CVE-2023-36036",
+        "CVE-2023-22518",
+        "CVE-2023-5631",
+        "CVE-2023-20198",
+        "CVE-2023-20273",
+        "CVE-2023-41763",
+        "CVE-2023-44487",
+        "CVE-2023-46747",
+        "CVE-2023-46748",
+        "CVE-2023-4966",
+        "CVE-2023-46604",
+        "GHSA-qhhp-j634-xjq4",
+        "GHSA-xq7x-pqmx-c786"
       ],
       "state_flipped": [
         {
