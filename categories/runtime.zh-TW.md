@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（988）
+# 運行環境 / 框架 / 瀏覽器（990）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (988)
+### 運行環境 / 框架 / 瀏覽器 (990)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -994,3 +994,5 @@
 | [GHSA-r7w7-6qc2-5rw4](../entries/ghsa/GHSA-r7w7-6qc2-5rw4) 🦠 📄 | quiet-lantern-b4f6 (npm) | unknown | quiet-lantern-b4f6 >= 0 | 無修復版 |
 | [GHSA-rf83-2f8x-62v5](../entries/ghsa/GHSA-rf83-2f8x-62v5) 🦠 📄 | tiny-redwood-ae19c5 (npm) | unknown | tiny-redwood-ae19c5 >= 0 | 無修復版 |
 | [GHSA-w6g2-xchc-xq77](../entries/ghsa/GHSA-w6g2-xchc-xq77) 🦠 📄 | lane-m2-probe-late (npm) | unknown | lane-m2-probe-late >= 0 | 無修復版 |
+| [CVE-2020-14644](../entries/2020/010000/CVE-2020-14644) 🔥 📄 | Oracle WebLogic Server | 3.1 9.8 (Oracle CNA（NVD Secondary；GHSA 採此分）); 3.1 9.8 (NVD Primary（與 Oracle CNA 同分同向量，並列不合併）) | Oracle WebLogic Server 12.2.1.3.0、12.2.1.4.0、14.1.1.0.0（Oracle Fusion Middleware，Core 元件；NVD 描述、CPE 與 Oracle 2020 年 7 月 CPU 風險矩陣一致） | 套用 Oracle Critical Patch Update July 2020 之修補（廠商通告原文已讀：風險矩陣列本 CVE 於 WebLogic Server Core，協定 IIOP、T3）；確切 patch 編號通告頁未列，須依 Oracle 支援文件核對，inconclusive |
+| [CVE-2022-21445](../entries/2022/020000/CVE-2022-21445) 🔥 📄 | Oracle ADF Faces | 3.1 9.8 (Oracle CNA（NVD Secondary；GHSA 採此分。NVD Primary 僅有 CVSS 2.0 之 7.5，未並列）) | Oracle Application Development Framework (ADF) 12.2.1.3.0、12.2.1.4.0（ADF Faces 元件，經 Oracle JDeveloper 散佈；NVD 描述、CPE 與 Oracle 2022 年 4 月 CPU 風險矩陣一致） | 套用 Oracle Critical Patch Update April 2022 之修補（廠商通告原文已讀：風險矩陣列本 CVE 於 ADF Faces，協定 HTTP，註記 See Note 1）；確切 patch 編號通告頁未列，須依 Fusion Middleware Patch Advisor 核對，inconclusive |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-23): 3219 entries, 3310 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3229 entries, 3320 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -156,6 +156,9 @@ CVE-2018-9276
 CVE-2019-0221
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jjpq-gp5q-8q6w
+CVE-2019-0344
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-75jg-chc9-wv8p
 CVE-2019-1068
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1068
@@ -201,15 +204,24 @@ CVE-2019-9874
 CVE-2019-9875
   sources/sitecore-kb0038556    license unknown
                                 https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0038556
+CVE-2020-0618
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-jcvj-vhj2-vgmw
 CVE-2020-10547
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2x2-97x9-744w
 CVE-2020-11023
   sources/jquery-ghsa-jpcq-cgw6-v4j6  license unknown
                                 https://github.com/jquery/jquery/security/advisories/GHSA-jpcq-cgw6-v4j6
+CVE-2020-14644
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rfrh-3q7r-m8g9
 CVE-2020-15069
   sources/sophos-xg-cve-2020-15069  license unknown
                                 https://community.sophos.com/b/security-blog/posts/advisory-buffer-overflow-vulnerability-in-user-portal
+CVE-2020-15415
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-65hg-r7rx-55rg
 CVE-2020-16846
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-qr38-h96j-2j3w
@@ -330,6 +342,9 @@ CVE-2022-0995
 CVE-2022-20775
   sources/cisco-sd-wan-cve-2022-20775  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sd-wan-priv-E6e8tEdF
+CVE-2022-21445
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-7f3x-fvqf-q6q5
 CVE-2022-23227
   sources/pedrib-nuuo-nvrmini-round2  license unknown
                                 https://github.com/pedrib/PoC/blob/master/advisories/NUUO/nuuo_nvrmini_round2.mkd
@@ -384,6 +399,9 @@ CVE-2023-21529
 CVE-2023-22894
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-22894
+CVE-2023-25280
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-3pm3-vpvc-2wpp
 CVE-2023-2533
   sources/papercut-advisory     license unknown
                                 https://www.papercut.com/kb/Main/SecurityBulletinJune2023
@@ -750,6 +768,9 @@ CVE-2024-6387
 CVE-2024-7399
   sources/samsung-advisory      license unknown
                                 https://security.samsungtv.com/securityUpdates
+CVE-2024-7593
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-8j5m-w2v7-mx38
 CVE-2024-7694
   sources/teamt5-threatsonar-cve-2024-7694  license unknown
                                 https://teamt5.org/en/posts/vulnerability-notice-threat-sonar-anti-ransomware-20240715/
@@ -765,6 +786,9 @@ CVE-2024-8956
 CVE-2024-8957
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-9cx9-7v8g-h36v
+CVE-2024-8963
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-w7rx-cmpf-jrpp
 CVE-2024-9379
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-cp43-973g-2qqg
@@ -5381,6 +5405,12 @@ CVE-2026-158544
 CVE-2026-158545
   sources/vuldb-advisory        license unknown
                                 https://vuldb.com/vuln/464286
+CVE-2026-159152
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-m7cc-28m6-8hr2
+CVE-2026-159153
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-v5qq-wcp7-pcpj
 CVE-2026-15969
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-fpcf-r8v9-57v9

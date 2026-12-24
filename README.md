@@ -64,11 +64,11 @@ they are not repeated here by hand.
 <!-- categories:start -->
 ## Browse by category
 
-- [Web / CMS (818)](categories/web.md)
+- [Web / CMS (821)](categories/web.md)
 - [AI / LLM (200)](categories/ai.md)
-- [Network & Security (813)](categories/net.md)
-- [Runtime / Framework / Browser (988)](categories/runtime.md)
-- [Database (68)](categories/db.md)
+- [Network & Security (817)](categories/net.md)
+- [Runtime / Framework / Browser (990)](categories/runtime.md)
+- [Database (69)](categories/db.md)
 - [OS / System / DevOps (332)](categories/os.md)
 <!-- categories:end -->
 

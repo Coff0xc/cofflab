@@ -1,8 +1,8 @@
-# Web / CMS (818)
+# Web / CMS (821)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (818)
+### Web / CMS (821)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -824,3 +824,6 @@
 | [CVE-2024-38094](../entries/2024/030000/CVE-2024-38094) 🔥 📄 | Microsoft SharePoint Server | 3.1 7.2 (Microsoft MSRC（廠商通告）) | Microsoft SharePoint Server Subscription Edition、SharePoint Server 2019、SharePoint Enterprise Server 2016（2024 年 7 月修補前版本） | 2024 年 7 月安全更新：Subscription Edition KB5002606（修復組建 16.0.17328.20424）、2019 KB5002615（16.0.10412.20001）、2016 KB5002618（組建號本次未完整取得，inconclusive） |
 | [CVE-2026-157272](../entries/2026/150000/CVE-2026-157272) | CMSSW ECAL CondDB | 3.1 9.8 (GHSA-9h5f-pj4q-hh8g); 4.0 9.3 (GHSA-9h5f-pj4q-hh8g) | CMSSW 至 CMSSW_20_0_0_patch2 之 ECAL CondDB web 應用 plot.php | 通告未載修復版（inconclusive）；PoC 作者稱截至 2026-12-22 未修補 |
 | [CVE-2024-45519](../entries/2024/040000/CVE-2024-45519) 🔥 📄 | Synacor Zimbra Collaboration Suite (ZCS) | 3.1 9.8 (NVD Primary（廠商 Security Advisories 頁同標 9.8）); 3.1 10.0 (MITRE CNA（NVD Secondary；GHSA 採此分，Scope Changed 與 NVD Primary 並列不合併）) | Zimbra Collaboration（ZCS）8.8.15 Patch 46 之前、9.0.0 Patch 41 之前、10.0.9 之前、10.1.1 之前之 postjournal 服務（NVD 描述） | 升級至 8.8.15 Patch 46、9.0.0 Patch 41、10.0.9 或 10.1.1（依分支；廠商 Security Advisories 頁同列此四修復版） |
+| [CVE-2019-0344](../entries/2019/000000/CVE-2019-0344) 🔥 📄 | SAP Commerce Cloud | 3.1 9.8 (NVD Primary); 3.0 9.8 (GHSA-75jg-chc9-wv8p（版本口徑 3.0，與 NVD 3.1 同分並列）); 2.0 7.5 (NVD Primary（v2 口徑並列）) | SAP Commerce Cloud（virtualjdbc extension；廠商 Note 2786035 並列 mediaconversion extension）6.4、6.5、6.6、6.7、1808、1811、1905 | 套用 SAP Security Note 2786035（2019-08-13 Patch Day，Hot News）；確切修復版號須登入 SAP Support Portal 讀取 Note 正文，本次未取得，inconclusive |
+| [CVE-2026-159152](../entries/2026/150000/CVE-2026-159152) 📄 | facileManager | 3.1 10.0 (GHSA); 4.0 10.0 (NVD Secondary（VulnCheck）); 3.1 9.0 (CWA Security 研究文（AC:H，與 GHSA AC:L 並列不合併）) | facileManager 6.0.10 及更早版本（GHSA／NVD：6.0.11 以前）；前提：管理員已生成 SSH 金鑰對，且受管伺服器以 SSH 更新方式安裝（研究文） | facileManager 6.0.11（?ssh= 請求僅允許 user 與 key_pub；修復 commit fb2c777616b1111c90c07fcfa3aeb41af6fc7c9f） |
+| [CVE-2026-159153](../entries/2026/150000/CVE-2026-159153) 📄 | Platypush | 3.1 9.8 (GHSA); 4.0 9.3 (NVD Secondary（VulnCheck）); 3.1 8.1 (CWA Security 研究文（AC:H，與 GHSA AC:L 並列不合併）) | Platypush 1.4.1 及更早版本（GHSA／NVD：1.4.2 以前）；前提：backend.http.resource_dirs 已設定（預設關閉，未設定時 /resources/ 一律回 404）；命令執行另需至少一個未登出的 web session（研究文） | Platypush 1.4.2（修復 commit 6909191220f949e8965d0577ecfc37ceb9e6ba9c，以 realpath 與 commonpath 檢查請求路徑仍在共享目錄內） |

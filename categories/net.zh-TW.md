@@ -1,8 +1,8 @@
-# 網路與安全（813）
+# 網路與安全（817）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (813)
+### 網路與安全 (817)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -819,3 +819,7 @@
 | [CVE-2024-29824](../entries/2024/020000/CVE-2024-29824) 🔥 📄 | Ivanti Endpoint Manager (EPM) | 3.1 8.8 (NVD Primary); 3.0 9.6 (HackerOne CNA（NVD Secondary；GHSA 採此分，Scope Changed 與 NVD Primary 並列不合併）) | Ivanti EPM 2022 SU5 及更早版本之 Core server（NVD 描述與 CPE：2022 SU1–SU5 及 2022 以前）；EPM 2024 是否受影響本次廠商原文未取得，inconclusive | 廠商 2024 年 5 月 Security Advisory 之修補（論壇頁 JS 渲染、curl 未取得正文，inconclusive）；二手報導並列兩說：2022 SU5 專用 hot patch（套用後重啟 Core server 或 IISRESET），及升級 2022 SU6／2024 SU1——何者對應本 CVE 須以廠商原文核對，不合併斷言 |
 | [CVE-2024-9379](../entries/2024/000000/CVE-2024-9379) 🔥 📄 | Ivanti Cloud Services Appliance (CSA) | 3.1 6.5 (CNA Secondary／GHSA（廠商口徑）); 3.1 7.2 (NVD Primary（與廠商口徑衝突，並列不合併）) | Ivanti CSA 5.0.2 之前版本（NVD CPE <5.0.2）；KEV 另指出 CSA 4.6.x 已達生命週期終止 | 升級至 CSA 5.0.2 或之後版本；4.6.x 已 EOL，KEV 要求移除使用或升級至 5.0.x 或之後支援版本 |
 | [CVE-2024-9380](../entries/2024/000000/CVE-2024-9380) 🔥 📄 | Ivanti Cloud Services Appliance (CSA) | 3.1 7.2 (NVD Primary（CNA Secondary 與 GHSA 同分同向量）) | Ivanti CSA 5.0.2 之前版本（NVD CPE：endpoint_manager_cloud_services_appliance <5.0.2）；KEV 另指出 CSA 4.6.x 已達生命週期終止。CWE 並列：KEV／CNA 記 CWE-77，NVD Primary 記 CWE-78 | 升級至 CSA 5.0.2 或之後版本；4.6.x 已 EOL，KEV 要求移除使用或升級至 5.0.x 或之後支援版本 |
+| [CVE-2020-15415](../entries/2020/010000/CVE-2020-15415) 🔥 📄 | DrayTek Vigor3900 / Vigor2960 / Vigor300B | 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA-65hg-r7rx-55rg（與 NVD Primary／Secondary 同分同向量，並列照錄）); 2.0 7.5 (NVD Primary（v2 口徑並列）) | DrayTek Vigor3900、Vigor2960、Vigor300B，韌體 1.5.1 以前（NVD CPE：三型號 firmware versionEndExcluding 1.5.1） | 升級至韌體 1.5.1 或更新（依 NVD「before 1.5.1」界定）；廠商通告頁本次 curl 回 403（JS／機器人檢查），未取得廠商原文核對，inconclusive |
+| [CVE-2023-25280](../entries/2023/020000/CVE-2023-25280) 🔥 📄 | D-Link DIR-820 (DIR-820L A1) | 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA-3pm3-vpvc-2wpp（與 NVD Primary／Secondary 同分同向量，並列照錄）) | D-Link DIR820LA1_FW105B03（NVD 描述；CPE：DIR-820L firmware 1.05b03）；KEV 產品名作 DIR-820 Router，型號口徑並列不合併 | 無修復版：KEV requiredAction 指產品已 EoL／EoS，應停用；KEV 連結之 D-Link SAP10358 為 Mirai 變種與其他 CVE 之公告，未提本 CVE，廠商對本 CVE 之修復說明 inconclusive |
+| [CVE-2024-7593](../entries/2024/000000/CVE-2024-7593) 🔥 📄 | Ivanti Virtual Traffic Manager (vTM) | 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA-8j5m-w2v7-mx38（與 NVD Primary／CNA Secondary 同分同向量，並列照錄）) | Ivanti vTM 非 22.2R1／22.7R2 之版本（NVD 描述）；NVD CPE 列 22.2、22.3、22.3R2、22.5R1、22.6R1、22.7R1 | 升級至 22.2R1 或 22.7R2（NVD 描述）；NVD affectedData 另以 lessThan 界定 22.3R3／22.5R2／22.6R2 等分支修復界線，廠商通告頁 JS 渲染、curl 未取得正文核對，兩口徑並列不合併，inconclusive |
+| [CVE-2024-8963](../entries/2024/000000/CVE-2024-8963) 🔥 📄 | Ivanti Cloud Services Appliance (CSA) | 3.1 9.1 (NVD Primary); 3.1 9.4 (CNA（NVD Secondary；GHSA 採此分，可用性衝擊口徑與 NVD Primary 並列不合併）) | Ivanti CSA 4.6 Patch 519 以前版本（NVD 描述與 CPE：4.6、4.6 Patch 512、4.6 Patch 518）；CSA 5.0.x 是否受影響，KEV 要求升級至 5.0.x 線，廠商原文未取得，inconclusive | 升級至 4.6 Patch 519（NVD 描述「before 4.6 Patch 519」）；KEV 指出 CSA 4.6.x 已達生命週期結束（End-of-Life），要求移除 4.6.x 或升級至受支援之 5.0.x 線，4.6.x 後續漏洞未必再有安全更新。廠商通告正文 JS 渲染、curl 未取得，inconclusive |
