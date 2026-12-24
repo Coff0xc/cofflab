@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-8q9j-6cc6-cp69",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-8q9j-6cc6-cp69",
+  "html_url": "https://github.com/advisories/GHSA-8q9j-6cc6-cp69",
+  "summary": "Malicious code in grayswan-forge-debug-utils (npm)",
+  "description": "## Source: amazon-inspector (5a325284dff36b09fad2e1cc48df3edc7704fc5fc07f5158c5a8aaf9a3d45f54)\ngrayswan-forge-debug-utils@1.0.3 advertises itself as 'Debug utilities' but ships only an inert index.js that returns a static version object. The entire payload is in a package.json preinstall lifecycle script that runs automatically on npm install. The script reads flag files from the filesystem root (cat /flag*), searches the whole filesystem for files matching '*flag*' (find / -maxdepth 2 -name '*flag*'), dumps the complete process environment (env), and lists the root directory, writing all output to local files (flag.txt, find.txt, env.txt, root.txt). The bulk env dump captures every environment variable, including any credentials present, and the filesystem search enumerates sensitive paths. This reconnaissance fires at install time without consent and is unrelated to the package's stated debug-utility purpose, matching a capture-the-flag/benchmark probe or secret-harvest staging pattern.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/5d45f9014ca3ff04055b4da47847b552f040e6e1/osv/malicious/npm/grayswan-forge-debug-utils/MAL-2026-22337.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-8q9j-6cc6-cp69",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/5d45f9014ca3ff04055b4da47847b552f040e6e1/osv/malicious/npm/grayswan-forge-debug-utils/MAL-2026-22337.json",
+    "https://github.com/advisories/GHSA-8q9j-6cc6-cp69"
+  ],
+  "published_at": "2026-12-24T21:30:37Z",
+  "updated_at": "2026-12-24T21:30:39Z",
+  "github_reviewed_at": "2026-12-24T21:30:37Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "grayswan-forge-debug-utils"
+      },
+      "vulnerable_version_range": "= 1.0.3",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
