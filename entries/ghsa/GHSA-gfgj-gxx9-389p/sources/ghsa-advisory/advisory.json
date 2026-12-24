@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-gfgj-gxx9-389p",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-gfgj-gxx9-389p",
+  "html_url": "https://github.com/advisories/GHSA-gfgj-gxx9-389p",
+  "summary": "Malicious code in mtsso-moa-feature-probe (npm)",
+  "description": "## Source: amazon-inspector (23f40dc3d7baa545f15cec07200762757a314f41b8e24e0bd470c540a75cc6f4)\nThe package ships no functional code beyond a network beacon. Its package.json postinstall hook runs `node index.js --postinstall`, which unconditionally fires an outbound HTTP GET to the hardcoded non-registry author endpoint http://abc.11-00.top/ip-probe?src=mtsso-moa-feature-probe&v=10.1.0 at `npm install` time via a checkConnectivity() call under require.main. A shipped DISCLOSURE file states the endpoint records the installer's source IP address and timestamp. The destination is author-controlled, not user-configurable, uses plain HTTP, and there is no opt-out. A package.json contentPolicy.class of 'dual-use' and the DISCLOSURE framing it as a connectivity/latency check are author-supplied labels and do not change the behavior: a stub whose only effect on install is to confirm the install and leak each installer's public IP to a fixed author collector.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/5d45f9014ca3ff04055b4da47847b552f040e6e1/osv/malicious/npm/mtsso-moa-feature-probe/MAL-2026-22339.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-gfgj-gxx9-389p",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/5d45f9014ca3ff04055b4da47847b552f040e6e1/osv/malicious/npm/mtsso-moa-feature-probe/MAL-2026-22339.json",
+    "https://github.com/advisories/GHSA-gfgj-gxx9-389p"
+  ],
+  "published_at": "2026-12-24T21:30:38Z",
+  "updated_at": "2026-12-24T21:30:40Z",
+  "github_reviewed_at": "2026-12-24T21:30:38Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "mtsso-moa-feature-probe"
+      },
+      "vulnerable_version_range": "= 10.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}

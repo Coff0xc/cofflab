@@ -1,0 +1,23 @@
+id: GHSA-gfgj-gxx9-389p
+category: runtime
+aliases: []
+product: mtsso-moa-feature-probe (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: mtsso-moa-feature-probe = 10.1.0
+fixed: 無修復版
+advisory:
+- name: GHSA-gfgj-gxx9-389p
+  url: https://github.com/advisories/GHSA-gfgj-gxx9-389p
+  published: '2026-12-24'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例以 GHSA 通告源入庫，包代碼不收、永不執行。通告載明除網路信標外無功能程式碼：postinstall 於安裝時無條件對 http://abc.11-00.top/ip-probe 發 HTTP GET（帶包名與版本參數），端點記錄來源 IP 與時間戳，作者控制、明文 HTTP、無 opt-out，dual-use／連通性檢查說法為作者自述。通告無修復版本（first_patched_version 為空）。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-24：通告快照核對吻合（type=malware、CWE-506、mtsso-moa-feature-probe = 10.1.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-24'
+purl:
+- pkg:npm/mtsso-moa-feature-probe
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
