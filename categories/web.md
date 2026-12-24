@@ -1,8 +1,8 @@
-# Web / CMS (821)
+# Web / CMS (822)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (821)
+### Web / CMS (822)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -827,3 +827,4 @@
 | [CVE-2026-159152](../entries/2026/150000/CVE-2026-159152) 📄 | facileManager | 3.1 10.0 (GHSA); 4.0 10.0 (NVD Secondary（VulnCheck）); 3.1 9.0 (CWA Security 研究文（AC:H，與 GHSA AC:L 並列不合併）) | facileManager 6.0.10 及更早版本（GHSA／NVD：6.0.11 以前）；前提：管理員已生成 SSH 金鑰對，且受管伺服器以 SSH 更新方式安裝（研究文） | facileManager 6.0.11（?ssh= 請求僅允許 user 與 key_pub；修復 commit fb2c777616b1111c90c07fcfa3aeb41af6fc7c9f） |
 | [CVE-2026-159153](../entries/2026/150000/CVE-2026-159153) 📄 | Platypush | 3.1 9.8 (GHSA); 4.0 9.3 (NVD Secondary（VulnCheck）); 3.1 8.1 (CWA Security 研究文（AC:H，與 GHSA AC:L 並列不合併）) | Platypush 1.4.1 及更早版本（GHSA／NVD：1.4.2 以前）；前提：backend.http.resource_dirs 已設定（預設關閉，未設定時 /resources/ 一律回 404）；命令執行另需至少一個未登出的 web session（研究文） | Platypush 1.4.2（修復 commit 6909191220f949e8965d0577ecfc37ceb9e6ba9c，以 realpath 與 commonpath 檢查請求路徑仍在共享目錄內） |
 | [CVE-2026-159194](../entries/2026/150000/CVE-2026-159194) 🔥 📄 | Forgejo (Actions) | 3.1 9.9 (cve@mitre.org CNA（NVD Secondary）) | Forgejo 15.0.15 之前版本；16.0.0 至 17.0.5 之前版本（NVD affected，semver） | Forgejo 15.0.15 或 17.0.5 |
+| [CVE-2024-38856](../entries/2024/030000/CVE-2024-38856) 🔥 📄 | Apache OFBiz | 3.1 9.8 (NVD Primary（分歧：Secondary 與 GHSA 為 8.1，CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N）) | Apache OFBiz 18.12.14 及之前版本（廠商通告 through 18.12.14；NVD CPE versionEndExcluding 18.12.15；OFBiz 安全頁記 affected releases before 18.12.15） | 升級至 Apache OFBiz 18.12.15（廠商通告與 OFBiz 安全頁：fixed in 18.12.15，commit 31d8d7） |

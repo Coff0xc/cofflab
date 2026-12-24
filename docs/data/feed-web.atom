@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-24T01:49:21Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-24T02:46:29Z</updated>
 <entry><title>CVE-2026-159194 Forgejo (Actions)</title><id>urn:cofflab:CVE-2026-159194</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-159194"/><summary>KEV=False wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2026-159153 Platypush</title><id>urn:cofflab:CVE-2026-159153</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-159153"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-159152 facileManager</title><id>urn:cofflab:CVE-2026-159152</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-159152"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
+<entry><title>CVE-2024-38856 Apache OFBiz</title><id>urn:cofflab:CVE-2024-38856</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2024-38856"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-157272 CMSSW ECAL CondDB</title><id>urn:cofflab:CVE-2026-157272</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-157272"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2025-48928 TeleMessage TM SGNL</title><id>urn:cofflab:CVE-2025-48928</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-48928"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2025-48927 TeleMessage TM SGNL</title><id>urn:cofflab:CVE-2025-48927</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-48927"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2025-24893 XWiki Platform</title><id>urn:cofflab:CVE-2025-24893</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-24893"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2025-14611 Gladinet CentreStack and TrioFox</title><id>urn:cofflab:CVE-2025-14611</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-14611"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2025-12480 Gladinet Triofox</title><id>urn:cofflab:CVE-2025-12480</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-12480"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2025-11371 Gladinet CentreStack and Triofox</title><id>urn:cofflab:CVE-2025-11371</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-11371"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

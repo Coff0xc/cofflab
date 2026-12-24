@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（995）
+# 運行環境 / 框架 / 瀏覽器（999）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (995)
+### 運行環境 / 框架 / 瀏覽器 (999)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1001,3 +1001,7 @@
 | [CVE-2014-0497](../entries/2014/000000/CVE-2014-0497) 🔥 📄 | Adobe Flash Player | 3.1 9.8 (NVD Primary); 3.1 8.8 (NVD Secondary／GHSA（與 Primary 之 UI 口徑衝突，並列不合併）); 2.0 10.0 (NVD Primary（CVSS v2 口徑，並列不合併）) | Flash Player 11.7.700.261 之前與 11.8.x 至 12.0.x 之 12.0.0.44 之前（Windows／Mac OS X）、11.2.202.336 之前（Linux）；NVD CPE 另列 Chrome 32.0.1700.107 之前 | 歷史修復版為 Flash Player 11.7.700.261／12.0.0.44／11.2.202.336；產品已達生命週期終止，KEV 要求停止使用 |
 | [CVE-2014-0502](../entries/2014/000000/CVE-2014-0502) 🔥 📄 | Adobe Flash Player / Adobe AIR | 3.1 8.8 (NVD Primary（Secondary 與 GHSA 同分同向量）); 2.0 10.0 (NVD Primary（CVSS v2 口徑，並列不合併）) | Flash Player 11.7.700.269 之前與 11.8.x 至 12.0.x 之 12.0.0.70 之前（Windows／Mac OS X）、11.2.202.341 之前（Linux）；Adobe AIR、AIR SDK 與 AIR SDK & Compiler 4.0.0.1628 之前。CWE 衝突並列：NVD Primary／Secondary 與 GHSA 記 CWE-415，KEV 記 CWE-399 | 歷史修復版為 Flash Player 11.7.700.269／12.0.0.70／11.2.202.341 與 AIR 4.0.0.1628；產品已達生命週期終止，KEV 要求停止使用 |
 | [CVE-2024-38226](../entries/2024/030000/CVE-2024-38226) 🔥 📄 | Microsoft Publisher | 3.1 7.3 (Microsoft MSRC CNA Secondary（GHSA 同分同向量；MSRC 另標 temporal 6.8、E:F/RL:O/RC:C；NVD 無 Primary 分數）) | Microsoft Publisher 2016、Office 2019、Office LTSC 2021（NVD CPE 列示，含 x64／x86）；完整受影響版本以 MSRC 安全更新表為準，本次未逐版抄錄。CWE 並列：廠商／KEV 記 CWE-693，NVD Primary 記 NVD-CWE-noinfo | 安裝 2024 年 9 月 Microsoft 安全更新（MSRC releaseNumber 2024-Sep）；逐版 KB／建置號本次未取得，不編造 |
+| [CVE-2016-3714](../entries/2016/000000/CVE-2016-3714) 🔥 📄 | ImageMagick | 3.1 8.4 (NVD Primary（Secondary 同分同向量；GHSA 為 CVSS 3.0 同分同向量要素；注意 Primary 向量為 AV:L）); 2.0 10.0 (NVD Primary（CVSS v2 口徑，攻擊向量 AV:N 與 v3.1 之 AV:L 分歧，並列不合併）) | ImageMagick 6.9.3-10 之前與 7.x 之 7.0.1-1 之前（NVD 描述；CPE 列至 6.9.3-9 與 7.0.0-0／7.0.1-0），EPHEMERAL、HTTPS、MVG、MSL、TEXT、SHOW、WIN、PLT 等 coder 受影響。CWE 各源一致記 CWE-20 | 升級至 ImageMagick 6.9.3-10／7.0.1-1 以上或發行版修復套件（NVD 描述門檻） |
+| [CVE-2024-7262](../entries/2024/000000/CVE-2024-7262) 🔥 📄 | Kingsoft WPS Office | 3.1 7.8 (NVD Primary（GHSA 同分同向量）); 4.0 9.3 (NVD Secondary（ESET security@eset.com，CVSS v4.0 口徑，與 Primary 分歧並列不合併）) | Windows 版 Kingsoft WPS Office 12.2.0.13110 至 12.2.0.16412 之前（不含 12.2.0.16412，NVD 描述與 CPE 一致）。CWE 各源一致記 CWE-22，KEV 名稱作 Path Traversal | 升級 WPS Office 至 12.2.0.16412 以上（NVD CPE versionEndExcluding 門檻） |
+| [CVE-2024-7965](../entries/2024/000000/CVE-2024-7965) 🔥 📄 | Google Chromium V8 | 3.1 8.8 (NVD Primary（Secondary 與 GHSA 同分同向量；Chromium 安全嚴重度 High）) | Google Chrome 128.0.6613.84 之前版本（NVD 描述與 CPE versionEndExcluding 128.0.6613.84；CPE 另列 Microsoft Edge Chromium 128.0.2739.42 之前）；KEV 指出其他 Chromium 系瀏覽器亦可能受影響。CWE 並列衝突：NVD Primary 記 CWE-787，KEV／Secondary 記 CWE-358，GHSA 兩者並列 | 升級至 Chrome 128.0.6613.84（Windows／Mac 為 128.0.6613.84/.85）或之後版本；Chromium 系瀏覽器依各自廠商更新 |
+| [CVE-2024-7971](../entries/2024/000000/CVE-2024-7971) 🔥 📄 | Google Chromium V8 | 3.1 9.6 (NVD Primary（分歧：Secondary 與 GHSA 為 8.8，CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H；Chromium 安全嚴重度 High）) | Google Chrome 128.0.6613.84 之前版本（NVD 描述與 CPE versionEndExcluding 128.0.6613.84；CPE 另列 Microsoft Edge 128.0.2739.42 之前）；KEV 指出其他 Chromium 系瀏覽器亦可能受影響 | 升級至 Chrome 128.0.6613.84（Windows／Mac 為 128.0.6613.84/.85）或之後版本（Google 2024-08-21 釋出修復）；Chromium 系瀏覽器依各自廠商更新 |

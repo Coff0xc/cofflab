@@ -1,8 +1,8 @@
-# 網路與安全（819）
+# 網路與安全（822）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (819)
+### 網路與安全 (822)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -825,3 +825,6 @@
 | [CVE-2024-8963](../entries/2024/000000/CVE-2024-8963) 🔥 📄 | Ivanti Cloud Services Appliance (CSA) | 3.1 9.1 (NVD Primary); 3.1 9.4 (CNA（NVD Secondary；GHSA 採此分，可用性衝擊口徑與 NVD Primary 並列不合併）) | Ivanti CSA 4.6 Patch 519 以前版本（NVD 描述與 CPE：4.6、4.6 Patch 512、4.6 Patch 518）；CSA 5.0.x 是否受影響，KEV 要求升級至 5.0.x 線，廠商原文未取得，inconclusive | 升級至 4.6 Patch 519（NVD 描述「before 4.6 Patch 519」）；KEV 指出 CSA 4.6.x 已達生命週期結束（End-of-Life），要求移除 4.6.x 或升級至受支援之 5.0.x 線，4.6.x 後續漏洞未必再有安全更新。廠商通告正文 JS 渲染、curl 未取得，inconclusive |
 | [CVE-2024-6670](../entries/2024/000000/CVE-2024-6670) 🔥 📄 | Progress WhatsUp Gold | 3.1 9.8 (NVD Primary（CNA Secondary security@progress.com 與 GHSA 同分同向量）) | WhatsUp Gold 2024.0.0 之前版本（NVD 描述；NVD CPE versionEndExcluding 24.0，兩種版號寫法並列）；KEV 另指出應用程式僅設定單一使用者時可取得該使用者加密密碼 | 升級至 2024.0.0 或之後版本（依 NVD 描述推定首修門檻；廠商公告正文本次 curl 僅得 JS 頁面、未讀到逐版修復表，inconclusive） |
 | [CVE-2024-8190](../entries/2024/000000/CVE-2024-8190) 🔥 📄 | Ivanti Cloud Services Appliance (CSA) | 3.1 7.2 (NVD Primary（CNA Secondary 與 GHSA 同分同向量）) | Ivanti CSA 4.6 Patch 518 及之前版本（NVD 描述與 CPE）；KEV 指出 CSA 4.6.x 已達生命週期終止 | KEV requiredAction：移除 CSA 4.6.x 使用或升級至 5.0.x 支援版本線，因 4.6.x 後續漏洞 unlikely 再獲安全更新；廠商公告正文本次 curl 僅得 JS 頁面、未讀到修復補丁版號（inconclusive） |
+| [CVE-2021-20123](../entries/2021/020000/CVE-2021-20123) 🔥 📄 | DrayTek VigorConnect | 3.1 7.5 (NVD Primary（Secondary 與 GHSA 同分同向量）) | DrayTek VigorConnect 1.6.0-B3（NVD 描述與 CPE 1.6.0 beta3）；其他版本是否受影響廠商正文未讀到，inconclusive。CWE 並列：NVD／KEV 記 CWE-22，GHSA 另列 CWE-668 | 升級至 VigorConnect 1.6.1 或之後版本（Tenable TRA-2021-42 Solution 與披露時間線：DrayTek 2021-10-08 告知已於 1.6.1 修復） |
+| [CVE-2021-20124](../entries/2021/020000/CVE-2021-20124) 🔥 📄 | DrayTek VigorConnect | 3.1 7.5 (NVD Primary（Secondary 與 GHSA 同分同向量）) | DrayTek VigorConnect 1.6.0-B3（NVD 描述與 CPE 1.6.0 beta3）；其他版本是否受影響廠商正文未讀到，inconclusive。CWE 並列：NVD／KEV 記 CWE-22，GHSA 另列 CWE-668 | 升級至 VigorConnect 1.6.1 或之後版本（Tenable TRA-2021-42 Solution 與披露時間線：DrayTek 2021-10-08 告知已於 1.6.1 修復） |
+| [CVE-2024-40766](../entries/2024/040000/CVE-2024-40766) 🔥 📄 | SonicWall SonicOS | 3.1 9.8 (NVD Primary); 3.1 9.3 (NVD Secondary（GHSA 同分同向量，與 Primary 之 Scope／影響口徑分歧，並列不合併）) | SonicWall 防火牆 Gen 5 與 Gen 6 裝置，以及 Gen 7 裝置 SonicOS 7.0.1-5035 及更舊版本（NVD 描述）；NVD CPE 另列修復前門檻 5.9.2.14-13o／6.5.2.8-2n／6.5.4.15.116n 之前。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary（SonicWall PSIRT）與 KEV、GHSA 記 CWE-284 | 升級 SonicOS 至修復版本以上（Gen 7 高於 7.0.1-5035；其他分支達 5.9.2.14-13o／6.5.2.8-2n／6.5.4.15.116n 以上，依 NVD CPE 門檻；廠商通告正文本次為 JS 殼頁未讀到，確切修復版號以廠商通告為準） |

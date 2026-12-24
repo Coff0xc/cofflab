@@ -1,8 +1,8 @@
-# OS / System / DevOps (334)
+# OS / System / DevOps (336)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (334)
+### OS / System / DevOps (336)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -340,3 +340,5 @@
 | [CVE-2024-43573](../entries/2024/040000/CVE-2024-43573) 🔥 📄 | Microsoft Windows MSHTML Platform | 3.1 6.5 (Microsoft MSRC（廠商口徑，GHSA 同分同向量；MSRC 另標 temporal 6.0、E:F/RL:O/RC:C）); 3.1 8.1 (NVD Primary（與廠商口徑衝突，並列不合併）) | 受支援的 Microsoft Windows 版本（MSRC FAQ：除 Windows Server 2008／2008 R2／2012 外之受支援 Windows；Server 2012 R2 另有 IE 累積更新）；NVD CPE 列 Windows 10 1507／1607／1809／21H2／22H2 等多版逐版修復門檻，完整逐版清單以 MSRC 安全更新表為準，本次未逐版抄錄（inconclusive 逐版） | 安裝 2024 年 10 月 Microsoft 安全更新（含 IE 累積更新：MSHTML 平臺仍受支援，僅裝 Security Only 者建議一併裝 IE 累積更新，MSRC FAQ 原文）；逐版 KB／建置號本次未取得，不編造 |
 | [CVE-2024-38217](../entries/2024/030000/CVE-2024-38217) 🔥 📄 | Microsoft Windows Mark of the Web (MOTW) | 3.1 5.4 (Microsoft MSRC CNA Secondary（GHSA 同分同向量；MSRC 另標 temporal 5.0、E:F/RL:O/RC:C；NVD 無 Primary 分數）) | 受支援的 Microsoft Windows 版本（NVD CPE 列 Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2 等逐版修復門檻，完整逐版清單以 MSRC 安全更新表為準，本次未逐版抄錄）。CWE 並列：廠商／KEV 記 CWE-693，NVD Primary 記 NVD-CWE-noinfo | 安裝 2024 年 9 月 Microsoft 安全更新（MSRC releaseNumber 2024-Sep）；逐版 KB／建置號本次未取得，不編造 |
 | [CVE-2024-43461](../entries/2024/040000/CVE-2024-43461) 🔥 📄 | Microsoft Windows MSHTML Platform | 3.1 8.8 (Microsoft MSRC CNA Secondary（GHSA 同分同向量；MSRC 另標 temporal 8.2、E:F/RL:O/RC:C；NVD 無 Primary 分數）) | 受支援的 Microsoft Windows 版本（MSRC FAQ：所有受支援 Windows；IE 累積更新另涵蓋 Server 2008／2008 R2／2012／2012 R2）；NVD CPE 列 Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2 等逐版修復門檻，完整逐版清單以 MSRC 安全更新表為準，本次未逐版抄錄。CWE 並列：廠商／KEV 記 CWE-451，NVD Primary 記 NVD-CWE-Other | 安裝 2024 年 9 月 Microsoft 安全更新（含 IE 累積更新：MSHTML 平臺仍受支援，MSRC FAQ 原文）；逐版 KB／建置號本次未取得，不編造 |
+| [CVE-2017-1000253](../entries/2017/1000000/CVE-2017-1000253) 🔥 📄 | Linux Kernel | 3.1 7.8 (NVD Primary（Secondary 同分同向量；GHSA 為 CVSS 3.0 同分同向量要素）); 2.0 7.2 (NVD Primary（CVSS v2 口徑，並列不合併）) | 未套用 2015-04-14 修復 commit a87938b2e246b81b4fb713edb371a9fa3c5c3c86 之長期支援核心（NVD 描述）；NVD CPE 列 Linux kernel 2.6.25 至 3.2.70 之前、3.11 至 3.12.43 之前、3.13 至 3.14.41 之前、3.15 至 3.16.35 之前、3.17 至 3.18.14 之前、3.19 至 3.19.7 之前等分支，及 CentOS 6.x／7.x 舊版。CWE 各源一致記 CWE-119 | 套用核心修復 commit a87938b2e246b81b4fb713edb371a9fa3c5c3c86（2015 年 4 月修復、2015 年 5 月回移植至 Linux 3.10.77）或升級至含修復之發行版核心 |
+| [CVE-2024-38014](../entries/2024/030000/CVE-2024-38014) 🔥 📄 | Microsoft Windows Installer | 3.1 7.8 (NVD Secondary（Microsoft secure@microsoft.com；NVD 無 Primary 分數，GHSA 同分同向量）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2／24H2、Windows Server 2008 SP2／2008 R2／2012／2012 R2／2016／2019／2022／2022 23H2（NVD CPE 列示，修復前建置）。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary（Microsoft）與 KEV、GHSA 記 CWE-269 | 套用 Microsoft 2024 年 9 月修復更新至各版修復建置以上（如 Windows 11 23H2 10.0.22631.4169、24H2 10.0.26100.1742、Windows 10 22H2 10.0.19045.4894、Server 2022 10.0.20348.2700，NVD CPE versionEndExcluding） |
