@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3326 entries, 3417 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3338 entries, 3429 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -285,6 +285,9 @@ CVE-2020-2883
 CVE-2020-29574
   sources/sophos-cyberoamos-cve-2020-29574  license unknown
                                 https://community.sophos.com/b/security-blog/posts/advisory-resolved-sql-injection-in-cyberoam-os-webadmin-cve-2020-29574
+CVE-2020-3259
+  sources/cisco-advisory        license unknown
+                                https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-info-disclose-9eJtycMB
 CVE-2020-6819
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -360,6 +363,9 @@ CVE-2021-33044
 CVE-2021-33045
   sources/dahua-advisory        license unknown
                                 https://www.dahuasecurity.com/support/cybersecurity/details/957
+CVE-2021-36380
+  sources/sunhillo-advisory     license unknown
+                                https://www.sunhillo.com/fb011/
 CVE-2021-39935
   sources/gitlab-ce-ee-cve-2021-39935  license unknown
                                 https://about.gitlab.com/releases/2021/12/06/security-release-gitlab-14-5-2-released/
@@ -498,6 +504,9 @@ CVE-2023-27351
 CVE-2023-28461
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-pj35-hgmm-7fgg
+CVE-2023-29360
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-29360
 CVE-2023-33538
   sources/unit42-report         license unknown
                                 https://unit42.paloaltonetworks.com/exploitation-of-cve-2023-33538/
@@ -624,6 +633,9 @@ CVE-2024-13161
 CVE-2024-1708
   sources/connectwise-advisory  license unknown
                                 https://www.connectwise.com/company/trust/security-bulletins/connectwise-screenconnect-23.9.8
+CVE-2024-1709
+  sources/connectwise-advisory  license unknown
+                                https://www.connectwise.com/company/trust/security-bulletins/connectwise-screenconnect-23.9.8
 CVE-2024-20353
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-websrvs-dos-X8gNucD2
@@ -651,6 +663,12 @@ CVE-2024-21182
 CVE-2024-21287
   sources/oracle-agile-plm-cve-2024-21287  license unknown
                                 https://www.oracle.com/security-alerts/alert-cve-2024-21287.html
+CVE-2024-21338
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21338
+CVE-2024-21410
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21410
 CVE-2024-21413
   sources/microsoft-msrc-cve-2024-21413  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21413
@@ -915,6 +933,9 @@ CVE-2024-4610
 CVE-2024-4671
   sources/google-advisory       license unknown
                                 https://chromereleases.googleblog.com/2024/05/stable-channel-update-for-desktop_9.html
+CVE-2024-47533
+  sources/cobbler-advisory      license unknown
+                                https://github.com/cobbler/cobbler/security/advisories/GHSA-m26c-fcgh-cp6h
 CVE-2024-47575
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-24-423
@@ -1698,6 +1719,9 @@ CVE-2026-0322
 CVE-2026-0342
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-p6w6-23f4-735x
+CVE-2026-0740
+  sources/wordfence-advisory    license unknown
+                                https://www.wordfence.com/threat-intel/vulnerabilities/id/0b606ded-ab50-486a-9337-97ee9f452f12?source=cve
 CVE-2026-0770
   sources/zdi-advisory          license unknown
                                 https://www.zerodayinitiative.com/advisories/ZDI-26-036/
@@ -3171,6 +3195,9 @@ CVE-2026-129995
 CVE-2026-130001
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-130001
+CVE-2026-13001
+  sources/wordfence-advisory    license unknown
+                                https://www.wordfence.com/threat-intel/vulnerabilities/id/f81a3429-f378-4295-adbe-ad6f1df59701?source=cve
 CVE-2026-130010
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -5624,6 +5651,9 @@ CVE-2026-157311
 CVE-2026-157312
   sources/johnjean-proxmox-cve-2026-157312  license unknown
                                 https://johnjean.io/advisories/proxmox-ve-hypervisor-takeover-from-console/
+CVE-2026-15748
+  sources/wordfence-advisory    license unknown
+                                https://www.wordfence.com/threat-intel/vulnerabilities/id/263ac05d-f1ca-46e3-a43e-3b45eb8066d4?source=cve
 CVE-2026-157865
   sources/prismiq-arize-cve-2026-157865  license unknown
                                 https://prismiqsecurity.com.au/research/arize-phoenix-password-reset-poisoning/
@@ -6497,6 +6527,9 @@ CVE-2026-56660
 CVE-2026-56828
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-56828
+CVE-2026-5718
+  sources/wordfence-advisory    license unknown
+                                https://www.wordfence.com/threat-intel/vulnerabilities/id/38f95d40-a6d4-429c-9872-9d2531e942eb?source=cve
 CVE-2026-57510
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-57510
@@ -7356,6 +7389,9 @@ CVE-2026-81534
 CVE-2026-81578
   sources/papercut-advisory     license unknown
                                 https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/
+CVE-2026-81780
+  sources/patchstack-advisory   license unknown
+                                https://patchstack.com/database/wordpress/plugin/hash-form/vulnerability/wordpress-hash-form-plugin-1-4-2-arbitrary-file-upload-vulnerability?_s_id=cve
 CVE-2026-8182
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-8182

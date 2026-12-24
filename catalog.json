@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T09:45:08Z",
+  "generated": "2026-12-24T10:49:36Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3326,
+  "entries": 3338,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 15.0,
-    "kev_disclosed_to_added_n": 802,
-    "kev_population": 802,
+    "kev_disclosed_to_added_n": 808,
+    "kev_population": 808,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
-    "wild_reported_to_ingested_n": 169,
-    "wild_population": 758,
-    "wild_missing_dates": 589
+    "wild_reported_to_ingested_n": 173,
+    "wild_population": 770,
+    "wild_missing_dates": 597
   },
   "items": [
     {
@@ -81140,6 +81140,497 @@
       "env_ref": "jetbrains-teamcity"
     },
     {
+      "id": "CVE-2024-21410",
+      "product": {
+        "en": "Microsoft Exchange Server",
+        "zh-TW": "Microsoft Exchange Server"
+      },
+      "score": "3.1 9.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "Microsoft Exchange Server 2016 CU23、2019 CU13／CU14 之修復前建置（NVD CPE 列舉）。CWE 說明：Microsoft Secondary 與 GHSA 記 CWE-287，NVD Primary 記 NVD-CWE-noinfo",
+      "fixed": "Exchange 2016 CU23 安裝 KB5036386（15.01.2507.037）、2019 CU13／CU14 安裝 KB5035606（15.2.1544.004）（MSRC CVRF 2024-Feb 原文）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2024/020000/CVE-2024-21410",
+      "mitigation": {
+        "patch": "安裝對應 KB 更新至修復建置以上（MSRC CVRF）；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "MSRC CVRF 未載 workaround（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；稽核 Exchange 異常驗證與權限變更，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2024-02-13",
+        "kev_added": "2024-02-15",
+        "kev_due": "2024-03-07",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21410",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-exchange-server"
+    },
+    {
+      "id": "CVE-2026-0740",
+      "product": {
+        "en": "Ninja Forms - File Uploads",
+        "zh-TW": "Ninja Forms - File Uploads"
+      },
+      "score": "3.1 9.8 (security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "WordPress 外掛 Ninja Forms - File Uploads 3.3.26 及以前全部版本（3.3.25 僅部分修復）",
+      "fixed": "3.3.27 或之後版本（NVD／Wordfence 原文：3.3.27 完整修復）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2026/000000/CVE-2026-0740",
+      "mitigation": {
+        "patch": "更新 Ninja Forms - File Uploads 至 3.3.27 或之後版本",
+        "workaround": "無法立即更新者停用該外掛（一般防禦面建議，廠商未載 workaround）",
+        "detection": "清查上傳目錄出現非預期 PHP／PHTML 檔案與 Alfa Team webshell 登入頁特徵（Censys 報告原文載明該活動投放 Alfa Team webshell 4.1）"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-04-07",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-12",
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "wordfence-advisory",
+          "upstream": "https://www.wordfence.com/threat-intel/vulnerabilities/id/0b606ded-ab50-486a-9337-97ee9f452f12?source=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ninja-forms-file-uploads"
+    },
+    {
+      "id": "CVE-2026-13001",
+      "product": {
+        "en": "Podlove Podcast Publisher",
+        "zh-TW": "Podlove Podcast Publisher"
+      },
+      "score": "3.1 9.8 (security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "WordPress 外掛 Podlove Podcast Publisher 4.5.1 及以前全部版本。CWE 說明：NVD／GHSA 記 CWE-20（機制為任意檔案上傳）",
+      "fixed": "修復版號 inconclusive（NVD／GHSA 未載；上游修復 commit 5b324686 已存在，Censys 載明受檢 187 站中 182 站版本高於受影響範圍，不編造版號）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2026/010000/CVE-2026-13001",
+      "mitigation": {
+        "patch": "更新至 4.5.1 之後版本（確切修復版號 inconclusive，以上游發布為準）",
+        "workaround": "無法立即更新者停用該外掛（一般防禦面建議，廠商未載 workaround）",
+        "detection": "清查快取／上傳目錄出現 GIF 標頭後接 PHP 內容之 .php 檔案（Censys 報告原文載明該活動手法）"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-07-14",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-12",
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "wordfence-advisory",
+          "upstream": "https://www.wordfence.com/threat-intel/vulnerabilities/id/f81a3429-f378-4295-adbe-ad6f1df59701?source=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "podlove-podcast-publisher"
+    },
+    {
+      "id": "CVE-2026-15748",
+      "product": {
+        "en": "Forminator Forms",
+        "zh-TW": "Forminator Forms"
+      },
+      "score": "3.1 9.8 (security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "WordPress 外掛 Forminator Forms 1.56.1 及以前全部版本",
+      "fixed": "1.56.2 或之後版本（Censys 報告口徑：受檢站點中 1.56.2 或之後列為已修復版本；NVD／GHSA 未載版號）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2026/010000/CVE-2026-15748",
+      "mitigation": {
+        "patch": "更新 Forminator 至 1.56.2 或之後版本（Censys 口徑）",
+        "workaround": "無法立即更新者停用該外掛或關閉公開表單提交（一般防禦面建議）",
+        "detection": "清查上傳目錄出現非預期可執行檔案；稽核偽造 Select 欄位值之公開表單提交（依 NVD 機制之一般防禦面建議）"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-08-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-12",
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "wordfence-advisory",
+          "upstream": "https://www.wordfence.com/threat-intel/vulnerabilities/id/263ac05d-f1ca-46e3-a43e-3b45eb8066d4?source=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "forminator-forms"
+    },
+    {
+      "id": "CVE-2026-5718",
+      "product": {
+        "en": "Drag and Drop Multiple File Upload for Contact Form 7",
+        "zh-TW": "Drag and Drop Multiple File Upload for Contact Form 7"
+      },
+      "score": "3.1 8.1 (security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "WordPress 外掛 Drag and Drop Multiple File Upload for Contact Form 7 1.3.9.7 及以前（自訂黑名單設定時觸發；1.3.9.7 為部分修復，後被繞過）",
+      "fixed": "修復版號 inconclusive（NVD／GHSA 未載完整修復版，僅載 1.3.9.7 部分修復遭繞過，不編造）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2026/000000/CVE-2026-5718",
+      "mitigation": {
+        "patch": "更新至上游完整修復版（版號 inconclusive，以上游發布為準）；勿僅停留在 1.3.9.7 部分修復版",
+        "workaround": "移除自訂黑名單設定或停用該外掛（依 NVD 原文觸發條件之一般防禦面建議）",
+        "detection": "清查上傳目錄出現 .htaccess 覆寫檔與非預期 PHP 檔案（Censys 報告原文載明該活動先上傳 .htaccess 再投 webshell）"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-04-17",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-12",
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "wordfence-advisory",
+          "upstream": "https://www.wordfence.com/threat-intel/vulnerabilities/id/38f95d40-a6d4-429c-9872-9d2531e942eb?source=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "drag-and-drop-multiple-file-upload-for-contact-form-7"
+    },
+    {
+      "id": "CVE-2026-81780",
+      "product": {
+        "en": "Hash Form",
+        "zh-TW": "Hash Form"
+      },
+      "score": "3.1 10.0 (audit@patchstack.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "WordPress 外掛 Hash Form 1.4.2 及以前版本",
+      "fixed": "1.4.3 或之後版本（Patchstack 原文）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "audit@patchstack.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2026/080000/CVE-2026-81780",
+      "mitigation": {
+        "patch": "更新 Hash Form 至 1.4.3 或之後版本",
+        "workaround": "無法立即更新者停用該外掛（一般防禦面建議）",
+        "detection": "清查 wp-content/uploads/hashform/ 出現非預期可執行檔案（依公開 PoC README 載明之落點，靜態核實）"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-08-31",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "patchstack-advisory",
+          "upstream": "https://patchstack.com/database/wordpress/plugin/hash-form/vulnerability/wordpress-hash-form-plugin-1-4-2-arbitrary-file-upload-vulnerability?_s_id=cve",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "audit@patchstack.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "hash-form"
+    },
+    {
       "id": "CVE-2026-40217",
       "product": {
         "en": "BerriAI LiteLLM",
@@ -116114,7 +116605,7 @@
       "repro": "Partial",
       "verified": false,
       "kev": false,
-      "in_the_wild": false,
+      "in_the_wild": true,
       "malware": false,
       "code_available": false,
       "epss": {
@@ -116124,11 +116615,16 @@
       },
       "tags": [
         "net",
+        "in-the-wild",
         "rce"
       ],
       "collected": "2026-11-25",
       "path": "entries/2026/130000/CVE-2026-136823",
-      "mitigation": null,
+      "mitigation": {
+        "patch": "廠商尚無公開修復版本（DugganUSA 2026-12-24 報告：所讀 D-Link 來源均無修復）；產品已停產，規劃更換裝置",
+        "workaround": "關閉遠端管理／WAN 存取，設定頁勿暴露於網際網路；曾暴露者視為已遭入侵，恢復出廠設定並更換管理與 Wi-Fi 密碼（DugganUSA 報告建議）",
+        "detection": "稽核設定頁外部存取與 flupl 相關異常請求；無廠商偵測指標資料（inconclusive）"
+      },
       "purl": null,
       "updated": "2026-12-22",
       "timeline": {
@@ -116163,8 +116659,8 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
         }
       ],
-      "priority": "P2",
-      "rationale": "CVSS 10.0 >= 8.5",
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -180828,6 +181324,220 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2020-3259",
+      "product": {
+        "en": "Cisco ASA and FTD",
+        "zh-TW": "Cisco ASA and FTD"
+      },
+      "score": "3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.0 7.5 (psirt@cisco.com（NVD Secondary）); 2.0 5.0 (nvd@nist.gov（NVD Primary）)",
+      "affected": "Cisco ASA 9.8／9.9／9.10／9.12／9.13 與 FTD 6.2.3／6.3.0／6.4.0／6.5.0 之修復前版本（NVD CPE 列舉）。CWE 說明：Cisco Secondary 與 GHSA 記 CWE-200，NVD Primary 記 NVD-CWE-noinfo",
+      "fixed": "升級至 ASA 9.8.4.20／9.9.2.67／9.10.1.40／9.12.3.9／9.13.1.10 或 FTD 6.2.3.16／6.3.0.6／6.4.0.9／6.5.0.5 或之後版本（NVD CPE 修復邊界；廠商公告原頁本次直抓連線中斷，版號以 NVD 為準）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "psirt@cisco.com（NVD Secondary）"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary）"
+        }
+      ],
+      "cwe": [
+        "CWE-200"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2020/000000/CVE-2020-3259",
+      "mitigation": {
+        "patch": "升級至各分支修復版本以上（NVD CPE 邊界）；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商公告原文未讀到（inconclusive），不編造；限制 Web 服務介面存取來源，為一般防禦面建議",
+        "detection": "無廠商偵測指標資料（inconclusive）；稽核 Web 服務介面異常 GET 請求，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2024-02-15",
+        "kev_due": "2024-03-07",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "cisco-advisory",
+          "upstream": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-info-disclose-9eJtycMB",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "psirt@cisco.com（NVD Secondary）",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-36380",
+      "product": {
+        "en": "SureLine",
+        "zh-TW": "SureLine"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；CISA CNA Secondary 與 GHSA 同分同向量）); 2.0 10.0 (nvd@nist.gov（NVD Primary）)",
+      "affected": "Sunhillo SureLine 8.7.0 及以前版本（廠商 Field Bulletin FB011 原文）",
+      "fixed": "升級至 v8.7.0.1.1（分支）或 v8.7.1 及之後版本（廠商 FB011 原文）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；CISA CNA Secondary 與 GHSA 同分同向量）"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "nvd@nist.gov（NVD Primary）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2021/030000/CVE-2021-36380",
+      "mitigation": {
+        "patch": "升級至 v8.7.0.1.1 或 v8.7.1 及之後版本；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商公告未載 workaround（inconclusive），不編造；勿將管理介面暴露於不受控網路，為一般防禦面建議",
+        "detection": "無廠商偵測指標資料（inconclusive）；稽核 networkDiag.cgi 異常請求，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2024-03-05",
+        "kev_due": "2024-03-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "sunhillo-advisory",
+          "upstream": "https://www.sunhillo.com/fb011/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.7.0.1.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；CISA CNA Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -258590,6 +259300,182 @@
       "env_ref": "google-chrome-chromium-visuals"
     },
     {
+      "id": "CVE-2024-1709",
+      "product": {
+        "en": "ScreenConnect",
+        "zh-TW": "ScreenConnect"
+      },
+      "score": "3.1 10.0 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）)",
+      "affected": "ConnectWise ScreenConnect 23.9.7 及以前版本。CWE 說明：CNA Secondary、KEV 與 GHSA 記 CWE-288，NVD Primary 記 NVD-CWE-Other",
+      "fixed": "升級至 ScreenConnect 23.9.8 或之後版本；無維護合約者可先升修補版 22.4.20001（廠商公告原文）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2024/000000/CVE-2024-1709",
+      "mitigation": {
+        "patch": "立即升級至 ScreenConnect 23.9.8 或之後版本（無維護合約者 22.4.20001 修補版）；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商對未修補之自架實例已推行暫停措施（廠商公告 2024-02-22 更新原文）；勿將管理介面暴露於網際網路，為一般防禦面建議",
+        "detection": "依廠商公告 2024-02-20 更新所載 IOC 清查（公告原文）；稽核異常管理員帳號建立，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2024-02-21",
+        "kev_added": "2024-02-22",
+        "kev_due": "2024-02-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "connectwise-advisory",
+          "upstream": "https://www.connectwise.com/company/trust/security-bulletins/connectwise-screenconnect-23.9.8",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "screenconnect"
+    },
+    {
+      "id": "CVE-2024-47533",
+      "product": {
+        "en": "Cobbler",
+        "zh-TW": "Cobbler"
+      },
+      "score": "3.1 9.8 (security-advisories@github.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "Cobbler 3.0.0 起、3.2.3 與 3.3.7 之前版本（GHSA 範圍：>=3.0.0 <3.2.3 與 >=3.3.0 <3.3.7）",
+      "fixed": "升級至 Cobbler 3.2.3／3.3.7 或之後版本（4.0 線已含修復，廠商公告原文）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security-advisories@github.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2024/040000/CVE-2024-47533",
+      "mitigation": {
+        "patch": "升級至 Cobbler 3.2.3／3.3.7 或之後版本",
+        "workaround": "將 Cobbler XML-RPC／API 移出不受控網路，僅限建置網段存取（DugganUSA 2026-12-24 報告建議）",
+        "detection": "稽核 XML-RPC 空使用者名稱登入與未經授權之設定／範本變更（一般防禦面建議）"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2024-11-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "cobbler-advisory",
+          "upstream": "https://github.com/cobbler/cobbler/security/advisories/GHSA-m26c-fcgh-cp6h",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.2.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "security-advisories@github.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "cobbler"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -298422,6 +299308,182 @@
           "score": 7.8,
           "source": "nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-29360",
+      "product": {
+        "en": "Microsoft Streaming Service",
+        "zh-TW": "Microsoft Streaming Service"
+      },
+      "score": "3.1 8.4 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數）); 3.1 7.8 (GHSA（PR:L 口徑，並列不合併）)",
+      "affected": "Windows 10 1607／1809／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2022 之修復前建置（完整清單以 MSRC CVRF 2023-Jun 為準）。CWE 說明：Microsoft Secondary 與 GHSA 記 CWE-822，NVD Primary 記 NVD-CWE-noinfo；GHSA 標題作 Windows TPM Device Driver，與 NVD／MSRC 之 Streaming Service 並列不合併",
+      "fixed": "安裝 2023 年 6 月更新至各版修復建置以上（如 Windows 10 22H2 KB5027215／10.0.19045.3086、Windows 11 22H2 KB5027231／10.0.22621.1848、Server 2022 KB5027225／10.0.20348.1787）（MSRC CVRF 原文）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數）"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA（PR:L 口徑，並列不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-822"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/020000/CVE-2023-29360",
+      "mitigation": {
+        "patch": "安裝對應 KB 更新至修復建置以上（MSRC CVRF）；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "MSRC CVRF 未載 workaround（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；清查系統建置號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-06-14",
+        "kev_added": "2024-02-29",
+        "kev_due": "2024-03-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-29360",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA（PR:L 口徑，並列不合併）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2024-21338",
+      "product": {
+        "en": "Windows Kernel",
+        "zh-TW": "Windows Kernel"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2022 之修復前建置（完整清單以 MSRC CVRF 2024-Feb 為準）。CWE 說明：Microsoft Secondary 與 GHSA 記 CWE-822，NVD Primary 記 NVD-CWE-noinfo",
+      "fixed": "安裝 2024 年 2 月更新：KB5034768（10.0.17763.5458）、KB5034763（10.0.19044.4046／19045.4046）、KB5034766（10.0.22000.2777）、KB5034765（10.0.22621.3155）、KB5034770（Server 2022，10.0.20348.2322）（MSRC CVRF 原文）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-822"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2024/020000/CVE-2024-21338",
+      "mitigation": {
+        "patch": "安裝對應 KB 更新至修復建置以上（MSRC CVRF）；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "MSRC CVRF 未載 workaround（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；清查系統建置號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2024-02-13",
+        "kev_added": "2024-03-04",
+        "kev_due": "2024-03-25",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21338",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
       "priority": "P1",

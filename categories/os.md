@@ -1,8 +1,8 @@
-# OS / System / DevOps (360)
+# OS / System / DevOps (362)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (360)
+### OS / System / DevOps (362)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -366,3 +366,5 @@
 | [CVE-2024-23296](../entries/2024/020000/CVE-2024-23296) 🔥 📄 | Apple RTKit | 3.1 7.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）) | iOS／iPadOS 16.7.8 之前與 17.0 至 17.4 之前、macOS 12.7.6／13.6.7／14.4 之前、tvOS 17.4 之前、visionOS 1.1 之前、watchOS 10.4 之前（Apple 安全更新頁原文）。CWE 說明：CNA Secondary、KEV 與 GHSA 記 CWE-787，NVD 無 Primary weakness | iOS／iPadOS 16.7.8／17.4、macOS 12.7.6／13.6.7／14.4、tvOS 17.4、visionOS 1.1、watchOS 10.4 或之後版本（Apple 安全更新頁原文） |
 | [CVE-2024-29745](../entries/2024/020000/CVE-2024-29745) 🔥 📄 | Android Pixel | 3.1 5.5 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）) | 受支援之 Google Pixel 裝置，安全修補級別低於 2024-04-05（bootloader 元件，bug A-318507136） | 安全修補級別 2024-04-05 或更高（Pixel 2024 年 4 月安全公告原文） |
 | [CVE-2024-29748](../entries/2024/020000/CVE-2024-29748) 🔥 📄 | Android Pixel | 3.1 7.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）) | 受支援之 Google Pixel 裝置，安全修補級別低於 2024-04-05（Pixel Firmware 元件，bug A-318507188）。CWE 並列說明：NVD Primary 記 CWE-755，CNA Secondary 與 KEV 記 CWE-280，GHSA 並列兩者 | 安全修補級別 2024-04-05 或更高（Pixel 2024 年 4 月安全公告原文） |
+| [CVE-2023-29360](../entries/2023/020000/CVE-2023-29360) 🔥 📄 | Microsoft Streaming Service | 3.1 8.4 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數）); 3.1 7.8 (GHSA（PR:L 口徑，並列不合併）) | Windows 10 1607／1809／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2022 之修復前建置（完整清單以 MSRC CVRF 2023-Jun 為準）。CWE 說明：Microsoft Secondary 與 GHSA 記 CWE-822，NVD Primary 記 NVD-CWE-noinfo；GHSA 標題作 Windows TPM Device Driver，與 NVD／MSRC 之 Streaming Service 並列不合併 | 安裝 2023 年 6 月更新至各版修復建置以上（如 Windows 10 22H2 KB5027215／10.0.19045.3086、Windows 11 22H2 KB5027231／10.0.22621.1848、Server 2022 KB5027225／10.0.20348.1787）（MSRC CVRF 原文） |
+| [CVE-2024-21338](../entries/2024/020000/CVE-2024-21338) 🔥 📄 | Windows Kernel | 3.1 7.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2022 之修復前建置（完整清單以 MSRC CVRF 2024-Feb 為準）。CWE 說明：Microsoft Secondary 與 GHSA 記 CWE-822，NVD Primary 記 NVD-CWE-noinfo | 安裝 2024 年 2 月更新：KB5034768（10.0.17763.5458）、KB5034763（10.0.19044.4046／19045.4046）、KB5034766（10.0.22000.2777）、KB5034765（10.0.22621.3155）、KB5034770（Server 2022，10.0.20348.2322）（MSRC CVRF 原文） |

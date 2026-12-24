@@ -1,8 +1,8 @@
-# Web / CMS (842)
+# Web / CMS (848)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (842)
+### Web / CMS (848)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -848,3 +848,9 @@
 | [CVE-2024-4040](../entries/2024/000000/CVE-2024-4040) 🔥 📄 | CrushFTP | 3.1 10.0 (nvd@nist.gov（NVD Primary）); 3.1 9.8 (CISA Secondary（S:U 口徑，並列不合併）); 3.1 7.7 (GHSA（PR:L 口徑，並列不合併）) | CrushFTP 10.7.1 之前與 11.1.0 之前之全平臺版本（NVD 描述）。CWE 並列說明：NVD Primary 記 CWE-94，CISA Secondary 與 KEV 記 CWE-1336 | CrushFTP 10.7.1 或 11.1.0 或之後版本（NVD 描述；廠商 Update 頁直抓僅確認 v11 低於 11.1 已於 11.1.0 修補，10.7.1 未在該頁原文出現，兩說並列） |
 | [CVE-2023-24955](../entries/2023/020000/CVE-2023-24955) 🔥 📄 | Microsoft SharePoint Server | 3.1 7.2 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Microsoft SharePoint Server 2016／2019／Subscription Edition 之修復前建置（完整清單以 MSRC CVRF 2023-May 為準） | SharePoint Enterprise 2016 套用 KB5002397（16.0.5395.1000）、2019 套用 KB5002389（16.0.10398.20000）、Subscription Edition 套用 KB5002390（16.0.16130.20420）（MSRC CVRF 原文） |
 | [CVE-2024-27198](../entries/2024/020000/CVE-2024-27198) 🔥 📄 | JetBrains TeamCity | 3.1 9.8 (nvd@nist.gov（NVD Primary；cve@jetbrains.com Secondary 與 GHSA 同分同向量）) | TeamCity On-Premises 2023.11.3 及以前全部版本（廠商公告原文）。CWE 說明：JetBrains Secondary、KEV 與 GHSA 記 CWE-288，NVD Primary 記 NVD-CWE-Other | 升級至 TeamCity 2023.11.4 或之後版本（廠商公告原文） |
+| [CVE-2024-21410](../entries/2024/020000/CVE-2024-21410) 🔥 📄 | Microsoft Exchange Server | 3.1 9.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Microsoft Exchange Server 2016 CU23、2019 CU13／CU14 之修復前建置（NVD CPE 列舉）。CWE 說明：Microsoft Secondary 與 GHSA 記 CWE-287，NVD Primary 記 NVD-CWE-noinfo | Exchange 2016 CU23 安裝 KB5036386（15.01.2507.037）、2019 CU13／CU14 安裝 KB5035606（15.2.1544.004）（MSRC CVRF 2024-Feb 原文） |
+| [CVE-2026-0740](../entries/2026/000000/CVE-2026-0740) 🔥 📄 | Ninja Forms - File Uploads | 3.1 9.8 (security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | WordPress 外掛 Ninja Forms - File Uploads 3.3.26 及以前全部版本（3.3.25 僅部分修復） | 3.3.27 或之後版本（NVD／Wordfence 原文：3.3.27 完整修復） |
+| [CVE-2026-13001](../entries/2026/010000/CVE-2026-13001) 🔥 📄 | Podlove Podcast Publisher | 3.1 9.8 (security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | WordPress 外掛 Podlove Podcast Publisher 4.5.1 及以前全部版本。CWE 說明：NVD／GHSA 記 CWE-20（機制為任意檔案上傳） | 修復版號 inconclusive（NVD／GHSA 未載；上游修復 commit 5b324686 已存在，Censys 載明受檢 187 站中 182 站版本高於受影響範圍，不編造版號） |
+| [CVE-2026-15748](../entries/2026/010000/CVE-2026-15748) 🔥 📄 | Forminator Forms | 3.1 9.8 (security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | WordPress 外掛 Forminator Forms 1.56.1 及以前全部版本 | 1.56.2 或之後版本（Censys 報告口徑：受檢站點中 1.56.2 或之後列為已修復版本；NVD／GHSA 未載版號） |
+| [CVE-2026-5718](../entries/2026/000000/CVE-2026-5718) 🔥 📄 | Drag and Drop Multiple File Upload for Contact Form 7 | 3.1 8.1 (security@wordfence.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | WordPress 外掛 Drag and Drop Multiple File Upload for Contact Form 7 1.3.9.7 及以前（自訂黑名單設定時觸發；1.3.9.7 為部分修復，後被繞過） | 修復版號 inconclusive（NVD／GHSA 未載完整修復版，僅載 1.3.9.7 部分修復遭繞過，不編造） |
+| [CVE-2026-81780](../entries/2026/080000/CVE-2026-81780) 📄 | Hash Form | 3.1 10.0 (audit@patchstack.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | WordPress 外掛 Hash Form 1.4.2 及以前版本 | 1.4.3 或之後版本（Patchstack 原文） |

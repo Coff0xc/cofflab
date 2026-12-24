@@ -1,8 +1,8 @@
-# Network & Security (839)
+# Network & Security (841)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (839)
+### Network & Security (841)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -170,7 +170,7 @@
 | [CVE-2026-42588](../entries/2026/040000/CVE-2026-42588) 📄 | ActiveMQ | 3.1 8.1 (Apache) | ActiveMQ 5.19.7 之前版本；6.0.0–6.2.6 之前版本 | 5.19.7 / 6.2.6 |
 | [CVE-2026-136821](../entries/2026/130000/CVE-2026-136821) 📄 | R32 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | D-Link R32 A1 firmware 1.10B02 | unknown |
 | [CVE-2026-136822](../entries/2026/130000/CVE-2026-136822) 📄 | R32 | 4.0 8.6 (VulDB); 3.1 9.9 (VulDB) | D-Link R32 A1 firmware 1.10B02 | unknown |
-| [CVE-2026-136823](../entries/2026/130000/CVE-2026-136823) 📄 | R32 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link R32 A1 firmware 1.10B02 | unknown |
+| [CVE-2026-136823](../entries/2026/130000/CVE-2026-136823) 🔥 📄 | R32 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | D-Link R32 A1 firmware 1.10B02 | unknown |
 | [CVE-2026-137043](../entries/2026/130000/CVE-2026-137043) 📄 | TOTOLINK N350RT | 3.1 10.0 (VulDB); 4.0 9.3 (VulDB) | TOTOLINK N350RT 9.3.5u.6468_B20250827 / 9.3.5u.6466_B20250825 | No fixed release yet |
 | [CVE-2026-135150](../entries/2026/130000/CVE-2026-135150) 📄 | Eclipse Ditto | 4.0 9.1 (Eclipse) | Eclipse Ditto 1.1.0–3.9.9（nginx 反向代理配置：Helm chart、Docker Compose、Kubernetes、OpenShift）；Helm chart ≤ 4.9.0 | Not patched yet (fix in preparation for 3.9.10 / 3.8.16) |
 | [CVE-2026-135788](../entries/2026/130000/CVE-2026-135788) 📄 | D-Link DIR-X1860 | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | DIR-X1860 韌體 4.5.2 (/usr/sbin/anweb) | No fixed release yet |
@@ -845,3 +845,5 @@
 | [CVE-2019-7256](../entries/2019/000000/CVE-2019-7256) 🔥 📄 | Nice Linear eMerge E3-Series | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA Secondary 同分同向量）); 3.1 10.0 (GHSA（S:C 口徑，並列不合併）); 2.0 10.0 (nvd@nist.gov（NVD Primary）) | Linear eMerge E3-Series 1.00-06 及以前版本（CISA ICS 公告 ICSA-24-065-01 與廠商公告原文） | 升級至最新韌體；完整修復版號 inconclusive（廠商 PDF 僅可辨認版本片段 -09c，文本提取部分亂碼，不編造） |
 | [CVE-2021-44529](../entries/2021/040000/CVE-2021-44529) 🔥 📄 | Ivanti EPM Cloud Services Appliance | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）); 2.0 7.5 (nvd@nist.gov（NVD Primary）) | Ivanti EPM Cloud Services Appliance（CSA）4.5 及以前與 4.6（NVD CPE 列舉） | 修復版本 inconclusive（廠商公告 SA-2021-12-02 原頁本次直抓回 404，未讀到修復版號，不編造） |
 | [CVE-2023-48788](../entries/2023/040000/CVE-2023-48788) 🔥 📄 | Fortinet FortiClientEMS | 3.1 9.8 (nvd@nist.gov（NVD Primary；psirt@fortinet.com Secondary 與 GHSA 同分同向量）) | FortiClientEMS 7.2.0 至 7.2.2 與 7.0.1 至 7.0.10；6.4 不受影響（廠商公告 FG-IR-24-007 原文） | 升級至 FortiClientEMS 7.2.3 或 7.0.11 或之後版本；FortiSASE 生產環境已於 2024-03-05 修復（廠商公告原文） |
+| [CVE-2020-3259](../entries/2020/000000/CVE-2020-3259) 🔥 📄 | Cisco ASA and FTD | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.0 7.5 (psirt@cisco.com（NVD Secondary）); 2.0 5.0 (nvd@nist.gov（NVD Primary）) | Cisco ASA 9.8／9.9／9.10／9.12／9.13 與 FTD 6.2.3／6.3.0／6.4.0／6.5.0 之修復前版本（NVD CPE 列舉）。CWE 說明：Cisco Secondary 與 GHSA 記 CWE-200，NVD Primary 記 NVD-CWE-noinfo | 升級至 ASA 9.8.4.20／9.9.2.67／9.10.1.40／9.12.3.9／9.13.1.10 或 FTD 6.2.3.16／6.3.0.6／6.4.0.9／6.5.0.5 或之後版本（NVD CPE 修復邊界；廠商公告原頁本次直抓連線中斷，版號以 NVD 為準） |
+| [CVE-2021-36380](../entries/2021/030000/CVE-2021-36380) 🔥 📄 | SureLine | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA CNA Secondary 與 GHSA 同分同向量）); 2.0 10.0 (nvd@nist.gov（NVD Primary）) | Sunhillo SureLine 8.7.0 及以前版本（廠商 Field Bulletin FB011 原文） | 升級至 v8.7.0.1.1（分支）或 v8.7.1 及之後版本（廠商 FB011 原文） |

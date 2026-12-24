@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1014）
+# 運行環境 / 框架 / 瀏覽器（1016）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1014)
+### 運行環境 / 框架 / 瀏覽器 (1016)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1020,3 +1020,5 @@
 | [CVE-2024-4978](../entries/2024/000000/CVE-2024-4978) 🔥 🦠 📄 | JAVS Viewer | 3.1 8.4 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）); 4.0 8.7 (CNA Secondary（4.0 口徑，並列不合併）) | JAVS Viewer Setup 8.3.7.250-1（NVD CPE javs_viewer 8.3.7.250；Rapid7 原文：Viewer v8.3.7 安裝程式遭植入後門）。CWE 並列說明：KEV 與 CNA Secondary 記 CWE-506，NVD Primary 記 NVD-CWE-Other | 升級 JAVS Viewer 至 8.3.9 或更高版本（Rapid7 轉載廠商建議原文）；Rapid7 另建議受影響端點完整重灌、升級前重設該機用過之密碼並全機防毒掃描 |
 | [CVE-2024-5274](../entries/2024/000000/CVE-2024-5274) 🔥 📄 | Google Chrome (Chromium V8) | 3.1 9.6 (nvd@nist.gov（NVD Primary）); 3.1 8.3 (CISA Secondary（AC:H 口徑，並列不合併）) | Google Chrome 125.0.6422.112 之前（NVD CPE versionEndExcluding 125.0.6422.112；KEV 載明可影響使用 Chromium 之多款瀏覽器） | Chrome 125.0.6422.112/.113（Windows／Mac）／125.0.6422.112（Linux）或之後版本（Chrome Releases 原文） |
 | [CVE-2024-4671](../entries/2024/000000/CVE-2024-4671) 🔥 📄 | Google Chrome (Chromium Visuals) | 3.1 9.6 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）) | Google Chrome 124.0.6367.201 之前版本（Visuals 元件；KEV 載明可影響使用 Chromium 之多款瀏覽器） | Chrome 124.0.6367.201（Linux／Extended Stable Mac/Windows）／124.0.6367.202（Mac/Windows Stable）或之後版本（Chrome Releases 原文） |
+| [CVE-2024-1709](../entries/2024/000000/CVE-2024-1709) 🔥 📄 | ScreenConnect | 3.1 10.0 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）) | ConnectWise ScreenConnect 23.9.7 及以前版本。CWE 說明：CNA Secondary、KEV 與 GHSA 記 CWE-288，NVD Primary 記 NVD-CWE-Other | 升級至 ScreenConnect 23.9.8 或之後版本；無維護合約者可先升修補版 22.4.20001（廠商公告原文） |
+| [CVE-2024-47533](../entries/2024/040000/CVE-2024-47533) 🔥 📄 | Cobbler | 3.1 9.8 (security-advisories@github.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Cobbler 3.0.0 起、3.2.3 與 3.3.7 之前版本（GHSA 範圍：>=3.0.0 <3.2.3 與 >=3.3.0 <3.3.7） | 升級至 Cobbler 3.2.3／3.3.7 或之後版本（4.0 線已含修復，廠商公告原文） |
