@@ -72,5 +72,21 @@
     "wild_with_code": 34,
     "kev_new_7d": 19,
     "unique_entries": 55
+  },
+  "remediation_pilot": {
+    "unique_entries": 37,
+    "p0_kev_caliber": 5,
+    "p0_wild_caliber": 3,
+    "wild_with_code": 34,
+    "benign_poc_kinds": {
+      "benign_probe": 9,
+      "config_check": 11,
+      "inventory_check": 8,
+      "version_fingerprint": 9
+    },
+    "with_workaround": 37,
+    "with_detection": 37,
+    "with_fixed_version": 33,
+    "executed": 0
   }
 }

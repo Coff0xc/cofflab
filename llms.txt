@@ -44,6 +44,11 @@ matches the question:
   calibers, in-the-wild with code, KEV added in the last 7 days);
   catalog restatements only, gaps explicit, not for automatic
   determination.
+- https://coff0xc.github.io/cofflab/data/remediation-pilot.json —
+  experimental benign-check / temporary-fix / patch-guidance pilot
+  (P0 both calibers plus in-the-wild with code). Benign checks are
+  presence/version/configuration determinations only, not executed,
+  inconclusive; not for automatic determination.
 
 In-repository equivalents, when you already have the tree:
 

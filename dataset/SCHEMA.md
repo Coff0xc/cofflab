@@ -89,6 +89,7 @@ is collected and changes only when a later round updates the entry
 | lifecycle | object | pipeline state (published/repro_queued/verified), last_recon, last_source_check, epss_refreshed | derived | every regeneration |
 | buildable / env_ref | bool / string or null | containerizable-path heuristic and product environment slug for repro env reuse | derived | every regeneration |
 | sources | list of {id, upstream, license} | collected sources; each is pinned in the entry directory (40-character commit, or content_sha256 for non-git sources); licenses are listed in NOTICE | SOURCE.yaml | when a source is added |
+| remediation-pilot.json (slice) | object | experimental benign-check (`benign_poc`: kind/method/expected_signal/safety_boundary, `executed: false`, `status: inconclusive`), temporary fix (workaround + detection restated from mitigation), and patch guidance (fixed version, upgrade path, isolation if unable to upgrade) for P0 both calibers plus in-the-wild with code; gaps explicit | derived from catalog fields by tools/build_slices.py | every regeneration |
 
 ## Timeline
 

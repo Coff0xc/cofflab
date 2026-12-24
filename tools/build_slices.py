@@ -28,6 +28,10 @@ Slice contents:
 - badge-*.json       shields.io endpoint payloads for dynamic badges
 - evidence-v0.json   experimental evidence-layer pilot slice (24 entries;
                      not a basis for automatic determination)
+- remediation-pilot.json  experimental benign-check / temporary-fix /
+                     patch-guidance pilot (P0 both calibers plus
+                     in-the-wild with code; checks not executed,
+                     inconclusive)
 - index.json         manifest: every slice, record count, byte size
 
 Files are rewritten only when their data changes (the `generated`
@@ -219,6 +223,142 @@ def _evidence_high_value(doc, items):
             "entries": len(records), "items": records}
 
 
+def _remediation_pilot(doc, items):
+    """Benign-check + temporary-fix + patch-guidance pilot slice.
+
+    Cohort: P0 both calibers plus in-the-wild with code. Benign checks
+    are presence/version/configuration determinations and benign-marker
+    readback descriptions only -- never weaponized exploitation, never
+    collected PoC code. Nothing here was executed for this slice:
+    every record is inconclusive until a self-written trigger is run
+    against an isolated target under the existing repro rules.
+    Temporary-fix and patch text restate the curated mitigation and
+    fixed fields; gaps stay explicit instead of being filled.
+    """
+    cal = p0_calibers(items)
+    cohorts = {}
+    def add(name, lst):
+        for i in lst:
+            cohorts.setdefault(i["id"], (i, []))[1].append(name)
+    add("p0_kev_caliber", cal["kev"])
+    add("p0_wild_caliber", cal["wild"])
+    add("wild_with_code",
+        [i for i in items if i.get("in_the_wild") and i.get("code_available")])
+    auth_cwe = {"CWE-287", "CWE-288", "CWE-290", "CWE-306", "CWE-308",
+                "CWE-346", "CWE-639", "CWE-863", "CWE-798"}
+    records = []
+    for eid in sorted(cohorts):
+        i, names = cohorts[eid]
+        product = (i.get("product") or {}).get("en", "")
+        affected = i.get("affected") or ""
+        fixed = i.get("fixed") or ""
+        mit = i.get("mitigation") or {}
+        cat = i.get("category")
+        if cat == "runtime":
+            kind = "inventory_check"
+            method = (f"Inventory installed {product} versions from package "
+                      f"or binary metadata and compare against the affected "
+                      f"range ({affected}); no input is sent to the "
+                      f"vulnerable component.")
+            signal = "Installed version inside the affected range."
+        elif cat == "ai" or auth_cwe & set(i.get("cwe") or []):
+            kind = "config_check"
+            method = (f"Audit {product} configuration and authentication "
+                      f"settings against the affected scope ({affected}); "
+                      f"confirm whether the vulnerable surface is enabled "
+                      f"and reachable without credentials. No exploit "
+                      f"payload is sent.")
+            signal = ("Affected version with the vulnerable surface "
+                      "enabled and reachable.")
+        elif cat == "web":
+            kind = "benign_probe"
+            method = (f"Request a benign, self-chosen marker resource from "
+                      f"{product} and read back only whether the marker "
+                      f"round-trips; compare the served version against "
+                      f"the affected range ({affected}). The probe carries "
+                      f"no exploit payload and changes no state.")
+            signal = ("Marker round-trip plus a version inside the "
+                      "affected range.")
+        else:
+            kind = "version_fingerprint"
+            method = (f"Read the {product} version from its management "
+                      f"interface, banner, or asset inventory and compare "
+                      f"against the affected range ({affected}); no "
+                      f"vulnerable input path is exercised.")
+            signal = "Reported version inside the affected range."
+        gaps = []
+        if not fixed:
+            gaps.append("no_fixed_version_recorded")
+        if not mit.get("workaround"):
+            gaps.append("workaround_missing")
+        if not mit.get("detection"):
+            gaps.append("detection_missing")
+        records.append({
+            "entry_id": eid, "cohorts": names, "product": product,
+            "category": cat, "fix_status": i.get("fix_status"),
+            "benign_poc": {
+                "kind": kind, "method": method,
+                "expected_signal": signal,
+                "safety_boundary": ("Presence, version, and configuration "
+                                    "determination only; no weaponized "
+                                    "exploitation, no collected PoC code, "
+                                    "no state change on the target."),
+                "executed": False, "status": "inconclusive",
+                "basis": ["affected", "ranges", "category", "cwe"]},
+            "temporary_fix": {
+                "workaround": mit.get("workaround") or "",
+                "detection": mit.get("detection") or "",
+                "source": "catalog_mitigation"},
+            "patch_guidance": {
+                "fixed": fixed,
+                "patch": mit.get("patch") or "",
+                "upgrade_path": (
+                    f"Upgrade {product} to the fixed release: {fixed}"
+                    if fixed else
+                    "No fixed version recorded; follow the patch field "
+                    "and vendor advisory, and treat the workaround as "
+                    "the interim control."),
+                "isolation_if_unable": (
+                    "Until patched, remove the affected surface from "
+                    "untrusted-network reachability (management-plane "
+                    "allowlist, authentication gateway, or disable the "
+                    "feature named in the workaround) and monitor with "
+                    "the detection guidance."),
+                "source": "catalog_fixed_and_mitigation"},
+            "gaps": gaps, "status": "experimental"})
+    from collections import Counter
+    kinds = Counter(r["benign_poc"]["kind"] for r in records)
+    counts = {
+        "unique_entries": len(records),
+        "p0_kev_caliber": len(cal["kev"]),
+        "p0_wild_caliber": len(cal["wild"]),
+        "wild_with_code": sum(
+            1 for i in items
+            if i.get("in_the_wild") and i.get("code_available")),
+        "benign_poc_kinds": dict(sorted(kinds.items())),
+        "with_workaround": sum(
+            1 for r in records if r["temporary_fix"]["workaround"]),
+        "with_detection": sum(
+            1 for r in records if r["temporary_fix"]["detection"]),
+        "with_fixed_version": sum(
+            1 for r in records if r["patch_guidance"]["fixed"]),
+        "executed": 0}
+    return {"schema_version": doc["schema_version"],
+            "generated": doc["generated"], "slice": "remediation-pilot",
+            "status": "experimental",
+            "data_revision": "remediation-pilot-r1-2026-12-24",
+            "note": ("Experimental benign-check, temporary-fix, and "
+                     "patch-guidance pilot for P0 both calibers plus "
+                     "in-the-wild with code. Benign checks are "
+                     "presence/version/configuration determinations "
+                     "only, were not executed for this slice, and stay "
+                     "inconclusive; not a basis for automatic "
+                     "determination."),
+            "counts": counts, "entries": len(records),
+            "items": records}
+
+
+
 def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
     """Return {filename: payload} for every slice, from a catalog doc."""
     items = doc["items"]
@@ -280,6 +420,7 @@ def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
     stats["ranges"]={"entries_with_ranges":_rng,"entries":len(items),
                      "coverage_pct":round(100*_rng/len(items),2) if items else 0}
     stats["evidence_high_value"]=_evidence_high_value(doc,items)["counts"]
+    stats["remediation_pilot"]=_remediation_pilot(doc,items)["counts"]
     out["stats.json"] = stats
     for name, label, value, color in (
             ("badge-entries.json", "entries", stats["entries"], "blue"),
@@ -291,6 +432,7 @@ def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
     if evidence is not None:
         out["evidence-v0.json"] = evidence
     out["evidence-high-value.json"]=_evidence_high_value(doc,items)
+    out["remediation-pilot.json"]=_remediation_pilot(doc,items)
     manifest = {
         "schema_version": doc["schema_version"],
         "generated": doc["generated"],
@@ -308,7 +450,7 @@ def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
                         else None),
             "bytes": len(text.encode("utf-8")),
         }
-        if name in ("evidence-v0.json","evidence-high-value.json"):
+        if name in ("evidence-v0.json","evidence-high-value.json","remediation-pilot.json"):
             entry["status"] = "experimental"
             entry["data_revision"] = payload.get("data_revision")
             entry["note"] = ("Experimental pilot slice; not a basis for "

@@ -160,6 +160,34 @@ Where no public material exists for a part, the entry says so
 explicitly instead of filling the gap. Mitigation guidance covers
 the defensive side only; it does not include exploitation steps.
 
+## Benign checks, temporary fixes, and patch guidance (pilot)
+
+`docs/data/remediation-pilot.json` is an experimental slice covering
+the P0 cohorts (both calibers) plus in-the-wild entries with code.
+Each record carries three parts:
+
+- **benign_poc** — a harmless presence check only: version
+  fingerprint, configuration audit, installed-version inventory, or a
+  benign-marker readback description. It never delivers an exploit
+  payload, never runs collected PoC code, and changes no state on
+  the target. Checks in this slice were not executed; every record
+  is `executed: false` and `status: inconclusive` until a
+  self-written trigger is run against an isolated target under the
+  reproduction rules above. A benign check answers "is an affected
+  version/configuration present", not "is it exploitable here".
+- **temporary_fix** — the curated workaround (disable the feature,
+  restrict access, tighten configuration, WAF rule) and detection
+  guidance, restated from the entry mitigation block.
+- **patch_guidance** — the recorded fixed version, the upgrade path,
+  and isolation steps for when upgrading is not yet possible. Where
+  no fixed version is recorded, the gap is explicit
+  (`no_fixed_version_recorded`) rather than filled.
+
+The slice is regenerated from `catalog.json` by
+`tools/build_slices.py` on every catalog regeneration, so it cannot
+drift from the catalog. It is experimental and not a basis for
+automatic determination.
+
 ## Known limitations
 
 - **Reproduction coverage is incomplete.** Historical snapshot
