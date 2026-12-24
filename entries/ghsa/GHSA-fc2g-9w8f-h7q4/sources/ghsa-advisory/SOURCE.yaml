@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-fc2g-9w8f-h7q4
+commit: n/a
+content_sha256: 3a5c271bc0df63596f01644a8ba3ae121ef001db6a34c457e337295b3447f661
+collected: '2026-12-24'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照（LF）核對包名與版本吻合；已掃描常見密鑰格式，無命中；惡意包代碼未收、未執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; malicious package code not included'
+dropped: []
+maturity: exploit-unverified

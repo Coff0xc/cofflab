@@ -1,0 +1,70 @@
+{
+  "ghsa_id": "GHSA-fc2g-9w8f-h7q4",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-fc2g-9w8f-h7q4",
+  "html_url": "https://github.com/advisories/GHSA-fc2g-9w8f-h7q4",
+  "summary": "Malicious code in tg-flash-cloud-97 (PyPI)",
+  "description": "## Source: kam193 (9f3c1745f1e3230698fea8b2b24d70a4a18b3cb108238235ad2b9c5a986208ce)\nDuring installation, the package exfiltrates sensitive files and env variables.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-tg-hosting-utils\n\n\nReasons (based on the campaign):\n\n\n - files-exfiltration\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n\n - exfiltration-env-variables\n\n\n - uses-telegram-bot\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/578b308d72c45808093971f5296c69ae3e98213b/osv/malicious/pypi/tg-flash-cloud-97/MAL-2026-22321.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-fc2g-9w8f-h7q4",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/tg-flash-cloud-97",
+    "https://github.com/ossf/malicious-packages/blob/578b308d72c45808093971f5296c69ae3e98213b/osv/malicious/pypi/tg-flash-cloud-97/MAL-2026-22321.json",
+    "https://github.com/advisories/GHSA-fc2g-9w8f-h7q4"
+  ],
+  "published_at": "2026-12-24T12:30:34Z",
+  "updated_at": "2026-12-24T12:30:43Z",
+  "github_reviewed_at": "2026-12-24T12:30:34Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "tg-flash-cloud-97"
+      },
+      "vulnerable_version_range": "= 0.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "tg-flash-cloud-97"
+      },
+      "vulnerable_version_range": "= 0.1.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
