@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (999)
+# Runtime / Framework / Browser (1002)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (999)
+### Runtime / Framework / Browser (1002)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1005,3 +1005,6 @@
 | [CVE-2024-7262](../entries/2024/000000/CVE-2024-7262) 🔥 📄 | Kingsoft WPS Office | 3.1 7.8 (NVD Primary（GHSA 同分同向量）); 4.0 9.3 (NVD Secondary（ESET security@eset.com，CVSS v4.0 口徑，與 Primary 分歧並列不合併）) | Windows 版 Kingsoft WPS Office 12.2.0.13110 至 12.2.0.16412 之前（不含 12.2.0.16412，NVD 描述與 CPE 一致）。CWE 各源一致記 CWE-22，KEV 名稱作 Path Traversal | 升級 WPS Office 至 12.2.0.16412 以上（NVD CPE versionEndExcluding 門檻） |
 | [CVE-2024-7965](../entries/2024/000000/CVE-2024-7965) 🔥 📄 | Google Chromium V8 | 3.1 8.8 (NVD Primary（Secondary 與 GHSA 同分同向量；Chromium 安全嚴重度 High）) | Google Chrome 128.0.6613.84 之前版本（NVD 描述與 CPE versionEndExcluding 128.0.6613.84；CPE 另列 Microsoft Edge Chromium 128.0.2739.42 之前）；KEV 指出其他 Chromium 系瀏覽器亦可能受影響。CWE 並列衝突：NVD Primary 記 CWE-787，KEV／Secondary 記 CWE-358，GHSA 兩者並列 | 升級至 Chrome 128.0.6613.84（Windows／Mac 為 128.0.6613.84/.85）或之後版本；Chromium 系瀏覽器依各自廠商更新 |
 | [CVE-2024-7971](../entries/2024/000000/CVE-2024-7971) 🔥 📄 | Google Chromium V8 | 3.1 9.6 (NVD Primary（分歧：Secondary 與 GHSA 為 8.8，CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H；Chromium 安全嚴重度 High）) | Google Chrome 128.0.6613.84 之前版本（NVD 描述與 CPE versionEndExcluding 128.0.6613.84；CPE 另列 Microsoft Edge 128.0.2739.42 之前）；KEV 指出其他 Chromium 系瀏覽器亦可能受影響 | 升級至 Chrome 128.0.6613.84（Windows／Mac 為 128.0.6613.84/.85）或之後版本（Google 2024-08-21 釋出修復）；Chromium 系瀏覽器依各自廠商更新 |
+| [CVE-2024-38189](../entries/2024/030000/CVE-2024-38189) 🔥 📄 | Microsoft Project | 3.1 8.8 (NVD Secondary（Microsoft secure@microsoft.com；NVD 無 Primary 分數，GHSA 同分同向量）) | Microsoft 365 Apps（enterprise）、Office 2019（x64／x86）、Office 長期服務通道 2021（x64／x86）、Project 2016 16.0.5461.1001 之前（NVD CPE 列示，除 Project 2016 外未列版本門檻）。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary（Microsoft）與 KEV、GHSA 記 CWE-20 | 套用 Microsoft 修復更新（Project 2016 達 16.0.5461.1001 以上，NVD CPE versionEndExcluding；其餘版本修復建置 MSRC 正文本次為 JS 殼頁未讀到，inconclusive，以廠商通告為準） |
+| [GHSA-gw7q-q6vp-4mpx](../entries/ghsa/GHSA-gw7q-q6vp-4mpx) 🦠 📄 | @invulnerabile/baileys (npm) | unknown | @invulnerabile/baileys = 1.0.0 | 無修復版 |
+| [GHSA-pqpg-737m-7q87](../entries/ghsa/GHSA-pqpg-737m-7q87) 🦠 📄 | mzazibaileys (npm) | unknown | mzazibaileys = 2.3.0 / = 2.3.1 / = 2.3.2 | 無修復版 |

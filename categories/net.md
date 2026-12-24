@@ -1,8 +1,8 @@
-# Network & Security (822)
+# Network & Security (825)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (822)
+### Network & Security (825)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -828,3 +828,6 @@
 | [CVE-2021-20123](../entries/2021/020000/CVE-2021-20123) 🔥 📄 | DrayTek VigorConnect | 3.1 7.5 (NVD Primary（Secondary 與 GHSA 同分同向量）) | DrayTek VigorConnect 1.6.0-B3（NVD 描述與 CPE 1.6.0 beta3）；其他版本是否受影響廠商正文未讀到，inconclusive。CWE 並列：NVD／KEV 記 CWE-22，GHSA 另列 CWE-668 | 升級至 VigorConnect 1.6.1 或之後版本（Tenable TRA-2021-42 Solution 與披露時間線：DrayTek 2021-10-08 告知已於 1.6.1 修復） |
 | [CVE-2021-20124](../entries/2021/020000/CVE-2021-20124) 🔥 📄 | DrayTek VigorConnect | 3.1 7.5 (NVD Primary（Secondary 與 GHSA 同分同向量）) | DrayTek VigorConnect 1.6.0-B3（NVD 描述與 CPE 1.6.0 beta3）；其他版本是否受影響廠商正文未讀到，inconclusive。CWE 並列：NVD／KEV 記 CWE-22，GHSA 另列 CWE-668 | 升級至 VigorConnect 1.6.1 或之後版本（Tenable TRA-2021-42 Solution 與披露時間線：DrayTek 2021-10-08 告知已於 1.6.1 修復） |
 | [CVE-2024-40766](../entries/2024/040000/CVE-2024-40766) 🔥 📄 | SonicWall SonicOS | 3.1 9.8 (NVD Primary); 3.1 9.3 (NVD Secondary（GHSA 同分同向量，與 Primary 之 Scope／影響口徑分歧，並列不合併）) | SonicWall 防火牆 Gen 5 與 Gen 6 裝置，以及 Gen 7 裝置 SonicOS 7.0.1-5035 及更舊版本（NVD 描述）；NVD CPE 另列修復前門檻 5.9.2.14-13o／6.5.2.8-2n／6.5.4.15.116n 之前。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary（SonicWall PSIRT）與 KEV、GHSA 記 CWE-284 | 升級 SonicOS 至修復版本以上（Gen 7 高於 7.0.1-5035；其他分支達 5.9.2.14-13o／6.5.2.8-2n／6.5.4.15.116n 以上，依 NVD CPE 門檻；廠商通告正文本次為 JS 殼頁未讀到，確切修復版號以廠商通告為準） |
+| [CVE-2021-33044](../entries/2021/030000/CVE-2021-33044) 🔥 📄 | Dahua IP Camera Firmware | 3.1 9.8 (NVD Primary（Secondary 同分同向量）); 2.0 10.0 (NVD Primary（CVSS v2 口徑，並列不合併）) | 大華 IP 攝影機及相關產品多型號韌體（NVD CPE 列 IPC-HUM7xxx／IPC-HX3xxx／IPC-HX5xxx、NVR、XVR、VTH／VTO 等系列，另含 SD 系列、TPC 系列、VTO／VTH 等，修復前韌體門檻逐型號列示）。CWE 各源一致記 CWE-287 | 升級至各型號修復韌體以上（門檻見 NVD CPE versionEndExcluding，如 IPC-HUM7xxx 高於 2.820.0000000.5.r.210705、IPC-HX3xxx 高於 2.800.0000000.29.r.210630）；廠商通告頁本次回 404 未讀到，確切修復版號以廠商通告為準（inconclusive） |
+| [CVE-2021-33045](../entries/2021/030000/CVE-2021-33045) 🔥 📄 | Dahua IP Camera Firmware | 3.1 9.8 (NVD Primary（Secondary 同分同向量）); 2.0 10.0 (NVD Primary（CVSS v2 口徑，並列不合併）) | 大華 IP 攝影機及相關產品多型號韌體（NVD CPE 列 IPC-HUM7xxx／IPC-HX3xxx／IPC-HX5xxx、NVR、XVR、VTH／VTO 等系列，另含 NVR-1xxx／2xxx／4xxx／5xxx／6xx、XVR 系列等，修復前韌體門檻逐型號列示）。CWE 各源一致記 CWE-287 | 升級至各型號修復韌體以上（門檻見 NVD CPE versionEndExcluding，如 IPC-HUM7xxx 高於 2.820.0000000.5.r.210705、IPC-HX3xxx 高於 2.800.0000000.29.r.210630）；廠商通告頁本次回 404 未讀到，確切修復版號以廠商通告為準（inconclusive） |
+| [CVE-2024-39717](../entries/2024/030000/CVE-2024-39717) 🔥 📄 | Versa Director | 3.1 7.2 (NVD Primary); 3.0 6.6 (NVD Secondary（support@hackerone.com，CVSS v3.0 且 AC:H 口徑分歧，並列不合併）) | Versa Director 21.2.2、21.2.3、22.1.1、22.1.2、22.1.3（NVD CPE 列示，修復前建置；廠商通告稱 21.2.2 至 22.1.3 未套用 2024 年 6 月 hot fix 者）。CWE 各源一致記 CWE-434 | 升級至 Versa Director 22.1.4，或 21.2.3／22.1.2／22.1.3 套用 2024-06-21 hot fix 以上（廠商通告原文）；22.1.1 無 hot fix，須升級至 22.1.3 最新版以上 |

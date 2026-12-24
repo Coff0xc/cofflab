@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3249 entries, 3340 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3261 entries, 3352 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -324,12 +324,21 @@ CVE-2021-27876
 CVE-2021-30952
   sources/apple-webkit-cve-2021-30952  license unknown
                                 https://support.apple.com/en-us/102761
+CVE-2021-31196
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-31196
 CVE-2021-3199
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2021-3199
 CVE-2021-32030
   sources/asus-advisory         license unknown
                                 https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/
+CVE-2021-33044
+  sources/dahua-advisory        license unknown
+                                https://www.dahuasecurity.com/support/cybersecurity/details/957
+CVE-2021-33045
+  sources/dahua-advisory        license unknown
+                                https://www.dahuasecurity.com/support/cybersecurity/details/957
 CVE-2021-39935
   sources/gitlab-ce-ee-cve-2021-39935  license unknown
                                 https://about.gitlab.com/releases/2021/12/06/security-release-gitlab-14-5-2-released/
@@ -354,6 +363,9 @@ CVE-2021-48023
 CVE-2021-48025
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-0185
+  sources/kernel-commit         license unknown
+                                https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit?id=722d94847de2
 CVE-2022-0342
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5g3j-g6gx-xfcg
@@ -585,6 +597,9 @@ CVE-2024-21887
 CVE-2024-23113
   sources/vendor-advisory       license unknown
                                 https://www.fortiguard.com/psirt/FG-IR-24-029
+CVE-2024-23897
+  sources/jenkins-advisory      license unknown
+                                https://www.jenkins.io/security/advisory/2024-01-24/#SECURITY-3314
 CVE-2024-25608
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-548x-j6x6-hcv4
@@ -603,6 +618,9 @@ CVE-2024-27834
 CVE-2024-27923
   sources/ghsa-advisory         license unknown
                                 https://github.com/getgrav/grav/security/advisories/GHSA-f6g2-h7qv-3m5v
+CVE-2024-28986
+  sources/solarwinds-advisory   license unknown
+                                https://www.solarwinds.com/trust-center/security-advisories/CVE-2024-28986
 CVE-2024-28987
   sources/solarwinds-advisory   license unknown
                                 https://www.solarwinds.com/trust-center/security-advisories/cve-2024-28987
@@ -648,6 +666,15 @@ CVE-2024-38014
 CVE-2024-38094
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38094
+CVE-2024-38189
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38189
+CVE-2024-38193
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38193
+CVE-2024-38213
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38213
 CVE-2024-38217
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-38217
@@ -669,6 +696,9 @@ CVE-2024-38813
 CVE-2024-38856
   sources/apache-advisory       license unknown
                                 https://lists.apache.org/thread/olxxjk6b13sl3wh9cmp0k2dscvp24l7w
+CVE-2024-39717
+  sources/versa-advisory        license unknown
+                                https://versa-networks.com/blog/versa-security-bulletin-update-on-cve-2024-39717-versa-director-dangerous-file-type-upload-vulnerability/
 CVE-2024-40711
   sources/veeam-advisory        license unknown
                                 https://www.veeam.com/kb4649
@@ -9057,6 +9087,9 @@ GHSA-gvhf-wh52-f7cw
 GHSA-gvp9-pm6f-gxvq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gvp9-pm6f-gxvq
+GHSA-gw7q-q6vp-4mpx
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-gw7q-q6vp-4mpx
 GHSA-gwq6-fjf8-768v
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gwq6-fjf8-768v
@@ -9429,6 +9462,9 @@ GHSA-pqmp-55j9-g48f
 GHSA-pqp7-pwv2-frmm
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-pqp7-pwv2-frmm
+GHSA-pqpg-737m-7q87
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-pqpg-737m-7q87
 GHSA-pr8x-rqwm-rwp3
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-pr8x-rqwm-rwp3

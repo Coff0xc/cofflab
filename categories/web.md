@@ -1,8 +1,8 @@
-# Web / CMS (822)
+# Web / CMS (825)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (822)
+### Web / CMS (825)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -828,3 +828,6 @@
 | [CVE-2026-159153](../entries/2026/150000/CVE-2026-159153) 📄 | Platypush | 3.1 9.8 (GHSA); 4.0 9.3 (NVD Secondary（VulnCheck）); 3.1 8.1 (CWA Security 研究文（AC:H，與 GHSA AC:L 並列不合併）) | Platypush 1.4.1 及更早版本（GHSA／NVD：1.4.2 以前）；前提：backend.http.resource_dirs 已設定（預設關閉，未設定時 /resources/ 一律回 404）；命令執行另需至少一個未登出的 web session（研究文） | Platypush 1.4.2（修復 commit 6909191220f949e8965d0577ecfc37ceb9e6ba9c，以 realpath 與 commonpath 檢查請求路徑仍在共享目錄內） |
 | [CVE-2026-159194](../entries/2026/150000/CVE-2026-159194) 🔥 📄 | Forgejo (Actions) | 3.1 9.9 (cve@mitre.org CNA（NVD Secondary）) | Forgejo 15.0.15 之前版本；16.0.0 至 17.0.5 之前版本（NVD affected，semver） | Forgejo 15.0.15 或 17.0.5 |
 | [CVE-2024-38856](../entries/2024/030000/CVE-2024-38856) 🔥 📄 | Apache OFBiz | 3.1 9.8 (NVD Primary（分歧：Secondary 與 GHSA 為 8.1，CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N）) | Apache OFBiz 18.12.14 及之前版本（廠商通告 through 18.12.14；NVD CPE versionEndExcluding 18.12.15；OFBiz 安全頁記 affected releases before 18.12.15） | 升級至 Apache OFBiz 18.12.15（廠商通告與 OFBiz 安全頁：fixed in 18.12.15，commit 31d8d7） |
+| [CVE-2021-31196](../entries/2021/030000/CVE-2021-31196) 🔥 📄 | Microsoft Exchange Server | 3.1 7.2 (NVD Secondary（Microsoft secure@microsoft.com 與 NVD 兩筆 Secondary 同分同向量，NVD 無 Primary v3.1 分數）); 2.0 6.5 (NVD Primary（CVSS v2 口徑，與 v3.1 之影響口徑分歧，並列不合併）) | Microsoft Exchange Server 2013 Cumulative Update 23、2016 CU20／CU21、2019 CU9／CU10（NVD CPE 列示，修復前建置）。CWE 並列說明：NVD Primary 記 NVD-CWE-noinfo，KEV cwes 為空，無具體 CWE 資料（inconclusive） | 套用 Microsoft 2021 年 7 月修復更新至各 Exchange 版修復建置以上（廠商通告／NVD CPE）；確切修復建置號本次未讀到通告正文（inconclusive），以 MSRC 通告為準 |
+| [CVE-2024-23897](../entries/2024/020000/CVE-2024-23897) 🔥 📄 | Jenkins Command Line Interface (CLI) | 3.1 9.8 (NVD Primary（Secondary 同分同向量；GHSA 同分，向量另帶 E:H）) | Jenkins 2.441 及更早、LTS 2.426.2 及更早（NVD 描述；NVD CPE 列 LTS 2.426.3 之前與主線 2.442 之前，GHSA 另列 2.427 至 2.440.1 之前分支修復於 LTS 2.440.1）。具 Overall/Read 權限者可讀完整檔案，無此權限者可讀檔案前數行（廠商通告）。CWE 並列：NVD Primary 記 CWE-22，Secondary 與 KEV 記 CWE-27，GHSA 兩者並列 | 升級至 Jenkins 2.442、LTS 2.426.3 或 LTS 2.440.1（廠商通告 SECURITY-3314，停用 CLI 命令解析器之 @檔案展開功能） |
+| [CVE-2024-28986](../entries/2024/020000/CVE-2024-28986) 🔥 📄 | SolarWinds Web Help Desk | 3.1 9.8 (NVD Secondary（psirt@solarwinds.com；NVD 無 Primary 分數，GHSA 同分同向量；PR:N 與廠商無法無認證重現之說法並列）) | SolarWinds Web Help Desk 12.8.2 及更早，以及 12.8.3 本體（NVD CPE versionEndIncluding 12.8.2 與 12.8.3 條目，修復以 Hotfix 形式提供）。認證口徑並列不選邊：通報為未授權漏洞，SolarWinds 稱經徹底測試無法在無認證下重現（NVD 描述原文）。CWE 各源一致記 CWE-502（NVD 僅 Secondary，無 Primary） | 套用廠商修補程式（NVD references 列 WHD 12.8.3 Hotfix 1，惟該連結標示 Broken Link）；廠商通告頁本次回 403 未讀到正文，確切修復版號 inconclusive，以廠商通告為準 |
