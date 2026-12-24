@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1029)
+# Runtime / Framework / Browser (1031)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1029)
+### Runtime / Framework / Browser (1031)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1035,3 +1035,5 @@
 | [GHSA-hv2w-wq73-9fm4](../entries/ghsa/GHSA-hv2w-wq73-9fm4) 🦠 📄 | tg-flash-cloud-100 (PyPI) | unknown | tg-flash-cloud-100 = 0.1.0 | 無修復版 |
 | [GHSA-jx4h-jr5x-5736](../entries/ghsa/GHSA-jx4h-jr5x-5736) 🦠 📄 | awsma_rails (rubygems) | unknown | awsma_rails = 9.9.9 | 無修復版 |
 | [GHSA-qf95-46mw-m9xh](../entries/ghsa/GHSA-qf95-46mw-m9xh) 🦠 📄 | tg-flash-cloud-101 (PyPI) | unknown | tg-flash-cloud-101 = 0.1.0 | 無修復版 |
+| [CVE-2023-7024](../entries/2023/000000/CVE-2023-7024) 🔥 📄 | Google Chromium WebRTC | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | Google Chrome 120.0.6099.129 之前版本中的 WebRTC（NVD CPE versionEndExcluding 120.0.6099.129）；KEV 註記使用 WebRTC 的瀏覽器均可能受影響，不限於 Chrome | 升級至 Chrome 120.0.6099.129 或更新版本（Mac、Linux 120.0.6099.129；Windows 120.0.6099.129/130） |
+| [CVE-2023-7101](../entries/2023/000000/CVE-2023-7101) 🔥 📄 | Spreadsheet::ParseExcel | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | Spreadsheet::ParseExcel 0.65 及更早版本（NVD CPE versionEndIncluding 0.65；oss-security 公告與 CPANSec 文章同口徑；Mandiant 揭露僅寫 0.65）；依賴並使用該模組的產品（如 Spreadsheet::ParseXLSX）亦在 Mandiant 揭露所列範圍 | 升級至 Spreadsheet::ParseExcel 0.66（oss-security 公告）；Mandiant 揭露撰寫時載明尚未修補，屬較早口徑，並列 |

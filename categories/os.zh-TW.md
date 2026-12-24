@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（369）
+# 作業系統 / 系統 / DevOps（372）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (369)
+### 作業系統 / 系統 / DevOps (372)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -375,3 +375,6 @@
 | [CVE-2024-21412](../entries/2024/020000/CVE-2024-21412) 🔥 📄 | Microsoft Windows | 3.1 8.1 (secure@microsoft.com（NVD Secondary）；GHSA 同分同向量) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2019／2022／2022 23H2 之修復前組建（NVD CPE 列舉） | 套用 Microsoft 2024 年 2 月安全更新至各版修復組建以上（如 Windows 11 23H2 10.0.22631.3155、Windows 10 22H2 10.0.19045.4046、Server 2022 10.0.20348.2322，NVD CPE versionEndExcluding） |
 | [CVE-2024-23222](../entries/2024/020000/CVE-2024-23222) 🔥 📄 | Apple Safari / WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary）；GHSA 同分同向量) | Safari 17.3 之前、iOS／iPadOS 15.8.7／16.7.5／17.3 之前、macOS Monterey 12.7.3／Ventura 13.6.4／Sonoma 14.3 之前、tvOS 17.3 之前、visionOS 1.0.2 之前（廠商通告原文） | 升級至 Safari 17.3、iOS／iPadOS 15.8.7／16.7.5／17.3、macOS 12.7.3／13.6.4／14.3、tvOS 17.3、visionOS 1.0.2 或之後版本（廠商通告原文） |
 | [CVE-2023-41990](../entries/2023/040000/CVE-2023-41990) 🔥 📄 | Apple Multiple Products | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | iOS／iPadOS 16.3 以前、iOS／iPadOS 15.7.8 以前、macOS Ventura 13.2 以前、macOS Monterey 12.6.8 以前、macOS Big Sur 11.7.9 以前、tvOS 16.3 以前、watchOS 9.3 以前（廠商修復版號口徑；NVD affectedData 界線較粗，並列以廠商為準）。CWE 說明：NVD Primary 為 NVD-CWE-noinfo，GHSA 與 KEV 皆未載具體 CWE | 升級至 tvOS 16.3、iOS 16.3 與 iPadOS 16.3、macOS Ventura 13.2、macOS Monterey 12.6.8、macOS Big Sur 11.7.9、iOS 15.7.8 與 iPadOS 15.7.8、watchOS 9.3 或更新版本（七份 Apple 通告原文） |
+| [CVE-2023-33106](../entries/2023/030000/CVE-2023-33106) 🔥 📄 | Qualcomm Multiple Chipsets | 3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (product-security@qualcomm.com（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）) | 廠商 December 2023 公告所列大量晶片，含 Snapdragon 多代行動平臺、FastConnect、QCS／QCM／SA／SM 等系列（清單過長未逐一轉錄，公告註明清單可能不完整）；無軟體版本界線（inconclusive），修補狀態依各 OEM 釋出為準。CWE 說明：廠商、NVD Secondary 與 KEV 記 CWE-823，NVD Primary 記 CWE-119，GHSA 另加 CWE-416 並列 | 無統一修復版號；套用廠商公告所列開源核心修補 commit 1e46e81dbeb69aafd5842ce779f07e617680fd58，並由 OEM 部署至裝置，使用者向裝置製造商確認修補狀態 |
+| [CVE-2023-33107](../entries/2023/030000/CVE-2023-33107) 🔥 📄 | Qualcomm Multiple Chipsets | 3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (product-security@qualcomm.com（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）) | 廠商 December 2023 公告所列大量晶片，含 Snapdragon 多代行動平臺、FastConnect、QCS／QCM／SA／SM 等系列（清單過長未逐一轉錄，公告註明清單可能不完整）；無軟體版本界線（inconclusive），修補狀態依各 OEM 釋出為準 | 無統一修復版號；套用廠商公告所列開源核心修補 commit d66b799c804083ea5226cfffac6d6c4e7ad4968b，並由 OEM 部署至裝置，使用者向裝置製造商確認修補狀態 |
+| [CVE-2023-6448](../entries/2023/000000/CVE-2023-6448) 🔥 📄 | Unitronics Vision and Samba PLC/HMI | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | 以 VisiLogic 9.9.00 以前版本程式設計、且仍使用預設管理員密碼的 Vision 與 Samba 系列 PLC／HMI；廠商公告另列 OS 低於 12.38，NVD 描述只寫 VisiLogic 界線、OS 界線僅見廠商公告與 NVD CPE，並列以廠商為準。CWE 說明：NVD Primary 記 CWE-798，CNA 與 KEV 記 CWE-1188，GHSA 兩者並列 | 更新至 VisiLogic 9.9.00 以上與 OS 12.38 以上；修復版強制變更預設管理員密碼、為啟用 PCOM 的 socket 設定密碼，並以 SDW10 角色控制允許的遠端 PCOM 操作 |

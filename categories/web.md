@@ -1,8 +1,8 @@
-# Web / CMS (855)
+# Web / CMS (857)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (855)
+### Web / CMS (857)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -861,3 +861,5 @@
 | [CVE-2023-29300](../entries/2023/020000/CVE-2023-29300) 🔥 📄 | Adobe ColdFusion | 3.1 9.8 (psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Adobe ColdFusion 2018 Update 16 及更早版本、2021 Update 6 及更早版本、2023.0.0.330468 及更早版本（NVD 描述原文） | 升級至 ColdFusion 2018 Update 17、2021 Update 7、2023 Update 1 或更高版本（APSB23-40；版號以 Tenable plugin 178229 對該公告之 Solution 原文交叉核實，Adobe 頁表格擷取未呈現）；該批版本仍在 CVE-2023-38203 受影響範圍內，實務應直接升級至更高版本 |
 | [CVE-2023-29357](../entries/2023/020000/CVE-2023-29357) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (secure@microsoft.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Microsoft SharePoint Server 2019，版本 16.0.0 起至低於 16.0.10399.20005（x64 系統）。CWE 說明：CNA Secondary 與 KEV 記 CWE-303，NVD Primary 記 NVD-CWE-noinfo 並列 | 安裝 2023-06-13 安全更新 KB5002402（SharePoint Server 2019）並同裝語言套件 KB5002403，升級至建置 16.0.10399.20005 或更新版本（Microsoft Support 頁核實） |
 | [CVE-2023-38203](../entries/2023/030000/CVE-2023-38203) 🔥 📄 | Adobe ColdFusion | 3.1 9.8 (psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Adobe ColdFusion 2018 Update 17 及更早版本、2021 Update 7 及更早版本、2023 Update 1 及更早版本（NVD 描述原文） | 升級至 ColdFusion 2018 Update 18、2021 Update 8、2023 Update 2 或更高版本（APSB23-41；版號以 Tenable plugin 178416 對該公告之 Solution 原文交叉核實，Adobe 頁表格擷取未呈現） |
+| [CVE-2023-41265](../entries/2023/040000/CVE-2023-41265) 🔥 📄 | Qlik Sense Enterprise for Windows | 3.1 9.9 (nvd@nist.gov（NVD Primary）); 3.1 9.6 (cve@mitre.org（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）) | Qlik Sense Enterprise for Windows May 2023 Patch 3 及更早、February 2023 Patch 7 及更早、November 2022 Patch 10 及更早、August 2022 Patch 12 及更早（廠商與 NVD／GHSA 口徑一致）；其他分支未逐一列名（inconclusive） | 升級至 August 2023 Initial Release、May 2023 Patch 4、February 2023 Patch 8、November 2022 Patch 11、August 2022 Patch 13 或更新版本，廠商建議採用最新 patch |
+| [CVE-2023-41266](../entries/2023/040000/CVE-2023-41266) 🔥 📄 | Qlik Sense Enterprise for Windows | 3.1 6.5 (nvd@nist.gov（NVD Primary）); 3.1 8.2 (cve@mitre.org（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）) | Qlik Sense Enterprise for Windows May 2023 Patch 3 及更早、February 2023 Patch 7 及更早、November 2022 Patch 10 及更早、August 2022 Patch 12 及更早（廠商與 NVD／GHSA 口徑一致）；其他分支未逐一列名（inconclusive）。CWE 說明：NVD 記 CWE-22，KEV 記 CWE-20，GHSA 兩者並列 | 升級至 August 2023 Initial Release、May 2023 Patch 4、February 2023 Patch 8、November 2022 Patch 11、August 2022 Patch 13 或更新版本，廠商建議採用最新 patch |

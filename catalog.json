@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T12:50:04Z",
+  "generated": "2026-12-24T13:48:39Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3370,
+  "entries": 3380,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 15.0,
-    "kev_disclosed_to_added_n": 828,
-    "kev_population": 828,
+    "kev_disclosed_to_added_n": 838,
+    "kev_population": 838,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 173,
-    "wild_population": 790,
-    "wild_missing_dates": 617
+    "wild_population": 800,
+    "wild_missing_dates": 627
   },
   "items": [
     {
@@ -82242,6 +82242,196 @@
       },
       "buildable": true,
       "env_ref": "adobe-coldfusion"
+    },
+    {
+      "id": "CVE-2023-41265",
+      "product": {
+        "en": "Qlik Sense Enterprise for Windows",
+        "zh-TW": "Qlik Sense Enterprise for Windows"
+      },
+      "score": "3.1 9.9 (nvd@nist.gov（NVD Primary）); 3.1 9.6 (cve@mitre.org（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）)",
+      "affected": "Qlik Sense Enterprise for Windows May 2023 Patch 3 及更早、February 2023 Patch 7 及更早、November 2022 Patch 10 及更早、August 2022 Patch 12 及更早（廠商與 NVD／GHSA 口徑一致）；其他分支未逐一列名（inconclusive）",
+      "fixed": "升級至 August 2023 Initial Release、May 2023 Patch 4、February 2023 Patch 8、November 2022 Patch 11、August 2022 Patch 13 或更新版本，廠商建議採用最新 patch",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+          "source": "cve@mitre.org（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-444"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/040000/CVE-2023-41265",
+      "mitigation": {
+        "patch": "升級至 August 2023 Initial Release 或各分支修復 patch 或更新版本；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商公告未載替代緩解措施（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 Qlik Sense 版本與 patch 號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-08-30",
+        "kev_added": "2023-12-07",
+        "kev_due": "2023-12-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "qlik-advisory",
+          "upstream": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "source": "cve@mitre.org（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "qlik-sense-enterprise-for-windows"
+    },
+    {
+      "id": "CVE-2023-41266",
+      "product": {
+        "en": "Qlik Sense Enterprise for Windows",
+        "zh-TW": "Qlik Sense Enterprise for Windows"
+      },
+      "score": "3.1 6.5 (nvd@nist.gov（NVD Primary）); 3.1 8.2 (cve@mitre.org（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）)",
+      "affected": "Qlik Sense Enterprise for Windows May 2023 Patch 3 及更早、February 2023 Patch 7 及更早、November 2022 Patch 10 及更早、August 2022 Patch 12 及更早（廠商與 NVD／GHSA 口徑一致）；其他分支未逐一列名（inconclusive）。CWE 說明：NVD 記 CWE-22，KEV 記 CWE-20，GHSA 兩者並列",
+      "fixed": "升級至 August 2023 Initial Release、May 2023 Patch 4、February 2023 Patch 8、November 2022 Patch 11、August 2022 Patch 13 或更新版本，廠商建議採用最新 patch",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+          "source": "cve@mitre.org（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/040000/CVE-2023-41266",
+      "mitigation": {
+        "patch": "升級至 August 2023 Initial Release 或各分支修復 patch 或更新版本；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商公告未載替代緩解措施（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 Qlik Sense 版本與 patch 號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-08-30",
+        "kev_added": "2023-12-07",
+        "kev_due": "2023-12-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "qlik-advisory",
+          "upstream": "https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/ta-p/2110801",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "source": "cve@mitre.org（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "qlik-sense-enterprise-for-windows"
     },
     {
       "id": "CVE-2026-40217",
@@ -182723,6 +182913,291 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2016-20017",
+      "product": {
+        "en": "DSL-2750B",
+        "zh-TW": "DSL-2750B"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）)",
+      "affected": "韌體 1.05 之前（NVD／GHSA 口徑）；D-Link 公告口徑較窄：僅非美國 D-Link 品牌 Dx 硬體修訂版 v1.04.xx 及更舊受影響，T1/T2（Verizon & D-Link）、DSL-2750B-SG T1、DSL-2750B-US T1 及非美國 Ax/Bx/Cx/Ex/Fx/Tx 均載明不受影響，並列不合併",
+      "fixed": "Dx 修訂版升級至 EU v1.05；其餘上列修訂版公告載明無需修復",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2016/020000/CVE-2016-20017",
+      "mitigation": {
+        "patch": "Dx 硬體修訂版升級至 EU v1.05，升級前核對機身標籤或裝置網頁介面所載硬體修訂版；其他修訂版依公告無需修復；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商公告未載替代緩解措施（inconclusive），不編造；修復前勿將管理介面暴露於網際網路，為一般防禦面建議",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點硬體修訂版與韌體版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-10-19",
+        "kev_added": "2024-01-08",
+        "kev_due": "2024-01-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "d-link-advisory",
+          "upstream": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10088",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.05"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-47565",
+      "product": {
+        "en": "QNAP VioStor NVR",
+        "zh-TW": "QNAP VioStor NVR"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 8.0 (security@qnapsecurity.com.tw（NVD Secondary；GHSA 同分同向量）)",
+      "affected": "舊款 QNAP VioStor NVR 型號所跑 QVR Firmware 4.x（NVD CPE 為 4.0.0 起、5.0.0 之前）",
+      "fixed": "更新 QVR 至 5.x 及更高版本（廠商公告載明已於 2014-06-21 在 5.0.0 修復）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "security@qnapsecurity.com.tw（NVD Secondary；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/040000/CVE-2023-47565",
+      "mitigation": {
+        "patch": "更新 QVR 至最新版本（5.x 及更高版本），韌體自廠商下載頁選 Legacy NVR 對應型號取得；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "為所有使用者帳戶設定強密碼（廠商公告 Recommendation）",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 NVR 型號與 QVR 版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-12-08",
+        "kev_added": "2023-12-21",
+        "kev_due": "2024-01-11",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "qnap-advisory",
+          "upstream": "https://www.qnap.com/en/security-advisory/qsa-23-48",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "source": "security@qnapsecurity.com.tw（NVD Secondary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-49897",
+      "product": {
+        "en": "FXC AE1021 and AE1021PE",
+        "zh-TW": "FXC AE1021 and AE1021PE"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）); 3.1 8.0 (CISA ICS 通告 ICSA-23-355-01（JVN 3.0 同向量同分）)",
+      "affected": "AE1021 與 AE1021PE 韌體 2.0.9 及更早版本（NVD CPE versionEndExcluding 2.0.10；FXC、JVN、CISA 口徑一致）",
+      "fixed": "升級韌體至 2.0.10",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA ICS 通告 ICSA-23-355-01（JVN 3.0 同向量同分）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/040000/CVE-2023-49897",
+      "mitigation": {
+        "patch": "升級韌體至 2.0.10；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "升級後執行工場出荷重置並變更預設管理畫面登入密碼（FXC、JVN、CISA 一致要求）；CISA 另建議控制系統裝置不直接暴露於網際網路、置於防火牆之後隔離，遠端存取使用 VPN",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置韌體版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-12-06",
+        "kev_added": "2023-12-21",
+        "kev_due": "2024-01-11",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "fxc-advisory",
+          "upstream": "https://www.fxc.jp/news/20231206",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "source": "CISA ICS 通告 ICSA-23-355-01（JVN 3.0 同向量同分）",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -261513,6 +261988,172 @@
       "env_ref": "tg-flash-cloud-101-pypi"
     },
     {
+      "id": "CVE-2023-7024",
+      "product": {
+        "en": "Google Chromium WebRTC",
+        "zh-TW": "Google Chromium WebRTC"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）)",
+      "affected": "Google Chrome 120.0.6099.129 之前版本中的 WebRTC（NVD CPE versionEndExcluding 120.0.6099.129）；KEV 註記使用 WebRTC 的瀏覽器均可能受影響，不限於 Chrome",
+      "fixed": "升級至 Chrome 120.0.6099.129 或更新版本（Mac、Linux 120.0.6099.129；Windows 120.0.6099.129/130）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/000000/CVE-2023-7024",
+      "mitigation": {
+        "patch": "升級 Chrome 至 120.0.6099.129 或更新版本，使用 WebRTC 的其他瀏覽器同步更新；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商公告未載替代緩解措施（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點瀏覽器版本並強制更新，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-12-22",
+        "kev_added": "2024-01-02",
+        "kev_due": "2024-01-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "google-advisory",
+          "upstream": "https://chromereleases.googleblog.com/2023/12/stable-channel-update-for-desktop_20.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "google-chromium-webrtc"
+    },
+    {
+      "id": "CVE-2023-7101",
+      "product": {
+        "en": "Spreadsheet::ParseExcel",
+        "zh-TW": "Spreadsheet::ParseExcel"
+      },
+      "score": "3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）)",
+      "affected": "Spreadsheet::ParseExcel 0.65 及更早版本（NVD CPE versionEndIncluding 0.65；oss-security 公告與 CPANSec 文章同口徑；Mandiant 揭露僅寫 0.65）；依賴並使用該模組的產品（如 Spreadsheet::ParseXLSX）亦在 Mandiant 揭露所列範圍",
+      "fixed": "升級至 Spreadsheet::ParseExcel 0.66（oss-security 公告）；Mandiant 揭露撰寫時載明尚未修補，屬較早口徑，並列",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-95"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/000000/CVE-2023-7101",
+      "mitigation": {
+        "patch": "升級 Spreadsheet::ParseExcel 至 0.66，下游產品依各自廠商修補狀態處理；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "上游公告未載替代緩解措施（inconclusive），不編造",
+        "detection": "無上游偵測指標資料（inconclusive）；盤點相依套件中 ParseExcel 版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-12-25",
+        "kev_added": "2024-01-02",
+        "kev_due": "2024-01-23",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "cpan-security-advisory",
+          "upstream": "http://www.openwall.com/lists/oss-security/2023/12/29/4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "spreadsheet-parseexcel"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -302122,6 +302763,279 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-33106",
+      "product": {
+        "en": "Qualcomm Multiple Chipsets",
+        "zh-TW": "Qualcomm Multiple Chipsets"
+      },
+      "score": "3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (product-security@qualcomm.com（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）)",
+      "affected": "廠商 December 2023 公告所列大量晶片，含 Snapdragon 多代行動平臺、FastConnect、QCS／QCM／SA／SM 等系列（清單過長未逐一轉錄，公告註明清單可能不完整）；無軟體版本界線（inconclusive），修補狀態依各 OEM 釋出為準。CWE 說明：廠商、NVD Secondary 與 KEV 記 CWE-823，NVD Primary 記 CWE-119，GHSA 另加 CWE-416 並列",
+      "fixed": "無統一修復版號；套用廠商公告所列開源核心修補 commit 1e46e81dbeb69aafd5842ce779f07e617680fd58，並由 OEM 部署至裝置，使用者向裝置製造商確認修補狀態",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "product-security@qualcomm.com（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-823",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-33106",
+      "mitigation": {
+        "patch": "套用廠商公告所列開源核心修補 commit 並由 OEM 部署至裝置；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商公告未載替代緩解措施（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置晶片型號與 OEM 修補狀態，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-12-05",
+        "kev_added": "2023-12-05",
+        "kev_due": "2023-12-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "qualcomm-bulletin",
+          "upstream": "https://www.qualcomm.com/company/product-security/bulletins/december-2023-bulletin",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "source": "product-security@qualcomm.com（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-33107",
+      "product": {
+        "en": "Qualcomm Multiple Chipsets",
+        "zh-TW": "Qualcomm Multiple Chipsets"
+      },
+      "score": "3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (product-security@qualcomm.com（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）)",
+      "affected": "廠商 December 2023 公告所列大量晶片，含 Snapdragon 多代行動平臺、FastConnect、QCS／QCM／SA／SM 等系列（清單過長未逐一轉錄，公告註明清單可能不完整）；無軟體版本界線（inconclusive），修補狀態依各 OEM 釋出為準",
+      "fixed": "無統一修復版號；套用廠商公告所列開源核心修補 commit d66b799c804083ea5226cfffac6d6c4e7ad4968b，並由 OEM 部署至裝置，使用者向裝置製造商確認修補狀態",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "product-security@qualcomm.com（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-190"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-33107",
+      "mitigation": {
+        "patch": "套用廠商公告所列開源核心修補 commit 並由 OEM 部署至裝置；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商公告未載替代緩解措施（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置晶片型號與 OEM 修補狀態，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-12-05",
+        "kev_added": "2023-12-05",
+        "kev_due": "2023-12-26",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "qualcomm-bulletin",
+          "upstream": "https://www.qualcomm.com/company/product-security/bulletins/december-2023-bulletin",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "source": "product-security@qualcomm.com（NVD Secondary，與廠商公告評分相同；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-6448",
+      "product": {
+        "en": "Unitronics Vision and Samba PLC/HMI",
+        "zh-TW": "Unitronics Vision and Samba PLC/HMI"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）)",
+      "affected": "以 VisiLogic 9.9.00 以前版本程式設計、且仍使用預設管理員密碼的 Vision 與 Samba 系列 PLC／HMI；廠商公告另列 OS 低於 12.38，NVD 描述只寫 VisiLogic 界線、OS 界線僅見廠商公告與 NVD CPE，並列以廠商為準。CWE 說明：NVD Primary 記 CWE-798，CNA 與 KEV 記 CWE-1188，GHSA 兩者並列",
+      "fixed": "更新至 VisiLogic 9.9.00 以上與 OS 12.38 以上；修復版強制變更預設管理員密碼、為啟用 PCOM 的 socket 設定密碼，並以 SDW10 角色控制允許的遠端 PCOM 操作",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-798",
+        "CWE-1188"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/000000/CVE-2023-6448",
+      "mitigation": {
+        "patch": "更新至 VisiLogic 9.9.00 以上與 OS 12.38 以上，並變更預設管理員密碼、設定 PCOM socket 密碼及 SDW10 角色控制；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "將 PLC 自公開網際網路存取中斷；如需遠端存取，在 PLC 前部署防火牆／VPN 並以 IP allowlist 控制來源（廠商公告）",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 PLC 是否仍用預設密碼並對外暴露，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-12-05",
+        "kev_added": "2023-12-11",
+        "kev_due": "2023-12-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "unitronics-advisory",
+          "upstream": "https://downloads.unitronicsplc.com/Sites/plc/Technical_Library/Unitronics-Cybersecurity-Advisory-2023-001-CVE-2023-6448.pdf",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

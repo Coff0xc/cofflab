@@ -1,8 +1,8 @@
-# Network & Security (846)
+# Network & Security (849)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (846)
+### Network & Security (849)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -852,3 +852,6 @@
 | [CVE-2023-35082](../entries/2023/030000/CVE-2023-35082) 🔥 📄 | Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (support@hackerone.com（CNA Secondary；GHSA 同分同向量）) | Ivanti EPMM 11.10、11.9、11.8 各版與 MobileIron Core 11.7 及更早版本（廠商更新口徑）；NVD CPE 為 EPMM 低於 11.11.0，CNA 為 EPMM 11.10 及以下；初報僅稱 MobileIron Core 11.2 及更早，後擴大如上，並列不合併 | 升級至 EPMM 11.11.0.0（2023-08-21 發布）；受支援版 11.8.1.2／11.9.1.2／11.10.0.3 可另套廠商 RPM 腳本；MobileIron Core 11.2 及更早已終止支援，無修補，須升級 |
 | [CVE-2023-46805](../entries/2023/040000/CVE-2023-46805) 🔥 📄 | Ivanti Connect Secure and Policy Secure | 3.1 8.2 (nvd@nist.gov（NVD Primary）); 3.0 8.2 (support@hackerone.com（CNA Secondary；GHSA 同分同向量）) | Ivanti Connect Secure（ICS）9.x 與 22.x、Ivanti Policy Secure 9.x 與 22.x 之全部受支援版本（廠商口徑）；CNA 界線為 ICS 9.1R18 及以下、22.6R2 及以下，Policy Secure 9.1R18 及以下、22.6R1 及以下，並列不合併 | 升級至各線修補版本（如 Connect Secure 9.1R18.4、22.6R2.2，Policy Secure 9.1R18.4、22.6R1.1，2024-02-08 批次，取代 1 月底首批）；無單一修補版本，依所在版本線取修補版或更新版本，終止支援版本升級至受支援線 |
 | [CVE-2023-6548](../entries/2023/000000/CVE-2023-6548) 🔥 📄 | Citrix NetScaler ADC and NetScaler Gateway | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 5.5 (secure@citrix.com（CNA Secondary；GHSA 同分同向量）) | NetScaler ADC 與 NetScaler Gateway 14.1 低於 14.1-12.35、13.1 低於 13.1-51.15、13.0 低於 13.0-92.21；ADC 13.1-FIPS 低於 13.1-37.176、12.1-FIPS 與 12.1-NDcPP 低於 12.1-55.302；12.1 非 FIPS／NDcPP 版已終止生命週期且受影響。前提為可存取具管理介面之 NSIP、CLIP 或 SNIP，且需低權限已驗證身分 | 升級至 14.1-12.35、13.1-51.15、13.0-92.21、13.1-FIPS 13.1-37.176、12.1-FIPS／12.1-NDcPP 12.1-55.302 或各線更新版本；12.1 終止生命週期版本升級至受支援版本 |
+| [CVE-2016-20017](../entries/2016/020000/CVE-2016-20017) 🔥 📄 | DSL-2750B | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | 韌體 1.05 之前（NVD／GHSA 口徑）；D-Link 公告口徑較窄：僅非美國 D-Link 品牌 Dx 硬體修訂版 v1.04.xx 及更舊受影響，T1/T2（Verizon & D-Link）、DSL-2750B-SG T1、DSL-2750B-US T1 及非美國 Ax/Bx/Cx/Ex/Fx/Tx 均載明不受影響，並列不合併 | Dx 修訂版升級至 EU v1.05；其餘上列修訂版公告載明無需修復 |
+| [CVE-2023-47565](../entries/2023/040000/CVE-2023-47565) 🔥 📄 | QNAP VioStor NVR | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 8.0 (security@qnapsecurity.com.tw（NVD Secondary；GHSA 同分同向量）) | 舊款 QNAP VioStor NVR 型號所跑 QVR Firmware 4.x（NVD CPE 為 4.0.0 起、5.0.0 之前） | 更新 QVR 至 5.x 及更高版本（廠商公告載明已於 2014-06-21 在 5.0.0 修復） |
+| [CVE-2023-49897](../entries/2023/040000/CVE-2023-49897) 🔥 📄 | FXC AE1021 and AE1021PE | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）); 3.1 8.0 (CISA ICS 通告 ICSA-23-355-01（JVN 3.0 同向量同分）) | AE1021 與 AE1021PE 韌體 2.0.9 及更早版本（NVD CPE versionEndExcluding 2.0.10；FXC、JVN、CISA 口徑一致） | 升級韌體至 2.0.10 |
