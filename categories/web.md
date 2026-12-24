@@ -1,8 +1,8 @@
-# Web / CMS (861)
+# Web / CMS (863)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (861)
+### Web / CMS (863)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -867,3 +867,5 @@
 | [CVE-2023-47246](../entries/2023/040000/CVE-2023-47246) 🔥 📄 | SysAid On-Premise | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量，廠商公告未給分數）) | SysAid On-Premise 23.3.36 之前版本（廠商公告與 NVD 一致） | 升級至 SysAid On-Premise 23.3.36（廠商公告 2023-11-08 發布） |
 | [CVE-2023-22518](../entries/2023/020000/CVE-2023-22518) 🔥 📄 | Confluence Data Center and Server | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (security@atlassian.com（NVD Secondary／廠商公告現行口徑，初版 9.1 於 2023-11-06 升至 10）); 3.0 9.1 (GHSA（舊口徑，與廠商現行 10.0 衝突並列）) | Confluence Data Center and Server 全版本（廠商公告原文；Atlassian Cloud atlassian.net 不受影響；NVD CPE 界線 <7.19.16、7.20.0–<8.3.4、8.4.0–<8.4.4、8.5.0–<8.5.3、8.6.0，NVD CPE 口徑） | 升級至 7.19.16／8.3.4／8.4.4／8.5.3／8.6.1（廠商公告；公告 2023-11-03 註明僅所列修復版已修補、移除 or later 措辭，其後文字又稱 patch to fixed LTS or later，兩處並列） |
 | [CVE-2023-5631](../entries/2023/000000/CVE-2023-5631) 🔥 📄 | Roundcube Webmail | 3.1 5.4 (nvd@nist.gov（NVD Primary）); 3.1 6.1 (security@eset.com（NVD Secondary；GHSA 同分同向量，PR 口徑與 Primary 衝突並列；廠商公告未載 CVSS）) | Roundcube Webmail <1.4.15／1.5.0–<1.5.5／1.6.0–<1.6.4（NVD 描述／CPE 口徑；廠商公告僅載修復發布、未明載受影響下界，下界以 NVD 口徑為準並註明） | 升級至 1.6.4／1.5.5／1.4.15（廠商公告 2023-10-16；1.4 線不再發布） |
+| [CVE-2023-22515](../entries/2023/020000/CVE-2023-22515) 🔥 📄 | Confluence Data Center and Server | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (security@atlassian.com（NVD Secondary／廠商口徑；GHSA 同分同向量）) | Confluence Data Center and Server 8.0.0–<8.3.3、8.4.0–<8.4.3、8.5.0–<8.5.2（NVD CPE 連續區間口徑；廠商逐版本表含 8.0.4／8.1.0／8.1.1 且無 8.1.2，兩口徑並列；<8.0.0 與 Atlassian Cloud 不受影響） | 升級至 8.3.3／8.4.3／8.5.2（LTS）或更新（廠商公告原文） |
+| [CVE-2023-42793](../entries/2023/040000/CVE-2023-42793) 🔥 📄 | TeamCity | 3.1 9.8 (nvd@nist.gov（NVD Primary；廠商 Secondary 與 GHSA 同分同向量）) | TeamCity On-Premises <2023.05.4 全部版本（廠商公告原文；TeamCity Cloud 不受影響） | 升級至 2023.05.4（廠商不做 backport，公告原文） |

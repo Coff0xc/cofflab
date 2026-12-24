@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1045）
+# 運行環境 / 框架 / 瀏覽器（1049）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1045)
+### 運行環境 / 框架 / 瀏覽器 (1049)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1051,3 +1051,7 @@
 | [CVE-2023-46604](../entries/2023/040000/CVE-2023-46604) 🔥 📄 | Apache ActiveMQ | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 10.0 (security@apache.org（NVD Secondary；GHSA 同分同向量另含 E:H；廠商公告 txt 未載 CVSS）) | Apache ActiveMQ 5.18.0–<5.18.3／5.17.0–<5.17.6／5.16.0–<5.16.7／<5.15.16；Legacy OpenWire Module 同三段及 5.8.0–<5.15.16（廠商公告原文） | 升級至 5.15.16／5.16.7／5.17.6／5.18.3（broker 與 client 均升，廠商公告原文） |
 | [GHSA-qhhp-j634-xjq4](../entries/ghsa/GHSA-qhhp-j634-xjq4) 🦠 📄 | @vantaloom/plugin-conversations (npm) | unknown | @vantaloom/plugin-conversations = 3.3.0-win32-x64 | 無修復版 |
 | [GHSA-xq7x-pqmx-c786](../entries/ghsa/GHSA-xq7x-pqmx-c786) 🦠 📄 | dsh-whaley (npm) | unknown | dsh-whaley = 0.6.1、= 0.6.0 | 無修復版 |
+| [CVE-2023-21608](../entries/2023/020000/CVE-2023-21608) 🔥 📄 | Acrobat and Reader | 3.1 7.8 (psirt@adobe.com（NVD Secondary／廠商口徑，NVD 無 Primary 分數；GHSA 同分同向量）) | Acrobat DC／Reader DC Continuous 22.003.20282（Win）、22.003.20281（Mac）及更早；Acrobat 2020／Reader 2020 Classic 20.005.30418 及更早（廠商公告 APSB23-01 原文） | 升級至 Continuous 22.003.20310／Classic 2020 20.005.30436（廠商公告原文） |
+| [CVE-2023-5217](../entries/2023/000000/CVE-2023-5217) 🔥 📄 | Chromium libvpx | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Google；GHSA 同分）) | Google Chrome <117.0.5938.132 與 libvpx <1.13.1（NVD affectedData 口徑；CPE 另擴 Edge／Firefox／Thunderbird／Apple／Debian／Fedora／RHEL 等下游，GHSA 口徑為 Electron 五段 npm 範圍，下游口徑並列） | 升級至 Chrome 117.0.5938.132／libvpx 1.13.1，下游產品升級至各廠商修復版（廠商公告原文） |
+| [GHSA-6cvj-q4mm-j86v](../entries/ghsa/GHSA-6cvj-q4mm-j86v) 🦠 📄 | dsh-plugin-realtime-agent (npm) | unknown | dsh-plugin-realtime-agent = 0.0.3 | 無修復版 |
+| [GHSA-h5mm-c65m-7jjg](../entries/ghsa/GHSA-h5mm-c65m-7jjg) 🦠 📄 | @khafaxyz2010/baileys (npm) | unknown | @khafaxyz2010/baileys >= 0 | 無修復版 |

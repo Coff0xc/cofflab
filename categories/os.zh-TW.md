@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（379）
+# 作業系統 / 系統 / DevOps（383）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (379)
+### 作業系統 / 系統 / DevOps (383)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -385,3 +385,7 @@
 | [CVE-2023-36025](../entries/2023/030000/CVE-2023-36025) 🔥 📄 | Microsoft Windows | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary、GHSA 與 MSRC 同分同向量）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008（SP2／R2 SP1）／2012／2012 R2／2016／2019／2022（NVD CPE 口徑；除 Server 2016／2019／2022 外 CPE 無版本範圍）。CWE 說明：各源均未給 CWE 編號 | Server 2016／2019／2022 以 NVD CPE versionEndExcluding 為修復門檻（10.0.14393.6452／10.0.17763.5122／10.0.20348.2113）；其餘產品修復 build inconclusive（NVD CPE 無範圍、MSRC 未給 KB／build） |
 | [CVE-2023-36033](../entries/2023/030000/CVE-2023-36033) 🔥 📄 | Microsoft Windows | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary、GHSA 與 MSRC 同分同向量）) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2019／2022／2022 23H2 各修復 build 之前（NVD CPE 口徑） | 以 NVD CPE versionEndExcluding 為修復門檻（逐版 build 號見 NVD 記錄，如 Win10 22H2 為 10.0.19045.3693、Server 2022 23H2 為 10.0.25398.531）；MSRC 未給 KB／build（inconclusive），門檻來自 NVD CPE 而非 MSRC 原文 |
 | [CVE-2023-36036](../entries/2023/030000/CVE-2023-36036) 🔥 📄 | Microsoft Windows | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary、GHSA 與 MSRC 同分同向量）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008（SP2／R2 SP1）／2012／2012 R2／2016／2019／2022 各修復 build 之前（NVD CPE 口徑；Server 2008／2012 系無版本範圍） | 以 NVD CPE versionEndExcluding 為修復門檻（逐版 build 號見 NVD 記錄，如 Win10 22H2 為 10.0.19045.3693、Win11 22H2／23H2 為 10.0.22621.2715）；MSRC 未給 KB／build（inconclusive），門檻來自 NVD CPE 而非 MSRC 原文 |
+| [CVE-2023-28229](../entries/2023/020000/CVE-2023-28229) 🔥 📄 | Windows CNG Key Isolation Service | 3.1 7.0 (secure@microsoft.com（NVD Secondary／廠商口徑，temporal 6.1，NVD 無 Primary 分數；GHSA 同分同向量）) | Windows 10 1507 <10.0.10240.19869、1607 <10.0.14393.5850、1809 <10.0.17763.4252、20H2 <10.0.19042.2846、21H2 <10.0.19044.2846、22H2 <10.0.19045.2846；Windows 11 21H2 <10.0.22000.1817、22H2 <10.0.22621.1555；Server 2008 SP2 <6.0.6003.22015、2008 R2 SP1 <6.1.7601.26466、2012 <6.2.9200.24216、2012 R2 <6.3.9600.20919、2016 <10.0.14393.5850、2019 <10.0.17763.4252、2022 <10.0.20348.1668（NVD affectedData 口徑） | 套用 2023 年 4 月 Windows 累積更新至影響版本欄各 lessThan build 或更新（廠商公告） |
+| [CVE-2023-36563](../entries/2023/030000/CVE-2023-36563) 🔥 📄 | WordPad | 3.1 5.5 (nvd@nist.gov（NVD Primary）); 3.1 6.5 (secure@microsoft.com（NVD Secondary／廠商口徑，temporal 5.9；GHSA 同分同向量）) | Windows 10 1507 <10.0.10240.20232、1607／Server 2016 <10.0.14393.6351、1809／Server 2019 <10.0.17763.4974、21H2 <10.0.19041.3570、22H2 <10.0.19045.3570、Windows 11 21H2 <10.0.22000.2538、22H2 <10.0.22621.2428、Server 2022 <10.0.20348.2031、Server 2008 SP2 <6.0.6003.22317、2008 R2 SP1 <6.1.7601.26769、2012 <6.2.9200.24523、2012 R2 <6.3.9600.21620（NVD affectedData 口徑，lessThan 即修復界線） | 套用 2023 年 10 月 Windows 累積更新至影響版本欄各 lessThan build 或更新（廠商公告） |
+| [CVE-2023-4211](../entries/2023/000000/CVE-2023-4211) 🔥 📄 | Mali GPU Kernel Driver | 3.1 5.5 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Arm；GHSA 同分）) | Midgard Kernel Driver r12p0–r32p0、Bifrost r0p0–r42p0、Valhall r19p0–r42p0、Arm 5th Gen r41p0–r42p0（廠商公告與 NVD 一致） | Bifrost／Valhall／5th Gen 升級至 r43p0；Midgard 無修復版，廠商稱聯絡 Arm support（廠商公告原文） |
+| [CVE-2023-42824](../entries/2023/040000/CVE-2023-42824) 🔥 📄 | iOS and iPadOS | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple；GHSA 同分）) | iOS／iPadOS <16.7.1 與 17.0–<17.0.3（NVD CPE 口徑；affectedData 另載 lessThan 16.7，與 16.7.1 修復說法衝突並列；裝置範圍見廠商兩頁） | 升級至 iOS／iPadOS 16.7.1（HT213972）或 17.0.3（HT213961）及更新（廠商公告原文） |
