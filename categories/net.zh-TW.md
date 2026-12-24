@@ -1,8 +1,8 @@
-# 網路與安全（825）
+# 網路與安全（828）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (825)
+### 網路與安全 (828)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -831,3 +831,6 @@
 | [CVE-2021-33044](../entries/2021/030000/CVE-2021-33044) 🔥 📄 | Dahua IP Camera Firmware | 3.1 9.8 (NVD Primary（Secondary 同分同向量）); 2.0 10.0 (NVD Primary（CVSS v2 口徑，並列不合併）) | 大華 IP 攝影機及相關產品多型號韌體（NVD CPE 列 IPC-HUM7xxx／IPC-HX3xxx／IPC-HX5xxx、NVR、XVR、VTH／VTO 等系列，另含 SD 系列、TPC 系列、VTO／VTH 等，修復前韌體門檻逐型號列示）。CWE 各源一致記 CWE-287 | 升級至各型號修復韌體以上（門檻見 NVD CPE versionEndExcluding，如 IPC-HUM7xxx 高於 2.820.0000000.5.r.210705、IPC-HX3xxx 高於 2.800.0000000.29.r.210630）；廠商通告頁本次回 404 未讀到，確切修復版號以廠商通告為準（inconclusive） |
 | [CVE-2021-33045](../entries/2021/030000/CVE-2021-33045) 🔥 📄 | Dahua IP Camera Firmware | 3.1 9.8 (NVD Primary（Secondary 同分同向量）); 2.0 10.0 (NVD Primary（CVSS v2 口徑，並列不合併）) | 大華 IP 攝影機及相關產品多型號韌體（NVD CPE 列 IPC-HUM7xxx／IPC-HX3xxx／IPC-HX5xxx、NVR、XVR、VTH／VTO 等系列，另含 NVR-1xxx／2xxx／4xxx／5xxx／6xx、XVR 系列等，修復前韌體門檻逐型號列示）。CWE 各源一致記 CWE-287 | 升級至各型號修復韌體以上（門檻見 NVD CPE versionEndExcluding，如 IPC-HUM7xxx 高於 2.820.0000000.5.r.210705、IPC-HX3xxx 高於 2.800.0000000.29.r.210630）；廠商通告頁本次回 404 未讀到，確切修復版號以廠商通告為準（inconclusive） |
 | [CVE-2024-39717](../entries/2024/030000/CVE-2024-39717) 🔥 📄 | Versa Director | 3.1 7.2 (NVD Primary); 3.0 6.6 (NVD Secondary（support@hackerone.com，CVSS v3.0 且 AC:H 口徑分歧，並列不合併）) | Versa Director 21.2.2、21.2.3、22.1.1、22.1.2、22.1.3（NVD CPE 列示，修復前建置；廠商通告稱 21.2.2 至 22.1.3 未套用 2024 年 6 月 hot fix 者）。CWE 各源一致記 CWE-434 | 升級至 Versa Director 22.1.4，或 21.2.3／22.1.2／22.1.3 套用 2024-06-21 hot fix 以上（廠商通告原文）；22.1.1 無 hot fix，須升級至 22.1.3 最新版以上 |
+| [CVE-2024-20399](../entries/2024/020000/CVE-2024-20399) 🔥 📄 | Cisco NX-OS | 3.1 6.0 (NVD Secondary（psirt@cisco.com，廠商口徑）); 3.1 6.7 (NVD Primary（A:H 與廠商 A:N 口徑分歧，並列不合併）) | 執行受影響 NX-OS 版本之 MDS 9000、Nexus 3000／5500／5600／6000／7000、Nexus 9000（standalone NX-OS 模式）系列（Cisco 通告原文）；NX-OS 9.3(5) 及更新版不受影響，惟部分 Nexus 3000 平臺修復於 9.3(14)、N9K-C92348GC-X 修復於 9.3(14)／10.3(6)／10.4(3) 及更新版。CWE 各源一致記 CWE-78 | 升級至 Cisco 通告 Fixed Software 節所列各平臺修復版以上（通告原文稱已釋出修復軟體更新，逐平臺 First Fixed 以通告 Software Checker 為準）；一般而言 NX-OS 9.3(5) 以上不受影響，例外平臺見 affected 欄 |
+| [CVE-2024-28995](../entries/2024/020000/CVE-2024-28995) 🔥 📄 | Serv-U | 3.1 8.6 (NVD Secondary（psirt@solarwinds.com，S:C 口徑；GHSA 同分同向量）); 3.1 7.5 (NVD Primary（S:U 口徑分歧，並列不合併）) | SolarWinds Serv-U 15.4.2 HF 1 及更早版本（廠商通告原文；NVD CPE 列 15.4.2 之前及 15.4.2、15.4.2 hotfix1）。CWE 各源一致記 CWE-22（NVD Primary、Secondary 與 KEV） | 升級至 SolarWinds Serv-U 15.4.2 HF 2（廠商通告原文） |
+| [CVE-2024-39891](../entries/2024/030000/CVE-2024-39891) 🔥 📄 | Authy | 3.1 5.3 (NVD Primary（Secondary cve@mitre.org 同分同向量）) | Twilio Authy API，經 Authy Android 25.1.0 之前與 Authy iOS 26.1.0 之前存取（NVD CPE versionEndExcluding 門檻）。CWE 各源一致記 CWE-203（NVD Primary、Secondary 與 KEV） | 廠商已封鎖該端點之未認證請求（廠商通告原文）；使用者應更新至 Authy Android 25.1.0／iOS 26.1.0 以上 |

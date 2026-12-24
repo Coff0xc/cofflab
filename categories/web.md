@@ -1,8 +1,8 @@
-# Web / CMS (832)
+# Web / CMS (834)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (832)
+### Web / CMS (834)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -838,3 +838,5 @@
 | [CVE-2026-62261](../entries/2026/060000/CVE-2026-62261) 📄 | OpenAM | 3.1 9.9 (GHSA) | OpenAM <= 16.1.1（org.openidentityplatform.openam:openam-scripting） | 16.1.2 |
 | [CVE-2026-63468](../entries/2026/060000/CVE-2026-63468) 📄 | OpenAM | 3.1 9.1 (GHSA) | OpenAM <= 16.1.1（org.openidentityplatform.openam:openam-entitlements） | 16.1.2 |
 | [CVE-2026-63488](../entries/2026/060000/CVE-2026-63488) 📄 | OpenAM | 3.1 8.6 (GHSA) | OpenAM <= 16.1.1（org.openidentityplatform.openam:openam-core） | 16.1.2 |
+| [CVE-2024-23692](../entries/2024/020000/CVE-2024-23692) 🔥 📄 | Rejetto HTTP File Server | 3.1 9.8 (NVD Primary（VulnCheck Secondary 同分同向量）) | Rejetto HTTP File Server 2.3m 及更早版本（NVD／VulnCheck 通告原文，2.3m 於 CVE 指派時已不再支援）。CWE 衝突並列：VulnCheck Secondary、KEV 與 GHSA 記 CWE-1336，NVD Primary 與 GHSA 另記 CWE-94，不選邊 | 無 2.3m 修復版（已停止支援）；KEV notes 指修復後之 HFS 為 version 3，須遷移至 HFS 3 或停用 2.3m |
+| [CVE-2024-34102](../entries/2024/030000/CVE-2024-34102) 🔥 📄 | Adobe Commerce and Magento Open Source | 3.1 9.8 (NVD Secondary（psirt@adobe.com；NVD 無 Primary 評分，GHSA 同分同向量）) | Adobe Commerce 2.4.7、2.4.6-p5、2.4.5-p7、2.4.4-p8 及更早（含 2.4.3-ext-7、2.4.2-ext-7 延伸支援版），Magento Open Source 同版號範圍（廠商通告 APSB24-40 原文）；NVD affected 另列至 2.3.7-p4-ext-7 等舊分支，並列不合併。CWE 各源一致記 CWE-611（NVD Secondary、GHSA 與 KEV；NVD 無 Primary 弱點項） | 升級至 2.4.7-p1／2.4.6-p6／2.4.5-p8／2.4.4-p9（延伸支援 2.4.3-ext-8／2.4.2-ext-8），或套用獨立修補 ACSD-60241（相容 2.4.4 至 2.4.7，廠商通告原文） |

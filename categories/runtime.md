@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1004)
+# Runtime / Framework / Browser (1006)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1004)
+### Runtime / Framework / Browser (1006)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1010,3 +1010,5 @@
 | [GHSA-pqpg-737m-7q87](../entries/ghsa/GHSA-pqpg-737m-7q87) 🦠 📄 | mzazibaileys (npm) | unknown | mzazibaileys = 2.3.0 / = 2.3.1 / = 2.3.2 | 無修復版 |
 | [CVE-2018-0824](../entries/2018/000000/CVE-2018-0824) 🔥 📄 | Microsoft COM for Windows | 3.1 8.8 (NVD Primary（nvd@nist.gov；Secondary 與 GHSA 為 7.5，AC:H）) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10 1507／1607／1703／1709／1803、Windows Server 2008 SP2、Windows Server 2008 R2 SP1、Windows Server 2012、Windows Server 2012 R2、Windows Server 2016、Windows Server 1709／1803（NVD CPE 列示，未列版本門檻） | 套用 Microsoft 修復更新（MSRC 通告正文本次未讀到，各版本修復建置 inconclusive，以廠商通告為準） |
 | [CVE-2024-38178](../entries/2024/030000/CVE-2024-38178) 🔥 📄 | Microsoft Windows Scripting Engine | 3.1 7.5 (NVD Secondary（Microsoft secure@microsoft.com；NVD 無 Primary 分數，GHSA 同分同向量）) | Windows 10 1507（10.0.10240.20751 之前）、1607（10.0.14393.7259 之前）、1809（10.0.17763.6189 之前）、21H2（10.0.19044.4780 之前）、22H2（10.0.19045.4780 之前）、Windows 11 21H2（10.0.22000.3147 之前）、22H2（10.0.22621.4037 之前）、23H2（10.0.22631.4037 之前）、24H2（10.0.26100.1457 之前）、Windows Server 2016（10.0.14393.7259 之前）、2019（10.0.17763.6189 之前）、2022（10.0.20348.2655 之前）、2022 23H2（10.0.25398.1085 之前）（NVD CPE versionEndExcluding 列示）、Windows Server 2012 R2（NVD CPE 未列版本門檻）。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary（Microsoft）與 KEV、GHSA 記 CWE-843 | 套用 Microsoft 修復更新至各分支上述門檻建置以上（NVD CPE versionEndExcluding）；各 KB 編號 MSRC 正文本次為 JS 殼頁未讀到，inconclusive，以廠商通告為準 |
+| [CVE-2012-4792](../entries/2012/000000/CVE-2012-4792) 🔥 📄 | Internet Explorer | 3.1 8.8 (NVD Primary（Secondary 同分同向量）); 2.0 9.3 (NVD Primary（CVSS v2 口徑，並列不合併）) | Microsoft Internet Explorer 6、7、8（Windows XP SP3／Vista SP2／7／Server 2003 SP2／Server 2008 SP2／Server 2008 R2 等組合，廠商公告 MS13-008 受影響表）；IE 9、10 不受影響。CWE 各源一致記 CWE-416（NVD Primary、Secondary 與 KEV） | 套用 MS13-008 安全更新 KB2799329（廠商公告原文，修改 IE 處理記憶體物件之方式）；產品已終止支援，KEV requiredAction 為仍在使用則應斷開連線 |
+| [CVE-2024-38112](../entries/2024/030000/CVE-2024-38112) 🔥 📄 | Microsoft Windows MSHTML Platform | 3.1 7.5 (NVD Secondary（secure@microsoft.com，NVD 無 Primary 分數）) | Microsoft Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008／2012／2016／2019／2022／2022 23H2 之修復前建置（NVD CPE 列示，如 Windows 10 22H2 低於 10.0.19045.4651、Windows 11 23H2 低於 10.0.22631.3880）。CWE 並列：Microsoft Secondary 與 KEV 記 CWE-451，GHSA 另記 CWE-668，NVD Primary 記 NVD-CWE-Other，不選邊 | 套用 Microsoft 2024 年 7 月修復更新至各版修復建置以上（MSRC CVRF 原文，如 Windows 10 22H2 KB5040427／10.0.19045.4651、Windows 11 23H2 KB5040442／10.0.22631.3880，餘版見 NVD CPE versionEndExcluding 門檻） |
