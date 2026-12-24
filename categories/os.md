@@ -1,8 +1,8 @@
-# OS / System / DevOps (355)
+# OS / System / DevOps (360)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (355)
+### OS / System / DevOps (360)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -361,3 +361,8 @@
 | [CVE-2024-30051](../entries/2024/030000/CVE-2024-30051) 🔥 📄 | Microsoft Windows DWM Core Library | 3.1 7.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | 多個 Windows 10／11 與 Server 版本之修復前建置（完整清單以 MSRC CVRF 為準）。CWE 並列說明：Microsoft Secondary 與 KEV 記 CWE-122，NVD Primary 記 CWE-787 | 套用 Microsoft 2024 年 5 月修復更新（MSRC CVRF 原文，如 Windows 10 1809 KB5037765 至 10.0.17763.5820、Windows 10 21H2／22H2 至 10.0.19044.4412／10.0.19045.4412） |
 | [CVE-2022-38028](../entries/2022/030000/CVE-2022-38028) 🔥 📄 | Microsoft Windows Print Spooler | 3.1 7.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Windows 8.1／RT 8.1、Windows 10 1507／1607／1809／20H2／21H1／21H2、Windows 11 21H2／22H2、Windows Server 2012／2012 R2／2016／2019／2022 之修復前建置（完整清單以 MSRC CVRF 為準）。CWE 說明：NVD Primary 記 NVD-CWE-noinfo，KEV 未載 CWE，故 cwe 留空不編造 | 套用 Microsoft 2022 年 10 月修復更新（MSRC CVRF 原文：KB5018419 至 10.0.17763.3532、KB5018410 至 10.0.19042.2130／19043.2130／19044.2130、KB5018421 至 10.0.20348.1129、KB5018418 至 10.0.22000.1098、KB5018427 至 10.0.22621.674、KB5018425 至 10.0.10240.19507、KB5018411 至 10.0.14393.5427、KB5018474／KB5018476 至 6.3.9600.20625、KB5018457／KB5018478 至 6.2.9200.23920） |
 | [CVE-2024-29988](../entries/2024/020000/CVE-2024-29988) 🔥 📄 | Microsoft SmartScreen Prompt | 3.1 8.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2019／2022／2022 23H2 之修復前建置（SmartScreen／Mark of the Web，完整清單以 MSRC CVRF 為準）。CWE 並列說明：Microsoft Secondary 與 KEV 記 CWE-693，NVD Primary 記 NVD-CWE-noinfo | 套用 Microsoft 2024 年 4 月修復更新（MSRC CVRF 原文：KB5036896 至 17763.5696、KB5036892 至 19044.4291／19045.4291、KB5036894 至 22000.2899、KB5036893 至 22621.3447／22631.3447、KB5036909 至 20348.2402、KB5036910 至 25398.830） |
+| [CVE-2023-21237](../entries/2023/020000/CVE-2023-21237) 🔥 📄 | Android Pixel Framework | 3.1 5.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 6.2 (CNA Secondary（PR:N 口徑，並列不合併）) | Android 13 之 Pixel 裝置（Framework 元件，bug A-251586912）。CWE 說明：CNA Secondary、KEV 與 GHSA 記 CWE-200，NVD Primary 記 NVD-CWE-noinfo | 安全修補級別 2023-06-05 或更高（Pixel 2023 年 6 月安全公告原文） |
+| [CVE-2024-23225](../entries/2024/020000/CVE-2024-23225) 🔥 📄 | Apple Kernel | 3.1 7.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）) | iOS／iPadOS 16.7.6 之前與 17.0 至 17.4 之前、macOS 12.7.4／13.6.5／14.4 之前、tvOS 17.4 之前、visionOS 1.1 之前、watchOS 10.4 之前（Apple 安全更新頁原文）。CWE 說明：CNA Secondary、KEV 與 GHSA 記 CWE-787，NVD 無 Primary weakness | iOS／iPadOS 16.7.6／17.4、macOS 12.7.4／13.6.5／14.4、tvOS 17.4、visionOS 1.1、watchOS 10.4 或之後版本（Apple 安全更新頁原文） |
+| [CVE-2024-23296](../entries/2024/020000/CVE-2024-23296) 🔥 📄 | Apple RTKit | 3.1 7.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）) | iOS／iPadOS 16.7.8 之前與 17.0 至 17.4 之前、macOS 12.7.6／13.6.7／14.4 之前、tvOS 17.4 之前、visionOS 1.1 之前、watchOS 10.4 之前（Apple 安全更新頁原文）。CWE 說明：CNA Secondary、KEV 與 GHSA 記 CWE-787，NVD 無 Primary weakness | iOS／iPadOS 16.7.8／17.4、macOS 12.7.6／13.6.7／14.4、tvOS 17.4、visionOS 1.1、watchOS 10.4 或之後版本（Apple 安全更新頁原文） |
+| [CVE-2024-29745](../entries/2024/020000/CVE-2024-29745) 🔥 📄 | Android Pixel | 3.1 5.5 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）) | 受支援之 Google Pixel 裝置，安全修補級別低於 2024-04-05（bootloader 元件，bug A-318507136） | 安全修補級別 2024-04-05 或更高（Pixel 2024 年 4 月安全公告原文） |
+| [CVE-2024-29748](../entries/2024/020000/CVE-2024-29748) 🔥 📄 | Android Pixel | 3.1 7.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）) | 受支援之 Google Pixel 裝置，安全修補級別低於 2024-04-05（Pixel Firmware 元件，bug A-318507188）。CWE 並列說明：NVD Primary 記 CWE-755，CNA Secondary 與 KEV 記 CWE-280，GHSA 並列兩者 | 安全修補級別 2024-04-05 或更高（Pixel 2024 年 4 月安全公告原文） |

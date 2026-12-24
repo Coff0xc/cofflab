@@ -1,8 +1,8 @@
-# Network & Security (836)
+# Network & Security (839)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (836)
+### Network & Security (839)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -842,3 +842,6 @@
 | [CVE-2024-3272](../entries/2024/000000/CVE-2024-3272) 🔥 📄 | D-Link NAS Devices | 3.1 9.8 (nvd@nist.gov（NVD Primary；VulDB Secondary 與 GHSA 同分同向量）); 2.0 10.0 (cna@vuldb.com（NVD Secondary）) | D-Link DNS-320L、DNS-325、DNS-327L、DNS-340L（20240403 前韌體）及 SAP10383 表列全部 20 型號 EOL／EOS NAS 裝置；硬編碼憑證（user=messagebus，NVD 描述） | 無修復版（全型號 EOL／EOS，不再提供韌體與安全修補，須退役更換；廠商通告 SAP10383 原文） |
 | [CVE-2024-3273](../entries/2024/000000/CVE-2024-3273) 🔥 📄 | D-Link NAS Devices | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 7.3 (cna@vuldb.com（NVD Secondary；GHSA 同分同向量，並列不合併）); 2.0 7.5 (cna@vuldb.com（NVD Secondary）) | D-Link DNS-320L、DNS-325、DNS-327L、DNS-340L（20240403 前韌體）及 SAP10383 表列全部 20 型號 EOL／EOS NAS 裝置（廠商通告原文） | 無修復版（全型號 EOL／EOS，不再提供韌體與安全修補，須退役更換；廠商通告 SAP10383 原文） |
 | [CVE-2024-3400](../entries/2024/000000/CVE-2024-3400) 🔥 📄 | Palo Alto Networks PAN-OS | 3.1 10.0 (nvd@nist.gov（NVD Primary；Palo Alto Secondary 同分同向量）); 3.1 9.8 (GHSA（S:U 口徑，並列不合併）); 4.0 10.0 (Palo Alto Networks 通告（4.0 口徑，並列不合併）) | PAN-OS 10.2／11.0／11.1 且設定 GlobalProtect gateway 或 portal、未達各分支修復版者（廠商通告 PAN-252214；Cloud NGFW、Panorama、Prisma Access 與 PAN-OS 10.1 以下不受影響）。CWE 並列說明：NVD Primary 記 CWE-77，Palo Alto Secondary 與 KEV 記 CWE-20 與 CWE-77 | PAN-OS 10.2.9-h1、11.0.4-h1、11.1.2-h3 及之後所有版本（各維護分支另有 hotfix，廠商通告原文） |
+| [CVE-2019-7256](../entries/2019/000000/CVE-2019-7256) 🔥 📄 | Nice Linear eMerge E3-Series | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA Secondary 同分同向量）); 3.1 10.0 (GHSA（S:C 口徑，並列不合併）); 2.0 10.0 (nvd@nist.gov（NVD Primary）) | Linear eMerge E3-Series 1.00-06 及以前版本（CISA ICS 公告 ICSA-24-065-01 與廠商公告原文） | 升級至最新韌體；完整修復版號 inconclusive（廠商 PDF 僅可辨認版本片段 -09c，文本提取部分亂碼，不編造） |
+| [CVE-2021-44529](../entries/2021/040000/CVE-2021-44529) 🔥 📄 | Ivanti EPM Cloud Services Appliance | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）); 2.0 7.5 (nvd@nist.gov（NVD Primary）) | Ivanti EPM Cloud Services Appliance（CSA）4.5 及以前與 4.6（NVD CPE 列舉） | 修復版本 inconclusive（廠商公告 SA-2021-12-02 原頁本次直抓回 404，未讀到修復版號，不編造） |
+| [CVE-2023-48788](../entries/2023/040000/CVE-2023-48788) 🔥 📄 | Fortinet FortiClientEMS | 3.1 9.8 (nvd@nist.gov（NVD Primary；psirt@fortinet.com Secondary 與 GHSA 同分同向量）) | FortiClientEMS 7.2.0 至 7.2.2 與 7.0.1 至 7.0.10；6.4 不受影響（廠商公告 FG-IR-24-007 原文） | 升級至 FortiClientEMS 7.2.3 或 7.0.11 或之後版本；FortiSASE 生產環境已於 2024-03-05 修復（廠商公告原文） |

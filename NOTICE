@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3316 entries, 3407 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3326 entries, 3417 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -225,6 +225,9 @@ CVE-2019-5418
 CVE-2019-6693
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.com/advisory/FG-IR-19-007
+CVE-2019-7256
+  sources/cisa-ics-advisory     license unknown
+                                https://www.cisa.gov/news-events/ics-advisories/icsa-24-065-01
 CVE-2019-9621
   sources/zimbra-advisory       license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
@@ -378,6 +381,9 @@ CVE-2021-43798
 CVE-2021-44207
   sources/mandiant-mndt-2021-0012  license unknown
                                 https://github.com/mandiant/Vulnerability-Disclosures/blob/master/MNDT-2021-0012/MNDT-2021-0012.md
+CVE-2021-44529
+  sources/ivanti-advisory       license unknown
+                                https://forums.ivanti.com/s/article/SA-2021-12-02
 CVE-2021-48023
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -462,12 +468,18 @@ CVE-2023-0386
 CVE-2023-20118
   sources/cisco-sa-sbr042       license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sbr042-multi-vuln-ej76Pke5
+CVE-2023-21237
+  sources/google-advisory       license unknown
+                                https://source.android.com/docs/security/bulletin/pixel/2023-06-01
 CVE-2023-21529
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21529
 CVE-2023-22894
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-22894
+CVE-2023-24955
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-24955
 CVE-2023-25280
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-3pm3-vpvc-2wpp
@@ -531,6 +543,9 @@ CVE-2023-45727
 CVE-2023-48365
   sources/qlik-sense-security-fixes  license unknown
                                 https://community.qlik.com/t5/Official-Support-Articles/Critical-Security-fixes-for-Qlik-Sense-Enterprise-for-Windows/tac-p/2120510
+CVE-2023-48788
+  sources/fortinet-advisory     license unknown
+                                https://www.fortiguard.com/psirt/FG-IR-24-007
 CVE-2023-49105
   sources/owncloud-advisory     license unknown
                                 https://owncloud.com/security-advisories/webdav-api-authentication-bypass-using-pre-signed-urls/
@@ -651,6 +666,12 @@ CVE-2024-21887
 CVE-2024-23113
   sources/vendor-advisory       license unknown
                                 https://www.fortiguard.com/psirt/FG-IR-24-029
+CVE-2024-23225
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/HT214081
+CVE-2024-23296
+  sources/apple-advisory        license unknown
+                                https://support.apple.com/en-us/HT214081
 CVE-2024-23692
   sources/vulncheck-advisory    license unknown
                                 https://vulncheck.com/advisories/rejetto-unauth-rce
@@ -666,6 +687,9 @@ CVE-2024-25608
 CVE-2024-26169
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-26169
+CVE-2024-27198
+  sources/jetbrains-advisory    license unknown
+                                https://blog.jetbrains.com/teamcity/2024/03/additional-critical-security-issues-affecting-teamcity-on-premises-cve-2024-27198-and-cve-2024-27199-update-to-2023-11-4-now/
 CVE-2024-27199
   sources/jetbrains-advisory    license unknown
                                 https://blog.jetbrains.com/teamcity/2024/03/additional-critical-security-issues-affecting-teamcity-on-premises-cve-2024-27198-and-cve-2024-27199-update-to-2023-11-4-now/
@@ -696,6 +720,12 @@ CVE-2024-29059
 CVE-2024-2928
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-j46q-5pxx-8vmw
+CVE-2024-29745
+  sources/google-advisory       license unknown
+                                https://source.android.com/docs/security/bulletin/pixel/2024-04-01
+CVE-2024-29748
+  sources/google-advisory       license unknown
+                                https://source.android.com/docs/security/bulletin/pixel/2024-04-01
 CVE-2024-29824
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-qr27-wgh8-6hcg

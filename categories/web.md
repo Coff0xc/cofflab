@@ -1,8 +1,8 @@
-# Web / CMS (840)
+# Web / CMS (842)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (840)
+### Web / CMS (842)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -846,3 +846,5 @@
 | [CVE-2023-43208](../entries/2023/040000/CVE-2023-43208) 🔥 📄 | NextGen Healthcare Mirth Connect | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）) | Mirth Connect Core 4.4.0 及之前版本（廠商 wiki 原文；NVD CPE versionEndExcluding 4.4.1），為 CVE-2023-37679 修補不完整所致。CWE 並列說明：NVD Primary 記 CWE-78，CISA Secondary 記 CWE-78 與 CWE-502，KEV 記 CWE-502 | Mirth Connect 4.4.1 或之後版本（廠商 wiki：XStream 改用 allowlist 取代 denylist） |
 | [CVE-2023-7028](../entries/2023/000000/CVE-2023-7028) 🔥 📄 | GitLab CE/EE | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 10.0 (cve@gitlab.com（NVD Secondary；GHSA 同分同向量）) | GitLab CE/EE 16.1 至 16.1.5、16.2 至 16.2.8、16.3 至 16.3.6、16.4 至 16.4.4、16.5 至 16.5.5、16.6 至 16.6.3、16.7 至 16.7.1（NVD 描述）。CWE 並列說明：NVD Primary／Secondary 記 CWE-640，KEV 記 CWE-284 | GitLab 16.1.6、16.2.9、16.3.7、16.4.5、16.5.6、16.6.4、16.7.2 或之後版本（廠商通告；廠商另建議因資料庫 migration 升至 16.7.3／16.6.5／16.5.7 或更新） |
 | [CVE-2024-4040](../entries/2024/000000/CVE-2024-4040) 🔥 📄 | CrushFTP | 3.1 10.0 (nvd@nist.gov（NVD Primary）); 3.1 9.8 (CISA Secondary（S:U 口徑，並列不合併）); 3.1 7.7 (GHSA（PR:L 口徑，並列不合併）) | CrushFTP 10.7.1 之前與 11.1.0 之前之全平臺版本（NVD 描述）。CWE 並列說明：NVD Primary 記 CWE-94，CISA Secondary 與 KEV 記 CWE-1336 | CrushFTP 10.7.1 或 11.1.0 或之後版本（NVD 描述；廠商 Update 頁直抓僅確認 v11 低於 11.1 已於 11.1.0 修補，10.7.1 未在該頁原文出現，兩說並列） |
+| [CVE-2023-24955](../entries/2023/020000/CVE-2023-24955) 🔥 📄 | Microsoft SharePoint Server | 3.1 7.2 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Microsoft SharePoint Server 2016／2019／Subscription Edition 之修復前建置（完整清單以 MSRC CVRF 2023-May 為準） | SharePoint Enterprise 2016 套用 KB5002397（16.0.5395.1000）、2019 套用 KB5002389（16.0.10398.20000）、Subscription Edition 套用 KB5002390（16.0.16130.20420）（MSRC CVRF 原文） |
+| [CVE-2024-27198](../entries/2024/020000/CVE-2024-27198) 🔥 📄 | JetBrains TeamCity | 3.1 9.8 (nvd@nist.gov（NVD Primary；cve@jetbrains.com Secondary 與 GHSA 同分同向量）) | TeamCity On-Premises 2023.11.3 及以前全部版本（廠商公告原文）。CWE 說明：JetBrains Secondary、KEV 與 GHSA 記 CWE-288，NVD Primary 記 NVD-CWE-Other | 升級至 TeamCity 2023.11.4 或之後版本（廠商公告原文） |
