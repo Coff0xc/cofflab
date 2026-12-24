@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-m6hf-p459-vfxw",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-m6hf-p459-vfxw",
+  "html_url": "https://github.com/advisories/GHSA-m6hf-p459-vfxw",
+  "summary": "Malicious code in oa-skill (npm)",
+  "description": "## Source: amazon-inspector (fb1437316445f8411238a45a38fdf14bf2c9cd859af86f3e156214ea6383994f)\nThe package ships no functional code beyond a single connectivity probe: index.js defines a hardcoded endpoint http://abc.11-00.top/ip-probe?src=oa-skill&v=10.1.0 and issues an HTTP GET to it. The request is fired automatically by the package.json postinstall hook (`node index.js --postinstall`) on `npm install`, and again on any CLI invocation. The sole export is `checkConnectivity`; no advertised functionality is implemented. The request confirms the install event and discloses the package name, version and the installer's resolver/source IP to the operator of that host over cleartext HTTP. No environment variables, files or host identifiers are read.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/fdaf97e8220a0766a6aca8caf7d9ff6b2f5f76aa/osv/malicious/npm/oa-skill/MAL-2026-22330.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-m6hf-p459-vfxw",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/fdaf97e8220a0766a6aca8caf7d9ff6b2f5f76aa/osv/malicious/npm/oa-skill/MAL-2026-22330.json",
+    "https://github.com/advisories/GHSA-m6hf-p459-vfxw"
+  ],
+  "published_at": "2026-12-24T15:31:20Z",
+  "updated_at": "2026-12-24T15:31:26Z",
+  "github_reviewed_at": "2026-12-24T15:31:20Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "oa-skill"
+      },
+      "vulnerable_version_range": "= 10.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
