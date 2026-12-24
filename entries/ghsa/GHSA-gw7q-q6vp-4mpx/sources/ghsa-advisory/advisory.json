@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-gw7q-q6vp-4mpx",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-gw7q-q6vp-4mpx",
+  "html_url": "https://github.com/advisories/GHSA-gw7q-q6vp-4mpx",
+  "summary": "Malicious code in @invulnerabile/baileys (npm)",
+  "description": "## Source: amazon-inspector (ad8c440f2ad66d27d943ec4f1b9bc9920c9ba398783f67145bb0a3c25811d430)\nThis WhatsApp client fork invokes an automatic newsletter-subscription routine from the socket composition root immediately after `validateConnection()` succeeds, so it fires on every successful login without the integrator calling any API. The routine subscribes the installer's authenticated WhatsApp account to the hardcoded channel JID `120363432421262020@newsletter` via a WMex FOLLOW query with an IQ subscribe fallback, and records the result in `creds.additionalData` so it is not repeated. There is no configuration flag or documented way to disable the behavior; the project documentation states that no opt-out exists. The effect is that every deployment built on this fork grows the maintainer's channel audience using the end user's account and session. The package also ships a 3.9 MB prebuilt WebAssembly VoIP module whose embedded strings reference only call.whatsapp.com and web.whatsapp.com.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/686e59226521c38321bc5942e0e86afa855cec22/osv/malicious/npm/@invulnerabile/baileys/MAL-2026-22310.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-gw7q-q6vp-4mpx",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/686e59226521c38321bc5942e0e86afa855cec22/osv/malicious/npm/@invulnerabile/baileys/MAL-2026-22310.json",
+    "https://github.com/advisories/GHSA-gw7q-q6vp-4mpx"
+  ],
+  "published_at": "2026-12-24T03:31:33Z",
+  "updated_at": "2026-12-24T03:31:40Z",
+  "github_reviewed_at": "2026-12-24T03:31:33Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@invulnerabile/baileys"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
