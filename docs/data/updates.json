@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T21:46:47Z",
+  "generated": "2026-12-24T22:55:08Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -4373,7 +4373,18 @@
         "GHSA-gfgj-gxx9-389p",
         "CVE-2023-32046",
         "CVE-2023-32049",
-        "CVE-2023-36884"
+        "CVE-2023-36884",
+        "papercut-ng-mf-2026-ai-exploit-chain",
+        "CVE-2019-20500",
+        "CVE-2022-31199",
+        "CVE-2021-25371",
+        "CVE-2021-25372",
+        "CVE-2021-25394",
+        "CVE-2021-25395",
+        "CVE-2021-25487",
+        "CVE-2021-25489",
+        "CVE-2021-29256",
+        "CVE-2023-36874"
       ],
       "state_flipped": [
         {

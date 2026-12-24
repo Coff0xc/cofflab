@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T21:46:47Z",
+  "generated": "2026-12-24T22:55:08Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3477,
+  "entries": 3488,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 13.0,
-    "kev_disclosed_to_added_n": 918,
-    "kev_population": 918,
+    "kev_disclosed_to_added_median_days": 14.0,
+    "kev_disclosed_to_added_n": 928,
+    "kev_population": 928,
     "kev_missing_dates": 0,
-    "wild_reported_to_ingested_median_days": 16,
-    "wild_reported_to_ingested_n": 173,
-    "wild_population": 880,
-    "wild_missing_dates": 707
+    "wild_reported_to_ingested_median_days": 16.0,
+    "wild_reported_to_ingested_n": 174,
+    "wild_population": 891,
+    "wild_missing_dates": 717
   },
   "items": [
     {
@@ -85986,6 +85986,71 @@
       },
       "buildable": true,
       "env_ref": "zimbra-collaboration-suite-zcs"
+    },
+    {
+      "id": "papercut-ng-mf-2026-ai-exploit-chain",
+      "product": {
+        "en": "PaperCut NG/MF",
+        "zh-TW": "PaperCut NG/MF"
+      },
+      "score": "unknown",
+      "affected": "PaperCut NG/MF 可由網際網路連及之伺服器（含現行 26.0.7 與 25.0.14，廠商明載兩者皆未含即將發布之全部修復、仍須升級）；精確影響範圍廠商未公開；24 版及更早無法回補（廠商原文 not technically feasible），建議先升級至 26 再套用安全更新；未使用某功能不構成保護；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響（廠商原文）",
+      "fixed": "26.0.8／25.0.15，定 2026-12-29 10:00 AEDT（2026-12-28T23:00Z）發布，尚未發布（廠商預告原文）；經產品內 check for upgrades 提供，安全公告將於發布時連結於同一頁",
+      "category": "web",
+      "cvss": [],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/misc/papercut-ng-mf-2026-ai-exploit-chain",
+      "mitigation": {
+        "patch": "於 2026-12-28T23:00Z 安全更新發布後儘速升級至 26.0.8／25.0.15（尚未發布，先預留維護窗口）；24 版及更早先升級至 26 再套用更新（廠商原文）",
+        "workaround": "修復發布前將可由網際網路連及之 NG/MF 伺服器下線或封堵全部網際網路入站存取，含經反向代理之存取（廠商原文：反向代理本身不構成保護）；遠端管理改走 VPN，隱藏位址或更改埠號不構成保護（廠商原文）",
+        "detection": "依廠商 IoC 清單核查：不認識之 PaperCut 管理員／用戶帳號、帳號建立後刪除或管理權限異常變更之 app-log、團隊未執行之掃描動作／Site Servers／設定變更、[install dir]/server/lib-ext/ 內非團隊安裝之 plugin 檔案、缺失／截斷／遭編輯之 server.log、無法解釋之服務重啟、至陌生位址之外連、涉及 Application Server 之 EDR／WAF／SIEM／IDS-IPS 告警（廠商原文）；疑似入侵時保全備份、抹除重建 Application Server、還原事件前乾淨備份並啟動事件應變程序（廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-24",
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "papercut-advisory",
+          "upstream": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "papercut-ng-mf"
     },
     {
       "id": "CVE-2026-40217",
@@ -194301,6 +194366,220 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-20500",
+      "product": {
+        "en": "DWL-2600AP Access Point",
+        "zh-TW": "DWL-2600AP Access Point"
+      },
+      "score": "3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量；AV:L 與 Web 介面描述口徑不一，並列不改）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "D-Link DWL-2600AP Revision A，韌體 4.2.0.15 及更舊（廠商 SAP10113 原文表列；NVD 描述作 4.2.0.15 Rev A，CPE versionEndIncluding 4.2.0.15）",
+      "fixed": "Patch/Beta FW v4.2.0.15b001c、Full Release FW v4.2.0.17（廠商 SAP10113 表格原文，Last Updated 03/09/2020 原樣抄錄不解讀日期格式）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量；AV:L 與 Web 介面描述口徑不一，並列不改）"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2019/020000/CVE-2019-20500",
+      "mitigation": {
+        "patch": "更新韌體至 v4.2.0.17（或 patch 版 v4.2.0.15b001c），更新前核對硬體修訂版（廠商原文）；KEV requiredAction 為依廠商指示套用更新，無法更新則停用產品",
+        "workaround": "廠商公告未載替代緩解（inconclusive），不編造；限制 Web 管理介面僅可信網路存取為一般防禦面建議",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 DWL-2600AP 硬體修訂與韌體版號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2023-06-29",
+        "kev_due": "2023-07-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "dlink-sap10113-advisory",
+          "upstream": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10113",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "4.2.0.15"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量；AV:L 與 Web 介面描述口徑不一，並列不改）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-31199",
+      "product": {
+        "en": "Auditor",
+        "zh-TW": "Auditor"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）); 3.1 10.0 (Netwrix ADV-2022-003（廠商表列 base 10.0／temporal 9.0，向量廠商頁未載故 vector 留空不編造；與 NVD 9.8 衝突並列，不合併）)",
+      "affected": "Netwrix Auditor User Activity Video Recording 元件，支援中 10.5 之前版本，影響 Auditor 伺服器與受監控系統上之 agent；須能連及 9004/TCP（KEV 原文稱該埠通常被企業防火牆阻擋，限定保留；廠商與 Bishop Fox 原文一致）",
+      "fixed": "10.5.10977.0（廠商 ADV-2022-003 原文：已發布該版並建議儘速更新；Bishop Fox 載 10.5 於 2022-06-06 發布；NVD CPE 上界 10.5）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "",
+          "source": "Netwrix ADV-2022-003（廠商表列 base 10.0／temporal 9.0，向量廠商頁未載故 vector 留空不編造；與 NVD 9.8 衝突並列，不合併）"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2022/030000/CVE-2022-31199",
+      "mitigation": {
+        "patch": "更新至 10.5.10977.0；KEV requiredAction 為依廠商指示套用更新，無法更新則停用產品；KEV 稱補丁須登入客戶入口取得",
+        "workaround": "廠商原文建議網路分段、使用內部私有網路，勿將 Auditor 暴露於網際網路；限制 9004/TCP 僅可信來源存取為一般防禦面建議",
+        "detection": "廠商已公布 IOC 供搜尋可疑網路連線與檔案，並指 CISA 公告含額外 IOC（廠商原文，IOC 內容未抄錄）；暴露於公開網路者廠商建議調查系統"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-11-08",
+        "kev_added": "2023-07-11",
+        "kev_due": "2023-08-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "netwrix-adv-2022-003-advisory",
+          "upstream": "https://security.netwrix.com/Account/SignIn?ReturnUrl=%2FAdvisories%2FADV-2022-003",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.5"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "Netwrix ADV-2022-003（廠商表列 base 10.0／temporal 9.0，向量廠商頁未載故 vector 留空不編造；與 NVD 9.8 衝突並列，不合併）",
+          "vector": ""
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -323266,6 +323545,797 @@
           "score": 7.5,
           "source": "secure@microsoft.com 與 nvd@nist.gov（NVD 兩筆皆 Secondary 同分同向量、無 Primary；MSRC severity Important）",
           "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-25371",
+      "product": {
+        "en": "Mobile Devices",
+        "zh-TW": "Mobile Devices"
+      },
+      "score": "3.1 6.7 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 6.1 (mobile.security@samsung.com（NVD Secondary 廠商自評，AV／AC 口徑與 Primary 衝突並列）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Samsung 行動裝置 DSP driver，SMR Mar-2021 Release 1 之前；廠商表列 Q(10.0)、R(11.0)，exynos980／exynos2100／exynos9830 裝置，SVE-2021-20029，Severity Moderate（廠商原文）",
+      "fixed": "SMR Mar-2021 Release 1 及更新（廠商 prior to 口徑；廠商原文稱補丁刪除 DSP driver 不當命令）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.7,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "mobile.security@samsung.com（NVD Secondary 廠商自評，AV／AC 口徑與 Primary 衝突並列）"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-912"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2021/020000/CVE-2021-25371",
+      "mitigation": {
+        "patch": "更新至 SMR Mar-2021 Release 1 及更新；KEV requiredAction 為依廠商指示套用更新，無法更新則停用產品",
+        "workaround": "廠商公告未載替代緩解（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號與 Exynos 型號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2023-06-29",
+        "kev_due": "2023-07-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "samsung-smr-mar-2021-advisory",
+          "upstream": "https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=3",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.7,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "mobile.security@samsung.com（NVD Secondary 廠商自評，AV／AC 口徑與 Primary 衝突並列）",
+          "vector": "CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-25372",
+      "product": {
+        "en": "Mobile Devices",
+        "zh-TW": "Mobile Devices"
+      },
+      "score": "3.1 6.7 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 6.1 (mobile.security@samsung.com（NVD Secondary 廠商自評，AV／AC 口徑與 Primary 衝突並列）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Samsung 行動裝置 DSP driver，SMR Mar-2021 Release 1 之前；廠商表列 Q(10.0)、R(11.0)，exynos980／exynos2100／exynos9830 裝置，SVE-2021-20030，Severity Moderate（廠商原文）",
+      "fixed": "SMR Mar-2021 Release 1 及更新（廠商 prior to 口徑；廠商原文稱補丁加入邊界檢查）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.7,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "mobile.security@samsung.com（NVD Secondary 廠商自評，AV／AC 口徑與 Primary 衝突並列）"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2021/020000/CVE-2021-25372",
+      "mitigation": {
+        "patch": "更新至 SMR Mar-2021 Release 1 及更新；KEV requiredAction 為依廠商指示套用更新，無法更新則停用產品",
+        "workaround": "廠商公告未載替代緩解（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號與 Exynos 型號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2023-06-29",
+        "kev_due": "2023-07-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "samsung-smr-mar-2021-advisory",
+          "upstream": "https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=3",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.7,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "mobile.security@samsung.com（NVD Secondary 廠商自評，AV／AC 口徑與 Primary 衝突並列）",
+          "vector": "CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-25394",
+      "product": {
+        "en": "Mobile Devices",
+        "zh-TW": "Mobile Devices"
+      },
+      "score": "3.1 6.4 (nvd@nist.gov（NVD Primary；廠商 Secondary 與 GHSA 同分同向量）); 2.0 4.4 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Samsung 行動裝置 MFC charger driver，SMR May-2021 Release 1 之前；廠商合併條目 SVE-2021-20167（25394）／SVE-2021-20168（25395）表列 Selected O(8.1)、P(9.0)、Q(10.0)、R(11.0) Exynos 與 Qualcomm 裝置，Severity Moderate（廠商原文；Selected 限定保留）",
+      "fixed": "SMR May-2021 Release 1 及更新（廠商 prior to 口徑；廠商原文稱補丁加入同步點避免競態）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.4,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；廠商 Secondary 與 GHSA 同分同向量）"
+        },
+        {
+          "version": "2.0",
+          "score": 4.4,
+          "vector": "AV:L/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-362",
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2021/020000/CVE-2021-25394",
+      "mitigation": {
+        "patch": "更新至 SMR May-2021 Release 1 及更新；KEV requiredAction 為依廠商指示套用更新，無法更新則停用產品",
+        "workaround": "廠商公告未載替代緩解（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2023-06-29",
+        "kev_due": "2023-07-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "samsung-smr-may-2021-advisory",
+          "upstream": "https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.4,
+          "source": "nvd@nist.gov（NVD Primary；廠商 Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.4,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:L/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-25395",
+      "product": {
+        "en": "Mobile Devices",
+        "zh-TW": "Mobile Devices"
+      },
+      "score": "3.1 6.4 (nvd@nist.gov（NVD Primary；廠商 Secondary 與 GHSA 同分同向量）); 2.0 4.4 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Samsung 行動裝置 MFC charger driver，SMR May-2021 Release 1 之前；廠商合併條目 SVE-2021-20167（25394）／SVE-2021-20168（25395）表列 Selected O(8.1)、P(9.0)、Q(10.0)、R(11.0) Exynos 與 Qualcomm 裝置，Severity Moderate（廠商原文；Selected 限定保留）",
+      "fixed": "SMR May-2021 Release 1 及更新（廠商 prior to 口徑；廠商合併條目稱補丁加入同步點避免競態）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.4,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；廠商 Secondary 與 GHSA 同分同向量）"
+        },
+        {
+          "version": "2.0",
+          "score": 4.4,
+          "vector": "AV:L/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-362"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2021/020000/CVE-2021-25395",
+      "mitigation": {
+        "patch": "更新至 SMR May-2021 Release 1 及更新；KEV requiredAction 為依廠商指示套用更新，無法更新則停用產品",
+        "workaround": "廠商公告未載替代緩解（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2023-06-29",
+        "kev_due": "2023-07-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "samsung-smr-may-2021-advisory",
+          "upstream": "https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.4,
+          "source": "nvd@nist.gov（NVD Primary；廠商 Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.4,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:L/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-25487",
+      "product": {
+        "en": "Mobile Devices",
+        "zh-TW": "Mobile Devices"
+      },
+      "score": "3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 7.3 (mobile.security@samsung.com（NVD Secondary 廠商自評，S／I／A 口徑與 Primary 衝突並列）); 2.0 4.6 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Samsung 行動裝置 modem interface driver set_skb_priv()，SMR Oct-2021 Release 1 之前；廠商表列 O(8.1)、P(9.0)、Q(10.0)、R(11.0) Exynos 裝置，SVE-2021-22665，Severity Moderate（廠商原文）",
+      "fixed": "SMR Oct-2021 Release 1 及更新（廠商 prior to 口徑；廠商原文稱補丁加入適當邊界檢查）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+          "source": "mobile.security@samsung.com（NVD Secondary 廠商自評，S／I／A 口徑與 Primary 衝突並列）"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-125"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2021/020000/CVE-2021-25487",
+      "mitigation": {
+        "patch": "更新至 SMR Oct-2021 Release 1 及更新；KEV requiredAction 為依廠商指示套用更新，無法更新則停用產品",
+        "workaround": "廠商公告未載替代緩解（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2023-06-29",
+        "kev_due": "2023-07-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "samsung-smr-oct-2021-advisory",
+          "upstream": "https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=10",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "source": "mobile.security@samsung.com（NVD Secondary 廠商自評，S／I／A 口徑與 Primary 衝突並列）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-25489",
+      "product": {
+        "en": "Mobile Devices",
+        "zh-TW": "Mobile Devices"
+      },
+      "score": "3.1 5.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 3.3 (mobile.security@samsung.com（NVD Secondary 廠商自評，A 口徑與 Primary 衝突並列）); 2.0 4.9 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Samsung 行動裝置 modem interface driver，SMR Oct-2021 Release 1 之前；廠商表列 O(8.1)、P(9.0)、Q(10.0)、R(11.0) Exynos 裝置，SVE-2021-22667，Severity Low（廠商原文）",
+      "fixed": "SMR Oct-2021 Release 1 及更新（廠商 prior to 口徑；廠商原文僅稱 The patch addressed the issue）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        },
+        {
+          "version": "3.1",
+          "score": 3.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L",
+          "source": "mobile.security@samsung.com（NVD Secondary 廠商自評，A 口徑與 Primary 衝突並列）"
+        },
+        {
+          "version": "2.0",
+          "score": 4.9,
+          "vector": "AV:L/AC:L/Au:N/C:N/I:N/A:C",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-134"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2021/020000/CVE-2021-25489",
+      "mitigation": {
+        "patch": "更新至 SMR Oct-2021 Release 1 及更新；KEV requiredAction 為依廠商指示套用更新，無法更新則停用產品",
+        "workaround": "廠商公告未載替代緩解（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2023-06-29",
+        "kev_due": "2023-07-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "samsung-smr-oct-2021-advisory",
+          "upstream": "https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=10",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 5.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 3.3,
+          "source": "mobile.security@samsung.com（NVD Secondary 廠商自評，A 口徑與 Primary 衝突並列）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:L"
+        },
+        {
+          "version": "2.0",
+          "score": 4.9,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:L/AC:L/Au:N/C:N/I:N/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-29256",
+      "product": {
+        "en": "Mali Graphics Processing Unit (GPU)",
+        "zh-TW": "Mali Graphics Processing Unit (GPU)"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）); 2.0 9.0 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Arm Mali GPU kernel driver：Bifrost r16p0–r29p0、Valhall r19p0–r29p0、Midgard r28p0–r30p0（NVD 描述原文）",
+      "fixed": "Bifrost／Valhall r30p0 及更新、Midgard r31p0 及更新（NVD 描述 before r30p0 與 CPE versionEndExcluding r30p0／r31p0 口徑；廠商頁本輪 403 未直讀，inconclusive）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2021/020000/CVE-2021-29256",
+      "mitigation": {
+        "patch": "經裝置廠商更新 Mali GPU kernel driver 至上述修復版；KEV requiredAction 為依廠商指示套用更新，無法更新則停用產品",
+        "workaround": "廠商頁 403 未直讀（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 Mali driver 版號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2023-07-07",
+        "kev_due": "2023-07-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "arm-mali-gpu-advisory",
+          "upstream": "https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-36874",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量，MSRC severity Important）)",
+      "affected": "Windows 10 1507–22H2、Windows 11 21H2／22H2、Windows Server 2008–2022 等（NVD CPE 口徑，含各版 build 上界）",
+      "fixed": "2023-07 更新 build，如 Win10 22H2 10.0.19045.3208、Win10 21H2 10.0.19044.3208、Win11 22H2 10.0.22621.1992、Server 2019 10.0.17763.4645、Server 2022 10.0.20348.1850 等（MSRC CVRF Remediations FixedBuild 原文核實）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量，MSRC severity Important）"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-36874",
+      "mitigation": {
+        "patch": "套用 2023-07 更新至上述修復 build；KEV requiredAction 為依廠商指示套用更新，無法更新則停用產品",
+        "workaround": "MSRC CVRF 未載替代緩解（inconclusive），不編造；限制本機低權限帳號建立資料夾與效能追蹤之權限為一般防禦面建議，非廠商口徑",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 Windows build 版號，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-07-11",
+        "kev_added": "2023-07-11",
+        "kev_due": "2023-08-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2023-36874",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量，MSRC severity Important）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
       "priority": "P1",
