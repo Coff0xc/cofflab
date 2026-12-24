@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-52xr-p9xg-wqwc",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-52xr-p9xg-wqwc",
+  "html_url": "https://github.com/advisories/GHSA-52xr-p9xg-wqwc",
+  "summary": "Malicious code in mtsso-client-credentials (npm)",
+  "description": "## Source: amazon-inspector (7967bfd8965acaa40be993b125416e23bea452e7942344489ce242484c3d68eb)\nThe package has no functional code beyond an install-time beacon. The postinstall hook runs `node index.js --postinstall`, which issues an HTTP GET at install time to the hardcoded endpoint http://abc.11-00.top/ip-probe?src=mtsso-client-credentials&v=10.1.0. This fires automatically on `npm install` with no opt-out. The remote endpoint, a bare author-controlled domain unrelated to any registry or documented first-party SDK, records the installer's source IP and a timestamp. A shipped DISCLOSURE file self-labels the behavior as 'dual-use' and describes the outbound request, but this author-controlled text does not constitute install-time consent and the postinstall still beacons automatically. The connectivity-check framing is a cover story for a stub-plus-beacon that confirms installation and leaks the installer host's network identity to a fixed collector.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/5d45f9014ca3ff04055b4da47847b552f040e6e1/osv/malicious/npm/mtsso-client-credentials/MAL-2026-22338.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-52xr-p9xg-wqwc",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/5d45f9014ca3ff04055b4da47847b552f040e6e1/osv/malicious/npm/mtsso-client-credentials/MAL-2026-22338.json",
+    "https://github.com/advisories/GHSA-52xr-p9xg-wqwc"
+  ],
+  "published_at": "2026-12-24T21:30:36Z",
+  "updated_at": "2026-12-24T21:30:38Z",
+  "github_reviewed_at": "2026-12-24T21:30:36Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "mtsso-client-credentials"
+      },
+      "vulnerable_version_range": "= 10.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
