@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（392）
+# 作業系統 / 系統 / DevOps（395）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (392)
+### 作業系統 / 系統 / DevOps (395)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -398,3 +398,6 @@
 | [CVE-2023-41064](../entries/2023/040000/CVE-2023-41064) 🔥 📄 | iOS, iPadOS, and macOS (ImageIO) | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Apple；Apple 未自評分）) | iOS／iPadOS <16.6.1 及 <15.7.9 分支、macOS Ventura <13.5.2、Monterey <12.6.9、Big Sur <11.7.10（ImageIO，廠商公告與 NVD CPE 口徑） | 升級至 iOS／iPadOS 16.6.1（15.7.9）、macOS Ventura 13.5.2、Monterey 12.6.9、Big Sur 11.7.10 及更新（廠商 HT213905／HT213906 原文） |
 | [CVE-2023-27532](../entries/2023/020000/CVE-2023-27532) 🔥 📄 | Backup & Replication | 3.1 7.5 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量）) | Veeam Backup & Replication Cloud Connect 元件，12（<12.0.0.1420 P20230223）／11a（<11.0.1.1261 P20230227）及所有更早版本（廠商 KB4424 原文） | 12 build 12.0.0.1420 P20230223／11a build 11.0.1.1261 P20230227 及更新；20230223（V12）／20230227（V11a）後 ISO 新部署不受影響（廠商原文） |
 | [CVE-2023-38606](../entries/2023/030000/CVE-2023-38606) 🔥 📄 | Multiple Products (kernel) | 3.1 5.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 5.5 (CISA（NVD Secondary，PR／UI 口徑與 Primary 衝突並列）) | iOS／iPadOS <15.7.8 與 16.0–<16.6、macOS Big Sur <11.7.9／Monterey <12.6.8／Ventura <13.5、tvOS <16.6、watchOS <9.6（NVD CPE 與廠商公告口徑） | iOS／iPadOS 15.7.8 與 16.6、macOS 11.7.9／12.6.8／13.5、tvOS 16.6、watchOS 9.6 及更新（廠商 HT213841 等原文） |
+| [CVE-2023-32046](../entries/2023/030000/CVE-2023-32046) 🔥 📄 | Windows | 3.1 7.8 (secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量，MSRC severity Important）) | Windows 10 1507–22H2、Windows 11 21H2／22H2、Windows Server 2008–2022 等（NVD CPE 口徑；MSRC FAQ 載影響所有支援中 Windows，舊版以 IE 累積更新修復） | 2023-07 更新 build，如 Win10 22H2 10.0.19045.3208、Win11 22H2 10.0.22621.1992、Server 2019 10.0.17763.4645 等（MSRC CVRF FixedBuild 原文核實） |
+| [CVE-2023-32049](../entries/2023/030000/CVE-2023-32049) 🔥 📄 | Windows | 3.1 8.8 (secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量，MSRC severity Important）) | Windows 10 1607–22H2、Windows 11 21H2／22H2、Windows Server 2016–2022（NVD CPE 口徑） | 2023-07 更新 build，如 Win10 22H2 10.0.19045.3208、Win11 22H2 10.0.22621.1992、Server 2019 10.0.17763.4645 等（MSRC CVRF FixedBuild 原文核實） |
+| [CVE-2023-36884](../entries/2023/030000/CVE-2023-36884) 🔥 📄 | Windows | 3.1 7.5 (secure@microsoft.com 與 nvd@nist.gov（NVD 兩筆皆 Secondary 同分同向量、無 Primary；MSRC severity Important）) | Windows 10 1507–22H2、Windows 11 21H2／22H2、Windows Server 2008–2022 等（NVD CPE 口徑） | 2023-08 更新 build，如 Win10 22H2 10.0.19045.3324、Win11 22H2 10.0.22621.2134、Server 2019 10.0.17763.4737 等（MSRC CVRF Remediations FixedBuild 原文核實） |

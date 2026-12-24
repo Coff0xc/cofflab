@@ -1,8 +1,8 @@
-# Network & Security (873)
+# Network & Security (876)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (873)
+### Network & Security (876)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -879,3 +879,6 @@
 | [CVE-2023-32315](../entries/2023/030000/CVE-2023-32315) 🔥 📄 | Openfire | 3.1 8.6 (security-advisories@github.com（NVD Secondary，GHSA 同分、向量另含 E:H）); 3.1 7.5 (nvd@nist.gov（NVD Primary，與 Secondary 衝突並列）) | Openfire 3.10.0–<4.6.8 與 4.7.0–<4.7.5（2015-04 起所有版本，NVD／GHSA 口徑；Admin Console setup environment） | 升級至 4.6.8／4.7.5，4.8.0 含進一步改進（廠商 GHSA 原文） |
 | [CVE-2023-35081](../entries/2023/030000/CVE-2023-35081) 🔥 📄 | Endpoint Manager Mobile (EPMM) | 3.1 7.2 (nvd@nist.gov（NVD Primary）); 3.0 7.2 (support@hackerone.com（NVD Secondary，GHSA 同為 3.0 向量）) | Ivanti EPMM 11.10.x <11.10.0.3、11.9.x <11.9.1.2、11.8.x <11.8.1.2（NVD／GHSA 口徑） | 11.10.0.3／11.9.1.2／11.8.1.2 及更新（NVD CPE 上界與 GHSA 摘要口徑；廠商頁 JS 未直讀） |
 | [CVE-2023-38035](../entries/2023/030000/CVE-2023-38035) 🔥 📄 | Sentry | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA Secondary 同分同向量；廠商公告同分同向量）) | Ivanti Sentry（原 MobileIron Sentry）9.18.0 及以下，支援中 9.18／9.17／9.16 均受影響，舊版亦然（廠商公告／NVD 口徑；MICS Admin Portal port 8443） | 無單一新版，廠商按版本提供 RPM scripts（支援版）；二級來源載 mi-mics 升至 9.18.0a／9.17.0a／9.16.0a，廠商原文 JS 頁未直讀到 a 版號（inconclusive） |
+| [CVE-2022-29303](../entries/2022/020000/CVE-2022-29303) 🔥 📄 | Compact | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）); 3.1 8.8 (JVN（PR 口徑與 NVD 衝突並列）); 2.0 10.0 (nvd@nist.gov（NVD Primary v2，並列）) | CONTEC SolarView Compact SV-CPT-MC310／SV-CPT-MC310F Ver.7.21 之前（JVN 原文）；NVD 描述與 CPE 僅載 ver.6.00（口徑差異並列） | Ver.7.21 及更新（JVN 原文；2024-04-16 時最新 Ver.8.20） |
+| [CVE-2023-35078](../entries/2023/030000/CVE-2023-35078) 🔥 📄 | Endpoint Manager Mobile (EPMM) | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (support@hackerone.com（NVD Secondary，GHSA 同分同向量；與 Primary 衝突並列）) | Ivanti EPMM（原 MobileIron Core）支援中 11.10／11.9／11.8，舊版亦有風險（廠商 blog 原文）；NVD CPE 上界 11.8.1.1／11.9.1.1／11.10.0.2（versionEndExcluding） | 支援版 patch 已提供、舊版以 RPM script 修復（廠商 blog 原文）；具體修復 build 號廠商頁 JS 未直讀（inconclusive） |
+| [CVE-2023-3519](../entries/2023/000000/CVE-2023-3519) 🔥 📄 | NetScaler ADC and NetScaler Gateway | 3.1 9.8 (nvd@nist.gov（NVD Primary；secure@citrix.com Secondary 同分同向量）) | NetScaler ADC／Gateway 13.1 <13.1-49.13、13.0 <13.0-91.13、ADC 13.1-FIPS <13.1-37.159、12.1-FIPS／12.1-NDcPP <12.1-55.297、12.1 已 EOL（CISA AA23-201A 引廠商公告與 NVD CPE 口徑）；須設定為 Gateway（VPN／ICA Proxy／CVPN／RDP Proxy）或 AAA virtual server 才可利用（CISA 原文）；14.1 版號二級來源口徑不一（inconclusive，不載） | 13.1-49.13／13.0-91.13／13.1-FIPS 37.159／12.1-FIPS 與 NDcPP 55.297 及更新（同上口徑；廠商頁 JS 未直讀） |

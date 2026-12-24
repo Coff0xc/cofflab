@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1060）
+# 運行環境 / 框架 / 瀏覽器（1068）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1060)
+### 運行環境 / 框架 / 瀏覽器 (1068)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1066,3 +1066,11 @@
 | [CVE-2023-4863](../entries/2023/000000/CVE-2023-4863) 🔥 📄 | Chromium WebP (libwebp) | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量但源為 CISA、非 Google；Google 僅定性 Critical）) | Google Chrome <116.0.5845.187、libwebp <1.3.2，及一切內嵌 libwebp 的應用（Firefox／Edge／Electron／Pillow 等下游，NVD CPE 與 GHSA 包表口徑） | Chrome 更新至 116.0.5845.187／.188 及更新、libwebp 更新至 1.3.2 及更新，下游應用按各自修復版更新（廠商公告與 NVD 口徑；libwebp 修復 commit 902bc9190331） |
 | [CVE-2023-26359](../entries/2023/020000/CVE-2023-26359) 🔥 📄 | ColdFusion | 3.1 9.8 (psirt@adobe.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量）) | Adobe ColdFusion 2018 Update 15 及更早、2021 Update 5 及更早（廠商 APSB23-25／NVD 口徑） | 2018 Update 16／2021 Update 6 及更新（搜尋摘要引廠商公告，廠商頁 403 未直讀，inconclusive；另須同步更新 JDK／JRE，同為摘要口徑） |
 | [CVE-2023-38180](../entries/2023/030000/CVE-2023-38180) 🔥 📄 | .NET Core and Visual Studio | 3.1 7.5 (secure@microsoft.com（NVD 僅 Secondary 廠商自評、無 Primary；MSRC severity Important，temporal 6.7，GHSA 向量另含 E:H）) | .NET 6.0.0–<6.0.21、7.0.0–<7.0.10、ASP.NET Core 2.1–<2.1.40、Visual Studio 2022 17.2.0–<17.2.18／17.4.0–<17.4.10／17.6.0–<17.6.6（NVD CPE 口徑） | .NET 6.0.21／7.0.10、ASP.NET Core 2.1.40、VS2022 17.2.18／17.4.10／17.6.6 及更新（GHSA first_patched_version 與 NVD CPE 上界口徑） |
+| [CVE-2023-29298](../entries/2023/020000/CVE-2023-29298) 🔥 📄 | ColdFusion | 3.1 7.5 (nvd@nist.gov（NVD Primary；psirt@adobe.com Secondary 同分同向量，GHSA 同）) | Adobe ColdFusion 2018 Update 16 及更早、2021 Update 6 及更早、2023.0.0.330468 及更早（NVD 描述原文） | APSB23-40 初版修復 2018 Update 17／2021 Update 7／2023 Update 1（搜尋摘要引廠商公告與 Tenable，廠商頁 403 未直讀，inconclusive）；初版修復不完整、已被繞過，完整修復為 CVE-2023-38205 的 APSB23-47 更新 |
+| [CVE-2023-35311](../entries/2023/030000/CVE-2023-35311) 🔥 📄 | Outlook | 3.1 8.8 (secure@microsoft.com（NVD Primary 廠商自評；GHSA 同分同向量）); 3.1 7.5 (nvd@nist.gov（NVD Secondary，AC 口徑與 Primary 衝突並列）) | Microsoft 365 Apps、Office 2019／2021 LTSC、Outlook 2013／2016 等（NVD CPE 口徑） | 2023-07 Outlook 安全更新，如 Office 2019 build 16.0.5404.1000、Outlook 2013 build 15.0.5571.1000、Click-to-Run 通道更新（MSRC CVRF FixedBuild 原文核實） |
+| [CVE-2023-37450](../entries/2023/030000/CVE-2023-37450) 🔥 📄 | Multiple Products (WebKit) | 3.1 8.8 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）) | iOS／iPadOS <16.6、Safari <16.5.2、macOS Ventura <13.5、tvOS <16.6、watchOS <9.6（NVD 描述與 CPE 口徑） | iOS／iPadOS 16.6、Safari 16.5.2、macOS Ventura 13.5、tvOS 16.6、watchOS 9.6 及更新；首次於 Rapid Security Response iOS 16.5.1 (c)／iPadOS 16.5.1 (c) 修復（Apple HT213841 原文核實） |
+| [CVE-2023-38205](../entries/2023/030000/CVE-2023-38205) 🔥 📄 | ColdFusion | 3.1 7.5 (psirt@adobe.com（NVD 僅 Secondary 廠商自評、無 Primary；GHSA 同分同向量）) | Adobe ColdFusion 2018 Update 18 及更早、2021 Update 8 及更早、2023 Update 2 及更早（NVD 描述原文；含已套 APSB23-40 初版修復者，即 CVE-2023-29298 修復繞過） | 2018 Update 19／2021 Update 9／2023 Update 3 及更新（搜尋摘要二級來源口徑，廠商頁 403 未直讀修復表，inconclusive；另須同步 JDK 更新） |
+| [GHSA-52xr-p9xg-wqwc](../entries/ghsa/GHSA-52xr-p9xg-wqwc) 🦠 📄 | mtsso-client-credentials (npm) | unknown | mtsso-client-credentials = 10.1.0 | 無修復版 |
+| [GHSA-8q9j-6cc6-cp69](../entries/ghsa/GHSA-8q9j-6cc6-cp69) 🦠 📄 | grayswan-forge-debug-utils (npm) | unknown | grayswan-forge-debug-utils = 1.0.3 | 無修復版 |
+| [GHSA-9x4v-2x99-mx7c](../entries/ghsa/GHSA-9x4v-2x99-mx7c) 🦠 📄 | sophia-ctf-probe-7f3c (npm) | unknown | sophia-ctf-probe-7f3c = 1.0.0 | 無修復版 |
+| [GHSA-gfgj-gxx9-389p](../entries/ghsa/GHSA-gfgj-gxx9-389p) 🦠 📄 | mtsso-moa-feature-probe (npm) | unknown | mtsso-moa-feature-probe = 10.1.0 | 無修復版 |
