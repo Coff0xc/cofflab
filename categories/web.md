@@ -1,8 +1,8 @@
-# Web / CMS (850)
+# Web / CMS (855)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (850)
+### Web / CMS (855)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -856,3 +856,8 @@
 | [CVE-2026-81780](../entries/2026/080000/CVE-2026-81780) 📄 | Hash Form | 3.1 10.0 (audit@patchstack.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | WordPress 外掛 Hash Form 1.4.2 及以前版本 | 1.4.3 或之後版本（Patchstack 原文） |
 | [CVE-2023-22527](../entries/2023/020000/CVE-2023-22527) 🔥 📄 | Atlassian Confluence Data Center and Server | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (security@atlassian.com（NVD Secondary）；GHSA 同分同向量) | Confluence Data Center and Server 8.0.x／8.1.x／8.2.x 等過期版本（廠商通告原文；NVD CPE 載 8.0.0 起至 8.5.4 之前，另列 8.7.0 一項，兩說並列）；7.19.x LTS 不受影響，Atlassian Cloud 不受影響（廠商通告原文） | 升級至最新版本（廠商通告原文建議）；NVD CPE 修復邊界為 8.5.4，逐分支修復版號以廠商通告為準 |
 | [CVE-2023-43770](../entries/2023/040000/CVE-2023-43770) 🔥 📄 | Roundcube Webmail | 3.1 6.1 (nvd@nist.gov（NVD Primary）；GHSA 同分同向量) | Roundcube 1.4.14 之前、1.5.x 1.5.4 之前、1.6.x 1.6.3 之前（NVD 描述原文） | 升級至 Roundcube 1.4.14／1.5.4／1.6.3 或之後版本（修復 commit e92ec206a886461245e1672d8530cc93c618a49b，NVD 引用） |
+| [CVE-2023-23752](../entries/2023/020000/CVE-2023-23752) 🔥 📄 | Joomla! CMS | 3.1 5.3 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | Joomla! CMS 4.0.0 至 4.2.7（廠商通告原文）。CWE 說明：Secondary、GHSA 與 KEV 記 CWE-284，NVD Primary 記 NVD-CWE-Other 並列 | 升級至 Joomla! 4.2.8 或更高版本（廠商通告 Solution 原文，Fixed Date 2023-02-16） |
+| [CVE-2023-27524](../entries/2023/020000/CVE-2023-27524) 🔥 📄 | Apache Superset | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 8.9 (security@apache.org（CNA Secondary；GHSA 同分，向量另帶 E:H）) | Apache Superset 2.0.1 及更早版本中，未依安裝指示變更預設 SECRET_KEY 的安裝（NVD 描述原文；已變更者不受影響）。口徑並列：GHSA 範圍寫 < 2.1.0，寬於 CNA 描述，不合併 | 升級至 Apache Superset 2.1.0 或更高版本（GHSA first_patched_version，修復 commit b180319b），並同時設定專屬的 SECRET_KEY |
+| [CVE-2023-29300](../entries/2023/020000/CVE-2023-29300) 🔥 📄 | Adobe ColdFusion | 3.1 9.8 (psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Adobe ColdFusion 2018 Update 16 及更早版本、2021 Update 6 及更早版本、2023.0.0.330468 及更早版本（NVD 描述原文） | 升級至 ColdFusion 2018 Update 17、2021 Update 7、2023 Update 1 或更高版本（APSB23-40；版號以 Tenable plugin 178229 對該公告之 Solution 原文交叉核實，Adobe 頁表格擷取未呈現）；該批版本仍在 CVE-2023-38203 受影響範圍內，實務應直接升級至更高版本 |
+| [CVE-2023-29357](../entries/2023/020000/CVE-2023-29357) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (secure@microsoft.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Microsoft SharePoint Server 2019，版本 16.0.0 起至低於 16.0.10399.20005（x64 系統）。CWE 說明：CNA Secondary 與 KEV 記 CWE-303，NVD Primary 記 NVD-CWE-noinfo 並列 | 安裝 2023-06-13 安全更新 KB5002402（SharePoint Server 2019）並同裝語言套件 KB5002403，升級至建置 16.0.10399.20005 或更新版本（Microsoft Support 頁核實） |
+| [CVE-2023-38203](../entries/2023/030000/CVE-2023-38203) 🔥 📄 | Adobe ColdFusion | 3.1 9.8 (psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Adobe ColdFusion 2018 Update 17 及更早版本、2021 Update 7 及更早版本、2023 Update 1 及更早版本（NVD 描述原文） | 升級至 ColdFusion 2018 Update 18、2021 Update 8、2023 Update 2 或更高版本（APSB23-41；版號以 Tenable plugin 178416 對該公告之 Solution 原文交叉核實，Adobe 頁表格擷取未呈現） |

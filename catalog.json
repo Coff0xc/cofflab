@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T11:50:50Z",
+  "generated": "2026-12-24T12:50:04Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3348,
+  "entries": 3370,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 15.0,
-    "kev_disclosed_to_added_n": 818,
-    "kev_population": 818,
+    "kev_disclosed_to_added_n": 828,
+    "kev_population": 828,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 173,
-    "wild_population": 780,
-    "wild_missing_dates": 607
+    "wild_population": 790,
+    "wild_missing_dates": 617
   },
   "items": [
     {
@@ -81806,6 +81806,442 @@
       },
       "buildable": true,
       "env_ref": "roundcube-webmail"
+    },
+    {
+      "id": "CVE-2023-23752",
+      "product": {
+        "en": "Joomla! CMS",
+        "zh-TW": "Joomla! CMS"
+      },
+      "score": "3.1 5.3 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）)",
+      "affected": "Joomla! CMS 4.0.0 至 4.2.7（廠商通告原文）。CWE 說明：Secondary、GHSA 與 KEV 記 CWE-284，NVD Primary 記 NVD-CWE-Other 並列",
+      "fixed": "升級至 Joomla! 4.2.8 或更高版本（廠商通告 Solution 原文，Fixed Date 2023-02-16）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/020000/CVE-2023-23752",
+      "mitigation": {
+        "patch": "升級至 Joomla! 4.2.8 或更高版本；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商通告未載替代緩解措施（inconclusive），不編造；修復前限制 Web 服務端點的對外存取範圍，為一般防禦面建議",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 Joomla! 版本是否落在 4.0.0 至 4.2.7，並檢視 Web 服務端點的未授權存取紀錄，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-02-16",
+        "kev_added": "2024-01-08",
+        "kev_due": "2024-01-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "joomla-advisory",
+          "upstream": "https://developer.joomla.org/security-centre/894-20230201-core-improper-access-check-in-webservice-endpoints.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 5.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "joomla-cms"
+    },
+    {
+      "id": "CVE-2023-27524",
+      "product": {
+        "en": "Apache Superset",
+        "zh-TW": "Apache Superset"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 8.9 (security@apache.org（CNA Secondary；GHSA 同分，向量另帶 E:H）)",
+      "affected": "Apache Superset 2.0.1 及更早版本中，未依安裝指示變更預設 SECRET_KEY 的安裝（NVD 描述原文；已變更者不受影響）。口徑並列：GHSA 範圍寫 < 2.1.0，寬於 CNA 描述，不合併",
+      "fixed": "升級至 Apache Superset 2.1.0 或更高版本（GHSA first_patched_version，修復 commit b180319b），並同時設定專屬的 SECRET_KEY",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 8.9,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:L",
+          "source": "security@apache.org（CNA Secondary；GHSA 同分，向量另帶 E:H）"
+        }
+      ],
+      "cwe": [
+        "CWE-1188"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/020000/CVE-2023-27524",
+      "mitigation": {
+        "patch": "升級至 Apache Superset 2.1.0 或更高版本，並設定專屬的強隨機 SECRET_KEY；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "所有 Superset 安裝都應設定專屬的強隨機 SECRET_KEY（superset_config.py 或環境變數 SUPERSET_SECRET_KEY，CNA 描述原文）；變更後既有工作階段將失效，屬預期行為",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 Superset 安裝版本與 SECRET_KEY 是否仍為預設值，未變更者視為受影響，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-04-24",
+        "kev_added": "2024-01-08",
+        "kev_due": "2024-01-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "apache-advisory",
+          "upstream": "https://lists.apache.org/thread/n0ftx60sllf527j7g11kmt24wvof8xyk",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.1.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.9,
+          "source": "security@apache.org（CNA Secondary；GHSA 同分，向量另帶 E:H）",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:L"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-superset"
+    },
+    {
+      "id": "CVE-2023-29300",
+      "product": {
+        "en": "Adobe ColdFusion",
+        "zh-TW": "Adobe ColdFusion"
+      },
+      "score": "3.1 9.8 (psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "Adobe ColdFusion 2018 Update 16 及更早版本、2021 Update 6 及更早版本、2023.0.0.330468 及更早版本（NVD 描述原文）",
+      "fixed": "升級至 ColdFusion 2018 Update 17、2021 Update 7、2023 Update 1 或更高版本（APSB23-40；版號以 Tenable plugin 178229 對該公告之 Solution 原文交叉核實，Adobe 頁表格擷取未呈現）；該批版本仍在 CVE-2023-38203 受影響範圍內，實務應直接升級至更高版本",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/020000/CVE-2023-29300",
+      "mitigation": {
+        "patch": "依 APSB23-40 升級至 ColdFusion 2018 Update 17、2021 Update 7、2023 Update 1 或更高版本，並同步將 JDK／JRE LTS 升級至最新更新版（公告明言只套用 ColdFusion 更新而未同步 JDK 更新無法確保伺服器安全）；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商建議套用 ColdFusion 安全設定並檢視對應版本 Lockdown 指南，JEE 安裝另須設定 JVM 旗標 -Djdk.serialFilter= 拒絕清單（公告原文）；不取代升級",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 ColdFusion 版本與更新號，低於修復版者優先處理對外暴露的安裝，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-07-12",
+        "kev_added": "2024-01-08",
+        "kev_due": "2024-01-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "adobe-advisory",
+          "upstream": "https://helpx.adobe.com/security/products/coldfusion/apsb23-40.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "adobe-coldfusion"
+    },
+    {
+      "id": "CVE-2023-29357",
+      "product": {
+        "en": "Microsoft SharePoint Server",
+        "zh-TW": "Microsoft SharePoint Server"
+      },
+      "score": "3.1 9.8 (secure@microsoft.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "Microsoft SharePoint Server 2019，版本 16.0.0 起至低於 16.0.10399.20005（x64 系統）。CWE 說明：CNA Secondary 與 KEV 記 CWE-303，NVD Primary 記 NVD-CWE-noinfo 並列",
+      "fixed": "安裝 2023-06-13 安全更新 KB5002402（SharePoint Server 2019）並同裝語言套件 KB5002403，升級至建置 16.0.10399.20005 或更新版本（Microsoft Support 頁核實）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "secure@microsoft.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-303"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/020000/CVE-2023-29357",
+      "mitigation": {
+        "patch": "安裝 KB5002402 與 KB5002403 至建置 16.0.10399.20005 或更新版本；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "MSRC 頁正文因 JS 無法實查（inconclusive），不編造；二手摘要稱廠商列 AMSI 整合加 Microsoft Defender 為緩解因素，未經廠商原文核實，不作定論",
+        "detection": "無廠商偵測指標資料（inconclusive）；檢視異常管理員權限登入紀錄，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-06-14",
+        "kev_added": "2024-01-10",
+        "kev_due": "2024-01-31",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "microsoft-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-29357",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "secure@microsoft.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-sharepoint-server"
+    },
+    {
+      "id": "CVE-2023-38203",
+      "product": {
+        "en": "Adobe ColdFusion",
+        "zh-TW": "Adobe ColdFusion"
+      },
+      "score": "3.1 9.8 (psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）)",
+      "affected": "Adobe ColdFusion 2018 Update 17 及更早版本、2021 Update 7 及更早版本、2023 Update 1 及更早版本（NVD 描述原文）",
+      "fixed": "升級至 ColdFusion 2018 Update 18、2021 Update 8、2023 Update 2 或更高版本（APSB23-41；版號以 Tenable plugin 178416 對該公告之 Solution 原文交叉核實，Adobe 頁表格擷取未呈現）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-38203",
+      "mitigation": {
+        "patch": "依 APSB23-41 升級至 ColdFusion 2018 Update 18、2021 Update 8、2023 Update 2 或更高版本；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商載明可用 serialfilter.txt 將有反序列化漏洞之套件列入拒絕清單，JEE 安裝另須設定 JVM 旗標 -Djdk.serialFilter= 拒絕清單（公告原文）；此為廠商緩解，不取代升級",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點 ColdFusion 版本與更新號，低於修復版者優先處理對外暴露的安裝，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-07-20",
+        "kev_added": "2024-01-08",
+        "kev_due": "2024-01-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "adobe-advisory",
+          "upstream": "https://helpx.adobe.com/security/products/coldfusion/apsb23-41.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "psirt@adobe.com（CNA Secondary，NVD 無 Primary 分數；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "adobe-coldfusion"
     },
     {
       "id": "CVE-2026-40217",
@@ -182002,6 +182438,291 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2023-35082",
+      "product": {
+        "en": "Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core",
+        "zh-TW": "Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (support@hackerone.com（CNA Secondary；GHSA 同分同向量）)",
+      "affected": "Ivanti EPMM 11.10、11.9、11.8 各版與 MobileIron Core 11.7 及更早版本（廠商更新口徑）；NVD CPE 為 EPMM 低於 11.11.0，CNA 為 EPMM 11.10 及以下；初報僅稱 MobileIron Core 11.2 及更早，後擴大如上，並列不合併",
+      "fixed": "升級至 EPMM 11.11.0.0（2023-08-21 發布）；受支援版 11.8.1.2／11.9.1.2／11.10.0.3 可另套廠商 RPM 腳本；MobileIron Core 11.2 及更早已終止支援，無修補，須升級",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.0",
+          "score": 10.0,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "support@hackerone.com（CNA Secondary；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/030000/CVE-2023-35082",
+      "mitigation": {
+        "patch": "升級至 EPMM 11.11.0.0 或套用廠商 RPM 腳本，終止支援版本直接升級至受支援版；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商稱利用僅經 HTTP（非 HTTPS），封鎖網際網路至設備之連接埠、僅保留 443、9997、8883 為有效緩解",
+        "detection": "無廠商偵測指標資料（inconclusive）；檢視未經驗證之 API 存取紀錄，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-08-15",
+        "kev_added": "2024-01-18",
+        "kev_due": "2024-02-08",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ivanti-advisory",
+          "upstream": "https://forums.ivanti.com/s/article/CVE-2023-35082-Remote-Unauthenticated-API-Access-Vulnerability-in-MobileIron-Core-11-2-and-older?language=en_US",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 10.0,
+          "source": "support@hackerone.com（CNA Secondary；GHSA 同分同向量）",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-46805",
+      "product": {
+        "en": "Ivanti Connect Secure and Policy Secure",
+        "zh-TW": "Ivanti Connect Secure and Policy Secure"
+      },
+      "score": "3.1 8.2 (nvd@nist.gov（NVD Primary）); 3.0 8.2 (support@hackerone.com（CNA Secondary；GHSA 同分同向量）)",
+      "affected": "Ivanti Connect Secure（ICS）9.x 與 22.x、Ivanti Policy Secure 9.x 與 22.x 之全部受支援版本（廠商口徑）；CNA 界線為 ICS 9.1R18 及以下、22.6R2 及以下，Policy Secure 9.1R18 及以下、22.6R1 及以下，並列不合併",
+      "fixed": "升級至各線修補版本（如 Connect Secure 9.1R18.4、22.6R2.2，Policy Secure 9.1R18.4、22.6R1.1，2024-02-08 批次，取代 1 月底首批）；無單一修補版本，依所在版本線取修補版或更新版本，終止支援版本升級至受支援線",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.0",
+          "score": 8.2,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+          "source": "support@hackerone.com（CNA Secondary；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/040000/CVE-2023-46805",
+      "mitigation": {
+        "patch": "升級至所在版本線之修補版本或更新版本；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "修補前可匯入廠商緩解 XML 檔（mitigation.release.20240107.1.xml，後有更新版）作臨時緩解，僅為暫時措施，不能取代修補",
+        "detection": "廠商提供外部 Integrity Checker Tool（ICT）檢查入侵跡象，公告載明應於套用最新修補後使用新版外部 ICT"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2024-01-12",
+        "kev_added": "2024-01-10",
+        "kev_due": "2024-01-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ivanti-advisory",
+          "upstream": "https://forums.ivanti.com/s/article/CVE-2023-46805-Authentication-Bypass-CVE-2024-21887-Command-Injection-for-Ivanti-Connect-Secure-and-Ivanti-Policy-Secure-Gateways?language=en_US",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 8.2,
+          "source": "support@hackerone.com（CNA Secondary；GHSA 同分同向量）",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-6548",
+      "product": {
+        "en": "Citrix NetScaler ADC and NetScaler Gateway",
+        "zh-TW": "Citrix NetScaler ADC and NetScaler Gateway"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 5.5 (secure@citrix.com（CNA Secondary；GHSA 同分同向量）)",
+      "affected": "NetScaler ADC 與 NetScaler Gateway 14.1 低於 14.1-12.35、13.1 低於 13.1-51.15、13.0 低於 13.0-92.21；ADC 13.1-FIPS 低於 13.1-37.176、12.1-FIPS 與 12.1-NDcPP 低於 12.1-55.302；12.1 非 FIPS／NDcPP 版已終止生命週期且受影響。前提為可存取具管理介面之 NSIP、CLIP 或 SNIP，且需低權限已驗證身分",
+      "fixed": "升級至 14.1-12.35、13.1-51.15、13.0-92.21、13.1-FIPS 13.1-37.176、12.1-FIPS／12.1-NDcPP 12.1-55.302 或各線更新版本；12.1 終止生命週期版本升級至受支援版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L",
+          "source": "secure@citrix.com（CNA Secondary；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/000000/CVE-2023-6548",
+      "mitigation": {
+        "patch": "升級至各線修補版本或更新版本；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商強烈建議將管理介面流量與一般流量實體或邏輯分隔，且勿將管理介面暴露於網際網路",
+        "detection": "無廠商偵測指標資料（inconclusive），廠商僅稱已觀察到對未緩解設備之利用；檢視管理介面登入與設定變更紀錄，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2024-01-17",
+        "kev_added": "2024-01-17",
+        "kev_due": "2024-01-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "citrix-advisory",
+          "upstream": "https://support.citrix.com/article/CTX584986/netscaler-adc-and-netscaler-gateway-security-bulletin-for-cve20236548-and-cve20236549",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "source": "secure@citrix.com（CNA Secondary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:L"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -259930,6 +260651,868 @@
       "env_ref": "cobbler"
     },
     {
+      "id": "CVE-2024-0519",
+      "product": {
+        "en": "Google Chromium V8",
+        "zh-TW": "Google Chromium V8"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）)",
+      "affected": "Google Chrome 低於 120.0.6099.224 之版本中的 V8 引擎；KEV 註明可影響採用 Chromium 之其他瀏覽器（如 Microsoft Edge、Opera），NVD CPE 僅列 google:chrome 低於 120.0.6099.224。CWE 說明：NVD Primary 與 KEV 記 CWE-787，Secondary 另列 CWE-125 並列",
+      "fixed": "升級至 Chrome 120.0.6099.224 或更新版本（廠商 2024-01-16 穩定版更新：Linux 120.0.6099.224、Windows 120.0.6099.224/225、Mac 120.0.6099.234）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2024/000000/CVE-2024-0519",
+      "mitigation": {
+        "patch": "升級至 Chrome 120.0.6099.224 或更新版本，採用 Chromium 之其他瀏覽器同步更新；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "廠商公告未載替代緩解措施（inconclusive），不編造",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點瀏覽器版本並強制更新，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2024-01-17",
+        "kev_added": "2024-01-17",
+        "kev_due": "2024-02-07",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "google-advisory",
+          "upstream": "https://chromereleases.googleblog.com/2024/01/stable-channel-update-for-desktop_16.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "google-chromium-v8"
+    },
+    {
+      "id": "GHSA-25gh-53hj-wwfq",
+      "product": {
+        "en": "tg-flash-cloud-99 (PyPI)",
+        "zh-TW": "tg-flash-cloud-99 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tg-flash-cloud-99 = 0.1.0、= 0.1.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-25gh-53hj-wwfq",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-flash-cloud-99"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-25gh-53hj-wwfq",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-flash-cloud-99-pypi"
+    },
+    {
+      "id": "GHSA-27qj-h554-qcc8",
+      "product": {
+        "en": "tg-flash-cloud-104 (PyPI)",
+        "zh-TW": "tg-flash-cloud-104 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tg-flash-cloud-104 = 0.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-27qj-h554-qcc8",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-flash-cloud-104"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-27qj-h554-qcc8",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-flash-cloud-104-pypi"
+    },
+    {
+      "id": "GHSA-6xmm-65cm-hg96",
+      "product": {
+        "en": "tg-flash-cloud-96 (PyPI)",
+        "zh-TW": "tg-flash-cloud-96 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tg-flash-cloud-96 = 0.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-6xmm-65cm-hg96",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-flash-cloud-96"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-6xmm-65cm-hg96",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-flash-cloud-96-pypi"
+    },
+    {
+      "id": "GHSA-fc2g-9w8f-h7q4",
+      "product": {
+        "en": "tg-flash-cloud-97 (PyPI)",
+        "zh-TW": "tg-flash-cloud-97 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tg-flash-cloud-97 = 0.1.0、= 0.1.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-fc2g-9w8f-h7q4",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-flash-cloud-97"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-fc2g-9w8f-h7q4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-flash-cloud-97-pypi"
+    },
+    {
+      "id": "GHSA-frp7-3g4r-794h",
+      "product": {
+        "en": "tg-cyber-sync-2 (PyPI)",
+        "zh-TW": "tg-cyber-sync-2 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tg-cyber-sync-2 = 0.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-frp7-3g4r-794h",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-cyber-sync-2"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-frp7-3g4r-794h",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-cyber-sync-2-pypi"
+    },
+    {
+      "id": "GHSA-g7ph-x62r-933q",
+      "product": {
+        "en": "chemtrails (rubygems)",
+        "zh-TW": "chemtrails (rubygems)"
+      },
+      "score": "unknown",
+      "affected": "chemtrails = 9.9.9",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-g7ph-x62r-933q",
+      "mitigation": null,
+      "purl": [
+        "pkg:gem/chemtrails@9.9.9"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-g7ph-x62r-933q",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chemtrails-rubygems"
+    },
+    {
+      "id": "GHSA-g94c-hjqm-xf2q",
+      "product": {
+        "en": "tg-flash-cloud-102 (PyPI)",
+        "zh-TW": "tg-flash-cloud-102 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tg-flash-cloud-102 = 0.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-g94c-hjqm-xf2q",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-flash-cloud-102"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-g94c-hjqm-xf2q",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-flash-cloud-102-pypi"
+    },
+    {
+      "id": "GHSA-gh3w-mjpc-wwq6",
+      "product": {
+        "en": "tg-flash-cloud-94 (PyPI)",
+        "zh-TW": "tg-flash-cloud-94 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tg-flash-cloud-94 = 0.1.0、= 0.1.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-gh3w-mjpc-wwq6",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-flash-cloud-94"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-gh3w-mjpc-wwq6",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-flash-cloud-94-pypi"
+    },
+    {
+      "id": "GHSA-gv39-x2v4-573g",
+      "product": {
+        "en": "newrelic_nsq_plugin (rubygems)",
+        "zh-TW": "newrelic_nsq_plugin (rubygems)"
+      },
+      "score": "unknown",
+      "affected": "newrelic_nsq_plugin = 9.9.9",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-gv39-x2v4-573g",
+      "mitigation": null,
+      "purl": [
+        "pkg:gem/newrelic_nsq_plugin@9.9.9"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-gv39-x2v4-573g",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "newrelic-nsq-plugin-rubygems"
+    },
+    {
+      "id": "GHSA-hv2w-wq73-9fm4",
+      "product": {
+        "en": "tg-flash-cloud-100 (PyPI)",
+        "zh-TW": "tg-flash-cloud-100 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tg-flash-cloud-100 = 0.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-hv2w-wq73-9fm4",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-flash-cloud-100"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-hv2w-wq73-9fm4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-flash-cloud-100-pypi"
+    },
+    {
+      "id": "GHSA-jx4h-jr5x-5736",
+      "product": {
+        "en": "awsma_rails (rubygems)",
+        "zh-TW": "awsma_rails (rubygems)"
+      },
+      "score": "unknown",
+      "affected": "awsma_rails = 9.9.9",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-jx4h-jr5x-5736",
+      "mitigation": null,
+      "purl": [
+        "pkg:gem/awsma_rails@9.9.9"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-jx4h-jr5x-5736",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "awsma-rails-rubygems"
+    },
+    {
+      "id": "GHSA-qf95-46mw-m9xh",
+      "product": {
+        "en": "tg-flash-cloud-101 (PyPI)",
+        "zh-TW": "tg-flash-cloud-101 (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "tg-flash-cloud-101 = 0.1.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/ghsa/GHSA-qf95-46mw-m9xh",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/tg-flash-cloud-101"
+      ],
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2026-12-24",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-qf95-46mw-m9xh",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "tg-flash-cloud-101-pypi"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -300459,6 +302042,86 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-41990",
+      "product": {
+        "en": "Apple Multiple Products",
+        "zh-TW": "Apple Multiple Products"
+      },
+      "score": "3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）)",
+      "affected": "iOS／iPadOS 16.3 以前、iOS／iPadOS 15.7.8 以前、macOS Ventura 13.2 以前、macOS Monterey 12.6.8 以前、macOS Big Sur 11.7.9 以前、tvOS 16.3 以前、watchOS 9.3 以前（廠商修復版號口徑；NVD affectedData 界線較粗，並列以廠商為準）。CWE 說明：NVD Primary 為 NVD-CWE-noinfo，GHSA 與 KEV 皆未載具體 CWE",
+      "fixed": "升級至 tvOS 16.3、iOS 16.3 與 iPadOS 16.3、macOS Ventura 13.2、macOS Monterey 12.6.8、macOS Big Sur 11.7.9、iOS 15.7.8 與 iPadOS 15.7.8、watchOS 9.3 或更新版本（七份 Apple 通告原文）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-24",
+      "path": "entries/2023/040000/CVE-2023-41990",
+      "mitigation": {
+        "patch": "升級至各平臺修復版或更新版本；KEV requiredAction 為依廠商指示套用緩解，無法緩解則停用產品",
+        "workaround": "Apple 通告未載替代緩解措施（inconclusive），不編造；修復前避免開啟來源不明的字型檔案，為一般防禦面建議",
+        "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置作業系統版本，低於修復版者列為待升級，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-24",
+      "timeline": {
+        "disclosed": "2023-09-12",
+        "kev_added": "2024-01-08",
+        "kev_due": "2024-01-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-24"
+      },
+      "sources": [
+        {
+          "id": "apple-advisory",
+          "upstream": "https://support.apple.com/en-us/HT213606",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

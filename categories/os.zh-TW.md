@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（368）
+# 作業系統 / 系統 / DevOps（369）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (368)
+### 作業系統 / 系統 / DevOps (369)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -374,3 +374,4 @@
 | [CVE-2024-21351](../entries/2024/020000/CVE-2024-21351) 🔥 📄 | Microsoft Windows | 3.1 7.6 (secure@microsoft.com（NVD Secondary）；GHSA 同分同向量) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2016／2019／2022／2022 23H2 之修復前組建（NVD CPE 列舉） | 套用 Microsoft 2024 年 2 月安全更新至各版修復組建以上（如 Windows 11 23H2 10.0.22631.3155、Windows 10 22H2 10.0.19045.4046、Server 2022 10.0.20348.2322，NVD CPE versionEndExcluding；Server 2016 修復組建 NVD 未載 inconclusive） |
 | [CVE-2024-21412](../entries/2024/020000/CVE-2024-21412) 🔥 📄 | Microsoft Windows | 3.1 8.1 (secure@microsoft.com（NVD Secondary）；GHSA 同分同向量) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2019／2022／2022 23H2 之修復前組建（NVD CPE 列舉） | 套用 Microsoft 2024 年 2 月安全更新至各版修復組建以上（如 Windows 11 23H2 10.0.22631.3155、Windows 10 22H2 10.0.19045.4046、Server 2022 10.0.20348.2322，NVD CPE versionEndExcluding） |
 | [CVE-2024-23222](../entries/2024/020000/CVE-2024-23222) 🔥 📄 | Apple Safari / WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary）；GHSA 同分同向量) | Safari 17.3 之前、iOS／iPadOS 15.8.7／16.7.5／17.3 之前、macOS Monterey 12.7.3／Ventura 13.6.4／Sonoma 14.3 之前、tvOS 17.3 之前、visionOS 1.0.2 之前（廠商通告原文） | 升級至 Safari 17.3、iOS／iPadOS 15.8.7／16.7.5／17.3、macOS 12.7.3／13.6.4／14.3、tvOS 17.3、visionOS 1.0.2 或之後版本（廠商通告原文） |
+| [CVE-2023-41990](../entries/2023/040000/CVE-2023-41990) 🔥 📄 | Apple Multiple Products | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | iOS／iPadOS 16.3 以前、iOS／iPadOS 15.7.8 以前、macOS Ventura 13.2 以前、macOS Monterey 12.6.8 以前、macOS Big Sur 11.7.9 以前、tvOS 16.3 以前、watchOS 9.3 以前（廠商修復版號口徑；NVD affectedData 界線較粗，並列以廠商為準）。CWE 說明：NVD Primary 為 NVD-CWE-noinfo，GHSA 與 KEV 皆未載具體 CWE | 升級至 tvOS 16.3、iOS 16.3 與 iPadOS 16.3、macOS Ventura 13.2、macOS Monterey 12.6.8、macOS Big Sur 11.7.9、iOS 15.7.8 與 iPadOS 15.7.8、watchOS 9.3 或更新版本（七份 Apple 通告原文） |

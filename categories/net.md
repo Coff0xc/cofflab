@@ -1,8 +1,8 @@
-# Network & Security (843)
+# Network & Security (846)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (843)
+### Network & Security (846)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -849,3 +849,6 @@
 | [CVE-2021-36380](../entries/2021/030000/CVE-2021-36380) 🔥 📄 | SureLine | 3.1 9.8 (nvd@nist.gov（NVD Primary；CISA CNA Secondary 與 GHSA 同分同向量）); 2.0 10.0 (nvd@nist.gov（NVD Primary）) | Sunhillo SureLine 8.7.0 及以前版本（廠商 Field Bulletin FB011 原文） | 升級至 v8.7.0.1.1（分支）或 v8.7.1 及之後版本（廠商 FB011 原文） |
 | [CVE-2024-21762](../entries/2024/020000/CVE-2024-21762) 🔥 📄 | Fortinet FortiOS / FortiProxy | 3.1 9.8 (psirt@fortinet.com（NVD Secondary）；GHSA 同分同向量) | FortiOS 7.4.0–7.4.2、7.2.0–7.2.6、7.0.0–7.0.13、6.4.0–6.4.14、6.2.0–6.2.15、6.0 全版；FortiProxy 7.4.0–7.4.2、7.2.0–7.2.8、7.0.0–7.0.14、2.0.0–2.0.13、1.2／1.1／1.0 全版（廠商通告 FG-IR-24-015 原文） | 升級至 FortiOS 7.4.3／7.2.7／7.0.14／6.4.15／6.2.16／6.0.18 或 FortiProxy 7.4.3／7.2.9／7.0.15／2.0.14 或之後版本（NVD CPE 修復邊界，廠商通告載明 Upgrade to 7.4.3 or above） |
 | [CVE-2024-21893](../entries/2024/020000/CVE-2024-21893) 🔥 📄 | Ivanti Connect Secure / Policy Secure / Neurons | 3.1 8.2 (nvd@nist.gov（NVD Primary）); 3.0 8.2 (support@hackerone.com（NVD Secondary）；GHSA 同分同向量) | Ivanti Connect Secure 9.x／22.x、Policy Secure 9.x／22.x、Neurons for ZTA（NVD 描述原文；NVD CPE 逐版列舉 118 項） | 依廠商指示套用修復（KEV requiredAction 原文）；逐版修復版號本次未自廠商頁核得，inconclusive，不編造 |
+| [CVE-2023-35082](../entries/2023/030000/CVE-2023-35082) 🔥 📄 | Ivanti Endpoint Manager Mobile (EPMM) and MobileIron Core | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (support@hackerone.com（CNA Secondary；GHSA 同分同向量）) | Ivanti EPMM 11.10、11.9、11.8 各版與 MobileIron Core 11.7 及更早版本（廠商更新口徑）；NVD CPE 為 EPMM 低於 11.11.0，CNA 為 EPMM 11.10 及以下；初報僅稱 MobileIron Core 11.2 及更早，後擴大如上，並列不合併 | 升級至 EPMM 11.11.0.0（2023-08-21 發布）；受支援版 11.8.1.2／11.9.1.2／11.10.0.3 可另套廠商 RPM 腳本；MobileIron Core 11.2 及更早已終止支援，無修補，須升級 |
+| [CVE-2023-46805](../entries/2023/040000/CVE-2023-46805) 🔥 📄 | Ivanti Connect Secure and Policy Secure | 3.1 8.2 (nvd@nist.gov（NVD Primary）); 3.0 8.2 (support@hackerone.com（CNA Secondary；GHSA 同分同向量）) | Ivanti Connect Secure（ICS）9.x 與 22.x、Ivanti Policy Secure 9.x 與 22.x 之全部受支援版本（廠商口徑）；CNA 界線為 ICS 9.1R18 及以下、22.6R2 及以下，Policy Secure 9.1R18 及以下、22.6R1 及以下，並列不合併 | 升級至各線修補版本（如 Connect Secure 9.1R18.4、22.6R2.2，Policy Secure 9.1R18.4、22.6R1.1，2024-02-08 批次，取代 1 月底首批）；無單一修補版本，依所在版本線取修補版或更新版本，終止支援版本升級至受支援線 |
+| [CVE-2023-6548](../entries/2023/000000/CVE-2023-6548) 🔥 📄 | Citrix NetScaler ADC and NetScaler Gateway | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 5.5 (secure@citrix.com（CNA Secondary；GHSA 同分同向量）) | NetScaler ADC 與 NetScaler Gateway 14.1 低於 14.1-12.35、13.1 低於 13.1-51.15、13.0 低於 13.0-92.21；ADC 13.1-FIPS 低於 13.1-37.176、12.1-FIPS 與 12.1-NDcPP 低於 12.1-55.302；12.1 非 FIPS／NDcPP 版已終止生命週期且受影響。前提為可存取具管理介面之 NSIP、CLIP 或 SNIP，且需低權限已驗證身分 | 升級至 14.1-12.35、13.1-51.15、13.0-92.21、13.1-FIPS 13.1-37.176、12.1-FIPS／12.1-NDcPP 12.1-55.302 或各線更新版本；12.1 終止生命週期版本升級至受支援版本 |

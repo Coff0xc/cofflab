@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1016)
+# Runtime / Framework / Browser (1029)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1016)
+### Runtime / Framework / Browser (1029)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1022,3 +1022,16 @@
 | [CVE-2024-4671](../entries/2024/000000/CVE-2024-4671) 🔥 📄 | Google Chrome (Chromium Visuals) | 3.1 9.6 (nvd@nist.gov（NVD Primary；CISA Secondary 與 GHSA 同分同向量）) | Google Chrome 124.0.6367.201 之前版本（Visuals 元件；KEV 載明可影響使用 Chromium 之多款瀏覽器） | Chrome 124.0.6367.201（Linux／Extended Stable Mac/Windows）／124.0.6367.202（Mac/Windows Stable）或之後版本（Chrome Releases 原文） |
 | [CVE-2024-1709](../entries/2024/000000/CVE-2024-1709) 🔥 📄 | ScreenConnect | 3.1 10.0 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量）) | ConnectWise ScreenConnect 23.9.7 及以前版本。CWE 說明：CNA Secondary、KEV 與 GHSA 記 CWE-288，NVD Primary 記 NVD-CWE-Other | 升級至 ScreenConnect 23.9.8 或之後版本；無維護合約者可先升修補版 22.4.20001（廠商公告原文） |
 | [CVE-2024-47533](../entries/2024/040000/CVE-2024-47533) 🔥 📄 | Cobbler | 3.1 9.8 (security-advisories@github.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | Cobbler 3.0.0 起、3.2.3 與 3.3.7 之前版本（GHSA 範圍：>=3.0.0 <3.2.3 與 >=3.3.0 <3.3.7） | 升級至 Cobbler 3.2.3／3.3.7 或之後版本（4.0 線已含修復，廠商公告原文） |
+| [CVE-2024-0519](../entries/2024/000000/CVE-2024-0519) 🔥 📄 | Google Chromium V8 | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | Google Chrome 低於 120.0.6099.224 之版本中的 V8 引擎；KEV 註明可影響採用 Chromium 之其他瀏覽器（如 Microsoft Edge、Opera），NVD CPE 僅列 google:chrome 低於 120.0.6099.224。CWE 說明：NVD Primary 與 KEV 記 CWE-787，Secondary 另列 CWE-125 並列 | 升級至 Chrome 120.0.6099.224 或更新版本（廠商 2024-01-16 穩定版更新：Linux 120.0.6099.224、Windows 120.0.6099.224/225、Mac 120.0.6099.234） |
+| [GHSA-25gh-53hj-wwfq](../entries/ghsa/GHSA-25gh-53hj-wwfq) 🦠 📄 | tg-flash-cloud-99 (PyPI) | unknown | tg-flash-cloud-99 = 0.1.0、= 0.1.1 | 無修復版 |
+| [GHSA-27qj-h554-qcc8](../entries/ghsa/GHSA-27qj-h554-qcc8) 🦠 📄 | tg-flash-cloud-104 (PyPI) | unknown | tg-flash-cloud-104 = 0.1.0 | 無修復版 |
+| [GHSA-6xmm-65cm-hg96](../entries/ghsa/GHSA-6xmm-65cm-hg96) 🦠 📄 | tg-flash-cloud-96 (PyPI) | unknown | tg-flash-cloud-96 = 0.1.0 | 無修復版 |
+| [GHSA-fc2g-9w8f-h7q4](../entries/ghsa/GHSA-fc2g-9w8f-h7q4) 🦠 📄 | tg-flash-cloud-97 (PyPI) | unknown | tg-flash-cloud-97 = 0.1.0、= 0.1.1 | 無修復版 |
+| [GHSA-frp7-3g4r-794h](../entries/ghsa/GHSA-frp7-3g4r-794h) 🦠 📄 | tg-cyber-sync-2 (PyPI) | unknown | tg-cyber-sync-2 = 0.1.0 | 無修復版 |
+| [GHSA-g7ph-x62r-933q](../entries/ghsa/GHSA-g7ph-x62r-933q) 🦠 📄 | chemtrails (rubygems) | unknown | chemtrails = 9.9.9 | 無修復版 |
+| [GHSA-g94c-hjqm-xf2q](../entries/ghsa/GHSA-g94c-hjqm-xf2q) 🦠 📄 | tg-flash-cloud-102 (PyPI) | unknown | tg-flash-cloud-102 = 0.1.0 | 無修復版 |
+| [GHSA-gh3w-mjpc-wwq6](../entries/ghsa/GHSA-gh3w-mjpc-wwq6) 🦠 📄 | tg-flash-cloud-94 (PyPI) | unknown | tg-flash-cloud-94 = 0.1.0、= 0.1.1 | 無修復版 |
+| [GHSA-gv39-x2v4-573g](../entries/ghsa/GHSA-gv39-x2v4-573g) 🦠 📄 | newrelic_nsq_plugin (rubygems) | unknown | newrelic_nsq_plugin = 9.9.9 | 無修復版 |
+| [GHSA-hv2w-wq73-9fm4](../entries/ghsa/GHSA-hv2w-wq73-9fm4) 🦠 📄 | tg-flash-cloud-100 (PyPI) | unknown | tg-flash-cloud-100 = 0.1.0 | 無修復版 |
+| [GHSA-jx4h-jr5x-5736](../entries/ghsa/GHSA-jx4h-jr5x-5736) 🦠 📄 | awsma_rails (rubygems) | unknown | awsma_rails = 9.9.9 | 無修復版 |
+| [GHSA-qf95-46mw-m9xh](../entries/ghsa/GHSA-qf95-46mw-m9xh) 🦠 📄 | tg-flash-cloud-101 (PyPI) | unknown | tg-flash-cloud-101 = 0.1.0 | 無修復版 |

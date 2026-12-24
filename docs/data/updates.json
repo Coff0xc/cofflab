@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-24T11:50:50Z",
+  "generated": "2026-12-24T12:49:28Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -4244,7 +4244,29 @@
         "CVE-2023-4762",
         "CVE-2024-21351",
         "CVE-2024-21412",
-        "CVE-2024-23222"
+        "CVE-2024-23222",
+        "CVE-2023-23752",
+        "CVE-2023-27524",
+        "CVE-2023-29300",
+        "CVE-2023-29357",
+        "CVE-2023-38203",
+        "CVE-2023-35082",
+        "CVE-2023-46805",
+        "CVE-2023-6548",
+        "CVE-2024-0519",
+        "GHSA-25gh-53hj-wwfq",
+        "GHSA-27qj-h554-qcc8",
+        "GHSA-6xmm-65cm-hg96",
+        "GHSA-fc2g-9w8f-h7q4",
+        "GHSA-frp7-3g4r-794h",
+        "GHSA-g7ph-x62r-933q",
+        "GHSA-g94c-hjqm-xf2q",
+        "GHSA-gh3w-mjpc-wwq6",
+        "GHSA-gv39-x2v4-573g",
+        "GHSA-hv2w-wq73-9fm4",
+        "GHSA-jx4h-jr5x-5736",
+        "GHSA-qf95-46mw-m9xh",
+        "CVE-2023-41990"
       ],
       "state_flipped": [
         {
