@@ -1,8 +1,8 @@
-# OS / System / DevOps (347)
+# OS / System / DevOps (351)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (347)
+### OS / System / DevOps (351)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -353,3 +353,7 @@
 | [CVE-2022-22948](../entries/2022/020000/CVE-2022-22948) 🔥 📄 | vCenter Server | 3.1 6.5 (NVD Primary（Secondary 同分同向量；廠商通告另記 CVSSv3 5.5，惟向量未讀到、inconclusive，不列入本陣列，並列不合併）); 2.0 4.0 (NVD Primary（CVSS v2 口徑，並列不合併）) | VMware vCenter Server 7.0（7.0 U3d 之前）、6.7 Virtual Appliance（6.7 U3p 之前）、6.5 Virtual Appliance（6.5 U3r 之前），及 VMware Cloud Foundation 4.x（4.4.1 之前）、3.x（3.11 之前）；6.7／6.5 Windows 版不受影響（廠商通告 VMSA-2022-0009 原文；NVD CPE 之 Cloud Foundation 4.0 至 4.4.1 之前門檻與廠商表並列）。CWE 各源一致記 CWE-276（NVD Primary、Secondary 與 KEV） | 升級 vCenter Server 至 7.0 U3d／6.7 U3p／6.5 U3r，Cloud Foundation 至 4.4.1／3.11（廠商通告 Response Matrix 原文） |
 | [CVE-2022-2586](../entries/2022/000000/CVE-2022-2586) 🔥 📄 | Linux Kernel | 3.1 7.8 (NVD Primary); 3.1 5.3 (NVD Secondary（security@ubuntu.com，AC:H 且影響口徑分歧，並列不合併）) | Linux kernel 3.16 至 4.14.316 之前、4.15 至 4.19.256 之前、4.20 至 5.4.211 之前、5.5 至 5.10.137 之前、5.11 至 5.15.61 之前、5.16 至 5.18.18 之前、5.19 至 5.19.2 之前（NVD CPE 與 CVE 記錄門檻），及 Ubuntu Linux、Siemens SIMATIC S7-1500 TM MFP（低於 V1.1）／SINEC OS（低於 2.4）等下游。CWE 各源一致記 CWE-416 | 升級至含修復之核心（各分支達 4.14.316／4.19.256／5.4.211／5.10.137／5.15.61／5.18.18／5.19.2 以上，依 NVD CPE 門檻）或發行版更新；主線修復 commit 470ee20e069a（netfilter: nf_tables: do not allow SET_ID to refer to another table，經搜尋結果核實、lore 郵件串正文因 bot 檢查未讀到） |
 | [CVE-2024-38080](../entries/2024/030000/CVE-2024-38080) 🔥 📄 | Microsoft Windows Hyper-V | 3.1 7.8 (NVD Secondary（secure@microsoft.com，NVD 無 Primary 分數）) | Microsoft Windows 11 21H2（低於 10.0.22000.3079）／22H2（低於 10.0.22621.3880）／23H2（低於 10.0.22631.3880）、Windows Server 2022（低於 10.0.20348.2582）／2022 23H2（低於 10.0.25398.1009）之修復前建置（NVD CPE 列示）。CWE 並列說明：Microsoft Secondary、GHSA 與 KEV 記 CWE-190，NVD Primary 記 NVD-CWE-noinfo | 套用 Microsoft 2024 年 7 月修復更新至各版修復建置以上（MSRC CVRF 原文，如 Windows Server 2022 KB5040437／10.0.20348.2582、Windows 11 21H2 KB5040431／10.0.22000.3079） |
+| [CVE-2024-1086](../entries/2024/000000/CVE-2024-1086) 🔥 📄 | Linux Kernel | 3.1 7.8 (nvd@nist.gov（NVD Primary；cve-coordination@google.com Secondary 與 GHSA 同分同向量）) | Linux kernel netfilter nf_tables：3.15 至 5.15.149 之前、6.1 至 6.1.76 之前、6.2 至 6.6.15 之前、6.7 至 6.7.3 之前、6.8-rc1（NVD CPE 門檻） | 升級越過修復 commit f342de4e2f33e0e39165d8639387aa6c19dff660（NVD 描述原文；各分支達 5.15.149／6.1.76／6.6.15／6.7.3 以上，依 NVD CPE 門檻）或發行版更新；kernel.org 頁直抓遭 bot 檢查未讀到（inconclusive） |
+| [CVE-2024-26169](../entries/2024/020000/CVE-2024-26169) 🔥 📄 | Microsoft Windows Error Reporting Service | 3.1 7.8 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 分數；GHSA 同分同向量）) | 多個 Windows 10／11 與 Server 版本之修復前建置（完整清單以 MSRC CVRF 為準）。CWE 並列說明：Microsoft Secondary 與 KEV 記 CWE-269，NVD Primary 記 NVD-CWE-noinfo | 套用 Microsoft 2024 年 3 月修復更新（MSRC CVRF 原文，如 Windows 10 21H2／22H2 KB5035845 至 10.0.19044.4170／10.0.19045.4170、Windows 11 22H2／23H2 KB5035853 至 10.0.22621.3296／10.0.22631.3296、Windows Server 2022 KB5035857 至 10.0.20348.2340） |
+| [CVE-2024-32896](../entries/2024/030000/CVE-2024-32896) 🔥 📄 | Android Pixel | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 8.1 (CISA Secondary（AV:N／AC:H 口徑，並列不合併）) | Android Pixel 韌體（安全補丁級別 2024-06-05 之前）。CWE 並列說明：NVD Primary 記 CWE-670，CISA Secondary 與 KEV 記 CWE-783 | 安全補丁級別 2024-06-05 或更高（Google Pixel 安全公告原文） |
+| [CVE-2024-4610](../entries/2024/000000/CVE-2024-4610) 🔥 📄 | Arm Mali GPU Kernel Driver | 3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 7.4 (CISA Secondary（AC:H／PR:N 口徑，並列不合併）); 3.1 5.5 (GHSA（影響口徑分歧，並列不合併）) | Arm Bifrost 與 Valhall GPU 核心驅動 r34p0 至 r40p0 | Bifrost 與 Valhall GPU 核心驅動 r41p0（廠商公告搜尋索引摘錄；廠商頁直抓 403，inconclusive） |

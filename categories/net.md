@@ -1,8 +1,8 @@
-# Network & Security (828)
+# Network & Security (829)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (828)
+### Network & Security (829)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -834,3 +834,4 @@
 | [CVE-2024-20399](../entries/2024/020000/CVE-2024-20399) 🔥 📄 | Cisco NX-OS | 3.1 6.0 (NVD Secondary（psirt@cisco.com，廠商口徑）); 3.1 6.7 (NVD Primary（A:H 與廠商 A:N 口徑分歧，並列不合併）) | 執行受影響 NX-OS 版本之 MDS 9000、Nexus 3000／5500／5600／6000／7000、Nexus 9000（standalone NX-OS 模式）系列（Cisco 通告原文）；NX-OS 9.3(5) 及更新版不受影響，惟部分 Nexus 3000 平臺修復於 9.3(14)、N9K-C92348GC-X 修復於 9.3(14)／10.3(6)／10.4(3) 及更新版。CWE 各源一致記 CWE-78 | 升級至 Cisco 通告 Fixed Software 節所列各平臺修復版以上（通告原文稱已釋出修復軟體更新，逐平臺 First Fixed 以通告 Software Checker 為準）；一般而言 NX-OS 9.3(5) 以上不受影響，例外平臺見 affected 欄 |
 | [CVE-2024-28995](../entries/2024/020000/CVE-2024-28995) 🔥 📄 | Serv-U | 3.1 8.6 (NVD Secondary（psirt@solarwinds.com，S:C 口徑；GHSA 同分同向量）); 3.1 7.5 (NVD Primary（S:U 口徑分歧，並列不合併）) | SolarWinds Serv-U 15.4.2 HF 1 及更早版本（廠商通告原文；NVD CPE 列 15.4.2 之前及 15.4.2、15.4.2 hotfix1）。CWE 各源一致記 CWE-22（NVD Primary、Secondary 與 KEV） | 升級至 SolarWinds Serv-U 15.4.2 HF 2（廠商通告原文） |
 | [CVE-2024-39891](../entries/2024/030000/CVE-2024-39891) 🔥 📄 | Authy | 3.1 5.3 (NVD Primary（Secondary cve@mitre.org 同分同向量）) | Twilio Authy API，經 Authy Android 25.1.0 之前與 Authy iOS 26.1.0 之前存取（NVD CPE versionEndExcluding 門檻）。CWE 各源一致記 CWE-203（NVD Primary、Secondary 與 KEV） | 廠商已封鎖該端點之未認證請求（廠商通告原文）；使用者應更新至 Authy Android 25.1.0／iOS 26.1.0 以上 |
+| [CVE-2024-24919](../entries/2024/020000/CVE-2024-24919) 🔥 📄 | Check Point Quantum Security Gateways | 3.1 8.6 (nvd@nist.gov（NVD Primary；cve@checkpoint.com Secondary 同分同向量）) | Quantum Security Gateway／CloudGuard Network R80.40、R81、R81.10、R81.20 與 Quantum Spark R80.20／R80.40／R81／R81.10（NVD CPE），且啟用 IPSec VPN（Remote Access VPN 社群）或 Mobile Access 之網際網路連接閘道。CWE 並列說明：Check Point Secondary 與 KEV 記 CWE-200，NVD Primary 記 NVD-CWE-noinfo | Check Point R82 起含修復；或 Jumbo Hotfix Accumulator R81.20 Take 65／R81.10 Take 150／R81 Take 99（sk182336 搜尋索引摘錄；廠商頁直抓為 JS 空殼，inconclusive） |

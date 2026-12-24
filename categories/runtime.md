@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1006)
+# Runtime / Framework / Browser (1008)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1006)
+### Runtime / Framework / Browser (1008)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1012,3 +1012,5 @@
 | [CVE-2024-38178](../entries/2024/030000/CVE-2024-38178) 🔥 📄 | Microsoft Windows Scripting Engine | 3.1 7.5 (NVD Secondary（Microsoft secure@microsoft.com；NVD 無 Primary 分數，GHSA 同分同向量）) | Windows 10 1507（10.0.10240.20751 之前）、1607（10.0.14393.7259 之前）、1809（10.0.17763.6189 之前）、21H2（10.0.19044.4780 之前）、22H2（10.0.19045.4780 之前）、Windows 11 21H2（10.0.22000.3147 之前）、22H2（10.0.22621.4037 之前）、23H2（10.0.22631.4037 之前）、24H2（10.0.26100.1457 之前）、Windows Server 2016（10.0.14393.7259 之前）、2019（10.0.17763.6189 之前）、2022（10.0.20348.2655 之前）、2022 23H2（10.0.25398.1085 之前）（NVD CPE versionEndExcluding 列示）、Windows Server 2012 R2（NVD CPE 未列版本門檻）。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary（Microsoft）與 KEV、GHSA 記 CWE-843 | 套用 Microsoft 修復更新至各分支上述門檻建置以上（NVD CPE versionEndExcluding）；各 KB 編號 MSRC 正文本次為 JS 殼頁未讀到，inconclusive，以廠商通告為準 |
 | [CVE-2012-4792](../entries/2012/000000/CVE-2012-4792) 🔥 📄 | Internet Explorer | 3.1 8.8 (NVD Primary（Secondary 同分同向量）); 2.0 9.3 (NVD Primary（CVSS v2 口徑，並列不合併）) | Microsoft Internet Explorer 6、7、8（Windows XP SP3／Vista SP2／7／Server 2003 SP2／Server 2008 SP2／Server 2008 R2 等組合，廠商公告 MS13-008 受影響表）；IE 9、10 不受影響。CWE 各源一致記 CWE-416（NVD Primary、Secondary 與 KEV） | 套用 MS13-008 安全更新 KB2799329（廠商公告原文，修改 IE 處理記憶體物件之方式）；產品已終止支援，KEV requiredAction 為仍在使用則應斷開連線 |
 | [CVE-2024-38112](../entries/2024/030000/CVE-2024-38112) 🔥 📄 | Microsoft Windows MSHTML Platform | 3.1 7.5 (NVD Secondary（secure@microsoft.com，NVD 無 Primary 分數）) | Microsoft Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008／2012／2016／2019／2022／2022 23H2 之修復前建置（NVD CPE 列示，如 Windows 10 22H2 低於 10.0.19045.4651、Windows 11 23H2 低於 10.0.22631.3880）。CWE 並列：Microsoft Secondary 與 KEV 記 CWE-451，GHSA 另記 CWE-668，NVD Primary 記 NVD-CWE-Other，不選邊 | 套用 Microsoft 2024 年 7 月修復更新至各版修復建置以上（MSRC CVRF 原文，如 Windows 10 22H2 KB5040427／10.0.19045.4651、Windows 11 23H2 KB5040442／10.0.22631.3880，餘版見 NVD CPE versionEndExcluding 門檻） |
+| [CVE-2022-24816](../entries/2022/020000/CVE-2022-24816) 🔥 📄 | JAI-EXT | 3.1 10.0 (nvd@nist.gov（NVD Primary；GHSA 記 9.8、S:U 並列）); 2.0 7.5 (nvd@nist.gov（NVD Primary）) | jt-jiffle 與 jt-jiffle-language 1.1.22 之前（GHSA vulnerabilities 列示），下游 GeoServer 受影響；GHSA／NVD 描述正文寫「Version 1.2.22 will contain a patch」，與 GHSA 套件欄位及 KEV 之 1.1.22 不一致，兩說並列 | JAI-EXT 1.1.22（GHSA first_patched_version、KEV notes 與 NVD CPE versionEndExcluding 一致；描述正文之 1.2.22 說法見影響版本欄並列） |
+| [CVE-2024-4577](../entries/2024/000000/CVE-2024-4577) 🔥 📄 | PHP-CGI | 3.1 9.8 (nvd@nist.gov（NVD Primary；security@php.net Secondary 與 GHSA 同分同向量）) | PHP 8.1.* 8.1.29 之前、8.2.* 8.2.20 之前、8.3.* 8.3.8 之前，Windows 上 Apache 加 PHP-CGI 且系統使用特定字碼頁之部署；為 CVE-2012-1823 修補繞過 | PHP 8.1.29／8.2.20／8.3.8 或之後版本（php-src GHSA-3qgc-jrrr-25jv 與 php.net ChangeLog 原文） |

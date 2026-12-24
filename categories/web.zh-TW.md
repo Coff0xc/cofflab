@@ -1,8 +1,8 @@
-# Web / CMS（834）
+# Web / CMS（837）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (834)
+### Web / CMS (837)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -840,3 +840,6 @@
 | [CVE-2026-63488](../entries/2026/060000/CVE-2026-63488) 📄 | OpenAM | 3.1 8.6 (GHSA) | OpenAM <= 16.1.1（org.openidentityplatform.openam:openam-core） | 16.1.2 |
 | [CVE-2024-23692](../entries/2024/020000/CVE-2024-23692) 🔥 📄 | Rejetto HTTP File Server | 3.1 9.8 (NVD Primary（VulnCheck Secondary 同分同向量）) | Rejetto HTTP File Server 2.3m 及更早版本（NVD／VulnCheck 通告原文，2.3m 於 CVE 指派時已不再支援）。CWE 衝突並列：VulnCheck Secondary、KEV 與 GHSA 記 CWE-1336，NVD Primary 與 GHSA 另記 CWE-94，不選邊 | 無 2.3m 修復版（已停止支援）；KEV notes 指修復後之 HFS 為 version 3，須遷移至 HFS 3 或停用 2.3m |
 | [CVE-2024-34102](../entries/2024/030000/CVE-2024-34102) 🔥 📄 | Adobe Commerce and Magento Open Source | 3.1 9.8 (NVD Secondary（psirt@adobe.com；NVD 無 Primary 評分，GHSA 同分同向量）) | Adobe Commerce 2.4.7、2.4.6-p5、2.4.5-p7、2.4.4-p8 及更早（含 2.4.3-ext-7、2.4.2-ext-7 延伸支援版），Magento Open Source 同版號範圍（廠商通告 APSB24-40 原文）；NVD affected 另列至 2.3.7-p4-ext-7 等舊分支，並列不合併。CWE 各源一致記 CWE-611（NVD Secondary、GHSA 與 KEV；NVD 無 Primary 弱點項） | 升級至 2.4.7-p1／2.4.6-p6／2.4.5-p8／2.4.4-p9（延伸支援 2.4.3-ext-8／2.4.2-ext-8），或套用獨立修補 ACSD-60241（相容 2.4.4 至 2.4.7，廠商通告原文） |
+| [CVE-2017-3506](../entries/2017/000000/CVE-2017-3506) 🔥 📄 | Oracle WebLogic Server | 3.1 7.4 (nvd@nist.gov（NVD Primary；GHSA 記 3.0 同分並列）); 2.0 5.8 (nvd@nist.gov（NVD Primary）) | Oracle WebLogic Server 10.3.6.0、12.1.3.0、12.2.1.0、12.2.1.1、12.2.1.2（Fusion Middleware，Web Services 子元件）。CWE 並列說明：CISA Secondary 與 KEV 記 CWE-78，NVD Primary 記 NVD-CWE-noinfo | 套用 Oracle Critical Patch Update April 2017 之 WebLogic 修補（廠商 CPU 頁原文；摘錄未載修復版本號，inconclusive） |
+| [CVE-2020-13965](../entries/2020/010000/CVE-2020-13965) 🔥 📄 | Roundcube Webmail | 3.1 6.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 6.3 (CISA Secondary（S:U 口徑，並列不合併）); 2.0 4.3 (nvd@nist.gov（NVD Primary）) | Roundcube Webmail 1.3.12 之前與 1.4.x 1.4.5 之前。CWE 並列說明：NVD Primary 記 CWE-79，CISA Secondary 與 KEV 記 CWE-80 | Roundcube 1.4.5 與 1.3.12（廠商通告原文） |
+| [CVE-2024-4358](../entries/2024/000000/CVE-2024-4358) 🔥 📄 | Telerik Report Server | 3.1 9.8 (nvd@nist.gov（NVD Primary；Progress Secondary 同分同向量）) | Progress Telerik Report Server 2024 Q1（10.0.24.305）及之前版本，IIS 部署 | Telerik Report Server 2024 Q2（10.1.24.514）或之後版本（廠商知識庫原文） |
