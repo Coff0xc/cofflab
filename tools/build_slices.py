@@ -29,9 +29,10 @@ Slice contents:
 - evidence-v0.json   experimental evidence-layer pilot slice (24 entries;
                      not a basis for automatic determination)
 - remediation-pilot.json  experimental benign-check / temporary-fix /
-                     patch-guidance pilot (P0 both calibers plus
-                     in-the-wild with code; checks not executed,
-                     inconclusive)
+                     patch-guidance slice (all KEV entries plus the
+                     P0 / in-the-wild-with-code head cohorts; filename
+                     kept from the pilot for URL stability; checks not
+                     executed, inconclusive)
 - index.json         manifest: every slice, record count, byte size
 
 Files are rewritten only when their data changes (the `generated`
@@ -223,27 +224,107 @@ def _evidence_high_value(doc, items):
             "entries": len(records), "items": records}
 
 
-def _remediation_pilot(doc, items):
-    """Benign-check + temporary-fix + patch-guidance pilot slice.
+def _range_fixed_events(ranges):
+    """Fixed-version tokens from structured ranges (OSV-style events)."""
+    out = []
+    for r in ranges or []:
+        if not isinstance(r, dict):
+            continue
+        for e in r.get("events") or []:
+            if isinstance(e, dict) and e.get("fixed"):
+                out.append(str(e["fixed"]))
+        if r.get("fixed"):
+            out.append(str(r["fixed"]))
+    return out
 
-    Cohort: P0 both calibers plus in-the-wild with code. Benign checks
-    are presence/version/configuration determinations and benign-marker
-    readback descriptions only -- never weaponized exploitation, never
-    collected PoC code. Nothing here was executed for this slice:
-    every record is inconclusive until a self-written trigger is run
-    against an isolated target under the existing repro rules.
-    Temporary-fix and patch text restate the curated mitigation and
-    fixed fields; gaps stay explicit instead of being filled.
+
+def _static_consistency(i, fixed, mit):
+    """Static cross-check of one remediation record against its entry.
+
+    Checks only that the benign-check basis, ranges, fixed field,
+    fix_status, and mitigation block agree with each other. This is
+    not execution evidence: a consistent record still has
+    executed=false and stays inconclusive.
+    """
+    checks = {}
+    issues = []
+    checks["affected_present"] = bool(i.get("affected"))
+    if not checks["affected_present"]:
+        issues.append("affected_missing")
+    ranges = i.get("ranges") or []
+    checks["ranges_present"] = bool(ranges)
+    if not ranges:
+        issues.append("ranges_missing")
+    range_fixed = _range_fixed_events(ranges)
+    checks["range_fixed_events"] = range_fixed
+    if range_fixed:
+        norm = fixed.lower().replace(" ", "")
+        checks["range_fixed_in_fixed_field"] = all(
+            tok.lower().lstrip("v").replace(" ", "") in norm
+            for tok in range_fixed)
+        if not checks["range_fixed_in_fixed_field"]:
+            issues.append("range_fixed_not_in_fixed_field")
+    elif ranges:
+        checks["range_fixed_in_fixed_field"] = None
+        issues.append("range_has_no_fixed_event")
+    checks["fixed_present"] = bool(fixed)
+    status = i.get("fix_status")
+    if status == "patched" and not fixed:
+        issues.append("patched_without_fixed_version")
+    if fixed and status in ("unpatched", "wontfix", "unknown"):
+        # Fixed text on a non-patched record is usually a no-fix
+        # instruction (remove/replace/EOL), not a version.
+        checks["fixed_field_on_nonpatched"] = True
+        issues.append("fixed_field_is_no_fix_instruction")
+    checks["mitigation_complete"] = all(
+        mit.get(k) for k in ("patch", "workaround", "detection"))
+    if not checks["mitigation_complete"]:
+        issues.append("mitigation_incomplete")
+    hard = {"range_fixed_not_in_fixed_field",
+            "patched_without_fixed_version", "affected_missing"}
+    if hard & set(issues):
+        verdict = "inconsistent"
+    elif issues:
+        verdict = "consistent_with_gaps"
+    else:
+        verdict = "consistent"
+    return {"status": verdict, "checks": checks, "issues": issues,
+            "executed": False,
+            "note": ("Static agreement of affected/ranges/fixed/"
+                     "fix_status/mitigation only; not execution "
+                     "evidence.")}
+
+
+def _remediation(doc, items):
+    """Benign-check + temporary-fix + patch-guidance slice.
+
+    Cohort: every KEV entry, plus the head cohorts (P0 both calibers
+    and in-the-wild with code) so non-KEV head entries stay covered.
+    Benign checks are presence/version/configuration determinations
+    and benign-marker readback descriptions only -- never weaponized
+    exploitation, never collected PoC code. Nothing here was
+    executed for this slice: every record is inconclusive until a
+    self-written trigger is run against an isolated target under the
+    existing repro rules. Temporary-fix and patch text restate the
+    curated mitigation and fixed fields; gaps stay explicit instead
+    of being filled. Head-cohort records also carry a static
+    consistency verdict (see _static_consistency); consistent head
+    records are marked verification_level=static_consistent, which
+    does not change executed/status.
     """
     cal = p0_calibers(items)
     cohorts = {}
     def add(name, lst):
         for i in lst:
             cohorts.setdefault(i["id"], (i, []))[1].append(name)
+    add("kev", [i for i in items if i.get("kev")])
     add("p0_kev_caliber", cal["kev"])
     add("p0_wild_caliber", cal["wild"])
     add("wild_with_code",
         [i for i in items if i.get("in_the_wild") and i.get("code_available")])
+    head_ids = {i["id"] for i in cal["kev"] + cal["wild"]} | {
+        i["id"] for i in items
+        if i.get("in_the_wild") and i.get("code_available")}
     auth_cwe = {"CWE-287", "CWE-288", "CWE-290", "CWE-306", "CWE-308",
                 "CWE-346", "CWE-639", "CWE-863", "CWE-798"}
     records = []
@@ -293,9 +374,23 @@ def _remediation_pilot(doc, items):
             gaps.append("workaround_missing")
         if not mit.get("detection"):
             gaps.append("detection_missing")
+        if not i.get("ranges"):
+            gaps.append("ranges_missing")
+        consistency = _static_consistency(i, fixed, mit)
+        is_head = eid in head_ids
         records.append({
             "entry_id": eid, "cohorts": names, "product": product,
             "category": cat, "fix_status": i.get("fix_status"),
+            "kev": bool(i.get("kev")),
+            "in_the_wild": bool(i.get("in_the_wild")),
+            "code_available": bool(i.get("code_available")),
+            "head_cohort": is_head,
+            "verification_level": (
+                "static_consistent"
+                if is_head and consistency["status"] == "consistent"
+                else "static_with_gaps" if is_head
+                else "catalog_restatement"),
+            "static_consistency": consistency if is_head else None,
             "benign_poc": {
                 "kind": kind, "method": method,
                 "expected_signal": signal,
@@ -304,7 +399,8 @@ def _remediation_pilot(doc, items):
                                     "exploitation, no collected PoC code, "
                                     "no state change on the target."),
                 "executed": False, "status": "inconclusive",
-                "basis": ["affected", "ranges", "category", "cwe"]},
+                "basis": (["affected", "category", "cwe"]
+                          + (["ranges"] if i.get("ranges") else []))},
             "temporary_fix": {
                 "workaround": mit.get("workaround") or "",
                 "detection": mit.get("detection") or "",
@@ -328,8 +424,17 @@ def _remediation_pilot(doc, items):
             "gaps": gaps, "status": "experimental"})
     from collections import Counter
     kinds = Counter(r["benign_poc"]["kind"] for r in records)
+    head = [r for r in records if r["head_cohort"]]
+    head_verdicts = Counter(
+        r["static_consistency"]["status"] for r in head)
+    head_issues = Counter(
+        issue for r in head
+        for issue in r["static_consistency"]["issues"])
+    gap_counts = Counter(g for r in records for g in r["gaps"])
     counts = {
         "unique_entries": len(records),
+        "kev": sum(1 for i in items if i.get("kev")),
+        "head_cohort": len(head),
         "p0_kev_caliber": len(cal["kev"]),
         "p0_wild_caliber": len(cal["wild"]),
         "wild_with_code": sum(
@@ -342,20 +447,30 @@ def _remediation_pilot(doc, items):
             1 for r in records if r["temporary_fix"]["detection"]),
         "with_fixed_version": sum(
             1 for r in records if r["patch_guidance"]["fixed"]),
+        "gaps": dict(sorted(gap_counts.items())),
+        "head_static_consistency": dict(sorted(head_verdicts.items())),
+        "head_static_issues": dict(sorted(head_issues.items())),
         "executed": 0}
     return {"schema_version": doc["schema_version"],
-            "generated": doc["generated"], "slice": "remediation-pilot",
+            "generated": doc["generated"], "slice": "remediation",
             "status": "experimental",
-            "data_revision": "remediation-pilot-r1-2026-12-24",
+            "data_revision": "remediation-r2-2026-12-24",
             "note": ("Experimental benign-check, temporary-fix, and "
-                     "patch-guidance pilot for P0 both calibers plus "
-                     "in-the-wild with code. Benign checks are "
-                     "presence/version/configuration determinations "
-                     "only, were not executed for this slice, and stay "
-                     "inconclusive; not a basis for automatic "
-                     "determination."),
+                     "patch-guidance slice for all KEV entries plus "
+                     "the P0 / in-the-wild-with-code head cohorts "
+                     "(filename kept from the pilot for URL "
+                     "stability). Benign checks are presence/version/"
+                     "configuration determinations only, were not "
+                     "executed for this slice, and stay inconclusive; "
+                     "head static_consistency is agreement of catalog "
+                     "fields only, not execution evidence; not a "
+                     "basis for automatic determination."),
             "counts": counts, "entries": len(records),
             "items": records}
+
+
+# Backwards-compatible alias (pilot-era name).
+_remediation_pilot = _remediation
 
 
 
@@ -420,7 +535,8 @@ def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
     stats["ranges"]={"entries_with_ranges":_rng,"entries":len(items),
                      "coverage_pct":round(100*_rng/len(items),2) if items else 0}
     stats["evidence_high_value"]=_evidence_high_value(doc,items)["counts"]
-    stats["remediation_pilot"]=_remediation_pilot(doc,items)["counts"]
+    stats["remediation"]=_remediation(doc,items)["counts"]
+    stats["remediation_pilot"]=stats["remediation"]  # pilot-era alias
     out["stats.json"] = stats
     for name, label, value, color in (
             ("badge-entries.json", "entries", stats["entries"], "blue"),
@@ -432,7 +548,7 @@ def build_slice_docs(doc, old_slim=None, old_updates=None, evidence=None):
     if evidence is not None:
         out["evidence-v0.json"] = evidence
     out["evidence-high-value.json"]=_evidence_high_value(doc,items)
-    out["remediation-pilot.json"]=_remediation_pilot(doc,items)
+    out["remediation-pilot.json"]=_remediation(doc,items)
     manifest = {
         "schema_version": doc["schema_version"],
         "generated": doc["generated"],

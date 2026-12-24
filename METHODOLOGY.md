@@ -160,11 +160,13 @@ Where no public material exists for a part, the entry says so
 explicitly instead of filling the gap. Mitigation guidance covers
 the defensive side only; it does not include exploitation steps.
 
-## Benign checks, temporary fixes, and patch guidance (pilot)
+## Benign checks, temporary fixes, and patch guidance
 
 `docs/data/remediation-pilot.json` is an experimental slice covering
-the P0 cohorts (both calibers) plus in-the-wild entries with code.
-Each record carries three parts:
+every KEV entry plus the head cohorts (P0 both calibers and
+in-the-wild entries with code, so non-KEV head entries stay covered);
+the pilot-era filename is kept for URL stability. Each record
+carries three parts:
 
 - **benign_poc** — a harmless presence check only: version
   fingerprint, configuration audit, installed-version inventory, or a
@@ -182,6 +184,16 @@ Each record carries three parts:
   and isolation steps for when upgrading is not yet possible. Where
   no fixed version is recorded, the gap is explicit
   (`no_fixed_version_recorded`) rather than filled.
+
+Head-cohort records also carry `static_consistency`: a static
+cross-check that affected, ranges, the fixed field, fix_status, and
+the mitigation block agree (for example, a range `fixed` event must
+appear in the fixed field). Verdicts are `consistent`,
+`consistent_with_gaps` (ranges missing, range without a fixed event,
+or a no-fix instruction in the fixed field), or `inconsistent`.
+Consistent head records are marked
+`verification_level: static_consistent`; this is field agreement
+only and never changes `executed: false` / `status: inconclusive`.
 
 The slice is regenerated from `catalog.json` by
 `tools/build_slices.py` on every catalog regeneration, so it cannot

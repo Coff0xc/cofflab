@@ -123,6 +123,7 @@ jobs:
       - name: Product text + toolchain + evidence v0 checks
         run: |
           python3 tools/test_product_text.py
+          python3 tools/test_remediation_slice.py
           python3 tools/check_toolchain.py
           python3 tools/evidence_v0_check.py
           python3 -m pytest evidence/v0/test_evidence_v0.py -q || python3 -c "import sys; sys.path.insert(0,'evidence/v0'); import test_evidence_v0 as t; [getattr(t,n)() for n in dir(t) if n.startswith('test_')]; print('evidence v0 tests ok')"

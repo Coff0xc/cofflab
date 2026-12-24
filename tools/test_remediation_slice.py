@@ -1,0 +1,86 @@
+"""Regression: remediation slice cohort + static consistency gates.
+
+Synthetic entries only; nothing here enters the catalog.
+Run: python3 tools/test_remediation_slice.py  (or pytest)
+"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+from build_slices import _remediation, _static_consistency
+
+
+def _entry(eid, **kw):
+    base = {
+        "id": eid, "product": {"en": "Synth Widget"},
+        "category": "web", "affected": "Synth Widget < 1.2.3",
+        "fixed": "1.2.3", "fix_status": "patched",
+        "kev": False, "in_the_wild": False, "code_available": False,
+        "cwe": ["CWE-79"],
+        "ranges": [{"type": "ECOSYSTEM", "events": [
+            {"introduced": "0"}, {"fixed": "1.2.3"}]}],
+        "mitigation": {"patch": "Upgrade to 1.2.3.",
+                       "workaround": "Disable the feature.",
+                       "detection": "Watch for marker requests."},
+    }
+    base.update(kw)
+    return base
+
+
+def _doc(items):
+    return {"schema_version": "1.5", "generated": "2026-12-24T00:00:00Z",
+            "items": items}
+
+
+def test_kev_full_plus_head_union():
+    items = [
+        _entry("CVE-SYNTH-KEV", kev=True),
+        _entry("CVE-SYNTH-HEAD", in_the_wild=True, code_available=True),
+        _entry("CVE-SYNTH-OUT"),
+    ]
+    out = _remediation(_doc(items), items)
+    ids = {r["entry_id"] for r in out["items"]}
+    assert ids == {"CVE-SYNTH-KEV", "CVE-SYNTH-HEAD"}
+    assert out["counts"]["kev"] == 1
+    assert out["counts"]["head_cohort"] == 1
+    assert out["counts"]["executed"] == 0
+    assert all(r["benign_poc"]["executed"] is False
+               and r["benign_poc"]["status"] == "inconclusive"
+               for r in out["items"])
+
+
+def test_consistent_head_upgraded_level_only():
+    items = [_entry("CVE-SYNTH-HEAD", in_the_wild=True,
+                    code_available=True)]
+    rec = _remediation(_doc(items), items)["items"][0]
+    assert rec["static_consistency"]["status"] == "consistent"
+    assert rec["verification_level"] == "static_consistent"
+    # Static consistency never claims execution.
+    assert rec["benign_poc"]["executed"] is False
+    assert rec["benign_poc"]["status"] == "inconclusive"
+
+
+def test_range_fixed_mismatch_is_inconsistent():
+    item = _entry("CVE-SYNTH-BAD", fixed="9.9.9")
+    verdict = _static_consistency(item, item["fixed"],
+                                  item["mitigation"])
+    assert verdict["status"] == "inconsistent"
+    assert "range_fixed_not_in_fixed_field" in verdict["issues"]
+
+
+def test_gaps_explicit_not_filled():
+    item = _entry("CVE-SYNTH-GAP", kev=True, fixed="",
+                  fix_status="unknown", ranges=[],
+                  mitigation={"patch": "", "workaround": "",
+                              "detection": ""})
+    rec = _remediation(_doc([item]), [item])["items"][0]
+    assert "no_fixed_version_recorded" in rec["gaps"]
+    assert "ranges_missing" in rec["gaps"]
+    assert "workaround_missing" in rec["gaps"]
+    assert rec["temporary_fix"]["workaround"] == ""
+
+
+if __name__ == "__main__":
+    for name, fn in sorted(globals().items()):
+        if name.startswith("test_"):
+            fn()
+    print("remediation slice tests ok")

@@ -45,10 +45,12 @@ matches the question:
   catalog restatements only, gaps explicit, not for automatic
   determination.
 - https://coff0xc.github.io/cofflab/data/remediation-pilot.json —
-  experimental benign-check / temporary-fix / patch-guidance pilot
-  (P0 both calibers plus in-the-wild with code). Benign checks are
+  experimental benign-check / temporary-fix / patch-guidance slice
+  (all KEV entries plus P0 / in-the-wild-with-code head cohorts;
+  pilot-era filename kept for URL stability). Benign checks are
   presence/version/configuration determinations only, not executed,
-  inconclusive; not for automatic determination.
+  inconclusive; head static_consistency is catalog-field agreement
+  only; not for automatic determination.
 
 In-repository equivalents, when you already have the tree:
 

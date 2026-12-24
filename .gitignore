@@ -48,3 +48,4 @@ docs/*
 !/tools/check_toolchain.py
 !/tools/TOOLCHAIN.json
 !/tools/evidence_cross_check.py
+!/tools/test_remediation_slice.py

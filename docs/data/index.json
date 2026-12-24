@@ -107,7 +107,7 @@
     "stats.json": {
       "url": "https://coff0xc.github.io/cofflab/data/stats.json",
       "entries": 3286,
-      "bytes": 1719
+      "bytes": 2848
     },
     "badge-entries.json": {
       "url": "https://coff0xc.github.io/cofflab/data/badge-entries.json",
@@ -142,10 +142,10 @@
     },
     "remediation-pilot.json": {
       "url": "https://coff0xc.github.io/cofflab/data/remediation-pilot.json",
-      "entries": 37,
-      "bytes": 73046,
+      "entries": 770,
+      "bytes": 1791216,
       "status": "experimental",
-      "data_revision": "remediation-pilot-r1-2026-12-24",
+      "data_revision": "remediation-r2-2026-12-24",
       "note": "Experimental pilot slice; not a basis for automatic determination."
     }
   }

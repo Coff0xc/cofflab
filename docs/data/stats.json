@@ -73,20 +73,66 @@
     "kev_new_7d": 19,
     "unique_entries": 55
   },
-  "remediation_pilot": {
-    "unique_entries": 37,
+  "remediation": {
+    "unique_entries": 770,
+    "kev": 762,
+    "head_cohort": 37,
     "p0_kev_caliber": 5,
     "p0_wild_caliber": 3,
     "wild_with_code": 34,
     "benign_poc_kinds": {
-      "benign_probe": 9,
-      "config_check": 11,
-      "inventory_check": 8,
-      "version_fingerprint": 9
+      "benign_probe": 164,
+      "config_check": 124,
+      "inventory_check": 96,
+      "version_fingerprint": 386
     },
-    "with_workaround": 37,
-    "with_detection": 37,
-    "with_fixed_version": 33,
+    "with_workaround": 770,
+    "with_detection": 770,
+    "with_fixed_version": 761,
+    "gaps": {
+      "no_fixed_version_recorded": 9,
+      "ranges_missing": 555
+    },
+    "head_static_consistency": {
+      "consistent": 11,
+      "consistent_with_gaps": 26
+    },
+    "head_static_issues": {
+      "fixed_field_is_no_fix_instruction": 2,
+      "range_has_no_fixed_event": 12,
+      "ranges_missing": 14
+    },
+    "executed": 0
+  },
+  "remediation_pilot": {
+    "unique_entries": 770,
+    "kev": 762,
+    "head_cohort": 37,
+    "p0_kev_caliber": 5,
+    "p0_wild_caliber": 3,
+    "wild_with_code": 34,
+    "benign_poc_kinds": {
+      "benign_probe": 164,
+      "config_check": 124,
+      "inventory_check": 96,
+      "version_fingerprint": 386
+    },
+    "with_workaround": 770,
+    "with_detection": 770,
+    "with_fixed_version": 761,
+    "gaps": {
+      "no_fixed_version_recorded": 9,
+      "ranges_missing": 555
+    },
+    "head_static_consistency": {
+      "consistent": 11,
+      "consistent_with_gaps": 26
+    },
+    "head_static_issues": {
+      "fixed_field_is_no_fix_instruction": 2,
+      "range_has_no_fixed_event": 12,
+      "ranges_missing": 14
+    },
     "executed": 0
   }
 }
