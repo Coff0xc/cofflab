@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1035)
+# Runtime / Framework / Browser (1042)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1035)
+### Runtime / Framework / Browser (1042)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1041,3 +1041,10 @@
 | [CVE-2023-42916](../entries/2023/040000/CVE-2023-42916) 🔥 📄 | Apple Multiple Products | 3.1 6.5 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | iPhone OS／iPadOS 15.8.1 之前、16.0 至 16.7.3 之前、17.0 至 17.1.2 之前；macOS 14.0 至 14.1.2 之前；Safari 17.1.2 之前；WebKitGTK+ 2.42.3 之前（NVD CPE 口徑） | 升級至 iOS／iPadOS 17.1.2、macOS Sonoma 14.1.2、Safari 17.1.2（廠商公告 HT214031／HT214032／HT214033，2023-11-30 釋出）；舊分支修復界線 15.8.1／16.7.3 見 NVD CPE |
 | [CVE-2023-42917](../entries/2023/040000/CVE-2023-42917) 🔥 📄 | Apple Multiple Products | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | iPhone OS／iPadOS 15.8.1 之前、16.0 至 16.7.3 之前、17.0 至 17.1.2 之前；macOS 14.0 至 14.1.2 之前；Safari 17.1.2 之前；WebKitGTK+ 2.42.3 之前（NVD CPE 口徑） | 升級至 iOS／iPadOS 17.1.2、macOS Sonoma 14.1.2、Safari 17.1.2（廠商公告 HT214031／HT214032／HT214033，2023-11-30 釋出）；舊分支修復界線 15.8.1／16.7.3 見 NVD CPE |
 | [CVE-2023-6345](../entries/2023/000000/CVE-2023-6345) 🔥 📄 | Google Chromium Skia | 3.1 9.6 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | Google Chrome 119.0.6045.199 之前版本中的 Skia；Microsoft Edge Chromium 119.0.2151.97 之前；KEV 註記 ChromeOS、Android、Flutter 等使用 Skia 的產品亦可能受影響 | 升級至 Chrome 119.0.6045.199（Windows 119.0.6045.199／.200）或更新版本；Edge 升級至 119.0.2151.97 或更新版本（版本界線以 NVD 為據，廠商公告正文抓取 inconclusive） |
+| [GHSA-28gc-48v4-fmc3](../entries/ghsa/GHSA-28gc-48v4-fmc3) 🦠 📄 | mtsso-skills-official (npm) | unknown | mtsso-skills-official = 10.1.0 | 無修復版 |
+| [GHSA-35qh-fxfp-6gxp](../entries/ghsa/GHSA-35qh-fxfp-6gxp) 🦠 📄 | mtsso-identity-skills-official (npm) | unknown | mtsso-identity-skills-official = 10.1.0 | 無修復版 |
+| [GHSA-6jmc-253r-j85w](../entries/ghsa/GHSA-6jmc-253r-j85w) 🦠 📄 | mtsso-token-exchange (npm) | unknown | mtsso-token-exchange = 1.0.0、= 99.0.0、= 3.4.0 | 無修復版 |
+| [GHSA-g8f9-chgx-mx2h](../entries/ghsa/GHSA-g8f9-chgx-mx2h) 🦠 📄 | ip-simple-helper (npm) | unknown | ip-simple-helper = 1.0.0 | 無修復版 |
+| [GHSA-m6hf-p459-vfxw](../entries/ghsa/GHSA-m6hf-p459-vfxw) 🦠 📄 | oa-skill (npm) | unknown | oa-skill = 10.1.0 | 無修復版 |
+| [GHSA-r73q-5p9x-2p74](../entries/ghsa/GHSA-r73q-5p9x-2p74) 🦠 📄 | mtsso-introspect-token (npm) | unknown | mtsso-introspect-token = 10.1.0 | 無修復版 |
+| [GHSA-rxgr-jgf7-rfvp](../entries/ghsa/GHSA-rxgr-jgf7-rfvp) 🦠 📄 | tg-cyber-token-get (PyPI) | unknown | tg-cyber-token-get = 0.1.0 | 無修復版 |

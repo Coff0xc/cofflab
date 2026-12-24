@@ -1,8 +1,8 @@
-# OS / System / DevOps (376)
+# OS / System / DevOps (379)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (376)
+### OS / System / DevOps (379)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -382,3 +382,6 @@
 | [CVE-2023-33063](../entries/2023/030000/CVE-2023-33063) 🔥 📄 | Qualcomm Multiple Chipsets | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | 廠商 December 2023 公告所列大量晶片（公告註明清單可能不完整）；NVD 有 281 個 vulnerable CPE（均為 qualcomm firmware、無版本範圍），無軟體版本界線 | 無統一修復版號；套用廠商公告所列開源核心修補 commit 2643808ddbedfaabbb334741873fb2857f78188a（msm-5.15）與 d43222efda5a01c9804d74a541e3c1be9b7fe110（msm-4.14），並由 OEM 部署至裝置 |
 | [CVE-2023-36584](../entries/2023/030000/CVE-2023-36584) 🔥 📄 | Microsoft Windows | 3.1 5.4 (secure@microsoft.com（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數）) | Windows 10 1507／1809／21H1／22H2、Windows 11 21H2／22H2、Windows Server 2016／2019／2022 各修復 build 之前，及 Server 2008／2012 系列（NVD CPE 口徑；MSRC 未載受影響清單，inconclusive）。CWE 說明：各源均未給 CWE 編號 | 以 NVD CPE versionEndExcluding 為修復門檻（逐版 build 號見 NVD 記錄）；MSRC 未給 KB／build（inconclusive），門檻來自 NVD CPE 而非 MSRC 原文 |
 | [CVE-2023-4911](../entries/2023/000000/CVE-2023-4911) 🔥 📄 | GNU C Library | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | glibc 2.34 起、2.39 之前（NVD CPE 口徑）；下游含 Fedora、RHEL、Ubuntu、Debian 等發行版（NVD 列名） | Debian bullseye 升級至 2.31-13+deb11u7、bookworm 升級至 2.36-9+deb12u3（DSA-5514-1）；上游 2.39 起不在影響範圍（NVD CPE 口徑）；RHEL 修復套件版號 inconclusive |
+| [CVE-2023-36025](../entries/2023/030000/CVE-2023-36025) 🔥 📄 | Microsoft Windows | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary、GHSA 與 MSRC 同分同向量）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008（SP2／R2 SP1）／2012／2012 R2／2016／2019／2022（NVD CPE 口徑；除 Server 2016／2019／2022 外 CPE 無版本範圍）。CWE 說明：各源均未給 CWE 編號 | Server 2016／2019／2022 以 NVD CPE versionEndExcluding 為修復門檻（10.0.14393.6452／10.0.17763.5122／10.0.20348.2113）；其餘產品修復 build inconclusive（NVD CPE 無範圍、MSRC 未給 KB／build） |
+| [CVE-2023-36033](../entries/2023/030000/CVE-2023-36033) 🔥 📄 | Microsoft Windows | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary、GHSA 與 MSRC 同分同向量）) | Windows 10 1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2019／2022／2022 23H2 各修復 build 之前（NVD CPE 口徑） | 以 NVD CPE versionEndExcluding 為修復門檻（逐版 build 號見 NVD 記錄，如 Win10 22H2 為 10.0.19045.3693、Server 2022 23H2 為 10.0.25398.531）；MSRC 未給 KB／build（inconclusive），門檻來自 NVD CPE 而非 MSRC 原文 |
+| [CVE-2023-36036](../entries/2023/030000/CVE-2023-36036) 🔥 📄 | Microsoft Windows | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary、GHSA 與 MSRC 同分同向量）) | Windows 10 1507／1607／1809／21H2／22H2、Windows 11 21H2／22H2／23H2、Windows Server 2008（SP2／R2 SP1）／2012／2012 R2／2016／2019／2022 各修復 build 之前（NVD CPE 口徑；Server 2008／2012 系無版本範圍） | 以 NVD CPE versionEndExcluding 為修復門檻（逐版 build 號見 NVD 記錄，如 Win10 22H2 為 10.0.19045.3693、Win11 22H2／23H2 為 10.0.22621.2715）；MSRC 未給 KB／build（inconclusive），門檻來自 NVD CPE 而非 MSRC 原文 |

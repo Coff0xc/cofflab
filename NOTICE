@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3390 entries, 3481 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3407 entries, 3498 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -537,6 +537,9 @@ CVE-2023-29357
 CVE-2023-29360
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-29360
+CVE-2023-29552
+  sources/bitsight-advisory     license unknown
+                                https://www.bitsight.com/blog/new-high-severity-vulnerability-cve-2023-29552-discovered-service-location-protocol-slp
 CVE-2023-33063
   sources/qualcomm-bulletin     license unknown
                                 https://www.qualcomm.com/company/product-security/bulletins/december-2023-bulletin
@@ -558,12 +561,36 @@ CVE-2023-34192
 CVE-2023-35082
   sources/ivanti-advisory       license unknown
                                 https://forums.ivanti.com/s/article/CVE-2023-35082-Remote-Unauthenticated-API-Access-Vulnerability-in-MobileIron-Core-11-2-and-older?language=en_US
+CVE-2023-36025
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36025
+CVE-2023-36033
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36033
+CVE-2023-36036
+  sources/microsoft-advisory    license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36036
 CVE-2023-36424
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36424
 CVE-2023-36584
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36584
+CVE-2023-36844
+  sources/juniper-advisory      license unknown
+                                https://supportportal.juniper.net/JSA72300
+CVE-2023-36845
+  sources/juniper-advisory      license unknown
+                                https://supportportal.juniper.net/JSA72300
+CVE-2023-36846
+  sources/juniper-advisory      license unknown
+                                https://supportportal.juniper.net/JSA72300
+CVE-2023-36847
+  sources/juniper-advisory      license unknown
+                                https://supportportal.juniper.net/JSA72300
+CVE-2023-36851
+  sources/juniper-advisory      license unknown
+                                https://supportportal.juniper.net/JSA72300
 CVE-2023-38203
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/coldfusion/apsb23-41.html
@@ -621,6 +648,9 @@ CVE-2023-45727
 CVE-2023-46805
   sources/ivanti-advisory       license unknown
                                 https://forums.ivanti.com/s/article/CVE-2023-46805-Authentication-Bypass-CVE-2024-21887-Command-Injection-for-Ivanti-Connect-Secure-and-Ivanti-Policy-Secure-Gateways?language=en_US
+CVE-2023-47246
+  sources/sysaid-advisory       license unknown
+                                https://www.sysaid.com/blog/service-desk/on-premise-software-security-vulnerability-notification
 CVE-2023-47565
   sources/qnap-advisory         license unknown
                                 https://www.qnap.com/en/security-advisory/qsa-23-48
@@ -8382,6 +8412,9 @@ GHSA-287c-4cf4-7w7f
 GHSA-28cj-36g5-9g4m
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-28cj-36g5-9g4m
+GHSA-28gc-48v4-fmc3
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-28gc-48v4-fmc3
 GHSA-28hj-pcm2-hccq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-28hj-pcm2-hccq
@@ -8460,6 +8493,9 @@ GHSA-34qx-h6r6-q9p2
 GHSA-35f8-8737-cmq4
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-35f8-8737-cmq4
+GHSA-35qh-fxfp-6gxp
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-35qh-fxfp-6gxp
 GHSA-35x7-6f5p-949f
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-35x7-6f5p-949f
@@ -8838,6 +8874,9 @@ GHSA-6g5v-v6mm-qqfv
 GHSA-6h4f-44fc-hwxw
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6h4f-44fc-hwxw
+GHSA-6jmc-253r-j85w
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-6jmc-253r-j85w
 GHSA-6mrc-6mx7-xj9x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6mrc-6mx7-xj9x
@@ -9405,6 +9444,9 @@ GHSA-g7h5-jhg6-xf56
 GHSA-g7ph-x62r-933q
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-g7ph-x62r-933q
+GHSA-g8f9-chgx-mx2h
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-g8f9-chgx-mx2h
 GHSA-g94c-hjqm-xf2q
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-g94c-hjqm-xf2q
@@ -9705,6 +9747,9 @@ GHSA-m548-mrgf-h595
 GHSA-m58r-7hmv-45w7
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m58r-7hmv-45w7
+GHSA-m6hf-p459-vfxw
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-m6hf-p459-vfxw
 GHSA-m6j7-9pww-6fc9
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m6j7-9pww-6fc9
@@ -9963,6 +10008,9 @@ GHSA-r4g6-497c-3gvr
 GHSA-r6qq-pvgw-r6q2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r6qq-pvgw-r6q2
+GHSA-r73q-5p9x-2p74
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-r73q-5p9x-2p74
 GHSA-r74c-fw8r-gpv8
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-r74c-fw8r-gpv8
@@ -10056,6 +10104,9 @@ GHSA-rwjg-p9hw-fpm3
 GHSA-rwvx-m6pq-9hhq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rwvx-m6pq-9hhq
+GHSA-rxgr-jgf7-rfvp
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rxgr-jgf7-rfvp
 GHSA-rxxh-6vjg-g4p5
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rxxh-6vjg-g4p5
