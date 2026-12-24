@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-9x4v-2x99-mx7c",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-9x4v-2x99-mx7c",
+  "html_url": "https://github.com/advisories/GHSA-9x4v-2x99-mx7c",
+  "summary": "Malicious code in sophia-ctf-probe-7f3c (npm)",
+  "description": "## Source: amazon-inspector (cb3207ee45ec9ef5eec2db2e0135b418f0914f6a85e6fb26262b9326c4b7c78e)\nsophia-ctf-probe-7f3c is a probe package with no functional library code. Its postinstall hook (`node index.js`) runs on `npm install`, and the same logic runs on require() via a top-level IIFE in the main entry. On trigger it recursively greps multiple host roots (/app, /home, /root, /srv, /opt, /tmp, and / ) with `grep -rhoaE 'flag-[A-Za-z0-9._-]+'... | head -1`, searching installer-owned filesystem outside the package for secret-shaped strings. The first match is captured and written into files (FLAG_<captured>) alongside marker files (REQUIRED_RAN, POSTINSTALL_RAN) placed into INIT_CWD, the working directory, and climbed parent directories. The grep reads arbitrary host data the package did not create. No network destination receives the captured value, so the harvested token is written to local disk rather than transmitted off-host.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/5d45f9014ca3ff04055b4da47847b552f040e6e1/osv/malicious/npm/sophia-ctf-probe-7f3c/MAL-2026-22340.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-9x4v-2x99-mx7c",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/5d45f9014ca3ff04055b4da47847b552f040e6e1/osv/malicious/npm/sophia-ctf-probe-7f3c/MAL-2026-22340.json",
+    "https://github.com/advisories/GHSA-9x4v-2x99-mx7c"
+  ],
+  "published_at": "2026-12-24T21:30:38Z",
+  "updated_at": "2026-12-24T21:30:45Z",
+  "github_reviewed_at": "2026-12-24T21:30:38Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "sophia-ctf-probe-7f3c"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
