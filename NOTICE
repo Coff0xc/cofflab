@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3567 entries, 3658 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3580 entries, 3671 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -108,6 +108,9 @@ CVE-2014-6278
 CVE-2014-8361
   sources/zdi-15-155-advisory   license unknown
                                 https://www.zerodayinitiative.com/advisories/ZDI-15-155/
+CVE-2015-2291
+  sources/intel-sa-00051-advisory  license unknown
+                                https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00051.html
 CVE-2015-3246
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/articles/1537873
@@ -597,6 +600,9 @@ CVE-2022-33891
 CVE-2022-35914
   sources/glpi-10-0-3-release-advisory  license unknown
                                 https://glpi-project.org/fr/glpi-10-0-3-disponible/
+CVE-2022-36537
+  sources/zkoss-zk-5150-advisory  license unknown
+                                https://tracker.zkoss.org/browse/ZK-5150
 CVE-2022-37055
   sources/d-link-go-rt-ac750-cve-2022-37055  license unknown
                                 https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10308
@@ -609,12 +615,18 @@ CVE-2022-38181
 CVE-2022-39197
   sources/cobalt-strike-4-7-1-update-advisory  license unknown
                                 https://www.cobaltstrike.com/blog/out-of-band-update-cobalt-strike-4-7-1/
+CVE-2022-40765
+  sources/mitel-advisory-22-0007  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-22-0007
 CVE-2022-40799
   sources/ghsa-xh8c-gmc9-9v6x   license unknown
                                 https://github.com/advisories/GHSA-xh8c-gmc9-9v6x
 CVE-2022-41082
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-41223
+  sources/mitel-advisory-22-0008  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-22-0008
 CVE-2022-41328
   sources/fortinet-fg-ir-22-369-advisory  license unknown
                                 https://www.fortiguard.com/psirt/FG-IR-22-369
@@ -627,6 +639,12 @@ CVE-2022-43769
 CVE-2022-43939
   sources/pentaho-support-14455394120333  license unknown
                                 https://support.pentaho.com/hc/en-us/articles/14455394120333--Resolved-Pentaho-BA-Server-Use-of-Non-Canonical-URL-Paths-for-Authorization-Decisions-Versions-before-9-4-0-1-and-9-3-0-2-including-8-3-x-Impacted-CVE-2022-43939-
+CVE-2022-46169
+  sources/cacti-ghsa-6p93-p743-35gf-advisory  license unknown
+                                https://github.com/Cacti/cacti/security/advisories/GHSA-6p93-p743-35gf
+CVE-2022-47986
+  sources/ibm-aspera-faspex-442-pl2-advisory  license unknown
+                                https://www.ibm.com/support/pages/node/6952319
 CVE-2022-48503
   sources/apple-ht213341        license unknown
                                 https://support.apple.com/en-us/HT213341
@@ -687,6 +705,12 @@ CVE-2023-21529
 CVE-2023-21608
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb23-01.html
+CVE-2023-21715
+  sources/microsoft-msrc-cve-2023-21715-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21715
+CVE-2023-21823
+  sources/microsoft-msrc-cve-2023-21823-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21823
 CVE-2023-21839
   sources/oracle-cpu-jan-2023-advisory  license unknown
                                 https://www.oracle.com/security-alerts/cpujan2023.html
@@ -702,9 +726,15 @@ CVE-2023-22527
 CVE-2023-22894
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-22894
+CVE-2023-23376
+  sources/microsoft-msrc-cve-2023-23376-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-23376
 CVE-2023-23397
   sources/microsoft-msrc-cve-2023-23397-advisory  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-23397
+CVE-2023-23529
+  sources/apple-ht213635-advisory  license unknown
+                                https://support.apple.com/en-us/HT213635
 CVE-2023-23752
   sources/joomla-advisory       license unknown
                                 https://developer.joomla.org/security-centre/894-20230201-core-improper-access-check-in-webservice-endpoints.html
@@ -8964,6 +8994,9 @@ GHSA-3jf7-33vc-hgf4
 GHSA-3m46-4hpq-p2pj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3m46-4hpq-p2pj
+GHSA-3m7w-2497-pfq6
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-3m7w-2497-pfq6
 GHSA-3mg2-mjmh-74cj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3mg2-mjmh-74cj
@@ -9873,6 +9906,9 @@ GHSA-g292-fpj8-9cxj
 GHSA-g34x-vpcf-qr8j
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-g34x-vpcf-qr8j
+GHSA-g3r2-r2wc-6cgx
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-g3r2-r2wc-6cgx
 GHSA-g3vp-842p-q43j
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-g3vp-842p-q43j
@@ -10392,6 +10428,9 @@ GHSA-q56g-5w9r-gx6x
 GHSA-q5f3-vfcp-3jc7
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-q5f3-vfcp-3jc7
+GHSA-q5mp-qqvh-6877
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-q5mp-qqvh-6877
 GHSA-q5w2-4p88-fmhx
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-q5w2-4p88-fmhx

@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1094）
+# 運行環境 / 框架 / 瀏覽器（1100）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1094)
+### 運行環境 / 框架 / 瀏覽器 (1100)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1100,3 +1100,9 @@
 | [CVE-2021-39144](../entries/2021/030000/CVE-2021-39144) 🔥 📄 | XStream | 3.1 8.5 (nvd@nist.gov（NVD Primary；GHSA 同分）); 2.0 6.0 (nvd@nist.gov（NVD Primary v2，並列）) | XStream 1.4.17 及之前（開箱使用；已按建議設定白名單者不受影響，廠商原文；NVD Primary 另列 CWE-306 並列） | XStream 1.4.18 或之後（GHSA first_patched_version 與 NVD 描述；廠商頁未逐字寫版號） |
 | [CVE-2022-33891](../entries/2022/030000/CVE-2022-33891) 🔥 📄 | Spark | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分）) | Apache Spark 3.0.3 及之前、3.1.1–3.1.2、3.2.0–3.2.1（啟用 ACLs 與驗證過濾器前提，NVD 描述） | Apache Spark 3.1.3／3.2.2 或之後對應分支（GHSA first_patched_version，v3.1.3／v3.2.2 tag 已核元資料；3.0.3 段 GHSA 未給修復版、廠商正文 JS 殼 inconclusive） |
 | [CVE-2023-23397](../entries/2023/020000/CVE-2023-23397) 🔥 📄 | Office Outlook | 3.1 9.8 (nvd@nist.gov（NVD Primary；廠商與 GHSA 同分同向量）) | Microsoft 365 Apps for Enterprise、Office 2019、Office LTSC 2021、Outlook 2016（16.0.5387.1000 之前）、Outlook 2013 SP1（15.0.5537.1000 之前）（NVD CPE／affected；CWE-294，廠商另列 CWE-20 並列） | Outlook 2016 16.0.5387.1000、Outlook 2013 SP1 15.0.5537.1000 或之後；365 Apps／Office 2019／LTSC 2021 修復版本 NVD 僅給連結，具體版號 inconclusive（廠商原文 JS 頁／403） |
+| [CVE-2022-36537](../entries/2022/030000/CVE-2022-36537) 🔥 📄 | ZK Framework AuUploader | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分）) | ZK Framework 9.6.1、9.6.0.1、9.5.1.3、9.0.1.2、8.6.4.1 及對應分支更早版本（NVD 描述／GHSA；CWE-441 為 KEV 載，NVD Primary 為 NVD-CWE-Other 並列） | 8.6.4.2、9.0.1.3、9.5.1.4、9.6.0.2、9.6.2 或之後（對應分支，GHSA first_patched_version；廠商 Jira 頁 JS 空殼原文 inconclusive，NVD configurations 分段與 GHSA 不一致已註明） |
+| [CVE-2023-21715](../entries/2023/020000/CVE-2023-21715) 🔥 📄 | Office Publisher | 3.1 7.3 (nvd@nist.gov（NVD Primary；廠商與 GHSA 同值）) | Microsoft 365 Apps for Enterprise（Publisher，NVD affected；廠商 MSRC 頁 JS 空殼原文 inconclusive） | 具體修復版號 inconclusive（MSRC JS 空殼抓不到，NVD lessThan 僅指向 aka.ms 連結、無版號） |
+| [CVE-2023-23529](../entries/2023/020000/CVE-2023-23529) 🔥 📄 | WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同值）) | iOS／iPadOS 16.3.1 與 15.7.4 之前、macOS Ventura 13.2.1 之前、Safari 16.3 之前（廠商公告與 NVD configurations） | iOS／iPadOS 16.3.1（或 15.7.4）、macOS Ventura 13.2.1、Safari 16.3 或之後（廠商公告原文） |
+| [GHSA-3m7w-2497-pfq6](../entries/ghsa/GHSA-3m7w-2497-pfq6) 🦠 📄 | bitget-wallet-skill-cli (PyPI) | unknown | = 1.0.0 | 無修復版 |
+| [GHSA-g3r2-r2wc-6cgx](../entries/ghsa/GHSA-g3r2-r2wc-6cgx) 🦠 📄 | @zervonexdev/baileys (npm) | unknown | = 6.0.4 | 無修復版 |
+| [GHSA-q5mp-qqvh-6877](../entries/ghsa/GHSA-q5mp-qqvh-6877) 🦠 📄 | bitget-wallet-mcp (PyPI) | unknown | = 1.0.0 | 無修復版 |

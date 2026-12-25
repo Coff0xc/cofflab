@@ -1,8 +1,8 @@
-# Network & Security (895)
+# Network & Security (897)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (895)
+### Network & Security (897)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -901,3 +901,5 @@
 | [CVE-2022-39197](../entries/2022/030000/CVE-2022-39197) 🔥 📄 | Cobalt Strike Teamserver | 3.1 6.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Cobalt Strike 4.7.1 之前（NVD CPE；描述 through 4.7） | Cobalt Strike 4.7.1（依 NVD CPE 邊界與通告標題推知，廠商原文 403 inconclusive 未核實） |
 | [CVE-2022-42948](../entries/2022/040000/CVE-2022-42948) 🔥 📄 | Cobalt Strike 4.7.1 (UI) | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Cobalt Strike 4.7.1（NVD CPE 唯一版本） | Cobalt Strike 4.7.2 或之後（僅見 KEV notes URL slug，廠商正文 403 inconclusive 未核實） |
 | [CVE-2022-41328](../entries/2022/040000/CVE-2022-41328) 🔥 📄 | FortiOS | 3.1 7.1 (nvd@nist.gov（NVD Primary；GHSA 同值）); 3.1 6.7 (psirt@fortinet.com（廠商，衝突並列）) | FortiOS 7.2.0–7.2.3、7.0.0–7.0.9、6.4.0–6.4.11、6.2.0–6.2.13、6.0 全版本（廠商公告原文） | FortiOS 7.2.4、7.0.10、6.4.12、6.2.14 或之後（廠商公告原文；6.0 分支公告未給修復版） |
+| [CVE-2022-40765](../entries/2022/040000/CVE-2022-40765) 🔥 📄 | MiVoice Connect | 3.1 6.8 (nvd@nist.gov（NVD Primary；GHSA 同值）) | MiVoice Connect 19.3 (22.22.6100.0) 及之前，Edge Gateway 元件（廠商公告原文） | 具體修復版號廠商公告 22-0007 未載明（inconclusive），僅稱更新至最新版並參閱 Security Bulletin 22-0007-001 |
+| [CVE-2022-41223](../entries/2022/040000/CVE-2022-41223) 🔥 📄 | MiVoice Connect | 3.1 6.8 (nvd@nist.gov（NVD Primary；GHSA 同值）) | MiVoice Connect 19.3 (22.22.6100.0) 及之前，Director 元件（廠商公告原文） | 具體修復版號廠商公告 22-0008 未載明（inconclusive），僅指向 Security Bulletin 22-0008-001 套用可用修復 |

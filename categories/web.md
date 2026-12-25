@@ -1,8 +1,8 @@
-# Web / CMS (881)
+# Web / CMS (883)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (881)
+### Web / CMS (883)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -887,3 +887,5 @@
 | [CVE-2022-28810](../entries/2022/020000/CVE-2022-28810) 🔥 📄 | ManageEngine ADSelfService Plus | 3.1 6.8 (nvd@nist.gov（NVD Primary；GHSA 同分）); 2.0 7.1 (nvd@nist.gov（NVD Primary v2，並列）) | ManageEngine ADSelfService Plus build 6121 及以下（廠商公告原文；KEV 另列 CWE-259，與 NVD CWE-798 不同並列） | ManageEngine ADSelfService Plus build 6122（廠商公告原文，2022-04-09 修復） |
 | [CVE-2022-35914](../entries/2022/030000/CVE-2022-35914) 🔥 📄 | GLPI | 3.1 9.8 (nvd@nist.gov（NVD Primary）) | GLPI 10.0.2 及之前（htmLawed 模組，NVD 描述／CPE） | GLPI 10.0.3 或之後（NVD 影響上限 10.0.2 與廠商 release 連結指向 10.0.3，GitHub release 10.0.3 於 2022-09-14 發布已核元資料；廠商正文 404 inconclusive） |
 | [CVE-2023-26360](../entries/2023/020000/CVE-2023-26360) 🔥 📄 | ColdFusion | 3.1 9.8 (nvd@nist.gov（NVD Secondary，無 Primary）); 3.1 8.6 (psirt@adobe.com（廠商，GHSA 同值，衝突並列）) | ColdFusion 2018 Update 15 及之前、2021 Update 5 及之前（NVD 描述／CPE；CWE-284，NVD Primary 為 NVD-CWE-Other 並列） | ColdFusion 2018 Update 15／2021 Update 5 之後的安全更新（APSB23-25；廠商原文 403，具體 Update 編號 inconclusive） |
+| [CVE-2022-46169](../entries/2022/040000/CVE-2022-46169) 🔥 📄 | Cacti | 3.1 9.8 (nvd@nist.gov（NVD Primary；GitHub 同分）) | Cacti 1.2.23 之前（NVD；廠商公告頁 Affected versions 僅列 v1.2.22，口徑不同並列；CWE 四源不一致：KEV CWE-74、NVD Primary CWE-78 與 CWE-863、廠商頁 CWE-77） | Cacti 1.2.23 或 1.3.0（廠商公告原文 Patched versions） |
+| [CVE-2022-47986](../entries/2022/040000/CVE-2022-47986) 🔥 📄 | Aspera Faspex | 3.1 9.8 (nvd@nist.gov（NVD Primary；廠商與 GHSA 同分，廠商向量標 3.0 並列）) | IBM Aspera Faspex 4.4.2 Patch Level 1 及之前（廠商公告原文） | IBM Aspera Faspex 4.4.2 PL2（廠商公告原文，Windows／Linux 同版號） |

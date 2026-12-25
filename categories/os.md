@@ -1,8 +1,8 @@
-# OS / System / DevOps (424)
+# OS / System / DevOps (427)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (424)
+### OS / System / DevOps (427)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -430,3 +430,6 @@
 | [CVE-2023-26083](../entries/2023/020000/CVE-2023-26083) 🔥 📄 | Mali GPU Kernel Driver | 3.1 3.3 (nvd@nist.gov（NVD Primary）); 3.1 5.5 (GHSA（C:H 與 NVD C:L 不同，衝突並列；廠商未給 CVSS 自評 inconclusive）) | Midgard r6p0–r32p0、Bifrost r0p0–r42p0、Valhall r19p0–r42p0、Avalon r41p0–r42p0（NVD 描述／CPE） | Bifrost／Valhall／Avalon r43p0 或之後（NVD CPE 邊界）；Midgard 修復版廠商原文 403 inconclusive |
 | [CVE-2022-22706](../entries/2022/020000/CVE-2022-22706) 🔥 📄 | Mali GPU Kernel Driver | 3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (GHSA（PR:N 與 NVD PR:L 不同，衝突並列）); 2.0 4.6 (nvd@nist.gov（NVD Primary v2，並列）) | Midgard r26p0–r31p0、Bifrost r0p0–r35p0、Valhall r19p0–r35p0（NVD 描述／CPE） | Bifrost r36p0、Midgard r32p0、Valhall r36p0 或之後（NVD CPE versionEndExcluding 邊界；廠商原文 403 inconclusive） |
 | [CVE-2023-24880](../entries/2023/020000/CVE-2023-24880) 🔥 📄 | Windows SmartScreen | 3.1 4.4 (secure@microsoft.com／nvd@nist.gov（皆 Secondary，無 Primary）); 3.1 5.4 (GHSA（AV:N 與 NVD AV:L 不同，衝突並列）) | Windows 10 1607／1809／20H2／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2016／2019／2022 修復 build 之前（NVD affected） | 各版本修復 build 或之後（NVD affected：如 Win10 22H2 10.0.19045.2728、Win11 22H2 10.0.22621.1413、Server 2022 10.0.20348.1607；CPE 兩處 build 與 affected 不一致已註明，廠商原文 JS 頁 inconclusive） |
+| [CVE-2015-2291](../entries/2015/000000/CVE-2015-2291) 🔥 📄 | Ethernet Diagnostics Driver for Windows | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分、向量標 3.0 並列）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）) | Intel Ethernet 診斷驅動 IQVW32.sys／IQVW64.sys 1.3.1.0 之前（NVD 描述；廠商 INTEL-SA-00051 頁 403 原文 inconclusive） | Intel Ethernet 診斷驅動 1.3.1.0 或之後（NVD 描述邊界；廠商原文 inconclusive） |
+| [CVE-2023-21823](../entries/2023/020000/CVE-2023-21823) 🔥 📄 | Windows Graphics Component | 3.1 7.8 (secure@microsoft.com（廠商 Secondary，無 NVD Primary；GHSA 同值）) | Windows 10／11 與 Windows Server 多版本修復 build 之前，另含 Office Android／iOS／Universal 修復版之前（NVD affected；KEV 名稱作權限提升、NVD 描述作遠端程式碼執行，並列） | 各版本修復 build 或之後（NVD 元數據：如 Win10 22H2 10.0.19045.2604、Win11 22H2 10.0.22621.1265、Office Android 16.0.16130.20156、Office iOS 2.70.23021003；Win11 21H2 處 NVD 內部版號不一致已註明，廠商原文 JS 空殼 inconclusive） |
+| [CVE-2023-23376](../entries/2023/020000/CVE-2023-23376) 🔥 📄 | Windows CLFS Driver | 3.1 7.8 (secure@microsoft.com（廠商 Secondary，無 NVD Primary；GHSA 同值）) | Windows 10／11 與 Windows Server 多版本修復 build 之前（NVD affected／configurations；CWE-787 為 NVD Primary，KEV 與廠商載 CWE-122 並列） | 各版本修復 build 或之後（NVD 元數據：如 Win10 22H2 10.0.19045.2604、Win11 22H2 10.0.22621.1265；Win11 21H2 與 Server 2022 兩處 NVD 內部版號不一致已註明，廠商原文 JS 空殼 inconclusive） |
