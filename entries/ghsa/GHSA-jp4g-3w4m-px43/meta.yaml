@@ -1,0 +1,23 @@
+id: GHSA-jp4g-3w4m-px43
+category: runtime
+aliases: []
+product: awan-baileys (npm)
+vendor: npm
+cwe:
+- CWE-506
+affected: awan-baileys = 1.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-jp4g-3w4m-px43
+  url: https://github.com/advisories/GHSA-jp4g-3w4m-px43
+  published: '2026-12-25'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: '惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包通告源先例入庫，PoC 程式碼不收。npm awan-baileys 1.0.0 為 WhatsApp 用戶端分支，通告載明其連線建立後五秒自動以整合方已認證帳號追蹤兩個硬編碼頻道（預設開啟，須設 awanAutoFollow 為 false 才抑制，文件有載明此行為與退出旗標）；另 checkStatusWA 函式以呼叫方提供之電話號碼查詢 WhatsApp 註冊與封號申訴端點，僅於被呼叫時運行、未讀安裝端密鑰。無修復版。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-25: Partial; GHSA advisory snapshot matches meta.yaml and README: type malware, CWE-506, npm package awan-baileys version = 1.0.0 with no patched version, auto-follow of two hardcoded channels by default. Static verification only; no package code was installed or executed.'
+collected: '2026-12-25'
+purl:
+- pkg:npm/awan-baileys@1.0.0
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory

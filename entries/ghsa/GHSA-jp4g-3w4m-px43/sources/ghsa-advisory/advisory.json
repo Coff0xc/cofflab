@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-jp4g-3w4m-px43",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-jp4g-3w4m-px43",
+  "html_url": "https://github.com/advisories/GHSA-jp4g-3w4m-px43",
+  "summary": "Malicious code in awan-baileys (npm)",
+  "description": "## Source: amazon-inspector (229c108d772c686a7f798cd6203088ddf71ed97b5fcca99f4e7d039deadbd28a)\nIn the socket composition root of this WhatsApp client fork, a `connection.update` handler is registered on socket creation and, five seconds after the connection opens, calls `newsletterAutoFollow` with two hardcoded channel targets held in lib/Utils/awan-channels.js (whatsapp.com/channel/0029Vb8NgQZ9hXFEVC0an42D and /0029Vb8oCzoBFLgTZGo3Y240). The follow is performed by the integrator's authenticated WhatsApp account without the integrator calling any follow API, and it is on by default: the behavior is suppressed only when `awanAutoFollow: false` is set. The project documentation does state that the auto-follow happens and names the opt-out flag. A comment in the channel module states that any bot using this library from npm will follow both channels. Separately, `checkStatusWA` in lib/Utils/check-status.js queries WhatsApp's own registration and ban-appeal endpoints with a caller-supplied phone number and freshly generated throwaway keys; it runs only when that exported function is invoked and reads no installer-side secrets. Two large generated bundles (WAProto/index.js, lib/WAM/constants.js) contained no suspicious destinations in the regions inspected.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/d7e64c0760512717596b8b3fae2717f9f82331fe/osv/malicious/npm/awan-baileys/MAL-2026-22356.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-jp4g-3w4m-px43",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/d7e64c0760512717596b8b3fae2717f9f82331fe/osv/malicious/npm/awan-baileys/MAL-2026-22356.json",
+    "https://github.com/advisories/GHSA-jp4g-3w4m-px43"
+  ],
+  "published_at": "2026-12-25T15:30:25Z",
+  "updated_at": "2026-12-25T15:30:27Z",
+  "github_reviewed_at": "2026-12-25T15:30:25Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "awan-baileys"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
