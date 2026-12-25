@@ -200,6 +200,15 @@ Consistent head records are marked
 `verification_level: static_consistent`; this is field agreement
 only and never changes `executed: false` / `status: inconclusive`.
 
+Structured `ranges` are parsed only from explicit version bounds in
+the curated affected/fixed text (before/and-earlier phrasing, bracket
+and dash intervals, integer-major intervals, and CNA `lessThan` /
+`lessThanOrEqual` bounds transcribed into the affected text with a
+`CNA` marker after checking the CNA record). A bare version mention,
+a bulletin name (for example an MS number), or a bulletin revision
+number never becomes a range; where the vendor publishes no version
+bound, `ranges` stays empty and the gap is explicit.
+
 The slice is regenerated from `catalog.json` by
 `tools/build_slices.py` on every catalog regeneration, so it cannot
 drift from the catalog. It is experimental and not a basis for
