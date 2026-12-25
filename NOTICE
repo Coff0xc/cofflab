@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3764 entries, 3855 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3776 entries, 3867 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -60,12 +60,21 @@ CVE-2009-4324
 CVE-2010-0249
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/SecurityAdvisories/2010/979352
+CVE-2010-0738
+  sources/redhat-rhsa-2010-0379  license unknown
+                                https://rhn.redhat.com/errata/RHSA-2010-0379.html
 CVE-2010-0806
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-018
+CVE-2010-0840
+  sources/oracle-java-cpu-mar-2010  license unknown
+                                http://www.oracle.com/technetwork/topics/security/javacpumar2010-083341.html
 CVE-2010-1297
   sources/adobe-apsa10-01       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa10-01.html
+CVE-2010-1428
+  sources/redhat-rhsa-2010-0379  license unknown
+                                https://rhn.redhat.com/errata/RHSA-2010-0379.html
 CVE-2010-2568
   sources/microsoft-ms10-046    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-046
@@ -108,6 +117,9 @@ CVE-2012-0754
 CVE-2012-0767
   sources/adobe-apsb12-03       license unknown
                                 http://www.adobe.com/support/security/bulletins/apsb12-03.html
+CVE-2012-1710
+  sources/oracle-cpu-apr-2012   license unknown
+                                http://www.oracle.com/technetwork/topics/security/cpuapr2012-366314.html
 CVE-2012-1854
   sources/microsoft-ms12-046    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-046
@@ -126,6 +138,12 @@ CVE-2012-4969
 CVE-2012-5054
   sources/adobe-apsb12-19       license unknown
                                 http://www.adobe.com/support/security/bulletins/apsb12-19.html
+CVE-2013-0074
+  sources/microsoft-ms13-022    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-022
+CVE-2013-0422
+  sources/oracle-alert-cve-2013-0422  license unknown
+                                http://www.oracle.com/technetwork/topics/security/alert-cve-2013-0422-1896849.html
 CVE-2013-0431
   sources/oracle-java-cpu-feb-2013  license unknown
                                 https://www.oracle.com/security-alerts/javacpufeb2013.html
@@ -390,6 +408,12 @@ CVE-2017-7494
 CVE-2017-7921
   sources/hikvision-camera-cve-2017-7921  license unknown
                                 https://www.hikvision.com/content/hikvision/sa/support/cybersecurity/security-advisory/security-notification--privilege-escalating-vulnerability-in-cer.html
+CVE-2017-8291
+  sources/redhat-rhsa-2017-1230  license unknown
+                                https://access.redhat.com/errata/RHSA-2017:1230
+CVE-2017-8543
+  sources/microsoft-cve-2017-8543  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-8543
 CVE-2018-0824
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-0824
@@ -435,6 +459,15 @@ CVE-2018-19323
 CVE-2018-19410
   sources/paessler-prtg-cve-2018-19410  license unknown
                                 https://www.paessler.com/prtg/history/prtg-18#18.2.41.1652
+CVE-2018-19943
+  sources/qnap-qsa-20-01        license unknown
+                                https://www.qnap.com/zh-tw/security-advisory/qsa-20-01
+CVE-2018-19949
+  sources/qnap-qsa-20-01        license unknown
+                                https://www.qnap.com/zh-tw/security-advisory/qsa-20-01
+CVE-2018-19953
+  sources/qnap-qsa-20-01        license unknown
+                                https://www.qnap.com/zh-tw/security-advisory/qsa-20-01
 CVE-2018-25443
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -462,6 +495,9 @@ CVE-2018-6530
 CVE-2018-7445
   sources/ghsa-v596-x9hf-63gj   license unknown
                                 https://github.com/advisories/GHSA-v596-x9hf-63gj
+CVE-2018-8611
+  sources/microsoft-cve-2018-8611  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2018-8611
 CVE-2018-8639
   sources/microsoft-msrc-cve-2018-8639  license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-8639

@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（482）
+# 作業系統 / 系統 / DevOps（484）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (482)
+### 作業系統 / 系統 / DevOps (484)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -488,3 +488,5 @@
 | [CVE-2014-3153](../entries/2014/000000/CVE-2014-3153) 🔥 📄 | Linux Kernel | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (NVD 次要評分); 3.1 7.8 (GHSA 評分); 2.0 7.2 (NVD 主要評分) | Linux 核心 3.14.5 之前版本（NVD 描述口徑；CPE 界限含 3.2.60 之前、3.3 至 3.4.92 之前、3.5 至 3.10.42 之前、3.11 至 3.12.22 之前、3.13 至 3.14.6 之前，另列多個發行版版本，與描述口徑並列保留） | Debian wheezy 之 linux 3.2.57-3+deb7u2（Debian 通告正文核實）；各 stable 分支界限 3.2.60／3.4.92／3.10.42／3.12.22／3.14.6 為 NVD CPE versionEndExcluding，上游修復 commit e9c243a5a6de0be8e584c604d353412584b592f8（NVD references 列示，僅記錄未讀 patch 正文） |
 | [CVE-2014-4077](../entries/2014/000000/CVE-2014-4077) 🔥 📄 | Microsoft Input Method Editor | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (NVD 次要評分); 3.1 7.8 (GHSA 評分); 2.0 9.3 (NVD 主要評分) | Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1 及 Office 2007 SP3，且已安裝 IMJPDCT.EXE（日文 IME）（NVD 描述口徑；CPE 含 office_2007_ime sp3 日文版與上述作業系統版本，無版本界限欄位） | MS14-078 安全更新（KB2992719，廠商正文核實；廠商未給版本號式修復版本，以更新編號為準） |
 | [CVE-2014-4148](../entries/2014/000000/CVE-2014-4148) 🔥 📄 | Microsoft Windows | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (NVD 次要評分); 3.1 8.8 (GHSA 評分); 2.0 9.3 (NVD 主要評分) | Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT Gold 與 8.1（NVD 描述口徑；CPE 為上述作業系統版本，無版本界限欄位） | MS14-058 安全更新（KB3000061，廠商正文核實；廠商未給版本號式修復版本，以更新編號為準） |
+| [CVE-2017-8543](../entries/2017/000000/CVE-2017-8543) 🔥 📄 | Microsoft Windows | 3.1 9.8 (NVD 主要評分，NVD 次要評分一致); 3.0 9.8 (GHSA 評分，分數一致、版本口徑不同); 2.0 10.0 (NVD 主要評分) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507、1511、1607、1703）、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016（NVD 描述另及 Windows XP SP3、XP x64 SP2、Server 2003 SP2、Vista、Windows 8，MSRC affectedProduct 共 26 項未含該等已結束支援版本，兩者口徑不同照原文並列；CPE 逐一枚舉對應 Windows 版本，無版本區間界限） | 2017 年 6 月安全更新（廠商 MSRC API 核實，HTTP 200；releaseNumber 2017-Jun，依產品對應 KB4022714、KB4022717、KB4022718、KB4022719、KB4022722、KB4022724、KB4022726、KB4022727、KB4024402，嚴重度 Critical、影響 Remote Code Execution；2017-07-11 修訂另釋出 KB4025339（Windows 10 Version 1607）與 KB4025342（Windows 10 Version 1703）以更全面處理本條，廠商建議該等版本使用者安裝之；修正方式為改正 Windows Search 處理記憶體物件之方式） |
+| [CVE-2018-8611](../entries/2018/000000/CVE-2018-8611) 🔥 📄 | Microsoft Windows | 3.1 7.8 (NVD 主要評分，NVD 次要評分一致); 3.0 7.8 (GHSA 評分，分數一致、版本口徑不同); 2.0 7.2 (NVD 主要評分) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507 至 1809 各版）、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019 及 Windows Server 1709／1803（NVD 描述口徑與 MSRC affectedProduct 共 38 項一致；CPE 逐一枚舉對應 Windows 版本，無版本區間界限） | 2018 年 12 月安全更新（廠商 MSRC API 核實，HTTP 200；releaseNumber 2018-Dec，依產品對應 KB4471318、KB4471319、KB4471320、KB4471321、KB4471322、KB4471323、KB4471324、KB4471325、KB4471326、KB4471327、KB4471328、KB4471329、KB4471330、KB4471332 共 14 個 KB 編號，嚴重度 Important、影響 Elevation of Privilege；修正方式為改正 Windows 核心處理記憶體物件之方式） |
