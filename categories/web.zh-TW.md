@@ -1,8 +1,8 @@
-# Web / CMS（904）
+# Web / CMS（909）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (904)
+### Web / CMS (909)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -910,3 +910,8 @@
 | [CVE-2022-27924](../entries/2022/020000/CVE-2022-27924) 🔥 📄 | Zimbra Collaboration Suite | 3.1 7.5 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 5.0 (NVD CVSS v2 評分) | Zimbra Collaboration Suite 8.8.15（本體及 p1 至 p31）、9.0.0（本體及 p1 至 p23）（NVD CPE 明列） | 9.0.0 P24.1（廠商頁確認）；8.8.15 修復補丁版號 inconclusive，保留缺口不猜 |
 | [CVE-2022-27925](../entries/2022/020000/CVE-2022-27925) 🔥 📄 | Zimbra Collaboration Suite | 3.1 7.2 (NVD 主要評分); 3.1 7.2 (次要評分，與 NVD 並列); 2.0 6.5 (NVD CVSS v2 評分) | Zimbra Collaboration Suite 8.8.15 Patch 30 及更早、9.0.0 Patch 23 及更早（NVD CPE 與廠商通告表）；Patch 31／Patch 24 之修復經 CVE-2022-37042 證實不完整 | 原始修復 8.8.15 Patch 31、9.0.0 Patch 24；完整修復應更新至 8.8.15 Patch 33、9.0.0 Patch 26 或之後版本 |
 | [CVE-2022-37042](../entries/2022/030000/CVE-2022-37042) 🔥 📄 | Zimbra Collaboration Suite | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列) | Zimbra Collaboration Suite 8.8.15 Patch 32 及更早、9.0.0 Patch 25 及更早（NVD CPE 逐版列舉與廠商修復版界限） | Zimbra Collaboration Suite 8.8.15 Patch 33、9.0.0 Patch 26 或之後版本 |
+| [CVE-2016-2386](../entries/2016/000000/CVE-2016-2386) 🔥 📄 | NetWeaver J2EE Engine (UDDI server) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | SAP NetWeaver J2EE Engine／Application Server Java 7.40（NVD 描述與 CPE 明列） | 修復版 inconclusive（SAP Security Note 2101079 需 SAP 帳號登入、正文未核實，保留缺口不猜） |
+| [CVE-2016-2388](../entries/2016/000000/CVE-2016-2388) 🔥 📄 | NetWeaver AS JAVA (Universal Worklist Configuration) | 3.1 5.3 (NVD 主要評分); 3.1 5.3 (次要評分，與 NVD 並列); 2.0 5.0 (NVD CVSS v2 評分) | SAP NetWeaver Application Server Java 7.10 至 7.50（含界，NVD CPE；描述點名 7.4 Universal Worklist Configuration） | 修復版 inconclusive（SAP Security Note 2256846 需 SAP 帳號登入、正文未核實，NVD CPE 僅給受影響上界 7.50 含界，保留缺口不猜） |
+| [CVE-2019-7194](../entries/2019/000000/CVE-2019-7194) 🔥 📄 | Photo Station | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | Photo Station 低於各 QTS 分支修復界限者：QTS 4.4.1 上 6.0.3 之前、QTS 4.3.4 至 4.4.0 上 5.7.10 之前、QTS 4.3.0 至 4.3.3 上 5.4.9 之前、QTS 4.2.6 上 5.2.11 之前（廠商通告與 NVD CPE 一致，與 CVE-2019-7195 界限相同） | Photo Station 6.0.3／5.7.10／5.4.9／5.2.11 或之後版本（依 QTS 分支，廠商確認） |
+| [CVE-2019-7195](../entries/2019/000000/CVE-2019-7195) 🔥 📄 | Photo Station | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | Photo Station 低於各 QTS 分支修復界限者：QTS 4.4.1 上 6.0.3 之前、QTS 4.3.4 至 4.4.0 上 5.7.10 之前、QTS 4.3.0 至 4.3.3 上 5.4.9 之前、QTS 4.2.6 上 5.2.11 之前（廠商通告與 NVD CPE 一致） | Photo Station 6.0.3／5.7.10／5.4.9／5.2.11 或之後版本（依 QTS 分支，廠商確認） |
+| [CVE-2021-38163](../entries/2021/030000/CVE-2021-38163) 🔥 📄 | NetWeaver (Visual Composer 7.0 RT) | 3.1 8.8 (NVD 主要評分); 3.1 9.9 (廠商次要評分，與 NVD 並列); 2.0 9.0 (NVD CVSS v2 評分) | SAP NetWeaver（Visual Composer 7.0 RT）7.30、7.31、7.40、7.50（NVD 描述與 CPE 明列） | 修復版 inconclusive（SAP Security Note 3084487 需 SAP 帳號登入、正文未核實，NVD CPE 無修復界限，保留缺口不猜） |

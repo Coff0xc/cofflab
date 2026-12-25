@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1116）
+# 運行環境 / 框架 / 瀏覽器（1119）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1116)
+### 運行環境 / 框架 / 瀏覽器 (1119)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1122,3 +1122,6 @@
 | [CVE-2022-2856](../entries/2022/000000/CVE-2022-2856) 🔥 📄 | Chrome / Chromium Intents | 3.1 6.5 (NVD 主要評分); 3.1 6.5 (次要評分，與 NVD 並列) | Google Chrome on Android 104.0.5112.101 之前版本（NVD 描述口徑；桌面版 CPE 另有 104.0.5112.102 之前一條、廠商通告為桌面版，口徑並列） | Chrome 104.0.5112.101（Mac／Linux／Android 描述界限）、Windows 104.0.5112.102 或更新版本 |
 | [CVE-2022-32893](../entries/2022/030000/CVE-2022-32893) 🔥 📄 | WebKit (iOS, iPadOS, macOS, Safari) | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列) | iOS／iPadOS 15.6.1 之前、macOS Monterey 12.5.1 之前、Safari 15.6.1 之前（Big Sur／Catalina，Apple 通告口徑；NVD CPE 另含 webkitgtk／wpewebkit 2.36.7 之前，口徑並列） | iOS 15.6.1、iPadOS 15.6.1、macOS Monterey 12.5.1、Safari 15.6.1 或更新版本 |
 | [CVE-2022-30333](../entries/2022/030000/CVE-2022-30333) 🔥 📄 | UnRAR | 3.1 7.5 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 5.0 (NVD CVSS v2 評分) | Linux 與 UNIX 上 UnRAR 6.12 之前版本；WinRAR 與 Android RAR 不受影響（NVD 描述註明） | UnRAR 6.12 或之後版本（KEV notes 與 NVD CPE 一致；廠商通告正文 inconclusive） |
+| [CVE-2021-30533](../entries/2021/030000/CVE-2021-30533) 🔥 📄 | Chrome / Chromium PopupBlocker | 3.1 6.5 (NVD 主要評分); 3.1 6.5 (次要評分，與 NVD 並列); 2.0 4.3 (NVD CVSS v2 評分) | Google Chrome 91.0.4472.77 之前版本（NVD CPE／描述）；KEV 另稱影響使用 Chromium 之瀏覽器（含 Chrome、Edge、Opera），各下游修復版 inconclusive；Fedora 33／34 依 NVD CPE 列舉 | Chrome 91.0.4472.77 或之後版本（廠商通告與 NVD CPE 一致）；Chromium 下游瀏覽器修復版 inconclusive，保留缺口不猜 |
+| [GHSA-jp4g-3w4m-px43](../entries/ghsa/GHSA-jp4g-3w4m-px43) 🦠 📄 | awan-baileys (npm) | unknown | awan-baileys = 1.0.0 | 無修復版 |
+| [GHSA-wxf5-8phr-vj53](../entries/ghsa/GHSA-wxf5-8phr-vj53) 🦠 📄 | swiftfetch (PyPI) | unknown | swiftfetch = 2.34.2、2.34.3 | 無修復版 |

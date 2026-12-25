@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3676 entries, 3767 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3704 entries, 3795 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -156,6 +156,12 @@ CVE-2016-10033
 CVE-2016-20017
   sources/d-link-advisory       license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10088
+CVE-2016-2386
+  sources/sap-security-note-2101079  license unknown
+                                https://launchpad.support.sap.com/#/notes/2101079
+CVE-2016-2388
+  sources/sap-security-note-2256846  license unknown
+                                https://launchpad.support.sap.com/#/notes/2256846
 CVE-2016-3081
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2016-3081
@@ -279,6 +285,9 @@ CVE-2018-2628
 CVE-2018-4063
   sources/sierra-wireless-airlink-cve-2018-4063  license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-19-122-03
+CVE-2018-4344
+  sources/apple-security-content-cve-2018-4344  license unknown
+                                https://support.apple.com/kb/HT209106
 CVE-2018-5430
   sources/tibco-jasperreports-2018-5430-advisory  license unknown
                                 https://www.tibco.com/support/advisories/2018/04/tibco-security-advisory-april-17-2018-tibco-jasperreports-2018-5430
@@ -345,12 +354,24 @@ CVE-2019-5418
 CVE-2019-6693
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.com/advisory/FG-IR-19-007
+CVE-2019-7193
+  sources/qnap-nas-201911-25    license unknown
+                                https://www.qnap.com/zh-tw/security-advisory/nas-201911-25
+CVE-2019-7194
+  sources/qnap-nas-201911-25    license unknown
+                                https://www.qnap.com/zh-tw/security-advisory/nas-201911-25
+CVE-2019-7195
+  sources/qnap-nas-201911-25    license unknown
+                                https://www.qnap.com/zh-tw/security-advisory/nas-201911-25
 CVE-2019-7256
   sources/cisa-ics-advisory     license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-24-065-01
 CVE-2019-8526
   sources/apple-ht209600-advisory  license unknown
                                 https://support.apple.com/en-us/HT209600
+CVE-2019-8605
+  sources/apple-security-content-cve-2019-8605  license unknown
+                                https://support.apple.com/HT210122
 CVE-2019-9621
   sources/zimbra-advisory       license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
@@ -432,6 +453,9 @@ CVE-2020-35730
 CVE-2020-36193
   sources/drupal-sa-core-2021-001  license unknown
                                 https://www.drupal.org/sa-core-2021-001
+CVE-2020-3837
+  sources/apple-security-content-cve-2020-3837  license unknown
+                                https://support.apple.com/HT210918
 CVE-2020-5741
   sources/plex-cve-2020-5741-advisory  license unknown
                                 https://forums.plex.tv/t/security-regarding-cve-2020-5741/586819
@@ -447,6 +471,9 @@ CVE-2020-7796
 CVE-2020-9715
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb20-48.html
+CVE-2020-9907
+  sources/apple-security-content-cve-2020-9907  license unknown
+                                https://support.apple.com/HT211288
 CVE-2020-9934
   sources/apple-ht211288        license unknown
                                 https://support.apple.com/HT211288
@@ -531,6 +558,9 @@ CVE-2021-27878
 CVE-2021-29256
   sources/arm-mali-gpu-advisory  license unknown
                                 https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
+CVE-2021-30533
+  sources/google-chrome-releases-cve-2021-30533  license unknown
+                                https://chromereleases.googleblog.com/2021/05/stable-channel-update-for-desktop_25.html
 CVE-2021-30900
   sources/apple-ht212867-advisory  license unknown
                                 https://support.apple.com/en-us/HT212867
@@ -573,6 +603,9 @@ CVE-2021-3560
 CVE-2021-36380
   sources/sunhillo-advisory     license unknown
                                 https://www.sunhillo.com/fb011/
+CVE-2021-38163
+  sources/sap-security-note-3084487  license unknown
+                                https://launchpad.support.sap.com/#/notes/3084487
 CVE-2021-38406
   sources/cisa-icsa-21-252-02   license unknown
                                 https://www.cisa.gov/uscert/ics/advisories/icsa-21-252-02
@@ -750,6 +783,9 @@ CVE-2022-29303
 CVE-2022-29499
   sources/mitel-advisory-22-0002  license unknown
                                 https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-22-0002
+CVE-2022-30190
+  sources/microsoft-msrc-cve-2022-30190  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-30190
 CVE-2022-30333
   sources/nvd-cve-2022-30333    license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2022-30333
@@ -2517,6 +2553,9 @@ CVE-2025-64328
 CVE-2025-64446
   sources/fortinet-fortiweb-cve-2025-64446  license unknown
                                 https://fortiguard.fortinet.com/psirt/FG-IR-25-910
+CVE-2025-64513
+  sources/advisory              license unknown
+                                https://github.com/milvus-io/milvus/security/advisories/GHSA-mhjq-8c7m-3f7p
 CVE-2025-6543
   sources/citrix-advisory       license unknown
                                 https://support.citrix.com/external/article/694788/netscaler-adc-and-netscaler-gateway-secu.html
@@ -2790,6 +2829,9 @@ CVE-2026-103383
 CVE-2026-103406
   sources/juniper-jsa112183     license unknown
                                 https://supportportal.juniper.net/JSA112183
+CVE-2026-103484
+  sources/advisory              license unknown
+                                https://github.com/pgvector/pgvector/issues/1036
 CVE-2026-103764
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-103764
@@ -6590,6 +6632,9 @@ CVE-2026-158544
 CVE-2026-158545
   sources/vuldb-advisory        license unknown
                                 https://vuldb.com/vuln/464286
+CVE-2026-158813
+  sources/advisory              license unknown
+                                https://github.com/milvus-io/milvus/security/advisories/GHSA-v48h-wg8v-4qxq
 CVE-2026-158987
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-qrmm-8c25-5x6w
@@ -6698,6 +6743,9 @@ CVE-2026-17502
 CVE-2026-17561
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-17561
+CVE-2026-18022
+  sources/advisory              license unknown
+                                https://github.com/pgvector/pgvector/issues/1006
 CVE-2026-18199
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-18199
@@ -6943,9 +6991,15 @@ CVE-2026-25243
 CVE-2026-25289
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-668h-p75c-x2rp
+CVE-2026-25628
+  sources/advisory              license unknown
+                                https://github.com/qdrant/qdrant/security/advisories/GHSA-f632-vm87-2m2f
 CVE-2026-25856
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-w8vj-qcv3-4w36
+CVE-2026-26190
+  sources/advisory              license unknown
+                                https://github.com/milvus-io/milvus/security/advisories/GHSA-7ppg-37fh-vcr6
 CVE-2026-27604
   sources/ghsa-78x5-c8gw-8279   license unknown
                                 https://github.com/FOSSBilling/FOSSBilling/security/advisories/GHSA-78x5-c8gw-8279
@@ -7232,6 +7286,21 @@ CVE-2026-45498
 CVE-2026-45659
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-w3mh-jmwv-56f3
+CVE-2026-45829
+  sources/advisory              license unknown
+                                https://www.hiddenlayer.com/research/chromatoast-served-pre-auth
+CVE-2026-45830
+  sources/advisory              license unknown
+                                https://www.hiddenlayer.com/sai-security-advisory/2026-06-chromadb
+CVE-2026-45831
+  sources/advisory              license unknown
+                                https://www.hiddenlayer.com/sai-security-advisory/2026-06-chromadb-3
+CVE-2026-45832
+  sources/advisory              license unknown
+                                https://www.hiddenlayer.com/sai-security-advisory/2026-06-chromadb-4
+CVE-2026-45833
+  sources/advisory              license unknown
+                                https://www.hiddenlayer.com/sai-security-advisory/2026-06-chromadb-5
 CVE-2026-46300
   sources/ghsa-47jg-vqrv-5f8v   license unknown
                                 https://github.com/advisories/GHSA-47jg-vqrv-5f8v
@@ -7464,6 +7533,9 @@ CVE-2026-58644
 CVE-2026-58704
   sources/google-pixel-bulletin  license unknown
                                 https://source.android.com/docs/security/bulletin/pixel/2026/2026-09-01
+CVE-2026-59093
+  sources/advisory              license unknown
+                                https://github.com/weaviate/weaviate/releases/tag/v1.38.0
 CVE-2026-59103
   sources/offseq-article        license unknown
                                 https://offseq.com/en/research/moneo-cve-2026-59103/
@@ -8576,6 +8648,9 @@ CVE-2026-88077
 CVE-2026-88235
   sources/crisprss-trustfall    license unknown
                                 https://github.com/crisprss/CVE-2026-88235
+CVE-2026-8828
+  sources/advisory              license unknown
+                                https://www.hiddenlayer.com/sai-security-advisory/2026-06-chromadb-2
 CVE-2026-88771
   sources/citrix-ctx697096      license unknown
                                 https://support.citrix.com/external/article/CTX697096/citrix-netscaler-adc-and-citrix-netscale.html
@@ -10170,6 +10245,9 @@ GHSA-fr4c-g78m-cgf2
 GHSA-fr5m-7wch-h53m
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fr5m-7wch-h53m
+GHSA-frc7-44gm-99qq
+  sources/advisory              license unknown
+                                https://github.com/qdrant/qdrant/security/advisories/GHSA-frc7-44gm-99qq
 GHSA-frp7-3g4r-794h
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-frp7-3g4r-794h
@@ -10464,6 +10542,9 @@ GHSA-jmh5-424q-f893
 GHSA-jmmm-fx95-h642
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jmmm-fx95-h642
+GHSA-jp4g-3w4m-px43
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-jp4g-3w4m-px43
 GHSA-jp6r-x9hv-7fv3
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jp6r-x9hv-7fv3
@@ -11091,6 +11172,9 @@ GHSA-wvx9-rmrr-7vm4
 GHSA-wvxv-j9rq-f837
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wvxv-j9rq-f837
+GHSA-wxf5-8phr-vj53
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-wxf5-8phr-vj53
 GHSA-wxg9-8g75-vv5h
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-wxg9-8g75-vv5h
