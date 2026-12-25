@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3716 entries, 3807 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3728 entries, 3819 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -33,15 +33,27 @@ CVE-2009-1537
 CVE-2009-3459
   sources/adobe-advisory        license unknown
                                 https://web.archive.org/web/20120324170253/http://www.adobe.com/support/security/bulletins/apsb09-15.html
+CVE-2009-4324
+  sources/adobe-apsa09-07       license unknown
+                                http://www.adobe.com/support/security/advisories/apsa09-07.html
 CVE-2010-0249
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/SecurityAdvisories/2010/979352
 CVE-2010-0806
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-018
+CVE-2010-1297
+  sources/adobe-apsa10-01       license unknown
+                                http://www.adobe.com/support/security/advisories/apsa10-01.html
 CVE-2010-2568
   sources/microsoft-ms10-046    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-046
+CVE-2010-2572
+  sources/microsoft-ms10-088    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-088
+CVE-2010-2883
+  sources/adobe-apsa10-02       license unknown
+                                http://www.adobe.com/support/security/advisories/apsa10-02.html
 CVE-2010-3765
   sources/mozilla-firefox-cve-2010-3765  license unknown
                                 https://www.mozilla.org/en-US/security/advisories/mfsa2010-73
@@ -51,18 +63,36 @@ CVE-2010-3904
 CVE-2010-3962
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2011-0609
+  sources/adobe-apsa11-01       license unknown
+                                http://www.adobe.com/support/security/advisories/apsa11-01.html
 CVE-2011-1823
   sources/google-android-vold   license unknown
                                 https://android.googlesource.com/platform/system/vold/+/c51920c82463b240e2be0430849837d6fdc5352e
+CVE-2011-2462
+  sources/adobe-apsa11-04       license unknown
+                                http://www.adobe.com/support/security/advisories/apsa11-04.html
 CVE-2011-3402
   sources/microsoft-windows-cve-2011-3402  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-087
 CVE-2011-4723
   sources/cisa-kev              license unknown
                                 https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2011-4723
+CVE-2012-0151
+  sources/microsoft-ms12-024    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-024
+CVE-2012-0754
+  sources/adobe-apsb12-03       license unknown
+                                http://www.adobe.com/support/security/bulletins/apsb12-03.html
+CVE-2012-0767
+  sources/adobe-apsb12-03       license unknown
+                                http://www.adobe.com/support/security/bulletins/apsb12-03.html
 CVE-2012-1854
   sources/microsoft-ms12-046    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-046
+CVE-2012-1889
+  sources/microsoft-ms12-043    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-043
 CVE-2012-20007
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -72,12 +102,18 @@ CVE-2012-4792
 CVE-2012-4969
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2012-5054
+  sources/adobe-apsb12-19       license unknown
+                                http://www.adobe.com/support/security/bulletins/apsb12-19.html
 CVE-2013-0643
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rv96-qgg3-4gv7
 CVE-2013-0648
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5m8p-88m5-5qqp
+CVE-2013-1331
+  sources/microsoft-ms13-051    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-051
 CVE-2013-2094
   sources/redhat-rhsa-2013-0830  license unknown
                                 https://access.redhat.com/errata/RHSA-2013:0830.html
