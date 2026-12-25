@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3704 entries, 3795 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3716 entries, 3807 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -153,6 +153,9 @@ CVE-2016-0165
 CVE-2016-10033
   sources/phpmailer-advisory    license unknown
                                 https://github.com/PHPMailer/PHPMailer/wiki/About-the-CVE-2016-10033-and-CVE-2016-10045-vulnerabilities
+CVE-2016-1646
+  sources/google-chrome-stable-20160324  license unknown
+                                http://googlechromereleases.blogspot.com/2016/03/stable-channel-update_24.html
 CVE-2016-20017
   sources/d-link-advisory       license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10088
@@ -171,6 +174,9 @@ CVE-2016-3427
 CVE-2016-3714
   sources/imagemagick-advisory  license unknown
                                 https://www.imagemagick.org/discourse-server/viewtopic.php?f=4&t=29588
+CVE-2016-5198
+  sources/google-chrome-stable-20161101  license unknown
+                                https://chromereleases.googleblog.com/2016/11/stable-channel-update-for-desktop.html
 CVE-2016-6415
   sources/cisco-sa-20160916-ikev1-advisory  license unknown
                                 http://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160916-ikev1
@@ -219,6 +225,12 @@ CVE-2017-3066
 CVE-2017-3506
   sources/oracle-advisory       license unknown
                                 https://www.oracle.com/security-alerts/cpuapr2017.html
+CVE-2017-5030
+  sources/google-chrome-stable-20170309  license unknown
+                                https://chromereleases.googleblog.com/2017/03/stable-channel-update-for-desktop.html
+CVE-2017-5070
+  sources/google-chrome-stable-20170605  license unknown
+                                https://chromereleases.googleblog.com/2017/06/stable-channel-update-for-desktop.html
 CVE-2017-5521
   sources/netgear-30632         license unknown
                                 http://kb.netgear.com/30632/Web-GUI-Password-Recovery-and-Exposure-Security-Vulnerability
@@ -228,6 +240,9 @@ CVE-2017-5982
 CVE-2017-6742
   sources/cisco-sa-20170629-snmp-advisory  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170629-snmp
+CVE-2017-6862
+  sources/netgear-psv-2016-0261  license unknown
+                                https://kb.netgear.com/000038542/Security-Advisory-for-Unauthenticated-Remote-Code-Execution-on-Some-Routers-PSV-2016-0261
 CVE-2017-6884
   sources/zyxel-emg2926-advisory  license unknown
                                 https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-command-injection-vulnerability-in-emg2926-q10a-ethernet-cpe
@@ -258,6 +273,12 @@ CVE-2018-14933
 CVE-2018-15133
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2018-17463
+  sources/google-chrome-stable-20181016  license unknown
+                                https://chromereleases.googleblog.com/2018/10/stable-channel-update-for-desktop.html
+CVE-2018-17480
+  sources/google-chrome-releases-201812-04  license unknown
+                                https://chromereleases.googleblog.com/2018/12/stable-channel-update-for-desktop.html
 CVE-2018-18809
   sources/tibco-jasperreports-advisory  license unknown
                                 https://www.tibco.com/support/advisories/2019/03/tibco-security-advisory-march-6-2019-tibco-jasperreports-library-2018-18809
@@ -288,9 +309,15 @@ CVE-2018-4063
 CVE-2018-4344
   sources/apple-security-content-cve-2018-4344  license unknown
                                 https://support.apple.com/kb/HT209106
+CVE-2018-4990
+  sources/adobe-apsb18-09       license unknown
+                                https://helpx.adobe.com/security/products/acrobat/apsb18-09.html
 CVE-2018-5430
   sources/tibco-jasperreports-2018-5430-advisory  license unknown
                                 https://www.tibco.com/support/advisories/2018/04/tibco-security-advisory-april-17-2018-tibco-jasperreports-2018-5430
+CVE-2018-6065
+  sources/google-chrome-releases-201803-06  license unknown
+                                https://chromereleases.googleblog.com/2018/03/stable-channel-update-for-desktop.html
 CVE-2018-6530
   sources/dlink-sap10105        license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10105
@@ -327,6 +354,9 @@ CVE-2019-1297
 CVE-2019-1388
   sources/microsoft-msrc-cve-2019-1388-advisory  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1388
+CVE-2019-15271
+  sources/cisco-sa-20191106-sbrv-cmd-x  license unknown
+                                https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20191106-sbrv-cmd-x
 CVE-2019-16278
   sources/nostromo-advisory     license unknown
                                 https://www.nazgul.ch/dev/nostromo_cl.txt
@@ -351,9 +381,15 @@ CVE-2019-3929
 CVE-2019-5418
   sources/rails-advisory        license unknown
                                 https://github.com/advisories/GHSA-86g5-2wh3-gc9j
+CVE-2019-5825
+  sources/google-chrome-releases-201904-30  license unknown
+                                https://chromereleases.googleblog.com/2019/04/stable-channel-update-for-desktop_30.html
 CVE-2019-6693
   sources/fortinet-advisory     license unknown
                                 https://fortiguard.com/advisory/FG-IR-19-007
+CVE-2019-7192
+  sources/qnap-nas-201911-25    license unknown
+                                https://www.qnap.com/zh-tw/security-advisory/nas-201911-25
 CVE-2019-7193
   sources/qnap-nas-201911-25    license unknown
                                 https://www.qnap.com/zh-tw/security-advisory/nas-201911-25

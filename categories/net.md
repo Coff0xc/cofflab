@@ -1,8 +1,8 @@
-# Network & Security (914)
+# Network & Security (916)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (914)
+### Network & Security (916)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -920,3 +920,5 @@
 | [CVE-2022-0028](../entries/2022/000000/CVE-2022-0028) 🔥 📄 | PAN-OS | 3.1 8.6 (NVD 主要評分); 3.1 8.6 (廠商次要評分，與 NVD 並列) | PAN-OS 8.1 < 8.1.23-h1、9.0 < 9.0.16-h3、9.1 < 9.1.14-h4、10.0 < 10.0.11-h1、10.1 < 10.1.6-h6、10.2 < 10.2.2-h2，且 URL 過濾被封鎖類別指派對外介面來源區域（廠商通告口徑；NVD CPE 界限不含熱修尾碼、口徑不同並列） | PAN-OS 8.1.23-h1、9.0.16-h3、9.1.14-h4、10.0.11-h1、10.1.6-h6、10.2.2-h2 或之後版本（依分支） |
 | [CVE-2017-15944](../entries/2017/010000/CVE-2017-15944) 🔥 📄 | PAN-OS | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | PAN-OS 6.1.18 及更早、7.0.18 及更早、7.1.13 及更早（廠商通告表）；8.0 廠商表受影響欄為 None、未認證不可遠端利用，8.0.6 含相關修補，NVD CPE 則列 8.0.0 至 8.0.6 之前，兩源並列不合併 | PAN-OS 6.1.19、7.0.19、7.1.14 或之後版本（8.0 線 8.0.6 含相關修補） |
 | [CVE-2022-29499](../entries/2022/020000/CVE-2022-29499) 🔥 📄 | MiVoice Connect Service Appliance | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分) | MiVoice Connect 19.2 SP3 及更早版本（含更早 14.2）之 Service Appliance（SA 100、SA 400、Virtual SA）部署；其他 Mitel 產品不受影響（廠商通告口徑；NVD CPE 界限 22.20.2300.0 與廠商口徑不一致並列） | 修復版號 inconclusive（廠商公開頁未公開修復版號與步驟，須向廠商支援確認；不以 CPE 界限推修復版） |
+| [CVE-2017-6862](../entries/2017/000000/CVE-2017-6862) 🔥 📄 | WNR2000v3 / WNR2000v4 / WNR2000v5 Routers | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | WNR2000v3 韌體 1.1.2.14 之前、WNR2000v4 韌體 1.0.0.66 之前、WNR2000v5 韌體 1.0.0.42 之前（NVD 描述與 CPE 界限口徑）；廠商正文另列 R2000 且未給版本號，R2000 版本界限 inconclusive | WNR2000v3 1.1.2.14、WNR2000v4 1.0.0.66、WNR2000v5 1.0.0.42 或之後韌體（NVD 界限口徑；廠商正文稱已釋出修復韌體，未列各型號修復版號，R2000 修復版 inconclusive） |
+| [CVE-2019-15271](../entries/2019/010000/CVE-2019-15271) 🔥 📄 | Small Business RV Series Routers (RV016 / RV042 / RV042G / RV082) | 3.1 8.8 (NVD 主要評分); 3.0 8.8 (廠商次要評分); 2.0 9.0 (NVD CVSS v2 評分) | 執行 4.2.3.10 之前韌體的 RV016、RV042、RV042G、RV082（廠商正文與 NVD CPE 界限一致）；RV320／RV325 經廠商確認不受影響；利用須持有有效憑證或有效 session token | 韌體 4.2.3.10 或之後版本（RV042／RV042G 有修復版；RV016 與 RV082 已達軟體維護終止，廠商正文註明該狀態） |

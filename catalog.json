@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T15:47:53Z",
+  "generated": "2026-12-25T16:45:07Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3704,
+  "entries": 3716,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 15.0,
-    "kev_disclosed_to_added_n": 1110,
-    "kev_population": 1110,
+    "kev_disclosed_to_added_median_days": 16.0,
+    "kev_disclosed_to_added_n": 1122,
+    "kev_population": 1122,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1073,
-    "wild_missing_dates": 899
+    "wild_population": 1085,
+    "wild_missing_dates": 911
   },
   "items": [
     {
@@ -92753,6 +92753,137 @@
       },
       "buildable": true,
       "env_ref": "netweaver-visual-composer-7-0-rt"
+    },
+    {
+      "id": "CVE-2019-7192",
+      "product": {
+        "en": "Photo Station",
+        "zh-TW": "Photo Station"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分)",
+      "affected": "執行 Photo Station 的 QNAP NAS（廠商通告口徑）；NVD CPE 界限依 QTS 分支：QTS 4.4.1 上 Photo Station 6.0.3 之前、QTS 4.3.4 至 4.4.0 上 5.7.10 之前、QTS 4.3.0 至 4.3.3 上 5.4.9 之前、QTS 4.2.6 上 5.2.11 之前",
+      "fixed": "QTS 4.4.1 build 20190918 或之後、QTS 4.3.6 build 20190919 或之後；Photo Station 依 QTS 分支 6.0.3／5.7.10／5.4.9／5.2.11 或之後版本，廠商建議更新至最新版本（廠商正文核實）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-863",
+        "CWE-269"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2019/000000/CVE-2019-7192",
+      "mitigation": {
+        "patch": "更新 QTS 與 Photo Station 至修復版本或最新版本（廠商正文核實）",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：修復前停用 Photo Station 或限制 NAS 管理介面與 Photo Station 僅供可信網路存取",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 QTS／Photo Station 版本是否低於修復界限，檢視 NAS 未授權存取與異常帳號活動紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "qnap-nas-201911-25",
+          "upstream": "https://www.qnap.com/zh-tw/security-advisory/nas-201911-25",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.3.4"
+            },
+            {
+              "last_affected": "4.4.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.3.0"
+            },
+            {
+              "last_affected": "4.3.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "photo-station"
     },
     {
       "id": "CVE-2026-40217",
@@ -210204,6 +210335,266 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2017-6862",
+      "product": {
+        "en": "WNR2000v3 / WNR2000v4 / WNR2000v5 Routers",
+        "zh-TW": "WNR2000v3 / WNR2000v4 / WNR2000v5 Routers"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分)",
+      "affected": "WNR2000v3 韌體 1.1.2.14 之前、WNR2000v4 韌體 1.0.0.66 之前、WNR2000v5 韌體 1.0.0.42 之前（NVD 描述與 CPE 界限口徑）；廠商正文另列 R2000 且未給版本號，R2000 版本界限 inconclusive",
+      "fixed": "WNR2000v3 1.1.2.14、WNR2000v4 1.0.0.66、WNR2000v5 1.0.0.42 或之後韌體（NVD 界限口徑；廠商正文稱已釋出修復韌體，未列各型號修復版號，R2000 修復版 inconclusive）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-120",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2017/000000/CVE-2017-6862",
+      "mitigation": {
+        "patch": "依型號更新至修復韌體或之後版本（廠商正文核實已釋出修復韌體並強烈建議盡快更新）",
+        "workaround": "廠商正文核實：僅在攻擊者可存取內部網路或啟用遠端管理時可利用，遠端管理預設關閉；保守處置（非廠商完整指引）：確認遠端管理維持關閉，限制管理介面僅供受信任內網存取",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 WNR2000v3／v4／v5 與 R2000 韌體版本及遠端管理啟用狀態"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "netgear-psv-2016-0261",
+          "upstream": "https://kb.netgear.com/000038542/Security-Advisory-for-Unauthenticated-Remote-Code-Execution-on-Some-Routers-PSV-2016-0261",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.2.14"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.0.66"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.0.42"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-15271",
+      "product": {
+        "en": "Small Business RV Series Routers (RV016 / RV042 / RV042G / RV082)",
+        "zh-TW": "Small Business RV Series Routers (RV016 / RV042 / RV042G / RV082)"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.0 8.8 (廠商次要評分); 2.0 9.0 (NVD CVSS v2 評分)",
+      "affected": "執行 4.2.3.10 之前韌體的 RV016、RV042、RV042G、RV082（廠商正文與 NVD CPE 界限一致）；RV320／RV325 經廠商確認不受影響；利用須持有有效憑證或有效 session token",
+      "fixed": "韌體 4.2.3.10 或之後版本（RV042／RV042G 有修復版；RV016 與 RV082 已達軟體維護終止，廠商正文註明該狀態）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "廠商次要評分"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2019/010000/CVE-2019-15271",
+      "mitigation": {
+        "patch": "更新韌體至 4.2.3.10 或之後版本；已達軟體維護終止的 RV016／RV082 規劃汰換（廠商正文核實維護狀態）",
+        "workaround": "廠商正文核實無 workaround；廠商建議無營運需求時停用 Remote Management（預設停用），以縮小攻擊面",
+        "detection": "廠商正文列 Snort 規則 52120、52121、52122；另盤點型號與韌體版本，檢視管理介面異常登入與命令執行紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "cisco-sa-20191106-sbrv-cmd-x",
+          "upstream": "https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20191106-sbrv-cmd-x",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.3.10"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "source": "廠商次要評分",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -306230,6 +306621,1146 @@
       },
       "buildable": true,
       "env_ref": "swiftfetch-pypi"
+    },
+    {
+      "id": "CVE-2016-1646",
+      "product": {
+        "en": "Chrome / Chromium (V8)",
+        "zh-TW": "Chrome / Chromium (V8)"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分)",
+      "affected": "Google Chrome 49.0.2623.108 之前版本（NVD 描述與 CPE 界限口徑）；NVD 另列 Debian Linux 8.0／9.0、Ubuntu Linux 14.04／15.10／16.04、SUSE Package Hub、openSUSE Leap 42.1／13.1、Red Hat Enterprise Linux 6",
+      "fixed": "Chrome 49.0.2623.108 或之後版本（廠商通告正文核實該版含本條修復，列為 High）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-125",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2016/000000/CVE-2016-1646",
+      "mitigation": {
+        "patch": "更新 Chrome 至 49.0.2623.108 或之後版本；Chromium 系瀏覽器一併更新至含修復之版本",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：無法立即更新時避免開啟不受信任的網頁內容，並啟用自動更新",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 Chrome 版本，低於 49.0.2623.108 者列為待修復"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-stable-20160324",
+          "upstream": "http://googlechromereleases.blogspot.com/2016/03/stable-channel-update_24.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "49.0.2623.108"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome-chromium-v8"
+    },
+    {
+      "id": "CVE-2016-5198",
+      "product": {
+        "en": "Chrome / Chromium (V8)",
+        "zh-TW": "Chrome / Chromium (V8)"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分)",
+      "affected": "Linux 版 Chrome 54.0.2840.90 之前、Android 版 54.0.2840.85 之前、Windows 與 Mac 版 54.0.2840.87 之前（NVD 描述與 CPE 界限口徑）；NVD 另列 Red Hat Enterprise Linux 6",
+      "fixed": "Linux 版 54.0.2840.90、Android 版 54.0.2840.85、Windows 與 Mac 版 54.0.2840.87 或之後版本（廠商正文核實桌面版含本條修復，列為 High；Android 修復版以 NVD 口徑為準）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-125"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2016/000000/CVE-2016-5198",
+      "mitigation": {
+        "patch": "依平臺更新至對應修復版或之後版本；Chromium 系瀏覽器一併更新",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：無法立即更新時避免開啟不受信任的網頁內容，並啟用自動更新",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點各平臺 Chrome 版本，低於對應修復版者列為待修復"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-stable-20161101",
+          "upstream": "https://chromereleases.googleblog.com/2016/11/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "54.0.2840.90"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "54.0.2840.85"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "54.0.2840.87"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome-chromium-v8"
+    },
+    {
+      "id": "CVE-2017-5030",
+      "product": {
+        "en": "Chrome / Chromium (V8)",
+        "zh-TW": "Chrome / Chromium (V8)"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分)",
+      "affected": "Linux、Windows、Mac 版 Chrome 57.0.2987.98 之前，Android 版 57.0.2987.108 之前（NVD 描述與 CPE 界限口徑）；NVD 另列 Debian Linux 8.0／9.0、Red Hat Enterprise Linux 6",
+      "fixed": "桌面版 Chrome 57.0.2987.98、Android 版 57.0.2987.108 或之後版本（廠商正文核實桌面版含本條修復，列為 High；Android 修復版以 NVD 口徑為準）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-125"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2017/000000/CVE-2017-5030",
+      "mitigation": {
+        "patch": "更新桌面版至 57.0.2987.98、Android 版至 57.0.2987.108 或之後版本；Chromium 系瀏覽器一併更新",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：無法立即更新時避免開啟不受信任的網頁內容，並啟用自動更新",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 Chrome 版本，低於修復版者列為待修復"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-04-30",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-stable-20170309",
+          "upstream": "https://chromereleases.googleblog.com/2017/03/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "57.0.2987.98"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "57.0.2987.108"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome-chromium-v8"
+    },
+    {
+      "id": "CVE-2017-5070",
+      "product": {
+        "en": "Chrome / Chromium (V8)",
+        "zh-TW": "Chrome / Chromium (V8)"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分)",
+      "affected": "Linux、Windows、Mac 版 Chrome 59.0.3071.86 之前，Android 版 59.0.3071.92 之前（NVD 描述與 CPE 界限口徑）；NVD 另列 Red Hat Enterprise Linux 6",
+      "fixed": "桌面版 Chrome 59.0.3071.86、Android 版 59.0.3071.92 或之後版本（廠商正文核實桌面版含本條修復，列為 High；Android 修復版以 NVD 口徑為準）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-843"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2017/000000/CVE-2017-5070",
+      "mitigation": {
+        "patch": "更新桌面版至 59.0.3071.86、Android 版至 59.0.3071.92 或之後版本；Chromium 系瀏覽器一併更新",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：無法立即更新時避免開啟不受信任的網頁內容，並啟用自動更新",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 Chrome 版本，低於修復版者列為待修復"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-stable-20170605",
+          "upstream": "https://chromereleases.googleblog.com/2017/06/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "59.0.3071.86"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "59.0.3071.92"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome-chromium-v8"
+    },
+    {
+      "id": "CVE-2018-17463",
+      "product": {
+        "en": "Chrome / Chromium (V8)",
+        "zh-TW": "Chrome / Chromium (V8)"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分)",
+      "affected": "Google Chrome 70.0.3538.64 之前版本（NVD 描述口徑）；NVD CPE 界限為 70.0.3538.67 之前，另列 Red Hat Enterprise Linux 6、Debian Linux 9.0；描述界限與 CPE／廠商修復版不一致，並列保留",
+      "fixed": "Chrome 70.0.3538.67 或之後版本（廠商通告正文核實該版含本條修復，列為 High）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/010000/CVE-2018-17463",
+      "mitigation": {
+        "patch": "更新 Chrome 至 70.0.3538.67 或之後版本；Chromium 系瀏覽器一併更新至含修復之版本",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：無法立即更新時避免開啟不受信任的網頁內容，並啟用瀏覽器自動更新",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點終端 Chrome 版本，低於 70.0.3538.67 者列為待修復"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-stable-20181016",
+          "upstream": "https://chromereleases.googleblog.com/2018/10/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "70.0.3538.64"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "70.0.3538.67"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome-chromium-v8"
+    },
+    {
+      "id": "CVE-2018-17480",
+      "product": {
+        "en": "Chrome / Chromium (V8)",
+        "zh-TW": "Chrome / Chromium (V8)"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分)",
+      "affected": "Google Chrome 71.0.3578.80 之前版本（NVD 描述與 CPE 界限）；NVD CPE 另列 Red Hat Enterprise Linux 6、Debian Linux 9 等下游；KEV 註明可能影響採用 Chromium 之瀏覽器",
+      "fixed": "Chrome 71.0.3578.80 或之後版本（廠商正文核實該版為 2018-12-04 穩定頻道更新且含本條修復）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/010000/CVE-2018-17480",
+      "mitigation": {
+        "patch": "更新 Chrome 至 71.0.3578.80 或之後版本（建議最新穩定版）；Chromium 系瀏覽器與下游發行版一併更新",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：修復前避免以舊版 Chrome 開啟不受信任的 HTML 頁面",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 Chrome／Chromium 系瀏覽器版本是否低於 71.0.3578.80"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-releases-201812-04",
+          "upstream": "https://chromereleases.googleblog.com/2018/12/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "71.0.3578.80"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome-chromium-v8"
+    },
+    {
+      "id": "CVE-2018-4990",
+      "product": {
+        "en": "Acrobat and Reader",
+        "zh-TW": "Acrobat and Reader"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分)",
+      "affected": "Adobe Acrobat and Reader 2018.011.20038 之前、2017.011.30079 之前、2015.006.30417 之前版本（NVD 描述口徑；CPE 分 Continuous／Classic 軌道，平臺含 Windows 與 macOS）",
+      "fixed": "修復版 inconclusive（廠商通告 APSB18-09 正文抓取回 HTTP 403，未能核實修復版本號，保留缺口不猜）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-415"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/000000/CVE-2018-4990",
+      "mitigation": {
+        "patch": "更新 Acrobat and Reader 至廠商 APSB18-09 修復版本或之後版本（修復版本號 inconclusive；保守處置為更新至最新版本）",
+        "workaround": "廠商 workaround 未核實（正文 403），inconclusive；保守處置（非廠商指引）：修復前勿開啟來源不明 PDF，並啟用 Protected View／沙箱",
+        "detection": "廠商 IOC 未核實（正文 403），inconclusive；保守處置（非廠商指引）：盤點 Acrobat／Reader 版本是否落在受影響區間，檢視異常 PDF 開啟與子程序紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "adobe-apsb18-09",
+          "upstream": "https://helpx.adobe.com/security/products/acrobat/apsb18-09.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2018.011.20038"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2017.011.30079"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2015.006.30417"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "acrobat-and-reader"
+    },
+    {
+      "id": "CVE-2018-6065",
+      "product": {
+        "en": "Chrome / Chromium (V8)",
+        "zh-TW": "Chrome / Chromium (V8)"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分)",
+      "affected": "Google Chrome 65.0.3325.146 之前版本（NVD 描述與 CPE 界限）；NVD CPE 另列 Red Hat Enterprise Linux 6、Debian Linux 9、MI6 Browser 等下游；KEV 註明可能影響採用 Chromium 之瀏覽器",
+      "fixed": "Chrome 65.0.3325.146 或之後版本（廠商正文核實該版為 2018-03-06 穩定頻道更新且含本條修復）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-190",
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/000000/CVE-2018-6065",
+      "mitigation": {
+        "patch": "更新 Chrome 至 65.0.3325.146 或之後版本（建議最新穩定版）；Chromium 系瀏覽器與下游發行版一併更新",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：修復前避免以舊版 Chrome 開啟不受信任的 HTML 頁面",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 Chrome／Chromium 系瀏覽器版本是否低於 65.0.3325.146"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-releases-201803-06",
+          "upstream": "https://chromereleases.googleblog.com/2018/03/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "65.0.3325.146"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome-chromium-v8"
+    },
+    {
+      "id": "CVE-2019-5825",
+      "product": {
+        "en": "Chrome / Chromium (V8)",
+        "zh-TW": "Chrome / Chromium (V8)"
+      },
+      "score": "3.1 6.5 (NVD 主要評分); 3.1 6.5 (次要評分，與 NVD 並列); 2.0 4.3 (NVD CVSS v2 評分)",
+      "affected": "Google Chrome 73.0.3683.86 之前版本（NVD 描述與 CPE 界限）；KEV 註明可能影響採用 Chromium 之瀏覽器，各下游修復版 inconclusive",
+      "fixed": "Chrome 73.0.3683.86 或之後版本（NVD 界限口徑；廠商 2019-04-30 通告正文稱本條為先前版本已修復但當時遺漏於發行說明，未另列修復版本號）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "vector": "AV:N/AC:M/Au:N/C:N/I:N/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2019/000000/CVE-2019-5825",
+      "mitigation": {
+        "patch": "更新 Chrome 至 73.0.3683.86 或之後版本（建議最新穩定版）；Chromium 系瀏覽器一併更新至含修復之版本",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：修復前避免以舊版 Chrome 開啟不受信任的 HTML 頁面",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 Chrome／Chromium 系瀏覽器版本是否低於 73.0.3683.86"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-releases-201904-30",
+          "upstream": "https://chromereleases.googleblog.com/2019/04/stable-channel-update-for-desktop_30.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "73.0.3683.86"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 6.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:N/I:N/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome-chromium-v8"
     },
     {
       "id": "CVE-2026-118383",

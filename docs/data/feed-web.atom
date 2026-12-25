@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-25T15:47:53Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-25T16:45:07Z</updated>
 <entry><title>CVE-2023-34362 MOVEit Transfer</title><id>urn:cofflab:CVE-2023-34362</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-34362"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2023-29492 Novi Survey</title><id>urn:cofflab:CVE-2023-29492</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-29492"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2023-27350 PaperCut MF / PaperCut NG</title><id>urn:cofflab:CVE-2023-27350</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-27350"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -33,6 +33,7 @@
 <entry><title>CVE-2020-5741 Media Server</title><id>urn:cofflab:CVE-2020-5741</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-5741"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-7195 Photo Station</title><id>urn:cofflab:CVE-2019-7195</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-7195"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-7194 Photo Station</title><id>urn:cofflab:CVE-2019-7194</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-7194"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2019-7192 Photo Station</title><id>urn:cofflab:CVE-2019-7192</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-7192"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2018-5430 JasperReports Server</title><id>urn:cofflab:CVE-2018-5430</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-5430"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2018-18809 TIBCO JasperReports Library／Server</title><id>urn:cofflab:CVE-2018-18809</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-18809"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2016-8735 Apache Tomcat</title><id>urn:cofflab:CVE-2016-8735</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-8735"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2025-42599 Qualitia Active! mail 6</title><id>urn:cofflab:CVE-2025-42599</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-42599"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2025-3928 Commvault Web Server</title><id>urn:cofflab:CVE-2025-3928</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-3928"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2025-35939 Craft CMS</title><id>urn:cofflab:CVE-2025-35939</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-35939"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2025-31324 SAP NetWeaver Visual Composer</title><id>urn:cofflab:CVE-2025-31324</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2025-31324"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 </feed>

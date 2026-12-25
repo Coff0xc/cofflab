@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1119)
+# Runtime / Framework / Browser (1128)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1119)
+### Runtime / Framework / Browser (1128)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1125,3 +1125,12 @@
 | [CVE-2021-30533](../entries/2021/030000/CVE-2021-30533) 🔥 📄 | Chrome / Chromium PopupBlocker | 3.1 6.5 (NVD 主要評分); 3.1 6.5 (次要評分，與 NVD 並列); 2.0 4.3 (NVD CVSS v2 評分) | Google Chrome 91.0.4472.77 之前版本（NVD CPE／描述）；KEV 另稱影響使用 Chromium 之瀏覽器（含 Chrome、Edge、Opera），各下游修復版 inconclusive；Fedora 33／34 依 NVD CPE 列舉 | Chrome 91.0.4472.77 或之後版本（廠商通告與 NVD CPE 一致）；Chromium 下游瀏覽器修復版 inconclusive，保留缺口不猜 |
 | [GHSA-jp4g-3w4m-px43](../entries/ghsa/GHSA-jp4g-3w4m-px43) 🦠 📄 | awan-baileys (npm) | unknown | awan-baileys = 1.0.0 | 無修復版 |
 | [GHSA-wxf5-8phr-vj53](../entries/ghsa/GHSA-wxf5-8phr-vj53) 🦠 📄 | swiftfetch (PyPI) | unknown | swiftfetch = 2.34.2、2.34.3 | 無修復版 |
+| [CVE-2016-1646](../entries/2016/000000/CVE-2016-1646) 🔥 📄 | Chrome / Chromium (V8) | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分) | Google Chrome 49.0.2623.108 之前版本（NVD 描述與 CPE 界限口徑）；NVD 另列 Debian Linux 8.0／9.0、Ubuntu Linux 14.04／15.10／16.04、SUSE Package Hub、openSUSE Leap 42.1／13.1、Red Hat Enterprise Linux 6 | Chrome 49.0.2623.108 或之後版本（廠商通告正文核實該版含本條修復，列為 High） |
+| [CVE-2016-5198](../entries/2016/000000/CVE-2016-5198) 🔥 📄 | Chrome / Chromium (V8) | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | Linux 版 Chrome 54.0.2840.90 之前、Android 版 54.0.2840.85 之前、Windows 與 Mac 版 54.0.2840.87 之前（NVD 描述與 CPE 界限口徑）；NVD 另列 Red Hat Enterprise Linux 6 | Linux 版 54.0.2840.90、Android 版 54.0.2840.85、Windows 與 Mac 版 54.0.2840.87 或之後版本（廠商正文核實桌面版含本條修復，列為 High；Android 修復版以 NVD 口徑為準） |
+| [CVE-2017-5030](../entries/2017/000000/CVE-2017-5030) 🔥 📄 | Chrome / Chromium (V8) | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | Linux、Windows、Mac 版 Chrome 57.0.2987.98 之前，Android 版 57.0.2987.108 之前（NVD 描述與 CPE 界限口徑）；NVD 另列 Debian Linux 8.0／9.0、Red Hat Enterprise Linux 6 | 桌面版 Chrome 57.0.2987.98、Android 版 57.0.2987.108 或之後版本（廠商正文核實桌面版含本條修復，列為 High；Android 修復版以 NVD 口徑為準） |
+| [CVE-2017-5070](../entries/2017/000000/CVE-2017-5070) 🔥 📄 | Chrome / Chromium (V8) | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | Linux、Windows、Mac 版 Chrome 59.0.3071.86 之前，Android 版 59.0.3071.92 之前（NVD 描述與 CPE 界限口徑）；NVD 另列 Red Hat Enterprise Linux 6 | 桌面版 Chrome 59.0.3071.86、Android 版 59.0.3071.92 或之後版本（廠商正文核實桌面版含本條修復，列為 High；Android 修復版以 NVD 口徑為準） |
+| [CVE-2018-17463](../entries/2018/010000/CVE-2018-17463) 🔥 📄 | Chrome / Chromium (V8) | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | Google Chrome 70.0.3538.64 之前版本（NVD 描述口徑）；NVD CPE 界限為 70.0.3538.67 之前，另列 Red Hat Enterprise Linux 6、Debian Linux 9.0；描述界限與 CPE／廠商修復版不一致，並列保留 | Chrome 70.0.3538.67 或之後版本（廠商通告正文核實該版含本條修復，列為 High） |
+| [CVE-2018-17480](../entries/2018/010000/CVE-2018-17480) 🔥 📄 | Chrome / Chromium (V8) | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | Google Chrome 71.0.3578.80 之前版本（NVD 描述與 CPE 界限）；NVD CPE 另列 Red Hat Enterprise Linux 6、Debian Linux 9 等下游；KEV 註明可能影響採用 Chromium 之瀏覽器 | Chrome 71.0.3578.80 或之後版本（廠商正文核實該版為 2018-12-04 穩定頻道更新且含本條修復） |
+| [CVE-2018-4990](../entries/2018/000000/CVE-2018-4990) 🔥 📄 | Acrobat and Reader | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | Adobe Acrobat and Reader 2018.011.20038 之前、2017.011.30079 之前、2015.006.30417 之前版本（NVD 描述口徑；CPE 分 Continuous／Classic 軌道，平臺含 Windows 與 macOS） | 修復版 inconclusive（廠商通告 APSB18-09 正文抓取回 HTTP 403，未能核實修復版本號，保留缺口不猜） |
+| [CVE-2018-6065](../entries/2018/000000/CVE-2018-6065) 🔥 📄 | Chrome / Chromium (V8) | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | Google Chrome 65.0.3325.146 之前版本（NVD 描述與 CPE 界限）；NVD CPE 另列 Red Hat Enterprise Linux 6、Debian Linux 9、MI6 Browser 等下游；KEV 註明可能影響採用 Chromium 之瀏覽器 | Chrome 65.0.3325.146 或之後版本（廠商正文核實該版為 2018-03-06 穩定頻道更新且含本條修復） |
+| [CVE-2019-5825](../entries/2019/000000/CVE-2019-5825) 🔥 📄 | Chrome / Chromium (V8) | 3.1 6.5 (NVD 主要評分); 3.1 6.5 (次要評分，與 NVD 並列); 2.0 4.3 (NVD CVSS v2 評分) | Google Chrome 73.0.3683.86 之前版本（NVD 描述與 CPE 界限）；KEV 註明可能影響採用 Chromium 之瀏覽器，各下游修復版 inconclusive | Chrome 73.0.3683.86 或之後版本（NVD 界限口徑；廠商 2019-04-30 通告正文稱本條為先前版本已修復但當時遺漏於發行說明，未另列修復版本號） |
