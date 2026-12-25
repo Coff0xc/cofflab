@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T14:58:25Z",
+  "generated": "2026-12-25T14:59:29Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3690,
   "kev": 1098,
@@ -36,16 +36,16 @@
     "coverage_pct": 18.51
   },
   "priority": {
-    "P0": 37,
-    "P1": 1138,
+    "P0": 69,
+    "P1": 1106,
     "P2": 1109,
     "P3": 1406
   },
   "fix_status": {
-    "patched": 3210,
-    "unpatched": 51,
+    "patched": 2412,
+    "unpatched": 824,
     "wontfix": 47,
-    "unknown": 382
+    "unknown": 407
   },
   "repro_by_kind": {
     "malware": {
@@ -62,9 +62,9 @@
     }
   },
   "ranges": {
-    "entries_with_ranges": 2741,
+    "entries_with_ranges": 2742,
     "entries": 3690,
-    "coverage_pct": 74.28
+    "coverage_pct": 74.31
   },
   "evidence_high_value": {
     "p0_kev_caliber": 3,
@@ -77,7 +77,7 @@
     "unique_entries": 1372,
     "kev": 1098,
     "in_the_wild": 1061,
-    "p1": 1138,
+    "p1": 1106,
     "ai": 219,
     "ai_subcategories": {
       "agent-framework": 48,
@@ -112,7 +112,7 @@
     "with_fixed_version": 1357,
     "gaps": {
       "no_fixed_version_recorded": 15,
-      "ranges_missing": 243
+      "ranges_missing": 242
     },
     "head_static_consistency": {
       "consistent": 16,
@@ -129,7 +129,7 @@
     "unique_entries": 1372,
     "kev": 1098,
     "in_the_wild": 1061,
-    "p1": 1138,
+    "p1": 1106,
     "ai": 219,
     "ai_subcategories": {
       "agent-framework": 48,
@@ -164,7 +164,7 @@
     "with_fixed_version": 1357,
     "gaps": {
       "no_fixed_version_recorded": 15,
-      "ranges_missing": 243
+      "ranges_missing": 242
     },
     "head_static_consistency": {
       "consistent": 16,

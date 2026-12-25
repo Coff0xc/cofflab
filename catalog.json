@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T14:58:25Z",
+  "generated": "2026-12-25T14:59:29Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3690,
   "timeline_metrics": {
@@ -18001,7 +18001,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -21146,7 +21146,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.2,
       "scores": [
         {
@@ -38996,7 +38996,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -39075,7 +39075,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -45960,7 +45960,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -51339,7 +51339,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -52282,7 +52282,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.3,
       "scores": [
         {
@@ -52292,7 +52292,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -60396,7 +60396,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P1",
@@ -65548,7 +65548,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -65766,7 +65766,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -65844,7 +65844,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -68203,7 +68203,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -68219,7 +68219,7 @@
           "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -76213,7 +76213,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -76504,7 +76504,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -78471,7 +78471,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 5.3,
       "scores": [
         {
@@ -78481,7 +78481,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -78566,7 +78566,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 4.0,
       "scores": [
         {
@@ -78576,7 +78576,7 @@
           "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -81451,7 +81451,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 8.1,
       "scores": [
         {
@@ -81461,7 +81461,7 @@
           "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -81723,7 +81723,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 7.4,
       "scores": [
         {
@@ -81733,7 +81733,7 @@
           "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -90228,7 +90228,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -90244,7 +90244,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -91674,7 +91674,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -91696,7 +91696,7 @@
           "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -97997,7 +97997,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -98101,7 +98101,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -102977,7 +102977,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.2,
       "scores": [
         {
@@ -106771,7 +106771,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -106903,7 +106903,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -106991,7 +106991,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -107090,7 +107090,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -107155,7 +107155,7 @@
       "path": "entries/2026/150000/CVE-2026-151063",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -108882,7 +108882,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -110348,7 +110348,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -110549,7 +110549,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -111444,7 +111444,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -112213,7 +112213,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -112886,7 +112886,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -113576,7 +113576,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -113668,7 +113668,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -113761,7 +113761,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -113853,7 +113853,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -113946,7 +113946,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.4,
       "scores": [
         {
@@ -114142,7 +114142,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -150481,7 +150481,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -150760,7 +150760,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -153475,7 +153475,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -153570,7 +153570,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -154977,7 +154977,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -155060,7 +155060,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -155142,7 +155142,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -155225,7 +155225,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -155989,7 +155989,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -156093,7 +156093,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -156188,7 +156188,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -156283,7 +156283,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -156383,7 +156383,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -156478,7 +156478,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -156567,7 +156567,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -160264,7 +160264,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -164765,7 +164765,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -164859,7 +164859,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -164954,7 +164954,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -165050,7 +165050,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -165146,7 +165146,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -165241,7 +165241,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.0,
       "scores": [
         {
@@ -165337,7 +165337,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.6,
       "scores": [
         {
@@ -169376,7 +169376,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -169474,7 +169474,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 9.0,
       "scores": [
         {
@@ -169570,7 +169570,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -172282,7 +172282,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -173033,7 +173033,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -173322,7 +173322,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -173332,7 +173332,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -177031,7 +177031,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 7.5,
       "scores": [
         {
@@ -177041,7 +177041,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -179542,7 +179542,7 @@
         "detection": "廠商未公布 IOC（核實範圍內未核得）；盤點網內 DIR-823X 存量與韌體版本（240126／240802 優先），查設備異常外連與設定變更（防禦面建議，非廠商原文）"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-03-25",
         "kev_added": "2026-04-24",
@@ -180956,7 +180956,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -181058,7 +181058,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.4,
       "scores": [
         {
@@ -181159,7 +181159,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -181613,7 +181613,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -181817,7 +181817,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -181918,7 +181918,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -182307,7 +182307,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -182409,7 +182409,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -182822,7 +182822,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -182838,7 +182838,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -182912,7 +182912,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -183000,7 +183000,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -183949,7 +183949,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -185067,7 +185067,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -185077,7 +185077,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -185456,7 +185456,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -185472,7 +185472,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -185546,7 +185546,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 9.4,
       "scores": [
         {
@@ -185635,7 +185635,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 9.4,
       "scores": [
         {
@@ -185725,7 +185725,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -186149,7 +186149,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -186238,7 +186238,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -186328,7 +186328,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -189520,7 +189520,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -189536,7 +189536,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -189844,7 +189844,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -189854,7 +189854,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -191223,7 +191223,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 4.9,
       "scores": [
         {
@@ -191239,7 +191239,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -191509,7 +191509,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -191993,7 +191993,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -192015,7 +192015,7 @@
           "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -192731,7 +192731,7 @@
         "detection": "廠商未公佈 IoC，如實標註；通用建議為監控 CGI 異常 POST 與裝置外連（非廠商公佈）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-02-04",
         "kev_added": "2025-02-11",
@@ -192814,7 +192814,7 @@
         "detection": "GreyNoise 偵測標籤（研究摘要口徑）；廠商未公佈 IoC，如實標註；通用建議為監控裝置異常外連與 Telnet 登入（非廠商公佈）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-02-04",
         "kev_added": "2025-02-11",
@@ -193635,7 +193635,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -194101,7 +194101,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -194191,7 +194191,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -194620,7 +194620,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -195215,7 +195215,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -195327,7 +195327,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 7.5,
       "scores": [
         {
@@ -195337,7 +195337,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -195613,7 +195613,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -195702,7 +195702,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -195791,7 +195791,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -196699,7 +196699,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -196788,7 +196788,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.6,
       "scores": [
         {
@@ -203764,7 +203764,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.4,
       "scores": [
         {
@@ -203780,7 +203780,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.4 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -208366,7 +208366,16 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
       "fix_status": "wontfix",
       "normalized_score": 9.8,
       "scores": [
@@ -219700,7 +219709,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -234125,7 +234134,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.2,
       "scores": [
         {
@@ -234452,7 +234461,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -235436,7 +235445,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -235446,7 +235455,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -236690,7 +236699,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -236767,7 +236776,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -236866,7 +236875,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -236943,7 +236952,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237020,7 +237029,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237097,7 +237106,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237174,7 +237183,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237251,7 +237260,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237328,7 +237337,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237405,7 +237414,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237482,7 +237491,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237559,7 +237568,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237636,7 +237645,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237713,7 +237722,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237778,7 +237787,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237855,7 +237864,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -237932,7 +237941,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238009,7 +238018,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238086,7 +238095,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238163,7 +238172,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238240,7 +238249,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238317,7 +238326,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238394,7 +238403,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238471,7 +238480,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238548,7 +238557,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238625,7 +238634,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238702,7 +238711,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238779,7 +238788,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238856,7 +238865,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238921,7 +238930,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -238998,7 +239007,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239063,7 +239072,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239140,7 +239149,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239205,7 +239214,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239270,7 +239279,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239347,7 +239356,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239424,7 +239433,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239503,7 +239512,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239580,7 +239589,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239657,7 +239666,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239734,7 +239743,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239811,7 +239820,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239888,7 +239897,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -239965,7 +239974,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240042,7 +240051,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240119,7 +240128,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240196,7 +240205,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240275,7 +240284,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240352,7 +240361,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240429,7 +240438,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240506,7 +240515,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240583,7 +240592,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240660,7 +240669,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240737,7 +240746,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240814,7 +240823,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240903,7 +240912,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -240980,7 +240989,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241064,7 +241073,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241141,7 +241150,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241218,7 +241227,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241296,7 +241305,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241376,7 +241385,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241453,7 +241462,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241530,7 +241539,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241608,7 +241617,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241685,7 +241694,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241769,7 +241778,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -241923,7 +241932,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242012,7 +242021,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242089,7 +242098,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242250,7 +242259,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242315,7 +242324,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242380,7 +242389,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242445,7 +242454,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242510,7 +242519,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242575,7 +242584,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242640,7 +242649,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242705,7 +242714,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242770,7 +242779,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242835,7 +242844,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242900,7 +242909,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -242965,7 +242974,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243030,7 +243039,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243095,7 +243104,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243160,7 +243169,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243225,7 +243234,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243290,7 +243299,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243355,7 +243364,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243420,7 +243429,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243485,7 +243494,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243550,7 +243559,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243615,7 +243624,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243680,7 +243689,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243745,7 +243754,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243810,7 +243819,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243875,7 +243884,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -243940,7 +243949,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244005,7 +244014,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244070,7 +244079,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244159,7 +244168,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244224,7 +244233,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244289,7 +244298,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244354,7 +244363,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244419,7 +244428,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244496,7 +244505,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244573,7 +244582,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244638,7 +244647,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244703,7 +244712,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244768,7 +244777,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244833,7 +244842,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244910,7 +244919,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -244987,7 +244996,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245065,7 +245074,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245130,7 +245139,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245195,7 +245204,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245260,7 +245269,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245325,7 +245334,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245402,7 +245411,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245483,7 +245492,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245548,7 +245557,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245613,7 +245622,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245678,7 +245687,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245743,7 +245752,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245808,7 +245817,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245885,7 +245894,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -245950,7 +245959,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246015,7 +246024,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246080,7 +246089,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246145,7 +246154,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246222,7 +246231,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246287,7 +246296,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246364,7 +246373,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246442,7 +246451,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246519,7 +246528,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246596,7 +246605,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246673,7 +246682,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246750,7 +246759,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246827,7 +246836,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246904,7 +246913,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -246969,7 +246978,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247034,7 +247043,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247099,7 +247108,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247164,7 +247173,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247229,7 +247238,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247294,7 +247303,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247359,7 +247368,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247424,7 +247433,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247489,7 +247498,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247554,7 +247563,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247619,7 +247628,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247684,7 +247693,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247749,7 +247758,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247814,7 +247823,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247879,7 +247888,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -247944,7 +247953,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248009,7 +248018,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248074,7 +248083,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248139,7 +248148,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248216,7 +248225,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248281,7 +248290,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248346,7 +248355,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248411,7 +248420,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248476,7 +248485,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248541,7 +248550,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248606,7 +248615,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248683,7 +248692,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248761,7 +248770,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248879,7 +248888,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -248957,7 +248966,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249035,7 +249044,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249116,7 +249125,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249193,7 +249202,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249377,7 +249386,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249457,7 +249466,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249534,7 +249543,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249599,7 +249608,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249664,7 +249673,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249741,7 +249750,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249915,7 +249924,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -249992,7 +250001,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250069,7 +250078,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250146,7 +250155,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250223,7 +250232,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250315,7 +250324,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250395,7 +250404,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250472,7 +250481,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250549,7 +250558,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250626,7 +250635,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250704,7 +250713,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250781,7 +250790,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250858,7 +250867,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -250935,7 +250944,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -251130,7 +251139,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -251195,7 +251204,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -251260,7 +251269,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -251338,7 +251347,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -251416,7 +251425,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -251722,7 +251731,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -251806,7 +251815,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -251884,7 +251893,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -251961,7 +251970,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252039,7 +252048,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252116,7 +252125,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252193,7 +252202,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252278,7 +252287,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252365,7 +252374,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252443,7 +252452,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252520,7 +252529,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252597,7 +252606,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252684,7 +252693,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252765,7 +252774,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252842,7 +252851,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -252921,7 +252930,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 7.5,
       "scores": [
         {
@@ -253256,7 +253265,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -253333,7 +253342,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -253410,7 +253419,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -253475,7 +253484,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -253552,7 +253561,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -253617,7 +253626,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -253682,7 +253691,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -253759,7 +253768,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -253836,7 +253845,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -253913,7 +253922,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -253990,7 +253999,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254068,7 +254077,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254145,7 +254154,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254222,7 +254231,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254299,7 +254308,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254376,7 +254385,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254453,7 +254462,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254530,7 +254539,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254607,7 +254616,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254684,7 +254693,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254761,7 +254770,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254838,7 +254847,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254903,7 +254912,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -254968,7 +254977,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255033,7 +255042,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255098,7 +255107,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255163,7 +255172,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255228,7 +255237,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255293,7 +255302,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255358,7 +255367,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255423,7 +255432,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255488,7 +255497,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255553,7 +255562,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255630,7 +255639,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255707,7 +255716,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255784,7 +255793,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -255946,7 +255955,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256011,7 +256020,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256076,7 +256085,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256141,7 +256150,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256218,7 +256227,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256295,7 +256304,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256372,7 +256381,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256437,7 +256446,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256514,7 +256523,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256591,7 +256600,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256656,7 +256665,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256721,7 +256730,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256798,7 +256807,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -256875,7 +256884,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257000,7 +257009,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257077,7 +257086,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257154,7 +257163,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257231,7 +257240,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257308,7 +257317,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257385,7 +257394,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257462,7 +257471,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257539,7 +257548,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257616,7 +257625,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257693,7 +257702,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257770,7 +257779,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257847,7 +257856,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -257924,7 +257933,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258001,7 +258010,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258078,7 +258087,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258155,7 +258164,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258232,7 +258241,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258297,7 +258306,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258362,7 +258371,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258439,7 +258448,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258504,7 +258513,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258581,7 +258590,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258646,7 +258655,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258711,7 +258720,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258788,7 +258797,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258853,7 +258862,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -258930,7 +258939,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259019,7 +259028,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259108,7 +259117,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259197,7 +259206,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259286,7 +259295,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259375,7 +259384,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259464,7 +259473,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259553,7 +259562,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259642,7 +259651,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259731,7 +259740,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259820,7 +259829,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259909,7 +259918,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -259986,7 +259995,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260063,7 +260072,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260140,7 +260149,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260217,7 +260226,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260294,7 +260303,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260371,7 +260380,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260448,7 +260457,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260525,7 +260534,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260602,7 +260611,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260679,7 +260688,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260756,7 +260765,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260833,7 +260842,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260910,7 +260919,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -260987,7 +260996,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261064,7 +261073,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261141,7 +261150,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261218,7 +261227,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261295,7 +261304,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261372,7 +261381,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261449,7 +261458,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261526,7 +261535,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261603,7 +261612,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261680,7 +261689,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261757,7 +261766,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261834,7 +261843,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261911,7 +261920,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -261988,7 +261997,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262065,7 +262074,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262142,7 +262151,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262219,7 +262228,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262296,7 +262305,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262373,7 +262382,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262450,7 +262459,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262527,7 +262536,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262604,7 +262613,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262681,7 +262690,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262758,7 +262767,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262835,7 +262844,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262912,7 +262921,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -262977,7 +262986,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263054,7 +263063,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263119,7 +263128,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263220,7 +263229,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263297,7 +263306,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263362,7 +263371,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263487,7 +263496,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263564,7 +263573,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263641,7 +263650,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263718,7 +263727,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263795,7 +263804,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263872,7 +263881,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -263949,7 +263958,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264038,7 +264047,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264115,7 +264124,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264192,7 +264201,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264365,7 +264374,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264442,7 +264451,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264519,7 +264528,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264596,7 +264605,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264673,7 +264682,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264750,7 +264759,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264839,7 +264848,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264916,7 +264925,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -264993,7 +265002,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265189,7 +265198,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265266,7 +265275,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265343,7 +265352,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265420,7 +265429,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265497,7 +265506,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265598,7 +265607,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265675,7 +265684,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265764,7 +265773,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265841,7 +265850,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265918,7 +265927,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -265995,7 +266004,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266072,7 +266081,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266149,7 +266158,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266226,7 +266235,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266303,7 +266312,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266380,7 +266389,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266457,7 +266466,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266534,7 +266543,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266622,7 +266631,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266721,7 +266730,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266809,7 +266818,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266886,7 +266895,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -266963,7 +266972,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267040,7 +267049,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267117,7 +267126,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267194,7 +267203,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267271,7 +267280,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267348,7 +267357,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267425,7 +267434,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267502,7 +267511,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267579,7 +267588,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267656,7 +267665,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267733,7 +267742,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267810,7 +267819,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267887,7 +267896,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -267964,7 +267973,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268041,7 +268050,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268118,7 +268127,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268195,7 +268204,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268272,7 +268281,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268349,7 +268358,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268426,7 +268435,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268503,7 +268512,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268580,7 +268589,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268657,7 +268666,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268734,7 +268743,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268811,7 +268820,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268888,7 +268897,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -268965,7 +268974,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269042,7 +269051,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269119,7 +269128,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269196,7 +269205,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269273,7 +269282,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269350,7 +269359,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269427,7 +269436,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269504,7 +269513,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269581,7 +269590,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269658,7 +269667,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269735,7 +269744,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269812,7 +269821,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269889,7 +269898,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -269966,7 +269975,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270043,7 +270052,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270120,7 +270129,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270197,7 +270206,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270274,7 +270283,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270351,7 +270360,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270428,7 +270437,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270505,7 +270514,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270582,7 +270591,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270659,7 +270668,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270736,7 +270745,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270813,7 +270822,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270890,7 +270899,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -270967,7 +270976,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -271044,7 +271053,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -271133,7 +271142,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -271210,7 +271219,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272180,7 +272189,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272245,7 +272254,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272310,7 +272319,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272375,7 +272384,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272440,7 +272449,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272517,7 +272526,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272582,7 +272591,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272647,7 +272656,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272712,7 +272721,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272777,7 +272786,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272842,7 +272851,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272907,7 +272916,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -272972,7 +272981,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273037,7 +273046,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273102,7 +273111,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273167,7 +273176,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273232,7 +273241,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273297,7 +273306,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273362,7 +273371,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273427,7 +273436,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273492,7 +273501,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273557,7 +273566,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273634,7 +273643,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273699,7 +273708,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273877,7 +273886,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -273942,7 +273951,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -274019,7 +274028,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -274096,7 +274105,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -274173,7 +274182,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -274250,7 +274259,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -274327,7 +274336,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -274392,7 +274401,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -274457,7 +274466,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -274823,7 +274832,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -274888,7 +274897,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -274953,7 +274962,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275018,7 +275027,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275083,7 +275092,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275148,7 +275157,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275213,7 +275222,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275278,7 +275287,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275343,7 +275352,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275408,7 +275417,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275473,7 +275482,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275538,7 +275547,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275603,7 +275612,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275668,7 +275677,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275733,7 +275742,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275798,7 +275807,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -275975,7 +275984,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -276740,7 +276749,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -276805,7 +276814,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -276870,7 +276879,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -276948,7 +276957,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -277013,7 +277022,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -277078,7 +277087,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -277497,7 +277506,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -277598,7 +277607,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -277699,7 +277708,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -277800,7 +277809,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -277900,7 +277909,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -278001,7 +278010,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -278102,7 +278111,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -278203,7 +278212,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -278305,7 +278314,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -278382,7 +278391,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -278471,7 +278480,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -278548,7 +278557,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -278625,7 +278634,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -279263,7 +279272,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -279549,7 +279558,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -279626,7 +279635,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -279911,7 +279920,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -279988,7 +279997,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -280599,7 +280608,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -280676,7 +280685,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -280753,7 +280762,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -280830,7 +280839,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -280918,7 +280927,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -280995,7 +281004,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -281822,7 +281831,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -281899,7 +281908,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -281964,7 +281973,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -282041,7 +282050,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -282140,7 +282149,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -282311,7 +282320,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -282565,7 +282574,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -282642,7 +282651,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -282707,7 +282716,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283271,7 +283280,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283336,7 +283345,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283401,7 +283410,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283466,7 +283475,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283531,7 +283540,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283596,7 +283605,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283661,7 +283670,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283726,7 +283735,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283791,7 +283800,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283856,7 +283865,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283933,7 +283942,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -283998,7 +284007,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284063,7 +284072,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284128,7 +284137,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284193,7 +284202,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284258,7 +284267,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284323,7 +284332,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284388,7 +284397,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284453,7 +284462,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284612,7 +284621,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284677,7 +284686,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284742,7 +284751,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284807,7 +284816,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284872,7 +284881,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -284937,7 +284946,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285002,7 +285011,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285067,7 +285076,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285132,7 +285141,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285197,7 +285206,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285262,7 +285271,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285327,7 +285336,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285392,7 +285401,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285491,7 +285500,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285556,7 +285565,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285621,7 +285630,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285686,7 +285695,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -285751,7 +285760,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -286461,7 +286470,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -286620,7 +286629,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -286685,7 +286694,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -286750,7 +286759,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -286815,7 +286824,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -286880,7 +286889,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -286945,7 +286954,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287010,7 +287019,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287075,7 +287084,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287140,7 +287149,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287205,7 +287214,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287270,7 +287279,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287335,7 +287344,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287400,7 +287409,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287465,7 +287474,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287530,7 +287539,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287595,7 +287604,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287660,7 +287669,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287725,7 +287734,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287790,7 +287799,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287855,7 +287864,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287920,7 +287929,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -287985,7 +287994,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -288050,7 +288059,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -288115,7 +288124,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -288180,7 +288189,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -288245,7 +288254,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -288570,7 +288579,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -288904,7 +288913,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -289181,7 +289190,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -289771,7 +289780,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -289848,7 +289857,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -289969,7 +289978,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -290046,7 +290055,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -290123,7 +290132,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -290506,7 +290515,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -290651,7 +290660,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -290728,7 +290737,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -290793,7 +290802,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -290858,7 +290867,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -290923,7 +290932,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -290988,7 +290997,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -291053,7 +291062,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -291118,7 +291127,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -291404,7 +291413,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -291469,7 +291478,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -291534,7 +291543,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -291599,7 +291608,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -291802,7 +291811,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -291867,7 +291876,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -291932,7 +291941,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -291997,7 +292006,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -292062,7 +292071,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -292172,7 +292181,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -292237,7 +292246,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -292302,7 +292311,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -292367,7 +292376,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -292432,7 +292441,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -292497,7 +292506,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -292562,7 +292571,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -292627,7 +292636,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -293980,7 +293989,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -294057,7 +294066,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -295763,7 +295772,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -295840,7 +295849,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -295917,7 +295926,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -296005,7 +296014,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -296082,7 +296091,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -296159,7 +296168,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -296236,7 +296245,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -296324,7 +296333,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -296401,7 +296410,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -296478,7 +296487,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -296555,7 +296564,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -296632,7 +296641,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -297328,7 +297337,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -297405,7 +297414,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -297504,7 +297513,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -297581,7 +297590,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -297658,7 +297667,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -297735,7 +297744,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -297812,7 +297821,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -298029,7 +298038,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -298117,7 +298126,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -298393,7 +298402,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -298458,7 +298467,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -298792,7 +298801,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -298869,7 +298878,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -300104,7 +300113,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -300181,7 +300190,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -300258,7 +300267,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -300335,7 +300344,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -300980,7 +300989,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -301145,7 +301154,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -301288,7 +301297,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -301365,7 +301374,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -301442,7 +301451,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -301519,7 +301528,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -302377,7 +302386,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -302476,7 +302485,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -302553,7 +302562,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -303431,7 +303440,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -303508,7 +303517,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -303585,7 +303594,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -303758,7 +303767,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -304174,7 +304183,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P3",
@@ -304831,7 +304840,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 7.8,
       "scores": [
         {
@@ -304853,7 +304862,7 @@
           "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -312199,7 +312208,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -312215,7 +312224,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.7 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -340766,7 +340775,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -340972,7 +340981,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.4,
       "scores": [
         {
@@ -340988,7 +340997,7 @@
           "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -342760,7 +342769,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 8.6,
       "scores": [
         {
@@ -342770,7 +342779,7 @@
           "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -342843,7 +342852,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 8.6,
       "scores": [
         {
@@ -342853,7 +342862,7 @@
           "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -342925,7 +342934,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unknown",
       "normalized_score": 7.5,
       "scores": [
         {
@@ -342935,7 +342944,7 @@
           "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -344181,7 +344190,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 8.6,
       "scores": [
         {
@@ -344197,7 +344206,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; malicious package; CVSS 8.6 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
@@ -344876,7 +344885,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 4.6,
       "scores": [
         {
@@ -344886,7 +344895,7 @@
           "vector": "CVSS:3.1/AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -345048,7 +345057,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 7.8,
       "scores": [
         {
@@ -345058,7 +345067,7 @@
           "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -345142,7 +345151,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 5.5,
       "scores": [
         {
@@ -345152,7 +345161,7 @@
           "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -345313,7 +345322,7 @@
           ]
         }
       ],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 7.8,
       "scores": [
         {
@@ -345323,7 +345332,7 @@
           "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -356045,7 +356054,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": 5.5,
       "scores": [
         {
@@ -356055,7 +356064,7 @@
           "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
         }
       ],
-      "priority": "P1",
+      "priority": "P0",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
