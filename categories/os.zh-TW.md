@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（422）
+# 作業系統 / 系統 / DevOps（424）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (422)
+### 作業系統 / 系統 / DevOps (424)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -428,3 +428,5 @@
 | [CVE-2022-38181](../entries/2022/030000/CVE-2022-38181) 🔥 📄 | Mali GPU Kernel Driver | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Bifrost r0p0–r38p1 及 r39p0、Valhall r19p0–r38p1 及 r39p0、Midgard r4p0–r32p0（NVD 描述；CPE Midgard 上限 r31p0，兩源不一致並列） | 依裝置廠商更新至受影響範圍以外版本，確切 fixed 版號 inconclusive（Arm 原文 403、NVD 未載） |
 | [CVE-2023-0266](../entries/2023/000000/CVE-2023-0266) 🔥 📄 | Linux Kernel (ALSA PCM) | 3.1 7.0 (nvd@nist.gov（NVD Primary）); 3.1 7.9 (cve-coordination@google.com（NVD Secondary，衝突並列）); 3.1 7.8 (GHSA（與 NVD Primary／Google 均不同，三源並列）) | Linux kernel 4.14–<4.14.303、4.15–<4.19.270、4.20–<5.4.229、5.5–<5.10.163、5.11–<5.15.88、5.16–<6.1.6（NVD CPE；修復 commit 訊息 Cc stable 標 5.13+，口徑不同並列） | 含 commit 56b88b50565cd8b946a2d00b0c83927b7ebb055e 之核心，或 stable 4.14.303／4.19.270／5.4.229／5.10.163／5.15.88／6.1.6 或之後（NVD CPE 上限） |
 | [CVE-2023-26083](../entries/2023/020000/CVE-2023-26083) 🔥 📄 | Mali GPU Kernel Driver | 3.1 3.3 (nvd@nist.gov（NVD Primary）); 3.1 5.5 (GHSA（C:H 與 NVD C:L 不同，衝突並列；廠商未給 CVSS 自評 inconclusive）) | Midgard r6p0–r32p0、Bifrost r0p0–r42p0、Valhall r19p0–r42p0、Avalon r41p0–r42p0（NVD 描述／CPE） | Bifrost／Valhall／Avalon r43p0 或之後（NVD CPE 邊界）；Midgard 修復版廠商原文 403 inconclusive |
+| [CVE-2022-22706](../entries/2022/020000/CVE-2022-22706) 🔥 📄 | Mali GPU Kernel Driver | 3.1 7.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (GHSA（PR:N 與 NVD PR:L 不同，衝突並列）); 2.0 4.6 (nvd@nist.gov（NVD Primary v2，並列）) | Midgard r26p0–r31p0、Bifrost r0p0–r35p0、Valhall r19p0–r35p0（NVD 描述／CPE） | Bifrost r36p0、Midgard r32p0、Valhall r36p0 或之後（NVD CPE versionEndExcluding 邊界；廠商原文 403 inconclusive） |
+| [CVE-2023-24880](../entries/2023/020000/CVE-2023-24880) 🔥 📄 | Windows SmartScreen | 3.1 4.4 (secure@microsoft.com／nvd@nist.gov（皆 Secondary，無 Primary）); 3.1 5.4 (GHSA（AV:N 與 NVD AV:L 不同，衝突並列）) | Windows 10 1607／1809／20H2／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2016／2019／2022 修復 build 之前（NVD affected） | 各版本修復 build 或之後（NVD affected：如 Win10 22H2 10.0.19045.2728、Win11 22H2 10.0.22621.1413、Server 2022 10.0.20348.1607；CPE 兩處 build 與 affected 不一致已註明，廠商原文 JS 頁 inconclusive） |

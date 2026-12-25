@@ -1,8 +1,8 @@
-# Web / CMS（877）
+# Web / CMS（881）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (877)
+### Web / CMS (881)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -883,3 +883,7 @@
 | [CVE-2023-27350](../entries/2023/020000/CVE-2023-27350) 🔥 📄 | PaperCut MF / PaperCut NG | 3.1 9.8 (nvd@nist.gov（NVD Primary；廠商頁同分同向量）); 3.0 9.8 (zdi-disclosures@trendmicro.com（NVD Secondary；GHSA 同分，並列）) | PaperCut MF／NG 8.0.0–20.1.6、21.0.0–21.2.10、22.0.0–22.0.8（Application Server 與 Site Server；廠商通告 PO-1216） | PaperCut MF／NG 20.1.7、21.2.11、22.0.9（廠商通告） |
 | [CVE-2023-29492](../entries/2023/020000/CVE-2023-29492) 🔥 📄 | Novi Survey | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Novi Survey 8.9.43676 之前（NVD CPE） | Novi Survey 8.9.43676 或之後（NVD CPE 閾值；廠商通告原文已下線 inconclusive） |
 | [CVE-2022-27926](../entries/2022/020000/CVE-2022-27926) 🔥 📄 | Zimbra Collaboration Suite (ZCS) 9.0 | 3.1 6.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 2.0 4.3 (nvd@nist.gov（NVD Primary v2，並列）) | Zimbra Collaboration Suite 9.0.0 至 p23（NVD CPE；/public/launchNewWindow.jsp 元件） | Zimbra 9.0.0 Patch 24 或之後（依 NVD 影響上限 p23 與 reference 指向 P24 推定，廠商原文 inconclusive 未核實） |
+| [CVE-2020-5741](../entries/2020/000000/CVE-2020-5741) 🔥 📄 | Media Server | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同分）); 2.0 6.5 (nvd@nist.gov（NVD Primary v2，並列）) | Plex Media Server（Windows）1.19.3 之前（NVD CPE／廠商公告） | Plex Media Server 1.19.3 或更新（廠商公告原文） |
+| [CVE-2022-28810](../entries/2022/020000/CVE-2022-28810) 🔥 📄 | ManageEngine ADSelfService Plus | 3.1 6.8 (nvd@nist.gov（NVD Primary；GHSA 同分）); 2.0 7.1 (nvd@nist.gov（NVD Primary v2，並列）) | ManageEngine ADSelfService Plus build 6121 及以下（廠商公告原文；KEV 另列 CWE-259，與 NVD CWE-798 不同並列） | ManageEngine ADSelfService Plus build 6122（廠商公告原文，2022-04-09 修復） |
+| [CVE-2022-35914](../entries/2022/030000/CVE-2022-35914) 🔥 📄 | GLPI | 3.1 9.8 (nvd@nist.gov（NVD Primary）) | GLPI 10.0.2 及之前（htmLawed 模組，NVD 描述／CPE） | GLPI 10.0.3 或之後（NVD 影響上限 10.0.2 與廠商 release 連結指向 10.0.3，GitHub release 10.0.3 於 2022-09-14 發布已核元資料；廠商正文 404 inconclusive） |
+| [CVE-2023-26360](../entries/2023/020000/CVE-2023-26360) 🔥 📄 | ColdFusion | 3.1 9.8 (nvd@nist.gov（NVD Secondary，無 Primary）); 3.1 8.6 (psirt@adobe.com（廠商，GHSA 同值，衝突並列）) | ColdFusion 2018 Update 15 及之前、2021 Update 5 及之前（NVD 描述／CPE；CWE-284，NVD Primary 為 NVD-CWE-Other 並列） | ColdFusion 2018 Update 15／2021 Update 5 之後的安全更新（APSB23-25；廠商原文 403，具體 Update 編號 inconclusive） |

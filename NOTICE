@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3557 entries, 3648 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3567 entries, 3658 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -360,6 +360,9 @@ CVE-2020-3259
 CVE-2020-35730
   sources/roundcube-security-updates-1-4-10  license unknown
                                 https://roundcube.net/news/2020/12/27/security-updates-1.4.10-1.3.16-and-1.2.13
+CVE-2020-5741
+  sources/plex-cve-2020-5741-advisory  license unknown
+                                https://forums.plex.tv/t/security-regarding-cve-2020-5741/586819
 CVE-2020-6819
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -474,6 +477,9 @@ CVE-2021-3560
 CVE-2021-36380
   sources/sunhillo-advisory     license unknown
                                 https://www.sunhillo.com/fb011/
+CVE-2021-39144
+  sources/xstream-cve-2021-39144-advisory  license unknown
+                                https://x-stream.github.io/CVE-2021-39144.html
 CVE-2021-39935
   sources/gitlab-ce-ee-cve-2021-39935  license unknown
                                 https://about.gitlab.com/releases/2021/12/06/security-release-gitlab-14-5-2-released/
@@ -534,6 +540,9 @@ CVE-2022-22071
 CVE-2022-22265
   sources/samsung-smr-advisory  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb?year=2022&month=1
+CVE-2022-22706
+  sources/arm-mali-gpu-kernel-driver-advisory  license unknown
+                                https://developer.arm.com/support/arm-security-updates/mali-gpu-kernel-driver
 CVE-2022-22948
   sources/vmware-advisory       license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2022-0009.html
@@ -564,6 +573,9 @@ CVE-2022-26925
 CVE-2022-27926
   sources/zimbra-security-center-advisory  license unknown
                                 https://wiki.zimbra.com/wiki/Security_Center
+CVE-2022-28810
+  sources/manageengine-cve-2022-28810-advisory  license unknown
+                                https://www.manageengine.com/products/self-service-password/advisory/CVE-2022-28810.html
 CVE-2022-29303
   sources/jvn-jvnvu92327282-advisory  license unknown
                                 https://jvn.jp/en/vu/JVNVU92327282/
@@ -579,6 +591,12 @@ CVE-2022-3180
 CVE-2022-32793
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vh37-fmrj-jmpx
+CVE-2022-33891
+  sources/apache-spark-cve-2022-33891-advisory  license unknown
+                                https://lists.apache.org/thread/p847l3kopoo5bjtmxrcwk21xp6tjxqlc
+CVE-2022-35914
+  sources/glpi-10-0-3-release-advisory  license unknown
+                                https://glpi-project.org/fr/glpi-10-0-3-disponible/
 CVE-2022-37055
   sources/d-link-go-rt-ac750-cve-2022-37055  license unknown
                                 https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10308
@@ -597,6 +615,9 @@ CVE-2022-40799
 CVE-2022-41082
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-41328
+  sources/fortinet-fg-ir-22-369-advisory  license unknown
+                                https://www.fortiguard.com/psirt/FG-IR-22-369
 CVE-2022-42948
   sources/cobalt-strike-4-7-2-update-advisory  license unknown
                                 https://www.cobaltstrike.com/blog/out-of-band-update-cobalt-strike-4-7-2/
@@ -681,12 +702,18 @@ CVE-2023-22527
 CVE-2023-22894
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-22894
+CVE-2023-23397
+  sources/microsoft-msrc-cve-2023-23397-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-23397
 CVE-2023-23752
   sources/joomla-advisory       license unknown
                                 https://developer.joomla.org/security-centre/894-20230201-core-improper-access-check-in-webservice-endpoints.html
 CVE-2023-24489
   sources/citrix-ctx559517-advisory  license unknown
                                 https://support.citrix.com/article/CTX559517/sharefile-storagezones-controller-security-update-for-cve202324489
+CVE-2023-24880
+  sources/microsoft-msrc-cve-2023-24880-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-24880
 CVE-2023-24955
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-24955
@@ -709,6 +736,9 @@ CVE-2023-26083
   sources/arm-mali-gpu-driver-vulnerabilities-advisory  license unknown
                                 https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
 CVE-2023-26359
+  sources/adobe-apsb23-25-advisory  license unknown
+                                https://helpx.adobe.com/security/products/coldfusion/apsb23-25.html
+CVE-2023-26360
   sources/adobe-apsb23-25-advisory  license unknown
                                 https://helpx.adobe.com/security/products/coldfusion/apsb23-25.html
 CVE-2023-26369

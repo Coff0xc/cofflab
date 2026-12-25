@@ -1,8 +1,8 @@
-# 網路與安全（894）
+# 網路與安全（895）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (894)
+### 網路與安全 (895)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -900,3 +900,4 @@
 | [CVE-2017-7494](../entries/2017/000000/CVE-2017-7494) 🔥 📄 | Samba (smbd) | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 向量版本 3.0 同分並列）); 2.0 10.0 (nvd@nist.gov（NVD Primary v2，並列）) | Samba 3.5.0 起至 4.6.4／4.5.10／4.4.14 之前（廠商通告／NVD CPE） | Samba 4.6.4、4.5.10、4.4.14 或套用廠商補丁（廠商通告） |
 | [CVE-2022-39197](../entries/2022/030000/CVE-2022-39197) 🔥 📄 | Cobalt Strike Teamserver | 3.1 6.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Cobalt Strike 4.7.1 之前（NVD CPE；描述 through 4.7） | Cobalt Strike 4.7.1（依 NVD CPE 邊界與通告標題推知，廠商原文 403 inconclusive 未核實） |
 | [CVE-2022-42948](../entries/2022/040000/CVE-2022-42948) 🔥 📄 | Cobalt Strike 4.7.1 (UI) | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Cobalt Strike 4.7.1（NVD CPE 唯一版本） | Cobalt Strike 4.7.2 或之後（僅見 KEV notes URL slug，廠商正文 403 inconclusive 未核實） |
+| [CVE-2022-41328](../entries/2022/040000/CVE-2022-41328) 🔥 📄 | FortiOS | 3.1 7.1 (nvd@nist.gov（NVD Primary；GHSA 同值）); 3.1 6.7 (psirt@fortinet.com（廠商，衝突並列）) | FortiOS 7.2.0–7.2.3、7.0.0–7.0.9、6.4.0–6.4.11、6.2.0–6.2.13、6.0 全版本（廠商公告原文） | FortiOS 7.2.4、7.0.10、6.4.12、6.2.14 或之後（廠商公告原文；6.0 分支公告未給修復版） |
