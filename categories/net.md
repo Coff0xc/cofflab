@@ -1,8 +1,8 @@
-# Network & Security (903)
+# Network & Security (905)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (903)
+### Network & Security (905)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -909,3 +909,5 @@
 | [CVE-2020-3433](../entries/2020/000000/CVE-2020-3433) 🔥 📄 | Cisco AnyConnect Secure Mobility Client for Windows (IPC channel) | 3.1 7.8 (NVD 主要評分，Cisco 次要評分相同); 2.0 7.2 (NVD CVSS v2 評分) | Cisco AnyConnect Secure Mobility Client for Windows 4.9.00086 之前版本（廠商通告） | Cisco AnyConnect Secure Mobility Client for Windows 4.9.00086 或之後版本 |
 | [CVE-2022-3236](../entries/2022/000000/CVE-2022-3236) 🔥 📄 | Sophos Firewall (User Portal and Webadmin) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (Sophos 次要評分，與 NVD 並列); 3.1 9.8 (CNA 次要評分，與 NVD 並列) | Sophos Firewall v19.0 MR1（19.0.1）及更舊版本（NVD CPE versionEndIncluding 19.0.1） | Sophos Firewall v18.5 MR5（18.5.5）、v19.0 MR2（19.0.2）、v19.5 GA 或之後受支援版本；舊版本須套用廠商 hotfix |
 | [CVE-2022-40684](../entries/2022/040000/CVE-2022-40684) 🔥 📄 | Fortinet FortiOS / FortiProxy / FortiSwitchManager | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (Fortinet 次要評分，與 NVD 並列) | FortiOS 7.2.0–7.2.1、7.0.0–7.0.6；FortiProxy 7.2.0、7.0.0–7.0.6；FortiSwitchManager 7.2.0、7.0.0（廠商表） | FortiOS 7.2.2／7.0.7 或之後（FG6000F、7000E／F 另列 7.0.5 B8001 或之後）；FortiProxy 7.2.1／7.0.7 或之後；FortiSwitchManager 7.2.1／7.0.1 或之後 |
+| [CVE-2022-26258](../entries/2022/020000/CVE-2022-26258) 🔥 📄 | D-Link DIR-820L Firmware | 3.1 9.8 (NVD 主要評分); 2.0 7.5 (NVD 主要評分) | DIR-820L 韌體 1.05B03（NVD CPE 與描述確認）；其他版本是否受影響 inconclusive；廠商稱全硬體修訂版已 End of Life | 無修復版號（inconclusive）；廠商 SAP10295 稱產品已 End of Life／End of Service，建議退役更換 |
+| [CVE-2022-40139](../entries/2022/040000/CVE-2022-40139) 🔥 📄 | Trend Micro Apex One and Apex One as a Service | 3.1 7.2 (NVD 主要評分) | Apex One 2019（on-prem）與 Apex One as a Service（Windows）；NVD CPE 無版本上限界限 | on-prem Apex One SP1（b11564/11092/11088）；SaaS August 2022 Monthly Patch（202208，Agent 14.0.11676） |

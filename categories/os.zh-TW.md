@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（448）
+# 作業系統 / 系統 / DevOps（454）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (448)
+### 作業系統 / 系統 / DevOps (454)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -454,3 +454,9 @@
 | [CVE-2018-19323](../entries/2018/010000/CVE-2018-19323) 🔥 📄 | GIGABYTE APP Center / AORUS GRAPHICS ENGINE / XTREME GAMING ENGINE / OC GURU II (GDrv driver) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (CNA 次要評分，與 NVD 並列); 2.0 9.0 (NVD CVSS v2 評分) | GIGABYTE APP Center v1.05.21 及更早、AORUS GRAPHICS ENGINE 1.57 之前、XTREME GAMING ENGINE 1.26 之前、OC GURU II v2.08（NVD／GHSA 描述） | 依廠商更新移出受影響範圍（AORUS GRAPHICS ENGINE 1.57、XTREME GAMING ENGINE 1.26 為描述邊界外首版；APP Center 高於 1.05.21、OC GURU II 官方修復版 inconclusive，廠商頁回傳 403 未能核實） |
 | [CVE-2021-3493](../entries/2021/000000/CVE-2021-3493) 🔥 📄 | Linux kernel overlayfs (Ubuntu kernel) | 3.1 7.8 (NVD 主要評分); 3.1 8.8 (Ubuntu 次要評分，與 NVD 並列); 2.0 7.2 (NVD CVSS v2 評分) | Ubuntu Linux 20.10、20.04 LTS、18.04 LTS 之受影響 kernel（USN-4917-1 列舉；NVD CPE 另列 LTS <18.04、18.04.1–<20.04、非 LTS <20.10） | 依 USN-4917-1 更新至對應 release 修復 kernel 套件（如 20.10 linux-image-5.8.0-50-generic 5.8.0-50.56、20.04 linux-image-5.4.0-72-generic 5.4.0-72.80）並重啟 |
 | [CVE-2022-41033](../entries/2022/040000/CVE-2022-41033) 🔥 📄 | Microsoft Windows COM+ Event System Service | 3.1 7.8 (Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high) | Windows 10 1507／1607／1809／20H2／21H1／21H2、Windows 11 21H2／22H2、Windows Server 2016／2019／2022 各修復建置之前版本（NVD CPE）；NVD CPE 另列 Windows 7 SP1、8.1、Server 2008／2012 系，未給建置上限 | 依 NVD CPE 升至對應建置或之後：Win10 1507 10.0.10240.19507、1607／Server 2016 10.0.14393.5427、1809／Server 2019 10.0.17763.3532、20H2 10.0.19042.2130、21H1 10.0.19043.2130、21H2 10.0.19044.2130、Win11 21H2 10.0.22000.1098、22H2 10.0.22621.674、Server 2022 10.0.20348.1129；舊版分支修復建置 inconclusive，廠商頁為 JS 空殼未能核實 |
+| [CVE-2010-2568](../entries/2010/000000/CVE-2010-2568) 🔥 📄 | Microsoft Windows Shell | 3.1 7.8 (CNA 次要評分，NVD 無主要評分); 2.0 9.3 (NVD 主要評分) | Windows XP SP3、Server 2003 SP2、Vista SP1/SP2、Server 2008 SP2 與 R2、Windows 7（MS10-046 另列各 x64/Itanium 變體） | Microsoft Security Bulletin MS10-046 更新 KB2286198；修復建置號 inconclusive |
+| [CVE-2013-2094](../entries/2013/000000/CVE-2013-2094) 🔥 📄 | Linux kernel (perf_swevent) | 3.1 8.4 (CNA 次要評分，NVD 無主要評分); 2.0 7.2 (NVD 主要評分) | Linux kernel 3.8.9 之前；CPE 區間 <3.0.75、3.1–<3.2.45、3.3–<3.4.42、3.5–<3.8.9；Red Hat 通告範圍為 RHEL 6 | 各分支 3.0.75／3.2.45／3.4.42／3.8.9；RHEL 6 更新至 kernel-2.6.32-358.6.2.el6 並重新開機 |
+| [CVE-2013-2596](../entries/2013/000000/CVE-2013-2596) 🔥 📄 | Linux kernel (fb_mmap) | 3.1 7.8 (NVD 主要評分); 2.0 6.9 (NVD 主要評分) | Linux kernel 3.8.9 之前；CPE 區間 2.6.12–<3.0.75、3.1–<3.2.45、3.3–<3.4.42、3.5–<3.8.9，另特定 Motorola Android 4.1.2 build | 各分支 3.0.75／3.2.45／3.4.42／3.8.9 或含修復 commit fc9bbca8 的版本 |
+| [CVE-2013-6282](../entries/2013/000000/CVE-2013-6282) 🔥 📄 | Linux kernel (ARM v6k/v7) | 3.1 8.8 (NVD 主要評分); 2.0 7.2 (NVD 主要評分) | Linux kernel 3.5.5 之前（ARM v6k/v7 平臺）；CPE 區間 <3.2.54、3.3–<3.4.12、3.5–<3.5.5 | 各分支 3.2.54／3.4.12／3.5.5 或含修復 commit 8404663f 的版本 |
+| [CVE-2022-32917](../entries/2022/030000/CVE-2022-32917) 🔥 📄 | Apple iOS, iPadOS, and macOS Kernel | 3.1 7.8 (NVD 主要評分) | iOS/iPadOS 15.7 之前、macOS 11.0–<11.7、macOS 12.0.0–<12.6 | iOS/iPadOS 15.7、iOS 16、macOS Big Sur 11.7、macOS Monterey 12.6 |
+| [CVE-2022-37969](../entries/2022/030000/CVE-2022-37969) 🔥 📄 | Windows Common Log File System Driver | 3.1 7.8 (Microsoft 次要評分，NVD 無主要評分) | Windows Server 2008 SP2 至 Windows 11 21H2／Server 2022 多版本，修復前建置（各版本門檻見修復版本） | 2022 年 9 月安全更新；建置門檻如 Windows 10 21H2 10.0.19044.2006、Windows 11 21H2 10.0.22000.978、Server 2022 10.0.20348.1006 等（NVD affectedData lessThan） |

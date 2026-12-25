@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T10:50:29Z",
+  "generated": "2026-12-25T11:52:36Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3629,
+  "entries": 3640,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 14,
-    "kev_disclosed_to_added_n": 1051,
-    "kev_population": 1051,
+    "kev_disclosed_to_added_median_days": 14.0,
+    "kev_disclosed_to_added_n": 1062,
+    "kev_population": 1062,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1014,
-    "wild_missing_dates": 840
+    "wild_population": 1025,
+    "wild_missing_dates": 851
   },
   "items": [
     {
@@ -91092,6 +91092,239 @@
       },
       "buildable": true,
       "env_ref": "zimbra-collaboration-suite-zcs"
+    },
+    {
+      "id": "CVE-2022-27593",
+      "product": {
+        "en": "QNAP Photo Station",
+        "zh-TW": "QNAP Photo Station"
+      },
+      "score": "3.1 9.1 (NVD 主要評分); 3.1 10.0 (QNAP 次要評分，與 NVD 並列)",
+      "affected": "QTS 5.0.1 上 Photo Station <6.1.2、QTS 5.0.0/4.5.x 上 <6.0.22、QTS 4.3.6 上 <5.7.18、QTS 4.3.3 上 <5.4.15、QTS 4.2.6 上 <5.2.14；廠商稱受影響為暴露於網際網路的 QNAP NAS",
+      "fixed": "Photo Station 6.1.2／6.0.22／5.7.18／5.4.15／5.2.14（依 QTS 分支）或更新版本",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H",
+          "source": "QNAP 次要評分，與 NVD 並列"
+        }
+      ],
+      "cwe": [
+        "CWE-610"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/020000/CVE-2022-27593",
+      "mitigation": {
+        "patch": "升級至Photo Station 6.1.2／6.0.22／5.7.18／5.4.15／5.2.14（依 QTS 分支）或更新版本",
+        "workaround": "依廠商建議關閉路由器 port forwarding、停用 UPnP port forwarding、不直接 publish NAS 服務，改以 myQNAPcloud Link 安全遠端存取並限制對象；更新韌體與全部應用至最新版，強密碼與定期快照備份",
+        "detection": "廠商專屬 IOC inconclusive；盤點 Photo Station 版本是否低於對應 QTS 分支修復版、NAS 是否直接暴露於網際網路"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-09-09",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "qnap-qsa-22-24",
+          "upstream": "https://www.qnap.com/en/security-advisory/qsa-22-24",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.1.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.0.22"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.7.18"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.4.15"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.2.14"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "QNAP 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "qnap-photo-station"
+    },
+    {
+      "id": "CVE-2022-35405",
+      "product": {
+        "en": "ManageEngine Password Manager Pro, PAM360 and Access Manager Plus",
+        "zh-TW": "ManageEngine Password Manager Pro, PAM360 and Access Manager Plus"
+      },
+      "score": "3.1 9.8 (NVD 主要評分)",
+      "affected": "Password Manager Pro 12100 及以下、PAM360 5500 及以下、Access Manager Plus 4302 及以下",
+      "fixed": "Password Manager Pro 12101、PAM360 5510、Access Manager Plus 4303",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/030000/CVE-2022-35405",
+      "mitigation": {
+        "patch": "升級至Password Manager Pro 12101、PAM360 5510、Access Manager Plus 4303",
+        "workaround": "立即升級至修復 build；升級前限制管理介面僅供受信任管理網路存取（通用暴露面收斂，非廠商原文）",
+        "detection": "依廠商指引查安裝目錄 logs/access_log 日期檔是否含 /xmlrpc POST；若再出現廠商所列 XmlRpcErrorLogger InvocationTargetException 相關行，廠商判定為已遭入侵，應隔離主機並保留日誌"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-07-20",
+        "kev_added": "2022-09-22",
+        "kev_due": "2022-10-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "zoho-manageengine-advisory",
+          "upstream": "https://www.manageengine.com/products/passwordmanagerpro/advisory/cve-2022-35405.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "manageengine-password-manager-pro-pam360-and-access-manager-"
     },
     {
       "id": "CVE-2026-40217",
@@ -205465,6 +205698,183 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2022-26258",
+      "product": {
+        "en": "D-Link DIR-820L Firmware",
+        "zh-TW": "D-Link DIR-820L Firmware"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 2.0 7.5 (NVD 主要評分)",
+      "affected": "DIR-820L 韌體 1.05B03（NVD CPE 與描述確認）；其他版本是否受影響 inconclusive；廠商稱全硬體修訂版已 End of Life",
+      "fixed": "無修復版號（inconclusive）；廠商 SAP10295 稱產品已 End of Life／End of Service，建議退役更換",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD 主要評分"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/020000/CVE-2022-26258",
+      "mitigation": {
+        "patch": "無修復版號（inconclusive）；廠商 SAP10295 稱產品已 End of Life／End of Service，建議退役更換",
+        "workaround": "依廠商與 CISA requiredAction，產品已 end-of-life，仍在使用應斷開連接／退役更換；無修復版號可升，勿將管理介面暴露於網際網路（通用建議）",
+        "detection": "廠商專屬 IOC inconclusive；盤點是否仍有 DIR-820L（尤其韌體 1.05B03）在線及其管理介面暴露面"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-03-29",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "dlink-sap10295",
+          "upstream": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10295",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "wontfix",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD 主要評分",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-40139",
+      "product": {
+        "en": "Trend Micro Apex One and Apex One as a Service",
+        "zh-TW": "Trend Micro Apex One and Apex One as a Service"
+      },
+      "score": "3.1 7.2 (NVD 主要評分)",
+      "affected": "Apex One 2019（on-prem）與 Apex One as a Service（Windows）；NVD CPE 無版本上限界限",
+      "fixed": "on-prem Apex One SP1（b11564/11092/11088）；SaaS August 2022 Monthly Patch（202208，Agent 14.0.11676）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-40139",
+      "mitigation": {
+        "patch": "升級至on-prem Apex One SP1（b11564/11092/11088）；SaaS August 2022 Monthly Patch（202208，Agent 14.0.11676）",
+        "workaround": "升級至 SP1／202208 月度修補；廠商另建議檢視關鍵系統遠端存取與周邊防護政策",
+        "detection": "廠商專屬 IOC inconclusive；盤點伺服器／agent build 是否低於修復版，稽核管理主控台帳號登入與回滾任務紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-09-20",
+        "kev_added": "2022-09-15",
+        "kev_due": "2022-10-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "trendmicro-apex-one-advisory",
+          "upstream": "https://success.trendmicro.com/en-US/solution/KA-0013373",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -293964,6 +294374,100 @@
       "env_ref": "centaur-sdk-pypi"
     },
     {
+      "id": "CVE-2022-3075",
+      "product": {
+        "en": "Google Chrome (Mojo)",
+        "zh-TW": "Google Chrome (Mojo)"
+      },
+      "score": "3.1 9.6 (NVD 主要評分)",
+      "affected": "Chrome 105.0.5195.102 之前（NVD CPE versionEndExcluding）",
+      "fixed": "Chrome 105.0.5195.102（Windows、Mac、Linux Stable）或更新版本",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/000000/CVE-2022-3075",
+      "mitigation": {
+        "patch": "升級至Chrome 105.0.5195.102（Windows、Mac、Linux Stable）或更新版本",
+        "workaround": "升級至 105.0.5195.102 或更新版本；廠商未另給 workaround，廠商專屬 workaround inconclusive，未升級前避免開啟不受信任 HTML 頁面（通用暴露面降低）",
+        "detection": "廠商專屬 IOC inconclusive；盤點 Chrome 版本是否低於 105.0.5195.102"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-09-27",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-releases",
+          "upstream": "https://chromereleases.googleblog.com/2022/09/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "105.0.5195.102"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.6,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "google-chrome-mojo"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -352258,6 +352762,594 @@
           "version": "3.1",
           "score": 7.8,
           "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2010-2568",
+      "product": {
+        "en": "Microsoft Windows Shell",
+        "zh-TW": "Microsoft Windows Shell"
+      },
+      "score": "3.1 7.8 (CNA 次要評分，NVD 無主要評分); 2.0 9.3 (NVD 主要評分)",
+      "affected": "Windows XP SP3、Server 2003 SP2、Vista SP1/SP2、Server 2008 SP2 與 R2、Windows 7（MS10-046 另列各 x64/Itanium 變體）",
+      "fixed": "Microsoft Security Bulletin MS10-046 更新 KB2286198；修復建置號 inconclusive",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CNA 次要評分，NVD 無主要評分"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD 主要評分"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2010/000000/CVE-2010-2568",
+      "mitigation": {
+        "patch": "升級至Microsoft Security Bulletin MS10-046 更新 KB2286198；修復建置號 inconclusive",
+        "workaround": "依 MS10-046 停用捷徑圖示顯示、使用較少權限帳戶；停用 AutoPlay 後仍避免以 Explorer 瀏覽含不受信任捷徑的資料夾",
+        "detection": "廠商專屬 IOC inconclusive；盤點受影響 Windows 版本與 KB2286198 安裝狀態，檢查不受信任媒體或共用位置的 .LNK／.PIF 暴露"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-09-15",
+        "kev_due": "2022-10-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms10-046",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-046",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CNA 次要評分，NVD 無主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD 主要評分",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2013-2094",
+      "product": {
+        "en": "Linux kernel (perf_swevent)",
+        "zh-TW": "Linux kernel (perf_swevent)"
+      },
+      "score": "3.1 8.4 (CNA 次要評分，NVD 無主要評分); 2.0 7.2 (NVD 主要評分)",
+      "affected": "Linux kernel 3.8.9 之前；CPE 區間 <3.0.75、3.1–<3.2.45、3.3–<3.4.42、3.5–<3.8.9；Red Hat 通告範圍為 RHEL 6",
+      "fixed": "各分支 3.0.75／3.2.45／3.4.42／3.8.9；RHEL 6 更新至 kernel-2.6.32-358.6.2.el6 並重新開機",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CNA 次要評分，NVD 無主要評分"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD 主要評分"
+        }
+      ],
+      "cwe": [
+        "CWE-189"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2013/000000/CVE-2013-2094",
+      "mitigation": {
+        "patch": "升級至各分支 3.0.75／3.2.45／3.4.42／3.8.9；RHEL 6 更新至 kernel-2.6.32-358.6.2.el6 並重新開機",
+        "workaround": "升級至已修補核心並重新開機；RHSA 另指向 Knowledge Solution 373743 供無法立即更新者參考，本次未取得該方案內容，具體暫時措施 inconclusive；完成前限制不受信任本地帳戶",
+        "detection": "廠商專屬 IOC inconclusive；盤點核心版本是否落入受影響範圍，RHEL 6 檢查套件是否已達 RHSA 更新版本"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-09-15",
+        "kev_due": "2022-10-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "redhat-rhsa-2013-0830",
+          "upstream": "https://access.redhat.com/errata/RHSA-2013:0830.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.8.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.4,
+          "source": "CNA 次要評分，NVD 無主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD 主要評分",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2013-2596",
+      "product": {
+        "en": "Linux kernel (fb_mmap)",
+        "zh-TW": "Linux kernel (fb_mmap)"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 2.0 6.9 (NVD 主要評分)",
+      "affected": "Linux kernel 3.8.9 之前；CPE 區間 2.6.12–<3.0.75、3.1–<3.2.45、3.3–<3.4.42、3.5–<3.8.9，另特定 Motorola Android 4.1.2 build",
+      "fixed": "各分支 3.0.75／3.2.45／3.4.42／3.8.9 或含修復 commit fc9bbca8 的版本",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "2.0",
+          "score": 6.9,
+          "vector": "AV:L/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD 主要評分"
+        }
+      ],
+      "cwe": [
+        "CWE-190"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2013/000000/CVE-2013-2596",
+      "mitigation": {
+        "patch": "升級至各分支 3.0.75／3.2.45／3.4.42／3.8.9 或含修復 commit fc9bbca8 的版本",
+        "workaround": "升級至修復界限或更新核心／裝置韌體；限制本地未受信任帳號與應用程式，淘汰受影響的舊 Android 裝置",
+        "detection": "廠商專屬 IOC inconclusive；確認核心版本是否落在受影響區間，留意異常 framebuffer 裝置存取紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-09-15",
+        "kev_due": "2022-10-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "linux-kernel-changelog-3-8-9",
+          "upstream": "https://www.kernel.org/pub/linux/kernel/v3.x/ChangeLog-3.8.9",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.8.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.9,
+          "source": "NVD 主要評分",
+          "vector": "AV:L/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2013-6282",
+      "product": {
+        "en": "Linux kernel (ARM v6k/v7)",
+        "zh-TW": "Linux kernel (ARM v6k/v7)"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 2.0 7.2 (NVD 主要評分)",
+      "affected": "Linux kernel 3.5.5 之前（ARM v6k/v7 平臺）；CPE 區間 <3.2.54、3.3–<3.4.12、3.5–<3.5.5",
+      "fixed": "各分支 3.2.54／3.4.12／3.5.5 或含修復 commit 8404663f 的版本",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD 主要評分"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2013/000000/CVE-2013-6282",
+      "mitigation": {
+        "patch": "升級至各分支 3.2.54／3.4.12／3.5.5 或含修復 commit 8404663f 的版本",
+        "workaround": "升級至含修復 commit 的核心／裝置韌體；僅安裝受信任應用程式，淘汰仍停留在受影響核心的 ARM/Android 裝置",
+        "detection": "廠商專屬 IOC inconclusive；確認核心版本與 ARM 平臺（v6k/v7）是否落在受影響區間"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-09-15",
+        "kev_due": "2022-10-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "linux-kernel-changelog-3-5-5",
+          "upstream": "https://www.kernel.org/pub/linux/kernel/v3.x/ChangeLog-3.5.5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.5.5"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD 主要評分",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-32917",
+      "product": {
+        "en": "Apple iOS, iPadOS, and macOS Kernel",
+        "zh-TW": "Apple iOS, iPadOS, and macOS Kernel"
+      },
+      "score": "3.1 7.8 (NVD 主要評分)",
+      "affected": "iOS/iPadOS 15.7 之前、macOS 11.0–<11.7、macOS 12.0.0–<12.6",
+      "fixed": "iOS/iPadOS 15.7、iOS 16、macOS Big Sur 11.7、macOS Monterey 12.6",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/030000/CVE-2022-32917",
+      "mitigation": {
+        "patch": "升級至iOS/iPadOS 15.7、iOS 16、macOS Big Sur 11.7、macOS Monterey 12.6",
+        "workaround": "廠商專屬 workaround inconclusive；升級至已修復版本",
+        "detection": "廠商專屬 IOC inconclusive；盤點 iOS、iPadOS 與 macOS 版本是否低於對應修復版本"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-09-21",
+        "kev_added": "2022-09-14",
+        "kev_due": "2022-10-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "apple-ht213445",
+          "upstream": "https://support.apple.com/en-us/HT213445",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "15.7"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-37969",
+      "product": {
+        "en": "Windows Common Log File System Driver",
+        "zh-TW": "Windows Common Log File System Driver"
+      },
+      "score": "3.1 7.8 (Microsoft 次要評分，NVD 無主要評分)",
+      "affected": "Windows Server 2008 SP2 至 Windows 11 21H2／Server 2022 多版本，修復前建置（各版本門檻見修復版本）",
+      "fixed": "2022 年 9 月安全更新；建置門檻如 Windows 10 21H2 10.0.19044.2006、Windows 11 21H2 10.0.22000.978、Server 2022 10.0.20348.1006 等（NVD affectedData lessThan）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft 次要評分，NVD 無主要評分"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/030000/CVE-2022-37969",
+      "mitigation": {
+        "patch": "升級至2022 年 9 月安全更新；建置門檻如 Windows 10 21H2 10.0.19044.2006、Windows 11 21H2 10.0.22000.978、Server 2022 10.0.20348.1006 等（NVD affectedData lessThan）",
+        "workaround": "廠商專屬 workaround inconclusive；套用 2022 年 9 月安全更新，限制低權限帳戶在本機執行不受信任程式碼",
+        "detection": "廠商專屬 IOC inconclusive；依 Windows 版本盤點建置號碼是否低於修復門檻"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-09-14",
+        "kev_added": "2022-09-14",
+        "kev_due": "2022-10-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-cve-2022-37969",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-37969",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Microsoft 次要評分，NVD 無主要評分",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
         }
       ],

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3629 entries, 3720 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3640 entries, 3731 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -39,6 +39,9 @@ CVE-2010-0249
 CVE-2010-0806
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-018
+CVE-2010-2568
+  sources/microsoft-ms10-046    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-046
 CVE-2010-3765
   sources/mozilla-firefox-cve-2010-3765  license unknown
                                 https://www.mozilla.org/en-US/security/advisories/mfsa2010-73
@@ -69,6 +72,12 @@ CVE-2013-0643
 CVE-2013-0648
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5m8p-88m5-5qqp
+CVE-2013-2094
+  sources/redhat-rhsa-2013-0830  license unknown
+                                https://access.redhat.com/errata/RHSA-2013:0830.html
+CVE-2013-2596
+  sources/linux-kernel-changelog-3-8-9  license unknown
+                                https://www.kernel.org/pub/linux/kernel/v3.x/ChangeLog-3.8.9
 CVE-2013-2597
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -81,6 +90,9 @@ CVE-2013-3893
 CVE-2013-3918
   sources/microsoft-windows-cve-2013-3918  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-090
+CVE-2013-6282
+  sources/linux-kernel-changelog-3-5-5  license unknown
+                                https://www.kernel.org/pub/linux/kernel/v3.x/ChangeLog-3.5.5
 CVE-2014-0196
   sources/redhat-cve-2014-0196-advisory  license unknown
                                 https://access.redhat.com/security/cve/CVE-2014-0196
@@ -612,6 +624,9 @@ CVE-2022-24990
 CVE-2022-2586
   sources/kernel-commit         license unknown
                                 https://lore.kernel.org/netfilter-devel/20220809170148.164591-1-cascardo@canonical.com/T/#t
+CVE-2022-26258
+  sources/dlink-sap10295        license unknown
+                                https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10295
 CVE-2022-26485
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -630,6 +645,9 @@ CVE-2022-26925
 CVE-2022-27518
   sources/citrix-adc-gateway-advisory  license unknown
                                 https://support.citrix.com/article/CTX474995
+CVE-2022-27593
+  sources/qnap-qsa-22-24        license unknown
+                                https://www.qnap.com/en/security-advisory/qsa-22-24
 CVE-2022-27926
   sources/zimbra-security-center-advisory  license unknown
                                 https://wiki.zimbra.com/wiki/Security_Center
@@ -642,6 +660,9 @@ CVE-2022-29303
 CVE-2022-3038
   sources/google-chrome-releases-20220830-advisory  license unknown
                                 https://chromereleases.googleblog.com/2022/08/stable-channel-update-for-desktop_30.html
+CVE-2022-3075
+  sources/google-chrome-releases  license unknown
+                                https://chromereleases.googleblog.com/2022/09/stable-channel-update-for-desktop.html
 CVE-2022-31199
   sources/netwrix-adv-2022-003-advisory  license unknown
                                 https://security.netwrix.com/Account/SignIn?ReturnUrl=%2FAdvisories%2FADV-2022-003
@@ -654,9 +675,15 @@ CVE-2022-3236
 CVE-2022-32793
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vh37-fmrj-jmpx
+CVE-2022-32917
+  sources/apple-ht213445        license unknown
+                                https://support.apple.com/en-us/HT213445
 CVE-2022-33891
   sources/apache-spark-cve-2022-33891-advisory  license unknown
                                 https://lists.apache.org/thread/p847l3kopoo5bjtmxrcwk21xp6tjxqlc
+CVE-2022-35405
+  sources/zoho-manageengine-advisory  license unknown
+                                https://www.manageengine.com/products/passwordmanagerpro/advisory/cve-2022-35405.html
 CVE-2022-35914
   sources/glpi-10-0-3-release-advisory  license unknown
                                 https://glpi-project.org/fr/glpi-10-0-3-disponible/
@@ -672,6 +699,9 @@ CVE-2022-37055
 CVE-2022-3723
   sources/google-chrome-releases  license unknown
                                 https://chromereleases.googleblog.com/2022/10/stable-channel-update-for-desktop_27.html
+CVE-2022-37969
+  sources/microsoft-msrc-cve-2022-37969  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-37969
 CVE-2022-38028
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-38028
@@ -681,6 +711,9 @@ CVE-2022-38181
 CVE-2022-39197
   sources/cobalt-strike-4-7-1-update-advisory  license unknown
                                 https://www.cobaltstrike.com/blog/out-of-band-update-cobalt-strike-4-7-1/
+CVE-2022-40139
+  sources/trendmicro-apex-one-advisory  license unknown
+                                https://success.trendmicro.com/en-US/solution/KA-0013373
 CVE-2022-40684
   sources/fortinet-fg-ir-22-377  license unknown
                                 https://www.fortiguard.com/psirt/FG-IR-22-377

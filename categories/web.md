@@ -1,8 +1,8 @@
-# Web / CMS (895)
+# Web / CMS (897)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (895)
+### Web / CMS (897)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -901,3 +901,5 @@
 | [CVE-2022-36804](../entries/2022/030000/CVE-2022-36804) 🔥 📄 | Atlassian Bitbucket Server and Data Center | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (CNA 次要評分，與 NVD 並列) | Bitbucket Server and Data Center 7.0.0 至 8.3.0（含）（NVD 分段列舉）；Atlassian Cloud／bitbucket.org 不受影響 | Bitbucket 7.6.17、7.17.10、7.21.4、8.0.3、8.1.3、8.2.2、8.3.1 或之後版本，並同步更新 Bitbucket Mesh 節點 |
 | [CVE-2022-41040](../entries/2022/040000/CVE-2022-41040) 🔥 📄 | Microsoft Exchange Server (on-premises) | 3.1 8.8 (Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high) | Exchange Server 2013 Cumulative Update 23、2016 Cumulative Update 22／23、2019 Cumulative Update 11／12（NVD CPE）；Exchange Online 不受影響 | 安裝 2022 年 11 月 Exchange Server Security Update 或之後版本；各 CU 精確修復建置 inconclusive，MSRC 頁為 JS 空殼未能核實 |
 | [CVE-2022-41352](../entries/2022/040000/CVE-2022-41352) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (CNA 次要評分，與 NVD 並列) | Zimbra Collaboration Suite 8.8.15（至 Patch 33.1）與 9.0.0（至 Patch 26）（NVD CPE 逐 patch 列舉） | Zimbra Collaboration Suite 9.0.0 Patch 27 或 8.8.15 Patch 34 或之後版本（廠商通告表） |
+| [CVE-2022-27593](../entries/2022/020000/CVE-2022-27593) 🔥 📄 | QNAP Photo Station | 3.1 9.1 (NVD 主要評分); 3.1 10.0 (QNAP 次要評分，與 NVD 並列) | QTS 5.0.1 上 Photo Station <6.1.2、QTS 5.0.0/4.5.x 上 <6.0.22、QTS 4.3.6 上 <5.7.18、QTS 4.3.3 上 <5.4.15、QTS 4.2.6 上 <5.2.14；廠商稱受影響為暴露於網際網路的 QNAP NAS | Photo Station 6.1.2／6.0.22／5.7.18／5.4.15／5.2.14（依 QTS 分支）或更新版本 |
+| [CVE-2022-35405](../entries/2022/030000/CVE-2022-35405) 🔥 📄 | ManageEngine Password Manager Pro, PAM360 and Access Manager Plus | 3.1 9.8 (NVD 主要評分) | Password Manager Pro 12100 及以下、PAM360 5500 及以下、Access Manager Plus 4302 及以下 | Password Manager Pro 12101、PAM360 5510、Access Manager Plus 4303 |

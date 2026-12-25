@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1106)
+# Runtime / Framework / Browser (1107)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1106)
+### Runtime / Framework / Browser (1107)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1112,3 +1112,4 @@
 | [CVE-2022-4262](../entries/2022/000000/CVE-2022-4262) 🔥 📄 | Google Chrome（Chromium V8） | 3.1 8.8 (NVD 主要評分；Chromium 安全嚴重性 High) | Google Chrome 108.0.5359.94 之前版本（Chromium V8）；KEV 稱其他 Chromium 瀏覽器亦可能受影響 | Google Chrome 108.0.5359.94（Mac／Linux／Windows，Windows 另有 .95）或之後版本 |
 | [CVE-2022-3723](../entries/2022/000000/CVE-2022-3723) 🔥 📄 | Google Chrome（Chromium V8） | 3.1 8.8 (NVD 主要評分，CISA 次要評分相同；Chromium 安全嚴重性 High) | Google Chrome 107.0.5304.87 之前版本（Chromium V8）；KEV 稱其他 Chromium 瀏覽器（Microsoft Edge、Opera 等）亦可能受影響 | Google Chrome 107.0.5304.87（Mac／Linux）及 107.0.5304.87／.88（Windows）或之後版本 |
 | [GHSA-h5w8-x64p-fffx](../entries/ghsa/GHSA-h5w8-x64p-fffx) 🦠 📄 | centaur-sdk (PyPI) | unknown | = 0.0.1、= 0.1.0、= 0.1.1、= 0.2.0、= 1.0.0、= 1.0.1 | 無修復版 |
+| [CVE-2022-3075](../entries/2022/000000/CVE-2022-3075) 🔥 📄 | Google Chrome (Mojo) | 3.1 9.6 (NVD 主要評分) | Chrome 105.0.5195.102 之前（NVD CPE versionEndExcluding） | Chrome 105.0.5195.102（Windows、Mac、Linux Stable）或更新版本 |

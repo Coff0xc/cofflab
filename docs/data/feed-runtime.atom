@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-25T09:43:10Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-25T11:52:36Z</updated>
 <entry><title>GHSA-xqr4-x5vq-w8ph acme-internal (PyPI)</title><id>urn:cofflab:GHSA-xqr4-x5vq-w8ph</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-xqr4-x5vq-w8ph"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-wrcv-rr7p-w2rg alkosw4r (PyPI)</title><id>urn:cofflab:GHSA-wrcv-rr7p-w2rg</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-wrcv-rr7p-w2rg"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-rj92-q3fg-83hh @gcss/win32-x64 (npm)</title><id>urn:cofflab:GHSA-rj92-q3fg-83hh</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-rj92-q3fg-83hh"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -29,6 +29,7 @@
 <entry><title>CVE-2022-3723 Google Chrome（Chromium V8）</title><id>urn:cofflab:CVE-2022-3723</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-3723"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-36537 ZK Framework AuUploader</title><id>urn:cofflab:CVE-2022-36537</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-36537"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2022-33891 Spark</title><id>urn:cofflab:CVE-2022-33891</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-33891"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
+<entry><title>CVE-2022-3075 Google Chrome (Mojo)</title><id>urn:cofflab:CVE-2022-3075</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-3075"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-3038 Chrome (Network Service)</title><id>urn:cofflab:CVE-2022-3038</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-3038"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-45046 Apache Log4j (log4j-core)</title><id>urn:cofflab:CVE-2021-45046</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-45046"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2021-39144 XStream</title><id>urn:cofflab:CVE-2021-39144</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-39144"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2023-36761 Word</title><id>urn:cofflab:CVE-2023-36761</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-36761"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2023-35311 Outlook</title><id>urn:cofflab:CVE-2023-35311</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-35311"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2023-33246 RocketMQ</title><id>urn:cofflab:CVE-2023-33246</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-33246"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2023-32439 WebKit</title><id>urn:cofflab:CVE-2023-32439</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-32439"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>
