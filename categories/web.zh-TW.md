@@ -1,8 +1,8 @@
-# Web / CMS（900）
+# Web / CMS（904）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (900)
+### Web / CMS (904)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -906,3 +906,7 @@
 | [CVE-2022-26352](../entries/2022/020000/CVE-2022-26352) 🔥 📄 | dotCMS | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | dotCMS 3.0 至 22.02（含，NVD CPE）；廠商稱 4.0 之前以相同測試未測出影響、但不能完全保證，兩說法並列 | dotCMS 22.03、5.3.8.10（LTS）、21.06.7（LTS） |
 | [CVE-2021-39226](../entries/2021/030000/CVE-2021-39226) 🔥 📄 | Grafana | 3.1 7.3 (NVD 主要評分); 3.1 9.8 (廠商次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | Grafana 7.5.11 之前及 8.0.0 至 8.1.6 之前版本（NVD CPE 與 GHSA 套件範圍口徑；廠商正文另稱自 2.0.1 起受影響） | Grafana 7.5.11 或 8.1.6（依分支） |
 | [CVE-2022-22536](../entries/2022/020000/CVE-2022-22536) 🔥 📄 | NetWeaver Application Server ABAP/Java, ABAP Platform, Content Server, Web Dispatcher | 3.1 10.0 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分) | SAP Content Server 7.53、NetWeaver Application Server ABAP 7.22／7.49／7.53／7.77／7.81／7.85／7.86／7.87／8.04 列舉版、Web Dispatcher 7.22ext／7.49／7.53／7.77／7.81／7.85／7.86／7.87 列舉版（NVD CPE 列舉口徑，無版本範圍界限） | 修復版號 inconclusive（SAP Note 3123396 需帳號登入、CPE 無修復界限，缺口不猜） |
+| [CVE-2022-26138](../entries/2022/020000/CVE-2022-26138) 🔥 📄 | Questions for Confluence | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列) | Questions for Confluence 2.7.34、2.7.35、3.0.2（含曾安裝後移除 app、disabledsystemuser 帳號殘留的 Confluence Server／Data Center 實例） | 2.7.x 2.7.38 或之後、3.0.5 或之後版本（廠商確認）；或停用／刪除 disabledsystemuser 並移除或升級 app |
+| [CVE-2022-27924](../entries/2022/020000/CVE-2022-27924) 🔥 📄 | Zimbra Collaboration Suite | 3.1 7.5 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 5.0 (NVD CVSS v2 評分) | Zimbra Collaboration Suite 8.8.15（本體及 p1 至 p31）、9.0.0（本體及 p1 至 p23）（NVD CPE 明列） | 9.0.0 P24.1（廠商頁確認）；8.8.15 修復補丁版號 inconclusive，保留缺口不猜 |
+| [CVE-2022-27925](../entries/2022/020000/CVE-2022-27925) 🔥 📄 | Zimbra Collaboration Suite | 3.1 7.2 (NVD 主要評分); 3.1 7.2 (次要評分，與 NVD 並列); 2.0 6.5 (NVD CVSS v2 評分) | Zimbra Collaboration Suite 8.8.15 Patch 30 及更早、9.0.0 Patch 23 及更早（NVD CPE 與廠商通告表）；Patch 31／Patch 24 之修復經 CVE-2022-37042 證實不完整 | 原始修復 8.8.15 Patch 31、9.0.0 Patch 24；完整修復應更新至 8.8.15 Patch 33、9.0.0 Patch 26 或之後版本 |
+| [CVE-2022-37042](../entries/2022/030000/CVE-2022-37042) 🔥 📄 | Zimbra Collaboration Suite | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列) | Zimbra Collaboration Suite 8.8.15 Patch 32 及更早、9.0.0 Patch 25 及更早（NVD CPE 逐版列舉與廠商修復版界限） | Zimbra Collaboration Suite 8.8.15 Patch 33、9.0.0 Patch 26 或之後版本 |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3664 entries, 3755 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3676 entries, 3767 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -195,6 +195,9 @@ CVE-2017-11357
 CVE-2017-12637
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5p56-56jf-wfv2
+CVE-2017-15944
+  sources/palo-alto-networks-pan-sa-2017-0027  license unknown
+                                https://security.paloaltonetworks.com/CVE-2017-15944
 CVE-2017-18368
   sources/zyxel-p660hn-advisory  license unknown
                                 https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-command-injection-vulnerability-in-p660hn-t1a-dsl-cpe
@@ -534,6 +537,9 @@ CVE-2021-30900
 CVE-2021-30952
   sources/apple-webkit-cve-2021-30952  license unknown
                                 https://support.apple.com/en-us/102761
+CVE-2021-30983
+  sources/apple-ht212976        license unknown
+                                https://support.apple.com/en-us/HT212976
 CVE-2021-31010
   sources/apple-ht212807        license unknown
                                 https://support.apple.com/en-us/HT212807
@@ -579,6 +585,9 @@ CVE-2021-39226
 CVE-2021-39935
   sources/gitlab-ce-ee-cve-2021-39935  license unknown
                                 https://about.gitlab.com/releases/2021/12/06/security-release-gitlab-14-5-2-released/
+CVE-2021-4034
+  sources/redhat-rhsb-2022-001  license unknown
+                                https://access.redhat.com/security/vulnerabilities/RHSB-2022-001
 CVE-2021-40407
   sources/talos-2021-1424       license unknown
                                 https://talosintelligence.com/vulnerability_reports/TALOS-2021-1424
@@ -636,6 +645,12 @@ CVE-2022-21445
 CVE-2022-21587
   sources/oracle-cpu-oct-2022-advisory  license unknown
                                 https://www.oracle.com/security-alerts/cpuoct2022.html
+CVE-2022-21971
+  sources/microsoft-msrc-cve-2022-21971  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-21971
+CVE-2022-22047
+  sources/microsoft-msrc-cve-2022-22047  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-22047
 CVE-2022-22071
   sources/qualcomm-bulletin     license unknown
                                 https://www.qualcomm.com/company/product-security/bulletins/may-2022-bulletin
@@ -681,6 +696,9 @@ CVE-2022-24990
 CVE-2022-2586
   sources/kernel-commit         license unknown
                                 https://lore.kernel.org/netfilter-devel/20220809170148.164591-1-cascardo@canonical.com/T/#t
+CVE-2022-26138
+  sources/atlassian-questions-confluence-advisory  license unknown
+                                https://confluence.atlassian.com/doc/questions-for-confluence-security-advisory-2022-07-20-1142446709.html
 CVE-2022-26258
   sources/dlink-sap10295        license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10295
@@ -711,6 +729,12 @@ CVE-2022-27518
 CVE-2022-27593
   sources/qnap-qsa-22-24        license unknown
                                 https://www.qnap.com/en/security-advisory/qsa-22-24
+CVE-2022-27924
+  sources/synacor-zimbra-p24-1  license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Releases/9.0.0/P24.1
+CVE-2022-27925
+  sources/zimbra-security-advisories-27925  license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
 CVE-2022-27926
   sources/zimbra-security-center-advisory  license unknown
                                 https://wiki.zimbra.com/wiki/Security_Center
@@ -723,6 +747,12 @@ CVE-2022-28810
 CVE-2022-29303
   sources/jvn-jvnvu92327282-advisory  license unknown
                                 https://jvn.jp/en/vu/JVNVU92327282/
+CVE-2022-29499
+  sources/mitel-advisory-22-0002  license unknown
+                                https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-22-0002
+CVE-2022-30333
+  sources/nvd-cve-2022-30333    license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2022-30333
 CVE-2022-3038
   sources/google-chrome-releases-20220830-advisory  license unknown
                                 https://chromereleases.googleblog.com/2022/08/stable-channel-update-for-desktop_30.html
@@ -753,6 +783,9 @@ CVE-2022-32917
 CVE-2022-33891
   sources/apache-spark-cve-2022-33891-advisory  license unknown
                                 https://lists.apache.org/thread/p847l3kopoo5bjtmxrcwk21xp6tjxqlc
+CVE-2022-34713
+  sources/microsoft-msrc-cve-2022-34713  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-34713
 CVE-2022-35405
   sources/zoho-manageengine-advisory  license unknown
                                 https://www.manageengine.com/products/passwordmanagerpro/advisory/cve-2022-35405.html
@@ -765,6 +798,9 @@ CVE-2022-36537
 CVE-2022-36804
   sources/atlassian-bitbucket-advisory  license unknown
                                 https://confluence.atlassian.com/bitbucketserver/bitbucket-server-a-data-center-advisory-2022-08-24-1155489835.html
+CVE-2022-37042
+  sources/zimbra-mailboximportservlet-advisory  license unknown
+                                https://blog.zimbra.com/2022/08/authentication-bypass-in-mailboximportservlet-vulnerability/
 CVE-2022-37055
   sources/d-link-go-rt-ac750-cve-2022-37055  license unknown
                                 https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10308

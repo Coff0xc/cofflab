@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1115）
+# 運行環境 / 框架 / 瀏覽器（1116）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1115)
+### 運行環境 / 框架 / 瀏覽器 (1116)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1121,3 +1121,4 @@
 | [CVE-2022-2294](../entries/2022/000000/CVE-2022-2294) 🔥 📄 | WebRTC | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列) | Google Chrome 103.0.5060.114 之前版本所含 WebRTC（NVD CPE 與 Chrome 通告口徑；下游 WebKitGTK／WPE WebKit 界限 2.36.5、Apple 各 OS 界限見 CPE 附註） | Google Chrome 103.0.5060.114 或更新版本 |
 | [CVE-2022-2856](../entries/2022/000000/CVE-2022-2856) 🔥 📄 | Chrome / Chromium Intents | 3.1 6.5 (NVD 主要評分); 3.1 6.5 (次要評分，與 NVD 並列) | Google Chrome on Android 104.0.5112.101 之前版本（NVD 描述口徑；桌面版 CPE 另有 104.0.5112.102 之前一條、廠商通告為桌面版，口徑並列） | Chrome 104.0.5112.101（Mac／Linux／Android 描述界限）、Windows 104.0.5112.102 或更新版本 |
 | [CVE-2022-32893](../entries/2022/030000/CVE-2022-32893) 🔥 📄 | WebKit (iOS, iPadOS, macOS, Safari) | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列) | iOS／iPadOS 15.6.1 之前、macOS Monterey 12.5.1 之前、Safari 15.6.1 之前（Big Sur／Catalina，Apple 通告口徑；NVD CPE 另含 webkitgtk／wpewebkit 2.36.7 之前，口徑並列） | iOS 15.6.1、iPadOS 15.6.1、macOS Monterey 12.5.1、Safari 15.6.1 或更新版本 |
+| [CVE-2022-30333](../entries/2022/030000/CVE-2022-30333) 🔥 📄 | UnRAR | 3.1 7.5 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 5.0 (NVD CVSS v2 評分) | Linux 與 UNIX 上 UnRAR 6.12 之前版本；WinRAR 與 Android RAR 不受影響（NVD 描述註明） | UnRAR 6.12 或之後版本（KEV notes 與 NVD CPE 一致；廠商通告正文 inconclusive） |

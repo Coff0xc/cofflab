@@ -1,8 +1,8 @@
-# Network & Security (912)
+# Network & Security (914)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (912)
+### Network & Security (914)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -918,3 +918,5 @@
 | [CVE-2018-7445](../entries/2018/000000/CVE-2018-7445) 🔥 📄 | MikroTik RouterOS (SMB service) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分) | RouterOS 6.41.3 以前（穩定版）及 6.42rc27 以前（NVD 描述口徑；CPE 逐一列舉 rc2–rc24 共 12 個 rc 版），所有架構與裝置，SMB 服務可達時未驗證遠端可利用 | RouterOS 6.41.3／6.42rc27 或更新版本（依 NVD 描述；廠商通告正文 inconclusive） |
 | [CVE-2022-24112](../entries/2022/020000/CVE-2022-24112) 🔥 📄 | Apache APISIX | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | Apache APISIX 2.10.4 之前，及 2.11.0 至 2.12.1 之前；預設 admin key 時影響最高 | Apache APISIX 2.10.4 或 2.12.1 |
 | [CVE-2022-0028](../entries/2022/000000/CVE-2022-0028) 🔥 📄 | PAN-OS | 3.1 8.6 (NVD 主要評分); 3.1 8.6 (廠商次要評分，與 NVD 並列) | PAN-OS 8.1 < 8.1.23-h1、9.0 < 9.0.16-h3、9.1 < 9.1.14-h4、10.0 < 10.0.11-h1、10.1 < 10.1.6-h6、10.2 < 10.2.2-h2，且 URL 過濾被封鎖類別指派對外介面來源區域（廠商通告口徑；NVD CPE 界限不含熱修尾碼、口徑不同並列） | PAN-OS 8.1.23-h1、9.0.16-h3、9.1.14-h4、10.0.11-h1、10.1.6-h6、10.2.2-h2 或之後版本（依分支） |
+| [CVE-2017-15944](../entries/2017/010000/CVE-2017-15944) 🔥 📄 | PAN-OS | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | PAN-OS 6.1.18 及更早、7.0.18 及更早、7.1.13 及更早（廠商通告表）；8.0 廠商表受影響欄為 None、未認證不可遠端利用，8.0.6 含相關修補，NVD CPE 則列 8.0.0 至 8.0.6 之前，兩源並列不合併 | PAN-OS 6.1.19、7.0.19、7.1.14 或之後版本（8.0 線 8.0.6 含相關修補） |
+| [CVE-2022-29499](../entries/2022/020000/CVE-2022-29499) 🔥 📄 | MiVoice Connect Service Appliance | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分) | MiVoice Connect 19.2 SP3 及更早版本（含更早 14.2）之 Service Appliance（SA 100、SA 400、Virtual SA）部署；其他 Mitel 產品不受影響（廠商通告口徑；NVD CPE 界限 22.20.2300.0 與廠商口徑不一致並列） | 修復版號 inconclusive（廠商公開頁未公開修復版號與步驟，須向廠商支援確認；不以 CPE 界限推修復版） |

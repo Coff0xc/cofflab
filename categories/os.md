@@ -1,8 +1,8 @@
-# OS / System / DevOps (459)
+# OS / System / DevOps (464)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (459)
+### OS / System / DevOps (464)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -465,3 +465,8 @@
 | [CVE-2021-31010](../entries/2021/030000/CVE-2021-31010) 🔥 📄 | iOS, macOS, watchOS | 3.1 7.5 (NVD 主要評分); 3.1 7.5 (次要評分，與 NVD 並列); 2.0 5.0 (NVD CVSS v2 評分) | iOS／iPadOS 14.8 之前、iOS 12.5.5 之前、macOS Big Sur 11.6 之前、Catalina Security Update 2021-005 之前、watchOS 7.6.2 之前版本（Apple 通告與 NVD CPE 口徑） | iOS／iPadOS 14.8、iOS 12.5.5、macOS Big Sur 11.6、Catalina Security Update 2021-005、watchOS 7.6.2（依裝置） |
 | [CVE-2022-26923](../entries/2022/020000/CVE-2022-26923) 🔥 📄 | Active Directory Domain Services | 3.1 8.8 (廠商次要評分); 2.0 9.0 (NVD CVSS v2 評分) | Windows 10／11 與 Windows Server 2016／2019／2022 等低於各 CPE 版本界限者（NVD CPE 口徑，如 Server 2022 界限 10.0.20348.1668；Windows 8.1、RT 8.1、Server 2012 R2 條目無界限） | 各 CPE 界限版號或之後版本（NVD CPE 口徑；MSRC 廠商頁面正文未直接核實，inconclusive） |
 | [CVE-2022-32894](../entries/2022/030000/CVE-2022-32894) 🔥 📄 | iOS, iPadOS, macOS (Kernel) | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列) | iOS／iPadOS 15.6.1 之前、macOS Monterey 12.5.1 之前（Apple 通告口徑；NVD CPE 另含 macOS 11.0 至 11.7 之前、watchOS 9.0 之前，口徑不一致並列） | iOS 15.6.1、iPadOS 15.6.1、macOS Monterey 12.5.1 或更新版本 |
+| [CVE-2021-30983](../entries/2021/030000/CVE-2021-30983) 🔥 📄 | iOS and iPadOS | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分) | iOS／iPadOS 15.2 之前版本（NVD CPE 界限；裝置範圍 iPhone 6s 之後、iPad Pro 全型號、iPad Air 2 之後、iPad 第 5 代之後、iPad mini 4 之後、iPod touch 第 7 代，廠商文件口徑） | iOS 15.2、iPadOS 15.2 或之後版本（廠商文件確認，2021-12-13 發布） |
+| [CVE-2021-4034](../entries/2021/000000/CVE-2021-4034) 🔥 📄 | Polkit | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 7.2 (NVD CVSS v2 評分) | polkit 121 之前版本（NVD CPE versionEndExcluding 121）；RHEL 6／7／8、Red Hat Virtualization 4 及含 polkit 的相關產品（廠商通告口徑） | 上游 polkit 121 或之後版本（依 NVD CPE 界限，廠商通告未明寫版號）；RHEL 依各 RHSA 更新 polkit 套件（RHSA-2022:0265 至 0274、0540 等） |
+| [CVE-2022-21971](../entries/2022/020000/CVE-2022-21971) 🔥 📄 | Windows Runtime | 3.1 7.8 (廠商次要評分); 2.0 9.3 (NVD CVSS v2 評分) | Windows 10 1809／1909／20H2／21H1／21H2、Windows 11 21H2、Windows Server 2019／2022／20H2，各低於修復建置號者（NVD CPE 口徑） | 10.0.17763.2565（1809／Server 2019）、10.0.18363.2094（1909）、10.0.19042.1526（20H2／Server 20H2）、10.0.19043.1526（21H1）、10.0.19044.1526（21H2）、10.0.22000.493（Windows 11 21H2）、10.0.20348.524（Server 2022）或之後版本（NVD CPE versionEndExcluding 界限，廠商正文未核實） |
+| [CVE-2022-22047](../entries/2022/020000/CVE-2022-22047) 🔥 📄 | Windows CSRSS | 3.1 7.8 (廠商次要評分); 2.0 7.2 (NVD CVSS v2 評分) | Windows 7 SP1 至 Windows 11 21H2、Windows Server 2008 至 2022 等低於各 CPE 界限者（NVD CPE 18 條口徑，廠商原文未核實） | 各 CPE 界限建置號或之後版本（10.0.10240.19360、10.0.14393.5246、10.0.17763.3165、10.0.19042.1826、10.0.19043.1826、10.0.19044.1826、10.0.22000.795、10.0.20348.825 等，依分支）；廠商修復版／KB inconclusive，待 MSRC 原文核實 |
+| [CVE-2022-34713](../entries/2022/030000/CVE-2022-34713) 🔥 📄 | Windows Support Diagnostic Tool (MSDT) | 3.1 7.8 (廠商次要評分) | Windows 7 SP1、8.1、RT 8.1、10（1507／1607／1809／20H2／21H1／21H2）、Windows 11 21H2、Windows Server 2008 R2 SP1／2012／2012 R2／2016／2019／2022／20H2，各低於修復建置號者（NVD CPE 口徑；無界限列舉之舊版修復版 inconclusive） | 10.0.10240.19387（1507）、10.0.14393.5291（1607／Server 2016）、10.0.17763.3287（1809／Server 2019）、10.0.19042.1889（20H2／Server 20H2）、10.0.19043.1889（21H1 arm64）、10.0.19044.1889（21H2）、10.0.22000.856（Windows 11 21H2）、10.0.20348.887（Server 2022）或之後版本（NVD CPE 界限，廠商正文未核實）；Windows 7／8.1／RT 8.1／Server 2008 R2／2012／2012 R2 修復建置號 inconclusive 缺口，不猜 |
