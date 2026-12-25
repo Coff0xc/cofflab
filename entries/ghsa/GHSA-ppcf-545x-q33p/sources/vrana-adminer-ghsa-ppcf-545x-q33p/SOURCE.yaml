@@ -1,0 +1,15 @@
+id: vrana-adminer-ghsa-ppcf-545x-q33p
+upstream: https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p
+commit: n/a
+content_sha256: b20d9799ef7934afd66ce30263d1aee9d9a8706599b48a4c95f644dc6bff7b3b
+collected: '2026-12-25'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：倉庫級安全通告快照（PoC 節已剔除）載明影響版本與修復版 6.3.4，修復 commit 靜態核對吻合；已掃描常見密鑰格式，無命中；PoC 程式碼未收，未執行任何程式碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only (PoC section removed); PoC code not included'
+dropped: []
+maturity: exploit-unverified

@@ -1,0 +1,120 @@
+{
+  "ghsa_id": "GHSA-ppcf-545x-q33p",
+  "cve_id": null,
+  "url": "https://api.github.com/repos/vrana/adminer/security-advisories/GHSA-ppcf-545x-q33p",
+  "html_url": "https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p",
+  "summary": "Anyone who can open the login page can run code on the server (PDO PostgreSQL, NUL byte in db)",
+  "description": "### Summary\r\n\r\nA visitor without an account can run code on the web server through the login page. The PDO PostgreSQL driver puts the database name from `?db=` in quotes in the connection string but accepts a NUL byte. PHP cuts the string there, the closing quote is lost, and the user name is then read as libpq options. One of them makes OpenSSL load a file as a library, and the visitor sends that file in the same request. The official Docker image is affected as published. Tested on 6.3.3, the newest release and the head of main.\r\n\r\n### Details\r\n\r\n1. `auth.inc.php` connects before any login check ([line 252](https://github.com/vrana/adminer/blob/v6.3.3/adminer/include/auth.inc.php#L248-L253)), to a server the visitor names.\r\n2. `PgsqlDb::attach()` escapes quotes and backslashes in the database name, not NUL ([pgsql.inc.php#L173-L187](https://github.com/vrana/adminer/blob/v6.3.3/adminer/drivers/pgsql.inc.php#L173-L187)). 6.3.1 added a NUL check to the variant for the `pgsql` extension ([line 24](https://github.com/vrana/adminer/blob/v6.3.3/adminer/drivers/pgsql.inc.php#L24-L26)), because `pg_connect()` throws. The PDO variant does not have it, and `?ext=pdo` selects PDO when PHP has both.\r\n3. PDO copies the string up to the first NUL ([pdo_dbh.c#L462](https://github.com/php/php-src/blob/php-8.6.1/ext/pdo/pdo_dbh.c#L462-L463)), and pdo_pgsql appends `user='...'` and `password='...'` ([pgsql_driver.c#L1534](https://github.com/php/php-src/blob/php-8.6.1/ext/pdo_pgsql/pgsql_driver.c#L1534-L1547)). libpq now reads `dbname='a connect_timeout=30 user='` as one value, and what follows, the user name, as options.\r\n4. `sslkey=/path:k` names an OpenSSL engine ([fe-secure-openssl.c#L1147](https://github.com/postgres/postgres/blob/REL_19_0/src/interfaces/libpq/fe-secure-openssl.c#L1147-L1177)). OpenSSL loads a name that starts with `/` as a shared library, and its constructor runs.\r\n5. PHP keeps a request body over 16 KB in an open temporary file, so `/proc/self/fd/<number>` is the visitor's own upload. The number was 6 in the current image, 5 under php-fpm and 11 under Apache, the same every time. A wrong guess gives a different error, so it can be tried out within the login limit.\r\n\r\nIt needs `pdo_pgsql`, a connection from the web server to a host of the attacker, a temporary directory that is not mounted `noexec`, and an OpenSSL with engines (3.x). The password rule does not help, because it is checked after the connection.\r\n\r\n**Fix.** Refuse NUL in `PdoDb::dsn()`, which covers every PDO driver. Tested: with this change the attack runs nothing.\r\n\r\n```diff\r\n--- a/adminer/include/pdo.inc.php\r\n+++ b/adminer/include/pdo.inc.php\r\n \t\tfunction dsn(string $dsn, string $username, string $password, array $options = array(), string $class = 'PDO'): string {\r\n+\t\t\tif (strpos($dsn, \"\\0\") !== false) {\r\n+\t\t\t\treturn lang('Invalid credentials.'); // PDO cuts the DSN at NUL so the closing quote would be lost\r\n+\t\t\t}\r\n```\r\n\r\n**Until then** (not tested): put HTTP authentication in front of Adminer, or refuse requests with `%00` in the query string. An attack shows in the access log as `db=...%00` with `sslkey` in `username`. The `login-ip` plugin does not stop it: with only 127.0.0.1 allowed, the code still ran (tested on the image adminer:6.3.2).\r\n\r\n\n[PoC section omitted in recon copy - not copied]\n### Impact\r\n\r\nCode execution as the web server's user for anyone who can reach the login page. In the Docker image that user owns the web root, so the attacker can change Adminer itself and collect the database logins of everyone who uses it, and reach the databases on its network.\r\n\r\nShown on the Docker image (6.3.3, 6.3.2, 5.4.2 and 5.0.6) and on Debian 13 with Apache mod_php and with nginx and php-fpm (6.3.3).\r\n\r\n### Severity\r\n\r\n`CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H` (9.8), the vector of GHSA-r4x9-5m63-3vxw\r\n",
+  "severity": "critical",
+  "author": null,
+  "publisher": {
+    "login": "vrana",
+    "id": 117453,
+    "node_id": "MDQ6VXNlcjExNzQ1Mw==",
+    "avatar_url": "https://avatars.githubusercontent.com/u/117453?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/vrana",
+    "html_url": "https://github.com/vrana",
+    "followers_url": "https://api.github.com/users/vrana/followers",
+    "following_url": "https://api.github.com/users/vrana/following{/other_user}",
+    "gists_url": "https://api.github.com/users/vrana/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/vrana/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/vrana/subscriptions",
+    "organizations_url": "https://api.github.com/users/vrana/orgs",
+    "repos_url": "https://api.github.com/users/vrana/repos",
+    "events_url": "https://api.github.com/users/vrana/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/vrana/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "identifiers": [
+    {
+      "value": "GHSA-ppcf-545x-q33p",
+      "type": "GHSA"
+    }
+  ],
+  "state": "published",
+  "created_at": null,
+  "updated_at": "2026-12-25T10:24:24Z",
+  "published_at": "2026-12-25T10:24:24Z",
+  "closed_at": null,
+  "withdrawn_at": null,
+  "submission": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "composer",
+        "name": "vrana/adminer"
+      },
+      "vulnerable_version_range": "<= 6.3.3",
+      "patched_versions": "6.3.4",
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "score": 9.8
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": null
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-88",
+      "name": "Improper Neutralization of Argument Delimiters in a Command"
+    },
+    {
+      "cwe_id": "CWE-158",
+      "name": "Improper Neutralization of Null Byte or NUL Character"
+    }
+  ],
+  "cwe_ids": [
+    "CWE-88",
+    "CWE-158"
+  ],
+  "credits": [
+    {
+      "login": "thecasual",
+      "type": "reporter"
+    }
+  ],
+  "credits_detailed": [
+    {
+      "user": {
+        "login": "thecasual",
+        "id": 29391916,
+        "node_id": "MDQ6VXNlcjI5MzkxOTE2",
+        "avatar_url": "https://avatars.githubusercontent.com/u/29391916?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/thecasual",
+        "html_url": "https://github.com/thecasual",
+        "followers_url": "https://api.github.com/users/thecasual/followers",
+        "following_url": "https://api.github.com/users/thecasual/following{/other_user}",
+        "gists_url": "https://api.github.com/users/thecasual/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/thecasual/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/thecasual/subscriptions",
+        "organizations_url": "https://api.github.com/users/thecasual/orgs",
+        "repos_url": "https://api.github.com/users/thecasual/repos",
+        "events_url": "https://api.github.com/users/thecasual/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/thecasual/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "type": "reporter",
+      "state": "accepted"
+    }
+  ],
+  "collaborating_users": null,
+  "collaborating_teams": null,
+  "private_fork": null,
+  "comments": 1,
+  "cvss": {
+    "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "score": 9.8
+  }
+}
