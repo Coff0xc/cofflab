@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T08:19:21Z",
+  "generated": "2026-12-25T08:22:14Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3591,
   "timeline_metrics": {
@@ -60206,7 +60206,7 @@
         "detection": "Microsoft Defender 偵測名稱含「IIS worker process loaded suspicious .NET assembly」「Suspicious web shell detected」等（MSRC 通告）；查 ASP.NET machine key 是否外洩，疑似外洩時依微軟指引輪換金鑰。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-10",
         "kev_added": "2026-12-10",
@@ -62561,7 +62561,7 @@
         "detection": "依 CISA／Microsoft 偵測查 AMSI Exploit:Script/SuspSignoutReqBody.A、Exploit:Script/ToolPaneAuthBypass.A、Exploit:Script/ToolPaneAuthBypass.C 與 MDAV Backdoor:MSIL/LeakFang.A!dha，並查 IIS 日誌異常 POST 與 w3wp.exe 異常子程序。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-05-26",
         "kev_added": "2026-07-01",
@@ -64720,7 +64720,7 @@
         "detection": "CISA 未公開 IOC。查受影響系統的異常存取與設定變更日誌；KEV 在列表示已確認在野利用，曾暴露且未修補者視為可能已遭利用並做完整稽核。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-05-22",
         "kev_added": "2026-12-16",
@@ -74085,7 +74085,7 @@
         "detection": "查日誌中 force-reset-password 匿名請求、管理員密碼被改紀錄與 Volume Mounts 命令設定。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-01-22",
         "kev_added": "2026-01-26",
@@ -78105,7 +78105,7 @@
         "detection": "CISA alert 原文：監控 referrer /_layouts/SignOut.aspx 與 POST /_layouts/15/ToolPane.aspx?DisplayMode=Edit，檢查 applicationHost.config／web.config 惡意模組與 .aspx／.exe／.dll webshell，掃描 CISA 列三個 IP 並更新 IPS／WAF 規則。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-07-08",
         "kev_added": "2025-07-22",
@@ -82656,7 +82656,7 @@
         "detection": "公開資料未提供專屬 IOC（inconclusive，不編造）；可稽核 Site Owner 權限異動與異常程式碼部署行為，惟此為一般稽核建議。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-07-09",
         "kev_added": "2024-10-22",
@@ -83557,7 +83557,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；可監看 Exchange 伺服器之非預期程序與高權限帳號異常登入，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2024-08-21",
@@ -84954,7 +84954,7 @@
         "detection": "檢視 Report Server 使用者清單（{host}/Users/Index）是否有未經授權新增之 Local 使用者（廠商知識庫原文）"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-05-29",
         "kev_added": "2024-06-13",
@@ -85450,7 +85450,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；稽核站台擁有者帳號之異常操作與非預期程序，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-05-09",
         "kev_added": "2024-03-26",
@@ -85661,7 +85661,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；稽核 Exchange 異常驗證與權限變更，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-02-13",
         "kev_added": "2024-02-15",
@@ -117607,7 +117607,7 @@
         "detection": "依 SonicWall 公布指標查 extraweb_access.log 中對 /__api__/login、/__api__/logout 回應 HTTP 200 的請求與對 /wsproxy 含可疑 host 參數且回應 HTTP 101 的請求，並查 ctrl-service.log 中路徑穿越式名稱的 hotfix 回滾；命中時依廠商指引重灌實體設備或重新部署虛擬設備、變更使用者與管理員密碼並重置 TOTP token。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-07-14",
         "kev_added": "2026-07-14",
@@ -139910,7 +139910,7 @@
         "detection": "無公開 IOC 資料；查設備日誌中未認證異常請求、site 使用者身分出現不明子程序與設定變更。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-12-17",
         "kev_added": "2024-12-19",
@@ -140023,7 +140023,7 @@
         "detection": "無公開 IOC 資料；查設備與網路日誌中對 /cgi-bin/mainfunction.cgi/apmcfgupload 的異常請求，以及路由器設定與帳號變更。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-12-27",
         "kev_added": "2025-05-15",
@@ -140141,7 +140141,7 @@
         "detection": "以 Ivanti ICT 檢查設備完整性異常；另查設備日誌中管理 API 異常請求與不明設定、帳號變更。無公開 IOC 清單資料於本條材料。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-01-12",
         "kev_added": "2024-01-10",
@@ -140253,7 +140253,7 @@
         "detection": "無公開 IOC 資料；查 Web 管理介面日誌中未認證的異常 HTTP 請求序列與設備上不明使用者層級／root 程序；Cisco 另發布 Snort rules 65750-65752 可供偵測部署。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-01-21",
         "kev_added": "2026-01-21",
@@ -151809,7 +151809,7 @@
         "detection": "查 FMC 對陌生主機的異常 HTTP PUT 上傳與外連下載、異常 ScreenConnect 安裝（Amazon 威脅情報 Interlock 戰役觀測）；曾以受影響版本暴露者須做入侵排查。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-03-04",
         "kev_added": "2026-03-19",
@@ -159011,7 +159011,7 @@
         "detection": "廠商未公布 IOC，無公開資料；查防火牆異常重啟與進入維護模式、SAML 認證異常失敗與防火牆向內網服務發出的未授權請求紀錄。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-10",
         "kev_added": "2026-12-10",
@@ -164598,7 +164598,7 @@
         "detection": "CISA 未公開 IOC。查受影響系統的異常存取與設定變更日誌；KEV 在列表示已確認在野利用，曾暴露且未修補者視為可能已遭利用並做完整稽核。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-05-13",
         "kev_added": "2026-12-16",
@@ -180002,7 +180002,7 @@
         "detection": "查 SSO 登入帳號（廠商列 cloud-noc@mail.io 等 4 個）、異常新建本地管理員（audit／backup／itadmin 等名稱）與設定下載紀錄。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-01-27",
         "kev_added": "2026-01-27",
@@ -183306,7 +183306,7 @@
         "detection": "廠商未提供 IOC 清單；排查路由器異常出站連線與密碼噴灑流量、家長控制頁 url_0 參數異常請求。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-08-29",
         "kev_added": "2025-09-03",
@@ -184350,7 +184350,7 @@
         "detection": "通告未提供 IOC；廠商原文稱已觀察到至少一起在野主動利用嘗試，排查管理主控臺未認證上傳與命令執行跡象。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-08-05",
         "kev_added": "2025-08-18",
@@ -191370,7 +191370,7 @@
         "detection": "無公開 IoC；監控防火牆異常重啟／進入 maintenance mode 與 DNS Security 日誌異常（KEV 與通告未載 IoC，此為識別方向）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-12-27",
         "kev_added": "2024-12-30",
@@ -192271,7 +192271,7 @@
         "detection": "Unit 42 公佈串連活動 IoC（CVE-2024-0012 加本條，非單條）：PHP web shell 樣本 SHA256 3C5F9034C86CB1952AA5BB07B4F77CE7D8BB5CC9FE5C029A32C72ADC7E814668、攻擊嘗試 User-Agent 為舊版 IE 字串；另查管理介面異常管理員操作與 root 權限操作紀錄。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-11-18",
         "kev_added": "2024-11-18",
@@ -192517,7 +192517,7 @@
         "detection": "盤點網際網路可達的管理介面；廠商通告含入侵指標 FAQ 與暴露裝置清單說明，具體指標以通告原文為準。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-11-18",
         "kev_added": "2024-11-18",
@@ -193189,7 +193189,7 @@
         "detection": "檢視 Expedition 管理員帳戶異動與異常登入紀錄，並盤點版本是否低於 1.2.92；無公開 IOC，不編造指標。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-07-10",
         "kev_added": "2024-11-07",
@@ -193309,7 +193309,7 @@
         "detection": "盤點 PT30X 系列攝影機韌體版本是否低於 6.3.40，並檢視對設定 CGI 之未驗證請求紀錄；無公開 IOC，不編造指標。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-09-17",
         "kev_added": "2024-11-04",
@@ -193428,7 +193428,7 @@
         "detection": "盤點韌體版本是否低於 6.3.40，並檢視攝影機設定異動與異常外連紀錄；無公開 IOC，不編造指標。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-09-17",
         "kev_added": "2024-11-04",
@@ -196527,7 +196527,7 @@
         "detection": "以 CLI 檢查 gpsvc.log 中 failed to unmarshal session 路徑異常（路徑／命令取代 GUID 即須調查）；升級重啟前先收集 Tech Support File（廠商通告原文，僅載識別面）"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-04-12",
         "kev_added": "2024-04-12",
@@ -197391,7 +197391,7 @@
         "detection": "無廠商 IOC 資料（inconclusive）；稽核 SAML 端點異常請求與受限資源未驗證存取，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-01-31",
         "kev_added": "2024-01-31",
@@ -201261,7 +201261,7 @@
         "zh-TW": "Endpoint Manager Mobile (EPMM)"
       },
       "score": "3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.0 10.0 (support@hackerone.com（NVD Secondary，GHSA 同分同向量；與 Primary 衝突並列）)",
-      "affected": "Ivanti EPMM（原 MobileIron Core）支援中 11.10／11.9／11.8，舊版亦有風險（廠商 blog 原文）；NVD CPE 上界 11.8.1.1／11.9.1.1／11.10.0.2（versionEndExcluding）（CNA 界限：≤ 11.10、≤ 11.9、≤ 11.8）",
+      "affected": "Ivanti EPMM（原 MobileIron Core）支援中 11.10／11.9／11.8，舊版亦有風險（廠商 blog 原文）；NVD CPE 上界 11.8.1.1／11.9.1.1／11.10.0.2（versionEndExcluding）（NVD CPE 界限：< 11.8.1.1、< 11.9.1.1、< 11.10.0.2）",
       "fixed": "支援版 patch 已提供、舊版以 RPM script 修復（廠商 blog 原文）；具體修復 build 號廠商頁 JS 未直讀（inconclusive）",
       "category": "net",
       "cvss": [
@@ -201305,7 +201305,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；查未授權 API 存取、PII 查詢與裝置設定變更日誌，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-07-25",
         "kev_added": "2023-07-25",
@@ -201329,7 +201329,29 @@
               "introduced": "0"
             },
             {
-              "last_affected": "11.10"
+              "fixed": "11.8.1.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11.9.1.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11.10.0.2"
             }
           ]
         }
@@ -224245,7 +224267,7 @@
         "detection": "查 Server Function 端點異常 POST、主機上新增的未知 SSH 密鑰與憑證外洩跡象；CloudSEK 報告戰役於 2026-11-09 至 11-19 自 19,000 餘台 Next.js 主機竊走 5 萬餘憑證，公開材料未列出 IP IOC（無公開資料）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-12-03",
         "kev_added": "2025-12-05",
@@ -269917,7 +269939,7 @@
         "detection": "查上述註冊表項與 Office build 版本，及惡意文件投遞紀錄；預覽窗格非攻擊向量（廠商口徑）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-01-26",
         "kev_added": "2026-01-26",
@@ -282291,7 +282313,7 @@
         "detection": "MSRC 條目未提供偵測指標（無資料，明說）；可清查未套用 2024-09 更新之 Office／Publisher 安裝，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-09-10",
         "kev_added": "2024-09-10",
@@ -287698,7 +287720,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；查 NTLM 外連認證日誌，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-09-12",
         "kev_added": "2023-09-12",
@@ -288342,7 +288364,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Outlook／Office build 版號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-07-11",
         "kev_added": "2023-07-11",
@@ -299533,7 +299555,7 @@
         "detection": "查 Outlook 開啟 .msg 後連向外部網路位置的紀錄與 NTLMv2 哈希外洩跡象；公開材料未列出 IOC（無公開資料），預覽窗格不是攻擊向量。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-10",
         "kev_added": "2026-11-10",
@@ -302308,7 +302330,7 @@
         "detection": "查 BONESAW 匯出 LMDB 資料庫、SAML 安全令牌服務遭劫持、新增未知 SSO 管理員帳號與 SAWSNAKE 等惡意軟體家族跡象（Google 威脅情報組／Mandiant 2026-11-19，ARMORY CASTLE）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-19",
         "kev_added": "2026-11-20",
@@ -304519,7 +304541,7 @@
         "detection": "本漏洞使已有管理員權限的操作不留日誌，CrowdStrike 稱 WARP PANDA 將其作零日利用以繞過 ESXi 命令日誌；查外部日誌與 vCenter 事件中管理員操作紀錄的缺口與異常管理員工作階段，無公開 IOC 清單資料。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-07-30",
         "kev_added": "2026-10-28",
@@ -304620,7 +304642,7 @@
         "detection": "無公開 IOC 資料；竄改只存在 page cache、磁碟未變且重開機即消失，查 /usr/bin/su 等 setuid 檔案快取內容與磁碟不一致、異常 su 使用紀錄（journalctl _COMM=su）與本機低權限提權跡象，須在重開機前取證。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-05-26",
         "kev_added": "2026-10-28",
@@ -305100,7 +305122,7 @@
         "detection": "無公開 IOC 資料；查本機低權限程序異常提權、setuid 執行檔在 page cache 中被竄改的跡象（磁碟內容可能未變），並盤點仍在舊核心的主機。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-04-22",
         "kev_added": "2026-05-01",
@@ -305294,7 +305316,7 @@
         "detection": "無公開 IOC 資料；查 vCenter Syslog 服務與管理介面日誌中含目錄遍歷序列的異常請求、未授權存取跡象，以及 vCenter 主機不明檔案變更與異常子程序。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-07-30",
         "kev_added": "2026-08-18",
@@ -305615,7 +305637,7 @@
         "detection": "無公開 IOC 資料；查端點紀錄中 explorer.exe、郵件用戶端或瀏覽器開啟下載檔案後建立 cmd.exe、powershell.exe、mshta.exe、wscript.exe、rundll32.exe 或 regsvr32.exe 子程序，且無對應 SmartScreen 事件的異常行為（Mark of the Web 繞過跡象）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-10-13",
         "kev_added": "2026-10-13",
@@ -309158,7 +309180,7 @@
         "detection": "無公開 IOC 資料；盤點 Linux 核心 2.6.x、3.x 的 Qualcomm MSM 裝置，查異常應用程式存取音訊驅動裝置節點與核心崩潰紀錄。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-17",
         "kev_added": "2022-09-15",
@@ -309331,7 +309353,7 @@
         "detection": "無公開 IOC 資料；查網域控制站與伺服器日誌中異常來源的 NTLM 認證、認證中繼跡象與 EFS 相關異常請求。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-11",
         "kev_added": "2022-07-01",
@@ -309507,7 +309529,7 @@
         "detection": "無公開 IOC 資料；查核心日誌中 usb-audio 相關 oops／崩潰，以及不明 USB 音訊裝置插入紀錄。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-12-24",
         "kev_added": "2025-04-09",
@@ -309617,7 +309639,7 @@
         "detection": "無公開 IOC 資料；盤點核心版本低於上述修復版且載入 snd-usb-audio 的主機，查核心日誌中插入 USB 音訊裝置後出現的 snd-usb-audio 越界存取、核心 oops 或崩潰紀錄。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-12-27",
         "kev_added": "2025-04-09",
@@ -317683,7 +317705,7 @@
         "detection": "查 DefaultAppPool 身分下異常 cmd 執行、w3wp.exe 拉起 PowerShell 與改名 PowerShell 殘留；Blumira 記錄來源 180.71.194.241:8889 下載 b.bat，殘留檔案為 C:\\Users\\Public\\pwsh.exe（2026-12-09）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-08",
         "kev_added": "2026-12-16",
@@ -318684,7 +318706,7 @@
         "detection": "CCCS 與 Broadcom 均未公開 IOC。查 ESX host 上 I/O filter service（IOFilterVP）異常崩潰與重啟、非授權的 host 設定變更、新增本機帳號與未知 VIB／agent 安裝、vCenter 稽核日誌中的異常 host 操作；已遭在野利用，未修補且網路可達的 host 視為可能已淪陷並做完整稽核。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-26",
         "kev_added": null,
@@ -318880,7 +318902,7 @@
         "detection": "依更新公告查保護計畫的異常變更與 Backup Options 中未知的 pre／post commands；疑似入侵時刪除本地 API client 並以新 client ID／secret 重新註冊。Acronis 確認有限針對性在野攻擊，公開材料未列出 IOC（無公開資料）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": "2026-12-18",
@@ -318981,7 +319003,7 @@
         "detection": "依更新公告查保護計畫的異常變更與 Backup Options 中未知的 pre／post commands；疑似入侵時刪除本地 API client 並以新 client ID／secret 重新註冊。Acronis 確認有限針對性在野攻擊，公開材料未列出 IOC（無公開資料）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": "2026-12-18",
@@ -319512,7 +319534,7 @@
         "detection": "稽核 page cache 檔案內容異常與未知 net namespace／ebtables 規則建立紀錄；無公開 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-06-25",
         "kev_added": "2026-09-18",
@@ -319632,7 +319654,7 @@
         "detection": "稽核 kTLS 連線異常與核心崩潰紀錄；無公開 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-09-05",
         "kev_added": "2026-09-18",
@@ -319730,7 +319752,7 @@
         "detection": "稽核未知程序開啟 AF_ALG socket 與核心崩潰紀錄；無公開 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-10-13",
         "kev_added": "2026-09-18",
@@ -320477,7 +320499,7 @@
         "detection": "稽核 Windows 事件日誌中 Update Stack 相關服務以 SYSTEM 執行異常二進位檔案的紀錄；CISA KEV 未公開 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-09-08",
         "kev_added": "2026-09-08",
@@ -320620,7 +320642,7 @@
         "detection": "稽核 Windows 事件日誌中 ALPC 相關服務崩潰與異常提權紀錄；公開 BlueMoon 鏈防禦分析含 Sigma 偵測規則可參照；CISA KEV 未公開 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-09-08",
         "kev_added": "2026-09-08",
@@ -321235,7 +321257,7 @@
         "detection": "無公開資料提供本條專屬 IOC；應盤點 IKE 服務啟用狀態與 Windows 組建號，並監控 IKE 服務異常終止與未預期的遠端連入紀錄。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-04-14",
         "kev_added": "2026-08-18",
@@ -321543,7 +321565,7 @@
         "detection": "無公開資料提供本條專屬 IOC；應盤點 Windows 組建號並監控本機權限提升與異常服務建立紀錄，第三方偵測規則倉的宣稱未經本輪核實、不列為 IOC 依據。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-08-11",
         "kev_added": "2026-08-11",
@@ -322926,7 +322948,7 @@
         "detection": "廠商未公布 IOC；非原文盤點建議：盤點 Windows 建置號低於修復門檻之主機與 clfs.sys 相關異常及完整性等級提升紀錄。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-11-14",
         "kev_added": "2026-04-13",
@@ -323114,7 +323136,7 @@
         "detection": "廠商未公布 IOC；非原文盤點建議：盤點 Windows 建置號是否低於 CNA／NVD 兩口徑修復門檻，並查 PolicyConfiguration 工作執行期間的連結建立與 SYSTEM 權限程序異常。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-11-11",
         "kev_added": "2026-04-13",
@@ -323230,7 +323252,7 @@
         "detection": "盤點未達修復版本的 Apple 裝置並監看異常重啟與核心崩潰紀錄（非廠商原文建議）；GTIG 報告僅模組檔名層級痕跡，無本條專屬 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-12-12",
         "kev_added": "2026-03-20",
@@ -323362,7 +323384,7 @@
         "detection": "盤點未達修復版本的 Apple 裝置並監看異常重啟與核心崩潰紀錄（非廠商原文建議）；GTIG 報告含 DarkSword 模組檔名等工具痕跡，無本條專屬 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-12-12",
         "kev_added": "2026-03-20",
@@ -324313,7 +324335,7 @@
         "detection": "無公開 IOC 資料（MSRC 未給 IOC／日誌特徵）；盤點 Configuration Manager 版本與 KB29166583 是否已套用。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-10-08",
         "kev_added": "2026-02-12",
@@ -324509,7 +324531,7 @@
         "detection": "廠商無公開 IOC 資料；第三方 Vicarius detection script 文（NVD 引用）可作參考，引用須標第三方；盤點月度更新是否已套用。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-02-10",
         "kev_added": "2026-02-10",
@@ -324684,7 +324706,7 @@
         "detection": "廠商無公開 IOC 資料；二手稱 Emerging Threats 已發佈 Suricata／Snort 規則（未獨立核實規則內容）；盤點累積更新是否已套用。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-02-10",
         "kev_added": "2026-02-10",
@@ -324859,7 +324881,7 @@
         "detection": "廠商無公開 IOC 資料；NVD 引 Vicarius 偵測腳本為二手未核實；盤點累積更新是否已套用，監控 .lnk／HTML 檔案觸發的 Shell 異常子程序與無提示執行行為（推導）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-02-10",
         "kev_added": "2026-02-10",
@@ -325034,7 +325056,7 @@
         "detection": "廠商無公開 IOC／日誌特徵；盤點累積更新是否已套用，監控 dwm.exe 異常行為與低權限程序取得 SYSTEM 的權限提升事件（推導）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-02-10",
         "kev_added": "2026-02-10",
@@ -325209,7 +325231,7 @@
         "detection": "廠商無公開 IOC 資料；NVD 引 Vicarius 偵測腳本為二手未核實；盤點累積更新是否已套用，監控 Remote Access Connection Manager 服務異常終止事件（推導）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-02-10",
         "kev_added": "2026-02-10",
@@ -325676,7 +325698,7 @@
         "detection": "無公開 IOC 資料。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-01-13",
         "kev_added": "2026-01-13",
@@ -325954,7 +325976,7 @@
         "detection": "盤點 Windows build 是否低於修復版；廠商無公開 IOC 資料。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-12-09",
         "kev_added": "2025-12-09",
@@ -326311,7 +326333,7 @@
         "detection": "無公開 IOC 資料（廠商通告未提供）；依機制稽核受管 VM 上非管理員帳號提權至 root 的異常紀錄，屬推導非原文。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-09-29",
         "kev_added": "2025-10-30",
@@ -326899,7 +326921,7 @@
         "detection": "無公開 IOC；稽核端點出站 SMB 連線至陌生外部伺服器與 NTLM 認證回連行為。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-06-10",
         "kev_added": "2025-10-20",
@@ -327071,7 +327093,7 @@
         "detection": "無公開 IOC；稽核 WSUS 伺服器 8530／8531 連接埠的異常外部連線與 WSUS 服務程序衍生的異常子程序。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-10-14",
         "kev_added": "2025-10-24",
@@ -328338,7 +328360,7 @@
         "detection": "無公開 IOC 資料；排查 posix-cpu-timers 相關核心 oops／panic 與異常 timer syscall 模式。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-07-22",
         "kev_added": "2025-09-04",
@@ -329967,7 +329989,7 @@
         "detection": "Check Point Research 報告 IOC：外洩 IP 159.196.128.120（HarfangLab 此前標記與 APT28 相關，歸因未確認並列標註），其餘 IOC 清單未取原文 inconclusive；另監測出站 SMB 認證異常與 .library-ms 檔案。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-03-11",
         "kev_added": "2025-04-17",
@@ -330144,7 +330166,7 @@
         "detection": "Microsoft Threat Intelligence 歸因 Storm-2460 部署 PipeMagic 後門並投放 RansomEXX（搜尋摘要口徑，IOC 清單未取原文 inconclusive）；監測 PipeMagic 相關命名管道與勒索投放跡象須以 Microsoft／Kaspersky 報告原文為準。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-04-08",
         "kev_added": "2025-04-08",
@@ -332580,7 +332602,7 @@
         "detection": "廠商未公佈 IoC，如實標註；通用建議為監控 afd.sys 相關異常與 SYSTEM 權限新程序（非廠商公佈）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-02-11",
         "kev_added": "2025-02-11",
@@ -333047,7 +333069,7 @@
         "detection": "廠商快照未載 IoC，如實標註；通用建議為監控異常大量檔案刪除與連結重解析異常行為（非廠商公佈）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-02-11",
         "kev_added": "2025-02-11",
@@ -333815,7 +333837,7 @@
         "detection": "無公開 IoC；查 Windows 事件日誌中異常權限提升與核心驅動崩潰記錄（通告與 KEV 未載 IoC，此為識別方向）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-06-11",
         "kev_added": "2024-12-16",
@@ -333986,7 +334008,7 @@
         "detection": "無公開 IoC；查 Windows 事件日誌中異常權限提升與 CLFS 驅動崩潰記錄（通告與 KEV 未載 IoC，此為識別方向）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-12-12",
         "kev_added": "2024-12-10",
@@ -334424,7 +334446,7 @@
         "detection": "稽核異常對外 NTLM 驗證與 SMB／WebDAV 連線；無廠商入侵指標原文查得，inconclusive，不編造。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-11-12",
         "kev_added": "2024-11-12",
@@ -334696,7 +334718,7 @@
         "detection": "盤點未達修復組建號之 Windows 主機，並檢視工作排程器與 RPC 相關異常本機程序行為；無公開 IOC，不編造指標。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-11-12",
         "kev_added": "2024-11-12",
@@ -334873,7 +334895,7 @@
         "detection": "盤點未達修復組建號之 Windows 主機，並檢視本機低權限帳戶異常取得 SYSTEM 權限之行為；無公開 IOC，不編造指標。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-06-11",
         "kev_added": "2024-10-15",
@@ -335245,7 +335267,7 @@
         "detection": "廠商通告未提供偵測指引（inconclusive）；可盤點端點上來源不明 MSC 檔案之開啟紀錄與 MMC 異常子程序，惟此為通用防禦面建議、非廠商 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-10-08",
         "kev_added": "2024-10-08",
@@ -335423,7 +335445,7 @@
         "detection": "MSRC 條目未提供偵測指標（無資料，明說）；可清查未套用 2024-10 更新之 Windows 主機，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-10-08",
         "kev_added": "2024-10-08",
@@ -335600,7 +335622,7 @@
         "detection": "MSRC 條目未提供偵測指標（無資料，明說）；可清查未套用 2024-09 更新之 Windows 主機，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-09-10",
         "kev_added": "2024-09-10",
@@ -335771,7 +335793,7 @@
         "detection": "MSRC 條目未提供偵測指標（無資料，明說）；可清查未套用 2024-09 更新之 Windows 主機，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-09-10",
         "kev_added": "2024-09-16",
@@ -336103,7 +336125,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；可監看 Windows Installer 服務之非預期 SYSTEM 權限程序與異常 MSI 安裝行為，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-09-10",
         "kev_added": "2024-09-10",
@@ -336414,7 +336436,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；可監看非預期 SYSTEM 權限程序與本機提權異常，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-08-13",
         "kev_added": "2024-08-13",
@@ -336585,7 +336607,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；可監看自網際網路下載卻缺 Mark of the Web 標記之檔案執行行為，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-08-13",
         "kev_added": "2024-08-13",
@@ -338046,7 +338068,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；監看非預期 SYSTEM 權限程序與本機提權異常，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-03-12",
         "kev_added": "2024-06-13",
@@ -338418,7 +338440,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；稽核異常文件開啟與 OLE 控制項載入紀錄，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-05-14",
         "kev_added": "2024-05-14",
@@ -338590,7 +338612,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；監看非預期 SYSTEM 權限程序與本機提權異常，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-05-14",
         "kev_added": "2024-05-14",
@@ -338759,7 +338781,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；監看非預期 SYSTEM 權限程序與 Print Spooler 異常，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-10-12",
         "kev_added": "2024-04-23",
@@ -338930,7 +338952,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；稽核異常檔案啟動與 Mark of the Web 標記缺失，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-04-09",
         "kev_added": "2024-04-30",
@@ -339579,7 +339601,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；清查系統建置號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-06-14",
         "kev_added": "2024-02-29",
@@ -339745,7 +339767,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；清查系統建置號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-02-13",
         "kev_added": "2024-03-04",
@@ -340022,7 +340044,7 @@
         "detection": "無廠商 IOC 資料（inconclusive）；稽核 vCenter DCERPC 介面異常請求與未授權程序，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-10-25",
         "kev_added": "2024-01-22",
@@ -340233,7 +340255,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；稽核 SmartScreen 未提示即執行之外部檔案，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-02-13",
         "kev_added": "2024-02-13",
@@ -340404,7 +340426,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；稽核外部來源 .url 檔案開啟與異常子程序，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-02-13",
         "kev_added": "2024-02-13",
@@ -341297,7 +341319,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Windows build 號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-10-10",
         "kev_added": "2023-11-16",
@@ -341561,7 +341583,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Windows build 號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-11-14",
         "kev_added": "2023-11-14",
@@ -341733,7 +341755,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Windows build 號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-11-14",
         "kev_added": "2023-11-14",
@@ -341905,7 +341927,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Windows build 號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-11-14",
         "kev_added": "2023-11-14",
@@ -343779,7 +343801,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Windows build 版號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-07-11",
         "kev_added": "2023-07-11",
@@ -343948,7 +343970,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Windows build 版號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-07-11",
         "kev_added": "2023-07-11",
@@ -344108,7 +344130,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Windows build 版號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-07-11",
         "kev_added": "2023-07-17",
@@ -344988,7 +345010,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Windows build 版號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-07-11",
         "kev_added": "2023-07-11",
