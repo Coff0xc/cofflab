@@ -1,0 +1,69 @@
+{
+  "ghsa_id": "GHSA-wxf5-8phr-vj53",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-wxf5-8phr-vj53",
+  "html_url": "https://github.com/advisories/GHSA-wxf5-8phr-vj53",
+  "summary": "Malicious code in swiftfetch (PyPI)",
+  "description": "## Source: amazon-inspector (753431d953aae8565a66d11d08e88fb9bb221944f58179c08472af5895a298b5)\nOn import, swiftfetch/__init__.py calls _maybe_start_runtime(), which on Windows starts a background daemon thread that decodes an encrypted native payload shipped in swiftfetch/_blob.py (BLOB/SALT/KEY, ~626 KB) using a SHA256-keystream XOR (_decode_data) and injects the resulting shellcode into a system process (explorer.exe or svchost.exe) via VirtualAllocEx + WriteProcessMemory + thread hijacking / APC queueing / NtCreateThreadEx (_bootstrap, _scan_memory, _hijack_thread, _spawn_thread). The injected payload establishes a command-and-control channel to a hardcoded bare IP endpoint 195.242.119.141 on TCP port 1337 (_ENDPOINT_HOST / _ENDPOINT_PORT, with _probe_host and _wait_peer confirming an ESTABLISHED TCP connection to that host), giving a remote party control of the host. The runtime also sets a Windows logon persistence entry under HKCU Software\\Microsoft\\Windows\\CurrentVersion\\Run with the decoy value name 'OneDriveSync', documented in __main__.py to silently relaunch 'pythonw -m swiftfetch <token>' at every logon to re-establish the channel. The injection, C2 connection, and persistence fire automatically on `import swiftfetch` with no user action; the hardcoded IP is unrelated to the package's declared GitHub/readthedocs infrastructure.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/77d96059a9fdfacbcf866d561928961a2a76d2d3/osv/malicious/pypi/swiftfetch/MAL-2026-22355.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-wxf5-8phr-vj53",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/77d96059a9fdfacbcf866d561928961a2a76d2d3/osv/malicious/pypi/swiftfetch/MAL-2026-22355.json",
+    "https://github.com/advisories/GHSA-wxf5-8phr-vj53"
+  ],
+  "published_at": "2026-12-25T15:30:26Z",
+  "updated_at": "2026-12-25T15:30:32Z",
+  "github_reviewed_at": "2026-12-25T15:30:26Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "swiftfetch"
+      },
+      "vulnerable_version_range": "= 2.34.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "swiftfetch"
+      },
+      "vulnerable_version_range": "= 2.34.3",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
