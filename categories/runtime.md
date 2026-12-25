@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1089)
+# Runtime / Framework / Browser (1091)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1089)
+### Runtime / Framework / Browser (1091)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1095,3 +1095,5 @@
 | [GHSA-88v9-859v-8453](../entries/ghsa/GHSA-88v9-859v-8453) 🦠 📄 | bitget-wallet-cli (PyPI) | unknown | = 1.0.0 | 無修復版 |
 | [GHSA-c78v-2mw2-9f9j](../entries/ghsa/GHSA-c78v-2mw2-9f9j) 🦠 📄 | bitget-wallet-skill (PyPI) | unknown | = 1.0.0、= 1.0.1、= 1.0.2 | 無修復版 |
 | [GHSA-rj92-q3fg-83hh](../entries/ghsa/GHSA-rj92-q3fg-83hh) 🦠 📄 | @gcss/win32-x64 (npm) | unknown | = 1.0.1 | 無修復版 |
+| [CVE-2013-3163](../entries/2013/000000/CVE-2013-3163) 🔥 📄 | Internet Explorer 8–10 | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 2.0 9.3 (nvd@nist.gov（NVD Primary v2，並列）) | Internet Explorer 8、9、10（NVD CPE，含對應 Windows 版本） | MS13-055 累積安全更新 KB2846071（廠商公告）；產品已 end-of-life |
+| [CVE-2022-3038](../entries/2022/000000/CVE-2022-3038) 🔥 📄 | Chrome (Network Service) | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商評級 Critical 並列見 notes）) | Google Chrome 105.0.5195.52 之前（廠商通告／NVD CPE；其他 Chromium 瀏覽器亦可能受影響） | Chrome 105.0.5195.52（Windows 105.0.5195.52/53/54）或之後（廠商通告） |

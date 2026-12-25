@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T03:50:23Z",
+  "generated": "2026-12-25T04:49:59Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3547,
+  "entries": 3557,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 14.0,
-    "kev_disclosed_to_added_n": 978,
-    "kev_population": 978,
+    "kev_disclosed_to_added_n": 988,
+    "kev_population": 988,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 941,
-    "wild_missing_dates": 767
+    "wild_population": 951,
+    "wild_missing_dates": 777
   },
   "items": [
     {
@@ -87053,6 +87053,101 @@
       },
       "buildable": true,
       "env_ref": "novi-survey"
+    },
+    {
+      "id": "CVE-2022-27926",
+      "product": {
+        "en": "Zimbra Collaboration Suite (ZCS) 9.0",
+        "zh-TW": "Zimbra Collaboration Suite (ZCS) 9.0"
+      },
+      "score": "3.1 6.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 2.0 4.3 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Zimbra Collaboration Suite 9.0.0 至 p23（NVD CPE；/public/launchNewWindow.jsp 元件）",
+      "fixed": "Zimbra 9.0.0 Patch 24 或之後（依 NVD 影響上限 p23 與 reference 指向 P24 推定，廠商原文 inconclusive 未核實）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "vector": "AV:N/AC:M/Au:N/C:N/I:P/A:N",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/020000/CVE-2022-27926",
+      "mitigation": {
+        "patch": "升級 Zimbra 至 9.0.0 Patch 24 或之後（NVD 推定邊界，廠商原文 inconclusive）；KEV requiredAction 為依廠商指示套用更新",
+        "workaround": "廠商未載 workaround（inconclusive），不編造",
+        "detection": "廠商未給偵測指標（inconclusive）；盤點 Zimbra 版本與 patch 層級，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-04-22",
+        "kev_added": "2023-04-03",
+        "kev_due": "2023-04-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "zimbra-security-center-advisory",
+          "upstream": "https://wiki.zimbra.com/wiki/Security_Center",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:N/AC:M/Au:N/C:N/I:P/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "zimbra-collaboration-suite-zcs-9-0"
     },
     {
       "id": "CVE-2026-40217",
@@ -197005,6 +197100,290 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2017-7494",
+      "product": {
+        "en": "Samba (smbd)",
+        "zh-TW": "Samba (smbd)"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 向量版本 3.0 同分並列）); 2.0 10.0 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Samba 3.5.0 起至 4.6.4／4.5.10／4.4.14 之前（廠商通告／NVD CPE）",
+      "fixed": "Samba 4.6.4、4.5.10、4.4.14 或套用廠商補丁（廠商通告）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 向量版本 3.0 同分並列）"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2017/000000/CVE-2017-7494",
+      "mitigation": {
+        "patch": "升級 Samba 至 4.6.4／4.5.10／4.4.14 或套用廠商補丁；KEV requiredAction 為依廠商指示套用更新",
+        "workaround": "廠商明載：於 smb.conf [global] 加入 nt pipe support = no 並重啟 smbd（可能影響 Windows 客戶端預期功能）",
+        "detection": "廠商通告未載偵測指標（inconclusive）；盤點 Samba 版本與可寫共享暴露面，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2023-03-30",
+        "kev_due": "2023-04-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "samba-cve-2017-7494-advisory",
+          "upstream": "https://www.samba.org/samba/security/CVE-2017-7494.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.4.14"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 向量版本 3.0 同分並列）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-39197",
+      "product": {
+        "en": "Cobalt Strike Teamserver",
+        "zh-TW": "Cobalt Strike Teamserver"
+      },
+      "score": "3.1 6.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）)",
+      "affected": "Cobalt Strike 4.7.1 之前（NVD CPE；描述 through 4.7）",
+      "fixed": "Cobalt Strike 4.7.1（依 NVD CPE 邊界與通告標題推知，廠商原文 403 inconclusive 未核實）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/030000/CVE-2022-39197",
+      "mitigation": {
+        "patch": "升級 Cobalt Strike 至 4.7.1 或之後（NVD 推定邊界，廠商原文 inconclusive）；KEV requiredAction 為依廠商指示套用更新",
+        "workaround": "廠商未載 workaround（inconclusive），不編造",
+        "detection": "廠商未給偵測指標（inconclusive）；盤點 Cobalt Strike 版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-09-23",
+        "kev_added": "2023-03-30",
+        "kev_due": "2023-04-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "cobalt-strike-4-7-1-update-advisory",
+          "upstream": "https://www.cobaltstrike.com/blog/out-of-band-update-cobalt-strike-4-7-1/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.7.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 6.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-42948",
+      "product": {
+        "en": "Cobalt Strike 4.7.1 (UI)",
+        "zh-TW": "Cobalt Strike 4.7.1 (UI)"
+      },
+      "score": "3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）)",
+      "affected": "Cobalt Strike 4.7.1（NVD CPE 唯一版本）",
+      "fixed": "Cobalt Strike 4.7.2 或之後（僅見 KEV notes URL slug，廠商正文 403 inconclusive 未核實）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-116"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-42948",
+      "mitigation": {
+        "patch": "由 Cobalt Strike 4.7.1 升至 4.7.2 或之後（廠商正文 inconclusive）；KEV requiredAction 為依廠商指示套用更新",
+        "workaround": "廠商未載 workaround（inconclusive），不編造",
+        "detection": "廠商未給偵測指標（inconclusive）；盤點 Cobalt Strike 版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2023-03-24",
+        "kev_added": "2023-03-30",
+        "kev_due": "2023-04-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "cobalt-strike-4-7-2-update-advisory",
+          "upstream": "https://www.cobaltstrike.com/blog/out-of-band-update-cobalt-strike-4-7-2/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -282713,6 +283092,194 @@
       "env_ref": "gcss-win32-x64-npm"
     },
     {
+      "id": "CVE-2013-3163",
+      "product": {
+        "en": "Internet Explorer 8–10",
+        "zh-TW": "Internet Explorer 8–10"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 2.0 9.3 (nvd@nist.gov（NVD Primary v2，並列）)",
+      "affected": "Internet Explorer 8、9、10（NVD CPE，含對應 Windows 版本）",
+      "fixed": "MS13-055 累積安全更新 KB2846071（廠商公告）；產品已 end-of-life",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "nvd@nist.gov（NVD Primary v2，並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2013/000000/CVE-2013-3163",
+      "mitigation": {
+        "patch": "套用 MS13-055 累積更新 KB2846071；產品已 end-of-life，KEV requiredAction 為仍在用應斷開",
+        "workaround": "廠商公告有載：將 Internet 與 Local intranet 安全區域設為 High 以封鎖 ActiveX Controls 與 Active Scripting（公告整體措施）；伺服器維持 IE Enhanced Security Configuration",
+        "detection": "廠商未載本 CVE 專屬入侵指標（inconclusive），僅通用部署工具指引；盤點 IE 版本與更新套用情形，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2023-03-30",
+        "kev_due": "2023-04-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms13-055-advisory",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-055",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "nvd@nist.gov（NVD Primary v2，並列）",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "internet-explorer-8-10"
+    },
+    {
+      "id": "CVE-2022-3038",
+      "product": {
+        "en": "Chrome (Network Service)",
+        "zh-TW": "Chrome (Network Service)"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商評級 Critical 並列見 notes）)",
+      "affected": "Google Chrome 105.0.5195.52 之前（廠商通告／NVD CPE；其他 Chromium 瀏覽器亦可能受影響）",
+      "fixed": "Chrome 105.0.5195.52（Windows 105.0.5195.52/53/54）或之後（廠商通告）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商評級 Critical 並列見 notes）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/000000/CVE-2022-3038",
+      "mitigation": {
+        "patch": "升級 Chrome 至 105.0.5195.52（Windows 52/53/54）或之後，其他 Chromium 瀏覽器升級至含此修復之版本；KEV requiredAction 為依廠商指示套用更新",
+        "workaround": "廠商通告未載 workaround（inconclusive），不編造；未升級前避免開啟不可信網頁內容為一般防禦面建議，非廠商口徑",
+        "detection": "廠商未給偵測指標（inconclusive）；盤點 Chrome／Chromium 瀏覽器版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-09-27",
+        "kev_added": "2023-03-30",
+        "kev_due": "2023-04-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-releases-20220830-advisory",
+          "upstream": "https://chromereleases.googleblog.com/2022/08/stable-channel-update-for-desktop_30.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "105.0.5195.52"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商評級 Critical 並列見 notes）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome-network-service"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -330087,6 +330654,417 @@
           "score": 7.8,
           "source": "secure@microsoft.com（NVD Secondary；無 NVD Primary v3.1，GHSA 同分同向量，MSRC 向量另帶 temporal 指標並列見 notes）",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-30900",
+      "product": {
+        "en": "iOS / iPadOS / macOS (GPU Drivers)",
+        "zh-TW": "iOS / iPadOS / macOS (GPU Drivers)"
+      },
+      "score": "3.1 7.8 (nvd@nist.gov（NVD Primary；無 GHSA 條目，廠商未給 CVSS 自評 inconclusive）); 2.0 9.3 (nvd@nist.gov（NVD Primary v2，向量 NETWORK 與 v3.1 LOCAL 不一致並列）)",
+      "affected": "iOS／iPadOS 14.8.1 之前及 15.0、macOS Big Sur 11.6.1 之前（廠商通告／NVD CPE）",
+      "fixed": "iOS／iPadOS 14.8.1 或 15.1、macOS Big Sur 11.6.1（廠商通告）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；無 GHSA 條目，廠商未給 CVSS 自評 inconclusive）"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "nvd@nist.gov（NVD Primary v2，向量 NETWORK 與 v3.1 LOCAL 不一致並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2021/030000/CVE-2021-30900",
+      "mitigation": {
+        "patch": "升級至 iOS／iPadOS 14.8.1 或 15.1、macOS Big Sur 11.6.1 或之後；KEV requiredAction 為依廠商指示套用更新",
+        "workaround": "廠商通告未載 workaround（inconclusive），不編造",
+        "detection": "廠商未給偵測指標（inconclusive）；盤點 iOS／iPadOS／macOS 版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2021-08-24",
+        "kev_added": "2023-03-30",
+        "kev_due": "2023-04-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "apple-ht212867-advisory",
+          "upstream": "https://support.apple.com/en-us/HT212867",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "14.8.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11.6.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "nvd@nist.gov（NVD Primary；無 GHSA 條目，廠商未給 CVSS 自評 inconclusive）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "nvd@nist.gov（NVD Primary v2，向量 NETWORK 與 v3.1 LOCAL 不一致並列）",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-38181",
+      "product": {
+        "en": "Mali GPU Kernel Driver",
+        "zh-TW": "Mali GPU Kernel Driver"
+      },
+      "score": "3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）)",
+      "affected": "Bifrost r0p0–r38p1 及 r39p0、Valhall r19p0–r38p1 及 r39p0、Midgard r4p0–r32p0（NVD 描述；CPE Midgard 上限 r31p0，兩源不一致並列）",
+      "fixed": "依裝置廠商更新至受影響範圍以外版本，確切 fixed 版號 inconclusive（Arm 原文 403、NVD 未載）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/030000/CVE-2022-38181",
+      "mitigation": {
+        "patch": "依裝置廠商更新 Mali GPU 驅動至受影響範圍以外（確切 fixed 版號 inconclusive）；KEV requiredAction 為依廠商指示套用更新",
+        "workaround": "廠商通告原文 403 未核到 workaround（inconclusive），不編造",
+        "detection": "廠商未給偵測指標（inconclusive）；盤點裝置 Mali GPU 驅動版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-10-26",
+        "kev_added": "2023-03-30",
+        "kev_due": "2023-04-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "arm-mali-gpu-driver-vulnerabilities-advisory",
+          "upstream": "https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "nvd@nist.gov（NVD Primary；GHSA 同分同向量）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-0266",
+      "product": {
+        "en": "Linux Kernel (ALSA PCM)",
+        "zh-TW": "Linux Kernel (ALSA PCM)"
+      },
+      "score": "3.1 7.0 (nvd@nist.gov（NVD Primary）); 3.1 7.9 (cve-coordination@google.com（NVD Secondary，衝突並列）); 3.1 7.8 (GHSA（與 NVD Primary／Google 均不同，三源並列）)",
+      "affected": "Linux kernel 4.14–<4.14.303、4.15–<4.19.270、4.20–<5.4.229、5.5–<5.10.163、5.11–<5.15.88、5.16–<6.1.6（NVD CPE；修復 commit 訊息 Cc stable 標 5.13+，口徑不同並列）",
+      "fixed": "含 commit 56b88b50565cd8b946a2d00b0c83927b7ebb055e 之核心，或 stable 4.14.303／4.19.270／5.4.229／5.10.163／5.15.88／6.1.6 或之後（NVD CPE 上限）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 7.9,
+          "vector": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:C/C:L/I:H/A:H",
+          "source": "cve-coordination@google.com（NVD Secondary，衝突並列）"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA（與 NVD Primary／Google 均不同，三源並列）"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2023/000000/CVE-2023-0266",
+      "mitigation": {
+        "patch": "升級至含 commit 56b88b5 之核心或對應 stable 修復版之後；KEV requiredAction 為依廠商指示套用更新",
+        "workaround": "上游未載 workaround（inconclusive），不編造",
+        "detection": "上游未給偵測指標（inconclusive）；盤點核心版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2023-01-30",
+        "kev_added": "2023-03-30",
+        "kev_due": "2023-04-20",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "linux-kernel-alsa-pcm-fix-advisory",
+          "upstream": "https://github.com/torvalds/linux/commit/56b88b50565cd8b946a2d00b0c83927b7ebb055e",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.14.303"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.9,
+          "source": "cve-coordination@google.com（NVD Secondary，衝突並列）",
+          "vector": "CVSS:3.1/AV:A/AC:H/PR:L/UI:N/S:C/C:L/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA（與 NVD Primary／Google 均不同，三源並列）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2023-26083",
+      "product": {
+        "en": "Mali GPU Kernel Driver",
+        "zh-TW": "Mali GPU Kernel Driver"
+      },
+      "score": "3.1 3.3 (nvd@nist.gov（NVD Primary）); 3.1 5.5 (GHSA（C:H 與 NVD C:L 不同，衝突並列；廠商未給 CVSS 自評 inconclusive）)",
+      "affected": "Midgard r6p0–r32p0、Bifrost r0p0–r42p0、Valhall r19p0–r42p0、Avalon r41p0–r42p0（NVD 描述／CPE）",
+      "fixed": "Bifrost／Valhall／Avalon r43p0 或之後（NVD CPE 邊界）；Midgard 修復版廠商原文 403 inconclusive",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 3.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+          "source": "nvd@nist.gov（NVD Primary）"
+        },
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "GHSA（C:H 與 NVD C:L 不同，衝突並列；廠商未給 CVSS 自評 inconclusive）"
+        }
+      ],
+      "cwe": [
+        "CWE-401"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2023/020000/CVE-2023-26083",
+      "mitigation": {
+        "patch": "依裝置廠商更新 Mali GPU 驅動：Bifrost／Valhall／Avalon 升至 r43p0 或之後（NVD CPE 邊界），Midgard 修復版 inconclusive；KEV requiredAction 為依廠商指示套用更新",
+        "workaround": "廠商通告原文 403 未核到 workaround（inconclusive），不編造",
+        "detection": "廠商未給偵測指標（inconclusive）；盤點裝置 Mali GPU 驅動版本，為一般防禦面建議"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2023-04-06",
+        "kev_added": "2023-04-07",
+        "kev_due": "2023-04-28",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "arm-mali-gpu-driver-vulnerabilities-advisory",
+          "upstream": "https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 5.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 3.3,
+          "source": "nvd@nist.gov（NVD Primary）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "source": "GHSA（C:H 與 NVD C:L 不同，衝突並列；廠商未給 CVSS 自評 inconclusive）",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
         }
       ],
       "priority": "P1",

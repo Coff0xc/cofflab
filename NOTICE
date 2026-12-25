@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3547 entries, 3638 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3557 entries, 3648 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -72,6 +72,9 @@ CVE-2013-0648
 CVE-2013-2597
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2013-3163
+  sources/microsoft-ms13-055-advisory  license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-055
 CVE-2013-3893
   sources/microsoft-ms13-080    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-080
@@ -192,6 +195,9 @@ CVE-2017-6742
 CVE-2017-6884
   sources/zyxel-emg2926-advisory  license unknown
                                 https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-command-injection-vulnerability-in-emg2926-q10a-ethernet-cpe
+CVE-2017-7494
+  sources/samba-cve-2017-7494-advisory  license unknown
+                                https://www.samba.org/samba/security/CVE-2017-7494.html
 CVE-2017-7921
   sources/hikvision-camera-cve-2017-7921  license unknown
                                 https://www.hikvision.com/content/hikvision/sa/support/cybersecurity/security-advisory/security-notification--privilege-escalating-vulnerability-in-cer.html
@@ -438,6 +444,9 @@ CVE-2021-27878
 CVE-2021-29256
   sources/arm-mali-gpu-advisory  license unknown
                                 https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
+CVE-2021-30900
+  sources/apple-ht212867-advisory  license unknown
+                                https://support.apple.com/en-us/HT212867
 CVE-2021-30952
   sources/apple-webkit-cve-2021-30952  license unknown
                                 https://support.apple.com/en-us/102761
@@ -552,9 +561,15 @@ CVE-2022-26771
 CVE-2022-26925
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-27926
+  sources/zimbra-security-center-advisory  license unknown
+                                https://wiki.zimbra.com/wiki/Security_Center
 CVE-2022-29303
   sources/jvn-jvnvu92327282-advisory  license unknown
                                 https://jvn.jp/en/vu/JVNVU92327282/
+CVE-2022-3038
+  sources/google-chrome-releases-20220830-advisory  license unknown
+                                https://chromereleases.googleblog.com/2022/08/stable-channel-update-for-desktop_30.html
 CVE-2022-31199
   sources/netwrix-adv-2022-003-advisory  license unknown
                                 https://security.netwrix.com/Account/SignIn?ReturnUrl=%2FAdvisories%2FADV-2022-003
@@ -570,12 +585,21 @@ CVE-2022-37055
 CVE-2022-38028
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-38028
+CVE-2022-38181
+  sources/arm-mali-gpu-driver-vulnerabilities-advisory  license unknown
+                                https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
+CVE-2022-39197
+  sources/cobalt-strike-4-7-1-update-advisory  license unknown
+                                https://www.cobaltstrike.com/blog/out-of-band-update-cobalt-strike-4-7-1/
 CVE-2022-40799
   sources/ghsa-xh8c-gmc9-9v6x   license unknown
                                 https://github.com/advisories/GHSA-xh8c-gmc9-9v6x
 CVE-2022-41082
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-42948
+  sources/cobalt-strike-4-7-2-update-advisory  license unknown
+                                https://www.cobaltstrike.com/blog/out-of-band-update-cobalt-strike-4-7-2/
 CVE-2022-43769
   sources/pentaho-support-14455561548301  license unknown
                                 https://support.pentaho.com/hc/en-us/articles/14455561548301--Resolved-Pentaho-BA-Server-Failure-to-Sanitize-Special-Elements-into-a-Different-Plane-Special-Element-Injection-Versions-before-9-4-0-1-and-9-3-0-2-Impacted-CVE-2022-43769
@@ -588,6 +612,9 @@ CVE-2022-48503
 CVE-2022-48618
   sources/apple-advisory        license unknown
                                 https://support.apple.com/en-us/HT213530
+CVE-2023-0266
+  sources/linux-kernel-alsa-pcm-fix-advisory  license unknown
+                                https://github.com/torvalds/linux/commit/56b88b50565cd8b946a2d00b0c83927b7ebb055e
 CVE-2023-0386
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/cve-2023-0386
@@ -678,6 +705,9 @@ CVE-2023-25914
 CVE-2023-25915
   sources/divd-2023-00025       license unknown
                                 https://csirt.divd.nl/cases/DIVD-2023-00025/
+CVE-2023-26083
+  sources/arm-mali-gpu-driver-vulnerabilities-advisory  license unknown
+                                https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
 CVE-2023-26359
   sources/adobe-apsb23-25-advisory  license unknown
                                 https://helpx.adobe.com/security/products/coldfusion/apsb23-25.html

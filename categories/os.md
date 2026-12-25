@@ -1,8 +1,8 @@
-# OS / System / DevOps (418)
+# OS / System / DevOps (422)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (418)
+### OS / System / DevOps (422)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -424,3 +424,7 @@
 | [CVE-2023-20963](../entries/2023/020000/CVE-2023-20963) 🔥 📄 | Android Framework | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Android 11、12、12L、13 且安全修補層級早於 2023-03-01（廠商通告／NVD CPE） | 安全修補層級 2023-03-01 或之後（廠商通告） |
 | [CVE-2023-28206](../entries/2023/020000/CVE-2023-28206) 🔥 📄 | IOSurfaceAccelerator | 3.1 8.6 (nvd@nist.gov（NVD Primary；無 GHSA 條目，廠商未給 CVSS 自評 inconclusive）) | iOS／iPadOS 15.7.5 之前及 16.0–16.4.1 之前、macOS 11.7.6 之前、12.0–12.6.5 之前、13.0–13.3.1 之前（NVD CPE） | iOS／iPadOS 15.7.5 與 16.4.1、macOS Big Sur 11.7.6、Monterey 12.6.5、Ventura 13.3.1（廠商通告） |
 | [CVE-2023-28252](../entries/2023/020000/CVE-2023-28252) 🔥 📄 | Windows Common Log File System Driver | 3.1 7.8 (secure@microsoft.com（NVD Secondary；無 NVD Primary v3.1，GHSA 同分同向量，MSRC 向量另帶 temporal 指標並列見 notes）) | 2023 年 4 月修補前之受支援 Windows 用戶端與伺服器版本（NVD CPE 逐版本建置閾值） | 2023 年 4 月 Patch Tuesday 更新（廠商通告；如 Windows 10 22H2 建置 10.0.19045.2846、Windows 11 22H2 建置 10.0.22621.1555） |
+| [CVE-2021-30900](../entries/2021/030000/CVE-2021-30900) 🔥 📄 | iOS / iPadOS / macOS (GPU Drivers) | 3.1 7.8 (nvd@nist.gov（NVD Primary；無 GHSA 條目，廠商未給 CVSS 自評 inconclusive）); 2.0 9.3 (nvd@nist.gov（NVD Primary v2，向量 NETWORK 與 v3.1 LOCAL 不一致並列）) | iOS／iPadOS 14.8.1 之前及 15.0、macOS Big Sur 11.6.1 之前（廠商通告／NVD CPE） | iOS／iPadOS 14.8.1 或 15.1、macOS Big Sur 11.6.1（廠商通告） |
+| [CVE-2022-38181](../entries/2022/030000/CVE-2022-38181) 🔥 📄 | Mali GPU Kernel Driver | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Bifrost r0p0–r38p1 及 r39p0、Valhall r19p0–r38p1 及 r39p0、Midgard r4p0–r32p0（NVD 描述；CPE Midgard 上限 r31p0，兩源不一致並列） | 依裝置廠商更新至受影響範圍以外版本，確切 fixed 版號 inconclusive（Arm 原文 403、NVD 未載） |
+| [CVE-2023-0266](../entries/2023/000000/CVE-2023-0266) 🔥 📄 | Linux Kernel (ALSA PCM) | 3.1 7.0 (nvd@nist.gov（NVD Primary）); 3.1 7.9 (cve-coordination@google.com（NVD Secondary，衝突並列）); 3.1 7.8 (GHSA（與 NVD Primary／Google 均不同，三源並列）) | Linux kernel 4.14–<4.14.303、4.15–<4.19.270、4.20–<5.4.229、5.5–<5.10.163、5.11–<5.15.88、5.16–<6.1.6（NVD CPE；修復 commit 訊息 Cc stable 標 5.13+，口徑不同並列） | 含 commit 56b88b50565cd8b946a2d00b0c83927b7ebb055e 之核心，或 stable 4.14.303／4.19.270／5.4.229／5.10.163／5.15.88／6.1.6 或之後（NVD CPE 上限） |
+| [CVE-2023-26083](../entries/2023/020000/CVE-2023-26083) 🔥 📄 | Mali GPU Kernel Driver | 3.1 3.3 (nvd@nist.gov（NVD Primary）); 3.1 5.5 (GHSA（C:H 與 NVD C:L 不同，衝突並列；廠商未給 CVSS 自評 inconclusive）) | Midgard r6p0–r32p0、Bifrost r0p0–r42p0、Valhall r19p0–r42p0、Avalon r41p0–r42p0（NVD 描述／CPE） | Bifrost／Valhall／Avalon r43p0 或之後（NVD CPE 邊界）；Midgard 修復版廠商原文 403 inconclusive |

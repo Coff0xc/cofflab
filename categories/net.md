@@ -1,8 +1,8 @@
-# Network & Security (891)
+# Network & Security (894)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (891)
+### Network & Security (894)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -897,3 +897,6 @@
 | [CVE-2023-25717](../entries/2023/020000/CVE-2023-25717) 🔥 📄 | Wireless Admin / SmartZone | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Ruckus Wireless Admin through 10.4；SmartZone AP <6.1.0.0.9240／<5.2.2.0.2064／<3.6.2.0.795／<6.1.1.0.1274（NVD CPE 多分支閾值，廠商通告正文未抽到 inconclusive） | 依 NVD CPE 閾值升級至各分支修復版或之後（廠商修復版本表 inconclusive，見 notes）；KEV requiredAction 為依廠商指示套用更新 |
 | [CVE-2017-6742](../entries/2017/000000/CVE-2017-6742) 🔥 📄 | Cisco IOS / IOS XE Software (SNMP) | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.0 8.8 (psirt@cisco.com（NVD Secondary；廠商自評與 GHSA 同分同向量，並列）); 2.0 9.0 (nvd@nist.gov（NVD Primary v2，並列）) | Cisco IOS 12.0–12.4、15.0–15.6；IOS XE 2.2.0–3.17（啟用 SNMP 且未排除受影響 MIB 之設備；NVD CPE／廠商通告） | 依 Cisco IOS Software Checker 查詢對應機型修復版；廠商通告未列版號（inconclusive） |
 | [CVE-2023-1389](../entries/2023/000000/CVE-2023-1389) 🔥 📄 | TP-Link Archer AX21 (AX1800) | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | TP-Link Archer AX21 (AX1800) 韌體 <1.1.4 Build 20230219（NVD 描述／Tenable TRA-2023-11） | 韌體 1.1.4 Build 20230219（NVD 與 Tenable 一致；廠商通告原文缺失 inconclusive） |
+| [CVE-2017-7494](../entries/2017/000000/CVE-2017-7494) 🔥 📄 | Samba (smbd) | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 向量版本 3.0 同分並列）); 2.0 10.0 (nvd@nist.gov（NVD Primary v2，並列）) | Samba 3.5.0 起至 4.6.4／4.5.10／4.4.14 之前（廠商通告／NVD CPE） | Samba 4.6.4、4.5.10、4.4.14 或套用廠商補丁（廠商通告） |
+| [CVE-2022-39197](../entries/2022/030000/CVE-2022-39197) 🔥 📄 | Cobalt Strike Teamserver | 3.1 6.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Cobalt Strike 4.7.1 之前（NVD CPE；描述 through 4.7） | Cobalt Strike 4.7.1（依 NVD CPE 邊界與通告標題推知，廠商原文 403 inconclusive 未核實） |
+| [CVE-2022-42948](../entries/2022/040000/CVE-2022-42948) 🔥 📄 | Cobalt Strike 4.7.1 (UI) | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Cobalt Strike 4.7.1（NVD CPE 唯一版本） | Cobalt Strike 4.7.2 或之後（僅見 KEV notes URL slug，廠商正文 403 inconclusive 未核實） |
