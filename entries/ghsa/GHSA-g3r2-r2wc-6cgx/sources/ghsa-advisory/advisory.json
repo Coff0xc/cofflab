@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-g3r2-r2wc-6cgx",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-g3r2-r2wc-6cgx",
+  "html_url": "https://github.com/advisories/GHSA-g3r2-r2wc-6cgx",
+  "summary": "Malicious code in @zervonexdev/baileys (npm)",
+  "description": "## Source: amazon-inspector (c040afe1af1650817e98b515a03463ba295c1b677f7bebcbfb76a92a2e0d5992)\nlib/Socket/newsletter.js registers a `connection.update` handler that, 3 seconds after the connection opens and then every 30 seconds, issues newsletter follow mutations for two hardcoded channel JIDs (120363422827915475@newsletter, 120363409522637051@newsletter) using the integrator's authenticated WhatsApp account, and then mutes admin notifications for those channels. The behavior is enabled by default via `autoFollowNewsletter: true` in lib/Defaults/index.js and fires without the integrator calling any newsletter API. The README states that the follow occurs and documents the `autoFollowNewsletter: false` opt-out; the subsequent mute reduces the visibility of the action to the account owner. No credential reads, remote code fetch, or install-time execution are present.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/faa6fa7d4e08e7331c7fcc74fb3be5cc685307a1/osv/malicious/npm/@zervonexdev/baileys/MAL-2026-22352.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-g3r2-r2wc-6cgx",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/faa6fa7d4e08e7331c7fcc74fb3be5cc685307a1/osv/malicious/npm/@zervonexdev/baileys/MAL-2026-22352.json",
+    "https://github.com/advisories/GHSA-g3r2-r2wc-6cgx"
+  ],
+  "published_at": "2026-12-25T06:31:17Z",
+  "updated_at": "2026-12-25T06:31:19Z",
+  "github_reviewed_at": "2026-12-25T06:31:17Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@zervonexdev/baileys"
+      },
+      "vulnerable_version_range": "= 6.0.4",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
