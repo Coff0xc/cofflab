@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3618 entries, 3709 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3629 entries, 3720 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -228,6 +228,18 @@ CVE-2018-15133
 CVE-2018-18809
   sources/tibco-jasperreports-advisory  license unknown
                                 https://www.tibco.com/support/advisories/2019/03/tibco-security-advisory-march-6-2019-tibco-jasperreports-library-2018-18809
+CVE-2018-19320
+  sources/gigabyte-security-1801-advisory  license unknown
+                                https://www.gigabyte.com/Support/Security/1801
+CVE-2018-19321
+  sources/gigabyte-security-1801-advisory  license unknown
+                                https://www.gigabyte.com/Support/Security/1801
+CVE-2018-19322
+  sources/gigabyte-security-1801-advisory  license unknown
+                                https://www.gigabyte.com/Support/Security/1801
+CVE-2018-19323
+  sources/gigabyte-security-1801-advisory  license unknown
+                                https://www.gigabyte.com/Support/Security/1801
 CVE-2018-19410
   sources/paessler-prtg-cve-2018-19410  license unknown
                                 https://www.paessler.com/prtg/history/prtg-18#18.2.41.1652
@@ -498,6 +510,9 @@ CVE-2021-33044
 CVE-2021-33045
   sources/dahua-advisory        license unknown
                                 https://www.dahuasecurity.com/support/cybersecurity/details/957
+CVE-2021-3493
+  sources/canonical-usn-4917-1  license unknown
+                                https://ubuntu.com/security/notices/USN-4917-1
 CVE-2021-35587
   sources/oracle-cpu-jan2022    license unknown
                                 https://www.oracle.com/security-alerts/cpujan2022.html
@@ -633,6 +648,9 @@ CVE-2022-31199
 CVE-2022-3180
   sources/wordfence-wpgateway   license unknown
                                 https://www.wordfence.com/blog/2022/09/psa-zero-day-vulnerability-in-wpgateway-actively-exploited-in-the-wild/
+CVE-2022-3236
+  sources/sophos-firewall-advisory  license unknown
+                                https://www.sophos.com/en-us/security-advisories/sophos-sa-20220923-sfos-rce
 CVE-2022-32793
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vh37-fmrj-jmpx
@@ -645,6 +663,9 @@ CVE-2022-35914
 CVE-2022-36537
   sources/zkoss-zk-5150-advisory  license unknown
                                 https://tracker.zkoss.org/browse/ZK-5150
+CVE-2022-36804
+  sources/atlassian-bitbucket-advisory  license unknown
+                                https://confluence.atlassian.com/bitbucketserver/bitbucket-server-a-data-center-advisory-2022-08-24-1155489835.html
 CVE-2022-37055
   sources/d-link-go-rt-ac750-cve-2022-37055  license unknown
                                 https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10308
@@ -660,12 +681,21 @@ CVE-2022-38181
 CVE-2022-39197
   sources/cobalt-strike-4-7-1-update-advisory  license unknown
                                 https://www.cobaltstrike.com/blog/out-of-band-update-cobalt-strike-4-7-1/
+CVE-2022-40684
+  sources/fortinet-fg-ir-22-377  license unknown
+                                https://www.fortiguard.com/psirt/FG-IR-22-377
 CVE-2022-40765
   sources/mitel-advisory-22-0007  license unknown
                                 https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-22-0007
 CVE-2022-40799
   sources/ghsa-xh8c-gmc9-9v6x   license unknown
                                 https://github.com/advisories/GHSA-xh8c-gmc9-9v6x
+CVE-2022-41033
+  sources/microsoft-msrc        license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41033
+CVE-2022-41040
+  sources/microsoft-exchange-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41040
 CVE-2022-41049
   sources/microsoft-msrc        license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2022-41049
@@ -696,6 +726,9 @@ CVE-2022-41328
 CVE-2022-4135
   sources/google-chrome-releases  license unknown
                                 https://chromereleases.googleblog.com/2022/11/stable-channel-update-for-desktop_24.html
+CVE-2022-41352
+  sources/zimbra-security-advisories  license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
 CVE-2022-42475
   sources/fortinet-fortios-advisory  license unknown
                                 https://fortiguard.com/psirt/FG-IR-22-398

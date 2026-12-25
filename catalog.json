@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T09:43:10Z",
+  "generated": "2026-12-25T10:50:29Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3618,
+  "entries": 3629,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 14.0,
-    "kev_disclosed_to_added_n": 1040,
-    "kev_population": 1040,
+    "kev_disclosed_to_added_median_days": 14,
+    "kev_disclosed_to_added_n": 1051,
+    "kev_population": 1051,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1003,
-    "wild_missing_dates": 829
+    "wild_population": 1014,
+    "wild_missing_dates": 840
   },
   "items": [
     {
@@ -90802,6 +90802,296 @@
       },
       "buildable": true,
       "env_ref": "oracle-access-manager-oracle-fusion-middleware-opensso-agent"
+    },
+    {
+      "id": "CVE-2022-36804",
+      "product": {
+        "en": "Atlassian Bitbucket Server and Data Center",
+        "zh-TW": "Atlassian Bitbucket Server and Data Center"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (CNA 次要評分，與 NVD 並列)",
+      "affected": "Bitbucket Server and Data Center 7.0.0 至 8.3.0（含）（NVD 分段列舉）；Atlassian Cloud／bitbucket.org 不受影響",
+      "fixed": "Bitbucket 7.6.17、7.17.10、7.21.4、8.0.3、8.1.3、8.2.2、8.3.1 或之後版本，並同步更新 Bitbucket Mesh 節點",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CNA 次要評分，與 NVD 並列"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-88",
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/030000/CVE-2022-36804",
+      "mitigation": {
+        "patch": "升級 Bitbucket 至 7.6.17、7.17.10、7.21.4、8.0.3、8.1.3、8.2.2、8.3.1 或之後版本，並同步更新 Mesh 節點",
+        "workaround": "無法立即升級時設定 feature.public.access=false 全域關閉公開儲存庫；廠商明示非完整緩解，已有帳號攻擊者仍可能成功",
+        "detection": "廠商未公布專屬 IOC，inconclusive；盤點 7.0.0–8.3.0 實例與公開儲存庫設定，檢查 Bitbucket／反向代理日誌異常 API 請求及伺服器未授權程序或帳號活動"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-08-26",
+        "kev_added": "2022-09-30",
+        "kev_due": "2022-10-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "atlassian-bitbucket-advisory",
+          "upstream": "https://confluence.atlassian.com/bitbucketserver/bitbucket-server-a-data-center-advisory-2022-08-24-1155489835.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "8.3.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "CNA 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "atlassian-bitbucket-server-and-data-center"
+    },
+    {
+      "id": "CVE-2022-41040",
+      "product": {
+        "en": "Microsoft Exchange Server (on-premises)",
+        "zh-TW": "Microsoft Exchange Server (on-premises)"
+      },
+      "score": "3.1 8.8 (Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high)",
+      "affected": "Exchange Server 2013 Cumulative Update 23、2016 Cumulative Update 22／23、2019 Cumulative Update 11／12（NVD CPE）；Exchange Online 不受影響",
+      "fixed": "安裝 2022 年 11 月 Exchange Server Security Update 或之後版本；各 CU 精確修復建置 inconclusive，MSRC 頁為 JS 空殼未能核實",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high"
+        }
+      ],
+      "cwe": [
+        "CWE-918",
+        "CWE-269"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-41040",
+      "mitigation": {
+        "patch": "立即安裝 2022 年 11 月或之後 Exchange Server Security Update，URL Rewrite 規則不能取代正式修復",
+        "workaround": "修補前啟用 Exchange Emergency Mitigation Service 或 EOMTv2／IIS URL Rewrite 阻擋涉及 Autodiscover 與 PowerShell 之異常請求，並停用非管理員遠端 PowerShell 存取；安裝正式更新後廠商稱舊緩解不再建議",
+        "detection": "檢查 Exchange 建置是否低於 2022 年 11 月安全更新、IIS／Exchange 日誌異常 Autodiscover 與 PowerShell 請求，及 Defender 偵測 Exploit:Script/ExchgProxyRequest.A、Backdoor:Win32/RewriteHttp.A；精確 IOC 清單 inconclusive"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-10-04",
+        "kev_added": "2022-09-30",
+        "kev_due": "2022-10-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-exchange-advisory",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41040",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-exchange-server-on-premises"
+    },
+    {
+      "id": "CVE-2022-41352",
+      "product": {
+        "en": "Zimbra Collaboration Suite (ZCS)",
+        "zh-TW": "Zimbra Collaboration Suite (ZCS)"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (CNA 次要評分，與 NVD 並列)",
+      "affected": "Zimbra Collaboration Suite 8.8.15（至 Patch 33.1）與 9.0.0（至 Patch 26）（NVD CPE 逐 patch 列舉）",
+      "fixed": "Zimbra Collaboration Suite 9.0.0 Patch 27 或 8.8.15 Patch 34 或之後版本（廠商通告表）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CNA 次要評分，與 NVD 並列"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal",
+        "file-upload"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-41352",
+      "mitigation": {
+        "patch": "升級 Zimbra Collaboration Suite 至 9.0.0 Patch 27 或 8.8.15 Patch 34 或之後版本",
+        "workaround": "安裝 pax 使 amavis 優先以 pax 取代 cpio 解壓郵件附件（廠商論壇與 NVD 描述均提及）",
+        "detection": "廠商未公布 IOC，inconclusive；盤點 ZCS 版本與是否缺 pax，檢查 web 公開目錄異常新增檔案及異常帳戶存取紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-09-27",
+        "kev_added": "2022-10-20",
+        "kev_due": "2022-11-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "zimbra-security-advisories",
+          "upstream": "https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CNA 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "zimbra-collaboration-suite-zcs"
     },
     {
       "id": "CVE-2026-40217",
@@ -204925,6 +205215,246 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-3236",
+      "product": {
+        "en": "Sophos Firewall (User Portal and Webadmin)",
+        "zh-TW": "Sophos Firewall (User Portal and Webadmin)"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (Sophos 次要評分，與 NVD 並列); 3.1 9.8 (CNA 次要評分，與 NVD 並列)",
+      "affected": "Sophos Firewall v19.0 MR1（19.0.1）及更舊版本（NVD CPE versionEndIncluding 19.0.1）",
+      "fixed": "Sophos Firewall v18.5 MR5（18.5.5）、v19.0 MR2（19.0.2）、v19.5 GA 或之後受支援版本；舊版本須套用廠商 hotfix",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Sophos 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CNA 次要評分，與 NVD 並列"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-74"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/000000/CVE-2022-3236",
+      "mitigation": {
+        "patch": "升級 Sophos Firewall 至 v18.5 MR5（18.5.5）、v19.0 MR2（19.0.2）、v19.5 GA 或之後受支援版本；舊版本確認已套用 hotfix 並開啟自動安裝 hotfix",
+        "workaround": "確保 User Portal 與 Webadmin 不暴露於 WAN，停用其 WAN 存取，改以 VPN 或 Sophos Central／Fusion 遠端存取與管理",
+        "detection": "廠商專屬 IOC inconclusive；檢查防火牆版本、hotfix 狀態及 User Portal／Webadmin WAN 暴露情形，檢視管理員帳號、VPN 使用者與防火牆規則未授權變更"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-09-25",
+        "kev_added": "2022-09-23",
+        "kev_due": "2022-10-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "sophos-firewall-advisory",
+          "upstream": "https://www.sophos.com/en-us/security-advisories/sophos-sa-20220923-sfos-rce",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "18.5"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Sophos 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CNA 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-40684",
+      "product": {
+        "en": "Fortinet FortiOS / FortiProxy / FortiSwitchManager",
+        "zh-TW": "Fortinet FortiOS / FortiProxy / FortiSwitchManager"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (Fortinet 次要評分，與 NVD 並列)",
+      "affected": "FortiOS 7.2.0–7.2.1、7.0.0–7.0.6；FortiProxy 7.2.0、7.0.0–7.0.6；FortiSwitchManager 7.2.0、7.0.0（廠商表）",
+      "fixed": "FortiOS 7.2.2／7.0.7 或之後（FG6000F、7000E／F 另列 7.0.5 B8001 或之後）；FortiProxy 7.2.1／7.0.7 或之後；FortiSwitchManager 7.2.1／7.0.1 或之後",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Fortinet 次要評分，與 NVD 並列"
+        }
+      ],
+      "cwe": [
+        "CWE-288",
+        "CWE-287",
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-40684",
+      "mitigation": {
+        "patch": "升級 FortiOS 至 7.2.2／7.0.7、FortiProxy 至 7.2.1／7.0.7、FortiSwitchManager 至 7.2.1／7.0.1 或之後版本",
+        "workaround": "停用 HTTP／HTTPS 管理介面，或以 local-in policy／trust-ip 限制可達管理介面之來源 IP（廠商原文）",
+        "detection": "廠商 IOC：裝置日誌 user=Local_Process_Access、異常 super_admin 帳戶 fortigate-tech-support、設定檔被下載紀錄；盤點管理介面暴露面與管理員帳戶清單"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-10-18",
+        "kev_added": "2022-10-11",
+        "kev_due": "2022-11-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "fortinet-fg-ir-22-377",
+          "upstream": "https://www.fortiguard.com/psirt/FG-IR-22-377",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.2.0"
+            },
+            {
+              "last_affected": "7.2.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.0.0"
+            },
+            {
+              "last_affected": "7.0.6"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Fortinet 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -350950,6 +351480,785 @@
           "score": 7.8,
           "source": "NVD 主要評分，CISA 次要評分相同",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-19320",
+      "product": {
+        "en": "GIGABYTE APP Center / AORUS GRAPHICS ENGINE / XTREME GAMING ENGINE / OC GURU II (GDrv driver)",
+        "zh-TW": "GIGABYTE APP Center / AORUS GRAPHICS ENGINE / XTREME GAMING ENGINE / OC GURU II (GDrv driver)"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 3.1 7.8 (CNA 次要評分，與 NVD 並列); 2.0 7.2 (NVD CVSS v2 評分)",
+      "affected": "GIGABYTE APP Center v1.05.21 及更早、AORUS GRAPHICS ENGINE 1.57 之前、XTREME GAMING ENGINE 1.26 之前、OC GURU II v2.08（NVD／GHSA 描述）；NVD CPE 另列 APP Center < 19.0422.1，與描述界限不一致並列",
+      "fixed": "依廠商更新移出受影響範圍（AORUS GRAPHICS ENGINE 1.57、XTREME GAMING ENGINE 1.26 為描述邊界外首版；APP Center 描述界限高於 1.05.21 與 NVD CPE 界限 19.0422.1 不一致、OC GURU II 官方修復版 inconclusive，廠商頁回傳 403 未能核實）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CNA 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/010000/CVE-2018-19320",
+      "mitigation": {
+        "patch": "依 KEV 指示套用廠商更新；依廠商更新移出受影響範圍（AORUS GRAPHICS ENGINE 1.57、XTREME GAMING ENGINE 1.26 為描述邊界外首版；APP Center 描述界限高於 1.05.21 與 NVD CPE 界限 19.0422.1 不一致、OC GURU II 官方修復版 inconclusive，廠商頁回傳 403 未能核實）",
+        "workaround": "廠商未公開 workaround，inconclusive；若不需相關 GIGABYTE 工具，評估停用或移除 GDrv 驅動程式元件（保守處置，非廠商公開指引）",
+        "detection": "廠商偵測指引 inconclusive；盤點四項產品版本及 GDrv 驅動程式元件是否存在，監控異常驅動程式載入、服務建立與本機權限提升行為"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-10-24",
+        "kev_due": "2022-11-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "gigabyte-security-1801-advisory",
+          "upstream": "https://www.gigabyte.com/Support/Security/1801",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.57"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.26"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.05.21"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CNA 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-19321",
+      "product": {
+        "en": "GIGABYTE APP Center / AORUS GRAPHICS ENGINE / XTREME GAMING ENGINE / OC GURU II (GPCIDrv and GDrv drivers)",
+        "zh-TW": "GIGABYTE APP Center / AORUS GRAPHICS ENGINE / XTREME GAMING ENGINE / OC GURU II (GPCIDrv and GDrv drivers)"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 3.1 7.8 (CNA 次要評分，與 NVD 並列); 2.0 7.2 (NVD CVSS v2 評分)",
+      "affected": "GIGABYTE APP Center v1.05.21 及更早、AORUS GRAPHICS ENGINE 1.57 之前、XTREME GAMING ENGINE 1.26 之前、OC GURU II v2.08（NVD／GHSA 描述）；NVD CPE 另列 APP Center < 19.0422.1，與描述界限不一致並列",
+      "fixed": "依廠商更新移出受影響範圍（AORUS GRAPHICS ENGINE 1.57、XTREME GAMING ENGINE 1.26 為描述邊界外首版；APP Center 描述界限高於 1.05.21 與 NVD CPE 界限 19.0422.1 不一致、OC GURU II 官方修復版 inconclusive，廠商頁回傳 403 未能核實）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CNA 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/010000/CVE-2018-19321",
+      "mitigation": {
+        "patch": "依 KEV 指示套用廠商更新；依廠商更新移出受影響範圍（AORUS GRAPHICS ENGINE 1.57、XTREME GAMING ENGINE 1.26 為描述邊界外首版；APP Center 描述界限高於 1.05.21 與 NVD CPE 界限 19.0422.1 不一致、OC GURU II 官方修復版 inconclusive，廠商頁回傳 403 未能核實）",
+        "workaround": "廠商未公開 workaround，inconclusive；若不需相關 GIGABYTE 工具，評估停用或移除 GPCIDrv、GDrv 驅動程式元件（保守處置，非廠商公開指引）",
+        "detection": "廠商偵測指引 inconclusive；盤點四項產品版本及 GPCIDrv、GDrv 驅動程式元件是否存在，監控異常驅動程式載入、服務建立與本機權限提升行為"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-10-24",
+        "kev_due": "2022-11-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "gigabyte-security-1801-advisory",
+          "upstream": "https://www.gigabyte.com/Support/Security/1801",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.57"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.26"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.05.21"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CNA 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-19322",
+      "product": {
+        "en": "GIGABYTE APP Center / AORUS GRAPHICS ENGINE / XTREME GAMING ENGINE / OC GURU II (GPCIDrv and GDrv drivers)",
+        "zh-TW": "GIGABYTE APP Center / AORUS GRAPHICS ENGINE / XTREME GAMING ENGINE / OC GURU II (GPCIDrv and GDrv drivers)"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 3.1 7.8 (CNA 次要評分，與 NVD 並列); 2.0 4.6 (NVD CVSS v2 評分)",
+      "affected": "GIGABYTE APP Center v1.05.21 及更早、AORUS GRAPHICS ENGINE 1.57 之前、XTREME GAMING ENGINE 1.26 之前、OC GURU II v2.08（NVD／GHSA 描述）",
+      "fixed": "依廠商更新移出受影響範圍（AORUS GRAPHICS ENGINE 1.57、XTREME GAMING ENGINE 1.26 為描述邊界外首版；APP Center 高於 1.05.21、OC GURU II 官方修復版 inconclusive，廠商頁回傳 403 未能核實）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CNA 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-749"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/010000/CVE-2018-19322",
+      "mitigation": {
+        "patch": "依 KEV 指示套用廠商更新；依廠商更新移出受影響範圍（AORUS GRAPHICS ENGINE 1.57、XTREME GAMING ENGINE 1.26 為描述邊界外首版；APP Center 高於 1.05.21、OC GURU II 官方修復版 inconclusive，廠商頁回傳 403 未能核實）",
+        "workaround": "廠商未公開 workaround，inconclusive；若不需相關 GIGABYTE 工具，評估停用或移除 GPCIDrv、GDrv 驅動程式元件（保守處置，非廠商公開指引）",
+        "detection": "廠商偵測指引 inconclusive；盤點四項產品版本及 GPCIDrv、GDrv 驅動程式元件是否存在，監控異常驅動程式載入、服務建立與本機權限提升行為"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-10-24",
+        "kev_due": "2022-11-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "gigabyte-security-1801-advisory",
+          "upstream": "https://www.gigabyte.com/Support/Security/1801",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.57"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.26"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.05.21"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CNA 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-19323",
+      "product": {
+        "en": "GIGABYTE APP Center / AORUS GRAPHICS ENGINE / XTREME GAMING ENGINE / OC GURU II (GDrv driver)",
+        "zh-TW": "GIGABYTE APP Center / AORUS GRAPHICS ENGINE / XTREME GAMING ENGINE / OC GURU II (GDrv driver)"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (CNA 次要評分，與 NVD 並列); 2.0 9.0 (NVD CVSS v2 評分)",
+      "affected": "GIGABYTE APP Center v1.05.21 及更早、AORUS GRAPHICS ENGINE 1.57 之前、XTREME GAMING ENGINE 1.26 之前、OC GURU II v2.08（NVD／GHSA 描述）",
+      "fixed": "依廠商更新移出受影響範圍（AORUS GRAPHICS ENGINE 1.57、XTREME GAMING ENGINE 1.26 為描述邊界外首版；APP Center 高於 1.05.21、OC GURU II 官方修復版 inconclusive，廠商頁回傳 403 未能核實）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CNA 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/010000/CVE-2018-19323",
+      "mitigation": {
+        "patch": "依 KEV 指示套用廠商更新；依廠商更新移出受影響範圍（AORUS GRAPHICS ENGINE 1.57、XTREME GAMING ENGINE 1.26 為描述邊界外首版；APP Center 高於 1.05.21、OC GURU II 官方修復版 inconclusive，廠商頁回傳 403 未能核實）",
+        "workaround": "廠商未公開 workaround，inconclusive；若不需相關 GIGABYTE 工具，評估停用或移除 GDrv 驅動程式元件（保守處置，非廠商公開指引）",
+        "detection": "廠商偵測指引 inconclusive；盤點四項產品版本及 GDrv 驅動程式元件是否存在，監控異常驅動程式載入、服務建立與本機權限提升行為"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-10-24",
+        "kev_due": "2022-11-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "gigabyte-security-1801-advisory",
+          "upstream": "https://www.gigabyte.com/Support/Security/1801",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.57"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.26"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.05.21"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CNA 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-3493",
+      "product": {
+        "en": "Linux kernel overlayfs (Ubuntu kernel)",
+        "zh-TW": "Linux kernel overlayfs (Ubuntu kernel)"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 3.1 8.8 (Ubuntu 次要評分，與 NVD 並列); 2.0 7.2 (NVD CVSS v2 評分)",
+      "affected": "Ubuntu Linux 20.10、20.04 LTS、18.04 LTS 之受影響 kernel（USN-4917-1 列舉；NVD CPE 另列 LTS <18.04、18.04.1–<20.04、非 LTS <20.10）",
+      "fixed": "依 USN-4917-1 更新至對應 release 修復 kernel 套件（如 20.10 linux-image-5.8.0-50-generic 5.8.0-50.56、20.04 linux-image-5.4.0-72-generic 5.4.0-72.80）並重啟",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Ubuntu 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-863",
+        "CWE-270",
+        "CWE-269"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2021/000000/CVE-2021-3493",
+      "mitigation": {
+        "patch": "依 USN-4917-1 更新至對應 Ubuntu release 之修復 kernel 套件並重啟",
+        "workaround": "廠商通告未給 workaround，inconclusive；可評估限制非特權 user namespace／overlay mount（非廠商原文）",
+        "detection": "廠商未公布 IOC，inconclusive；盤點 Ubuntu 版本與 kernel 套件版本，留意本地低權限帳戶異常提權行為"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-10-20",
+        "kev_due": "2022-11-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "canonical-usn-4917-1",
+          "upstream": "https://ubuntu.com/security/notices/USN-4917-1",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "18.04"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "20.04"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "20.10"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Ubuntu 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-41033",
+      "product": {
+        "en": "Microsoft Windows COM+ Event System Service",
+        "zh-TW": "Microsoft Windows COM+ Event System Service"
+      },
+      "score": "3.1 7.8 (Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high)",
+      "affected": "Windows 10 1507／1607／1809／20H2／21H1／21H2、Windows 11 21H2／22H2、Windows Server 2016／2019／2022 各修復建置之前版本（NVD CPE）；NVD CPE 另列 Windows 7 SP1、8.1、Server 2008／2012 系，未給建置上限",
+      "fixed": "依 NVD CPE 升至對應建置或之後：Win10 1507 10.0.10240.19507、1607／Server 2016 10.0.14393.5427、1809／Server 2019 10.0.17763.3532、20H2 10.0.19042.2130、21H1 10.0.19043.2130、21H2 10.0.19044.2130、Win11 21H2 10.0.22000.1098、22H2 10.0.22621.674、Server 2022 10.0.20348.1129；舊版分支修復建置 inconclusive，廠商頁為 JS 空殼未能核實",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high"
+        }
+      ],
+      "cwe": [
+        "CWE-843"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-41033",
+      "mitigation": {
+        "patch": "安裝 Microsoft 2022 年 10 月累積更新，升至 NVD CPE 所列建置或之後版本；已終止支援之舊版分支應遷移至受支援版本",
+        "workaround": "廠商頁為 JS 空殼，workaround inconclusive",
+        "detection": "廠商偵測指引 inconclusive；盤點 Windows 版本／建置是否低於修復建置，留意本地低權限帳戶異常提權與 COM+ Event System 服務異常行為"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-10-12",
+        "kev_added": "2022-10-11",
+        "kev_due": "2022-11-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41033",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
       "priority": "P1",

@@ -1,8 +1,8 @@
-# Web / CMS (892)
+# Web / CMS (895)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (892)
+### Web / CMS (895)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -898,3 +898,6 @@
 | [CVE-2023-22952](../entries/2023/020000/CVE-2023-22952) 🔥 📄 | SugarCRM | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同值）) | SugarCRM 11.0.0 至 11.0.5 之前、12.0.0 至 12.0.2 之前（NVD configurations）；NVD 描述另作 before 12.0 Hotfix 91155，口徑並列（CWE-20 為 NVD Primary／KEV，CWE-94 為 Secondary，GHSA 兩者並載） | 11.0.5、12.0.2 或之後（NVD CPE versionEndExcluding 邊界推定），或 12.0 Hotfix 91155（NVD 描述）；廠商 SA-2023-001 現跳轉 documentation 首頁，原文 inconclusive |
 | [CVE-2018-18809](../entries/2018/010000/CVE-2018-18809) 🔥 📄 | TIBCO JasperReports Library／Server | 3.1 6.5 (NVD 主要評分); 3.0 9.9 (TIBCO 次要評分，與 NVD 並列); 2.0 4.0 (NVD CVSS v2 評分) | JasperReports Library 6.3.4 以下、6.4.1、6.4.2、6.4.21、7.1.0、7.2.0；Library Community Edition 6.7.0 以下；Library for ActiveMatrix BPM 6.4.21 以下；JasperReports Server 6.3.4 以下、6.4.0、6.4.1、6.4.2、6.4.3、7.1.0；Server Community Edition 6.4.3 以下與 7.1.0；Server for ActiveMatrix BPM 6.4.3 以下；Jaspersoft for AWS with Multi-Tenancy 與 Jaspersoft Reporting and Analytics for AWS 7.1.0 以下（NVD 描述） | 廠商通告頁回傳 403，修復版本 inconclusive，未能核實；應依 TIBCO 通告升級至其指定修復版 |
 | [CVE-2021-35587](../entries/2021/030000/CVE-2021-35587) 🔥 📄 | Oracle Access Manager（Oracle Fusion Middleware，OpenSSO Agent） | 3.1 9.8 (Oracle CNA 評分，NVD 描述與廠商風險矩陣一致) | Oracle Access Manager 11.1.2.3.0、12.2.1.3.0、12.2.1.4.0（OpenSSO Agent 元件） | 套用 Oracle Critical Patch Update January 2022 對應補丁（廠商通告未給單一修復版本號，補丁明細見 My Oracle Support Note 2817011.1） |
+| [CVE-2022-36804](../entries/2022/030000/CVE-2022-36804) 🔥 📄 | Atlassian Bitbucket Server and Data Center | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (CNA 次要評分，與 NVD 並列) | Bitbucket Server and Data Center 7.0.0 至 8.3.0（含）（NVD 分段列舉）；Atlassian Cloud／bitbucket.org 不受影響 | Bitbucket 7.6.17、7.17.10、7.21.4、8.0.3、8.1.3、8.2.2、8.3.1 或之後版本，並同步更新 Bitbucket Mesh 節點 |
+| [CVE-2022-41040](../entries/2022/040000/CVE-2022-41040) 🔥 📄 | Microsoft Exchange Server (on-premises) | 3.1 8.8 (Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high) | Exchange Server 2013 Cumulative Update 23、2016 Cumulative Update 22／23、2019 Cumulative Update 11／12（NVD CPE）；Exchange Online 不受影響 | 安裝 2022 年 11 月 Exchange Server Security Update 或之後版本；各 CU 精確修復建置 inconclusive，MSRC 頁為 JS 空殼未能核實 |
+| [CVE-2022-41352](../entries/2022/040000/CVE-2022-41352) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (CNA 次要評分，與 NVD 並列) | Zimbra Collaboration Suite 8.8.15（至 Patch 33.1）與 9.0.0（至 Patch 26）（NVD CPE 逐 patch 列舉） | Zimbra Collaboration Suite 9.0.0 Patch 27 或 8.8.15 Patch 34 或之後版本（廠商通告表） |
