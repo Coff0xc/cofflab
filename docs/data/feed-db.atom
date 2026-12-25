@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab db entries</title><id>urn:cofflab:feed:cofflab db entries</id><updated>2026-12-25T14:59:29Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab db entries</title><id>urn:cofflab:feed:cofflab db entries</id><updated>2026-12-25T20:44:35Z</updated>
 <entry><title>CVE-2023-28432 MinIO</title><id>urn:cofflab:CVE-2023-28432</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-28432"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2022-24706 Apache CouchDB</title><id>urn:cofflab:CVE-2022-24706</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-24706"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2013-3993 IBM InfoSphere BigInsights</title><id>urn:cofflab:CVE-2013-3993</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2013-3993"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2024-27348 Apache HugeGraph-Server</title><id>urn:cofflab:CVE-2024-27348</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2024-27348"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2023-28434 MinIO</title><id>urn:cofflab:CVE-2023-28434</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-28434"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-155101 MongoDB Ops Manager</title><id>urn:cofflab:CVE-2026-155101</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-155101"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>

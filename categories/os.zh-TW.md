@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（479）
+# 作業系統 / 系統 / DevOps（482）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (479)
+### 作業系統 / 系統 / DevOps (482)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -485,3 +485,6 @@
 | [CVE-2015-1769](../entries/2015/000000/CVE-2015-1769) 🔥 📄 | Microsoft Windows Mount Manager | 3.1 6.6 (NVD 次要評分); 2.0 7.2 (NVD 主要評分) | Microsoft Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT Gold 與 8.1、Windows 10 之 Mount Manager（NVD 描述口徑；CPE 為逐一枚舉上述作業系統版本，無版本區間界限） | Microsoft 安全更新 3071756（MS15-085，廠商正文核實，HTTP 200；Windows 10 對應更新為 3081436；修正方式為移除 Mount Manager 元件中之易受攻擊程式碼） |
 | [CVE-2015-2360](../entries/2015/000000/CVE-2015-2360) 🔥 📄 | Microsoft Windows Win32k | 3.1 8.8 (NVD 次要評分); 2.0 7.2 (NVD 主要評分) | Microsoft Windows Server 2003 SP2 與 R2 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT Gold 與 8.1 之 win32k.sys（NVD 描述口徑；CPE 為逐一枚舉上述作業系統版本，無版本區間界限） | Microsoft 安全更新 3057839（MS15-061，廠商正文核實，HTTP 200；修正 Windows 核心模式驅動程式處理記憶體物件與驗證使用者輸入之方式） |
 | [CVE-2015-6175](../entries/2015/000000/CVE-2015-6175) 🔥 📄 | Microsoft Windows | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (NVD 次要評分); 3.1 7.8 (GHSA 評分); 2.0 7.2 (NVD 主要評分) | Microsoft Windows 10 Gold（NVD 描述口徑；CPE 為 windows_10_1507，無版本界限欄位） | MS15-135 安全更新（KB3119075，Windows 10 更新 3116869，廠商正文核實；廠商未給版本號式修復版本，以更新編號為準） |
+| [CVE-2014-3153](../entries/2014/000000/CVE-2014-3153) 🔥 📄 | Linux Kernel | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (NVD 次要評分); 3.1 7.8 (GHSA 評分); 2.0 7.2 (NVD 主要評分) | Linux 核心 3.14.5 之前版本（NVD 描述口徑；CPE 界限含 3.2.60 之前、3.3 至 3.4.92 之前、3.5 至 3.10.42 之前、3.11 至 3.12.22 之前、3.13 至 3.14.6 之前，另列多個發行版版本，與描述口徑並列保留） | Debian wheezy 之 linux 3.2.57-3+deb7u2（Debian 通告正文核實）；各 stable 分支界限 3.2.60／3.4.92／3.10.42／3.12.22／3.14.6 為 NVD CPE versionEndExcluding，上游修復 commit e9c243a5a6de0be8e584c604d353412584b592f8（NVD references 列示，僅記錄未讀 patch 正文） |
+| [CVE-2014-4077](../entries/2014/000000/CVE-2014-4077) 🔥 📄 | Microsoft Input Method Editor | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (NVD 次要評分); 3.1 7.8 (GHSA 評分); 2.0 9.3 (NVD 主要評分) | Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1 及 Office 2007 SP3，且已安裝 IMJPDCT.EXE（日文 IME）（NVD 描述口徑；CPE 含 office_2007_ime sp3 日文版與上述作業系統版本，無版本界限欄位） | MS14-078 安全更新（KB2992719，廠商正文核實；廠商未給版本號式修復版本，以更新編號為準） |
+| [CVE-2014-4148](../entries/2014/000000/CVE-2014-4148) 🔥 📄 | Microsoft Windows | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (NVD 次要評分); 3.1 8.8 (GHSA 評分); 2.0 9.3 (NVD 主要評分) | Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT Gold 與 8.1（NVD 描述口徑；CPE 為上述作業系統版本，無版本界限欄位） | MS14-058 安全更新（KB3000061，廠商正文核實；廠商未給版本號式修復版本，以更新編號為準） |

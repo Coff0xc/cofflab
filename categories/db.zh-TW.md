@@ -1,8 +1,8 @@
-# 資料庫（73）
+# 資料庫（74）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (73)
+### 資料庫 (74)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -79,3 +79,4 @@
 | [CVE-2023-28434](../entries/2023/020000/CVE-2023-28434) 🔥 📄 | MinIO | 3.1 8.8 (nvd@nist.gov（NVD Primary；GitHub Secondary 同分同向量，GHSA 向量含 E:H）) | MinIO <RELEASE.2023-03-20T20-16-18Z（前提：攻擊者持 arn:aws:s3:::* 權限憑證且 Console API 已啟用；廠商標題限 Linux／MacOS、正文未述 OS 限定，平臺範圍 inconclusive） | 升級至 RELEASE.2023-03-20T20-16-18Z 及更新（廠商公告與 NVD 口徑；補丁 commit 67f4ba154a27） |
 | [CVE-2023-28432](../entries/2023/020000/CVE-2023-28432) 🔥 📄 | MinIO | 3.1 7.5 (nvd@nist.gov（NVD Primary；GitHub Secondary 同分同向量；廠商通告 severity critical 但無 CVSS 分數、口徑並列）) | MinIO 叢集／分散式部署 RELEASE.2019-12-17T23-16-33Z 至 RELEASE.2023-03-20T20-16-18Z 之前（NVD CPE；廠商通告受影響範圍寫法與 NVD 不一致、並列保留） | MinIO RELEASE.2023-03-20T20-16-18Z（NVD 與廠商一致） |
 | [CVE-2022-24706](../entries/2022/020000/CVE-2022-24706) 🔥 📄 | Apache CouchDB | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分) | Apache CouchDB 3.2.2 之前（即 3.2.1 及以前），且 distribution／epmd 埠對外暴露的預設安裝 | Apache CouchDB 3.2.2 及之後，並改掉預設 Erlang cookie |
+| [CVE-2013-3993](../entries/2013/000000/CVE-2013-3993) 🔥 📄 | IBM InfoSphere BigInsights | 3.1 6.5 (NVD 次要評分，GHSA 評分一致); 2.0 3.5 (NVD 主要評分，廠商公告 CVSS 基礎分數一致) | IBM InfoSphere BigInsights 1.1 至 3.0（廠商正文核實，HTTP 200；NVD 描述口徑為早於 2.1.0.3 者，CPE 區間為早於 2.1.0.3，兩者口徑不同，廠商正文另涵蓋 3.0 版，照原文並列） | 廠商正文核實（HTTP 200）：2.1 與 2.1.0.2 版升級至 InfoSphere BigInsights 2.1.0.3，3.0 版升級至 3.0.0.1，1.1 至 2.0 版聯絡客戶支援 |

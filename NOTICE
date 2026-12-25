@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3752 entries, 3843 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3764 entries, 3855 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -126,6 +126,9 @@ CVE-2012-4969
 CVE-2012-5054
   sources/adobe-apsb12-19       license unknown
                                 http://www.adobe.com/support/security/bulletins/apsb12-19.html
+CVE-2013-0431
+  sources/oracle-java-cpu-feb-2013  license unknown
+                                https://www.oracle.com/security-alerts/javacpufeb2013.html
 CVE-2013-0643
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rv96-qgg3-4gv7
@@ -138,6 +141,9 @@ CVE-2013-1331
 CVE-2013-2094
   sources/redhat-rhsa-2013-0830  license unknown
                                 https://access.redhat.com/errata/RHSA-2013:0830.html
+CVE-2013-2423
+  sources/oracle-java-cpu-apr-2013  license unknown
+                                https://www.oracle.com/security-alerts/javacpuapr2013.html
 CVE-2013-2596
   sources/linux-kernel-changelog-3-8-9  license unknown
                                 https://www.kernel.org/pub/linux/kernel/v3.x/ChangeLog-3.8.9
@@ -150,12 +156,21 @@ CVE-2013-3163
 CVE-2013-3893
   sources/microsoft-ms13-080    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-080
+CVE-2013-3896
+  sources/microsoft-ms13-087    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-087
 CVE-2013-3918
   sources/microsoft-windows-cve-2013-3918  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-090
+CVE-2013-3993
+  sources/ibm-swg21677445       license unknown
+                                https://www.ibm.com/support/pages/security-bulletin-invalid-input-vulnerability-infosphere-biginsights-cve-2013-3993
 CVE-2013-6282
   sources/linux-kernel-changelog-3-5-5  license unknown
                                 https://www.kernel.org/pub/linux/kernel/v3.x/ChangeLog-3.5.5
+CVE-2013-7331
+  sources/microsoft-ms14-052    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-052
 CVE-2014-0196
   sources/redhat-cve-2014-0196-advisory  license unknown
                                 https://access.redhat.com/security/cve/CVE-2014-0196
@@ -165,24 +180,45 @@ CVE-2014-0497
 CVE-2014-0502
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-955p-xvq6-xggj
+CVE-2014-0546
+  sources/adobe-apsb14-19       license unknown
+                                https://helpx.adobe.com/security/products/reader/apsb14-19.html
 CVE-2014-100005
   sources/dlink-advisory        license unknown
                                 https://legacy.us.dlink.com/pages/product.aspx?id=4587b63118524aec911191cc81605283
 CVE-2014-2120
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-CVE-2014-2120
+CVE-2014-2817
+  sources/microsoft-ms14-051    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-051
 CVE-2014-3120
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2014-3153
+  sources/debian-dsa-2949       license unknown
+                                http://www.debian.org/security/2014/dsa-2949
 CVE-2014-3931
   sources/mrlg-advisory         license unknown
                                 https://mrlg.op-sec.us/
+CVE-2014-4077
+  sources/microsoft-ms14-078    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-078
+CVE-2014-4123
+  sources/microsoft-ms14-056    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-056
+CVE-2014-4148
+  sources/microsoft-ms14-058    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-058
 CVE-2014-6278
   sources/gnu-bash43-027        license unknown
                                 http://ftp.gnu.org/gnu/bash/bash-4.3-patches/bash43-027
 CVE-2014-8361
   sources/zdi-15-155-advisory   license unknown
                                 https://www.zerodayinitiative.com/advisories/ZDI-15-155/
+CVE-2014-8439
+  sources/adobe-apsb14-26       license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb14-26.html
 CVE-2015-0016
   sources/microsoft-ms15-004    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-004
