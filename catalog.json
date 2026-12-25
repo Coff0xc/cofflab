@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T23:31:15Z",
+  "generated": "2026-12-25T23:34:35Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3789,
   "timeline_metrics": {
@@ -5776,7 +5776,7 @@
         "detection": "無公開 IOC 資料；查存取日誌中未認證存取受保護管理功能與內部資源的異常請求及認證繞過跡象。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-01-21",
         "kev_added": "2026-08-24",
@@ -16128,7 +16128,7 @@
         "detection": "查 PIA WebLogic 存取紀錄中 /PSEMHUB/ 與百分號編碼變體（如 /%50SEMHUB/）的 POST、PSEMHUB.war 目錄內新增 JSP（如 x.jsp、u.jsp）、Ple64.exe（SIDEEYE）與 /tmp 內 MeshAgent 檔案（meshagent、meshagent.msh、meshagent.db）；Mandiant 公布網路 IOC 含 5.199.162.157、104.219.234.138、162.219.30.165。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-06-11",
         "kev_added": "2026-06-12",
@@ -32675,7 +32675,7 @@
         "detection": "查 libs/class-license-sync.php、mu-plugins 與 uploads 目錄未知 PHP 檔案、無密碼管理員帳戶、移除外掛後仍存活的排程任務，及後門 REST 端點的存取記錄。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-08-13",
         "kev_added": null,
@@ -32787,7 +32787,7 @@
         "detection": "查 app/Library/updater/NinjaTableDataSync.php、mu-plugins 與 uploads 目錄未知 PHP 檔案、無密碼管理員帳戶、移除外掛後仍存活的排程任務，及後門 REST 端點的存取記錄。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-08-13",
         "kev_added": null,
@@ -34754,7 +34754,7 @@
         "detection": "查存取日誌中 POST /pmc-bin/upload_fcgi 且 uploadDir 含路徑遍歷序列或 uploadName 為 .php 等可執行副檔名的請求；查 web root 未知 PHP 檔案。Shadowserver Foundation 於 2025-01-20 首次觀測到利用證據；公開 IOC 無公開資料。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-30",
         "kev_added": null,
@@ -55428,7 +55428,7 @@
         "detection": "無公開 IOC（Adobe 未公布攻擊者、受害組織或 IOC）；查 Web 日誌路徑遍歷請求、ColdFusion 行程異常子程序與網站目錄新增檔案。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-06-30",
         "kev_added": "2026-07-07",
@@ -70050,7 +70050,7 @@
         "detection": "PTC 公佈 IOC：封鎖 C2 IP 5.180.41.35 及多個攻擊者 IP；回查 HTTP 存取日誌中 POST 至 /Windchill/login/[0-9a-f]{16}.jsp 或 6 位十六進位檔名 JSP、含 X-windchill-req 標頭的請求（PTC 明言 Windchill 無此標頭的合法用途）；掃描 codebase/login 下十六進位命名 JSP 與 /tmp 或 Windchill 工作目錄的 flst.txt"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-06-17",
         "kev_added": "2026-06-25",
@@ -75085,7 +75085,7 @@
         "detection": "查 Identity Manager REST WebServices 未授權異常存取日誌（SANS ISC 觀察紀錄）；廠商無公開 IOC 資料。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-10-21",
         "kev_added": "2025-11-21",
@@ -76010,7 +76010,7 @@
         "detection": "無公開 IOC；稽核 Apriso 應用程式日誌與主機程序，留意應用程式衍生的異常子程序與程式碼產生行為。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-08-04",
         "kev_added": "2025-10-28",
@@ -76160,7 +76160,7 @@
         "detection": "無公開 IOC；稽核 Apriso 應用程式日誌中未認證或異常權限提升的存取記錄，並核對管理員權限異動。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-08-04",
         "kev_added": "2025-10-28",
@@ -77482,7 +77482,7 @@
         "detection": "狩獵 POST /apriso/WebServices/FlexNetOperationsService.svc/Invoke 異常 SOAP 請求、來源 IP 156.244.33.162 與 SHA256 292ea9dbc5a1d15b769edb5df1602418931122455223081064ad7ea4e8ab6821（SANS ISC 原文 IOC）。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-06-02",
         "kev_added": "2025-09-11",
@@ -81319,7 +81319,7 @@
         "detection": "廠商未公佈 IoC，如實標註；通用建議為稽核 Export 元件的異常低權限 HTTP 請求與反序列化錯誤日誌（非廠商公佈）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-02-17",
         "kev_added": "2025-02-24",
@@ -82229,7 +82229,7 @@
         "detection": "無公開 IoC；查 ProjectSend 日誌中未認證設定修改請求（通告與 KEV 未載 IoC，此為識別方向）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-11-26",
         "kev_added": "2024-12-03",
@@ -82418,7 +82418,7 @@
         "detection": "無公開 IoC；查 CyberPanel 存取日誌中認證繞過跡象與異常命令執行（通告與 KEV 未載 IoC，此為識別方向）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-10-30",
         "kev_added": "2024-12-04",
@@ -82512,7 +82512,7 @@
         "detection": "廠商日誌檢查法：在 logs 目錄以 grep／findstr 查 proself_updater.log 是否含 AfterRebootCheckLogic 與 Proself Ver 字串，有輸出即疑似遭攻擊（廠商通告原文）；除此之外無其他官方 IoC。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-10-18",
         "kev_added": "2024-12-03",
@@ -82607,7 +82607,7 @@
         "detection": "無公開 IoC；查 Agile PLM 存取日誌中未授權存取 Process Extension 相關路徑與異常檔案下載紀錄（識別方向、非廠商原文）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-11-19",
         "kev_added": "2024-11-21",
@@ -83065,7 +83065,7 @@
         "detection": "盤點 Roundcube 版本是否低於修復版，並檢視郵件紀錄中含 SVG 內容之異常來信；無公開 IOC，不編造指標。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-06-07",
         "kev_added": "2024-10-24",
@@ -83297,7 +83297,7 @@
         "detection": "盤點低於 12.8.3 HF2 的 Web Help Desk 部署，並檢視未經授權存取內部功能與資料竄改之稽核記錄；無公開 IOC，不編造指標。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-08-22",
         "kev_added": "2024-10-15",
@@ -84780,7 +84780,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；可監看 Now Platform 非預期腳本執行與未認證異常請求，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-07-10",
         "kev_added": "2024-07-29",
@@ -85106,7 +85106,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；可監看 Now Platform 非預期腳本執行與未認證異常請求，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-07-10",
         "kev_added": "2024-07-29",
@@ -86046,7 +86046,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；稽核 Web Services 端點之異常 XML 請求，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-13",
         "kev_added": "2024-06-03",
@@ -88269,7 +88269,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 ColdFusion 版本與更新號，低於修復版者優先處理對外暴露的安裝，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-07-20",
         "kev_added": "2024-01-08",
@@ -88369,7 +88369,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Qlik Sense 版本與 patch 號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-08-30",
         "kev_added": "2023-12-07",
@@ -88499,7 +88499,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Qlik Sense 版本與 patch 號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-08-30",
         "kev_added": "2023-12-07",
@@ -124380,7 +124380,7 @@
         "detection": "無公開 IOC 資料；查 AWV 元件日誌中未認證的命令注入型異常請求、回應時間異常與系統命令異常執行紀錄，並留意與同通告其他四條串連利用的跡象。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-19",
         "kev_added": "2026-11-25",
@@ -124479,7 +124479,7 @@
         "detection": "無公開 IOC 資料；查 AWV 元件日誌中未認證的 XML 注入型異常請求與系統命令異常執行紀錄，並留意與同通告其他四條串連利用的跡象。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-19",
         "kev_added": "2026-11-25",
@@ -134439,7 +134439,7 @@
         "detection": "無公開 IOC 資料；查 AWV 元件日誌中未認證的任意檔案上傳請求與系統上不明新檔案，並留意與同通告其他四條串連利用的跡象。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-19",
         "kev_added": "2026-11-25",
@@ -134536,7 +134536,7 @@
         "detection": "無公開 IOC 資料；查 AWV 元件日誌中未認證存取敏感資訊的異常請求，並留意與同通告其他四條串連利用的跡象。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-19",
         "kev_added": "2026-11-25",
@@ -134633,7 +134633,7 @@
         "detection": "無公開 IOC 資料；查 AWV 元件日誌中未認證卻完成需認證操作的異常工作階段，並留意與同通告其他四條串連利用的跡象。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-19",
         "kev_added": "2026-11-25",
@@ -135034,7 +135034,7 @@
         "detection": "稽核設定頁外部存取與 flupl 相關異常請求；無廠商偵測指標資料（inconclusive）"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-25",
         "kev_added": null,
@@ -136378,7 +136378,7 @@
         "detection": "無公開 IOC 資料；查 Web 伺服器存取與錯誤日誌、SiteGuard 日誌的缺口或竄改、認證與 sudo 日誌，以及新建立帳號、SUID 二進位檔、cron 或排程工作等異常；曾運行受影響版本者應視為可能已入侵。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-10-14",
         "kev_added": "2026-10-20",
@@ -174621,7 +174621,7 @@
         "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": "2026-12-18",
@@ -174720,7 +174720,7 @@
         "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": "2026-12-18",
@@ -174918,7 +174918,7 @@
         "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": "2026-12-18",
@@ -175017,7 +175017,7 @@
         "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": "2026-12-18",
@@ -175115,7 +175115,7 @@
         "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": "2026-12-18",
@@ -175214,7 +175214,7 @@
         "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": "2026-12-18",
@@ -175312,7 +175312,7 @@
         "detection": "Mitel 通告未公布 IOC、攻擊者或受害者資料（無公開資料）；查系統異常登入、配置變更與會議建立紀錄，並留意通告與 KB000129466 更新。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": "2026-12-18",
@@ -178193,7 +178193,7 @@
         "detection": "稽核 BIG-IP APM 與 data plane 紀錄中異常 OAuth 請求與未知程序活動；F5 通告未公布 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-09-22",
         "kev_added": "2026-09-22",
@@ -194460,7 +194460,7 @@
         "detection": "GreyNoise 觀測型態（防禦描述）：監控對 /hedwig.cgi 的 HTTP POST 與設定檔存取嘗試；資產清查掃描 DIR-859。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-01-21",
         "kev_added": "2025-06-25",
@@ -195113,7 +195113,7 @@
         "detection": "檢查 TCP/53282 SSH 存取與 authorized_keys 有無未授權項目；疑似失陷者完整恢復原廠設定並手動重新設定，僅升級韌體不能移除 NVRAM 儲存的後門（GreyNoise 建議原文）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-09-11",
         "kev_added": "2025-06-02",
@@ -196954,7 +196954,7 @@
         "detection": "定期檢查設備存取日誌有無異常活動，監控管理介面異常請求與對外下載行為（廠商聲明原文；廠商未公佈 IoC 清單，Akamai 報告 IoC 全清單未取原文 inconclusive）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-03-05",
         "kev_added": "2025-03-19",
@@ -197889,7 +197889,7 @@
         "detection": "廠商未公佈 IoC，如實標註；通用建議為監控電話異常重開機與 provisioning 參數變更（非廠商公佈）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-08-12",
         "kev_added": "2025-02-12",
@@ -199869,7 +199869,7 @@
         "detection": "無公開 IoC；查 SetDdns API 異常請求與設備異常程序（通告與 KEV 未載 IoC，此為識別方向）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-01-29",
         "kev_added": "2024-12-18",
@@ -200875,7 +200875,7 @@
         "detection": "無官方 IoC 查得；查閘道日誌中未認證請求帶 flags 屬性與 /prx/ 路徑存取（機制層面訊號，屬推論非官方 IoC）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-03-16",
         "kev_added": "2024-11-25",
@@ -201705,7 +201705,7 @@
         "detection": "檢視 webapi 存取紀錄中 set_wifi_client 請求參數是否含注入字串與異常子程序（識別方向，通告載 Sekoia 觀察到利用嘗試）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-23",
         "kev_added": null,
@@ -202779,7 +202779,7 @@
         "detection": "廠商未提供公開偵測指引（inconclusive）；可盤點 EPM 版本／修補狀態並監看 Core server 異常程序，惟非廠商 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-05-31",
         "kev_added": "2024-10-02",
@@ -203208,7 +203208,7 @@
         "detection": "廠商未提供公開偵測指引（inconclusive）；可盤點 DIR-820／DIR-820L 存量並監看 ping.ccp 異常請求，惟非廠商 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-03-16",
         "kev_added": "2024-09-30",
@@ -203316,7 +203316,7 @@
         "detection": "廠商未提供公開偵測指引（inconclusive）；可盤點 vTM 版本與管理員帳戶清單、監看異常新增管理員帳戶，惟非廠商 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-08-13",
         "kev_added": "2024-09-24",
@@ -204867,7 +204867,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；稽核路由器管理介面之異常 POST 請求，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2024-05-16",
@@ -204967,7 +204967,7 @@
         "detection": "執行 show asp table socket | include SSL 確認 SSL 監聽 socket 存在即視為易受攻擊；監控未記錄組態變更、非預期重啟與異常憑證活動（廠商通告原文）"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-04-24",
         "kev_added": "2024-04-24",
@@ -205062,7 +205062,7 @@
         "detection": "升級後查 dir disk0: 是否出現 client_bundle_install.zip 或其他異常 .zip 檔案，發現則複製留存並聯絡 psirt@cisco.com 引用 CVE-2024-20359；監控未記錄組態變更、非預期重啟、異常憑證活動（廠商通告原文）"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-04-24",
         "kev_added": "2024-04-24",
@@ -208503,7 +208503,7 @@
         "detection": "監測每連線串流建立／取消速率異常（廠商原文層級 inconclusive，無統一官方偵測簽名）"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-10-10",
         "kev_added": "2023-10-10",
@@ -209327,7 +209327,7 @@
         "detection": "無公開 IoC（inconclusive）；盤點 EMG2926 固件版本與管理面暴露，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-17",
         "kev_added": "2023-09-18",
@@ -223694,7 +223694,7 @@
         "detection": "無公開 IOC 資料；查叢集節點間異常連線與 EncryptInterceptor 加密通訊被繞過的跡象，並盤點仍在受影響版本的節點。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-04-09",
         "kev_added": "2026-08-04",
@@ -282844,7 +282844,7 @@
         "detection": "廠商未公佈 IOC 或偵測簽章；實務回查以 T3／IIOP 連接埠是否曾對未信任網路暴露、及未認證 T3／IIOP 存取記錄為主（無廠商指標，不編造）"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-07-16",
         "kev_added": "2026-06-01",
@@ -297417,7 +297417,7 @@
         "detection": "無公開 IoC；查 WebLogic 日誌中異常 IIOP／T3 連入與反序列化錯誤（通告與 KEV 未載 IoC，此為識別方向、非廠商原文）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2025-01-07",
@@ -299589,7 +299589,7 @@
         "detection": "廠商未提供公開偵測指引（inconclusive）；可盤點 WebLogic 版本與修補狀態並監看 T3／IIOP 異常連線與伺服器異常程序，惟非廠商 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2024-09-18",
@@ -299712,7 +299712,7 @@
         "detection": "廠商未提供公開偵測指引（inconclusive）；可盤點 ADF／JDeveloper 版本與修補狀態並監看應用伺服器異常程序，惟非廠商 IOC。"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-04-20",
         "kev_added": "2024-09-18",
@@ -301365,7 +301365,7 @@
         "detection": "無廠商現行偵測指標資料（inconclusive）；可清查仍運行 IE 6 至 8 之主機並優先隔離，為一般防禦面建議，非廠商原文"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-13",
         "kev_added": "2024-07-23",
@@ -302132,7 +302132,7 @@
         "detection": "清查 C:\\Program Files (x86)\\JAVS\\Viewer 8\\ 下名為 fffmpeg.exe 之檔案（KEV 載 SHA256 421a4ad2615941b177b6ec4ab5e239c14e62af2ab07c6df1741e2a62223223c4）與安裝程式之異常 Authenticode 簽章（Rapid7／KEV 原文，僅載識別面）"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-05-23",
         "kev_added": "2024-05-29",
@@ -303865,7 +303865,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 WebLogic 版本與修補狀態，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2023-11-16",
@@ -306461,7 +306461,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 ColdFusion Update 版號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-03-23",
         "kev_added": "2023-08-21",
@@ -307041,7 +307041,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；查管理 CFM／CFC 端點未授權存取日誌，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-09-14",
         "kev_added": "2023-07-20",
@@ -350322,7 +350322,7 @@
         "zh-TW": "Google Android Framework"
       },
       "score": "3.1 8.4 (CISA-ADP Vulnrichment（CVE 記錄 ADP 容器 cvssV3_1）；NVD Secondary 與 GHSA-2mvq-m5m5-v7m7 同值，CNA（google_android）未給 CVSS、NVD 無 Primary 評分)",
-      "affected": "Android 14、15、16、16-qpr2（CVE 記錄 affected 欄位列此四版、defaultStatus=unaffected；Android 安全公告 2026-06-01 表列 Framework 區本條 Updated AOSP versions 同為 14, 15, 16, 16-qpr2，參考編號 A-430889718）（CNA 版本列舉：16-qpr2、16、15、14）",
+      "affected": "Android 14、15、16、16-qpr2（CVE 記錄 affected 欄位列此四版、defaultStatus=unaffected；Android 安全公告 2026-06-01 表列 Framework 區本條 Updated AOSP versions 同為 14, 15, 16, 16-qpr2，參考編號 A-430889718）",
       "fixed": "升級至安全修補層級 2026-06-05 或以上（Android 安全公告明寫 2026-06-05 或之後的修補層級處理本公告全部問題；公告 2026-06-01 發佈、2026-10-12 更新，AOSP 原始碼修補於公告後 48 小時內釋出）",
       "category": "os",
       "cvss": [
@@ -350363,7 +350363,7 @@
         "detection": "廠商未公佈 IOC 或偵測簽章；實務回查以裝置安全修補層級是否早於 2026-06-05、及 Play Protect 是否曾警告潛在有害應用程式為主（公告未給本條專屬指標，不編造）"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-06-01",
         "kev_added": "2026-06-02",
@@ -350379,52 +350379,7 @@
           "license": "unknown"
         }
       ],
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "16-qpr2"
-            },
-            {
-              "last_affected": "16-qpr2"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "16"
-            },
-            {
-              "last_affected": "16"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "15"
-            },
-            {
-              "last_affected": "15"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "14"
-            },
-            {
-              "last_affected": "14"
-            }
-          ]
-        }
-      ],
+      "ranges": [],
       "fix_status": "patched",
       "normalized_score": 8.4,
       "scores": [
@@ -354446,7 +354401,7 @@
         "zh-TW": "Google Android Framework (DevicePolicyManagerService)"
       },
       "score": "3.1 5.5 (NVD（Primary，CISA ADP 同分；低於 8.5 靠 KEV 入列）); 3.1 7.8 (GHSA（I／A 口徑與 NVD 不一致，並列）)",
-      "affected": "Android 13、14、15、16（CVE 記錄 affected 表，defaultStatus=unaffected）（CNA 版本列舉：16、15、14、13）",
+      "affected": "Android 13、14、15、16（CVE 記錄 affected 表，defaultStatus=unaffected）",
       "fixed": "更新至 2025-12-05 或更新的安全修補等級（2025 年 12 月 Android 安全公告）",
       "category": "os",
       "cvss": [
@@ -354487,7 +354442,7 @@
         "detection": "Google Play Protect 監控 Potentially Harmful Applications（廠商公告原文）；專屬 IOC 無公開資料。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-12-08",
         "kev_added": "2025-12-02",
@@ -354503,52 +354458,7 @@
           "license": "unknown"
         }
       ],
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "16"
-            },
-            {
-              "last_affected": "16"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "15"
-            },
-            {
-              "last_affected": "15"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "14"
-            },
-            {
-              "last_affected": "14"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "13"
-            },
-            {
-              "last_affected": "13"
-            }
-          ]
-        }
-      ],
+      "ranges": [],
       "fix_status": "patched",
       "normalized_score": 7.8,
       "scores": [
@@ -356201,7 +356111,7 @@
         "detection": "無公開 IOC 資料；通告原文崩潰簽名為 KASAN slab-out-of-bounds in xt_compat_target_from_user，可據此狩獵核心日誌。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2021-07-07",
         "kev_added": "2025-10-06",
@@ -356816,7 +356726,7 @@
         "zh-TW": "Android Runtime (ART)"
       },
       "score": "3.1 8.8 (CISA-ADP（GHSA 同分同向量；Google CNA 無分）)",
-      "affected": "Android 13、14、15、16（CVE 記錄口徑）（CNA 版本列舉：16、15、14、13）",
+      "affected": "Android 13、14、15、16（CVE 記錄口徑）",
       "fixed": "更新至 Android 安全修補層級 2025-09-01 或更新（建議 2025-09-05 或更新）",
       "category": "os",
       "cvss": [
@@ -356851,7 +356761,7 @@
         "detection": "無公開 IOC 資料（廠商公告未提供）；排查 system_server 異常崩潰與沙箱逃逸跡象。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-09-04",
         "kev_added": "2025-09-04",
@@ -356867,52 +356777,7 @@
           "license": "unknown"
         }
       ],
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "16"
-            },
-            {
-              "last_affected": "16"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "15"
-            },
-            {
-              "last_affected": "15"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "14"
-            },
-            {
-              "last_affected": "14"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "13"
-            },
-            {
-              "last_affected": "13"
-            }
-          ]
-        }
-      ],
+      "ranges": [],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -360735,7 +360600,7 @@
         "detection": "廠商未公佈 IoC，如實標註；通用建議為監控 ESXi 主機異常、vmkernel 日誌與勒索前兆（非廠商公佈）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2025-03-04",
         "kev_added": "2025-03-04",
@@ -362652,7 +362517,7 @@
         "detection": "無公開 IoC；查 vCenter 服務異常崩潰／重啟紀錄與指向 vCenter 的異常 DCERPC 流量（識別方向、非廠商原文）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-09-17",
         "kev_added": "2024-11-20",
@@ -362808,7 +362673,7 @@
         "detection": "無公開 IoC；查 vCenter 權限異常提升至 root 的紀錄與管理介面存取日誌（識別方向、非廠商原文）。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-09-17",
         "kev_added": "2024-11-20",
@@ -363164,7 +363029,7 @@
         "zh-TW": "Android Framework"
       },
       "score": "3.1 7.3 (NVD Primary); 3.1 7.8 (GHSA-9g9p-59w9-vqqc（PR:N 與 NVD 之 PR:L 衝突）)",
-      "affected": "Android 12、12L、13、14、15 之 Framework（ExternalStorageProvider／Documents UI），安全修補層級未達修復層級者（CNA 版本列舉：15、14、13、12L、12）",
+      "affected": "Android 12、12L、13、14、15 之 Framework（ExternalStorageProvider／Documents UI），安全修補層級未達修復層級者",
       "fixed": "inconclusive：2024 年 11 月公報原列此項（修補層級 2024-11-01），惟現行該公報頁已不列此 CVE；2025 年 3 月公報（2025-03-20 更新）於修補層級 2025-03-01 重新列入，NVD 參照亦指向 2025-03-01 公報，故以 2025-03-01 或更新層級為準較穩妥",
       "category": "os",
       "cvss": [
@@ -363207,7 +363072,7 @@
         "detection": "盤點 Android 12 至 15 裝置之安全修補層級，低於 2025-03-01 者列為待修補；無公開 IOC，不編造指標。"
       },
       "purl": null,
-      "updated": "2026-12-23",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-11-13",
         "kev_added": "2024-11-07",
@@ -363223,63 +363088,7 @@
           "license": "unknown"
         }
       ],
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "15"
-            },
-            {
-              "last_affected": "15"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "14"
-            },
-            {
-              "last_affected": "14"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "13"
-            },
-            {
-              "last_affected": "13"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12L"
-            },
-            {
-              "last_affected": "12L"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12"
-            },
-            {
-              "last_affected": "12"
-            }
-          ]
-        }
-      ],
+      "ranges": [],
       "fix_status": "patched",
       "normalized_score": 7.8,
       "scores": [
@@ -366886,7 +366695,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；清查裝置安全補丁級別，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-06-13",
         "kev_added": "2024-06-13",
@@ -366998,7 +366807,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；清查裝置 GPU 驅動版本，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-06-07",
         "kev_added": "2024-06-12",
@@ -371215,7 +371024,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點 Mali GPU 驅動版本，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-10-01",
         "kev_added": "2023-10-03",
@@ -371757,7 +371566,7 @@
         "zh-TW": "Android Framework"
       },
       "score": "3.1 7.8 (nvd@nist.gov（NVD Primary，S:U 口徑）); 3.1 8.8 (CISA（NVD Secondary，S:C 口徑，與 Primary 衝突並列；廠商僅定性 High）)",
-      "affected": "Android 11、12、12L、13（2023-09-01 security patch level 之前；廠商公告原文，KEV vendorProject 記 Android）（CNA 版本列舉：13、12L、12、11、12l）",
+      "affected": "Android 11、12、12L、13（2023-09-01 security patch level 之前；廠商公告原文，KEV vendorProject 記 Android）",
       "fixed": "更新至 2023-09-01 或更新 security patch level（廠商公告原文；AOSP 修復 commit 7428962d3b06）",
       "category": "os",
       "cvss": [
@@ -371800,7 +371609,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 patch level，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2023-09-11",
         "kev_added": "2023-09-13",
@@ -371816,63 +371625,7 @@
           "license": "unknown"
         }
       ],
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "13"
-            },
-            {
-              "last_affected": "13"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12L"
-            },
-            {
-              "last_affected": "12L"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12"
-            },
-            {
-              "last_affected": "12"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "11"
-            },
-            {
-              "last_affected": "11"
-            }
-          ]
-        },
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "12l"
-            },
-            {
-              "last_affected": "12l"
-            }
-          ]
-        }
-      ],
+      "ranges": [],
       "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
@@ -373056,7 +372809,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號與 Exynos 型號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2023-06-29",
@@ -373174,7 +372927,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號與 Exynos 型號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2023-06-29",
@@ -373287,7 +373040,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2023-06-29",
@@ -373393,7 +373146,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2023-06-29",
@@ -373505,7 +373258,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2023-06-29",
@@ -373624,7 +373377,7 @@
         "detection": "無廠商偵測指標資料（inconclusive）；盤點裝置 SMR 版號，為一般防禦面建議"
       },
       "purl": null,
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2022-05-24",
         "kev_added": "2023-06-29",

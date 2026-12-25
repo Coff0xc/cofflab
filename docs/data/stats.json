@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T23:31:15Z",
+  "generated": "2026-12-25T23:34:35Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3789,
   "kev": 1194,
@@ -62,9 +62,9 @@
     }
   },
   "ranges": {
-    "entries_with_ranges": 3033,
+    "entries_with_ranges": 3028,
     "entries": 3789,
-    "coverage_pct": 80.05
+    "coverage_pct": 79.92
   },
   "evidence_high_value": {
     "p0_kev_caliber": 3,
@@ -112,7 +112,7 @@
     "with_fixed_version": 1453,
     "gaps": {
       "no_fixed_version_recorded": 15,
-      "ranges_missing": 138
+      "ranges_missing": 143
     },
     "head_static_consistency": {
       "consistent": 16,
@@ -163,7 +163,7 @@
     "with_fixed_version": 1453,
     "gaps": {
       "no_fixed_version_recorded": 15,
-      "ranges_missing": 138
+      "ranges_missing": 143
     },
     "head_static_consistency": {
       "consistent": 16,
