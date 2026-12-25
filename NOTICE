@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3740 entries, 3831 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3752 entries, 3843 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -183,15 +183,39 @@ CVE-2014-6278
 CVE-2014-8361
   sources/zdi-15-155-advisory   license unknown
                                 https://www.zerodayinitiative.com/advisories/ZDI-15-155/
+CVE-2015-0016
+  sources/microsoft-ms15-004    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-004
+CVE-2015-0071
+  sources/microsoft-ms15-009    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-009
+CVE-2015-0310
+  sources/adobe-apsb15-02       license unknown
+                                http://helpx.adobe.com/security/products/flash-player/apsb15-02.html
+CVE-2015-1671
+  sources/microsoft-ms15-044    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-044
+CVE-2015-1769
+  sources/microsoft-ms15-085    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-085
 CVE-2015-2291
   sources/intel-sa-00051-advisory  license unknown
                                 https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00051.html
+CVE-2015-2360
+  sources/microsoft-ms15-061    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-061
+CVE-2015-2425
+  sources/microsoft-ms15-065    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-065
 CVE-2015-3246
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/articles/1537873
 CVE-2015-3306
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2015-3306
+CVE-2015-4495
+  sources/mozilla-mfsa2015-78   license unknown
+                                http://www.mozilla.org/security/announce/2015/mfsa2015-78.html
 CVE-2015-5287
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/errata/RHSA-2015:2505
@@ -201,12 +225,24 @@ CVE-2015-5317
 CVE-2015-5477
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2015-5477
+CVE-2015-6175
+  sources/microsoft-ms15-135    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-135
 CVE-2015-7755
   sources/juniper-jsa10713      license unknown
                                 https://supportportal.juniper.net/s/article/2015-12-Out-of-Cycle-Security-Bulletin-ScreenOS-Multiple-Security-issues-with-ScreenOS-CVE-2015-7755-CVE-2015-7756
+CVE-2015-8651
+  sources/adobe-apsb16-01       license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb16-01.html
+CVE-2016-0034
+  sources/microsoft-ms16-006    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-006
 CVE-2016-0165
   sources/microsoft-ms16-039-advisory  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-039
+CVE-2016-0984
+  sources/adobe-apsb16-04       license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb16-04.html
 CVE-2016-10033
   sources/phpmailer-advisory    license unknown
                                 https://github.com/PHPMailer/PHPMailer/wiki/About-the-CVE-2016-10033-and-CVE-2016-10045-vulnerabilities
