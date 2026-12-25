@@ -1,8 +1,8 @@
-# AI / LLM（201）
+# AI / LLM（205）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (201)
+### AI / LLM (205)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -207,3 +207,7 @@
 | [CVE-2025-3248](../entries/2025/000000/CVE-2025-3248) 🔥 📄 | Langflow | 3.1 9.8 (disclosure@vulncheck.com（NVD Secondary；nvd@nist.gov Primary 與 GHSA-c995-4fw3-j39m 同分同向量；GHSA-rvqx-wpfh-mfx7 分數為 null 不採用）) | Langflow 1.3.0 以前版本（pip langflow <1.3.0、langflow-base <0.3.0，GHSA 包口徑） | 升級 langflow 至 1.3.0 或更新（langflow-base 至 0.3.0 或更新）；修復 PR langflow-ai/langflow#6911 |
 | [GHSA-jhmh-wq24-gp3p](../entries/ghsa/GHSA-jhmh-wq24-gp3p) 📄 | eve (npm) | 4.0 9.3 (GHSA（倉庫級通告，僅 4.0 口徑，無 3.1）) | eve >= 0.7.0, < 0.83.0（自託管 eve start 加內置 local Workflow world；Vercel 託管與 eve dev 不受影響） | 0.83.0（佇列投遞以隨機 per-process secret 簽名，錯／缺 secret 在分發前拒絕；廠商通告原文） |
 | [CVE-2026-100580](../entries/2026/100000/CVE-2026-100580) 📄 | OpenClaw | 3.1 8.8 (GHSA) | OpenClaw (npm openclaw) < 2026.7.1（經 model-facing cron tool 建立或編輯的 cron 工作） | 2026.7.1 |
+| [CVE-2026-142487](../entries/2026/140000/CVE-2026-142487) 📄 | Joinly | 3.1 9.8 (VulnCheck CNA); 4.0 9.3 (VulnCheck CNA) | Joinly 0.3.2 至 0.5.4 之前 | 升級 Joinly 至 0.5.4 或更高版本 |
+| [CVE-2026-156489](../entries/2026/150000/CVE-2026-156489) 📄 | Logfire | 4.0 9.2 (Pydantic CNA（GHSA）) | Logfire Python SDK 3.12.0 至 6.0.1 之前（instrument_mcp 整合） | 升級 Logfire 至 6.0.1 或更高版本 |
+| [CVE-2026-156859](../entries/2026/150000/CVE-2026-156859) 📄 | nanobot | 3.1 8.8 (VulnCheck CNA); 4.0 8.7 (VulnCheck CNA) | HKUDS nanobot 0.3.0 之前 | 升級 nanobot 至 0.3.0 或更高版本 |
+| [CVE-2026-156922](../entries/2026/150000/CVE-2026-156922) 📄 | Continue CLI | 4.0 8.5 (VulnCheck CNA); 3.1 7.8 (VulnCheck CNA（3.1 口徑低於門檻，4.0 口徑達門檻，兩口徑並列）) | Continue CLI 1.5.47 及更早版本 | 尚無修復版本（修復 PR #13597 未合併，2026-12-25 核實） |
