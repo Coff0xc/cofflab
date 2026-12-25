@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab latest entries</title><id>urn:cofflab:feed:cofflab latest entries</id><updated>2026-12-25T11:52:36Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab latest entries</title><id>urn:cofflab:feed:cofflab latest entries</id><updated>2026-12-25T12:50:07Z</updated>
 <entry><title>GHSA-xqr4-x5vq-w8ph acme-internal (PyPI)</title><id>urn:cofflab:GHSA-xqr4-x5vq-w8ph</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-xqr4-x5vq-w8ph"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-wrcv-rr7p-w2rg alkosw4r (PyPI)</title><id>urn:cofflab:GHSA-wrcv-rr7p-w2rg</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-wrcv-rr7p-w2rg"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-rj92-q3fg-83hh @gcss/win32-x64 (npm)</title><id>urn:cofflab:GHSA-rj92-q3fg-83hh</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-rj92-q3fg-83hh"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -98,6 +98,6 @@
 <entry><title>CVE-2022-27518 Citrix Application Delivery Controller (ADC) and Gateway</title><id>urn:cofflab:CVE-2022-27518</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-27518"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-26501 Veeam Backup &amp; Replication</title><id>urn:cofflab:CVE-2022-26501</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-26501"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-26500 Veeam Backup &amp; Replication</title><id>urn:cofflab:CVE-2022-26500</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-26500"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2022-26352 dotCMS</title><id>urn:cofflab:CVE-2022-26352</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-26352"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-26258 D-Link DIR-820L Firmware</title><id>urn:cofflab:CVE-2022-26258</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-26258"/><summary>KEV=True wild=True repro=No target priority=P0</summary></entry>
-<entry><title>CVE-2022-24990 TerraMaster OS</title><id>urn:cofflab:CVE-2022-24990</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-24990"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

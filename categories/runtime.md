@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1107)
+# Runtime / Framework / Browser (1109)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1107)
+### Runtime / Framework / Browser (1109)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1113,3 +1113,5 @@
 | [CVE-2022-3723](../entries/2022/000000/CVE-2022-3723) 🔥 📄 | Google Chrome（Chromium V8） | 3.1 8.8 (NVD 主要評分，CISA 次要評分相同；Chromium 安全嚴重性 High) | Google Chrome 107.0.5304.87 之前版本（Chromium V8）；KEV 稱其他 Chromium 瀏覽器（Microsoft Edge、Opera 等）亦可能受影響 | Google Chrome 107.0.5304.87（Mac／Linux）及 107.0.5304.87／.88（Windows）或之後版本 |
 | [GHSA-h5w8-x64p-fffx](../entries/ghsa/GHSA-h5w8-x64p-fffx) 🦠 📄 | centaur-sdk (PyPI) | unknown | = 0.0.1、= 0.1.0、= 0.1.1、= 0.2.0、= 1.0.0、= 1.0.1 | 無修復版 |
 | [CVE-2022-3075](../entries/2022/000000/CVE-2022-3075) 🔥 📄 | Google Chrome (Mojo) | 3.1 9.6 (NVD 主要評分) | Chrome 105.0.5195.102 之前（NVD CPE versionEndExcluding） | Chrome 105.0.5195.102（Windows、Mac、Linux Stable）或更新版本 |
+| [CVE-2018-2628](../entries/2018/000000/CVE-2018-2628) 🔥 📄 | Oracle WebLogic Server (WLS Core Components) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | WebLogic Server 10.3.6.0、12.1.3.0、12.2.1.2、12.2.1.3（逐版列舉） | 套用 Oracle Critical Patch Update April 2018（或更新 CPU）補丁；廠商未公開單一修復版本號 |
+| [CVE-2022-22963](../entries/2022/020000/CVE-2022-22963) 🔥 📄 | Spring Cloud Function | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | Spring Cloud Function 3.1.6 及更早、3.2.0 至 3.2.2，且使用 routing 功能者 | Spring Cloud Function 3.1.7 或 3.2.3 |

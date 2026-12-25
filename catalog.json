@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T11:52:36Z",
+  "generated": "2026-12-25T12:50:07Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3640,
+  "entries": 3652,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 14.0,
-    "kev_disclosed_to_added_n": 1062,
-    "kev_population": 1062,
+    "kev_disclosed_to_added_median_days": 15.0,
+    "kev_disclosed_to_added_n": 1074,
+    "kev_population": 1074,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1025,
-    "wild_missing_dates": 851
+    "wild_population": 1037,
+    "wild_missing_dates": 863
   },
   "items": [
     {
@@ -91325,6 +91325,125 @@
       },
       "buildable": true,
       "env_ref": "manageengine-password-manager-pro-pam360-and-access-manager-"
+    },
+    {
+      "id": "CVE-2022-26352",
+      "product": {
+        "en": "dotCMS",
+        "zh-TW": "dotCMS"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分)",
+      "affected": "dotCMS 3.0 至 22.02（含，NVD CPE）；廠商稱 4.0 之前以相同測試未測出影響、但不能完全保證，兩說法並列",
+      "fixed": "dotCMS 22.03、5.3.8.10（LTS）、21.06.7（LTS）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/020000/CVE-2022-26352",
+      "mitigation": {
+        "patch": "升級至 dotCMS 22.03、5.3.8.10（LTS）或 21.06.7（LTS）",
+        "workaround": "部署廠商 OSGi hotfix plugin，或設 CONTENT_APIS_ALLOW_ANONYMOUS=READ／NONE 關閉匿名寫入（廠商明言非完整緩解，已認證使用者仍可利用）；WAF 路徑穿越規則為輔（廠商舉例 GenericLFI_Body，自承可能有副作用）",
+        "detection": "廠商未給 IOC，inconclusive；保守處置（非廠商指引）：檢查匿名寫入設定、webapp 目錄下不明 .jsp，及 POST /api/content 異常紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-07-18",
+        "kev_added": "2022-08-25",
+        "kev_due": "2022-09-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "dotcms-si-62",
+          "upstream": "https://www.dotcms.com/security/SI-62",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0"
+            },
+            {
+              "last_affected": "22.02"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "dotcms"
     },
     {
       "id": "CVE-2026-40217",
@@ -205875,6 +205994,735 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2011-4723",
+      "product": {
+        "en": "D-Link DIR-300 Router",
+        "zh-TW": "D-Link DIR-300 Router"
+      },
+      "score": "3.1 5.7 (次要評分，NVD 無 3.1 主要評分；GHSA severity medium); 2.0 6.8 (NVD CVSS v2 評分)",
+      "affected": "D-Link DIR-300 路由器（韌體版本未指明，NVD CPE 無版本界限）",
+      "fixed": "無已核實修復版本；產品已終止支援（EOL），KEV 要求仍在使用時斷開連線",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.7,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "次要評分，NVD 無 3.1 主要評分；GHSA severity medium"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:N/A:N",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-312"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2011/000000/CVE-2011-4723",
+      "mitigation": {
+        "patch": "無修復版可升級，停用並更換設備（依 KEV requiredAction）",
+        "workaround": "廠商頁抓不到，workaround inconclusive；保守處置（非廠商指引）：將設備自網路隔離、勿再作邊界設備",
+        "detection": "無廠商 IOC，inconclusive；保守處置（非廠商指引）：盤點仍在線的 DIR-300 並檢查其管理介面暴露面"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "cisa-kev",
+          "upstream": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2011-4723",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "wontfix",
+      "normalized_score": 6.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.7,
+          "source": "次要評分，NVD 無 3.1 主要評分；GHSA severity medium",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:S/C:C/I:N/A:N"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2017-5521",
+      "product": {
+        "en": "NETGEAR multiple routers / gateways (Web GUI password recovery)",
+        "zh-TW": "NETGEAR multiple routers / gateways (Web GUI password recovery)"
+      },
+      "score": "3.1 8.1 (NVD 主要評分); 3.1 8.1 (次要評分，與 NVD 並列); 2.0 4.3 (NVD CVSS v2 評分)",
+      "affected": "描述口徑 13 款（R8500、R8300、R7000、R6400、R7300、R7100LG、R6300v2、WNDR3400v3、WNR3500Lv2、R6250、R6700、R6900、R8000）；CPE 與廠商 workaround 口徑另列 13 項逐版韌體，兩口徑並列不合併",
+      "fixed": "19 款型號已有韌體修復（版號 inconclusive，廠商頁僅給型號連結）；C6300 修復韌體 2.01.18（經 ISP 推送）；其餘列名型號無修復韌體、用廠商 workaround；EOL 裝置依 KEV 斷開",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-200"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2017/000000/CVE-2017-5521",
+      "mitigation": {
+        "patch": "依型號升級至廠商韌體修復（C6300 為 2.01.18，經 ISP）；無修復韌體或已 EOL 者斷開使用",
+        "workaround": "手動啟用密碼復原功能，並確保遠端管理停用，兩步均須完成（廠商 Article 30632 原文）",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點型號／韌體與遠端管理狀態，修復或 workaround 後更換管理員密碼"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "netgear-30632",
+          "upstream": "http://kb.netgear.com/30632/Web-GUI-Password-Recovery-and-Exposure-Security-Vulnerability",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "wontfix",
+      "normalized_score": 8.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-13374",
+      "product": {
+        "en": "Fortinet FortiOS / FortiADC (GUI, LDAP test)",
+        "zh-TW": "Fortinet FortiOS / FortiADC (GUI, LDAP test)"
+      },
+      "score": "3.1 4.3 (NVD 主要評分); 3.1 4.3 (Fortinet 次要評分，與 NVD 並列); 2.0 4.0 (NVD CVSS v2 評分)",
+      "affected": "FortiOS 6.0.2 及以前（NVD 描述另提 5.6.7 及以前）、FortiADC 6.1.0、6.0.0–6.0.1、5.4.0–5.4.4；前提為唯讀管理員已驗證存取（廠商 Summary）",
+      "fixed": "FortiOS 6.0.3 或 6.2.0；FortiADC 6.1.1／6.0.2／5.4.5 或更新（依分支）；FortiOS 5.6.x 修復版 inconclusive",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 4.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 4.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+          "source": "Fortinet 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 4.0,
+          "vector": "AV:N/AC:L/Au:S/C:P/I:N/A:N",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-732"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/010000/CVE-2018-13374",
+      "mitigation": {
+        "patch": "依分支升級至廠商 Solutions 版本（FortiOS 6.0.3 或 6.2.0；FortiADC 6.1.1／6.0.2／5.4.5 或更新）；5.6.x 分支先向廠商確認修復路徑或遷移至受支援分支",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：修復前收緊唯讀管理員權限與 GUI 管理介面可達範圍，稽核 LDAP 設定變更權限",
+        "detection": "無廠商 IOC，inconclusive；保守處置（非廠商指引）：檢查 LDAP 伺服器設定與連通性測試紀錄是否曾指向非預期伺服器，並輪換可能外洩的 LDAP 登入憑證"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "fortinet-fg-ir-18-157",
+          "upstream": "https://www.fortiguard.com/psirt/FG-IR-18-157",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.0.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.4.0"
+            },
+            {
+              "last_affected": "5.4.4"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 4.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 4.3,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 4.3,
+          "source": "Fortinet 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.0,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:S/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-6530",
+      "product": {
+        "en": "D-Link DIR-860L / DIR-865L / DIR-868L / DIR-880L routers (soap.cgi)",
+        "zh-TW": "D-Link DIR-860L / DIR-865L / DIR-868L / DIR-880L routers (soap.cgi)"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分)",
+      "affected": "DIR-880L 1.08B04 及以前、DIR-868L 1.12b04 及以前、DIR-865L 1.08.B01 及以前、DIR-860L 1.10b04 及以前（NVD CPE 界限）",
+      "fixed": "patch notes 檔名暗示 DIR-880L 1.08B06、DIR-868L 1.20B01、DIR-865L 1.10B01、DIR-860L 1.11B01（PDF 正文 inconclusive，未核實）；已 EOL 型號依 KEV 斷開使用",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/000000/CVE-2018-6530",
+      "mitigation": {
+        "patch": "依型號與硬體修訂版升級至廠商修復韌體（版號口徑如修復版本欄，未核實處已標明）；已 EOL 型號依 KEV requiredAction 斷開使用",
+        "workaround": "廠商通告未提供 workaround，inconclusive；保守處置（非廠商指引）：修復前限制路由器管理介面／soap.cgi 的網路可達範圍，不得暴露於網際網路",
+        "detection": "無廠商 IOC，inconclusive；保守處置（非廠商指引）：盤點型號、硬體修訂版與韌體版本，檢查管理介面異常請求與設定變更"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "dlink-sap10105",
+          "upstream": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10105",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.08B04"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.12b04"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.08.B01"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.10b04"
+            }
+          ]
+        }
+      ],
+      "fix_status": "wontfix",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-7445",
+      "product": {
+        "en": "MikroTik RouterOS (SMB service)",
+        "zh-TW": "MikroTik RouterOS (SMB service)"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分)",
+      "affected": "RouterOS 6.41.3 以前（穩定版）及 6.42rc27 以前（NVD 描述口徑；CPE 逐一列舉 rc2–rc24 共 12 個 rc 版），所有架構與裝置，SMB 服務可達時未驗證遠端可利用",
+      "fixed": "RouterOS 6.41.3／6.42rc27 或更新版本（依 NVD 描述；廠商通告正文 inconclusive）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/000000/CVE-2018-7445",
+      "mitigation": {
+        "patch": "升級 RouterOS 至 6.41.3 或更新穩定版（版本界限依 NVD 描述）",
+        "workaround": "廠商未提供已核實 workaround，inconclusive；保守處置（非廠商指引）：修復前停用或以防火牆限制 SMB（NetBIOS）服務的網路可達範圍，尤其不得暴露於網際網路",
+        "detection": "無廠商 IOC，inconclusive；保守處置（非廠商指引）：盤點 RouterOS 版本與 SMB 服務暴露面，檢查異常 NetBIOS session 請求與裝置重啟／設定變更紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "ghsa-v596-x9hf-63gj",
+          "upstream": "https://github.com/advisories/GHSA-v596-x9hf-63gj",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.41.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.42rc27"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-24112",
+      "product": {
+        "en": "Apache APISIX",
+        "zh-TW": "Apache APISIX"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分)",
+      "affected": "Apache APISIX 2.10.4 之前，及 2.11.0 至 2.12.1 之前；預設 admin key 時影響最高",
+      "fixed": "Apache APISIX 2.10.4 或 2.12.1",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-290"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/020000/CVE-2022-24112",
+      "mitigation": {
+        "patch": "升級至 Apache APISIX 2.10.4 或 2.12.1",
+        "workaround": "停用 batch-requests 外掛（廠商明示二選一），並更換預設 admin key、Admin API 埠與資料面分離",
+        "detection": "無廠商 IOC，inconclusive；保守處置（非廠商指引）：檢查 batch-requests 是否啟用、Admin API 存取紀錄中來源 IP 與 X-REAL-IP 不一致者"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-02-12",
+        "kev_added": "2022-08-25",
+        "kev_due": "2022-09-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "apache-apisix-advisory",
+          "upstream": "https://lists.apache.org/thread/lcdqywz8zy94mdysk7p3gfdgn51jmt94",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.11.0"
+            },
+            {
+              "fixed": "2.12.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -294468,6 +295316,233 @@
       "env_ref": "google-chrome-mojo"
     },
     {
+      "id": "CVE-2018-2628",
+      "product": {
+        "en": "Oracle WebLogic Server (WLS Core Components)",
+        "zh-TW": "Oracle WebLogic Server (WLS Core Components)"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分)",
+      "affected": "WebLogic Server 10.3.6.0、12.1.3.0、12.2.1.2、12.2.1.3（逐版列舉）",
+      "fixed": "套用 Oracle Critical Patch Update April 2018（或更新 CPU）補丁；廠商未公開單一修復版本號",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2018/000000/CVE-2018-2628",
+      "mitigation": {
+        "patch": "儘速套用 April 2018 或更新 CPU 修復，並維持於受支援版本（廠商通告）",
+        "workaround": "套用補丁前封鎖攻擊所需網路協定（本條為 T3）的可達範圍、移除不必要權限／套件存取；先於非生產系統測試，非長期方案（廠商通用 workaround 段）",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 WebLogic 版本與 T3 暴露面，檢查異常 T3 連線與未授權部署／設定變更紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "oracle-cpuapr2018",
+          "upstream": "https://www.oracle.com/security-alerts/cpuapr2018.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "oracle-weblogic-server-wls-core-components"
+    },
+    {
+      "id": "CVE-2022-22963",
+      "product": {
+        "en": "Spring Cloud Function",
+        "zh-TW": "Spring Cloud Function"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分)",
+      "affected": "Spring Cloud Function 3.1.6 及更早、3.2.0 至 3.2.2，且使用 routing 功能者",
+      "fixed": "Spring Cloud Function 3.1.7 或 3.2.3",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-917",
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/020000/CVE-2022-22963",
+      "mitigation": {
+        "patch": "升級至 Spring Cloud Function 3.1.7 或 3.2.3",
+        "workaround": "廠商明言升級外無進一步緩解步驟（即無廠商 workaround）；保守處置（非廠商指引）：未升級前限制 routing-expression 的輸入來源或停用 routing 功能",
+        "detection": "無廠商 IOC，inconclusive；保守處置（非廠商指引）：盤點 spring-cloud-function-context 版本落入受影響範圍的服務"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-04-03",
+        "kev_added": "2022-08-25",
+        "kev_due": "2022-09-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "spring-cve-2022-22963",
+          "upstream": "https://tanzu.vmware.com/security/cve-2022-22963",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.2.0"
+            },
+            {
+              "last_affected": "3.2.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "spring-cloud-function"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -301800,6 +302875,135 @@
       },
       "buildable": true,
       "env_ref": "minio"
+    },
+    {
+      "id": "CVE-2022-24706",
+      "product": {
+        "en": "Apache CouchDB",
+        "zh-TW": "Apache CouchDB"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分)",
+      "affected": "Apache CouchDB 3.2.2 之前（即 3.2.1 及以前），且 distribution／epmd 埠對外暴露的預設安裝",
+      "fixed": "Apache CouchDB 3.2.2 及之後，並改掉預設 Erlang cookie",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-1188"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/020000/CVE-2022-24706",
+      "mitigation": {
+        "patch": "升級至 CouchDB 3.2.2 或之後並改掉預設 Erlang cookie（3.2.2 起拒絕以舊預設值啟動，二進位封裝改為 epmd 與 distribution 埠只綁本機介面）",
+        "workaround": "防火牆前置，單節點僅對外開 5984，勿對外暴露 epmd 與 distribution 埠（廠商郵件明示未對外暴露者不受影響）",
+        "detection": "無廠商 IOC，inconclusive；保守處置（非廠商指引）：盤點 epmd／distribution 埠對外暴露與仍用預設 cookie 的安裝（檢查時勿記錄 cookie 值）"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-04-27",
+        "kev_added": "2022-08-25",
+        "kev_due": "2022-09-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "apache-couchdb-advisory",
+          "upstream": "https://lists.apache.org/thread/w24wo0h8nlctfps65txvk0oc5hdcnv00",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.2.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.2.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-couchdb"
     },
     {
       "id": "CVE-2026-74127",
@@ -353351,6 +354555,251 @@
           "score": 7.8,
           "source": "Microsoft 次要評分，NVD 無主要評分",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2011-1823",
+      "product": {
+        "en": "Android OS (vold)",
+        "zh-TW": "Android OS (vold)"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 7.2 (NVD CVSS v2 評分)",
+      "affected": "Android 2.0 至 2.3.4 之前（不含 2.3.4），及 Android 3.0",
+      "fixed": "2.x 線以 2.3.4 為界；Android 3.0 修復版本 inconclusive（NVD 未給界限）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-190"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2011/000000/CVE-2011-1823",
+      "mitigation": {
+        "patch": "升級至廠商修復版本（2.x 至少 2.3.4；其餘依廠商指示）",
+        "workaround": "通告未給 workaround，inconclusive；保守處置（非廠商指引）：停用／隔離仍在用的受影響舊設備、勿安裝來歷不明應用",
+        "detection": "無廠商 IOC，inconclusive；保守處置（非廠商指引）：盤點 Android 版本落入受影響範圍的設備"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-android-vold",
+          "upstream": "https://android.googlesource.com/platform/system/vold/+/c51920c82463b240e2be0430849837d6fdc5352e",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0"
+            },
+            {
+              "fixed": "2.3.4"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2020-9934",
+      "product": {
+        "en": "Apple iOS / iPadOS / macOS (CoreFoundation)",
+        "zh-TW": "Apple iOS / iPadOS / macOS (CoreFoundation)"
+      },
+      "score": "3.1 5.5 (NVD 主要評分); 3.1 5.5 (次要評分，與 NVD 並列); 2.0 2.1 (NVD CVSS v2 評分)",
+      "affected": "iOS／iPadOS 13.6 以前、macOS Catalina 10.15.6 以前（NVD CPE 界限）",
+      "fixed": "iOS 13.6、iPadOS 13.6、macOS Catalina 10.15.6 或更新版本",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 2.1,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:N/A:N",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2020/000000/CVE-2020-9934",
+      "mitigation": {
+        "patch": "升級至 iOS／iPadOS 13.6 或 macOS Catalina 10.15.6 或更新版本（廠商通告 HT211288／HT211289）",
+        "workaround": "廠商未提供 workaround，inconclusive；保守處置（非廠商指引）：無法立即升級時限制本機帳號與裝置實體接觸、儘速安排升級",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點低於修復版的裝置清單並追蹤升級完成率"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-09-08",
+        "kev_due": "2022-09-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "apple-ht211288",
+          "upstream": "https://support.apple.com/HT211288",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "13.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.15.6"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 5.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 2.1,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:N/A:N"
         }
       ],
       "priority": "P1",

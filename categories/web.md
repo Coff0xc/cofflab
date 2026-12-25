@@ -1,8 +1,8 @@
-# Web / CMS (897)
+# Web / CMS (898)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (897)
+### Web / CMS (898)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -903,3 +903,4 @@
 | [CVE-2022-41352](../entries/2022/040000/CVE-2022-41352) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (CNA 次要評分，與 NVD 並列) | Zimbra Collaboration Suite 8.8.15（至 Patch 33.1）與 9.0.0（至 Patch 26）（NVD CPE 逐 patch 列舉） | Zimbra Collaboration Suite 9.0.0 Patch 27 或 8.8.15 Patch 34 或之後版本（廠商通告表） |
 | [CVE-2022-27593](../entries/2022/020000/CVE-2022-27593) 🔥 📄 | QNAP Photo Station | 3.1 9.1 (NVD 主要評分); 3.1 10.0 (QNAP 次要評分，與 NVD 並列) | QTS 5.0.1 上 Photo Station <6.1.2、QTS 5.0.0/4.5.x 上 <6.0.22、QTS 4.3.6 上 <5.7.18、QTS 4.3.3 上 <5.4.15、QTS 4.2.6 上 <5.2.14；廠商稱受影響為暴露於網際網路的 QNAP NAS | Photo Station 6.1.2／6.0.22／5.7.18／5.4.15／5.2.14（依 QTS 分支）或更新版本 |
 | [CVE-2022-35405](../entries/2022/030000/CVE-2022-35405) 🔥 📄 | ManageEngine Password Manager Pro, PAM360 and Access Manager Plus | 3.1 9.8 (NVD 主要評分) | Password Manager Pro 12100 及以下、PAM360 5500 及以下、Access Manager Plus 4302 及以下 | Password Manager Pro 12101、PAM360 5510、Access Manager Plus 4303 |
+| [CVE-2022-26352](../entries/2022/020000/CVE-2022-26352) 🔥 📄 | dotCMS | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | dotCMS 3.0 至 22.02（含，NVD CPE）；廠商稱 4.0 之前以相同測試未測出影響、但不能完全保證，兩說法並列 | dotCMS 22.03、5.3.8.10（LTS）、21.06.7（LTS） |

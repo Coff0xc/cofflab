@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3640 entries, 3731 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3652 entries, 3743 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -51,9 +51,15 @@ CVE-2010-3904
 CVE-2010-3962
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2011-1823
+  sources/google-android-vold   license unknown
+                                https://android.googlesource.com/platform/system/vold/+/c51920c82463b240e2be0430849837d6fdc5352e
 CVE-2011-3402
   sources/microsoft-windows-cve-2011-3402  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-087
+CVE-2011-4723
+  sources/cisa-kev              license unknown
+                                https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2011-4723
 CVE-2012-1854
   sources/microsoft-ms12-046    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-046
@@ -204,6 +210,9 @@ CVE-2017-3066
 CVE-2017-3506
   sources/oracle-advisory       license unknown
                                 https://www.oracle.com/security-alerts/cpuapr2017.html
+CVE-2017-5521
+  sources/netgear-30632         license unknown
+                                http://kb.netgear.com/30632/Web-GUI-Password-Recovery-and-Exposure-Security-Vulnerability
 CVE-2017-5982
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4x55-4hhv-gr9v
@@ -225,6 +234,9 @@ CVE-2018-0824
 CVE-2018-11776
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2018-13374
+  sources/fortinet-fg-ir-18-157  license unknown
+                                https://www.fortiguard.com/psirt/FG-IR-18-157
 CVE-2018-14634
   sources/linux-kernel-cve-2018-14634  license unknown
                                 https://access.redhat.com/errata/RHSA-2018:3540
@@ -258,12 +270,21 @@ CVE-2018-19410
 CVE-2018-25443
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2018-2628
+  sources/oracle-cpuapr2018     license unknown
+                                https://www.oracle.com/security-alerts/cpuapr2018.html
 CVE-2018-4063
   sources/sierra-wireless-airlink-cve-2018-4063  license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-19-122-03
 CVE-2018-5430
   sources/tibco-jasperreports-2018-5430-advisory  license unknown
                                 https://www.tibco.com/support/advisories/2018/04/tibco-security-advisory-april-17-2018-tibco-jasperreports-2018-5430
+CVE-2018-6530
+  sources/dlink-sap10105        license unknown
+                                https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10105
+CVE-2018-7445
+  sources/ghsa-v596-x9hf-63gj   license unknown
+                                https://github.com/advisories/GHSA-v596-x9hf-63gj
 CVE-2018-8639
   sources/microsoft-msrc-cve-2018-8639  license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-8639
@@ -417,6 +438,9 @@ CVE-2020-7796
 CVE-2020-9715
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb20-48.html
+CVE-2020-9934
+  sources/apple-ht211288        license unknown
+                                https://support.apple.com/HT211288
 CVE-2021-20035
   sources/sonicwall-advisory    license unknown
                                 https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2021-0022
@@ -606,6 +630,9 @@ CVE-2022-22706
 CVE-2022-22948
   sources/vmware-advisory       license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2022-0009.html
+CVE-2022-22963
+  sources/spring-cve-2022-22963  license unknown
+                                https://tanzu.vmware.com/security/cve-2022-22963
 CVE-2022-23227
   sources/pedrib-nuuo-nvrmini-round2  license unknown
                                 https://github.com/pedrib/PoC/blob/master/advisories/NUUO/nuuo_nvrmini_round2.mkd
@@ -615,6 +642,12 @@ CVE-2022-23748
 CVE-2022-23944
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6v39-p2xq-g5c3
+CVE-2022-24112
+  sources/apache-apisix-advisory  license unknown
+                                https://lists.apache.org/thread/lcdqywz8zy94mdysk7p3gfdgn51jmt94
+CVE-2022-24706
+  sources/apache-couchdb-advisory  license unknown
+                                https://lists.apache.org/thread/w24wo0h8nlctfps65txvk0oc5hdcnv00
 CVE-2022-24816
   sources/geosolutions-ghsa     license unknown
                                 https://github.com/geosolutions-it/jai-ext/security/advisories/GHSA-v92f-jx6p-73rx
@@ -627,6 +660,9 @@ CVE-2022-2586
 CVE-2022-26258
   sources/dlink-sap10295        license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10295
+CVE-2022-26352
+  sources/dotcms-si-62          license unknown
+                                https://www.dotcms.com/security/SI-62
 CVE-2022-26485
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

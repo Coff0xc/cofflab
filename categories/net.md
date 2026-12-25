@@ -1,8 +1,8 @@
-# Network & Security (905)
+# Network & Security (911)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (905)
+### Network & Security (911)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -911,3 +911,9 @@
 | [CVE-2022-40684](../entries/2022/040000/CVE-2022-40684) 🔥 📄 | Fortinet FortiOS / FortiProxy / FortiSwitchManager | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (Fortinet 次要評分，與 NVD 並列) | FortiOS 7.2.0–7.2.1、7.0.0–7.0.6；FortiProxy 7.2.0、7.0.0–7.0.6；FortiSwitchManager 7.2.0、7.0.0（廠商表） | FortiOS 7.2.2／7.0.7 或之後（FG6000F、7000E／F 另列 7.0.5 B8001 或之後）；FortiProxy 7.2.1／7.0.7 或之後；FortiSwitchManager 7.2.1／7.0.1 或之後 |
 | [CVE-2022-26258](../entries/2022/020000/CVE-2022-26258) 🔥 📄 | D-Link DIR-820L Firmware | 3.1 9.8 (NVD 主要評分); 2.0 7.5 (NVD 主要評分) | DIR-820L 韌體 1.05B03（NVD CPE 與描述確認）；其他版本是否受影響 inconclusive；廠商稱全硬體修訂版已 End of Life | 無修復版號（inconclusive）；廠商 SAP10295 稱產品已 End of Life／End of Service，建議退役更換 |
 | [CVE-2022-40139](../entries/2022/040000/CVE-2022-40139) 🔥 📄 | Trend Micro Apex One and Apex One as a Service | 3.1 7.2 (NVD 主要評分) | Apex One 2019（on-prem）與 Apex One as a Service（Windows）；NVD CPE 無版本上限界限 | on-prem Apex One SP1（b11564/11092/11088）；SaaS August 2022 Monthly Patch（202208，Agent 14.0.11676） |
+| [CVE-2011-4723](../entries/2011/000000/CVE-2011-4723) 🔥 📄 | D-Link DIR-300 Router | 3.1 5.7 (次要評分，NVD 無 3.1 主要評分；GHSA severity medium); 2.0 6.8 (NVD CVSS v2 評分) | D-Link DIR-300 路由器（韌體版本未指明，NVD CPE 無版本界限） | 無已核實修復版本；產品已終止支援（EOL），KEV 要求仍在使用時斷開連線 |
+| [CVE-2017-5521](../entries/2017/000000/CVE-2017-5521) 🔥 📄 | NETGEAR multiple routers / gateways (Web GUI password recovery) | 3.1 8.1 (NVD 主要評分); 3.1 8.1 (次要評分，與 NVD 並列); 2.0 4.3 (NVD CVSS v2 評分) | 描述口徑 13 款（R8500、R8300、R7000、R6400、R7300、R7100LG、R6300v2、WNDR3400v3、WNR3500Lv2、R6250、R6700、R6900、R8000）；CPE 與廠商 workaround 口徑另列 13 項逐版韌體，兩口徑並列不合併 | 19 款型號已有韌體修復（版號 inconclusive，廠商頁僅給型號連結）；C6300 修復韌體 2.01.18（經 ISP 推送）；其餘列名型號無修復韌體、用廠商 workaround；EOL 裝置依 KEV 斷開 |
+| [CVE-2018-13374](../entries/2018/010000/CVE-2018-13374) 🔥 📄 | Fortinet FortiOS / FortiADC (GUI, LDAP test) | 3.1 4.3 (NVD 主要評分); 3.1 4.3 (Fortinet 次要評分，與 NVD 並列); 2.0 4.0 (NVD CVSS v2 評分) | FortiOS 6.0.2 及以前（NVD 描述另提 5.6.7 及以前）、FortiADC 6.1.0、6.0.0–6.0.1、5.4.0–5.4.4；前提為唯讀管理員已驗證存取（廠商 Summary） | FortiOS 6.0.3 或 6.2.0；FortiADC 6.1.1／6.0.2／5.4.5 或更新（依分支）；FortiOS 5.6.x 修復版 inconclusive |
+| [CVE-2018-6530](../entries/2018/000000/CVE-2018-6530) 🔥 📄 | D-Link DIR-860L / DIR-865L / DIR-868L / DIR-880L routers (soap.cgi) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分) | DIR-880L 1.08B04 及以前、DIR-868L 1.12b04 及以前、DIR-865L 1.08.B01 及以前、DIR-860L 1.10b04 及以前（NVD CPE 界限） | patch notes 檔名暗示 DIR-880L 1.08B06、DIR-868L 1.20B01、DIR-865L 1.10B01、DIR-860L 1.11B01（PDF 正文 inconclusive，未核實）；已 EOL 型號依 KEV 斷開使用 |
+| [CVE-2018-7445](../entries/2018/000000/CVE-2018-7445) 🔥 📄 | MikroTik RouterOS (SMB service) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分) | RouterOS 6.41.3 以前（穩定版）及 6.42rc27 以前（NVD 描述口徑；CPE 逐一列舉 rc2–rc24 共 12 個 rc 版），所有架構與裝置，SMB 服務可達時未驗證遠端可利用 | RouterOS 6.41.3／6.42rc27 或更新版本（依 NVD 描述；廠商通告正文 inconclusive） |
+| [CVE-2022-24112](../entries/2022/020000/CVE-2022-24112) 🔥 📄 | Apache APISIX | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | Apache APISIX 2.10.4 之前，及 2.11.0 至 2.12.1 之前；預設 admin key 時影響最高 | Apache APISIX 2.10.4 或 2.12.1 |

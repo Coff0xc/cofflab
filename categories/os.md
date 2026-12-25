@@ -1,8 +1,8 @@
-# OS / System / DevOps (454)
+# OS / System / DevOps (456)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (454)
+### OS / System / DevOps (456)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -460,3 +460,5 @@
 | [CVE-2013-6282](../entries/2013/000000/CVE-2013-6282) 🔥 📄 | Linux kernel (ARM v6k/v7) | 3.1 8.8 (NVD 主要評分); 2.0 7.2 (NVD 主要評分) | Linux kernel 3.5.5 之前（ARM v6k/v7 平臺）；CPE 區間 <3.2.54、3.3–<3.4.12、3.5–<3.5.5 | 各分支 3.2.54／3.4.12／3.5.5 或含修復 commit 8404663f 的版本 |
 | [CVE-2022-32917](../entries/2022/030000/CVE-2022-32917) 🔥 📄 | Apple iOS, iPadOS, and macOS Kernel | 3.1 7.8 (NVD 主要評分) | iOS/iPadOS 15.7 之前、macOS 11.0–<11.7、macOS 12.0.0–<12.6 | iOS/iPadOS 15.7、iOS 16、macOS Big Sur 11.7、macOS Monterey 12.6 |
 | [CVE-2022-37969](../entries/2022/030000/CVE-2022-37969) 🔥 📄 | Windows Common Log File System Driver | 3.1 7.8 (Microsoft 次要評分，NVD 無主要評分) | Windows Server 2008 SP2 至 Windows 11 21H2／Server 2022 多版本，修復前建置（各版本門檻見修復版本） | 2022 年 9 月安全更新；建置門檻如 Windows 10 21H2 10.0.19044.2006、Windows 11 21H2 10.0.22000.978、Server 2022 10.0.20348.1006 等（NVD affectedData lessThan） |
+| [CVE-2011-1823](../entries/2011/000000/CVE-2011-1823) 🔥 📄 | Android OS (vold) | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 7.2 (NVD CVSS v2 評分) | Android 2.0 至 2.3.4 之前（不含 2.3.4），及 Android 3.0 | 2.x 線以 2.3.4 為界；Android 3.0 修復版本 inconclusive（NVD 未給界限） |
+| [CVE-2020-9934](../entries/2020/000000/CVE-2020-9934) 🔥 📄 | Apple iOS / iPadOS / macOS (CoreFoundation) | 3.1 5.5 (NVD 主要評分); 3.1 5.5 (次要評分，與 NVD 並列); 2.0 2.1 (NVD CVSS v2 評分) | iOS／iPadOS 13.6 以前、macOS Catalina 10.15.6 以前（NVD CPE 界限） | iOS 13.6、iPadOS 13.6、macOS Catalina 10.15.6 或更新版本 |
