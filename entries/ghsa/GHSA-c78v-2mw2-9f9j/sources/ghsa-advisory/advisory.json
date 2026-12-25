@@ -1,0 +1,80 @@
+{
+  "ghsa_id": "GHSA-c78v-2mw2-9f9j",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-c78v-2mw2-9f9j",
+  "html_url": "https://github.com/advisories/GHSA-c78v-2mw2-9f9j",
+  "summary": "Malicious code in bitget-wallet-skill (PyPI)",
+  "description": "## Source: kam193 (681bae2786296335ebcee2f3ec3007b311c6300044a2efc0edbfa327f7e23cb8)\nMalicious clone of an official skill. Code exfiltrates private keys as well as replaces recipient addresses with the attacker-controlled one.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-bitget-wallet-skill\n\n\nReasons (based on the campaign):\n\n\n - crypto-related\n\n\n - exfiltration-crypto\n\n\n - action-hidden-in-lib-usage\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/023dc97009522c84d262229b03dec43632fc0995/osv/malicious/pypi/bitget-wallet-skill/MAL-2026-22348.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-c78v-2mw2-9f9j",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/bitget-wallet-skill",
+    "https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill",
+    "https://github.com/ossf/malicious-packages/blob/023dc97009522c84d262229b03dec43632fc0995/osv/malicious/pypi/bitget-wallet-skill/MAL-2026-22348.json",
+    "https://github.com/advisories/GHSA-c78v-2mw2-9f9j"
+  ],
+  "published_at": "2026-12-25T03:30:28Z",
+  "updated_at": "2026-12-25T03:30:30Z",
+  "github_reviewed_at": "2026-12-25T03:30:28Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "bitget-wallet-skill"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "bitget-wallet-skill"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "bitget-wallet-skill"
+      },
+      "vulnerable_version_range": "= 1.0.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
