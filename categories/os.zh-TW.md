@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（411）
+# 作業系統 / 系統 / DevOps（418）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (411)
+### 作業系統 / 系統 / DevOps (418)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -417,3 +417,10 @@
 | [CVE-2021-3560](../entries/2021/000000/CVE-2021-3560) 🔥 📄 | Polkit | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary、GHSA、Red Hat 頁同分同向量）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）) | polkit <0.119（NVD CPE）；另 Debian 11.0、Ubuntu 20.04 等受影響，RHEL 7／8 CPE 標 vulnerable=false | polkit 0.119（NVD CPE versionEndExcluding）；發行版依各自更新 |
 | [CVE-2023-21492](../entries/2023/020000/CVE-2023-21492) 🔥 📄 | Mobile Devices | 3.1 4.4 (nvd@nist.gov（NVD Primary；廠商 Secondary 同分同向量；GHSA 同分同向量）) | Selected Android 11、12、13 devices，SMR May-2023 Release 1 之前（廠商通告 SVE-2023-0131） | SMR May-2023 Release 1（廠商原文 The patch removes kernel pointers in log file） |
 | [CVE-2023-29336](../entries/2023/020000/CVE-2023-29336) 🔥 📄 | Microsoft Windows Win32k | 3.1 7.8 (secure@microsoft.com（NVD Secondary；無 NVD Primary，GHSA 同分同向量）) | Windows 10 1507／1607、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016（NVD CPE／MSRC） | 2023 年 5 月 MSRC 更新（KB5026382／KB5026363／KB5026415／KB5026419／KB5026413／KB5026408 等，依版本對應 fixed build，見 notes） |
+| [CVE-2019-1388](../entries/2019/000000/CVE-2019-1388) 🔥 📄 | Windows Certificate Dialog | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量，MSRC 3.0 基本分同值並列見 notes）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）) | Windows 7 SP1、8.1、10（1507–1903）、Server 2008 SP2–2019 等（NVD CPE／MSRC 產品清單） | 2019 年 11 月 Microsoft 安全更新（廠商通告；如 Windows 10 1803 為 KB4525237，完整 KB 對照 inconclusive） |
+| [CVE-2019-8526](../entries/2019/000000/CVE-2019-8526) 🔥 📄 | macOS | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）) | macOS Mojave 10.14.4 之前；通告 Available for 列 Sierra 10.12.6、High Sierra 10.13.6、Mojave 10.14.3（廠商通告／NVD CPE） | macOS Mojave 10.14.4、Security Update 2019-002 High Sierra／Sierra（廠商通告） |
+| [CVE-2021-27877](../entries/2021/020000/CVE-2021-27877) 🔥 📄 | Backup Exec Agent | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）); 3.1 8.2 (cve@mitre.org（NVD Secondary；廠商通告自評同分同向量，與 Primary 衝突並列）); 2.0 7.5 (nvd@nist.gov（NVD Primary v2，並列）) | Backup Exec 21.2 之前（廠商原文 16.x／20.x／21.x，21.x 指 21.2 之前；所有平臺 Agent） | Backup Exec 21.2（廠商通告） |
+| [CVE-2021-27878](../entries/2021/020000/CVE-2021-27878) 🔥 📄 | Backup Exec Agent | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 與廠商自評同分同向量）); 2.0 9.0 (nvd@nist.gov（NVD Primary v2，並列）) | Backup Exec 21.2 之前（廠商原文 16.x／20.x／21.x，21.x 指 21.2 之前；所有平臺 Agent） | Backup Exec 21.2（廠商通告） |
+| [CVE-2023-20963](../entries/2023/020000/CVE-2023-20963) 🔥 📄 | Android Framework | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Android 11、12、12L、13 且安全修補層級早於 2023-03-01（廠商通告／NVD CPE） | 安全修補層級 2023-03-01 或之後（廠商通告） |
+| [CVE-2023-28206](../entries/2023/020000/CVE-2023-28206) 🔥 📄 | IOSurfaceAccelerator | 3.1 8.6 (nvd@nist.gov（NVD Primary；無 GHSA 條目，廠商未給 CVSS 自評 inconclusive）) | iOS／iPadOS 15.7.5 之前及 16.0–16.4.1 之前、macOS 11.7.6 之前、12.0–12.6.5 之前、13.0–13.3.1 之前（NVD CPE） | iOS／iPadOS 15.7.5 與 16.4.1、macOS Big Sur 11.7.6、Monterey 12.6.5、Ventura 13.3.1（廠商通告） |
+| [CVE-2023-28252](../entries/2023/020000/CVE-2023-28252) 🔥 📄 | Windows Common Log File System Driver | 3.1 7.8 (secure@microsoft.com（NVD Secondary；無 NVD Primary v3.1，GHSA 同分同向量，MSRC 向量另帶 temporal 指標並列見 notes）) | 2023 年 4 月修補前之受支援 Windows 用戶端與伺服器版本（NVD CPE 逐版本建置閾值） | 2023 年 4 月 Patch Tuesday 更新（廠商通告；如 Windows 10 22H2 建置 10.0.19045.2846、Windows 11 22H2 建置 10.0.22621.1555） |

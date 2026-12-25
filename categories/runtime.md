@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1084)
+# Runtime / Framework / Browser (1089)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1084)
+### Runtime / Framework / Browser (1089)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1090,3 +1090,8 @@
 | [CVE-2016-3427](../entries/2016/000000/CVE-2016-3427) 🔥 📄 | Oracle Java SE / JRockit | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 同分同向量）); 3.0 9.0 (Oracle（廠商 CPU 風險矩陣自評；GHSA 同分同向量，與 NVD 9.8 並列保留）); 2.0 10.0 (nvd@nist.gov（NVD Primary v2，並列）) | Oracle Java SE 6u113、7u99、8u77；Java SE Embedded 8u77；JRockit R28.3.9（廠商 CPU April 2016 風險矩陣，JMX 元件） | Oracle Critical Patch Update April 2016 對應修補；廠商未公開修復版本號（inconclusive） |
 | [CVE-2021-45046](../entries/2021/040000/CVE-2021-45046) 🔥 📄 | Apache Log4j (log4j-core) | 3.1 9.0 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）); 2.0 5.1 (nvd@nist.gov（NVD Primary v2，並列）) | Apache Log4j 2 [2.0-beta9, 2.3.1)、[2.4, 2.12.3)、[2.13.0, 2.16.0)（廠商現行通告頁；NVD CPE 上界 2.12.2／2.16.0 與廠商不完全一致、並列保留） | Apache Log4j 2.16.0（Java 8+）、2.12.3（Java 7）、2.3.1（Java 6）（廠商通告） |
 | [CVE-2023-2136](../entries/2023/000000/CVE-2023-2136) 🔥 📄 | Google Chrome (Skia) | 3.1 9.6 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量；Chromium 自評 High、口徑並列）) | Google Chrome <112.0.5615.137（NVD CPE；廠商通告 Stable Channel Update for Desktop 2023-04-18） | Google Chrome 112.0.5615.137（Windows／Mac）、112.0.5615.165（Linux）（廠商通告） |
+| [CVE-2023-2033](../entries/2023/000000/CVE-2023-2033) 🔥 📄 | Chromium V8 | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Google Chrome 112.0.5615.121 之前（V8）；其他 Chromium 瀏覽器亦可能受影響（KEV／NVD CPE） | Chrome 112.0.5615.121（廠商通告） |
+| [CVE-2023-28205](../entries/2023/020000/CVE-2023-28205) 🔥 📄 | WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Safari 16.4.1 之前、iOS／iPadOS 15.7.5 之前及 16.0–16.4.1 之前、macOS 13.3.1 之前（NVD CPE） | Safari 16.4.1、iOS／iPadOS 15.7.5 與 16.4.1、macOS Ventura 13.3.1（廠商通告） |
+| [GHSA-88v9-859v-8453](../entries/ghsa/GHSA-88v9-859v-8453) 🦠 📄 | bitget-wallet-cli (PyPI) | unknown | = 1.0.0 | 無修復版 |
+| [GHSA-c78v-2mw2-9f9j](../entries/ghsa/GHSA-c78v-2mw2-9f9j) 🦠 📄 | bitget-wallet-skill (PyPI) | unknown | = 1.0.0、= 1.0.1、= 1.0.2 | 無修復版 |
+| [GHSA-rj92-q3fg-83hh](../entries/ghsa/GHSA-rj92-q3fg-83hh) 🦠 📄 | @gcss/win32-x64 (npm) | unknown | = 1.0.1 | 無修復版 |

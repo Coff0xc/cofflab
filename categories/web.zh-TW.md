@@ -1,8 +1,8 @@
-# Web / CMS（875）
+# Web / CMS（876）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (875)
+### Web / CMS (876)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -881,3 +881,4 @@
 | [CVE-2016-8735](../entries/2016/000000/CVE-2016-8735) 🔥 📄 | Apache Tomcat | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分，GHSA 向量帶 E:H 後綴；廠商評級 Important、未給 CVSS 自評 inconclusive）); 2.0 7.5 (nvd@nist.gov（NVD Primary v2，並列）) | Apache Tomcat 6.0.0–6.0.47、7.0.0–7.0.72、8.0.0.RC1–8.0.38、8.5.0–8.5.6、9.0.0.M1–9.0.0.M11（啟用 JmxRemoteLifecycleListener 且 JMX 連接埠可達時；廠商通告／NVD CPE） | Apache Tomcat 6.0.48、7.0.73、8.0.39、8.5.8（8.5.7 發布投票未通過、廠商指下載 8.5.8）、9.0.0.M12（廠商通告） |
 | [CVE-2023-21839](../entries/2023/020000/CVE-2023-21839) 🔥 📄 | Oracle WebLogic Server | 3.1 7.5 (secalert_us@oracle.com（NVD Secondary；無 NVD Primary，廠商矩陣與 GHSA 同分同向量）) | Oracle WebLogic Server 12.2.1.3.0、12.2.1.4.0、14.1.1.0.0（廠商 CPU January 2023 風險矩陣，Core 元件、T3／IIOP 協定） | Oracle Critical Patch Update January 2023 對應修補；廠商未公開修復版本號（inconclusive） |
 | [CVE-2023-27350](../entries/2023/020000/CVE-2023-27350) 🔥 📄 | PaperCut MF / PaperCut NG | 3.1 9.8 (nvd@nist.gov（NVD Primary；廠商頁同分同向量）); 3.0 9.8 (zdi-disclosures@trendmicro.com（NVD Secondary；GHSA 同分，並列）) | PaperCut MF／NG 8.0.0–20.1.6、21.0.0–21.2.10、22.0.0–22.0.8（Application Server 與 Site Server；廠商通告 PO-1216） | PaperCut MF／NG 20.1.7、21.2.11、22.0.9（廠商通告） |
+| [CVE-2023-29492](../entries/2023/020000/CVE-2023-29492) 🔥 📄 | Novi Survey | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Novi Survey 8.9.43676 之前（NVD CPE） | Novi Survey 8.9.43676 或之後（NVD CPE 閾值；廠商通告原文已下線 inconclusive） |

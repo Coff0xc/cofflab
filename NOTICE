@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3534 entries, 3625 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3547 entries, 3638 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -249,6 +249,9 @@ CVE-2019-11581
 CVE-2019-1297
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2019-1388
+  sources/microsoft-msrc-cve-2019-1388-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1388
 CVE-2019-16278
   sources/nostromo-advisory     license unknown
                                 https://www.nazgul.ch/dev/nostromo_cl.txt
@@ -279,6 +282,9 @@ CVE-2019-6693
 CVE-2019-7256
   sources/cisa-ics-advisory     license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-24-065-01
+CVE-2019-8526
+  sources/apple-ht209600-advisory  license unknown
+                                https://support.apple.com/en-us/HT209600
 CVE-2019-9621
   sources/zimbra-advisory       license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
@@ -423,6 +429,12 @@ CVE-2021-27137
 CVE-2021-27876
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2021-27877
+  sources/veritas-vts21-001-advisory  license unknown
+                                https://www.veritas.com/support/en_US/security/VTS21-001
+CVE-2021-27878
+  sources/veritas-vts21-001-advisory  license unknown
+                                https://www.veritas.com/support/en_US/security/VTS21-001
 CVE-2021-29256
   sources/arm-mali-gpu-advisory  license unknown
                                 https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
@@ -600,12 +612,18 @@ CVE-2023-20269
 CVE-2023-20273
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z
+CVE-2023-2033
+  sources/google-chrome-releases-20230414-advisory  license unknown
+                                https://chromereleases.googleblog.com/2023/04/stable-channel-update-for-desktop_14.html
 CVE-2023-20867
   sources/vmware-vmsa-2023-0013-advisory  license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2023-0013.html
 CVE-2023-20887
   sources/vmware-vmsa-2023-0012-advisory  license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2023-0012.html
+CVE-2023-20963
+  sources/google-android-bulletin-20230301-advisory  license unknown
+                                https://source.android.com/docs/security/bulletin/2023-03-01
 CVE-2023-21237
   sources/google-advisory       license unknown
                                 https://source.android.com/docs/security/bulletin/pixel/2023-06-01
@@ -687,9 +705,18 @@ CVE-2023-27997
 CVE-2023-28204
   sources/apple-ht213761-advisory  license unknown
                                 https://support.apple.com/en-us/HT213761
+CVE-2023-28205
+  sources/apple-ht213720-advisory  license unknown
+                                https://support.apple.com/en-us/HT213720
+CVE-2023-28206
+  sources/apple-ht213720-advisory  license unknown
+                                https://support.apple.com/en-us/HT213720
 CVE-2023-28229
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-28229
+CVE-2023-28252
+  sources/microsoft-msrc-cve-2023-28252-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2023-28252
 CVE-2023-28432
   sources/ghsa-advisory         license unknown
                                 https://github.com/minio/minio/security/advisories/GHSA-6xvq-wj2x-3h3q
@@ -720,6 +747,9 @@ CVE-2023-29357
 CVE-2023-29360
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-29360
+CVE-2023-29492
+  sources/novi-survey-security-advisory-apr2023  license unknown
+                                https://novisurvey.net/blog/novi-survey-security-advisory-apr-2023.aspx
 CVE-2023-29552
   sources/bitsight-advisory     license unknown
                                 https://www.bitsight.com/blog/new-high-severity-vulnerability-cve-2023-29552-discovered-service-location-protocol-slp
@@ -9399,6 +9429,9 @@ GHSA-87hq-x4w2-348q
 GHSA-8885-h684-frqq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8885-h684-frqq
+GHSA-88v9-859v-8453
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-88v9-859v-8453
 GHSA-88v9-vxpg-3c8x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-88v9-vxpg-3c8x
@@ -9636,6 +9669,9 @@ GHSA-c6p4-x964-76c4
 GHSA-c6v2-r6gf-p6mw
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c6v2-r6gf-p6mw
+GHSA-c78v-2mw2-9f9j
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-c78v-2mw2-9f9j
 GHSA-c868-r8q9-g695
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c868-r8q9-g695
@@ -10431,6 +10467,9 @@ GHSA-rj48-wfrv-qxh9
 GHSA-rj59-9f77-mvg5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/tastyigniter/tastyigniter/security-advisories/GHSA-rj59-9f77-mvg5
+GHSA-rj92-q3fg-83hh
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rj92-q3fg-83hh
 GHSA-rjhg-9q87-5vf8
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rjhg-9q87-5vf8

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-25T02:52:41Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-25T03:50:23Z</updated>
 <entry><title>CVE-2023-34362 MOVEit Transfer</title><id>urn:cofflab:CVE-2023-34362</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-34362"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2023-29492 Novi Survey</title><id>urn:cofflab:CVE-2023-29492</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-29492"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2023-27350 PaperCut MF / PaperCut NG</title><id>urn:cofflab:CVE-2023-27350</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-27350"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2023-21839 Oracle WebLogic Server</title><id>urn:cofflab:CVE-2023-21839</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-21839"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2016-8735 Apache Tomcat</title><id>urn:cofflab:CVE-2016-8735</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-8735"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2021-41277 Metabase</title><id>urn:cofflab:CVE-2021-41277</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-41277"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2021-26086 Jira Server and Data Center</title><id>urn:cofflab:CVE-2021-26086</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-26086"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2019-9875 Sitecore CMS and Experience Platform (XP)</title><id>urn:cofflab:CVE-2019-9875</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-9875"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2019-9874 Sitecore CMS and Experience Platform (XP)</title><id>urn:cofflab:CVE-2019-9874</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-9874"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 </feed>
