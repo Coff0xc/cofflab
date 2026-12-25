@@ -63,8 +63,8 @@
 | [CVE-2026-54143](../entries/2026/050000/CVE-2026-54143) 📄 | OpenHuman | 3.1 9.8 (GitHub_M) | OpenHuman < 0.57.13 | 0.57.13 |
 | [CVE-2026-43632](../entries/2026/040000/CVE-2026-43632) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp builds b7492 through b9060（llama-server 權杖化端點） | unknown |
 | [CVE-2026-118375](../entries/2026/110000/CVE-2026-118375) | llama.cpp | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | llama.cpp b8841 before b11865（ggml-rpc RDMA transport，rdma_recv() 函式） | b11865 |
-| [CVE-2024-21576](../entries/2024/020000/CVE-2024-21576) | ComfyUI-Bmad-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Bmad-Nodes 全部版本（CNA lessThan *；BuildColorRangeHSVAdvanced、FilterContour、FindContour 節點） | 升級至 * 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
-| [CVE-2024-21577](../entries/2024/020000/CVE-2024-21577) | ComfyUI-Ace-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Ace-Nodes 全部版本（CNA lessThan *；ACE_ExpressionEval 節點） | 升級至 * 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
+| [CVE-2024-21576](../entries/2024/020000/CVE-2024-21576) | ComfyUI-Bmad-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Bmad-Nodes 全部版本（CNA lessThan *；BuildColorRangeHSVAdvanced、FilterContour、FindContour 節點） | 無修復版（CNA lessThan * 為上界佔位、非修復版，2026-12-25 重核更正） |
+| [CVE-2024-21577](../entries/2024/020000/CVE-2024-21577) | ComfyUI-Ace-Nodes | 4.0 10.0 (Snyk); 3.1 10.0 (Snyk) | ComfyUI-Ace-Nodes 全部版本（CNA lessThan *；ACE_ExpressionEval 節點） | 無修復版（CNA lessThan * 為上界佔位、非修復版，2026-12-25 重核更正） |
 | [CVE-2026-67547](../entries/2026/060000/CVE-2026-67547) | taOS | 3.1 8.8 (GitHub_M) | taOS < 1.0.0-beta.23 | 1.0.0-beta.23 |
 | [CVE-2026-67623](../entries/2026/060000/CVE-2026-67623) 📄 | Mistral Vibe | 4.0 8.6 (VulnCheck); 3.1 8.8 (VulnCheck) | Mistral Vibe < 2.23.3 | 2.23.3 |
 | [CVE-2026-70482](../entries/2026/070000/CVE-2026-70482) 📄 | Open WebUI | 3.1 8.1 (GitHub_M); 3.1 8.8 (NVD) | Open WebUI 0.8.0–< 0.11.0（ENABLE_OAUTH_TOKEN_EXCHANGE=True） | 0.11.0 |
@@ -154,7 +154,7 @@
 | [GHSA-pwmf-wpm2-3jgm](../entries/ghsa/GHSA-pwmf-wpm2-3jgm) 🦠 📄 | @zebbern/hacktricks-mcp (npm) | unknown | @zebbern/hacktricks-mcp = 0.3.0、0.3.2、0.3.4、0.3.6、0.3.8、0.3.9（GHSA 版本清單 2026-12-25 重核擴充） | 無修復版 |
 | [GHSA-qxxf-4692-6m35](../entries/ghsa/GHSA-qxxf-4692-6m35) 🦠 📄 | anthropic-utils (PyPI) | unknown | anthropic-utils = 0.28.1、0.28.2 | 無修復版 |
 | [GHSA-rgcw-2wxx-4x2f](../entries/ghsa/GHSA-rgcw-2wxx-4x2f) 🦠 📄 | claude-utils (PyPI) | unknown | claude-utils = 1.0.0、1.0.2、1.0.3 | 無修復版 |
-| [CVE-2026-151063](../entries/2026/150000/CVE-2026-151063) 📄 | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07) |  |
+| [CVE-2026-151063](../entries/2026/150000/CVE-2026-151063) 📄 | SD.Next | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | SD.Next through 2026-12-01（CNA 界限；廠商 GHSA 口徑 master 4e96b31 及之前、2026-12-07，兩口徑並列） |  |
 | [CVE-2026-150804](../entries/2026/150000/CVE-2026-150804) 📄 | open-gsd gsd-core | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | open-gsd gsd-core ≤ 1.24.0（gsd-mcp-server） | 修復 commit 96844df6e5c5e9adab0d9ebd9605bc73e1c52b97 |
 | [CVE-2026-90898](../entries/2026/090000/CVE-2026-90898) 🔥 📄 | Bifrost AI gateway | 3.1 9.8 (JFrog) | Bifrost transports < 2.1.0（含 1.6.x 全線；管理認證關閉時，governance.auth_config.is_enabled=false 為預設） | transports 2.1.0 |
 | [CVE-2026-151883](../entries/2026/150000/CVE-2026-151883) 📄 | ARTEX | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | ARTEX <= 0.7.1 | 0.7.2 |

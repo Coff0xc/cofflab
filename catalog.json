@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T14:55:09Z",
+  "generated": "2026-12-25T14:58:25Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3690,
   "timeline_metrics": {
@@ -97928,7 +97928,7 @@
       },
       "score": "4.0 10.0 (Snyk); 3.1 10.0 (Snyk)",
       "affected": "ComfyUI-Bmad-Nodes 全部版本（CNA lessThan *；BuildColorRangeHSVAdvanced、FilterContour、FindContour 節點）",
-      "fixed": "升級至 * 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對）",
+      "fixed": "無修復版（CNA lessThan * 為上界佔位、非修復版，2026-12-25 重核更正）",
       "category": "ai",
       "cvss": [
         {
@@ -98032,7 +98032,7 @@
       },
       "score": "4.0 10.0 (Snyk); 3.1 10.0 (Snyk)",
       "affected": "ComfyUI-Ace-Nodes 全部版本（CNA lessThan *；ACE_ExpressionEval 節點）",
-      "fixed": "升級至 * 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對）",
+      "fixed": "無修復版（CNA lessThan * 為上界佔位、非修復版，2026-12-25 重核更正）",
       "category": "ai",
       "cvss": [
         {
@@ -107111,7 +107111,7 @@
         "zh-TW": "SD.Next"
       },
       "score": "3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck)",
-      "affected": "SD.Next through 2026-12-01 (<= master 4e96b31, 2026-12-07)",
+      "affected": "SD.Next through 2026-12-01（CNA 界限；廠商 GHSA 口徑 master 4e96b31 及之前、2026-12-07，兩口徑並列）",
       "fixed": "",
       "category": "ai",
       "cvss": [
@@ -179494,7 +179494,7 @@
         "zh-TW": "D-Link DIR-823X"
       },
       "score": "3.1 8.8 (GHSA（NVD 口徑，PR:L）); 3.1 7.2 (CISA ADP（PR:H，與 GHSA 口徑差在權限要求，兩口徑並列）)",
-      "affected": "D-Link DIR-823X 韌體 240126 與 240802（CNA 描述口徑）；廠商 SAP10469 口徑為 DIR-823X 全硬體修訂、全韌體版本，End of Support 2024-11-15",
+      "affected": "D-Link DIR-823X 韌體 240126 與 240802（CNA 點名兩版）；廠商 SAP10469 為 EOL 範圍聲明（全硬體修訂停產、End of Support 2024-11-15），未對本漏洞作全版本斷言（2026-12-25 重核）",
       "fixed": "無修復版：產品已 EoL／EoS、韌體開發已停止，廠商建議退役更換（SAP10469 原文）；KEV 同口徑要求停用產品",
       "category": "net",
       "cvss": [
@@ -179558,16 +179558,7 @@
           "license": "unknown"
         }
       ],
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "0"
-            }
-          ]
-        }
-      ],
+      "ranges": [],
       "fix_status": "wontfix",
       "normalized_score": 8.8,
       "scores": [
@@ -192702,7 +192693,7 @@
         "zh-TW": "Zyxel Legacy DSL CPE"
       },
       "score": "3.1 8.8 (security@zyxel.com.tw（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數，不補造）)",
-      "affected": "舊型 DSL CPE VMG1312-B10A／B10B／B10E、VMG3312-B10A、VMG3313-B10A、VMG3926-B10B、VMG4325-B10A、VMG4380-B10A、VMG8324-B10A、VMG8924-B10A、SBG3300、SBG3500，EOL 全部韌體（廠商通告與 NVD CPE 口徑；UNSUPPORTED WHEN ASSIGNED）",
+      "affected": "舊型 DSL CPE VMG1312-B10A／B10B／B10E、VMG3312-B10A、VMG3313-B10A、VMG3926-B10B、VMG4325-B10A、VMG4380-B10A、VMG8324-B10A、VMG8924-B10A、SBG3300、SBG3500，EOL 機型清單，廠商未給韌體界限（UNSUPPORTED WHEN ASSIGNED，2026-12-25 重核）",
       "fixed": "無修復版（產品已 EOL，廠商強烈建議換新一代產品；經 ISP 取得者洽 ISP）（廠商通告原文）",
       "category": "net",
       "cvss": [
@@ -192785,7 +192776,7 @@
         "zh-TW": "Zyxel Legacy DSL CPE"
       },
       "score": "3.1 8.8 (security@zyxel.com.tw（NVD Secondary；GHSA 同分同向量；無 NVD Primary 分數，不補造）)",
-      "affected": "舊型 DSL CPE VMG1312-B10A／B10B／B10E、VMG3312-B10A、VMG3313-B10A、VMG3926-B10B、VMG4325-B10A、VMG4380-B10A、VMG8324-B10A、VMG8924-B10A、SBG3300、SBG3500，EOL 全部韌體（廠商通告與 NVD CPE 口徑；UNSUPPORTED WHEN ASSIGNED）",
+      "affected": "舊型 DSL CPE VMG1312-B10A／B10B／B10E、VMG3312-B10A、VMG3313-B10A、VMG3926-B10B、VMG4325-B10A、VMG4380-B10A、VMG8324-B10A、VMG8924-B10A、SBG3300、SBG3500，EOL 機型清單，廠商未給韌體界限（UNSUPPORTED WHEN ASSIGNED，2026-12-25 重核）",
       "fixed": "無修復版（產品已 EOL，廠商強烈建議換新一代產品；經 ISP 取得者洽 ISP）（廠商通告原文）",
       "category": "net",
       "cvss": [
@@ -208315,8 +208306,8 @@
         "zh-TW": "D-Link DIR-820L Firmware"
       },
       "score": "3.1 9.8 (NVD 主要評分); 2.0 7.5 (NVD 主要評分)",
-      "affected": "DIR-820L 韌體 1.05B03（NVD CPE 與描述確認）；其他版本是否受影響 inconclusive；廠商稱全硬體修訂版已 End of Life",
-      "fixed": "無修復版號（inconclusive）；廠商 SAP10295 稱產品已 End of Life／End of Service，建議退役更換",
+      "affected": "DIR-820L 全部韌體版本（廠商 SAP10295 明寫 All Revisions / All Firmware，2026-12-25 重核；CNA 點名 1.05B03）",
+      "fixed": "無修復版；廠商 SAP10295 稱全硬體修訂版已 End of Life／End of Service，建議退役更換",
       "category": "net",
       "cvss": [
         {
