@@ -40,7 +40,8 @@ timestamp alone never triggers a rewrite), mirroring catalog.json /
 catalog.slim.json handling in gen_catalog.py.
 """
 
-import json, re
+import json
+import re, re
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
@@ -372,6 +373,26 @@ def _temp_fix_snippet(product):
 
 
 
+
+_AI_SUBCATS = [
+    ("mcp", r"\bmcp\b|model context protocol"),
+    ("llm-gateway", r"gateway|litellm|one-api|new-api|proxy"),
+    ("inference", r"vllm|ollama|sglang|llama\.cpp|triton|inference|lm studio|gpustack"),
+    ("agent-framework", r"agent|autogpt|crewai|langgraph|nanobot|openclaw|continue|artex"),
+    ("llm-framework", r"langchain|llamaindex|haystack|dspy|langflow|flowise|dify"),
+    ("vector-db", r"vector|milvus|weaviate|chroma|qdrant|pgvector"),
+    ("ml-platform", r"mlflow|monai|jupyter|ray\b|kubeflow|sagemaker"),
+]
+
+def _ai_subcategory(item):
+    """Best-effort AI subcategory from product/affected text (slice only)."""
+    text = ((item.get("product") or {}).get("en", "") + " "
+            + (item.get("affected") or "")).lower()
+    for name, pat in _AI_SUBCATS:
+        if re.search(pat, text):
+            return name
+    return "other-ai"
+
 def _remediation(doc, items):
     """Benign-check + temporary-fix + patch-guidance slice.
 
@@ -399,6 +420,7 @@ def _remediation(doc, items):
     add("kev", [i for i in items if i.get("kev")])
     add("in_the_wild", [i for i in items if i.get("in_the_wild")])
     add("p1", [i for i in items if i.get("priority") == "P1"])
+    add("ai", [i for i in items if i.get("category") == "ai"])
     add("p0_kev_caliber", cal["kev"])
     add("p0_wild_caliber", cal["wild"])
     add("wild_with_code",
@@ -448,12 +470,31 @@ def _remediation(doc, items):
                       f"against the affected range ({affected}); no "
                       f"vulnerable input path is exercised.")
             signal = "Reported version inside the affected range."
+        workaround = mit.get("workaround") or ""
+        detection = mit.get("detection") or ""
+        tf_source = "catalog_mitigation"
+        if cat == "ai" and not workaround:
+            workaround = (f"Until patched, keep the {product} AI surface "
+                          "off untrusted networks: bind to loopback or a "
+                          "management-plane allowlist, require "
+                          "authentication on every tool/API endpoint, and "
+                          "disable unused tools, plugins, and MCP servers. "
+                          "Generic interim control, not a vendor rule; "
+                          "the vendor advisory governs.")
+            tf_source = "generic_ai_interim_control"
+        if cat == "ai" and not detection:
+            detection = (f"Alert on unauthenticated or unexpected-source "
+                         f"requests to {product} tool/API endpoints, new "
+                         "tool or MCP server registrations, and agent "
+                         "actions outside the approved tool list.")
+            if tf_source == "catalog_mitigation":
+                tf_source = "generic_ai_interim_control"
         gaps = []
         if not fixed:
             gaps.append("no_fixed_version_recorded")
-        if not mit.get("workaround"):
+        if not workaround:
             gaps.append("workaround_missing")
-        if not mit.get("detection"):
+        if not detection:
             gaps.append("detection_missing")
         if not i.get("ranges"):
             gaps.append("ranges_missing")
@@ -461,7 +502,8 @@ def _remediation(doc, items):
         is_head = eid in head_ids
         records.append({
             "entry_id": eid, "cohorts": names, "product": product,
-            "category": cat, "fix_status": i.get("fix_status"),
+            "category": cat,
+            "ai_subcategory": _ai_subcategory(i) if cat == "ai" else None, "fix_status": i.get("fix_status"),
             "kev": bool(i.get("kev")),
             "in_the_wild": bool(i.get("in_the_wild")),
             "code_available": bool(i.get("code_available")),
@@ -486,9 +528,9 @@ def _remediation(doc, items):
                     kind, product, i.get("ranges") or [], fixed)}
                    if is_head else {})},
             "temporary_fix": {
-                "workaround": mit.get("workaround") or "",
-                "detection": mit.get("detection") or "",
-                "source": "catalog_mitigation",
+                "workaround": workaround,
+                "detection": detection,
+                "source": tf_source,
                 **({"config_snippet": _temp_fix_snippet(product)}
                    if is_head else {})},
             "patch_guidance": {
@@ -522,6 +564,10 @@ def _remediation(doc, items):
         "kev": sum(1 for i in items if i.get("kev")),
         "in_the_wild": sum(1 for i in items if i.get("in_the_wild")),
         "p1": sum(1 for i in items if i.get("priority") == "P1"),
+        "ai": sum(1 for i in items if i.get("category") == "ai"),
+        "ai_subcategories": dict(sorted(Counter(
+            r["ai_subcategory"] for r in records
+            if r["category"] == "ai").items())),
         "head_with_script": sum(
             1 for r in head if r["benign_poc"].get("script")),
         "head_cohort": len(head),
@@ -544,10 +590,13 @@ def _remediation(doc, items):
     return {"schema_version": doc["schema_version"],
             "generated": doc["generated"], "slice": "remediation",
             "status": "experimental",
-            "data_revision": "remediation-r3-2026-12-25",
+            "data_revision": "remediation-r4-2026-12-25",
             "note": ("Experimental benign-check, temporary-fix, and "
                      "patch-guidance slice for all KEV, in-the-wild, "
-                     "and P1 entries plus the head cohorts; head "
+                     "P1, and AI-category entries plus the head "
+                     "cohorts; AI records carry an ai_subcategory and, "
+                     "where curated mitigation is absent, a generic "
+                     "AI interim control marked as such; head "
                      "records carry a benign-check script template "
                      "and an interim-control snippet "
                      "(filename kept from the pilot for URL "

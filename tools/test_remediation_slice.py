@@ -105,3 +105,29 @@ if __name__ == "__main__":
         if name.startswith("test_"):
             fn()
     print("remediation slice tests ok")
+
+
+def test_ai_cohort_full_coverage():
+    items = [
+        _entry("CVE-SYNTH-AI-MCP", category="ai", priority="P3",
+               product={"en": "Synth MCP Server"}, mitigation={}),
+        _entry("CVE-SYNTH-AI-GW", category="ai", priority="P2",
+               product={"en": "LiteLLM Gateway"}),
+        _entry("CVE-SYNTH-OUT2", priority="P3"),
+    ]
+    out = _remediation(_doc(items), items)
+    ids = {r["entry_id"] for r in out["items"]}
+    assert ids == {"CVE-SYNTH-AI-MCP", "CVE-SYNTH-AI-GW"}, ids
+    mcp = next(r for r in out["items"] if r["entry_id"].endswith("MCP"))
+    assert mcp["ai_subcategory"] == "mcp"
+    assert mcp["temporary_fix"]["workaround"]
+    assert mcp["temporary_fix"]["detection"]
+    assert mcp["temporary_fix"]["source"] == "generic_ai_interim_control"
+    assert "workaround_missing" not in mcp["gaps"]
+    assert out["counts"]["ai"] == 2
+    assert out["counts"]["ai_subcategories"]["mcp"] == 1
+
+
+if __name__ == "__main__":
+    test_ai_cohort_full_coverage()
+    print("ai cohort ok")
