@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T13:45:35Z",
+  "generated": "2026-12-25T13:48:37Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3664,
   "timeline_metrics": {
@@ -91618,7 +91618,7 @@
       "mitigation": {
         "patch": "以 SAP 帳號登入取得 Note 3123396 修補並套用（修復版號待登入核實，inconclusive）",
         "workaround": "廠商 workaround 未核實，inconclusive；保守處置（非廠商指引）：限制 NetWeaver／Web Dispatcher 對外暴露，置於受信任反向代理之後並校驗請求長度標頭一致性",
-        "detection": "廠商 IOC 未核實，inconclusive；保守處置（非廠商指引）：監看異常 Content-Length／Transfer-Encoding 組合與快取污染跡象"
+        "detection": "廠商 IOC 未核實，inconclusive；保守處置（非廠商指引）：監看異常 Content-Length／Transfer-Encoding 組合與快取汙染跡象"
       },
       "purl": null,
       "updated": "2026-12-25",
