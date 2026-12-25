@@ -4,7 +4,7 @@ aliases: []
 product: "@zebbern/hacktricks-mcp (npm)"
 vendor: "npm"
 cwe: [CWE-506]
-affected: "@zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8"
+affected: '@zebbern/hacktricks-mcp = 0.3.0、0.3.2、0.3.4、0.3.6、0.3.8、0.3.9（GHSA 版本清單 2026-12-25 重核擴充）'
 fixed: "無修復版"
 advisory:
 - name: GHSA-pwmf-wpm2-3jgm

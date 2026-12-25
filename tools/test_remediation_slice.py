@@ -131,3 +131,26 @@ def test_ai_cohort_full_coverage():
 if __name__ == "__main__":
     test_ai_cohort_full_coverage()
     print("ai cohort ok")
+
+def test_ai_subcategory_second_pass():
+    # 2026-12-25: other-ai held 73/205; new labels must classify the
+    # known families, and lure-named malicious packages stay other-ai.
+    cases = {
+        "Cursor": "coding-assistant", "Open WebUI": "chat-app",
+        "ComfyUI-Bmad-Nodes": "image-gen", "GPT-SoVITS": "speech",
+        "LightRAG": "rag", "Fickling": "ai-security",
+        "Arize Phoenix": "observability", "MCPJungle": "mcp",
+        "OmniRoute": "llm-gateway", "Letta": "agent-framework",
+        "Spring AI": "llm-framework", "anthropic-utils (PyPI)": "other-ai",
+    }
+    items = [_entry(f"CVE-SYNTH-{i}", category="ai", priority="P3",
+                    product={"en": name})
+             for i, name in enumerate(cases)]
+    out = _remediation(_doc(items), items)
+    got = {r["product"]: r["ai_subcategory"] for r in out["items"]}
+    assert got == cases, got
+
+
+if __name__ == "__main__":
+    test_ai_subcategory_second_pass()
+    print("ai subcategory ok")

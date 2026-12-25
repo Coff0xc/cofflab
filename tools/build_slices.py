@@ -374,14 +374,29 @@ def _temp_fix_snippet(product):
 
 
 
+# Order matters: specific product families before the broad agent /
+# framework buckets. 2026-12-25 second pass: the other-ai bucket held
+# 73 of 205 AI entries; coding assistants, chat apps, image/speech
+# generation, RAG, AI security and observability products now get
+# their own labels, and known agent/inference products are named
+# explicitly. Two malicious-package entries (anthropic-utils,
+# claude-utils) stay other-ai on purpose: the package name is a lure,
+# not a product family.
 _AI_SUBCATS = [
-    ("mcp", r"\bmcp\b|model context protocol"),
-    ("llm-gateway", r"gateway|litellm|one-api|new-api|proxy"),
-    ("inference", r"vllm|ollama|sglang|llama\.cpp|triton|inference|lm studio|gpustack"),
-    ("agent-framework", r"agent|autogpt|crewai|langgraph|nanobot|openclaw|continue|artex"),
-    ("llm-framework", r"langchain|llamaindex|haystack|dspy|langflow|flowise|dify"),
-    ("vector-db", r"vector|milvus|weaviate|chroma|qdrant|pgvector"),
-    ("ml-platform", r"mlflow|monai|jupyter|ray\b|kubeflow|sagemaker"),
+    ("mcp", r"\bmcp\b|model context protocol|mcpjungle|mcpjam|dbhub"),
+    ("llm-gateway", r"gateway|litellm|one-api|new-api|proxy|omniroute"),
+    ("inference", r"vllm|ollama|sglang|llama\.cpp|triton|inference|lm studio|gpustack|lmdeploy|mooncake|lmcache"),
+    ("coding-assistant", r"cursor|opencode|gemini cli|mistral vibe|ibm bob|deepseek harness|reasonix|continue"),
+    ("rag", r"lightrag|weknora|yuxi|semantic-cache|unstract|knowns"),
+    ("image-gen", r"comfyui|sd\.next|dgenerate|stable diffusion"),
+    ("speech", r"gpt-sovits|watson speech|text-to-speech"),
+    ("ai-security", r"fickling|guardrails|ai red team"),
+    ("observability", r"logfire|arize|phoenix|fiftyone|langfuse"),
+    ("chat-app", r"open webui|librechat|joyland|copilot|witsy|dialoqbase|aiui|pluggedin|splunk ai assistant|servicenow ai"),
+    ("agent-framework", r"agent|autogpt|crewai|langgraph|nanobot|openclaw|artex|letta|praisonai|obot|joinly|network-ai|\beve\b|openhuman|newclaw|holaos|taos|omnigent|microsoft ufo|skillhub|aio sandbox|flyto|minds|zyrabit|nullhub|agenticseek|openshell"),
+    ("llm-framework", r"langchain|llamaindex|haystack|dspy|langflow|flowise|dify|spring ai|languagemodels|pydantic|mesop|marimo"),
+    ("vector-db", r"vector|milvus|weaviate|chroma|qdrant|pgvector|lancedb|vespa"),
+    ("ml-platform", r"mlflow|monai|jupyter|ray\b|kubeflow|sagemaker|submarine|dlomix|schmitech"),
 ]
 
 def _ai_subcategory(item):

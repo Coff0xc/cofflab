@@ -5,7 +5,7 @@ product: tencent-pcmgr-mcp (npm)
 vendor: npm
 cwe:
 - CWE-506
-affected: tencent-pcmgr-mcp = 1.0.9
+affected: tencent-pcmgr-mcp = 1.0.6、1.0.8、1.0.9、1.0.11（GHSA 版本清單 2026-12-25 重核擴充）
 fixed: 無修復版
 advisory:
 - name: GHSA-7x2r-9frc-mwc6

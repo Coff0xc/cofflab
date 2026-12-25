@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T14:49:27Z",
+  "generated": "2026-12-25T14:55:09Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3676,
+  "entries": 3690,
   "kev": 1098,
   "in_the_wild": 1061,
   "malware": 690,
@@ -12,11 +12,11 @@
     "Full": 193,
     "Partial": 2059,
     "No target": 1424,
-    "Pending": 0
+    "Pending": 14
   },
   "category": {
     "web": 904,
-    "ai": 205,
+    "ai": 219,
     "net": 914,
     "runtime": 1116,
     "db": 73,
@@ -32,17 +32,17 @@
   },
   "purl": {
     "entries_with_purl": 683,
-    "entries": 3676,
-    "coverage_pct": 18.58
+    "entries": 3690,
+    "coverage_pct": 18.51
   },
   "priority": {
     "P0": 37,
     "P1": 1138,
-    "P2": 1103,
-    "P3": 1398
+    "P2": 1109,
+    "P3": 1406
   },
   "fix_status": {
-    "patched": 3196,
+    "patched": 3210,
     "unpatched": 51,
     "wontfix": 47,
     "unknown": 382
@@ -58,13 +58,13 @@
       "Full": 193,
       "Partial": 1375,
       "No target": 1418,
-      "Pending": 0
+      "Pending": 14
     }
   },
   "ranges": {
-    "entries_with_ranges": 2717,
-    "entries": 3676,
-    "coverage_pct": 73.91
+    "entries_with_ranges": 2742,
+    "entries": 3690,
+    "coverage_pct": 74.31
   },
   "evidence_high_value": {
     "p0_kev_caliber": 3,
@@ -74,20 +74,27 @@
     "unique_entries": 51
   },
   "remediation": {
-    "unique_entries": 1358,
+    "unique_entries": 1372,
     "kev": 1098,
     "in_the_wild": 1061,
     "p1": 1138,
-    "ai": 205,
+    "ai": 219,
     "ai_subcategories": {
-      "agent-framework": 30,
-      "inference": 17,
-      "llm-framework": 22,
-      "llm-gateway": 9,
-      "mcp": 40,
-      "ml-platform": 13,
-      "other-ai": 73,
-      "vector-db": 1
+      "agent-framework": 48,
+      "ai-security": 3,
+      "chat-app": 12,
+      "coding-assistant": 8,
+      "image-gen": 4,
+      "inference": 20,
+      "llm-framework": 27,
+      "llm-gateway": 11,
+      "mcp": 42,
+      "ml-platform": 16,
+      "observability": 3,
+      "other-ai": 2,
+      "rag": 6,
+      "speech": 3,
+      "vector-db": 14
     },
     "head_with_script": 35,
     "head_cohort": 35,
@@ -96,16 +103,16 @@
     "wild_with_code": 34,
     "benign_poc_kinds": {
       "benign_probe": 251,
-      "config_check": 358,
+      "config_check": 372,
       "inventory_check": 170,
       "version_fingerprint": 579
     },
-    "with_workaround": 1358,
-    "with_detection": 1358,
-    "with_fixed_version": 1343,
+    "with_workaround": 1372,
+    "with_detection": 1372,
+    "with_fixed_version": 1357,
     "gaps": {
       "no_fixed_version_recorded": 15,
-      "ranges_missing": 253
+      "ranges_missing": 242
     },
     "head_static_consistency": {
       "consistent": 16,
@@ -119,20 +126,27 @@
     "executed": 0
   },
   "remediation_pilot": {
-    "unique_entries": 1358,
+    "unique_entries": 1372,
     "kev": 1098,
     "in_the_wild": 1061,
     "p1": 1138,
-    "ai": 205,
+    "ai": 219,
     "ai_subcategories": {
-      "agent-framework": 30,
-      "inference": 17,
-      "llm-framework": 22,
-      "llm-gateway": 9,
-      "mcp": 40,
-      "ml-platform": 13,
-      "other-ai": 73,
-      "vector-db": 1
+      "agent-framework": 48,
+      "ai-security": 3,
+      "chat-app": 12,
+      "coding-assistant": 8,
+      "image-gen": 4,
+      "inference": 20,
+      "llm-framework": 27,
+      "llm-gateway": 11,
+      "mcp": 42,
+      "ml-platform": 16,
+      "observability": 3,
+      "other-ai": 2,
+      "rag": 6,
+      "speech": 3,
+      "vector-db": 14
     },
     "head_with_script": 35,
     "head_cohort": 35,
@@ -141,16 +155,16 @@
     "wild_with_code": 34,
     "benign_poc_kinds": {
       "benign_probe": 251,
-      "config_check": 358,
+      "config_check": 372,
       "inventory_check": 170,
       "version_fingerprint": 579
     },
-    "with_workaround": 1358,
-    "with_detection": 1358,
-    "with_fixed_version": 1343,
+    "with_workaround": 1372,
+    "with_detection": 1372,
+    "with_fixed_version": 1357,
     "gaps": {
       "no_fixed_version_recorded": 15,
-      "ranges_missing": 253
+      "ranges_missing": 242
     },
     "head_static_consistency": {
       "consistent": 16,

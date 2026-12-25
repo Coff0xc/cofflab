@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T14:49:27Z",
+  "generated": "2026-12-25T14:55:09Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3676,
+  "entries": 3690,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 15.0,
     "kev_disclosed_to_added_n": 1098,
@@ -78458,7 +78458,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2025-05-05"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 5.3,
       "scores": [
@@ -78541,7 +78553,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2025-05-05"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 4.0,
       "scores": [
@@ -94946,7 +94970,7 @@
         "zh-TW": "DBHub"
       },
       "score": "3.0 9.8 (ZDI)",
-      "affected": "Bytebase DBHub（MCP server）",
+      "affected": "Bytebase DBHub（MCP server；CNA 僅載 commit 16e870ba 受影響，無版本界限）",
       "fixed": "",
       "category": "ai",
       "cvss": [
@@ -94984,7 +95008,7 @@
       "path": "entries/2026/130000/CVE-2026-136441",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-11-24",
         "kev_added": null,
@@ -95747,7 +95771,7 @@
         "zh-TW": "AI Gateway payload processing"
       },
       "score": "3.1 9.1 (Red Hat)",
-      "affected": "ai-gateway-payload-processing（Red Hat AI Gateway）",
+      "affected": "ai-gateway-payload-processing（Red Hat OpenShift AI；CNA 未載版本界限，僅套件名）",
       "fixed": "unknown",
       "category": "ai",
       "cvss": [
@@ -95784,7 +95808,7 @@
       "path": "entries/2026/110000/CVE-2026-117574",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-10-28",
         "kev_added": null,
@@ -97903,7 +97927,7 @@
         "zh-TW": "ComfyUI-Bmad-Nodes"
       },
       "score": "4.0 10.0 (Snyk); 3.1 10.0 (Snyk)",
-      "affected": "ComfyUI-Bmad-Nodes（BuildColorRangeHSVAdvanced、FilterContour、FindContour 節點）",
+      "affected": "ComfyUI-Bmad-Nodes 全部版本（CNA lessThan *；BuildColorRangeHSVAdvanced、FilterContour、FindContour 節點）",
       "fixed": "升級至 * 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對）",
       "category": "ai",
       "cvss": [
@@ -97947,7 +97971,7 @@
       "path": "entries/2024/020000/CVE-2024-21576",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-12-13",
         "kev_added": null,
@@ -97963,7 +97987,16 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -97998,7 +98031,7 @@
         "zh-TW": "ComfyUI-Ace-Nodes"
       },
       "score": "4.0 10.0 (Snyk); 3.1 10.0 (Snyk)",
-      "affected": "ComfyUI-Ace-Nodes（ACE_ExpressionEval 節點）",
+      "affected": "ComfyUI-Ace-Nodes 全部版本（CNA lessThan *；ACE_ExpressionEval 節點）",
       "fixed": "升級至 * 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對）",
       "category": "ai",
       "cvss": [
@@ -98042,7 +98075,7 @@
       "path": "entries/2024/020000/CVE-2024-21577",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2024-12-13",
         "kev_added": null,
@@ -98058,7 +98091,16 @@
           "license": "Apache-2.0"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
@@ -98401,7 +98443,7 @@
         "zh-TW": "AgenticSeek"
       },
       "score": "4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck)",
-      "affected": "AgenticSeek commit fc242c7 及之前",
+      "affected": "AgenticSeek git commit f1eb2cfc 之前（CNA git lessThan 界限，2026-12-25 重核）",
       "fixed": "commit f1eb2cfc（PR #534）",
       "category": "ai",
       "cvss": [
@@ -98445,7 +98487,7 @@
       "path": "entries/2026/070000/CVE-2026-72776",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-08-13",
         "kev_added": null,
@@ -100400,7 +100442,7 @@
         "zh-TW": "dgenerate"
       },
       "score": "4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck)",
-      "affected": "dgenerate 6.0.0 development builds",
+      "affected": "dgenerate git commit 0bf9643 至 b64fe08 之前（CNA git 界限；6.0.0 development builds）",
       "fixed": "commit b64fe08",
       "category": "ai",
       "cvss": [
@@ -100444,7 +100486,7 @@
       "path": "entries/2026/140000/CVE-2026-141339",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-01",
         "kev_added": null,
@@ -102567,7 +102609,7 @@
         "zh-TW": "Microsoft Copilot"
       },
       "score": "3.1 9.6 (Microsoft)",
-      "affected": "Microsoft Copilot",
+      "affected": "Microsoft Copilot 1.0.0 至 1.0.03567.57216 之前（CNA 界限，2026-12-25 重核）",
       "fixed": "服務端修復（見 MSRC）",
       "category": "ai",
       "cvss": [
@@ -102605,7 +102647,7 @@
       "path": "entries/2026/110000/CVE-2026-118743",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-04",
         "kev_added": null,
@@ -102621,7 +102663,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "fixed": "1.0.03567.57216"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
@@ -106738,7 +106792,7 @@
         "zh-TW": "@zebbern/hacktricks-mcp (npm)"
       },
       "score": "unknown",
-      "affected": "@zebbern/hacktricks-mcp = 0.3.2、0.3.6、0.3.8",
+      "affected": "@zebbern/hacktricks-mcp = 0.3.0、0.3.2、0.3.4、0.3.6、0.3.8、0.3.9（GHSA 版本清單 2026-12-25 重核擴充）",
       "fixed": "無修復版",
       "category": "ai",
       "cvss": [],
@@ -106765,7 +106819,7 @@
       "purl": [
         "pkg:npm/%40zebbern/hacktricks-mcp@0.3.2"
       ],
-      "updated": "2026-12-20",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-12",
         "kev_added": null,
@@ -106786,10 +106840,32 @@
           "type": "ECOSYSTEM",
           "events": [
             {
+              "introduced": "0.3.0"
+            },
+            {
+              "last_affected": "0.3.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
               "introduced": "0.3.2"
             },
             {
               "last_affected": "0.3.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.3.4"
+            },
+            {
+              "last_affected": "0.3.4"
             }
           ]
         },
@@ -106812,6 +106888,17 @@
             },
             {
               "last_affected": "0.3.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.3.9"
+            },
+            {
+              "last_affected": "0.3.9"
             }
           ]
         }
@@ -107084,7 +107171,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2026-12-01"
+            }
+          ]
+        }
+      ],
       "fix_status": "unknown",
       "normalized_score": 8.8,
       "scores": [
@@ -109983,8 +110082,8 @@
         "zh-TW": "ServiceNow AI Platform"
       },
       "score": "4.0 9.3 (ServiceNow PSIRT (CNA))",
-      "affected": "ServiceNow AI Platform（廠商未公開受影響版本號；託管實例已部署更新，合作夥伴與自架客戶已獲提供更新）",
-      "fixed": "依廠商 KB3241765 套用更新或升級至修復版（修復版號未公開）",
+      "affected": "ServiceNow AI Platform Yokohama Patch 13 Hot Fix 5a 之前、Zurich Patch 10 Hot Fix 4b 之前、Zurich Patch 12/12a/13 之前、Australia Patch 5/5a/6/7/8 之前、Brazil Patch 1/2 之前（CNA 界限，2026-12-25 重核）",
+      "fixed": "依廠商 KB3241765 升級至 Yokohama Patch 13 Hot Fix 5a、Zurich Patch 10 Hot Fix 4b、Zurich Patch 12a、Australia Patch 8、Brazil Patch 2 或更高版本（CNA lessThan 界限）",
       "category": "ai",
       "cvss": [
         {
@@ -110024,7 +110123,7 @@
         "detection": "廠商未公開 IOC。稽核實例上未認證腳本執行與沙箱外任意程式碼執行跡象；廠商稱已直接通知受影響客戶，未收到通知且自架者仍應套用更新並自查。"
       },
       "purl": null,
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-17",
         "kev_added": "2026-12-22",
@@ -110160,7 +110259,7 @@
         "zh-TW": "tencent-pcmgr-mcp (npm)"
       },
       "score": "unknown",
-      "affected": "tencent-pcmgr-mcp = 1.0.9",
+      "affected": "tencent-pcmgr-mcp = 1.0.6、1.0.8、1.0.9、1.0.11（GHSA 版本清單 2026-12-25 重核擴充）",
       "fixed": "無修復版",
       "category": "ai",
       "cvss": [],
@@ -110187,7 +110286,7 @@
       "purl": [
         "pkg:npm/tencent-pcmgr-mcp@1.0.9"
       ],
-      "updated": "2026-12-20",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-12-18",
         "kev_added": null,
@@ -110208,10 +110307,43 @@
           "type": "ECOSYSTEM",
           "events": [
             {
+              "introduced": "1.0.6"
+            },
+            {
+              "last_affected": "1.0.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.8"
+            },
+            {
+              "last_affected": "1.0.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
               "introduced": "1.0.9"
             },
             {
               "last_affected": "1.0.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.11"
+            },
+            {
+              "last_affected": "1.0.11"
             }
           ]
         }
@@ -112780,6 +112912,1351 @@
       },
       "buildable": true,
       "env_ref": "continue-cli"
+    },
+    {
+      "id": "CVE-2025-64513",
+      "product": {
+        "en": "Milvus",
+        "zh-TW": "Milvus"
+      },
+      "score": "4.0 9.3 (GitHub_M CNA)",
+      "affected": "Milvus 2.4.24 之前、2.5.0 至 2.5.21 之前、2.6.0 至 2.6.5 之前",
+      "fixed": "升級 Milvus 至 2.4.24、2.5.21 或 2.6.5 或更高版本",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GitHub_M CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2025/060000/CVE-2025-64513",
+      "mitigation": {
+        "patch": "升級 Milvus 至 2.4.24、2.5.21 或 2.6.5 或更高版本",
+        "workaround": "升級前將 Proxy 埠限制為可信來源存取，勿暴露公網。",
+        "detection": "檢查 Proxy 存取日誌中異常來源與管理操作。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2025-11-10",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://github.com/milvus-io/milvus/security/advisories/GHSA-mhjq-8c7m-3f7p",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.5.0"
+            },
+            {
+              "fixed": "2.5.21"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.6.0"
+            },
+            {
+              "fixed": "2.6.5"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "GitHub_M CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "milvus"
+    },
+    {
+      "id": "CVE-2026-103484",
+      "product": {
+        "en": "pgvector",
+        "zh-TW": "pgvector"
+      },
+      "score": "3.1 8.8 (PostgreSQL CNA)",
+      "affected": "pgvector 0.8.7 之前",
+      "fixed": "升級 pgvector 至 0.8.7 或更高版本",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "PostgreSQL CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-1284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/100000/CVE-2026-103484",
+      "mitigation": {
+        "patch": "升級 pgvector 至 0.8.7 或更高版本",
+        "workaround": "升級前限制可建立 IVFFlat 索引的資料庫帳號。",
+        "detection": "檢查索引建立操作與資料庫異常日誌。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-10-01",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://github.com/pgvector/pgvector/issues/1036",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.8.7"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "PostgreSQL CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "pgvector"
+    },
+    {
+      "id": "CVE-2026-158813",
+      "product": {
+        "en": "Milvus",
+        "zh-TW": "Milvus"
+      },
+      "score": "4.0 9.3 (VulnCheck CNA); 3.1 9.8 (VulnCheck CNA)",
+      "affected": "Milvus 2.6.16 至 2.6.25 之前、3.0.0 至 3.0.3 之前",
+      "fixed": "升級 Milvus 至 2.6.25 或 3.0.3 並啟用管理端點保護開關（預設關閉，僅升級不算修復）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck CNA"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/150000/CVE-2026-158813",
+      "mitigation": {
+        "patch": "升級 Milvus 至 2.6.25 或 3.0.3 並啟用管理端點保護開關（預設關閉，僅升級不算修復）",
+        "workaround": "升級前封鎖 9091 管理埠對外存取；升級後確認保護開關已啟用。",
+        "detection": "檢查 etcd 設定變更與管理端點存取日誌。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-12-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://github.com/milvus-io/milvus/security/advisories/GHSA-v48h-wg8v-4qxq",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.6.16"
+            },
+            {
+              "fixed": "2.6.25"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.0.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "milvus"
+    },
+    {
+      "id": "CVE-2026-18022",
+      "product": {
+        "en": "pgvector",
+        "zh-TW": "pgvector"
+      },
+      "score": "3.1 8.8 (PostgreSQL CNA)",
+      "affected": "pgvector 0.8.6 之前（僅 32 位元系統）",
+      "fixed": "升級 pgvector 至 0.8.6 或更高版本",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "PostgreSQL CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-190",
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/010000/CVE-2026-18022",
+      "mitigation": {
+        "patch": "升級 pgvector 至 0.8.6 或更高版本",
+        "workaround": "升級前限制可建立 IVFFlat 索引的資料庫帳號；64 位元部署不受影響。",
+        "detection": "檢查索引建立操作與資料庫異常日誌。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-07-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://github.com/pgvector/pgvector/issues/1006",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.8.6"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "PostgreSQL CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "pgvector"
+    },
+    {
+      "id": "CVE-2026-25628",
+      "product": {
+        "en": "Qdrant",
+        "zh-TW": "Qdrant"
+      },
+      "score": "3.1 8.6 (GitHub_M CNA)",
+      "affected": "Qdrant 1.9.3 至 1.16.0 之前",
+      "fixed": "升級 Qdrant 至 1.16.0 或更高版本",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GitHub_M CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-73"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/020000/CVE-2026-25628",
+      "mitigation": {
+        "patch": "升級 Qdrant 至 1.16.0 或更高版本",
+        "workaround": "升級前收緊 API 金鑰權限，限制 /logger 端點存取來源。",
+        "detection": "檢查 /logger 端點請求與日誌檔案路徑變更。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-02-06",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://github.com/qdrant/qdrant/security/advisories/GHSA-f632-vm87-2m2f",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.9.3"
+            },
+            {
+              "fixed": "1.16.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "GitHub_M CNA",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "qdrant"
+    },
+    {
+      "id": "CVE-2026-26190",
+      "product": {
+        "en": "Milvus",
+        "zh-TW": "Milvus"
+      },
+      "score": "3.1 9.8 (GitHub_M CNA)",
+      "affected": "Milvus 2.5.27 之前、2.6.0 至 2.6.10 之前",
+      "fixed": "升級 Milvus 至 2.5.27 或 2.6.10 或更高版本",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GitHub_M CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/020000/CVE-2026-26190",
+      "mitigation": {
+        "patch": "升級 Milvus 至 2.5.27 或 2.6.10 或更高版本",
+        "workaround": "升級前以防火牆封鎖 9091 埠對外存取，僅允許監控來源。",
+        "detection": "檢查 9091 埠存取日誌與 /expr 端點請求。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-02-13",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://github.com/milvus-io/milvus/security/advisories/GHSA-7ppg-37fh-vcr6",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.6.0"
+            },
+            {
+              "fixed": "2.6.10"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GitHub_M CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "milvus"
+    },
+    {
+      "id": "CVE-2026-45829",
+      "product": {
+        "en": "ChromaDB",
+        "zh-TW": "ChromaDB"
+      },
+      "score": "4.0 10 (HiddenLayer CNA)",
+      "affected": "ChromaDB Python 1.0.0 及之後版本（至 1.5.9 仍受影響；Rust 部署不受影響）",
+      "fixed": "尚無修復版（CNA 記錄 lessThanOrEqual *，first_patched_version 為空）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "HiddenLayer CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/040000/CVE-2026-45829",
+      "mitigation": {
+        "patch": "尚無修復版（CNA 記錄 lessThanOrEqual *，first_patched_version 為空）",
+        "workaround": "修復版釋出前勿將 ChromaDB 暴露公網，限制可信來源存取並停用遠端模型載入路徑。",
+        "detection": "檢查建立 collection 請求中 trust_remote_code 與異常模型來源。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-05-18",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://www.hiddenlayer.com/research/chromatoast-served-pre-auth",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.5.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "source": "HiddenLayer CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chromadb"
+    },
+    {
+      "id": "CVE-2026-45830",
+      "product": {
+        "en": "ChromaDB",
+        "zh-TW": "ChromaDB"
+      },
+      "score": "4.0 8.8 (HiddenLayer CNA)",
+      "affected": "ChromaDB Python 0.4.17 及之後版本（至 1.5.9 仍受影響）",
+      "fixed": "尚無修復版（CNA 記錄 lessThanOrEqual *）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
+          "source": "HiddenLayer CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/040000/CVE-2026-45830",
+      "mitigation": {
+        "patch": "尚無修復版（CNA 記錄 lessThanOrEqual *）",
+        "workaround": "修復版釋出前以網路隔離分租戶部署，勿多租戶共用同一實例。",
+        "detection": "檢查跨租戶 collection 存取日誌。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-06-12",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://www.hiddenlayer.com/sai-security-advisory/2026-06-chromadb",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.5.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "source": "HiddenLayer CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chromadb"
+    },
+    {
+      "id": "CVE-2026-45831",
+      "product": {
+        "en": "ChromaDB",
+        "zh-TW": "ChromaDB"
+      },
+      "score": "4.0 8.8 (HiddenLayer CNA)",
+      "affected": "ChromaDB Python 0.5.0 及之後版本（至 1.5.9 仍受影響）",
+      "fixed": "尚無修復版（CNA 記錄 lessThanOrEqual *）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
+          "source": "HiddenLayer CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/040000/CVE-2026-45831",
+      "mitigation": {
+        "patch": "尚無修復版（CNA 記錄 lessThanOrEqual *）",
+        "workaround": "修復版釋出前以網路隔離分租戶部署，勿多租戶共用同一實例。",
+        "detection": "檢查跨租戶 collection 存取日誌。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-06-12",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://www.hiddenlayer.com/sai-security-advisory/2026-06-chromadb-3",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.5.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "source": "HiddenLayer CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chromadb"
+    },
+    {
+      "id": "CVE-2026-45832",
+      "product": {
+        "en": "ChromaDB",
+        "zh-TW": "ChromaDB"
+      },
+      "score": "4.0 8.8 (HiddenLayer CNA)",
+      "affected": "ChromaDB Python V1 collection 端點（0.5.0 及之後版本，至 1.5.9 仍受影響）",
+      "fixed": "尚無修復版（CNA 記錄 lessThanOrEqual *）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
+          "source": "HiddenLayer CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/040000/CVE-2026-45832",
+      "mitigation": {
+        "patch": "尚無修復版（CNA 記錄 lessThanOrEqual *）",
+        "workaround": "修復版釋出前於反向代理封鎖 V1 端點路徑，僅允許 V2 端點。",
+        "detection": "檢查 V1 端點存取日誌。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-06-12",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://www.hiddenlayer.com/sai-security-advisory/2026-06-chromadb-4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.5.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "source": "HiddenLayer CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chromadb"
+    },
+    {
+      "id": "CVE-2026-45833",
+      "product": {
+        "en": "ChromaDB",
+        "zh-TW": "ChromaDB"
+      },
+      "score": "4.0 9.4 (HiddenLayer CNA)",
+      "affected": "ChromaDB Python 0.4.17 及之後版本（至 1.5.9 仍受影響）",
+      "fixed": "尚無修復版（CNA 記錄 lessThanOrEqual *）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "HiddenLayer CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "rce"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/040000/CVE-2026-45833",
+      "mitigation": {
+        "patch": "尚無修復版（CNA 記錄 lessThanOrEqual *）",
+        "workaround": "修復版釋出前收緊帳號權限，限制可信來源存取。",
+        "detection": "檢查 collection 更新請求中 trust_remote_code 與異常模型來源。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-06-12",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://www.hiddenlayer.com/sai-security-advisory/2026-06-chromadb-5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.5.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.4,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "source": "HiddenLayer CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.4 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chromadb"
+    },
+    {
+      "id": "CVE-2026-59093",
+      "product": {
+        "en": "Weaviate",
+        "zh-TW": "Weaviate"
+      },
+      "score": "3.1 8.8 (VulnCheck CNA); 4.0 8.7 (VulnCheck CNA)",
+      "affected": "Weaviate 1.38.0 之前",
+      "fixed": "升級 Weaviate 至 1.38.0 或更高版本",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck CNA"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-266"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/050000/CVE-2026-59093",
+      "mitigation": {
+        "patch": "升級 Weaviate 至 1.38.0 或更高版本",
+        "workaround": "升級前限制角色分配操作僅限管理員並稽核既有角色綁定。",
+        "detection": "檢查 assignRoleToUser 與 assignRoleToGroup 操作日誌。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-07-02",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://github.com/weaviate/weaviate/releases/tag/v1.38.0",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.38.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "VulnCheck CNA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "weaviate"
+    },
+    {
+      "id": "CVE-2026-8828",
+      "product": {
+        "en": "ChromaDB",
+        "zh-TW": "ChromaDB"
+      },
+      "score": "4.0 8.8 (HiddenLayer CNA)",
+      "affected": "ChromaDB Rust 1.0.0 及之後版本（至 1.5.9 仍受影響）",
+      "fixed": "尚無修復版（CNA 記錄 lessThanOrEqual *）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N",
+          "source": "HiddenLayer CNA"
+        }
+      ],
+      "cwe": [
+        "CWE-639"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2026/000000/CVE-2026-8828",
+      "mitigation": {
+        "patch": "尚無修復版（CNA 記錄 lessThanOrEqual *）",
+        "workaround": "修復版釋出前以網路隔離分租戶部署，勿多租戶共用同一實例。",
+        "detection": "檢查跨租戶 collection 存取日誌。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-06-12",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://www.hiddenlayer.com/sai-security-advisory/2026-06-chromadb-2",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.5.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.8,
+          "source": "HiddenLayer CNA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chromadb"
+    },
+    {
+      "id": "GHSA-frc7-44gm-99qq",
+      "product": {
+        "en": "Qdrant",
+        "zh-TW": "Qdrant"
+      },
+      "score": "3.1 9.8 (Qdrant GHSA)",
+      "affected": "Qdrant 1.20.0 之前（僅 cluster 分散式模式）",
+      "fixed": "升級 Qdrant 至 1.20.0 並設定 api_key（僅升級未配金鑰不算修復）",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Qdrant GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-770"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Pending",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "auth-bypass",
+        "dos"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/ghsa/GHSA-frc7-44gm-99qq",
+      "mitigation": {
+        "patch": "升級 Qdrant 至 1.20.0 並設定 api_key（僅升級未配金鑰不算修復）",
+        "workaround": "升級前以防火牆封鎖 6335 內部埠對外存取，僅允許集群節點互連。",
+        "detection": "檢查 6335 埠存取日誌與集群 peer 變更記錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-10-22",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "advisory",
+          "upstream": "https://github.com/qdrant/qdrant/security/advisories/GHSA-frc7-44gm-99qq",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.20.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Qdrant GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "published",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "qdrant"
     },
     {
       "id": "CVE-2026-95645",
@@ -185593,7 +187070,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "200731"
+            }
+          ]
+        }
+      ],
       "fix_status": "wontfix",
       "normalized_score": 8.8,
       "scores": [
@@ -189730,7 +191219,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2025-05-05"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 4.9,
       "scores": [
@@ -191941,7 +193442,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2020-12-04"
+            }
+          ]
+        }
+      ],
       "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
@@ -198513,7 +200026,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "20240403"
+            }
+          ]
+        }
+      ],
       "fix_status": "wontfix",
       "normalized_score": 10.0,
       "scores": [
@@ -198614,7 +200139,19 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "20240403"
+            }
+          ]
+        }
+      ],
       "fix_status": "wontfix",
       "normalized_score": 9.8,
       "scores": [
