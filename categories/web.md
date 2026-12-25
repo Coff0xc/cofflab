@@ -1,8 +1,8 @@
-# Web / CMS (871)
+# Web / CMS (872)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (871)
+### Web / CMS (872)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -877,3 +877,4 @@
 | [CVE-2020-35730](../entries/2020/030000/CVE-2020-35730) 🔥 📄 | Roundcube Webmail | 3.1 6.1 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量，severity medium；廠商未給自評 inconclusive）); 2.0 4.3 (nvd@nist.gov（NVD Primary v2，並列）) | 1.2.13 之前、1.3.x 1.3.16 之前、1.4.x 1.4.10 之前（NVD 口徑）；廠商新聞頁載 stable 1.4 與 LTS 1.3／1.2 三支修復 stored XSS，未逐 CVE 點名（頁面未出現 CVE 編號） | 1.4.10、1.3.16、1.2.13（廠商新聞頁標題與內文） |
 | [CVE-2021-44026](../entries/2021/040000/CVE-2021-44026) 🔥 📄 | Roundcube Webmail | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；廠商新聞頁未給 CVSS 自評 inconclusive）); 2.0 7.5 (nvd@nist.gov（NVD Primary v2，並列）) | 1.3.17 之前及 1.4.x 1.4.12 之前（NVD 口徑，CPE：<1.3.17、1.4.0–<1.4.12）；廠商新聞頁只載 LTS 1.4 與 1.3 兩支修復 SQL injection 與 XSS 兩漏洞，未逐 CVE 對應版本（該部分 inconclusive） | 1.4.12 與 1.3.17（廠商新聞頁標題與內文） |
 | [CVE-2023-34362](../entries/2023/030000/CVE-2023-34362) 🔥 📄 | MOVEit Transfer | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | 全部 MOVEit Transfer 版本受影響，含不受支援的舊版（廠商原文）；CVE 描述口徑為 2021.0.6（13.0.6）、2021.1.4（13.1.4）、2022.0.4（14.0.4）、2022.1.5（14.1.5）、2023.0.1（15.0.1）之前 | 廠商更新後修補表（含 2023-06-09 CVE 修復）：2023.0.2（15.0.2）、2022.1.6（14.1.6）、2022.0.5（14.0.5）、2021.1.5（13.1.5）、2021.0.7（13.0.7）；2020.1（12.1）有特殊修補，2020.0 或更舊須升級至受支援版本；MOVEit Cloud Prod 14.1.6.97／14.0.5.45、Test 15.0.2.39。初版修復版（2023.0.1 等）與更新後修補表並列，升級應取更新後版本 |
+| [CVE-2015-5317](../entries/2015/000000/CVE-2015-5317) 🔥 📄 | Jenkins User Interface (UI) | 3.1 7.5 (134c704f-9b21-4f2e-91b3-4a467353bcc0（NVD Secondary；無 NVD Primary v3.1，GHSA 同基分向量帶 E:H 後綴，並列見 notes）); 2.0 5.0 (nvd@nist.gov（NVD Primary v2，並列）) | Jenkins 主線 ≤1.637、LTS ≤1.625.1（廠商通告 SECURITY-153） | Jenkins 1.638、LTS 1.625.2（廠商通告 Fix 節） |

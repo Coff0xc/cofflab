@@ -1,8 +1,8 @@
-# Network & Security (886)
+# Network & Security (889)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (886)
+### Network & Security (889)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -892,3 +892,6 @@
 | [CVE-2023-28771](../entries/2023/020000/CVE-2023-28771) 🔥 📄 | ATP / USG FLEX / VPN / ZyWALL-USG Firewalls | 3.1 9.8 (security@zyxel.com.tw（廠商 CNA，NVD 與 GHSA 同分同向量）) | 廠商通告表列：ATP／USG FLEX／VPN 均 ZLD V4.60–V5.35、ZyWALL/USG V4.60–V4.73（通告限 vulnerability support period 內產品） | ATP／USG FLEX／VPN 為 ZLD V5.36；ZyWALL/USG 為 ZLD V4.73 Patch 1（廠商 Patch availability 欄） |
 | [CVE-2023-33009](../entries/2023/030000/CVE-2023-33009) 🔥 📄 | ATP / USG FLEX / VPN / ZyWALL-USG Firewalls | 3.1 9.8 (security@zyxel.com.tw（廠商 CNA，NVD 與 GHSA 同分同向量）) | 廠商通告表列（CVE-2023-33009 欄）：ATP／USG FLEX／USG FLEX 50(W)／USG20(W)-VPN／VPN 均 ZLD V4.60–V5.36 Patch 1、ZyWALL/USG V4.60–V4.73 Patch 1（通告限 vulnerability support period 內產品） | ATP／USG FLEX／USG FLEX 50(W)／USG20(W)-VPN／VPN 為 ZLD V5.36 Patch 2；ZyWALL/USG 為 ZLD V4.73 Patch 2（廠商 Patch availability 欄） |
 | [CVE-2023-33010](../entries/2023/030000/CVE-2023-33010) 🔥 📄 | ATP / USG FLEX / VPN / ZyWALL-USG Firewalls | 3.1 9.8 (security@zyxel.com.tw（廠商 CNA，NVD Primary 與 GHSA 同分同向量）) | 廠商通告表列（CVE-2023-33010 欄）：ATP ZLD V4.32–V5.36 Patch 1、USG FLEX V4.50–V5.36 Patch 1、USG FLEX 50(W)／USG20(W)-VPN V4.25–V5.36 Patch 1、VPN V4.30–V5.36 Patch 1、ZyWALL/USG V4.25–V4.73 Patch 1（通告限 vulnerability support period 內產品） | ATP／USG FLEX／USG FLEX 50(W)／USG20(W)-VPN／VPN 為 ZLD V5.36 Patch 2；ZyWALL/USG 為 ZLD V4.73 Patch 2（廠商 Patch availability 欄） |
+| [CVE-2004-1464](../entries/2004/000000/CVE-2004-1464) 🔥 📄 | IOS | 3.1 5.9 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）); 2.0 5.0 (nvd@nist.gov（NVD Primary v2，並列）) | 允許 telnet／reverse telnet 存取且未修復版本之 Cisco IOS 設備；NVD 描述作 IOS 12.2(15) and earlier，HTTP server 1.0（IOS <12.2(15)T）受影響、1.1 不受影響（廠商通告） | 逐 train 修復版號本次未從廠商原文核實（inconclusive）；2004-08-27 通告 Rev 1.0 時廠商稱將隨定期維護版發布修復，勿用第三方站數字 |
+| [CVE-2016-6415](../entries/2016/000000/CVE-2016-6415) 🔥 📄 | IOS / IOS XR / IOS XE | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）); 2.0 5.0 (nvd@nist.gov（NVD Primary v2，並列）) | Cisco IOS 12.2–12.4、15.0–15.6，IOS XE ≤3.18S，IOS XR 4.3.x、5.0.x–5.2.x，PIX <7.0；須設定 IKEv1（IOS／IOS XE 設定 IKEv2 亦自動啟用 IKEv1）；ASA 5500／5500-X 不受影響（廠商通告） | IOS／IOS XE 無單一版號，廠商通告指以 Cisco IOS Software Checker 查 First Fixed；IOS XR 5.3.x 及更新不受影響 |
+| [CVE-2023-25717](../entries/2023/020000/CVE-2023-25717) 🔥 📄 | Wireless Admin / SmartZone | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Ruckus Wireless Admin through 10.4；SmartZone AP <6.1.0.0.9240／<5.2.2.0.2064／<3.6.2.0.795／<6.1.1.0.1274（NVD CPE 多分支閾值，廠商通告正文未抽到 inconclusive） | 依 NVD CPE 閾值升級至各分支修復版或之後（廠商修復版本表 inconclusive，見 notes）；KEV requiredAction 為依廠商指示套用更新 |

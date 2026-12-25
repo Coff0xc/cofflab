@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（406）
+# 作業系統 / 系統 / DevOps（410）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (406)
+### 作業系統 / 系統 / DevOps (410)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -412,3 +412,7 @@
 | [CVE-2023-20867](../entries/2023/020000/CVE-2023-20867) 🔥 📄 | VMware Tools | 3.1 3.9 (security@vmware.com（廠商 CNA Secondary；NVD Primary 與 GHSA 同分同向量，severity low）) | 廠商 Response Matrix：VMware Tools 12.x.x、11.x.x、10.3.x（Any）；10.3.x（Linux）。NVD CPE：10.3.0–<12.2.5 | 12.2.5（通告註：12.2.0 升 12.2.5 在 Windows VM 有已知問題 KB 93823，建議升 12.2.6）；Linux 舊版 10.3.26（僅適用舊 Linux 發行版） |
 | [CVE-2023-32434](../entries/2023/030000/CVE-2023-32434) 🔥 📄 | iOS／iPadOS／macOS／watchOS 內核 | 3.1 7.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；Apple 通告未給 CVSS 自評 inconclusive）) | iPadOS／iPhone OS <15.7.7 及 16.0–<16.5.1、macOS 11.0–<11.7.8／12.0.0–<12.6.7／13.0–<13.4.1、watchOS <8.8.1 及 9.0–<9.5.2（NVD CPE 口徑） | watchOS 9.5.2、macOS Big Sur 11.7.8、iOS 15.7.7／iPadOS 15.7.7、macOS Monterey 12.6.7、watchOS 8.8.1、iOS 16.5.1／iPadOS 16.5.1、macOS Ventura 13.4.1（NVD 描述；HT213811／HT213813 原文核實其中 iOS 15.7.7 與 macOS Ventura 13.4.1 兩支，其餘分支通告頁未逐頁直讀 inconclusive） |
 | [CVE-2016-0165](../entries/2016/000000/CVE-2016-0165) 🔥 📄 | Windows Win32k | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分但向量 PR:L／UI:N，與 NVD PR:N／UI:R 不同，並列保留；廠商未給 CVSS 自評 inconclusive）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）) | Windows Vista SP2、Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold 與 1511（NVD 描述／MS16-039） | MS16-039 安全更新（Graphics Component，KB3148522；逐作業系統修復 KB 以通告表為準，本輪未逐項拆分 inconclusive） |
+| [CVE-2010-3904](../entries/2010/000000/CVE-2010-3904) 🔥 📄 | Linux Kernel | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，Red Hat 頁同，並列）) | kernel <2.6.36（RDS 協定）；另多個發行版與 VMware ESXi 舊版受影響（NVD CPE） | kernel 2.6.36（NVD CPE versionEndExcluding）；上游修復 commit 799c10559d60f159ab2232203f222f18fa3c4a5f |
+| [CVE-2014-0196](../entries/2014/000000/CVE-2014-0196) 🔥 📄 | Linux Kernel | 3.1 5.5 (134c704f-9b21-4f2e-91b3-4a467353bcc0（NVD Secondary；無 NVD Primary v3.1，GHSA 同分同向量）); 2.0 6.9 (nvd@nist.gov（NVD Primary v2，Red Hat 頁同，並列）) | kernel through 3.14.3（n_tty_write 競態）；NVD CPE 多分支：>2.6.31 且 <3.2.59、3.3–<3.4.91、3.5–<3.10.40、3.11–<3.12.20、3.13–<3.14.4 | 各 stable 分支 3.2.59／3.4.91／3.10.40／3.12.20／3.14.4（NVD CPE）；上游修復 commit 4291086b1f081b869c6d79e5b7441633dc3ace00 |
+| [CVE-2021-3560](../entries/2021/000000/CVE-2021-3560) 🔥 📄 | Polkit | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary、GHSA、Red Hat 頁同分同向量）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）) | polkit <0.119（NVD CPE）；另 Debian 11.0、Ubuntu 20.04 等受影響，RHEL 7／8 CPE 標 vulnerable=false | polkit 0.119（NVD CPE versionEndExcluding）；發行版依各自更新 |
+| [CVE-2023-21492](../entries/2023/020000/CVE-2023-21492) 🔥 📄 | Mobile Devices | 3.1 4.4 (nvd@nist.gov（NVD Primary；廠商 Secondary 同分同向量；GHSA 同分同向量）) | Selected Android 11、12、13 devices，SMR May-2023 Release 1 之前（廠商通告 SVE-2023-0131） | SMR May-2023 Release 1（廠商原文 The patch removes kernel pointers in log file） |

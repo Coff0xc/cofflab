@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-25T00:45:50Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-25T01:44:40Z</updated>
 <entry><title>CVE-2023-34362 MOVEit Transfer</title><id>urn:cofflab:CVE-2023-34362</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-34362"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2015-5317 Jenkins User Interface (UI)</title><id>urn:cofflab:CVE-2015-5317</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2015-5317"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>papercut-ng-mf-2026-ai-exploit-chain PaperCut NG/MF</title><id>urn:cofflab:papercut-ng-mf-2026-ai-exploit-chain</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#papercut-ng-mf-2026-ai-exploit-chain"/><summary>KEV=False wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2026-81780 Hash Form</title><id>urn:cofflab:CVE-2026-81780</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-81780"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-63488 OpenAM</title><id>urn:cofflab:CVE-2026-63488</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-63488"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2019-16278 nostromo nhttpd</title><id>urn:cofflab:CVE-2019-16278</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-16278"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2019-0344 SAP Commerce Cloud</title><id>urn:cofflab:CVE-2019-0344</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-0344"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2017-3066 Adobe ColdFusion</title><id>urn:cofflab:CVE-2017-3066</id><updated>2026-12-23T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2017-3066"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>GHSA-h42g-x9f9-rgvr Nu HTML Checker (vnu)</title><id>urn:cofflab:GHSA-h42g-x9f9-rgvr</id><updated>2026-12-22T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-h42g-x9f9-rgvr"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
 </feed>

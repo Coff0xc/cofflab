@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1079）
+# 運行環境 / 框架 / 瀏覽器（1081）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1079)
+### 運行環境 / 框架 / 瀏覽器 (1081)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1085,3 +1085,5 @@
 | [GHSA-974j-w63w-4x45](../entries/ghsa/GHSA-974j-w63w-4x45) 🦠 📄 | zz-probe-387217693 (PyPI) | unknown | zz-probe-387217693 = 0.0.1 | 無修復版 |
 | [GHSA-wrcv-rr7p-w2rg](../entries/ghsa/GHSA-wrcv-rr7p-w2rg) 🦠 📄 | alkosw4r (PyPI) | unknown | alkosw4r = 1.0.0 | 無修復版 |
 | [GHSA-xqr4-x5vq-w8ph](../entries/ghsa/GHSA-xqr4-x5vq-w8ph) 🦠 📄 | acme-internal (PyPI) | unknown | acme-internal = 1.0.0 | 無修復版 |
+| [CVE-2023-28204](../entries/2023/020000/CVE-2023-28204) 🔥 📄 | WebKit | 3.1 6.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Safari <16.5、iOS／iPadOS <15.7.6 及 16.0–<16.5、macOS Ventura 13.0–<13.4（NVD CPE）；另 WebKitGTK+ <2.42.3 | watchOS 9.5、tvOS 16.5、macOS Ventura 13.4、iOS／iPadOS 15.7.6、Safari 16.5、iOS／iPadOS 16.5（廠商通告） |
+| [CVE-2023-32373](../entries/2023/030000/CVE-2023-32373) 🔥 📄 | WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Safari <16.5、iPadOS <15.7.6 及 16.0–<16.5、iPhone OS 15.0–<15.7.6 及 16.0–<16.5、macOS <13.4（NVD CPE） | watchOS 9.5、tvOS 16.5、macOS Ventura 13.4、iOS／iPadOS 15.7.6、Safari 16.5、iOS／iPadOS 16.5（廠商通告） |

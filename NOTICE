@@ -1,11 +1,14 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3514 entries, 3605 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3524 entries, 3615 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
 are listed as "license unknown".
 
+CVE-2004-1464
+  sources/cisco-sa-20040827-telnet-advisory  license unknown
+                                https://archives-cert.univ-amu.fr/2004/certmsgVULN371
 CVE-2007-0671
   sources/microsoft-ms07-015    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2007/ms07-015
@@ -39,6 +42,9 @@ CVE-2010-0806
 CVE-2010-3765
   sources/mozilla-firefox-cve-2010-3765  license unknown
                                 https://www.mozilla.org/en-US/security/advisories/mfsa2010-73
+CVE-2010-3904
+  sources/redhat-cve-2010-3904-advisory  license unknown
+                                https://access.redhat.com/security/cve/CVE-2010-3904
 CVE-2010-3962
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -72,6 +78,9 @@ CVE-2013-3893
 CVE-2013-3918
   sources/microsoft-windows-cve-2013-3918  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-090
+CVE-2014-0196
+  sources/redhat-cve-2014-0196-advisory  license unknown
+                                https://access.redhat.com/security/cve/CVE-2014-0196
 CVE-2014-0497
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-qx9j-q623-p5fh
@@ -105,6 +114,9 @@ CVE-2015-3306
 CVE-2015-5287
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/errata/RHSA-2015:2505
+CVE-2015-5317
+  sources/jenkins-security-advisory-2015-11-11  license unknown
+                                https://www.jenkins.io/security/advisory/2015-11-11/
 CVE-2015-5477
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2015-5477
@@ -126,6 +138,9 @@ CVE-2016-3081
 CVE-2016-3714
   sources/imagemagick-advisory  license unknown
                                 https://www.imagemagick.org/discourse-server/viewtopic.php?f=4&t=29588
+CVE-2016-6415
+  sources/cisco-sa-20160916-ikev1-advisory  license unknown
+                                http://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160916-ikev1
 CVE-2016-7836
   sources/skysea-vendor-advisory  license unknown
                                 https://www.skyseaclientview.net/news/161221/
@@ -423,6 +438,9 @@ CVE-2021-33044
 CVE-2021-33045
   sources/dahua-advisory        license unknown
                                 https://www.dahuasecurity.com/support/cybersecurity/details/957
+CVE-2021-3560
+  sources/redhat-cve-2021-3560-advisory  license unknown
+                                https://access.redhat.com/security/cve/CVE-2021-3560
 CVE-2021-36380
   sources/sunhillo-advisory     license unknown
                                 https://www.sunhillo.com/fb011/
@@ -576,6 +594,9 @@ CVE-2023-20887
 CVE-2023-21237
   sources/google-advisory       license unknown
                                 https://source.android.com/docs/security/bulletin/pixel/2023-06-01
+CVE-2023-21492
+  sources/samsung-smr-2023-05-advisory  license unknown
+                                https://security.samsungmobile.com/securityUpdate.smsb?year=2023&month=05
 CVE-2023-21529
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21529
@@ -609,6 +630,9 @@ CVE-2023-25280
 CVE-2023-2533
   sources/papercut-advisory     license unknown
                                 https://www.papercut.com/kb/Main/SecurityBulletinJune2023
+CVE-2023-25717
+  sources/ruckus-security-bulletin-20230208-advisory  license unknown
+                                https://support.ruckuswireless.com/security_bulletins/315
 CVE-2023-25914
   sources/divd-2023-00025       license unknown
                                 https://csirt.divd.nl/cases/DIVD-2023-00025/
@@ -636,6 +660,9 @@ CVE-2023-27992
 CVE-2023-27997
   sources/fortinet-fg-ir-23-097-advisory  license unknown
                                 https://www.fortiguard.com/psirt/FG-IR-23-097
+CVE-2023-28204
+  sources/apple-ht213761-advisory  license unknown
+                                https://support.apple.com/en-us/HT213761
 CVE-2023-28229
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-28229
@@ -678,6 +705,9 @@ CVE-2023-32049
 CVE-2023-32315
   sources/ignite-realtime-openfire-advisory  license unknown
                                 https://github.com/igniterealtime/Openfire/security/advisories/GHSA-gw42-f939-fhvm
+CVE-2023-32373
+  sources/apple-ht213761-advisory  license unknown
+                                https://support.apple.com/en-us/HT213761
 CVE-2023-32409
   sources/apple-ht213757-advisory  license unknown
                                 https://support.apple.com/en-us/HT213757
