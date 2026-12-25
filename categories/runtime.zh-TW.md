@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1171）
+# 運行環境 / 框架 / 瀏覽器（1175）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1171)
+### 運行環境 / 框架 / 瀏覽器 (1175)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1177,3 +1177,7 @@
 | [CVE-2017-0022](../entries/2017/000000/CVE-2017-0022) 🔥 📄 | Microsoft XML Core Services | 3.1 6.5 (NVD 主要評分); 3.1 6.5 (NVD 次要評分); 3.0 4.3 (GHSA 評分); 2.0 4.3 (NVD 主要評分) | MSXML 於 Windows 10 Gold／1511／1607、Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows Server 2008 SP2 與 R2 SP1、Windows Server 2012 Gold 與 R2、Windows Server 2016、Windows Vista SP2（NVD 描述口徑；CPE 列 xml_core_services 3.0 等，無版本界限欄位；廠商 MS17-022 正文以 MSXML 3.0 為更新標的） | MS17-022 安全更新（廠商正文與 MSRC CVRF 2017-Mar 核實，KB 依作業系統而異，如 Windows Vista／Server 2008 之 KB3216916、Windows 10 1607 之 KB4013429；無單一修復版本號） |
 | [CVE-2017-0149](../entries/2017/000000/CVE-2017-0149) 🔥 📄 | Microsoft Internet Explorer | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (NVD 次要評分); 3.0 7.5 (GHSA 評分); 2.0 7.6 (NVD 主要評分) | Internet Explorer 9 至 11（NVD 描述口徑；CPE 列 internet_explorer 9 等與多版 Windows，無版本界限欄位；廠商 MS17-006 正文涵蓋 IE 9／10／11 於各受支援 Windows 版本） | MS17-006 安全更新（廠商正文與 MSRC CVRF 2017-Mar 核實，KB 依作業系統而異，如 IE 累積更新 KB4012204、Windows 10 1607 之 KB4013429；無單一修復版本號） |
 | [CVE-2017-0210](../entries/2017/000000/CVE-2017-0210) 🔥 📄 | Microsoft Internet Explorer | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (NVD 次要評分); 3.0 4.3 (GHSA 評分，與 NVD 評分差距大，照原樣記錄不合併); 2.0 4.3 (NVD 主要評分) | Internet Explorer 10 與 11，涵蓋 Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10 Gold／1511／1607／1703、Windows Server 2008 R2 SP1、2012、2012 R2、2016（MSRC CVRF 2017-Apr 產品清單口徑；NVD 描述未列版本，CPE 列 internet_explorer 10／11 等，無版本界限欄位） | 2017 年 4 月安全更新（MSRC CVRF 2017-Apr 核實，KB 依作業系統而異，如 Windows 7 之 KB4015549、Windows 10 1607 之 KB4015217、Windows 10 1703 之 KB4015583；無單一修復版本號） |
+| [CVE-2016-0162](../entries/2016/000000/CVE-2016-0162) 🔥 📄 | Microsoft Internet Explorer | 3.1 4.3 (NVD 主要評分，NVD 次要評分一致); 3.0 4.3 (GHSA 評分); 2.0 4.3 (NVD 主要評分) | Internet Explorer 9 至 11（NVD 描述口徑；NVD CPE 另列 Windows Vista SP2、Server 2008 SP2／R2 SP1、Windows 7 SP1、Windows 8.1、Windows RT 8.1、Server 2012／2012 R2、Windows 10 1507／1511，均無版本界限） | MS16-037 的 IE 累積更新（KB3148531）；通告 2017-04-11 修訂 V2.0 註明新增累積更新 4014661 才完整處理本條，受影響表列 IE9／IE10 為 4014661 |
+| [CVE-2016-3298](../entries/2016/000000/CVE-2016-3298) 🔥 📄 | Microsoft Internet Explorer and Internet Messaging API | 3.1 6.5 (NVD 主要評分，NVD 次要評分一致); 3.0 5.3 (GHSA 評分，與 NVD 主要評分不一致，照原文並列); 2.0 2.6 (NVD 主要評分) | Internet Explorer 9 至 11，及 Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1 上的 Internet Messaging API（NVD 描述口徑；NVD CPE 另列 Windows 8.1、Windows RT 8.1、Windows Server 2012／2012 R2、Windows 10 1507／1511／1607，均無版本界限） | 須安裝兩個更新才完整防護：MS16-118 的 IE 累積更新（KB3192887，Vista／Server 2008 的 IE9 累積更新為 3191492）加 MS16-126 的 Internet Messaging API 更新（KB3196067；Vista SP2／Server 2008 SP2 為 3193515，Windows 7 SP1 Security Only 為 3192391）；廠商通告原文註明須另裝 MS16-126 的 3193515 才完整防護 |
+| [CVE-2019-5786](../entries/2019/000000/CVE-2019-5786) 🔥 📄 | Google Chrome | 3.1 6.5 (NVD 主要評分，NVD 次要評分一致); 3.0 6.5 (GHSA 評分，版本寫 3.0 與 NVD 3.1 不一致，照原文並列；GHSA 產品口徑為 npm puppeteer，非 Chrome 本體); 2.0 4.3 (NVD 主要評分) | Google Chrome 72.0.3626.121 之前（NVD 描述與 CPE 口徑，元件口徑差異照原文並列：廠商發布說明寫 Use-after-free in FileReader，NVD 描述寫 Object lifetime issue in Blink） | Google Chrome 72.0.3626.121（Windows、Mac、Linux，廠商發布說明 2019-03-01 原文，嚴重度 High，bug 936448） |
+| [CVE-2019-8720](../entries/2019/000000/CVE-2019-8720) 🔥 📄 | WebKitGTK and WPE WebKit | 3.1 8.8 (NVD 主要評分，NVD 次要評分與 GHSA 一致) | WebKitGTK 2.26.0 之前與 WPE WebKit 2.26.0 之前（廠商通告 WSA-2019-0005 原文口徑；NVD CPE 同界限，另列舉多項 Red Hat Enterprise Linux 下游版本，屬下游發行版口徑） | 升級至 2.26.0 或更新版本（廠商通告以 before 2.26.0 劃界，未另寫 fixed 字樣，修復界限為 2.26.0） |

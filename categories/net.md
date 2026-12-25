@@ -1,8 +1,8 @@
-# Network & Security (919)
+# Network & Security (920)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (919)
+### Network & Security (920)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -925,3 +925,4 @@
 | [CVE-2016-6366](../entries/2016/000000/CVE-2016-6366) 🔥 📄 | Cisco Adaptive Security Appliance Software | 3.1 8.8 (NVD 主要評分，NVD 次要評分一致); 3.0 8.8 (GHSA 評分，分數一致、版本口徑不同); 2.0 8.5 (NVD 主要評分，廠商通告 CVSS v2 基準分數與向量一致，廠商另列 Temporal 8.1) | 啟用 SNMP（版本 1、2c、3 均受影響）之 Cisco ASA Software，運行於 ASA 5500 系列、ASA 5500-X 系列、ASA Services Module（Catalyst 6500／7600）、ASA 1000V、ASAv、Firepower 4100 系列、Firepower 9300 ASA Security Module、Firepower Threat Defense Software、FWSM、Industrial Security Appliance 3000 與 PIX 防火牆（廠商正文口徑，HTTP 200 核實；僅路由與透明防火牆模式、單一或多重內容模式、僅 IPv4 流量可觸發）。CPE 區間為 ASA Software 7.2.1 至早於 9.0.4.40、9.1.1 至早於 9.1.7(9)、9.2.0 至早於 9.2.4(14)、9.3.0 至早於 9.3.3(10)、9.4.0.115 至早於 9.4.3(8)、9.5.0 至 9.5(3) 含、9.6.0 至早於 9.6.1(11)，另列 ASA 1000V 8.7.1 與 8.7.1.1；NVD 描述口徑為 9.4.2.3 或以前，與 CPE 區間口徑不同照原文並列 | 廠商正文核實（HTTP 200）：9.0 分支 9.0.4(40)、9.1 分支 9.1.7(9)、9.2 分支 9.2.4(14)、9.3 分支 9.3.3(10)、9.4 分支 9.4.3(8)、9.5 分支 9.5(3)、9.6（FTD）9.6.1(11)／FTD 6.0.1(2)、9.6（ASA）9.6.2 或以上；7.2 至 8.7 分支遷移至 9.1.7(9) 或以上；PIX 與 FWSM 無修正軟體 |
 | [CVE-2016-6367](../entries/2016/000000/CVE-2016-6367) 🔥 📄 | Cisco Adaptive Security Appliance Software | 3.1 7.8 (NVD 主要評分，NVD 次要評分一致); 3.0 7.8 (GHSA 評分，分數一致、版本口徑不同); 2.0 6.8 (NVD 主要評分，廠商通告 CVSS v2 基準分數與向量一致，廠商另列 Temporal 5.9) | Cisco ASA Software 早於 8.4(3) 之版本（廠商正文口徑，HTTP 200 核實；9.1 至 9.6 未受影響），運行於 ASA 5500 系列、ASA 5500-X 系列、PIX 防火牆與 Firewall Services Module（FWSM），後兩者已過軟體支援終止節點、廠商不再提供修正軟體。口徑不一致照原文並列：NVD 描述稱 8.4(1) 以前，CPE 區間為 7.2.0 至早於 8.4(3)、8.5 至早於 9.0(1)，與廠商正文之 8.4(3) 界限及修正表一致、與 NVD 描述之 8.4(1) 不一致 | 廠商正文核實（HTTP 200）：8.4 分支升級至 8.4(3) 或以上，9.0 分支升級至 9.0(1) 或以上；7.2 至 8.3 分支遷移至 8.4(3) 或以上，8.5 至 8.7 分支遷移至 9.0(1) 或以上；PIX 與 FWSM 無修正軟體 |
 | [CVE-2017-0147](../entries/2017/000000/CVE-2017-0147) 🔥 📄 | Microsoft Windows SMBv1 server | 3.1 7.5 (NVD 主要評分); 3.1 7.5 (NVD 次要評分); 3.0 5.9 (GHSA 評分); 2.0 4.3 (NVD 主要評分) | Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold／1511／1607、Windows Server 2016 之 SMBv1 伺服器（NVD 描述口徑；CPE 列多版 Windows，無版本界限欄位） | MS17-010 安全更新（廠商正文與 MSRC CVRF 2017-Mar 核實，KB 依作業系統而異，如 Windows Vista／Server 2008 之 KB4012598、Windows 7 之 KB4012215、Windows 10 1607 之 KB4013429；無單一修復版本號） |
+| [CVE-2022-20821](../entries/2022/020000/CVE-2022-20821) 🔥 📄 | Cisco IOS XR Software (8000 Series Routers) | 3.1 6.5 (NVD 主要評分，Cisco 次要評分與 GHSA 一致); 2.0 6.4 (NVD 主要評分) | Cisco 8000 Series Routers 運行 IOS XR 7.3.3 且 health check RPM 已安裝並啟用（廠商修復表口徑：7.2 及更早、7.3.15／7.3.16／7.3.1／7.3.2、7.4、7.5.1、7.5.2、7.6 均不受影響；NVD CPE 為 ios_xr 無版本界限） | 7.3.3 按通告步驟安裝 SMU 8000-7.3.3.CSCwb82689（步驟不全舊容器仍在），或升級至 7.3.4（廠商通告 cisco-sa-iosxr-redis-ABJyE5xK 原文） |

@@ -1,23 +1,23 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T23:34:35Z",
+  "generated": "2026-12-25T23:51:01Z",
   "kev_catalog_version": "2026.12.23",
   "base_url": "https://coff0xc.github.io/cofflab/data/",
   "slices": {
     "catalog.slim.json": {
       "url": "https://coff0xc.github.io/cofflab/data/catalog.slim.json",
-      "entries": 3789,
-      "bytes": 1504899
+      "entries": 3801,
+      "bytes": 1509627
     },
     "kev.json": {
       "url": "https://coff0xc.github.io/cofflab/data/kev.json",
-      "entries": 1194,
-      "bytes": 3298301
+      "entries": 1206,
+      "bytes": 3330754
     },
     "wild.json": {
       "url": "https://coff0xc.github.io/cofflab/data/wild.json",
-      "entries": 1157,
-      "bytes": 3192036
+      "entries": 1169,
+      "bytes": 3224489
     },
     "category-web.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-web.json",
@@ -31,13 +31,13 @@
     },
     "category-net.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-net.json",
-      "entries": 919,
-      "bytes": 349891
+      "entries": 920,
+      "bytes": 350291
     },
     "category-runtime.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-runtime.json",
-      "entries": 1171,
-      "bytes": 499950
+      "entries": 1175,
+      "bytes": 501610
     },
     "category-db.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-db.json",
@@ -46,8 +46,8 @@
     },
     "category-os.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-os.json",
-      "entries": 487,
-      "bytes": 185168
+      "entries": 494,
+      "bytes": 187836
     },
     "p0.json": {
       "url": "https://coff0xc.github.io/cofflab/data/p0.json",
@@ -62,7 +62,7 @@
     "updates.json": {
       "url": "https://coff0xc.github.io/cofflab/data/updates.json",
       "entries": null,
-      "bytes": 120048
+      "bytes": 120350
     },
     "osv.json": {
       "url": "https://coff0xc.github.io/cofflab/data/osv.json",
@@ -87,12 +87,12 @@
     "feed-net.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-net.atom",
       "entries": null,
-      "bytes": 27740
+      "bytes": 27774
     },
     "feed-runtime.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-runtime.atom",
       "entries": null,
-      "bytes": 27368
+      "bytes": 27395
     },
     "feed-db.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-db.atom",
@@ -102,12 +102,12 @@
     "feed-os.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-os.atom",
       "entries": null,
-      "bytes": 27970
+      "bytes": 27965
     },
     "stats.json": {
       "url": "https://coff0xc.github.io/cofflab/data/stats.json",
-      "entries": 3789,
-      "bytes": 3740
+      "entries": 3801,
+      "bytes": 3739
     },
     "badge-entries.json": {
       "url": "https://coff0xc.github.io/cofflab/data/badge-entries.json",
@@ -142,8 +142,8 @@
     },
     "remediation-pilot.json": {
       "url": "https://coff0xc.github.io/cofflab/data/remediation-pilot.json",
-      "entries": 1468,
-      "bytes": 3425751,
+      "entries": 1480,
+      "bytes": 3454002,
       "status": "experimental",
       "data_revision": "remediation-r4-2026-12-25",
       "note": "Experimental pilot slice; not a basis for automatic determination."

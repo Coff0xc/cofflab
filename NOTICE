@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3789 entries, 3880 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3801 entries, 3892 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -291,6 +291,9 @@ CVE-2015-8651
 CVE-2016-0034
   sources/microsoft-ms16-006    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-006
+CVE-2016-0162
+  sources/microsoft-ms16-037    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-037
 CVE-2016-0165
   sources/microsoft-ms16-039-advisory  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-039
@@ -318,6 +321,9 @@ CVE-2016-2388
 CVE-2016-3081
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2016-3081
+CVE-2016-3298
+  sources/microsoft-ms16-126    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-126
 CVE-2016-3351
   sources/microsoft-cve-2016-3351  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2016-3351
@@ -594,6 +600,9 @@ CVE-2019-3929
 CVE-2019-5418
   sources/rails-advisory        license unknown
                                 https://github.com/advisories/GHSA-86g5-2wh3-gc9j
+CVE-2019-5786
+  sources/google-chrome-72-0-3626-121  license unknown
+                                https://chromereleases.googleblog.com/2019/03/stable-channel-update-for-desktop.html
 CVE-2019-5825
   sources/google-chrome-releases-201904-30  license unknown
                                 https://chromereleases.googleblog.com/2019/04/stable-channel-update-for-desktop_30.html
@@ -615,12 +624,21 @@ CVE-2019-7195
 CVE-2019-7256
   sources/cisa-ics-advisory     license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-24-065-01
+CVE-2019-7286
+  sources/apple-ht209520        license unknown
+                                https://support.apple.com/HT209520
+CVE-2019-7287
+  sources/apple-ht209520        license unknown
+                                https://support.apple.com/HT209520
 CVE-2019-8526
   sources/apple-ht209600-advisory  license unknown
                                 https://support.apple.com/en-us/HT209600
 CVE-2019-8605
   sources/apple-security-content-cve-2019-8605  license unknown
                                 https://support.apple.com/HT210122
+CVE-2019-8720
+  sources/webkitgtk-wsa-2019-0005  license unknown
+                                https://webkitgtk.org/security/WSA-2019-0005.html
 CVE-2019-9621
   sources/zimbra-advisory       license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
@@ -633,6 +651,12 @@ CVE-2019-9875
 CVE-2020-0618
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-jcvj-vhj2-vgmw
+CVE-2020-0638
+  sources/microsoft-cve-2020-0638  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-0638
+CVE-2020-1027
+  sources/microsoft-cve-2020-1027  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-1027
 CVE-2020-10547
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2x2-97x9-744w
@@ -726,6 +750,12 @@ CVE-2020-9907
 CVE-2020-9934
   sources/apple-ht211288        license unknown
                                 https://support.apple.com/HT211288
+CVE-2021-0920
+  sources/google-android-bulletin-2021-11  license unknown
+                                https://source.android.com/docs/security/bulletin/2021-11-01
+CVE-2021-1048
+  sources/google-android-bulletin-2021-11  license unknown
+                                https://source.android.com/docs/security/bulletin/2021-11-01
 CVE-2021-20035
   sources/sonicwall-advisory    license unknown
                                 https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2021-0022
@@ -810,6 +840,9 @@ CVE-2021-29256
 CVE-2021-30533
   sources/google-chrome-releases-cve-2021-30533  license unknown
                                 https://chromereleases.googleblog.com/2021/05/stable-channel-update-for-desktop_25.html
+CVE-2021-30883
+  sources/apple-ht212846        license unknown
+                                https://support.apple.com/en-us/HT212846
 CVE-2021-30900
   sources/apple-ht212867-advisory  license unknown
                                 https://support.apple.com/en-us/HT212867
@@ -921,6 +954,9 @@ CVE-2022-0995
 CVE-2022-20775
   sources/cisco-sd-wan-cve-2022-20775  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sd-wan-priv-E6e8tEdF
+CVE-2022-20821
+  sources/cisco-iosxr-redis     license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxr-redis-ABJyE5xK
 CVE-2022-21445
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-7f3x-fvqf-q6q5
