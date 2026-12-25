@@ -1,8 +1,8 @@
-# Web / CMS（898）
+# Web / CMS（900）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (898)
+### Web / CMS (900)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -904,3 +904,5 @@
 | [CVE-2022-27593](../entries/2022/020000/CVE-2022-27593) 🔥 📄 | QNAP Photo Station | 3.1 9.1 (NVD 主要評分); 3.1 10.0 (QNAP 次要評分，與 NVD 並列) | QTS 5.0.1 上 Photo Station <6.1.2、QTS 5.0.0/4.5.x 上 <6.0.22、QTS 4.3.6 上 <5.7.18、QTS 4.3.3 上 <5.4.15、QTS 4.2.6 上 <5.2.14；廠商稱受影響為暴露於網際網路的 QNAP NAS | Photo Station 6.1.2／6.0.22／5.7.18／5.4.15／5.2.14（依 QTS 分支）或更新版本 |
 | [CVE-2022-35405](../entries/2022/030000/CVE-2022-35405) 🔥 📄 | ManageEngine Password Manager Pro, PAM360 and Access Manager Plus | 3.1 9.8 (NVD 主要評分) | Password Manager Pro 12100 及以下、PAM360 5500 及以下、Access Manager Plus 4302 及以下 | Password Manager Pro 12101、PAM360 5510、Access Manager Plus 4303 |
 | [CVE-2022-26352](../entries/2022/020000/CVE-2022-26352) 🔥 📄 | dotCMS | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | dotCMS 3.0 至 22.02（含，NVD CPE）；廠商稱 4.0 之前以相同測試未測出影響、但不能完全保證，兩說法並列 | dotCMS 22.03、5.3.8.10（LTS）、21.06.7（LTS） |
+| [CVE-2021-39226](../entries/2021/030000/CVE-2021-39226) 🔥 📄 | Grafana | 3.1 7.3 (NVD 主要評分); 3.1 9.8 (廠商次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | Grafana 7.5.11 之前及 8.0.0 至 8.1.6 之前版本（NVD CPE 與 GHSA 套件範圍口徑；廠商正文另稱自 2.0.1 起受影響） | Grafana 7.5.11 或 8.1.6（依分支） |
+| [CVE-2022-22536](../entries/2022/020000/CVE-2022-22536) 🔥 📄 | NetWeaver Application Server ABAP/Java, ABAP Platform, Content Server, Web Dispatcher | 3.1 10.0 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分) | SAP Content Server 7.53、NetWeaver Application Server ABAP 7.22／7.49／7.53／7.77／7.81／7.85／7.86／7.87／8.04 列舉版、Web Dispatcher 7.22ext／7.49／7.53／7.77／7.81／7.85／7.86／7.87 列舉版（NVD CPE 列舉口徑，無版本範圍界限） | 修復版號 inconclusive（SAP Note 3123396 需帳號登入、CPE 無修復界限，缺口不猜） |

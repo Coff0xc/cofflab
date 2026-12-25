@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1109)
+# Runtime / Framework / Browser (1115)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1109)
+### Runtime / Framework / Browser (1115)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1115,3 +1115,9 @@
 | [CVE-2022-3075](../entries/2022/000000/CVE-2022-3075) 🔥 📄 | Google Chrome (Mojo) | 3.1 9.6 (NVD 主要評分) | Chrome 105.0.5195.102 之前（NVD CPE versionEndExcluding） | Chrome 105.0.5195.102（Windows、Mac、Linux Stable）或更新版本 |
 | [CVE-2018-2628](../entries/2018/000000/CVE-2018-2628) 🔥 📄 | Oracle WebLogic Server (WLS Core Components) | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | WebLogic Server 10.3.6.0、12.1.3.0、12.2.1.2、12.2.1.3（逐版列舉） | 套用 Oracle Critical Patch Update April 2018（或更新 CPU）補丁；廠商未公開單一修復版本號 |
 | [CVE-2022-22963](../entries/2022/020000/CVE-2022-22963) 🔥 📄 | Spring Cloud Function | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | Spring Cloud Function 3.1.6 及更早、3.2.0 至 3.2.2，且使用 routing 功能者 | Spring Cloud Function 3.1.7 或 3.2.3 |
+| [CVE-2020-28949](../entries/2020/020000/CVE-2020-28949) 🔥 📄 | Archive_Tar | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | PEAR Archive_Tar 1.4.11 之前版本（GHSA 口徑；NVD 描述稱 1.4.10（含）之前、CPE 界限為 1.4.12 之前，三方並列） | Archive_Tar 1.4.11 或之後（GHSA first_patched 口徑；保守可直升 1.4.13）；Drupal 下游修復版 7.75／8.8.12／8.9.10／9.0.9 |
+| [CVE-2020-36193](../entries/2020/030000/CVE-2020-36193) 🔥 📄 | Archive_Tar | 3.1 7.5 (NVD 主要評分); 3.1 7.5 (次要評分，與 NVD 並列); 2.0 5.0 (NVD CVSS v2 評分) | PEAR Archive_Tar 1.4.11（含）之前版本（NVD CPE 與 GHSA 口徑） | Archive_Tar 1.4.13（GHSA first_patched 口徑）；Drupal 下游修復版 7.78／8.9.13／9.0.11／9.1.3 |
+| [CVE-2021-38406](../entries/2021/030000/CVE-2021-38406) 🔥 📄 | DOPSoft 2 | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 6.8 (NVD CVSS v2 評分) | Delta DOPSoft 2 2.00.07 及之前版本（CISA 通告與 NVD CPE 口徑，CPE 下限 2.00） | 無修復版，產品已終止生命週期；官方建議遷移至 DOP-100 系列與 DIAStudio v1.1.2（或之後）之 DIAScreen |
+| [CVE-2022-2294](../entries/2022/000000/CVE-2022-2294) 🔥 📄 | WebRTC | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列) | Google Chrome 103.0.5060.114 之前版本所含 WebRTC（NVD CPE 與 Chrome 通告口徑；下游 WebKitGTK／WPE WebKit 界限 2.36.5、Apple 各 OS 界限見 CPE 附註） | Google Chrome 103.0.5060.114 或更新版本 |
+| [CVE-2022-2856](../entries/2022/000000/CVE-2022-2856) 🔥 📄 | Chrome / Chromium Intents | 3.1 6.5 (NVD 主要評分); 3.1 6.5 (次要評分，與 NVD 並列) | Google Chrome on Android 104.0.5112.101 之前版本（NVD 描述口徑；桌面版 CPE 另有 104.0.5112.102 之前一條、廠商通告為桌面版，口徑並列） | Chrome 104.0.5112.101（Mac／Linux／Android 描述界限）、Windows 104.0.5112.102 或更新版本 |
+| [CVE-2022-32893](../entries/2022/030000/CVE-2022-32893) 🔥 📄 | WebKit (iOS, iPadOS, macOS, Safari) | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列) | iOS／iPadOS 15.6.1 之前、macOS Monterey 12.5.1 之前、Safari 15.6.1 之前（Big Sur／Catalina，Apple 通告口徑；NVD CPE 另含 webkitgtk／wpewebkit 2.36.7 之前，口徑並列） | iOS 15.6.1、iPadOS 15.6.1、macOS Monterey 12.5.1、Safari 15.6.1 或更新版本 |

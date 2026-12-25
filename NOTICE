@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3652 entries, 3743 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3664 entries, 3755 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -408,6 +408,9 @@ CVE-2020-25592
 CVE-2020-2883
   sources/oracle-cpuapr2020-cve-2020-2883  license unknown
                                 https://www.oracle.com/security-alerts/cpuapr2020.html
+CVE-2020-28949
+  sources/drupal-sa-core-2020-013  license unknown
+                                https://www.drupal.org/sa-core-2020-013
 CVE-2020-29574
   sources/sophos-cyberoamos-cve-2020-29574  license unknown
                                 https://community.sophos.com/b/security-blog/posts/advisory-resolved-sql-injection-in-cyberoam-os-webadmin-cve-2020-29574
@@ -423,6 +426,9 @@ CVE-2020-3433
 CVE-2020-35730
   sources/roundcube-security-updates-1-4-10  license unknown
                                 https://roundcube.net/news/2020/12/27/security-updates-1.4.10-1.3.16-and-1.2.13
+CVE-2020-36193
+  sources/drupal-sa-core-2021-001  license unknown
+                                https://www.drupal.org/sa-core-2021-001
 CVE-2020-5741
   sources/plex-cve-2020-5741-advisory  license unknown
                                 https://forums.plex.tv/t/security-regarding-cve-2020-5741/586819
@@ -528,6 +534,9 @@ CVE-2021-30900
 CVE-2021-30952
   sources/apple-webkit-cve-2021-30952  license unknown
                                 https://support.apple.com/en-us/102761
+CVE-2021-31010
+  sources/apple-ht212807        license unknown
+                                https://support.apple.com/en-us/HT212807
 CVE-2021-31196
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-31196
@@ -558,9 +567,15 @@ CVE-2021-3560
 CVE-2021-36380
   sources/sunhillo-advisory     license unknown
                                 https://www.sunhillo.com/fb011/
+CVE-2021-38406
+  sources/cisa-icsa-21-252-02   license unknown
+                                https://www.cisa.gov/uscert/ics/advisories/icsa-21-252-02
 CVE-2021-39144
   sources/xstream-cve-2021-39144-advisory  license unknown
                                 https://x-stream.github.io/CVE-2021-39144.html
+CVE-2021-39226
+  sources/grafana-ghsa-69j6-29vr-p3j9  license unknown
+                                https://github.com/grafana/grafana/security/advisories/GHSA-69j6-29vr-p3j9
 CVE-2021-39935
   sources/gitlab-ce-ee-cve-2021-39935  license unknown
                                 https://about.gitlab.com/releases/2021/12/06/security-release-gitlab-14-5-2-released/
@@ -597,6 +612,9 @@ CVE-2021-48023
 CVE-2021-48025
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-0028
+  sources/palo-alto-networks-pan-os-advisory  license unknown
+                                https://security.paloaltonetworks.com/CVE-2022-0028
 CVE-2022-0185
   sources/kernel-commit         license unknown
                                 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit?id=722d94847de2
@@ -624,9 +642,15 @@ CVE-2022-22071
 CVE-2022-22265
   sources/samsung-smr-advisory  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb?year=2022&month=1
+CVE-2022-22536
+  sources/sap-security-note-3123396  license unknown
+                                https://launchpad.support.sap.com/#/notes/3123396
 CVE-2022-22706
   sources/arm-mali-gpu-kernel-driver-advisory  license unknown
                                 https://developer.arm.com/support/arm-security-updates/mali-gpu-kernel-driver
+CVE-2022-2294
+  sources/google-chrome-advisory  license unknown
+                                https://chromereleases.googleblog.com/2022/07/stable-channel-update-for-desktop.html
 CVE-2022-22948
   sources/vmware-advisory       license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2022-0009.html
@@ -675,6 +699,9 @@ CVE-2022-26501
 CVE-2022-26771
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7wfh-9fp9-8cww
+CVE-2022-26923
+  sources/microsoft-msrc-cve-2022-26923  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-26923
 CVE-2022-26925
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -687,6 +714,9 @@ CVE-2022-27593
 CVE-2022-27926
   sources/zimbra-security-center-advisory  license unknown
                                 https://wiki.zimbra.com/wiki/Security_Center
+CVE-2022-2856
+  sources/google-chrome-releases-20220816  license unknown
+                                https://chromereleases.googleblog.com/2022/08/stable-channel-update-for-desktop_16.html
 CVE-2022-28810
   sources/manageengine-cve-2022-28810-advisory  license unknown
                                 https://www.manageengine.com/products/self-service-password/advisory/CVE-2022-28810.html
@@ -711,6 +741,12 @@ CVE-2022-3236
 CVE-2022-32793
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vh37-fmrj-jmpx
+CVE-2022-32893
+  sources/apple-ht213414        license unknown
+                                https://support.apple.com/en-us/HT213414
+CVE-2022-32894
+  sources/apple-ht213412        license unknown
+                                https://support.apple.com/en-us/HT213412
 CVE-2022-32917
   sources/apple-ht213445        license unknown
                                 https://support.apple.com/en-us/HT213445

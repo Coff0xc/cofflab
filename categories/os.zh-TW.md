@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（456）
+# 作業系統 / 系統 / DevOps（459）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (456)
+### 作業系統 / 系統 / DevOps (459)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -462,3 +462,6 @@
 | [CVE-2022-37969](../entries/2022/030000/CVE-2022-37969) 🔥 📄 | Windows Common Log File System Driver | 3.1 7.8 (Microsoft 次要評分，NVD 無主要評分) | Windows Server 2008 SP2 至 Windows 11 21H2／Server 2022 多版本，修復前建置（各版本門檻見修復版本） | 2022 年 9 月安全更新；建置門檻如 Windows 10 21H2 10.0.19044.2006、Windows 11 21H2 10.0.22000.978、Server 2022 10.0.20348.1006 等（NVD affectedData lessThan） |
 | [CVE-2011-1823](../entries/2011/000000/CVE-2011-1823) 🔥 📄 | Android OS (vold) | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 7.2 (NVD CVSS v2 評分) | Android 2.0 至 2.3.4 之前（不含 2.3.4），及 Android 3.0 | 2.x 線以 2.3.4 為界；Android 3.0 修復版本 inconclusive（NVD 未給界限） |
 | [CVE-2020-9934](../entries/2020/000000/CVE-2020-9934) 🔥 📄 | Apple iOS / iPadOS / macOS (CoreFoundation) | 3.1 5.5 (NVD 主要評分); 3.1 5.5 (次要評分，與 NVD 並列); 2.0 2.1 (NVD CVSS v2 評分) | iOS／iPadOS 13.6 以前、macOS Catalina 10.15.6 以前（NVD CPE 界限） | iOS 13.6、iPadOS 13.6、macOS Catalina 10.15.6 或更新版本 |
+| [CVE-2021-31010](../entries/2021/030000/CVE-2021-31010) 🔥 📄 | iOS, macOS, watchOS | 3.1 7.5 (NVD 主要評分); 3.1 7.5 (次要評分，與 NVD 並列); 2.0 5.0 (NVD CVSS v2 評分) | iOS／iPadOS 14.8 之前、iOS 12.5.5 之前、macOS Big Sur 11.6 之前、Catalina Security Update 2021-005 之前、watchOS 7.6.2 之前版本（Apple 通告與 NVD CPE 口徑） | iOS／iPadOS 14.8、iOS 12.5.5、macOS Big Sur 11.6、Catalina Security Update 2021-005、watchOS 7.6.2（依裝置） |
+| [CVE-2022-26923](../entries/2022/020000/CVE-2022-26923) 🔥 📄 | Active Directory Domain Services | 3.1 8.8 (廠商次要評分); 2.0 9.0 (NVD CVSS v2 評分) | Windows 10／11 與 Windows Server 2016／2019／2022 等低於各 CPE 版本界限者（NVD CPE 口徑，如 Server 2022 界限 10.0.20348.1668；Windows 8.1、RT 8.1、Server 2012 R2 條目無界限） | 各 CPE 界限版號或之後版本（NVD CPE 口徑；MSRC 廠商頁面正文未直接核實，inconclusive） |
+| [CVE-2022-32894](../entries/2022/030000/CVE-2022-32894) 🔥 📄 | iOS, iPadOS, macOS (Kernel) | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列) | iOS／iPadOS 15.6.1 之前、macOS Monterey 12.5.1 之前（Apple 通告口徑；NVD CPE 另含 macOS 11.0 至 11.7 之前、watchOS 9.0 之前，口徑不一致並列） | iOS 15.6.1、iPadOS 15.6.1、macOS Monterey 12.5.1 或更新版本 |
