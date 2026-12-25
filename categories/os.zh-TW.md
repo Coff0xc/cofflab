@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（427）
+# 作業系統 / 系統 / DevOps（429）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (427)
+### 作業系統 / 系統 / DevOps (429)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -433,3 +433,5 @@
 | [CVE-2015-2291](../entries/2015/000000/CVE-2015-2291) 🔥 📄 | Ethernet Diagnostics Driver for Windows | 3.1 7.8 (nvd@nist.gov（NVD Primary；GHSA 同分、向量標 3.0 並列）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）) | Intel Ethernet 診斷驅動 IQVW32.sys／IQVW64.sys 1.3.1.0 之前（NVD 描述；廠商 INTEL-SA-00051 頁 403 原文 inconclusive） | Intel Ethernet 診斷驅動 1.3.1.0 或之後（NVD 描述邊界；廠商原文 inconclusive） |
 | [CVE-2023-21823](../entries/2023/020000/CVE-2023-21823) 🔥 📄 | Windows Graphics Component | 3.1 7.8 (secure@microsoft.com（廠商 Secondary，無 NVD Primary；GHSA 同值）) | Windows 10／11 與 Windows Server 多版本修復 build 之前，另含 Office Android／iOS／Universal 修復版之前（NVD affected；KEV 名稱作權限提升、NVD 描述作遠端程式碼執行，並列） | 各版本修復 build 或之後（NVD 元數據：如 Win10 22H2 10.0.19045.2604、Win11 22H2 10.0.22621.1265、Office Android 16.0.16130.20156、Office iOS 2.70.23021003；Win11 21H2 處 NVD 內部版號不一致已註明，廠商原文 JS 空殼 inconclusive） |
 | [CVE-2023-23376](../entries/2023/020000/CVE-2023-23376) 🔥 📄 | Windows CLFS Driver | 3.1 7.8 (secure@microsoft.com（廠商 Secondary，無 NVD Primary；GHSA 同值）) | Windows 10／11 與 Windows Server 多版本修復 build 之前（NVD affected／configurations；CWE-787 為 NVD Primary，KEV 與廠商載 CWE-122 並列） | 各版本修復 build 或之後（NVD 元數據：如 Win10 22H2 10.0.19045.2604、Win11 22H2 10.0.22621.1265；Win11 21H2 與 Server 2022 兩處 NVD 內部版號不一致已註明，廠商原文 JS 空殼 inconclusive） |
+| [CVE-2022-24990](../entries/2022/020000/CVE-2022-24990) 🔥 📄 | TerraMaster OS | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同值，描述為管理員密碼揭露）); 3.1 9.8 (Secondary（NVD 記錄來源 ID 134c704f-9b21-4f2e-91b3-4a467353bcc0；與 Primary 7.5 衝突並列，對應 KEV RCE 口徑）) | TerraMaster NAS／TOS 4.2.29 及之前（NVD／GHSA 描述）；NVD CPE 為 TerraMaster OS versionEndExcluding 4.2.31，邊界不一致並列（廠商論壇 403，原文 inconclusive） | 4.2.31 或之後（僅依 NVD CPE versionEndExcluding 邊界推定；廠商論壇 403 未核到修復版號明示，inconclusive） |
+| [CVE-2023-21674](../entries/2023/020000/CVE-2023-21674) 🔥 📄 | Windows ALPC | 3.1 8.8 (secure@microsoft.com（廠商 Secondary，無 NVD Primary；GHSA 同值）) | Windows 10／11 與 Windows Server 多版本修復 build 之前（NVD configurations，如 Win10 22H2 10.0.19045.2486、Win11 22H2 10.0.22621.1105、Server 2022 10.0.20348.1487 之前；廠商 MSRC 頁 JS 空殼原文 inconclusive） | 各版本修復 build 或之後（NVD versionEndExcluding：Win10 22H2 10.0.19045.2486、Win11 22H2 10.0.22621.1105、Server 2022 10.0.20348.1487 等；廠商原文 JS 空殼 inconclusive） |

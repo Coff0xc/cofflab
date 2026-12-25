@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1100）
+# 運行環境 / 框架 / 瀏覽器（1102）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1100)
+### 運行環境 / 框架 / 瀏覽器 (1102)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1106,3 +1106,5 @@
 | [GHSA-3m7w-2497-pfq6](../entries/ghsa/GHSA-3m7w-2497-pfq6) 🦠 📄 | bitget-wallet-skill-cli (PyPI) | unknown | = 1.0.0 | 無修復版 |
 | [GHSA-g3r2-r2wc-6cgx](../entries/ghsa/GHSA-g3r2-r2wc-6cgx) 🦠 📄 | @zervonexdev/baileys (npm) | unknown | = 6.0.4 | 無修復版 |
 | [GHSA-q5mp-qqvh-6877](../entries/ghsa/GHSA-q5mp-qqvh-6877) 🦠 📄 | bitget-wallet-mcp (PyPI) | unknown | = 1.0.0 | 無修復版 |
+| [CVE-2017-11357](../entries/2017/010000/CVE-2017-11357) 🔥 📄 | UI for ASP.NET AJAX | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分、向量標 3.0 並列）); 2.0 7.5 (nvd@nist.gov（NVD Primary v2，並列）) | Progress Telerik UI for ASP.NET AJAX R2 2017 SP2 之前（NVD 描述）；廠商 patch 適用 Q1 2011（2011.1.315）至 R2 2017 SP1（2017.2.621）；NVD CPE versionEndExcluding 2020.1.114 與描述邊界不一致並列（CWE-434 為 NVD Primary，CWE-20 為 KEV，GHSA 兩者並載） | R2 2017 SP2（2017.2.711）或之後（廠商公告原文）；廠商現行強烈建議升級 R1 2020（2020.1.114）或之後，因舊 patch 不防 CVE-2019-18935（廠商公告 2021-01-05 更新） |
+| [GHSA-m72c-vwr4-86vf](../entries/ghsa/GHSA-m72c-vwr4-86vf) 🦠 📄 | @tfnb666/taffy-ver (npm) | unknown | = 1.0.39 | 無修復版 |

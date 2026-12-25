@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T06:49:48Z",
+  "generated": "2026-12-25T07:48:45Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -4482,7 +4482,18 @@
         "GHSA-q5mp-qqvh-6877",
         "CVE-2015-2291",
         "CVE-2023-21823",
-        "CVE-2023-23376"
+        "CVE-2023-23376",
+        "CVE-2018-5430",
+        "CVE-2022-21587",
+        "CVE-2022-41080",
+        "CVE-2022-44877",
+        "CVE-2022-47966",
+        "CVE-2023-0669",
+        "CVE-2023-22952",
+        "CVE-2017-11357",
+        "GHSA-m72c-vwr4-86vf",
+        "CVE-2022-24990",
+        "CVE-2023-21674"
       ],
       "state_flipped": [],
       "new_kev": []
