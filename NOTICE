@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3776 entries, 3867 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3789 entries, 3880 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -318,6 +318,9 @@ CVE-2016-2388
 CVE-2016-3081
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2016-3081
+CVE-2016-3351
+  sources/microsoft-cve-2016-3351  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2016-3351
 CVE-2016-3393
   sources/microsoft-ms16-120    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-120
@@ -327,9 +330,24 @@ CVE-2016-3427
 CVE-2016-3714
   sources/imagemagick-advisory  license unknown
                                 https://www.imagemagick.org/discourse-server/viewtopic.php?f=4&t=29588
+CVE-2016-4655
+  sources/apple-ht207107        license unknown
+                                https://support.apple.com/HT207107
+CVE-2016-4656
+  sources/apple-ht207107        license unknown
+                                https://support.apple.com/HT207107
+CVE-2016-4657
+  sources/apple-ht207107        license unknown
+                                https://support.apple.com/HT207107
 CVE-2016-5198
   sources/google-chrome-stable-20161101  license unknown
                                 https://chromereleases.googleblog.com/2016/11/stable-channel-update-for-desktop.html
+CVE-2016-6366
+  sources/cisco-sa-20160817-asa-snmp  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160817-asa-snmp
+CVE-2016-6367
+  sources/cisco-sa-20160817-asa-cli  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160817-asa-cli
 CVE-2016-6415
   sources/cisco-sa-20160916-ikev1-advisory  license unknown
                                 http://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160916-ikev1
@@ -345,12 +363,27 @@ CVE-2016-8735
 CVE-2016-9079
   sources/mozilla-mfsa2016-92-advisory  license unknown
                                 https://www.mozilla.org/en-US/security/advisories/mfsa2016-92/
+CVE-2017-0005
+  sources/microsoft-ms17-013    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-013
+CVE-2017-0022
+  sources/microsoft-ms17-022    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-022
 CVE-2017-0143
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2017-0147
+  sources/microsoft-ms17-010    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010
 CVE-2017-0148
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2017-0148
+CVE-2017-0149
+  sources/microsoft-ms17-006    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-006
+CVE-2017-0210
+  sources/microsoft-cve-2017-0210  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0210
 CVE-2017-1000253
   sources/kernel-commit         license unknown
                                 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a87938b2e246b81b4fb713edb371a9fa3c5c3c86
@@ -366,6 +399,9 @@ CVE-2017-12637
 CVE-2017-15944
   sources/palo-alto-networks-pan-sa-2017-0027  license unknown
                                 https://security.paloaltonetworks.com/CVE-2017-15944
+CVE-2017-18362
+  sources/kaseya-connectwise-manageditsync  license unknown
+                                https://helpdesk.kaseya.com/hc/en-gb/articles/360022495572-Connectwise-API-Vulnerability
 CVE-2017-18368
   sources/zyxel-p660hn-advisory  license unknown
                                 https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-command-injection-vulnerability-in-p660hn-t1a-dsl-cpe
@@ -10953,6 +10989,9 @@ GHSA-pmv3-h4p4-3g37
 GHSA-pp82-9w6c-8623
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-pp82-9w6c-8623
+GHSA-ppcf-545x-q33p
+  sources/vrana-adminer-ghsa-ppcf-545x-q33p  license unknown
+                                https://github.com/vrana/adminer/security/advisories/GHSA-ppcf-545x-q33p
 GHSA-ppch-gc7x-w6j8
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-ppch-gc7x-w6j8
