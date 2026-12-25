@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T22:48:44Z",
+  "generated": "2026-12-25T23:31:15Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 3789,
   "kev": 1194,
@@ -62,9 +62,9 @@
     }
   },
   "ranges": {
-    "entries_with_ranges": 2807,
+    "entries_with_ranges": 3033,
     "entries": 3789,
-    "coverage_pct": 74.08
+    "coverage_pct": 80.05
   },
   "evidence_high_value": {
     "p0_kev_caliber": 3,
@@ -112,7 +112,7 @@
     "with_fixed_version": 1453,
     "gaps": {
       "no_fixed_version_recorded": 15,
-      "ranges_missing": 276
+      "ranges_missing": 138
     },
     "head_static_consistency": {
       "consistent": 16,
@@ -120,8 +120,7 @@
     },
     "head_static_issues": {
       "fixed_field_is_no_fix_instruction": 2,
-      "range_has_no_fixed_event": 18,
-      "ranges_missing": 1
+      "range_has_no_fixed_event": 19
     },
     "executed": 0
   },
@@ -164,7 +163,7 @@
     "with_fixed_version": 1453,
     "gaps": {
       "no_fixed_version_recorded": 15,
-      "ranges_missing": 276
+      "ranges_missing": 138
     },
     "head_static_consistency": {
       "consistent": 16,
@@ -172,8 +171,7 @@
     },
     "head_static_issues": {
       "fixed_field_is_no_fix_instruction": 2,
-      "range_has_no_fixed_event": 18,
-      "ranges_missing": 1
+      "range_has_no_fixed_event": 19
     },
     "executed": 0
   }
