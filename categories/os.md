@@ -1,8 +1,8 @@
-# OS / System / DevOps (410)
+# OS / System / DevOps (411)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (410)
+### OS / System / DevOps (411)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -416,3 +416,4 @@
 | [CVE-2014-0196](../entries/2014/000000/CVE-2014-0196) 🔥 📄 | Linux Kernel | 3.1 5.5 (134c704f-9b21-4f2e-91b3-4a467353bcc0（NVD Secondary；無 NVD Primary v3.1，GHSA 同分同向量）); 2.0 6.9 (nvd@nist.gov（NVD Primary v2，Red Hat 頁同，並列）) | kernel through 3.14.3（n_tty_write 競態）；NVD CPE 多分支：>2.6.31 且 <3.2.59、3.3–<3.4.91、3.5–<3.10.40、3.11–<3.12.20、3.13–<3.14.4 | 各 stable 分支 3.2.59／3.4.91／3.10.40／3.12.20／3.14.4（NVD CPE）；上游修復 commit 4291086b1f081b869c6d79e5b7441633dc3ace00 |
 | [CVE-2021-3560](../entries/2021/000000/CVE-2021-3560) 🔥 📄 | Polkit | 3.1 7.8 (nvd@nist.gov（NVD Primary；Secondary、GHSA、Red Hat 頁同分同向量）); 2.0 7.2 (nvd@nist.gov（NVD Primary v2，並列）) | polkit <0.119（NVD CPE）；另 Debian 11.0、Ubuntu 20.04 等受影響，RHEL 7／8 CPE 標 vulnerable=false | polkit 0.119（NVD CPE versionEndExcluding）；發行版依各自更新 |
 | [CVE-2023-21492](../entries/2023/020000/CVE-2023-21492) 🔥 📄 | Mobile Devices | 3.1 4.4 (nvd@nist.gov（NVD Primary；廠商 Secondary 同分同向量；GHSA 同分同向量）) | Selected Android 11、12、13 devices，SMR May-2023 Release 1 之前（廠商通告 SVE-2023-0131） | SMR May-2023 Release 1（廠商原文 The patch removes kernel pointers in log file） |
+| [CVE-2023-29336](../entries/2023/020000/CVE-2023-29336) 🔥 📄 | Microsoft Windows Win32k | 3.1 7.8 (secure@microsoft.com（NVD Secondary；無 NVD Primary，GHSA 同分同向量）) | Windows 10 1507／1607、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016（NVD CPE／MSRC） | 2023 年 5 月 MSRC 更新（KB5026382／KB5026363／KB5026415／KB5026419／KB5026413／KB5026408 等，依版本對應 fixed build，見 notes） |

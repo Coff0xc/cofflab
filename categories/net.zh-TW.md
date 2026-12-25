@@ -1,8 +1,8 @@
-# 網路與安全（889）
+# 網路與安全（891）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (889)
+### 網路與安全 (891)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -895,3 +895,5 @@
 | [CVE-2004-1464](../entries/2004/000000/CVE-2004-1464) 🔥 📄 | IOS | 3.1 5.9 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）); 2.0 5.0 (nvd@nist.gov（NVD Primary v2，並列）) | 允許 telnet／reverse telnet 存取且未修復版本之 Cisco IOS 設備；NVD 描述作 IOS 12.2(15) and earlier，HTTP server 1.0（IOS <12.2(15)T）受影響、1.1 不受影響（廠商通告） | 逐 train 修復版號本次未從廠商原文核實（inconclusive）；2004-08-27 通告 Rev 1.0 時廠商稱將隨定期維護版發布修復，勿用第三方站數字 |
 | [CVE-2016-6415](../entries/2016/000000/CVE-2016-6415) 🔥 📄 | IOS / IOS XR / IOS XE | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）); 2.0 5.0 (nvd@nist.gov（NVD Primary v2，並列）) | Cisco IOS 12.2–12.4、15.0–15.6，IOS XE ≤3.18S，IOS XR 4.3.x、5.0.x–5.2.x，PIX <7.0；須設定 IKEv1（IOS／IOS XE 設定 IKEv2 亦自動啟用 IKEv1）；ASA 5500／5500-X 不受影響（廠商通告） | IOS／IOS XE 無單一版號，廠商通告指以 Cisco IOS Software Checker 查 First Fixed；IOS XR 5.3.x 及更新不受影響 |
 | [CVE-2023-25717](../entries/2023/020000/CVE-2023-25717) 🔥 📄 | Wireless Admin / SmartZone | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | Ruckus Wireless Admin through 10.4；SmartZone AP <6.1.0.0.9240／<5.2.2.0.2064／<3.6.2.0.795／<6.1.1.0.1274（NVD CPE 多分支閾值，廠商通告正文未抽到 inconclusive） | 依 NVD CPE 閾值升級至各分支修復版或之後（廠商修復版本表 inconclusive，見 notes）；KEV requiredAction 為依廠商指示套用更新 |
+| [CVE-2017-6742](../entries/2017/000000/CVE-2017-6742) 🔥 📄 | Cisco IOS / IOS XE Software (SNMP) | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.0 8.8 (psirt@cisco.com（NVD Secondary；廠商自評與 GHSA 同分同向量，並列）); 2.0 9.0 (nvd@nist.gov（NVD Primary v2，並列）) | Cisco IOS 12.0–12.4、15.0–15.6；IOS XE 2.2.0–3.17（啟用 SNMP 且未排除受影響 MIB 之設備；NVD CPE／廠商通告） | 依 Cisco IOS Software Checker 查詢對應機型修復版；廠商通告未列版號（inconclusive） |
+| [CVE-2023-1389](../entries/2023/000000/CVE-2023-1389) 🔥 📄 | TP-Link Archer AX21 (AX1800) | 3.1 8.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分同向量）) | TP-Link Archer AX21 (AX1800) 韌體 <1.1.4 Build 20230219（NVD 描述／Tenable TRA-2023-11） | 韌體 1.1.4 Build 20230219（NVD 與 Tenable 一致；廠商通告原文缺失 inconclusive） |

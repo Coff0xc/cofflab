@@ -1,8 +1,8 @@
-# 資料庫（71）
+# 資料庫（72）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (71)
+### 資料庫 (72)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -77,3 +77,4 @@
 | [CVE-2020-0618](../entries/2020/000000/CVE-2020-0618) 🔥 📄 | Microsoft SQL Server Reporting Services | 3.1 8.8 (NVD Primary（GHSA 採此分）); 3.1 9.8 (CNA（NVD Secondary；PR:N 與 NVD Primary 之 PR:L 並列不合併）) | Microsoft SQL Server Reporting Services（SSRS）；NVD CPE 列 SQL Server 2012 SP4、2014 SP3、2016 SP2（x64）；完整受影響版本清單以 MSRC 通告為準，本次通告頁 JS 渲染、curl 未取得正文，inconclusive | 套用 Microsoft 2020 年 2 月安全更新（MSRC 通告 CVE-2020-0618）；確切 KB 編號與修復版本通告正文未取得，不編造，inconclusive |
 | [CVE-2024-27348](../entries/2024/020000/CVE-2024-27348) 🔥 📄 | Apache HugeGraph-Server | 3.1 9.8 (NVD Primary（Secondary 同分同向量；GHSA 同分，向量另帶 E:H）) | Apache HugeGraph-Server 1.0.0 至 1.3.0 之前版本（Java 8 與 Java 11；NVD CPE 1.0.0 ≤ 版本 < 1.3.0）。CWE 並列：NVD Primary 記 NVD-CWE-noinfo，Secondary 與 KEV 記 CWE-284，GHSA 另記 CWE-77 與 CWE-284 | 升級至 1.3.0（Java 11）並啟用驗證（Auth）系統，依廠商通告建議 |
 | [CVE-2023-28434](../entries/2023/020000/CVE-2023-28434) 🔥 📄 | MinIO | 3.1 8.8 (nvd@nist.gov（NVD Primary；GitHub Secondary 同分同向量，GHSA 向量含 E:H）) | MinIO <RELEASE.2023-03-20T20-16-18Z（前提：攻擊者持 arn:aws:s3:::* 權限憑證且 Console API 已啟用；廠商標題限 Linux／MacOS、正文未述 OS 限定，平臺範圍 inconclusive） | 升級至 RELEASE.2023-03-20T20-16-18Z 及更新（廠商公告與 NVD 口徑；補丁 commit 67f4ba154a27） |
+| [CVE-2023-28432](../entries/2023/020000/CVE-2023-28432) 🔥 📄 | MinIO | 3.1 7.5 (nvd@nist.gov（NVD Primary；GitHub Secondary 同分同向量；廠商通告 severity critical 但無 CVSS 分數、口徑並列）) | MinIO 叢集／分散式部署 RELEASE.2019-12-17T23-16-33Z 至 RELEASE.2023-03-20T20-16-18Z 之前（NVD CPE；廠商通告受影響範圍寫法與 NVD 不一致、並列保留） | MinIO RELEASE.2023-03-20T20-16-18Z（NVD 與廠商一致） |

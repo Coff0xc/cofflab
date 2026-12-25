@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3524 entries, 3615 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3534 entries, 3625 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -135,6 +135,9 @@ CVE-2016-20017
 CVE-2016-3081
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2016-3081
+CVE-2016-3427
+  sources/oracle-cpu-apr-2016-advisory  license unknown
+                                https://www.oracle.com/security-alerts/cpuapr2016v3.html
 CVE-2016-3714
   sources/imagemagick-advisory  license unknown
                                 https://www.imagemagick.org/discourse-server/viewtopic.php?f=4&t=29588
@@ -144,6 +147,9 @@ CVE-2016-6415
 CVE-2016-7836
   sources/skysea-vendor-advisory  license unknown
                                 https://www.skyseaclientview.net/news/161221/
+CVE-2016-8735
+  sources/apache-tomcat-security-advisory  license unknown
+                                https://tomcat.apache.org/security-8.html
 CVE-2016-9079
   sources/mozilla-mfsa2016-92-advisory  license unknown
                                 https://www.mozilla.org/en-US/security/advisories/mfsa2016-92/
@@ -180,6 +186,9 @@ CVE-2017-3506
 CVE-2017-5982
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4x55-4hhv-gr9v
+CVE-2017-6742
+  sources/cisco-sa-20170629-snmp-advisory  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170629-snmp
 CVE-2017-6884
   sources/zyxel-emg2926-advisory  license unknown
                                 https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-command-injection-vulnerability-in-emg2926-q10a-ethernet-cpe
@@ -471,6 +480,9 @@ CVE-2021-44207
 CVE-2021-44529
   sources/ivanti-advisory       license unknown
                                 https://forums.ivanti.com/s/article/SA-2021-12-02
+CVE-2021-45046
+  sources/apache-log4j-security-advisory  license unknown
+                                https://logging.apache.org/log4j/2.x/security.html
 CVE-2021-48023
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -567,6 +579,9 @@ CVE-2022-48618
 CVE-2023-0386
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/cve-2023-0386
+CVE-2023-1389
+  sources/tenable-tra-2023-11-advisory  license unknown
+                                https://www.tenable.com/security/research/tra-2023-11
 CVE-2023-1671
   sources/sophos-advisory       license unknown
                                 https://www.sophos.com/en-us/security-advisories/sophos-sa-20230404-swa-rce
@@ -594,6 +609,9 @@ CVE-2023-20887
 CVE-2023-21237
   sources/google-advisory       license unknown
                                 https://source.android.com/docs/security/bulletin/pixel/2023-06-01
+CVE-2023-2136
+  sources/google-chrome-stable-update-advisory  license unknown
+                                https://chromereleases.googleblog.com/2023/04/stable-channel-update-for-desktop_18.html
 CVE-2023-21492
   sources/samsung-smr-2023-05-advisory  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb?year=2023&month=05
@@ -603,6 +621,9 @@ CVE-2023-21529
 CVE-2023-21608
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb23-01.html
+CVE-2023-21839
+  sources/oracle-cpu-jan-2023-advisory  license unknown
+                                https://www.oracle.com/security-alerts/cpujan2023.html
 CVE-2023-22515
   sources/atlassian-advisory    license unknown
                                 https://confluence.atlassian.com/security/cve-2023-22515-privilege-escalation-vulnerability-in-confluence-data-center-and-server-1295682276.html
@@ -645,6 +666,9 @@ CVE-2023-26359
 CVE-2023-26369
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb23-34.html
+CVE-2023-27350
+  sources/papercut-po-1216-advisory  license unknown
+                                https://www.papercut.com/kb/Main/PO-1216-and-PO-1219
 CVE-2023-27351
   sources/papercut-advisory     license unknown
                                 https://www.papercut.com/kb/Main/PO-1216-and-PO-1219
@@ -666,6 +690,9 @@ CVE-2023-28204
 CVE-2023-28229
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-28229
+CVE-2023-28432
+  sources/ghsa-advisory         license unknown
+                                https://github.com/minio/minio/security/advisories/GHSA-6xvq-wj2x-3h3q
 CVE-2023-28434
   sources/minio-ghsa-advisory   license unknown
                                 https://github.com/minio/minio/security/advisories/GHSA-2pxw-r47w-4p8c
@@ -684,6 +711,9 @@ CVE-2023-29298
 CVE-2023-29300
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/coldfusion/apsb23-40.html
+CVE-2023-29336
+  sources/microsoft-msrc-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-29336
 CVE-2023-29357
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-29357

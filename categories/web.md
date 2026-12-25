@@ -1,8 +1,8 @@
-# Web / CMS (872)
+# Web / CMS (875)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (872)
+### Web / CMS (875)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -878,3 +878,6 @@
 | [CVE-2021-44026](../entries/2021/040000/CVE-2021-44026) 🔥 📄 | Roundcube Webmail | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；廠商新聞頁未給 CVSS 自評 inconclusive）); 2.0 7.5 (nvd@nist.gov（NVD Primary v2，並列）) | 1.3.17 之前及 1.4.x 1.4.12 之前（NVD 口徑，CPE：<1.3.17、1.4.0–<1.4.12）；廠商新聞頁只載 LTS 1.4 與 1.3 兩支修復 SQL injection 與 XSS 兩漏洞，未逐 CVE 對應版本（該部分 inconclusive） | 1.4.12 與 1.3.17（廠商新聞頁標題與內文） |
 | [CVE-2023-34362](../entries/2023/030000/CVE-2023-34362) 🔥 📄 | MOVEit Transfer | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商未給 CVSS 自評 inconclusive）) | 全部 MOVEit Transfer 版本受影響，含不受支援的舊版（廠商原文）；CVE 描述口徑為 2021.0.6（13.0.6）、2021.1.4（13.1.4）、2022.0.4（14.0.4）、2022.1.5（14.1.5）、2023.0.1（15.0.1）之前 | 廠商更新後修補表（含 2023-06-09 CVE 修復）：2023.0.2（15.0.2）、2022.1.6（14.1.6）、2022.0.5（14.0.5）、2021.1.5（13.1.5）、2021.0.7（13.0.7）；2020.1（12.1）有特殊修補，2020.0 或更舊須升級至受支援版本；MOVEit Cloud Prod 14.1.6.97／14.0.5.45、Test 15.0.2.39。初版修復版（2023.0.1 等）與更新後修補表並列，升級應取更新後版本 |
 | [CVE-2015-5317](../entries/2015/000000/CVE-2015-5317) 🔥 📄 | Jenkins User Interface (UI) | 3.1 7.5 (134c704f-9b21-4f2e-91b3-4a467353bcc0（NVD Secondary；無 NVD Primary v3.1，GHSA 同基分向量帶 E:H 後綴，並列見 notes）); 2.0 5.0 (nvd@nist.gov（NVD Primary v2，並列）) | Jenkins 主線 ≤1.637、LTS ≤1.625.1（廠商通告 SECURITY-153） | Jenkins 1.638、LTS 1.625.2（廠商通告 Fix 節） |
+| [CVE-2016-8735](../entries/2016/000000/CVE-2016-8735) 🔥 📄 | Apache Tomcat | 3.1 9.8 (nvd@nist.gov（NVD Primary；Secondary 與 GHSA 同分，GHSA 向量帶 E:H 後綴；廠商評級 Important、未給 CVSS 自評 inconclusive）); 2.0 7.5 (nvd@nist.gov（NVD Primary v2，並列）) | Apache Tomcat 6.0.0–6.0.47、7.0.0–7.0.72、8.0.0.RC1–8.0.38、8.5.0–8.5.6、9.0.0.M1–9.0.0.M11（啟用 JmxRemoteLifecycleListener 且 JMX 連接埠可達時；廠商通告／NVD CPE） | Apache Tomcat 6.0.48、7.0.73、8.0.39、8.5.8（8.5.7 發布投票未通過、廠商指下載 8.5.8）、9.0.0.M12（廠商通告） |
+| [CVE-2023-21839](../entries/2023/020000/CVE-2023-21839) 🔥 📄 | Oracle WebLogic Server | 3.1 7.5 (secalert_us@oracle.com（NVD Secondary；無 NVD Primary，廠商矩陣與 GHSA 同分同向量）) | Oracle WebLogic Server 12.2.1.3.0、12.2.1.4.0、14.1.1.0.0（廠商 CPU January 2023 風險矩陣，Core 元件、T3／IIOP 協定） | Oracle Critical Patch Update January 2023 對應修補；廠商未公開修復版本號（inconclusive） |
+| [CVE-2023-27350](../entries/2023/020000/CVE-2023-27350) 🔥 📄 | PaperCut MF / PaperCut NG | 3.1 9.8 (nvd@nist.gov（NVD Primary；廠商頁同分同向量）); 3.0 9.8 (zdi-disclosures@trendmicro.com（NVD Secondary；GHSA 同分，並列）) | PaperCut MF／NG 8.0.0–20.1.6、21.0.0–21.2.10、22.0.0–22.0.8（Application Server 與 Site Server；廠商通告 PO-1216） | PaperCut MF／NG 20.1.7、21.2.11、22.0.9（廠商通告） |

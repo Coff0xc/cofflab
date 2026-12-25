@@ -1,9 +1,9 @@
 # Categories
-- [Web / CMS (872)](web.md)
+- [Web / CMS (875)](web.md)
 - [AI / LLM (201)](ai.md)
-- [Network & Security (889)](net.md)
-- [Runtime / Framework / Browser (1081)](runtime.md)
-- [Database (71)](db.md)
-- [OS / System / DevOps (410)](os.md)
+- [Network & Security (891)](net.md)
+- [Runtime / Framework / Browser (1084)](runtime.md)
+- [Database (72)](db.md)
+- [OS / System / DevOps (411)](os.md)
 
 [Back to cofflab](../README.md)
