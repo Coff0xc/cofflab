@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T08:51:53Z",
+  "generated": "2026-12-25T09:43:10Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3606,
+  "entries": 3618,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 14,
-    "kev_disclosed_to_added_n": 1029,
-    "kev_population": 1029,
+    "kev_disclosed_to_added_median_days": 14.0,
+    "kev_disclosed_to_added_n": 1040,
+    "kev_population": 1040,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 992,
-    "wild_missing_dates": 818
+    "wild_population": 1003,
+    "wild_missing_dates": 829
   },
   "items": [
     {
@@ -110890,7 +110890,7 @@
       "path": "entries/2026/140000/CVE-2026-142487",
       "mitigation": null,
       "purl": null,
-      "updated": "2026-12-20",
+      "updated": "2026-12-25",
       "timeline": {
         "disclosed": "2026-09-01",
         "kev_added": null,
@@ -204711,6 +204711,230 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2020-3153",
+      "product": {
+        "en": "Cisco AnyConnect Secure Mobility Client for Windows (installer component)",
+        "zh-TW": "Cisco AnyConnect Secure Mobility Client for Windows（安裝程式元件）"
+      },
+      "score": "3.1 6.5 (NVD 主要評分); 3.0 6.5 (Cisco 次要評分，與 NVD 並列); 2.0 4.9 (NVD CVSS v2 評分)",
+      "affected": "Cisco AnyConnect Secure Mobility Client for Windows 4.8.02042 之前版本（廠商通告）",
+      "fixed": "Cisco AnyConnect Secure Mobility Client for Windows 4.8.02042 或之後版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.0",
+          "score": 6.5,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N",
+          "source": "Cisco 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 4.9,
+          "vector": "AV:L/AC:L/Au:N/C:N/I:C/A:N",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-427"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2020/000000/CVE-2020-3153",
+      "mitigation": {
+        "patch": "升級 Cisco AnyConnect Secure Mobility Client for Windows 至 4.8.02042 或之後版本",
+        "workaround": "廠商聲明無可用 workaround",
+        "detection": "廠商偵測指引 inconclusive；清點 AnyConnect for Windows 版本是否低於 4.8.02042，檢視系統目錄異常檔案寫入與 DLL 預載／劫持跡象"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-10-24",
+        "kev_due": "2022-11-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "cisco-anyconnect-path-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ac-win-path-traverse-qO4HWBsj",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.8.02042"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 6.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 6.5,
+          "source": "Cisco 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:H/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.9,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:N/I:C/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2020-3433",
+      "product": {
+        "en": "Cisco AnyConnect Secure Mobility Client for Windows (IPC channel)",
+        "zh-TW": "Cisco AnyConnect Secure Mobility Client for Windows（IPC 通道）"
+      },
+      "score": "3.1 7.8 (NVD 主要評分，Cisco 次要評分相同); 2.0 7.2 (NVD CVSS v2 評分)",
+      "affected": "Cisco AnyConnect Secure Mobility Client for Windows 4.9.00086 之前版本（廠商通告）",
+      "fixed": "Cisco AnyConnect Secure Mobility Client for Windows 4.9.00086 或之後版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分，Cisco 次要評分相同"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-427"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2020/000000/CVE-2020-3433",
+      "mitigation": {
+        "patch": "升級 Cisco AnyConnect Secure Mobility Client for Windows 至 4.9.00086 或之後版本",
+        "workaround": "廠商聲明無可用 workaround",
+        "detection": "廠商偵測指引 inconclusive；清點 AnyConnect for Windows 版本是否低於 4.9.00086，檢視 SYSTEM 權限異常程序與 IPC 通道異常活動紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-10-24",
+        "kev_due": "2022-11-14",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "cisco-anyconnect-dll-advisory",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-anyconnect-dll-F26WwJW",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.9.00086"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分，Cisco 次要評分相同",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -293050,6 +293274,166 @@
       "env_ref": "google-chrome-chromium-v8"
     },
     {
+      "id": "CVE-2022-3723",
+      "product": {
+        "en": "Google Chrome（Chromium V8）",
+        "zh-TW": "Google Chrome（Chromium V8）"
+      },
+      "score": "3.1 8.8 (NVD 主要評分，CISA 次要評分相同；Chromium 安全嚴重性 High)",
+      "affected": "Google Chrome 107.0.5304.87 之前版本（Chromium V8）；KEV 稱其他 Chromium 瀏覽器（Microsoft Edge、Opera 等）亦可能受影響",
+      "fixed": "Google Chrome 107.0.5304.87（Mac／Linux）及 107.0.5304.87／.88（Windows）或之後版本",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分，CISA 次要評分相同；Chromium 安全嚴重性 High"
+        }
+      ],
+      "cwe": [
+        "CWE-843",
+        "CWE-122"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/000000/CVE-2022-3723",
+      "mitigation": {
+        "patch": "升級 Google Chrome 至 107.0.5304.87（Windows .87／.88）或之後版本，其他 Chromium 瀏覽器依各自廠商更新",
+        "workaround": "廠商未給專門 workaround，inconclusive；修補前避免開啟不受信任 HTML 頁面",
+        "detection": "廠商偵測指引 inconclusive；清點 Chrome／Chromium 瀏覽器版本是否低於修復版，檢視異常分頁當機與不受信任頁面存取紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-11-02",
+        "kev_added": "2022-10-28",
+        "kev_due": "2022-11-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-releases",
+          "upstream": "https://chromereleases.googleblog.com/2022/10/stable-channel-update-for-desktop_27.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "107.0.5304.87"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分，CISA 次要評分相同；Chromium 安全嚴重性 High",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "google-chrome-chromium-v8"
+    },
+    {
+      "id": "GHSA-h5w8-x64p-fffx",
+      "product": {
+        "en": "centaur-sdk (PyPI)",
+        "zh-TW": "centaur-sdk (PyPI)"
+      },
+      "score": "unknown",
+      "affected": "= 0.0.1、= 0.1.0、= 0.1.1、= 0.2.0、= 1.0.0、= 1.0.1",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/ghsa/GHSA-h5w8-x64p-fffx",
+      "mitigation": null,
+      "purl": [
+        "pkg:pypi/centaur-sdk"
+      ],
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2026-12-25",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-h5w8-x64p-fffx",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "centaur-sdk-pypi"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -349822,6 +350206,750 @@
           "score": 5.4,
           "source": "Microsoft 次要評分，NVD 無主要評分",
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-25337",
+      "product": {
+        "en": "Samsung Mobile Devices (Android, clipboard service)",
+        "zh-TW": "Samsung 行動裝置（Android，clipboard 服務）"
+      },
+      "score": "3.1 7.1 (NVD 主要評分); 3.1 4.4 (Samsung 次要評分，與 NVD 並列); 2.0 5.8 (NVD CVSS v2 評分)",
+      "affected": "SMR Mar-2021 Release 1 之前的 Samsung 行動裝置（NVD 描述；CPE 列 Android 9.0／10.0／11.0 多個 SMR 版本）",
+      "fixed": "SMR Mar-2021 Release 1 或之後版本（NVD 描述界限；廠商通告頁現為最新月份內容，未能核實本條原文，inconclusive）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.1,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 4.4,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N",
+          "source": "Samsung 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 5.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:N",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2021/020000/CVE-2021-25337",
+      "mitigation": {
+        "patch": "升級 Samsung 行動裝置至 SMR Mar-2021 Release 1 或之後的安全更新",
+        "workaround": "廠商文字未能取得，inconclusive；修補前僅安裝可信來源應用程式，避免不受信任應用程式存取裝置",
+        "detection": "廠商偵測指引 inconclusive；清點裝置型號與安全更新（SMR）版本是否早於 Mar-2021 Release 1，留意不受信任應用程式異常讀寫本機檔案紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-11-08",
+        "kev_due": "2022-11-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "samsung-mobile-security-update",
+          "upstream": "https://security.samsungmobile.com/securityUpdate.smsb",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.1,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 4.4,
+          "source": "Samsung 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.8,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-25369",
+      "product": {
+        "en": "Samsung Mobile Devices (Mali GPU / sec_log)",
+        "zh-TW": "Samsung 行動裝置（Mali GPU／sec_log）"
+      },
+      "score": "3.1 5.5 (NVD 主要評分); 3.1 6.2 (Samsung 次要評分，與 NVD 並列); 2.0 2.1 (NVD CVSS v2 評分)",
+      "affected": "SMR MAR-2021 Release 1 之前之 Samsung 行動裝置（NVD 描述）；NVD CPE 列 Samsung Android 8.0、8.1、9.0 與 10.0 之多個 SMR 版本（至 2021 年 2 月版）；KEV 稱使用 Mali GPU 之裝置",
+      "fixed": "SMR MAR-2021 Release 1 或之後之 Samsung 安全更新（NVD 描述以此版為界）；廠商通告頁回傳 403，修復版未能以廠商原文核實",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 6.2,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Samsung 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 2.1,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:N/A:N",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-200"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2021/020000/CVE-2021-25369",
+      "mitigation": {
+        "patch": "依 Samsung 安全更新升級至 SMR MAR-2021 Release 1 或之後版本；廠商頁 403，修復版 inconclusive 待廠商原文核實",
+        "workaround": "廠商文字未能取得，inconclusive；修補前限制不受信任應用程式安裝與本機使用者權限",
+        "detection": "廠商偵測指引 inconclusive；盤點 Samsung 裝置型號、Android 與 SMR 安全修補層級是否早於 MAR-2021 Release 1，檢視異常本機資訊存取紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-11-08",
+        "kev_due": "2022-11-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "samsung-mobile-security",
+          "upstream": "https://security.samsungmobile.com/securityUpdate.smsb",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.5,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 6.2,
+          "source": "Samsung 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 2.1,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-25370",
+      "product": {
+        "en": "Samsung Mobile Devices (Mali GPU / dpu driver)",
+        "zh-TW": "Samsung 行動裝置（Mali GPU／dpu 驅動）"
+      },
+      "score": "3.1 4.4 (NVD 主要評分); 3.1 6.1 (Samsung 次要評分，與 NVD 並列); 2.0 4.9 (NVD CVSS v2 評分)",
+      "affected": "SMR Mar-2021 Release 1 之前之 Samsung 行動裝置（NVD 描述）；NVD CPE 列 Samsung Android 8.0、8.1、9.0 與 10.0 之多個 SMR 版本（至 2021 年 2 月版）、11.0 之 2020 年 12 月至 2021 年 2 月 SMR 版；KEV 稱使用 Mali GPU 之裝置",
+      "fixed": "SMR Mar-2021 Release 1 或之後之 Samsung 安全更新（NVD 描述以此版為界）；廠商通告頁回傳 403，修復版未能以廠商原文核實",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 4.4,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Samsung 次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 4.9,
+          "vector": "AV:L/AC:L/Au:N/C:N/I:N/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-416",
+        "CWE-703"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2021/020000/CVE-2021-25370",
+      "mitigation": {
+        "patch": "依 Samsung 安全更新升級至 SMR Mar-2021 Release 1 或之後版本；廠商頁 403，修復版 inconclusive 待廠商原文核實",
+        "workaround": "廠商文字未能取得，inconclusive；修補前限制裝置實體接觸與不受信任應用程式安裝",
+        "detection": "廠商偵測指引 inconclusive；盤點 Samsung 裝置型號、Android 與 SMR 安全修補層級是否早於 Mar-2021 Release 1，留意核心當機紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-11-08",
+        "kev_due": "2022-11-29",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "samsung-mobile-security",
+          "upstream": "https://security.samsungmobile.com/securityUpdate.smsb",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 4.4,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "Samsung 次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:P/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.9,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:N/I:N/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-41073",
+      "product": {
+        "en": "Microsoft Windows（Print Spooler）",
+        "zh-TW": "Microsoft Windows（Print Spooler）"
+      },
+      "score": "3.1 7.8 (Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high)",
+      "affected": "Windows 10 1507／1607／1809／20H2／21H1／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2016／2019／2022（NVD CPE 各列修復前建置上限）；NVD CPE 另列 Windows 7 SP1、Windows 8.1（含 RT）、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2，未給建置上限",
+      "fixed": "依 NVD CPE 升至對應建置或之後：Win10 1507 10.0.10240.19567、1607／Server 2016 10.0.14393.5501、1809／Server 2019 10.0.17763.3650、20H2 10.0.19042.2251、21H1 10.0.19043.2251、21H2 10.0.19044.2251、22H2 10.0.19045.2251、Win11 21H2 10.0.22000.1219、22H2 10.0.22621.819、Server 2022 10.0.20348.1249；舊版分支修復建置 inconclusive，廠商頁為 JS 空殼未能核實",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-41073",
+      "mitigation": {
+        "patch": "依 MSRC 通告套用對應 Windows 安全更新，升至 NVD CPE 所列建置或之後版本；已終止支援之舊版分支應遷移至受支援版本",
+        "workaround": "廠商頁為 JS 空殼，workaround inconclusive；修補前如無列印需求可評估停用 Print Spooler 服務，並限制本機一般使用者登入共用主機與伺服器",
+        "detection": "廠商偵測指引 inconclusive；盤點 Windows 版本／建置是否低於修復建置及 Print Spooler 啟用狀態，檢視本機權限提升與 SYSTEM 權限程序異常啟動紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-11-10",
+        "kev_added": "2022-11-08",
+        "kev_due": "2022-12-09",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41073",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-41091",
+      "product": {
+        "en": "Microsoft Windows（Mark of the Web）",
+        "zh-TW": "Microsoft Windows（Mark of the Web）"
+      },
+      "score": "3.1 5.4 (Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 medium)",
+      "affected": "Windows 10 1507／1607／1809／20H2／21H1／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2016／2019／2022（NVD CPE 各列修復前建置上限）",
+      "fixed": "依 NVD CPE 升至對應建置或之後：Win10 1507 10.0.10240.19567、1607／Server 2016 10.0.14393.5501、1809／Server 2019 10.0.17763.3650、20H2 10.0.19042.2251、21H1 10.0.19043.2251、21H2 10.0.19044.2251、22H2 10.0.19045.2251、Win11 21H2 10.0.22000.1219、22H2 10.0.22621.819、Server 2022 10.0.20348.1249；廠商頁為 JS 空殼，修復版未能以廠商原文核實",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.4,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L",
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 medium"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-41091",
+      "mitigation": {
+        "patch": "依 MSRC 通告套用對應 Windows 安全更新，升至 NVD CPE 所列建置或之後版本",
+        "workaround": "廠商頁為 JS 空殼，workaround inconclusive；修補前對來自網路之檔案保持警覺，不直接開啟不受信任附件與下載檔案",
+        "detection": "廠商偵測指引 inconclusive；盤點 Windows 版本／建置是否低於修復建置，檢視 Mark of the Web 標記異常缺失與不受信任檔案執行紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-11-10",
+        "kev_added": "2022-11-08",
+        "kev_due": "2022-12-09",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41091",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 5.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.4,
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 medium",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:L"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-41125",
+      "product": {
+        "en": "Microsoft Windows（CNG Key Isolation Service）",
+        "zh-TW": "Microsoft Windows（CNG Key Isolation Service）"
+      },
+      "score": "3.1 7.8 (Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high)",
+      "affected": "Windows 10 1507／1607／1809／20H2／21H1／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2016／2019／2022（NVD CPE 各列修復前建置上限）；NVD CPE 另列 Windows 8.1（含 RT）、Windows Server 2012、2012 R2，未給建置上限",
+      "fixed": "依 NVD CPE 升至對應建置或之後：Win10 1507 10.0.10240.19567、1607／Server 2016 10.0.14393.5501、1809／Server 2019 10.0.17763.3650、20H2 10.0.19042.2251、21H1 10.0.19043.2251、21H2 10.0.19044.2251、22H2 10.0.19045.2251、Win11 21H2 10.0.22000.1219、22H2 10.0.22621.819、Server 2022 10.0.20348.1249；舊版分支修復建置 inconclusive，廠商頁為 JS 空殼未能核實",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-41125",
+      "mitigation": {
+        "patch": "依 MSRC 通告套用對應 Windows 安全更新，升至 NVD CPE 所列建置或之後版本；已終止支援之舊版分支應遷移至受支援版本",
+        "workaround": "廠商頁為 JS 空殼，workaround inconclusive；修補前落實最小權限，限制本機一般使用者登入共用主機與伺服器",
+        "detection": "廠商偵測指引 inconclusive；盤點 Windows 版本／建置是否低於修復建置，檢視本機權限提升與 SYSTEM 權限程序異常啟動紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-11-10",
+        "kev_added": "2022-11-08",
+        "kev_due": "2022-12-09",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41125",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-41128",
+      "product": {
+        "en": "Microsoft Windows（Scripting Languages／JScript9）",
+        "zh-TW": "Microsoft Windows（Scripting Languages／JScript9）"
+      },
+      "score": "3.1 8.8 (Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high)",
+      "affected": "Windows 10 1507／1607／1809／20H2／21H1／21H2／22H2、Windows 11 21H2／22H2、Windows Server 2016／2019／2022（NVD CPE 各列修復前建置上限）；NVD CPE 另列 Windows 7 SP1、Windows 8.1（含 RT）、Windows Server 2008 R2 SP1、2012、2012 R2，未給建置上限",
+      "fixed": "依 NVD CPE 升至對應建置或之後：Win10 1507 10.0.10240.19567、1607／Server 2016 10.0.14393.5501、1809／Server 2019 10.0.17763.3650、20H2 10.0.19042.2251、21H1 10.0.19043.2251、21H2 10.0.19044.2251、22H2 10.0.19045.2251、Win11 21H2 10.0.22000.1219、22H2 10.0.22621.819、Server 2022 10.0.20348.1249；舊版分支修復建置 inconclusive，廠商頁為 JS 空殼未能核實",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-41128",
+      "mitigation": {
+        "patch": "依 MSRC 通告套用對應 Windows 安全更新，升至 NVD CPE 所列建置或之後版本；已終止支援之舊版分支應遷移至受支援版本",
+        "workaround": "廠商頁為 JS 空殼，workaround inconclusive；修補前避免開啟不受信任之腳本與文件檔案，並限制瀏覽器與辦公軟體載入不受信任內容",
+        "detection": "廠商偵測指引 inconclusive；盤點 Windows 版本／建置是否低於修復建置，檢視腳本宿主程序異常子程序與不受信任檔案開啟紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-11-10",
+        "kev_added": "2022-11-08",
+        "kev_due": "2022-12-09",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41128",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Microsoft 次要評分，NVD 無主要評分；GHSA 嚴重性 high",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-42827",
+      "product": {
+        "en": "Apple iOS／iPadOS（Kernel）",
+        "zh-TW": "Apple iOS／iPadOS（Kernel）"
+      },
+      "score": "3.1 7.8 (NVD 主要評分，CISA 次要評分相同)",
+      "affected": "iOS／iPadOS 15.7.1 之前，及 iOS 16.0 至 16.1 之前（NVD CPE）；廠商頁列 iPhone 6s 及之後、iPad Pro（全型號）、iPad Air 2 及之後、iPad 第 5 代及之後、iPad mini 4 及之後、iPod touch 第 7 代",
+      "fixed": "iOS 15.7.1、iPadOS 15.7.1、iOS 16.1、iPadOS 16 或之後版本",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分，CISA 次要評分相同"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/040000/CVE-2022-42827",
+      "mitigation": {
+        "patch": "升級至 iOS／iPadOS 15.7.1、iOS 16.1／iPadOS 16 或之後版本",
+        "workaround": "廠商未提供 workaround，inconclusive",
+        "detection": "廠商偵測指引 inconclusive；清點裝置 iOS／iPadOS 版本是否低於修復版"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-11-02",
+        "kev_added": "2022-10-25",
+        "kev_due": "2022-11-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "apple-ios-security-update",
+          "upstream": "https://support.apple.com/en-us/HT213490",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "16.0"
+            },
+            {
+              "fixed": "16.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分，CISA 次要評分相同",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
         }
       ],
       "priority": "P1",

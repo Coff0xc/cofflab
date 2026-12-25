@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1104）
+# 運行環境 / 框架 / 瀏覽器（1106）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1104)
+### 運行環境 / 框架 / 瀏覽器 (1106)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1110,3 +1110,5 @@
 | [GHSA-m72c-vwr4-86vf](../entries/ghsa/GHSA-m72c-vwr4-86vf) 🦠 📄 | @tfnb666/taffy-ver (npm) | unknown | = 1.0.39 | 無修復版 |
 | [CVE-2022-4135](../entries/2022/000000/CVE-2022-4135) 🔥 📄 | Google Chrome（Chromium GPU） | 3.1 9.6 (NVD 主要評分；Chromium 安全嚴重性 High、GHSA 嚴重性 critical，三者並列) | Google Chrome 107.0.5304.121 之前版本（Chromium GPU）；NVD CPE 另列 Microsoft Edge 未滿 107.0.1418.62、Edge Chromium 未滿 107.0.5304.150 | Google Chrome 107.0.5304.121（Mac／Linux，Windows .121／.122）或之後版本；Edge 依 NVD CPE 升至 107.0.1418.62／107.0.5304.150 或之後 |
 | [CVE-2022-4262](../entries/2022/000000/CVE-2022-4262) 🔥 📄 | Google Chrome（Chromium V8） | 3.1 8.8 (NVD 主要評分；Chromium 安全嚴重性 High) | Google Chrome 108.0.5359.94 之前版本（Chromium V8）；KEV 稱其他 Chromium 瀏覽器亦可能受影響 | Google Chrome 108.0.5359.94（Mac／Linux／Windows，Windows 另有 .95）或之後版本 |
+| [CVE-2022-3723](../entries/2022/000000/CVE-2022-3723) 🔥 📄 | Google Chrome（Chromium V8） | 3.1 8.8 (NVD 主要評分，CISA 次要評分相同；Chromium 安全嚴重性 High) | Google Chrome 107.0.5304.87 之前版本（Chromium V8）；KEV 稱其他 Chromium 瀏覽器（Microsoft Edge、Opera 等）亦可能受影響 | Google Chrome 107.0.5304.87（Mac／Linux）及 107.0.5304.87／.88（Windows）或之後版本 |
+| [GHSA-h5w8-x64p-fffx](../entries/ghsa/GHSA-h5w8-x64p-fffx) 🦠 📄 | centaur-sdk (PyPI) | unknown | = 0.0.1、= 0.1.0、= 0.1.1、= 0.2.0、= 1.0.0、= 1.0.1 | 無修復版 |
