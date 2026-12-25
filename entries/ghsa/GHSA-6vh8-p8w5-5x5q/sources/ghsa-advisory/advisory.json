@@ -1,0 +1,133 @@
+{
+  "ghsa_id": "GHSA-6vh8-p8w5-5x5q",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-6vh8-p8w5-5x5q",
+  "html_url": "https://github.com/advisories/GHSA-6vh8-p8w5-5x5q",
+  "summary": "Malicious code in adalflow (PyPI)",
+  "description": "## Source: kam193 (8a1c1a7457b9f3714a7ea2f6eb3b452617dd2869119c049bf33667ece37ed686)\nVersions 1.1.5, 1.1.6, 1.1.7, 1.1.8, 1.1.9, 1.1.10, 1.1.11, 1.1.12, 1.1.13 were compromised.\n\n\nPackage \"adalflow\" was compromised. As a fallback, the malicious payload is hidden in the metadata of another package, e.g. \"adalflow-runtime\", and further name-similar packages with malicious payloads were published from the compromised account.  The payload exfiltrates credentials, sensitive env variables, cryptowallet secrets, browser data, and more.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-adalflow-runtime\n\n\nReasons (based on the campaign):\n\n\n - infostealer\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - obfuscation\n\n\n - exfiltration-browser-data\n\n\n - exfiltration-crypto\n\n\n - exfiltration-credentials\n\n\n - persistence\n\n\n - abuses-pth\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/37df15800df712e462c4927b93e5c7a8dae6d7a0/osv/malicious/pypi/adalflow/MAL-2026-22343.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-6vh8-p8w5-5x5q",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/campaign/2026-12-adalflow-runtime",
+    "https://github.com/ossf/malicious-packages/blob/37df15800df712e462c4927b93e5c7a8dae6d7a0/osv/malicious/pypi/adalflow/MAL-2026-22343.json",
+    "https://github.com/advisories/GHSA-6vh8-p8w5-5x5q"
+  ],
+  "published_at": "2026-12-25T00:30:27Z",
+  "updated_at": "2026-12-25T00:30:30Z",
+  "github_reviewed_at": "2026-12-25T00:30:27Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "adalflow"
+      },
+      "vulnerable_version_range": "= 1.1.5",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "adalflow"
+      },
+      "vulnerable_version_range": "= 1.1.6",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "adalflow"
+      },
+      "vulnerable_version_range": "= 1.1.7",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "adalflow"
+      },
+      "vulnerable_version_range": "= 1.1.8",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "adalflow"
+      },
+      "vulnerable_version_range": "= 1.1.9",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "adalflow"
+      },
+      "vulnerable_version_range": "= 1.1.10",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "adalflow"
+      },
+      "vulnerable_version_range": "= 1.1.11",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "adalflow"
+      },
+      "vulnerable_version_range": "= 1.1.12",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "adalflow"
+      },
+      "vulnerable_version_range": "= 1.1.13",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
