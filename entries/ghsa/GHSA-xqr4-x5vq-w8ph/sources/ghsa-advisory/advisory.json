@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-xqr4-x5vq-w8ph",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-xqr4-x5vq-w8ph",
+  "html_url": "https://github.com/advisories/GHSA-xqr4-x5vq-w8ph",
+  "summary": "Malicious code in acme-internal (PyPI)",
+  "description": "## Source: kam193 (a700218fea6e0beb107b9ae9f807e43969a21cd2496a47eab30efbe583b83b16)\nThe package was published as part of the compromise of an account. During import it downloads and executes malicious code.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-adalflow-runtime\n\n\nReasons (based on the campaign):\n\n\n - infostealer\n\n\n - files-exfiltration\n\n\n - exfiltration-env-variables\n\n\n - obfuscation\n\n\n - exfiltration-browser-data\n\n\n - exfiltration-crypto\n\n\n - exfiltration-credentials\n\n\n - persistence\n\n\n - abuses-pth\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/37df15800df712e462c4927b93e5c7a8dae6d7a0/osv/malicious/pypi/acme-internal/MAL-2026-22342.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-xqr4-x5vq-w8ph",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/acme-internal",
+    "https://github.com/ossf/malicious-packages/blob/37df15800df712e462c4927b93e5c7a8dae6d7a0/osv/malicious/pypi/acme-internal/MAL-2026-22342.json",
+    "https://github.com/advisories/GHSA-xqr4-x5vq-w8ph"
+  ],
+  "published_at": "2026-12-25T00:30:25Z",
+  "updated_at": "2026-12-25T00:30:32Z",
+  "github_reviewed_at": "2026-12-25T00:30:25Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "acme-internal"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
