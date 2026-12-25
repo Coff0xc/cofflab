@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1102)
+# Runtime / Framework / Browser (1104)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1102)
+### Runtime / Framework / Browser (1104)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1108,3 +1108,5 @@
 | [GHSA-q5mp-qqvh-6877](../entries/ghsa/GHSA-q5mp-qqvh-6877) 🦠 📄 | bitget-wallet-mcp (PyPI) | unknown | = 1.0.0 | 無修復版 |
 | [CVE-2017-11357](../entries/2017/010000/CVE-2017-11357) 🔥 📄 | UI for ASP.NET AJAX | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分、向量標 3.0 並列）); 2.0 7.5 (nvd@nist.gov（NVD Primary v2，並列）) | Progress Telerik UI for ASP.NET AJAX R2 2017 SP2 之前（NVD 描述）；廠商 patch 適用 Q1 2011（2011.1.315）至 R2 2017 SP1（2017.2.621）；NVD CPE versionEndExcluding 2020.1.114 與描述邊界不一致並列（CWE-434 為 NVD Primary，CWE-20 為 KEV，GHSA 兩者並載） | R2 2017 SP2（2017.2.711）或之後（廠商公告原文）；廠商現行強烈建議升級 R1 2020（2020.1.114）或之後，因舊 patch 不防 CVE-2019-18935（廠商公告 2021-01-05 更新） |
 | [GHSA-m72c-vwr4-86vf](../entries/ghsa/GHSA-m72c-vwr4-86vf) 🦠 📄 | @tfnb666/taffy-ver (npm) | unknown | = 1.0.39 | 無修復版 |
+| [CVE-2022-4135](../entries/2022/000000/CVE-2022-4135) 🔥 📄 | Google Chrome（Chromium GPU） | 3.1 9.6 (NVD 主要評分；Chromium 安全嚴重性 High、GHSA 嚴重性 critical，三者並列) | Google Chrome 107.0.5304.121 之前版本（Chromium GPU）；NVD CPE 另列 Microsoft Edge 未滿 107.0.1418.62、Edge Chromium 未滿 107.0.5304.150 | Google Chrome 107.0.5304.121（Mac／Linux，Windows .121／.122）或之後版本；Edge 依 NVD CPE 升至 107.0.1418.62／107.0.5304.150 或之後 |
+| [CVE-2022-4262](../entries/2022/000000/CVE-2022-4262) 🔥 📄 | Google Chrome（Chromium V8） | 3.1 8.8 (NVD 主要評分；Chromium 安全嚴重性 High) | Google Chrome 108.0.5359.94 之前版本（Chromium V8）；KEV 稱其他 Chromium 瀏覽器亦可能受影響 | Google Chrome 108.0.5359.94（Mac／Linux／Windows，Windows 另有 .95）或之後版本 |

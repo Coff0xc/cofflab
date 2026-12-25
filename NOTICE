@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3580 entries, 3671 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3602 entries, 3693 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -171,6 +171,9 @@ CVE-2017-1000253
 CVE-2017-1000353
   sources/jenkins-advisory-cve-2017-1000353  license unknown
                                 https://www.jenkins.io/security/advisory/2017-04-26/
+CVE-2017-11357
+  sources/telerik-radasyncupload-idor-advisory  license unknown
+                                https://docs.telerik.com/devtools/aspnet-ajax/knowledge-base/asyncupload-insecure-direct-object-reference
 CVE-2017-12637
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5p56-56jf-wfv2
@@ -222,6 +225,9 @@ CVE-2018-14933
 CVE-2018-15133
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2018-18809
+  sources/tibco-jasperreports-advisory  license unknown
+                                https://www.tibco.com/support/advisories/2019/03/tibco-security-advisory-march-6-2019-tibco-jasperreports-library-2018-18809
 CVE-2018-19410
   sources/paessler-prtg-cve-2018-19410  license unknown
                                 https://www.paessler.com/prtg/history/prtg-18#18.2.41.1652
@@ -231,6 +237,9 @@ CVE-2018-25443
 CVE-2018-4063
   sources/sierra-wireless-airlink-cve-2018-4063  license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-19-122-03
+CVE-2018-5430
+  sources/tibco-jasperreports-2018-5430-advisory  license unknown
+                                https://www.tibco.com/support/advisories/2018/04/tibco-security-advisory-april-17-2018-tibco-jasperreports-2018-5430
 CVE-2018-8639
   sources/microsoft-msrc-cve-2018-8639  license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-8639
@@ -474,6 +483,9 @@ CVE-2021-33044
 CVE-2021-33045
   sources/dahua-advisory        license unknown
                                 https://www.dahuasecurity.com/support/cybersecurity/details/957
+CVE-2021-35587
+  sources/oracle-cpu-jan2022    license unknown
+                                https://www.oracle.com/security-alerts/cpujan2022.html
 CVE-2021-3560
   sources/redhat-cve-2021-3560-advisory  license unknown
                                 https://access.redhat.com/security/cve/CVE-2021-3560
@@ -537,6 +549,9 @@ CVE-2022-20775
 CVE-2022-21445
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-7f3x-fvqf-q6q5
+CVE-2022-21587
+  sources/oracle-cpu-oct-2022-advisory  license unknown
+                                https://www.oracle.com/security-alerts/cpuoct2022.html
 CVE-2022-22071
   sources/qualcomm-bulletin     license unknown
                                 https://www.qualcomm.com/company/product-security/bulletins/may-2022-bulletin
@@ -561,18 +576,30 @@ CVE-2022-23944
 CVE-2022-24816
   sources/geosolutions-ghsa     license unknown
                                 https://github.com/geosolutions-it/jai-ext/security/advisories/GHSA-v92f-jx6p-73rx
+CVE-2022-24990
+  sources/terramaster-forum-3030-advisory  license unknown
+                                https://forum.terra-master.com/en/viewtopic.php?t=3030
 CVE-2022-2586
   sources/kernel-commit         license unknown
                                 https://lore.kernel.org/netfilter-devel/20220809170148.164591-1-cascardo@canonical.com/T/#t
 CVE-2022-26485
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-26500
+  sources/veeam-kb4288          license unknown
+                                https://www.veeam.com/kb4288
+CVE-2022-26501
+  sources/veeam-backup-replication-advisory  license unknown
+                                https://www.veeam.com/kb4288
 CVE-2022-26771
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7wfh-9fp9-8cww
 CVE-2022-26925
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-27518
+  sources/citrix-adc-gateway-advisory  license unknown
+                                https://support.citrix.com/article/CTX474995
 CVE-2022-27926
   sources/zimbra-security-center-advisory  license unknown
                                 https://wiki.zimbra.com/wiki/Security_Center
@@ -621,6 +648,12 @@ CVE-2022-40765
 CVE-2022-40799
   sources/ghsa-xh8c-gmc9-9v6x   license unknown
                                 https://github.com/advisories/GHSA-xh8c-gmc9-9v6x
+CVE-2022-41049
+  sources/microsoft-msrc        license unknown
+                                https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2022-41049
+CVE-2022-41080
+  sources/microsoft-msrc-cve-2022-41080-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41080
 CVE-2022-41082
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -630,6 +663,18 @@ CVE-2022-41223
 CVE-2022-41328
   sources/fortinet-fg-ir-22-369-advisory  license unknown
                                 https://www.fortiguard.com/psirt/FG-IR-22-369
+CVE-2022-4135
+  sources/google-chrome-releases  license unknown
+                                https://chromereleases.googleblog.com/2022/11/stable-channel-update-for-desktop_24.html
+CVE-2022-42475
+  sources/fortinet-fortios-advisory  license unknown
+                                https://fortiguard.com/psirt/FG-IR-22-398
+CVE-2022-4262
+  sources/google-chrome-releases  license unknown
+                                https://chromereleases.googleblog.com/2022/12/stable-channel-update-for-desktop.html
+CVE-2022-42856
+  sources/apple-ios-security-update  license unknown
+                                https://support.apple.com/en-us/HT213516
 CVE-2022-42948
   sources/cobalt-strike-4-7-2-update-advisory  license unknown
                                 https://www.cobaltstrike.com/blog/out-of-band-update-cobalt-strike-4-7-2/
@@ -639,9 +684,18 @@ CVE-2022-43769
 CVE-2022-43939
   sources/pentaho-support-14455394120333  license unknown
                                 https://support.pentaho.com/hc/en-us/articles/14455394120333--Resolved-Pentaho-BA-Server-Use-of-Non-Canonical-URL-Paths-for-Authorization-Decisions-Versions-before-9-4-0-1-and-9-3-0-2-including-8-3-x-Impacted-CVE-2022-43939-
+CVE-2022-44698
+  sources/microsoft-defender-smartscreen-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-44698
+CVE-2022-44877
+  sources/cwp-changelog-advisory  license unknown
+                                https://control-webpanel.com/changelog#1669855527714-450fb335-6194
 CVE-2022-46169
   sources/cacti-ghsa-6p93-p743-35gf-advisory  license unknown
                                 https://github.com/Cacti/cacti/security/advisories/GHSA-6p93-p743-35gf
+CVE-2022-47966
+  sources/zoho-manageengine-cve-2022-47966-advisory  license unknown
+                                https://www.manageengine.com/security/advisory/CVE/cve-2022-47966.html
 CVE-2022-47986
   sources/ibm-aspera-faspex-442-pl2-advisory  license unknown
                                 https://www.ibm.com/support/pages/node/6952319
@@ -657,6 +711,9 @@ CVE-2023-0266
 CVE-2023-0386
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/cve-2023-0386
+CVE-2023-0669
+  sources/fortra-goanywhere-mft-advisory  license unknown
+                                https://my.goanywhere.com/webclient/ViewSecurityAdvisories.xhtml#zerodayfeb1
 CVE-2023-1389
   sources/tenable-tra-2023-11-advisory  license unknown
                                 https://www.tenable.com/security/research/tra-2023-11
@@ -705,6 +762,9 @@ CVE-2023-21529
 CVE-2023-21608
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb23-01.html
+CVE-2023-21674
+  sources/microsoft-msrc-cve-2023-21674-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21674
 CVE-2023-21715
   sources/microsoft-msrc-cve-2023-21715-advisory  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-21715
@@ -726,6 +786,9 @@ CVE-2023-22527
 CVE-2023-22894
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-22894
+CVE-2023-22952
+  sources/sugarcrm-sa-2023-001-advisory  license unknown
+                                https://support.sugarcrm.com/Resources/Security/sugarcrm-sa-2023-001/
 CVE-2023-23376
   sources/microsoft-msrc-cve-2023-23376-advisory  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-23376
@@ -10248,6 +10311,9 @@ GHSA-m6j7-9pww-6fc9
 GHSA-m6mq-88g3-xf32
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m6mq-88g3-xf32
+GHSA-m72c-vwr4-86vf
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-m72c-vwr4-86vf
 GHSA-m7j7-c94f-qcjf
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m7j7-c94f-qcjf

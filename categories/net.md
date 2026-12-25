@@ -1,8 +1,8 @@
-# Network & Security (897)
+# Network & Security (899)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (897)
+### Network & Security (899)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -903,3 +903,5 @@
 | [CVE-2022-41328](../entries/2022/040000/CVE-2022-41328) 🔥 📄 | FortiOS | 3.1 7.1 (nvd@nist.gov（NVD Primary；GHSA 同值）); 3.1 6.7 (psirt@fortinet.com（廠商，衝突並列）) | FortiOS 7.2.0–7.2.3、7.0.0–7.0.9、6.4.0–6.4.11、6.2.0–6.2.13、6.0 全版本（廠商公告原文） | FortiOS 7.2.4、7.0.10、6.4.12、6.2.14 或之後（廠商公告原文；6.0 分支公告未給修復版） |
 | [CVE-2022-40765](../entries/2022/040000/CVE-2022-40765) 🔥 📄 | MiVoice Connect | 3.1 6.8 (nvd@nist.gov（NVD Primary；GHSA 同值）) | MiVoice Connect 19.3 (22.22.6100.0) 及之前，Edge Gateway 元件（廠商公告原文） | 具體修復版號廠商公告 22-0007 未載明（inconclusive），僅稱更新至最新版並參閱 Security Bulletin 22-0007-001 |
 | [CVE-2022-41223](../entries/2022/040000/CVE-2022-41223) 🔥 📄 | MiVoice Connect | 3.1 6.8 (nvd@nist.gov（NVD Primary；GHSA 同值）) | MiVoice Connect 19.3 (22.22.6100.0) 及之前，Director 元件（廠商公告原文） | 具體修復版號廠商公告 22-0008 未載明（inconclusive），僅指向 Security Bulletin 22-0008-001 套用可用修復 |
+| [CVE-2022-27518](../entries/2022/020000/CVE-2022-27518) 🔥 📄 | Citrix Application Delivery Controller (ADC) and Gateway | 3.1 9.8 (NVD 主要評分，Citrix 次要評分相同) | Citrix ADC／Gateway 12.1（含 FIPS 與 NDcPP）及 13.0-58.32 之前的 13.0，且須設定 SAML SP 或 IdP 組態（廠商部落格）；NVD CPE 上界：12.1-65.25、FIPS／NDcPP 12.1-55.291、13.0-58.32 之前 | 更新至現行 12.1 組建（含 FIPS／NDcPP）或 13.0-88.16，或升級至不受影響的 13.1；NVD CPE 門檻為 12.1-65.25、FIPS／NDcPP 12.1-55.291、13.0-58.32 |
+| [CVE-2022-42475](../entries/2022/040000/CVE-2022-42475) 🔥 📄 | Fortinet FortiOS／FortiProxy SSL-VPN | 3.1 9.8 (NVD 主要評分，Fortinet 次要評分相同) | FortiOS SSL-VPN 7.2.0–7.2.2、7.0.0–7.0.8、6.4.0–6.4.10、6.2.0–6.2.11、6.0.15 以下，及 5.6／5.4／5.2／5.0 全版本；FortiOS-6K7K 7.0.0–7.0.8、6.4.0–6.4.9、6.2.0–6.2.11、6.0.0–6.0.14；FortiProxy SSL-VPN 7.2.0–7.2.1、7.0.0–7.0.7、2.0.0–2.0.11，及 1.2／1.1／1.0 全版本（廠商通告表） | FortiOS 7.2.3、7.0.9、6.4.11、6.2.12、6.0.16 以上，5.6 以下遷移至修復版；FortiOS-6K7K 7.0.8、6.4.10、6.2.12、6.0.15 以上；FortiProxy 7.2.2、7.0.8、2.0.12 以上，1.2 以下遷移至修復版 |

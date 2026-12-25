@@ -1,8 +1,8 @@
-# Web / CMS（890）
+# Web / CMS（892）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (890)
+### Web / CMS (892)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -896,3 +896,5 @@
 | [CVE-2022-47966](../entries/2022/040000/CVE-2022-47966) 🔥 📄 | ManageEngine | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分）) | Zoho ManageEngine 多款 OnPremise 產品共 24 款（如 ServiceDesk Plus 14003 及以下、Endpoint Central 10.1.2228.10 及以下、ADSelfService Plus 6210 及以下，完整清單見廠商公告），且 SAML SSO 現行啟用或曾啟用（依產品分兩類，廠商公告原文）；On-Demand／cloud 版不受影響（廠商公告原文）。CWE-20 為 CISA Secondary 與 GHSA 載，NVD Primary 為 NVD-CWE-noinfo、KEV cwes 空，並列 | 各產品對應修復版或之後（如 ServiceDesk Plus 14004、Endpoint Central 10.1.2228.11、ADSelfService Plus 6211；完整對照見廠商公告，2022-10-27 至 2022-11-07 陸續發布，廠商公告原文） |
 | [CVE-2023-0669](../entries/2023/000000/CVE-2023-0669) 🔥 📄 | GoAnywhere MFT | 3.1 7.2 (nvd@nist.gov（NVD Primary；GHSA 同值。向量 PR:H 與描述 pre-authentication 口徑衝突，並列）) | Fortra（原 HelpSystems）GoAnywhere MFT 7.1.1 及之前（NVD affected lessThanOrEqual 7.1.1、CPE versionEndExcluding 7.1.2；廠商通告在登入牆後，原文 inconclusive） | GoAnywhere MFT 7.1.2 或之後（NVD 描述 patched in 7.1.2；Rapid7 載 Fortra 於 2023-02-07 發布 7.1.2 修復，廠商原文 inconclusive） |
 | [CVE-2023-22952](../entries/2023/020000/CVE-2023-22952) 🔥 📄 | SugarCRM | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同值）) | SugarCRM 11.0.0 至 11.0.5 之前、12.0.0 至 12.0.2 之前（NVD configurations）；NVD 描述另作 before 12.0 Hotfix 91155，口徑並列（CWE-20 為 NVD Primary／KEV，CWE-94 為 Secondary，GHSA 兩者並載） | 11.0.5、12.0.2 或之後（NVD CPE versionEndExcluding 邊界推定），或 12.0 Hotfix 91155（NVD 描述）；廠商 SA-2023-001 現跳轉 documentation 首頁，原文 inconclusive |
+| [CVE-2018-18809](../entries/2018/010000/CVE-2018-18809) 🔥 📄 | TIBCO JasperReports Library／Server | 3.1 6.5 (NVD 主要評分); 3.0 9.9 (TIBCO 次要評分，與 NVD 並列); 2.0 4.0 (NVD CVSS v2 評分) | JasperReports Library 6.3.4 以下、6.4.1、6.4.2、6.4.21、7.1.0、7.2.0；Library Community Edition 6.7.0 以下；Library for ActiveMatrix BPM 6.4.21 以下；JasperReports Server 6.3.4 以下、6.4.0、6.4.1、6.4.2、6.4.3、7.1.0；Server Community Edition 6.4.3 以下與 7.1.0；Server for ActiveMatrix BPM 6.4.3 以下；Jaspersoft for AWS with Multi-Tenancy 與 Jaspersoft Reporting and Analytics for AWS 7.1.0 以下（NVD 描述） | 廠商通告頁回傳 403，修復版本 inconclusive，未能核實；應依 TIBCO 通告升級至其指定修復版 |
+| [CVE-2021-35587](../entries/2021/030000/CVE-2021-35587) 🔥 📄 | Oracle Access Manager（Oracle Fusion Middleware，OpenSSO Agent） | 3.1 9.8 (Oracle CNA 評分，NVD 描述與廠商風險矩陣一致) | Oracle Access Manager 11.1.2.3.0、12.2.1.3.0、12.2.1.4.0（OpenSSO Agent 元件） | 套用 Oracle Critical Patch Update January 2022 對應補丁（廠商通告未給單一修復版本號，補丁明細見 My Oracle Support Note 2817011.1） |
