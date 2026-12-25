@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3728 entries, 3819 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3740 entries, 3831 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9,12 +9,21 @@ are listed as "license unknown".
 CVE-2004-1464
   sources/cisco-sa-20040827-telnet-advisory  license unknown
                                 https://archives-cert.univ-amu.fr/2004/certmsgVULN371
+CVE-2006-2492
+  sources/microsoft-ms06-027    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2006/ms06-027
 CVE-2007-0671
   sources/microsoft-ms07-015    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2007/ms07-015
+CVE-2007-5659
+  sources/adobe-apsa08-01       license unknown
+                                http://www.adobe.com/support/security/advisories/apsa08-01.html
 CVE-2008-0015
   sources/microsoft-windows-cve-2008-0015  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-032
+CVE-2008-0655
+  sources/adobe-apsa08-01       license unknown
+                                http://www.adobe.com/support/security/advisories/apsa08-01.html
 CVE-2008-4128
   sources/cisco-ios-eol-notice  license unknown
                                 https://www.cisco.com/c/en/us/obsolete/ios-nx-os-software/cisco-ios-software-releases-12-4-mainline.html
@@ -27,12 +36,24 @@ CVE-2009-0238
 CVE-2009-0556
   sources/microsoft-powerpoint-cve-2009-0556  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-017
+CVE-2009-0557
+  sources/microsoft-ms09-021    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-021
+CVE-2009-0563
+  sources/microsoft-ms09-027    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-027
 CVE-2009-1537
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-028
+CVE-2009-1862
+  sources/adobe-apsa09-03       license unknown
+                                http://www.adobe.com/support/security/advisories/apsa09-03.html
 CVE-2009-3459
   sources/adobe-advisory        license unknown
                                 https://web.archive.org/web/20120324170253/http://www.adobe.com/support/security/bulletins/apsb09-15.html
+CVE-2009-3953
+  sources/adobe-apsb10-02       license unknown
+                                http://www.adobe.com/support/security/bulletins/apsb10-02.html
 CVE-2009-4324
   sources/adobe-apsa09-07       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa09-07.html
@@ -189,6 +210,9 @@ CVE-2016-0165
 CVE-2016-10033
   sources/phpmailer-advisory    license unknown
                                 https://github.com/PHPMailer/PHPMailer/wiki/About-the-CVE-2016-10033-and-CVE-2016-10045-vulnerabilities
+CVE-2016-1010
+  sources/adobe-flash-player-2016-03  license unknown
+                                https://github.com/advisories/GHSA-rf44-cp45-ppcv
 CVE-2016-1646
   sources/google-chrome-stable-20160324  license unknown
                                 http://googlechromereleases.blogspot.com/2016/03/stable-channel-update_24.html
@@ -204,6 +228,9 @@ CVE-2016-2388
 CVE-2016-3081
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2016-3081
+CVE-2016-3393
+  sources/microsoft-ms16-120    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-120
 CVE-2016-3427
   sources/oracle-cpu-apr-2016-advisory  license unknown
                                 https://www.oracle.com/security-alerts/cpuapr2016v3.html
@@ -216,6 +243,9 @@ CVE-2016-5198
 CVE-2016-6415
   sources/cisco-sa-20160916-ikev1-advisory  license unknown
                                 http://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160916-ikev1
+CVE-2016-7256
+  sources/microsoft-ms16-132    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-132
 CVE-2016-7836
   sources/skysea-vendor-advisory  license unknown
                                 https://www.skyseaclientview.net/news/161221/
@@ -411,6 +441,9 @@ CVE-2019-20500
 CVE-2019-25782
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2019-3010
+  sources/oracle-solaris-2019-10  license unknown
+                                http://www.oracle.com/technetwork/security-advisory/cpuoct2019-5072832.html
 CVE-2019-3929
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -801,6 +834,9 @@ CVE-2022-24990
 CVE-2022-2586
   sources/kernel-commit         license unknown
                                 https://lore.kernel.org/netfilter-devel/20220809170148.164591-1-cascardo@canonical.com/T/#t
+CVE-2022-26134
+  sources/atlassian-confluence-2022-06  license unknown
+                                https://confluence.atlassian.com/doc/confluence-security-advisory-2022-06-02-1130377146.html
 CVE-2022-26138
   sources/atlassian-questions-confluence-advisory  license unknown
                                 https://confluence.atlassian.com/doc/questions-for-confluence-security-advisory-2022-07-20-1142446709.html

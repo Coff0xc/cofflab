@@ -1,8 +1,8 @@
-# OS / System / DevOps (471)
+# OS / System / DevOps (474)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (471)
+### OS / System / DevOps (474)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -477,3 +477,6 @@
 | [CVE-2020-9907](../entries/2020/000000/CVE-2020-9907) 🔥 📄 | iOS / iPadOS / tvOS (AVEVideoEncoder) | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分) | iOS／iPadOS 13.6 之前版本（iPhone 6s 之後、iPad Air 2 之後、iPad mini 4 之後、iPod touch 第 7 代）、tvOS 13.4.8 之前版本（Apple TV 4K 與 Apple TV HD）（廠商文件口徑） | iOS 13.6、iPadOS 13.6、tvOS 13.4.8 或之後版本（廠商通告確認，2020-07-15 發布） |
 | [CVE-2022-30190](../entries/2022/030000/CVE-2022-30190) 🔥 📄 | Windows Support Diagnostic Tool (MSDT) | 3.1 7.8 (廠商次要評分); 3.1 7.8 (次要評分，與廠商並列); 2.0 9.3 (NVD CVSS v2 評分) | Windows 7 SP1、8.1、RT 8.1、10（1507／1607／1809／20H2／21H1／21H2）、Windows 11 21H2、Windows Server 2008 R2 SP1／2012／2012 R2／2016／2019／2022／20H2，各低於修復建置號者（依 NVD CPE 與 affectedData；RT 8.1 修復界限 inconclusive） | 10.0.10240.19325（1507）、10.0.14393.5192（1607／Server 2016）、10.0.17763.3046（1809／Server 2019）、10.0.19042.1766（20H2／Server 20H2）、10.0.19043.1766（21H1）、10.0.19044.1766（21H2）、10.0.22000.739（Windows 11 21H2）、10.0.20348.770（Server 2022）、6.1.7601.25984（Windows 7／Server 2008 R2 SP1）、6.3.9600.20402（8.1／Server 2012 R2）、6.2.9200.23736（Server 2012）或之後版本（NVD 界限，廠商正文未核實；RT 8.1 界限缺口不猜） |
 | [CVE-2012-0151](../entries/2012/000000/CVE-2012-0151) 🔥 📄 | Microsoft Windows | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分) | Microsoft Windows XP SP2／SP3、Server 2003 SP2、Vista SP2、Server 2008 SP2／R2／R2 SP1、Windows 7 Gold／SP1 與 Windows 8 Consumer Preview（NVD 描述口徑） | 依 Microsoft 安全公告 MS12-024 更新（廠商通告正文已核實含本條 CVE；具體修復版本號以公告對應更新套件為準） |
+| [CVE-2016-3393](../entries/2016/000000/CVE-2016-3393) 🔥 📄 | Microsoft Windows | 3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分) | Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold／1511／1607（NVD 描述與 CPE 清單一致，未含 Windows Server 2016） | MS16-120 安全更新（公告 KB3192884，依作業系統／產品版本各有對應 KB，如 Vista／Server 2008 SP2 為 3191203；正文 KB 清單眾多，逐版對應以正文表格為準） |
+| [CVE-2016-7256](../entries/2016/000000/CVE-2016-7256) 🔥 📄 | Microsoft Windows | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分) | Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold／1511／1607、Windows Server 2016（NVD 描述與 CPE 清單一致） | MS16-132 安全更新（公告 KB3199120，依作業系統版本各有對應 KB，如 Vista／Server 2008 SP2 為 3203859；正文 KB 清單含 3197867、3197868、3197873、3197874、3197876、3197877、3198585、3198586、3199120、3200970、3203859，逐版對應以正文表格為準） |
+| [CVE-2019-3010](../entries/2019/000000/CVE-2019-3010) 🔥 📄 | Oracle Solaris | 3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 4.6 (NVD CVSS v2 評分) | Oracle Solaris 11（NVD 描述與 CPE cpe:2.3:o:oracle:solaris:11 一致；廠商風險矩陣列 Oracle Solaris／XScreenSaver／受影響版本 11） | Oracle Critical Patch Update - October 2019 隨附修補（廠商正文僅載 CPU 修補與 Patch Availability Document 連結，本條具體 patch 編號／SRU 版本未在公開正文列明，保留缺口不猜，inconclusive） |

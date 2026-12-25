@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T17:45:55Z",
+  "generated": "2026-12-25T18:50:44Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3728,
+  "entries": 3740,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 18.5,
-    "kev_disclosed_to_added_n": 1134,
-    "kev_population": 1134,
+    "kev_disclosed_to_added_median_days": 19.0,
+    "kev_disclosed_to_added_n": 1146,
+    "kev_population": 1146,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1097,
-    "wild_missing_dates": 923
+    "wild_population": 1109,
+    "wild_missing_dates": 935
   },
   "items": [
     {
@@ -92884,6 +92884,180 @@
       },
       "buildable": true,
       "env_ref": "photo-station"
+    },
+    {
+      "id": "CVE-2022-26134",
+      "product": {
+        "en": "Atlassian Confluence Server / Confluence Data Center",
+        "zh-TW": "Atlassian Confluence Server / Confluence Data Center"
+      },
+      "score": "3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分)",
+      "affected": "Confluence Server 與 Data Center 1.3.0 起至 7.4.17 之前、7.13.0 至 7.13.7 之前、7.14.0 至 7.14.3 之前、7.15.0 至 7.15.2 之前、7.16.0 至 7.16.4 之前、7.17.0 至 7.17.4 之前、7.18.0 至 7.18.1 之前（廠商正文：versions after 1.3.0 are affected，全部受支援版本受影響；NVD CPE 界限與此一致，首段 CPE startIncluding 寫 1.3）",
+      "fixed": "7.4.17、7.13.7、7.14.3、7.15.2、7.16.4、7.17.4、7.18.1（廠商正文 Fixed Versions 逐版列明）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-917",
+        "CWE-74"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2022/020000/CVE-2022-26134",
+      "mitigation": {
+        "patch": "升級至 fixed 版本（7.4.17／7.13.7／7.14.3／7.15.2／7.16.4／7.17.4／7.18.1 依分支擇一）。",
+        "workaround": "廠商正文 Mitigation 節列明暫時替代檔案做法：7.15.0–7.18.0 停機後以 xwork-1.0.3-atlassian-10.jar 取代 xwork-1.0.3-atlassian-8.jar；6.0.0–7.14.2 以 xwork-1.0.3-atlassian-10.jar、webwork-2.1.5-atlassian-4.jar、CachedConfigurationProvider.class 取代舊 jar／class，叢集須逐節點套用；KEV requiredAction 另要求先封鎖受影響產品進出網際網路流量再更新。",
+        "detection": "廠商正文未提供 IOC／偵測指引，inconclusive；保守處置（非廠商指引）：檢視 Confluence 存取日誌中未授權請求與異常 OGNL 表達式跡象、主機上非預期程序與新增帳號／檔案。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-06-04",
+        "kev_added": "2022-06-02",
+        "kev_due": "2022-06-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "atlassian-confluence-2022-06",
+          "upstream": "https://confluence.atlassian.com/doc/confluence-security-advisory-2022-06-02-1130377146.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.13.0"
+            },
+            {
+              "fixed": "7.13.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.14.0"
+            },
+            {
+              "fixed": "7.14.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.15.0"
+            },
+            {
+              "fixed": "7.15.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.16.0"
+            },
+            {
+              "fixed": "7.16.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.17.0"
+            },
+            {
+              "fixed": "7.17.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.18.0"
+            },
+            {
+              "fixed": "7.18.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "atlassian-confluence-server-confluence-data-center"
     },
     {
       "id": "CVE-2026-40217",
@@ -309172,6 +309346,998 @@
       "env_ref": "microsoft-office"
     },
     {
+      "id": "CVE-2006-2492",
+      "product": {
+        "en": "Microsoft Word",
+        "zh-TW": "Microsoft Word"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 7.6 (NVD CVSS v2 評分)",
+      "affected": "Office 2000 SP3（Word 2000）、Office XP SP3（Word 2002）、Office 2003 SP1 與 SP2（Word 2003 及 Word Viewer 2003）、Microsoft Works Suites 2000–2006（NVD CPE：works_suite versionStartIncluding 2000、versionEndIncluding 2006；Office 三版為定點 CPE）",
+      "fixed": "MS06-027 安全更新（公告 KB917336）；Word 2000／Works Suite 2000、2001 用 KB917345，Word 2002／Works Suite 2002–2004 用 KB917335，Word 2003 用 KB917334，Word Viewer 2003 用 KB917346（廠商正文逐版列明）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-120"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2006/000000/CVE-2006-2492",
+      "mitigation": {
+        "patch": "套用 MS06-027 更新（依版本 KB917345／KB917335／KB917334／KB917346），廠商建議立即套用。",
+        "workaround": "廠商正文列明 Always use Microsoft Word in Safe Mode：停用 Outlook 以 Word 為郵件編輯器、WINWORD.EXE 命令列加 /safe（或以群組原則啟用 Safe Mode）；並提醒勿在其他郵件客戶端直接雙擊開啟 Word 檔案。",
+        "detection": "廠商未提供 IOC／偵測指引，inconclusive；保守處置（非廠商指引）：盤點仍在用 Office 2000／XP／2003 與 Works Suites 的主機，檢視郵件附件與文件開啟紀錄中的異常 Word 程序行為。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-01",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms06-027",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2006/ms06-027",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-word"
+    },
+    {
+      "id": "CVE-2007-5659",
+      "product": {
+        "en": "Adobe Reader and Acrobat",
+        "zh-TW": "Adobe Reader and Acrobat"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分)",
+      "affected": "Adobe Reader and Acrobat 8.1.1 與更早版本（NVD 描述口徑；NVD CPE 界限 Acrobat／Acrobat Reader versionEndExcluding 8.1.2；NVD 描述註明本條可能被 CVE-2008-0655 涵蓋）",
+      "fixed": "inconclusive，保留缺口 — 廠商通告 APSA08-01 與 APSB08-13 正文抓取均回 403 Access Denied（最終 URL 分別為 http://www.adobe.com/support/security/advisories/apsa08-01.html 與 http://www.adobe.com/support/security/bulletins/apsb08-13.html），未能核實修復版本號，不猜測；NVD affected 界限上界為 8.1.2，入庫時 fixed 欄位保留缺口，待能取得廠商正文再補",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-120",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2007/000000/CVE-2007-5659",
+      "mitigation": {
+        "patch": "更新 Adobe Reader and Acrobat 至廠商修復版本以後（修復版本號 inconclusive，見 fixed 缺口；保守處置為更新至最新版本）",
+        "workaround": "廠商未提供 workaround（正文 403 未能核實），inconclusive；保守處置（非廠商指引）：修復前勿開啟來源不明 PDF，停用 Reader JavaScript",
+        "detection": "廠商未提供 IOC（正文 403 未能核實），inconclusive；保守處置（非廠商指引）：盤點 Reader／Acrobat 版本是否為 8.1.1 或更早，檢視異常 PDF 開啟與子行程紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-01",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "adobe-apsa08-01",
+          "upstream": "http://www.adobe.com/support/security/advisories/apsa08-01.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "adobe-reader-and-acrobat"
+    },
+    {
+      "id": "CVE-2008-0655",
+      "product": {
+        "en": "Adobe Reader and Acrobat",
+        "zh-TW": "Adobe Reader and Acrobat"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分)",
+      "affected": "Adobe Reader and Acrobat 8.1.2 以前（NVD 描述口徑；NVD CPE 界限 Acrobat／Acrobat Reader versionEndExcluding 8.1.2）",
+      "fixed": "inconclusive，保留缺口 — 廠商通告 APSA08-01 與 APSB08-13 正文抓取均回 403 Access Denied（最終 URL 分別為 http://www.adobe.com/support/security/advisories/apsa08-01.html 與 http://www.adobe.com/support/security/bulletins/apsb08-13.html；kb403079 連結跳轉至 kb2.adobe.com 空頁），未能核實修復版本號，不猜測；NVD affected 界限上界為 8.1.2，入庫時 fixed 欄位保留缺口，待能取得廠商正文再補",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-200"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2008/000000/CVE-2008-0655",
+      "mitigation": {
+        "patch": "更新 Adobe Reader and Acrobat 至廠商修復版本以後（修復版本號 inconclusive，見 fixed 缺口；保守處置為更新至最新版本）",
+        "workaround": "廠商未提供 workaround（正文 403 未能核實），inconclusive；保守處置（非廠商指引）：修復前勿開啟來源不明 PDF",
+        "detection": "廠商未提供 IOC（正文 403 未能核實），inconclusive；保守處置（非廠商指引）：盤點 Reader／Acrobat 版本是否低於 8.1.2，檢視異常 PDF 開啟與列印紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-01",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "adobe-apsa08-01",
+          "upstream": "http://www.adobe.com/support/security/advisories/apsa08-01.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.1.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "adobe-reader-and-acrobat"
+    },
+    {
+      "id": "CVE-2009-0557",
+      "product": {
+        "en": "Microsoft Office Excel",
+        "zh-TW": "Microsoft Office Excel"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分)",
+      "affected": "Excel in Microsoft Office 2000 SP3、Office XP SP3、Office 2003 SP3、Office 2004 與 2008 for Mac；Excel in 2007 Microsoft Office System SP1 與 SP2；Open XML File Format Converter for Mac；Microsoft Office Excel Viewer 2003 SP3 與 Excel Viewer；Microsoft Office Compatibility Pack SP1 與 SP2（NVD 描述口徑，廠商正文 MS09-021 表格一致；NVD CPE 另含 Office SharePoint Server 2007 SP1／SP2）",
+      "fixed": "廠商正文核實：套用 MS09-021 安全更新（KB969462；各元件更新編號如 Excel 2000 SP3 KB969683、Excel 2002 SP3 KB969680、Excel 2003 SP3 KB969681、Excel 2007 KB969682，廠商正文未以單一版本號表示修復版，修復方式為該安全更新）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2009/000000/CVE-2009-0557",
+      "mitigation": {
+        "patch": "套用 MS09-021 安全更新（KB969462，廠商正文核實）；舊版 Office 已終止支援，保守處置為升級至受支援 Office 版本",
+        "workaround": "廠商正文核實：開啟來源不明或不受信任檔案時使用 Microsoft Office Isolated Conversion Environment（MOICE，須 Office 2003 或 2007 與 Compatibility Pack，細節見廠商正文）",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 Excel／Office 版本與 MS09-021 更新套用狀態，檢視異常 Excel 檔案開啟與子行程紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-02",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms09-021",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-021",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-office-excel"
+    },
+    {
+      "id": "CVE-2009-0563",
+      "product": {
+        "en": "Microsoft Office Word",
+        "zh-TW": "Microsoft Office Word"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分)",
+      "affected": "Microsoft Office Word 2002 SP3、2003 SP3、2007 SP1 與 SP2；Microsoft Office for Mac 2004 與 2008；Open XML File Format Converter for Mac；Microsoft Office Word Viewer 2003 SP3 與 Word Viewer；Microsoft Office Compatibility Pack SP1 與 SP2（NVD 描述與廠商正文 MS09-027 表格一致；NVD CPE 另含 Office 2000 SP3 與 Office XP SP3，廠商正文表格列 Word 2000 SP3 對本條為 Not applicable，照實並列）",
+      "fixed": "廠商正文核實：套用 MS09-027 安全更新（KB969514；各元件更新編號如 Word 2000 SP3 KB969600，廠商正文未以單一版本號表示修復版，修復方式為該安全更新）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2009/000000/CVE-2009-0563",
+      "mitigation": {
+        "patch": "套用 MS09-027 安全更新（KB969514，廠商正文核實，廠商建議立即套用）；舊版 Office 已終止支援，保守處置為升級至受支援 Office 版本",
+        "workaround": "廠商正文核實：以 Microsoft Office File Block policy 封鎖開啟來源不明或不受信任的 Office 2003 以前文件（登錄 FileOpenBlock BinaryFiles 設定，細節見廠商正文）",
+        "detection": "廠商未提供 IOC，inconclusive；保守處置（非廠商指引）：盤點 Word／Office 版本與 MS09-027 更新套用狀態，檢視異常 Word 文件開啟與子行程紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-02",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms09-027",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-027",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-office-word"
+    },
+    {
+      "id": "CVE-2009-1862",
+      "product": {
+        "en": "Adobe Reader and Acrobat / Adobe Flash Player",
+        "zh-TW": "Adobe Reader and Acrobat / Adobe Flash Player"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分)",
+      "affected": "Adobe Reader and Acrobat 9.x 至 9.1.2、Adobe Flash Player 9.x 至 9.0.159.0 與 10.x 至 10.0.22.87（NVD 描述口徑；NVD CPE 界限 Acrobat／Acrobat Reader 9.0–9.1.2、Flash Player 9.0–9.0.159.0 與 10.0–10.0.22.87，均含上界）",
+      "fixed": "inconclusive，保留缺口 — 廠商通告 APSA09-03 正文抓取回 403 Access Denied（最終 URL http://www.adobe.com/support/security/advisories/apsa09-03.html；另抓 APSB09-10、APSB09-13 亦均 403），未能核實修復版本號，不猜測；入庫時 fixed 欄位保留缺口，待能取得廠商正文再補",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2009/000000/CVE-2009-1862",
+      "mitigation": {
+        "patch": "更新 Adobe Reader and Acrobat 至廠商修復版本以後（修復版本號 inconclusive，見 fixed 缺口；保守處置為更新至最新版本）；Flash Player 已終止支援，KEV requiredAction 明示仍在使用應斷開停用",
+        "workaround": "廠商未提供 workaround（正文 403 未能核實），inconclusive；保守處置（非廠商指引）：修復前勿開啟來源不明 PDF 與 .swf，停用 Flash Player",
+        "detection": "廠商未提供 IOC（正文 403 未能核實），inconclusive；保守處置（非廠商指引）：盤點 Reader／Acrobat／Flash Player 版本是否落在受影響區間，檢視異常 PDF／SWF 開啟紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-02",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "adobe-apsa09-03",
+          "upstream": "http://www.adobe.com/support/security/advisories/apsa09-03.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.x"
+            },
+            {
+              "last_affected": "9.1.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.x"
+            },
+            {
+              "last_affected": "9.0.159.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.x"
+            },
+            {
+              "last_affected": "10.0.22.87"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0"
+            },
+            {
+              "last_affected": "9.1.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.0"
+            },
+            {
+              "last_affected": "9.0.159.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.0"
+            },
+            {
+              "last_affected": "10.0.22.87"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "adobe-reader-and-acrobat-adobe-flash-player"
+    },
+    {
+      "id": "CVE-2009-3953",
+      "product": {
+        "en": "Adobe Reader and Acrobat",
+        "zh-TW": "Adobe Reader and Acrobat"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 10.0 (NVD CVSS v2 評分)",
+      "affected": "Adobe Reader and Acrobat 9.x 9.3 以前、8.x 8.2 以前（Windows 與 Mac OS X）、7.x 7.1.4 以前（NVD 描述口徑；NVD CPE 界限 Acrobat 7.0–<7.1.4、8.0–<8.2、9.0–<9.3，另含 SUSE／openSUSE 套件 CPE）",
+      "fixed": "inconclusive，保留缺口 — 廠商通告 APSB10-02 正文抓取回 403 Access Denied（最終 URL http://www.adobe.com/support/security/bulletins/apsb10-02.html），未能核實修復版本號，不猜測；NVD affected 界限上界為 7.1.4／8.2／9.3，入庫時 fixed 欄位保留缺口，待能取得廠商正文再補",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2009/000000/CVE-2009-3953",
+      "mitigation": {
+        "patch": "更新 Adobe Reader and Acrobat 至廠商 APSB10-02 修復版本以後（修復版本號 inconclusive，見 fixed 缺口；保守處置為更新至最新版本）",
+        "workaround": "廠商未提供 workaround（正文 403 未能核實），inconclusive；保守處置（非廠商指引）：修復前勿開啟來源不明 PDF",
+        "detection": "廠商未提供 IOC（正文 403 未能核實），inconclusive；保守處置（非廠商指引）：盤點 Reader／Acrobat 版本是否落在受影響區間，檢視異常 PDF 開啟與子行程紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-02",
+        "kev_added": "2022-06-08",
+        "kev_due": "2022-06-22",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "adobe-apsb10-02",
+          "upstream": "http://www.adobe.com/support/security/bulletins/apsb10-02.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.1.4"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "adobe-reader-and-acrobat"
+    },
+    {
+      "id": "CVE-2016-1010",
+      "product": {
+        "en": "Adobe Flash Player / Adobe AIR / Adobe AIR SDK / Adobe AIR SDK & Compiler",
+        "zh-TW": "Adobe Flash Player / Adobe AIR / Adobe AIR SDK / Adobe AIR SDK & Compiler"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 3.0 9.8 (GHSA 評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分)",
+      "affected": "Flash Player 18.0.0.333 之前及 19.x–21.x 中 21.0.0.182 之前（Windows 與 OS X）、11.2.202.577 之前（Linux）；Adobe AIR 21.0.0.176 之前、AIR SDK 21.0.0.176 之前、AIR SDK & Compiler 21.0.0.176 之前（NVD 描述原文；NVD CPE configurations 的 versionEndIncluding 較舊，如 flash_player 20.0.0.306、air 20.0.0.233、Linux flash_player 11.2.202.569，與描述界限不一致，並列註明）",
+      "fixed": "Flash Player 18.0.0.333／21.0.0.182（Windows 與 OS X）、11.2.202.577（Linux）；AIR／AIR SDK／AIR SDK & Compiler 21.0.0.176（界限取自 NVD 描述，廠商正文抓取 403 未能核實，inconclusive，保留缺口不猜）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA 評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-190"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2016/000000/CVE-2016-1010",
+      "mitigation": {
+        "patch": "升級至 Flash Player 18.0.0.333／21.0.0.182（Windows 與 OS X）、11.2.202.577（Linux）、AIR 系列 21.0.0.176 或更高版本（界限取自 NVD 描述，廠商正文 403 未核實，inconclusive）；產品已終止支援，KEV requiredAction 載明受影響產品為 end-of-life、仍在使用應斷開連接。",
+        "workaround": "廠商正文抓取 403，未能核實廠商 workaround，inconclusive；保守處置（非廠商指引）：移除或停用 Flash Player 與 AIR、瀏覽器停用 Flash 外掛。",
+        "detection": "廠商未提供 IOC／偵測指引（正文 403 未核實），inconclusive；保守處置（非廠商指引）：盤點仍安裝 Flash Player／AIR 的主機與版本，檢視瀏覽器外掛載入異常紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-05-25",
+        "kev_due": "2022-06-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "adobe-flash-player-2016-03",
+          "upstream": "https://github.com/advisories/GHSA-rf44-cp45-ppcv",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.x"
+            },
+            {
+              "last_affected": "21.x"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "GHSA 評分，與 NVD 並列",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "adobe-flash-player-adobe-air-adobe-air-sdk-adobe-air-sdk-com"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -370141,6 +371307,322 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2016-3393",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 7.8 (NVD 主要評分); 3.1 7.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分)",
+      "affected": "Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold／1511／1607（NVD 描述與 CPE 清單一致，未含 Windows Server 2016）",
+      "fixed": "MS16-120 安全更新（公告 KB3192884，依作業系統／產品版本各有對應 KB，如 Vista／Server 2008 SP2 為 3191203；正文 KB 清單眾多，逐版對應以正文表格為準）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2016/000000/CVE-2016-3393",
+      "mitigation": {
+        "patch": "套用 MS16-120 安全更新（KB3192884 公告，依版本套對應 KB）。",
+        "workaround": "廠商正文載明 Microsoft has not identified any workarounds for this vulnerability，且無 mitigating factors；保守處置（非廠商指引）：未修補前避免以舊版 Windows 開啟不可信文件或造訪不可信網站、降低使用者權限。",
+        "detection": "廠商未提供 IOC／偵測指引，inconclusive；保守處置（非廠商指引）：盤點未套 MS16-120 的舊版 Windows，檢視開啟特製文件／造訪特製網站後的異常程序行為。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-05-25",
+        "kev_due": "2022-06-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms16-120",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-120",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2016-7256",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 9.3 (NVD CVSS v2 評分)",
+      "affected": "Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold／1511／1607、Windows Server 2016（NVD 描述與 CPE 清單一致）",
+      "fixed": "MS16-132 安全更新（公告 KB3199120，依作業系統版本各有對應 KB，如 Vista／Server 2008 SP2 為 3203859；正文 KB 清單含 3197867、3197868、3197873、3197874、3197876、3197877、3198585、3198586、3199120、3200970、3203859，逐版對應以正文表格為準）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2016/000000/CVE-2016-7256",
+      "mitigation": {
+        "patch": "套用 MS16-132 安全更新（KB3199120 公告，依版本套對應 KB）。",
+        "workaround": "廠商正文 Workarounds 節指引參見 CVE-2016-7210 的 workaround：Rename ATMFD.DLL（管理員命令列 takeown／icacls 後將 atmfd.dll 改名為 x-atmfd.dll 並重啟，32 位元與 64 位元步驟分別列明）；廠商同時載明本條無 mitigating factors。",
+        "detection": "廠商未提供 IOC／偵測指引，inconclusive；保守處置（非廠商指引）：盤點未套 MS16-132 的舊版 Windows，檢視開啟特製文件／造訪特製網站後的異常程序行為。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-05-25",
+        "kev_due": "2022-06-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms16-132",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-132",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-3010",
+      "product": {
+        "en": "Oracle Solaris",
+        "zh-TW": "Oracle Solaris"
+      },
+      "score": "3.1 8.8 (NVD 主要評分); 3.1 8.8 (次要評分，與 NVD 並列); 2.0 4.6 (NVD CVSS v2 評分)",
+      "affected": "Oracle Solaris 11（NVD 描述與 CPE cpe:2.3:o:oracle:solaris:11 一致；廠商風險矩陣列 Oracle Solaris／XScreenSaver／受影響版本 11）",
+      "fixed": "Oracle Critical Patch Update - October 2019 隨附修補（廠商正文僅載 CPU 修補與 Patch Availability Document 連結，本條具體 patch 編號／SRU 版本未在公開正文列明，保留缺口不猜，inconclusive）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD 主要評分"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "次要評分，與 NVD 並列"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD CVSS v2 評分"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-25",
+      "path": "entries/2019/000000/CVE-2019-3010",
+      "mitigation": {
+        "patch": "套用 Oracle Critical Patch Update - October 2019 的 Solaris 修補（具體 patch 編號須查 Patch Availability Document／My Oracle Support，公開正文未列，inconclusive）。",
+        "workaround": "廠商正文僅有 CPU 通用 Workarounds 段（封鎖攻擊所需網路協定、移除不需使用者的權限或套件存取），非本條 Solaris XScreenSaver 專屬做法；保守處置（非廠商指引）：限制 Solaris 11 主機本地登入帳號、停用或移除不必要的 XScreenSaver。",
+        "detection": "廠商未提供 IOC／偵測指引，inconclusive；保守處置（非廠商指引）：檢視本地低權限帳號異常提權與 XScreenSaver 程序行為紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-25",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-05-25",
+        "kev_due": "2022-06-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-25"
+      },
+      "sources": [
+        {
+          "id": "oracle-solaris-2019-10",
+          "upstream": "http://www.oracle.com/technetwork/security-advisory/cpuoct2019-5072832.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD 主要評分",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "次要評分，與 NVD 並列",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "NVD CVSS v2 評分",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

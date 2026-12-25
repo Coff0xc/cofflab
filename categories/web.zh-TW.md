@@ -1,8 +1,8 @@
-# Web / CMS（910）
+# Web / CMS（911）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (910)
+### Web / CMS (911)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -916,3 +916,4 @@
 | [CVE-2019-7195](../entries/2019/000000/CVE-2019-7195) 🔥 📄 | Photo Station | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | Photo Station 低於各 QTS 分支修復界限者：QTS 4.4.1 上 6.0.3 之前、QTS 4.3.4 至 4.4.0 上 5.7.10 之前、QTS 4.3.0 至 4.3.3 上 5.4.9 之前、QTS 4.2.6 上 5.2.11 之前（廠商通告與 NVD CPE 一致） | Photo Station 6.0.3／5.7.10／5.4.9／5.2.11 或之後版本（依 QTS 分支，廠商確認） |
 | [CVE-2021-38163](../entries/2021/030000/CVE-2021-38163) 🔥 📄 | NetWeaver (Visual Composer 7.0 RT) | 3.1 8.8 (NVD 主要評分); 3.1 9.9 (廠商次要評分，與 NVD 並列); 2.0 9.0 (NVD CVSS v2 評分) | SAP NetWeaver（Visual Composer 7.0 RT）7.30、7.31、7.40、7.50（NVD 描述與 CPE 明列） | 修復版 inconclusive（SAP Security Note 3084487 需 SAP 帳號登入、正文未核實，NVD CPE 無修復界限，保留缺口不猜） |
 | [CVE-2019-7192](../entries/2019/000000/CVE-2019-7192) 🔥 📄 | Photo Station | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | 執行 Photo Station 的 QNAP NAS（廠商通告口徑）；NVD CPE 界限依 QTS 分支：QTS 4.4.1 上 Photo Station 6.0.3 之前、QTS 4.3.4 至 4.4.0 上 5.7.10 之前、QTS 4.3.0 至 4.3.3 上 5.4.9 之前、QTS 4.2.6 上 5.2.11 之前 | QTS 4.4.1 build 20190918 或之後、QTS 4.3.6 build 20190919 或之後；Photo Station 依 QTS 分支 6.0.3／5.7.10／5.4.9／5.2.11 或之後版本，廠商建議更新至最新版本（廠商正文核實） |
+| [CVE-2022-26134](../entries/2022/020000/CVE-2022-26134) 🔥 📄 | Atlassian Confluence Server / Confluence Data Center | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (次要評分，與 NVD 並列); 2.0 7.5 (NVD CVSS v2 評分) | Confluence Server 與 Data Center 1.3.0 起至 7.4.17 之前、7.13.0 至 7.13.7 之前、7.14.0 至 7.14.3 之前、7.15.0 至 7.15.2 之前、7.16.0 至 7.16.4 之前、7.17.0 至 7.17.4 之前、7.18.0 至 7.18.1 之前（廠商正文：versions after 1.3.0 are affected，全部受支援版本受影響；NVD CPE 界限與此一致，首段 CPE startIncluding 寫 1.3） | 7.4.17、7.13.7、7.14.3、7.15.2、7.16.4、7.17.4、7.18.1（廠商正文 Fixed Versions 逐版列明） |
