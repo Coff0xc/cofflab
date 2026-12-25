@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1070)
+# Runtime / Framework / Browser (1079)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1070)
+### Runtime / Framework / Browser (1079)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1076,3 +1076,12 @@
 | [GHSA-gfgj-gxx9-389p](../entries/ghsa/GHSA-gfgj-gxx9-389p) 🦠 📄 | mtsso-moa-feature-probe (npm) | unknown | mtsso-moa-feature-probe = 10.1.0 | 無修復版 |
 | [CVE-2023-32435](../entries/2023/030000/CVE-2023-32435) 🔥 📄 | WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；Apple 通告未給 CVSS 自評 inconclusive）) | Safari <16.4、iPadOS／iPhone OS <15.7.7 及 16.0–<16.4、macOS 13.0–<13.3（NVD CPE 口徑）；Apple HT213670（macOS Ventura 13.3，條目 2023-06-21 加入、2023-08-01 更新）與 HT213811（iOS 15.7.7／iPadOS 15.7.7）均載本 CVE | macOS Ventura 13.3、Safari 16.4、iOS 16.4／iPadOS 16.4、iOS 15.7.7／iPadOS 15.7.7（NVD 描述） |
 | [CVE-2023-32439](../entries/2023/030000/CVE-2023-32439) 🔥 📄 | WebKit | 3.1 8.8 (nvd@nist.gov（NVD Primary；CNA Secondary 與 GHSA 同分同向量；Apple 通告未給 CVSS 自評 inconclusive）) | Safari <16.5.1、iPadOS／iPhone OS <15.7.7 及 16.0–<16.5.1、macOS 13.0–<13.4.1（NVD CPE 口徑，另有其他分支配置見 NVD 原文）；Apple HT213813（macOS Ventura 13.4.1）與 HT213811（iOS 15.7.7／iPadOS 15.7.7）均載本 CVE | iOS 16.5.1／iPadOS 16.5.1、iOS 15.7.7／iPadOS 15.7.7、macOS Ventura 13.4.1、Safari 16.5.1（NVD 描述／Apple 通告） |
+| [CVE-2016-9079](../entries/2016/000000/CVE-2016-9079) 🔥 📄 | Firefox / Firefox ESR / Thunderbird | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 為 3.0 同分同向量；廠商定性 critical、未給 CVSS 自評 inconclusive）); 2.0 5.0 (nvd@nist.gov（NVD Primary v2，並列）) | Firefox <50.0.2、Firefox ESR <45.5.1、Thunderbird <45.5.1（廠商 MFSA2016-92／NVD 描述） | Firefox 50.0.2、Firefox ESR 45.5.1、Thunderbird 45.5.1（MFSA2016-92 Fixed in） |
+| [CVE-2023-3079](../entries/2023/000000/CVE-2023-3079) 🔥 📄 | Chrome V8 | 3.1 8.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；廠商定性 High、未給 CVSS 自評 inconclusive）) | Google Chrome <114.0.5735.110（NVD 描述；廠商更新頁 Windows 為 114.0.5735.110、Mac／Linux 為 114.0.5735.106） | Chrome 114.0.5735.110（Windows）、114.0.5735.106（Mac／Linux）（廠商 Stable Channel Update，2023-06-05） |
+| [CVE-2023-32409](../entries/2023/030000/CVE-2023-32409) 🔥 📄 | WebKit | 3.1 8.6 (nvd@nist.gov（NVD Primary；GHSA 同分同向量；Apple 通告未給 CVSS 自評 inconclusive）) | Safari <16.5、iOS／iPadOS 15.0–<15.7.8 及 16.0–<16.5、macOS 13.0–<13.4、tvOS <16.5、watchOS <9.5（NVD CPE 口徑） | watchOS 9.5、tvOS 16.5、macOS Ventura 13.4、iOS 15.7.8／iPadOS 15.7.8、Safari 16.5、iOS 16.5／iPadOS 16.5（NVD 描述／Apple HT213757 等通告） |
+| [GHSA-5cp2-4275-j6mq](../entries/ghsa/GHSA-5cp2-4275-j6mq) 🦠 📄 | adalflow-common (PyPI) | unknown | adalflow-common = 0.1798155361.0 | 無修復版 |
+| [GHSA-6vh8-p8w5-5x5q](../entries/ghsa/GHSA-6vh8-p8w5-5x5q) 🦠 📄 | adalflow (PyPI) | unknown | adalflow = 1.1.5、1.1.6、1.1.7、1.1.8、1.1.9、1.1.10、1.1.11、1.1.12、1.1.13 | 無修復版 |
+| [GHSA-8gpv-8vf9-f4c6](../entries/ghsa/GHSA-8gpv-8vf9-f4c6) 🦠 📄 | adalflow-runtime (PyPI) | unknown | adalflow-runtime = 0.499485.0、0.499486.0、0.1798150875.0、0.1798153140.0、0.1798153224.0、0.1798153762.0、0.1798154024.0 | 無修復版 |
+| [GHSA-974j-w63w-4x45](../entries/ghsa/GHSA-974j-w63w-4x45) 🦠 📄 | zz-probe-387217693 (PyPI) | unknown | zz-probe-387217693 = 0.0.1 | 無修復版 |
+| [GHSA-wrcv-rr7p-w2rg](../entries/ghsa/GHSA-wrcv-rr7p-w2rg) 🦠 📄 | alkosw4r (PyPI) | unknown | alkosw4r = 1.0.0 | 無修復版 |
+| [GHSA-xqr4-x5vq-w8ph](../entries/ghsa/GHSA-xqr4-x5vq-w8ph) 🦠 📄 | acme-internal (PyPI) | unknown | acme-internal = 1.0.0 | 無修復版 |

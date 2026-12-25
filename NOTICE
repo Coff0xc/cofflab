@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-24): 3477 entries, 3568 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3514 entries, 3605 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -111,6 +111,9 @@ CVE-2015-5477
 CVE-2015-7755
   sources/juniper-jsa10713      license unknown
                                 https://supportportal.juniper.net/s/article/2015-12-Out-of-Cycle-Security-Bulletin-ScreenOS-Multiple-Security-issues-with-ScreenOS-CVE-2015-7755-CVE-2015-7756
+CVE-2016-0165
+  sources/microsoft-ms16-039-advisory  license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-039
 CVE-2016-10033
   sources/phpmailer-advisory    license unknown
                                 https://github.com/PHPMailer/PHPMailer/wiki/About-the-CVE-2016-10033-and-CVE-2016-10045-vulnerabilities
@@ -126,6 +129,9 @@ CVE-2016-3714
 CVE-2016-7836
   sources/skysea-vendor-advisory  license unknown
                                 https://www.skyseaclientview.net/news/161221/
+CVE-2016-9079
+  sources/mozilla-mfsa2016-92-advisory  license unknown
+                                https://www.mozilla.org/en-US/security/advisories/mfsa2016-92/
 CVE-2017-0143
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -222,12 +228,18 @@ CVE-2019-1297
 CVE-2019-16278
   sources/nostromo-advisory     license unknown
                                 https://www.nazgul.ch/dev/nostromo_cl.txt
+CVE-2019-17621
+  sources/dlink-sap10147-advisory  license unknown
+                                https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10147
 CVE-2019-19006
   sources/sangoma-freepbx-cve-2019-19006  license unknown
                                 https://community.freepbx.org/t/freepbx-security-vulnerability-sec-2019-001/62772
 CVE-2019-19207
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c9mw-j2hr-q3qj
+CVE-2019-20500
+  sources/dlink-sap10113-advisory  license unknown
+                                https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10113
 CVE-2019-25782
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -261,6 +273,9 @@ CVE-2020-10547
 CVE-2020-11023
   sources/jquery-ghsa-jpcq-cgw6-v4j6  license unknown
                                 https://github.com/jquery/jquery/security/advisories/GHSA-jpcq-cgw6-v4j6
+CVE-2020-12641
+  sources/roundcube-security-updates-1-4-4  license unknown
+                                https://roundcube.net/news/2020/04/29/security-updates-1.4.4-1.3.11-and-1.2.10
 CVE-2020-13965
   sources/roundcube-advisory    license unknown
                                 https://roundcube.net/news/2020/06/02/security-updates-1.4.5-and-1.3.12
@@ -306,6 +321,9 @@ CVE-2020-29574
 CVE-2020-3259
   sources/cisco-advisory        license unknown
                                 https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-info-disclose-9eJtycMB
+CVE-2020-35730
+  sources/roundcube-security-updates-1-4-10  license unknown
+                                https://roundcube.net/news/2020/12/27/security-updates-1.4.10-1.3.16-and-1.2.13
 CVE-2020-6819
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -348,6 +366,24 @@ CVE-2021-22681
 CVE-2021-23758
   sources/ghsa-advisory         license unknown
                                 https://github.com/michaelschwarz/Ajax.NET-Professional/security/advisories/GHSA-6r7c-6w96-8pvw
+CVE-2021-25371
+  sources/samsung-smr-mar-2021-advisory  license unknown
+                                https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=3
+CVE-2021-25372
+  sources/samsung-smr-mar-2021-advisory  license unknown
+                                https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=3
+CVE-2021-25394
+  sources/samsung-smr-may-2021-advisory  license unknown
+                                https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=5
+CVE-2021-25395
+  sources/samsung-smr-may-2021-advisory  license unknown
+                                https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=5
+CVE-2021-25487
+  sources/samsung-smr-oct-2021-advisory  license unknown
+                                https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=10
+CVE-2021-25489
+  sources/samsung-smr-oct-2021-advisory  license unknown
+                                https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=10
 CVE-2021-26086
   sources/atlassian-jraserver-72695  license unknown
                                 https://jira.atlassian.com/browse/JRASERVER-72695
@@ -363,6 +399,9 @@ CVE-2021-27137
 CVE-2021-27876
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2021-29256
+  sources/arm-mali-gpu-advisory  license unknown
+                                https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
 CVE-2021-30952
   sources/apple-webkit-cve-2021-30952  license unknown
                                 https://support.apple.com/en-us/102761
@@ -405,6 +444,9 @@ CVE-2021-43226
 CVE-2021-43798
   sources/grafana-ghsa-advisory  license unknown
                                 https://github.com/grafana/grafana/security/advisories/GHSA-8pjx-jj86-j47p
+CVE-2021-44026
+  sources/roundcube-security-updates-1-4-12  license unknown
+                                https://roundcube.net/news/2021/11/12/security-updates-1.4.12-and-1.3.17-released
 CVE-2021-44207
   sources/mandiant-mndt-2021-0012  license unknown
                                 https://github.com/mandiant/Vulnerability-Disclosures/blob/master/MNDT-2021-0012/MNDT-2021-0012.md
@@ -471,6 +513,9 @@ CVE-2022-26925
 CVE-2022-29303
   sources/jvn-jvnvu92327282-advisory  license unknown
                                 https://jvn.jp/en/vu/JVNVU92327282/
+CVE-2022-31199
+  sources/netwrix-adv-2022-003-advisory  license unknown
+                                https://security.netwrix.com/Account/SignIn?ReturnUrl=%2FAdvisories%2FADV-2022-003
 CVE-2022-3180
   sources/wordfence-wpgateway   license unknown
                                 https://www.wordfence.com/blog/2022/09/psa-zero-day-vulnerability-in-wpgateway-actively-exploited-in-the-wild/
@@ -522,6 +567,12 @@ CVE-2023-20269
 CVE-2023-20273
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-iosxe-webui-privesc-j22SaA4z
+CVE-2023-20867
+  sources/vmware-vmsa-2023-0013-advisory  license unknown
+                                https://www.vmware.com/security/advisories/VMSA-2023-0013.html
+CVE-2023-20887
+  sources/vmware-vmsa-2023-0012-advisory  license unknown
+                                https://www.vmware.com/security/advisories/VMSA-2023-0012.html
 CVE-2023-21237
   sources/google-advisory       license unknown
                                 https://source.android.com/docs/security/bulletin/pixel/2023-06-01
@@ -579,6 +630,12 @@ CVE-2023-27524
 CVE-2023-27532
   sources/veeam-kb4424-advisory  license unknown
                                 https://www.veeam.com/kb4424
+CVE-2023-27992
+  sources/zyxel-nas-advisory    license unknown
+                                https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-pre-authentication-command-injection-vulnerability-in-nas-products
+CVE-2023-27997
+  sources/fortinet-fg-ir-23-097-advisory  license unknown
+                                https://www.fortiguard.com/psirt/FG-IR-23-097
 CVE-2023-28229
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-28229
@@ -588,6 +645,12 @@ CVE-2023-28434
 CVE-2023-28461
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-pj35-hgmm-7fgg
+CVE-2023-2868
+  sources/barracuda-esg-vulnerability-advisory  license unknown
+                                https://www.barracuda.com/company/legal/esg-vulnerability
+CVE-2023-28771
+  sources/zyxel-firewall-command-injection-advisory  license unknown
+                                https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-remote-command-injection-vulnerability-of-firewalls
 CVE-2023-29298
   sources/adobe-apsb23-40-advisory  license unknown
                                 https://helpx.adobe.com/security/products/coldfusion/apsb23-40.html
@@ -603,6 +666,9 @@ CVE-2023-29360
 CVE-2023-29552
   sources/bitsight-advisory     license unknown
                                 https://www.bitsight.com/blog/new-high-severity-vulnerability-cve-2023-29552-discovered-service-location-protocol-slp
+CVE-2023-3079
+  sources/google-chrome-stable-update-advisory  license unknown
+                                https://chromereleases.googleblog.com/2023/06/stable-channel-update-for-desktop.html
 CVE-2023-32046
   sources/microsoft-msrc-advisory  license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2023-32046
@@ -612,6 +678,24 @@ CVE-2023-32049
 CVE-2023-32315
   sources/ignite-realtime-openfire-advisory  license unknown
                                 https://github.com/igniterealtime/Openfire/security/advisories/GHSA-gw42-f939-fhvm
+CVE-2023-32409
+  sources/apple-ht213757-advisory  license unknown
+                                https://support.apple.com/en-us/HT213757
+CVE-2023-32434
+  sources/apple-ht213811-advisory  license unknown
+                                https://support.apple.com/en-us/HT213811
+CVE-2023-32435
+  sources/apple-ht213670-advisory  license unknown
+                                https://support.apple.com/en-us/HT213670
+CVE-2023-32439
+  sources/apple-ht213813-advisory  license unknown
+                                https://support.apple.com/en-us/HT213813
+CVE-2023-33009
+  sources/zyxel-firewall-buffer-overflow-advisory  license unknown
+                                https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-multiple-buffer-overflow-vulnerabilities-of-firewalls
+CVE-2023-33010
+  sources/zyxel-firewall-buffer-overflow-advisory  license unknown
+                                https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-multiple-buffer-overflow-vulnerabilities-of-firewalls
 CVE-2023-33063
   sources/qualcomm-bulletin     license unknown
                                 https://www.qualcomm.com/company/product-security/bulletins/december-2023-bulletin
@@ -633,6 +717,9 @@ CVE-2023-34048
 CVE-2023-34192
   sources/zimbra-security-advisories  license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
+CVE-2023-34362
+  sources/progress-moveit-transfer-advisory  license unknown
+                                https://community.progress.com/s/article/MOVEit-Transfer-Critical-Vulnerability-31May2023
 CVE-2023-35078
   sources/ivanti-epmm-advisory  license unknown
                                 https://forums.ivanti.com/s/article/CVE-2023-35078-Remote-unauthenticated-API-access-vulnerability?language=en_US
@@ -690,6 +777,9 @@ CVE-2023-36847
 CVE-2023-36851
   sources/juniper-advisory      license unknown
                                 https://supportportal.juniper.net/JSA72300
+CVE-2023-36874
+  sources/microsoft-msrc-advisory  license unknown
+                                https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2023-36874
 CVE-2023-36884
   sources/microsoft-msrc-advisory  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-36884
@@ -8928,6 +9018,9 @@ GHSA-57w8-mw9h-3hgw
 GHSA-5chq-6c9c-j7pc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5chq-6c9c-j7pc
+GHSA-5cp2-4275-j6mq
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-5cp2-4275-j6mq
 GHSA-5cqr-qg4r-v426
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5cqr-qg4r-v426
@@ -9084,6 +9177,9 @@ GHSA-6v64-pf38-j67p
 GHSA-6vg7-v3rm-p47r
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6vg7-v3rm-p47r
+GHSA-6vh8-p8w5-5x5q
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-6vh8-p8w5-5x5q
 GHSA-6vxf-36jm-44c8
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6vxf-36jm-44c8
@@ -9267,6 +9363,9 @@ GHSA-8c9h-f7f3-mmqf
 GHSA-8cc3-grv8-gq4f
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8cc3-grv8-gq4f
+GHSA-8gpv-8vf9-f4c6
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-8gpv-8vf9-f4c6
 GHSA-8h6m-467c-5fwg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8h6m-467c-5fwg
@@ -9366,6 +9465,9 @@ GHSA-95w7-9vg2-7fr7
 GHSA-96h6-877q-32wv
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-96h6-877q-32wv
+GHSA-974j-w63w-4x45
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-974j-w63w-4x45
 GHSA-97ff-p4fw-9xpj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-97ff-p4fw-9xpj
@@ -10491,6 +10593,9 @@ GHSA-wq6g-hg93-jv76
 GHSA-wqrr-7vh6-5wcm
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wqrr-7vh6-5wcm
+GHSA-wrcv-rr7p-w2rg
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-wrcv-rr7p-w2rg
 GHSA-wrj2-mrjc-mw8q
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-wrj2-mrjc-mw8q
@@ -10572,6 +10677,9 @@ GHSA-xppx-qcw2-2rr2
 GHSA-xq7x-pqmx-c786
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-xq7x-pqmx-c786
+GHSA-xqr4-x5vq-w8ph
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-xqr4-x5vq-w8ph
 GHSA-xr53-m4f4-3446
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-xr53-m4f4-3446
@@ -10619,3 +10727,6 @@ moxa-mgate-5121-2026-arping-command-injection
 moxa-mgate-5121-2026-diff-command-injection
   sources/0day-rubbish-advisory  license unknown
                                 https://0day-rubbish.com/blog/diff-command-injection-root-rce
+papercut-ng-mf-2026-ai-exploit-chain
+  sources/papercut-advisory     license unknown
+                                https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/
