@@ -1,0 +1,106 @@
+{
+  "ghsa_id": "GHSA-h5w8-x64p-fffx",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-h5w8-x64p-fffx",
+  "html_url": "https://github.com/advisories/GHSA-h5w8-x64p-fffx",
+  "summary": "Malicious code in centaur-sdk (PyPI)",
+  "description": "## Source: kam193 (58795db9e608392f049c6f91998ae93f34909359fa27dd412e556033e904e217)\nInstalling the package or importing the module exfiltrates basic information about the host, and the package has no other purpose.\n\n\n---\n\nCategory: PROBABLY_PENTEST - Packages looking like typical pentest packages, but also anything that looks like testing, exploring pre-prepared kits, research & co, with clearly low-harm possibilities.\n\n\nCampaign: GENERIC-standard-pypi-install-pentest\n\n\nReasons (based on the campaign):\n\n\n - The package contains code to exfiltrate basic data from the system, like IP or username. It has a limited risk.\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/2e24b4045693b2322ae368dc6d81e3e5f9785481/osv/malicious/pypi/centaur-sdk/MAL-2026-22354.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-h5w8-x64p-fffx",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/centaur-sdk",
+    "https://github.com/ossf/malicious-packages/blob/2e24b4045693b2322ae368dc6d81e3e5f9785481/osv/malicious/pypi/centaur-sdk/MAL-2026-22354.json",
+    "https://github.com/advisories/GHSA-h5w8-x64p-fffx"
+  ],
+  "published_at": "2026-12-25T09:30:22Z",
+  "updated_at": "2026-12-25T09:30:25Z",
+  "github_reviewed_at": "2026-12-25T09:30:22Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "centaur-sdk"
+      },
+      "vulnerable_version_range": "= 0.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "centaur-sdk"
+      },
+      "vulnerable_version_range": "= 0.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "centaur-sdk"
+      },
+      "vulnerable_version_range": "= 0.1.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "centaur-sdk"
+      },
+      "vulnerable_version_range": "= 0.2.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "centaur-sdk"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "centaur-sdk"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
