@@ -1,0 +1,23 @@
+id: GHSA-88v9-859v-8453
+category: runtime
+aliases: []
+product: bitget-wallet-cli (PyPI)
+vendor: PyPI
+cwe:
+- CWE-506
+affected: = 1.0.0
+fixed: 無修復版
+advisory:
+- name: GHSA-88v9-859v-8453
+  url: https://github.com/advisories/GHSA-88v9-859v-8453
+  published: '2026-12-25'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例以 GHSA 通告源入庫，包代碼不收、永不執行。通告載 proxy 載入惡意依賴，活動 2026-12-bitget-wallet-skill，類別 crypto 相關竊取。通告無修復版本（first_patched_version 為空）。本倉未執行任何包代碼，僅收 GHSA 通告快照。Repro 2026-12-25：通告快照核對吻合（type=malware、CWE-506、= 1.0.0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-25'
+purl:
+- pkg:pypi/bitget-wallet-cli
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory

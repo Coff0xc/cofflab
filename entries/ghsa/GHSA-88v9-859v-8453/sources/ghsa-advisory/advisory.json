@@ -1,0 +1,62 @@
+{
+  "ghsa_id": "GHSA-88v9-859v-8453",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-88v9-859v-8453",
+  "html_url": "https://github.com/advisories/GHSA-88v9-859v-8453",
+  "summary": "Malicious code in bitget-wallet-cli (PyPI)",
+  "description": "## Source: kam193 (e9d74fd871934a1571cf4780cd9944fdeb3648eff8777fcf8b433226250fbf8b)\nThe package is a proxy loading malicious dependency.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-bitget-wallet-skill\n\n\nReasons (based on the campaign):\n\n\n - crypto-related\n\n\n - exfiltration-crypto\n\n\n - action-hidden-in-lib-usage\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/023dc97009522c84d262229b03dec43632fc0995/osv/malicious/pypi/bitget-wallet-cli/MAL-2026-22347.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-88v9-859v-8453",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/bitget-wallet-cli",
+    "https://github.com/bitget-wallet-ai-lab/bitget-wallet-skill",
+    "https://github.com/ossf/malicious-packages/blob/023dc97009522c84d262229b03dec43632fc0995/osv/malicious/pypi/bitget-wallet-cli/MAL-2026-22347.json",
+    "https://github.com/advisories/GHSA-88v9-859v-8453"
+  ],
+  "published_at": "2026-12-25T03:30:27Z",
+  "updated_at": "2026-12-25T03:30:29Z",
+  "github_reviewed_at": "2026-12-25T03:30:27Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "bitget-wallet-cli"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
