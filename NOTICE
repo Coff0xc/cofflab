@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3850 entries, 3941 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3862 entries, 3953 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -438,6 +438,9 @@ CVE-2017-1000253
 CVE-2017-1000353
   sources/jenkins-advisory-cve-2017-1000353  license unknown
                                 https://www.jenkins.io/security/advisory/2017-04-26/
+CVE-2017-11317
+  sources/telerik-radasyncupload-unrestricted-file-upload  license unknown
+                                https://www.telerik.com/products/aspnet-ajax/documentation/knowledge-base/asyncupload-unrestricted-file-upload
 CVE-2017-11357
   sources/telerik-radasyncupload-idor-advisory  license unknown
                                 https://docs.telerik.com/devtools/aspnet-ajax/knowledge-base/asyncupload-insecure-direct-object-reference
@@ -795,6 +798,9 @@ CVE-2020-25078
 CVE-2020-25079
   sources/dlink-sap10180        license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10180
+CVE-2020-2509
+  sources/qnap-qsa-21-05        license unknown
+                                https://www.qnap.com/en/security-advisory/qsa-21-05
 CVE-2020-2551
   sources/oracle-advisory       license unknown
                                 https://www.oracle.com/security-alerts/cpujan2020.html
@@ -882,6 +888,9 @@ CVE-2021-22175
 CVE-2021-22555
   sources/ghsa-advisory         license unknown
                                 https://github.com/google/security-research/security/advisories/GHSA-xxx5-8mvq-3528
+CVE-2021-22600
+  sources/linux-kernel-ec6af094ea28  license unknown
+                                https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit?id=ec6af094ea28f0f2dda1a6a33b14cd57e36a9755
 CVE-2021-22681
   sources/rockwell-logix-cve-2021-22681  license unknown
                                 https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.PN1550.html
@@ -927,6 +936,9 @@ CVE-2021-26829
 CVE-2021-27137
   sources/vendor-advisory       license unknown
                                 https://svn.dd-wrt.com/changeset/45724
+CVE-2021-27852
+  sources/cert-vu-706695        license unknown
+                                https://www.kb.cert.org/vuls/id/706695
 CVE-2021-27876
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -957,12 +969,18 @@ CVE-2021-30983
 CVE-2021-31010
   sources/apple-ht212807        license unknown
                                 https://support.apple.com/en-us/HT212807
+CVE-2021-31166
+  sources/microsoft-cve-2021-31166  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-31166
 CVE-2021-31196
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-31196
 CVE-2021-3129
   sources/facade-ignition-release  license unknown
                                 https://github.com/facade/ignition/releases/tag/2.5.2
+CVE-2021-3156
+  sources/sudo-unescape-overflow  license unknown
+                                https://www.sudo.ws/security/advisories/unescape_overflow/
 CVE-2021-3199
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2021-3199
@@ -999,6 +1017,9 @@ CVE-2021-39144
 CVE-2021-39226
   sources/grafana-ghsa-69j6-29vr-p3j9  license unknown
                                 https://github.com/grafana/grafana/security/advisories/GHSA-69j6-29vr-p3j9
+CVE-2021-39793
+  sources/google-pixel-bulletin-2022-03  license unknown
+                                https://source.android.com/security/bulletin/pixel/2022-03-01
 CVE-2021-39935
   sources/gitlab-ce-ee-cve-2021-39935  license unknown
                                 https://about.gitlab.com/releases/2021/12/06/security-release-gitlab-14-5-2-released/
@@ -1020,6 +1041,12 @@ CVE-2021-41277
 CVE-2021-41357
   sources/microsoft-cve-2021-41357  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-41357
+CVE-2021-42278
+  sources/microsoft-cve-2021-42278  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-42278
+CVE-2021-42287
+  sources/microsoft-cve-2021-42287  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-42287
 CVE-2021-43226
   sources/microsoft-windows-clfs-cve-2021-43226  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-43226
@@ -1098,6 +1125,9 @@ CVE-2022-22265
 CVE-2022-22536
   sources/sap-security-note-3123396  license unknown
                                 https://launchpad.support.sap.com/#/notes/3123396
+CVE-2022-22675
+  sources/apple-ht213220        license unknown
+                                https://support.apple.com/en-us/HT213220
 CVE-2022-22706
   sources/arm-mali-gpu-kernel-driver-advisory  license unknown
                                 https://developer.arm.com/support/arm-security-updates/mali-gpu-kernel-driver
@@ -1122,6 +1152,12 @@ CVE-2022-22960
 CVE-2022-22963
   sources/spring-cve-2022-22963  license unknown
                                 https://tanzu.vmware.com/security/cve-2022-22963
+CVE-2022-22965
+  sources/spring-cve-2022-22965  license unknown
+                                https://spring.io/security/cve-2022-22965
+CVE-2022-23176
+  sources/watchguard-fireware-12-7-2  license unknown
+                                https://www.watchguard.com/support/release-notes/fireware/12/en-US/EN_ReleaseNotes_Fireware_12_7_2/index.html#Fireware/en-US/resolved_issues.html
 CVE-2022-23227
   sources/pedrib-nuuo-nvrmini-round2  license unknown
                                 https://github.com/pedrib/PoC/blob/master/advisories/NUUO/nuuo_nvrmini_round2.mkd

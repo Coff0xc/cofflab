@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-26T03:51:42Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-26T04:45:04Z</updated>
 <entry><title>GHSA-4jfx-7h3v-m2v4 oh-my-gigabytes-win32-x64 (npm)</title><id>urn:cofflab:GHSA-4jfx-7h3v-m2v4</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-4jfx-7h3v-m2v4"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2022-22965 Spring Framework</title><id>urn:cofflab:CVE-2022-22965</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-22965"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-22947 Spring Cloud Gateway</title><id>urn:cofflab:CVE-2022-22947</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-22947"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-1364 Google Chrome</title><id>urn:cofflab:CVE-2022-1364</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-1364"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-1789 WebKit</title><id>urn:cofflab:CVE-2021-1789</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-1789"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2014-2817 Microsoft Internet Explorer 6 through 11</title><id>urn:cofflab:CVE-2014-2817</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2014-2817"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2014-0546 Adobe</title><id>urn:cofflab:CVE-2014-0546</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2014-0546"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2013-7331 Microsoft Internet Explorer</title><id>urn:cofflab:CVE-2013-7331</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2013-7331"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2013-3896 Microsoft Silverlight 5</title><id>urn:cofflab:CVE-2013-3896</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2013-3896"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

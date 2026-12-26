@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1194）
+# 運行環境 / 框架 / 瀏覽器（1195）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1194)
+### 運行環境 / 框架 / 瀏覽器 (1195)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1200,3 +1200,4 @@
 | [CVE-2015-3113](../entries/2015/000000/CVE-2015-3113) 🔥 📄 | Adobe Flash Player | 3.1 9.8 (NVD); 3.1 9.8 (GHSA); 3.1 7.8 (CISA ADP); 2.0 10.0 (NVD) | Flash Player 18.0.0.161 及更早版本（Windows 與 Macintosh）、Extended Support Release 13.0.0.292 及更早 13.x 版本、Linux 版 11.2.202.466 及更早 11.x 版本（廠商 APSB15-14 Affected software versions 口徑；NVD 描述界限為低於 13.0.0.296、14.x 至 18.x 低於 18.0.0.194、Linux 低於 11.2.202.468）。 | 更新至 Desktop Runtime 18.0.0.194、Extended Support Release 13.0.0.296、Linux 版 11.2.202.468，Google Chrome 與 Internet Explorer 10/11 內建版自動更新至 18.0.0.194（廠商 APSB15-14 口徑）。 |
 | [CVE-2015-5122](../entries/2015/000000/CVE-2015-5122) 🔥 📄 | Adobe Flash Player | 3.1 9.8 (NVD); 3.1 9.8 (GHSA); 3.1 7.8 (CISA ADP); 2.0 10.0 (NVD) | Flash Player Desktop Runtime 18.0.0.203 及更早版本（Windows 與 Macintosh）、Extended Support Release 13.0.0.302 及更早版本（Windows 與 Macintosh）、Google Chrome 內建版 18.0.0.203 及更早（Windows 與 Macintosh）與 18.0.0.204 及更早（Linux）、Internet Explorer 10/11 內建版 18.0.0.203 及更早（Windows 8.0 與 8.1）、Linux 版 11.2.202.481 及更早（廠商 APSB15-18 Affected Versions 表口徑）。 | 更新至 Desktop Runtime 18.0.0.209、Extended Support Release 13.0.0.309、Google Chrome 內建版 18.0.0.209、Internet Explorer 10/11 內建版 18.0.0.209、Linux 版 11.2.202.491（廠商 APSB15-18 Solution 表口徑）。 |
 | [CVE-2015-5123](../entries/2015/000000/CVE-2015-5123) 🔥 📄 | Adobe Flash Player | 3.1 9.8 (NVD); 3.1 7.8 (NVD); 3.1 9.8 (GHSA); 2.0 10.0 (NVD) | Flash Player 13.x 至 13.0.0.302（Windows/OS X ESR）、14.x 至 18.0.0.203（Windows/OS X）、11.x 至 11.2.202.481（Linux）、12.x 至 18.0.0.204（Linux Chrome）（NVD 描述口徑）。 | 廠商原文核不到；二手存檔轉述 APSB15-18 修復版為 Desktop Runtime/Chrome/IE 18.0.0.209、ESR 13.0.0.309、Linux 11.2.202.491，Flash 已於 2020 年底終止支援，KEV 要求仍在使用時斷開連接。 |
+| [CVE-2022-22965](../entries/2022/020000/CVE-2022-22965) 🔥 📄 | Spring Framework | 3.1 9.8 (NVD); 3.1 9.8 (CISA ADP); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Spring Framework 5.3.0 至 5.3.17、5.2.19.RELEASE 及更早版本（廠商通告口徑）；已知利用前提為 JDK 9+、Apache Tomcat 為 Servlet 容器、WAR 部署、含 spring-webmvc 或 spring-webflux 依賴，Spring Boot 執行 jar 預設部署不受已知利用方式影響。 | Spring Framework 5.3.18、5.2.20.RELEASE（廠商通告 Fix version 口徑，均為 OSS 可用）。 |
