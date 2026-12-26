@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-h7vp-6jqg-xxgm
+commit: n/a
+content_sha256: 02dadbcd25134ed947def0909a6bca41ad6aa3ce88708570b66b48d24f52d2bb
+collected: '2026-12-26'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照核對吻合（type=malware、CWE-506、epismo = 1.42.0）；已掃描常見密鑰格式，無命中；包代碼未收，永不執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; package code not included'
+dropped: []
+maturity: trigger
