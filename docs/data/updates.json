@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T19:28:05Z",
+  "generated": "2026-12-26T19:48:18Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -4933,7 +4933,37 @@
         "CVE-2018-0172",
         "CVE-2018-0173",
         "CVE-2018-0174",
-        "CVE-2018-0175"
+        "CVE-2018-0175",
+        "CVE-2010-1871",
+        "CVE-2010-5326",
+        "CVE-2012-3152",
+        "CVE-2013-0632",
+        "CVE-2011-1889",
+        "CVE-2006-1547",
+        "CVE-2008-2992",
+        "CVE-2009-3129",
+        "CVE-2010-0188",
+        "CVE-2010-3333",
+        "CVE-2011-0611",
+        "CVE-2011-3544",
+        "CVE-2012-0158",
+        "CVE-2012-0391",
+        "CVE-2012-0507",
+        "CVE-2012-1535",
+        "CVE-2012-1723",
+        "CVE-2012-1856",
+        "CVE-2012-4681",
+        "CVE-2013-0640",
+        "CVE-2013-0641",
+        "CVE-2013-1347",
+        "CVE-2013-1675",
+        "CVE-2013-3346",
+        "CVE-2013-3897",
+        "CVE-2002-0367",
+        "CVE-2004-0210",
+        "CVE-2008-3431",
+        "CVE-2009-1123",
+        "CVE-2010-0232"
       ],
       "state_flipped": [
         {
@@ -5016,6 +5046,5004 @@
         },
         {
           "id": "GHSA-frc7-44gm-99qq",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-149491",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-127238",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-141170",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-120017",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-25608",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38474",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-4388",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-4576",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-29927",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-54249",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-86934",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-25856",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-48700",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-26399",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-66376",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-20963",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-61757",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-11371",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-48703",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-6204",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-6205",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-61882",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-1000353",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-10035",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-5086",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-2533",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-49706",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-48927",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-48928",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-42999",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-24989",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-48365",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-45727",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38094",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-0344",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-159194",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-28986",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-32113",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-4879",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-5217",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-23692",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-3506",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-4358",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-4040",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-21410",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-29300",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-29357",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-38203",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-47246",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-22518",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-22515",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-24489",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-37580",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-34362",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-5317",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-8735",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-21839",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-27350",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-29492",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-27926",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-5741",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-28810",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-26360",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-47986",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-5430",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-21587",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-44877",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-47966",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-0669",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-22952",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-18809",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-35587",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-36804",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-41040",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-41352",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-27593",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-35405",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26352",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22536",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26138",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-27924",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-27925",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-37042",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-2386",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-2388",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-7194",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-7195",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-38163",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-7192",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26134",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-0738",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-1428",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-19943",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-19949",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-19953",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-18362",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-29464",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1003029",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22960",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-7602",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22954",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-11317",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-27852",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-26085",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-0518",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-22941",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-42237",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-2506",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-10068",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-6340",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-6287",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-1151",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-0625",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-0631",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-27101",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-27102",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-27103",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-27104",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-41773",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-42013",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-90898",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-3059",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-3060",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-7301",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-15969",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-15976",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-15978",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-93088",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-126021",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-43472",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-2928",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-41268",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-77244",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-154786",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-0342",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-150795",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-152159",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-152160",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-152161",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-131524",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-0342",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-41225",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-11409",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-23944",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-123807",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-73570",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-127227",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-29635",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-0300",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-6973",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-20182",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-57726",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-57728",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-20122",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-20128",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-20133",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-32975",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-21529",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-53521",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-47813",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-1603",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-22681",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-20775",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-7694",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-52163",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-14733",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-20393",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-40602",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-37055",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-58034",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-64446",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-9242",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-7755",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-20352",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-59689",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-20333",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-20362",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-24363",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-8069",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-55177",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-7775",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-40799",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-54948",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-8875",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-8876",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-20281",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-20337",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-5777",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-0769",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-6543",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-33538",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-32030",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-39780",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-3935",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-11182",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-4427",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-4428",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-47729",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-44221",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-20035",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-1976",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-22457",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-1316",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-21590",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-20118",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-0111",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-40890",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-40891",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-41710",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-53704",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-57727",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-0108",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-23006",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-12686",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-28461",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-8956",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-8957",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-20481",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-47575",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-9537",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-23113",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-29824",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-9379",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-9380",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-15415",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-25280",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-7593",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-8963",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-6670",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-8190",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-20123",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-20124",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-40766",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-33044",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-33045",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-39717",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-20399",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-28995",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-39891",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-24919",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-100005",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-40655",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-20353",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-20359",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-3272",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-3273",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-3400",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-7256",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-44529",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-3259",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-36380",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-21762",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-21893",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-35082",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-46805",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-6548",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-20017",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-47565",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-49897",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-1671",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-29552",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36844",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36845",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36846",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36847",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36851",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-20198",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-20273",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-41763",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-46747",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-46748",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-4966",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-20109",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-40044",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-8361",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-6884",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-41179",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-20269",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-18368",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-35081",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-38035",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-29303",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-35078",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-3519",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-20500",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-31199",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-17621",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-20887",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-27992",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-27997",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-2868",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-28771",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-33009",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-33010",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2004-1464",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-6415",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-25717",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-6742",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-1389",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-39197",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-42948",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-41328",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-40765",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-41223",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-27518",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-42475",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-3153",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-3433",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-3236",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-40684",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26258",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-40139",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2011-4723",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-13374",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-6530",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-7445",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-24112",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-0028",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-15944",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-29499",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-6862",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-15271",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-6366",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-20821",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-30525",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-0160",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-1388",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-5330",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-16057",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-3568",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2007-3010",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-23176",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-10561",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-10562",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-45382",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-1040",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26871",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-7483",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-20028",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-9054",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-9377",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26143",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26318",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-12989",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-12991",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-16920",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-1631",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-2021",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-25223",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-7247",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0147",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-6961",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-10174",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-11021",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-1555",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-3881",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-6316",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-6334",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0125",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-4810",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-5223",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-0666",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-1187",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-3035",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2005-2773",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-2055",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-3035",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-5135",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-6277",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-6077",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-8218",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-20703",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-20708",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0179",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0180",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1652",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-11899",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-20699",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-20700",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-20701",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0151",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0154",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0155",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0156",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0158",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0159",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0161",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0167",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0172",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0175",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-45648",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-3157",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-0221",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-66516",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-0238",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-1854",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-31277",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-5281",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-3910",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-43000",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-0556",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-48503",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-3765",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-10585",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-3893",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-6558",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-12637",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-24201",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-29059",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-44309",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-21445",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-0643",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-0648",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-0497",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-0502",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38226",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-7262",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-7965",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-7971",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38189",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-0824",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38178",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-4792",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38112",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-4761",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-4947",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-5274",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-4671",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-21608",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-14667",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-41993",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-26369",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36761",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-38831",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-26359",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-38180",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-29298",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-35311",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-37450",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-38205",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-32435",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-32439",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-9079",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-3079",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-32409",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-28204",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-32373",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-2136",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-2033",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-28205",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-3163",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-3038",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-23397",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-21715",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-23529",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-11357",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-4135",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-4262",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-3723",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-3075",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-2628",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22963",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-28949",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-38406",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-2294",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-2856",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-32893",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-30333",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-30533",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-1646",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-5198",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-5030",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-5070",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-17463",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-17480",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-4990",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-6065",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-5825",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-4324",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-1297",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-2572",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-2883",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2011-0609",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2011-2462",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-0754",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-0767",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-1889",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-5054",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-1331",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2006-2492",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2007-5659",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2008-0655",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-0557",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-0563",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-1862",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-3953",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-1010",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-0310",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-2425",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-4495",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-8651",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-0034",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-0984",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-0431",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-2423",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-3896",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-7331",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-0546",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-8439",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-0074",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-0422",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-8291",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-4657",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-0022",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-0149",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-5786",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-8720",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-5002",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-11707",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-11708",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-13720",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-18426",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-0322",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-8506",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-1789",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22947",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-1364",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-9163",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-0311",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-0313",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-2502",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-3113",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-5122",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-5123",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22965",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-38646",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-1096",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-7200",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-7201",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-0037",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-5076",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-1690",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-2465",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-2551",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-2729",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-1770",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-2419",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-0189",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-2034",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-2539",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1003030",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-5410",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-1273",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-8373",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-11043",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-4171",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-7892",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-12615",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-12617",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-0130",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-0752",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-0927",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-2861",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-1823",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-2251",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-160203",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2009-3960",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26486",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-21017",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-28550",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-30762",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-30858",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-30860",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-8298",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-1938",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-46337",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-0618",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-24706",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-3993",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-0543",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-1956",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-1427",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26771",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-32793",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-37152",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-123910",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-17526",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-32202",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-33825",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-43510",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-43520",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-41974",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-21385",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-22719",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-145459",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-22769",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-37164",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-20805",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-62221",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-21042",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-41244",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-62215",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-24990",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-47827",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-59230",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-3918",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-43226",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-21043",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-6278",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-48543",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-43300",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-54085",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-33053",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-21480",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-27038",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-30397",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-30400",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-32701",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-32706",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-32709",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-31200",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-31201",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-24984",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-24985",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-24991",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-24993",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-13159",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-13160",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-50302",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-22225",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-22226",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-24200",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-24085",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-21333",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-21334",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2025-21335",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-43093",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-49039",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-30088",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-43047",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-43572",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-43573",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38217",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-43461",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38014",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38193",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38213",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-45249",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-36971",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-37085",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38106",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38107",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22948",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-38080",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-26169",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-32896",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-4610",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-30040",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-30051",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-38028",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-29988",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-21237",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-23225",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-23296",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-29745",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-29748",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-29360",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-21338",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-48618",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-34048",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-4762",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-21351",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-21412",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2024-23222",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-41990",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-6448",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36584",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36025",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36033",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36036",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-28229",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36563",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-4211",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-42824",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22265",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-41991",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-41992",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36802",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-41061",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-41064",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-27532",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-38606",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-32046",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-32049",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36884",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-25371",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-25372",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-25394",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-25395",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-25487",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-25489",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-29256",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-36874",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-20867",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-32434",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-3560",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-21492",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-29336",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1388",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-8526",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-27877",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-27878",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-28206",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-28252",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-30900",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-38181",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-26083",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22706",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-24880",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-2291",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-21823",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-23376",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-24990",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2023-21674",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26500",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26501",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-41049",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-42856",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-44698",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-25337",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-25369",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-25370",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-41073",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-41091",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-41125",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-41128",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-42827",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-19320",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-19321",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-19322",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-19323",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-3493",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-41033",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-2568",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-32917",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-37969",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-9934",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-31010",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26923",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-32894",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-30983",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-21971",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22047",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-34713",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-4344",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-7193",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-8605",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-3837",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-9907",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-30190",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2012-0151",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-0016",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-1769",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-2360",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-3153",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-4148",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-8543",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-8611",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-4655",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-4656",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-7286",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-7287",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-0638",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-1027",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-0920",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-1048",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-30883",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1130",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1385",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-41357",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-0847",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-21919",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-26904",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-0780",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-4523",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-7841",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-40450",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22718",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-20753",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-24521",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2020-2509",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-22600",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-31166",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-3156",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-39793",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-42278",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-42287",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22675",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-21551",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-28799",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-34484",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-22674",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-8405",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-8406",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-34486",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2013-3660",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-2426",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2016-0151",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-4398",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2022-21999",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-15107",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-11138",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-14839",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-8414",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2014-6332",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-4068",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-4344",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2010-4345",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1405",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2017-0101",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2018-8120",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-0543",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-0841",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1064",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1069",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1129",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1253",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-1315",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2015-2546",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-21973",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-30807",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2019-16928",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2021-41379",
           "fields": [
             "repro"
           ]
