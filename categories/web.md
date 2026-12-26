@@ -1,8 +1,8 @@
-# Web / CMS (937)
+# Web / CMS (940)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (937)
+### Web / CMS (940)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -943,3 +943,6 @@
 | [CVE-2019-6340](../entries/2019/000000/CVE-2019-6340) 🔥 📄 | Drupal Core | 3.1 8.1 (Primary); 3.1 8.1 (Secondary); 3.0 8.1 (GHSA); 2.0 6.8 (Primary) | 廠商口徑 >= 8.0.0 <8.5.11 或 >=8.6.0 <8.6.10，且須啟用 RESTful Web Services（rest）模組並允許 GET/PATCH/POST，或啟用 JSON:API（Drupal 8）、Services／RESTful Web Services（Drupal 7）等其他網路服務模組；NVD 描述口徑為 Drupal 8.5.x before 8.5.11 與 8.6.x before 8.6.10、rest 模組允許 PATCH 或 POST（未提 GET），CPE 為 8.5.0–<8.5.11 與 8.6.0–<8.6.10；GHSA 口徑另列 drupal/core 與 drupal/drupal >=7.0.0 <7.62.0、>=8.0.0 <8.5.11、>=8.6.0 <8.6.10（衝突並列，不合併） | Drupal 8.6.10（8.6.x）；Drupal 8.5.11（8.5.x 或更早）；廠商註明 Drupal 7 無須核心更新，但若干 Drupal 7 貢獻模組須更新，8.5.x 之前版本已終止支援 |
 | [CVE-2014-6287](../entries/2014/000000/CVE-2014-6287) 🔥 📄 | HTTP File Server (HFS) | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | NVD／GHSA 口徑為 Rejetto HTTP File Server（HFS／HttpFileServer）2.3x、2.3c 之前版本（NVD CPE 為 2.3 起、2.3c 之前），parserLib.pas 之 findMacroMarker 函式 | 2.3c（NVD／GHSA 以「before 2.3c」界定受影響範圍，推定 2.3c 為首個修復版；無廠商通告正文核實，修復版確認層級為 inconclusive） |
 | [CVE-2009-1151](../entries/2009/000000/CVE-2009-1151) 🔥 📄 | phpMyAdmin | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary) | 廠商／NVD／GHSA 口徑為 phpMyAdmin 2.11.x 之 2.11.9.5 之前版本與 3.x 之 3.1.3.1 之前版本，setup.php 設定產生腳本 | phpMyAdmin 2.11.9.5 或 3.1.3.1（廠商通告 Solution 口徑，或套用通告所列 patch） |
+| [CVE-2013-0625](../entries/2013/000000/CVE-2013-0625) 🔥 📄 | ColdFusion | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 6.8 (Primary) | 廠商 APSB13-03 細節與 NVD CPE、GHSA 口徑為 ColdFusion 9.0、9.0.1、9.0.2，且僅影響未啟用密碼保護或未設定密碼之客戶；廠商 APSA13-01 摘要另稱本條影響 ColdFusion 10、9.0.2、9.0.1、9.0，衝突並列（Windows、Macintosh、UNIX） | 套用廠商 APSB13-03 安全 hotfix（廠商未給新版本號，依其 technote 指示更新受影響 ColdFusion 安裝） |
+| [CVE-2013-0629](../entries/2013/000000/CVE-2013-0629) 🔥 📄 | ColdFusion | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 4.3 (Primary) | 廠商 APSB13-03 細節與 NVD CPE、GHSA 口徑均為 ColdFusion 9.0、9.0.1、9.0.2、10，且僅影響未啟用密碼保護或未設定密碼之客戶（Windows、Macintosh、UNIX） | 套用廠商 APSB13-03 安全 hotfix（廠商未給新版本號，依其 technote 指示更新 ColdFusion 9.0、9.0.1、9.0.2、10 安裝） |
+| [CVE-2013-0631](../entries/2013/000000/CVE-2013-0631) 🔥 📄 | ColdFusion | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 5.0 (Primary) | 廠商 APSB13-03 細節與 NVD CPE、GHSA 口徑均為 ColdFusion 9.0、9.0.1、9.0.2（Windows、Macintosh、UNIX）；廠商 APSA13-01 受影響清單另列 ColdFusion 10 為整批受影響版本，惟其逐條說明亦僅列 9.0.2、9.0.1、9.0，衝突並列 | 套用廠商 APSB13-03 安全 hotfix（廠商未給新版本號，依其 technote 指示更新 ColdFusion 9.0、9.0.1、9.0.2 安裝） |

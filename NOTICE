@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3984 entries, 4075 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3997 entries, 4088 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -69,6 +69,9 @@ CVE-2009-3459
 CVE-2009-3953
   sources/adobe-apsb10-02       license unknown
                                 http://www.adobe.com/support/security/bulletins/apsb10-02.html
+CVE-2009-3960
+  sources/adobe-blazeds-ghsa-5wf6-gpr3-53cq  license unknown
+                                https://github.com/advisories/GHSA-5wf6-gpr3-53cq
 CVE-2009-4324
   sources/adobe-apsa09-07       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa09-07.html
@@ -198,6 +201,15 @@ CVE-2013-0422
 CVE-2013-0431
   sources/oracle-java-cpu-feb-2013  license unknown
                                 https://www.oracle.com/security-alerts/javacpufeb2013.html
+CVE-2013-0625
+  sources/adobe-coldfusion-ghsa-mhww-rmfc-8prf  license unknown
+                                https://github.com/advisories/GHSA-mhww-rmfc-8prf
+CVE-2013-0629
+  sources/adobe-coldfusion-ghsa-36vv-8mxf-q4m6  license unknown
+                                https://github.com/advisories/GHSA-36vv-8mxf-q4m6
+CVE-2013-0631
+  sources/adobe-coldfusion-ghsa-g47v-r4wh-wjrq  license unknown
+                                https://github.com/advisories/GHSA-g47v-r4wh-wjrq
 CVE-2013-0643
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rv96-qgg3-4gv7
@@ -390,6 +402,9 @@ CVE-2015-2426
 CVE-2015-2502
   sources/microsoft-ms15-093    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-093
+CVE-2015-2546
+  sources/microsoft-win32k-ms15-097  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-097
 CVE-2015-3035
   sources/tp-link-archer-ghsa-4qv6-46qm-w9fg  license unknown
                                 https://github.com/advisories/GHSA-4qv6-46qm-w9fg
@@ -522,6 +537,9 @@ CVE-2016-4657
 CVE-2016-5198
   sources/google-chrome-stable-20161101  license unknown
                                 https://chromereleases.googleblog.com/2016/11/stable-channel-update-for-desktop.html
+CVE-2016-6277
+  sources/netgear-multiple-routers-psv-2016-0245  license unknown
+                                http://kb.netgear.com/000036386/CVE-2016-582384
 CVE-2016-6366
   sources/cisco-sa-20160817-asa-snmp  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160817-asa-snmp
@@ -645,6 +663,9 @@ CVE-2017-5521
 CVE-2017-5982
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4x55-4hhv-gr9v
+CVE-2017-6077
+  sources/netgear-dgn2200-ghsa-hjrc-qggq-2w49  license unknown
+                                https://github.com/advisories/GHSA-hjrc-qggq-2w49
 CVE-2017-6316
   sources/citrix-netscaler-sd-wan-ghsa-9f8x-323m-6vw4  license unknown
                                 https://github.com/advisories/GHSA-9f8x-323m-6vw4
@@ -1146,6 +1167,9 @@ CVE-2020-7247
 CVE-2020-7796
   sources/synacor-zimbra-cve-2020-7796  license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Releases/8.8.15/P7
+CVE-2020-8218
+  sources/pulse-secure-connect-secure-ghsa-29h7-cpmq-mh8j  license unknown
+                                https://github.com/advisories/GHSA-29h7-cpmq-mh8j
 CVE-2020-9054
   sources/zyxel-nas-firewall-rce  license unknown
                                 https://www.zyxel.com/support/remote-code-execution-vulnerability-of-NAS-products.shtml
@@ -1188,6 +1212,9 @@ CVE-2021-21311
 CVE-2021-21551
   sources/dell-dsa-2021-088     license unknown
                                 https://www.dell.com/support/kbdoc/en-us/000186019/dsa-2021-088-dell-client-platform-security-update-for-dell-driver-insufficient-access-control-vulnerability
+CVE-2021-21973
+  sources/vmware-vcenter-server-vmsa-2021-0002  license unknown
+                                https://www.vmware.com/security/advisories/VMSA-2021-0002.html
 CVE-2021-21975
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-px27-325w-m34c
@@ -1440,6 +1467,12 @@ CVE-2022-1364
 CVE-2022-1388
   sources/f5-k23605346          license unknown
                                 https://my.f5.com/manage/s/article/K23605346
+CVE-2022-20703
+  sources/cisco-rv-series-ka9pk6d  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-smb-mult-vuln-KA9PK6D
+CVE-2022-20708
+  sources/cisco-rv-series-ka9pk6d  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-smb-mult-vuln-KA9PK6D
 CVE-2022-20775
   sources/cisco-sd-wan-cve-2022-20775  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sd-wan-priv-E6e8tEdF
@@ -1557,6 +1590,9 @@ CVE-2022-26352
 CVE-2022-26485
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2022-26486
+  sources/mozilla-firefox-mfsa2022-09  license unknown
+                                https://www.mozilla.org/security/advisories/mfsa2022-09/
 CVE-2022-26500
   sources/veeam-kb4288          license unknown
                                 https://www.veeam.com/kb4288
@@ -11844,6 +11880,9 @@ GHSA-v4xv-jqh7-hmrc
 GHSA-v555-j6q3-xm62
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v555-j6q3-xm62
+GHSA-v5mq-w32q-3jmg
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-v5mq-w32q-3jmg
 GHSA-v63x-v996-q473
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v63x-v996-q473

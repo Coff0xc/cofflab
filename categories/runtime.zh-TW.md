@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1228）
+# 運行環境 / 框架 / 瀏覽器（1231）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1228)
+### 運行環境 / 框架 / 瀏覽器 (1231)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1234,3 +1234,6 @@
 | [CVE-2012-1823](../entries/2012/000000/CVE-2012-1823) 🔥 📄 | PHP (php-cgi) | 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary) | NVD／GHSA 口徑為 PHP 5.3.12 之前及 5.4.x 於 5.4.2 之前，且設定為 CGI 指令稿（php-cgi）時；NVD CPE 口徑為 php <5.3.12 及 5.4.0–<5.4.2，另列多款作業系統與發行版；廠商明言 Apache 加 mod_php 與 nginx 加 php-fpm 不受影響，僅特定 CGI 設定受影響 | PHP 5.3.12 與 5.4.2 為廠商最初宣稱之修復版，惟廠商 2012-05-06 後續公告明言 5.3.12／5.4.2 未修復 CVE-2012-1823 之全部變體，完整修復須升級至 5.3.13 或 5.4.3（ChangeLog 記為改善修復，另編 CVE-2012-2311）；NVD／GHSA 之 before 界限仍以 5.3.12／5.4.2 為準（衝突並列，不合併） |
 | [CVE-2013-2251](../entries/2013/000000/CVE-2013-2251) 🔥 📄 | Apache Struts 2 | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 9.3 (Primary) | 廠商 S2-016 口徑為 Struts 2.0.0 至 2.3.15；NVD 描述口徑為 Apache Struts 2.0.0 through 2.3.15，NVD CPE 口徑為 struts 2.0.0 至 2.3.15（含），另列 Archiva、Fujitsu Interstage BPM Analytics、Oracle Siebel Apps e-Billing 等下游產品，GHSA Maven 口徑僅列 org.apache.struts:struts2-core <2.3.15.1（衝突並列，不合併） | Apache Struts 2.3.15.1（廠商 S2-016 明載 Developers should immediately upgrade to Struts 2.3.15.1，GHSA first_patched_version 亦為 2.3.15.1） |
 | [CVE-2026-160203](../entries/2026/160000/CVE-2026-160203) 📄 | Project Zomboid | 3.1 8.8 (Primary); 4.0 8.7 (Secondary) | Project Zomboid Build 42.23 之前 | Project Zomboid Build 42.23 |
+| [CVE-2009-3960](../entries/2009/000000/CVE-2009-3960) 🔥 📄 | BlazeDS | 3.1 6.5 (Primary); 3.1 6.5 (Secondary); 3.1 6.5 (GHSA); 2.0 4.3 (Primary) | 廠商 APSB10-05 與 NVD CPE、GHSA 口徑為 BlazeDS 3.2 及更早版本，並及於內含 BlazeDS 之 LiveCycle 8.0.1、8.2.1、9.0，LiveCycle Data Services 2.5.1、2.6.1、3.0，Flex Data Services 2.0.1，ColdFusion 7.0.2、8.0、8.0.1、9.0 | 套用廠商 APSB10-05 逐產品 patch，BlazeDS 3.2 以 patch zip 內 flex-messaging-core.jar 與 flex-messaging-common.jar 覆寫 WEB-INF/lib，夜間建置已修復於 BlazeDS 3.x build 12617 及之後與 Trunk build 12583 及之後，其餘產品依通告逐項套用 patch 安裝程式（廠商未給單一新版本號） |
+| [CVE-2022-26486](../entries/2022/020000/CVE-2022-26486) 🔥 📄 | Firefox | 3.1 9.6 (Primary); 3.1 9.6 (Secondary); 3.1 9.6 (GHSA) | 廠商與 NVD 描述口徑為 Firefox 小於 97.0.2、Firefox ESR 小於 91.6.1、Firefox for Android 小於 97.3.0、Thunderbird 小於 91.6.2、Focus 小於 97.3.0；NVD CPE 口徑為 firefox esr 小於 91.6.1、firefox 小於 97.0.2、firefox_focus 小於 97.3.0、firefox_mobile android 小於 97.3.0、thunderbird 小於 91.6.2；GHSA vulnerabilities 為空陣列，未列版本範圍 | Firefox 97.0.2、Firefox ESR 91.6.1、Firefox for Android 97.3.0、Focus 97.3.0、Thunderbird 91.6.2 |
+| [GHSA-v5mq-w32q-3jmg](../entries/ghsa/GHSA-v5mq-w32q-3jmg) 🦠 📄 | httpfetch (PyPI) | unknown | httpfetch = 1.0.0、1.1.0、2.0.0、2.1.0 | 無修復版 |
