@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3825 entries, 3916 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3838 entries, 3929 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -93,6 +93,9 @@ CVE-2010-3904
 CVE-2010-3962
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2010-5330
+  sources/ubiquiti-airos-security-exploit-updated-firmware  license unknown
+                                https://community.ubnt.com/t5/airMAX-General-Discussion/AirOS-Security-Exploit-Updated-Firmware/td-p/212974
 CVE-2011-0609
   sources/adobe-apsa11-01       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa11-01.html
@@ -207,6 +210,9 @@ CVE-2014-0502
 CVE-2014-0546
   sources/adobe-apsb14-19       license unknown
                                 https://helpx.adobe.com/security/products/reader/apsb14-19.html
+CVE-2014-0780
+  sources/cisa-icsa-14-107-02   license unknown
+                                https://www.cisa.gov/news-events/ics-advisories/icsa-14-107-02
 CVE-2014-100005
   sources/dlink-advisory        license unknown
                                 https://legacy.us.dlink.com/pages/product.aspx?id=4587b63118524aec911191cc81605283
@@ -345,6 +351,9 @@ CVE-2016-3427
 CVE-2016-3714
   sources/imagemagick-advisory  license unknown
                                 https://www.imagemagick.org/discourse-server/viewtopic.php?f=4&t=29588
+CVE-2016-4523
+  sources/cisa-icsa-16-159-01   license unknown
+                                https://www.cisa.gov/news-events/ics-advisories/icsa-16-159-01
 CVE-2016-4655
   sources/apple-ht207107        license unknown
                                 https://support.apple.com/HT207107
@@ -546,9 +555,15 @@ CVE-2018-6065
 CVE-2018-6530
   sources/dlink-sap10105        license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10105
+CVE-2018-6882
+  sources/zimbra-releases-8-8-7  license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Releases/8.8.7
 CVE-2018-7445
   sources/ghsa-v596-x9hf-63gj   license unknown
                                 https://github.com/advisories/GHSA-v596-x9hf-63gj
+CVE-2018-7841
+  sources/schneider-sevd-2019-071-02  license unknown
+                                https://www.schneider-electric.com/ww/en/download/document/SEVD-2019-071-02
 CVE-2018-8589
   sources/microsoft-msrc-cve-2018-8589  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8589
@@ -576,6 +591,9 @@ CVE-2019-0703
 CVE-2019-0880
   sources/microsoft-msrc-cve-2019-0880  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0880
+CVE-2019-1003029
+  sources/jenkins-security-advisory-2019-03-06  license unknown
+                                https://www.jenkins.io/security/advisory/2019-03-06/
 CVE-2019-1068
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1068
@@ -612,6 +630,9 @@ CVE-2019-1388
 CVE-2019-15271
   sources/cisco-sa-20191106-sbrv-cmd-x  license unknown
                                 https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20191106-sbrv-cmd-x
+CVE-2019-16057
+  sources/d-link-dns-320-firmware-2-06b01  license unknown
+                                http://legacyfiles.us.dlink.com/DNS-320/REVA/FIRMWARE/DNS-320_REVA_RELEASE_NOTES_v2.06B01.pdf
 CVE-2019-16278
   sources/nostromo-advisory     license unknown
                                 https://www.nazgul.ch/dev/nostromo_cl.txt
@@ -636,6 +657,9 @@ CVE-2019-25782
 CVE-2019-3010
   sources/oracle-solaris-2019-10  license unknown
                                 http://www.oracle.com/technetwork/security-advisory/cpuoct2019-5072832.html
+CVE-2019-3568
+  sources/facebook-cve-2019-3568  license unknown
+                                https://www.facebook.com/security/advisories/cve-2019-3568
 CVE-2019-3929
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -954,6 +978,9 @@ CVE-2021-4034
 CVE-2021-40407
   sources/talos-2021-1424       license unknown
                                 https://talosintelligence.com/vulnerability_reports/TALOS-2021-1424
+CVE-2021-40450
+  sources/microsoft-cve-2021-40450  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-40450
 CVE-2021-40655
   sources/dlink-advisory        license unknown
                                 https://legacy.us.dlink.com/pages/product.aspx?id=2b09e95d90ff4cb38830ecc04c89cee5
@@ -1005,6 +1032,9 @@ CVE-2022-0847
 CVE-2022-0995
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/cve-2022-0995
+CVE-2022-1364
+  sources/google-chrome-stable-20220414  license unknown
+                                https://chromereleases.googleblog.com/2022/04/stable-channel-update-for-desktop_14.html
 CVE-2022-1388
   sources/f5-k23605346          license unknown
                                 https://my.f5.com/manage/s/article/K23605346
@@ -1041,6 +1071,9 @@ CVE-2022-22536
 CVE-2022-22706
   sources/arm-mali-gpu-kernel-driver-advisory  license unknown
                                 https://developer.arm.com/support/arm-security-updates/mali-gpu-kernel-driver
+CVE-2022-22718
+  sources/microsoft-cve-2022-22718  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-22718
 CVE-2022-2294
   sources/google-chrome-advisory  license unknown
                                 https://chromereleases.googleblog.com/2022/07/stable-channel-update-for-desktop.html
@@ -1050,6 +1083,9 @@ CVE-2022-22947
 CVE-2022-22948
   sources/vmware-advisory       license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2022-0009.html
+CVE-2022-22960
+  sources/vmware-vmsa-2022-0011  license unknown
+                                https://www.vmware.com/security/advisories/VMSA-2022-0011.html
 CVE-2022-22963
   sources/spring-cve-2022-22963  license unknown
                                 https://tanzu.vmware.com/security/cve-2022-22963
@@ -9828,6 +9864,9 @@ GHSA-4j5q-4x66-hjm7
 GHSA-4j77-w8g7-rcmh
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-4j77-w8g7-rcmh
+GHSA-4jfx-7h3v-m2v4
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-4jfx-7h3v-m2v4
 GHSA-4mgc-wjxw-v5ph
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4mgc-wjxw-v5ph

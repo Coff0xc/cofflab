@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1185)
+# Runtime / Framework / Browser (1187)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1185)
+### Runtime / Framework / Browser (1187)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1191,3 +1191,5 @@
 | [CVE-2019-8506](../entries/2019/000000/CVE-2019-8506) 🔥 📄 | WebKit | 3.1 8.8 (NVD); 2.0 9.3 (NVD); 3.1 8.8 (GHSA) | iOS 12.2、tvOS 12.2、watchOS 5.2、Safari 12.1、iTunes 12.9.4 for Windows、iCloud for Windows 7.11 之前版本（WebKit） | iOS 12.2、tvOS 12.2、watchOS 5.2、Safari 12.1、iTunes 12.9.4 for Windows、iCloud for Windows 7.11 |
 | [CVE-2021-1789](../entries/2021/000000/CVE-2021-1789) 🔥 📄 | WebKit | 3.1 8.8 (NVD); 2.0 6.8 (NVD); 3.1 8.8 (GHSA) | iOS／iPadOS 14.4、macOS Big Sur 11.2、Security Update 2021-001 Catalina／Mojave、tvOS 14.4、watchOS 7.3、Safari 14.0.3 之前版本（WebKit） | iOS／iPadOS 14.4、macOS Big Sur 11.2、Security Update 2021-001 Catalina／Mojave、tvOS 14.4、watchOS 7.3、Safari 14.0.3 |
 | [CVE-2022-22947](../entries/2022/020000/CVE-2022-22947) 🔥 📄 | Spring Cloud Gateway | 3.1 10.0 (NVD); 3.1 10.0 (VMware); 2.0 6.8 (NVD); 3.1 10.0 (GHSA) | Spring Cloud Gateway 3.1.0 與 3.0.6 及更早版本，且 Gateway Actuator 端點已啟用、對外暴露且未設防護時受影響 | Spring Cloud Gateway 3.1.1 與 3.0.7 |
+| [CVE-2022-1364](../entries/2022/000000/CVE-2022-1364) 🔥 📄 | Google Chrome | 3.1 8.8 (NVD); 3.1 8.8 (NVD); 3.1 8.8 (GHSA) | Google Chrome 100.0.4896.127 之前版本（Windows、Mac、Linux）受影響。 | 升級至 Google Chrome 100.0.4896.127 或之後版本。 |
+| [GHSA-4jfx-7h3v-m2v4](../entries/ghsa/GHSA-4jfx-7h3v-m2v4) 🦠 📄 | oh-my-gigabytes-win32-x64 (npm) | unknown | oh-my-gigabytes-win32-x64 = 0.4.1 | 無修復版 |

@@ -1,8 +1,8 @@
-# Web / CMS（920）
+# Web / CMS（923）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (920)
+### Web / CMS (923)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -926,3 +926,6 @@
 | [CVE-2017-18362](../entries/2017/010000/CVE-2017-18362) 🔥 📄 | Kaseya Virtual System/Server Administrator | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (NVD 次要評分); 3.0 9.8 (GHSA 評分); 2.0 7.5 (NVD 主要評分) | ConnectWise ManagedITSync 整合至 2017 年版，搭配 Kaseya VSA（NVD 描述口徑 through 2017；CPE 列 connectwise:manageditsync versionEndIncluding 2017、目標環境 kaseya_vsa；廠商正文不可得，無法再核實版本界限） | inconclusive（Kaseya helpdesk 通告頁 curl -L 回 404、archive.today 存檔連線失敗，正文不可得，未取得修復版本號，不猜；KEV requiredAction 指產品已終止支援，仍在使用應斷開連接） |
 | [GHSA-ppcf-545x-q33p](../entries/ghsa/GHSA-ppcf-545x-q33p) 📄 | Adminer | 3.1 9.8 (GHSA 評分) | Adminer 6.3.3 及更早版本（GHSA 受影響範圍 `<= 6.3.3`，套件 vrana/adminer）；實際利用另需裝有 pdo_pgsql 擴充、Web 伺服器可對外連線至攻擊者主機、暫存目錄非 noexec 掛載、OpenSSL 3.x 支援 engine 四項條件（通告 Details 註明）；官方 Docker 映像 latest／6／standalone／fastcgi 標籤截至 2026-12-25 仍為 6.3.2 未修（Corgea 原文核實） | 6.3.4（GHSA patched_versions 6.3.4；GitHub release v6.3.4 於 2026-12-25T10:15:22Z 發布；修復 commit 70adce6813806c20c6e2b73f64e0745c8e27cc9a「PostgreSQL PDO: Disallow NUL in the database name (GHSA-ppcf-545x-q33p)」，於共用 PDO 程式碼拒絕 NUL、涵蓋全部 PDO 驅動） |
 | [CVE-2022-29464](../entries/2022/020000/CVE-2022-29464) 🔥 📄 | WSO2 API Manager / Identity Server | 3.1 9.8 (NVD); 2.0 10.0 (NVD); 3.1 9.8 (GHSA); 3.1 9.8 (WSO2) | WSO2 API Manager 2.2.0、2.5.0、2.6.0、3.0.0、3.1.0、3.2.0、4.0.0；Identity Server 5.2.0、5.3.0、5.4.0、5.4.1、5.5.0、5.6.0、5.7.0、5.8.0、5.9.0、5.1.0（通告原文如此）、5.11.0；Identity Server Analytics 5.4.0、5.4.1、5.5.0、5.6.0；Identity Server as Key Manager 5.3.0、5.5.0、5.6.0、5.7.0、5.9.0、5.10.0；Enterprise Integrator 6.2.0 至 6.6.0；Open Banking AM 1.3.0、1.4.0、1.5.0、2.0.0；Open Banking KM 1.3.0、1.4.0、1.5.0；Open Banking IAM 2.0.0（廠商通告 AFFECTED PRODUCTS 清單） | 廠商通告未給單一修復版本號，訂閱用戶以 WSO2 Updates 更新至通告表格所列 U2 Update Level 或更高（如 API Manager 4.0.0 為 64、Identity Server 5.11.0 為 103）；開源用戶遷移至未列入受影響清單的最新版，或套用公開修復（wso2/carbon-kernel PR #3152、wso2/carbon-identity-framework PR #3864） |
+| [CVE-2018-6882](../entries/2018/000000/CVE-2018-6882) 🔥 📄 | Zimbra Collaboration Suite | 3.1 6.1 (NVD); 3.1 6.1 (NVD); 3.0 6.1 (GHSA); 2.0 4.3 (NVD) | Zimbra Collaboration Suite 8.7 Patch 1 之前版本與 8.8.x 低於 8.8.7 的版本（NVD 描述口徑；廠商安全通告表另列 8.6.0 Patch 10、8.7.11 Patch 1、8.8.7 為修復版）。 | 更新至 Zimbra Collaboration 8.8.7，或套用 8.7.11 Patch 1 / 8.6.0 Patch 10（依所屬分支，廠商通告表口徑）。 |
+| [CVE-2019-1003029](../entries/2019/1000000/CVE-2019-1003029) 🔥 📄 | Jenkins Script Security Plugin | 3.1 9.9 (NVD); 3.1 9.9 (NVD); 3.1 9.9 (GHSA); 2.0 6.5 (NVD) | Jenkins Script Security Plugin 1.53 及更早版本。 | 更新 Script Security Plugin 至 1.54 或更新版本。 |
+| [CVE-2022-22960](../entries/2022/020000/CVE-2022-22960) 🔥 📄 | VMware Workspace ONE Access, Identity Manager and vRealize Automation | 3.1 7.8 (NVD); 3.1 7.8 (NVD); 3.1 7.8 (VMware); 3.1 7.8 (GHSA); 2.0 7.2 (NVD) | VMware Workspace ONE Access 20.10.0.0/20.10.0.1/21.08.0.0/21.08.0.1、Identity Manager 3.3.3 至 3.3.6、vRealize Automation 7.6（內嵌 vIDM），以及部署上述元件的 Cloud Foundation 3.x/4.x 與 vRealize Suite Lifecycle Manager 8.x。 | 依 VMSA-2022-0011 Resolution Matrix 套用 KB88099 修復補丁（通告矩陣 Fixed Version 欄列 KB88099，未給新版本號）。 |

@@ -1,8 +1,8 @@
-# Network & Security (923)
+# Network & Security (926)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (923)
+### Network & Security (926)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -929,3 +929,6 @@
 | [CVE-2022-30525](../entries/2022/030000/CVE-2022-30525) 🔥 📄 | USG FLEX, ATP and VPN series firewalls | 3.1 9.8 (NVD); 2.0 10.0 (NVD); 3.1 9.8 (GHSA); 3.1 9.8 (Zyxel) | USG FLEX 100(W)／200／500／700 之 ZLD V5.00 至 V5.21 Patch 1、USG FLEX 50(W)／USG20(W)-VPN 與 ATP series 之 ZLD V5.10 至 V5.21 Patch 1、VPN series 之 ZLD V4.60 至 V5.21 Patch 1（廠商通告表口徑） | ZLD V5.30 |
 | [CVE-2014-0160](../entries/2014/000000/CVE-2014-0160) 🔥 📄 | OpenSSL | 3.1 7.5 (NVD); 2.0 5.0 (NVD); 3.1 7.5 (GHSA) | OpenSSL 1.0.1 與 1.0.2-beta 版本（含 1.0.1f 與 1.0.2-beta1），廠商通告原文「Only 1.0.1 and 1.0.2-beta releases of OpenSSL are affected including 1.0.1f and 1.0.2-beta1.」；NVD CPE 範圍為 1.0.1 起、1.0.1g 之前（不含 1.0.1g） | OpenSSL 1.0.1g（1.0.2 系列於 1.0.2-beta2 修復） |
 | [CVE-2022-1388](../entries/2022/000000/CVE-2022-1388) 🔥 📄 | BIG-IP | 3.1 9.8 (NVD); 3.1 9.8 (F5); 2.0 7.5 (NVD); 3.1 9.8 (GHSA) | F5 BIG-IP 16.1.0–16.1.2、15.1.0–15.1.5、14.1.0–14.1.4、13.1.0–13.1.4、12.1.0–12.1.6 與 11.6.1–11.6.5（iControl REST） | BIG-IP 17.0.0、16.1.2.2、15.1.5.1、14.1.4.6、13.1.5；12.1.x 與 11.6.x 廠商不修復（Will not fix），須升級至受支援分支 |
+| [CVE-2010-5330](../entries/2010/000000/CVE-2010-5330) 🔥 📄 | Ubiquiti AirOS | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 2.0 5.0 (NVD); 3.0 9.8 (GHSA) | 802.11 產品 AirOS v3.6.1/v4.0（更早版本不受影響）與 AirMax 產品 AirOS v5.x 受影響。 | 802.11 ISP 產品升級至 v4.0.1、AirMax ISP 產品升級至 v5.3.5、AirSync 韌體升級至 v5.4.5，或更新版本。 |
+| [CVE-2019-16057](../entries/2019/010000/CVE-2019-16057) 🔥 📄 | D-Link DNS-320 | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 2.0 10.0 (NVD); 3.1 9.8 (GHSA) | D-Link DNS-320 韌體 2.05.B10 及之前版本受影響。 | 硬體 Rev. A1/A2 升級至韌體 2.06B01；產品已終止支援，CISA 要求仍在使用時斷開連線。 |
+| [CVE-2019-3568](../entries/2019/000000/CVE-2019-3568) 🔥 📄 | WhatsApp | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.0 9.8 (GHSA); 2.0 7.5 (NVD) | WhatsApp for Android 低於 v2.19.134、WhatsApp Business for Android 低於 v2.19.44、WhatsApp for iOS 與 WhatsApp Business for iOS 低於 v2.19.51、WhatsApp for Windows Phone 低於 v2.18.348、WhatsApp for Tizen 低於 v2.18.15。 | 更新至上述各平臺修復版本或更新版本（Android v2.19.134、Business Android v2.19.44、iOS/Business iOS v2.19.51、Windows Phone v2.18.348、Tizen v2.18.15）。 |
