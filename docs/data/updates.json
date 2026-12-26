@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T19:53:49Z",
+  "generated": "2026-12-26T20:49:47Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -4976,7 +4976,19 @@
         "CVE-2017-6743",
         "CVE-2017-6744",
         "GHSA-h7vp-6jqg-xxgm",
-        "CVE-2017-8540"
+        "CVE-2017-8540",
+        "CVE-2016-8562",
+        "CVE-2017-12231",
+        "CVE-2017-12232",
+        "CVE-2017-12233",
+        "CVE-2017-12234",
+        "CVE-2017-12235",
+        "CVE-2017-12237",
+        "CVE-2017-12238",
+        "CVE-2017-0261",
+        "CVE-2017-11292",
+        "CVE-2017-11826",
+        "CVE-2017-0001"
       ],
       "state_flipped": [
         {

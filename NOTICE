@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4077 entries, 4168 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4089 entries, 4180 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -654,12 +654,18 @@ CVE-2016-7836
 CVE-2016-7892
   sources/adobe-flash-player-ghsa-gxjf-m829-568r  license unknown
                                 https://github.com/advisories/GHSA-gxjf-m829-568r
+CVE-2016-8562
+  sources/siemens-simatic-cp-snmp-dos-8562  license unknown
+                                https://cert-portal.siemens.com/productcert/pdf/ssa-672373.pdf
 CVE-2016-8735
   sources/apache-tomcat-security-advisory  license unknown
                                 https://tomcat.apache.org/security-8.html
 CVE-2016-9079
   sources/mozilla-mfsa2016-92-advisory  license unknown
                                 https://www.mozilla.org/en-US/security/advisories/mfsa2016-92/
+CVE-2017-0001
+  sources/microsoft-windows-gdi-elevation-0001  license unknown
+                                https://msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0001
 CVE-2017-0005
   sources/microsoft-ms17-013    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-013
@@ -696,18 +702,48 @@ CVE-2017-0210
 CVE-2017-0213
   sources/microsoft-cve-2017-0213  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0213
+CVE-2017-0261
+  sources/microsoft-office-use-after-free-0261  license unknown
+                                https://msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0261
 CVE-2017-1000253
   sources/kernel-commit         license unknown
                                 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a87938b2e246b81b4fb713edb371a9fa3c5c3c86
 CVE-2017-1000353
   sources/jenkins-advisory-cve-2017-1000353  license unknown
                                 https://www.jenkins.io/security/advisory/2017-04-26/
+CVE-2017-11292
+  sources/adobe-flash-player-type-confusion-11292  license unknown
+                                https://github.com/advisories/GHSA-f6x6-gf9m-8cc3
 CVE-2017-11317
   sources/telerik-radasyncupload-unrestricted-file-upload  license unknown
                                 https://www.telerik.com/products/aspnet-ajax/documentation/knowledge-base/asyncupload-unrestricted-file-upload
 CVE-2017-11357
   sources/telerik-radasyncupload-idor-advisory  license unknown
                                 https://docs.telerik.com/devtools/aspnet-ajax/knowledge-base/asyncupload-insecure-direct-object-reference
+CVE-2017-11826
+  sources/microsoft-office-rce-11826  license unknown
+                                https://msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-11826
+CVE-2017-12231
+  sources/cisco-ios-nat-dos-12231  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-nat
+CVE-2017-12232
+  sources/cisco-ios-isr-g2-12232  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-rbip-dos
+CVE-2017-12233
+  sources/cisco-ios-cip-12233   license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-cip
+CVE-2017-12234
+  sources/cisco-ios-cip-12234   license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-cip
+CVE-2017-12235
+  sources/cisco-ios-profinet-12235  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-profinet
+CVE-2017-12237
+  sources/cisco-ios-ike-12237   license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-ike
+CVE-2017-12238
+  sources/cisco-catalyst-6800-vpls-12238  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-vpls
 CVE-2017-12240
   sources/cisco-ios-dhcp-relay-rce-12240  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-dhcp
