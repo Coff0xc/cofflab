@@ -1,8 +1,8 @@
-# Web / CMS (923)
+# Web / CMS (925)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (923)
+### Web / CMS (925)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -929,3 +929,5 @@
 | [CVE-2018-6882](../entries/2018/000000/CVE-2018-6882) 🔥 📄 | Zimbra Collaboration Suite | 3.1 6.1 (NVD); 3.1 6.1 (NVD); 3.0 6.1 (GHSA); 2.0 4.3 (NVD) | Zimbra Collaboration Suite 8.7 Patch 1 之前版本與 8.8.x 低於 8.8.7 的版本（NVD 描述口徑；廠商安全通告表另列 8.6.0 Patch 10、8.7.11 Patch 1、8.8.7 為修復版）。 | 更新至 Zimbra Collaboration 8.8.7，或套用 8.7.11 Patch 1 / 8.6.0 Patch 10（依所屬分支，廠商通告表口徑）。 |
 | [CVE-2019-1003029](../entries/2019/1000000/CVE-2019-1003029) 🔥 📄 | Jenkins Script Security Plugin | 3.1 9.9 (NVD); 3.1 9.9 (NVD); 3.1 9.9 (GHSA); 2.0 6.5 (NVD) | Jenkins Script Security Plugin 1.53 及更早版本。 | 更新 Script Security Plugin 至 1.54 或更新版本。 |
 | [CVE-2022-22960](../entries/2022/020000/CVE-2022-22960) 🔥 📄 | VMware Workspace ONE Access, Identity Manager and vRealize Automation | 3.1 7.8 (NVD); 3.1 7.8 (NVD); 3.1 7.8 (VMware); 3.1 7.8 (GHSA); 2.0 7.2 (NVD) | VMware Workspace ONE Access 20.10.0.0/20.10.0.1/21.08.0.0/21.08.0.1、Identity Manager 3.3.3 至 3.3.6、vRealize Automation 7.6（內嵌 vIDM），以及部署上述元件的 Cloud Foundation 3.x/4.x 與 vRealize Suite Lifecycle Manager 8.x。 | 依 VMSA-2022-0011 Resolution Matrix 套用 KB88099 修復補丁（通告矩陣 Fixed Version 欄列 KB88099，未給新版本號）。 |
+| [CVE-2018-7602](../entries/2018/000000/CVE-2018-7602) 🔥 📄 | Drupal Core | 3.1 9.8 (NVD); 3.1 8.1 (NVD); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Drupal core >=7.0 且 <7.59、>=8.0.0 且 <8.4.8、>=8.5.0 且 <8.5.3（廠商通告口徑；NVD CPE 8.x 下界寫 8.4.0）。 | 7.x 更新至 7.59、8.5.x 更新至 8.5.3、8.4.x 更新至 8.4.8 後再更新至 8.5.3 或最新安全版。 |
+| [CVE-2022-22954](../entries/2022/020000/CVE-2022-22954) 🔥 📄 | VMware Workspace ONE Access and Identity Manager | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.1 9.8 (VMware); 3.1 9.8 (GHSA); 2.0 10.0 (NVD) | Workspace ONE Access 20.10.0.0/20.10.0.1/21.08.0.0/21.08.0.1、Identity Manager 3.3.3 至 3.3.6，以及部署上述元件的 Cloud Foundation 4.x 與 vRealize Suite Lifecycle Manager 8.x；vRealize Automation 7.6（內嵌 vIDM）經廠商矩陣標為對本 CVE Unaffected，NVD CPE 另列 vRealize Automation 7.6 與 Cloud Foundation 4.0 至 4.3.1、Lifecycle Manager 8.0 至 8.2。 | 依 VMSA-2022-0011 Resolution Matrix 套用 KB88099 修復補丁（通告矩陣 Fixed Version 欄列 KB88099，未給新版本號）。 |

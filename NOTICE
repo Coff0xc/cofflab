@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3838 entries, 3929 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3850 entries, 3941 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -15,6 +15,9 @@ CVE-2006-2492
 CVE-2007-0671
   sources/microsoft-ms07-015    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2007/ms07-015
+CVE-2007-3010
+  sources/ghsa-27fx-q398-q8vr   license unknown
+                                https://github.com/advisories/GHSA-27fx-q398-q8vr
 CVE-2007-5659
   sources/adobe-apsa08-01       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa08-01.html
@@ -252,6 +255,9 @@ CVE-2014-8361
 CVE-2014-8439
   sources/adobe-apsb14-26       license unknown
                                 https://helpx.adobe.com/security/products/flash-player/apsb14-26.html
+CVE-2014-9163
+  sources/adobe-apsb14-27       license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb14-27.html
 CVE-2015-0016
   sources/microsoft-ms15-004    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-004
@@ -261,6 +267,12 @@ CVE-2015-0071
 CVE-2015-0310
   sources/adobe-apsb15-02       license unknown
                                 http://helpx.adobe.com/security/products/flash-player/apsb15-02.html
+CVE-2015-0311
+  sources/adobe-apsa15-01       license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsa15-01.html
+CVE-2015-0313
+  sources/adobe-apsb15-04       license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb15-04.html
 CVE-2015-1671
   sources/microsoft-ms15-044    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-044
@@ -276,6 +288,12 @@ CVE-2015-2360
 CVE-2015-2425
   sources/microsoft-ms15-065    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-065
+CVE-2015-2502
+  sources/microsoft-ms15-093    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-093
+CVE-2015-3113
+  sources/adobe-apsb15-14       license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb15-14.html
 CVE-2015-3246
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/articles/1537873
@@ -285,6 +303,12 @@ CVE-2015-3306
 CVE-2015-4495
   sources/mozilla-mfsa2015-78   license unknown
                                 http://www.mozilla.org/security/announce/2015/mfsa2015-78.html
+CVE-2015-5122
+  sources/adobe-apsb15-18       license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb15-18.html
+CVE-2015-5123
+  sources/adobe-apsb15-18       license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb15-18.html
 CVE-2015-5287
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/errata/RHSA-2015:2505
@@ -528,6 +552,9 @@ CVE-2018-19949
 CVE-2018-19953
   sources/qnap-qsa-20-01        license unknown
                                 https://www.qnap.com/zh-tw/security-advisory/qsa-20-01
+CVE-2018-20753
+  sources/kaseya-q1-2018-vsa-security-update  license unknown
+                                https://helpdesk.kaseya.com/hc/en-gb/articles/360000333152
 CVE-2018-25443
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -561,6 +588,9 @@ CVE-2018-6882
 CVE-2018-7445
   sources/ghsa-v596-x9hf-63gj   license unknown
                                 https://github.com/advisories/GHSA-v596-x9hf-63gj
+CVE-2018-7602
+  sources/drupal-sa-core-2018-004  license unknown
+                                https://www.drupal.org/sa-core-2018-004
 CVE-2018-7841
   sources/schneider-sevd-2019-071-02  license unknown
                                 https://www.schneider-electric.com/ww/en/download/document/SEVD-2019-071-02
@@ -1083,6 +1113,9 @@ CVE-2022-22947
 CVE-2022-22948
   sources/vmware-advisory       license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2022-0009.html
+CVE-2022-22954
+  sources/vmware-vmsa-2022-0011  license unknown
+                                https://www.vmware.com/security/advisories/VMSA-2022-0011.html
 CVE-2022-22960
   sources/vmware-vmsa-2022-0011  license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2022-0011.html
@@ -1101,6 +1134,9 @@ CVE-2022-23944
 CVE-2022-24112
   sources/apache-apisix-advisory  license unknown
                                 https://lists.apache.org/thread/lcdqywz8zy94mdysk7p3gfdgn51jmt94
+CVE-2022-24521
+  sources/microsoft-cve-2022-24521  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-24521
 CVE-2022-24706
   sources/apache-couchdb-advisory  license unknown
                                 https://lists.apache.org/thread/w24wo0h8nlctfps65txvk0oc5hdcnv00

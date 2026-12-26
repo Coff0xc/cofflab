@@ -1,8 +1,8 @@
-# 網路與安全（926）
+# 網路與安全（927）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (926)
+### 網路與安全 (927)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -932,3 +932,4 @@
 | [CVE-2010-5330](../entries/2010/000000/CVE-2010-5330) 🔥 📄 | Ubiquiti AirOS | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 2.0 5.0 (NVD); 3.0 9.8 (GHSA) | 802.11 產品 AirOS v3.6.1/v4.0（更早版本不受影響）與 AirMax 產品 AirOS v5.x 受影響。 | 802.11 ISP 產品升級至 v4.0.1、AirMax ISP 產品升級至 v5.3.5、AirSync 韌體升級至 v5.4.5，或更新版本。 |
 | [CVE-2019-16057](../entries/2019/010000/CVE-2019-16057) 🔥 📄 | D-Link DNS-320 | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 2.0 10.0 (NVD); 3.1 9.8 (GHSA) | D-Link DNS-320 韌體 2.05.B10 及之前版本受影響。 | 硬體 Rev. A1/A2 升級至韌體 2.06B01；產品已終止支援，CISA 要求仍在使用時斷開連線。 |
 | [CVE-2019-3568](../entries/2019/000000/CVE-2019-3568) 🔥 📄 | WhatsApp | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.0 9.8 (GHSA); 2.0 7.5 (NVD) | WhatsApp for Android 低於 v2.19.134、WhatsApp Business for Android 低於 v2.19.44、WhatsApp for iOS 與 WhatsApp Business for iOS 低於 v2.19.51、WhatsApp for Windows Phone 低於 v2.18.348、WhatsApp for Tizen 低於 v2.18.15。 | 更新至上述各平臺修復版本或更新版本（Android v2.19.134、Business Android v2.19.44、iOS/Business iOS v2.19.51、Windows Phone v2.18.348、Tizen v2.18.15）。 |
+| [CVE-2007-3010](../entries/2007/000000/CVE-2007-3010) 🔥 📄 | Alcatel OmniPCX Enterprise Communication Server | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.1 9.8 (GHSA); 2.0 10.0 (NVD) | OmniPCX Enterprise Communication Server R7.1 及更早版本（NVD CPE versionEndIncluding 7.1）的 Unified Maintenance Tool。 | 廠商原文核不到，未給單一修復版本號；研究員通告轉述稱所有受支援版本已修復（Alcatel-Lucent PSIRT 參考 2007002，patch available），KEV 要求依廠商指示套用更新。 |

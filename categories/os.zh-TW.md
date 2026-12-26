@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（509）
+# 作業系統 / 系統 / DevOps（511）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (509)
+### 作業系統 / 系統 / DevOps (511)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -515,3 +515,5 @@
 | [CVE-2018-7841](../entries/2018/000000/CVE-2018-7841) 🔥 📄 | Schneider Electric U.motion Builder | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 2.0 7.5 (NVD); 3.0 9.8 (GHSA); 3.0 8.0 (Schneider Electric) | Schneider Electric U.motion Builder 1.3.4 版受影響。 | 無修復版；產品已退役且不再支援，廠商要求立即停止使用並移除。 |
 | [CVE-2021-40450](../entries/2021/040000/CVE-2021-40450) 🔥 📄 | Microsoft Windows Win32k | 3.1 7.8 (Microsoft CNA); 3.1 7.8 (NVD); 3.1 7.8 (Microsoft 通告含時間分數向量); 3.1 7.8 (GHSA); 2.0 4.6 (NVD) | Windows 10 1809/1909/2004/20H2/21H1、Windows 11 21H2、Windows Server 2019/2022/2004/20H2 中未套用 2021 年 10 月更新的 Win32k 元件（版本界限見 NVD CPE，如 Windows 10 21H1 低於 10.0.19043.1288、Windows 11 21H2 低於 10.0.22000.258）。 | 套用 Microsoft 2021 年 10 月安全更新，升至 NVD CPE 所列界限或以上（如 Windows 10 21H1 10.0.19043.1288、Windows 11 21H2 10.0.22000.258、Windows Server 2022 10.0.20348.288）。 |
 | [CVE-2022-22718](../entries/2022/020000/CVE-2022-22718) 🔥 📄 | Microsoft Windows Print Spooler | 3.1 7.8 (Microsoft CNA); 3.1 7.8 (Microsoft 通告含時間分數向量); 3.1 7.8 (GHSA); 2.0 7.2 (NVD) | Windows 7 SP1、Windows 8.1/RT 8.1、Windows 10 1507/1607/1809/1909/20H2/21H1/21H2、Windows 11 21H2 及 Windows Server 2008 SP2/2008 R2 SP1/2012/2012 R2/2016/2019/2022/20H2 中未套用 2022 年 2 月更新的 Print Spooler 元件（版本界限見 NVD CPE，如 Windows 10 21H2 低於 10.0.19044.1526、Windows 11 21H2 低於 10.0.22000.493）。 | 套用 Microsoft 2022 年 2 月安全更新，升至 NVD CPE 所列界限或以上（如 Windows 10 21H2 10.0.19044.1526、Windows 11 21H2 10.0.22000.493、Windows Server 2022 10.0.20348.524）。 |
+| [CVE-2018-20753](../entries/2018/020000/CVE-2018-20753) 🔥 📄 | Kaseya VSA RMM | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.0 9.8 (GHSA); 2.0 7.5 (NVD) | Kaseya VSA R9.3 低於 9.3.0.35、R9.4 低於 9.4.0.36、R9.5 低於 9.5.0.5（NVD 口徑）；廠商通告另指 R9.2 或更早應升級至 9.3 或更高。 | 依分支套用 Patch 9.3.0.35 / 9.4.0.36 / 9.5.0.5（廠商 2018-02-16 更新口徑；2018-01-28 首發補丁為 9.3.0.34 / 9.4.0.35 / 9.5.0.3，已被更新版取代），SaaS 與託管環境廠商已部署。 |
+| [CVE-2022-24521](../entries/2022/020000/CVE-2022-24521) 🔥 📄 | Microsoft Windows Common Log File System Driver | 3.1 7.8 (Microsoft CNA); 3.1 7.8 (Microsoft 通告含時間分數向量); 3.1 7.8 (GHSA); 2.0 4.6 (NVD) | Windows 7 SP1、Windows 8.1/RT 8.1、Windows 10 1507/1607/1809/1909/20H2/21H1/21H2、Windows 11 21H2 及 Windows Server 2008 SP2/2008 R2 SP1/2012/2012 R2/2016/2019/2022/20H2 中未套用 2022 年 4 月更新的 CLFS 驅動（版本界限見 NVD CPE，如 Windows 10 21H2 低於 10.0.19044.1645、Windows 11 21H2 低於 10.0.22000.613、Windows Server 2022 低於 10.0.20348.643）。 | 套用 Microsoft 2022 年 4 月安全更新，升至 NVD CPE 所列界限或以上（如 Windows 10 21H2 10.0.19044.1645、Windows 11 21H2 10.0.22000.613、Windows Server 2022 10.0.20348.643）。 |
