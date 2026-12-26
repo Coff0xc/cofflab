@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1214)
+# Runtime / Framework / Browser (1217)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1214)
+### Runtime / Framework / Browser (1217)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1220,3 +1220,6 @@
 | [CVE-2012-2539](../entries/2012/000000/CVE-2012-2539) 🔥 📄 | Microsoft Word | 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 9.3 (Primary) | Microsoft Word 2003 SP3、Word 2007 SP2／SP3、Word 2010 SP1、Word Viewer、Office Compatibility Pack SP2／SP3、Office Web Apps 2010 SP1（公告另列 SharePoint Server 2010 SP1 的 Word Automation Services） | MS12-079 更新（Word 2003 SP3 為 KB2760497、Word 2007 SP2／SP3 為 KB2760421 且另需 Compatibility Pack KB2760416、Word 2010 SP1 為 KB2760410、Word Viewer 為 KB2760498、Compatibility Pack SP2／SP3 為 KB2760416、SharePoint Server 2010 SP1 Word Automation Services 為 KB2760405、Office Web Apps 2010 SP1 為 KB2687412） |
 | [CVE-2019-1003030](../entries/2019/1000000/CVE-2019-1003030) 🔥 📄 | Jenkins Pipeline: Groovy Plugin | 3.1 9.9 (Primary); 3.1 9.9 (Secondary); 3.1 9.9 (GHSA); 2.0 6.5 (Primary) | Jenkins Pipeline: Groovy Plugin 2.63 及更早版本（workflow-cps） | Pipeline: Groovy Plugin 2.64 |
 | [CVE-2020-5410](../entries/2020/000000/CVE-2020-5410) 🔥 📄 | Spring Cloud Config Server | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 5.0 (Primary) | Spring Cloud Config 2.2.0.RELEASE 至 2.2.2.RELEASE、2.1.0.RELEASE 至 2.1.8.RELEASE，及更舊不支援版本（spring-cloud-config-server 模組） | Spring Cloud Config 2.2.3.RELEASE（2.2 分支）、2.1.9.RELEASE（2.1 分支） |
+| [CVE-2018-1273](../entries/2018/000000/CVE-2018-1273) 🔥 📄 | Spring Data Commons | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.0 9.8 (GHSA); 2.0 7.5 (Primary) | 廠商口徑 2.0.0.RELEASE 至 2.0.5.RELEASE、1.13.10.RELEASE 及更早（含已停止支援的舊版本）；GHSA 口徑 >=1.13.0, <1.13.11 與 >=2.0.0, <2.0.6；NVD CPE 另列 Spring Data REST 與 Apache Ignite 等下游產品，口徑並列不合併 | 2.0.6.RELEASE（2.0 線）、1.13.11.RELEASE（1.13 線）（廠商通告正文已核實） |
+| [CVE-2018-8373](../entries/2018/000000/CVE-2018-8373) 🔥 📄 | Internet Explorer Scripting Engine | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.0 7.5 (GHSA); 2.0 7.6 (Primary) | Internet Explorer 9、10、11（NVD／GHSA 口徑）；Trend Micro 研究文章另稱 Windows 10 RS3 起 IE 11 預設停用 VBScript、該組態不受影響，兩種口徑並列不合併 | inconclusive（Microsoft 通告頁為 JS 殼、curl 與 browser.open 均未核到正文，無法核實廠商固定版本表；第三方轉述稱 2018 年 8 月累積更新修復、部分組態為 KB4343205、Windows 10 另有分組套件，無單一固定瀏覽器版本，此轉述未經廠商正文核實） |
+| [CVE-2019-11043](../entries/2019/010000/CVE-2019-11043) 🔥 📄 | PHP FastCGI Process Manager | 3.1 9.8 (Primary); 3.1 8.7 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary) | NVD 與 GHSA 口徑為 PHP 7.1.x below 7.1.33、7.2.x below 7.2.24、7.3.x below 7.3.11，且限特定 FPM 設定；NVD CPE 另列多個發行版與 Tenable.sc <5.19.0 等下游產品（並列，不合併） | PHP 7.1.33、7.2.24、7.3.11（廠商 ChangeLog 三分支均註明 Fixed bug #78599，env_path_info underflow in fpm_main.c can lead to RCE） |

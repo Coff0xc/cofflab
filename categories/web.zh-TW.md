@@ -1,8 +1,8 @@
-# Web / CMS（932）
+# Web / CMS（935）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (932)
+### Web / CMS (935)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -938,3 +938,6 @@
 | [CVE-2021-22941](../entries/2021/020000/CVE-2021-22941) 🔥 📄 | Citrix ShareFile Storage Zones Controller | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | Citrix ShareFile Storage Zones Controller 5.11.20 之前版本 | 5.11.20（依 NVD 描述「before 5.11.20」與 CPE versionEndExcluding 5.11.20 推定修復界限；廠商通告正文抓取 inconclusive，見 notes） |
 | [CVE-2021-42237](../entries/2021/040000/CVE-2021-42237) 🔥 📄 | Sitecore XP | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | Sitecore XP 7.5 Initial Release 至 7.5 Update-2、8.0 Initial Release 至 8.0 Update-7、8.1 Initial Release 至 8.1 Update-3、8.2 Initial Release 至 8.2 Update-7（所有伺服器角色與部署模式，含 Managed Cloud） | 無單一修復版號（inconclusive：廠商解法為移除 Report.ashx 檔案，XP 7.5 另可升級至 XP 9.0.0 或更高版本；XP 9.0 Initial Release 及之後不受影響，7.2 Update-6 及更早不受影響） |
 | [CVE-2020-2506](../entries/2020/000000/CVE-2020-2506) 🔥 📄 | QNAP Helpdesk | 3.1 9.8 (Primary); 3.1 7.3 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary) | QNAP Helpdesk 3.0.3 之前版本（較舊 QTS 版本所含 Helpdesk；廠商通告 Affected products 僅列 Helpdesk） | Helpdesk 3.0.3 及後續版本 |
+| [CVE-2019-10068](../entries/2019/010000/CVE-2019-10068) 🔥 📄 | Kentico Xperience | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.0 9.8 (GHSA); 2.0 7.5 (Primary) | NVD 口徑為 Kentico 12.0.x before 12.0.15、11.0.x before 11.0.48、10.0.x before 10.0.52 與 9.x 版本，CPE 另細分為 9.0.0–9.0.51（含）、10.0.0–<10.0.52、11.0.0–<11.0.48、12.0.0–<12.0.15；廠商熱修復頁口徑為 Found in version 9.0 - 12.0.14（12.x 節）、9.0 - 11.0.47（11.x 節）、9.0 - 10.0.51（10.x 節）（衝突並列，不合併） | 12.0.15（Fixed date 3/22/2019）、11.0.48（Fixed date 4/4/2019）、10.0.52（Fixed date 4/10/2019）；9.x 分支 inconclusive（廠商頁面三節均註 Found in version 起於 9.0，惟未見 9.x 專屬修復版本條目，NVD CPE 將 9.0.51 列為受影響含界，不編造 9.x 修復版） |
+| [CVE-2019-2616](../entries/2019/000000/CVE-2019-2616) 🔥 📄 | Oracle BI Publisher | 3.1 7.2 (Primary); 3.1 7.2 (Secondary); 3.1 7.2 (GHSA); 3.0 7.2 (Oracle); 2.0 6.4 (Primary) | 廠商與 NVD 口徑一致，Oracle Fusion Middleware 之 BI Publisher（formerly XML Publisher）組件、子組件 BI Publisher Security，受影響支援版本 11.1.1.9.0、12.2.1.3.0、12.2.1.4.0，經 HTTP 未驗證網路存取 | inconclusive（廠商通告未給修復版本號，僅列入 April 2019 Critical Patch Update，修復修補程式經 Patch Availability Document／MOS 發布，本輪未抓到公開修復版本號，不編造） |
+| [CVE-2019-6340](../entries/2019/000000/CVE-2019-6340) 🔥 📄 | Drupal Core | 3.1 8.1 (Primary); 3.1 8.1 (Secondary); 3.0 8.1 (GHSA); 2.0 6.8 (Primary) | 廠商口徑 >= 8.0.0 <8.5.11 或 >=8.6.0 <8.6.10，且須啟用 RESTful Web Services（rest）模組並允許 GET/PATCH/POST，或啟用 JSON:API（Drupal 8）、Services／RESTful Web Services（Drupal 7）等其他網路服務模組；NVD 描述口徑為 Drupal 8.5.x before 8.5.11 與 8.6.x before 8.6.10、rest 模組允許 PATCH 或 POST（未提 GET），CPE 為 8.5.0–<8.5.11 與 8.6.0–<8.6.10；GHSA 口徑另列 drupal/core 與 drupal/drupal >=7.0.0 <7.62.0、>=8.0.0 <8.5.11、>=8.6.0 <8.6.10（衝突並列，不合併） | Drupal 8.6.10（8.6.x）；Drupal 8.5.11（8.5.x 或更早）；廠商註明 Drupal 7 無須核心更新，但若干 Drupal 7 貢獻模組須更新，8.5.x 之前版本已終止支援 |

@@ -1,8 +1,8 @@
-# OS / System / DevOps (536)
+# OS / System / DevOps (540)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (536)
+### OS / System / DevOps (540)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -542,3 +542,7 @@
 | [CVE-2011-2005](../entries/2011/000000/CVE-2011-2005) 🔥 📄 | Microsoft Windows | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary) | Windows XP SP3、Windows XP Professional x64 Edition SP2、Windows Server 2003 SP2（含 x64 與 Itanium 版，Ancillary Function Driver afd.sys） | MS11-080 更新 KB2592799 |
 | [CVE-2022-21999](../entries/2022/020000/CVE-2022-21999) 🔥 📄 | Microsoft Windows Print Spooler | 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 4.6 (Primary) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507、1607、1809、1909、20H2、21H1、21H2）、Windows 11 21H2、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019、2022 與 Server 20H2（Print Spooler 元件，2022 年 2 月更新之前） | 2022 年 2 月安全更新（Windows 10 20H2／21H1／21H2 與 Server 20H2 為 KB5010342、Windows 11 21H2 為 KB5010386、Windows 10 1809 與 Server 2019 為 KB5010351、Windows 10 1607 與 Server 2016 為 KB5010359、Windows 10 1507 為 KB5010358、Windows 10 1909 為 KB5010345、Server 2022 為 KB5010354，較舊版本依 MSRC 受影響產品表之 Monthly Rollup／Security Only KB） |
 | [CVE-2019-15107](../entries/2019/010000/CVE-2019-15107) 🔥 📄 | Webmin | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | Webmin 1.920 及更早版本（NVD 口徑）；廠商口徑為 1.890 預設安裝即受影響，1.900 至 1.920 僅在啟用「允許變更已過期密碼」功能時可利用（非預設） | Webmin 1.930（廠商述 2019-08-17 接獲 0-day 利用已發布之通報後移除利用程式碼並發布 1.930，強烈建議升級） |
+| [CVE-2018-11138](../entries/2018/010000/CVE-2018-11138) 🔥 📄 | Quest KACE System Management Appliance | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.0 9.8 (GHSA); 2.0 10.0 (Primary) | 8.0.318（NVD 描述與 CPE 口徑；Core Security 稱受測版本為 8.0 Build 8.0.318、其他產品與版本可能受影響但未受測，兩口徑並列） | Quest 安全修補 SEC2018_20180410（Core Security 通告轉述 Quest 已發布該修補，經搜尋摘錄核到原文句；GHSA 明載 Patched versions Unknown、NVD 未載固定版本，Quest 廠商頁未核到，固定版號清單如 8.0.320 僅第三方轉述未核實、不採用） |
+| [CVE-2018-14839](../entries/2018/010000/CVE-2018-14839) 🔥 📄 | LG N1A1 NAS | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.0 9.8 (GHSA); 2.0 7.5 (Primary) | 韌體 3718.510（NVD 描述與 CPE 唯一口徑）；其他韌體版本是否受影響未載明 | inconclusive（NVD／GHSA 均未載固定版本，GHSA 明載 Patched versions Unknown，未核到 LG 廠商通告；第三方稱 LG 後續韌體 10124 改善安全性但未點名本 CVE，不視為已核實修復） |
+| [CVE-2018-8414](../entries/2018/000000/CVE-2018-8414) 🔥 📄 | Microsoft Windows Shell | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.0 8.8 (GHSA); 3.0 4.8 (Microsoft); 2.0 9.3 (Primary) | MSRC 口徑共 8 個受影響產品：Windows 10 Version 1703／1709／1803（x64 與 32 位元）與 Windows Server version 1709／1803（Server Core Installation）；NVD 描述口徑作 Windows 10 Servers、Windows 10，CPE 列 windows_10_1703／1709／1803 與 windows_server_1709／1803（並列，不合併） | 依版本套用 2018-08 安全更新：KB4343885（Windows 10 1703）、KB4343897（Windows 10 1709／Windows Server 1709）、KB4343909（Windows 10 1803／Windows Server 1803） |
+| [CVE-2019-0903](../entries/2019/000000/CVE-2019-0903) 🔥 📄 | Microsoft Windows Graphics Device Interface | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 3.0 8.8 (Microsoft); 2.0 9.3 (Primary) | MSRC 口徑共 41 個受影響產品，含 Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507／1607／1703／1709／1803／1809／1903，含 ARM64）、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019 與 Server 1803／1903；NVD CPE 口徑大致相同並逐一列架構（並列，不合併） | 依產品套用 2019-05 安全更新，KB 依版本而異：KB4497936（Windows 10 1903／Server 1903）、KB4494441（1809／Server 2019）、KB4499167（1803／Server 1803）、KB4499179（1709）、KB4499181（1703）、KB4494440（1607／Server 2016）、KB4499154（Windows 10 1507）、KB4499151／KB4499165（8.1／Server 2012 R2，RT 8.1 僅 KB4499151）、KB4499171／KB4499158（Server 2012）、KB4499164／KB4499175（Windows 7 SP1／Server 2008 R2 SP1）、KB4499149／KB4499180（Server 2008 SP2） |

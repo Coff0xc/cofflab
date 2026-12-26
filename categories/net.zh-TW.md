@@ -1,8 +1,8 @@
-# 網路與安全（946）
+# 網路與安全（948）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (946)
+### 網路與安全 (948)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -952,3 +952,5 @@
 | [CVE-2020-2021](../entries/2020/000000/CVE-2020-2021) 🔥 📄 | PAN-OS | 3.1 10.0 (Primary); 3.1 10.0 (Secondary); 3.1 10.0 (GHSA); 2.0 9.3 (Primary) | PAN-OS 9.1.3 之前的 9.1 版、9.0.9 之前的 9.0 版、8.1.15 之前的 8.1 版、全部 8.0 版（EOL）；僅在啟用 SAML 驗證且未勾選 Validate Identity Provider Certificate 時可利用，PAN-OS 7.1 不受影響 | PAN-OS 9.1.3、9.0.9、8.1.15 及後續版本（8.0 已 EOL 無修復版；Prisma Access 服務已全數升級、不再受影響） |
 | [CVE-2020-25223](../entries/2020/020000/CVE-2020-25223) 🔥 📄 | Sophos SG UTM | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | Sophos SG UTM v9.705 MR5 之前、v9.607 MR7 之前、v9.511 MR11 之前的 WebAdmin（廠商通告 Applies to 僅列 Sophos SG UTM，版本上界依 NVD／GHSA 描述與廠商修復版本對照） | SG UTM v9.705 MR5、v9.607 MR7、v9.511 MR11（2020-09-17 納入修復；更舊版本須升級，廠商建議升級至最新可用版本） |
 | [CVE-2020-7247](../entries/2020/000000/CVE-2020-7247) 🔥 📄 | OpenSMTPD | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | OpenSMTPD 6.6（如 OpenBSD 6.6 所用，含「uncommented」預設設定，即監聽所有介面接受外部郵件；預設僅監聽 loopback 時為本機利用；Qualys 稱自 2018 年 5 月 commit a8e222352f 起可利用） | OpenBSD 6.6 errata 019 SECURITY FIX（2020-01-30，syspatch 二進位更新或原始碼 patch；CERT/CC 引用 OpenSMTPD 6.6.2p1 發行標籤，非 6.6 分支修復版本 inconclusive，不臆測） |
+| [CVE-2018-0147](../entries/2018/000000/CVE-2018-0147) 🔥 📄 | Cisco Secure Access Control System | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | 廠商口徑所有早於 5.8 patch 9 的版本（其中 5.8 patch 7、8 需先通過身分驗證，第三方轉述、廠商正文摘錄未核到該句）；NVD CPE 僅列 5.2(0.3)，口徑衝突並列不合併、以廠商範圍為準 | Cisco Secure ACS 5.8.0.32.9 Cumulative Patch（廠商通告正文已核實） |
+| [CVE-2018-6961](../entries/2018/000000/CVE-2018-6961) 🔥 📄 | VMware NSX SD-WAN Edge by VeloCloud | 3.1 8.1 (Primary); 3.1 8.1 (Secondary); 3.0 8.1 (GHSA); 2.0 6.8 (Primary) | 3.1.0 之前版本（NVD／GHSA 口徑「prior to version 3.1.0」），本機 Web UI 元件預設停用、不應於不受信任網路啟用，廠商稱將於後續版本移除該服務 | 3.1.0（NVD CPE versionEndExcluding 3.1.0、GHSA 同口徑，為首個不受影響版本；廠商 VMSA-2018-0011 頁面轉至 Broadcom 後 curl 得「Content not found!」、browser.open 未核到通告正文，廠商固定版本表未直接核實；第三方另有 3.1.2 之說未經核實、不採用） |
