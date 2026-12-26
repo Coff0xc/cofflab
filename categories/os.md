@@ -1,8 +1,8 @@
-# OS / System / DevOps (494)
+# OS / System / DevOps (499)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (494)
+### OS / System / DevOps (499)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -500,3 +500,8 @@
 | [CVE-2021-0920](../entries/2021/000000/CVE-2021-0920) 🔥 📄 | Google Android kernel | 3.1 6.4 (NVD 主要評分，NVD 次要評分與 GHSA 一致); 2.0 6.9 (NVD 主要評分) | Android kernel（NVD 描述口徑，Android ID A-196926917；NVD CPE 另列 linux_kernel 5.13 及之前、5.14 rc1–rc3、debian_linux 9.0）；具體 Android 版本清單 inconclusive——公告表未列 updated AOSP versions | Android 修補層級 2021-11-05 或更新（Android Security Bulletin—November 2021 原文，本條列於 2021-11-05 節 Kernel components，Type EoP、Severity High） |
 | [CVE-2021-1048](../entries/2021/000000/CVE-2021-1048) 🔥 📄 | Google Android kernel | 3.1 7.8 (NVD 主要評分，NVD 次要評分與 GHSA 一致); 2.0 7.2 (NVD 主要評分) | Android kernel（NVD 描述口徑，Android ID A-204573007）；具體 Android 版本清單 inconclusive——公告 Kernel components 表未列 updated AOSP versions，NVD CPE 僅 google:android 無版本界限 | Android 修補層級 2021-11-05 或更新（Android Security Bulletin—November 2021 原文，本條列於 2021-11-05 節 Kernel components，Type EoP、Severity High） |
 | [CVE-2021-30883](../entries/2021/030000/CVE-2021-30883) 🔥 📄 | Apple iOS, iPadOS, macOS, tvOS and watchOS | 3.1 7.8 (NVD 主要評分，NVD 次要評分一致); 2.0 9.3 (NVD 主要評分，與 3.1 口徑差異大，照原文並列) | iOS／iPadOS 14.8.1 之前及 15.0 至 15.0.2 之前；macOS Big Sur 11.0 至 11.6.1 之前、macOS Monterey 12.0；tvOS 15.1 之前；watchOS 8.1 之前（NVD CPE 界限口徑，元件 IOMobileFrameBuffer） | iOS 15.0.2 and iPadOS 15.0.2、iOS 14.8.1 and iPadOS 14.8.1、macOS Monterey 12.0.1、macOS Big Sur 11.6.1、tvOS 15.1、watchOS 8.1（廠商 HT212846 等六份通告原文，以改進記憶體處理修復） |
+| [CVE-2018-8589](../entries/2018/000000/CVE-2018-8589) 🔥 📄 | Windows | 3.1 7.8 (NVD); 2.0 7.2 (NVD); 3.0 7.8 (GHSA); 3.0 7.8 (Microsoft) | Windows 7 SP1、Windows Server 2008 SP2、Windows Server 2008 R2 SP1（MSRC 受影響產品表口徑） | 2018-Nov 安全更新，依版本為 KB4467106、KB4467107、KB4467700、KB4467706 |
+| [CVE-2019-0703](../entries/2019/000000/CVE-2019-0703) 🔥 📄 | Windows SMB Server | 3.1 6.5 (NVD); 2.0 4.0 (NVD); 3.0 6.5 (GHSA); 3.0 6.5 (Microsoft) | Windows 7 SP1、Windows 8.1／RT 8.1、Windows 10 1507／1607／1703／1709／1803／1809、Windows Server 2008 SP2／2008 R2 SP1／2012／2012 R2／2016／2019 及 Server version 1709／1803（MSRC 受影響產品表口徑） | 2019-Mar 安全更新，依版本為 KB4489868、KB4489871、KB4489872、KB4489876、KB4489878、KB4489880、KB4489881、KB4489882、KB4489883、KB4489884、KB4489885、KB4489886、KB4489891、KB4489899 |
+| [CVE-2019-0880](../entries/2019/000000/CVE-2019-0880) 🔥 📄 | Windows | 3.1 7.8 (NVD); 2.0 4.6 (NVD); 3.1 7.8 (GHSA); 3.0 7.0 (Microsoft) | Windows 10 1507／1607／1703／1709／1803／1809／1903、Windows 8.1／RT 8.1、Windows Server 2012／2012 R2／2016／2019 及 Server version 1803／1903（MSRC 受影響產品表口徑） | 2019-Jul 安全更新，依版本為 KB4507435、KB4507448、KB4507450、KB4507453、KB4507455、KB4507457、KB4507458、KB4507460、KB4507462、KB4507464、KB4507469 |
+| [CVE-2019-1130](../entries/2019/000000/CVE-2019-1130) 🔥 📄 | Windows | 3.1 7.8 (NVD); 2.0 7.2 (NVD); 3.0 7.8 (GHSA); 3.0 7.8 (Microsoft) | Windows 8.1、Windows RT 8.1、Windows 10 版本 1607 至 1903、Windows Server 2012／2012 R2／2016／2019 與 Windows Server 版本 1803／1903 等 30 個產品組態 | 2019 年 7 月安全更新 KB4507435、KB4507448、KB4507450、KB4507453、KB4507455、KB4507457、KB4507458、KB4507460、KB4507462、KB4507464、KB4507469（依產品版本對應） |
+| [CVE-2019-1385](../entries/2019/000000/CVE-2019-1385) 🔥 📄 | Windows | 3.1 7.8 (NVD); 2.0 6.1 (NVD); 3.1 7.8 (GHSA); 3.0 7.8 (Microsoft) | Windows 10 版本 1709、1803、1809、1903 與 Windows Server 2019、Windows Server 版本 1803／1903（Server Core）等 16 個產品組態 | 2019 年 11 月安全更新 KB4523205、KB4524570、KB4525237、KB4525241（依產品版本對應） |

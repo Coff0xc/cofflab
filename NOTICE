@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-25): 3801 entries, 3892 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3813 entries, 3904 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -525,6 +525,9 @@ CVE-2018-4344
 CVE-2018-4990
   sources/adobe-apsb18-09       license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb18-09.html
+CVE-2018-5002
+  sources/adobe-apsb18-19       license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb18-19.html
 CVE-2018-5430
   sources/tibco-jasperreports-2018-5430-advisory  license unknown
                                 https://www.tibco.com/support/advisories/2018/04/tibco-security-advisory-april-17-2018-tibco-jasperreports-2018-5430
@@ -537,6 +540,9 @@ CVE-2018-6530
 CVE-2018-7445
   sources/ghsa-v596-x9hf-63gj   license unknown
                                 https://github.com/advisories/GHSA-v596-x9hf-63gj
+CVE-2018-8589
+  sources/microsoft-msrc-cve-2018-8589  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8589
 CVE-2018-8611
   sources/microsoft-cve-2018-8611  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2018-8611
@@ -552,21 +558,45 @@ CVE-2019-0221
 CVE-2019-0344
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-75jg-chc9-wv8p
+CVE-2019-0676
+  sources/microsoft-msrc-cve-2019-0676  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0676
+CVE-2019-0703
+  sources/microsoft-msrc-cve-2019-0703  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0703
+CVE-2019-0880
+  sources/microsoft-msrc-cve-2019-0880  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0880
 CVE-2019-1068
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1068
 CVE-2019-11001
   sources/vdoo-reolink-cameras  license unknown
                                 https://www.vdoo.com/blog/working-with-the-community-%E2%80%93-significant-vulnerabilities-in-reolink-cameras/
+CVE-2019-1130
+  sources/microsoft-cve-2019-1130  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1130
 CVE-2019-11409
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gfg4-38v6-p8x8
 CVE-2019-11581
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2019-11707
+  sources/mozilla-mfsa2019-18   license unknown
+                                https://www.mozilla.org/security/advisories/mfsa2019-18/
+CVE-2019-11708
+  sources/mozilla-mfsa2019-19   license unknown
+                                https://www.mozilla.org/security/advisories/mfsa2019-19/
 CVE-2019-1297
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2019-13720
+  sources/google-cve-2019-13720  license unknown
+                                https://chromereleases.googleblog.com/2019/10/stable-channel-update-for-desktop_31.html
+CVE-2019-1385
+  sources/microsoft-cve-2019-1385  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1385
 CVE-2019-1388
   sources/microsoft-msrc-cve-2019-1388-advisory  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1388
@@ -579,6 +609,9 @@ CVE-2019-16278
 CVE-2019-17621
   sources/dlink-sap10147-advisory  license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10147
+CVE-2019-18426
+  sources/facebook-cve-2019-18426  license unknown
+                                https://www.facebook.com/security/advisories/cve-2019-18426
 CVE-2019-19006
   sources/sangoma-freepbx-cve-2019-19006  license unknown
                                 https://community.freepbx.org/t/freepbx-security-vulnerability-sec-2019-001/62772
@@ -1080,6 +1113,9 @@ CVE-2022-30333
 CVE-2022-3038
   sources/google-chrome-releases-20220830-advisory  license unknown
                                 https://chromereleases.googleblog.com/2022/08/stable-channel-update-for-desktop_30.html
+CVE-2022-30525
+  sources/zyxel-cve-2022-30525  license unknown
+                                https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-os-command-injection-vulnerability-of-firewalls
 CVE-2022-3075
   sources/google-chrome-releases  license unknown
                                 https://chromereleases.googleblog.com/2022/09/stable-channel-update-for-desktop.html

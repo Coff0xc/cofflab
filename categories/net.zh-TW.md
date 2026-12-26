@@ -1,8 +1,8 @@
-# 網路與安全（920）
+# 網路與安全（921）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (920)
+### 網路與安全 (921)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -926,3 +926,4 @@
 | [CVE-2016-6367](../entries/2016/000000/CVE-2016-6367) 🔥 📄 | Cisco Adaptive Security Appliance Software | 3.1 7.8 (NVD 主要評分，NVD 次要評分一致); 3.0 7.8 (GHSA 評分，分數一致、版本口徑不同); 2.0 6.8 (NVD 主要評分，廠商通告 CVSS v2 基準分數與向量一致，廠商另列 Temporal 5.9) | Cisco ASA Software 早於 8.4(3) 之版本（廠商正文口徑，HTTP 200 核實；9.1 至 9.6 未受影響），運行於 ASA 5500 系列、ASA 5500-X 系列、PIX 防火牆與 Firewall Services Module（FWSM），後兩者已過軟體支援終止節點、廠商不再提供修正軟體。口徑不一致照原文並列：NVD 描述稱 8.4(1) 以前，CPE 區間為 7.2.0 至早於 8.4(3)、8.5 至早於 9.0(1)，與廠商正文之 8.4(3) 界限及修正表一致、與 NVD 描述之 8.4(1) 不一致 | 廠商正文核實（HTTP 200）：8.4 分支升級至 8.4(3) 或以上，9.0 分支升級至 9.0(1) 或以上；7.2 至 8.3 分支遷移至 8.4(3) 或以上，8.5 至 8.7 分支遷移至 9.0(1) 或以上；PIX 與 FWSM 無修正軟體 |
 | [CVE-2017-0147](../entries/2017/000000/CVE-2017-0147) 🔥 📄 | Microsoft Windows SMBv1 server | 3.1 7.5 (NVD 主要評分); 3.1 7.5 (NVD 次要評分); 3.0 5.9 (GHSA 評分); 2.0 4.3 (NVD 主要評分) | Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold／1511／1607、Windows Server 2016 之 SMBv1 伺服器（NVD 描述口徑；CPE 列多版 Windows，無版本界限欄位） | MS17-010 安全更新（廠商正文與 MSRC CVRF 2017-Mar 核實，KB 依作業系統而異，如 Windows Vista／Server 2008 之 KB4012598、Windows 7 之 KB4012215、Windows 10 1607 之 KB4013429；無單一修復版本號） |
 | [CVE-2022-20821](../entries/2022/020000/CVE-2022-20821) 🔥 📄 | Cisco IOS XR Software (8000 Series Routers) | 3.1 6.5 (NVD 主要評分，Cisco 次要評分與 GHSA 一致); 2.0 6.4 (NVD 主要評分) | Cisco 8000 Series Routers 運行 IOS XR 7.3.3 且 health check RPM 已安裝並啟用（廠商修復表口徑：7.2 及更早、7.3.15／7.3.16／7.3.1／7.3.2、7.4、7.5.1、7.5.2、7.6 均不受影響；NVD CPE 為 ios_xr 無版本界限） | 7.3.3 按通告步驟安裝 SMU 8000-7.3.3.CSCwb82689（步驟不全舊容器仍在），或升級至 7.3.4（廠商通告 cisco-sa-iosxr-redis-ABJyE5xK 原文） |
+| [CVE-2022-30525](../entries/2022/030000/CVE-2022-30525) 🔥 📄 | USG FLEX, ATP and VPN series firewalls | 3.1 9.8 (NVD); 2.0 10.0 (NVD); 3.1 9.8 (GHSA); 3.1 9.8 (Zyxel) | USG FLEX 100(W)／200／500／700 之 ZLD V5.00 至 V5.21 Patch 1、USG FLEX 50(W)／USG20(W)-VPN 與 ATP series 之 ZLD V5.10 至 V5.21 Patch 1、VPN series 之 ZLD V4.60 至 V5.21 Patch 1（廠商通告表口徑） | ZLD V5.30 |

@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-25T23:51:01Z",
+  "generated": "2026-12-26T00:46:45Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3801,
+  "entries": 3813,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 15.0,
-    "kev_disclosed_to_added_n": 1206,
-    "kev_population": 1206,
+    "kev_disclosed_to_added_n": 1218,
+    "kev_population": 1218,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1169,
-    "wild_missing_dates": 995
+    "wild_population": 1181,
+    "wild_missing_dates": 1007
   },
   "items": [
     {
@@ -215538,6 +215538,159 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2022-30525",
+      "product": {
+        "en": "USG FLEX, ATP and VPN series firewalls",
+        "zh-TW": "USG FLEX, ATP and VPN series firewalls"
+      },
+      "score": "3.1 9.8 (NVD); 2.0 10.0 (NVD); 3.1 9.8 (GHSA); 3.1 9.8 (Zyxel)",
+      "affected": "USG FLEX 100(W)／200／500／700 之 ZLD V5.00 至 V5.21 Patch 1、USG FLEX 50(W)／USG20(W)-VPN 與 ATP series 之 ZLD V5.10 至 V5.21 Patch 1、VPN series 之 ZLD V4.60 至 V5.21 Patch 1（廠商通告表口徑）",
+      "fixed": "ZLD V5.30",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Zyxel"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2022/030000/CVE-2022-30525",
+      "mitigation": {
+        "patch": "將受影響防火牆韌體更新至 ZLD V5.30 或更高版本。",
+        "workaround": "廠商通告未列 workaround，原文僅稱「Zyxel has released patches for an OS command injection vulnerability found by Rapid 7 and urges users to install them for optimal protection.」；未修復前關閉管理介面的 WAN 存取為本條建議、非廠商原文。",
+        "detection": "盤點韌體低於 ZLD V5.30 且管理介面對外開放的設備，並檢查 CGI 請求與設備檔案／命令執行異常紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-05-16",
+        "kev_due": "2022-06-06",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "zyxel-cve-2022-30525",
+          "upstream": "https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-os-command-injection-vulnerability-of-firewalls",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.00"
+            },
+            {
+              "last_affected": "5.21"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.10"
+            },
+            {
+              "last_affected": "5.21"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.60"
+            },
+            {
+              "last_affected": "5.21"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Zyxel",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -319836,6 +319989,771 @@
       "env_ref": "webkitgtk-and-wpe-webkit"
     },
     {
+      "id": "CVE-2018-5002",
+      "product": {
+        "en": "Adobe Flash Player",
+        "zh-TW": "Adobe Flash Player"
+      },
+      "score": "3.1 7.8 (NVD); 2.0 10.0 (NVD); 3.0 9.8 (GHSA)",
+      "affected": "Adobe Flash Player Desktop Runtime、for Google Chrome、for Microsoft Edge and Internet Explorer 11 之 29.0.0.171 及更早版本",
+      "fixed": "APSB18-19 修復版 30.0.0.113",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-121"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-5002",
+      "mitigation": {
+        "patch": "更新至 Adobe Flash Player 30.0.0.113 或更高版本，Flash 已停產的環境應直接移除。",
+        "workaround": "廠商 workaround 原文核不到（APSB18-19 原頁現重定向至停產產品支援頁）；未修復前停用或移除 Flash Player、封鎖不可信 SWF 內容為本條建議、非廠商原文。",
+        "detection": "盤點仍安裝 29.0.0.171 及更早 Flash Player 的主機，並留意 Office 文件經電子郵件投遞並載入遠端 Flash 內容的紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-apsb18-19",
+          "upstream": "https://helpx.adobe.com/security/products/flash-player/apsb18-19.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "29.0.0.171"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "adobe-flash-player"
+    },
+    {
+      "id": "CVE-2019-0676",
+      "product": {
+        "en": "Internet Explorer",
+        "zh-TW": "Internet Explorer"
+      },
+      "score": "3.1 6.5 (NVD); 2.0 4.3 (NVD); 3.0 6.5 (GHSA); 3.0 4.3 (Microsoft); 3.0 2.4 (Microsoft)",
+      "affected": "Internet Explorer 10（Windows Server 2012）與 Internet Explorer 11（Windows 7 SP1、8.1／RT 8.1、Windows 10 1507／1607／1703／1709／1803／1809、Windows Server 2008 R2 SP1／2012 R2／2016／2019，MSRC 受影響產品表口徑）",
+      "fixed": "2019-Feb 安全更新，依版本為 KB4486474、KB4486563、KB4486996、KB4487000、KB4487017、KB4487018、KB4487020、KB4487025、KB4487026、KB4487044",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 6.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 4.3,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+          "source": "Microsoft"
+        },
+        {
+          "version": "3.0",
+          "score": 2.4,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:R/S:U/C:L/I:N/A:N",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-0676",
+      "mitigation": {
+        "patch": "安裝 2019-Feb 安全更新中對應平台的 KB（見 fixed 欄）並依通告要求重啟。",
+        "workaround": "廠商通告未列 workaround，原文僅稱「The security update addresses the vulnerability by changing the way Internet Explorer handles objects in memory.」；未修復前避免以 Internet Explorer 開啟不可信網站為本條建議、非廠商原文。",
+        "detection": "盤點仍使用 Internet Explorer 10／11 且未安裝對應 KB 的主機，並留意瀏覽惡意網站後探測本機檔案存在的異常行為。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-cve-2019-0676",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0676",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "source": "NVD",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 6.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 4.3,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 2.4,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:H/UI:R/S:U/C:L/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "internet-explorer"
+    },
+    {
+      "id": "CVE-2019-11707",
+      "product": {
+        "en": "Firefox",
+        "zh-TW": "Firefox"
+      },
+      "score": "3.1 8.8 (NVD); 2.0 7.5 (NVD); 3.1 8.8 (GHSA)",
+      "affected": "Firefox 67.0.3 之前、Firefox ESR 60.7.1 之前與 Thunderbird 60.7.2 之前版本",
+      "fixed": "Firefox 67.0.3、Firefox ESR 60.7.1 與 Thunderbird 60.7.2",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-843"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/010000/CVE-2019-11707",
+      "mitigation": {
+        "patch": "升級 Firefox 至 67.0.3 或以上、Firefox ESR 至 60.7.1 或以上、Thunderbird 至 60.7.2 或以上。",
+        "workaround": "廠商通告未提供 workaround，原文僅述型別混淆可致可利用的崩潰與修復版本，無 workaround 段落。",
+        "detection": "盤點 Firefox、Firefox ESR 與 Thunderbird 版本，分別核對是否達 67.0.3／60.7.1／60.7.2 或以上。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "mozilla-mfsa2019-18",
+          "upstream": "https://www.mozilla.org/security/advisories/mfsa2019-18/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "67.0.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "60.7.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "60.7.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "firefox"
+    },
+    {
+      "id": "CVE-2019-11708",
+      "product": {
+        "en": "Firefox",
+        "zh-TW": "Firefox"
+      },
+      "score": "3.1 10.0 (NVD); 2.0 10.0 (NVD); 3.0 10.0 (GHSA)",
+      "affected": "Firefox 67.0.4 之前、Firefox ESR 60.7.2 之前與 Thunderbird 60.7.2 之前版本",
+      "fixed": "Firefox 67.0.4、Firefox ESR 60.7.2 與 Thunderbird 60.7.2",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 10.0,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/010000/CVE-2019-11708",
+      "mitigation": {
+        "patch": "升級 Firefox 至 67.0.4 或以上、Firefox ESR 與 Thunderbird 至 60.7.2 或以上。",
+        "workaround": "廠商通告未提供 workaround，原文僅述 Prompt:Open IPC 參數審查不足與修復版本，無 workaround 段落。",
+        "detection": "盤點 Firefox、Firefox ESR 與 Thunderbird 版本，分別核對是否達 67.0.4／60.7.2／60.7.2 或以上。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "mozilla-mfsa2019-19",
+          "upstream": "https://www.mozilla.org/security/advisories/mfsa2019-19/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "67.0.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "60.7.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 10.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "firefox"
+    },
+    {
+      "id": "CVE-2019-13720",
+      "product": {
+        "en": "Google Chrome",
+        "zh-TW": "Google Chrome"
+      },
+      "score": "3.1 8.8 (NVD); 2.0 6.8 (NVD); 3.1 8.8 (GHSA)",
+      "affected": "Google Chrome 78.0.3904.87 之前版本（WebAudio use-after-free）",
+      "fixed": "Google Chrome 78.0.3904.87（Windows、Mac 與 Linux 穩定版）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416",
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/010000/CVE-2019-13720",
+      "mitigation": {
+        "patch": "升級 Google Chrome 至 78.0.3904.87 或以上版本。",
+        "workaround": "廠商通告未提供 workaround，原文僅述穩定版更新與安全修復，無 workaround 段落。",
+        "detection": "盤點各端點 Chrome 版本，低於 78.0.3904.87 者列為受影響並核對瀏覽器自動更新紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "google-cve-2019-13720",
+          "upstream": "https://chromereleases.googleblog.com/2019/10/stable-channel-update-for-desktop_31.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "78.0.3904.87"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "google-chrome"
+    },
+    {
+      "id": "CVE-2019-18426",
+      "product": {
+        "en": "WhatsApp Desktop",
+        "zh-TW": "WhatsApp Desktop"
+      },
+      "score": "3.1 8.2 (NVD); 2.0 5.8 (NVD); 3.1 8.2 (GHSA)",
+      "affected": "WhatsApp Desktop 0.3.9309 之前版本，且與 WhatsApp for iPhone 2.20.10 之前版本配對時受影響",
+      "fixed": "WhatsApp Desktop 0.3.9309 與 WhatsApp for iPhone 2.20.10（廠商通告以「prior to」界定受影響版本）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 5.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/010000/CVE-2019-18426",
+      "mitigation": {
+        "patch": "升級 WhatsApp Desktop 至 0.3.9309 或以上、WhatsApp for iPhone 至 2.20.10 或以上。",
+        "workaround": "廠商通告未提供 workaround，原文僅列 Description 與 Affected Versions，無 workaround 段落；未升級前勿點擊陌生訊息中的連結預覽。",
+        "detection": "盤點 WhatsApp Desktop 與配對 iPhone 版 WhatsApp 版本，低於 0.3.9309／2.20.10 者列為受影響並核對升級紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "facebook-cve-2019-18426",
+          "upstream": "https://www.facebook.com/security/advisories/cve-2019-18426",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.3.9309"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.20.10"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.8,
+          "source": "NVD",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 8.2,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "whatsapp-desktop"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -386327,6 +387245,592 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-8589",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (NVD); 2.0 7.2 (NVD); 3.0 7.8 (GHSA); 3.0 7.8 (Microsoft)",
+      "affected": "Windows 7 SP1、Windows Server 2008 SP2、Windows Server 2008 R2 SP1（MSRC 受影響產品表口徑）",
+      "fixed": "2018-Nov 安全更新，依版本為 KB4467106、KB4467107、KB4467700、KB4467706",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-8589",
+      "mitigation": {
+        "patch": "安裝 2018-Nov 安全更新中對應版本的 KB（見 fixed 欄）並依通告要求重啟。",
+        "workaround": "廠商通告未列 workaround，原文僅稱「The update addresses the vulnerability by correcting how Windows handles calls to Win32k.」；未修復前限制不受信使用者本機登入為本條建議、非廠商原文。",
+        "detection": "盤點未安裝對應 KB 的 Windows 7／Server 2008 系統，並留意本機程序異常呼叫 Win32k 後以系統權限執行代碼的跡象。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-cve-2018-8589",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8589",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-0703",
+      "product": {
+        "en": "Windows SMB Server",
+        "zh-TW": "Windows SMB Server"
+      },
+      "score": "3.1 6.5 (NVD); 2.0 4.0 (NVD); 3.0 6.5 (GHSA); 3.0 6.5 (Microsoft)",
+      "affected": "Windows 7 SP1、Windows 8.1／RT 8.1、Windows 10 1507／1607／1703／1709／1803／1809、Windows Server 2008 SP2／2008 R2 SP1／2012／2012 R2／2016／2019 及 Server version 1709／1803（MSRC 受影響產品表口徑）",
+      "fixed": "2019-Mar 安全更新，依版本為 KB4489868、KB4489871、KB4489872、KB4489876、KB4489878、KB4489880、KB4489881、KB4489882、KB4489883、KB4489884、KB4489885、KB4489886、KB4489891、KB4489899",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 4.0,
+          "vector": "AV:N/AC:L/Au:S/C:P/I:N/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 6.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 6.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-0703",
+      "mitigation": {
+        "patch": "安裝 2019-Mar 安全更新中對應版本的 KB（見 fixed 欄）並依通告要求重啟。",
+        "workaround": "廠商通告未列 workaround，原文僅稱「The security update addresses the vulnerability by correcting how Windows SMB Server handles authenticated requests.」；未修復前限制 SMB 服務僅供可信網段與帳號存取為本條建議、非廠商原文。",
+        "detection": "盤點未安裝對應 KB 且開啟 SMB Server 的主機，並留意已驗證帳號發送異常 SMB 請求的紀錄。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-cve-2019-0703",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0703",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.0,
+          "source": "NVD",
+          "vector": "AV:N/AC:L/Au:S/C:P/I:N/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 6.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 6.5,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-0880",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (NVD); 2.0 4.6 (NVD); 3.1 7.8 (GHSA); 3.0 7.0 (Microsoft)",
+      "affected": "Windows 10 1507／1607／1703／1709／1803／1809／1903、Windows 8.1／RT 8.1、Windows Server 2012／2012 R2／2016／2019 及 Server version 1803／1903（MSRC 受影響產品表口徑）",
+      "fixed": "2019-Jul 安全更新，依版本為 KB4507435、KB4507448、KB4507450、KB4507453、KB4507455、KB4507457、KB4507458、KB4507460、KB4507462、KB4507464、KB4507469",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 7.0,
+          "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-0880",
+      "mitigation": {
+        "patch": "安裝 2019-Jul 安全更新中對應版本的 KB（見 fixed 欄）並依通告要求重啟。",
+        "workaround": "廠商通告未列 workaround，原文僅稱「The security update addresses the vulnerability by ensuring splwow64.exe properly handles these calls.」；未修復前限制低權限本機登入為本條建議、非廠商原文。",
+        "detection": "盤點未安裝對應 KB 的 Windows 主機，並留意低完整性程序異常呼叫 splwow64.exe 後權限提升的跡象。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-msrc-cve-2019-0880",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0880",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "NVD",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.0,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-1130",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (NVD); 2.0 7.2 (NVD); 3.0 7.8 (GHSA); 3.0 7.8 (Microsoft)",
+      "affected": "Windows 8.1、Windows RT 8.1、Windows 10 版本 1607 至 1903、Windows Server 2012／2012 R2／2016／2019 與 Windows Server 版本 1803／1903 等 30 個產品組態",
+      "fixed": "2019 年 7 月安全更新 KB4507435、KB4507448、KB4507450、KB4507453、KB4507455、KB4507457、KB4507458、KB4507460、KB4507462、KB4507464、KB4507469（依產品版本對應）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-1130",
+      "mitigation": {
+        "patch": "依產品版本安裝 2019 年 7 月對應 KB 安全更新（KB4507435 至 KB4507469 區間內對應編號）並重新啟動。",
+        "workaround": "廠商通告未提供 workaround，原文僅述安全更新修正 AppX Deployment Service 處理硬連結的方式，無 workaround 段落。",
+        "detection": "盤點 Windows 版本與已安裝 KB 清單，核對對應 2019 年 7 月 KB 或其後續取代更新是否已安裝。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-cve-2019-1130",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1130",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-1385",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (NVD); 2.0 6.1 (NVD); 3.1 7.8 (GHSA); 3.0 7.8 (Microsoft)",
+      "affected": "Windows 10 版本 1709、1803、1809、1903 與 Windows Server 2019、Windows Server 版本 1803／1903（Server Core）等 16 個產品組態",
+      "fixed": "2019 年 11 月安全更新 KB4523205、KB4524570、KB4525237、KB4525241（依產品版本對應）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "2.0",
+          "score": 6.1,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:C",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-1385",
+      "mitigation": {
+        "patch": "依產品版本安裝 KB4523205、KB4524570、KB4525237 或 KB4525241 安全更新並重新啟動。",
+        "workaround": "廠商通告未提供 workaround，原文僅述安全更新修正 AppX Deployment Extensions 的權限管理方式，無 workaround 段落。",
+        "detection": "盤點 Windows 版本與已安裝 KB 清單，核對對應 KB4523205／KB4524570／KB4525237／KB4525241 或其後續取代更新是否已安裝。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-05-23",
+        "kev_due": "2022-06-13",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-cve-2019-1385",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1385",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.1,
+          "source": "NVD",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

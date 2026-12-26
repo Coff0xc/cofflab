@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-25T23:51:01Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-26T00:46:45Z</updated>
+<entry><title>CVE-2022-30525 USG FLEX, ATP and VPN series firewalls</title><id>urn:cofflab:CVE-2022-30525</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-30525"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2023-33010 ATP / USG FLEX / VPN / ZyWALL-USG Firewalls</title><id>urn:cofflab:CVE-2023-33010</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-33010"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2023-33009 ATP / USG FLEX / VPN / ZyWALL-USG Firewalls</title><id>urn:cofflab:CVE-2023-33009</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-33009"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2023-28771 ATP / USG FLEX / VPN / ZyWALL-USG Firewalls</title><id>urn:cofflab:CVE-2023-28771</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-28771"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2019-20500 DWL-2600AP Access Point</title><id>urn:cofflab:CVE-2019-20500</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-20500"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-17621 DIR-859 Router</title><id>urn:cofflab:CVE-2019-17621</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-17621"/><summary>KEV=True wild=True repro=No target priority=P0</summary></entry>
 <entry><title>CVE-2017-6884 EMG2926</title><id>urn:cofflab:CVE-2017-6884</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2017-6884"/><summary>KEV=True wild=True repro=No target priority=P0</summary></entry>
-<entry><title>CVE-2017-18368 P660HN-T1A Routers</title><id>urn:cofflab:CVE-2017-18368</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2017-18368"/><summary>KEV=True wild=True repro=No target priority=P0</summary></entry>
 </feed>

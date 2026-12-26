@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1175）
+# 運行環境 / 框架 / 瀏覽器（1181）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1175)
+### 運行環境 / 框架 / 瀏覽器 (1181)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1181,3 +1181,9 @@
 | [CVE-2016-3298](../entries/2016/000000/CVE-2016-3298) 🔥 📄 | Microsoft Internet Explorer and Internet Messaging API | 3.1 6.5 (NVD 主要評分，NVD 次要評分一致); 3.0 5.3 (GHSA 評分，與 NVD 主要評分不一致，照原文並列); 2.0 2.6 (NVD 主要評分) | Internet Explorer 9 至 11，及 Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1 上的 Internet Messaging API（NVD 描述口徑；NVD CPE 另列 Windows 8.1、Windows RT 8.1、Windows Server 2012／2012 R2、Windows 10 1507／1511／1607，均無版本界限） | 須安裝兩個更新才完整防護：MS16-118 的 IE 累積更新（KB3192887，Vista／Server 2008 的 IE9 累積更新為 3191492）加 MS16-126 的 Internet Messaging API 更新（KB3196067；Vista SP2／Server 2008 SP2 為 3193515，Windows 7 SP1 Security Only 為 3192391）；廠商通告原文註明須另裝 MS16-126 的 3193515 才完整防護 |
 | [CVE-2019-5786](../entries/2019/000000/CVE-2019-5786) 🔥 📄 | Google Chrome | 3.1 6.5 (NVD 主要評分，NVD 次要評分一致); 3.0 6.5 (GHSA 評分，版本寫 3.0 與 NVD 3.1 不一致，照原文並列；GHSA 產品口徑為 npm puppeteer，非 Chrome 本體); 2.0 4.3 (NVD 主要評分) | Google Chrome 72.0.3626.121 之前（NVD 描述與 CPE 口徑，元件口徑差異照原文並列：廠商發布說明寫 Use-after-free in FileReader，NVD 描述寫 Object lifetime issue in Blink） | Google Chrome 72.0.3626.121（Windows、Mac、Linux，廠商發布說明 2019-03-01 原文，嚴重度 High，bug 936448） |
 | [CVE-2019-8720](../entries/2019/000000/CVE-2019-8720) 🔥 📄 | WebKitGTK and WPE WebKit | 3.1 8.8 (NVD 主要評分，NVD 次要評分與 GHSA 一致) | WebKitGTK 2.26.0 之前與 WPE WebKit 2.26.0 之前（廠商通告 WSA-2019-0005 原文口徑；NVD CPE 同界限，另列舉多項 Red Hat Enterprise Linux 下游版本，屬下游發行版口徑） | 升級至 2.26.0 或更新版本（廠商通告以 before 2.26.0 劃界，未另寫 fixed 字樣，修復界限為 2.26.0） |
+| [CVE-2018-5002](../entries/2018/000000/CVE-2018-5002) 🔥 📄 | Adobe Flash Player | 3.1 7.8 (NVD); 2.0 10.0 (NVD); 3.0 9.8 (GHSA) | Adobe Flash Player Desktop Runtime、for Google Chrome、for Microsoft Edge and Internet Explorer 11 之 29.0.0.171 及更早版本 | APSB18-19 修復版 30.0.0.113 |
+| [CVE-2019-0676](../entries/2019/000000/CVE-2019-0676) 🔥 📄 | Internet Explorer | 3.1 6.5 (NVD); 2.0 4.3 (NVD); 3.0 6.5 (GHSA); 3.0 4.3 (Microsoft); 3.0 2.4 (Microsoft) | Internet Explorer 10（Windows Server 2012）與 Internet Explorer 11（Windows 7 SP1、8.1／RT 8.1、Windows 10 1507／1607／1703／1709／1803／1809、Windows Server 2008 R2 SP1／2012 R2／2016／2019，MSRC 受影響產品表口徑） | 2019-Feb 安全更新，依版本為 KB4486474、KB4486563、KB4486996、KB4487000、KB4487017、KB4487018、KB4487020、KB4487025、KB4487026、KB4487044 |
+| [CVE-2019-11707](../entries/2019/010000/CVE-2019-11707) 🔥 📄 | Firefox | 3.1 8.8 (NVD); 2.0 7.5 (NVD); 3.1 8.8 (GHSA) | Firefox 67.0.3 之前、Firefox ESR 60.7.1 之前與 Thunderbird 60.7.2 之前版本 | Firefox 67.0.3、Firefox ESR 60.7.1 與 Thunderbird 60.7.2 |
+| [CVE-2019-11708](../entries/2019/010000/CVE-2019-11708) 🔥 📄 | Firefox | 3.1 10.0 (NVD); 2.0 10.0 (NVD); 3.0 10.0 (GHSA) | Firefox 67.0.4 之前、Firefox ESR 60.7.2 之前與 Thunderbird 60.7.2 之前版本 | Firefox 67.0.4、Firefox ESR 60.7.2 與 Thunderbird 60.7.2 |
+| [CVE-2019-13720](../entries/2019/010000/CVE-2019-13720) 🔥 📄 | Google Chrome | 3.1 8.8 (NVD); 2.0 6.8 (NVD); 3.1 8.8 (GHSA) | Google Chrome 78.0.3904.87 之前版本（WebAudio use-after-free） | Google Chrome 78.0.3904.87（Windows、Mac 與 Linux 穩定版） |
+| [CVE-2019-18426](../entries/2019/010000/CVE-2019-18426) 🔥 📄 | WhatsApp Desktop | 3.1 8.2 (NVD); 2.0 5.8 (NVD); 3.1 8.2 (GHSA) | WhatsApp Desktop 0.3.9309 之前版本，且與 WhatsApp for iPhone 2.20.10 之前版本配對時受影響 | WhatsApp Desktop 0.3.9309 與 WhatsApp for iPhone 2.20.10（廠商通告以「prior to」界定受影響版本） |
