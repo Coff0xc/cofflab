@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T22:49:13Z",
+  "generated": "2026-12-26T23:54:27Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4114,
+  "entries": 4126,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
-    "kev_disclosed_to_added_n": 1512,
-    "kev_population": 1512,
+    "kev_disclosed_to_added_n": 1524,
+    "kev_population": 1524,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 175,
-    "wild_population": 1476,
-    "wild_missing_dates": 1301
+    "wild_population": 1488,
+    "wild_missing_dates": 1313
   },
   "items": [
     {
@@ -102767,6 +102767,441 @@
       },
       "buildable": true,
       "env_ref": "movable-type-listing-framework"
+    },
+    {
+      "id": "CVE-2022-23131",
+      "product": {
+        "en": "Frontend",
+        "zh-TW": "Frontend"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.1 (Secondary); 2.0 5.1 (Primary); 3.1 9.8 (GHSA)",
+      "affected": "廠商口徑為 Zabbix 5.4.0–5.4.8 與 6.0.0alpha1，且須啟用 SAML SSO 認證（非預設）；NVD CPE 口徑為 zabbix 5.4.0–5.4.8（versionStartIncluding 5.4.0、versionEndIncluding 5.4.8）與 6.0.0 alpha1；GHSA 未列版本範圍",
+      "fixed": "廠商 Jira Fix Version/s 列 5.4.9rc2、6.0.0beta1、6.0 (plan)，Resolution Fixed",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 5.1,
+          "vector": "AV:N/AC:H/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-290",
+        "CWE-290",
+        "CWE-290",
+        "CWE-290"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2022/020000/CVE-2022-23131",
+      "mitigation": {
+        "patch": "套用廠商 Fix Version/s 所列更新（5.4.9rc2、6.0.0beta1 或 6.0 正式版）",
+        "workaround": "有，廠商明載若無法立即更新請停用 SAML 認證",
+        "detection": "盤點啟用 SAML SSO 之 5.4.0–5.4.8 與 6.0.0alpha1 Zabbix Frontend，檢查未經 SAML 流程之管理員登入、session 資料異常與 guest 帳號啟用情形"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-01-14",
+        "kev_added": "2022-02-22",
+        "kev_due": "2022-03-08",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "zabbix-frontend-saml-auth-bypass-23131",
+          "upstream": "https://support.zabbix.com/browse/ZBX-20350",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.4.0"
+            },
+            {
+              "last_affected": "5.4.8"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.1,
+          "source": "Primary",
+          "vector": "AV:N/AC:H/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "frontend"
+    },
+    {
+      "id": "CVE-2022-23134",
+      "product": {
+        "en": "Frontend",
+        "zh-TW": "Frontend"
+      },
+      "score": "3.1 5.3 (Primary); 3.1 3.7 (Secondary); 2.0 5.0 (Primary); 3.1 5.3 (GHSA)",
+      "affected": "廠商口徑為 Zabbix 5.4.0–5.4.8 與 6.0.0–6.0.0beta1（Jira Affects Version/s 欄列 5.4.8、6.0.0beta1，Affected versions 段列上述範圍）；NVD CPE 口徑為 zabbix 5.4.0–5.4.8（versionStartIncluding 5.4.0、versionEndIncluding 5.4.8）與 6.0.0 alpha1–beta1 逐項，另列 fedora 34、35 與 debian_linux 9.0；GHSA 未列版本範圍",
+      "fixed": "廠商 Jira Fix Version/s 列 5.4.9rc2、6.0.0beta2、6.0 (plan)，Resolution Fixed",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 3.7,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-287",
+        "CWE-284",
+        "CWE-284",
+        "CWE-287",
+        "CWE-863",
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2022/020000/CVE-2022-23134",
+      "mitigation": {
+        "patch": "套用廠商 Fix Version/s 所列更新（5.4.9rc2、6.0.0beta2 或 6.0 正式版）",
+        "workaround": "有，廠商明載若無法立即更新請移除 setup.php 檔案",
+        "detection": "盤點 5.4.0–5.4.8 與 6.0.0beta1 以前之 Zabbix Frontend，檢查 setup.php 是否仍存在且未授權可達、前端設定異常變更紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-02-09",
+        "kev_added": "2022-02-22",
+        "kev_due": "2022-03-08",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "zabbix-frontend-setup-access-control-23134",
+          "upstream": "https://support.zabbix.com/browse/ZBX-20384",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.4.0"
+            },
+            {
+              "last_affected": "5.4.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "last_affected": "6.0.0beta1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 5.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 3.7,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:P/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "frontend"
+    },
+    {
+      "id": "CVE-2022-24086",
+      "product": {
+        "en": "Commerce and Magento Open Source",
+        "zh-TW": "Commerce and Magento Open Source"
+      },
+      "score": "3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA); 3.1 9.8 (Adobe)",
+      "affected": "廠商口徑為 Adobe Commerce 2.4.3-p1 及更早、2.3.7-p2 及更早，與 Magento Open Source 2.4.3-p1 及更早、2.3.7-p2 及更早（全平臺），並註明 2.3.0–2.3.3 不受影響；NVD 描述口徑為 Adobe Commerce 2.4.3-p1（及更早）與 2.3.7-p2（及更早），NVD CPE 口徑逐項列 commerce 與 magento open_source 之 <2.3.0、2.3.3–2.3.6（magento 作 >2.3.3）、2.4.0–2.4.2、2.3.7-p1/p2、2.4.3 與 2.4.3-p1；GHSA 口徑為 magento/community-edition >=2.3.3-p1, <2.3.7-p3 與 >=2.4.0, <2.4.3-p2",
+      "fixed": "廠商 APSB22-12 Solution 列 MDVA-43395 與 MDVA-43443 兩組 patch（依版本區間取對應 COMPOSER 或一般 patch zip，通告未逐 CVE 對應），Cloud Patches package v1.0.16 已修復，建議升級最新 Cloud Patches；GHSA first_patched_version 為 2.3.7-p3 與 2.4.3-p2",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Adobe"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-20",
+        "CWE-20",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2022/020000/CVE-2022-24086",
+      "mitigation": {
+        "patch": "套用 APSB22-12 所列 MDVA-43395 與 MDVA-43443 patch，或升級 Cloud Patches package 至 v1.0.16 以上／最新版；GHSA 口徑升級至 2.3.7-p3 或 2.4.3-p2",
+        "workaround": "無，廠商通告未列 workaround，僅列更新與 Cloud Patches 升級",
+        "detection": "盤點 2.4.3-p1／2.3.7-p2 及更早之 Adobe Commerce 與 Magento Open Source 站點，檢查結帳流程異常請求、未授權檔案寫入與 Web 程序異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-02-17",
+        "kev_added": "2022-02-15",
+        "kev_due": "2022-03-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-commerce-input-validation-rce-24086",
+          "upstream": "https://helpx.adobe.com/security/products/magento/apsb22-12.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.0"
+            },
+            {
+              "last_affected": "2.3.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.3"
+            },
+            {
+              "last_affected": "2.3.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.0"
+            },
+            {
+              "last_affected": "2.4.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Adobe",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "commerce-and-magento-open-source"
     },
     {
       "id": "CVE-2026-40217",
@@ -353951,7 +354386,7 @@
       "collected": "2026-12-26",
       "path": "entries/2014/000000/CVE-2014-9163",
       "mitigation": {
-        "patch": "依平臺更新至上述修復版本（Desktop 16.0.0.235、ESR 13.0.0.259、Linux 11.2.202.425）。",
+        "patch": "依平台更新至上述修復版本（Desktop 16.0.0.235、ESR 13.0.0.259、Linux 11.2.202.425）。",
         "workaround": "廠商未提供 workaround。",
         "detection": "盤點 Flash Player 版本是否低於上述修復版，並檢查特製 Flash 內容載入與瀏覽器異常崩潰記錄（通用盤點，通告未給 IOC）。"
       },
@@ -354255,7 +354690,7 @@
       "collected": "2026-12-26",
       "path": "entries/2015/000000/CVE-2015-0313",
       "mitigation": {
-        "patch": "依平臺更新至上述修復版本（Desktop 16.0.0.305、ESR 13.0.0.269、Linux 11.2.202.442）。",
+        "patch": "依平台更新至上述修復版本（Desktop 16.0.0.305、ESR 13.0.0.269、Linux 11.2.202.442）。",
         "workaround": "廠商未提供 workaround。",
         "detection": "盤點 Flash Player 版本是否低於上述修復版，並檢查 Windows 8.1 及以下 Internet Explorer 與 Firefox 的 drive-by-download 式特製 Flash 內容載入記錄（通用盤點，通告未給 IOC；該環境為廠商明言的攻擊目標）。"
       },
@@ -354526,7 +354961,7 @@
       "collected": "2026-12-26",
       "path": "entries/2015/000000/CVE-2015-3113",
       "mitigation": {
-        "patch": "依平臺更新至上述修復版本（Desktop 18.0.0.194、ESR 13.0.0.296、Linux 11.2.202.468）。",
+        "patch": "依平台更新至上述修復版本（Desktop 18.0.0.194、ESR 13.0.0.296、Linux 11.2.202.468）。",
         "workaround": "廠商未提供 workaround。",
         "detection": "盤點 Flash Player 版本是否低於上述修復版，並檢查 Internet Explorer（Windows 7 及以下）與 Firefox（Windows XP）載入特製 Flash 內容的記錄（通用盤點，通告未給 IOC；該兩環境為廠商明言的已知攻擊目標）。"
       },
@@ -354660,7 +355095,7 @@
       "collected": "2026-12-26",
       "path": "entries/2015/000000/CVE-2015-5122",
       "mitigation": {
-        "patch": "依平臺更新至上述修復版本（Desktop 18.0.0.209、ESR 13.0.0.309、Linux 11.2.202.491 等）。",
+        "patch": "依平台更新至上述修復版本（Desktop 18.0.0.209、ESR 13.0.0.309、Linux 11.2.202.491 等）。",
         "workaround": "廠商未提供 workaround。",
         "detection": "盤點各瀏覽器與系統內 Flash Player 版本是否低於上述修復版，並檢查特製 Flash 內容載入與瀏覽器異常崩潰記錄（通用盤點，通告未給 IOC）。"
       },
@@ -366381,6 +366816,951 @@
       },
       "buildable": true,
       "env_ref": "office"
+    },
+    {
+      "id": "CVE-2014-1761",
+      "product": {
+        "en": "Word",
+        "zh-TW": "Word"
+      },
+      "score": "3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "廠商口徑為 Microsoft Word 2003 SP3、Word 2007 SP3、Word 2010 SP1/SP2、Word 2013/2013 RT（含 SP1）、Office for Mac 2011、Word Viewer、Office Compatibility Pack SP3、SharePoint Server 2010 SP1/SP2 與 2013 之 Word Automation Services、Office Web Apps 2010 SP1/SP2、Office Web Apps Server 2013（含 SP1）（本 CVE 逐產品表欄 Critical，通告共涵蓋三條 CVE）；NVD 描述口徑與廠商口徑一致，NVD CPE 口徑逐項列 word 2003:sp3、2007:sp3、2010:sp1/sp2、2013（含 RT 與 SP1）、office 2011（macos）、word_viewer、office_compatibility_pack sp3、sharepoint_server 2010:sp1/sp2 與 2013、office_web_apps 2010:sp1/sp2、office_web_apps_server 2013，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS14-017 安全更新，逐產品 KB 為 Word 2003 SP3 KB2878303、Word 2007 SP3 KB2878237、Word 2010 SP1/SP2 KB2863926 與 KB2863919（依組態）、Word 2013/2013 RT（含 SP1）KB2863910、Office for Mac 2011 KB2939132、Word Viewer KB2878304、Compatibility Pack SP3 KB2878236、SharePoint 2010 Word Automation Services KB2878220、SharePoint 2013 KB2863907、Office Web Apps 2010 KB2878221、Office Web Apps Server 2013 KB2878219",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-787",
+        "CWE-119",
+        "CWE-787",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2014/000000/CVE-2014-1761",
+      "mitigation": {
+        "patch": "安裝 MS14-017 對應產品之安全更新（KB 見 fixed 欄），更新藉修正 Microsoft Office 解析特製檔案之方式修復",
+        "workaround": "有，廠商提供 Fix it「Disable opening RTF content in Microsoft Word」（設定 Office File Block 政策阻止開啟 RTF 檔案，見 KB2949660），另建議以純文字格式讀取電子郵件；緩解因素為電子郵件向量無法自動利用，須用戶開啟附件",
+        "detection": "盤點未安裝 MS14-017 更新之 Word/Office 主機，檢查特製 RTF 檔案開啟/預覽紀錄與 Word 程序崩潰、異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-02-15",
+        "kev_due": "2022-08-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-word-rtf-memory-corruption-1761",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-017",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "word"
+    },
+    {
+      "id": "CVE-2017-9841",
+      "product": {
+        "en": "PHPUnit",
+        "zh-TW": "PHPUnit"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA)",
+      "affected": "NVD 描述口徑為 PHPUnit 4.8.28 以前與 5.x 5.6.3 以前（Util/PHP/eval-stdin.php），NVD CPE 口徑為 phpunit versionEndIncluding 4.8.27 與 5.0.0 至 5.6.3 以前（versionStartIncluding 5.0.0、versionEndExcluding 5.6.3），另列 Oracle Communications Diameter Signaling Router 8.0.0–8.5.0；GHSA 口徑為 composer 套件 phpunit/phpunit >= 4.8.19, < 4.8.28 與 >= 5.0.10, < 5.6.3",
+      "fixed": "PHPUnit 4.8.28 與 5.6.3（GHSA first_patched_version）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-94",
+        "CWE-94",
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2017/000000/CVE-2017-9841",
+      "mitigation": {
+        "patch": "升級 phpunit/phpunit 至 4.8.28 或 5.6.3 或以後版本",
+        "workaround": "GHSA 未列 workaround；部署面緩解為將 vendor 目錄移出 web 根目錄、封鎖 /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php 之外部存取、生產環境以 --no-dev 安裝不含 PHPUnit",
+        "detection": "盤點對外可達 vendor 目錄且含舊版 PHPUnit 之站台，檢查 eval-stdin.php 路徑之 POST 請求紀錄與 web 程序異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-03-26",
+        "kev_added": "2022-02-15",
+        "kev_due": "2022-08-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "phpunit-eval-stdin-code-injection-9841",
+          "upstream": "https://github.com/advisories/GHSA-r7c9-c69m-rph8",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "fixed": "5.6.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "last_affected": "8.5.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "phpunit"
+    },
+    {
+      "id": "CVE-2018-15982",
+      "product": {
+        "en": "Flash Player",
+        "zh-TW": "Flash Player"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 10.0 (Primary); 3.0 9.8 (GHSA)",
+      "affected": "廠商口徑為 Adobe Flash Player Desktop Runtime 31.0.0.153 及以前（Windows、macOS、Linux）、Flash Player for Google Chrome 31.0.0.153 及以前（Windows、macOS、Linux、Chrome OS）、Flash Player for Microsoft Edge and Internet Explorer 11 31.0.0.153 及以前（Windows 10 與 8.1）、Flash Player Installer 31.0.0.108 及以前（Windows）；NVD 描述口徑為 Flash Player 31.0.0.153 及以前與 31.0.0.108 及以前，NVD CPE 口徑為 flash_player versionEndIncluding 31.0.0.153（含 chrome、edge、internet_explorer_11 變體）與 flash_player_installer versionEndIncluding 31.0.0.108，另列 Red Hat Enterprise Linux 6 桌面/伺服器/工作站；GHSA 未列版本範圍",
+      "fixed": "Flash Player 32.0.0.101（Desktop Runtime、Chrome、Edge/IE11 皆同，優先級 Windows/macOS 為 1、Linux Desktop Runtime 為 3）、Flash Player Installer 31.0.0.122（優先級 2）；產品已終止支援（end-of-life），KEV 要求仍在使用則應斷開",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416",
+        "CWE-416",
+        "CWE-416",
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/010000/CVE-2018-15982",
+      "mitigation": {
+        "patch": "更新至 Flash Player 32.0.0.101（Installer 更新至 31.0.0.122）；產品已終止支援，長期處置為移除並斷開（KEV requiredAction）",
+        "workaround": "廠商通告未列 workaround；部署面緩解為停用或移除 Flash Player 外掛、封鎖 Flash 內容載入",
+        "detection": "盤點仍安裝 Flash Player 31.0.0.153 及以前（Installer 31.0.0.108 及以前）之主機，檢查含 Flash 物件之 Office 文件開啟紀錄與瀏覽器/Office 程序異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-02-15",
+        "kev_due": "2022-08-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-flash-player-use-after-free-15982",
+          "upstream": "https://helpx.adobe.com/security/products/flash-player/apsb18-42.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "31.0.0.153"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "31.0.0.108"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "flash-player"
+    },
+    {
+      "id": "CVE-2018-20250",
+      "product": {
+        "en": "WinRAR",
+        "zh-TW": "WinRAR"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 6.8 (Primary); 3.0 7.8 (GHSA)",
+      "affected": "NVD 描述與 CPE 口徑為 WinRAR 5.61 及以前版本（CPE versionEndIncluding 5.61）；GHSA 未列版本範圍（vulnerabilities 為空）",
+      "fixed": "WinRAR 5.70 beta 1 起移除 ACE 格式支援與 UNACEV2.DLL（Check Point 文章載廠商回應與引述，UNACEV2.DLL 自 2005 年未更新且無原始碼可修，故整體移除 ACE 支援）；廠商現行 whatsnew 頁 curl 核查 HTTP 200，惟已無 5.70/UNACEV2 字樣（舊版紀錄已下架）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-36",
+        "CWE-22",
+        "CWE-36",
+        "CWE-36"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/020000/CVE-2018-20250",
+      "mitigation": {
+        "patch": "升級至 WinRAR 5.70 或以後版本（已移除 ACE 支援與 UNACEV2.DLL）",
+        "workaround": "有，刪除 WinRAR 安裝目錄下之 UNACEV2.DLL（5.10 以前版本位於 Formats 子目錄），代價為無法解壓 ACE 壓縮檔；此為廠商建議之轉述（BetaNews 引述 win.rar GmbH 說法），廠商現行頁面未再核到原文",
+        "detection": "盤點 WinRAR 5.61 及以前版本與 UNACEV2.DLL 殘留之主機，檢查 ACE 格式（或偽裝副檔名）壓縮檔解壓紀錄與解壓目標外路徑（如啟動資料夾）之檔案寫入"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-02-15",
+        "kev_due": "2022-08-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "rarlab-winrar-ace-path-traversal-20250",
+          "upstream": "https://research.checkpoint.com/extracting-code-execution-from-winrar/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "5.61"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "winrar"
+    },
+    {
+      "id": "CVE-2019-0752",
+      "product": {
+        "en": "Internet Explorer",
+        "zh-TW": "Internet Explorer"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 2.0 7.6 (Primary); 3.0 7.5 (GHSA); 3.0 7.5 (Microsoft); 3.0 6.4 (Microsoft)",
+      "affected": "廠商口徑為 Internet Explorer 11（Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10 1507/1607/1703/1709/1803/1809、Windows Server 2008 R2 SP1、2012 R2、2016、2019 平臺）與 Internet Explorer 10（Windows Server 2012 平臺），共 25 項 affectedProduct；NVD 描述未列版本，NVD CPE 口徑為 internet_explorer 11 與 10（vulnerable true），平臺 Windows 逐項列作 vulnerable false；GHSA 未列版本範圍",
+      "fixed": "2019 年 4 月安全更新，逐平臺 KB 為 4493472、4493446、4493470、4493475、4493441、4493464、4493474、4493509、4493451，另多項併列 4493435，更新藉修正 scripting engine 處理記憶體物件之方式修復",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "Microsoft"
+        },
+        {
+          "version": "3.0",
+          "score": 6.4,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:H/UI:R/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-843",
+        "CWE-843",
+        "CWE-843",
+        "CWE-843"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-0752",
+      "mitigation": {
+        "patch": "安裝 2019 年 4 月對應平臺安全更新（KB 見 fixed 欄），更新藉修正 scripting engine 處理記憶體物件之方式修復",
+        "workaround": "無，廠商通告未列 workaround",
+        "detection": "盤點未安裝 2019 年 4 月更新之 Internet Explorer 10/11 主機，檢查特製網站存取、含 ActiveX 控制項之 Office 文件開啟紀錄與 IE 程序崩潰、異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-02-15",
+        "kev_due": "2022-08-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-internet-explorer-scripting-engine-rce-0752",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0752",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "source": "Primary",
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        },
+        {
+          "version": "3.0",
+          "score": 6.4,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:H/UI:R/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "internet-explorer"
+    },
+    {
+      "id": "CVE-2022-0609",
+      "product": {
+        "en": "Chrome",
+        "zh-TW": "Chrome"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 6.8 (Primary); 3.1 8.8 (GHSA)",
+      "affected": "廠商口徑為 Stable channel 更新至 98.0.4758.102 前之 Chrome（Windows、Mac、Linux，Extended stable 同版）；NVD 描述口徑為 Google Chrome prior to 98.0.4758.102，NVD CPE 口徑為 chrome versionEndExcluding 98.0.4758.102；GHSA 口徑為 CefSharp.Common、OffScreen、WinForms、Wpf、Wpf.HwndHost 及各 .NETCore 版 <= 98.1.190",
+      "fixed": "Google Chrome 98.0.4758.102（Stable 與 Extended stable）；GHSA 口徑 CefSharp first_patched_version 98.1.210",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416",
+        "CWE-416",
+        "CWE-416",
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2022/000000/CVE-2022-0609",
+      "mitigation": {
+        "patch": "更新 Google Chrome 至 98.0.4758.102 以上；使用 CefSharp 者更新至 98.1.210 以上（GHSA 口徑）",
+        "workaround": "無，廠商通告未列 workaround，僅列 Stable channel 更新",
+        "detection": "盤點 Chrome 版本低於 98.0.4758.102 之主機與 CefSharp <= 98.1.190 之應用，檢查瀏覽器渲染程序崩潰與特製 HTML 頁面存取紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-02-22",
+        "kev_added": "2022-02-15",
+        "kev_due": "2022-03-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-animation-uaf-0609",
+          "upstream": "https://chromereleases.googleblog.com/2022/02/stable-channel-update-for-desktop_14.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "98.0.4758.102"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome"
+    },
+    {
+      "id": "CVE-2022-22620",
+      "product": {
+        "en": "WebKit",
+        "zh-TW": "WebKit"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 6.8 (Primary); 3.1 8.8 (GHSA)",
+      "affected": "廠商口徑為 iOS/iPadOS 15.3.1 以前（iPhone 6s 及以後、iPad Pro 全型號、iPad Air 2 及以後、iPad 第 5 代及以後、iPad mini 4 及以後、iPod touch 第 7 代）、macOS Monterey 12.2.1 以前、Safari 15.3 以前（macOS Big Sur 與 Catalina）；NVD 描述口徑為 macOS Monterey 12.2.1、iOS 15.3.1、iPadOS 15.3.1、Safari 15.3 修復，NVD CPE 口徑為 safari versionEndExcluding 15.3、ipados/iphone_os versionEndExcluding 15.3.1、macos 12.0.0 至 12.2.1 以前（versionStartIncluding 12.0.0、versionEndExcluding 12.2.1）；GHSA 未列版本範圍",
+      "fixed": "iOS 15.3.1、iPadOS 15.3.1、macOS Monterey 12.2.1、Safari 15.3（Big Sur build 16612.4.9.1.8、Catalina build 15612.4.9.1.8），藉改進記憶體管理修復 use after free",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416",
+        "CWE-416",
+        "CWE-416",
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2022/020000/CVE-2022-22620",
+      "mitigation": {
+        "patch": "更新至 iOS/iPadOS 15.3.1、macOS Monterey 12.2.1 或 Safari 15.3 或以後版本",
+        "workaround": "無，廠商通告未列 workaround",
+        "detection": "盤點未更新至上述版本之 iPhone/iPad/Mac 裝置，檢查 Safari/WebKit 程序崩潰與特製網頁內容載入紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-03-19",
+        "kev_added": "2022-02-11",
+        "kev_due": "2022-02-25",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "apple-webkit-use-after-free-22620",
+          "upstream": "https://support.apple.com/en-us/HT213093",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.0.0"
+            },
+            {
+              "fixed": "12.2.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "webkit"
     },
     {
       "id": "CVE-2026-118383",
@@ -453933,6 +455313,261 @@
           "score": 7.8,
           "source": "GHSA",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2013-3906",
+      "product": {
+        "en": "Graphics Component",
+        "zh-TW": "Graphics Component"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "廠商口徑為 Windows Vista SP2、Windows Server 2008 SP2（含 Server Core，Critical）、Microsoft Office 2003 SP3、Office 2007 SP3、Office 2010 SP1/SP2、Office Compatibility Pack SP3、Word Viewer、Excel Viewer、PowerPoint 2010 Viewer SP1/SP2（Critical）、Microsoft Lync 2010、Lync 2010 Attendee、Lync 2013、Lync Basic 2013（Important）；Windows 7 SP1、Windows 8/8.1、Windows Server 2008 R2 SP1、Windows Server 2012/R2、Windows RT/RT 8.1、Office 2013 列 Non-Affected（未裝受影響 Office/Lync 時）；NVD 描述口徑為 GDI+ 於 Windows Vista SP2 與 Server 2008 SP2、Office 2003 SP3/2007 SP3/2010 SP1 與 SP2、Office Compatibility Pack SP3、Lync 2010/2010 Attendee/2013/Basic 2013，NVD CPE 口徑逐項列 windows_vista sp2、windows_server_2008 sp2、office 2003:sp3、2007:sp3、2010:sp1/sp2、office_compatibility_pack sp3、excel_viewer、word_viewer、powerpoint_viewer 2010:sp1/sp2、lync 2010（含 attendee）與 2013，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS13-096 安全更新，逐產品 KB 為 Windows Vista SP2/Server 2008 SP2 KB2901674、Office 2003 SP3 與 Word Viewer KB2850047、Office 2007 SP3/Compatibility Pack SP3/Excel Viewer KB2817641、Office 2010 SP1/SP2 與 PowerPoint 2010 Viewer KB2817670、Lync 2010 KB2899397、Lync 2010 Attendee KB2899393（user level）/KB2899395（admin level）、Lync 2013/Basic 2013 KB2850057",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-94",
+        "CWE-94",
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2013/000000/CVE-2013-3906",
+      "mitigation": {
+        "patch": "安裝 MS13-096 對應產品之安全更新（KB 見 fixed 欄），更新藉修正受影響軟體處理 TIFF 檔案之方式修復",
+        "workaround": "有，廠商提供停用 TIFF codec 之 workaround（Fix it，見 KB2908005），代價為 TIFF 檔案無法正常顯示；不適用於 Windows 8/8.1、Windows Server 2012/R2、Windows RT/RT 8.1",
+        "detection": "盤點未安裝 MS13-096 更新之 Vista/Server 2008 與 Office/Lync 主機，檢查含特製 TIFF 影像之文件（如 Word 文件）開啟紀錄與 Office 程序異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-02-15",
+        "kev_due": "2022-08-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-graphics-component-tiff-3906",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-096",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-8174",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 2.0 7.6 (Primary); 3.0 7.5 (GHSA); 3.0 7.5 (Microsoft)",
+      "affected": "廠商口徑為 Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507/1607/1703/1709/1803）、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、Server version 1709/1803（含 Server Core 安裝選項），共 31 項 affectedProduct，severity 均 Critical；NVD 描述口徑為 Windows 7、Server 2012 R2、RT 8.1、Server 2008、Server 2012、8.1、Server 2016、Server 2008 R2、Windows 10、Windows 10 Servers，NVD CPE 口徑逐項列 windows_10_1607/1703/1709/1803、windows_7 sp1、windows_8.1、windows_rt_8.1、windows_server_2008 sp2 與 r2 sp1、windows_server_2012 與 r2、windows_server_2016，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "2018 年 5 月安全更新，逐平臺 KB 為 4103718、4103725、4103730、4134651、4103723、4103716、4103727、4103721、4103731，另多項併列 4103712、4103715、4103726，更新藉修正 scripting engine 處理記憶體物件之方式修復",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-787",
+        "CWE-787",
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-8174",
+      "mitigation": {
+        "patch": "安裝 2018 年 5 月對應平臺安全更新（KB 見 fixed 欄），更新藉修正 VBScript／scripting engine 處理記憶體物件之方式修復",
+        "workaround": "無，廠商通告未列 workaround",
+        "detection": "盤點未安裝 2018 年 5 月更新之 Windows 主機，檢查特製網站存取、含 ActiveX 控制項之 Office 文件開啟紀錄與 IE／VBScript 程序崩潰、異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-02-15",
+        "kev_due": "2022-08-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-vbscript-engine-rce-8174",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8174",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "source": "Primary",
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
         }
       ],
       "priority": "P1",
