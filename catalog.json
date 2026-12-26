@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T21:46:57Z",
+  "generated": "2026-12-26T22:49:13Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4101,
+  "entries": 4114,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 7.5,
-    "kev_disclosed_to_added_n": 1500,
-    "kev_population": 1500,
+    "kev_disclosed_to_added_median_days": 7.0,
+    "kev_disclosed_to_added_n": 1512,
+    "kev_population": 1512,
     "kev_missing_dates": 0,
-    "wild_reported_to_ingested_median_days": 16.0,
-    "wild_reported_to_ingested_n": 174,
-    "wild_population": 1463,
-    "wild_missing_dates": 1289
+    "wild_reported_to_ingested_median_days": 16,
+    "wild_reported_to_ingested_n": 175,
+    "wild_population": 1476,
+    "wild_missing_dates": 1301
   },
   "items": [
     {
@@ -102525,6 +102525,248 @@
       },
       "buildable": true,
       "env_ref": "coldfusion"
+    },
+    {
+      "id": "CVE-2022-24682",
+      "product": {
+        "en": "Zimbra Collaboration Suite (ZCS)",
+        "zh-TW": "Zimbra Collaboration Suite (ZCS)"
+      },
+      "score": "3.1 6.1 (Primary); 3.1 6.1 (Secondary); 2.0 4.3 (Primary); 3.1 6.1 (GHSA)",
+      "affected": "廠商口徑為 Zimbra 8.8.15 及更早版本（blog 明載「The issue only affects Zimbra 8.8.15 and prior versions.」，wiki 另稱影響所有 8.8.15 版本）；NVD 描述口徑為 Zimbra Collaboration Suite 8.8.x before 8.8.15 patch 30 (update 1)，NVD CPE 口徑為 zimbra_collaboration_suite versionStartIncluding 8.8.0、versionEndExcluding 8.8.15，及 8.8.15 之 p1 至 p29 逐項列為 vulnerable；GHSA 未列版本範圍",
+      "fixed": "Zimbra 8.8.15 Patch 30 更新版 hotfix（2022-02-05 經下載站發布，NVD 作 patch 30 (update 1)；Patch 30 原版 GA 日期為 2022-01-24，hotfix 為其後更新，並列不合併）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "vector": "AV:N/AC:M/Au:N/C:N/I:P/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-116",
+        "CWE-116",
+        "CWE-79",
+        "CWE-116",
+        "CWE-79",
+        "CWE-116"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2022/020000/CVE-2022-24682",
+      "mitigation": {
+        "patch": "更新至 Zimbra 8.8.15 Patch 30 hotfix 更新版（NVD 作 patch 30 (update 1)）或更新版本，廠商強烈建議所有 8.8.15 用戶更新至最新 patch",
+        "workaround": "無，廠商 blog 與 wiki 通告未提供 workaround，主軸為套用 hotfix",
+        "detection": "盤點未套用 Patch 30 hotfix 之 Zimbra 8.8.15 及更早主機，檢查日曆邀請與元素屬性中含可執行 JavaScript 之 HTML、使用者工作階段異常與郵件資料外洩跡象"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-02-10",
+        "kev_added": "2022-02-25",
+        "kev_due": "2022-03-11",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "synacor-zimbra-calendar-xss-24682",
+          "upstream": "https://blog.zimbra.com/2022/02/hotfix-available-5-feb-for-zero-day-exploit-vulnerability-in-zimbra-8-8-15/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "8.8.15"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 6.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:N/I:P/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 6.1,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "zimbra-collaboration-suite-zcs"
+    },
+    {
+      "id": "CVE-2026-139968",
+      "product": {
+        "en": "Movable Type (Listing Framework)",
+        "zh-TW": "Movable Type (Listing Framework)"
+      },
+      "score": "4.0 9.3 (JPCERT/CC CNA／JVN／NVD Secondary); 3.0 9.8 (JPCERT/CC CNA／JVN／GHSA)",
+      "affected": "JVN 口徑為 Movable Type 9.3.2 and earlier（9.3.x，含 Advanced）、9.0.12 and earlier（9.0.x，含 Advanced）、8.8.8 and earlier（8.8.x，含 Advanced），Movable Type Premium 9.3.2/9.0.12 and earlier、2.20 and earlier（MT8 series，含 Advanced Edition），Cloud Edition 與 EOL（含 Movable Type 5.1 以降全部版本）亦受影響；廠商口徑為 Movable Type 5.1 以降所有版本（含 EOL）、Premium 1 系・2 系・9 系全部",
+      "fixed": "Movable Type 9.3.3／9.0.13／8.8.9，Movable Type Premium 9.3.3／9.0.13／2.21；Cloud 版已於 2026-12-22 維護修復；EOL 版本無修復版，須升級至支援中版本",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "JPCERT/CC CNA／JVN／NVD Secondary"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "JPCERT/CC CNA／JVN／GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2026/130000/CVE-2026-139968",
+      "mitigation": {
+        "patch": "升級至 Movable Type 9.3.3／9.0.13／8.8.9（Premium 9.3.3／9.0.13／2.21）；EOL 版本（5.1 以降）無修復版，升級至支援中修復版；Cloud 版已修復無需處置",
+        "workaround": "廠商明載緩和策兩項——Data API 無効化（停用/移除 mt-data-api.cgi 執行權限），及 mt.cgi、mt-data-api.cgi 存取限制（僅允許信任來源 IP）；廠商強調緩和策僅為暫時處置，框架問題須靠升級根治",
+        "detection": "檢查軟體版/AMI 版存取日誌中 mt-data-api.cgi 不審請求與未知來源對 mt.cgi 之請求（廠商明載）；盤點仍在 9.3.2/9.0.12/8.8.8 及更早（含 EOL）且管理畫面或 Data API 可自網際網路存取之站台，升級前已遭攻擊者須另查入侵痕跡（雲端版廠商稱已個別通知疑似受害客戶）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2026-12-23",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-24",
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "six-apart-movable-type-listing-framework-rce-139968",
+          "upstream": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "9.3.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "wontfix",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "JPCERT/CC CNA／JVN／NVD Secondary",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "JPCERT/CC CNA／JVN／GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "movable-type-listing-framework"
     },
     {
       "id": "CVE-2026-40217",
@@ -353709,7 +353951,7 @@
       "collected": "2026-12-26",
       "path": "entries/2014/000000/CVE-2014-9163",
       "mitigation": {
-        "patch": "依平台更新至上述修復版本（Desktop 16.0.0.235、ESR 13.0.0.259、Linux 11.2.202.425）。",
+        "patch": "依平臺更新至上述修復版本（Desktop 16.0.0.235、ESR 13.0.0.259、Linux 11.2.202.425）。",
         "workaround": "廠商未提供 workaround。",
         "detection": "盤點 Flash Player 版本是否低於上述修復版，並檢查特製 Flash 內容載入與瀏覽器異常崩潰記錄（通用盤點，通告未給 IOC）。"
       },
@@ -354013,7 +354255,7 @@
       "collected": "2026-12-26",
       "path": "entries/2015/000000/CVE-2015-0313",
       "mitigation": {
-        "patch": "依平台更新至上述修復版本（Desktop 16.0.0.305、ESR 13.0.0.269、Linux 11.2.202.442）。",
+        "patch": "依平臺更新至上述修復版本（Desktop 16.0.0.305、ESR 13.0.0.269、Linux 11.2.202.442）。",
         "workaround": "廠商未提供 workaround。",
         "detection": "盤點 Flash Player 版本是否低於上述修復版，並檢查 Windows 8.1 及以下 Internet Explorer 與 Firefox 的 drive-by-download 式特製 Flash 內容載入記錄（通用盤點，通告未給 IOC；該環境為廠商明言的攻擊目標）。"
       },
@@ -354284,7 +354526,7 @@
       "collected": "2026-12-26",
       "path": "entries/2015/000000/CVE-2015-3113",
       "mitigation": {
-        "patch": "依平台更新至上述修復版本（Desktop 18.0.0.194、ESR 13.0.0.296、Linux 11.2.202.468）。",
+        "patch": "依平臺更新至上述修復版本（Desktop 18.0.0.194、ESR 13.0.0.296、Linux 11.2.202.468）。",
         "workaround": "廠商未提供 workaround。",
         "detection": "盤點 Flash Player 版本是否低於上述修復版，並檢查 Internet Explorer（Windows 7 及以下）與 Firefox（Windows XP）載入特製 Flash 內容的記錄（通用盤點，通告未給 IOC；該兩環境為廠商明言的已知攻擊目標）。"
       },
@@ -354418,7 +354660,7 @@
       "collected": "2026-12-26",
       "path": "entries/2015/000000/CVE-2015-5122",
       "mitigation": {
-        "patch": "依平台更新至上述修復版本（Desktop 18.0.0.209、ESR 13.0.0.309、Linux 11.2.202.491 等）。",
+        "patch": "依平臺更新至上述修復版本（Desktop 18.0.0.209、ESR 13.0.0.309、Linux 11.2.202.491 等）。",
         "workaround": "廠商未提供 workaround。",
         "detection": "盤點各瀏覽器與系統內 Flash Player 版本是否低於上述修復版，並檢查特製 Flash 內容載入與瀏覽器異常崩潰記錄（通用盤點，通告未給 IOC）。"
       },
@@ -365417,6 +365659,728 @@
       },
       "buildable": true,
       "env_ref": "flash-player"
+    },
+    {
+      "id": "CVE-2014-0496",
+      "product": {
+        "en": "Reader and Acrobat",
+        "zh-TW": "Reader and Acrobat"
+      },
+      "score": "3.1 8.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA)",
+      "affected": "廠商口徑為 Adobe Reader XI（11.0.05）及更早 11.x、Reader X（10.1.8）及更早 10.x、Acrobat XI（11.0.05）及更早 11.x、Acrobat X（10.1.8）及更早 10.x（Windows 與 Macintosh）；NVD 描述口徑為 Adobe Reader and Acrobat 10.x before 10.1.9 and 11.x before 11.0.06 on Windows and Mac OS X，NVD CPE 口徑為 acrobat versionStartIncluding 10.0、versionEndExcluding 10.1.9，及 versionStartIncluding 11.0、versionEndExcluding 11.0.6，另列 Mac OS X 與 Windows CPE 為非 vulnerable 平臺；GHSA 未列版本範圍",
+      "fixed": "Adobe Reader/Acrobat XI 11.0.06、X 10.1.9（廠商作 11.0.06，NVD CPE 作 11.0.6，並列不合併）；兩分支均已終止支援，現行處置為更新至受支援版本或移除",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416",
+        "CWE-416",
+        "CWE-416",
+        "CWE-399"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2014/000000/CVE-2014-0496",
+      "mitigation": {
+        "patch": "更新至 Adobe Reader/Acrobat XI 11.0.06、X 10.1.9 或更新版本；兩分支已終止支援，現行應移除舊版並改用受支援版本",
+        "workaround": "無，廠商通告未提供 workaround（curl 403 未能直讀原文，此項為 inconclusive，僅能確認通告主軸為立即更新）",
+        "detection": "盤點仍安裝 Reader/Acrobat 11.0.05 及更早、10.1.8 及更早之主機，檢查特製 PDF 開啟紀錄、Reader/Acrobat 程序崩潰與異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-reader-acrobat-uaf-0496",
+          "upstream": "https://helpx.adobe.com/security/products/acrobat/apsb14-01.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.1.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "reader-and-acrobat"
+    },
+    {
+      "id": "CVE-2015-1642",
+      "product": {
+        "en": "Office",
+        "zh-TW": "Office"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "廠商口徑為 Microsoft Office 2007 SP3、Office 2010 SP2、Office 2013 SP1（本 CVE 欄 Important；Office 2013 RT SP1、Office 2016、Office for Mac 2011/2016、Compatibility Pack SP3、Word Viewer 與 SharePoint/Web Apps 欄位為 Not applicable）；NVD 描述口徑與廠商口徑一致，NVD CPE 口徑逐項列 office 2007:sp3、2010:sp2、2013:sp1，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS15-081 安全更新，逐產品 KB 為 Office 2007 SP3 KB2687409、Office 2010 SP2 KB2965310、Office 2013 SP1 KB3039734",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-787",
+        "CWE-119",
+        "CWE-787",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-1642",
+      "mitigation": {
+        "patch": "安裝 MS15-081 對應產品之安全更新（KB 見 fixed 欄），更新藉修正 Microsoft Office 處理檔案記憶體之方式修復",
+        "workaround": "無，廠商明載「Microsoft has not identified any workarounds for these vulnerabilities.」，亦無 mitigating factors（通告內移除 IE elevation policies 之 workaround 屬 CVE-2015-2423，非本 CVE）",
+        "detection": "盤點未安裝 MS15-081 更新之 Office 主機，檢查特製 Office 文件開啟紀錄、Office 程序崩潰與異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-office-memory-corruption-1642",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-081",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "office"
+    },
+    {
+      "id": "CVE-2015-2424",
+      "product": {
+        "en": "PowerPoint",
+        "zh-TW": "PowerPoint"
+      },
+      "score": "3.1 8.8 (Secondary); 2.0 9.3 (Primary); 3.1 8.8 (GHSA)",
+      "affected": "廠商口徑為 Microsoft PowerPoint 2007 SP3、Word 2007 SP3、PowerPoint 2010 SP2、Word 2010 SP2、PowerPoint 2013 SP1、Word 2013 SP1、PowerPoint 2013 RT SP1（本 CVE 欄 Important，Excel、Office 本體、Office for Mac 2011、Compatibility Pack SP3、Excel/Word Viewer 與 SharePoint Excel Services 欄位為 Not applicable）；NVD 描述口徑與廠商口徑一致，NVD CPE 口徑逐項列 powerpoint 2007:sp3、2010:sp2、word 2013:sp1、office 2007:sp3、2010:sp2、2011（macos）、2013:sp1（含 RT）、excel_viewer 2007:sp3、office_compatibility_pack sp3 與 word_viewer，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS15-070 安全更新，逐產品 KB 為 PowerPoint 2007 SP3 KB2965283、Word 2007 SP3 KB3054996、PowerPoint 2010 SP2 KB3054963、Word 2010 SP2 KB3054973、PowerPoint 2013/2013 RT SP1 KB3054999、Word 2013 SP1 KB3054990",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-787",
+        "CWE-119",
+        "CWE-787",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-2424",
+      "mitigation": {
+        "patch": "安裝 MS15-070 對應產品之安全更新（KB 見 fixed 欄），更新藉修正 Office 處理檔案記憶體之方式修復",
+        "workaround": "無，廠商明載「Microsoft has not identified any workarounds for these vulnerabilities.」，亦無 mitigating factors",
+        "detection": "盤點未安裝 MS15-070 更新之 PowerPoint/Word 主機，檢查來自郵件或檔案分享之特製 Office 文件開啟紀錄與 Office 程序崩潰、異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-powerpoint-memory-corruption-2424",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-070",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "powerpoint"
+    },
+    {
+      "id": "CVE-2015-2545",
+      "product": {
+        "en": "Office",
+        "zh-TW": "Office"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "廠商口徑為 Microsoft Office 2007 SP3、Office 2010 SP2、Office 2013 SP1、Office 2013 RT SP1 與 Office 2016（本 CVE 欄 Critical，Excel 單品、Compatibility Pack SP3、Excel Viewer、Office for Mac 欄位為 Not applicable）；NVD 描述口徑為 Office 2007 SP3、2010 SP2、2013 SP1、2013 RT SP1（未列 2016），NVD CPE 口徑為 office 2007:sp3、2010:sp2、2013:sp1（含 RT）與 office 2016，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS15-099 安全更新，逐產品 KB 為 Office 2007 SP3 KB3085620、Office 2010 SP2 KB3085560、Office 2013 SP1/2013 RT SP1 KB3085572、Office 2016 KB3085635；通告 V5.0（2015-11-10）為全面處理本 CVE 重發全部受影響 Office 更新，須安裝該修訂版更新才算完整防護",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-2545",
+      "mitigation": {
+        "patch": "安裝 MS15-099 V5.0 修訂版對應產品之安全更新（KB 見 fixed 欄），更新藉修正 Microsoft Office 處理檔案記憶體之方式修復",
+        "workaround": "有，廠商提供以 ACL 拒絕所有使用者存取 EPSIMP32.FLT 之 workaround（登錄或指令稿方式，或 KB3092845 之 Fix it 51037），代價為 EPS 圖形無法匯入",
+        "detection": "盤點未安裝 MS15-099 V5.0 更新之 Office 主機，檢查含 EPS 圖形之特製 Office 文件開啟/插入紀錄、Office 程序異常子程序與 EPSIMP32.FLT 載入情形"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-office-malformed-eps-2545",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-099",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "office"
+    },
+    {
+      "id": "CVE-2017-0222",
+      "product": {
+        "en": "Internet Explorer",
+        "zh-TW": "Internet Explorer"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 7.6 (Primary); 3.0 7.5 (GHSA)",
+      "affected": "廠商口徑為 Internet Explorer 9（Windows Server 2008 SP2）、Internet Explorer 10（Windows Server 2012）、Internet Explorer 11（Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10、Windows 10 Version 1511/1607/1703、Windows Server 2008 R2 SP1、Windows Server 2012 R2、Windows Server 2016）；NVD 描述未逐版列受影響版本，NVD CPE 口徑為 internet_explorer 9 與 11，平臺 CPE 列 windows_7 sp1、windows_8.1、windows_rt_8.1、windows_10_1507/1511/1607/1703、windows_server_2008 sp2 與 r2 sp1、windows_server_2012 與 r2、windows_server_2016，未給版本範圍且未列 IE10 CPE；GHSA 未列版本範圍",
+      "fixed": "2017 年 5 月安全更新，逐產品 KB 為 IE11 on Windows 10 Version 1703 KB4016871、IE11 on Windows 10 Version 1607/Windows Server 2016 KB4019472、IE11 on Windows 10 Version 1511 KB4019473、IE11 on Windows 10 KB4019474、IE11 on Windows 8.1/Windows RT 8.1/Windows Server 2012 R2 KB4019215、IE11 on Windows 7 SP1/Windows Server 2008 R2 SP1 KB4019264、IE10 on Windows Server 2012 KB4019216、IE 累積更新 KB4018271（IE9 on Windows Server 2008 SP2 及多個 IE10/IE11 平臺並列）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-787",
+        "CWE-119",
+        "CWE-787",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2017/000000/CVE-2017-0222",
+      "mitigation": {
+        "patch": "安裝 2017 年 5 月對應平臺之安全更新（KB 見 fixed 欄），更新藉修正 Internet Explorer 處理記憶體中物件之方式修復；Internet Explorer 已終止支援，現行應停用並改用受支援瀏覽器",
+        "workaround": "無，廠商 CVRF 通告未列 workaround（更新指南頁為 JS 殼頁，此項以 CVRF API 直讀為據）",
+        "detection": "盤點仍啟用 Internet Explorer 9/10/11 且未安裝 2017 年 5 月更新之主機，檢查特製網頁瀏覽紀錄、IE 程序崩潰與異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-02-25",
+        "kev_due": "2022-08-25",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-internet-explorer-memory-corruption-0222",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0222",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "source": "Primary",
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "internet-explorer"
+    },
+    {
+      "id": "CVE-2017-8570",
+      "product": {
+        "en": "Office",
+        "zh-TW": "Office"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.0 7.8 (GHSA)",
+      "affected": "廠商口徑為 Microsoft Office 2007 SP3、Office 2010 SP2（32/64 位元）、Office 2013 SP1（32/64 位元）、Office 2013 RT SP1、Office 2016（32/64 位元）；NVD 描述未逐版列受影響版本，NVD CPE 口徑為 office 2007:sp3、2010:sp2、2013:sp1（含 RT）、2016（x86/x64），未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "2017 年 7 月安全更新，逐產品 KB 為 Office 2016 KB3213545、Office 2007 SP3 KB3213640、Office 2010 SP2 KB3213624、Office 2013 SP1/2013 RT SP1 KB3213555",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2017/000000/CVE-2017-8570",
+      "mitigation": {
+        "patch": "安裝 2017 年 7 月對應產品之安全更新（KB 見 fixed 欄），更新藉修正 Microsoft Office 處理記憶體中檔案之方式修復",
+        "workaround": "無，廠商 CVRF 通告未列 workaround（更新指南頁為 JS 殼頁，此項以 CVRF API 直讀為據）",
+        "detection": "盤點未安裝 2017 年 7 月 Office 安全更新之主機，檢查特製 Office 檔案（郵件附件或下載）開啟紀錄、Office 程序異常子程序與網路連線"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-02-25",
+        "kev_due": "2022-08-25",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-office-memory-rce-8570",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-8570",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "office"
     },
     {
       "id": "CVE-2026-118383",
@@ -452372,6 +453336,603 @@
           "score": 7.8,
           "source": "GHSA",
           "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2013-5065",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 7.2 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "廠商口徑為 Windows XP SP3、Windows XP Professional x64 Edition SP2、Windows Server 2003 SP2、Windows Server 2003 x64 Edition SP2 與 Windows Server 2003 with SP2 for Itanium-based Systems；NVD 描述口徑為 Microsoft Windows XP SP2 and SP3 and Server 2003 SP2，NVD CPE 口徑為 windows_2003_server sp2、windows_xp sp2（professional）與 windows_xp sp3，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS14-002 安全更新 KB2914368（各受影響版本同號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2013/000000/CVE-2013-5065",
+      "mitigation": {
+        "patch": "安裝 MS14-002 安全更新 KB2914368，更新藉修正 Windows 核心驗證由使用者模式傳入之輸入方式修復；套用更新前須先還原先前 Advisory 2914486 之 workaround，否則 TAPI 相關服務無法運作",
+        "workaround": "有，廠商提供將 NDProxy 服務改指向 Null.sys 之 workaround（停止 ndproxy、改寫其 ImagePath 登錄值為 system32\\drivers\\null.sys 後重新開機），可阻擋已觀察到之在野攻擊，代價為 RAS、撥號網路與 VPN 等 TAPI 服務失效",
+        "detection": "盤點未安裝 KB2914368 之 Windows XP/Server 2003 主機，檢查本地帳號執行特製應用程式後之核心模式異常、新增管理員帳號與系統完整性異動"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-ndproxy-privilege-escalation-5065",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-002",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2014-4114",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "廠商口徑為 Windows Vista SP2、Windows Server 2008 SP2、Windows 7 SP1、Windows Server 2008 R2 SP1、Windows 8、Windows 8.1、Windows Server 2012 與 R2、Windows RT 與 RT 8.1（均 Important，Windows Server 2003 不在受影響清單）；NVD 描述口徑與廠商口徑一致，NVD CPE 口徑逐項列 windows_vista sp2、windows_server_2008 sp2 與 r2 sp1、windows_7 sp1、windows_8、windows_8.1、windows_server_2012 gold 與 r2、windows_rt 與 rt_8.1，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS14-060 安全更新 KB3000869（全受影響 Windows 版本同一 KB），更新藉改變 OLE 物件在 Windows 中啟用之方式、修正作業系統驗證 OLE 物件存取時記憶體使用之方式修復",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2014/000000/CVE-2014-4114",
+      "mitigation": {
+        "patch": "安裝 MS14-060 安全更新 KB3000869，更新藉改變 OLE 物件啟用方式與記憶體使用驗證修復",
+        "workaround": "有，廠商提供停用 WebClient 服務之 workaround（Vista/7/Server 2008/Server 2012，代價為 WebDAV 請求不傳輸、WebDAV 分享無法存取）；緩解因素另含 Protected View 預設開啟、不安全位置檔案以 Protected View 開啟",
+        "detection": "盤點未安裝 KB3000869 之 Windows 主機，檢查含特製 OLE 物件之 Office 文件（尤其 PowerPoint .PPTX/.PPT/.PPSX/.PPS）開啟紀錄、Office 程序異常子程序與 WebDAV 外連"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-ole-rce-4114",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-060",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2014-6352",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "廠商口徑為 Windows Vista SP2、Windows Server 2008 SP2、Windows 7 SP1、Windows Server 2008 R2 SP1、Windows 8、Windows 8.1、Windows Server 2012、Windows Server 2012 R2、Windows RT、Windows RT 8.1（含 Server Core 安裝選項之對應版本），Windows Server 2003 對本 CVE 作 Not applicable；NVD 描述口徑與廠商口徑一致（Vista SP2、Server 2008 SP2 and R2 SP1、Windows 7 SP1、Windows 8、8.1、Server 2012 Gold and R2、Windows RT Gold and 8.1），NVD CPE 口徑逐項列 windows_vista sp2、windows_server_2008 sp2 與 r2 sp1、windows_7 sp1、windows_8、windows_8.1、windows_server_2012 與 r2、windows_rt 與 windows_rt_8.1，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS14-064 安全更新 KB3010788（本 CVE 對應更新；同通告 KB3006226 為 CVE-2014-6332 之更新，不作本條 fixed）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2014/000000/CVE-2014-6352",
+      "mitigation": {
+        "patch": "安裝 MS14-064 安全更新 KB3010788，更新藉修正作業系統存取 OLE 物件時驗證記憶體之方式修復",
+        "workaround": "有，廠商提供 Microsoft Fix it「OLE packager Shim Workaround」（見 KB3010060）可防止本漏洞利用，另提供 EMET 5.0 設定檔 EMET_CVE-2014-6352.xml 阻擋當時攻擊；Office Protected View 為預設啟用之緩解因素",
+        "detection": "盤點未安裝 KB3010788 之 Windows 主機，檢查含 OLE 物件之特製 Office 檔案開啟紀錄、UAC 同意/提升提示與異常子程序執行"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-02-25",
+        "kev_due": "2022-08-25",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-ole-rce-6352",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-064",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2015-1701",
+      "product": {
+        "en": "Win32k",
+        "zh-TW": "Win32k"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 7.2 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "廠商口徑為 Windows Server 2003 SP2（含 R2、x64、Itanium）、Windows Vista SP2、Windows Server 2008 SP2、Windows 7 SP1（本 CVE 欄 Important，含 Server 2008 Server Core；Windows Server 2008 R2 SP1、Windows 8/8.1、Windows Server 2012/R2、Windows RT/RT 8.1 欄位為 None）；NVD 描述口徑為 Windows Server 2003 SP2、Vista SP2、Server 2008 SP2（未列 Windows 7），NVD CPE 口徑列 windows_2003_server sp2（含 r2）、windows_vista sp2、windows_server_2008 sp2 與 windows_7 sp1，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS15-051 安全更新 KB3045171（全受影響 Windows 版本同一 KB），更新藉修正 Windows kernel-mode driver 處理記憶體物件之方式修復；通告 V2.0（2015-05-27）另發 KB3065979 修復安裝 KB3045171 後 GDI+ 文字路徑物件致應用程式崩潰之已知問題",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-264"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-1701",
+      "mitigation": {
+        "patch": "安裝 MS15-051 安全更新 KB3045171（遇 GDI+ 崩潰已知問題再加裝 KB3065979），更新藉修正 Win32k.sys 處理記憶體物件之方式修復",
+        "workaround": "無，廠商明載「Microsoft has not identified any workarounds for this vulnerability.」；緩解因素為攻擊者須具有效登入憑證並能本地登入，無法遠端或匿名利用",
+        "detection": "盤點未安裝 KB3045171 之 Windows 主機（Server 2003/Vista/Server 2008/Windows 7 SP1），檢查本地帳號異常提權與特製應用程式執行紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-win32k-eop-1701",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-051",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2015-2387",
+      "product": {
+        "en": "ATM Font Driver",
+        "zh-TW": "ATM Font Driver"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 7.2 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "廠商口徑為 Windows Server 2003 SP2（含 x64、Itanium）、Windows Vista SP2、Windows Server 2008 SP2、Windows 7 SP1、Windows Server 2008 R2 SP1、Windows 8、Windows 8.1、Windows Server 2012 與 R2、Windows RT 與 RT 8.1（均 Important，含 Server Core 安裝選項）；NVD 描述口徑與廠商口徑一致，NVD CPE 口徑逐項列 windows_server_2003 sp2、windows_vista sp2、windows_server_2008 sp2 與 r2 sp1、windows_7 sp1、windows_8、windows_8.1、windows_server_2012 與 r2、windows_rt 與 rt_8.1，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS15-077 安全更新 KB3077657（全受影響 Windows 版本同一 KB），更新藉修正 ATMFD 處理記憶體物件之方式修復",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-787",
+        "CWE-787",
+        "CWE-264"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-2387",
+      "mitigation": {
+        "patch": "安裝 MS15-077 安全更新 KB3077657，更新藉修正 Adobe Type Manager Font Driver（ATMFD）處理記憶體物件之方式修復",
+        "workaround": "有，廠商提供重新命名 ATMFD.DLL 之 workaround（Windows Server 2003 因檔案保護不適用，見 KB222193），代價為依賴內嵌字型技術之應用程式顯示異常",
+        "detection": "盤點未安裝 KB3077657 之 Windows 主機，檢查 ATMFD.DLL 版本與本地帳號異常提權、特製應用程式執行紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-atm-font-driver-eop-2387",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-077",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
       "priority": "P1",

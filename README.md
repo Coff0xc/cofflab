@@ -64,12 +64,12 @@ they are not repeated here by hand.
 <!-- categories:start -->
 ## Browse by category
 
-- [Web / CMS (952)](categories/web.md)
+- [Web / CMS (954)](categories/web.md)
 - [AI / LLM (219)](categories/ai.md)
 - [Network & Security (1008)](categories/net.md)
-- [Runtime / Framework / Browser (1272)](categories/runtime.md)
+- [Runtime / Framework / Browser (1278)](categories/runtime.md)
 - [Database (77)](categories/db.md)
-- [OS / System / DevOps (573)](categories/os.md)
+- [OS / System / DevOps (578)](categories/os.md)
 <!-- categories:end -->
 
 <!-- ai-spotlight:start -->
