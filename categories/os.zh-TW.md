@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（499）
+# 作業系統 / 系統 / DevOps（504）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (499)
+### 作業系統 / 系統 / DevOps (504)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -505,3 +505,8 @@
 | [CVE-2019-0880](../entries/2019/000000/CVE-2019-0880) 🔥 📄 | Windows | 3.1 7.8 (NVD); 2.0 4.6 (NVD); 3.1 7.8 (GHSA); 3.0 7.0 (Microsoft) | Windows 10 1507／1607／1703／1709／1803／1809／1903、Windows 8.1／RT 8.1、Windows Server 2012／2012 R2／2016／2019 及 Server version 1803／1903（MSRC 受影響產品表口徑） | 2019-Jul 安全更新，依版本為 KB4507435、KB4507448、KB4507450、KB4507453、KB4507455、KB4507457、KB4507458、KB4507460、KB4507462、KB4507464、KB4507469 |
 | [CVE-2019-1130](../entries/2019/000000/CVE-2019-1130) 🔥 📄 | Windows | 3.1 7.8 (NVD); 2.0 7.2 (NVD); 3.0 7.8 (GHSA); 3.0 7.8 (Microsoft) | Windows 8.1、Windows RT 8.1、Windows 10 版本 1607 至 1903、Windows Server 2012／2012 R2／2016／2019 與 Windows Server 版本 1803／1903 等 30 個產品組態 | 2019 年 7 月安全更新 KB4507435、KB4507448、KB4507450、KB4507453、KB4507455、KB4507457、KB4507458、KB4507460、KB4507462、KB4507464、KB4507469（依產品版本對應） |
 | [CVE-2019-1385](../entries/2019/000000/CVE-2019-1385) 🔥 📄 | Windows | 3.1 7.8 (NVD); 2.0 6.1 (NVD); 3.1 7.8 (GHSA); 3.0 7.8 (Microsoft) | Windows 10 版本 1709、1803、1809、1903 與 Windows Server 2019、Windows Server 版本 1803／1903（Server Core）等 16 個產品組態 | 2019 年 11 月安全更新 KB4523205、KB4524570、KB4525237、KB4525241（依產品版本對應） |
+| [CVE-2014-4113](../entries/2014/000000/CVE-2014-4113) 🔥 📄 | Windows | 2.0 7.2 (NVD); 3.1 7.8 (GHSA) | Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT Gold 與 8.1 | 2014 年 10 月安全更新 KB3000061（MS14-058，依產品版本對應） |
+| [CVE-2021-41357](../entries/2021/040000/CVE-2021-41357) 🔥 📄 | Windows | 3.1 7.8 (NVD); 2.0 4.6 (NVD); 3.1 7.8 (GHSA); 3.1 7.8 (Microsoft) | Windows 10 版本 2004、20H2、21H1、Windows 11 21H2、Windows Server 2022 與 Server 版本 2004／20H2（Server Core）等 14 個產品組態（MSRC affectedProduct 計數） | 2021 年 10 月安全更新 KB5006670、KB5006674、KB5006699（依產品版本對應，MSRC affectedProduct 清單） |
+| [CVE-2022-0847](../entries/2022/000000/CVE-2022-0847) 🔥 📄 | Linux kernel | 3.1 7.8 (NVD); 2.0 7.2 (NVD) | Linux kernel 5.8 起受影響（研究員原文「a vulnerability in the Linux kernel since 5.8」）；NVD CPE 範圍為 5.8 起至 5.10.102 之前、5.15 起至 5.15.25 之前、5.16 起至 5.16.11 之前（均不含修復版） | Linux 5.16.11、5.15.25 與 5.10.102（研究員原文「The vulnerability was fixed in Linux 5.16.11, 5.15.25 and 5.10.102.」） |
+| [CVE-2022-21919](../entries/2022/020000/CVE-2022-21919) 🔥 📄 | Windows | 3.1 7.0 (NVD); 2.0 6.9 (NVD); 3.1 7.0 (GHSA); 3.1 7.0 (Microsoft) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507、1607、1809、1909、20H2、21H1、21H2）、Windows 11 21H2、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019、2022 與 Server 版本 20H2 等 42 個產品組態（MSRC affectedProduct 計數） | 2022 年 1 月安全更新 KB5009543、KB5009545、KB5009546、KB5009555、KB5009557、KB5009566、KB5009585、KB5009586、KB5009595、KB5009601、KB5009610、KB5009619、KB5009621、KB5009624、KB5009627（依產品版本對應，MSRC affectedProduct 清單） |
+| [CVE-2022-26904](../entries/2022/020000/CVE-2022-26904) 🔥 📄 | Windows | 3.1 7.0 (NVD); 2.0 4.4 (NVD); 3.1 7.0 (GHSA); 3.1 7.0 (Microsoft) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507、1607、1809、1909、20H2、21H1、21H2）、Windows 11 21H2、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019、2022 與 Server 版本 20H2 等 42 個產品組態（MSRC affectedProduct 計數） | 2022 年 4 月安全更新 KB5012591、KB5012592、KB5012596、KB5012599、KB5012604、KB5012626、KB5012632、KB5012639、KB5012647、KB5012649、KB5012650、KB5012653、KB5012658、KB5012666、KB5012670（依產品版本對應，MSRC affectedProduct 清單） |

@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1181）
+# 運行環境 / 框架 / 瀏覽器（1185）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1181)
+### 運行環境 / 框架 / 瀏覽器 (1185)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1187,3 +1187,7 @@
 | [CVE-2019-11708](../entries/2019/010000/CVE-2019-11708) 🔥 📄 | Firefox | 3.1 10.0 (NVD); 2.0 10.0 (NVD); 3.0 10.0 (GHSA) | Firefox 67.0.4 之前、Firefox ESR 60.7.2 之前與 Thunderbird 60.7.2 之前版本 | Firefox 67.0.4、Firefox ESR 60.7.2 與 Thunderbird 60.7.2 |
 | [CVE-2019-13720](../entries/2019/010000/CVE-2019-13720) 🔥 📄 | Google Chrome | 3.1 8.8 (NVD); 2.0 6.8 (NVD); 3.1 8.8 (GHSA) | Google Chrome 78.0.3904.87 之前版本（WebAudio use-after-free） | Google Chrome 78.0.3904.87（Windows、Mac 與 Linux 穩定版） |
 | [CVE-2019-18426](../entries/2019/010000/CVE-2019-18426) 🔥 📄 | WhatsApp Desktop | 3.1 8.2 (NVD); 2.0 5.8 (NVD); 3.1 8.2 (GHSA) | WhatsApp Desktop 0.3.9309 之前版本，且與 WhatsApp for iPhone 2.20.10 之前版本配對時受影響 | WhatsApp Desktop 0.3.9309 與 WhatsApp for iPhone 2.20.10（廠商通告以「prior to」界定受影響版本） |
+| [CVE-2014-0322](../entries/2014/000000/CVE-2014-0322) 🔥 📄 | Internet Explorer | 3.1 8.8 (NVD); 2.0 9.3 (NVD); 3.1 8.8 (GHSA) | Microsoft Internet Explorer 9 與 10（MS14-012 累積更新涵蓋範圍內對應版本） | 2014 年 3 月累積安全更新 KB2925418（MS14-012，依產品版本對應） |
+| [CVE-2019-8506](../entries/2019/000000/CVE-2019-8506) 🔥 📄 | WebKit | 3.1 8.8 (NVD); 2.0 9.3 (NVD); 3.1 8.8 (GHSA) | iOS 12.2、tvOS 12.2、watchOS 5.2、Safari 12.1、iTunes 12.9.4 for Windows、iCloud for Windows 7.11 之前版本（WebKit） | iOS 12.2、tvOS 12.2、watchOS 5.2、Safari 12.1、iTunes 12.9.4 for Windows、iCloud for Windows 7.11 |
+| [CVE-2021-1789](../entries/2021/000000/CVE-2021-1789) 🔥 📄 | WebKit | 3.1 8.8 (NVD); 2.0 6.8 (NVD); 3.1 8.8 (GHSA) | iOS／iPadOS 14.4、macOS Big Sur 11.2、Security Update 2021-001 Catalina／Mojave、tvOS 14.4、watchOS 7.3、Safari 14.0.3 之前版本（WebKit） | iOS／iPadOS 14.4、macOS Big Sur 11.2、Security Update 2021-001 Catalina／Mojave、tvOS 14.4、watchOS 7.3、Safari 14.0.3 |
+| [CVE-2022-22947](../entries/2022/020000/CVE-2022-22947) 🔥 📄 | Spring Cloud Gateway | 3.1 10.0 (NVD); 3.1 10.0 (VMware); 2.0 6.8 (NVD); 3.1 10.0 (GHSA) | Spring Cloud Gateway 3.1.0 與 3.0.6 及更早版本，且 Gateway Actuator 端點已啟用、對外暴露且未設防護時受影響 | Spring Cloud Gateway 3.1.1 與 3.0.7 |

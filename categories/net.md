@@ -1,8 +1,8 @@
-# Network & Security (921)
+# Network & Security (923)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (921)
+### Network & Security (923)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -927,3 +927,5 @@
 | [CVE-2017-0147](../entries/2017/000000/CVE-2017-0147) 🔥 📄 | Microsoft Windows SMBv1 server | 3.1 7.5 (NVD 主要評分); 3.1 7.5 (NVD 次要評分); 3.0 5.9 (GHSA 評分); 2.0 4.3 (NVD 主要評分) | Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold／1511／1607、Windows Server 2016 之 SMBv1 伺服器（NVD 描述口徑；CPE 列多版 Windows，無版本界限欄位） | MS17-010 安全更新（廠商正文與 MSRC CVRF 2017-Mar 核實，KB 依作業系統而異，如 Windows Vista／Server 2008 之 KB4012598、Windows 7 之 KB4012215、Windows 10 1607 之 KB4013429；無單一修復版本號） |
 | [CVE-2022-20821](../entries/2022/020000/CVE-2022-20821) 🔥 📄 | Cisco IOS XR Software (8000 Series Routers) | 3.1 6.5 (NVD 主要評分，Cisco 次要評分與 GHSA 一致); 2.0 6.4 (NVD 主要評分) | Cisco 8000 Series Routers 運行 IOS XR 7.3.3 且 health check RPM 已安裝並啟用（廠商修復表口徑：7.2 及更早、7.3.15／7.3.16／7.3.1／7.3.2、7.4、7.5.1、7.5.2、7.6 均不受影響；NVD CPE 為 ios_xr 無版本界限） | 7.3.3 按通告步驟安裝 SMU 8000-7.3.3.CSCwb82689（步驟不全舊容器仍在），或升級至 7.3.4（廠商通告 cisco-sa-iosxr-redis-ABJyE5xK 原文） |
 | [CVE-2022-30525](../entries/2022/030000/CVE-2022-30525) 🔥 📄 | USG FLEX, ATP and VPN series firewalls | 3.1 9.8 (NVD); 2.0 10.0 (NVD); 3.1 9.8 (GHSA); 3.1 9.8 (Zyxel) | USG FLEX 100(W)／200／500／700 之 ZLD V5.00 至 V5.21 Patch 1、USG FLEX 50(W)／USG20(W)-VPN 與 ATP series 之 ZLD V5.10 至 V5.21 Patch 1、VPN series 之 ZLD V4.60 至 V5.21 Patch 1（廠商通告表口徑） | ZLD V5.30 |
+| [CVE-2014-0160](../entries/2014/000000/CVE-2014-0160) 🔥 📄 | OpenSSL | 3.1 7.5 (NVD); 2.0 5.0 (NVD); 3.1 7.5 (GHSA) | OpenSSL 1.0.1 與 1.0.2-beta 版本（含 1.0.1f 與 1.0.2-beta1），廠商通告原文「Only 1.0.1 and 1.0.2-beta releases of OpenSSL are affected including 1.0.1f and 1.0.2-beta1.」；NVD CPE 範圍為 1.0.1 起、1.0.1g 之前（不含 1.0.1g） | OpenSSL 1.0.1g（1.0.2 系列於 1.0.2-beta2 修復） |
+| [CVE-2022-1388](../entries/2022/000000/CVE-2022-1388) 🔥 📄 | BIG-IP | 3.1 9.8 (NVD); 3.1 9.8 (F5); 2.0 7.5 (NVD); 3.1 9.8 (GHSA) | F5 BIG-IP 16.1.0–16.1.2、15.1.0–15.1.5、14.1.0–14.1.4、13.1.0–13.1.4、12.1.0–12.1.6 與 11.6.1–11.6.5（iControl REST） | BIG-IP 17.0.0、16.1.2.2、15.1.5.1、14.1.4.6、13.1.5；12.1.x 與 11.6.x 廠商不修復（Will not fix），須升級至受支援分支 |

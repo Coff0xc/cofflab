@@ -1,8 +1,8 @@
-# Web / CMS (919)
+# Web / CMS (920)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (919)
+### Web / CMS (920)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -925,3 +925,4 @@
 | [CVE-2018-19953](../entries/2018/010000/CVE-2018-19953) 🔥 📄 | QNAP NAS | 3.1 6.1 (NVD 主要評分，NVD 次要評分與 GHSA 評分一致); 2.0 4.3 (NVD 主要評分) | 所有 QNAP NAS 之較早 QTS 版本（廠商正文口徑為 All QNAP NAS／earlier versions of QTS，HTTP 200 核實；CPE 區間為 QTS 早於 4.2.6、4.3.1.0013 至早於 4.3.3.1161、4.3.4 至早於 4.3.4.1190、4.3.6 至早於 4.3.6.1218、4.4.0 至早於 4.4.1.1201、4.4.2 至早於 4.4.2.1231，另逐一枚舉 4.2.6 多個 build） | 廠商正文核實（HTTP 200）：QTS 4.4.2.1270 build 20200410、4.4.1.1261 build 20200330、4.3.6.1263 build 20200330、4.3.4.1282 build 20200408、4.3.3.1252 build 20200409、4.2.6 build 20200421 或其後版本。口徑不一致照原文並列：NVD 描述所列修正版為較早一組（4.4.2.1231 build 20200302、4.4.1.1201 build 20200130、4.3.6.1218 build 20200214、4.3.4.1190 build 20200107、4.3.3.1161 build 20200109、4.2.6 build 20200109），CPE 區間界限亦依該組；廠商通告正文則將三條漏洞一併列於較晚一組修正版，兩者不一致，以廠商正文為準並保留 NVD 口徑 |
 | [CVE-2017-18362](../entries/2017/010000/CVE-2017-18362) 🔥 📄 | Kaseya Virtual System/Server Administrator | 3.1 9.8 (NVD 主要評分); 3.1 9.8 (NVD 次要評分); 3.0 9.8 (GHSA 評分); 2.0 7.5 (NVD 主要評分) | ConnectWise ManagedITSync 整合至 2017 年版，搭配 Kaseya VSA（NVD 描述口徑 through 2017；CPE 列 connectwise:manageditsync versionEndIncluding 2017、目標環境 kaseya_vsa；廠商正文不可得，無法再核實版本界限） | inconclusive（Kaseya helpdesk 通告頁 curl -L 回 404、archive.today 存檔連線失敗，正文不可得，未取得修復版本號，不猜；KEV requiredAction 指產品已終止支援，仍在使用應斷開連接） |
 | [GHSA-ppcf-545x-q33p](../entries/ghsa/GHSA-ppcf-545x-q33p) 📄 | Adminer | 3.1 9.8 (GHSA 評分) | Adminer 6.3.3 及更早版本（GHSA 受影響範圍 `<= 6.3.3`，套件 vrana/adminer）；實際利用另需裝有 pdo_pgsql 擴充、Web 伺服器可對外連線至攻擊者主機、暫存目錄非 noexec 掛載、OpenSSL 3.x 支援 engine 四項條件（通告 Details 註明）；官方 Docker 映像 latest／6／standalone／fastcgi 標籤截至 2026-12-25 仍為 6.3.2 未修（Corgea 原文核實） | 6.3.4（GHSA patched_versions 6.3.4；GitHub release v6.3.4 於 2026-12-25T10:15:22Z 發布；修復 commit 70adce6813806c20c6e2b73f64e0745c8e27cc9a「PostgreSQL PDO: Disallow NUL in the database name (GHSA-ppcf-545x-q33p)」，於共用 PDO 程式碼拒絕 NUL、涵蓋全部 PDO 驅動） |
+| [CVE-2022-29464](../entries/2022/020000/CVE-2022-29464) 🔥 📄 | WSO2 API Manager / Identity Server | 3.1 9.8 (NVD); 2.0 10.0 (NVD); 3.1 9.8 (GHSA); 3.1 9.8 (WSO2) | WSO2 API Manager 2.2.0、2.5.0、2.6.0、3.0.0、3.1.0、3.2.0、4.0.0；Identity Server 5.2.0、5.3.0、5.4.0、5.4.1、5.5.0、5.6.0、5.7.0、5.8.0、5.9.0、5.1.0（通告原文如此）、5.11.0；Identity Server Analytics 5.4.0、5.4.1、5.5.0、5.6.0；Identity Server as Key Manager 5.3.0、5.5.0、5.6.0、5.7.0、5.9.0、5.10.0；Enterprise Integrator 6.2.0 至 6.6.0；Open Banking AM 1.3.0、1.4.0、1.5.0、2.0.0；Open Banking KM 1.3.0、1.4.0、1.5.0；Open Banking IAM 2.0.0（廠商通告 AFFECTED PRODUCTS 清單） | 廠商通告未給單一修復版本號，訂閱用戶以 WSO2 Updates 更新至通告表格所列 U2 Update Level 或更高（如 API Manager 4.0.0 為 64、Identity Server 5.11.0 為 103）；開源用戶遷移至未列入受影響清單的最新版，或套用公開修復（wso2/carbon-kernel PR #3152、wso2/carbon-identity-framework PR #3864） |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3813 entries, 3904 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3825 entries, 3916 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -189,9 +189,15 @@ CVE-2013-6282
 CVE-2013-7331
   sources/microsoft-ms14-052    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-052
+CVE-2014-0160
+  sources/openssl-secadv-20140407  license unknown
+                                https://www.openssl.org/news/secadv/20140407.txt
 CVE-2014-0196
   sources/redhat-cve-2014-0196-advisory  license unknown
                                 https://access.redhat.com/security/cve/CVE-2014-0196
+CVE-2014-0322
+  sources/microsoft-ms14-012    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-012
 CVE-2014-0497
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-qx9j-q623-p5fh
@@ -222,6 +228,9 @@ CVE-2014-3931
 CVE-2014-4077
   sources/microsoft-ms14-078    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-078
+CVE-2014-4113
+  sources/microsoft-ms14-058    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-058
 CVE-2014-4123
   sources/microsoft-ms14-056    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-056
@@ -663,6 +672,9 @@ CVE-2019-7286
 CVE-2019-7287
   sources/apple-ht209520        license unknown
                                 https://support.apple.com/HT209520
+CVE-2019-8506
+  sources/apple-ht209599        license unknown
+                                https://support.apple.com/en-us/HT209599
 CVE-2019-8526
   sources/apple-ht209600-advisory  license unknown
                                 https://support.apple.com/en-us/HT209600
@@ -789,6 +801,9 @@ CVE-2021-0920
 CVE-2021-1048
   sources/google-android-bulletin-2021-11  license unknown
                                 https://source.android.com/docs/security/bulletin/2021-11-01
+CVE-2021-1789
+  sources/apple-ht212146        license unknown
+                                https://support.apple.com/en-us/HT212146
 CVE-2021-20035
   sources/sonicwall-advisory    license unknown
                                 https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2021-0022
@@ -945,6 +960,9 @@ CVE-2021-40655
 CVE-2021-41277
   sources/metabase-ghsa         license unknown
                                 https://github.com/metabase/metabase/security/advisories/GHSA-w73v-6p7p-fpfr
+CVE-2021-41357
+  sources/microsoft-cve-2021-41357  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-41357
 CVE-2021-43226
   sources/microsoft-windows-clfs-cve-2021-43226  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-43226
@@ -981,9 +999,15 @@ CVE-2022-0342
 CVE-2022-0492
   sources/kernel-commit         license unknown
                                 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=24f6008564183aa120d07c03d9289519c2fe02af
+CVE-2022-0847
+  sources/linux-cve-2022-0847   license unknown
+                                https://dirtypipe.cm4all.com/
 CVE-2022-0995
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/cve-2022-0995
+CVE-2022-1388
+  sources/f5-k23605346          license unknown
+                                https://my.f5.com/manage/s/article/K23605346
 CVE-2022-20775
   sources/cisco-sd-wan-cve-2022-20775  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sd-wan-priv-E6e8tEdF
@@ -996,6 +1020,9 @@ CVE-2022-21445
 CVE-2022-21587
   sources/oracle-cpu-oct-2022-advisory  license unknown
                                 https://www.oracle.com/security-alerts/cpuoct2022.html
+CVE-2022-21919
+  sources/microsoft-cve-2022-21919  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-21919
 CVE-2022-21971
   sources/microsoft-msrc-cve-2022-21971  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-21971
@@ -1017,6 +1044,9 @@ CVE-2022-22706
 CVE-2022-2294
   sources/google-chrome-advisory  license unknown
                                 https://chromereleases.googleblog.com/2022/07/stable-channel-update-for-desktop.html
+CVE-2022-22947
+  sources/vmware-cve-2022-22947  license unknown
+                                https://tanzu.vmware.com/security/cve-2022-22947
 CVE-2022-22948
   sources/vmware-advisory       license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2022-0009.html
@@ -1071,6 +1101,9 @@ CVE-2022-26501
 CVE-2022-26771
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7wfh-9fp9-8cww
+CVE-2022-26904
+  sources/microsoft-cve-2022-26904  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-26904
 CVE-2022-26923
   sources/microsoft-msrc-cve-2022-26923  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-26923
@@ -1101,6 +1134,9 @@ CVE-2022-28810
 CVE-2022-29303
   sources/jvn-jvnvu92327282-advisory  license unknown
                                 https://jvn.jp/en/vu/JVNVU92327282/
+CVE-2022-29464
+  sources/wso2-2021-1738        license unknown
+                                https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2022/WSO2-2021-1738/
 CVE-2022-29499
   sources/mitel-advisory-22-0002  license unknown
                                 https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-22-0002
