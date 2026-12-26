@@ -4,6 +4,6 @@
 - [網路與安全 (964)](net.zh-TW.md)
 - [運行環境 / 框架 / 瀏覽器 (1228)](runtime.zh-TW.md)
 - [資料庫 (77)](db.zh-TW.md)
-- [作業系統 / 系統 / DevOps (547)](os.zh-TW.md)
+- [作業系統 / 系統 / DevOps (559)](os.zh-TW.md)
 
 [回到 cofflab 首頁](../README.zh-TW.md)

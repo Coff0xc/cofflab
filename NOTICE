@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3972 entries, 4063 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3984 entries, 4075 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -489,6 +489,9 @@ CVE-2016-3081
 CVE-2016-3298
   sources/microsoft-ms16-126    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-126
+CVE-2016-3309
+  sources/microsoft-windows-kernel-cve-2016-3309  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2016-3309
 CVE-2016-3351
   sources/microsoft-cve-2016-3351  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2016-3351
@@ -561,6 +564,9 @@ CVE-2017-0037
 CVE-2017-0059
   sources/microsoft-cve-2017-0059  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0059
+CVE-2017-0101
+  sources/microsoft-windows-transaction-manager-cve-2017-0101  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2017-0101
 CVE-2017-0143
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -786,6 +792,9 @@ CVE-2018-7602
 CVE-2018-7841
   sources/schneider-sevd-2019-071-02  license unknown
                                 https://www.schneider-electric.com/ww/en/download/document/SEVD-2019-071-02
+CVE-2018-8120
+  sources/microsoft-win32k-cve-2018-8120  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2018-8120
 CVE-2018-8373
   sources/microsoft-internet-explorer-scripting-engine-ghsa  license unknown
                                 https://github.com/advisories/GHSA-9qm8-3m9q-ghgq
@@ -819,12 +828,18 @@ CVE-2019-0221
 CVE-2019-0344
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-75jg-chc9-wv8p
+CVE-2019-0543
+  sources/microsoft-windows-cve-2019-0543  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-0543
 CVE-2019-0676
   sources/microsoft-msrc-cve-2019-0676  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0676
 CVE-2019-0703
   sources/microsoft-msrc-cve-2019-0703  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0703
+CVE-2019-0841
+  sources/microsoft-windows-appx-deployment-service-cve-2019-0841  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-0841
 CVE-2019-0880
   sources/microsoft-msrc-cve-2019-0880  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0880
@@ -840,18 +855,30 @@ CVE-2019-1003030
 CVE-2019-10068
   sources/kentico-xperience-hotfixes  license unknown
                                 https://devnet.kentico.com/download/hotfixes#securityBugs-v12
+CVE-2019-1064
+  sources/microsoft-windows-appx-deployment-service-cve-2019-1064  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1064
 CVE-2019-1068
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1068
+CVE-2019-1069
+  sources/microsoft-task-scheduler-cve-2019-1069  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1069
 CVE-2019-11001
   sources/vdoo-reolink-cameras  license unknown
                                 https://www.vdoo.com/blog/working-with-the-community-%E2%80%93-significant-vulnerabilities-in-reolink-cameras/
 CVE-2019-11043
   sources/php-fpm-changelog-7-3-11  license unknown
                                 https://www.php.net/ChangeLog-7.php#7.3.11
+CVE-2019-1129
+  sources/microsoft-windows-appx-deployment-service-cve-2019-1129  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1129
 CVE-2019-1130
   sources/microsoft-cve-2019-1130  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1130
+CVE-2019-1132
+  sources/microsoft-win32k-cve-2019-1132  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1132
 CVE-2019-11409
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gfg4-38v6-p8x8
@@ -864,6 +891,9 @@ CVE-2019-11707
 CVE-2019-11708
   sources/mozilla-mfsa2019-19   license unknown
                                 https://www.mozilla.org/security/advisories/mfsa2019-19/
+CVE-2019-1253
+  sources/microsoft-windows-appx-deployment-server-cve-2019-1253  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1253
 CVE-2019-1297
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -873,6 +903,12 @@ CVE-2019-12989
 CVE-2019-12991
   sources/tenable-tra-2019-32   license unknown
                                 https://www.tenable.com/security/research/tra-2019-32
+CVE-2019-1315
+  sources/microsoft-windows-error-reporting-manager-cve-2019-1315  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1315
+CVE-2019-1322
+  sources/microsoft-windows-cve-2019-1322  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1322
 CVE-2019-13720
   sources/google-cve-2019-13720  license unknown
                                 https://chromereleases.googleblog.com/2019/10/stable-channel-update-for-desktop_31.html

@@ -69,7 +69,7 @@ they are not repeated here by hand.
 - [Network & Security (964)](categories/net.md)
 - [Runtime / Framework / Browser (1228)](categories/runtime.md)
 - [Database (77)](categories/db.md)
-- [OS / System / DevOps (547)](categories/os.md)
+- [OS / System / DevOps (559)](categories/os.md)
 <!-- categories:end -->
 
 <!-- ai-spotlight:start -->

@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T13:46:53Z",
+  "generated": "2026-12-26T14:45:38Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3972,
+  "entries": 3984,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 10.0,
-    "kev_disclosed_to_added_n": 1374,
-    "kev_population": 1374,
+    "kev_disclosed_to_added_n": 1386,
+    "kev_population": 1386,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1337,
-    "wild_missing_dates": 1163
+    "wild_population": 1349,
+    "wild_missing_dates": 1175
   },
   "items": [
     {
@@ -409288,6 +409288,1495 @@
           "score": 7.2,
           "source": "Primary",
           "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2016-3309",
+      "product": {
+        "en": "Microsoft Windows Kernel",
+        "zh-TW": "Microsoft Windows Kernel"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 10 1507、Windows 10 1511、Windows 10 1607、Windows 7 SP1、Windows 8.1、Windows Rt 8.1、Windows Server 2008 SP2、Windows Server 2008 r2 SP1、Windows Server 2012、Windows Server 2012 r2、Windows Vista SP2（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2016-Aug 安全更新（MSRC releaseNumber 2016-Aug，releaseDate 2016-08-09，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-3309",
+      "mitigation": {
+        "patch": "套用 Microsoft 2016-Aug 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-kernel-cve-2016-3309",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2016-3309",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2017-0101",
+      "product": {
+        "en": "Windows Transaction Manager",
+        "zh-TW": "Windows Transaction Manager"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 3.1 6.3 (MSRC); 2.0 6.8 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 7 SP1、Windows Server 2008 SP2、Windows Vista SP2（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2017-Mar 安全更新（MSRC releaseNumber 2017-Mar，releaseDate 2017-03-14，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": "6.3",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C",
+          "source": "MSRC"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2017/000000/CVE-2017-0101",
+      "mitigation": {
+        "patch": "套用 Microsoft 2017-Mar 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-transaction-manager-cve-2017-0101",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2017-0101",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 6.3,
+          "source": "MSRC",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N/E:P/RL:O/RC:C"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-8120",
+      "product": {
+        "en": "Microsoft Win32k",
+        "zh-TW": "Microsoft Win32k"
+      },
+      "score": "3.1 7.0 (Primary); 3.1 7.0 (Secondary); 3.1 7.0 (GHSA); 2.0 7.2 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 7 SP1、Windows Server 2008 SP2、Windows Server 2008 r2 SP1（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2018-May 安全更新（MSRC releaseNumber 2018-May，releaseDate 2018-05-08，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-404"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-8120",
+      "mitigation": {
+        "patch": "套用 Microsoft 2018-May 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-win32k-cve-2018-8120",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2018-8120",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-0543",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 4.6 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 10 1507、Windows 10 1607、Windows 10 1703、Windows 10 1709、Windows 10 1803、Windows 10 1809、Windows 7 SP1、Windows 8.1、Windows Rt 8.1、Windows Server 1709、Windows Server 1803、Windows Server 2008 SP2、Windows Server 2008 r2 SP1、Windows Server 2012、Windows Server 2012 r2、Windows Server 2016、Windows Server 2019（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2019-Jan 安全更新（MSRC releaseNumber 2019-Jan，releaseDate 2019-01-08，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-0543",
+      "mitigation": {
+        "patch": "套用 Microsoft 2019-Jan 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-cve-2019-0543",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-0543",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-0841",
+      "product": {
+        "en": "Windows AppX Deployment Service (AppXSVC)",
+        "zh-TW": "Windows AppX Deployment Service (AppXSVC)"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 10 1703、Windows 10 1709、Windows 10 1803、Windows 10 1809、Windows Server 2016 1803、Windows Server 2019（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2019-Apr 安全更新（MSRC releaseNumber 2019-Apr，releaseDate 2019-04-09，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-0841",
+      "mitigation": {
+        "patch": "套用 Microsoft 2019-Apr 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-appx-deployment-service-cve-2019-0841",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-0841",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-1064",
+      "product": {
+        "en": "Windows AppX Deployment Service (AppXSVC)",
+        "zh-TW": "Windows AppX Deployment Service (AppXSVC)"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 3.1 7.8 (MSRC); 2.0 7.2 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 10 1607、Windows 10 1703、Windows 10 1709、Windows 10 1803、Windows 10 1809、Windows 10 1903、Windows Server 1709、Windows Server 1803、Windows Server 1903、Windows Server 2016、Windows Server 2019（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2019-Jun 安全更新（MSRC releaseNumber 2019-Jun，releaseDate 2019-06-11，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": "7.8",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "MSRC"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-1064",
+      "mitigation": {
+        "patch": "套用 Microsoft 2019-Jun 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-appx-deployment-service-cve-2019-1064",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1064",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "MSRC",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-1069",
+      "product": {
+        "en": "Microsoft Task Scheduler",
+        "zh-TW": "Microsoft Task Scheduler"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 3.1 7.8 (MSRC); 2.0 7.2 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 10 1507、Windows 10 1607、Windows 10 1703、Windows 10 1709、Windows 10 1803、Windows 10 1809、Windows 10 1903、Windows Server 1803、Windows Server 1903、Windows Server 2016、Windows Server 2019（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2019-Jun 安全更新（MSRC releaseNumber 2019-Jun，releaseDate 2019-06-11，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": "7.8",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "MSRC"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-1069",
+      "mitigation": {
+        "patch": "套用 Microsoft 2019-Jun 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-task-scheduler-cve-2019-1069",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1069",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "MSRC",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-1129",
+      "product": {
+        "en": "Windows AppX Deployment Service (AppXSVC)",
+        "zh-TW": "Windows AppX Deployment Service (AppXSVC)"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 10 1703、Windows 10 1709、Windows 10 1803、Windows 10 1809、Windows 10 1903、Windows Server 1803、Windows Server 1903、Windows Server 2019（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2019-Jul 安全更新（MSRC releaseNumber 2019-Jul，releaseDate 2019-07-09，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-1129",
+      "mitigation": {
+        "patch": "套用 Microsoft 2019-Jul 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-appx-deployment-service-cve-2019-1129",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1129",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-1132",
+      "product": {
+        "en": "Microsoft Win32k",
+        "zh-TW": "Microsoft Win32k"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 7 SP1、Windows Server 2008 SP2、Windows Server 2008 r2 SP1（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2019-Jul 安全更新（MSRC releaseNumber 2019-Jul，releaseDate 2019-07-09，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-1132",
+      "mitigation": {
+        "patch": "套用 Microsoft 2019-Jul 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-win32k-cve-2019-1132",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1132",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-1253",
+      "product": {
+        "en": "Windows AppX Deployment Server",
+        "zh-TW": "Windows AppX Deployment Server"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 3.1 7.8 (MSRC); 2.0 7.2 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 10 1703、Windows 10 1709、Windows 10 1803、Windows 10 1809、Windows 10 1903、Windows Server 1803、Windows Server 1903、Windows Server 2019（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2019-Sep 安全更新（MSRC releaseNumber 2019-Sep，releaseDate 2019-09-10，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": "7.8",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "MSRC"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-1253",
+      "mitigation": {
+        "patch": "套用 Microsoft 2019-Sep 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-appx-deployment-server-cve-2019-1253",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1253",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "MSRC",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-1315",
+      "product": {
+        "en": "Windows Error Reporting Manager",
+        "zh-TW": "Windows Error Reporting Manager"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 3.1 7.8 (MSRC); 2.0 7.2 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 10 1607、Windows 10 1703、Windows 10 1709、Windows 10 1803、Windows 10 1809、Windows 10 1903、Windows 7 SP1、Windows 8.1、Windows Rt 8.1、Windows Server 2008 SP2、Windows Server 2008 r2 SP1、Windows Server 2012、Windows Server 2012 r2、Windows Server 2016、Windows Server 2019（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2019-Oct 安全更新（MSRC releaseNumber 2019-Oct，releaseDate 2019-10-08，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": "7.8",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "MSRC"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-1315",
+      "mitigation": {
+        "patch": "套用 Microsoft 2019-Oct 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-error-reporting-manager-cve-2019-1315",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1315",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "MSRC",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-1322",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 3.1 7.0 (MSRC); 2.0 4.6 (Primary)",
+      "affected": "NVD CPE 口徑列：Windows 10 1803、Windows 10 1809、Windows 10 1903、Windows Server 1803、Windows Server 1903、Windows Server 2019（廠商 MSRC 通告未逐版列影響清單於 API 正文，影響版本以 NVD CPE 為準、並列不合併）",
+      "fixed": "Microsoft 2019-Oct 安全更新（MSRC releaseNumber 2019-Oct，releaseDate 2019-10-08，各 Windows 版本對應各自 KB，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": "7.0",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "MSRC"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-1322",
+      "mitigation": {
+        "patch": "套用 Microsoft 2019-Oct 安全更新（依 Windows 版本對應 KB，見 fixed 欄）",
+        "workaround": "無（廠商 MSRC 正文未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-15",
+        "kev_due": "2022-04-05",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-cve-2019-1322",
+          "upstream": "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1322",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "source": "MSRC",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
         }
       ],
       "priority": "P1",
