@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（540）
+# 作業系統 / 系統 / DevOps（541）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (540)
+### 作業系統 / 系統 / DevOps (541)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -546,3 +546,4 @@
 | [CVE-2018-14839](../entries/2018/010000/CVE-2018-14839) 🔥 📄 | LG N1A1 NAS | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.0 9.8 (GHSA); 2.0 7.5 (Primary) | 韌體 3718.510（NVD 描述與 CPE 唯一口徑）；其他韌體版本是否受影響未載明 | inconclusive（NVD／GHSA 均未載固定版本，GHSA 明載 Patched versions Unknown，未核到 LG 廠商通告；第三方稱 LG 後續韌體 10124 改善安全性但未點名本 CVE，不視為已核實修復） |
 | [CVE-2018-8414](../entries/2018/000000/CVE-2018-8414) 🔥 📄 | Microsoft Windows Shell | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.0 8.8 (GHSA); 3.0 4.8 (Microsoft); 2.0 9.3 (Primary) | MSRC 口徑共 8 個受影響產品：Windows 10 Version 1703／1709／1803（x64 與 32 位元）與 Windows Server version 1709／1803（Server Core Installation）；NVD 描述口徑作 Windows 10 Servers、Windows 10，CPE 列 windows_10_1703／1709／1803 與 windows_server_1709／1803（並列，不合併） | 依版本套用 2018-08 安全更新：KB4343885（Windows 10 1703）、KB4343897（Windows 10 1709／Windows Server 1709）、KB4343909（Windows 10 1803／Windows Server 1803） |
 | [CVE-2019-0903](../entries/2019/000000/CVE-2019-0903) 🔥 📄 | Microsoft Windows Graphics Device Interface | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 3.0 8.8 (Microsoft); 2.0 9.3 (Primary) | MSRC 口徑共 41 個受影響產品，含 Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507／1607／1703／1709／1803／1809／1903，含 ARM64）、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019 與 Server 1803／1903；NVD CPE 口徑大致相同並逐一列架構（並列，不合併） | 依產品套用 2019-05 安全更新，KB 依版本而異：KB4497936（Windows 10 1903／Server 1903）、KB4494441（1809／Server 2019）、KB4499167（1803／Server 1803）、KB4499179（1709）、KB4499181（1703）、KB4494440（1607／Server 2016）、KB4499154（Windows 10 1507）、KB4499151／KB4499165（8.1／Server 2012 R2，RT 8.1 僅 KB4499151）、KB4499171／KB4499158（Server 2012）、KB4499164／KB4499175（Windows 7 SP1／Server 2008 R2 SP1）、KB4499149／KB4499180（Server 2008 SP2） |
+| [CVE-2017-0146](../entries/2017/000000/CVE-2017-0146) 🔥 📄 | Windows SMBv1 Server | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.1 (Microsoft); 3.0 8.1 (GHSA); 2.0 9.3 (Primary) | NVD／GHSA 口徑為 Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold／1511／1607、Windows Server 2016 之 SMBv1 伺服器；NVD CPE 另列 Siemens ACUSON P300 韌體 13.02／13.03／13.20／13.21 等下游產品（並列，不合併） | Microsoft Security Bulletin MS17-010（2017 年 3 月安全更新，KB4013389 總號，各 Windows 版本對應各自更新套件，無單一修復版本號） |

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1217)
+# Runtime / Framework / Browser (1221)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1217)
+### Runtime / Framework / Browser (1221)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1223,3 +1223,7 @@
 | [CVE-2018-1273](../entries/2018/000000/CVE-2018-1273) 🔥 📄 | Spring Data Commons | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.0 9.8 (GHSA); 2.0 7.5 (Primary) | 廠商口徑 2.0.0.RELEASE 至 2.0.5.RELEASE、1.13.10.RELEASE 及更早（含已停止支援的舊版本）；GHSA 口徑 >=1.13.0, <1.13.11 與 >=2.0.0, <2.0.6；NVD CPE 另列 Spring Data REST 與 Apache Ignite 等下游產品，口徑並列不合併 | 2.0.6.RELEASE（2.0 線）、1.13.11.RELEASE（1.13 線）（廠商通告正文已核實） |
 | [CVE-2018-8373](../entries/2018/000000/CVE-2018-8373) 🔥 📄 | Internet Explorer Scripting Engine | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.0 7.5 (GHSA); 2.0 7.6 (Primary) | Internet Explorer 9、10、11（NVD／GHSA 口徑）；Trend Micro 研究文章另稱 Windows 10 RS3 起 IE 11 預設停用 VBScript、該組態不受影響，兩種口徑並列不合併 | inconclusive（Microsoft 通告頁為 JS 殼、curl 與 browser.open 均未核到正文，無法核實廠商固定版本表；第三方轉述稱 2018 年 8 月累積更新修復、部分組態為 KB4343205、Windows 10 另有分組套件，無單一固定瀏覽器版本，此轉述未經廠商正文核實） |
 | [CVE-2019-11043](../entries/2019/010000/CVE-2019-11043) 🔥 📄 | PHP FastCGI Process Manager | 3.1 9.8 (Primary); 3.1 8.7 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary) | NVD 與 GHSA 口徑為 PHP 7.1.x below 7.1.33、7.2.x below 7.2.24、7.3.x below 7.3.11，且限特定 FPM 設定；NVD CPE 另列多個發行版與 Tenable.sc <5.19.0 等下游產品（並列，不合併） | PHP 7.1.33、7.2.24、7.3.11（廠商 ChangeLog 三分支均註明 Fixed bug #78599，env_path_info underflow in fpm_main.c can lead to RCE） |
+| [CVE-2016-4171](../entries/2016/000000/CVE-2016-4171) 🔥 📄 | Flash Player | 3.1 9.8 (Primary); 3.1 7.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | NVD 描述口徑為 Adobe Flash Player 21.0.0.242 與更早版本；NVD CPE 另列 11.2.202.621 與更早（Linux）、18.0.0.352 與更早（ESR）等分支（並列，不合併） | Adobe Flash Player 22.0.0.192（一般分支）；18.0.0.360（Extended Support Release）；11.2.202.626（Linux），APSB16-18 修復版（廠商頁本輪抓取失敗，修復版號由當時報導轉述廠商通告核到） |
+| [CVE-2016-7892](../entries/2016/000000/CVE-2016-7892) 🔥 📄 | Flash Player | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.0 9.8 (GHSA); 2.0 9.3 (Primary) | NVD／GHSA 口徑為 Adobe Flash Player 23.0.0.207 與更早版本、11.2.202.644 與更早版本（Linux 分支）；NVD CPE 另分 Desktop Runtime、Chrome、Edge／Internet Explorer 等封裝形態（並列，不合併） | Adobe Flash Player 24.0.0.186（APSB16-39 修復版；廠商頁本輪抓取失敗，修復版號由 Arch Linux ASA-201612-16 與 GovCERT.HK A16-12-03 轉述廠商通告核到） |
+| [CVE-2017-12615](../entries/2017/010000/CVE-2017-12615) 🔥 📄 | Apache Tomcat (Windows) | 3.1 8.1 (Primary); 3.1 8.1 (Secondary); 3.0 8.1 (GHSA); 2.0 6.8 (Primary) | 廠商與 NVD 描述口徑為 Windows 上 Tomcat 7.0.0 至 7.0.79，且須啟用 HTTP PUT（例如將 Default servlet 之 readonly 初始化參數設為 false）；NVD CPE 為 tomcat 7.0.0–7.0.79（含）加 Windows，GHSA Maven 口徑為 >=7.0.0、<7.0.79（衝突並列，不合併） | Apache Tomcat 7.0.81（廠商註明修復原在 7.0.80，惟 7.0.81 release candidate 投票未通過，使用者須下載 7.0.81 才取得含修復之版本，7.0.80 不列入受影響清單） |
+| [CVE-2017-12617](../entries/2017/010000/CVE-2017-12617) 🔥 📄 | Apache Tomcat | 3.1 8.1 (Primary); 3.1 8.1 (Secondary); 3.0 8.1 (GHSA); 2.0 6.8 (Primary) | 廠商與 NVD 描述口徑為 Tomcat 9.0.0.M1 至 9.0.0、8.5.0 至 8.5.22、8.0.0.RC1 至 8.0.46、7.0.0 至 7.0.81，且須啟用 HTTP PUT（例如將 Default servlet 之 readonly 初始化參數設為 false）；NVD CPE 口徑為 7.0.0–<7.0.82、8.0–<8.0.47、8.5.0–<8.5.23、9.0.0–<9.0.1，GHSA Maven 口徑 9.x 列 >=9.0.0.M1、<=9.0.0M27（衝突並列，不合併） | Apache Tomcat 9.0.1、8.5.23、8.0.47、7.0.82（依分支，廠商安全頁三頁均核到） |
