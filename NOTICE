@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4009 entries, 4100 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4021 entries, 4112 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -699,6 +699,12 @@ CVE-2018-0125
 CVE-2018-0147
   sources/cisco-secure-acs-cisco-sa-20180307-acs2  license unknown
                                 https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-20180307-acs2.html
+CVE-2018-0179
+  sources/cisco-ios-cisco-sa-20180328-slogin  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-slogin
+CVE-2018-0180
+  sources/cisco-ios-cisco-sa-20180328-slogin  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-slogin
 CVE-2018-0824
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-0824
@@ -816,6 +822,9 @@ CVE-2018-7841
 CVE-2018-8120
   sources/microsoft-win32k-cve-2018-8120  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2018-8120
+CVE-2018-8298
+  sources/microsoft-chakracore-cve-2018-8298  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2018-8298
 CVE-2018-8373
   sources/microsoft-internet-explorer-scripting-engine-ghsa  license unknown
                                 https://github.com/advisories/GHSA-9qm8-3m9q-ghgq
@@ -831,6 +840,9 @@ CVE-2018-8414
 CVE-2018-8440
   sources/microsoft-cve-2018-8440  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8440
+CVE-2018-8581
+  sources/microsoft-exchange-server-cve-2018-8581  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2018-8581
 CVE-2018-8589
   sources/microsoft-msrc-cve-2018-8589  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8589
@@ -954,9 +966,15 @@ CVE-2019-16057
 CVE-2019-16278
   sources/nostromo-advisory     license unknown
                                 https://www.nazgul.ch/dev/nostromo_cl.txt
+CVE-2019-1652
+  sources/cisco-rv-series-cisco-sa-20190123-rv-inject  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20190123-rv-inject
 CVE-2019-16920
   sources/d-link-sap10124       license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10124
+CVE-2019-16928
+  sources/exim-mailer-cve-2019-16928  license unknown
+                                https://www.exim.org/static/doc/security/CVE-2019-16928.txt
 CVE-2019-17621
   sources/dlink-sap10147-advisory  license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10147
@@ -1062,6 +1080,9 @@ CVE-2020-10547
 CVE-2020-11023
   sources/jquery-ghsa-jpcq-cgw6-v4j6  license unknown
                                 https://github.com/jquery/jquery/security/advisories/GHSA-jpcq-cgw6-v4j6
+CVE-2020-11899
+  sources/treck-tcp-ip-ghsa-6r3w-c7h6-wfhg  license unknown
+                                https://github.com/advisories/GHSA-6r3w-c7h6-wfhg
 CVE-2020-12641
   sources/roundcube-security-updates-1-4-4  license unknown
                                 https://roundcube.net/news/2020/04/29/security-updates-1.4.4-1.3.11-and-1.2.10
@@ -1089,6 +1110,9 @@ CVE-2020-17519
 CVE-2020-17526
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7mx5-x372-xh87
+CVE-2020-1938
+  sources/apache-tomcat-ajp-1938  license unknown
+                                https://tomcat.apache.org/security-9.html
 CVE-2020-1956
   sources/apache-kylin-security  license unknown
                                 https://kylin.apache.org/docs/3.1.3/security/
@@ -1428,6 +1452,9 @@ CVE-2021-41277
 CVE-2021-41357
   sources/microsoft-cve-2021-41357  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-41357
+CVE-2021-41379
+  sources/microsoft-windows-installer-msrc-41379  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-41379
 CVE-2021-41773
   sources/apache-http-server-2-4-50  license unknown
                                 https://httpd.apache.org/security/vulnerabilities_24.html
@@ -1503,6 +1530,15 @@ CVE-2022-1364
 CVE-2022-1388
   sources/f5-k23605346          license unknown
                                 https://my.f5.com/manage/s/article/K23605346
+CVE-2022-20699
+  sources/cisco-rv-series-ka9pk6d-20699  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-smb-mult-vuln-KA9PK6D
+CVE-2022-20700
+  sources/cisco-rv-series-ka9pk6d-20700  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-smb-mult-vuln-KA9PK6D
+CVE-2022-20701
+  sources/cisco-rv-series-ka9pk6d-20701  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-smb-mult-vuln-KA9PK6D
 CVE-2022-20703
   sources/cisco-rv-series-ka9pk6d  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-smb-mult-vuln-KA9PK6D

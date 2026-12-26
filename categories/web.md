@@ -1,8 +1,8 @@
-# Web / CMS (946)
+# Web / CMS (947)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (946)
+### Web / CMS (947)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -952,3 +952,4 @@
 | [CVE-2021-27104](../entries/2021/020000/CVE-2021-27104) 🔥 📄 | FTA | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA) | NVD 與 GHSA 描述口徑為 Accellion FTA 9_12_370 及更早版本；NVD CPE 口徑為 accellion fta versionEndIncluding 9_12_370；GHSA vulnerabilities 為空陣列，未列版本範圍 | FTA_9_12_380 及更新版本（依 NVD 與 GHSA 描述口徑，廠商通告原文 inconclusive，見 upstream_name） |
 | [CVE-2021-41773](../entries/2021/040000/CVE-2021-41773) 🔥 📄 | HTTP Server | 3.1 9.8 (Primary); 3.1 7.5 (Secondary); 2.0 4.3 (Primary); 3.1 7.5 (GHSA) | 廠商與 NVD 描述口徑為 Apache HTTP Server 2.4.49，不影響更早版本；NVD CPE 口徑另列 http_server 2.4.49 及 Fedora 34、35 與多項 Oracle、NetApp 產品；GHSA vulnerabilities 為空陣列，未列版本範圍 | 原修復版 Apache HTTP Server 2.4.50（廠商通告 Fixed in 2.4.50，Released 2021-10-04）經證實不完整，完整修復為 2.4.51（見 CVE-2021-42013），兩口徑並列不合併 |
 | [CVE-2021-42013](../entries/2021/040000/CVE-2021-42013) 🔥 📄 | HTTP Server | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA) | 廠商與 NVD 描述口徑為 Apache HTTP Server 2.4.49 與 2.4.50，不影響更早版本；NVD CPE 口徑另列 http_server 2.4.49、2.4.50 及 Fedora 34、35 與多項 Oracle、NetApp 產品；GHSA vulnerabilities 為空陣列，未列版本範圍 | Apache HTTP Server 2.4.51（廠商通告 Fixed in Apache HTTP Server 2.4.51，Released 2021-10-07） |
+| [CVE-2018-8581](../entries/2018/000000/CVE-2018-8581) 🔥 📄 | Exchange Server | 3.1 7.4 (Primary); 3.1 7.4 (Secondary); 3.1 7.4 (GHSA); 2.0 5.8 (Primary) | MSRC affectedProduct 與 NVD CPE 口徑一致為 Microsoft Exchange Server 2010、2013、2016、2019，未列累積更新版本範圍；可利用條件為登錄值 DisableLoopbackCheck 存在、啟用網路 loopback 介面卡上之 NTLM 驗證 | 無單一修復版本號（MSRC 未列 KB 或版本，kbArticles 為空）；移除 DisableLoopbackCheck 登錄值後本漏洞不可利用，未來累積更新安裝時將確保該登錄設定正確 |

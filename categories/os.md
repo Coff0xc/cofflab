@@ -1,8 +1,8 @@
-# OS / System / DevOps (562)
+# OS / System / DevOps (564)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (562)
+### OS / System / DevOps (564)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -568,3 +568,5 @@
 | [CVE-2015-2546](../entries/2015/000000/CVE-2015-2546) 🔥 📄 | Win32k | 3.1 8.2 (Secondary); 2.0 6.9 (Primary); 3.1 8.2 (GHSA) | 廠商與 NVD 描述口徑為 Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT Gold 與 8.1、Windows 10；NVD CPE 口徑為 windows_10_1507、windows_7 sp1、windows_8、windows_8.1、windows_rt、windows_rt_8.1、windows_server_2008 sp2、windows_server_2008 r2 sp1（itanium 與 x64）、windows_server_2012、windows_server_2012 r2、windows_vista sp2；GHSA vulnerabilities 為空陣列，未列版本範圍 | MS15-097 安全更新（3089656，各作業系統更新編號依廠商通告表列分別套用，未見單一修復版本號） |
 | [CVE-2021-21973](../entries/2021/020000/CVE-2021-21973) 🔥 📄 | vCenter Server and Cloud Foundation | 3.1 5.3 (Primary); 3.1 5.3 (Secondary); 2.0 5.0 (Primary); 3.1 5.3 (GHSA); 3.1 5.3 (VMware) | 廠商與 NVD 描述口徑為 vCenter Server 7.x 小於 7.0 U1c、6.7 小於 6.7 U3l、6.5 小於 6.5 U3n，Cloud Foundation 4.x 小於 4.2、3.x 小於 3.10.1.2；NVD CPE 口徑為 cloud_foundation 3.0 至小於 3.10.1.2、4.0 至小於 4.2，vcenter_server 6.5 與 6.7 與 7.0 之多個更新版本逐項列示；GHSA vulnerabilities 為空陣列，未列版本範圍 | vCenter Server 7.0 U1c、6.7 U3l、6.5 U3n，Cloud Foundation 4.2、3.10.1.2（依產品分支分別套用） |
 | [CVE-2021-30807](../entries/2021/030000/CVE-2021-30807) 🔥 📄 | iOS, iPadOS, macOS, and watchOS IOMobileFrameBuffer | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 9.3 (Primary) | 廠商通告口徑為 macOS Big Sur 11.5.1、iOS 14.7.1 與 iPadOS 14.7.1、watchOS 7.6.1 之前版本，設備含 macOS Big Sur、iPhone 6s 及之後、iPad Pro 全型號、iPad Air 2 及之後、iPad 第 5 代及之後、iPad mini 4 及之後、iPod touch 第 7 代、Apple Watch Series 3 及之後；NVD CPE 口徑為 iPadOS 與 iPhone OS 14.7.1 之前、macOS 11.5.1 之前、watchOS 7.6.1 之前，與廠商一致 | macOS Big Sur 11.5.1、iOS 14.7.1 與 iPadOS 14.7.1、watchOS 7.6.1（廠商 HT212622、HT212623 與 HT212713） |
+| [CVE-2019-16928](../entries/2019/010000/CVE-2019-16928) 🔥 📄 | Exim Internet Mailer | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary) | 廠商通告與 NVD 口徑為 Exim 4.92 至 4.92.2（含）；NVD CPE 另列 Ubuntu Linux 19.04、Debian Linux 10.0、Fedora 29、30、31 為受影響作業系統條目 | Exim 4.92.3（廠商通告 Fix 一節；無法安裝者向套件維護者索取含 backported fix 之版本） |
+| [CVE-2021-41379](../entries/2021/040000/CVE-2021-41379) 🔥 📄 | Windows Installer | 3.1 5.5 (Secondary-Microsoft); 3.1 7.8 (Secondary-NVD); 2.0 4.6 (Primary); 3.1 7.8 (GHSA) | NVD CPE 口徑涵蓋 Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows Server 2008 SP2 與 R2 SP1、Windows Server 2012 與 R2（未列版本上限），及 Windows 10 1507 至 21H1、Windows 11 21H2、Windows Server 2016/2019/2022/20H2 等版本上限前之建置（versionEndExcluding 分別為 10.0.10240.19119、10.0.14393.4770、10.0.17763.2300、10.0.18363.1916、10.0.19041.1348、10.0.19042.1348、10.0.19043.1348、10.0.22000.318、10.0.20348.350 等）；GHSA vulnerabilities 為空陣列，未列版本範圍 | 套用 Microsoft 2021 年 11 月安全更新（MSRC releaseNumber 2021-Nov，releaseDate 2021-11-09），修復後建置見 NVD CPE versionEndExcluding 各值 |

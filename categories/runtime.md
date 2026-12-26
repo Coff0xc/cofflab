@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1236)
+# Runtime / Framework / Browser (1238)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1236)
+### Runtime / Framework / Browser (1238)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1242,3 +1242,5 @@
 | [CVE-2021-30762](../entries/2021/030000/CVE-2021-30762) 🔥 📄 | iOS WebKit | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 6.8 (Primary) | 廠商通告口徑為 iOS 12.5.4 之前版本，設備含 iPhone 5s、iPhone 6、iPhone 6 Plus、iPad Air、iPad mini 2、iPad mini 3、iPod touch 第 6 代；NVD CPE 口徑為 iPhone OS 12.5.4 之前，與廠商一致；KEV product 僅列 iOS | iOS 12.5.4（廠商 HT212548） |
 | [CVE-2021-30858](../entries/2021/030000/CVE-2021-30858) 🔥 📄 | iOS, iPadOS, and macOS WebKit | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 6.8 (Primary) | 廠商通告口徑為 iOS 14.8 與 iPadOS 14.8、macOS Big Sur 11.6、iOS 12.5.5 之前版本，設備含 iPhone 6s 及之後、iPad Pro 全型號、iPad Air 2 及之後、iPad 第 5 代及之後、iPad mini 4 及之後、iPod touch 第 7 代，以及 iPhone 5s、iPhone 6、iPhone 6 Plus、iPad Air、iPad mini 2、iPad mini 3、iPod touch 第 6 代；NVD CPE 口徑為 iPadOS 13.1 至 14.8 之前、iPhone OS 13.0 至 14.8 之前與 12.5.5 之前、macOS 11.6 之前，另含 Fedora 33、34 與 Debian Linux 10、11，NVD 描述僅列 iOS 14.8、iPadOS 14.8 與 macOS Big Sur 11.6 為修復版，未提 iOS 12.5.5，衝突並列 | iOS 14.8 與 iPadOS 14.8、macOS Big Sur 11.6、iOS 12.5.5（廠商 HT212807、HT212804 與 HT212824） |
 | [CVE-2021-30860](../entries/2021/030000/CVE-2021-30860) 🔥 📄 | iOS, iPadOS, macOS, and watchOS CoreGraphics | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 6.8 (Primary) | 廠商通告口徑為 Security Update 2021-005 Catalina、iOS 14.8 與 iPadOS 14.8、macOS Big Sur 11.6、watchOS 7.6.2、iOS 12.5.5 之前版本，設備含 iPhone 6s 及之後、iPad Pro 全型號、iPad Air 2 及之後、iPad 第 5 代及之後、iPad mini 4 及之後、iPod touch 第 7 代、Apple Watch Series 3 及之後，以及 iPhone 5s、iPhone 6、iPhone 6 Plus、iPad Air、iPad mini 2、iPad mini 3、iPod touch 第 6 代；NVD CPE 口徑為 iPadOS 14.8 之前、iPhone OS 13.0 至 14.8 之前與 12.5.5 之前、macOS Catalina 10.15 至 Security Update 2021-004、macOS 11.6 之前、watchOS 7.6.2 之前，另含 Xpdf 4.04 之前與 Poppler 22.09.0 之前，NVD 描述修復版未提 iOS 12.5.5，衝突並列 | Security Update 2021-005 Catalina、iOS 14.8 與 iPadOS 14.8、macOS Big Sur 11.6、watchOS 7.6.2、iOS 12.5.5（廠商 HT212805、HT212807、HT212804、HT212806 與 HT212824） |
+| [CVE-2018-8298](../entries/2018/000000/CVE-2018-8298) 🔥 📄 | ChakraCore scripting engine | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.0 7.5 (GHSA); 3.0 4.2 (MSRC); 2.0 7.6 (Primary) | NVD CPE 與 GHSA 口徑為 ChakraCore 1.10.1 之前版本（GHSA 套件為 nuget Microsoft.ChakraCore，vulnerable_version_range 為 < 1.10.1）；MSRC affectedProduct 僅列產品 ChakraCore、未列版本範圍 | ChakraCore 1.10.1（GHSA first_patched_version，MSRC kbArticles 下載指向 v1.10.1 release） |
+| [CVE-2020-1938](../entries/2020/000000/CVE-2020-1938) 🔥 📄 | Tomcat | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA) | 廠商與 NVD 描述口徑為 Apache Tomcat 9.0.0.M1 至 9.0.0.30、8.5.0 至 8.5.50、7.0.0 至 7.0.99（出廠預設啟用 AJP Connector 且監聽所有已設定 IP）；NVD CPE 口徑為 tomcat versionStartIncluding 9.0.0/8.5.0/7.0.0、versionEndExcluding 9.0.31/8.5.51/7.0.100，另列 Geode、BlackBerry、NetApp、Oracle、Debian、Fedora、openSUSE 等產品；GHSA vulnerabilities 口徑為 tomcat-embed-core >= 9.0.0 < 9.0.31、>= 8.0.0 < 8.5.51、>= 7.0.0 < 7.0.100 | Apache Tomcat 9.0.31、8.5.51、7.0.100 或更新版本（廠商通告 Fixed in Apache Tomcat 9.0.31，9.0.31 起 AJP Connector 預設設定已強化，升級後可能需調整設定） |
