@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3959 entries, 4050 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3972 entries, 4063 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9,6 +9,9 @@ are listed as "license unknown".
 CVE-2004-1464
   sources/cisco-sa-20040827-telnet-advisory  license unknown
                                 https://archives-cert.univ-amu.fr/2004/certmsgVULN371
+CVE-2005-2773
+  sources/hp-openview-ghsa-xqgm-4493-f736  license unknown
+                                https://github.com/advisories/GHSA-xqgm-4493-f736
 CVE-2006-2492
   sources/microsoft-ms06-027    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2006/ms06-027
@@ -45,12 +48,21 @@ CVE-2009-0557
 CVE-2009-0563
   sources/microsoft-ms09-027    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-027
+CVE-2009-0927
+  sources/adobe-reader-ghsa-wr9v-3qgm-q33g  license unknown
+                                https://github.com/advisories/GHSA-wr9v-3qgm-q33g
+CVE-2009-1151
+  sources/phpmyadmin-phpmyadmin-pmasa-2009-3  license unknown
+                                https://www.phpmyadmin.net/security/PMASA-2009-3/
 CVE-2009-1537
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-028
 CVE-2009-1862
   sources/adobe-apsa09-03       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa09-03.html
+CVE-2009-2055
+  sources/cisco-ios-xr-ghsa-2j56-f322-jxrm  license unknown
+                                https://github.com/advisories/GHSA-2j56-f322-jxrm
 CVE-2009-3459
   sources/adobe-advisory        license unknown
                                 https://web.archive.org/web/20120324170253/http://www.adobe.com/support/security/bulletins/apsb09-15.html
@@ -84,9 +96,15 @@ CVE-2010-2568
 CVE-2010-2572
   sources/microsoft-ms10-088    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-088
+CVE-2010-2861
+  sources/adobe-coldfusion-ghsa-x38c-xq6c-937h  license unknown
+                                https://github.com/advisories/GHSA-x38c-xq6c-937h
 CVE-2010-2883
   sources/adobe-apsa10-02       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa10-02.html
+CVE-2010-3035
+  sources/cisco-ios-xr-cisco-sa-20100827-bgp  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20100827-bgp
 CVE-2010-3765
   sources/mozilla-firefox-cve-2010-3765  license unknown
                                 https://www.mozilla.org/en-US/security/advisories/mfsa2010-73
@@ -96,6 +114,12 @@ CVE-2010-3904
 CVE-2010-3962
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2010-4344
+  sources/exim-exim-dev-20101210  license unknown
+                                https://lists.exim.org/lurker/message/20101210.164935.385e04d0.en.html
+CVE-2010-4345
+  sources/exim-exim-dev-20101210  license unknown
+                                https://lists.exim.org/lurker/message/20101210.164935.385e04d0.en.html
 CVE-2010-4398
   sources/microsoft-ms11-011    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-011
@@ -135,6 +159,9 @@ CVE-2012-0767
 CVE-2012-1710
   sources/oracle-cpu-apr-2012   license unknown
                                 http://www.oracle.com/technetwork/topics/security/cpuapr2012-366314.html
+CVE-2012-1823
+  sources/php-cgi-20120503-release  license unknown
+                                https://www.php.net/archive/2012.php#id2012-05-03-1
 CVE-2012-1854
   sources/microsoft-ms12-046    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-046
@@ -186,6 +213,9 @@ CVE-2013-1690
 CVE-2013-2094
   sources/redhat-rhsa-2013-0830  license unknown
                                 https://access.redhat.com/errata/RHSA-2013:0830.html
+CVE-2013-2251
+  sources/apache-struts-s2-016  license unknown
+                                https://cwiki.apache.org/confluence/display/WW/S2-016
 CVE-2013-2423
   sources/oracle-java-cpu-apr-2013  license unknown
                                 https://www.oracle.com/security-alerts/javacpuapr2013.html
@@ -852,6 +882,9 @@ CVE-2019-1385
 CVE-2019-1388
   sources/microsoft-msrc-cve-2019-1388-advisory  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-1388
+CVE-2019-1405
+  sources/microsoft-windows-cve-2019-1405  license unknown
+                                https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1405
 CVE-2019-15107
   sources/webmin-security       license unknown
                                 https://webmin.com/security/
@@ -1056,6 +1089,9 @@ CVE-2020-36193
 CVE-2020-3837
   sources/apple-security-content-cve-2020-3837  license unknown
                                 https://support.apple.com/HT210918
+CVE-2020-5135
+  sources/sonicwall-sonicos-ghsa-vw5m-894x-7rp4  license unknown
+                                https://github.com/advisories/GHSA-vw5m-894x-7rp4
 CVE-2020-5410
   sources/spring-cve-2020-5410  license unknown
                                 https://tanzu.vmware.com/security/cve-2020-5410
@@ -7415,6 +7451,9 @@ CVE-2026-15978
 CVE-2026-160131
   sources/github-ghsa-p7wx-h65w-g83r  license unknown
                                 https://github.com/advisories/GHSA-p7wx-h65w-g83r
+CVE-2026-160203
+  sources/vulncheck-project-zomboid-lua-sandbox-escape  license unknown
+                                https://www.vulncheck.com/advisories/project-zomboid-before-build-42.23-lua-sandbox-escape-via-savespawnpointsfile
 CVE-2026-1603
   sources/ivanti-epm-2026-02-advisory  license unknown
                                 https://hub.ivanti.com/s/article/Security-Advisory-EPM-February-2026-for-EPM-2024?language=en_US

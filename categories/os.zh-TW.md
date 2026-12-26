@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（544）
+# 作業系統 / 系統 / DevOps（547）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (544)
+### 作業系統 / 系統 / DevOps (547)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -550,3 +550,6 @@
 | [CVE-2014-6324](../entries/2014/000000/CVE-2014-6324) 🔥 📄 | Kerberos Key Distribution Center (KDC) | 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.0 (Primary) | NVD／GHSA 口徑為 Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2 之 Kerberos KDC；廠商口徑另列 Windows Vista SP2 等用戶端版本標「No severity rating」但仍提供更新（並列，不合併） | Microsoft Security Bulletin MS14-068（2014 年 11 月安全更新 KB3011780，各 Windows 版本對應各自更新套件，無單一修復版本號） |
 | [CVE-2014-6332](../entries/2014/000000/CVE-2014-6332) 🔥 📄 | Windows OLE Automation Array | 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.3 (Primary) | NVD／GHSA 口徑為 Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT Gold 與 8.1 之 OleAut32.dll（OLE） | Microsoft Security Bulletin MS14-064（2014 年 11 月安全更新，CVE-2014-6332 對應更新 KB3006226，各 Windows 版本對應各自更新套件，無單一修復版本號） |
 | [CVE-2015-4068](../entries/2015/000000/CVE-2015-4068) 🔥 📄 | Arcserve Unified Data Protection (UDP) | 3.1 9.1 (Primary); 3.1 9.1 (Secondary); 3.1 9.1 (GHSA); 2.0 9.4 (Primary) | NVD／GHSA 口徑為 Arcserve UDP 5.0 Update 4 之前；NVD CPE 口徑為 udp <5.0 及 udp 5.0（更新層級未標），與描述之 Update 4 界限不一致（衝突並列，不合併） | Arcserve UDP 5.0 Update 4（NVD／GHSA 描述與 ZDI 通告均指向該更新；廠商 Release Notes 正文抓不到，未直核） |
+| [CVE-2010-4344](../entries/2010/000000/CVE-2010-4344) 🔥 📄 | Exim | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 9.3 (Primary) | NVD／GHSA 口徑為 Exim 4.70 之前；NVD CPE 口徑為 exim <4.70，另列多款作業系統與發行版；廠商口徑為 Exim 4.69 或更低版本仍使用者受影響，預設設定會將被拒郵件之全部標頭寫入 rejectlog 時可被已知利用方式觸發 | Exim 4.70（廠商明載字串處理缺陷為 bug 787，已於 2009 年 11 月發布之 Exim 4.70 修復；仍用 4.69 或更低者應升級至現行版本或套用修補重建） |
+| [CVE-2010-4345](../entries/2010/000000/CVE-2010-4345) 🔥 📄 | Exim | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 6.9 (Primary) | NVD／GHSA 口徑為 Exim 4.72 及更早版本；NVD CPE 口徑為 exim 至 4.72（含），另列多款作業系統與發行版；廠商口徑另加建置條件：以 ALT_CONFIG_ROOT_ONLY 選項未啟用之預設方式建置時，受特權之 exim 使用者帳號可指定替代設定檔（衝突並列，不合併） | inconclusive（廠商 2010-12-10 通告未給修復版號，僅稱將移除 ALT_CONFIG_ROOT_ONLY 選項使其恆為啟用狀態並於適當時機發布新版；GHSA 未列 first_patched_version，本輪未直核後續版本是否為修復版） |
+| [CVE-2019-1405](../entries/2019/000000/CVE-2019-1405) 🔥 📄 | Windows UPnP Service | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 3.0 7.8 (MSRC); 2.0 7.2 (Primary) | 廠商 MSRC 口徑為 Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10 之 1507 至 1903 各版本、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019 與 Server version 1803／1903（MSRC affectedProduct 共 39 筆）；NVD CPE 口徑同列 Windows 10 各版等（並列，不合併） | Microsoft 2019 年 11 月安全更新（MSRC releaseNumber 2019-Nov，各 Windows 版本對應各自 KB，如 Windows 10 1903 為 KB4524570、Windows 10 1809／Server 2019 為 KB4523205、Server 2016／Windows 10 1607 為 KB4525236，無單一修復版本號） |
