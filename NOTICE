@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3899 entries, 3990 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3911 entries, 4002 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -96,6 +96,9 @@ CVE-2010-3904
 CVE-2010-3962
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2010-4398
+  sources/microsoft-ms11-011    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-011
 CVE-2010-5330
   sources/ubiquiti-airos-security-exploit-updated-firmware  license unknown
                                 https://community.ubnt.com/t5/airMAX-General-Discussion/AirOS-Security-Exploit-Updated-Firmware/td-p/212974
@@ -105,6 +108,9 @@ CVE-2011-0609
 CVE-2011-1823
   sources/google-android-vold   license unknown
                                 https://android.googlesource.com/platform/system/vold/+/c51920c82463b240e2be0430849837d6fdc5352e
+CVE-2011-2005
+  sources/microsoft-ms11-080    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-080
 CVE-2011-2462
   sources/adobe-apsa11-04       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa11-04.html
@@ -117,6 +123,9 @@ CVE-2011-4723
 CVE-2012-0151
   sources/microsoft-ms12-024    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-024
+CVE-2012-0518
+  sources/oracle-cpu-oct-2012   license unknown
+                                http://www.oracle.com/technetwork/topics/security/cpuoct2012-1515893.html
 CVE-2012-0754
   sources/adobe-apsb12-03       license unknown
                                 http://www.adobe.com/support/security/bulletins/apsb12-03.html
@@ -135,6 +144,12 @@ CVE-2012-1889
 CVE-2012-20007
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2012-2034
+  sources/adobe-apsb12-14       license unknown
+                                http://www.adobe.com/support/security/bulletins/apsb12-14.html
+CVE-2012-2539
+  sources/microsoft-ms12-079    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-079
 CVE-2012-4792
   sources/microsoft-advisory    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-008
@@ -915,6 +930,12 @@ CVE-2020-6820
 CVE-2020-7796
   sources/synacor-zimbra-cve-2020-7796  license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Releases/8.8.15/P7
+CVE-2020-9054
+  sources/zyxel-nas-firewall-rce  license unknown
+                                https://www.zyxel.com/support/remote-code-execution-vulnerability-of-NAS-products.shtml
+CVE-2020-9377
+  sources/d-link-sap10182       license unknown
+                                https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10182
 CVE-2020-9715
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb20-48.html
@@ -969,6 +990,9 @@ CVE-2021-22600
 CVE-2021-22681
   sources/rockwell-logix-cve-2021-22681  license unknown
                                 https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.PN1550.html
+CVE-2021-22941
+  sources/citrix-ctx328123      license unknown
+                                https://support.citrix.com/article/CTX328123
 CVE-2021-23758
   sources/ghsa-advisory         license unknown
                                 https://github.com/michaelschwarz/Ajax.NET-Professional/security/advisories/GHSA-6r7c-6w96-8pvw
@@ -1131,6 +1155,9 @@ CVE-2021-41277
 CVE-2021-41357
   sources/microsoft-cve-2021-41357  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-41357
+CVE-2021-42237
+  sources/sitecore-kb1000776    license unknown
+                                https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1000776
 CVE-2021-42278
   sources/microsoft-cve-2021-42278  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-42278
@@ -1215,6 +1242,9 @@ CVE-2022-21919
 CVE-2022-21971
   sources/microsoft-msrc-cve-2022-21971  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-21971
+CVE-2022-21999
+  sources/microsoft-cve-2022-21999  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-21999
 CVE-2022-22047
   sources/microsoft-msrc-cve-2022-22047  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-22047
@@ -1296,9 +1326,15 @@ CVE-2022-26134
 CVE-2022-26138
   sources/atlassian-questions-confluence-advisory  license unknown
                                 https://confluence.atlassian.com/doc/questions-for-confluence-security-advisory-2022-07-20-1142446709.html
+CVE-2022-26143
+  sources/mitel-22-0001         license unknown
+                                https://www.mitel.com/en-ca/support/security-advisories/mitel-product-security-advisory-22-0001
 CVE-2022-26258
   sources/dlink-sap10295        license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10295
+CVE-2022-26318
+  sources/watchguard-fbx-22786  license unknown
+                                https://www.watchguard.com/support/release-notes/fireware/12/en-US/EN_ReleaseNotes_Fireware_12_7_2/index.html#Fireware/en-US/resolved_issues.html
 CVE-2022-26352
   sources/dotcms-si-62          license unknown
                                 https://www.dotcms.com/security/SI-62

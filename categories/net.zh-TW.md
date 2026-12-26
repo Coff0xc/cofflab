@@ -1,8 +1,8 @@
-# 網路與安全（935）
+# 網路與安全（939）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (935)
+### 網路與安全 (939)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -941,3 +941,7 @@
 | [CVE-2022-26871](../entries/2022/020000/CVE-2022-26871) 🔥 📄 | Trend Micro Apex Central and Apex Central as a Service | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Apex Central 2019 Build 6016 之前、Apex Central as a Service Build 202203 之前（JPCERT-AT-2022-0008 引廠商口徑；NVD CPE 僅列 apex_central 2019 與 apex_one SaaS 單點、無界限；廠商 solution 000290678 頁本次抓取為 JS 頁、無正文，inconclusive） | Apex Central 2019 Patch3 (Build 6016)；Apex Central as a Service 於 2022 年 3 月更新修復（JPCERT 引廠商口徑；廠商原文核不到） |
 | [CVE-2019-7483](../entries/2019/000000/CVE-2019-7483) 🔥 📄 | SMA100 | 3.1 7.5 (NVD); 3.1 7.5 (CISA-ADP); 3.1 7.5 (GHSA); 2.0 5.0 (NVD v2) | SonicWall SMA100 系列韌體 9.0.0.3 及更早（NVD CPE 界限低於 9.0.0.4）；SMA1000 設備不受影響 | 9.0.0.4（9.0.0 線已於 2021-10-31 終止支援，現應升級至最新 10.2.x） |
 | [CVE-2021-20028](../entries/2021/020000/CVE-2021-20028) 🔥 📄 | Secure Remote Access | 3.1 9.8 (NVD); 3.1 9.8 (CISA-ADP); 3.1 9.8 (GHSA); 2.0 7.5 (NVD v2) | 已終止支援的 SRA 設備（SRA 1600／4600／VA）與 SMA 210／410／500v，韌體全部 8.x 及 9.0.0.9-26sv 或更早（NVD CPE 界限 8.0.0.0 至低於 9.0.0.10-28sv）；10.x 不受影響，SMA 1000 系列不受影響 | SMA 100 系列升級至 9.0.0.10-28sv 或更高（2021 年 2 月釋出的 9.0.0.10 程式碼強化已預防此漏洞）；SRA 型號已終止支援、與 9.0.0.10 不相容，無修復韌體，須汰換硬體或斷線停用 |
+| [CVE-2020-9054](../entries/2020/000000/CVE-2020-9054) 🔥 📄 | Zyxel NAS and Firewall Products | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | Zyxel NAS 產品韌體 5.21 及更早版本（NAS326、NAS520、NAS540、NAS542，及已終止支援的 NSA210、NSA220、NSA220+、NSA221、NSA310、NSA310S、NSA320、NSA320S、NSA325、NSA325v2）；UTM、ATP、VPN 防火牆韌體 ZLD V4.35 Patch 0 至 Patch 2（Patch 0 之前不受影響） | NAS326 V5.21(AAZF.10)C0、NAS520 V5.21(AASZ.3)C0、NAS540 V5.21(AATB.7)C0、NAS542 V5.21(ABAG.7)C0；防火牆各型號 V4.35 Patch 3 系列（如 ATP100 V4.35(ABPS.3)C0、USG110 V4.35(AAPH.3)C0、VPN1000 V4.35(ABIP.3)C0、ZyWALL1100 V4.35(AAAC.3)C0，完整型號表見廠商通告）；已終止支援 NSA 系列無修復韌體 |
+| [CVE-2020-9377](../entries/2020/000000/CVE-2020-9377) 🔥 📄 | D-Link DIR-610 | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 6.5 (Primary) | D-Link DIR-610 硬體修訂版 Ax（中南美洲銷售版本，2014 年已達支援終止；NVD CPE 未標韌體版本界限） | 無修復版（產品已 End of Life／End of Support，廠商明言不再開發韌體、無法解決裝置或韌體問題；KEV requiredAction 亦要求停用） |
+| [CVE-2022-26143](../entries/2022/020000/CVE-2022-26143) 🔥 📄 | MiCollab and MiVoice Business Express | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 9.0 (Primary) | Mitel MiCollab R9.4 SP1 及更早版本、MiVoice Business Express R8.1 及更早版本（TP-240／tp240dvr 元件） | MiCollab 升級至 R9.4 SP1 FP1；MiVoice Business Express 無升級修復版號（inconclusive，廠商僅提供 R8.0 SP2 FP4 至 R8.1 的修復腳本與 R8.0 至 R8.0 SP2 FP3 的緩解措施，未發布修復版本） |
+| [CVE-2022-26318](../entries/2022/020000/CVE-2022-26318) 🔥 📄 | WatchGuard Firebox and XTM Appliances | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary) | WatchGuard Firebox 與 XTM 設備的 Fireware OS 12.7.2_U2 之前、12.x 在 12.1.3_U8 之前、12.2.x 至 12.5.x 在 12.5.9_U2 之前（FBX-22786） | Fireware OS 12.7.2 Update 2（12.7 分支）、12.5.9 Update 2（12.2.x 至 12.5.x 分支）、12.1.3 Update 8（12.x 舊分支） |

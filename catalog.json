@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T07:52:30Z",
+  "generated": "2026-12-26T08:50:35Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3899,
+  "entries": 3911,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 11.0,
-    "kev_disclosed_to_added_n": 1302,
-    "kev_population": 1302,
+    "kev_disclosed_to_added_n": 1314,
+    "kev_population": 1314,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1265,
-    "wild_missing_dates": 1091
+    "wild_population": 1277,
+    "wild_missing_dates": 1103
   },
   "items": [
     {
@@ -97358,6 +97358,385 @@
       },
       "buildable": true,
       "env_ref": "confluence-server-data-center"
+    },
+    {
+      "id": "CVE-2012-0518",
+      "product": {
+        "en": "Oracle Fusion Middleware",
+        "zh-TW": "Oracle Fusion Middleware"
+      },
+      "score": "3.1 4.7 (Primary); 3.1 4.7 (Secondary); 3.1 4.7 (GHSA); 2.0 4.3 (Primary)",
+      "affected": "Oracle Fusion Middleware 10.1.4.3.0 的 Oracle Application Server Single Sign-On 元件（Oracle Identity Management 10g 10.1.4.3）",
+      "fixed": "inconclusive（Oracle Critical Patch Update October 2012 修復，修補程式可用性與安裝資訊僅見 My Oracle Support Note 1477727.1，公開通告未給修復版本或修補編號，不臆測）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 4.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 4.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 4.7,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "vector": "AV:N/AC:M/Au:N/C:N/I:P/A:N",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-601"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2012/000000/CVE-2012-0518",
+      "mitigation": {
+        "patch": "套用 Oracle Critical Patch Update October 2012 對 Oracle Fusion Middleware 的修補（修補可用性文件為 My Oracle Support Note 1477727.1，公開通告未給修復版本，inconclusive）",
+        "workaround": "Oracle 通告通用段落明言「Until you apply the CPU fixes, it may be possible to reduce the risk of successful attack by blocking network protocols required by an attack.」（封鎖攻擊所需網路協定；通告未給本條專屬 workaround）",
+        "detection": "無（廠商未發布偵測方式；可盤點 Oracle Application Server Single Sign-On 是否為 10.1.4.3.0 且未套用 October 2012 CPU）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-04",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "oracle-cpu-oct-2012",
+          "upstream": "http://www.oracle.com/technetwork/topics/security/cpuoct2012-1515893.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 4.7,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 4.7,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 4.7,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 4.7,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:N/I:L/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:N/I:P/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "oracle-fusion-middleware"
+    },
+    {
+      "id": "CVE-2021-22941",
+      "product": {
+        "en": "Citrix ShareFile Storage Zones Controller",
+        "zh-TW": "Citrix ShareFile Storage Zones Controller"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary)",
+      "affected": "Citrix ShareFile Storage Zones Controller 5.11.20 之前版本",
+      "fixed": "5.11.20（依 NVD 描述「before 5.11.20」與 CPE versionEndExcluding 5.11.20 推定修復界限；廠商通告正文抓取 inconclusive，見 notes）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/020000/CVE-2021-22941",
+      "mitigation": {
+        "patch": "升級 Citrix ShareFile Storage Zones Controller 至 5.11.20 或之後版本（修復界限依 NVD，廠商正文 inconclusive）",
+        "workaround": "無（廠商通告正文抓取 inconclusive：support.citrix.com/article/CTX328123 回傳 JS 殼並重定向至支援首頁，無正文可核 workaround 原文，不以第三方建議冒充）",
+        "detection": "無（廠商偵測方式 inconclusive，同上抓取限制；可盤點 Storage Zones Controller 版本是否低於 5.11.20）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "citrix-ctx328123",
+          "upstream": "https://support.citrix.com/article/CTX328123",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.11.20"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "citrix-sharefile-storage-zones-controller"
+    },
+    {
+      "id": "CVE-2021-42237",
+      "product": {
+        "en": "Sitecore XP",
+        "zh-TW": "Sitecore XP"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary)",
+      "affected": "Sitecore XP 7.5 Initial Release 至 7.5 Update-2、8.0 Initial Release 至 8.0 Update-7、8.1 Initial Release 至 8.1 Update-3、8.2 Initial Release 至 8.2 Update-7（所有伺服器角色與部署模式，含 Managed Cloud）",
+      "fixed": "無單一修復版號（inconclusive：廠商解法為移除 Report.ashx 檔案，XP 7.5 另可升級至 XP 9.0.0 或更高版本；XP 9.0 Initial Release 及之後不受影響，7.2 Update-6 及更早不受影響）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/040000/CVE-2021-42237",
+      "mitigation": {
+        "patch": "依廠商解法處理：XP 8.0.0 至 8.2.7 自所有伺服器執行個體移除 /sitecore/shell/ClientBin/Reporting/Report.ashx；XP 7.5.0 至 7.5.2 升級至 XP 9.0.0 或更高、或移除同一 Report.ashx 檔案、或先升級至 8.0.0 至 8.2.7 再移除",
+        "workaround": "移除 Report.ashx 檔案（廠商原文「remove the Report.ashx file from /sitecore/shell/ClientBin/Reporting/Report.ashx from all your server instances」，並註明「The Report.ashx file is no longer used and can safely be removed.」）",
+        "detection": "無（廠商未發布偵測方式；可盤點 XP 版本是否落在受影響範圍且 Report.ashx 檔案仍存在於各伺服器執行個體）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "sitecore-kb1000776",
+          "upstream": "https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1000776",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "7.5"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "sitecore-xp"
     },
     {
       "id": "CVE-2026-40217",
@@ -218814,6 +219193,505 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2020-9054",
+      "product": {
+        "en": "Zyxel NAS and Firewall Products",
+        "zh-TW": "Zyxel NAS and Firewall Products"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary)",
+      "affected": "Zyxel NAS 產品韌體 5.21 及更早版本（NAS326、NAS520、NAS540、NAS542，及已終止支援的 NSA210、NSA220、NSA220+、NSA221、NSA310、NSA310S、NSA320、NSA320S、NSA325、NSA325v2）；UTM、ATP、VPN 防火牆韌體 ZLD V4.35 Patch 0 至 Patch 2（Patch 0 之前不受影響）",
+      "fixed": "NAS326 V5.21(AAZF.10)C0、NAS520 V5.21(AASZ.3)C0、NAS540 V5.21(AATB.7)C0、NAS542 V5.21(ABAG.7)C0；防火牆各型號 V4.35 Patch 3 系列（如 ATP100 V4.35(ABPS.3)C0、USG110 V4.35(AAPH.3)C0、VPN1000 V4.35(ABIP.3)C0、ZyWALL1100 V4.35(AAAC.3)C0，完整型號表見廠商通告）；已終止支援 NSA 系列無修復韌體",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2020/000000/CVE-2020-9054",
+      "mitigation": {
+        "patch": "安裝廠商標準韌體修補（NAS326 V5.21(AAZF.10)C0、NAS520 V5.21(AASZ.3)C0、NAS540 V5.21(AATB.7)C0、NAS542 V5.21(ABAG.7)C0；ATP、USG、VPN、ZyWALL 防火牆各型號 V4.35 Patch 3 系列韌體，完整對照表見廠商通告）",
+        "workaround": "已終止支援 NSA 系列不要將產品直接暴露於網際網路，盡可能連接至安全路由器或防火牆之後取得額外保護（廠商原文「Do not leave the product directly exposed to the internet. If possible, connect it to a security router or firewall for additional protection.」）",
+        "detection": "無（廠商未發布偵測方式；可盤點 NAS 韌體是否為 5.21 或更早、防火牆韌體是否為 ZLD V4.35 Patch 0 至 Patch 2）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "zyxel-nas-firewall-rce",
+          "upstream": "https://www.zyxel.com/support/remote-code-execution-vulnerability-of-NAS-products.shtml",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "5.21"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2020-9377",
+      "product": {
+        "en": "D-Link DIR-610",
+        "zh-TW": "D-Link DIR-610"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 6.5 (Primary)",
+      "affected": "D-Link DIR-610 硬體修訂版 Ax（中南美洲銷售版本，2014 年已達支援終止；NVD CPE 未標韌體版本界限）",
+      "fixed": "無修復版（產品已 End of Life／End of Support，廠商明言不再開發韌體、無法解決裝置或韌體問題；KEV requiredAction 亦要求停用）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.5,
+          "vector": "AV:N/AC:L/Au:S/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2020/000000/CVE-2020-9377",
+      "mitigation": {
+        "patch": "無修復版，立即退役並更換裝置（廠商原文「All consumers still using the product should immediately retire and replace the device.」）",
+        "workaround": "退役更換為主；若仍違反廠商建議繼續使用，安裝 legacy 站最新韌體、經常更新 Web 設定介面專屬密碼並啟用 Wi-Fi 加密與專屬密碼（廠商原文「make sure the device has the most recent firmware from https://legacy.us.dlink.com/ , installed, make sure you frequently update the device's unique password to access its web-configuration and always have WiFI encryption enabled with a unique password」）",
+        "detection": "無（廠商未發布偵測方式；可盤點網路中是否仍有 DIR-610 Rev. Ax 裝置在用）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "d-link-sap10182",
+          "upstream": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10182",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "wontfix",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:S/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-26143",
+      "product": {
+        "en": "MiCollab and MiVoice Business Express",
+        "zh-TW": "MiCollab and MiVoice Business Express"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 9.0 (Primary)",
+      "affected": "Mitel MiCollab R9.4 SP1 及更早版本、MiVoice Business Express R8.1 及更早版本（TP-240／tp240dvr 元件）",
+      "fixed": "MiCollab 升級至 R9.4 SP1 FP1；MiVoice Business Express 無升級修復版號（inconclusive，廠商僅提供 R8.0 SP2 FP4 至 R8.1 的修復腳本與 R8.0 至 R8.0 SP2 FP3 的緩解措施，未發布修復版本）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2022/020000/CVE-2022-26143",
+      "mitigation": {
+        "patch": "MiCollab 升級至 R9.4 SP1 FP1（較舊版本 R8.0 SP2 FP4 至 R9.4 SP1 可用廠商腳本、R5.0 至 R8.0 SP2 FP3 有緩解措施）；MiVoice Business Express 套用廠商腳本（R8.0 SP2 FP4 至 R8.1）或緩解措施（R8.0 至 R8.0 SP2 FP3），詳見廠商知識庫文章 SO6795",
+        "workaround": "將系統部署於受 MiVoice Border Gateway 或適當設定防火牆保護的內部網路，並以防火牆規則封鎖通往 MiCollab／MiVoice Business Express 的特定連接埠（廠商安全公告原文「Configuration change to deploy MiCollab on an internal network, protected by MiVoice Border Gateway or appropriately configured firewall」及「Apply firewall rules to block specific ports」）",
+        "detection": "無（廠商未發布偵測方式；可盤點 MiCollab 是否低於 R9.4 SP1 FP1、MiVoice Business Express 是否為 R8.1 或更早且未套用腳本，並檢查對外異常大量流量）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-03-11",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "mitel-22-0001",
+          "upstream": "https://www.mitel.com/en-ca/support/security-advisories/mitel-product-security-advisory-22-0001",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-26318",
+      "product": {
+        "en": "WatchGuard Firebox and XTM Appliances",
+        "zh-TW": "WatchGuard Firebox and XTM Appliances"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary)",
+      "affected": "WatchGuard Firebox 與 XTM 設備的 Fireware OS 12.7.2_U2 之前、12.x 在 12.1.3_U8 之前、12.2.x 至 12.5.x 在 12.5.9_U2 之前（FBX-22786）",
+      "fixed": "Fireware OS 12.7.2 Update 2（12.7 分支）、12.5.9 Update 2（12.2.x 至 12.5.x 分支）、12.1.3 Update 8（12.x 舊分支）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-122"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2022/020000/CVE-2022-26318",
+      "mitigation": {
+        "patch": "升級 Fireware OS 至 12.7.2 Update 2／12.5.9 Update 2／12.1.3 Update 8（依分支對照 fixed 欄）",
+        "workaround": "inconclusive（WatchGuard WGSA-2022-00002 通告正文現無法取得，廠商是否發布 workaround 無法核實；限制管理介面僅允許受信任網路存取屬通用收斂措施，未核實為廠商原文，不寫作廠商 workaround）",
+        "detection": "無（廠商發行說明未發布本條專屬偵測方式；可盤點 Firebox／XTM 的 Fireware OS 版本是否低於 fixed 欄，並檢查管理介面是否對不受信任網路開放）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-03-05",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "watchguard-fbx-22786",
+          "upstream": "https://www.watchguard.com/support/release-notes/fireware/12/en-US/EN_ReleaseNotes_Fireware_12_7_2/index.html#Fireware/en-US/resolved_issues.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.x"
+            },
+            {
+              "last_affected": "12.5.x"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -327467,6 +328345,297 @@
       "env_ref": "internet-explorer"
     },
     {
+      "id": "CVE-2012-2034",
+      "product": {
+        "en": "Adobe Flash Player",
+        "zh-TW": "Adobe Flash Player"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 9.3 (Primary)",
+      "affected": "Adobe Flash Player 10.3.183.20 之前與 11.x 在 11.3.300.257 之前（Windows 與 Mac OS X）、10.3.183.20 之前與 11.x 在 11.2.202.236 之前（Linux）、11.1.111.10 之前（Android 2.x 與 3.x）、11.1.115.9 之前（Android 4.x），以及 Adobe AIR 3.3.0.3610 之前",
+      "fixed": "Flash Player 11.3.300.257（Windows 與 Mac OS X，10.3 分支為 10.3.183.20）、11.2.202.236（Linux，10.3 分支為 10.3.183.20）、11.1.111.10（Android 2.x 與 3.x）、11.1.115.9（Android 4.x）、Adobe AIR 3.3.0.3610",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2012/000000/CVE-2012-2034",
+      "mitigation": {
+        "patch": "更新至 Flash Player 11.3.300.257（Windows 與 Mac OS X）／11.2.202.236（Linux）／11.1.111.10（Android 2.x 與 3.x）／11.1.115.9（Android 4.x），Adobe AIR 更新至 3.3.0.3610；Flash Player 已終止支援，仍在使用應移除或停用",
+        "workaround": "inconclusive（廠商通告頁 APSB12-14 現回 403 Access Denied，正文無法核實，廠商是否發布 workaround 無法確認，不臆測）",
+        "detection": "無（廠商通告正文 inconclusive，未核實專屬偵測方式；可盤點 Flash Player 與 AIR 版本是否低於 fixed 欄版本，及是否仍有 Flash 外掛啟用）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-apsb12-14",
+          "upstream": "http://www.adobe.com/support/security/bulletins/apsb12-14.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.3.183.20"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11.3.300.257"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11.2.202.236"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11.1.111.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11.1.115.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.3.0.3610"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "adobe-flash-player"
+    },
+    {
+      "id": "CVE-2012-2539",
+      "product": {
+        "en": "Microsoft Word",
+        "zh-TW": "Microsoft Word"
+      },
+      "score": "3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 9.3 (Primary)",
+      "affected": "Microsoft Word 2003 SP3、Word 2007 SP2／SP3、Word 2010 SP1、Word Viewer、Office Compatibility Pack SP2／SP3、Office Web Apps 2010 SP1（公告另列 SharePoint Server 2010 SP1 的 Word Automation Services）",
+      "fixed": "MS12-079 更新（Word 2003 SP3 為 KB2760497、Word 2007 SP2／SP3 為 KB2760421 且另需 Compatibility Pack KB2760416、Word 2010 SP1 為 KB2760410、Word Viewer 為 KB2760498、Compatibility Pack SP2／SP3 為 KB2760416、SharePoint Server 2010 SP1 Word Automation Services 為 KB2760405、Office Web Apps 2010 SP1 為 KB2687412）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2012/000000/CVE-2012-2539",
+      "mitigation": {
+        "patch": "安裝 MS12-079 對應產品更新（KB2760497／KB2760421／KB2760410／KB2760498／KB2760416／KB2760405／KB2687412，依產品對照 fixed 欄；Word 2007 另需 KB2760416）",
+        "workaround": "以純文字格式閱讀電子郵件（Outlook 2003／2007／2010 的純文字選項，副作用為圖片、特殊字型、動畫等豐富內容不顯示）；或以 Microsoft Office File Block 原則封鎖開啟來自未知或不受信任來源的 RTF 文件",
+        "detection": "無（廠商未發布專屬偵測方式；可盤點受影響 Office 產品是否已安裝 MS12-079 對應 KB）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms12-079",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-079",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-word"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -399221,6 +400390,350 @@
           "score": 7.2,
           "source": "Primary",
           "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2010-4398",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary)",
+      "affected": "Windows XP SP3、Windows XP Professional x64 Edition SP2、Windows Server 2003 SP2、Windows Vista SP1／SP2、Windows Server 2008（Gold 與 SP2）與 2008 R2、Windows 7（win32k.sys；Windows 7 SP1 與 Server 2008 R2 SP1 為未受影響）",
+      "fixed": "MS11-011 更新 KB2393802",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2010/000000/CVE-2010-4398",
+      "mitigation": {
+        "patch": "安裝 MS11-011 更新 KB2393802",
+        "workaround": "無（廠商未發布，公告明言「Microsoft has not identified any workarounds for this vulnerability.」）",
+        "detection": "無（廠商未發布偵測方式；可盤點受影響 Windows 版本是否已安裝 KB2393802，並檢查 SystemDefaultEUDCFont 登錄機碼的 REG_BINARY 值是否異常）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-21",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms11-011",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-011",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2011-2005",
+      "product": {
+        "en": "Microsoft Windows",
+        "zh-TW": "Microsoft Windows"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary)",
+      "affected": "Windows XP SP3、Windows XP Professional x64 Edition SP2、Windows Server 2003 SP2（含 x64 與 Itanium 版，Ancillary Function Driver afd.sys）",
+      "fixed": "MS11-080 更新 KB2592799",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-264"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2011/000000/CVE-2011-2005",
+      "mitigation": {
+        "patch": "安裝 MS11-080 更新 KB2592799",
+        "workaround": "無（廠商未發布，公告明言「Microsoft has not identified any workarounds for this vulnerability.」）",
+        "detection": "無（廠商未發布偵測方式；可盤點受影響 Windows 版本是否已安裝 KB2592799）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms11-080",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-080",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2022-21999",
+      "product": {
+        "en": "Microsoft Windows Print Spooler",
+        "zh-TW": "Microsoft Windows Print Spooler"
+      },
+      "score": "3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 4.6 (Primary)",
+      "affected": "Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507、1607、1809、1909、20H2、21H1、21H2）、Windows 11 21H2、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019、2022 與 Server 20H2（Print Spooler 元件，2022 年 2 月更新之前）",
+      "fixed": "2022 年 2 月安全更新（Windows 10 20H2／21H1／21H2 與 Server 20H2 為 KB5010342、Windows 11 21H2 為 KB5010386、Windows 10 1809 與 Server 2019 為 KB5010351、Windows 10 1607 與 Server 2016 為 KB5010359、Windows 10 1507 為 KB5010358、Windows 10 1909 為 KB5010345、Server 2022 為 KB5010354，較舊版本依 MSRC 受影響產品表之 Monthly Rollup／Security Only KB）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-59"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2022/020000/CVE-2022-21999",
+      "mitigation": {
+        "patch": "安裝 2022 年 2 月安全更新或其後累積更新（各 Windows 版本 KB 見 fixed 欄，MSRC 受影響產品表共 42 項）",
+        "workaround": "無（廠商未發布，MSRC 通告 API 正文無 workaround 欄位可引，inconclusive；不以第三方停用 Print Spooler 建議冒充廠商 workaround）",
+        "detection": "無（廠商未發布偵測方式；可盤點受影響 Windows 版本是否已安裝 2022 年 2 月或其後累積更新）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-02-10",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-cve-2022-21999",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-21999",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
         }
       ],
       "priority": "P1",

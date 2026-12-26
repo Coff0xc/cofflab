@@ -1,8 +1,8 @@
-# Web / CMS (928)
+# Web / CMS (931)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (928)
+### Web / CMS (931)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -934,3 +934,6 @@
 | [CVE-2017-11317](../entries/2017/010000/CVE-2017-11317) 🔥 📄 | Progress Telerik UI for ASP.NET AJAX | 3.1 9.8 (NVD); 3.1 9.8 (CISA ADP); 3.0 9.8 (GHSA); 2.0 7.5 (NVD) | Telerik UI for ASP.NET AJAX R1 2017 之前版本與 R2 2017 SP2 之前的 R2 版本（NVD 描述口徑；廠商 KB 分段為 Q1 2011（2011.1.315）至 R3 2016 SP2（2016.3.1027）、R1 2017（2017.1.118）至 R2 2017 SP1（2017.2.621）須採取緩解步驟）。 | 升級至 R2 2017 SP2（2017.2.711）或之後並設定 RadAsyncUpload 加密金鑰；廠商 2021-01-05 更新強烈建議升級至 R1 2020（2020.1.114）或之後，因舊修補不防 CVE-2019-18935（廠商 KB 口徑；頁內一處將 R2 2017 SP2 版本誤寫為 2017.2.911，與他處 2017.2.711 不一致，入庫保留註記）。 |
 | [CVE-2021-27852](../entries/2021/020000/CVE-2021-27852) 🔥 📄 | Checkbox Survey | 3.1 9.8 (NVD); 3.1 9.8 (CERT CNA); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Checkbox Survey 7.0 之前版本（6.x 或更早）的 CheckboxWeb.dll（CERT VU#706695 與 NVD CPE versionEndExcluding 7.0 口徑一致）。 | 升級至 Checkbox Survey 7.0 或更新版本（7.0 起不再使用 View State 資料）；無法更新時移除 7 版之前的 Checkbox Survey，KEV 要求 6 版及更早已終止支援、須自機關網路移除，7 版及更新不視為受影響。 |
 | [CVE-2021-26085](../entries/2021/020000/CVE-2021-26085) 🔥 📄 | Confluence Server / Data Center | 3.1 5.3 (NVD); 3.1 5.3 (CISA-ADP); 3.1 5.3 (GHSA); 2.0 5.0 (NVD v2) | Confluence Server 與 Data Center 低於 7.4.10 的版本，以及 7.5.0 至低於 7.12.3 的版本 | 7.4.10、7.12.3（Jira 另列 7.13.0、7.14.0 為修復版本） |
+| [CVE-2012-0518](../entries/2012/000000/CVE-2012-0518) 🔥 📄 | Oracle Fusion Middleware | 3.1 4.7 (Primary); 3.1 4.7 (Secondary); 3.1 4.7 (GHSA); 2.0 4.3 (Primary) | Oracle Fusion Middleware 10.1.4.3.0 的 Oracle Application Server Single Sign-On 元件（Oracle Identity Management 10g 10.1.4.3） | inconclusive（Oracle Critical Patch Update October 2012 修復，修補程式可用性與安裝資訊僅見 My Oracle Support Note 1477727.1，公開通告未給修復版本或修補編號，不臆測） |
+| [CVE-2021-22941](../entries/2021/020000/CVE-2021-22941) 🔥 📄 | Citrix ShareFile Storage Zones Controller | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | Citrix ShareFile Storage Zones Controller 5.11.20 之前版本 | 5.11.20（依 NVD 描述「before 5.11.20」與 CPE versionEndExcluding 5.11.20 推定修復界限；廠商通告正文抓取 inconclusive，見 notes） |
+| [CVE-2021-42237](../entries/2021/040000/CVE-2021-42237) 🔥 📄 | Sitecore XP | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | Sitecore XP 7.5 Initial Release 至 7.5 Update-2、8.0 Initial Release 至 8.0 Update-7、8.1 Initial Release 至 8.1 Update-3、8.2 Initial Release 至 8.2 Update-7（所有伺服器角色與部署模式，含 Managed Cloud） | 無單一修復版號（inconclusive：廠商解法為移除 Report.ashx 檔案，XP 7.5 另可升級至 XP 9.0.0 或更高版本；XP 9.0 Initial Release 及之後不受影響，7.2 Update-6 及更早不受影響） |

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1210)
+# Runtime / Framework / Browser (1212)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1210)
+### Runtime / Framework / Browser (1212)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1216,3 +1216,5 @@
 | [CVE-2015-1770](../entries/2015/000000/CVE-2015-1770) 🔥 📄 | Microsoft Office | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.3 (Primary) | Microsoft Office 2013 SP1 與 Office 2013 RT SP1 | MS15-059 更新 KB3039749 與 KB3039782（公告 FAQ 明言同一軟體 offered 的更新應全部安裝） |
 | [CVE-2015-2419](../entries/2015/000000/CVE-2015-2419) 🔥 📄 | Internet Explorer | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.3 (Primary) | Internet Explorer 10 與 11（JScript 9 引擎） | MS15-065 更新 KB3065822 |
 | [CVE-2016-0189](../entries/2016/000000/CVE-2016-0189) 🔥 📄 | Internet Explorer | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.0 7.5 (GHSA); 2.0 7.6 (Primary) | Internet Explorer 9、10、11（JScript 5.8 與 VBScript 5.7／5.8 引擎；含 Windows Vista SP2 至 Windows 10 1511 等平臺上的 IE，IE 7 及更早版本另由 MS16-053 處理） | MS16-051 更新 KB3154070（Windows 10 累積更新 KB3156387／1511 版 KB3156421） |
+| [CVE-2012-2034](../entries/2012/000000/CVE-2012-2034) 🔥 📄 | Adobe Flash Player | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 9.3 (Primary) | Adobe Flash Player 10.3.183.20 之前與 11.x 在 11.3.300.257 之前（Windows 與 Mac OS X）、10.3.183.20 之前與 11.x 在 11.2.202.236 之前（Linux）、11.1.111.10 之前（Android 2.x 與 3.x）、11.1.115.9 之前（Android 4.x），以及 Adobe AIR 3.3.0.3610 之前 | Flash Player 11.3.300.257（Windows 與 Mac OS X，10.3 分支為 10.3.183.20）、11.2.202.236（Linux，10.3 分支為 10.3.183.20）、11.1.111.10（Android 2.x 與 3.x）、11.1.115.9（Android 4.x）、Adobe AIR 3.3.0.3610 |
+| [CVE-2012-2539](../entries/2012/000000/CVE-2012-2539) 🔥 📄 | Microsoft Word | 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 9.3 (Primary) | Microsoft Word 2003 SP3、Word 2007 SP2／SP3、Word 2010 SP1、Word Viewer、Office Compatibility Pack SP2／SP3、Office Web Apps 2010 SP1（公告另列 SharePoint Server 2010 SP1 的 Word Automation Services） | MS12-079 更新（Word 2003 SP3 為 KB2760497、Word 2007 SP2／SP3 為 KB2760421 且另需 Compatibility Pack KB2760416、Word 2010 SP1 為 KB2760410、Word Viewer 為 KB2760498、Compatibility Pack SP2／SP3 為 KB2760416、SharePoint Server 2010 SP1 Word Automation Services 為 KB2760405、Office Web Apps 2010 SP1 為 KB2687412） |

@@ -1,8 +1,8 @@
-# OS / System / DevOps (532)
+# OS / System / DevOps (535)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (532)
+### OS / System / DevOps (535)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -538,3 +538,6 @@
 | [CVE-2015-2426](../entries/2015/000000/CVE-2015-2426) 🔥 📄 | Microsoft Windows | 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.3 (Primary) | Windows Vista SP2、Windows Server 2008 SP2 與 2008 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 與 2012 R2、Windows RT 與 RT 8.1（Windows Adobe Type Manager Library，atmfd.dll） | MS15-078 更新 KB3079904 |
 | [CVE-2016-0040](../entries/2016/000000/CVE-2016-0040) 🔥 📄 | Microsoft Windows | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.0 7.8 (GHSA); 2.0 7.2 (Primary) | Windows Vista SP2、Windows Server 2008 SP2 與 2008 R2 SP1、Windows 7 SP1 | MS16-014 更新 KB3126593 |
 | [CVE-2016-0151](../entries/2016/000000/CVE-2016-0151) 🔥 📄 | Microsoft Windows | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.0 7.8 (GHSA); 2.0 7.2 (Primary) | Windows 8.1、Windows RT 8.1、Windows Server 2012 與 2012 R2、Windows 10（1507 與 1511 版） | MS16-048 更新 KB3146723（Windows 10 累積更新 KB3147461／1511 版 KB3147458） |
+| [CVE-2010-4398](../entries/2010/000000/CVE-2010-4398) 🔥 📄 | Microsoft Windows | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary) | Windows XP SP3、Windows XP Professional x64 Edition SP2、Windows Server 2003 SP2、Windows Vista SP1／SP2、Windows Server 2008（Gold 與 SP2）與 2008 R2、Windows 7（win32k.sys；Windows 7 SP1 與 Server 2008 R2 SP1 為未受影響） | MS11-011 更新 KB2393802 |
+| [CVE-2011-2005](../entries/2011/000000/CVE-2011-2005) 🔥 📄 | Microsoft Windows | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary) | Windows XP SP3、Windows XP Professional x64 Edition SP2、Windows Server 2003 SP2（含 x64 與 Itanium 版，Ancillary Function Driver afd.sys） | MS11-080 更新 KB2592799 |
+| [CVE-2022-21999](../entries/2022/020000/CVE-2022-21999) 🔥 📄 | Microsoft Windows Print Spooler | 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 4.6 (Primary) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507、1607、1809、1909、20H2、21H1、21H2）、Windows 11 21H2、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019、2022 與 Server 20H2（Print Spooler 元件，2022 年 2 月更新之前） | 2022 年 2 月安全更新（Windows 10 20H2／21H1／21H2 與 Server 20H2 為 KB5010342、Windows 11 21H2 為 KB5010386、Windows 10 1809 與 Server 2019 為 KB5010351、Windows 10 1607 與 Server 2016 為 KB5010359、Windows 10 1507 為 KB5010358、Windows 10 1909 為 KB5010345、Server 2022 為 KB5010354，較舊版本依 MSRC 受影響產品表之 Monthly Rollup／Security Only KB） |
