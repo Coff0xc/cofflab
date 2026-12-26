@@ -23,7 +23,7 @@
 | [CVE-2026-63219](../entries/2026/060000/CVE-2026-63219) | GeoNetwork | 3.1 8.6 (GHSA) | GeoNetwork before 4.4.12 / 4.2.17 | 4.4.12 / 4.2.17 |
 | [CVE-2026-58400](../entries/2026/050000/CVE-2026-58400) | GeoNetwork | 3.1 9.1 (GHSA) | GeoNetwork before 4.4.12 / 4.2.17 | 4.4.12 / 4.2.17 |
 | [CVE-2026-128046](../entries/2026/120000/CVE-2026-128046) | OpenMage LTS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenMage magento-lts 20.17.0 before 20.18.2 and 21.0.0-beta1 before 21.0.0-beta3 | 20.18.2 / 21.0.0-beta3 |
-| [CVE-2026-69157](../entries/2026/060000/CVE-2026-69157) | atomic-server | 3.1 9.8 (GHSA) | atomic-server 0.29.0-0.40.1 (GHSA; NVD says to 0.40.2) |  |
+| [CVE-2026-69157](../entries/2026/060000/CVE-2026-69157) | atomic-server | 3.1 9.8 (GHSA) | atomic-server 0.29.0-0.40.1 (GHSA; NVD says to 0.40.2) | 尚無完整修復版（CVE 記錄 CNA 描述載明 No complete fixed version was verified，GHSA-pfwx-xjp4-qxcj first_patched_version 為空，2026-12-27 重跑核對） |
 | [CVE-2026-130648](../entries/2026/130000/CVE-2026-130648) | WWBN AVideo | 3.1 8.7 (GHSA); 4.0 9.3 (NVD) | WWBN AVideo from 6.5 (GHSA; no fixed version listed) |  |
 | [CVE-2026-69158](../entries/2026/060000/CVE-2026-69158) | atomic-server | 3.1 8.6 (GHSA) | atomic-server <= 0.40.1 | 升級至 0.40.3 或更新版本（CVE 記錄 CNA 描述載明 fixed in 0.40.3，2026-12-22 重跑核對） |
 | [CVE-2026-69156](../entries/2026/060000/CVE-2026-69156) | atomic-server | 3.1 8.1 (GHSA) | atomic-server 0.30.0-0.40.1 | 升級至 0.40.3 或更新版本（CVE 記錄 CNA 描述載明 fixed in 0.40.3，2026-12-22 重跑核對） |
@@ -282,7 +282,7 @@
 | [CVE-2026-17032](../entries/2026/010000/CVE-2026-17032) 📄 | Supsystic Pro plugins | 3.1 9.8 (WPScan) | Supsystic Pro 外掛（經受損更新伺服器散佈的含惡意代碼版本） | 升級至 1.10.1／1.7.0／2.11.1 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-18438](../entries/2026/010000/CVE-2026-18438) 📄 | Templately (WordPress plugin) | 3.1 8.8 (Wordfence) | Templately WordPress 外掛 3.7.1 及之前版本 | 3.7.2 |
 | [CVE-2026-18452](../entries/2026/010000/CVE-2026-18452) 📄 | DMS+ (Non-Mobile) | 3.1 10.0 (TWCERT); 4.0 10.0 (TWCERT) | DMS+（Non-Mobile），版本未註明 | 依 CVE 記錄 CNA solutions：Please update to version 5.64 or larer.（2026-12-22 重跑核對） |
-| [CVE-2026-18949](../entries/2026/010000/CVE-2026-18949) 📄 | odh-dashboard (Open Data Hub) | 3.1 8.8 (Red Hat) | odh-dashboard（Open Data Hub） | unknown |
+| [CVE-2026-18949](../entries/2026/010000/CVE-2026-18949) 📄 | odh-dashboard (Open Data Hub) | 3.1 8.8 (Red Hat) | odh-dashboard（Open Data Hub） | 套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 rhoai/odh-dashboard-rhel9:1785940823，2026-12-27 重跑核對） |
 | [CVE-2018-11776](../entries/2018/010000/CVE-2018-11776) | Apache Struts | 3.1 8.1 (NVD) | Apache Struts 2.3–2.3.34、2.5–2.5.16 | Struts 2.3.35、2.5.17 |
 | [CVE-2018-15133](../entries/2018/010000/CVE-2018-15133) | Laravel Framework | 3.1 8.1 (NVD) | Laravel Framework 5.5.40 之前、5.6.x–5.6.29 | Laravel 5.5.41、5.6.30 |
 | [CVE-2019-11581](../entries/2019/010000/CVE-2019-11581) | Jira Server and Data Center | 3.1 9.8 (NVD) | Jira Server／Data Center 4.4.0–7.6.13、7.7.0–7.13.4、8.0.0–8.0.2、8.1.0–8.1.1、8.2.0–8.2.2 | 7.6.14、7.13.5、8.0.3、8.1.2、8.2.3 |
@@ -300,35 +300,35 @@
 | [CVE-2026-121349](../entries/2026/120000/CVE-2026-121349) 📄 | Adobe Connect | 3.1 9.6 (adobe) | Adobe Connect 12.8 / 12.9 / 12.10 / 12.11 / 12.12（各分支上限見通告） | 12.8.a / 12.9.a / 12.10.f / 12.11.i / 12.12.a |
 | [CVE-2026-124490](../entries/2026/120000/CVE-2026-124490) 🔥 📄 | OpenEMR | 4.0 9.4 (VulnCheck); 3.1 9.1 (VulnCheck) | OpenEMR < 8.3.0 | 8.3.0 |
 | [CVE-2026-126800](../entries/2026/120000/CVE-2026-126800) 📄 | @hydrooj/ui-default | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | @hydrooj/ui-default < 4.59.1 | 4.59.1 |
-| [CVE-2026-32558](../entries/2026/030000/CVE-2026-32558) 📄 | Affiliate Pro - Affiliate Program for WooCommerce & WordPress | 3.1 9.8 (Patchstack) | Affiliate Pro ≤ 8.9.1 |  |
-| [CVE-2026-32563](../entries/2026/030000/CVE-2026-32563) 📄 | ACPT (Pro) - Custom Post Types Plugin for WordPress | 3.1 9.8 (Patchstack) | ACPT (Pro) ≤ 2.0.63 |  |
-| [CVE-2026-41939](../entries/2026/040000/CVE-2026-41939) 📄 | Care Everywhere Gateway | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Care Everywhere Gateway 14.3.10 |  |
+| [CVE-2026-32558](../entries/2026/030000/CVE-2026-32558) 📄 | Affiliate Pro - Affiliate Program for WooCommerce & WordPress | 3.1 9.8 (Patchstack) | Affiliate Pro ≤ 8.9.1 | 尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對） |
+| [CVE-2026-32563](../entries/2026/030000/CVE-2026-32563) 📄 | ACPT (Pro) - Custom Post Types Plugin for WordPress | 3.1 9.8 (Patchstack) | ACPT (Pro) ≤ 2.0.63 | 尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對） |
+| [CVE-2026-41939](../entries/2026/040000/CVE-2026-41939) 📄 | Care Everywhere Gateway | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Care Everywhere Gateway 14.3.10 | 14.x 分支已於 2017 年 EOL、廠商不會發布修復（CVE 記錄 CNA 描述載明後續版本已處理，2026-12-27 重跑核對） |
 | [CVE-2026-54384](../entries/2026/050000/CVE-2026-54384) 📄 | VitaFit | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | VitaFit 雲端 API（2026-10-30 之前） | 2026-10-30 之後已修復（雲端） |
-| [CVE-2026-54856](../entries/2026/050000/CVE-2026-54856) 📄 | RexCoin | 3.1 9.8 (Patchstack) | RexCoin ≤ 1.2.6 |  |
-| [CVE-2026-106621](../entries/2026/100000/CVE-2026-106621) 📄 | Adobe ColdFusion | 3.1 9.1 (Adobe) | Adobe ColdFusion（APSB26-144） | unknown |
+| [CVE-2026-54856](../entries/2026/050000/CVE-2026-54856) 📄 | RexCoin | 3.1 9.8 (Patchstack) | RexCoin ≤ 1.2.6 | 尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對） |
+| [CVE-2026-106621](../entries/2026/100000/CVE-2026-106621) 📄 | Adobe ColdFusion | 3.1 9.1 (Adobe) | Adobe ColdFusion（APSB26-144） | 套用 Adobe 安全更新 APSB26-144（廠商通告標題 Security update available for Adobe ColdFusion 並列本 CVE，2026-12-27 重跑核對） |
 | [CVE-2026-13716](../entries/2026/010000/CVE-2026-13716) 📄 | Crafty Controller | 3.1 9.1 (GitLab) | Crafty Controller | 依 CVE 記錄 CNA solutions：Upgrade to version 4.10.8（2026-12-22 重跑核對） |
 | [CVE-2026-129167](../entries/2026/120000/CVE-2026-129167) | SeaDoc converter | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | SeaDoc converter 2.0.4 before 2.0.11, 3.0.0 before 3.0.8 | 2.0.11 / 3.0.8 |
 | [CVE-2026-130747](../entries/2026/130000/CVE-2026-130747) | Grav | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | Grav before 1.7.53.7, 2.x before 2.2.18 | 1.7.53.7 / 2.2.18 |
 | [CVE-2026-134173](../entries/2026/130000/CVE-2026-134173) | File Upload plugin | 3.1 9.1 (Wordfence) | WordPress File Upload plugin up to 5.3.1 | unknown |
 | [CVE-2023-51409](../entries/2023/050000/CVE-2023-51409) | AI Engine: ChatGPT Chatbot | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | AI Engine ≤ 1.9.98 | 依 CVE 記錄 CNA solutions：Update to 1.9.99 or a higher version.（2026-12-22 重跑核對） |
-| [CVE-2024-50498](../entries/2024/050000/CVE-2024-50498) 📄 | WP Query Console | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | WP Query Console ≤ 1.0 | unknown |
+| [CVE-2024-50498](../entries/2024/050000/CVE-2024-50498) 📄 | WP Query Console | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | WP Query Console ≤ 1.0 | 尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對） |
 | [CVE-2026-55681](../entries/2026/050000/CVE-2026-55681) | WeGIA | 3.1 8.8 (GitHub_M) | WeGIA < 3.8.6 | 3.8.6 |
 | [CVE-2026-138445](../entries/2026/130000/CVE-2026-138445) | Umami | 4.0 9.4 (VulnCheck); 3.1 9.9 (VulnCheck) | Umami ≤ 3.5.0 | 3.5.0 之後（修復提交 98937e71） |
-| [CVE-2025-32660](../entries/2025/030000/CVE-2025-32660) | JS Job Manager | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | JS Job Manager ≤ 2.0.2 | unknown |
-| [CVE-2025-60207](../entries/2025/060000/CVE-2025-60207) | Custom User Registration Fields for WooCommerce | 3.1 10.0 (Patchstack) | Custom User Registration Fields for WooCommerce ≤ 2.1.2 | unknown |
+| [CVE-2025-32660](../entries/2025/030000/CVE-2025-32660) | JS Job Manager | 3.1 10.0 (Patchstack); 3.1 9.8 (NVD) | JS Job Manager ≤ 2.0.2 | 尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對） |
+| [CVE-2025-60207](../entries/2025/060000/CVE-2025-60207) | Custom User Registration Fields for WooCommerce | 3.1 10.0 (Patchstack) | Custom User Registration Fields for WooCommerce ≤ 2.1.2 | 尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對） |
 | [CVE-2025-69828](../entries/2025/060000/CVE-2025-69828) | TMS Management Console | 3.1 10.0 (NVD) | TMS Management Console v6.3.7.27386.20250818 | unknown |
 | [CVE-2026-67208](../entries/2026/060000/CVE-2026-67208) | Juggle | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Juggle ≤ 1.6.0 | unknown |
 | [CVE-2026-67595](../entries/2026/060000/CVE-2026-67595) 🦠 | VaahCMS | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | VaahCMS 2.0.0–2.3.4 | unknown |
 | [CVE-2026-67611](../entries/2026/060000/CVE-2026-67611) | OpenEMR | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | OpenEMR ≤ 8.2.0 | unknown |
 | [CVE-2026-68587](../entries/2026/060000/CVE-2026-68587) 📄 | SiYuan | 4.0 9.2 (VulnCheck); 3.1 8.6 (VulnCheck) | SiYuan < v3.7.3 | v3.7.3 |
 | [CVE-2026-69102](../entries/2026/060000/CVE-2026-69102) 📄 | MaxKey | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | MaxKey | commit 6cda394 |
-| [CVE-2026-71067](../entries/2026/070000/CVE-2026-71067) 📄 | Oracle Agile PLM MCAD Connector | 3.1 8.8 (Oracle) | Oracle Agile PLM MCAD Connector 3.6 | unknown |
-| [CVE-2026-71150](../entries/2026/070000/CVE-2026-71150) 📄 | Oracle Hyperion Financial Management | 3.1 8.8 (Oracle) | Oracle Hyperion Financial Management 11.2.25.0.000 | unknown |
+| [CVE-2026-71067](../entries/2026/070000/CVE-2026-71067) 📄 | Oracle Agile PLM MCAD Connector | 3.1 8.8 (Oracle) | Oracle Agile PLM MCAD Connector 3.6 | 套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
+| [CVE-2026-71150](../entries/2026/070000/CVE-2026-71150) 📄 | Oracle Hyperion Financial Management | 3.1 8.8 (Oracle) | Oracle Hyperion Financial Management 11.2.25.0.000 | 套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
 | [CVE-2026-71271](../entries/2026/070000/CVE-2026-71271) 📄 | memos | 3.1 8.5 (TuranSec) | usememos memos | unknown |
 | [CVE-2026-72856](../entries/2026/070000/CVE-2026-72856) 📄 | Budibase | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Budibase < 3.40.0（自託管實例） | 3.40.0 |
 | [CVE-2026-73532](../entries/2026/070000/CVE-2026-73532) 🔥 🦠 📄 | Fluent Forms Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Fluent Forms Pro 6.2.7（受篡改構建）（CNA 版本列舉：6.2.7） | 6.2.8+ |
 | [CVE-2026-73533](../entries/2026/070000/CVE-2026-73533) 🔥 🦠 📄 | Ninja Tables Pro | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Ninja Tables Pro 5.2.11（受篡改構建）（CNA 版本列舉：5.2.11） | 5.2.13+ |
-| [CVE-2026-73680](../entries/2026/070000/CVE-2026-73680) | Cockpit CMS | 3.1 8.8 (NVD) | Cockpit CMS ≤ 2.14.0 |  |
+| [CVE-2026-73680](../entries/2026/070000/CVE-2026-73680) | Cockpit CMS | 3.1 8.8 (NVD) | Cockpit CMS ≤ 2.14.0 | 修復提交 28813596f57685f63d3a48f655e8e9bd2b535cab（VulnCheck 通告載明 Cockpit CMS <= 2.14.0, fixed in commit 2881359，2026-12-27 重跑核對） |
 | [CVE-2026-76010](../entries/2026/070000/CVE-2026-76010) 📄 | NextGEN Gallery | 3.1 8.8 (Wordfence) | NextGEN Gallery ≤ 4.4.1 | 4.5.0 |
 | [CVE-2026-76913](../entries/2026/070000/CVE-2026-76913) 📄 | NotrinosERP | 3.1 8.8 (GitHub_M) | NotrinosERP 1.0.0 至 1.1.0 之前版本 | 1.1.0 |
 | [CVE-2026-76981](../entries/2026/070000/CVE-2026-76981) 📄 | ManageEngine ADAudit Plus | 3.1 8.8 (Zohocorp) | ADAudit Plus 8711 之前版本 | 8711 |
@@ -337,57 +337,57 @@
 | [CVE-2026-79774](../entries/2026/070000/CVE-2026-79774) 📄 | Winter CMS | 4.0 9.3 (VulnCheck); 3.1 8.4 (VulnCheck) | Winter CMS 1.2.13 之前版本 | 1.2.13 |
 | [CVE-2026-81534](../entries/2026/080000/CVE-2026-81534) 📄 | Email Customizer for WooCommerce (Pro) | 3.1 8.8 (Wordfence) | Email Customizer for WooCommerce (Pro) ≤ 3.9.5 | unknown |
 | [CVE-2026-82026](../entries/2026/080000/CVE-2026-82026) 📄 | Radar | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Radar 1.12.2 之前版本 | 1.12.2 |
-| [CVE-2026-83363](../entries/2026/080000/CVE-2026-83363) 📄 | Oracle Contract Lifecycle Management for Public Sector | 3.1 8.8 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Award/PO 元件） | unknown |
-| [CVE-2026-83393](../entries/2026/080000/CVE-2026-83393) 📄 | Oracle Product Hub | 3.1 8.5 (Oracle) | Oracle Product Hub 12.2.3–12.2.15（Internal Operations 元件） | unknown |
-| [CVE-2026-83402](../entries/2026/080000/CVE-2026-83402) 📄 | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件） | unknown |
+| [CVE-2026-83363](../entries/2026/080000/CVE-2026-83363) 📄 | Oracle Contract Lifecycle Management for Public Sector | 3.1 8.8 (Oracle) | Oracle E-Business Suite 12.2.3–12.2.15（Award/PO 元件） | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
+| [CVE-2026-83393](../entries/2026/080000/CVE-2026-83393) 📄 | Oracle Product Hub | 3.1 8.5 (Oracle) | Oracle Product Hub 12.2.3–12.2.15（Internal Operations 元件） | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
+| [CVE-2026-83402](../entries/2026/080000/CVE-2026-83402) 📄 | Oracle Identity Manager | 3.1 8.8 (Oracle) | Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件） | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
 | [CVE-2026-85295](../entries/2026/080000/CVE-2026-85295) 📄 | Chartbrew | 3.1 9.8 (GitHub) | Chartbrew 5.2.3 之前版本 | 5.2.3 |
 | [CVE-2026-85632](../entries/2026/080000/CVE-2026-85632) 📄 | WooCommerce Virtual POS Module | 3.1 9.1 (USOM) | Sipay WooCommerce Virtual POS Module 26.8.3 至 26.9.1 之前版本 | 26.9.1 |
 | [CVE-2026-85659](../entries/2026/080000/CVE-2026-85659) 📄 | PilotPress (WordPress plugin) | 3.1 8.8 (Wordfence) | PilotPress WordPress 外掛 2.0.43 及之前版本 | unknown |
 | [CVE-2026-85714](../entries/2026/080000/CVE-2026-85714) 📄 | Stirling-PDF | 3.1 9.1 (GitHub) | Stirling-PDF 2.13.2 之前版本（預設 H2 資料庫與安全模式） | 2.13.2 |
-| [CVE-2026-87251](../entries/2026/080000/CVE-2026-87251) 📄 | Oracle Access Manager | 3.1 9.8 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine） | unknown |
-| [CVE-2026-87263](../entries/2026/080000/CVE-2026-87263) 📄 | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、26.01.0.0.0（Analytics Server） | unknown |
+| [CVE-2026-87251](../entries/2026/080000/CVE-2026-87251) 📄 | Oracle Access Manager | 3.1 9.8 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine） | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
+| [CVE-2026-87263](../entries/2026/080000/CVE-2026-87263) 📄 | Oracle Business Intelligence Enterprise Edition | 3.1 8.8 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、26.01.0.0.0（Analytics Server） | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
 | [CVE-2023-54424](../entries/2023/050000/CVE-2023-54424) 📄 | JIESHUN JieLink+ Intelligent Terminal Operation Platform | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | JieLink+ Intelligent Terminal Operation Platform（影響版本未註明） | unknown |
 | [CVE-2023-54425](../entries/2023/050000/CVE-2023-54425) 🔥 📄 | Kedacom Phoenix Surveillance Platform | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Kedacom Phoenix surveillance platform streaming media server through 1R2SP8Fix5L（CNA 界限：≤ 1R2SP8Fix5L） | unknown |
 | [CVE-2026-69178](../entries/2026/060000/CVE-2026-69178) 📄 | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
 | [CVE-2026-69179](../entries/2026/060000/CVE-2026-69179) 📄 | TastyIgniter | 3.1 9.1 (GHSA) | tastyigniter/tastyigniter < 4.3.1 | 4.3.1 |
-| [CVE-2026-91241](../entries/2026/090000/CVE-2026-91241) 📄 | Oracle Business Intelligence Enterprise Edition | 3.1 9.1 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web Administration） | unknown |
+| [CVE-2026-91241](../entries/2026/090000/CVE-2026-91241) 📄 | Oracle Business Intelligence Enterprise Edition | 3.1 9.1 (Oracle) | Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web Administration） | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
 | [CVE-2026-139990](../entries/2026/130000/CVE-2026-139990) 📄 | GLPI | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | GLPI 11.0.0–11.0.8 | 11.0.9 |
 | [CVE-2026-89435](../entries/2026/080000/CVE-2026-89435) 📄 | Formidable Forms (WordPress plugin) | 3.1 8.8 (Wordfence) | Formidable Forms 6.35 及之前版本（僅免費版，未安裝 Formidable Pro 的網站） | unknown |
 | [CVE-2026-9273](../entries/2026/000000/CVE-2026-9273) 📄 | Kadence Memberships | 3.1 9.3 (Wordfence) | Kadence Memberships（WordPress）4.0.0 及之前版本 | 4.0.1 |
 | [CVE-2026-93584](../entries/2026/090000/CVE-2026-93584) 📄 | OTRS | 3.1 8.6 (OTRS) | OTRS 2024.3.1–2026.8.1（Survey 元件） | 升級至 2026.8.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
-| [CVE-2026-96408](../entries/2026/090000/CVE-2026-96408) 📄 | Movable Type | 4.0 9.3 (JPCERT); 3.0 9.4 (JPCERT) | Movable Type（升級腳本） | unknown |
+| [CVE-2026-96408](../entries/2026/090000/CVE-2026-96408) 📄 | Movable Type | 4.0 9.3 (JPCERT); 3.0 9.4 (JPCERT) | Movable Type（升級腳本） | 升級至 Movable Type 9.3.0、9.0.10、8.8.6 或 8.0.13（依分支，廠商 Six Apart 安全更新與 JVN91153973，2026-12-27 重跑核對） |
 | [CVE-2026-97291](../entries/2026/090000/CVE-2026-97291) | Schema & Structured Data for WP & AMP | 3.1 8.8 (Patchstack) | Schema & Structured Data for WP & AMP ≤ 1.66 | 升級至 1.67 或更新版本（CVE 記錄 CNA solutions 原文，2026-12-22 重跑核對） |
 | [CVE-2026-97657](../entries/2026/090000/CVE-2026-97657) | Abandoned Cart Pro for WooCommerce | 3.1 9.8 (Wordfence) | Abandoned Cart Pro for WooCommerce ≤ 10.8.0 | unknown |
 | [CVE-2026-30956](../entries/2026/030000/CVE-2026-30956) 📄 | OneUptime | 3.1 9.9 (GHSA) | OneUptime 10.0.21 之前版本 | 10.0.21 |
 | [CVE-2026-125855](../entries/2026/120000/CVE-2026-125855) 📄 | ELEX WordPress HelpDesk & Customer Ticketing System | 3.1 9.8 (Patchstack) | ELEX WordPress HelpDesk & Customer Ticketing System ≤ 3.3.9 | 3.4.0 |
 | [CVE-2026-125615](../entries/2026/120000/CVE-2026-125615) 🔥 📄 | Movable Type | 3.0 9.8 (JPCERT/CC); 4.0 9.3 (JPCERT/CC) | Movable Type / Movable Type Advanced 9.3.1 及之前（9.3 系）、9.0.11 及之前（9.0 系）、8.8.7 及之前（8.8 系）；Movable Type Premium / Premium Advanced Edition 同系版本；EOL 版本 3.3 起全部 | 9.3.2、9.0.12、8.8.8；Movable Type Premium 9.3.2、9.0.12、2.20 |
 | [CVE-2026-133349](../entries/2026/130000/CVE-2026-133349) 🔥 📄 | EDocman | 4.0 8.7 (Joomla) | EDocman 4.3 之前版本（Joomla 擴充套件 com_edocman） | 4.3 |
-| [CVE-2026-91622](../entries/2026/090000/CVE-2026-91622) 📄 | Oracle Agile Product Lifecycle Management for Process | 3.1 9.3 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
-| [CVE-2026-101594](../entries/2026/100000/CVE-2026-101594) 📄 | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
-| [CVE-2026-101596](../entries/2026/100000/CVE-2026-101596) 📄 | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | unknown |
-| [CVE-2026-121351](../entries/2026/120000/CVE-2026-121351) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121352](../entries/2026/120000/CVE-2026-121352) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121353](../entries/2026/120000/CVE-2026-121353) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121354](../entries/2026/120000/CVE-2026-121354) 📄 | Adobe Connect | 3.1 9.9 (Adobe); 3.1 7.7 (NVD) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121355](../entries/2026/120000/CVE-2026-121355) 📄 | Adobe Connect | 3.1 9.1 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121356](../entries/2026/120000/CVE-2026-121356) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121887](../entries/2026/120000/CVE-2026-121887) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121894](../entries/2026/120000/CVE-2026-121894) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121896](../entries/2026/120000/CVE-2026-121896) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121898](../entries/2026/120000/CVE-2026-121898) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121902](../entries/2026/120000/CVE-2026-121902) 📄 | Adobe Connect | 3.1 9.4 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121904](../entries/2026/120000/CVE-2026-121904) 📄 | Adobe Connect | 3.1 9.6 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121906](../entries/2026/120000/CVE-2026-121906) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121908](../entries/2026/120000/CVE-2026-121908) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-121913](../entries/2026/120000/CVE-2026-121913) 📄 | Adobe Connect | 3.1 8.8 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
-| [CVE-2026-122102](../entries/2026/120000/CVE-2026-122102) 📄 | Adobe Connect | 3.1 8.7 (Adobe) | Adobe Connect 12.12 及之前版本 | unknown |
+| [CVE-2026-91622](../entries/2026/090000/CVE-2026-91622) 📄 | Oracle Agile Product Lifecycle Management for Process | 3.1 9.3 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
+| [CVE-2026-101594](../entries/2026/100000/CVE-2026-101594) 📄 | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
+| [CVE-2026-101596](../entries/2026/100000/CVE-2026-101596) 📄 | Oracle Agile Product Lifecycle Management for Process | 3.1 8.8 (Oracle) | Oracle Agile Product Lifecycle Management for Process 6.2.4 | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
+| [CVE-2026-121351](../entries/2026/120000/CVE-2026-121351) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121352](../entries/2026/120000/CVE-2026-121352) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121353](../entries/2026/120000/CVE-2026-121353) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121354](../entries/2026/120000/CVE-2026-121354) 📄 | Adobe Connect | 3.1 9.9 (Adobe); 3.1 7.7 (NVD) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121355](../entries/2026/120000/CVE-2026-121355) 📄 | Adobe Connect | 3.1 9.1 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121356](../entries/2026/120000/CVE-2026-121356) 📄 | Adobe Connect | 3.1 10.0 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121887](../entries/2026/120000/CVE-2026-121887) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121894](../entries/2026/120000/CVE-2026-121894) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121896](../entries/2026/120000/CVE-2026-121896) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121898](../entries/2026/120000/CVE-2026-121898) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121902](../entries/2026/120000/CVE-2026-121902) 📄 | Adobe Connect | 3.1 9.4 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121904](../entries/2026/120000/CVE-2026-121904) 📄 | Adobe Connect | 3.1 9.6 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121906](../entries/2026/120000/CVE-2026-121906) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121908](../entries/2026/120000/CVE-2026-121908) 📄 | Adobe Connect | 3.1 9.9 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-121913](../entries/2026/120000/CVE-2026-121913) 📄 | Adobe Connect | 3.1 8.8 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-122102](../entries/2026/120000/CVE-2026-122102) 📄 | Adobe Connect | 3.1 8.7 (Adobe) | Adobe Connect 12.12 及之前版本 | 套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對） |
 | [CVE-2026-135399](../entries/2026/130000/CVE-2026-135399) 📄 | Ever Gauzy | 3.1 8.8 (GHSA) | Ever Gauzy 111.42.10 之前版本 | 111.42.10 |
 | [CVE-2026-76075](../entries/2026/070000/CVE-2026-76075) 📄 | Warehouse Cargo | 3.1 8.8 (Wordfence) | Warehouse Cargo ≤2.7.4 | 2.7.5 |
 | [CVE-2026-82490](../entries/2026/080000/CVE-2026-82490) 📄 | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-82491](../entries/2026/080000/CVE-2026-82491) 📄 | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-82492](../entries/2026/080000/CVE-2026-82492) 📄 | openIMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | openIMIS before 2026-10 | 2026-10 |
 | [CVE-2026-137467](../entries/2026/130000/CVE-2026-137467) 📄 | SiYuan | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SiYuan <3.8.11 | 3.8.11 |
-| [CVE-2026-91579](../entries/2026/090000/CVE-2026-91579) 📄 | Oracle BI Publisher | 3.1 8.8 (Oracle) | Oracle BI Publisher 8.2.0.0.0, 12.2.1.4.0, 26.01.0.0.0 |  |
+| [CVE-2026-91579](../entries/2026/090000/CVE-2026-91579) 📄 | Oracle BI Publisher | 3.1 8.8 (Oracle) | Oracle BI Publisher 8.2.0.0.0, 12.2.1.4.0, 26.01.0.0.0 | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
 | [CVE-2026-137585](../entries/2026/130000/CVE-2026-137585) 📄 | Bazarr | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Bazarr 1.4.4–<1.6.1-beta.29 (Windows) | v1.6.1-beta.29 |
 | [CVE-2026-115935](../entries/2026/110000/CVE-2026-115935) 📄 | Craft CMS | 4.0 8.7 (GHSA); 3.1 8.8 (GHSA) | Craft CMS 4.0.0–4.18.8、5.0.0–5.11.1 | 4.18.9 / 5.11.2 |
 | [CVE-2026-133525](../entries/2026/130000/CVE-2026-133525) 📄 | Fusion Builder | 3.1 8.8 (Patchstack) | Fusion Builder <3.17.1 | 3.17.1 |
@@ -454,15 +454,15 @@
 | [CVE-2026-65895](../entries/2026/060000/CVE-2026-65895) 📄 | Grav API Plugin | 3.1 8.5 (disclosure@vulncheck.com); 4.0 8.2 (disclosure@vulncheck.com) | Grav API Plugin 1.0.10 之前版本 | 1.0.10 |
 | [CVE-2026-93644](../entries/2026/090000/CVE-2026-93644) 📄 | Zimbra Collaboration Suite | 3.1 8.6 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.22 |  |
 | [CVE-2026-93646](../entries/2026/090000/CVE-2026-93646) 📄 | Zimbra Collaboration Suite | 3.1 9.8 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16–10.1.20（OnlyOffice／Document Editing 啟用） | 10.1.21（僅封堵公開 DocBuilder 路徑，未改底層授權邏輯） |
-| [CVE-2026-93648](../entries/2026/090000/CVE-2026-93648) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
-| [CVE-2026-137834](../entries/2026/130000/CVE-2026-137834) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client） |  |
-| [CVE-2026-137835](../entries/2026/130000/CVE-2026-137835) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Attach Mail Zimlet 啟用） |  |
-| [CVE-2026-137836](../entries/2026/130000/CVE-2026-137836) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
+| [CVE-2026-93648](../entries/2026/090000/CVE-2026-93648) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 | 升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對） |
+| [CVE-2026-137834](../entries/2026/130000/CVE-2026-137834) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client） | 升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對） |
+| [CVE-2026-137835](../entries/2026/130000/CVE-2026-137835) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Attach Mail Zimlet 啟用） | 升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對） |
+| [CVE-2026-137836](../entries/2026/130000/CVE-2026-137836) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 | 升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對） |
 | [CVE-2026-137837](../entries/2026/130000/CVE-2026-137837) | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
-| [CVE-2026-137838](../entries/2026/130000/CVE-2026-137838) 📄 | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client） |  |
-| [CVE-2026-137839](../entries/2026/130000/CVE-2026-137839) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client） |  |
-| [CVE-2026-137840](../entries/2026/130000/CVE-2026-137840) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 |  |
-| [CVE-2026-137841](../entries/2026/130000/CVE-2026-137841) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client） |  |
+| [CVE-2026-137838](../entries/2026/130000/CVE-2026-137838) 📄 | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client） | 升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對） |
+| [CVE-2026-137839](../entries/2026/130000/CVE-2026-137839) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client） | 升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對） |
+| [CVE-2026-137840](../entries/2026/130000/CVE-2026-137840) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22 | 升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對） |
+| [CVE-2026-137841](../entries/2026/130000/CVE-2026-137841) | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client） | 升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對） |
 | [CVE-2026-10632](../entries/2026/010000/CVE-2026-10632) 📄 | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.16 已確認 | 10.1.17 |
 | [CVE-2026-93639](../entries/2026/090000/CVE-2026-93639) 📄 | Zimbra Collaboration Suite | 3.1 8.7 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.0、10.1.16 已確認；10.1.20–10.1.22 仍有缺陷 | 無公開修復 |
 | [CVE-2026-93641](../entries/2026/090000/CVE-2026-93641) 📄 | Zimbra Collaboration Suite | 3.1 9.3 (cve@rapid7.com) | Zimbra Collaboration Suite 10.1.21 之前版本 | 10.1.21 |
@@ -571,7 +571,7 @@
 | [CVE-2026-147801](../entries/2026/140000/CVE-2026-147801) 📄 | JumpServer | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | JumpServer >= 3.0.0, < 5.1.0 | 5.1.0 |
 | [CVE-2026-147802](../entries/2026/140000/CVE-2026-147802) 📄 | borg-ui | 3.1 8.8 (GHSA); 4.0 8.7 (VulnCheck) | borg-ui < 2.3.4 | 2.3.4 |
 | [CVE-2026-149139](../entries/2026/140000/CVE-2026-149139) 📄 | AlchemyCMS | 4.0 9.3 (VulnCheck); 3.1 8.7 (VulnCheck) | AlchemyCMS >= 8.4.0, < 8.4.8 | 8.4.8 |
-| [CVE-2026-83804](../entries/2026/080000/CVE-2026-83804) 📄 | MagnusBilling | 3.1 9.8 (GHSA) | MagnusBilling 7 through 7.3.0 and later source builds |  |
+| [CVE-2026-83804](../entries/2026/080000/CVE-2026-83804) 📄 | MagnusBilling | 3.1 9.8 (GHSA) | MagnusBilling 7 through 7.3.0 and later source builds | 尚無修復版（CVE 記錄 CNA 描述載明 No fixed version is available as of this review，2026-12-27 重跑核對） |
 | [CVE-2026-83824](../entries/2026/080000/CVE-2026-83824) 📄 | IXP Manager | 3.1 9.9 (GHSA) | IXP Manager 4.7.1–7.3.0 | 7.3.1 |
 | [CVE-2026-84454](../entries/2026/080000/CVE-2026-84454) 📄 | PicPeak | 3.1 9.9 (GHSA) | PicPeak prior to 3.45.1 and 3.89.0-beta.0 | 3.45.1 / 3.89.0-beta.0 |
 | [CVE-2026-84468](../entries/2026/080000/CVE-2026-84468) 📄 | PicPeak | 3.1 8.8 (GHSA) | PicPeak prior to 3.45.2 and 3.90.1-beta.0 | 3.45.2 / 3.90.1-beta.0 |
@@ -810,7 +810,7 @@
 | [CVE-2021-44207](../entries/2021/040000/CVE-2021-44207) 🔥 📄 | Acclaim Systems USAHERDS | 3.1 8.1 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | Acclaim USAHERDS 7.4.0.1 及更早版本（NVD 描述口徑 through 7.4.0.1） | 無公開修復版本（KEV 指引聯絡開發者取得緩解；截至 2026-12-23 未見廠商修復版公告） |
 | [CVE-2024-41713](../entries/2024/040000/CVE-2024-41713) 🔥 📄 | Mitel MiCollab | 3.1 9.1 (nvd@nist.gov（NVD Primary；GHSA 評 3.1 7.5 C:H/I:N/A:N 並列見 notes）) | Mitel MiCollab 9.8 SP1 FP2（9.8.1.201）及更早版本（NVD 描述口徑 through 9.8 SP1 FP2） | Mitel MiCollab 9.8 SP2（9.8.2.12）或更新版本僅大幅緩解、徹底修復待後續版本，或打 6.0+ 補丁（廠商通告 MISA-2024-0029 原文口徑，與 CVE-2024-55550 同通告） |
 | [CVE-2024-11680](../entries/2024/010000/CVE-2024-11680) 🔥 📄 | ProjectSend | 3.1 9.8 (nvd@nist.gov（NVD Primary；CNA、NVD Secondary 與 GHSA 四方同分同向量）) | ProjectSend r1720 之前版本（NVD／CNA 描述口徑 prior to r1720）（CNA 界限：< r1720） | r1720（CNA timeline 載明 2024-08-03 官方修補於 r1720 發布；修復 commit 193367d937b1a59ed5b68dd4e60bd53317473744） |
-| [CVE-2024-20767](../entries/2024/020000/CVE-2024-20767) 🔥 📄 | Adobe ColdFusion | 3.1 7.4 (psirt@adobe.com（CNA 與 NVD Secondary；GHSA 評 3.1 8.2 AC:L/I:L 並列見 notes）) | Adobe ColdFusion 2023.6、2021.12 及更早版本（NVD／CNA 描述口徑；觸發條件為管理面板暴露於網際網路） | 無公開修復版本號（NVD／CNA／GHSA 僅載受影響上界，APSB24-14 正文未在本輪親讀，inconclusive；不得猜測版本號） |
+| [CVE-2024-20767](../entries/2024/020000/CVE-2024-20767) 🔥 📄 | Adobe ColdFusion | 3.1 7.4 (psirt@adobe.com（CNA 與 NVD Secondary；GHSA 評 3.1 8.2 AC:L/I:L 並列見 notes）) | Adobe ColdFusion 2023.6、2021.12 及更早版本（NVD／CNA 描述口徑；觸發條件為管理面板暴露於網際網路） | 升級至 ColdFusion 2023 Update 12 或 2021 Update 18（Adobe 通告 APSB24-14 Solution，2026-12-27 重跑核對） |
 | [CVE-2024-51378](../entries/2024/050000/CVE-2024-51378) 🔥 📄 | CyberPanel | 3.1 10.0 (cve@mitre.org（NVD Secondary；CNA 與 GHSA 同分同向量，NVD Primary 評 3.1 9.8 S:U 並列見 notes）) | CyberPanel 2.3.6 及未修補之 2.3.7、修復 commit 1c0c6cb 之前版本（NVD／CNA 描述口徑）（CNA 界限：< 2.3.9） | 修復 commit 1c0c6cbcf71abe573da0b5fddfb9603e7477f683（廠商原文口徑）；NVD CPE 口徑 versionEndExcluding=2.3.8，版本號非廠商原文，兩口徑並列 |
 | [CVE-2023-45727](../entries/2023/040000/CVE-2023-45727) 🔥 📄 | Proself | 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 與 JVN v3.0 同分，JVN 另有 v2 5.0）) | Proself Enterprise／Standard Ver5.62 以下、Gateway Ver1.65 以下、Mail Sanitize Ver1.08 以下（CNA 界限：≤ 5.62、≤ 1.65、≤ 1.08） | Ver5.63／Gateway 1.66／Mail Sanitize 1.09 |
 | [CVE-2024-21287](../entries/2024/020000/CVE-2024-21287) 🔥 📄 | Oracle Agile PLM Framework | 3.1 7.5 (secalert_us@oracle.com（Oracle CNA，NVD Secondary；GHSA 同分同向量，NVD 無 Primary 分）) | Oracle Agile PLM Framework 9.3.6（舊版未測試，廠商稱較早版本很可能同樣受影響）（CNA 版本列舉：9.3.6） | 套用 Oracle Security Alert CVE-2024-21287 更新（具體修補版號公開通告未載，inconclusive） |

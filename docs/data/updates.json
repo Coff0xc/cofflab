@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T18:49:27Z",
+  "generated": "2026-12-26T19:28:05Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -4935,7 +4935,92 @@
         "CVE-2018-0174",
         "CVE-2018-0175"
       ],
-      "state_flipped": [],
+      "state_flipped": [
+        {
+          "id": "CVE-2025-64513",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-103484",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-158813",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-18022",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-25628",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-26190",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-45829",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-45830",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-45831",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-45832",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-45833",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-59093",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "CVE-2026-8828",
+          "fields": [
+            "repro"
+          ]
+        },
+        {
+          "id": "GHSA-frc7-44gm-99qq",
+          "fields": [
+            "repro"
+          ]
+        }
+      ],
       "new_kev": []
     }
   ]

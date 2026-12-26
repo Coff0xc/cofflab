@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T18:49:27Z",
+  "generated": "2026-12-26T19:29:07Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 4034,
   "timeline_metrics": {
@@ -1772,7 +1772,7 @@
       },
       "score": "3.1 9.8 (GHSA)",
       "affected": "atomic-server 0.29.0-0.40.1 (GHSA; NVD says to 0.40.2)",
-      "fixed": "",
+      "fixed": "尚無完整修復版（CVE 記錄 CNA 描述載明 No complete fixed version was verified，GHSA-pfwx-xjp4-qxcj first_patched_version 為空，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -1838,7 +1838,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -28197,7 +28197,7 @@
       },
       "score": "3.1 8.8 (Red Hat)",
       "affected": "odh-dashboard（Open Data Hub）",
-      "fixed": "unknown",
+      "fixed": "套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 rhoai/odh-dashboard-rhel9:1785940823，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -28250,7 +28250,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -30106,7 +30106,7 @@
       },
       "score": "3.1 9.8 (Patchstack)",
       "affected": "Affiliate Pro ≤ 8.9.1",
-      "fixed": "",
+      "fixed": "尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -30171,7 +30171,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -30200,7 +30200,7 @@
       },
       "score": "3.1 9.8 (Patchstack)",
       "affected": "ACPT (Pro) ≤ 2.0.63",
-      "fixed": "",
+      "fixed": "尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -30266,7 +30266,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -30295,7 +30295,7 @@
       },
       "score": "4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck)",
       "affected": "Care Everywhere Gateway 14.3.10",
-      "fixed": "",
+      "fixed": "14.x 分支已於 2017 年 EOL、廠商不會發布修復（CVE 記錄 CNA 描述載明後續版本已處理，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -30354,7 +30354,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "wontfix",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -30483,7 +30483,7 @@
       },
       "score": "3.1 9.8 (Patchstack)",
       "affected": "RexCoin ≤ 1.2.6",
-      "fixed": "",
+      "fixed": "尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -30549,7 +30549,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -30578,7 +30578,7 @@
       },
       "score": "3.1 9.1 (Adobe)",
       "affected": "Adobe ColdFusion（APSB26-144）",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-144（廠商通告標題 Security update available for Adobe ColdFusion 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -30632,7 +30632,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -31157,7 +31157,7 @@
       },
       "score": "3.1 10.0 (Patchstack); 3.1 9.8 (NVD)",
       "affected": "WP Query Console ≤ 1.0",
-      "fixed": "unknown",
+      "fixed": "尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -31229,7 +31229,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -31466,7 +31466,7 @@
       },
       "score": "3.1 10.0 (Patchstack); 3.1 9.8 (NVD)",
       "affected": "JS Job Manager ≤ 2.0.2",
-      "fixed": "unknown",
+      "fixed": "尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -31538,7 +31538,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -31573,7 +31573,7 @@
       },
       "score": "3.1 10.0 (Patchstack)",
       "affected": "Custom User Registration Fields for WooCommerce ≤ 2.1.2",
-      "fixed": "unknown",
+      "fixed": "尚無修復版（Patchstack 通告載 No official patch available，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -31639,7 +31639,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "unpatched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -32273,7 +32273,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Agile PLM MCAD Connector 3.6",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -32327,7 +32327,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -32356,7 +32356,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Hyperion Financial Management 11.2.25.0.000",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -32409,7 +32409,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -32851,7 +32851,7 @@
       },
       "score": "3.1 8.8 (NVD)",
       "affected": "Cockpit CMS ≤ 2.14.0",
-      "fixed": "",
+      "fixed": "修復提交 28813596f57685f63d3a48f655e8e9bd2b535cab（VulnCheck 通告載明 Cockpit CMS <= 2.14.0, fixed in commit 2881359，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -32917,7 +32917,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -33728,7 +33728,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle E-Business Suite 12.2.3–12.2.15（Award/PO 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -33793,7 +33793,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -33822,7 +33822,7 @@
       },
       "score": "3.1 8.5 (Oracle)",
       "affected": "Oracle Product Hub 12.2.3–12.2.15（Internal Operations 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -33887,7 +33887,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -33916,7 +33916,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -33992,7 +33992,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -34399,7 +34399,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -34476,7 +34476,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -34505,7 +34505,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、26.01.0.0.0（Analytics Server）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -34582,7 +34582,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -35007,7 +35007,7 @@
       },
       "score": "3.1 9.1 (Oracle)",
       "affected": "Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web Administration）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -35094,7 +35094,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -35513,7 +35513,7 @@
       },
       "score": "4.0 9.3 (JPCERT); 3.0 9.4 (JPCERT)",
       "affected": "Movable Type（升級腳本）",
-      "fixed": "unknown",
+      "fixed": "升級至 Movable Type 9.3.0、9.0.10、8.8.6 或 8.0.13（依分支，廠商 Six Apart 安全更新與 JVN91153973，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -35572,8 +35572,20 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
-      "fix_status": "unknown",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.3.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
       "normalized_score": 9.4,
       "scores": [
         {
@@ -36238,7 +36250,7 @@
       },
       "score": "3.1 9.3 (Oracle)",
       "affected": "Oracle Agile Product Lifecycle Management for Process 6.2.4",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -36291,7 +36303,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
         {
@@ -36320,7 +36332,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Agile Product Lifecycle Management for Process 6.2.4",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -36373,7 +36385,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -36402,7 +36414,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Agile Product Lifecycle Management for Process 6.2.4",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -36455,7 +36467,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -36484,7 +36496,7 @@
       },
       "score": "3.1 10.0 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -36550,7 +36562,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -36579,7 +36591,7 @@
       },
       "score": "3.1 10.0 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -36645,7 +36657,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -36674,7 +36686,7 @@
       },
       "score": "3.1 10.0 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -36739,7 +36751,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -36768,7 +36780,7 @@
       },
       "score": "3.1 9.9 (Adobe); 3.1 7.7 (NVD)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -36840,7 +36852,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -36875,7 +36887,7 @@
       },
       "score": "3.1 9.1 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -36941,7 +36953,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -36970,7 +36982,7 @@
       },
       "score": "3.1 10.0 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37036,7 +37048,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -37065,7 +37077,7 @@
       },
       "score": "3.1 9.9 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37130,7 +37142,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -37159,7 +37171,7 @@
       },
       "score": "3.1 9.9 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37225,7 +37237,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -37254,7 +37266,7 @@
       },
       "score": "3.1 9.9 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37320,7 +37332,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -37349,7 +37361,7 @@
       },
       "score": "3.1 9.9 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37415,7 +37427,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -37444,7 +37456,7 @@
       },
       "score": "3.1 9.4 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37510,7 +37522,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.4,
       "scores": [
         {
@@ -37539,7 +37551,7 @@
       },
       "score": "3.1 9.6 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37605,7 +37617,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
         {
@@ -37634,7 +37646,7 @@
       },
       "score": "3.1 9.9 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37700,7 +37712,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -37729,7 +37741,7 @@
       },
       "score": "3.1 9.9 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37795,7 +37807,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -37824,7 +37836,7 @@
       },
       "score": "3.1 8.8 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37890,7 +37902,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -37919,7 +37931,7 @@
       },
       "score": "3.1 8.7 (Adobe)",
       "affected": "Adobe Connect 12.12 及之前版本",
-      "fixed": "unknown",
+      "fixed": "套用 Adobe 安全更新 APSB26-191（廠商通告標題 Security update available for Adobe Connect 並列本 CVE，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -37985,7 +37997,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -38629,7 +38641,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle BI Publisher 8.2.0.0.0, 12.2.1.4.0, 26.01.0.0.0",
-      "fixed": "",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -38716,7 +38728,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -45267,7 +45279,7 @@
       },
       "score": "3.1 9.3 (cve@rapid7.com)",
       "affected": "Zimbra Collaboration Suite 10.1.0–10.1.22",
-      "fixed": "",
+      "fixed": "升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -45331,7 +45343,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
         {
@@ -45360,7 +45372,7 @@
       },
       "score": "3.1 9.3 (cve@rapid7.com)",
       "affected": "Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client）",
-      "fixed": "",
+      "fixed": "升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -45424,7 +45436,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
         {
@@ -45453,7 +45465,7 @@
       },
       "score": "3.1 9.3 (cve@rapid7.com)",
       "affected": "Zimbra Collaboration Suite 10.1.0–10.1.22（Attach Mail Zimlet 啟用）",
-      "fixed": "",
+      "fixed": "升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -45517,7 +45529,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
         {
@@ -45546,7 +45558,7 @@
       },
       "score": "3.1 9.3 (cve@rapid7.com)",
       "affected": "Zimbra Collaboration Suite 10.1.0–10.1.22",
-      "fixed": "",
+      "fixed": "升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -45610,7 +45622,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
         {
@@ -45737,7 +45749,7 @@
       },
       "score": "3.1 8.7 (cve@rapid7.com)",
       "affected": "Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client）",
-      "fixed": "",
+      "fixed": "升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -45801,7 +45813,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -45830,7 +45842,7 @@
       },
       "score": "3.1 8.7 (cve@rapid7.com)",
       "affected": "Zimbra Collaboration Suite 10.1.0–10.1.22（Standard HTML client）",
-      "fixed": "",
+      "fixed": "升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -45899,7 +45911,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -45928,7 +45940,7 @@
       },
       "score": "3.1 8.7 (cve@rapid7.com)",
       "affected": "Zimbra Collaboration Suite 10.1.0–10.1.22",
-      "fixed": "",
+      "fixed": "升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -45997,7 +46009,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -46026,7 +46038,7 @@
       },
       "score": "3.1 8.7 (cve@rapid7.com)",
       "affected": "Zimbra Collaboration Suite 10.1.0–10.1.22（Classic Web Client）",
-      "fixed": "",
+      "fixed": "升級至 Zimbra Collaboration Suite 10.1.23（廠商 Zimbra Security Advisories 表列本 CVE 修復版本 10.1.23，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -46095,7 +46107,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -57034,7 +57046,7 @@
       },
       "score": "3.1 9.8 (GHSA)",
       "affected": "MagnusBilling 7 through 7.3.0 and later source builds",
-      "fixed": "",
+      "fixed": "尚無修復版（CVE 記錄 CNA 描述載明 No fixed version is available as of this review，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -57098,7 +57110,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -82287,7 +82299,7 @@
       },
       "score": "3.1 7.4 (psirt@adobe.com（CNA 與 NVD Secondary；GHSA 評 3.1 8.2 AC:L/I:L 並列見 notes）)",
       "affected": "Adobe ColdFusion 2023.6、2021.12 及更早版本（NVD／CNA 描述口徑；觸發條件為管理面板暴露於網際網路）",
-      "fixed": "無公開修復版本號（NVD／CNA／GHSA 僅載受影響上界，APSB24-14 正文未在本輪親讀，inconclusive；不得猜測版本號）",
+      "fixed": "升級至 ColdFusion 2023 Update 12 或 2021 Update 18（Adobe 通告 APSB24-14 Solution，2026-12-27 重跑核對）",
       "category": "web",
       "cvss": [
         {
@@ -82352,7 +82364,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 7.4,
       "scores": [
         {
@@ -82362,7 +82374,7 @@
           "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
         }
       ],
-      "priority": "P0",
+      "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -102874,7 +102886,7 @@
       },
       "score": "3.0 9.8 (ZDI)",
       "affected": "Bytebase DBHub（MCP server；CNA 僅載 commit 16e870ba 受影響，無版本界限）",
-      "fixed": "",
+      "fixed": "尚無修復版（ZDI-26-1067 以 0-day 通告發布，廠商未提供修補，2026-12-27 重跑核對）",
       "category": "ai",
       "cvss": [
         {
@@ -102928,7 +102940,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "unpatched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -120840,7 +120852,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -120912,7 +120924,7 @@
       "priority": "P2",
       "rationale": "CVSS 9.3 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -120945,7 +120957,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121005,7 +121017,7 @@
       "priority": "P3",
       "rationale": "CVSS 8.8 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121043,7 +121055,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121121,7 +121133,7 @@
       "priority": "P2",
       "rationale": "CVSS 9.8 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121154,7 +121166,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121214,7 +121226,7 @@
       "priority": "P3",
       "rationale": "CVSS 8.8 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121246,7 +121258,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121306,7 +121318,7 @@
       "priority": "P3",
       "rationale": "CVSS 8.6 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121338,7 +121350,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121399,7 +121411,7 @@
       "priority": "P2",
       "rationale": "CVSS 9.8 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121431,7 +121443,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121492,7 +121504,7 @@
       "priority": "P2",
       "rationale": "CVSS 10.0 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121524,7 +121536,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121584,7 +121596,7 @@
       "priority": "P3",
       "rationale": "CVSS 8.8 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121616,7 +121628,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121677,7 +121689,7 @@
       "priority": "P3",
       "rationale": "CVSS 8.8 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121709,7 +121721,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121769,7 +121781,7 @@
       "priority": "P3",
       "rationale": "CVSS 8.8 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121801,7 +121813,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121862,7 +121874,7 @@
       "priority": "P2",
       "rationale": "CVSS 9.4 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121900,7 +121912,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -121966,7 +121978,7 @@
       "priority": "P3",
       "rationale": "CVSS 8.8 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -121998,7 +122010,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -122058,7 +122070,7 @@
       "priority": "P3",
       "rationale": "CVSS 8.8 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -122091,7 +122103,7 @@
       "demonstrated": [],
       "public_rce": false,
       "review_executed": false,
-      "repro": "Pending",
+      "repro": "Partial",
       "verified": false,
       "kev": false,
       "in_the_wild": false,
@@ -122153,7 +122165,7 @@
       "priority": "P2",
       "rationale": "CVSS 9.8 >= 8.5",
       "lifecycle": {
-        "state": "published",
+        "state": "repro_queued",
         "last_recon": null,
         "last_source_check": null,
         "epss_refreshed": null
@@ -134252,7 +134264,7 @@
       },
       "score": "3.1 8.8 (VulDB); 4.0 7.4 (VulDB)",
       "affected": "TEW-657BRM 1.00.1",
-      "fixed": "",
+      "fixed": "廠商不會發布修復（產品已 EOL 超過 15 年，CVE 記錄 CNA 描述引廠商說明，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -134312,7 +134324,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "wontfix",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -135674,7 +135686,7 @@
       },
       "score": "3.1 10.0 (Microsoft)",
       "affected": "Azure Event Grid",
-      "fixed": "",
+      "fixed": "Microsoft 已於服務側完全緩解、使用者無須動作（MSRC 通告 FAQ 原文，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -135728,7 +135740,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -143009,7 +143021,7 @@
       },
       "score": "3.1 8.7 (Red Hat)",
       "affected": "Submariner (default Pre-Shared Key mode)",
-      "fixed": "unknown",
+      "fixed": "套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 rhacm2/lighthouse-agent-rhel9:1796111412，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -143060,7 +143072,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -147336,7 +147348,7 @@
       },
       "score": "3.1 9.1 (Red Hat)",
       "affected": "Keycloak（SAML HTTP-Redirect binding；影響版本範圍未公佈）",
-      "fixed": "unknown",
+      "fixed": "套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 rhbk/keycloak-operator-bundle:26.4.18-1，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -147389,7 +147401,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -154550,7 +154562,7 @@
       },
       "score": "4.0 5.8 (JPCERT); 3.0 8.5 (JPCERT)",
       "affected": "SKYSEA Client View ≤ Ver.21.210.01f；SKYMEC IT Manager 2023.225.03a、2024.005.10a",
-      "fixed": "unknown",
+      "fixed": "套用廠商修補（JVN33423625 Solution 載明 Apply the patch provided by the developer，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -154632,7 +154644,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -156257,7 +156269,7 @@
       },
       "score": "3.1 9.8 (HPE)",
       "affected": "AOS-S 16.11.0031 及之前版本",
-      "fixed": "unknown",
+      "fixed": "升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -156323,7 +156335,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -156352,7 +156364,7 @@
       },
       "score": "3.1 9.8 (HPE)",
       "affected": "AOS-S 16.11.0031 及之前版本",
-      "fixed": "unknown",
+      "fixed": "升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -156417,7 +156429,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -156446,7 +156458,7 @@
       },
       "score": "3.1 8.8 (HPE)",
       "affected": "AOS-S 16.11.0031 及之前版本",
-      "fixed": "unknown",
+      "fixed": "升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -156511,7 +156523,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -156846,7 +156858,7 @@
       },
       "score": "3.1 9.8 (HPE)",
       "affected": "AOS-S 16.11.0031 及之前版本",
-      "fixed": "unknown",
+      "fixed": "升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -156911,7 +156923,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -156940,7 +156952,7 @@
       },
       "score": "3.1 9.6 (HPE)",
       "affected": "AOS-S 16.11.0031 及之前版本",
-      "fixed": "unknown",
+      "fixed": "升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -157005,7 +157017,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
         {
@@ -157034,7 +157046,7 @@
       },
       "score": "3.1 9.3 (HPE)",
       "affected": "AOS-S 16.11.0031 及之前版本",
-      "fixed": "unknown",
+      "fixed": "升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -157099,7 +157111,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.3,
       "scores": [
         {
@@ -157128,7 +157140,7 @@
       },
       "score": "3.1 9.1 (HPE)",
       "affected": "AOS-S 16.11.0031 及之前版本",
-      "fixed": "unknown",
+      "fixed": "升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -157193,7 +157205,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -157329,7 +157341,7 @@
       },
       "score": "3.1 9.8 (Zyxel)",
       "affected": "Zyxel DX3301-T0 / EX3301-T0 韌體至 5.50(ABVY.8.3)C0",
-      "fixed": "unknown",
+      "fixed": "套用 Zyxel 韌體修補（廠商通告載明已發布修補並列本 CVE，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -157394,7 +157406,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -157423,7 +157435,7 @@
       },
       "score": "3.1 8.8 (HPE)",
       "affected": "HPE ClearPass Policy Manager（CLI；受影響版本見 HPESBNW05158）",
-      "fixed": "unknown",
+      "fixed": "升級至 HPE ClearPass Policy Manager 6.14.1 或更新版本（廠商通告 HPESBNW05158 Resolution 載明本 CVE 僅於 6.14.1 修復，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -157476,8 +157488,20 @@
           "license": "unknown"
         }
       ],
-      "ranges": [],
-      "fix_status": "unknown",
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.14.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -158111,7 +158135,7 @@
       },
       "score": "3.1 8.5 (Oracle)",
       "affected": "Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle November 2026 Critical Security Patch Update 修補（廠商通告 cspunov2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -158187,7 +158211,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -204216,7 +204240,7 @@
       },
       "score": "3.1 7.5 (security@zyxel.com.tw（廠商 CNA，NVD Secondary；NVD Primary 評 3.1 9.8 C:H/I:H/A:H 並列見 notes）)",
       "affected": "Zyxel ATP series firmware V5.00 至 V5.38、USG FLEX series V5.00 至 V5.38、USG FLEX 50(W) series V5.10 至 V5.38、USG20(W)-VPN series V5.10 至 V5.38（NVD／CNA 描述口徑）",
-      "fixed": "無公開修復韌體版本號（NVD／CNA 記錄未載，須查 Zyxel 通告原文，inconclusive；不得推測版本號）",
+      "fixed": "升級至 Zyxel ZLD 韌體 5.39 或更新版本（廠商通告載明 5.39 及之後版本不受影響，2026-12-27 重跑核對）",
       "category": "net",
       "cvss": [
         {
@@ -204293,7 +204317,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 7.5,
       "scores": [
         {
@@ -204303,7 +204327,7 @@
           "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
         }
       ],
-      "priority": "P0",
+      "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
       "lifecycle": {
         "state": "repro_queued",
@@ -235468,7 +235492,7 @@
       },
       "score": "3.1 9.8 (NVD)",
       "affected": "11.0.28-11.0.29, 10.1.62, 9.0.124",
-      "fixed": "",
+      "fixed": "升級至 Apache Tomcat 11.0.30、10.1.63 或 9.0.125（依分支，CVE 記錄 CNA 描述載明升級版本，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -235533,7 +235557,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -241232,7 +241256,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle Helidon 1.0.0–1.4.19、3.0.0–3.2.17",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -241308,7 +241332,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -241443,7 +241467,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle Helidon 3.0.0–3.2.17、4.0.0–4.4.1",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -241519,7 +241543,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -241548,7 +241572,7 @@
       },
       "score": "3.1 8.5 (Oracle)",
       "affected": "Oracle Helidon 3.0.0–3.2.17",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -241613,7 +241637,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -241642,7 +241666,7 @@
       },
       "score": "3.1 9.4 (Oracle)",
       "affected": "Oracle Helidon 3.0.0–3.2.17",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -241707,7 +241731,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.4,
       "scores": [
         {
@@ -242069,7 +242093,7 @@
       },
       "score": "3.1 8.6 (Oracle)",
       "affected": "Helidon 3.0.0–3.2.19",
-      "fixed": "",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -242134,7 +242158,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
         {
@@ -242854,7 +242878,7 @@
       },
       "score": "3.1 8.7 (Oracle)",
       "affected": "Oracle WebLogic Server Proxy Plug-in 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -242941,7 +242965,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -242970,7 +242994,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle WebLogic Server 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0、15.1.1.0.0（Core 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -243070,7 +243094,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -243381,7 +243405,7 @@
       },
       "score": "3.1 8.8 (Red Hat)",
       "affected": "DPDK lib/vhost（VDUSE 處理器，IOTLB 失效時未使 vring 指標失效）",
-      "fixed": "unknown",
+      "fixed": "套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 openvswitch3.6-0:3.6.1-11.el10fdp.2，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -243434,7 +243458,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -243463,7 +243487,7 @@
       },
       "score": "3.1 8.8 (Red Hat)",
       "affected": "DPDK lib/vhost vhost-crypto（間接描述符快照重複讀取客端描述符下一個索引）",
-      "fixed": "unknown",
+      "fixed": "套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 openvswitch3.5-0:3.5.2-63.el10fdp.1，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -243516,7 +243540,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -243545,7 +243569,7 @@
       },
       "score": "3.1 8.7 (Oracle)",
       "affected": "Oracle WebLogic Server Proxy Plug-in 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0（WebLogic Server Proxy Plug-In for Third-Party Web Servers）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -243632,7 +243656,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -243661,7 +243685,7 @@
       },
       "score": "3.1 8.6 (Oracle)",
       "affected": "Oracle Outside In Technology 8.5.8（Outside In Core）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -243714,7 +243738,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
         {
@@ -243743,7 +243767,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Database and Comm SEC）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -243808,7 +243832,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -243837,7 +243861,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Interoperability SEC）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -243903,7 +243927,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -243932,7 +243956,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（BPM Composer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -244009,7 +244033,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -244038,7 +244062,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -244116,7 +244140,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -244145,7 +244169,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -244221,7 +244245,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -244250,7 +244274,7 @@
       },
       "score": "3.1 10.0 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -244328,7 +244352,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -244357,7 +244381,7 @@
       },
       "score": "3.1 9.6 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -244435,7 +244459,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
         {
@@ -244464,7 +244488,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Human Workflow）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -244542,7 +244566,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -244571,7 +244595,7 @@
       },
       "score": "3.1 10.0 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -244647,7 +244671,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -244676,7 +244700,7 @@
       },
       "score": "3.1 9.9 (Oracle)",
       "affected": "Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Human Workflow (11g+)）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -244753,7 +244777,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -244782,7 +244806,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -244858,7 +244882,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -244887,7 +244911,7 @@
       },
       "score": "3.1 9.9 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -244963,7 +244987,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -244992,7 +245016,7 @@
       },
       "score": "3.1 9.1 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -245070,7 +245094,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -245099,7 +245123,7 @@
       },
       "score": "3.1 10.0 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -245176,7 +245200,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 10.0,
       "scores": [
         {
@@ -245205,7 +245229,7 @@
       },
       "score": "3.1 9.9 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -245281,7 +245305,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -245310,7 +245334,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Enterprise Scheduling System）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -245388,7 +245412,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -245417,7 +245441,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -245495,7 +245519,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -245524,7 +245548,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -245602,7 +245626,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -245631,7 +245655,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -245709,7 +245733,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -245738,7 +245762,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -245815,7 +245839,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -245844,7 +245868,7 @@
       },
       "score": "3.1 9.6 (Oracle)",
       "affected": "Oracle Business Process Management Suite 12.2.1.4.0、14.1.2.0.0（Fabric Layer）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -245920,7 +245944,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
         {
@@ -245949,7 +245973,7 @@
       },
       "score": "3.1 9.9 (Oracle)",
       "affected": "Oracle SOA Suite 12.2.1.4.0、14.1.2.0.0（Adapters）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -246025,7 +246049,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -246054,7 +246078,7 @@
       },
       "score": "3.1 8.7 (Oracle)",
       "affected": "Oracle HTTP Server 12.2.1.4.0、14.1.2.0.0（Oracle WebLogic Server Proxy Plug-in 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -246131,7 +246155,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -246160,7 +246184,7 @@
       },
       "score": "3.1 9.6 (Oracle)",
       "affected": "Oracle HTTP Server 12.2.1.4.0、14.1.2.0.0（OSSL Module 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -246237,7 +246261,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
         {
@@ -246266,7 +246290,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle GoldenGate 19.1.0.0.0–19.32.0.0.0、21.3–21.23、23.4–23.26.3.0.0（Admin Server Executable 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -246353,7 +246377,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -246382,7 +246406,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Service Bus 12.2.1.4.0、14.1.2.0.0（Core 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -246459,7 +246483,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -246488,7 +246512,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Service Bus 12.2.1.4.0、14.1.2.0.0（Core 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -246564,7 +246588,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -246593,7 +246617,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Outside In Technology 8.5.8（Outside In Core 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -246646,7 +246670,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -246675,7 +246699,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Service Bus 12.2.1.4.0、14.1.2.0.0（Core 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -246752,7 +246776,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -246781,7 +246805,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Service Bus 14.1.2.0.0（Core 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -246834,7 +246858,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -246957,7 +246981,7 @@
       },
       "score": "3.1 8.7 (Oracle)",
       "affected": "Oracle Identity Manager Connector 12.2.1.4.0、14.1.2.1.0（Connectors and Connector Server 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -247033,7 +247057,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -247062,7 +247086,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（OIM Legacy UI 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -247139,7 +247163,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -247168,7 +247192,7 @@
       },
       "score": "3.1 9.1 (Oracle)",
       "affected": "JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Enterprise Infrastructure SEC 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -247235,7 +247259,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -247264,7 +247288,7 @@
       },
       "score": "3.1 8.6 (Oracle)",
       "affected": "JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Interoperability SEC 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -247330,7 +247354,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
         {
@@ -247359,7 +247383,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Web Runtime SEC 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -247424,7 +247448,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -247453,7 +247477,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Monitoring and Diagnostics SEC 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -247519,7 +247543,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -247548,7 +247572,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Enterprise Infrastructure SEC 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -247614,7 +247638,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -247643,7 +247667,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Enterprise Infrastructure SEC 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -247708,7 +247732,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -247737,7 +247761,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.5（Installation SEC 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -247803,7 +247827,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -247832,7 +247856,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle WebLogic Server 12.2.1.4.0、14.1.1.0.0、14.1.2.0.0、15.1.1.0.0（Core 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -247932,7 +247956,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -247961,7 +247985,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "JD Edwards EnterpriseOne Tools 9.2.0.0–9.2.26.4（Installation Security 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248026,7 +248050,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -248055,7 +248079,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Outside In Technology 8.5.8（Outside In Clean Content SDK 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248108,7 +248132,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -248137,7 +248161,7 @@
       },
       "score": "3.1 8.5 (Oracle)",
       "affected": "Oracle E-Business Suite iSupport 12.2.3–12.2.15（Service Requests 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248202,7 +248226,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -248231,7 +248255,7 @@
       },
       "score": "3.1 9.9 (Oracle)",
       "affected": "Oracle Outside In Technology 8.5.8（Outside In Clean Content SDK 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248284,7 +248308,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -248313,7 +248337,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（REST WebServices 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248390,7 +248414,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -248419,7 +248443,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle Identity Manager 12.2.1.4.0、14.1.2.1.0（End User Self Service 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248497,7 +248521,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -248526,7 +248550,7 @@
       },
       "score": "3.1 8.7 (Oracle)",
       "affected": "Oracle Siebel CRM Deployment 17.0–26.9（Server Infrastructure 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248591,7 +248615,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.7,
       "scores": [
         {
@@ -248620,7 +248644,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Siebel CRM Deployment 17.0–26.9（Server Infrastructure 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248686,7 +248710,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -248715,7 +248739,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle PeopleSoft Enterprise SCM Strategic Sourcing 9.2（Strategic Sourcing 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248768,7 +248792,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -248797,7 +248821,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle WebCenter Content 12.2.1.4.0、14.1.2.0.0（Content Server 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248875,7 +248899,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -248904,7 +248928,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -248957,7 +248981,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -248986,7 +249010,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -249040,7 +249064,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -249069,7 +249093,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle E-Business Suite Applications Manager 12.2.3–12.2.15（Internal Operations 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -249135,7 +249159,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -249164,7 +249188,7 @@
       },
       "score": "3.1 8.6 (Oracle)",
       "affected": "Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（Analytics Web General 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -249252,7 +249276,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
         {
@@ -249281,7 +249305,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Business Intelligence Enterprise Edition 8.2.0.0.0、12.2.1.4.0、26.01.0.0.0（BI Search 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -249369,7 +249393,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -249398,7 +249422,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -249451,7 +249475,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -249480,7 +249504,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle REST Data Services 24.2.0–26.2.2（General 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -249545,7 +249569,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -249574,7 +249598,7 @@
       },
       "score": "3.1 9.1 (Oracle)",
       "affected": "Oracle Agile Product Lifecycle Management for Process 6.2.4（Product Quality Management 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -249628,7 +249652,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.1,
       "scores": [
         {
@@ -256846,7 +256870,7 @@
       },
       "score": "4.0 9.3 (Fluid Attacks)",
       "affected": "node-wkhtmltopdf 0.3.0 through 0.4.0",
-      "fixed": "",
+      "fixed": "尚無修復版（Fluid Attacks 通告載明 No patch is available，2026-12-27 重跑核對）",
       "category": "runtime",
       "cvss": [
         {
@@ -256912,7 +256936,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "unpatched",
       "normalized_score": 9.3,
       "scores": [
         {
@@ -344817,7 +344841,7 @@
       },
       "score": "3.1 8.5 (Oracle)",
       "affected": "Oracle BI Publisher 8.2.0.0.0、12.2.1.4.0、26.1.0.0.0",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -344904,7 +344928,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -344933,7 +344957,7 @@
       },
       "score": "3.1 9.9 (Oracle)",
       "affected": "Oracle BI Publisher 8.2.0.0.0、26.1.0.0.0",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -345009,7 +345033,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -345038,7 +345062,7 @@
       },
       "score": "3.1 8.5 (Oracle)",
       "affected": "Oracle Database Server RDBMS 23.4.0–23.26.3",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -345103,7 +345127,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -345344,7 +345368,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Console / Repository Explorer 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -345422,7 +345446,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -345533,7 +345557,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Database Server 23.4.0–23.26.3（RDBMS 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -345598,7 +345622,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -345627,7 +345651,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Database Server 19.3–19.32、21.3–21.23、23.4.0–23.26.3（OLAP 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -345714,7 +345738,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -345743,7 +345767,7 @@
       },
       "score": "3.1 9.9 (Oracle)",
       "affected": "Oracle Essbase 21.8.3.0.0（Security 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -345796,7 +345820,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -345825,7 +345849,7 @@
       },
       "score": "3.1 9.9 (Oracle)",
       "affected": "Oracle Essbase 21.8.3.0.0（Security 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -345878,7 +345902,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -346108,7 +346132,7 @@
       },
       "score": "3.1 8.5 (Oracle)",
       "affected": "Oracle Essbase 21.8.3.0.0（Essbase Web Platform 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -346161,7 +346185,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -346190,7 +346214,7 @@
       },
       "score": "3.1 9.9 (Oracle)",
       "affected": "Oracle Essbase 21.8.3.0.0（Security 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -346243,7 +346267,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -346272,7 +346296,7 @@
       },
       "score": "3.1 9.9 (Oracle)",
       "affected": "Oracle Essbase 21.8.3.0.0（Security 元件，T3／IIOP）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -346325,7 +346349,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -346354,7 +346378,7 @@
       },
       "score": "3.1 9.8 (Oracle)",
       "affected": "Oracle Essbase 21.8.3.0.0（Security 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -346409,7 +346433,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {
@@ -346438,7 +346462,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle Data Integrator 12.2.1.4.0、14.1.2.0.0（Dictionary Repository 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "db",
       "cvss": [
         {
@@ -346514,7 +346538,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -359900,7 +359924,7 @@
       },
       "score": "3.1 8.8 (Zephyr)",
       "affected": "Zephyr >= 1.12.0",
-      "fixed": "unknown",
+      "fixed": "尚無修復版（CVE 記錄 CNA affected lessThanOrEqual *，2026-12-27 重跑核對）",
       "category": "os",
       "cvss": [
         {
@@ -359953,7 +359977,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "unpatched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -361219,7 +361243,7 @@
       },
       "score": "3.1 9.9 (microsoft)",
       "affected": "Surface Management Services（影響版本見通告）",
-      "fixed": "",
+      "fixed": "Microsoft 已於服務側完全緩解、使用者無須動作（MSRC 通告 FAQ 原文，2026-12-27 重跑核對）",
       "category": "os",
       "cvss": [
         {
@@ -361272,7 +361296,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -361407,7 +361431,7 @@
       },
       "score": "3.1 9.9 (Red Hat)",
       "affected": "multicloud-operators-subscription",
-      "fixed": "unknown",
+      "fixed": "套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 rhacm2/multicluster-operators-subscription-rhel9:1787263584，2026-12-27 重跑核對）",
       "category": "os",
       "cvss": [
         {
@@ -361460,7 +361484,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.9,
       "scores": [
         {
@@ -361701,7 +361725,7 @@
       },
       "score": "3.1 9.6 (Oracle)",
       "affected": "Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "os",
       "cvss": [
         {
@@ -361788,7 +361812,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
         {
@@ -361817,7 +361841,7 @@
       },
       "score": "3.1 9.6 (Oracle)",
       "affected": "Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "os",
       "cvss": [
         {
@@ -361904,7 +361928,7 @@
           ]
         }
       ],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.6,
       "scores": [
         {
@@ -361933,7 +361957,7 @@
       },
       "score": "3.1 8.6 (Oracle)",
       "affected": "Oracle VM VirtualBox 7.2.14",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "os",
       "cvss": [
         {
@@ -361986,7 +362010,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.6,
       "scores": [
         {
@@ -362621,7 +362645,7 @@
       },
       "score": "3.1 8.8 (Red Hat)",
       "affected": "Foreman（Api::V2::PersonalAccessTokensController，受影響版本見 Red Hat 通告）",
-      "fixed": "unknown",
+      "fixed": "套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 foreman-0:3.12.0.26-1.el8sat，2026-12-27 重跑核對）",
       "category": "os",
       "cvss": [
         {
@@ -362674,7 +362698,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -363163,7 +363187,7 @@
       },
       "score": "3.1 8.8 (Oracle)",
       "affected": "Oracle ZFS Storage Appliance Kit 8.8（Core 元件）",
-      "fixed": "unknown",
+      "fixed": "套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對）",
       "category": "os",
       "cvss": [
         {
@@ -363216,7 +363240,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.8,
       "scores": [
         {
@@ -364249,7 +364273,7 @@
       },
       "score": "3.1 8.5 (Red Hat)",
       "affected": "Ansible-based operators（Go/Helm operators 不受影響）",
-      "fixed": "unknown",
+      "fixed": "套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 ansible-automation-platform-26/controller-rhel9-operator:1796755529，2026-12-27 重跑核對）",
       "category": "os",
       "cvss": [
         {
@@ -364302,7 +364326,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 8.5,
       "scores": [
         {
@@ -368856,7 +368880,7 @@
       },
       "score": "3.1 9.8 (Red Hat)",
       "affected": "NooBaa (Multi-Cloud Object Gateway, OpenShift Data Foundation) — account_api.create_account endpoint",
-      "fixed": "",
+      "fixed": "套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 odf4/mcg-core-rhel9:1796891686，2026-12-27 重跑核對）",
       "category": "os",
       "cvss": [
         {
@@ -368910,7 +368934,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "unknown",
+      "fix_status": "patched",
       "normalized_score": 9.8,
       "scores": [
         {

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T18:49:27Z",
+  "generated": "2026-12-26T19:29:07Z",
   "kev_catalog_version": "2026.12.23",
   "entries": 4034,
   "kev": 1434,
@@ -10,9 +10,9 @@
   "public_rce": 22,
   "repro": {
     "Full": 193,
-    "Partial": 2066,
+    "Partial": 2080,
     "No target": 1761,
-    "Pending": 14
+    "Pending": 0
   },
   "category": {
     "web": 948,
@@ -36,16 +36,16 @@
     "coverage_pct": 17.03
   },
   "priority": {
-    "P0": 82,
-    "P1": 1429,
+    "P0": 80,
+    "P1": 1431,
     "P2": 1112,
     "P3": 1411
   },
   "fix_status": {
-    "patched": 2739,
-    "unpatched": 835,
-    "wontfix": 53,
-    "unknown": 407
+    "patched": 2888,
+    "unpatched": 845,
+    "wontfix": 55,
+    "unknown": 246
   },
   "repro_by_kind": {
     "malware": {
@@ -56,15 +56,15 @@
     },
     "vulnerability": {
       "Full": 193,
-      "Partial": 1378,
+      "Partial": 1392,
       "No target": 1755,
-      "Pending": 14
+      "Pending": 0
     }
   },
   "ranges": {
-    "entries_with_ranges": 3184,
+    "entries_with_ranges": 3186,
     "entries": 4034,
-    "coverage_pct": 78.93
+    "coverage_pct": 78.98
   },
   "evidence_high_value": {
     "p0_kev_caliber": 3,
@@ -77,7 +77,7 @@
     "unique_entries": 1708,
     "kev": 1434,
     "in_the_wild": 1397,
-    "p1": 1429,
+    "p1": 1431,
     "ai": 219,
     "ai_subcategories": {
       "agent-framework": 48,
@@ -109,9 +109,9 @@
     },
     "with_workaround": 1708,
     "with_detection": 1708,
-    "with_fixed_version": 1693,
+    "with_fixed_version": 1694,
     "gaps": {
-      "no_fixed_version_recorded": 15,
+      "no_fixed_version_recorded": 14,
       "ranges_missing": 232
     },
     "head_static_consistency": {
@@ -128,7 +128,7 @@
     "unique_entries": 1708,
     "kev": 1434,
     "in_the_wild": 1397,
-    "p1": 1429,
+    "p1": 1431,
     "ai": 219,
     "ai_subcategories": {
       "agent-framework": 48,
@@ -160,9 +160,9 @@
     },
     "with_workaround": 1708,
     "with_detection": 1708,
-    "with_fixed_version": 1693,
+    "with_fixed_version": 1694,
     "gaps": {
-      "no_fixed_version_recorded": 15,
+      "no_fixed_version_recorded": 14,
       "ranges_missing": 232
     },
     "head_static_consistency": {

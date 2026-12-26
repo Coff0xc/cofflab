@@ -124,7 +124,7 @@
 | [CVE-2026-105016](../entries/2026/100000/CVE-2026-105016) | Microsoft QUIC (msquic) | 3.1 9.8 (Microsoft) | Microsoft QUIC (msquic) before the October 13, 2026 fixes; any service built on a vulnerable msquic (HTTP/3 servers, QUIC services) | Microsoft October 13, 2026 updates — Windows 11 builds 10.0.26100.9711 / 10.0.26200.9711 / 10.0.26300.9711 (KB5127648); .NET 8.0.32 / 9.0.21 / 10.0.14 |
 | [CVE-2026-133680](../entries/2026/130000/CVE-2026-133680) | D-Link DCS-935L | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | D-Link DCS-935L 1.10.01 | Unknown — no fixed firmware version identified in VulDB/NVD as of 2026-11-22 |
 | [CVE-2026-129796](../entries/2026/120000/CVE-2026-129796) | SOES (Simple Open EtherCAT Slave) | 3.1 8.8 (RT-Labs) | SOES up to and including 3.2.0 | 3.2.1 |
-| [CVE-2026-133985](../entries/2026/130000/CVE-2026-133985) | TEW-657BRM | 3.1 8.8 (VulDB); 4.0 7.4 (VulDB) | TEW-657BRM 1.00.1 |  |
+| [CVE-2026-133985](../entries/2026/130000/CVE-2026-133985) | TEW-657BRM | 3.1 8.8 (VulDB); 4.0 7.4 (VulDB) | TEW-657BRM 1.00.1 | 廠商不會發布修復（產品已 EOL 超過 15 年，CVE 記錄 CNA 描述引廠商說明，2026-12-27 重跑核對） |
 | [CVE-2026-134352](../entries/2026/130000/CVE-2026-134352) | Rclone | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Rclone from 1.51.0 before 1.76.0 | 1.76.0 |
 | [CVE-2026-124010](../entries/2026/120000/CVE-2026-124010) 📄 | XWEB EVO | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | XWEB EVO before 5.6.2 | 5.6.2 |
 | [CVE-2026-124014](../entries/2026/120000/CVE-2026-124014) 📄 | XWEB EVO | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | XWEB EVO 4.3.0 through 5.8.8 |  |
@@ -138,7 +138,7 @@
 | [CVE-2026-110631](../entries/2026/110000/CVE-2026-110631) 🔥 | Komodo Periphery | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Komodo through 2.3.3 (default install: no core_public_keys / passkeys configured) |  |
 | [CVE-2026-114203](../entries/2026/110000/CVE-2026-114203) 📄 | ASUS GPU Tweak III | 4.0 9.3 (ASUS) | ASUS GPU Tweak III V.1.6.9.4 to v2.2.1.1 (Mobile Module service installed) | v2.2.2.3 |
 | [CVE-2026-70229](../entries/2026/070000/CVE-2026-70229) | Active Directory Domain Services | 3.1 8.1 (Microsoft) | Windows Server with Active Directory Domain Services | 2026 年 10 月安全更新 |
-| [CVE-2026-62841](../entries/2026/060000/CVE-2026-62841) | Azure Event Grid | 3.1 10.0 (Microsoft) | Azure Event Grid |  |
+| [CVE-2026-62841](../entries/2026/060000/CVE-2026-62841) | Azure Event Grid | 3.1 10.0 (Microsoft) | Azure Event Grid | Microsoft 已於服務側完全緩解、使用者無須動作（MSRC 通告 FAQ 原文，2026-12-27 重跑核對） |
 | [CVE-2026-76418](../entries/2026/070000/CVE-2026-76418) 📄 | Cisco Secure Firewall ASA / FTD (Remote Access SSL VPN) | 3.1 8.6 (Cisco) | Cisco Secure Firewall ASA Software and Cisco Secure Firewall Threat Defense (FTD) Software with SSL remote access VPN enabled and secondary authentication configured on a tunnel group | ASA 9.16.4.104 / 9.18.4.96 / 9.20.4.50 / 9.22.3.200 / 9.23.1.48 / 9.24.1.27 / 9.24.10.1; FTD 7.0.11 / 7.2.13 / 7.4.9 / 7.6.7 / 7.7.14 / 10.0.3 / 10.1.1 |
 | [CVE-2026-105304](../entries/2026/100000/CVE-2026-105304) | Zoraxy | 4.0 7.7 (JPCERT); 3.0 8.6 (JPCERT) | Zoraxy <= v3.3.5-rc1 | v3.3.5-rc2 |
 | [CVE-2026-86312](../entries/2026/080000/CVE-2026-86312) | Apache Solr | 3.1 8.8 (Apache) | Apache Solr 9.0.0 through before 9.11.0 (9.x) and before 10.1.0 (10.x) | 9.11.0 / 10.1.0 |
@@ -208,7 +208,7 @@
 | [CVE-2026-123689](../entries/2026/120000/CVE-2026-123689) 📄 | StellarOne | 4.0 8.6 (TXOne); 3.1 8.1 (TXOne) | StellarOne before 5.0.3232 | 5.0.3232 |
 | [CVE-2026-133971](../entries/2026/130000/CVE-2026-133971) 📄 | HPE Networking Management Software (AirWave) | 3.1 9.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 and above |
 | [CVE-2026-133972](../entries/2026/130000/CVE-2026-133972) 📄 | HPE Networking Management Software (AirWave) | 3.1 9.8 (HPE) | AirWave 8.3.0.7 and below | 8.3.0.8 and above |
-| [CVE-2026-66784](../entries/2026/060000/CVE-2026-66784) 📄 | Submariner | 3.1 8.7 (Red Hat) | Submariner (default Pre-Shared Key mode) | unknown |
+| [CVE-2026-66784](../entries/2026/060000/CVE-2026-66784) 📄 | Submariner | 3.1 8.7 (Red Hat) | Submariner (default Pre-Shared Key mode) | 套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 rhacm2/lighthouse-agent-rhel9:1796111412，2026-12-27 重跑核對） |
 | [CVE-2026-137077](../entries/2026/130000/CVE-2026-137077) 📄 | FreeRDP | 4.0 8.3 (VulnCheck); 3.1 8.2 (GHSA) | FreeRDP <= 3.32.2 | 3.33.0 |
 | [CVE-2026-137481](../entries/2026/130000/CVE-2026-137481) 📄 | Traefik | 4.0 7.8 (VulnCheck); 3.1 9.3 (VulnCheck) | Traefik < 2.11.62；3.x < 3.7.18；3.8.0-rc.1（3.0–3.6 已 EOL，不修補） | 2.11.62；3.7.18；3.8.0-rc.2 |
 | [CVE-2026-137721](../entries/2026/130000/CVE-2026-137721) 📄 | OpenScape 4000 and OpenScape 4000 Manager | 3.1 10.0 (Mitel) | OpenScape 4000 V11 R0.22–V11 R2.11，V10 R1.68 及更早版本；OpenScape 4000 Manager V11 R0.22–V11 R2.11，V10 R1.34–V10 R1.68 | V11 R2.14 或更新版本；V11 R1.26 有 PLT HF5；V10 R0.28–V11 R0.22（OpenScape 4000）／V10 R1.34–V11 R0.22（Manager）有修補程式 |
@@ -245,7 +245,7 @@
 | [CVE-2026-110957](../entries/2026/110000/CVE-2026-110957) 📄 | Wavlink WL-WN530BE2-A | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Wavlink WL-WN530BE2-A up to M30BE2_V250604 | 2026-09-24-841a51c6d5_tclinux.bin |
 | [CVE-2026-114595](../entries/2026/110000/CVE-2026-114595) 📄 | EPICS Base | 3.1 9.8 (ICS-CERT); 4.0 9.3 (ICS-CERT) | EPICS Base ≤ 7.0.10 | 7.0.11 |
 | [CVE-2026-110536](../entries/2026/110000/CVE-2026-110536) 📄 | D-Link DIR-868L | 3.1 10.0 (VulnDB); 4.0 9.3 (VulnDB) | D-Link DIR-868L 2.01b05（/htdocs/cgibin HNAP CGI Handler） | unknown |
-| [CVE-2026-117691](../entries/2026/110000/CVE-2026-117691) 📄 | Keycloak | 3.1 9.1 (Red Hat) | Keycloak（SAML HTTP-Redirect binding；影響版本範圍未公佈） | unknown |
+| [CVE-2026-117691](../entries/2026/110000/CVE-2026-117691) 📄 | Keycloak | 3.1 9.1 (Red Hat) | Keycloak（SAML HTTP-Redirect binding；影響版本範圍未公佈） | 套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 rhbk/keycloak-operator-bundle:26.4.18-1，2026-12-27 重跑核對） |
 | [CVE-2026-118579](../entries/2026/110000/CVE-2026-118579) 📄 | D-Link DIR-505 | 3.1 9.8 (VulDB); 4.0 8.9 (VulDB) | D-Link DIR-505 1.10B02 | unknown |
 | [CVE-2026-138082](../entries/2026/130000/CVE-2026-138082) | Tenda AC10U | 3.1 10.0 (GHSA); 4.0 9.3 (GHSA) | Tenda AC10U 15.03.06.48_multi_TDE01 | unknown |
 | [CVE-2026-138090](../entries/2026/130000/CVE-2026-138090) | Tenda AC10U | 3.1 10.0 (NVD); 4.0 9.3 (NVD) | Tenda AC10U 15.03.06.48 | unknown |
@@ -318,7 +318,7 @@
 | [CVE-2026-138391](../entries/2026/130000/CVE-2026-138391) 📄 | DI-8100 | 4.0 9.3 (cna@vuldb.com); 3.1 10.0 (cna@vuldb.com) | D-Link DI-8100 16.07.26A1 | unknown |
 | [CVE-2026-67191](../entries/2026/060000/CVE-2026-67191) | Xlight FTP Server | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Xlight FTP Server < 3.9.5 | 3.9.5 |
 | [CVE-2026-121606](../entries/2026/120000/CVE-2026-121606) 📄 | D621-2 / D603-2 / D600-2 / D619 / D606-6 / D706 | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | Qihoo 360 D621-2、D603-2、D600-2、D619、D606-6、D706 up to 6.4.9 | unknown |
-| [CVE-2026-68960](../entries/2026/060000/CVE-2026-68960) 📄 | SKYSEA Client View / SKYMEC IT Manager | 4.0 5.8 (JPCERT); 3.0 8.5 (JPCERT) | SKYSEA Client View ≤ Ver.21.210.01f；SKYMEC IT Manager 2023.225.03a、2024.005.10a | unknown |
+| [CVE-2026-68960](../entries/2026/060000/CVE-2026-68960) 📄 | SKYSEA Client View / SKYMEC IT Manager | 4.0 5.8 (JPCERT); 3.0 8.5 (JPCERT) | SKYSEA Client View ≤ Ver.21.210.01f；SKYMEC IT Manager 2023.225.03a、2024.005.10a | 套用廠商修補（JVN33423625 Solution 載明 Apply the patch provided by the developer，2026-12-27 重跑核對） |
 | [CVE-2026-71255](../entries/2026/070000/CVE-2026-71255) 📄 | nanoMODBUS | 3.1 8.6 (TuranSec) | debevv nanoMODBUS ≤ 1.23.0 | unknown |
 | [CVE-2026-138407](../entries/2026/130000/CVE-2026-138407) 📄 | Beetel 777VR1 | 4.0 9.3 (VulnDB); 3.1 10.0 (VulnDB) | Beetel 777VR1 01.00.09 / 01.00.09_55 | unknown |
 | [CVE-2026-138416](../entries/2026/130000/CVE-2026-138416) 📄 | D-Link R15 | 3.1 9.9 (VulDB); 4.0 9.4 (VulDB); 4.0 8.6 (NVD) | R15 韌體 1.22.01 |  |
@@ -335,26 +335,26 @@
 | [CVE-2026-76484](../entries/2026/070000/CVE-2026-76484) 📄 | Cisco License On-Prem | 3.1 8.8 (Cisco) | Cisco License On-Prem（前 SSM On-Prem） | 10-202609（10-202608 及更早；9-202601 及更早須遷移） |
 | [CVE-2026-76500](../entries/2026/070000/CVE-2026-76500) 📄 | Cisco Application Policy Infrastructure Controller | 3.1 9.8 (Cisco) | Cisco APIC | 6.0(9h) / 6.1(6g) / 6.2(3g)（5.3 及更早須遷移） |
 | [CVE-2026-76501](../entries/2026/070000/CVE-2026-76501) 📄 | Cisco NX-OS Software | 3.1 9.8 (Cisco) | Cisco NX-OS Nexus 3000/9000 standalone（NGOAM + SRv6 已啟用） | 10.3(10) / 10.4(8) / 10.5(6) / 10.6(4)（依 2026 年 10 月 NX-OS hardening 通告） |
-| [CVE-2026-76743](../entries/2026/070000/CVE-2026-76743) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
-| [CVE-2026-76744](../entries/2026/070000/CVE-2026-76744) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
-| [CVE-2026-76748](../entries/2026/070000/CVE-2026-76748) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 8.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76743](../entries/2026/070000/CVE-2026-76743) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | 升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對） |
+| [CVE-2026-76744](../entries/2026/070000/CVE-2026-76744) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | 升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對） |
+| [CVE-2026-76748](../entries/2026/070000/CVE-2026-76748) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 8.8 (HPE) | AOS-S 16.11.0031 及之前版本 | 升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對） |
 | [CVE-2026-76955](../entries/2026/070000/CVE-2026-76955) 📄 | Zyxel NWA110AX | 3.1 8.8 (Zyxel) | NWA110AX 7.12(ABTG.0)C0 及之前版本（同批另有多款 AP／FWA7／安全路由器） | 7.12(ABTG.1)C0（NWA110AX） |
 | [CVE-2026-77638](../entries/2026/070000/CVE-2026-77638) 📄 | Tor | 3.1 8.9 (MITRE); 3.1 9.0 (NVD) | Tor 0.4.9.11 之前版本 | 0.4.9.11 |
 | [CVE-2026-138424](../entries/2026/130000/CVE-2026-138424) 📄 | TOTOLINK N350RT | 3.1 10.0 (VulnDB); 4.0 10.0 (VulnDB) | N350RT 9.3.5u.6466 / 9.3.5u.6468 | unknown |
-| [CVE-2026-76742](../entries/2026/070000/CVE-2026-76742) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
-| [CVE-2026-76745](../entries/2026/070000/CVE-2026-76745) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.6 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
-| [CVE-2026-76746](../entries/2026/070000/CVE-2026-76746) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.3 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
-| [CVE-2026-76747](../entries/2026/070000/CVE-2026-76747) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.1 (HPE) | AOS-S 16.11.0031 及之前版本 | unknown |
+| [CVE-2026-76742](../entries/2026/070000/CVE-2026-76742) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.8 (HPE) | AOS-S 16.11.0031 及之前版本 | 升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對） |
+| [CVE-2026-76745](../entries/2026/070000/CVE-2026-76745) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.6 (HPE) | AOS-S 16.11.0031 及之前版本 | 升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對） |
+| [CVE-2026-76746](../entries/2026/070000/CVE-2026-76746) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.3 (HPE) | AOS-S 16.11.0031 及之前版本 | 升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對） |
+| [CVE-2026-76747](../entries/2026/070000/CVE-2026-76747) 📄 | HPE Networking AOS-Switch (AOS-S) | 3.1 9.1 (HPE) | AOS-S 16.11.0031 及之前版本 | 升級至 HPE Networking AOS-S 16.11.0032 或更新版本（廠商通告 HPESBNW05156 Resolution，2026-12-27 重跑核對） |
 | [CVE-2026-77915](../entries/2026/070000/CVE-2026-77915) 📄 | rConfig Core | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | rConfig Core 8.0.0 至 8.2.10 之前版本 | 8.2.10 |
-| [CVE-2026-79614](../entries/2026/070000/CVE-2026-79614) 📄 | Zyxel DX3301-T0 / EX3301-T0 | 3.1 9.8 (Zyxel) | Zyxel DX3301-T0 / EX3301-T0 韌體至 5.50(ABVY.8.3)C0 | unknown |
-| [CVE-2026-79800](../entries/2026/070000/CVE-2026-79800) 📄 | HPE ClearPass Policy Manager | 3.1 8.8 (HPE) | HPE ClearPass Policy Manager（CLI；受影響版本見 HPESBNW05158） | unknown |
+| [CVE-2026-79614](../entries/2026/070000/CVE-2026-79614) 📄 | Zyxel DX3301-T0 / EX3301-T0 | 3.1 9.8 (Zyxel) | Zyxel DX3301-T0 / EX3301-T0 韌體至 5.50(ABVY.8.3)C0 | 套用 Zyxel 韌體修補（廠商通告載明已發布修補並列本 CVE，2026-12-27 重跑核對） |
+| [CVE-2026-79800](../entries/2026/070000/CVE-2026-79800) 📄 | HPE ClearPass Policy Manager | 3.1 8.8 (HPE) | HPE ClearPass Policy Manager（CLI；受影響版本見 HPESBNW05158） | 升級至 HPE ClearPass Policy Manager 6.14.1 或更新版本（廠商通告 HPESBNW05158 Resolution 載明本 CVE 僅於 6.14.1 修復，2026-12-27 重跑核對） |
 | [CVE-2026-82391](../entries/2026/080000/CVE-2026-82391) 📄 | Zephyr HTTP Server | 3.1 9.1 (Zephyr) | Zephyr HTTP Server（啟用 CONFIG_HTTP_SERVER_VERSION_2 與靜態檔案系統資源的應用） | 升級至 4.3.2／4.5.0 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-85101](../entries/2026/080000/CVE-2026-85101) 📄 | DiskStation Manager (DSM) | 3.1 8.6 (Synology) | DSM 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 之前版本 | 7.2.1-69057-13、7.2.2-72806-10、7.3.2-86009-5、7.4.1-90080-1 |
 | [CVE-2026-138436](../entries/2026/130000/CVE-2026-138436) 📄 | TRENDnet TEW-824DRU | 4.0 8.5 (VulDB); 3.1 9.1 (VulDB) | TRENDnet TEW-824DRU 1.00b18 | unknown |
 | [CVE-2026-90865](../entries/2026/090000/CVE-2026-90865) 📄 | WS_FTP Server | 3.1 9.0 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 | [CVE-2026-90866](../entries/2026/090000/CVE-2026-90866) 📄 | WS_FTP Server | 3.1 9.1 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
 | [CVE-2026-90868](../entries/2026/090000/CVE-2026-90868) 📄 | WS_FTP Server | 3.1 9.9 (Progress) | WS_FTP Server 2024.0.7 之前版本、2025.0.4 之前版本（Windows） | 2024.0.7、2025.0.4 |
-| [CVE-2026-91671](../entries/2026/090000/CVE-2026-91671) 📄 | Oracle Access Manager | 3.1 8.5 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine 元件） | unknown |
+| [CVE-2026-91671](../entries/2026/090000/CVE-2026-91671) 📄 | Oracle Access Manager | 3.1 8.5 (Oracle) | Oracle Access Manager 12.2.1.4.0、14.1.2.1.0（Authentication Engine 元件） | 套用 Oracle November 2026 Critical Security Patch Update 修補（廠商通告 cspunov2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
 | [CVE-2026-92372](../entries/2026/090000/CVE-2026-92372) 📄 | TeamViewer | 3.1 8.8 (TeamViewer) | TeamViewer Full Client for Linux／macOS 15.83 之前版本 | 15.83 |
 | [CVE-2026-93479](../entries/2026/090000/CVE-2026-93479) 📄 | NGINX | 4.0 9.2 (F5); 3.1 8.1 (F5) | NGINX Plus、NGINX Open Source（map 指令正則匹配且 root 或 access log 引用 capture 變數） | 升級至 *／1.30.6／1.31.7／37.0.5.1／37.1.0.1 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-94591](../entries/2026/090000/CVE-2026-94591) 📄 | Armatura One | 4.0 8.6 (ICS-CERT); 3.1 8.4 (ICS-CERT) | Armatura One（安裝設定檔以 AES-128-CBC 加密儲存憑證） | 升級至 4.6.1／4.7.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
@@ -794,7 +794,7 @@
 | [CVE-2022-23227](../entries/2022/020000/CVE-2022-23227) 🔥 📄 | NUUO NVRmini2 | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | NUUO NVRmini2 3.11 及更早版本（NVD 描述口徑 through 3.11） | 無修復版本（產品已 EoL／EoS，KEV requiredAction 為停用產品） |
 | [CVE-2024-3393](../entries/2024/000000/CVE-2024-3393) 🔥 📄 | Palo Alto Networks PAN-OS | 4.0 8.7 (psirt@paloaltonetworks.com（廠商 CNA，NVD Secondary 轉載）); 3.1 7.5 (nvd@nist.gov（NVD Primary；GHSA 同分同向量）) | PAN-OS 10.1／10.2／11.0／11.1／11.2 受影響版本（啟用 DNS Security 功能；CNA affected 明細見快照，Cloud NGFW 不受影響）（CNA 界限：< 11.2.3、< 11.1.2-h16、< 10.2.8-h19、< 10.1.14-h8、< 10.2.8） | PAN-OS 10.1.14-h8、10.2.10-h12、11.1.5、11.2.3 及後續版本（廠商 solutions 原文；11.0 已 EOL 不提供修復） |
 | [CVE-2026-158537](../entries/2026/150000/CVE-2026-158537) 📄 | Tenda FH1201 | 3.1 10.0 (cna@vuldb.com（NVD Primary）); 4.0 9.3 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照）) | Tenda FH1201 1.2.0.19(946)（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |
-| [CVE-2024-11667](../entries/2024/010000/CVE-2024-11667) 🔥 📄 | Zyxel ATP / USG FLEX / USG FLEX 50(W) / USG20(W)-VPN firewalls | 3.1 7.5 (security@zyxel.com.tw（廠商 CNA，NVD Secondary；NVD Primary 評 3.1 9.8 C:H/I:H/A:H 並列見 notes）) | Zyxel ATP series firmware V5.00 至 V5.38、USG FLEX series V5.00 至 V5.38、USG FLEX 50(W) series V5.10 至 V5.38、USG20(W)-VPN series V5.10 至 V5.38（NVD／CNA 描述口徑） | 無公開修復韌體版本號（NVD／CNA 記錄未載，須查 Zyxel 通告原文，inconclusive；不得推測版本號） |
+| [CVE-2024-11667](../entries/2024/010000/CVE-2024-11667) 🔥 📄 | Zyxel ATP / USG FLEX / USG FLEX 50(W) / USG20(W)-VPN firewalls | 3.1 7.5 (security@zyxel.com.tw（廠商 CNA，NVD Secondary；NVD Primary 評 3.1 9.8 C:H/I:H/A:H 並列見 notes）) | Zyxel ATP series firmware V5.00 至 V5.38、USG FLEX series V5.00 至 V5.38、USG FLEX 50(W) series V5.10 至 V5.38、USG20(W)-VPN series V5.10 至 V5.38（NVD／CNA 描述口徑） | 升級至 Zyxel ZLD 韌體 5.39 或更新版本（廠商通告載明 5.39 及之後版本不受影響，2026-12-27 重跑核對） |
 | [CVE-2024-50623](../entries/2024/050000/CVE-2024-50623) 🔥 📄 | Cleo Harmony / VLTrader / LexiCom | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 評 3.1 8.8 UI:R 並列見 notes）) | Cleo Harmony、VLTrader、LexiCom 5.8.0.21 之前版本（NVD／CNA 描述與 CPE 口徑；GHSA 寫 5.8.0.20 之前，兩口徑並列） | 5.8.0.21（NVD 口徑首個不受影響版本；GHSA 口徑為 5.8.0.20，廠商首修版 inconclusive；後續 CVE-2024-55956 修復上界為 5.8.0.24，勿混寫） |
 | [CVE-2024-55956](../entries/2024/050000/CVE-2024-55956) 🔥 📄 | Cleo Harmony / VLTrader / LexiCom | 3.1 9.8 (nvd@nist.gov（NVD Primary；GHSA 與 CISA-ADP 同分同向量）) | Cleo Harmony、VLTrader、LexiCom 5.8.0.24 之前版本（NVD 描述與 CPE versionEndExcluding=5.8.0.24 口徑） | 5.8.0.24（首個不受影響版本，NVD 口徑；廠商通告 references 未載單獨 fixed-in 原文） |
 | [CVE-2026-158539](../entries/2026/150000/CVE-2026-158539) 📄 | D-Link DIR-823X | 3.1 10.0 (cna@vuldb.com（NVD Primary）); 4.0 9.3 (cna@vuldb.com（NVD Secondary 轉載；向量修飾項全文見快照，另有 2.0 10.0 同源）) | D-Link DIR-823X 250416（CNA 明載版本，其餘版本 inconclusive） | 無修復版本公佈（截至 2026-12-23） |

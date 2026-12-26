@@ -34,7 +34,7 @@
 | [CVE-2026-137308](../entries/2026/130000/CVE-2026-137308) 📄 | markdownify-mcp | 4.0 8.3 (VulnCheck); 3.1 7.4 (VulnCheck) | markdownify-mcp before 1.2.0 | 1.2.0 |
 | [CVE-2026-114612](../entries/2026/110000/CVE-2026-114612) 📄 | LiteLLM | 3.1 9.9 (GHSA) | LiteLLM 1.91.0 起，1.100.4 之前；另 1.101.x < 1.101.3、1.102.x < 1.102.2、1.103.x < 1.103.1 | 1.100.4；1.101.3；1.102.2；1.103.1；1.104.0-rc.2 |
 | [CVE-2026-137953](../entries/2026/130000/CVE-2026-137953) 📄 | Pydantic Deep | 4.0 8.8 (VulnCheck); 3.1 8.6 (VulnCheck) | Pydantic Deep 0.2.18–< 0.4.0 | 0.4.0 |
-| [CVE-2026-136441](../entries/2026/130000/CVE-2026-136441) 📄 | DBHub | 3.0 9.8 (ZDI) | Bytebase DBHub（MCP server；CNA 僅載 commit 16e870ba 受影響，無版本界限） |  |
+| [CVE-2026-136441](../entries/2026/130000/CVE-2026-136441) 📄 | DBHub | 3.0 9.8 (ZDI) | Bytebase DBHub（MCP server；CNA 僅載 commit 16e870ba 受影響，無版本界限） | 尚無修復版（ZDI-26-1067 以 0-day 通告發布，廠商未提供修補，2026-12-27 重跑核對） |
 | [CVE-2026-101882](../entries/2026/100000/CVE-2026-101882) 📄 | OpenClaw Windows Node | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | 2026.7.1 之前版本 | 2026.7.1 |
 | [CVE-2026-102667](../entries/2026/100000/CVE-2026-102667) 📄 | Joyland.ai | 3.1 8.3 (CISA); 4.0 9.0 (CISA) | Joyland.ai（全部版本，CNA 記錄） | 未公佈修復版本 |
 | [CVE-2026-103764](../entries/2026/100000/CVE-2026-103764) 📄 | Mooncake transfer engine | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Mooncake transfer engine <0.3.13 | 0.3.13 |

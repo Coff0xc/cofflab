@@ -105,7 +105,7 @@
 | [CVE-2026-19449](../entries/2026/010000/CVE-2026-19449) 📄 | IBM AIX / PowerVM VIOS | 3.1 8.8 (IBM) | IBM AIX 7.2、7.3 及 IBM PowerVM VIOS 4.1 | 依 CVE 記錄 CNA solutions：A. APARS IBM has assigned the following APARs to this problem: AIX LevelAPARAvailability SPKEY7.2.5IJ5956608/14/2026SP13key_w_apar7.3.2IJ5956508/14/2026SP05key_w_apar7.3.3IJ5956408（2026-12-22 重跑核對） |
 | [CVE-2026-138163](../entries/2026/130000/CVE-2026-138163) | Gammu | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Gammu before 1.45.2 | 1.45.2 |
 | [CVE-2025-34028](../entries/2025/030000/CVE-2025-34028) 📄 | Command Center (Innovation Release) | 4.0 9.3 (VulnCheck) | Command Center Innovation Release 11.38.0–11.38.19 | 11.38.20 及以上 |
-| [CVE-2026-130477](../entries/2026/130000/CVE-2026-130477) 📄 | Zephyr RTOS | 3.1 8.8 (Zephyr) | Zephyr >= 1.12.0 | unknown |
+| [CVE-2026-130477](../entries/2026/130000/CVE-2026-130477) 📄 | Zephyr RTOS | 3.1 8.8 (Zephyr) | Zephyr >= 1.12.0 | 尚無修復版（CVE 記錄 CNA affected lessThanOrEqual *，2026-12-27 重跑核對） |
 | [CVE-2013-2597](../entries/2013/000000/CVE-2013-2597) | Qualcomm acdb 音訊驅動 | 3.1 8.4 (NVD) | Linux 核心 2.6.x、3.x 的 Qualcomm acdb 音訊驅動（Android MSM 裝置；廠商 Code Aurora 通告 Patch 欄空，版本界限查不到，ranges 留缺不猜） |  |
 | [CVE-2019-1297](../entries/2019/000000/CVE-2019-1297) | Microsoft Excel | 3.1 8.8 (NVD) | Microsoft Excel 2010 SP2、2013 SP1、2013 RT SP1、2016 |  |
 | [CVE-2022-26925](../entries/2022/020000/CVE-2022-26925) | Windows LSA | 3.1 8.1 (Microsoft) | Windows 10／11、Windows Server 2019／2022（見 MSRC 通告）（CNA 界限：< 10.0.17763.2928、< 10.0.18363.2274、< 10.0.19043.1706、< 10.0.20348.707、< 10.0.19042.1706、< 10.0.22000.675、< 10.0.10240.19297、< 10.0.14393.5125） | 2022-05-10 安全更新 |
@@ -117,26 +117,26 @@
 | [CVE-2026-130774](../entries/2026/130000/CVE-2026-130774) 📄 | Incus | 4.0 9.3 (VulnCheck); 3.1 8.8 (VulnCheck) | Incus < 7.6.0 | 7.6.0 |
 | [CVE-2026-16903](../entries/2026/010000/CVE-2026-16903) 📄 | AIX / PowerVM VIOS | 3.1 9.6 (ibm) | IBM AIX 7.2 / 7.3；IBM PowerVM VIOS 4.1 | 依 CVE 記錄 CNA solutions：A. APARS IBM has assigned the following APARs to this problem: AIX LevelAPARAvailability SPKEY7.2.5IJ5956608/14/2026SP13key_w_apar7.3.2IJ5956508/14/2026SP05key_w_apar7.3.3IJ5956408（2026-12-22 重跑核對） |
 | [CVE-2026-25289](../entries/2026/020000/CVE-2026-25289) 📄 | Snapdragon | 3.1 9.6 (qualcomm) | Snapdragon 多款平臺（見通告） |  |
-| [CVE-2026-54120](../entries/2026/050000/CVE-2026-54120) 📄 | Surface Management Services | 3.1 9.9 (microsoft) | Surface Management Services（影響版本見通告） |  |
+| [CVE-2026-54120](../entries/2026/050000/CVE-2026-54120) 📄 | Surface Management Services | 3.1 9.9 (microsoft) | Surface Management Services（影響版本見通告） | Microsoft 已於服務側完全緩解、使用者無須動作（MSRC 通告 FAQ 原文，2026-12-27 重跑核對） |
 | [CVE-2026-130770](../entries/2026/130000/CVE-2026-130770) | Incus | 3.1 8.4 (VulnCheck); 4.0 9.2 (VulnCheck) | Incus before 7.6.0（NBD 伺服器，虛擬機器遷移與磁碟匯出） | 7.6.0 |
-| [CVE-2026-67567](../entries/2026/060000/CVE-2026-67567) | multicloud-operators-subscription | 3.1 9.9 (Red Hat) | multicloud-operators-subscription | unknown |
+| [CVE-2026-67567](../entries/2026/060000/CVE-2026-67567) | multicloud-operators-subscription | 3.1 9.9 (Red Hat) | multicloud-operators-subscription | 套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 rhacm2/multicluster-operators-subscription-rhel9:1787263584，2026-12-27 重跑核對） |
 | [CVE-2026-70458](../entries/2026/070000/CVE-2026-70458) 📄 | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync < 3.5.0 | 3.5.0 |
 | [CVE-2026-70461](../entries/2026/070000/CVE-2026-70461) 📄 | rsync | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | rsync 3.2.5–< 3.5.0 | 3.5.0 |
-| [CVE-2026-71063](../entries/2026/070000/CVE-2026-71063) 📄 | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
-| [CVE-2026-71064](../entries/2026/070000/CVE-2026-71064) 📄 | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | unknown |
-| [CVE-2026-71131](../entries/2026/070000/CVE-2026-71131) 📄 | Oracle VM VirtualBox | 3.1 8.6 (Oracle) | Oracle VM VirtualBox 7.2.14 | unknown |
+| [CVE-2026-71063](../entries/2026/070000/CVE-2026-71063) 📄 | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | 套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
+| [CVE-2026-71064](../entries/2026/070000/CVE-2026-71064) 📄 | Oracle Database Server | 3.1 9.6 (Oracle) | Oracle Database Server Portable Clusterware 19.3–19.32、21.3–21.23、23.4.0–23.26.3 | 套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
+| [CVE-2026-71131](../entries/2026/070000/CVE-2026-71131) 📄 | Oracle VM VirtualBox | 3.1 8.6 (Oracle) | Oracle VM VirtualBox 7.2.14 | 套用 Oracle August 2026 Critical Security Patch Update 修補（廠商通告 cspuaug2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
 | [CVE-2026-71470](../entries/2026/070000/CVE-2026-71470) 📄 | Red Hat Advanced Cluster Management | 3.1 9.1 (Red Hat) | Red Hat Advanced Cluster Management search-v2-operator | RHSA-2026:60386 |
 | [CVE-2026-73040](../entries/2026/070000/CVE-2026-73040) 📄 | Dockge | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Dockge ≤ 1.5.0 | unknown |
 | [CVE-2026-73519](../entries/2026/070000/CVE-2026-73519) 📄 | WolfStack | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | WolfStack < 25.9.2 | 25.9.2 |
 | [CVE-2026-77234](../entries/2026/070000/CVE-2026-77234) 📄 | FreeRTOS-Kernel | 4.0 9.3 (Amazon); 3.1 8.8 (Amazon) | FreeRTOS-Kernel ≥7.0.0 且 ≤11.3.0（MPU 啟用埠） | 11.3.1 |
 | [CVE-2026-82952](../entries/2026/080000/CVE-2026-82952) 📄 | LVRTC eParakstītājs 3.0 | 4.0 8.6 (ENISA); 3.1 8.8 (ENISA) | eParakstītājs 3.0 1.10.0.1（1.11.0 之前版本，Linux） | 1.11.0 |
 | [CVE-2026-85035](../entries/2026/080000/CVE-2026-85035) 📄 | Zephyr RTOS | 3.1 8.8 (Zephyr) | Zephyr RTOS（啟用 CAN 子系統、呼叫 can_add_rx_filter_msgq() 的應用） | 升級至 4.3.2／4.5.0 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
-| [CVE-2026-86322](../entries/2026/080000/CVE-2026-86322) 📄 | Foreman | 3.1 8.8 (Red Hat) | Foreman（Api::V2::PersonalAccessTokensController，受影響版本見 Red Hat 通告） | unknown |
+| [CVE-2026-86322](../entries/2026/080000/CVE-2026-86322) 📄 | Foreman | 3.1 8.8 (Red Hat) | Foreman（Api::V2::PersonalAccessTokensController，受影響版本見 Red Hat 通告） | 套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 foreman-0:3.12.0.26-1.el8sat，2026-12-27 重跑核對） |
 | [CVE-2026-86356](../entries/2026/080000/CVE-2026-86356) 📄 | Dell PowerStore | 3.1 8.8 (Dell) | Dell PowerStore（受影響版本見 DSA-2026-479） | 升級至 5.1.0.0-2798105 or later 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-86378](../entries/2026/080000/CVE-2026-86378) 📄 | Dell PowerProtect Data Domain | 3.1 8.8 (Dell) | PowerProtect Data Domain：Feature Release 7.7.1.0–8.8；LTS2024 7.13.1.0–7.13.1.80；LTS2025 8.3.1.0–8.3.1.40；LTS2026 8.6.1.0–8.6.1.20 | 7.13.1.90、8.3.1.50、8.6.1.30（LTS 分支；Feature Release 修復版未確認） |
 | [CVE-2026-86400](../entries/2026/080000/CVE-2026-86400) 📄 | Dell PowerProtect Data Domain | 3.1 9.8 (Dell) | Dell PowerProtect Data Domain：Feature Release 7.7.1.0–8.8、LTS2024 7.13.1.0–7.13.1.80、LTS2025 8.3.1.0–8.3.1.40、LTS2026 8.6.1.0–8.6.1.20 | 升級至 7.13.1.90 or later／8.3.1.50 or later／8.6.1.30 or later／8.9.0.0 or later 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-87789](../entries/2026/080000/CVE-2026-87789) 📄 | eParakstītājs 3.0 (macOS) | 4.0 8.6 (ENISA); 3.1 8.8 (ENISA) | eParakstītājs 3.0 1.10.0（macOS） | 升級至 1.11.0 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
-| [CVE-2026-91527](../entries/2026/090000/CVE-2026-91527) 📄 | Oracle ZFS Storage Appliance Kit | 3.1 8.8 (Oracle) | Oracle ZFS Storage Appliance Kit 8.8（Core 元件） | unknown |
+| [CVE-2026-91527](../entries/2026/090000/CVE-2026-91527) 📄 | Oracle ZFS Storage Appliance Kit | 3.1 8.8 (Oracle) | Oracle ZFS Storage Appliance Kit 8.8（Core 元件） | 套用 Oracle October 2026 Critical Patch Update 修補（廠商通告 cpuoct2026 風險矩陣列本 CVE，公開頁未載明個別修復版本號，2026-12-27 重跑核對） |
 | [CVE-2026-91881](../entries/2026/090000/CVE-2026-91881) 📄 | Dell Terraform Provider for Redfish | 3.1 9.0 (Dell) | Dell Terraform Provider for Redfish 1.6.2 之前版本 | 1.6.2 |
 | [CVE-2026-91882](../entries/2026/090000/CVE-2026-91882) 📄 | Dell Terraform Provider for OME | 3.1 8.6 (Dell) | Dell Terraform Provider for OME 1.0.0–1.2.3 | 1.2.4 |
 | [CVE-2026-92187](../entries/2026/090000/CVE-2026-92187) 📄 | Quest Foglight for Databases | 3.0 8.8 (ZDI) | Quest Foglight for Databases（8.3 之前版本） | 8.3 |
@@ -147,7 +147,7 @@
 | [CVE-2026-95778](../entries/2026/090000/CVE-2026-95778) 📄 | HPE Morpheus Software | 3.1 8.8 (HPE) | HPE Morpheus Software | 升級至 9.0.2 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
 | [CVE-2026-97381](../entries/2026/090000/CVE-2026-97381) | Legacy Update | 3.1 9.9 (GHSA) | Legacy Update 1.12.0–1.13.1 | 1.13.2 |
 | [CVE-2026-124002](../entries/2026/120000/CVE-2026-124002) 📄 | XWEB EVO | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Copeland/Dixell XWEB EVO 5.2.3–5.7.0 之前版本 | 無修復版本（EOL 設備） |
-| [CVE-2026-92982](../entries/2026/090000/CVE-2026-92982) 📄 | Ansible Operator Plugins | 3.1 8.5 (Red Hat) | Ansible-based operators（Go/Helm operators 不受影響） | unknown |
+| [CVE-2026-92982](../entries/2026/090000/CVE-2026-92982) 📄 | Ansible Operator Plugins | 3.1 8.5 (Red Hat) | Ansible-based operators（Go/Helm operators 不受影響） | 套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 ansible-automation-platform-26/controller-rhel9-operator:1796755529，2026-12-27 重跑核對） |
 | [CVE-2026-140044](../entries/2026/140000/CVE-2026-140044) 📄 | busybox-extras-openrc | 4.0 8.7 (Fluid Attacks) | busybox-extras-openrc 1.38.0-r8 | 1.38.0-r9 |
 | [CVE-2026-50240](../entries/2026/050000/CVE-2026-50240) 📄 | OpenShift Pipelines-as-Code | 3.1 8.8 (Red Hat) | OpenShift Pipelines-as-Code ≤ v0.50.0 | 0.51.0、0.50.1、0.48.2、0.42.4 |
 | [CVE-2026-130319](../entries/2026/130000/CVE-2026-130319) 📄 | Velociraptor | 3.1 8.8 (Rapid7) | Velociraptor（具 NOTEBOOK_EDIT 權限者可呼叫未授權 VQL 外掛；修復提交 4040d81c，2026-11-18） | 升級至 0.77.4 或更新版本（CVE 記錄 CNA affected lessThan 邊界，2026-12-22 重跑核對） |
@@ -192,7 +192,7 @@
 | [CVE-2026-149213](../entries/2026/140000/CVE-2026-149213) 📄 | Webmin / Usermin | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Webmin before 2.680 and Usermin before 2.580 | 2.680 / 2.580 |
 | [CVE-2026-145705](../entries/2026/140000/CVE-2026-145705) 🔥 📄 | Windows HTTP.sys (IIS) | 3.1 7.5 (Microsoft) | Windows HTTP.sys with IIS over HTTP/2 or HTTP/3（CNA 界限：< 10.0.17763.9623、< 10.0.19044.7940、< 10.0.19045.7940、< 10.0.26100.10248、< 10.0.26200.10248、< 10.0.28000.3779、< 10.0.26300.10248、< 10.0.20348.6016） | 2026-12-08 security update |
 | [CVE-2026-122991](../entries/2026/120000/CVE-2026-122991) 📄 | OpenStack Ironic | 3.1 8.6 (GHSA) | OpenStack Ironic < 39.0.1 | 39.0.1 |
-| [CVE-2026-86329](../entries/2026/080000/CVE-2026-86329) 📄 | NooBaa (Multi-Cloud Object Gateway) | 3.1 9.8 (Red Hat) | NooBaa (Multi-Cloud Object Gateway, OpenShift Data Foundation) — account_api.create_account endpoint |  |
+| [CVE-2026-86329](../entries/2026/080000/CVE-2026-86329) 📄 | NooBaa (Multi-Cloud Object Gateway) | 3.1 9.8 (Red Hat) | NooBaa (Multi-Cloud Object Gateway, OpenShift Data Foundation) — account_api.create_account endpoint | 套用 Red Hat 安全更新（Red Hat 官方 CVE 記錄 affected_release 列修復套件 odf4/mcg-core-rhel9:1796891686，2026-12-27 重跑核對） |
 | [CVE-2026-150514](../entries/2026/150000/CVE-2026-150514) 📄 | socket-proxy | 3.1 9.6 (GHSA); 4.0 9.4 (VulnCheck) | socket-proxy >= 1.8.0, <= 1.12.3 | 1.13.0 |
 | [CVE-2026-150454](../entries/2026/150000/CVE-2026-150454) 📄 | NASA Core Flight System (cFS) TO_LAB | 4.0 9.3 (VulDB); 3.1 10.0 (VulDB) | NASA Core Flight System up to 7.0.2-rc2-oss (TO_LAB, all public revisions of nasa/to_lab) | unknown |
 | [CVE-2026-58221](../entries/2026/050000/CVE-2026-58221) | Samba AD DC | 3.1 8.8 (Red Hat) | Samba AD DC before 4.22.11 (4.23.x/4.24.x fixed lines) | 4.22.11 |
