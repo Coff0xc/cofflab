@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3874 entries, 3965 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3899 entries, 3990 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -144,6 +144,9 @@ CVE-2012-4969
 CVE-2012-5054
   sources/adobe-apsb12-19       license unknown
                                 http://www.adobe.com/support/security/bulletins/apsb12-19.html
+CVE-2012-5076
+  sources/oracle-java-cpu-oct-2012  license unknown
+                                http://www.oracle.com/technetwork/topics/security/javacpuoct2012-1515924.html
 CVE-2013-0074
   sources/microsoft-ms13-022    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-022
@@ -162,21 +165,36 @@ CVE-2013-0648
 CVE-2013-1331
   sources/microsoft-ms13-051    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-051
+CVE-2013-1690
+  sources/mozilla-mfsa2013-53   license unknown
+                                http://www.mozilla.org/security/announce/2013/mfsa2013-53.html
 CVE-2013-2094
   sources/redhat-rhsa-2013-0830  license unknown
                                 https://access.redhat.com/errata/RHSA-2013:0830.html
 CVE-2013-2423
   sources/oracle-java-cpu-apr-2013  license unknown
                                 https://www.oracle.com/security-alerts/javacpuapr2013.html
+CVE-2013-2465
+  sources/oracle-java-cpu-jun-2013  license unknown
+                                http://www.oracle.com/technetwork/topics/security/javacpujun2013-1899847.html
+CVE-2013-2551
+  sources/microsoft-ms13-037    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-037
 CVE-2013-2596
   sources/linux-kernel-changelog-3-8-9  license unknown
                                 https://www.kernel.org/pub/linux/kernel/v3.x/ChangeLog-3.8.9
 CVE-2013-2597
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2013-2729
+  sources/adobe-apsb13-15       license unknown
+                                http://www.adobe.com/support/security/bulletins/apsb13-15.html
 CVE-2013-3163
   sources/microsoft-ms13-055-advisory  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-055
+CVE-2013-3660
+  sources/microsoft-ms13-053    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-053
 CVE-2013-3893
   sources/microsoft-ms13-080    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-080
@@ -279,15 +297,24 @@ CVE-2015-1671
 CVE-2015-1769
   sources/microsoft-ms15-085    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-085
+CVE-2015-1770
+  sources/microsoft-ms15-059    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-059
 CVE-2015-2291
   sources/intel-sa-00051-advisory  license unknown
                                 https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00051.html
 CVE-2015-2360
   sources/microsoft-ms15-061    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-061
+CVE-2015-2419
+  sources/microsoft-ms15-065    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-065
 CVE-2015-2425
   sources/microsoft-ms15-065    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-065
+CVE-2015-2426
+  sources/microsoft-ms15-078    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-078
 CVE-2015-2502
   sources/microsoft-ms15-093    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-093
@@ -330,12 +357,21 @@ CVE-2015-8651
 CVE-2016-0034
   sources/microsoft-ms16-006    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-006
+CVE-2016-0040
+  sources/microsoft-ms16-014    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-014
+CVE-2016-0151
+  sources/microsoft-ms16-048    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-048
 CVE-2016-0162
   sources/microsoft-ms16-037    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-037
 CVE-2016-0165
   sources/microsoft-ms16-039-advisory  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-039
+CVE-2016-0189
+  sources/microsoft-ms16-051    license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-051
 CVE-2016-0984
   sources/adobe-apsb16-04       license unknown
                                 https://helpx.adobe.com/security/products/flash-player/apsb16-04.html
@@ -399,6 +435,12 @@ CVE-2016-6367
 CVE-2016-6415
   sources/cisco-sa-20160916-ikev1-advisory  license unknown
                                 http://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160916-ikev1
+CVE-2016-7200
+  sources/microsoft-ms16-129    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-129
+CVE-2016-7201
+  sources/microsoft-ms16-129    license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-129
 CVE-2016-7256
   sources/microsoft-ms16-132    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-132
@@ -417,6 +459,12 @@ CVE-2017-0005
 CVE-2017-0022
   sources/microsoft-ms17-022    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-022
+CVE-2017-0037
+  sources/microsoft-cve-2017-0037  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0037
+CVE-2017-0059
+  sources/microsoft-cve-2017-0059  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0059
 CVE-2017-0143
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -432,6 +480,9 @@ CVE-2017-0149
 CVE-2017-0210
   sources/microsoft-cve-2017-0210  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0210
+CVE-2017-0213
+  sources/microsoft-cve-2017-0213  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0213
 CVE-2017-1000253
   sources/kernel-commit         license unknown
                                 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a87938b2e246b81b4fb713edb371a9fa3c5c3c86
@@ -603,6 +654,15 @@ CVE-2018-7602
 CVE-2018-7841
   sources/schneider-sevd-2019-071-02  license unknown
                                 https://www.schneider-electric.com/ww/en/download/document/SEVD-2019-071-02
+CVE-2018-8405
+  sources/microsoft-cve-2018-8405  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8405
+CVE-2018-8406
+  sources/microsoft-cve-2018-8406  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8406
+CVE-2018-8440
+  sources/microsoft-cve-2018-8440  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8440
 CVE-2018-8589
   sources/microsoft-msrc-cve-2018-8589  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8589
@@ -735,6 +795,9 @@ CVE-2019-7286
 CVE-2019-7287
   sources/apple-ht209520        license unknown
                                 https://support.apple.com/HT209520
+CVE-2019-7483
+  sources/sonicwall-snwlid-2019-0018  license unknown
+                                https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2019-0018
 CVE-2019-8506
   sources/apple-ht209599        license unknown
                                 https://support.apple.com/en-us/HT209599
@@ -870,6 +933,9 @@ CVE-2021-1048
 CVE-2021-1789
   sources/apple-ht212146        license unknown
                                 https://support.apple.com/en-us/HT212146
+CVE-2021-20028
+  sources/sonicwall-snwlid-2021-0017  license unknown
+                                https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2021-0017
 CVE-2021-20035
   sources/sonicwall-advisory    license unknown
                                 https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2021-0022
@@ -933,6 +999,9 @@ CVE-2021-25487
 CVE-2021-25489
   sources/samsung-smr-oct-2021-advisory  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=10
+CVE-2021-26085
+  sources/atlassian-confserver-67893  license unknown
+                                https://jira.atlassian.com/browse/CONFSERVER-67893
 CVE-2021-26086
   sources/atlassian-jraserver-72695  license unknown
                                 https://jira.atlassian.com/browse/JRASERVER-72695
@@ -1008,6 +1077,9 @@ CVE-2021-33045
 CVE-2021-34484
   sources/microsoft-cve-2021-34484  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34484
+CVE-2021-34486
+  sources/microsoft-cve-2021-34486  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34486
 CVE-2021-3493
   sources/canonical-usn-4917-1  license unknown
                                 https://ubuntu.com/security/notices/USN-4917-1
@@ -7160,6 +7232,9 @@ CVE-2026-15976
 CVE-2026-15978
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-cpqq-22v3-2wfm
+CVE-2026-160131
+  sources/github-ghsa-p7wx-h65w-g83r  license unknown
+                                https://github.com/advisories/GHSA-p7wx-h65w-g83r
 CVE-2026-1603
   sources/ivanti-epm-2026-02-advisory  license unknown
                                 https://hub.ivanti.com/s/article/Security-Advisory-EPM-February-2026-for-EPM-2024?language=en_US

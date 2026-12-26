@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（528）
+# 作業系統 / 系統 / DevOps（532）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (528)
+### 作業系統 / 系統 / DevOps (532)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -534,3 +534,7 @@
 | [CVE-2018-8406](../entries/2018/000000/CVE-2018-8406) 🔥 📄 | DirectX Graphics Kernel | 3.1 7.8 (NVD); 3.1 7.8 (CISA-ADP); 3.0 7.8 (GHSA); 2.0 7.2 (NVD v2) | Windows 10（1507／1607／1703／1709／1803）、Windows Server 2016 與 Server 1709／1803，2018 年 8 月安全更新之前 | 2018 年 8 月安全更新（KB4343885／KB4343887／KB4343892／KB4343897／KB4343909，依版本而定；MSRC API 未給 fixedBuildNumber） |
 | [CVE-2018-8440](../entries/2018/000000/CVE-2018-8440) 🔥 📄 | Windows ALPC | 3.1 7.8 (NVD); 3.1 7.8 (CISA-ADP); 3.0 7.8 (GHSA); 2.0 7.2 (NVD v2) | Windows 7 SP1、8.1、RT 8.1、10（1607／1703／1709／1803）、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016 與 Server 1709／1803，2018 年 9 月安全更新之前 | 2018 年 9 月安全更新（KB4457128／KB4457129／KB4457131／KB4457132／KB4457135／KB4457138／KB4457140／KB4457142／KB4457143／KB4457144／KB4457145／KB4457984／KB4458010，依版本而定；MSRC API 未給 fixedBuildNumber） |
 | [CVE-2021-34486](../entries/2021/030000/CVE-2021-34486) 🔥 📄 | Windows Event Tracing | 3.1 7.8 (Microsoft); 3.1 7.8 (NVD); 3.1 7.8 (GHSA); 2.0 4.6 (NVD v2) | Windows 10 1809／1909／2004／20H2／21H1 與 Windows Server 2019／2004／20H2，修復組建之前（1809 與 Server 2019 低於 10.0.17763.2114、1909 低於 10.0.18363.1734、2004 與 Server 2004 低於 10.0.19041.1165、20H2 與 Server 20H2 低於 10.0.19042.1165、21H1 低於 10.0.19043.1165） | 2021 年 8 月安全更新 KB5005030（1809／Server 2019）、KB5005031（1909）、KB5005033（2004／20H2／21H1 與 Server 2004／20H2），組建達上列界限或更高 |
+| [CVE-2013-3660](../entries/2013/000000/CVE-2013-3660) 🔥 📄 | Microsoft Windows | 3.1 7.8 (NVD／GHSA); 2.0 6.9 (NVD) | Microsoft Windows XP SP3、Windows XP Professional x64 Edition SP2、Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2、Windows Server 2008 R2 SP1、Windows 7 SP1、Windows 8、Windows Server 2012 與 Windows RT 的 win32k.sys 核心模式驅動程式（MS13-053 受影響清單；NVD 描述另概括為 Windows XP SP2/SP3 等版本） | 安裝 MS13-053 安全更新 KB2850851 並重新啟動；通告以 KB 編號而非 Windows 版本號標示修復界限 |
+| [CVE-2015-2426](../entries/2015/000000/CVE-2015-2426) 🔥 📄 | Microsoft Windows | 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.3 (Primary) | Windows Vista SP2、Windows Server 2008 SP2 與 2008 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 與 2012 R2、Windows RT 與 RT 8.1（Windows Adobe Type Manager Library，atmfd.dll） | MS15-078 更新 KB3079904 |
+| [CVE-2016-0040](../entries/2016/000000/CVE-2016-0040) 🔥 📄 | Microsoft Windows | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.0 7.8 (GHSA); 2.0 7.2 (Primary) | Windows Vista SP2、Windows Server 2008 SP2 與 2008 R2 SP1、Windows 7 SP1 | MS16-014 更新 KB3126593 |
+| [CVE-2016-0151](../entries/2016/000000/CVE-2016-0151) 🔥 📄 | Microsoft Windows | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.0 7.8 (GHSA); 2.0 7.2 (Primary) | Windows 8.1、Windows RT 8.1、Windows Server 2012 與 2012 R2、Windows 10（1507 與 1511 版） | MS16-048 更新 KB3146723（Windows 10 累積更新 KB3147461／1511 版 KB3147458） |

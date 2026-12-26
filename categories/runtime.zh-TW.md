@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1202）
+# 運行環境 / 框架 / 瀏覽器（1210）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1202)
+### 運行環境 / 框架 / 瀏覽器 (1210)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1208,3 +1208,11 @@
 | [CVE-2017-0037](../entries/2017/000000/CVE-2017-0037) 🔥 📄 | Microsoft Edge and Internet Explorer | 3.1 8.1 (NVD); 3.1 8.1 (NVD); 3.0 8.1 (GHSA); 2.0 7.6 (NVD) | Internet Explorer 10、Internet Explorer 11、Microsoft Edge（EdgeHTML 版）（MSRC 受影響產品表口徑；NVD 描述寫 Internet Explorer 10 與 11 及 Microsoft Edge，但 NVD CPE 僅列 internet_explorer 11 與 edge，口徑衝突並列）。 | 2017 年 3 月安全更新，依產品 KB4012204、KB4012216、KB4012217、KB4012606、KB4013198、KB4013429（MSRC 受影響產品表口徑，逐產品對應 KB 以通告表為準）。 |
 | [CVE-2017-0059](../entries/2017/000000/CVE-2017-0059) 🔥 📄 | Microsoft Internet Explorer | 3.1 4.3 (NVD); 3.1 4.3 (NVD); 3.0 4.3 (GHSA); 2.0 4.3 (NVD) | Internet Explorer 9、10、11（MSRC 受影響產品表僅列此三產品，依 Windows 版本分列 KB；NVD CPE 為 internet_explorer 9/10/11 並列多個 Windows 宿主版本）。 | 2017 年 3 月安全更新，依產品 KB4012204、KB4012215、KB4012216、KB4012217、KB4012606、KB4013198、KB4013429（MSRC 受影響產品表口徑，逐產品對應 KB 以通告表為準）。 |
 | [CVE-2026-160131](../entries/2026/160000/CVE-2026-160131) 📄 | @smenikdov/libreoffice-convert | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA / VulnCheck Secondary) | @smenikdov/libreoffice-convert 1.0.6 之前（GHSA 摘要口徑；通告 vulnerabilities 為空、無 patched_versions 欄位） | 1.0.6（GHSA 摘要與 v1.0.6 release 引用；修復 commit 87a69ce100c0ce14915982ada0931fa441232a9a） |
+| [CVE-2012-5076](../entries/2012/000000/CVE-2012-5076) 🔥 📄 | Oracle Java SE | 3.1 9.8 (NVD／GHSA); 2.0 10.0 (NVD／Oracle CPU 風險矩陣) | Oracle Java SE JDK／JRE 7 Update 7 及更早版本（Oracle CPU 風險矩陣對本 CVE 的 Supported Versions Affected） | 套用 Oracle Java SE 2012 年 10 月 Critical Patch Update 或更新的累積更新；通告以受影響界限與累積 CPU 標示修復，未在正文直接列出修復版號 |
+| [CVE-2013-1690](../entries/2013/000000/CVE-2013-1690) 🔥 📄 | Mozilla Firefox, Firefox ESR, Thunderbird, Thunderbird ESR, and SeaMonkey | 3.1 8.8 (NVD／GHSA); 2.0 9.3 (NVD) | Mozilla Firefox 22.0 之前、Firefox ESR 17.x（17.0.7 之前）、Thunderbird 17.0.7 之前、Thunderbird ESR 17.x（17.0.7 之前）；Mozilla 通告另列 SeaMonkey（2.19 之前修復） | Firefox 22、Firefox ESR 17.0.7、SeaMonkey 2.19、Thunderbird 17.0.7 或 Thunderbird ESR 17.0.7（或更新版本） |
+| [CVE-2013-2465](../entries/2013/000000/CVE-2013-2465) 🔥 📄 | Oracle Java SE | 3.1 9.8 (NVD／GHSA); 2.0 10.0 (NVD／Oracle CPU 風險矩陣) | Oracle Java SE JDK／JRE 7 Update 21 及更早版本、6 Update 45 及更早版本、5.0 Update 45 及更早版本；NVD 另列 OpenJDK 7 | 套用 Oracle Java SE 2013 年 6 月 Critical Patch Update 或更新的累積更新；通告以受影響界限與累積 CPU 標示修復，未在正文直接列出各分支修復版號 |
+| [CVE-2013-2551](../entries/2013/000000/CVE-2013-2551) 🔥 📄 | Microsoft Internet Explorer | 3.1 8.8 (NVD／GHSA); 2.0 9.3 (NVD) | Microsoft Internet Explorer 6、7、8、9 與 10（MS13-037 所列 Windows 用戶端與伺服器組合；NVD 概括為 Internet Explorer 6 through 10） | 安裝 MS13-037 Internet Explorer 累積安全更新 KB2829530；通告以 KB 編號而非 Internet Explorer 小版本號標示修復界限 |
+| [CVE-2013-2729](../entries/2013/000000/CVE-2013-2729) 🔥 📄 | Adobe Reader and Acrobat | 3.1 9.8 (NVD／GHSA); 3.1 8.8 (NVD); 2.0 10.0 (NVD) | Adobe Reader 與 Acrobat 9.x（9.5.5 之前）、10.x（10.1.7 之前）與 11.x（11.0.03 之前） | Adobe Reader 與 Acrobat 9.5.5、10.1.7 或 11.0.03（依所用主要版本升級至對應修復版或更新版本） |
+| [CVE-2015-1770](../entries/2015/000000/CVE-2015-1770) 🔥 📄 | Microsoft Office | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.3 (Primary) | Microsoft Office 2013 SP1 與 Office 2013 RT SP1 | MS15-059 更新 KB3039749 與 KB3039782（公告 FAQ 明言同一軟體 offered 的更新應全部安裝） |
+| [CVE-2015-2419](../entries/2015/000000/CVE-2015-2419) 🔥 📄 | Internet Explorer | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.3 (Primary) | Internet Explorer 10 與 11（JScript 9 引擎） | MS15-065 更新 KB3065822 |
+| [CVE-2016-0189](../entries/2016/000000/CVE-2016-0189) 🔥 📄 | Internet Explorer | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.0 7.5 (GHSA); 2.0 7.6 (Primary) | Internet Explorer 9、10、11（JScript 5.8 與 VBScript 5.7／5.8 引擎；含 Windows Vista SP2 至 Windows 10 1511 等平臺上的 IE，IE 7 及更早版本另由 MS16-053 處理） | MS16-051 更新 KB3154070（Windows 10 累積更新 KB3156387／1511 版 KB3156421） |
