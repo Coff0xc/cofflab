@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1258）
+# 運行環境 / 框架 / 瀏覽器（1259）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1258)
+### 運行環境 / 框架 / 瀏覽器 (1259)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1264,3 +1264,4 @@
 | [CVE-2013-1675](../entries/2013/000000/CVE-2013-1675) 🔥 📄 | Firefox | 3.1 6.5 (Primary); 3.1 6.5 (Secondary); 2.0 4.3 (Primary) | Mozilla Firefox before 21.0, Firefox ESR 17.x before 17.0.6, Thunderbird before 17.0.6, and Thunderbird ESR 17.x before 17.0.6 do not properly initialize data structures for the nsDOMSVGZoomEvent::mPreviousScale and nsDOMSVGZoomEvent::mNewScale functions, which allows remote attackers to obtain sensitive information from process memory via a crafted web site. (NVD CPE vulnerable configurations: firefox < 21.0; firefox < 17.0.6; thunderbird < 17.0.6; thunderbird_esr < 17.0.6; ubuntu_linux = 12.04; ubuntu_linux = 12.10; ubuntu_linux = 13.04; debian_linux = 7.0; gluster_storage_server_for_on-premise = 2.1; enterprise_linux_desktop = 5.0; enterprise_linux_desktop = 6.0; enterprise_linux_eus = 5.9)（界限：< 21.0、< 17.0.6） | Upgrade past the affected bounds per product line (17.0.6, 21.0); apply vendor updates per KEV requiredAction |
 | [CVE-2013-3346](../entries/2013/000000/CVE-2013-3346) 🔥 📄 | Reader and Acrobat | 3.1 9.8 (Primary); 3.1 8.8 (Secondary); 2.0 10.0 (Primary) | Adobe Reader and Acrobat 9.x before 9.5.5, 10.x before 10.1.7, and 11.x before 11.0.03 allow attackers to execute arbitrary code or cause a denial of service (memory corruption) via unspecified vectors, a different vulnerability than CVE-2013-2718, CVE-2013-2719, CVE-2013-2720, CVE-2013-2721, CVE-2013-2722, CVE-2013-2723, CVE-2013-2725, CVE-2013-2726, CVE-2013-2731, CVE-2013-2732, CVE-2013-2734, CVE-2013-2735, CVE-2013-2736, CVE-2013-3337, CVE-2013-3338, CVE-2013-3339, CVE-2013-3340, and CVE-2013-3341. (NVD CPE vulnerable configurations: acrobat < 9.5.5; acrobat < 10.1.7; acrobat < 11.0.03; acrobat_reader < 9.5.5; acrobat_reader < 10.1.7; acrobat_reader < 11.0.03)（界限：< 9.5.5、< 10.1.7、< 11.0.03） | Upgrade past the affected bounds per product line (10.1.7, 11.0.03, 9.5.5); apply vendor updates per KEV requiredAction |
 | [CVE-2013-3897](../entries/2013/000000/CVE-2013-3897) 🔥 📄 | Internet Explorer | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 9.3 (Primary) | Use-after-free vulnerability in the CDisplayPointer class in mshtml.dll in Microsoft Internet Explorer 6 through 11 allows remote attackers to execute arbitrary code or cause a denial of service (memory corruption) via crafted JavaScript code that uses the onpropertychange event handler, as exploited in the wild in September and October 2013, aka "Internet Explorer Memory Corruption Vulnerability." (NVD CPE vulnerable configurations: internet_explorer = 6; internet_explorer = 7; internet_explorer = 8; internet_explorer = 9; internet_explorer = 10; internet_explorer = 11) | Apply vendor updates per KEV requiredAction; no single fixed version stated in the NVD/GHSA records checked |
+| [GHSA-h7vp-6jqg-xxgm](../entries/ghsa/GHSA-h7vp-6jqg-xxgm) 🦠 📄 | epismo (npm) | unknown | epismo = 1.42.0 | 無修復版 |

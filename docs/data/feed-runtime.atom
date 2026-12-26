@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-26T19:48:18Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-26T19:53:49Z</updated>
 <entry><title>GHSA-v5mq-w32q-3jmg httpfetch (PyPI)</title><id>urn:cofflab:GHSA-v5mq-w32q-3jmg</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-v5mq-w32q-3jmg"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>GHSA-h7vp-6jqg-xxgm epismo (npm)</title><id>urn:cofflab:GHSA-h7vp-6jqg-xxgm</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-h7vp-6jqg-xxgm"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-4jfx-7h3v-m2v4 oh-my-gigabytes-win32-x64 (npm)</title><id>urn:cofflab:GHSA-4jfx-7h3v-m2v4</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-4jfx-7h3v-m2v4"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160203 Project Zomboid</title><id>urn:cofflab:CVE-2026-160203</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160203"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160131 @smenikdov/libreoffice-convert</title><id>urn:cofflab:CVE-2026-160131</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160131"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>GHSA-6vh8-p8w5-5x5q adalflow (PyPI)</title><id>urn:cofflab:GHSA-6vh8-p8w5-5x5q</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-6vh8-p8w5-5x5q"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-5cp2-4275-j6mq adalflow-common (PyPI)</title><id>urn:cofflab:GHSA-5cp2-4275-j6mq</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-5cp2-4275-j6mq"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-3m7w-2497-pfq6 bitget-wallet-skill-cli (PyPI)</title><id>urn:cofflab:GHSA-3m7w-2497-pfq6</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-3m7w-2497-pfq6"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
-<entry><title>CVE-2023-32409 WebKit</title><id>urn:cofflab:CVE-2023-32409</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-32409"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 </feed>

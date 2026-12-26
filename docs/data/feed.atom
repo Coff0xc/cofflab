@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab latest entries</title><id>urn:cofflab:feed:cofflab latest entries</id><updated>2026-12-26T19:48:18Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab latest entries</title><id>urn:cofflab:feed:cofflab latest entries</id><updated>2026-12-26T19:53:49Z</updated>
 <entry><title>GHSA-v5mq-w32q-3jmg httpfetch (PyPI)</title><id>urn:cofflab:GHSA-v5mq-w32q-3jmg</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-v5mq-w32q-3jmg"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>GHSA-h7vp-6jqg-xxgm epismo (npm)</title><id>urn:cofflab:GHSA-h7vp-6jqg-xxgm</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-h7vp-6jqg-xxgm"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-4jfx-7h3v-m2v4 oh-my-gigabytes-win32-x64 (npm)</title><id>urn:cofflab:GHSA-4jfx-7h3v-m2v4</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-4jfx-7h3v-m2v4"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160203 Project Zomboid</title><id>urn:cofflab:CVE-2026-160203</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160203"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160131 @smenikdov/libreoffice-convert</title><id>urn:cofflab:CVE-2026-160131</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160131"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2019-1322 Microsoft Windows</title><id>urn:cofflab:CVE-2019-1322</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-1322"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-1315 Windows Error Reporting Manager</title><id>urn:cofflab:CVE-2019-1315</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-1315"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2019-12991 Citrix SD-WAN and NetScaler SD-WAN</title><id>urn:cofflab:CVE-2019-12991</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-12991"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2019-12989 Citrix SD-WAN and NetScaler SD-WAN</title><id>urn:cofflab:CVE-2019-12989</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-12989"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 </feed>

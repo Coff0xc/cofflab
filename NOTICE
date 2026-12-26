@@ -1,17 +1,26 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4034 entries, 4125 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4077 entries, 4168 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
 are listed as "license unknown".
 
+CVE-2002-0367
+  sources/microsoft-windows-cve-2002-0367  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2002/ms02-024
+CVE-2004-0210
+  sources/microsoft-windows-cve-2004-0210  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2004/ms04-020
 CVE-2004-1464
   sources/cisco-sa-20040827-telnet-advisory  license unknown
                                 https://archives-cert.univ-amu.fr/2004/certmsgVULN371
 CVE-2005-2773
   sources/hp-openview-ghsa-xqgm-4493-f736  license unknown
                                 https://github.com/advisories/GHSA-xqgm-4493-f736
+CVE-2006-1547
+  sources/apache-struts-1-cve-2006-1547  license unknown
+                                http://issues.apache.org/bugzilla/show_bug.cgi?id=38534
 CVE-2006-2492
   sources/microsoft-ms06-027    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2006/ms06-027
@@ -30,6 +39,12 @@ CVE-2008-0015
 CVE-2008-0655
   sources/adobe-apsa08-01       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa08-01.html
+CVE-2008-2992
+  sources/adobe-acrobat-and-reader-cve-2008-2992  license unknown
+                                http://download.oracle.com/sunalerts/1019937.1.html
+CVE-2008-3431
+  sources/oracle-virtualbox-cve-2008-3431  license unknown
+                                http://sunsolve.sun.com/search/document.do?assetkey=1-66-240095-1
 CVE-2008-4128
   sources/cisco-ios-eol-notice  license unknown
                                 https://www.cisco.com/c/en/us/obsolete/ios-nx-os-software/cisco-ios-software-releases-12-4-mainline.html
@@ -51,6 +66,9 @@ CVE-2009-0563
 CVE-2009-0927
   sources/adobe-reader-ghsa-wr9v-3qgm-q33g  license unknown
                                 https://github.com/advisories/GHSA-wr9v-3qgm-q33g
+CVE-2009-1123
+  sources/microsoft-windows-cve-2009-1123  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-025
 CVE-2009-1151
   sources/phpmyadmin-phpmyadmin-pmasa-2009-3  license unknown
                                 https://www.phpmyadmin.net/security/PMASA-2009-3/
@@ -63,6 +81,9 @@ CVE-2009-1862
 CVE-2009-2055
   sources/cisco-ios-xr-ghsa-2j56-f322-jxrm  license unknown
                                 https://github.com/advisories/GHSA-2j56-f322-jxrm
+CVE-2009-3129
+  sources/microsoft-excel-cve-2009-3129  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-067
 CVE-2009-3459
   sources/adobe-advisory        license unknown
                                 https://web.archive.org/web/20120324170253/http://www.adobe.com/support/security/bulletins/apsb09-15.html
@@ -75,6 +96,12 @@ CVE-2009-3960
 CVE-2009-4324
   sources/adobe-apsa09-07       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa09-07.html
+CVE-2010-0188
+  sources/adobe-reader-and-acrobat-cve-2010-0188  license unknown
+                                http://www.adobe.com/support/security/bulletins/apsb10-07.html
+CVE-2010-0232
+  sources/microsoft-windows-cve-2010-0232  license unknown
+                                http://www.microsoft.com/technet/security/advisory/979682.mspx
 CVE-2010-0249
   sources/microsoft-advisory    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/SecurityAdvisories/2010/979352
@@ -93,6 +120,9 @@ CVE-2010-1297
 CVE-2010-1428
   sources/redhat-rhsa-2010-0379  license unknown
                                 https://rhn.redhat.com/errata/RHSA-2010-0379.html
+CVE-2010-1871
+  sources/red-hat-jboss-seam-2-cve-2010-1871  license unknown
+                                http://www.redhat.com/support/errata/RHSA-2010-0564.html
 CVE-2010-2568
   sources/microsoft-ms10-046    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-046
@@ -108,6 +138,9 @@ CVE-2010-2883
 CVE-2010-3035
   sources/cisco-ios-xr-cisco-sa-20100827-bgp  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20100827-bgp
+CVE-2010-3333
+  sources/microsoft-office-cve-2010-3333  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2010/ms10-087
 CVE-2010-3765
   sources/mozilla-firefox-cve-2010-3765  license unknown
                                 https://www.mozilla.org/en-US/security/advisories/mfsa2010-73
@@ -126,15 +159,24 @@ CVE-2010-4345
 CVE-2010-4398
   sources/microsoft-ms11-011    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-011
+CVE-2010-5326
+  sources/sap-netweaver-cve-2010-5326  license unknown
+                                http://service.sap.com/sap/support/notes/1445998
 CVE-2010-5330
   sources/ubiquiti-airos-security-exploit-updated-firmware  license unknown
                                 https://community.ubnt.com/t5/airMAX-General-Discussion/AirOS-Security-Exploit-Updated-Firmware/td-p/212974
 CVE-2011-0609
   sources/adobe-apsa11-01       license unknown
                                 http://www.adobe.com/support/security/advisories/apsa11-01.html
+CVE-2011-0611
+  sources/adobe-flash-player-cve-2011-0611  license unknown
+                                http://www.adobe.com/support/security/advisories/apsa11-02.html
 CVE-2011-1823
   sources/google-android-vold   license unknown
                                 https://android.googlesource.com/platform/system/vold/+/c51920c82463b240e2be0430849837d6fdc5352e
+CVE-2011-1889
+  sources/microsoft-forefront-threat-management-gateway-tmg-cve-2011-1889  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-040
 CVE-2011-2005
   sources/microsoft-ms11-080    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-080
@@ -144,12 +186,24 @@ CVE-2011-2462
 CVE-2011-3402
   sources/microsoft-windows-cve-2011-3402  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2011/ms11-087
+CVE-2011-3544
+  sources/oracle-java-se-jdk-and-jre-cve-2011-3544  license unknown
+                                http://rhn.redhat.com/errata/RHSA-2013-1455.html
 CVE-2011-4723
   sources/cisa-kev              license unknown
                                 https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2011-4723
 CVE-2012-0151
   sources/microsoft-ms12-024    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-024
+CVE-2012-0158
+  sources/microsoft-mscomctl-ocx-cve-2012-0158  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-027
+CVE-2012-0391
+  sources/apache-struts-2-cve-2012-0391  license unknown
+                                http://struts.apache.org/2.x/docs/s2-008.html
+CVE-2012-0507
+  sources/oracle-java-se-cve-2012-0507  license unknown
+                                http://rhn.redhat.com/errata/RHSA-2012-0508.html
 CVE-2012-0518
   sources/oracle-cpu-oct-2012   license unknown
                                 http://www.oracle.com/technetwork/topics/security/cpuoct2012-1515893.html
@@ -159,15 +213,24 @@ CVE-2012-0754
 CVE-2012-0767
   sources/adobe-apsb12-03       license unknown
                                 http://www.adobe.com/support/security/bulletins/apsb12-03.html
+CVE-2012-1535
+  sources/adobe-flash-player-cve-2012-1535  license unknown
+                                http://rhn.redhat.com/errata/RHSA-2012-1203.html
 CVE-2012-1710
   sources/oracle-cpu-apr-2012   license unknown
                                 http://www.oracle.com/technetwork/topics/security/cpuapr2012-366314.html
+CVE-2012-1723
+  sources/oracle-java-se-cve-2012-1723  license unknown
+                                http://rhn.redhat.com/errata/RHSA-2012-0734.html
 CVE-2012-1823
   sources/php-cgi-20120503-release  license unknown
                                 https://www.php.net/archive/2012.php#id2012-05-03-1
 CVE-2012-1854
   sources/microsoft-ms12-046    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-046
+CVE-2012-1856
+  sources/microsoft-office-cve-2012-1856  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-060
 CVE-2012-1889
   sources/microsoft-ms12-043    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-043
@@ -180,6 +243,12 @@ CVE-2012-2034
 CVE-2012-2539
   sources/microsoft-ms12-079    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2012/ms12-079
+CVE-2012-3152
+  sources/oracle-fusion-middleware-cve-2012-3152  license unknown
+                                http://www.oracle.com/technetwork/topics/security/cpuoct2012-1515893.html
+CVE-2012-4681
+  sources/oracle-java-se-cve-2012-4681  license unknown
+                                http://rhn.redhat.com/errata/RHSA-2012-1225.html
 CVE-2012-4792
   sources/microsoft-advisory    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-008
@@ -210,6 +279,15 @@ CVE-2013-0629
 CVE-2013-0631
   sources/adobe-coldfusion-ghsa-g47v-r4wh-wjrq  license unknown
                                 https://github.com/advisories/GHSA-g47v-r4wh-wjrq
+CVE-2013-0632
+  sources/adobe-coldfusion-cve-2013-0632  license unknown
+                                http://www.adobe.com/support/security/advisories/apsa13-01.html
+CVE-2013-0640
+  sources/adobe-reader-and-acrobat-cve-2013-0640  license unknown
+                                http://blogs.adobe.com/psirt/2013/02/adobe-reader-and-acrobat-vulnerability-report.html
+CVE-2013-0641
+  sources/adobe-reader-cve-2013-0641  license unknown
+                                http://blogs.adobe.com/psirt/2013/02/adobe-reader-and-acrobat-vulnerability-report.html
 CVE-2013-0643
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rv96-qgg3-4gv7
@@ -219,6 +297,12 @@ CVE-2013-0648
 CVE-2013-1331
   sources/microsoft-ms13-051    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-051
+CVE-2013-1347
+  sources/microsoft-internet-explorer-cve-2013-1347  license unknown
+                                http://technet.microsoft.com/security/advisory/2847140
+CVE-2013-1675
+  sources/mozilla-firefox-cve-2013-1675  license unknown
+                                http://rhn.redhat.com/errata/RHSA-2013-0820.html
 CVE-2013-1690
   sources/mozilla-mfsa2013-53   license unknown
                                 http://www.mozilla.org/security/announce/2013/mfsa2013-53.html
@@ -249,6 +333,9 @@ CVE-2013-2729
 CVE-2013-3163
   sources/microsoft-ms13-055-advisory  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-055
+CVE-2013-3346
+  sources/adobe-reader-and-acrobat-cve-2013-3346  license unknown
+                                http://www.adobe.com/support/security/bulletins/apsb13-15.html
 CVE-2013-3660
   sources/microsoft-ms13-053    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-053
@@ -258,6 +345,9 @@ CVE-2013-3893
 CVE-2013-3896
   sources/microsoft-ms13-087    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-087
+CVE-2013-3897
+  sources/microsoft-internet-explorer-cve-2013-3897  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-080
 CVE-2013-3918
   sources/microsoft-windows-cve-2013-3918  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-090
@@ -618,6 +708,12 @@ CVE-2017-11317
 CVE-2017-11357
   sources/telerik-radasyncupload-idor-advisory  license unknown
                                 https://docs.telerik.com/devtools/aspnet-ajax/knowledge-base/asyncupload-insecure-direct-object-reference
+CVE-2017-12240
+  sources/cisco-ios-dhcp-relay-rce-12240  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-dhcp
+CVE-2017-12319
+  sources/cisco-ios-xe-bgp-evpn-dos-12319  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20171103-bgp
 CVE-2017-12615
   sources/apache-tomcat-security-7  license unknown
                                 https://tomcat.apache.org/security-7.html
@@ -672,8 +768,35 @@ CVE-2017-6316
 CVE-2017-6334
   sources/netgear-dgn2200-psv-2017-0739  license unknown
                                 https://kb.netgear.com/000037343/Security-Advisory-for-Remote-Command-Execution-and-CSRF-Vulnerabilities-on-DGN2200
+CVE-2017-6627
+  sources/cisco-ios-udp-dos-6627  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170906-ios-udp
+CVE-2017-6663
+  sources/cisco-ios-autonomic-dos-6663  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170726-anidos
+CVE-2017-6736
+  sources/cisco-ios-snmp-rce-6736  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170629-snmp
+CVE-2017-6737
+  sources/cisco-ios-snmp-rce-6737  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170629-snmp
+CVE-2017-6738
+  sources/cisco-ios-snmp-6738   license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170629-snmp
+CVE-2017-6739
+  sources/cisco-ios-snmp-6739   license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170629-snmp
+CVE-2017-6740
+  sources/cisco-ios-snmp-6740   license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170629-snmp
 CVE-2017-6742
   sources/cisco-sa-20170629-snmp-advisory  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170629-snmp
+CVE-2017-6743
+  sources/cisco-ios-snmp-6743   license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170629-snmp
+CVE-2017-6744
+  sources/cisco-ios-snmp-6744   license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170629-snmp
 CVE-2017-6862
   sources/netgear-psv-2016-0261  license unknown
@@ -690,6 +813,9 @@ CVE-2017-7921
 CVE-2017-8291
   sources/redhat-rhsa-2017-1230  license unknown
                                 https://access.redhat.com/errata/RHSA-2017:1230
+CVE-2017-8540
+  sources/ghsa-microsoft-malware-protection-engine-8540  license unknown
+                                https://github.com/advisories/GHSA-342q-x494-83vw
 CVE-2017-8543
   sources/microsoft-cve-2017-8543  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-8543
@@ -11385,6 +11511,9 @@ GHSA-h782-p36q-v9cj
 GHSA-h78j-2w5m-fgmj
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-h78j-2w5m-fgmj
+GHSA-h7vp-6jqg-xxgm
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-h7vp-6jqg-xxgm
 GHSA-h89w-2wv3-jr5c
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-h89w-2wv3-jr5c
