@@ -1,8 +1,8 @@
-# Web / CMS（935）
+# Web / CMS（936）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (935)
+### Web / CMS (936)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -941,3 +941,4 @@
 | [CVE-2019-10068](../entries/2019/010000/CVE-2019-10068) 🔥 📄 | Kentico Xperience | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.0 9.8 (GHSA); 2.0 7.5 (Primary) | NVD 口徑為 Kentico 12.0.x before 12.0.15、11.0.x before 11.0.48、10.0.x before 10.0.52 與 9.x 版本，CPE 另細分為 9.0.0–9.0.51（含）、10.0.0–<10.0.52、11.0.0–<11.0.48、12.0.0–<12.0.15；廠商熱修復頁口徑為 Found in version 9.0 - 12.0.14（12.x 節）、9.0 - 11.0.47（11.x 節）、9.0 - 10.0.51（10.x 節）（衝突並列，不合併） | 12.0.15（Fixed date 3/22/2019）、11.0.48（Fixed date 4/4/2019）、10.0.52（Fixed date 4/10/2019）；9.x 分支 inconclusive（廠商頁面三節均註 Found in version 起於 9.0，惟未見 9.x 專屬修復版本條目，NVD CPE 將 9.0.51 列為受影響含界，不編造 9.x 修復版） |
 | [CVE-2019-2616](../entries/2019/000000/CVE-2019-2616) 🔥 📄 | Oracle BI Publisher | 3.1 7.2 (Primary); 3.1 7.2 (Secondary); 3.1 7.2 (GHSA); 3.0 7.2 (Oracle); 2.0 6.4 (Primary) | 廠商與 NVD 口徑一致，Oracle Fusion Middleware 之 BI Publisher（formerly XML Publisher）組件、子組件 BI Publisher Security，受影響支援版本 11.1.1.9.0、12.2.1.3.0、12.2.1.4.0，經 HTTP 未驗證網路存取 | inconclusive（廠商通告未給修復版本號，僅列入 April 2019 Critical Patch Update，修復修補程式經 Patch Availability Document／MOS 發布，本輪未抓到公開修復版本號，不編造） |
 | [CVE-2019-6340](../entries/2019/000000/CVE-2019-6340) 🔥 📄 | Drupal Core | 3.1 8.1 (Primary); 3.1 8.1 (Secondary); 3.0 8.1 (GHSA); 2.0 6.8 (Primary) | 廠商口徑 >= 8.0.0 <8.5.11 或 >=8.6.0 <8.6.10，且須啟用 RESTful Web Services（rest）模組並允許 GET/PATCH/POST，或啟用 JSON:API（Drupal 8）、Services／RESTful Web Services（Drupal 7）等其他網路服務模組；NVD 描述口徑為 Drupal 8.5.x before 8.5.11 與 8.6.x before 8.6.10、rest 模組允許 PATCH 或 POST（未提 GET），CPE 為 8.5.0–<8.5.11 與 8.6.0–<8.6.10；GHSA 口徑另列 drupal/core 與 drupal/drupal >=7.0.0 <7.62.0、>=8.0.0 <8.5.11、>=8.6.0 <8.6.10（衝突並列，不合併） | Drupal 8.6.10（8.6.x）；Drupal 8.5.11（8.5.x 或更早）；廠商註明 Drupal 7 無須核心更新，但若干 Drupal 7 貢獻模組須更新，8.5.x 之前版本已終止支援 |
+| [CVE-2014-6287](../entries/2014/000000/CVE-2014-6287) 🔥 📄 | HTTP File Server (HFS) | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | NVD／GHSA 口徑為 Rejetto HTTP File Server（HFS／HttpFileServer）2.3x、2.3c 之前版本（NVD CPE 為 2.3 起、2.3c 之前），parserLib.pas 之 findMacroMarker 函式 | 2.3c（NVD／GHSA 以「before 2.3c」界定受影響範圍，推定 2.3c 為首個修復版；無廠商通告正文核實，修復版確認層級為 inconclusive） |

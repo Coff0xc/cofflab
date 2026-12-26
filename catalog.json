@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T11:52:13Z",
+  "generated": "2026-12-26T12:43:58Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3947,
+  "entries": 3959,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 11.0,
-    "kev_disclosed_to_added_n": 1350,
-    "kev_population": 1350,
+    "kev_disclosed_to_added_median_days": 10.0,
+    "kev_disclosed_to_added_n": 1362,
+    "kev_population": 1362,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1313,
-    "wild_missing_dates": 1139
+    "wild_population": 1325,
+    "wild_missing_dates": 1151
   },
   "items": [
     {
@@ -98346,6 +98346,137 @@
       },
       "buildable": true,
       "env_ref": "drupal-core"
+    },
+    {
+      "id": "CVE-2014-6287",
+      "product": {
+        "en": "HTTP File Server (HFS)",
+        "zh-TW": "HTTP File Server (HFS)"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary)",
+      "affected": "NVD／GHSA 口徑為 Rejetto HTTP File Server（HFS／HttpFileServer）2.3x、2.3c 之前版本（NVD CPE 為 2.3 起、2.3c 之前），parserLib.pas 之 findMacroMarker 函式",
+      "fixed": "2.3c（NVD／GHSA 以「before 2.3c」界定受影響範圍，推定 2.3c 為首個修復版；無廠商通告正文核實，修復版確認層級為 inconclusive）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2014/000000/CVE-2014-6287",
+      "mitigation": {
+        "patch": "升級至 HFS 2.3c 或更新（依 NVD／GHSA 界限推定，未經廠商通告核實）",
+        "workaround": "無（廠商未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "rejetto-hfs-ghsa-2hx5-63mq-crfj",
+          "upstream": "https://github.com/advisories/GHSA-2hx5-63mq-crfj",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.3c"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "http-file-server-hfs"
     },
     {
       "id": "CVE-2026-40217",
@@ -222755,6 +222886,725 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2013-4810",
+      "product": {
+        "en": "ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management",
+        "zh-TW": "ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary)",
+      "affected": "NVD／GHSA 口徑為 HP ProCurve Manager（PCM）3.20 與 4.0、PCM+ 3.20 與 4.0、Identity Driven Manager（IDM）4.0 與 Application Lifecycle Management，EJBInvokerServlet 與 JMXInvokerServlet；ZDI 口徑列受影響產品為 Application Lifecycle Management 與 PCM Plus（並列，不合併）；NVD CPE 未列 IDM（並列，不合併）",
+      "fixed": "inconclusive（廠商通告頁本輪抓取連線被關閉未核到正文，ZDI 僅稱 HP 已發布更新並連結廠商文件 emr_na-c03897409，未給修復版本號，不編造）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2013/000000/CVE-2013-4810",
+      "mitigation": {
+        "patch": "套用 HP 已發布之更新（ZDI 稱 Hewlett-Packard has issued an update to correct this vulnerability，詳見廠商文件 emr_na-c03897409；修復版本號 inconclusive）",
+        "workaround": "無（廠商未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "hp-procurve-manager-ghsa-mm58-72w4-25hp",
+          "upstream": "https://github.com/advisories/GHSA-mm58-72w4-25hp",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2013-5223",
+      "product": {
+        "en": "DSL-2760U Gateway",
+        "zh-TW": "DSL-2760U Gateway"
+      },
+      "score": "3.1 5.4 (Primary); 3.1 5.4 (Secondary); 3.1 5.4 (GHSA); 2.0 3.5 (Primary)",
+      "affected": "NVD／GHSA 口徑為 D-Link DSL-2760U Gateway（Rev. E1）多處跨站腳本，含 sntpcfg.cgi 之 ntpServer1、ddnsmngr.cmd 與 todmngr.tod 之 username、urlfilter.cmd 之 TodUrlAdd 等共 16 處參數；廠商口徑列 DSL-2760U E1、韌體 v1.12 之前全部版本；NVD CPE 口徑為 dsl-2760u_firmware 1.12 之前（並列，不合併）",
+      "fixed": "DSL-2760U（E1）韌體 v1.12（廠商表格 New FW Version 口徑）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.4,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 5.4,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 5.4,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 3.5,
+          "vector": "AV:N/AC:M/Au:S/C:N/I:P/A:N",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "xss"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2013/000000/CVE-2013-5223",
+      "mitigation": {
+        "patch": "更新 DSL-2760U（E1）韌體至 v1.12（更新前先確認硬體版本）",
+        "workaround": "無（廠商未發布暫時替代方案；廠商稱利用須受害管理員具已登入管理工作階段並被誘使點擊攻擊者連結、瀏覽惡意網站或遭中間人攻擊，範圍較窄）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "d-link-dsl-2760u-sap10002",
+          "upstream": "https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10002",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.12"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 5.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.4,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 5.4,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 5.4,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 3.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:S/C:N/I:P/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2015-0666",
+      "product": {
+        "en": "Cisco Prime Data Center Network Manager (DCNM)",
+        "zh-TW": "Cisco Prime Data Center Network Manager (DCNM)"
+      },
+      "score": "3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 7.8 (Primary)",
+      "affected": "廠商口徑為 Cisco Prime DCNM 6.3(1) 及之後、7.1(1) 之前（Windows 與 Linux 平臺均受影響）；NVD／GHSA 描述僅稱 DCNM 7.1(1) 之前，NVD CPE 口徑為 prime_data_center_network_manager 至 7.0(2)（含）並逐一列 6.3(1)、6.3(2)、7.0(1)（衝突並列，不合併）",
+      "fixed": "Cisco DCNM Software 7.1(1)（廠商通告明載 first resolved in 7.1(1)）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:N/A:N",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-0666",
+      "mitigation": {
+        "patch": "升級 Cisco Prime DCNM 至 7.1(1) 或更新版本",
+        "workaround": "無（廠商明言 There are no workarounds that mitigate this vulnerability）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-prime-dcnm-cisco-sa-20150401-dcnm",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20150401-dcnm",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "7.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2015-1187",
+      "product": {
+        "en": "D-Link DIR-626L/DIR-636L/DIR-808L/DIR-810L/DIR-820L/DIR-826L/DIR-830L/DIR-836L, DIR-651, TRENDnet TEW-731BR",
+        "zh-TW": "D-Link DIR-626L/DIR-636L/DIR-808L/DIR-810L/DIR-820L/DIR-826L/DIR-830L/DIR-836L, DIR-651, TRENDnet TEW-731BR"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.0 9.8 (GHSA); 2.0 10.0 (Primary)",
+      "affected": "廠商 SAP10052 口徑為 DIR-626L Ax v1.04b04_Beta 及之前、DIR-636L Ax v1.04 及之前、DIR-808L Ax v1.03b05 及之前（Bx 不受影響）、DIR-810L Ax v1.01b04 及之前與 Bx v2.02b01 及之前、DIR-820L Ax v1.05B03 及之前與 Bx v2.01b02 及之前、DIR-826L Ax v1.00b23 及之前、DIR-830L Ax v1.00b07 及之前、DIR-836L Ax v1.01b03 及之前；NVD／GHSA 描述僅稱多款 D-Link 與 TRENDnet 設備之 ping 工具，NVD CPE 另列 DIR-651 韌體 1.10na b02 與 TRENDnet TEW-731BR 韌體 2.01 b01，未見於廠商表（衝突並列，不合併）",
+      "fixed": "廠商表列 DIR-626L Rev Ax v1.05b01、DIR-636L Rev Ax v1.05b09、DIR-808L Rev Ax v1.04b01、DIR-810L Rev Ax v1.03b01／Rev Bx v2.04b01、DIR-820L Rev Ax v1.06b01（中國版 v1.02b01）／Rev Bx v2.03b01（中國版 v2.02b01）、DIR-826L Rev Ax v1.06b01、DIR-830L Rev Ax v1.01b02、DIR-836L Rev Ax v1.04b11；DIR-651 與 TRENDnet TEW-731BR 修復版 inconclusive，KEV 要求停用斷線",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-1187",
+      "mitigation": {
+        "patch": "依型號與硬體版本升級至 fixed 欄位所列修復韌體；已停產設備依 KEV 停用斷線",
+        "workaround": "停用遠端管理存取（廠商稱該功能預設關閉，啟用時才暴露於網際網路攻擊；區域網路側與 CSRF drive-by 途徑仍存在）",
+        "detection": "檢查路由器設備歷史紀錄有無未授權存取（廠商建議原文核實）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "d-link-sap10052",
+          "upstream": "http://securityadvisories.dlink.com/security/publication.aspx?name=SAP10052",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.04"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.03b05"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.01b04"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.02b01"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.05B03"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.01b02"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.00b23"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.00b07"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.01b03"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2015-3035",
+      "product": {
+        "en": "TP-Link Archer C5/C7/C8/C9, TL-WDR3500/WDR3600/WDR4300, TL-WR740N/WR741ND/WR841N/WR841ND",
+        "zh-TW": "TP-Link Archer C5/C7/C8/C9, TL-WDR3500/WDR3600/WDR4300, TL-WR740N/WR741ND/WR841N/WR841ND"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 7.8 (Primary)",
+      "affected": "NVD／GHSA 口徑為 Archer C5 (1.2) 韌體 150317 之前、C7 (2.0) 150304 之前、C8 (1.0) 150316 之前，Archer C9 (1.0)、TL-WDR3500 (1.0)、TL-WDR3600 (1.0)、TL-WDR4300 (1.0) 韌體 150302 之前，TL-WR740N (5.0) 與 TL-WR741ND (5.0) 150312 之前，TL-WR841N (9.0／10.0) 與 TL-WR841ND (9.0／10.0) 150310 之前；NVD CPE 以各型號韌體版本上限（不含）加硬體版本逐一列示，與描述一致",
+      "fixed": "Archer C5 韌體 150317、C7 150304、C8 150316，C9／TL-WDR3500／WDR3600／WDR4300 150302，TL-WR740N／WR741ND 150312，TL-WR841N／WR841ND 150310（依型號；僅 C5 之 150317 經廠商下載頁核實明載 Fixed the directory traversal security bug，其餘型號修復版由 NVD／GHSA 之 before 界限推得，未逐一直核廠商頁）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:N/A:N",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-3035",
+      "mitigation": {
+        "patch": "依型號升級至 fixed 欄位所列韌體版本或更新版本",
+        "workaround": "無（廠商未發布暫時替代方案，本輪未直核廠商原文）",
+        "detection": "無（廠商未發布偵測方法，本輪未直核廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "tp-link-archer-ghsa-4qv6-46qm-w9fg",
+          "upstream": "https://github.com/advisories/GHSA-4qv6-46qm-w9fg",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "150317"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -332881,6 +333731,323 @@
       "env_ref": "apache-tomcat"
     },
     {
+      "id": "CVE-2014-0130",
+      "product": {
+        "en": "Ruby on Rails",
+        "zh-TW": "Ruby on Rails"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 4.3 (Primary)",
+      "affected": "NVD 口徑為 Ruby on Rails 3.2.18 之前、4.0.x 之 4.0.5 之前、4.1.x 之 4.1.1 之前版本，actionpack 之 implicit render 實作（actionpack/lib/abstract_controller/base.rb），且須啟用特定 route globbing 設定；GHSA 口徑以 actionpack gem 計為 >= 3.0.0, < 3.2.18、>= 4.0.0, < 4.0.5、>= 4.1.0, < 4.1.1；廠商公告口徑稱 Versions Affected: All Supported、Not affected: None（並列，不合併）；NVD CPE 另列 Red Hat Subscription Asset Manager 1.3.0 與更早等下游產品（並列，不合併）",
+      "fixed": "Ruby on Rails 3.2.18、4.0.5、4.1.1（廠商公告 Fixed Versions 口徑，經 oss-security 郵件存檔轉載核到；GHSA first_patched_version 同為 3.2.18／4.0.5／4.1.1）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2014/000000/CVE-2014-0130",
+      "mitigation": {
+        "patch": "升級至 Ruby on Rails 3.2.18、4.0.5 或 4.1.1（或套用廠商提供之 3-2／4-0／4-1 directory_traversal patch）",
+        "workaround": "不對 :action 參數使用 globbing 路由（將 /*action 改為 /:action）；若依賴此功能，改名路由參數並加明確 action（廠商公告口徑，經 oss-security 存檔轉載核到）",
+        "detection": "檢查應用程式 routes 檔案是否含 '*action'，有則視為受影響（廠商公告口徑，經 oss-security 存檔轉載核到）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2017-10-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "rails-actionpack-ghsa-6x85-j5j2-27jx",
+          "upstream": "https://github.com/advisories/GHSA-6x85-j5j2-27jx",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.2.18"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.0.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.1.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ruby-on-rails"
+    },
+    {
+      "id": "CVE-2016-0752",
+      "product": {
+        "en": "Ruby on Rails (Action View)",
+        "zh-TW": "Ruby on Rails (Action View)"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.0 7.5 (GHSA); 2.0 5.0 (Primary)",
+      "affected": "NVD／GHSA 口徑為 Action View 於 Rails 3.2.22.1 之前、4.0.x 與 4.1.x 於 4.1.14.1 之前、4.2.x 於 4.2.5.1 之前、5.x 於 5.0.0.beta1.1 之前，且應用程式無限制使用 render 方法；NVD CPE 口徑為 rails <3.2.22.1、4.0.0–<4.1.14.1、4.2.0–<4.2.5.1 及 5.0.0 beta1，GHSA RubyGems 口徑僅列 actionview／actionpack >=4.0.0、<=4.1.14.0，>=4.2.0、<=4.2.5.0 與 actionpack <3.2.22.1，未列 5.0.0.beta1（衝突並列，不合併）",
+      "fixed": "Ruby on Rails 3.2.22.1、4.1.14.1、4.2.5.1、5.0.0.beta1.1（依分支，廠商安全發布頁核到）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-0752",
+      "mitigation": {
+        "patch": "依分支升級至 Rails 3.2.22.1、4.1.14.1、4.2.5.1 或 5.0.0.beta1.1",
+        "workaround": "無（廠商未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2017-10-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "rails-action-view-security-release-20160125",
+          "upstream": "https://rubyonrails.org/2016/1/25/Rails-5-0-0-beta1-1-4-2-5-1-4-1-14-1-3-2-22-1-and-rails-html-sanitizer-1-0-3-have-been-released",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.2.22.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.1.14.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.5.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.0.0.beta1.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:H"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ruby-on-rails-action-view"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -340916,6 +342083,136 @@
       },
       "buildable": true,
       "env_ref": "apache-kylin"
+    },
+    {
+      "id": "CVE-2015-1427",
+      "product": {
+        "en": "Elasticsearch",
+        "zh-TW": "Elasticsearch"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary)",
+      "affected": "NVD／GHSA 口徑為 Elasticsearch 1.3.8 之前及 1.4.x 於 1.4.3 之前，GHSA Maven 口徑為 <=1.3.7 與 >=1.4.0、<=1.4.2；NVD CPE 口徑為 elasticsearch <1.3.8、1.4.0–<1.4.3，另列 Red Hat Fuse 1.0.0（衝突並列，不合併）",
+      "fixed": "Elasticsearch 1.3.8（1.3 分支）、1.4.3（1.4 分支）（NVD／GHSA 明載；廠商發布文正文抓不到，未直核）",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-284",
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-1427",
+      "mitigation": {
+        "patch": "依分支升級至 Elasticsearch 1.3.8 或 1.4.3（或更新支援版本）",
+        "workaround": "無（廠商未發布暫時替代方案，本輪未直核廠商原文）",
+        "detection": "無（廠商未發布偵測方法，本輪未直核廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "elastic-elasticsearch-ghsa-w94p-6mhw-4qxw",
+          "upstream": "https://github.com/advisories/GHSA-w94p-6mhw-4qxw",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.4.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "elasticsearch"
     },
     {
       "id": "CVE-2026-74127",
@@ -405949,6 +407246,349 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2014-6324",
+      "product": {
+        "en": "Kerberos Key Distribution Center (KDC)",
+        "zh-TW": "Kerberos Key Distribution Center (KDC)"
+      },
+      "score": "3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.0 (Primary)",
+      "affected": "NVD／GHSA 口徑為 Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2 之 Kerberos KDC；廠商口徑另列 Windows Vista SP2 等用戶端版本標「No severity rating」但仍提供更新（並列，不合併）",
+      "fixed": "Microsoft Security Bulletin MS14-068（2014 年 11 月安全更新 KB3011780，各 Windows 版本對應各自更新套件，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-264"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2014/000000/CVE-2014-6324",
+      "mitigation": {
+        "patch": "套用 MS14-068（KB3011780）對應各 Windows 版本之 2014 年 11 月安全更新，含網域控制站",
+        "workaround": "無（廠商原文「Microsoft has not identified any workarounds for this vulnerability」）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-kerberos-ms14-068",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-068",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2014-6332",
+      "product": {
+        "en": "Windows OLE Automation Array",
+        "zh-TW": "Windows OLE Automation Array"
+      },
+      "score": "3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.3 (Primary)",
+      "affected": "NVD／GHSA 口徑為 Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT Gold 與 8.1 之 OleAut32.dll（OLE）",
+      "fixed": "Microsoft Security Bulletin MS14-064（2014 年 11 月安全更新，CVE-2014-6332 對應更新 KB3006226，各 Windows 版本對應各自更新套件，無單一修復版本號）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2014/000000/CVE-2014-6332",
+      "mitigation": {
+        "patch": "套用 MS14-064 對應各 Windows 版本之 2014 年 11 月安全更新（KB3006226）",
+        "workaround": "無（廠商原文「Microsoft has not identified any workarounds for this vulnerability」）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-ms14-064",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-064",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2015-4068",
+      "product": {
+        "en": "Arcserve Unified Data Protection (UDP)",
+        "zh-TW": "Arcserve Unified Data Protection (UDP)"
+      },
+      "score": "3.1 9.1 (Primary); 3.1 9.1 (Secondary); 3.1 9.1 (GHSA); 2.0 9.4 (Primary)",
+      "affected": "NVD／GHSA 口徑為 Arcserve UDP 5.0 Update 4 之前；NVD CPE 口徑為 udp <5.0 及 udp 5.0（更新層級未標），與描述之 Update 4 界限不一致（衝突並列，不合併）",
+      "fixed": "Arcserve UDP 5.0 Update 4（NVD／GHSA 描述與 ZDI 通告均指向該更新；廠商 Release Notes 正文抓不到，未直核）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.4,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:N/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-4068",
+      "mitigation": {
+        "patch": "升級 Arcserve UDP 至 5.0 Update 4 或更新版本",
+        "workaround": "無（廠商未發布暫時替代方案，本輪未直核廠商原文）",
+        "detection": "無（廠商未發布偵測方法，本輪未直核廠商原文）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "arcserve-udp-ghsa-rcg3-4524-mq7j",
+          "upstream": "https://github.com/advisories/GHSA-rcg3-4524-mq7j",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.1,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.4,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:N/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.4 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

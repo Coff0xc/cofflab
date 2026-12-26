@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab db entries</title><id>urn:cofflab:feed:cofflab db entries</id><updated>2026-12-26T09:44:14Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab db entries</title><id>urn:cofflab:feed:cofflab db entries</id><updated>2026-12-26T12:43:58Z</updated>
 <entry><title>CVE-2022-0543 Redis</title><id>urn:cofflab:CVE-2022-0543</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-0543"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2020-1956 Apache Kylin</title><id>urn:cofflab:CVE-2020-1956</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-1956"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2015-1427 Elasticsearch</title><id>urn:cofflab:CVE-2015-1427</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2015-1427"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2023-28432 MinIO</title><id>urn:cofflab:CVE-2023-28432</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2023-28432"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2022-24706 Apache CouchDB</title><id>urn:cofflab:CVE-2022-24706</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-24706"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2013-3993 IBM InfoSphere BigInsights</title><id>urn:cofflab:CVE-2013-3993</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2013-3993"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>

@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（541）
+# 作業系統 / 系統 / DevOps（544）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (541)
+### 作業系統 / 系統 / DevOps (544)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -547,3 +547,6 @@
 | [CVE-2018-8414](../entries/2018/000000/CVE-2018-8414) 🔥 📄 | Microsoft Windows Shell | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.0 8.8 (GHSA); 3.0 4.8 (Microsoft); 2.0 9.3 (Primary) | MSRC 口徑共 8 個受影響產品：Windows 10 Version 1703／1709／1803（x64 與 32 位元）與 Windows Server version 1709／1803（Server Core Installation）；NVD 描述口徑作 Windows 10 Servers、Windows 10，CPE 列 windows_10_1703／1709／1803 與 windows_server_1709／1803（並列，不合併） | 依版本套用 2018-08 安全更新：KB4343885（Windows 10 1703）、KB4343897（Windows 10 1709／Windows Server 1709）、KB4343909（Windows 10 1803／Windows Server 1803） |
 | [CVE-2019-0903](../entries/2019/000000/CVE-2019-0903) 🔥 📄 | Microsoft Windows Graphics Device Interface | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 3.0 8.8 (Microsoft); 2.0 9.3 (Primary) | MSRC 口徑共 41 個受影響產品，含 Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507／1607／1703／1709／1803／1809／1903，含 ARM64）、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019 與 Server 1803／1903；NVD CPE 口徑大致相同並逐一列架構（並列，不合併） | 依產品套用 2019-05 安全更新，KB 依版本而異：KB4497936（Windows 10 1903／Server 1903）、KB4494441（1809／Server 2019）、KB4499167（1803／Server 1803）、KB4499179（1709）、KB4499181（1703）、KB4494440（1607／Server 2016）、KB4499154（Windows 10 1507）、KB4499151／KB4499165（8.1／Server 2012 R2，RT 8.1 僅 KB4499151）、KB4499171／KB4499158（Server 2012）、KB4499164／KB4499175（Windows 7 SP1／Server 2008 R2 SP1）、KB4499149／KB4499180（Server 2008 SP2） |
 | [CVE-2017-0146](../entries/2017/000000/CVE-2017-0146) 🔥 📄 | Windows SMBv1 Server | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.1 (Microsoft); 3.0 8.1 (GHSA); 2.0 9.3 (Primary) | NVD／GHSA 口徑為 Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold／1511／1607、Windows Server 2016 之 SMBv1 伺服器；NVD CPE 另列 Siemens ACUSON P300 韌體 13.02／13.03／13.20／13.21 等下游產品（並列，不合併） | Microsoft Security Bulletin MS17-010（2017 年 3 月安全更新，KB4013389 總號，各 Windows 版本對應各自更新套件，無單一修復版本號） |
+| [CVE-2014-6324](../entries/2014/000000/CVE-2014-6324) 🔥 📄 | Kerberos Key Distribution Center (KDC) | 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.0 (Primary) | NVD／GHSA 口徑為 Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2 之 Kerberos KDC；廠商口徑另列 Windows Vista SP2 等用戶端版本標「No severity rating」但仍提供更新（並列，不合併） | Microsoft Security Bulletin MS14-068（2014 年 11 月安全更新 KB3011780，各 Windows 版本對應各自更新套件，無單一修復版本號） |
+| [CVE-2014-6332](../entries/2014/000000/CVE-2014-6332) 🔥 📄 | Windows OLE Automation Array | 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.3 (Primary) | NVD／GHSA 口徑為 Windows Server 2003 SP2、Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT Gold 與 8.1 之 OleAut32.dll（OLE） | Microsoft Security Bulletin MS14-064（2014 年 11 月安全更新，CVE-2014-6332 對應更新 KB3006226，各 Windows 版本對應各自更新套件，無單一修復版本號） |
+| [CVE-2015-4068](../entries/2015/000000/CVE-2015-4068) 🔥 📄 | Arcserve Unified Data Protection (UDP) | 3.1 9.1 (Primary); 3.1 9.1 (Secondary); 3.1 9.1 (GHSA); 2.0 9.4 (Primary) | NVD／GHSA 口徑為 Arcserve UDP 5.0 Update 4 之前；NVD CPE 口徑為 udp <5.0 及 udp 5.0（更新層級未標），與描述之 Update 4 界限不一致（衝突並列，不合併） | Arcserve UDP 5.0 Update 4（NVD／GHSA 描述與 ZDI 通告均指向該更新；廠商 Release Notes 正文抓不到，未直核） |

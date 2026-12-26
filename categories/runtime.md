@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1221)
+# Runtime / Framework / Browser (1223)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1221)
+### Runtime / Framework / Browser (1223)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1227,3 +1227,5 @@
 | [CVE-2016-7892](../entries/2016/000000/CVE-2016-7892) 🔥 📄 | Flash Player | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.0 9.8 (GHSA); 2.0 9.3 (Primary) | NVD／GHSA 口徑為 Adobe Flash Player 23.0.0.207 與更早版本、11.2.202.644 與更早版本（Linux 分支）；NVD CPE 另分 Desktop Runtime、Chrome、Edge／Internet Explorer 等封裝形態（並列，不合併） | Adobe Flash Player 24.0.0.186（APSB16-39 修復版；廠商頁本輪抓取失敗，修復版號由 Arch Linux ASA-201612-16 與 GovCERT.HK A16-12-03 轉述廠商通告核到） |
 | [CVE-2017-12615](../entries/2017/010000/CVE-2017-12615) 🔥 📄 | Apache Tomcat (Windows) | 3.1 8.1 (Primary); 3.1 8.1 (Secondary); 3.0 8.1 (GHSA); 2.0 6.8 (Primary) | 廠商與 NVD 描述口徑為 Windows 上 Tomcat 7.0.0 至 7.0.79，且須啟用 HTTP PUT（例如將 Default servlet 之 readonly 初始化參數設為 false）；NVD CPE 為 tomcat 7.0.0–7.0.79（含）加 Windows，GHSA Maven 口徑為 >=7.0.0、<7.0.79（衝突並列，不合併） | Apache Tomcat 7.0.81（廠商註明修復原在 7.0.80，惟 7.0.81 release candidate 投票未通過，使用者須下載 7.0.81 才取得含修復之版本，7.0.80 不列入受影響清單） |
 | [CVE-2017-12617](../entries/2017/010000/CVE-2017-12617) 🔥 📄 | Apache Tomcat | 3.1 8.1 (Primary); 3.1 8.1 (Secondary); 3.0 8.1 (GHSA); 2.0 6.8 (Primary) | 廠商與 NVD 描述口徑為 Tomcat 9.0.0.M1 至 9.0.0、8.5.0 至 8.5.22、8.0.0.RC1 至 8.0.46、7.0.0 至 7.0.81，且須啟用 HTTP PUT（例如將 Default servlet 之 readonly 初始化參數設為 false）；NVD CPE 口徑為 7.0.0–<7.0.82、8.0–<8.0.47、8.5.0–<8.5.23、9.0.0–<9.0.1，GHSA Maven 口徑 9.x 列 >=9.0.0.M1、<=9.0.0M27（衝突並列，不合併） | Apache Tomcat 9.0.1、8.5.23、8.0.47、7.0.82（依分支，廠商安全頁三頁均核到） |
+| [CVE-2014-0130](../entries/2014/000000/CVE-2014-0130) 🔥 📄 | Ruby on Rails | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 4.3 (Primary) | NVD 口徑為 Ruby on Rails 3.2.18 之前、4.0.x 之 4.0.5 之前、4.1.x 之 4.1.1 之前版本，actionpack 之 implicit render 實作（actionpack/lib/abstract_controller/base.rb），且須啟用特定 route globbing 設定；GHSA 口徑以 actionpack gem 計為 >= 3.0.0, < 3.2.18、>= 4.0.0, < 4.0.5、>= 4.1.0, < 4.1.1；廠商公告口徑稱 Versions Affected: All Supported、Not affected: None（並列，不合併）；NVD CPE 另列 Red Hat Subscription Asset Manager 1.3.0 與更早等下游產品（並列，不合併） | Ruby on Rails 3.2.18、4.0.5、4.1.1（廠商公告 Fixed Versions 口徑，經 oss-security 郵件存檔轉載核到；GHSA first_patched_version 同為 3.2.18／4.0.5／4.1.1） |
+| [CVE-2016-0752](../entries/2016/000000/CVE-2016-0752) 🔥 📄 | Ruby on Rails (Action View) | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.0 7.5 (GHSA); 2.0 5.0 (Primary) | NVD／GHSA 口徑為 Action View 於 Rails 3.2.22.1 之前、4.0.x 與 4.1.x 於 4.1.14.1 之前、4.2.x 於 4.2.5.1 之前、5.x 於 5.0.0.beta1.1 之前，且應用程式無限制使用 render 方法；NVD CPE 口徑為 rails <3.2.22.1、4.0.0–<4.1.14.1、4.2.0–<4.2.5.1 及 5.0.0 beta1，GHSA RubyGems 口徑僅列 actionview／actionpack >=4.0.0、<=4.1.14.0，>=4.2.0、<=4.2.5.0 與 actionpack <3.2.22.1，未列 5.0.0.beta1（衝突並列，不合併） | Ruby on Rails 3.2.22.1、4.1.14.1、4.2.5.1、5.0.0.beta1.1（依分支，廠商安全發布頁核到） |

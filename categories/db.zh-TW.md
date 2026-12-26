@@ -1,8 +1,8 @@
-# 資料庫（76）
+# 資料庫（77）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (76)
+### 資料庫 (77)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -82,3 +82,4 @@
 | [CVE-2013-3993](../entries/2013/000000/CVE-2013-3993) 🔥 📄 | IBM InfoSphere BigInsights | 3.1 6.5 (NVD 次要評分，GHSA 評分一致); 2.0 3.5 (NVD 主要評分，廠商公告 CVSS 基礎分數一致) | IBM InfoSphere BigInsights 1.1 至 3.0（廠商正文核實，HTTP 200；NVD 描述口徑為早於 2.1.0.3 者，CPE 區間為早於 2.1.0.3，兩者口徑不同，廠商正文另涵蓋 3.0 版，照原文並列） | 廠商正文核實（HTTP 200）：2.1 與 2.1.0.2 版升級至 InfoSphere BigInsights 2.1.0.3，3.0 版升級至 3.0.0.1，1.1 至 2.0 版聯絡客戶支援 |
 | [CVE-2022-0543](../entries/2022/000000/CVE-2022-0543) 🔥 📄 | Redis | 3.1 10.0 (NVD); 3.1 10.0 (NVD); 3.1 10.0 (GHSA); 2.0 10.0 (NVD) | Debian 打包的 Redis（Debian-specific 打包問題）：oldstable buster 低於 5:5.0.14-1+deb10u2、stable bullseye 低於 5:6.0.16-1+deb11u2（Debian DSA-5081-1 口徑；NVD CPE 另列 redis 無版本界限及 Debian 9.0/10.0/11.0 與 Ubuntu 20.04/21.10 平臺節點）。 | 升級 Debian redis 套件至 buster 5:5.0.14-1+deb10u2、bullseye 5:6.0.16-1+deb11u2 或更新版本（DSA-5081-1，Debian Bug 1005787）。 |
 | [CVE-2020-1956](../entries/2020/000000/CVE-2020-1956) 🔥 📄 | Apache Kylin | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.0 (Primary) | Apache Kylin 2.3.0 至 2.3.2、2.4.0 至 2.4.1、2.5.0 至 2.5.2、2.6.0 至 2.6.5、3.0.0-alpha、3.0.0-alpha2、3.0.0-beta、3.0.0、3.0.1 | Apache Kylin 3.0.2（3.0 分支）、2.6.6（2.6 分支） |
+| [CVE-2015-1427](../entries/2015/000000/CVE-2015-1427) 🔥 📄 | Elasticsearch | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary) | NVD／GHSA 口徑為 Elasticsearch 1.3.8 之前及 1.4.x 於 1.4.3 之前，GHSA Maven 口徑為 <=1.3.7 與 >=1.4.0、<=1.4.2；NVD CPE 口徑為 elasticsearch <1.3.8、1.4.0–<1.4.3，另列 Red Hat Fuse 1.0.0（衝突並列，不合併） | Elasticsearch 1.3.8（1.3 分支）、1.4.3（1.4 分支）（NVD／GHSA 明載；廠商發布文正文抓不到，未直核） |

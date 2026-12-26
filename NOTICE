@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3947 entries, 4038 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3959 entries, 4050 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -222,12 +222,21 @@ CVE-2013-3918
 CVE-2013-3993
   sources/ibm-swg21677445       license unknown
                                 https://www.ibm.com/support/pages/security-bulletin-invalid-input-vulnerability-infosphere-biginsights-cve-2013-3993
+CVE-2013-4810
+  sources/hp-procurve-manager-ghsa-mm58-72w4-25hp  license unknown
+                                https://github.com/advisories/GHSA-mm58-72w4-25hp
+CVE-2013-5223
+  sources/d-link-dsl-2760u-sap10002  license unknown
+                                https://supportannouncement.us.dlink.com/security/publication.aspx?name=SAP10002
 CVE-2013-6282
   sources/linux-kernel-changelog-3-5-5  license unknown
                                 https://www.kernel.org/pub/linux/kernel/v3.x/ChangeLog-3.5.5
 CVE-2013-7331
   sources/microsoft-ms14-052    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-052
+CVE-2014-0130
+  sources/rails-actionpack-ghsa-6x85-j5j2-27jx  license unknown
+                                https://github.com/advisories/GHSA-6x85-j5j2-27jx
 CVE-2014-0160
   sources/openssl-secadv-20140407  license unknown
                                 https://www.openssl.org/news/secadv/20140407.txt
@@ -282,6 +291,15 @@ CVE-2014-4148
 CVE-2014-6278
   sources/gnu-bash43-027        license unknown
                                 http://ftp.gnu.org/gnu/bash/bash-4.3-patches/bash43-027
+CVE-2014-6287
+  sources/rejetto-hfs-ghsa-2hx5-63mq-crfj  license unknown
+                                https://github.com/advisories/GHSA-2hx5-63mq-crfj
+CVE-2014-6324
+  sources/microsoft-kerberos-ms14-068  license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-068
+CVE-2014-6332
+  sources/microsoft-windows-ms14-064  license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-064
 CVE-2014-8361
   sources/zdi-15-155-advisory   license unknown
                                 https://www.zerodayinitiative.com/advisories/ZDI-15-155/
@@ -306,6 +324,15 @@ CVE-2015-0311
 CVE-2015-0313
   sources/adobe-apsb15-04       license unknown
                                 https://helpx.adobe.com/security/products/flash-player/apsb15-04.html
+CVE-2015-0666
+  sources/cisco-prime-dcnm-cisco-sa-20150401-dcnm  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20150401-dcnm
+CVE-2015-1187
+  sources/d-link-sap10052       license unknown
+                                http://securityadvisories.dlink.com/security/publication.aspx?name=SAP10052
+CVE-2015-1427
+  sources/elastic-elasticsearch-ghsa-w94p-6mhw-4qxw  license unknown
+                                https://github.com/advisories/GHSA-w94p-6mhw-4qxw
 CVE-2015-1671
   sources/microsoft-ms15-044    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-044
@@ -333,6 +360,9 @@ CVE-2015-2426
 CVE-2015-2502
   sources/microsoft-ms15-093    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-093
+CVE-2015-3035
+  sources/tp-link-archer-ghsa-4qv6-46qm-w9fg  license unknown
+                                https://github.com/advisories/GHSA-4qv6-46qm-w9fg
 CVE-2015-3113
   sources/adobe-apsb15-14       license unknown
                                 https://helpx.adobe.com/security/products/flash-player/apsb15-14.html
@@ -342,6 +372,9 @@ CVE-2015-3246
 CVE-2015-3306
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2015-3306
+CVE-2015-4068
+  sources/arcserve-udp-ghsa-rcg3-4524-mq7j  license unknown
+                                https://github.com/advisories/GHSA-rcg3-4524-mq7j
 CVE-2015-4495
   sources/mozilla-mfsa2015-78   license unknown
                                 http://www.mozilla.org/security/announce/2015/mfsa2015-78.html
@@ -387,6 +420,9 @@ CVE-2016-0165
 CVE-2016-0189
   sources/microsoft-ms16-051    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-051
+CVE-2016-0752
+  sources/rails-action-view-security-release-20160125  license unknown
+                                https://rubyonrails.org/2016/1/25/Rails-5-0-0-beta1-1-4-2-5-1-4-1-14-1-3-2-22-1-and-rails-html-sanitizer-1-0-3-have-been-released
 CVE-2016-0984
   sources/adobe-apsb16-04       license unknown
                                 https://helpx.adobe.com/security/products/flash-player/apsb16-04.html
