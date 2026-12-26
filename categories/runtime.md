@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1195)
+# Runtime / Framework / Browser (1197)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1195)
+### Runtime / Framework / Browser (1197)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1201,3 +1201,5 @@
 | [CVE-2015-5122](../entries/2015/000000/CVE-2015-5122) 🔥 📄 | Adobe Flash Player | 3.1 9.8 (NVD); 3.1 9.8 (GHSA); 3.1 7.8 (CISA ADP); 2.0 10.0 (NVD) | Flash Player Desktop Runtime 18.0.0.203 及更早版本（Windows 與 Macintosh）、Extended Support Release 13.0.0.302 及更早版本（Windows 與 Macintosh）、Google Chrome 內建版 18.0.0.203 及更早（Windows 與 Macintosh）與 18.0.0.204 及更早（Linux）、Internet Explorer 10/11 內建版 18.0.0.203 及更早（Windows 8.0 與 8.1）、Linux 版 11.2.202.481 及更早（廠商 APSB15-18 Affected Versions 表口徑）。 | 更新至 Desktop Runtime 18.0.0.209、Extended Support Release 13.0.0.309、Google Chrome 內建版 18.0.0.209、Internet Explorer 10/11 內建版 18.0.0.209、Linux 版 11.2.202.491（廠商 APSB15-18 Solution 表口徑）。 |
 | [CVE-2015-5123](../entries/2015/000000/CVE-2015-5123) 🔥 📄 | Adobe Flash Player | 3.1 9.8 (NVD); 3.1 7.8 (NVD); 3.1 9.8 (GHSA); 2.0 10.0 (NVD) | Flash Player 13.x 至 13.0.0.302（Windows/OS X ESR）、14.x 至 18.0.0.203（Windows/OS X）、11.x 至 11.2.202.481（Linux）、12.x 至 18.0.0.204（Linux Chrome）（NVD 描述口徑）。 | 廠商原文核不到；二手存檔轉述 APSB15-18 修復版為 Desktop Runtime/Chrome/IE 18.0.0.209、ESR 13.0.0.309、Linux 11.2.202.491，Flash 已於 2020 年底終止支援，KEV 要求仍在使用時斷開連接。 |
 | [CVE-2022-22965](../entries/2022/020000/CVE-2022-22965) 🔥 📄 | Spring Framework | 3.1 9.8 (NVD); 3.1 9.8 (CISA ADP); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Spring Framework 5.3.0 至 5.3.17、5.2.19.RELEASE 及更早版本（廠商通告口徑）；已知利用前提為 JDK 9+、Apache Tomcat 為 Servlet 容器、WAR 部署、含 spring-webmvc 或 spring-webflux 依賴，Spring Boot 執行 jar 預設部署不受已知利用方式影響。 | Spring Framework 5.3.18、5.2.20.RELEASE（廠商通告 Fix version 口徑，均為 OSS 可用）。 |
+| [CVE-2021-38646](../entries/2021/030000/CVE-2021-38646) 🔥 📄 | Microsoft Office Access Connectivity Engine | 3.1 7.8 (Microsoft CNA); 3.1 7.8 (Microsoft 通告含時間分數向量，temporalScore 6.8); 3.1 7.8 (NVD); 3.1 7.8 (GHSA); 2.0 6.8 (NVD) | Microsoft 365 Apps (enterprise)、Office 2013 SP1、Office 2016（x64 與 x86）、Office 2019 的 Access Connectivity Engine（NVD CPE 口徑，無版本界限；Microsoft 通告未展開受影響版本表）。 | 套用 Microsoft 2021 年 9 月安全更新（releaseNumber 2021-Sep，通告要求 customerActionRequired）；核不到具體 KB 號與修復建置號，MSRC API 未給版本界限。 |
+| [CVE-2022-1096](../entries/2022/000000/CVE-2022-1096) 🔥 📄 | Google Chrome | 3.1 8.8 (NVD); 3.1 8.8 (NVD) | Google Chrome 99.0.4844.84 之前版本的 V8 引擎（NVD 描述與 CPE versionEndExcluding 99.0.4844.84 口徑；KEV 另稱可影響其他使用 Chromium 的瀏覽器，包括 Microsoft Edge 與 Opera，廠商通告僅列 Chrome 桌面版）。 | 更新至 Chrome Stable 99.0.4844.84 或更新版本（Windows、Mac 與 Linux，廠商通告原文）。 |

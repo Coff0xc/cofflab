@@ -1,8 +1,8 @@
-# Network & Security (928)
+# Network & Security (933)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (928)
+### Network & Security (933)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -934,3 +934,8 @@
 | [CVE-2019-3568](../entries/2019/000000/CVE-2019-3568) 🔥 📄 | WhatsApp | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.0 9.8 (GHSA); 2.0 7.5 (NVD) | WhatsApp for Android 低於 v2.19.134、WhatsApp Business for Android 低於 v2.19.44、WhatsApp for iOS 與 WhatsApp Business for iOS 低於 v2.19.51、WhatsApp for Windows Phone 低於 v2.18.348、WhatsApp for Tizen 低於 v2.18.15。 | 更新至上述各平臺修復版本或更新版本（Android v2.19.134、Business Android v2.19.44、iOS/Business iOS v2.19.51、Windows Phone v2.18.348、Tizen v2.18.15）。 |
 | [CVE-2007-3010](../entries/2007/000000/CVE-2007-3010) 🔥 📄 | Alcatel OmniPCX Enterprise Communication Server | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.1 9.8 (GHSA); 2.0 10.0 (NVD) | OmniPCX Enterprise Communication Server R7.1 及更早版本（NVD CPE versionEndIncluding 7.1）的 Unified Maintenance Tool。 | 廠商原文核不到，未給單一修復版本號；研究員通告轉述稱所有受支援版本已修復（Alcatel-Lucent PSIRT 參考 2007002，patch available），KEV 要求依廠商指示套用更新。 |
 | [CVE-2022-23176](../entries/2022/020000/CVE-2022-23176) 🔥 📄 | WatchGuard Firebox and XTM | 3.1 8.8 (NVD); 3.1 8.8 (NVD); 3.1 8.8 (GHSA); 2.0 9.0 (NVD) | Fireware OS 低於 12.7.2_U1、12.x 低於 12.1.3_U3、12.2.x 至 12.5.x 低於 12.5.7_U3（NVD 描述口徑；GHSA 描述首項誤寫 11.7.2_U1，NVD CPE 另列 12.0.0 至低於 12.1.3、12.2.0 至低於 12.5.7 及 12.1.3/12.1.3 U1/U2、12.5.7/12.5.7 U1/U2、12.7.2 單點）。 | 廠商原文核不到（WatchGuard release notes 頁本次抓取回 403/JS 空頁、securityportal 僅首頁）；NVD 描述所列修復界限為 12.7.2_U1、12.1.3_U3、12.5.7_U3，KEV 要求依廠商指示套用更新。 |
+| [CVE-2018-10561](../entries/2018/010000/CVE-2018-10561) 🔥 📄 | Dasan GPON Routers | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.0 9.8 (GHSA); 2.0 7.5 (NVD) | Dasan GPON 家用路由器韌體（NVD CPE 為 dasannetworks:gpon_router_firmware，無版本界限）；vpnMentor 稱多數 GPON 家用路由器受影響，DZS 聲明則稱 ZNID-GPON-25xx 系列與部分 H640 系列 GPON ONT 在特定軟體版本受影響、潛在受影響單位少於 240,000 台，兩口徑範圍衝突並列。 | 核不到廠商修復韌體版本；DZS 聲明稱已通知購買客戶並逐一協助評估處置、由客戶自行決定如何處理已部署設備，KEV 要求產品已終止生命週期、仍在使用應斷開連接。 |
+| [CVE-2018-10562](../entries/2018/010000/CVE-2018-10562) 🔥 📄 | Dasan GPON Routers | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.0 9.8 (GHSA); 2.0 7.5 (NVD) | Dasan GPON 家用路由器韌體（NVD CPE 為 dasannetworks:gpon_router_firmware，無版本界限）；vpnMentor 稱多數 GPON 家用路由器受影響，DZS（DASAN Zhone Solutions）聲明則稱 ZNID-GPON-25xx 系列與部分 H640 系列 GPON ONT 在特定軟體版本受認證繞過影響，兩口徑範圍衝突並列，且 DZS 聲明原文針對認證繞過、未逐項確認本命令注入條目。 | 核不到廠商修復韌體版本；DZS 聲明稱已通知購買客戶並逐一協助評估處置、由客戶自行決定如何處理已部署設備，KEV 要求產品已終止生命週期、仍在使用應斷開連接。 |
+| [CVE-2021-45382](../entries/2021/040000/CVE-2021-45382) 🔥 📄 | D-Link DIR-810L, DIR-820L/LW, DIR-826L, DIR-830L, DIR-836L routers | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.1 9.8 (GHSA); 2.0 10.0 (NVD) | DIR-810L、DIR-820L/LW、DIR-826L、DIR-830L、DIR-836L 全部硬體版本（NVD 描述與 SAP10264 原文口徑一致；NVD CPE 為各型號 firmware 單點、無版本界限） | 無修復版；SAP10264 原文已核：全部型號已達 End of Life / End of Service Life，廠商不再開發韌體，建議退役更換（NVD 描述同稱 this issue will not be patched） |
+| [CVE-2022-1040](../entries/2022/000000/CVE-2022-1040) 🔥 📄 | Sophos Firewall | 3.1 9.8 (NVD); 3.1 9.8 (Sophos CNA); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Sophos Firewall v18.5 MR3 (18.5.3) 及更舊版本（廠商通告原文已核；NVD CPE 為 sfos 至 18.5.3 含） | hotfix 已於 2022-03-23 至 2022-04-04 分批發布（涵蓋 v17.0 MR10 EAL4+ 至 v19.0 EAP 及多個 EOL 版）；修復含於 v19.0 GA 與 v18.5 MR4 (18.5.4)（廠商原文已核） |
+| [CVE-2022-26871](../entries/2022/020000/CVE-2022-26871) 🔥 📄 | Trend Micro Apex Central and Apex Central as a Service | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Apex Central 2019 Build 6016 之前、Apex Central as a Service Build 202203 之前（JPCERT-AT-2022-0008 引廠商口徑；NVD CPE 僅列 apex_central 2019 與 apex_one SaaS 單點、無界限；廠商 solution 000290678 頁本次抓取為 JS 頁、無正文，inconclusive） | Apex Central 2019 Patch3 (Build 6016)；Apex Central as a Service 於 2022 年 3 月更新修復（JPCERT 引廠商口徑；廠商原文核不到） |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3862 entries, 3953 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3874 entries, 3965 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -504,6 +504,12 @@ CVE-2017-8543
 CVE-2018-0824
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-0824
+CVE-2018-10561
+  sources/vpnmentor-gpon-router  license unknown
+                                https://www.vpnmentor.com/blog/critical-vulnerability-gpon-router/
+CVE-2018-10562
+  sources/vpnmentor-gpon-router  license unknown
+                                https://www.vpnmentor.com/blog/critical-vulnerability-gpon-router/
 CVE-2018-11776
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -876,6 +882,9 @@ CVE-2021-20124
 CVE-2021-21311
   sources/adminer-ghsa-x5r2-hj5c-8jx6  license unknown
                                 https://github.com/vrana/adminer/security/advisories/GHSA-x5r2-hj5c-8jx6
+CVE-2021-21551
+  sources/dell-dsa-2021-088     license unknown
+                                https://www.dell.com/support/kbdoc/en-us/000186019/dsa-2021-088-dell-client-platform-security-update-for-dell-driver-insufficient-access-control-vulnerability
 CVE-2021-21975
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-px27-325w-m34c
@@ -948,6 +957,9 @@ CVE-2021-27877
 CVE-2021-27878
   sources/veritas-vts21-001-advisory  license unknown
                                 https://www.veritas.com/support/en_US/security/VTS21-001
+CVE-2021-28799
+  sources/qnap-qsa-21-13        license unknown
+                                https://www.qnap.com/en/security-advisory/QSA-21-13
 CVE-2021-29256
   sources/arm-mali-gpu-advisory  license unknown
                                 https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
@@ -993,6 +1005,9 @@ CVE-2021-33044
 CVE-2021-33045
   sources/dahua-advisory        license unknown
                                 https://www.dahuasecurity.com/support/cybersecurity/details/957
+CVE-2021-34484
+  sources/microsoft-cve-2021-34484  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34484
 CVE-2021-3493
   sources/canonical-usn-4917-1  license unknown
                                 https://ubuntu.com/security/notices/USN-4917-1
@@ -1011,6 +1026,9 @@ CVE-2021-38163
 CVE-2021-38406
   sources/cisa-icsa-21-252-02   license unknown
                                 https://www.cisa.gov/uscert/ics/advisories/icsa-21-252-02
+CVE-2021-38646
+  sources/microsoft-cve-2021-38646  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-38646
 CVE-2021-39144
   sources/xstream-cve-2021-39144-advisory  license unknown
                                 https://x-stream.github.io/CVE-2021-39144.html
@@ -1065,6 +1083,9 @@ CVE-2021-44529
 CVE-2021-45046
   sources/apache-log4j-security-advisory  license unknown
                                 https://logging.apache.org/log4j/2.x/security.html
+CVE-2021-45382
+  sources/dlink-sap10264        license unknown
+                                https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10264
 CVE-2021-48023
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1083,12 +1104,21 @@ CVE-2022-0342
 CVE-2022-0492
   sources/kernel-commit         license unknown
                                 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=24f6008564183aa120d07c03d9289519c2fe02af
+CVE-2022-0543
+  sources/debian-dsa-5081-1     license unknown
+                                https://www.debian.org/security/2022/dsa-5081
 CVE-2022-0847
   sources/linux-cve-2022-0847   license unknown
                                 https://dirtypipe.cm4all.com/
 CVE-2022-0995
   sources/redhat-advisory       license unknown
                                 https://access.redhat.com/security/cve/cve-2022-0995
+CVE-2022-1040
+  sources/sophos-sa-20220325-sfos-rce  license unknown
+                                https://www.sophos.com/en-us/security-advisories/sophos-sa-20220325-sfos-rce
+CVE-2022-1096
+  sources/google-chrome-stable-99-0-4844-84  license unknown
+                                https://chromereleases.googleblog.com/2022/03/stable-channel-update-for-desktop_25.html
 CVE-2022-1364
   sources/google-chrome-stable-20220414  license unknown
                                 https://chromereleases.googleblog.com/2022/04/stable-channel-update-for-desktop_14.html
@@ -1125,6 +1155,9 @@ CVE-2022-22265
 CVE-2022-22536
   sources/sap-security-note-3123396  license unknown
                                 https://launchpad.support.sap.com/#/notes/3123396
+CVE-2022-22674
+  sources/apple-ht213220        license unknown
+                                https://support.apple.com/en-us/HT213220
 CVE-2022-22675
   sources/apple-ht213220        license unknown
                                 https://support.apple.com/en-us/HT213220
@@ -1209,6 +1242,9 @@ CVE-2022-26501
 CVE-2022-26771
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7wfh-9fp9-8cww
+CVE-2022-26871
+  sources/trendmicro-000290678  license unknown
+                                https://success.trendmicro.com/solution/000290678
 CVE-2022-26904
   sources/microsoft-cve-2022-26904  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-26904
