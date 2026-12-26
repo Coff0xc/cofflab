@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T20:49:47Z",
+  "generated": "2026-12-26T21:46:57Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4089,
+  "entries": 4101,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 8.0,
-    "kev_disclosed_to_added_n": 1488,
-    "kev_population": 1488,
+    "kev_disclosed_to_added_median_days": 7.5,
+    "kev_disclosed_to_added_n": 1500,
+    "kev_population": 1500,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1451,
-    "wild_missing_dates": 1277
+    "wild_population": 1463,
+    "wild_missing_dates": 1289
   },
   "items": [
     {
@@ -363967,6 +363967,1458 @@
       "env_ref": "office"
     },
     {
+      "id": "CVE-2015-2590",
+      "product": {
+        "en": "Java SE",
+        "zh-TW": "Java SE"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA); 2.0 10.0 (Oracle)",
+      "affected": "廠商通告口徑為 Java SE 6u95、7u80、8u45 與 Java SE Embedded 7u75、8u33（風險矩陣列 Component 為 Libraries、Protocol 為 Multiple、Remote Exploit without Auth 為 Yes）；NVD 描述口徑同為 Oracle Java SE 6u95、7u80、8u45 與 Java SE Embedded 7u75、8u33，未具名缺陷、與 Libraries 相關，並註明與 CVE-2015-4732 為不同漏洞；NVD CPE 口徑列 71 條 vulnerable 記錄，含 oracle jdk 與 jre 之 1.6.0 update95、1.7.0 update75、1.7.0 update80、1.8.0 update33、1.8.0 update45，另列 Ubuntu、Debian、SUSE、openSUSE、Red Hat 等發行版記錄，描述口徑未提，並列不合併；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "Oracle Critical Patch Update July 2015 修補（廠商通告風險矩陣列本 CVE）；確切修復版本號通告正文未列，inconclusive，不臆測，依廠商 CPU 指示升級至已修補之受支援版本",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-2590",
+      "mitigation": {
+        "patch": "套用 Oracle Critical Patch Update July 2015 修補並保持在受支援版本，確切修復版本號 inconclusive，依廠商 CPU 指示辦理",
+        "workaround": "無針對本 CVE 之專屬 workaround，廠商通告 Workarounds 節為 CPU 通用表述：強烈建議儘速套用 CPU 修補，套用前可藉封鎖攻擊所需網路協定降低風險（通用表述，非本 CVE 專屬）",
+        "detection": "inconclusive，廠商未給偵測規則；暴露面自查為確認 Java SE 版本是否為 6u95、7u80、8u45 或 Java SE Embedded 7u75、8u33 且未套用 2015 年 7 月 CPU"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "oracle-java-se-libraries-rce-2590",
+          "upstream": "https://www.oracle.com/security-alerts/cpujul2015.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Oracle",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "java-se"
+    },
+    {
+      "id": "CVE-2015-3043",
+      "product": {
+        "en": "Flash Player",
+        "zh-TW": "Flash Player"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 7.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA)",
+      "affected": "NVD 與 GHSA 描述口徑為 Adobe Flash Player 13.0.0.281 以前與 14.x 至 17.x 之 17.0.0.169 以前（Windows 與 OS X）、11.2.202.457 以前（Linux）；NVD CPE 口徑列 19 條 vulnerable 記錄，含 flash_player 11.2.202.457 以前、13.0.0.281 以前、14.0.0.125 至 17.0.0.169 以前三條範圍，另列 SUSE、openSUSE、Red Hat Enterprise Linux 等發行版記錄，描述口徑未提，並列不合併；GHSA vulnerabilities 為空陣列，未列版本範圍；廠商通告正文核不到（見 upstream_name），廠商口徑 inconclusive",
+      "fixed": "依 NVD 描述界限，13.x 線修復界限為 13.0.0.281、14.x 至 17.x 線為 17.0.0.169、Linux 11.x 線為 11.2.202.457（描述以 before 表述，廠商通告 APSB15-06 正文核不到、無法以廠商原文複核）；KEV requiredAction 明載產品已終止生命週期、仍在使用應斷開連接",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-3043",
+      "mitigation": {
+        "patch": "Flash Player 已終止生命週期，依 KEV requiredAction 移除或斷開仍在使用之 Flash Player；歷史修復界限依 NVD 描述為 13.0.0.281、17.0.0.169、11.2.202.457，廠商原文無法複核",
+        "workaround": "inconclusive，廠商通告正文核不到，未列 workaround 內容，不編",
+        "detection": "inconclusive，廠商未給偵測規則；暴露面自查為清點是否仍安裝 Flash Player 13.0.0.281 以前、17.0.0.169 以前（Windows 與 OS X）或 11.2.202.457 以前（Linux）版本"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-flash-player-memory-corruption-3043",
+          "upstream": "https://github.com/advisories/GHSA-68qr-58pp-42rr",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "14.0.0.125"
+            },
+            {
+              "fixed": "17.0.0.169"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "14.x"
+            },
+            {
+              "last_affected": "17.x"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "flash-player"
+    },
+    {
+      "id": "CVE-2015-4902",
+      "product": {
+        "en": "Java SE",
+        "zh-TW": "Java SE"
+      },
+      "score": "3.1 5.3 (Secondary); 2.0 5.0 (Primary); 3.1 5.3 (GHSA); 2.0 5.0 (Oracle)",
+      "affected": "廠商通告口徑為 Java SE 6u101、7u85、8u60（風險矩陣列 Component 為 Deployment、Protocol 為 Multiple、Remote Exploit without Auth 為 Yes）；NVD 描述口徑同為 Oracle Java SE 6u101、7u85、8u60，未具名缺陷、與 Deployment 相關；NVD CPE 口徑列 64 條 vulnerable 記錄，含 oracle jdk 與 jre 之 1.6.0 update101、1.7.0 update85、1.8.0 update60，另列 Red Hat Satellite 與 Enterprise Linux 等發行版記錄，描述口徑未提，並列不合併；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "Oracle Critical Patch Update October 2015 修補（廠商通告風險矩陣列本 CVE）；確切修復版本號通告正文未列，inconclusive，不臆測，依廠商 CPU 指示升級至已修補之受支援版本",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:P/A:N",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-4902",
+      "mitigation": {
+        "patch": "套用 Oracle Critical Patch Update October 2015 修補並保持在受支援版本，確切修復版本號 inconclusive，依廠商 CPU 指示辦理",
+        "workaround": "無針對本 CVE 之專屬 workaround，廠商通告 Workarounds 節為 CPU 通用表述：強烈建議儘速套用 CPU 修補，套用前可藉封鎖攻擊所需網路協定降低風險（通用表述，非本 CVE 專屬）",
+        "detection": "inconclusive，廠商未給偵測規則；暴露面自查為確認 Java SE 版本是否為 6u101、7u85 或 8u60 且未套用 2015 年 10 月 CPU"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "oracle-java-se-deployment-integrity-4902",
+          "upstream": "https://www.oracle.com/security-alerts/cpuoct2015.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 5.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:P/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "Oracle",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:P/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "java-se"
+    },
+    {
+      "id": "CVE-2015-5119",
+      "product": {
+        "en": "Flash Player",
+        "zh-TW": "Flash Player"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 7.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA)",
+      "affected": "NVD 與 GHSA 描述口徑為 Adobe Flash Player 13.x 至 13.0.0.296 與 14.x 至 18.0.0.194（Windows 與 OS X）、11.x 至 11.2.202.468（Linux）；NVD CPE 口徑列 20 條 vulnerable 記錄，含 flash_player 13.0.0.182 至 13.0.0296（原文如此，疑為 13.0.0.296 之筆誤）、14.0.0.125 至 18.0.0.194、11.2.202.468 及以前三條範圍，另列 Red Hat Enterprise Linux、openSUSE、SUSE 等發行版記錄，描述口徑未提，並列不合併；GHSA vulnerabilities 為空陣列，未列版本範圍；廠商通告正文核不到（見 upstream_name），廠商口徑 inconclusive",
+      "fixed": "inconclusive，廠商通告 APSB15-16 與 APSA15-03 正文均核不到，確切修復版本不臆測；KEV requiredAction 明載產品已終止生命週期、仍在使用應斷開連接",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416",
+        "CWE-119",
+        "CWE-416",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-5119",
+      "mitigation": {
+        "patch": "Flash Player 已終止生命週期，依 KEV requiredAction 移除或斷開仍在使用之 Flash Player；確切歷史修復版本 inconclusive，不臆測",
+        "workaround": "inconclusive，廠商通告正文核不到，未列 workaround 內容，不編",
+        "detection": "inconclusive，廠商未給偵測規則；暴露面自查為清點是否仍安裝 Flash Player 13.0.0.296 及以前、18.0.0.194 及以前（Windows 與 OS X）或 11.2.202.468 及以前（Linux）版本"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-flash-player-bytearray-uaf-5119",
+          "upstream": "https://github.com/advisories/GHSA-3792-ff84-674w",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.x"
+            },
+            {
+              "last_affected": "13.0.0.296"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "14.x"
+            },
+            {
+              "last_affected": "18.0.0.194"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.x"
+            },
+            {
+              "last_affected": "11.2.202.468"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.0.0.182"
+            },
+            {
+              "last_affected": "13.0.0296"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "14.0.0.125"
+            },
+            {
+              "last_affected": "18.0.0.194"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "flash-player"
+    },
+    {
+      "id": "CVE-2015-7645",
+      "product": {
+        "en": "Flash Player",
+        "zh-TW": "Flash Player"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "NVD 與 GHSA 描述口徑為 Adobe Flash Player 18.x 至 18.0.0.252 與 19.x 至 19.0.0.207（Windows 與 OS X）、11.x 至 11.2.202.535（Linux）；NVD CPE 口徑列 20 條 vulnerable 記錄，含 flash_player 18.0.0.160 至 18.0.0.252 範圍、19.0.0.185 與 19.0.0.207 兩條單版、11.2.202.535 及以前一條，另列 openSUSE、SUSE、Red Hat Enterprise Linux 等發行版記錄，描述口徑未提，並列不合併；GHSA vulnerabilities 為空陣列，未列版本範圍；廠商通告正文核不到（見 upstream_name），廠商口徑 inconclusive",
+      "fixed": "inconclusive，廠商通告 APSA15-05 正文核不到，確切修復版本不臆測；KEV requiredAction 明載產品已終止生命週期、仍在使用應斷開連接",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2015/000000/CVE-2015-7645",
+      "mitigation": {
+        "patch": "Flash Player 已終止生命週期，依 KEV requiredAction 移除或斷開仍在使用之 Flash Player；確切歷史修復版本 inconclusive，不臆測",
+        "workaround": "inconclusive，廠商通告正文核不到，未列 workaround 內容，不編",
+        "detection": "inconclusive，廠商未給偵測規則；暴露面自查為清點是否仍安裝 Flash Player 18.0.0.252 及以前、19.0.0.207 及以前（Windows 與 OS X）或 11.2.202.535 及以前（Linux）版本"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-flash-player-rce-7645",
+          "upstream": "https://github.com/advisories/GHSA-67j3-p5pq-jgr7",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "18.x"
+            },
+            {
+              "last_affected": "18.0.0.252"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.x"
+            },
+            {
+              "last_affected": "19.0.0.207"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "11.x"
+            },
+            {
+              "last_affected": "11.2.202.535"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "18.0.0.160"
+            },
+            {
+              "last_affected": "18.0.0.252"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "flash-player"
+    },
+    {
+      "id": "CVE-2016-1019",
+      "product": {
+        "en": "Flash Player",
+        "zh-TW": "Flash Player"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 7.8 (Secondary); 2.0 10.0 (Primary); 3.0 9.8 (GHSA)",
+      "affected": "廠商口徑為 Adobe Flash Player Desktop Runtime 21.0.0.197 及更早（Windows、Macintosh）、Extended Support Release 18.0.0.333 及更早、Google Chrome 版 21.0.0.197 及更早、Microsoft Edge 與 Internet Explorer 11 版 21.0.0.197 及更早、Linux 版 11.2.202.577 及更早；NVD 描述口徑為 Flash Player 21.0.0.197 and earlier，NVD CPE 口徑為 flash_player_desktop_runtime versionEndIncluding 21.0.0.197、ESR 版 18.0.0.333、chrome/edge/internet_explorer 版 21.0.0.197、linux 版 11.2.202.577，另列 AIR Desktop Runtime/SDK/SDK & Compiler versionEndIncluding 21.0.0.176；GHSA 未列版本範圍。廠商另稱在野利用僅針對 Windows 10 及更早之 Flash Player 20.0.0.306 及更早，21.0.0.182 起之緩解使該 exploit 無法得逞但缺陷仍在",
+      "fixed": "Flash Player 21.0.0.213（Windows、Macintosh、Chrome、Edge/IE 11 版），Extended Support Release 18.0.0.343，Linux 版 11.2.202.616；Flash Player 已終止支援，現行處置為移除/停用",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-1019",
+      "mitigation": {
+        "patch": "更新至 Flash Player 21.0.0.213（ESR 18.0.0.343、Linux 11.2.202.616）或更新版本；產品已終止支援，現行應移除 Flash Player 並停用瀏覽器外掛",
+        "workaround": "無正式 workaround，廠商通告未提供（curl 403 未能直讀原文，此項為 inconclusive）；21.0.0.182 起之堆緩解可阻擋當時在野 exploit 但不修復缺陷，不作 workaround 計",
+        "detection": "盤點仍安裝受影響 Flash Player 版本（尤其 20.0.0.306 及更早）之主機，檢查瀏覽器外掛清單、Flash 內容載入與勒索軟體相關異常檔案活動"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-flash-player-type-confusion-1019",
+          "upstream": "https://helpx.adobe.com/security/products/flash-player/apsb16-10.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "21.0.0.197"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "18.0.0.333"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "11.2.202.577"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "20.0.0.306"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "flash-player"
+    },
+    {
+      "id": "CVE-2016-4117",
+      "product": {
+        "en": "Flash Player",
+        "zh-TW": "Flash Player"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 7.8 (Secondary); 2.0 10.0 (Primary); 3.0 9.8 (GHSA)",
+      "affected": "廠商口徑為 Adobe Flash Player Desktop Runtime 21.0.0.226 及更早（Windows、Macintosh）、Extended Support Release 18.0.0.343 及更早、Google Chrome 版 21.0.0.216 及更早、Microsoft Edge 與 Internet Explorer 11 版 21.0.0.241 及更早、Linux 版 11.2.202.616 及更早，及 AIR Desktop Runtime/SDK/SDK & Compiler 21.0.0.198 及更早；NVD 描述口徑為 Flash Player 21.0.0.226 and earlier，NVD CPE 口徑為 flash_player versionEndIncluding 21.0.0.226，另列 Red Hat Enterprise Linux Desktop/Server/Workstation 5.0 與 6.0、openSUSE 與 SUSE CPE 未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "Flash Player 21.0.0.242（Windows、Macintosh、Chrome、Edge/IE 11 版），Extended Support Release 18.0.0.352，Linux 版 11.2.202.621，AIR 21.0.0.215；Flash Player 已終止支援，現行處置為移除/停用",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-4117",
+      "mitigation": {
+        "patch": "更新至 Flash Player 21.0.0.242（ESR 18.0.0.352、Linux 11.2.202.621、AIR 21.0.0.215）或更新版本；產品已終止支援，現行應移除 Flash Player 並停用瀏覽器外掛",
+        "workaround": "無，廠商通告未提供 workaround（curl 403 未能直讀原文，此項為 inconclusive，僅能確認通告主軸為立即更新）",
+        "detection": "盤點仍安裝受影響 Flash Player/AIR 版本之主機，檢查瀏覽器外掛清單與 Flash 內容載入紀錄，異常子程序與未知網路連線視為疑似利用跡象"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-flash-player-type-confusion-4117",
+          "upstream": "https://helpx.adobe.com/security/products/flash-player/apsb16-15.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "21.0.0.226"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "18.0.0.343"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "21.0.0.216"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "21.0.0.241"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "11.2.202.616"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "21.0.0.198"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "flash-player"
+    },
+    {
+      "id": "CVE-2016-7193",
+      "product": {
+        "en": "Office",
+        "zh-TW": "Office"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.0 7.8 (GHSA)",
+      "affected": "廠商口徑為 Microsoft Word 2007 SP3、Office 2010 SP2、Word 2010 SP2、Word 2013 SP1、Word 2013 RT SP1、Word 2016、Word for Mac 2011、Word 2016 for Mac、Office Compatibility Pack SP3、Word Viewer，及 SharePoint Server 2010 SP2/2013 SP1 之 Word Automation Services、Office Web Apps 2010 SP2、Office Web Apps Server 2013 SP1 與 Office Online Server；NVD 描述口徑與廠商口徑大致一致（Word 2007 作 SP2），NVD CPE 口徑列 office 2007:sp3、2010:sp2、2016、office_compatibility_pack sp3、word 2010:sp2、2011（macos）、2013:sp1（含 RT）、2016（macos）與 word_viewer，未給版本範圍且未列 SharePoint/Web Apps CPE；GHSA 未列版本範圍",
+      "fixed": "MS16-121 安全更新，逐產品 KB 為 Word 2007 SP3 KB3118308、Office 2010 SP2 KB3118311、Word 2010 SP2 KB3118312、Word 2013/2013 RT SP1 KB3118345、Word 2016 KB3118331、Word for Mac 2011 KB3193442、Word 2016 for Mac KB3193438、Office Compatibility Pack SP3 KB3118307、Word Viewer KB3127898、SharePoint Word Automation Services KB3118377（2010 SP2）/KB3118352（2013 SP1）、Office Web Apps 2010 SP2 KB3118384、Office Web Apps Server 2013 SP1 KB3118360、Office Online Server KB3127897",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-119",
+        "CWE-119",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-7193",
+      "mitigation": {
+        "patch": "安裝 MS16-121 對應產品之安全更新（KB 見 fixed 欄），更新藉改變 Microsoft Office 處理 RTF 內容之方式修復",
+        "workaround": "無，廠商明載「Microsoft has not identified any workarounds for this vulnerability.」，亦無 mitigating factors",
+        "detection": "盤點未安裝 MS16-121 更新之 Office/SharePoint 主機，檢查特製 RTF 文件開啟紀錄、Word 程序崩潰與異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-office-rtf-memory-corruption-7193",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-121",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "office"
+    },
+    {
+      "id": "CVE-2016-7262",
+      "product": {
+        "en": "Excel",
+        "zh-TW": "Excel"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 6.8 (Primary); 3.0 7.8 (GHSA)",
+      "affected": "廠商口徑為 Microsoft Excel 2007 SP3、Excel 2010 SP2、Excel 2013 SP1、Excel 2013 RT SP1、Excel 2016、Office Compatibility Pack SP3 與 Excel Viewer；NVD 描述口徑與廠商口徑一致，NVD CPE 口徑逐項列 excel 2007:sp3、2010:sp2、2013:sp1（含 RT）、2016、excel_viewer 與 office_compatibility_pack sp3，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "MS16-148 安全更新，逐產品 KB 為 Excel 2007 SP3 KB3128019、Excel 2010 SP2 KB3128037、Excel 2013/2013 RT SP1 KB3128008、Excel 2016 KB3128016、Office Compatibility Pack SP3 KB3128022、Excel Viewer KB3128023",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-7262",
+      "mitigation": {
+        "patch": "安裝 MS16-148 對應產品之安全更新（KB 見 fixed 欄），更新藉修正 Microsoft Office 處理輸入之方式修復",
+        "workaround": "無，廠商明載「Microsoft has not identified any workarounds for this vulnerability.」，亦無 mitigating factors",
+        "detection": "盤點未安裝 MS16-148 更新之 Excel/Office 主機，檢查來自檔案分享或郵件之特製文件開啟紀錄與 Excel 子程序異常命令執行"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-excel-security-feature-bypass-7262",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-148",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "excel"
+    },
+    {
+      "id": "CVE-2016-7855",
+      "product": {
+        "en": "Flash Player",
+        "zh-TW": "Flash Player"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 9.3 (Primary); 3.0 8.8 (GHSA)",
+      "affected": "廠商口徑為 Adobe Flash Player 23.0.0.185 及更早版本（Windows、Macintosh、Linux、Chrome OS，含 Desktop Runtime、Google Chrome 版與 Microsoft Edge/Internet Explorer 11 版），Linux 版 11.2.202.637 及更早；NVD 描述口徑為 Flash Player before 23.0.0.205 on Windows and OS X and before 11.2.202.643 on Linux，NVD CPE 口徑為 flash_player（chrome/edge/internet_explorer/通用）versionEndIncluding 23.0.0.185、linux 版 versionEndIncluding 11.2.202.637，另列 Red Hat Enterprise Linux Desktop/Server/Workstation 5.0 與 6.0 CPE 未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "Flash Player 23.0.0.205（Windows、Macintosh、Chrome OS 及 Edge/IE 11 版），Linux 版 11.2.202.643；Flash Player 已於 2020 年底終止支援，現行處置為移除/停用",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416",
+        "CWE-416",
+        "CWE-416",
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-7855",
+      "mitigation": {
+        "patch": "更新至 Flash Player 23.0.0.205（Linux 版 11.2.202.643）或更新版本；產品已終止支援，現行應移除 Flash Player 並停用瀏覽器外掛",
+        "workaround": "無，廠商通告未提供 workaround（curl 403 未能直讀原文，此項為 inconclusive，僅能確認通告主軸為立即更新）",
+        "detection": "盤點仍安裝 Flash Player 23.0.0.185 及更早（Linux 11.2.202.637 及更早）之主機，檢查瀏覽器外掛清單與 Flash 內容載入紀錄，異常子程序與未知網路連線視為疑似利用跡象"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-flash-player-uaf-7855",
+          "upstream": "https://helpx.adobe.com/security/products/flash-player/apsb16-36.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "23.0.0.185"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "11.2.202.637"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "flash-player"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -450569,6 +452021,357 @@
           "score": 7.8,
           "source": "Microsoft",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2016-0099",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 7.2 (Primary); 3.0 7.8 (GHSA)",
+      "affected": "廠商通告口徑為所有受支援 Windows 版本（通告 Affected Software 表逐版列 Vista SP2、Server 2008 SP2 等，另註 Windows Server Technical Preview 4 受影響）；NVD 描述口徑為 Windows Vista SP2、Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold 與 1511；NVD CPE 口徑列 9 條 vulnerable 記錄（windows_10_1507、windows_10_1511、windows_7 SP1、windows_8.1、windows_server_2008 SP2、windows_server_2008 R2、windows_server_2012、windows_server_2012 R2、windows_vista SP2），未列 Windows RT 8.1，與描述口徑不完全一致，並列不合併；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "Microsoft Security Bulletin MS16-032 安全更新（3143141，2016 年 3 月），修正 Windows 管理 request handles 之方式；各版本 KB 以通告 Affected Software 表為準",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-120",
+        "CWE-264"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-0099",
+      "mitigation": {
+        "patch": "安裝 MS16-032 安全更新（3143141），依通告 Affected Software 表核對各 Windows 版本 KB",
+        "workaround": "無，廠商通告原文「Microsoft has not identified any workarounds for this vulnerability.」，Mitigating Factors 亦明載未識別任何緩解因素",
+        "detection": "inconclusive，廠商未給偵測規則；暴露面自查為確認 Windows 版本在受影響清單且未套用 MS16-032 更新"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-secondary-logon-eop-0099",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-032",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2016-5195",
+      "product": {
+        "en": "Kernel",
+        "zh-TW": "Kernel"
+      },
+      "score": "3.1 7.0 (Primary); 3.1 7.0 (Secondary); 2.0 7.2 (Primary); 3.0 7.8 (GHSA)",
+      "affected": "上游/發行版口徑為 Linux kernel copy-on-write 處理有競態之版本，Red Hat 通告列 Red Hat Enterprise Linux 5、6、7、MRG 2、OpenShift Online v2 與 Virtualization 受影響，並稱影響多數現代 Linux 發行版；NVD 描述口徑為 Linux kernel 2.x through 4.x before 4.8.3，NVD CPE 口徑為 linux_kernel 多段範圍（2.6.22 起至 3.2.83 前、3.3 至 3.4.113 前、3.5 至 3.10.104 前、3.11 至 3.12.66 前、3.13 至 3.16.38 前、3.17 至 3.18.44 前、3.19 至 4.1.35 前、4.2 至 4.4.26 前、4.5 至 4.7.9 前、4.8 至 4.8.3 前），另列 Ubuntu 12.04/14.04/16.04/16.10、RHEL 5/6/7 等、Debian 7/8、Fedora 23/24/25 與 PAN-OS CPE；GHSA 未列版本範圍",
+      "fixed": "上游修復 commit 19be0eaffa3ac7d8eb6784ad9bdbc7d67ed8e619（mm: remove gup_flags FOLL_WRITE games from __get_user_pages()），首入穩定版 4.8.3（2016-10-20）及各維護分支對應版本（3.2.83、3.4.113、3.10.104、3.12.66、3.16.38、3.18.44、4.1.35、4.4.26、4.7.9 等，依 CPE 上界）；各發行版以其 kernel 更新套件為準",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-362",
+        "CWE-362",
+        "CWE-362",
+        "CWE-362"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-5195",
+      "mitigation": {
+        "patch": "更新至含修復 commit 之 kernel（上游 4.8.3 或各維護分支/發行版對應更新）並重新開機使新 kernel 生效",
+        "workaround": "有臨時方案，Red Hat 提供 SystemTap 攔截腳本作為官方修復前之 stop-gap（僅支援至修復發布後 30 天），現行環境應直接更新 kernel",
+        "detection": "盤點 kernel 版本是否落在受影響範圍，Red Hat 提供 detection script；檢查 setuid 檔案異動與本地帳號異常提權紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "linux-kernel-dirty-cow-5195",
+          "upstream": "https://github.com/torvalds/linux/commit/19be0eaffa3ac7d8eb6784ad9bdbc7d67ed8e619",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.x"
+            },
+            {
+              "last_affected": "4.x"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.3"
+            },
+            {
+              "last_affected": "3.4.113"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.5"
+            },
+            {
+              "last_affected": "3.10.104"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.11"
+            },
+            {
+              "last_affected": "3.12.66"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.13"
+            },
+            {
+              "last_affected": "3.16.38"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.17"
+            },
+            {
+              "last_affected": "3.18.44"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.19"
+            },
+            {
+              "last_affected": "4.1.35"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.2"
+            },
+            {
+              "last_affected": "4.4.26"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.5"
+            },
+            {
+              "last_affected": "4.7.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.8"
+            },
+            {
+              "last_affected": "4.8.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.0,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
       "priority": "P1",

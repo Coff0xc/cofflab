@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4089 entries, 4180 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4101 entries, 4192 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -495,9 +495,15 @@ CVE-2015-2502
 CVE-2015-2546
   sources/microsoft-win32k-ms15-097  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-097
+CVE-2015-2590
+  sources/oracle-java-se-libraries-rce-2590  license unknown
+                                https://www.oracle.com/security-alerts/cpujul2015.html
 CVE-2015-3035
   sources/tp-link-archer-ghsa-4qv6-46qm-w9fg  license unknown
                                 https://github.com/advisories/GHSA-4qv6-46qm-w9fg
+CVE-2015-3043
+  sources/adobe-flash-player-memory-corruption-3043  license unknown
+                                https://github.com/advisories/GHSA-68qr-58pp-42rr
 CVE-2015-3113
   sources/adobe-apsb15-14       license unknown
                                 https://helpx.adobe.com/security/products/flash-player/apsb15-14.html
@@ -513,6 +519,12 @@ CVE-2015-4068
 CVE-2015-4495
   sources/mozilla-mfsa2015-78   license unknown
                                 http://www.mozilla.org/security/announce/2015/mfsa2015-78.html
+CVE-2015-4902
+  sources/oracle-java-se-deployment-integrity-4902  license unknown
+                                https://www.oracle.com/security-alerts/cpuoct2015.html
+CVE-2015-5119
+  sources/adobe-flash-player-bytearray-uaf-5119  license unknown
+                                https://github.com/advisories/GHSA-3792-ff84-674w
 CVE-2015-5122
   sources/adobe-apsb15-18       license unknown
                                 https://helpx.adobe.com/security/products/flash-player/apsb15-18.html
@@ -531,6 +543,9 @@ CVE-2015-5477
 CVE-2015-6175
   sources/microsoft-ms15-135    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-135
+CVE-2015-7645
+  sources/adobe-flash-player-rce-7645  license unknown
+                                https://github.com/advisories/GHSA-67j3-p5pq-jgr7
 CVE-2015-7755
   sources/juniper-jsa10713      license unknown
                                 https://supportportal.juniper.net/s/article/2015-12-Out-of-Cycle-Security-Bulletin-ScreenOS-Multiple-Security-issues-with-ScreenOS-CVE-2015-7755-CVE-2015-7756
@@ -543,6 +558,9 @@ CVE-2016-0034
 CVE-2016-0040
   sources/microsoft-ms16-014    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-014
+CVE-2016-0099
+  sources/microsoft-windows-secondary-logon-eop-0099  license unknown
+                                https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-032
 CVE-2016-0151
   sources/microsoft-ms16-048    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-048
@@ -570,6 +588,9 @@ CVE-2016-1010
 CVE-2016-10174
   sources/netgear-router-psv-2016-0255  license unknown
                                 https://kb.netgear.com/000036549/Insecure-Remote-Access-and-Command-Execution-Security-Vulnerability
+CVE-2016-1019
+  sources/adobe-flash-player-type-confusion-1019  license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb16-10.html
 CVE-2016-11021
   sources/d-link-dcs-930l-ghsa-q7vj-25p7-w99v  license unknown
                                 https://github.com/advisories/GHSA-q7vj-25p7-w99v
@@ -609,6 +630,9 @@ CVE-2016-3427
 CVE-2016-3714
   sources/imagemagick-advisory  license unknown
                                 https://www.imagemagick.org/discourse-server/viewtopic.php?f=4&t=29588
+CVE-2016-4117
+  sources/adobe-flash-player-type-confusion-4117  license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb16-15.html
 CVE-2016-4171
   sources/adobe-flash-player-ghsa-mgfm-9xxf-m8pm  license unknown
                                 https://github.com/advisories/GHSA-mgfm-9xxf-m8pm
@@ -624,6 +648,9 @@ CVE-2016-4656
 CVE-2016-4657
   sources/apple-ht207107        license unknown
                                 https://support.apple.com/HT207107
+CVE-2016-5195
+  sources/linux-kernel-dirty-cow-5195  license unknown
+                                https://github.com/torvalds/linux/commit/19be0eaffa3ac7d8eb6784ad9bdbc7d67ed8e619
 CVE-2016-5198
   sources/google-chrome-stable-20161101  license unknown
                                 https://chromereleases.googleblog.com/2016/11/stable-channel-update-for-desktop.html
@@ -639,6 +666,9 @@ CVE-2016-6367
 CVE-2016-6415
   sources/cisco-sa-20160916-ikev1-advisory  license unknown
                                 http://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20160916-ikev1
+CVE-2016-7193
+  sources/microsoft-office-rtf-memory-corruption-7193  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-121
 CVE-2016-7200
   sources/microsoft-ms16-129    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-129
@@ -648,9 +678,15 @@ CVE-2016-7201
 CVE-2016-7256
   sources/microsoft-ms16-132    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-132
+CVE-2016-7262
+  sources/microsoft-excel-security-feature-bypass-7262  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-148
 CVE-2016-7836
   sources/skysea-vendor-advisory  license unknown
                                 https://www.skyseaclientview.net/news/161221/
+CVE-2016-7855
+  sources/adobe-flash-player-uaf-7855  license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb16-36.html
 CVE-2016-7892
   sources/adobe-flash-player-ghsa-gxjf-m829-568r  license unknown
                                 https://github.com/advisories/GHSA-gxjf-m829-568r
