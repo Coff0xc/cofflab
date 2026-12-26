@@ -1,8 +1,8 @@
-# Web / CMS（927）
+# Web / CMS（928）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (927)
+### Web / CMS (928)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -933,3 +933,4 @@
 | [CVE-2022-22954](../entries/2022/020000/CVE-2022-22954) 🔥 📄 | VMware Workspace ONE Access and Identity Manager | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.1 9.8 (VMware); 3.1 9.8 (GHSA); 2.0 10.0 (NVD) | Workspace ONE Access 20.10.0.0/20.10.0.1/21.08.0.0/21.08.0.1、Identity Manager 3.3.3 至 3.3.6，以及部署上述元件的 Cloud Foundation 4.x 與 vRealize Suite Lifecycle Manager 8.x；vRealize Automation 7.6（內嵌 vIDM）經廠商矩陣標為對本 CVE Unaffected，NVD CPE 另列 vRealize Automation 7.6 與 Cloud Foundation 4.0 至 4.3.1、Lifecycle Manager 8.0 至 8.2。 | 依 VMSA-2022-0011 Resolution Matrix 套用 KB88099 修復補丁（通告矩陣 Fixed Version 欄列 KB88099，未給新版本號）。 |
 | [CVE-2017-11317](../entries/2017/010000/CVE-2017-11317) 🔥 📄 | Progress Telerik UI for ASP.NET AJAX | 3.1 9.8 (NVD); 3.1 9.8 (CISA ADP); 3.0 9.8 (GHSA); 2.0 7.5 (NVD) | Telerik UI for ASP.NET AJAX R1 2017 之前版本與 R2 2017 SP2 之前的 R2 版本（NVD 描述口徑；廠商 KB 分段為 Q1 2011（2011.1.315）至 R3 2016 SP2（2016.3.1027）、R1 2017（2017.1.118）至 R2 2017 SP1（2017.2.621）須採取緩解步驟）。 | 升級至 R2 2017 SP2（2017.2.711）或之後並設定 RadAsyncUpload 加密金鑰；廠商 2021-01-05 更新強烈建議升級至 R1 2020（2020.1.114）或之後，因舊修補不防 CVE-2019-18935（廠商 KB 口徑；頁內一處將 R2 2017 SP2 版本誤寫為 2017.2.911，與他處 2017.2.711 不一致，入庫保留註記）。 |
 | [CVE-2021-27852](../entries/2021/020000/CVE-2021-27852) 🔥 📄 | Checkbox Survey | 3.1 9.8 (NVD); 3.1 9.8 (CERT CNA); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Checkbox Survey 7.0 之前版本（6.x 或更早）的 CheckboxWeb.dll（CERT VU#706695 與 NVD CPE versionEndExcluding 7.0 口徑一致）。 | 升級至 Checkbox Survey 7.0 或更新版本（7.0 起不再使用 View State 資料）；無法更新時移除 7 版之前的 Checkbox Survey，KEV 要求 6 版及更早已終止支援、須自機關網路移除，7 版及更新不視為受影響。 |
+| [CVE-2021-26085](../entries/2021/020000/CVE-2021-26085) 🔥 📄 | Confluence Server / Data Center | 3.1 5.3 (NVD); 3.1 5.3 (CISA-ADP); 3.1 5.3 (GHSA); 2.0 5.0 (NVD v2) | Confluence Server 與 Data Center 低於 7.4.10 的版本，以及 7.5.0 至低於 7.12.3 的版本 | 7.4.10、7.12.3（Jira 另列 7.13.0、7.14.0 為修復版本） |

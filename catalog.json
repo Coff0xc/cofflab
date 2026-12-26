@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T05:52:34Z",
+  "generated": "2026-12-26T06:48:47Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3874,
+  "entries": 3887,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 12.0,
-    "kev_disclosed_to_added_n": 1278,
-    "kev_population": 1278,
+    "kev_disclosed_to_added_median_days": 11.5,
+    "kev_disclosed_to_added_n": 1290,
+    "kev_population": 1290,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1241,
-    "wild_missing_dates": 1067
+    "wild_population": 1253,
+    "wild_missing_dates": 1079
   },
   "items": [
     {
@@ -97217,6 +97217,147 @@
       },
       "buildable": true,
       "env_ref": "checkbox-survey"
+    },
+    {
+      "id": "CVE-2021-26085",
+      "product": {
+        "en": "Confluence Server / Data Center",
+        "zh-TW": "Confluence Server / Data Center"
+      },
+      "score": "3.1 5.3 (NVD); 3.1 5.3 (CISA-ADP); 3.1 5.3 (GHSA); 2.0 5.0 (NVD v2)",
+      "affected": "Confluence Server 與 Data Center 低於 7.4.10 的版本，以及 7.5.0 至低於 7.12.3 的版本",
+      "fixed": "7.4.10、7.12.3（Jira 另列 7.13.0、7.14.0 為修復版本）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+          "source": "CISA-ADP"
+        },
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+          "source": "NVD v2"
+        }
+      ],
+      "cwe": [
+        "CWE-425"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/020000/CVE-2021-26085",
+      "mitigation": {
+        "patch": "升級至 7.4.10、7.12.3 或更高版本（7.13.0／7.14.0 亦為修復版本）",
+        "workaround": "無，廠商未發布臨時緩解措施",
+        "detection": "無，廠商與 NVD 均未發布日誌、IOC 或規則等偵測線索；可留意 /s/ 端點的未授權存取紀錄（此為依端點推測的查核方向，非廠商發布）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "atlassian-confserver-67893",
+          "upstream": "https://jira.atlassian.com/browse/CONFSERVER-67893",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.4.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.12.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 5.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "source": "CISA-ADP",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 5.3,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "NVD v2",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "confluence-server-data-center"
     },
     {
       "id": "CVE-2026-40217",
@@ -218411,6 +218552,268 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2019-7483",
+      "product": {
+        "en": "SMA100",
+        "zh-TW": "SMA100"
+      },
+      "score": "3.1 7.5 (NVD); 3.1 7.5 (CISA-ADP); 3.1 7.5 (GHSA); 2.0 5.0 (NVD v2)",
+      "affected": "SonicWall SMA100 系列韌體 9.0.0.3 及更早（NVD CPE 界限低於 9.0.0.4）；SMA1000 設備不受影響",
+      "fixed": "9.0.0.4（9.0.0 線已於 2021-10-31 終止支援，現應升級至最新 10.2.x）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "CISA-ADP"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+          "source": "NVD v2"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/000000/CVE-2019-7483",
+      "mitigation": {
+        "patch": "升級至 9.0.0.4 或更高，現應直接升級至最新 10.2.x",
+        "workaround": "無，廠商未發布臨時緩解措施（PSIRT 正文 curl 不可得，此項為 inconclusive）",
+        "detection": "無，廠商與 NVD 均未發布日誌、IOC 或規則等偵測線索；可留意 handleWAFRedirect CGI 的未授權請求紀錄（此為依端點推測的查核方向，非廠商發布）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "sonicwall-snwlid-2019-0018",
+          "upstream": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2019-0018",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "9.0.0.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "CISA-ADP",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "NVD v2",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-20028",
+      "product": {
+        "en": "Secure Remote Access",
+        "zh-TW": "Secure Remote Access"
+      },
+      "score": "3.1 9.8 (NVD); 3.1 9.8 (CISA-ADP); 3.1 9.8 (GHSA); 2.0 7.5 (NVD v2)",
+      "affected": "已終止支援的 SRA 設備（SRA 1600／4600／VA）與 SMA 210／410／500v，韌體全部 8.x 及 9.0.0.9-26sv 或更早（NVD CPE 界限 8.0.0.0 至低於 9.0.0.10-28sv）；10.x 不受影響，SMA 1000 系列不受影響",
+      "fixed": "SMA 100 系列升級至 9.0.0.10-28sv 或更高（2021 年 2 月釋出的 9.0.0.10 程式碼強化已預防此漏洞）；SRA 型號已終止支援、與 9.0.0.10 不相容，無修復韌體，須汰換硬體或斷線停用",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD v2"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/020000/CVE-2021-20028",
+      "mitigation": {
+        "patch": "SMA 100 系列升級至 9.0.0.10-28sv 或更高；SRA 型號無修復韌體，依 KEV 要求斷線停用並汰換",
+        "workaround": "無，廠商通告 Workaround 欄為 false",
+        "detection": "無，廠商與 NVD 均未發布日誌、IOC 或規則等偵測線索"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "sonicwall-snwlid-2021-0017",
+          "upstream": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2021-0017",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "9.0.0.9-26sv"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CISA-ADP",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD v2",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -325520,6 +325923,611 @@
       "env_ref": "google-chrome"
     },
     {
+      "id": "CVE-2016-7200",
+      "product": {
+        "en": "Microsoft Edge",
+        "zh-TW": "Microsoft Edge"
+      },
+      "score": "3.1 8.8 (NVD); 3.1 8.8 (NVD); 3.0 7.5 (GHSA); 2.0 7.6 (NVD)",
+      "affected": "Microsoft Edge（EdgeHTML 版，Windows 10 1507/1511/1607 與 Windows Server 2016 上的 Edge）（MSRC 受影響產品表 5 列、NVD CPE 口徑一致；GHSA 另以 NuGet 包 Microsoft.ChakraCore 小於 1.2.2 表述受影響範圍）。",
+      "fixed": "MS16-129 安全更新，依產品 KB3198586、KB3200970（MSRC 受影響產品表口徑）；GHSA 口徑 ChakraCore 修復版為 1.2.2。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-7200",
+      "mitigation": {
+        "patch": "安裝 MS16-129 安全更新（依產品 KB3198586/KB3200970）或其後累積更新；使用 ChakraCore 元件者升級至 1.2.2 或更新（GHSA 口徑）。",
+        "workaround": "無，MS16-129 原文為 Microsoft has not identified any workarounds for these vulnerabilities，緩解因素亦為 Microsoft has not identified any mitigating factors for these vulnerabilities。",
+        "detection": "通告未給 IOC；盤點舊版 Edge（EdgeHTML）主機是否已安裝 MS16-129 或其後累積更新、使用 ChakraCore 的應用是否低於 1.2.2，未更新者視為仍暴露。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms16-129",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-129",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.2.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "source": "NVD",
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-edge"
+    },
+    {
+      "id": "CVE-2016-7201",
+      "product": {
+        "en": "Microsoft Edge",
+        "zh-TW": "Microsoft Edge"
+      },
+      "score": "3.1 8.8 (NVD); 3.1 8.8 (NVD); 3.0 7.5 (GHSA); 2.0 7.6 (NVD)",
+      "affected": "Microsoft Edge（EdgeHTML 版，Windows 10 1507/1511/1607 與 Windows Server 2016 上的 Edge）（MSRC 受影響產品表 7 列、NVD CPE 口徑一致；GHSA 另以 NuGet 包 Microsoft.ChakraCore 小於 1.2.2 表述受影響範圍）。",
+      "fixed": "MS16-129 安全更新，依產品 KB3198585、KB3198586、KB3200970（MSRC 受影響產品表口徑）；GHSA 口徑 ChakraCore 修復版為 1.2.2。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-843",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2016/000000/CVE-2016-7201",
+      "mitigation": {
+        "patch": "安裝 MS16-129 安全更新（依產品 KB3198585/KB3198586/KB3200970）或其後累積更新；使用 ChakraCore 元件者升級至 1.2.2 或更新（GHSA 口徑）。",
+        "workaround": "無，MS16-129 原文為 Microsoft has not identified any workarounds for these vulnerabilities，緩解因素亦為 Microsoft has not identified any mitigating factors for these vulnerabilities。",
+        "detection": "通告未給 IOC；盤點舊版 Edge（EdgeHTML）主機是否已安裝 MS16-129 或其後累積更新、使用 ChakraCore 的應用是否低於 1.2.2，未更新者視為仍暴露。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-ms16-129",
+          "upstream": "https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-129",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.2.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "source": "NVD",
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-edge"
+    },
+    {
+      "id": "CVE-2017-0037",
+      "product": {
+        "en": "Microsoft Edge and Internet Explorer",
+        "zh-TW": "Microsoft Edge and Internet Explorer"
+      },
+      "score": "3.1 8.1 (NVD); 3.1 8.1 (NVD); 3.0 8.1 (GHSA); 2.0 7.6 (NVD)",
+      "affected": "Internet Explorer 10、Internet Explorer 11、Microsoft Edge（EdgeHTML 版）（MSRC 受影響產品表口徑；NVD 描述寫 Internet Explorer 10 與 11 及 Microsoft Edge，但 NVD CPE 僅列 internet_explorer 11 與 edge，口徑衝突並列）。",
+      "fixed": "2017 年 3 月安全更新，依產品 KB4012204、KB4012216、KB4012217、KB4012606、KB4013198、KB4013429（MSRC 受影響產品表口徑，逐產品對應 KB 以通告表為準）。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 8.1,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-843",
+        "CWE-704"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2017/000000/CVE-2017-0037",
+      "mitigation": {
+        "patch": "安裝 2017 年 3 月安全更新（依產品 KB4012204/KB4012216/KB4012217/KB4012606/KB4013198/KB4013429）或其後累積更新，修正 Microsoft 瀏覽器存取記憶體物件的方式。",
+        "workaround": "廠商未提供 workaround（MSRC 通告未列緩解或替代方案；NVD references 列 0patch 第三方微修補文章，僅記錄、未核其內容，不作官方緩解）。",
+        "detection": "通告未給 IOC；盤點仍在使用 Internet Explorer 10/11 或舊版 Edge（EdgeHTML）的主機是否已安裝 2017 年 3 月或其後累積更新，未安裝者視為仍暴露。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-cve-2017-0037",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0037",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.1,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.1,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.6,
+          "source": "NVD",
+          "vector": "AV:N/AC:H/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-edge-and-internet-explorer"
+    },
+    {
+      "id": "CVE-2017-0059",
+      "product": {
+        "en": "Microsoft Internet Explorer",
+        "zh-TW": "Microsoft Internet Explorer"
+      },
+      "score": "3.1 4.3 (NVD); 3.1 4.3 (NVD); 3.0 4.3 (GHSA); 2.0 4.3 (NVD)",
+      "affected": "Internet Explorer 9、10、11（MSRC 受影響產品表僅列此三產品，依 Windows 版本分列 KB；NVD CPE 為 internet_explorer 9/10/11 並列多個 Windows 宿主版本）。",
+      "fixed": "2017 年 3 月安全更新，依產品 KB4012204、KB4012215、KB4012216、KB4012217、KB4012606、KB4013198、KB4013429（MSRC 受影響產品表口徑，逐產品對應 KB 以通告表為準）。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 4.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 4.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 4.3,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-200"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "info-disclosure"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2017/000000/CVE-2017-0059",
+      "mitigation": {
+        "patch": "安裝 2017 年 3 月安全更新（依產品 KB4012204/KB4012215/KB4012216/KB4012217/KB4012606/KB4013198/KB4013429）或其後累積更新，修正 Microsoft 瀏覽器處理記憶體物件的方式。",
+        "workaround": "廠商未提供 workaround（MSRC 通告未列緩解或替代方案）。",
+        "detection": "通告未給 IOC；盤點仍在使用 Internet Explorer 9/10/11 的主機是否已安裝 2017 年 3 月或其後累積更新，未安裝者視為仍暴露。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-cve-2017-0059",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0059",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 4.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 4.3,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 4.3,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "3.0",
+          "score": 4.3,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "source": "NVD",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-internet-explorer"
+    },
+    {
+      "id": "CVE-2026-160131",
+      "product": {
+        "en": "@smenikdov/libreoffice-convert",
+        "zh-TW": "@smenikdov/libreoffice-convert"
+      },
+      "score": "3.1 9.8 (GHSA); 4.0 9.3 (GHSA / VulnCheck Secondary)",
+      "affected": "@smenikdov/libreoffice-convert 1.0.6 之前（GHSA 摘要口徑；通告 vulnerabilities 為空、無 patched_versions 欄位）",
+      "fixed": "1.0.6（GHSA 摘要與 v1.0.6 release 引用；修復 commit 87a69ce100c0ce14915982ada0931fa441232a9a）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "GHSA / VulnCheck Secondary"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2026/160000/CVE-2026-160131",
+      "mitigation": {
+        "patch": "升級 @smenikdov/libreoffice-convert 至 1.0.6 或之後（GHSA 摘要與 v1.0.6 release 引用口徑；修復 commit 87a69ce100c0ce14915982ada0931fa441232a9a）。",
+        "workaround": "通告未提供官方緩解；保守處境為升級前不要把不可信的 outputDir／extOutput 傳入 convertWordFiles()，或暫停在對外服務中使用該套件。",
+        "detection": "盤點專案相依是否含 @smenikdov/libreoffice-convert 且版本低於 1.0.6；檢查呼叫端 outputDir／extOutput 是否來自外部輸入。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2026-12-26",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "github-ghsa-p7wx-h65w-g83r",
+          "upstream": "https://github.com/advisories/GHSA-p7wx-h65w-g83r",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.6"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "GHSA / VulnCheck Secondary",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "smenikdov-libreoffice-convert"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -396196,6 +397204,648 @@
           "score": 4.9,
           "source": "NVD",
           "vector": "AV:L/AC:L/Au:N/C:C/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2017-0213",
+      "product": {
+        "en": "Microsoft Windows COM Aggregate Marshaler",
+        "zh-TW": "Microsoft Windows COM Aggregate Marshaler"
+      },
+      "score": "3.1 7.3 (NVD); 3.1 7.3 (NVD); 3.0 4.7 (GHSA); 2.0 1.9 (NVD)",
+      "affected": "Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507/1511/1607/1703）、Windows Server 2008 SP2、Windows Server 2008 R2 SP1、Windows Server 2012、Windows Server 2012 R2、Windows Server 2016（MSRC 受影響產品表 27 列；NVD CPE 口徑一致）。",
+      "fixed": "2017 年 5 月安全更新，依產品 KB4018556、KB4019213、KB4019214、KB4019215、KB4019216、KB4019263、KB4019264、KB4019472、KB4019473、KB4019474；Windows 10 1703 另須 KB4038788（MSRC 2017-09-12 修訂註明為 comprehensively address 本漏洞而發布，逐產品對應 KB 以通告表為準）。",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 4.7,
+          "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 1.9,
+          "vector": "AV:L/AC:M/Au:N/C:N/I:P/A:N",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2017/000000/CVE-2017-0213",
+      "mitigation": {
+        "patch": "安裝 2017 年 5 月安全更新（依產品 KB4018556/KB4019213/KB4019214/KB4019215/KB4019216/KB4019263/KB4019264/KB4019472/KB4019473/KB4019474），Windows 10 1703 另安裝 KB4038788，或安裝其後累積更新，修正 Windows COM Marshaler 處理介面請求的方式。",
+        "workaround": "廠商未提供 workaround（MSRC 通告未列緩解或替代方案）。",
+        "detection": "通告未給 IOC；盤點上述 Windows 版本是否已安裝 2017 年 5 月或其後累積更新（Windows 10 1703 另核 KB4038788），未安裝者視為仍暴露。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-cve-2017-0213",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0213",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 4.7,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:N/I:H/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 1.9,
+          "source": "NVD",
+          "vector": "AV:L/AC:M/Au:N/C:N/I:P/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-8405",
+      "product": {
+        "en": "Microsoft DirectX Graphics Kernel",
+        "zh-TW": "Microsoft DirectX Graphics Kernel"
+      },
+      "score": "3.1 7.8 (NVD); 3.1 7.8 (NVD); 3.0 7.8 (GHSA); 2.0 7.2 (NVD)",
+      "affected": "Windows 8.1、Windows RT 8.1、Windows 10（1507/1607/1703/1709/1803）、Windows Server 2012 R2、Windows Server 2016、Windows Server 1709/1803（MSRC 受影響產品表 19 列；NVD CPE 口徑一致，描述另寫 Windows 10 Servers）。",
+      "fixed": "2018 年 8 月安全更新，依產品 KB4343885、KB4343887、KB4343888（Security Only）、KB4343892、KB4343897、KB4343898（Monthly Rollup）、KB4343909（MSRC 受影響產品表口徑，逐產品對應 KB 以通告表為準）。",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-404"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-8405",
+      "mitigation": {
+        "patch": "安裝 2018 年 8 月安全更新（依產品 KB4343885/KB4343887/KB4343888/KB4343892/KB4343897/KB4343898/KB4343909）或其後累積更新，修正 DXGKRNL 處理記憶體物件的方式。",
+        "workaround": "廠商未提供 workaround（MSRC 通告未列緩解或替代方案）。",
+        "detection": "通告未給 IOC；盤點上述 Windows 版本是否已安裝 2018 年 8 月或其後累積更新（核 KB 安裝記錄），未安裝者視為仍暴露。"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-cve-2018-8405",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8405",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-8406",
+      "product": {
+        "en": "DirectX Graphics Kernel",
+        "zh-TW": "DirectX Graphics Kernel"
+      },
+      "score": "3.1 7.8 (NVD); 3.1 7.8 (CISA-ADP); 3.0 7.8 (GHSA); 2.0 7.2 (NVD v2)",
+      "affected": "Windows 10（1507／1607／1703／1709／1803）、Windows Server 2016 與 Server 1709／1803，2018 年 8 月安全更新之前",
+      "fixed": "2018 年 8 月安全更新（KB4343885／KB4343887／KB4343892／KB4343897／KB4343909，依版本而定；MSRC API 未給 fixedBuildNumber）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD v2"
+        }
+      ],
+      "cwe": [
+        "CWE-404"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-8406",
+      "mitigation": {
+        "patch": "安裝 2018 年 8 月或之後的安全更新（KB 依版本而定，見 fixed 欄）",
+        "workaround": "無，廠商未發布臨時緩解措施",
+        "detection": "無，廠商與 NVD 均未發布日誌、IOC 或規則等偵測線索"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-cve-2018-8406",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8406",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CISA-ADP",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD v2",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-8440",
+      "product": {
+        "en": "Windows ALPC",
+        "zh-TW": "Windows ALPC"
+      },
+      "score": "3.1 7.8 (NVD); 3.1 7.8 (CISA-ADP); 3.0 7.8 (GHSA); 2.0 7.2 (NVD v2)",
+      "affected": "Windows 7 SP1、8.1、RT 8.1、10（1607／1703／1709／1803）、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016 與 Server 1709／1803，2018 年 9 月安全更新之前",
+      "fixed": "2018 年 9 月安全更新（KB4457128／KB4457129／KB4457131／KB4457132／KB4457135／KB4457138／KB4457140／KB4457142／KB4457143／KB4457144／KB4457145／KB4457984／KB4458010，依版本而定；MSRC API 未給 fixedBuildNumber）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD v2"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-8440",
+      "mitigation": {
+        "patch": "安裝 2018 年 9 月或之後的安全更新（KB 依版本而定，見 fixed 欄）",
+        "workaround": "無，廠商未發布臨時緩解措施",
+        "detection": "無，廠商與 NVD 均未發布日誌、IOC 或規則等偵測線索"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-cve-2018-8440",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8440",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CISA-ADP",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD v2",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-34486",
+      "product": {
+        "en": "Windows Event Tracing",
+        "zh-TW": "Windows Event Tracing"
+      },
+      "score": "3.1 7.8 (Microsoft); 3.1 7.8 (NVD); 3.1 7.8 (GHSA); 2.0 4.6 (NVD v2)",
+      "affected": "Windows 10 1809／1909／2004／20H2／21H1 與 Windows Server 2019／2004／20H2，修復組建之前（1809 與 Server 2019 低於 10.0.17763.2114、1909 低於 10.0.18363.1734、2004 與 Server 2004 低於 10.0.19041.1165、20H2 與 Server 20H2 低於 10.0.19042.1165、21H1 低於 10.0.19043.1165）",
+      "fixed": "2021 年 8 月安全更新 KB5005030（1809／Server 2019）、KB5005031（1909）、KB5005033（2004／20H2／21H1 與 Server 2004／20H2），組建達上列界限或更高",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD v2"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/030000/CVE-2021-34486",
+      "mitigation": {
+        "patch": "安裝 2021 年 8 月或之後的安全更新（KB5005030／KB5005031／KB5005033，依版本而定），組建達修復界限",
+        "workaround": "無，廠商未發布臨時緩解措施",
+        "detection": "無，廠商與 NVD 均未發布日誌、IOC 或規則等偵測線索"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-28",
+        "kev_due": "2022-04-18",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "microsoft-cve-2021-34486",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34486",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.17763.2114"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.18363.1734"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.19041.1165"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.19042.1165"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.19043.1165"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Microsoft",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "NVD v2",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
         }
       ],
       "priority": "P1",

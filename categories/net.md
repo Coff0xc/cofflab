@@ -1,8 +1,8 @@
-# Network & Security (933)
+# Network & Security (935)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (933)
+### Network & Security (935)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -939,3 +939,5 @@
 | [CVE-2021-45382](../entries/2021/040000/CVE-2021-45382) 🔥 📄 | D-Link DIR-810L, DIR-820L/LW, DIR-826L, DIR-830L, DIR-836L routers | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.1 9.8 (GHSA); 2.0 10.0 (NVD) | DIR-810L、DIR-820L/LW、DIR-826L、DIR-830L、DIR-836L 全部硬體版本（NVD 描述與 SAP10264 原文口徑一致；NVD CPE 為各型號 firmware 單點、無版本界限） | 無修復版；SAP10264 原文已核：全部型號已達 End of Life / End of Service Life，廠商不再開發韌體，建議退役更換（NVD 描述同稱 this issue will not be patched） |
 | [CVE-2022-1040](../entries/2022/000000/CVE-2022-1040) 🔥 📄 | Sophos Firewall | 3.1 9.8 (NVD); 3.1 9.8 (Sophos CNA); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Sophos Firewall v18.5 MR3 (18.5.3) 及更舊版本（廠商通告原文已核；NVD CPE 為 sfos 至 18.5.3 含） | hotfix 已於 2022-03-23 至 2022-04-04 分批發布（涵蓋 v17.0 MR10 EAL4+ 至 v19.0 EAP 及多個 EOL 版）；修復含於 v19.0 GA 與 v18.5 MR4 (18.5.4)（廠商原文已核） |
 | [CVE-2022-26871](../entries/2022/020000/CVE-2022-26871) 🔥 📄 | Trend Micro Apex Central and Apex Central as a Service | 3.1 9.8 (NVD); 3.1 9.8 (NVD); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Apex Central 2019 Build 6016 之前、Apex Central as a Service Build 202203 之前（JPCERT-AT-2022-0008 引廠商口徑；NVD CPE 僅列 apex_central 2019 與 apex_one SaaS 單點、無界限；廠商 solution 000290678 頁本次抓取為 JS 頁、無正文，inconclusive） | Apex Central 2019 Patch3 (Build 6016)；Apex Central as a Service 於 2022 年 3 月更新修復（JPCERT 引廠商口徑；廠商原文核不到） |
+| [CVE-2019-7483](../entries/2019/000000/CVE-2019-7483) 🔥 📄 | SMA100 | 3.1 7.5 (NVD); 3.1 7.5 (CISA-ADP); 3.1 7.5 (GHSA); 2.0 5.0 (NVD v2) | SonicWall SMA100 系列韌體 9.0.0.3 及更早（NVD CPE 界限低於 9.0.0.4）；SMA1000 設備不受影響 | 9.0.0.4（9.0.0 線已於 2021-10-31 終止支援，現應升級至最新 10.2.x） |
+| [CVE-2021-20028](../entries/2021/020000/CVE-2021-20028) 🔥 📄 | Secure Remote Access | 3.1 9.8 (NVD); 3.1 9.8 (CISA-ADP); 3.1 9.8 (GHSA); 2.0 7.5 (NVD v2) | 已終止支援的 SRA 設備（SRA 1600／4600／VA）與 SMA 210／410／500v，韌體全部 8.x 及 9.0.0.9-26sv 或更早（NVD CPE 界限 8.0.0.0 至低於 9.0.0.10-28sv）；10.x 不受影響，SMA 1000 系列不受影響 | SMA 100 系列升級至 9.0.0.10-28sv 或更高（2021 年 2 月釋出的 9.0.0.10 程式碼強化已預防此漏洞）；SRA 型號已終止支援、與 9.0.0.10 不相容，無修復韌體，須汰換硬體或斷線停用 |

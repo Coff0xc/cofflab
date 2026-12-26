@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1197)
+# Runtime / Framework / Browser (1202)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1197)
+### Runtime / Framework / Browser (1202)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1203,3 +1203,8 @@
 | [CVE-2022-22965](../entries/2022/020000/CVE-2022-22965) 🔥 📄 | Spring Framework | 3.1 9.8 (NVD); 3.1 9.8 (CISA ADP); 3.1 9.8 (GHSA); 2.0 7.5 (NVD) | Spring Framework 5.3.0 至 5.3.17、5.2.19.RELEASE 及更早版本（廠商通告口徑）；已知利用前提為 JDK 9+、Apache Tomcat 為 Servlet 容器、WAR 部署、含 spring-webmvc 或 spring-webflux 依賴，Spring Boot 執行 jar 預設部署不受已知利用方式影響。 | Spring Framework 5.3.18、5.2.20.RELEASE（廠商通告 Fix version 口徑，均為 OSS 可用）。 |
 | [CVE-2021-38646](../entries/2021/030000/CVE-2021-38646) 🔥 📄 | Microsoft Office Access Connectivity Engine | 3.1 7.8 (Microsoft CNA); 3.1 7.8 (Microsoft 通告含時間分數向量，temporalScore 6.8); 3.1 7.8 (NVD); 3.1 7.8 (GHSA); 2.0 6.8 (NVD) | Microsoft 365 Apps (enterprise)、Office 2013 SP1、Office 2016（x64 與 x86）、Office 2019 的 Access Connectivity Engine（NVD CPE 口徑，無版本界限；Microsoft 通告未展開受影響版本表）。 | 套用 Microsoft 2021 年 9 月安全更新（releaseNumber 2021-Sep，通告要求 customerActionRequired）；核不到具體 KB 號與修復建置號，MSRC API 未給版本界限。 |
 | [CVE-2022-1096](../entries/2022/000000/CVE-2022-1096) 🔥 📄 | Google Chrome | 3.1 8.8 (NVD); 3.1 8.8 (NVD) | Google Chrome 99.0.4844.84 之前版本的 V8 引擎（NVD 描述與 CPE versionEndExcluding 99.0.4844.84 口徑；KEV 另稱可影響其他使用 Chromium 的瀏覽器，包括 Microsoft Edge 與 Opera，廠商通告僅列 Chrome 桌面版）。 | 更新至 Chrome Stable 99.0.4844.84 或更新版本（Windows、Mac 與 Linux，廠商通告原文）。 |
+| [CVE-2016-7200](../entries/2016/000000/CVE-2016-7200) 🔥 📄 | Microsoft Edge | 3.1 8.8 (NVD); 3.1 8.8 (NVD); 3.0 7.5 (GHSA); 2.0 7.6 (NVD) | Microsoft Edge（EdgeHTML 版，Windows 10 1507/1511/1607 與 Windows Server 2016 上的 Edge）（MSRC 受影響產品表 5 列、NVD CPE 口徑一致；GHSA 另以 NuGet 包 Microsoft.ChakraCore 小於 1.2.2 表述受影響範圍）。 | MS16-129 安全更新，依產品 KB3198586、KB3200970（MSRC 受影響產品表口徑）；GHSA 口徑 ChakraCore 修復版為 1.2.2。 |
+| [CVE-2016-7201](../entries/2016/000000/CVE-2016-7201) 🔥 📄 | Microsoft Edge | 3.1 8.8 (NVD); 3.1 8.8 (NVD); 3.0 7.5 (GHSA); 2.0 7.6 (NVD) | Microsoft Edge（EdgeHTML 版，Windows 10 1507/1511/1607 與 Windows Server 2016 上的 Edge）（MSRC 受影響產品表 7 列、NVD CPE 口徑一致；GHSA 另以 NuGet 包 Microsoft.ChakraCore 小於 1.2.2 表述受影響範圍）。 | MS16-129 安全更新，依產品 KB3198585、KB3198586、KB3200970（MSRC 受影響產品表口徑）；GHSA 口徑 ChakraCore 修復版為 1.2.2。 |
+| [CVE-2017-0037](../entries/2017/000000/CVE-2017-0037) 🔥 📄 | Microsoft Edge and Internet Explorer | 3.1 8.1 (NVD); 3.1 8.1 (NVD); 3.0 8.1 (GHSA); 2.0 7.6 (NVD) | Internet Explorer 10、Internet Explorer 11、Microsoft Edge（EdgeHTML 版）（MSRC 受影響產品表口徑；NVD 描述寫 Internet Explorer 10 與 11 及 Microsoft Edge，但 NVD CPE 僅列 internet_explorer 11 與 edge，口徑衝突並列）。 | 2017 年 3 月安全更新，依產品 KB4012204、KB4012216、KB4012217、KB4012606、KB4013198、KB4013429（MSRC 受影響產品表口徑，逐產品對應 KB 以通告表為準）。 |
+| [CVE-2017-0059](../entries/2017/000000/CVE-2017-0059) 🔥 📄 | Microsoft Internet Explorer | 3.1 4.3 (NVD); 3.1 4.3 (NVD); 3.0 4.3 (GHSA); 2.0 4.3 (NVD) | Internet Explorer 9、10、11（MSRC 受影響產品表僅列此三產品，依 Windows 版本分列 KB；NVD CPE 為 internet_explorer 9/10/11 並列多個 Windows 宿主版本）。 | 2017 年 3 月安全更新，依產品 KB4012204、KB4012215、KB4012216、KB4012217、KB4012606、KB4013198、KB4013429（MSRC 受影響產品表口徑，逐產品對應 KB 以通告表為準）。 |
+| [CVE-2026-160131](../entries/2026/160000/CVE-2026-160131) 📄 | @smenikdov/libreoffice-convert | 3.1 9.8 (GHSA); 4.0 9.3 (GHSA / VulnCheck Secondary) | @smenikdov/libreoffice-convert 1.0.6 之前（GHSA 摘要口徑；通告 vulnerabilities 為空、無 patched_versions 欄位） | 1.0.6（GHSA 摘要與 v1.0.6 release 引用；修復 commit 87a69ce100c0ce14915982ada0931fa441232a9a） |
