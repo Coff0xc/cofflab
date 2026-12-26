@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 3997 entries, 4088 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4009 entries, 4100 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1206,6 +1206,9 @@ CVE-2021-20123
 CVE-2021-20124
   sources/draytek-advisory      license unknown
                                 https://www.draytek.com/about/security-advisory/vigorconnect-software-security-vulnerability-(cve-2021-20123-cve-2021-20129)
+CVE-2021-21017
+  sources/adobe-acrobat-reader-apsb21-09  license unknown
+                                https://helpx.adobe.com/security/products/acrobat/apsb21-09.html
 CVE-2021-21311
   sources/adminer-ghsa-x5r2-hj5c-8jx6  license unknown
                                 https://github.com/vrana/adminer/security/advisories/GHSA-x5r2-hj5c-8jx6
@@ -1278,6 +1281,18 @@ CVE-2021-26828
 CVE-2021-26829
   sources/openplc-scadabr-cve-2021-26829  license unknown
                                 https://github.com/advisories/GHSA-6pvv-xrf9-29m6
+CVE-2021-27101
+  sources/accellion-fta-ghsa-gc74-7wpx-43ch  license unknown
+                                https://github.com/advisories/GHSA-gc74-7wpx-43ch
+CVE-2021-27102
+  sources/accellion-fta-ghsa-vcwv-2759-43q3  license unknown
+                                https://github.com/advisories/GHSA-vcwv-2759-43q3
+CVE-2021-27103
+  sources/accellion-fta-ghsa-j665-969m-hg73  license unknown
+                                https://github.com/advisories/GHSA-j665-969m-hg73
+CVE-2021-27104
+  sources/accellion-fta-ghsa-54w2-m25f-gmqp  license unknown
+                                https://github.com/advisories/GHSA-54w2-m25f-gmqp
 CVE-2021-27137
   sources/vendor-advisory       license unknown
                                 https://svn.dd-wrt.com/changeset/45724
@@ -1293,6 +1308,9 @@ CVE-2021-27877
 CVE-2021-27878
   sources/veritas-vts21-001-advisory  license unknown
                                 https://www.veritas.com/support/en_US/security/VTS21-001
+CVE-2021-28550
+  sources/adobe-acrobat-reader-apsb21-29  license unknown
+                                https://helpx.adobe.com/security/products/acrobat/apsb21-29.html
 CVE-2021-28799
   sources/qnap-qsa-21-13        license unknown
                                 https://www.qnap.com/en/security-advisory/QSA-21-13
@@ -1302,6 +1320,18 @@ CVE-2021-29256
 CVE-2021-30533
   sources/google-chrome-releases-cve-2021-30533  license unknown
                                 https://chromereleases.googleblog.com/2021/05/stable-channel-update-for-desktop_25.html
+CVE-2021-30762
+  sources/apple-webkit-ht212548  license unknown
+                                https://support.apple.com/en-us/HT212548
+CVE-2021-30807
+  sources/apple-iomobileframebuffer-ht212623  license unknown
+                                https://support.apple.com/en-us/HT212623
+CVE-2021-30858
+  sources/apple-webkit-ht212807  license unknown
+                                https://support.apple.com/en-us/HT212807
+CVE-2021-30860
+  sources/apple-coregraphics-ht212807  license unknown
+                                https://support.apple.com/en-us/HT212807
 CVE-2021-30883
   sources/apple-ht212846        license unknown
                                 https://support.apple.com/en-us/HT212846
@@ -1398,6 +1428,12 @@ CVE-2021-41277
 CVE-2021-41357
   sources/microsoft-cve-2021-41357  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-41357
+CVE-2021-41773
+  sources/apache-http-server-2-4-50  license unknown
+                                https://httpd.apache.org/security/vulnerabilities_24.html
+CVE-2021-42013
+  sources/apache-http-server-2-4-51  license unknown
+                                https://httpd.apache.org/security/vulnerabilities_24.html
 CVE-2021-42237
   sources/sitecore-kb1000776    license unknown
                                 https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1000776

@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T15:49:35Z",
+  "generated": "2026-12-26T16:48:14Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3997,
+  "entries": 4009,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 10.0,
-    "kev_disclosed_to_added_n": 1398,
-    "kev_population": 1398,
+    "kev_disclosed_to_added_n": 1410,
+    "kev_population": 1410,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1361,
-    "wild_missing_dates": 1187
+    "wild_population": 1373,
+    "wild_missing_dates": 1199
   },
   "items": [
     {
@@ -99080,6 +99080,762 @@
       },
       "buildable": true,
       "env_ref": "coldfusion"
+    },
+    {
+      "id": "CVE-2021-27101",
+      "product": {
+        "en": "FTA",
+        "zh-TW": "FTA"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA)",
+      "affected": "NVD 與 GHSA 描述口徑為 Accellion FTA 9_12_370 及更早版本；NVD CPE 口徑為 accellion fta versionEndIncluding 9_12_370；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "FTA_9_12_380 及更新版本（依 NVD 與 GHSA 描述口徑，廠商通告原文 inconclusive，見 upstream_name）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-89",
+        "CWE-89",
+        "CWE-138"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/020000/CVE-2021-27101",
+      "mitigation": {
+        "patch": "升級至 FTA_9_12_380 或更新版本；廠商已公告 FTA 於 2021-04-30 End of Life，長期應遷移至後繼平臺（依廠商 EOL 公告頁口徑）",
+        "workaround": "無（廠商未發布暫時替代方案，通告正文 inconclusive）",
+        "detection": "無（廠商未發布偵測方法，通告正文 inconclusive）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "accellion-fta-ghsa-gc74-7wpx-43ch",
+          "upstream": "https://github.com/advisories/GHSA-gc74-7wpx-43ch",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "fta"
+    },
+    {
+      "id": "CVE-2021-27102",
+      "product": {
+        "en": "FTA",
+        "zh-TW": "FTA"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 7.2 (Primary); 3.1 7.8 (GHSA)",
+      "affected": "NVD 與 GHSA 描述口徑為 Accellion FTA 9_12_411 及更早版本；NVD CPE 口徑為 accellion fta versionEndIncluding 9_12_411；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "FTA_9_12_416 及更新版本（依 NVD 與 GHSA 描述口徑，廠商通告原文 inconclusive，見 upstream_name）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-20",
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/020000/CVE-2021-27102",
+      "mitigation": {
+        "patch": "升級至 FTA_9_12_416 或更新版本；廠商已公告 FTA 於 2021-04-30 End of Life，長期應遷移至後繼平臺（依廠商 EOL 公告頁口徑）",
+        "workaround": "無（廠商未發布暫時替代方案，通告正文 inconclusive）",
+        "detection": "無（廠商未發布偵測方法，通告正文 inconclusive）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "accellion-fta-ghsa-vcwv-2759-43q3",
+          "upstream": "https://github.com/advisories/GHSA-vcwv-2759-43q3",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "fta"
+    },
+    {
+      "id": "CVE-2021-27103",
+      "product": {
+        "en": "FTA",
+        "zh-TW": "FTA"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA)",
+      "affected": "NVD 與 GHSA 描述口徑為 Accellion FTA 9_12_411 及更早版本；NVD CPE 口徑為 accellion fta versionEndExcluding 9_12_416；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "FTA_9_12_416 及更新版本（依 NVD 與 GHSA 描述口徑，廠商通告原文 inconclusive，見 upstream_name）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/020000/CVE-2021-27103",
+      "mitigation": {
+        "patch": "升級至 FTA_9_12_416 或更新版本；廠商已公告 FTA 於 2021-04-30 End of Life，長期應遷移至後繼平臺（依廠商 EOL 公告頁口徑）",
+        "workaround": "無（廠商未發布暫時替代方案，通告正文 inconclusive）",
+        "detection": "無（廠商未發布偵測方法，通告正文 inconclusive）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "accellion-fta-ghsa-j665-969m-hg73",
+          "upstream": "https://github.com/advisories/GHSA-j665-969m-hg73",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "fta"
+    },
+    {
+      "id": "CVE-2021-27104",
+      "product": {
+        "en": "FTA",
+        "zh-TW": "FTA"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA)",
+      "affected": "NVD 與 GHSA 描述口徑為 Accellion FTA 9_12_370 及更早版本；NVD CPE 口徑為 accellion fta versionEndIncluding 9_12_370；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "FTA_9_12_380 及更新版本（依 NVD 與 GHSA 描述口徑，廠商通告原文 inconclusive，見 upstream_name）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-20",
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/020000/CVE-2021-27104",
+      "mitigation": {
+        "patch": "升級至 FTA_9_12_380 或更新版本；廠商已公告 FTA 於 2021-04-30 End of Life，長期應遷移至後繼平臺（依廠商 EOL 公告頁口徑）",
+        "workaround": "無（廠商未發布暫時替代方案，通告正文 inconclusive）",
+        "detection": "無（廠商未發布偵測方法，通告正文 inconclusive）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "accellion-fta-ghsa-54w2-m25f-gmqp",
+          "upstream": "https://github.com/advisories/GHSA-54w2-m25f-gmqp",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "fta"
+    },
+    {
+      "id": "CVE-2021-41773",
+      "product": {
+        "en": "HTTP Server",
+        "zh-TW": "HTTP Server"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 7.5 (Secondary); 2.0 4.3 (Primary); 3.1 7.5 (GHSA)",
+      "affected": "廠商與 NVD 描述口徑為 Apache HTTP Server 2.4.49，不影響更早版本；NVD CPE 口徑另列 http_server 2.4.49 及 Fedora 34、35 與多項 Oracle、NetApp 產品；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "原修復版 Apache HTTP Server 2.4.50（廠商通告 Fixed in 2.4.50，Released 2021-10-04）經證實不完整，完整修復為 2.4.51（見 CVE-2021-42013），兩口徑並列不合併",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/040000/CVE-2021-41773",
+      "mitigation": {
+        "patch": "升級至 Apache HTTP Server 2.4.51 或更新版本（2.4.50 修復不完整，勿停留在 2.4.50）",
+        "workaround": "無（廠商未發布暫時替代方案；通告描述指出 Alias 類指令目錄外檔案若受預設 require all denied 保護則請求不成功、CGI 未啟用則不致遠端程式碼執行，屬影響條件而非廠商 workaround）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "apache-http-server-2-4-50",
+          "upstream": "https://httpd.apache.org/security/vulnerabilities_24.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.4.50"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "http-server"
+    },
+    {
+      "id": "CVE-2021-42013",
+      "product": {
+        "en": "HTTP Server",
+        "zh-TW": "HTTP Server"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA)",
+      "affected": "廠商與 NVD 描述口徑為 Apache HTTP Server 2.4.49 與 2.4.50，不影響更早版本；NVD CPE 口徑另列 http_server 2.4.49、2.4.50 及 Fedora 34、35 與多項 Oracle、NetApp 產品；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "Apache HTTP Server 2.4.51（廠商通告 Fixed in Apache HTTP Server 2.4.51，Released 2021-10-07）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/040000/CVE-2021-42013",
+      "mitigation": {
+        "patch": "升級至 Apache HTTP Server 2.4.51 或更新版本",
+        "workaround": "無（廠商未發布暫時替代方案；通告描述指出 Alias 類指令目錄外檔案若受預設 require all denied 保護則請求不成功、CGI 未啟用則不致遠端程式碼執行，屬影響條件而非廠商 workaround）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "apache-http-server-2-4-51",
+          "upstream": "https://httpd.apache.org/security/vulnerabilities_24.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.49"
+            },
+            {
+              "last_affected": "2.4.49"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.50"
+            },
+            {
+              "last_affected": "2.4.50"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "http-server"
     },
     {
       "id": "CVE-2026-40217",
@@ -336992,6 +337748,691 @@
       "env_ref": "httpfetch-pypi"
     },
     {
+      "id": "CVE-2021-21017",
+      "product": {
+        "en": "Acrobat and Reader",
+        "zh-TW": "Acrobat and Reader"
+      },
+      "score": "3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 6.8 (Primary)",
+      "affected": "廠商 APSB21-09 與 NVD 口徑為 Acrobat DC 與 Acrobat Reader DC Continuous 2020.013.20074 及更早版本、Acrobat 2020 與 Acrobat Reader 2020 Classic 2020 2020.001.30018 及更早版本、Acrobat 2017 與 Acrobat Reader 2017 Classic 2017 2017.011.30188 及更早版本（Windows 與 macOS）；NVD CPE 另有一條 acrobat_reader Classic 2020 versionEndIncluding 誤植為 20.001.300183，與其餘口徑 20.001.30018 衝突並列",
+      "fixed": "Acrobat DC 與 Acrobat Reader DC Continuous 2021.001.20135、Acrobat 2020 與 Acrobat Reader 2020 Classic 2020 2020.001.30020、Acrobat 2017 與 Acrobat Reader 2017 Classic 2017 2017.011.30190（廠商 APSB21-09 Updated Versions）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-122",
+        "CWE-787",
+        "CWE-122",
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/020000/CVE-2021-21017",
+      "mitigation": {
+        "patch": "升級至 APSB21-09 更新版本，Continuous 2021.001.20135、Classic 2020 2020.001.30020、Classic 2017 2017.011.30190 或之後版本",
+        "workaround": "無（廠商未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-acrobat-reader-apsb21-09",
+          "upstream": "https://helpx.adobe.com/security/products/acrobat/apsb21-09.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2020.013.20074"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2020.001.30018"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2017.011.30188"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "acrobat-and-reader"
+    },
+    {
+      "id": "CVE-2021-28550",
+      "product": {
+        "en": "Acrobat and Reader",
+        "zh-TW": "Acrobat and Reader"
+      },
+      "score": "3.1 8.8 (Primary); 3.0 9.6 (Secondary); 3.1 8.8 (GHSA); 2.0 6.8 (Primary)",
+      "affected": "廠商 APSB21-29 口徑為 Acrobat DC 與 Acrobat Reader DC Continuous Windows 2021.001.20150 及更早版本、macOS 2021.001.20149 及更早版本，Acrobat 2020 與 Acrobat Reader 2020 Classic 2020 2020.001.30020 及更早版本，Acrobat 2017 與 Acrobat Reader 2017 Classic 2017 2017.011.30194 及更早版本；NVD 描述未分平臺，泛稱 2021.001.20150、2020.001.30020、2017.011.30194 及更早版本，NVD CPE 另含 macOS Continuous 上限 21.001.20149 一組，衝突並列",
+      "fixed": "Acrobat DC 與 Acrobat Reader DC Continuous 2021.001.20155、Acrobat 2020 與 Acrobat Reader 2020 Classic 2020 2020.001.30025、Acrobat 2017 與 Acrobat Reader 2017 Classic 2017 2017.011.30196（廠商 APSB21-29 Updated Versions）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 9.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/020000/CVE-2021-28550",
+      "mitigation": {
+        "patch": "升級至 APSB21-29 更新版本，Continuous 2021.001.20155、Classic 2020 2020.001.30025、Classic 2017 2017.011.30196 或之後版本",
+        "workaround": "無（廠商未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "adobe-acrobat-reader-apsb21-29",
+          "upstream": "https://helpx.adobe.com/security/products/acrobat/apsb21-29.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2021.001.20150"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2021.001.20149"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2020.001.30020"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2017.011.30194"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 9.6,
+          "source": "Secondary",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "acrobat-and-reader"
+    },
+    {
+      "id": "CVE-2021-30762",
+      "product": {
+        "en": "iOS WebKit",
+        "zh-TW": "iOS WebKit"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 6.8 (Primary)",
+      "affected": "廠商通告口徑為 iOS 12.5.4 之前版本，設備含 iPhone 5s、iPhone 6、iPhone 6 Plus、iPad Air、iPad mini 2、iPad mini 3、iPod touch 第 6 代；NVD CPE 口徑為 iPhone OS 12.5.4 之前，與廠商一致；KEV product 僅列 iOS",
+      "fixed": "iOS 12.5.4（廠商 HT212548）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/030000/CVE-2021-30762",
+      "mitigation": {
+        "patch": "升級至 iOS 12.5.4 或之後版本",
+        "workaround": "無（廠商未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "apple-webkit-ht212548",
+          "upstream": "https://support.apple.com/en-us/HT212548",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "12.5.4"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ios-webkit"
+    },
+    {
+      "id": "CVE-2021-30858",
+      "product": {
+        "en": "iOS, iPadOS, and macOS WebKit",
+        "zh-TW": "iOS, iPadOS, and macOS WebKit"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 6.8 (Primary)",
+      "affected": "廠商通告口徑為 iOS 14.8 與 iPadOS 14.8、macOS Big Sur 11.6、iOS 12.5.5 之前版本，設備含 iPhone 6s 及之後、iPad Pro 全型號、iPad Air 2 及之後、iPad 第 5 代及之後、iPad mini 4 及之後、iPod touch 第 7 代，以及 iPhone 5s、iPhone 6、iPhone 6 Plus、iPad Air、iPad mini 2、iPad mini 3、iPod touch 第 6 代；NVD CPE 口徑為 iPadOS 13.1 至 14.8 之前、iPhone OS 13.0 至 14.8 之前與 12.5.5 之前、macOS 11.6 之前，另含 Fedora 33、34 與 Debian Linux 10、11，NVD 描述僅列 iOS 14.8、iPadOS 14.8 與 macOS Big Sur 11.6 為修復版，未提 iOS 12.5.5，衝突並列",
+      "fixed": "iOS 14.8 與 iPadOS 14.8、macOS Big Sur 11.6、iOS 12.5.5（廠商 HT212807、HT212804 與 HT212824）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/030000/CVE-2021-30858",
+      "mitigation": {
+        "patch": "升級至 iOS 14.8 與 iPadOS 14.8、macOS Big Sur 11.6、iOS 12.5.5 或之後版本",
+        "workaround": "無（廠商未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2021-08-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "apple-webkit-ht212807",
+          "upstream": "https://support.apple.com/en-us/HT212807",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.1"
+            },
+            {
+              "fixed": "14.8"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.0"
+            },
+            {
+              "fixed": "14.8"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ios-ipados-and-macos-webkit"
+    },
+    {
+      "id": "CVE-2021-30860",
+      "product": {
+        "en": "iOS, iPadOS, macOS, and watchOS CoreGraphics",
+        "zh-TW": "iOS, iPadOS, macOS, and watchOS CoreGraphics"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 6.8 (Primary)",
+      "affected": "廠商通告口徑為 Security Update 2021-005 Catalina、iOS 14.8 與 iPadOS 14.8、macOS Big Sur 11.6、watchOS 7.6.2、iOS 12.5.5 之前版本，設備含 iPhone 6s 及之後、iPad Pro 全型號、iPad Air 2 及之後、iPad 第 5 代及之後、iPad mini 4 及之後、iPod touch 第 7 代、Apple Watch Series 3 及之後，以及 iPhone 5s、iPhone 6、iPhone 6 Plus、iPad Air、iPad mini 2、iPad mini 3、iPod touch 第 6 代；NVD CPE 口徑為 iPadOS 14.8 之前、iPhone OS 13.0 至 14.8 之前與 12.5.5 之前、macOS Catalina 10.15 至 Security Update 2021-004、macOS 11.6 之前、watchOS 7.6.2 之前，另含 Xpdf 4.04 之前與 Poppler 22.09.0 之前，NVD 描述修復版未提 iOS 12.5.5，衝突並列",
+      "fixed": "Security Update 2021-005 Catalina、iOS 14.8 與 iPadOS 14.8、macOS Big Sur 11.6、watchOS 7.6.2、iOS 12.5.5（廠商 HT212805、HT212807、HT212804、HT212806 與 HT212824）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-190",
+        "CWE-20",
+        "CWE-190"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/030000/CVE-2021-30860",
+      "mitigation": {
+        "patch": "升級至 Security Update 2021-005 Catalina、iOS 14.8 與 iPadOS 14.8、macOS Big Sur 11.6、watchOS 7.6.2、iOS 12.5.5 或之後版本",
+        "workaround": "無（廠商未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2021-08-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "apple-coregraphics-ht212807",
+          "upstream": "https://support.apple.com/en-us/HT212807",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "13.0"
+            },
+            {
+              "fixed": "14.8"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ios-ipados-macos-and-watchos-coregraphics"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -412700,6 +414141,158 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-30807",
+      "product": {
+        "en": "iOS, iPadOS, macOS, and watchOS IOMobileFrameBuffer",
+        "zh-TW": "iOS, iPadOS, macOS, and watchOS IOMobileFrameBuffer"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 9.3 (Primary)",
+      "affected": "廠商通告口徑為 macOS Big Sur 11.5.1、iOS 14.7.1 與 iPadOS 14.7.1、watchOS 7.6.1 之前版本，設備含 macOS Big Sur、iPhone 6s 及之後、iPad Pro 全型號、iPad Air 2 及之後、iPad 第 5 代及之後、iPad mini 4 及之後、iPod touch 第 7 代、Apple Watch Series 3 及之後；NVD CPE 口徑為 iPadOS 與 iPhone OS 14.7.1 之前、macOS 11.5.1 之前、watchOS 7.6.1 之前，與廠商一致",
+      "fixed": "macOS Big Sur 11.5.1、iOS 14.7.1 與 iPadOS 14.7.1、watchOS 7.6.1（廠商 HT212622、HT212623 與 HT212713）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2021/030000/CVE-2021-30807",
+      "mitigation": {
+        "patch": "升級至 macOS Big Sur 11.5.1、iOS 14.7.1 與 iPadOS 14.7.1、watchOS 7.6.1 或之後版本",
+        "workaround": "無（廠商未發布暫時替代方案）",
+        "detection": "無（廠商未發布偵測方法）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "apple-iomobileframebuffer-ht212623",
+          "upstream": "https://support.apple.com/en-us/HT212623",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.6.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "14.7.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11.5.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

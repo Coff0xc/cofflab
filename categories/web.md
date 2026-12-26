@@ -1,8 +1,8 @@
-# Web / CMS (940)
+# Web / CMS (946)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (940)
+### Web / CMS (946)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -946,3 +946,9 @@
 | [CVE-2013-0625](../entries/2013/000000/CVE-2013-0625) 🔥 📄 | ColdFusion | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 6.8 (Primary) | 廠商 APSB13-03 細節與 NVD CPE、GHSA 口徑為 ColdFusion 9.0、9.0.1、9.0.2，且僅影響未啟用密碼保護或未設定密碼之客戶；廠商 APSA13-01 摘要另稱本條影響 ColdFusion 10、9.0.2、9.0.1、9.0，衝突並列（Windows、Macintosh、UNIX） | 套用廠商 APSB13-03 安全 hotfix（廠商未給新版本號，依其 technote 指示更新受影響 ColdFusion 安裝） |
 | [CVE-2013-0629](../entries/2013/000000/CVE-2013-0629) 🔥 📄 | ColdFusion | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 4.3 (Primary) | 廠商 APSB13-03 細節與 NVD CPE、GHSA 口徑均為 ColdFusion 9.0、9.0.1、9.0.2、10，且僅影響未啟用密碼保護或未設定密碼之客戶（Windows、Macintosh、UNIX） | 套用廠商 APSB13-03 安全 hotfix（廠商未給新版本號，依其 technote 指示更新 ColdFusion 9.0、9.0.1、9.0.2、10 安裝） |
 | [CVE-2013-0631](../entries/2013/000000/CVE-2013-0631) 🔥 📄 | ColdFusion | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 5.0 (Primary) | 廠商 APSB13-03 細節與 NVD CPE、GHSA 口徑均為 ColdFusion 9.0、9.0.1、9.0.2（Windows、Macintosh、UNIX）；廠商 APSA13-01 受影響清單另列 ColdFusion 10 為整批受影響版本，惟其逐條說明亦僅列 9.0.2、9.0.1、9.0，衝突並列 | 套用廠商 APSB13-03 安全 hotfix（廠商未給新版本號，依其 technote 指示更新 ColdFusion 9.0、9.0.1、9.0.2 安裝） |
+| [CVE-2021-27101](../entries/2021/020000/CVE-2021-27101) 🔥 📄 | FTA | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA) | NVD 與 GHSA 描述口徑為 Accellion FTA 9_12_370 及更早版本；NVD CPE 口徑為 accellion fta versionEndIncluding 9_12_370；GHSA vulnerabilities 為空陣列，未列版本範圍 | FTA_9_12_380 及更新版本（依 NVD 與 GHSA 描述口徑，廠商通告原文 inconclusive，見 upstream_name） |
+| [CVE-2021-27102](../entries/2021/020000/CVE-2021-27102) 🔥 📄 | FTA | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 7.2 (Primary); 3.1 7.8 (GHSA) | NVD 與 GHSA 描述口徑為 Accellion FTA 9_12_411 及更早版本；NVD CPE 口徑為 accellion fta versionEndIncluding 9_12_411；GHSA vulnerabilities 為空陣列，未列版本範圍 | FTA_9_12_416 及更新版本（依 NVD 與 GHSA 描述口徑，廠商通告原文 inconclusive，見 upstream_name） |
+| [CVE-2021-27103](../entries/2021/020000/CVE-2021-27103) 🔥 📄 | FTA | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA) | NVD 與 GHSA 描述口徑為 Accellion FTA 9_12_411 及更早版本；NVD CPE 口徑為 accellion fta versionEndExcluding 9_12_416；GHSA vulnerabilities 為空陣列，未列版本範圍 | FTA_9_12_416 及更新版本（依 NVD 與 GHSA 描述口徑，廠商通告原文 inconclusive，見 upstream_name） |
+| [CVE-2021-27104](../entries/2021/020000/CVE-2021-27104) 🔥 📄 | FTA | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA) | NVD 與 GHSA 描述口徑為 Accellion FTA 9_12_370 及更早版本；NVD CPE 口徑為 accellion fta versionEndIncluding 9_12_370；GHSA vulnerabilities 為空陣列，未列版本範圍 | FTA_9_12_380 及更新版本（依 NVD 與 GHSA 描述口徑，廠商通告原文 inconclusive，見 upstream_name） |
+| [CVE-2021-41773](../entries/2021/040000/CVE-2021-41773) 🔥 📄 | HTTP Server | 3.1 9.8 (Primary); 3.1 7.5 (Secondary); 2.0 4.3 (Primary); 3.1 7.5 (GHSA) | 廠商與 NVD 描述口徑為 Apache HTTP Server 2.4.49，不影響更早版本；NVD CPE 口徑另列 http_server 2.4.49 及 Fedora 34、35 與多項 Oracle、NetApp 產品；GHSA vulnerabilities 為空陣列，未列版本範圍 | 原修復版 Apache HTTP Server 2.4.50（廠商通告 Fixed in 2.4.50，Released 2021-10-04）經證實不完整，完整修復為 2.4.51（見 CVE-2021-42013），兩口徑並列不合併 |
+| [CVE-2021-42013](../entries/2021/040000/CVE-2021-42013) 🔥 📄 | HTTP Server | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA) | 廠商與 NVD 描述口徑為 Apache HTTP Server 2.4.49 與 2.4.50，不影響更早版本；NVD CPE 口徑另列 http_server 2.4.49、2.4.50 及 Fedora 34、35 與多項 Oracle、NetApp 產品；GHSA vulnerabilities 為空陣列，未列版本範圍 | Apache HTTP Server 2.4.51（廠商通告 Fixed in Apache HTTP Server 2.4.51，Released 2021-10-07） |
