@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4021 entries, 4112 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4034 entries, 4125 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -699,6 +699,42 @@ CVE-2018-0125
 CVE-2018-0147
   sources/cisco-secure-acs-cisco-sa-20180307-acs2  license unknown
                                 https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-20180307-acs2.html
+CVE-2018-0151
+  sources/cisco-ios-qos-rce-0151  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-qos
+CVE-2018-0154
+  sources/cisco-ios-ism-vpn-dos-0154  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-dos
+CVE-2018-0155
+  sources/cisco-catalyst-bfd-0155  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-bfd
+CVE-2018-0156
+  sources/cisco-ios-smart-install-0156  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-smi
+CVE-2018-0158
+  sources/cisco-ios-ike-memory-leak-0158  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-ike
+CVE-2018-0159
+  sources/cisco-ios-ike-dos-0159  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-ike-dos
+CVE-2018-0161
+  sources/cisco-ios-snmp-0161   license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-snmp
+CVE-2018-0167
+  sources/cisco-ios-lldp-0167   license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-lldp
+CVE-2018-0172
+  sources/cisco-ios-dhcpr1-0172  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-dhcpr1
+CVE-2018-0173
+  sources/cisco-ios-dhcpr2-0173  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-dhcpr2
+CVE-2018-0174
+  sources/cisco-ios-dhcpr3-0174  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-dhcpr3
+CVE-2018-0175
+  sources/cisco-ios-lldp-0175   license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-lldp
 CVE-2018-0179
   sources/cisco-ios-cisco-sa-20180328-slogin  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-slogin
@@ -3986,6 +4022,9 @@ CVE-2026-110186
 CVE-2026-110264
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-110264
+CVE-2026-110355
+  sources/rcesecurity-imperia-cms-ssti-advisory  license unknown
+                                https://www.rcesecurity.com/advisories/cve-2026-110355/
 CVE-2026-110392
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-2m98-3p37-f6h9

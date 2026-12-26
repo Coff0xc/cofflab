@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-26T17:46:30Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-26T18:49:27Z</updated>
+<entry><title>CVE-2026-110355 imperia CMS</title><id>urn:cofflab:CVE-2026-110355</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-110355"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2022-29464 WSO2 API Manager / Identity Server</title><id>urn:cofflab:CVE-2022-29464</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-29464"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-22960 VMware Workspace ONE Access, Identity Manager and vRealize Automation</title><id>urn:cofflab:CVE-2022-22960</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-22960"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-22954 VMware Workspace ONE Access and Identity Manager</title><id>urn:cofflab:CVE-2022-22954</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-22954"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2024-32113 Apache OFBiz</title><id>urn:cofflab:CVE-2024-32113</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2024-32113"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2024-28986 SolarWinds Web Help Desk</title><id>urn:cofflab:CVE-2024-28986</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2024-28986"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2024-27198 JetBrains TeamCity</title><id>urn:cofflab:CVE-2024-27198</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2024-27198"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2024-23897 Jenkins Command Line Interface (CLI)</title><id>urn:cofflab:CVE-2024-23897</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2024-23897"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 </feed>

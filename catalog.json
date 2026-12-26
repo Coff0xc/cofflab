@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T17:46:30Z",
+  "generated": "2026-12-26T18:49:27Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4021,
+  "entries": 4034,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 9.5,
-    "kev_disclosed_to_added_n": 1422,
-    "kev_population": 1422,
+    "kev_disclosed_to_added_median_days": 9.0,
+    "kev_disclosed_to_added_n": 1434,
+    "kev_population": 1434,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1385,
-    "wild_missing_dates": 1211
+    "wild_population": 1397,
+    "wild_missing_dates": 1223
   },
   "items": [
     {
@@ -99952,6 +99952,110 @@
       },
       "buildable": true,
       "env_ref": "exchange-server"
+    },
+    {
+      "id": "CVE-2026-110355",
+      "product": {
+        "en": "imperia CMS",
+        "zh-TW": "imperia CMS"
+      },
+      "score": "4.0 9.2 (NVD Secondary／cve@mitre.org); 4.0 10.0 (RCE Security 通告自評；與 NVD 口徑衝突並列不合併，差異在 AT 與後續系統影響)",
+      "affected": "imperia CMS 11.7.2 及以下（研究員通告）；NVD 描述為 before 11.8.0",
+      "fixed": "11.8.0（研究員通告：廠商 2026-08-31 回覆已於 11.8.0 修復，內部編號 ICMS-5602）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "NVD Secondary／cve@mitre.org"
+        },
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+          "source": "RCE Security 通告自評；與 NVD 口徑衝突並列不合併，差異在 AT 與後續系統影響"
+        }
+      ],
+      "cwe": [
+        "CWE-1336"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2026/110000/CVE-2026-110355",
+      "mitigation": {
+        "patch": "升級至 imperia CMS 11.8.0",
+        "workaround": "通告與 NVD 均未給官方 workaround（inconclusive，不臆測）；未升級前限制未認證存取 cgi-bin/site_active.pl 可作臨時緩解方向，但非官方口徑",
+        "detection": "檢查 web 日誌中對 cgi-bin/site_active.pl 帶異常 TEMPLATE 參數的未認證請求；具體特徵以通告原文為準（本輪未摘錄 payload）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2026-10-20",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "rcesecurity-imperia-cms-ssti-advisory",
+          "upstream": "https://www.rcesecurity.com/advisories/cve-2026-110355/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "11.7.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "source": "NVD Secondary／cve@mitre.org",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        },
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "source": "RCE Security 通告自評；與 NVD 口徑衝突並列不合併，差異在 AT 與後續系統影響",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "imperia-cms"
     },
     {
       "id": "CVE-2026-40217",
@@ -227319,6 +227423,1607 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0151",
+      "product": {
+        "en": "IOS and IOS XE Software",
+        "zh-TW": "IOS and IOS XE Software"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA); 3.0 9.8 (Cisco)",
+      "affected": "廠商通告口徑為執行易受攻擊 Cisco IOS 或 IOS XE 版本之裝置（惡意封包須以受影響裝置為目的地並由其處理，穿越流量不觸發），逐版範圍見通告 Fixed Software 節與 Cisco IOS Software Checker；NVD CPE 口徑僅列 ios_xe 16.5.1 一條 vulnerable 記錄，為抽樣而非完整範圍且未列 ios；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "無單一修復版本，升級至 Cisco IOS Software Checker 就各版本列車給出之 First Fixed 或更新版本（廠商通告 Fixed Software 節，免費軟體更新）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0151",
+      "mitigation": {
+        "patch": "依 Cisco IOS Software Checker 就所用版本列車列出之 First Fixed 版本升級 IOS 或 IOS XE",
+        "workaround": "有（廠商通告明載 Workarounds: Yes），不用 Adaptive QoS for DMVPN 者可用 CoPP policy 丟棄目的地為 UDP 18999 埠之流量；部分平臺（如 ASR 900 系列）CoPP 僅支援特定埠與協定，該等平臺無替代方案應直接升級",
+        "detection": "廠商通告 Action Links 列 Snort Rule 46111；暴露面自查可用 show udp（不支援者用 show ip sockets）確認 UDP 18999 是否在監聽"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-qos-rce-0151",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-qos",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0154",
+      "product": {
+        "en": "IOS Software",
+        "zh-TW": "IOS Software"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 2.0 7.8 (Primary); 3.0 7.5 (GHSA); 3.0 8.6 (Cisco)",
+      "affected": "廠商通告口徑為裝有 Cisco ISM-VPN 且執行易受攻擊 Cisco IOS 版本之裝置，逐版範圍見通告 Fixed Software 節與 Cisco IOS Software Checker；NVD CPE 口徑僅列 ios 一條無版本 vulnerable 記錄（另有大量硬體平臺 non-vulnerable 記錄），為抽樣而非完整範圍；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "無單一修復版本，升級至 Cisco IOS Software Checker 就各版本列車給出之 First Fixed 或更新版本（廠商通告 Fixed Software 節，免費軟體更新）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-399",
+        "CWE-399"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0154",
+      "mitigation": {
+        "patch": "依 Cisco IOS Software Checker 就所用版本列車列出之 First Fixed 版本升級 IOS",
+        "workaround": "無（廠商通告明載 No workarounds available，正文 Workarounds 節為 There are no workarounds that address this vulnerability）",
+        "detection": "無 Snort Rule 連結（廠商通告 Action Links 未列）；暴露面自查可用 show crypto engine brief 確認是否裝有 ISM-VPN"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-ism-vpn-dos-0154",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-dos",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0155",
+      "product": {
+        "en": "Catalyst 4500 Series Switches and Cisco Catalyst 4500-X Series Switches",
+        "zh-TW": "Catalyst 4500 Series Switches and Cisco Catalyst 4500-X Series Switches"
+      },
+      "score": "3.1 8.6 (Primary); 3.1 8.6 (Secondary); 2.0 7.8 (Primary); 3.1 8.6 (GHSA); 3.0 8.6 (Cisco)",
+      "affected": "廠商通告口徑為執行易受攻擊 IOS 或 IOS XE 版本且啟用 BFD 功能之 Catalyst 4500 Supervisor Engine 6-E（K5）、6L-E（K5）、7-E（K10）、7L-E（K10）、4500E Supervisor Engine 8-E（K10）、8L-E（K10）、9-E（K10）、Catalyst 4500-X（K10）、Catalyst 4900M（K5）、Catalyst 4948E[-F]（K5），逐版範圍見通告 Fixed Software 節與 Cisco IOS Software Checker；NVD 描述清單大體一致但 6L-E 標為（K10）、4948E 未標 [-F]，NVD CPE 口徑僅列 ios 與 ios_xe 3.6(2)E 抽樣記錄；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "無單一修復版本，升級至 Cisco IOS Software Checker 就各版本列車給出之 First Fixed 或更新版本（廠商通告 Fixed Software 節，免費軟體更新）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-388",
+        "CWE-755",
+        "CWE-755",
+        "CWE-388"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0155",
+      "mitigation": {
+        "patch": "依 Cisco IOS Software Checker 就所用版本列車列出之 First Fixed 版本升級 IOS 或 IOS XE",
+        "workaround": "通告標頭口徑為 No workarounds available；正文口徑為不用 BFD 者可用 feature bfd disable 停用（IOS 15.2(1)E 與 IOS XE 3.5.0E 起可用），用 BFD 者可用 CoPP 僅允許已知 BFD peer 封包並丟棄其餘 BFD 流量，兩口徑並列",
+        "detection": "無 Snort Rule 連結（廠商通告 Action Links 未列）；暴露面自查可用 show running-config | include feature bfd 確認 BFD 是否啟用"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-catalyst-bfd-0155",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-bfd",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0156",
+      "product": {
+        "en": "IOS Software and Cisco IOS XE Software",
+        "zh-TW": "IOS Software and Cisco IOS XE Software"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 2.0 7.8 (Primary); 3.1 7.5 (GHSA); 3.0 8.6 (Cisco)",
+      "affected": "廠商通告口徑為執行易受攻擊 Cisco IOS 或 IOS XE 版本且啟用 Smart Install client 功能之交換器（僅 client 受影響，director 不受影響；未更新 CSCvd36820 之版本 Smart Install 預設啟用），逐版範圍見通告 Fixed Software 節與 Cisco IOS Software Checker；NVD CPE 口徑僅列 ios 與 ios_xe 15.2(2)E4、15.2(2a)JA 各一組 vulnerable 記錄（另有大量硬體平臺 non-vulnerable 記錄），為抽樣而非完整範圍；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "無單一修復版本，升級至 Cisco IOS Software Checker 就各版本列車給出之 First Fixed 或更新版本（廠商通告 Fixed Software 節，免費軟體更新）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-399",
+        "CWE-20",
+        "CWE-20",
+        "CWE-399"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0156",
+      "mitigation": {
+        "patch": "依 Cisco IOS Software Checker 就所用版本列車列出之 First Fixed 版本升級 IOS 或 IOS XE",
+        "workaround": "通告標頭口徑為 No workarounds available；正文口徑為需要 Smart Install 者無替代方案，不需要者可用 no vstack 命令停用該功能，兩口徑並列",
+        "detection": "廠商通告 Action Links 列 Snort Rule 41725；暴露面自查可用 show vstack config 確認 Smart Install client 是否啟用"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-smart-install-0156",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-smi",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0158",
+      "product": {
+        "en": "IOS Software and Cisco IOS XE Software",
+        "zh-TW": "IOS Software and Cisco IOS XE Software"
+      },
+      "score": "3.1 8.6 (Primary); 3.1 8.6 (Secondary); 2.0 7.8 (Primary); 3.0 8.6 (GHSA); 3.0 8.6 (Cisco)",
+      "affected": "廠商通告口徑為執行易受攻擊 Cisco IOS 或 IOS XE 版本且啟用 ISAKMP 之裝置（不需設定 IKEv2 專屬功能，設定 IKEv1 或 IKEv2 均會處理惡意封包），逐版範圍見通告 Fixed Software 節與 Cisco IOS Software Checker；NVD CPE 口徑列 ios 與 ios_xe 各 20 條 vulnerable 版本記錄（如 15.5(3)S1.x 系列），為抽樣而非完整範圍；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "無單一修復版本，升級至 Cisco IOS Software Checker 就各版本列車給出之 First Fixed 或更新版本（廠商通告 Fixed Software 節，免費軟體更新）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-401",
+        "CWE-20",
+        "CWE-401",
+        "CWE-772",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0158",
+      "mitigation": {
+        "patch": "依 Cisco IOS Software Checker 就所用版本列車列出之 First Fixed 版本升級 IOS 或 IOS XE",
+        "workaround": "無（廠商通告明載 No workarounds available，正文 Workarounds 節為 There are no workarounds that address this vulnerability）",
+        "detection": "廠商通告 Action Links 列 Snort Rule 46110；暴露面自查可用 show ip sockets 或 show udp 確認 IKE 是否啟用"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-ike-memory-leak-0158",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-ike",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0159",
+      "product": {
+        "en": "IOS Software and Cisco IOS XE Software",
+        "zh-TW": "IOS Software and Cisco IOS XE Software"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 2.0 7.8 (Primary); 3.0 7.5 (GHSA); 3.0 8.6 (Cisco)",
+      "affected": "廠商通告口徑為執行易受攻擊 Cisco IOS 或 IOS XE 版本且啟用 ISAKMP 之裝置（設定 IKEv1 或 IKEv2 均會處理惡意封包），逐版範圍見通告 Fixed Software 節與 Cisco IOS Software Checker；NVD CPE 口徑僅列 ios 與 ios_xe 15.3(3)S 各一條 vulnerable 記錄（另有硬體平臺 non-vulnerable 記錄），明顯為抽樣而非完整範圍；GHSA vulnerabilities 為空陣列，未列版本範圍",
+      "fixed": "無單一修復版本，升級至 Cisco IOS Software Checker 就各版本列車給出之 First Fixed 或更新版本（廠商通告 Fixed Software 節，免費軟體更新）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-20",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0159",
+      "mitigation": {
+        "patch": "依 Cisco IOS Software Checker 就所用版本列車列出之 First Fixed 版本升級 IOS 或 IOS XE",
+        "workaround": "無（廠商通告明載 No workarounds available，正文 Workarounds 節為 There are no workarounds that address this vulnerability）",
+        "detection": "廠商通告 Action Links 列 Snort Rule 46125；暴露面自查可用 show ip sockets 或 show udp 確認 IKE 是否啟用"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-ike-dos-0159",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-ike-dos",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0161",
+      "product": {
+        "en": "Cisco IOS Software (Catalyst 2960-L and Catalyst Digital Building Series Switches 8P/8U)",
+        "zh-TW": "IOS Software（Cisco Catalyst 2960-L Series Switches、Catalyst Digital Building Series Switches 8P 與 8U）"
+      },
+      "score": "3.1 6.3 (Primary); 3.1 6.3 (Secondary); 2.0 6.3 (Primary); 3.0 6.3 (GHSA); 3.0 7.7 (Cisco)",
+      "affected": "廠商口徑為執行脆弱版本 Cisco IOS Software 且設定使用 SNMPv2 或 SNMPv3 之 Cisco Catalyst 2960-L Series Switches、Catalyst Digital Building Series Switches 8P 與 8U，廠商確認不影響 IOS XE、IOS XR 與 NX-OS；NVD CPE 口徑僅列 ios 15.2(5)e 一筆；GHSA 未列版本範圍",
+      "fixed": "廠商通告未逐版本列 First Fixed Release，須以 Cisco IOS Software Checker 查各版本首個修復版，逐版修復號 inconclusive",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.3,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 6.3,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.3,
+          "vector": "AV:N/AC:M/Au:S/C:N/I:N/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 6.3,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 7.7,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-399",
+        "CWE-399",
+        "CWE-399"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0161",
+      "mitigation": {
+        "patch": "升級至 Cisco IOS Software Checker 所示各版本首個修復版或更新版本（廠商通告 Fixed Software 節）",
+        "workaround": "有，廠商提供兩法：一為 SNMP ACL 僅允許信任主機查詢（並提醒 UDP 可偽造來源 IP，宜配合 Unicast RPF）；二為將 ciscoFlashMIB 自 SNMP 查詢清單排除（SNMPv2 與 SNMPv3 view 設定範例見通告）",
+        "detection": "廠商 Indicators of Compromise 稱利用通常致 SNMP ENGINE 程序崩潰，範例訊息為 %SYS-3-CPUHOG 且 process = SNMP ENGINE"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-snmp-0161",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-snmp",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.7,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.3,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 6.3,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:S/C:N/I:N/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 6.3,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:L/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.7,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0167",
+      "product": {
+        "en": "IOS Software, IOS XE Software, and IOS XR Software",
+        "zh-TW": "IOS Software, IOS XE Software, and IOS XR Software"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 8.3 (Primary); 3.0 8.8 (GHSA); 3.0 8.8 (Cisco)",
+      "affected": "廠商口徑為執行脆弱版本 Cisco IOS Software、IOS XE Software 或 IOS XR Software 且已設定使用 LLDP 之裝置（LLDP 預設狀態依平臺與版本而異，可用 show lldp 查核），廠商確認不影響 NX-OS；NVD CPE 口徑為 ios/ios_xe 5.2.0.base、ios_xr 4.1 至 5.1.3（versionStartIncluding 4.1、versionEndExcluding 5.1.3），及 ios/ios_xe versionEndIncluding 15.6.3m1、15.2(6)e0a、15.2(4a)ea5 三組範圍；GHSA 未列版本範圍",
+      "fixed": "IOS XR 廠商表列 4.1、4.2、4.3、5.0 無修復須遷移至 5.3.4，5.1 首修 5.1.3，5.2 起不受影響；IOS 與 IOS XE 未逐版本列 First Fixed Release，須以 Cisco IOS Software Checker 查核，逐版修復號 inconclusive",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 8.3,
+          "vector": "AV:A/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-119",
+        "CWE-119",
+        "CWE-134"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0167",
+      "mitigation": {
+        "patch": "IOS XR 5.1 升級至 5.1.3、4.1–5.0 遷移至 5.3.4；IOS 與 IOS XE 升級至 Cisco IOS Software Checker 所示各版本首個修復版或更新版本",
+        "workaround": "無（廠商通告明載 No workarounds available）",
+        "detection": "無（廠商未發布 Indicators of Compromise；僅提供 show lldp 查核 LLDP 設定之暴露面檢查）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-lldp-0167",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-lldp",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.1"
+            },
+            {
+              "last_affected": "5.1.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 8.3,
+          "source": "Primary",
+          "vector": "AV:A/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0172",
+      "product": {
+        "en": "IOS Software and IOS XE Software",
+        "zh-TW": "IOS Software and IOS XE Software"
+      },
+      "score": "3.1 8.6 (Primary); 3.1 8.6 (Secondary); 2.0 7.8 (Primary); 3.1 8.6 (GHSA); 3.0 8.6 (Cisco)",
+      "affected": "廠商口徑須同時符合三條件：執行脆弱版本 Cisco IOS Software 或 IOS XE Software、介面設定為 DHCP relay agent、裝置或介面設定插入 option 82 資訊並封裝自其他 relay agent 收到之 option 82；NVD CPE 口徑僅列 ios/ios_xe 版本「-」共四筆，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "廠商通告未逐版本列 First Fixed Release，須以 Cisco IOS Software Checker 查各版本首個修復版，逐版修復號 inconclusive",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-787",
+        "CWE-20",
+        "CWE-20",
+        "CWE-787",
+        "CWE-20",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0172",
+      "mitigation": {
+        "patch": "升級至 Cisco IOS Software Checker 所示各版本首個修復版或更新版本（廠商通告 Fixed Software 節）",
+        "workaround": "無（廠商通告明載 No workarounds available）",
+        "detection": "無（廠商未發布 Indicators of Compromise；僅提供 show running-config 查核 DHCP relay agent 設定之暴露面檢查）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-dhcpr1-0172",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-dhcpr1",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0173",
+      "product": {
+        "en": "IOS Software and IOS XE Software",
+        "zh-TW": "IOS Software and IOS XE Software"
+      },
+      "score": "3.1 8.6 (Primary); 3.1 8.6 (Secondary); 2.0 7.8 (Primary); 3.0 8.6 (GHSA); 3.0 8.6 (Cisco)",
+      "affected": "廠商口徑須同時符合三條件：執行脆弱版本 Cisco IOS Software 或 IOS XE Software、DHCP server 設定支援 option 82、介面設定為 DHCP relay agent 並設定插入 option 82 資訊；NVD CPE 口徑為 ios/ios_xe denali-16.3.4，及 ios/ios_xe versionEndIncluding 15.2(6)e0a、15.2(4a)ea5 兩組範圍；GHSA 未列版本範圍",
+      "fixed": "廠商通告未逐版本列 First Fixed Release，須以 Cisco IOS Software Checker 查各版本首個修復版，逐版修復號 inconclusive",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0173",
+      "mitigation": {
+        "patch": "升級至 Cisco IOS Software Checker 所示各版本首個修復版或更新版本（廠商通告 Fixed Software 節）",
+        "workaround": "無（廠商通告明載 No workarounds available）",
+        "detection": "廠商 Indicators of Compromise 稱利用可能致 DHCPD Receive 程序 segmentation fault，聯絡支援組織檢視 stack trace 以判定是否遭利用"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-dhcpr2-0173",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-dhcpr2",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0174",
+      "product": {
+        "en": "IOS Software and IOS XE Software",
+        "zh-TW": "IOS Software and IOS XE Software"
+      },
+      "score": "3.1 8.6 (Primary); 3.1 8.6 (Secondary); 2.0 7.8 (Primary); 3.0 8.6 (GHSA); 3.0 8.6 (Cisco)",
+      "affected": "廠商口徑須同時符合三條件：執行脆弱版本 Cisco IOS Software 或 IOS XE Software、介面設定為 DHCP relay agent、裝置或介面設定將 DHCP relay agent information（option 82）插入 DHCP 封包並封裝自其他 relay agent 收到之 option 82；NVD CPE 口徑為 ios/ios_xe 12.2(33)sre7a，及 ios/ios_xe versionEndIncluding 15.2(4a)ea5、15.2(6)e0a 兩組範圍；GHSA 未列版本範圍",
+      "fixed": "廠商通告未逐版本列 First Fixed Release，須以 Cisco IOS Software Checker 查各版本首個修復版，逐版修復號 inconclusive",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0174",
+      "mitigation": {
+        "patch": "升級至 Cisco IOS Software Checker 所示各版本首個修復版或更新版本（廠商通告 Fixed Software 節）",
+        "workaround": "無（廠商通告明載 No workarounds available）",
+        "detection": "無（廠商未發布 Indicators of Compromise；僅提供 show running-config 查核 DHCP relay agent 設定之暴露面檢查）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-dhcpr3-0174",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-dhcpr3",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.6,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2018-0175",
+      "product": {
+        "en": "Cisco IOS Software and IOS XE Software",
+        "zh-TW": "IOS Software and IOS XE Software（廠商 Details 口徑；KEV 與 NVD 描述口徑另含 IOS XR Software，並列不合併）"
+      },
+      "score": "3.1 8.0 (Primary); 3.1 8.0 (Secondary); 2.0 7.9 (Primary); 3.0 8.0 (GHSA); 3.0 8.8 (Cisco)",
+      "affected": "廠商口徑為執行脆弱版本 Cisco IOS Software 或 Cisco IOS XE Software 且已設定使用 LLDP 之裝置（LLDP 預設狀態依平臺與版本而異，可用 show lldp 查核），Details 明載本條僅 IOS 與 IOS XE、未列 IOS XR；NVD CPE 口徑為 ios/ios_xe/ios_xr 15.4(3)m4.1，及 ios/ios_xe versionEndIncluding 15.2(4a)ea5、15.2(6)e0a、15.6.3m1 三組範圍；GHSA 未列版本範圍（本次僅取 ghsa_id/分數/published_at/cwes）",
+      "fixed": "廠商通告未逐版本列 First Fixed Release，IOS 與 IOS XE 須以 Cisco IOS Software Checker 查各版本首個修復版，逐版修復號 inconclusive；同通告 IOS XR 表（4.1–5.0 無修復須遷移至 5.3.4、5.1 首修 5.1.3）為整份通告口徑，是否適用本條 inconclusive",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.9,
+          "vector": "AV:A/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 8.0,
+          "vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Cisco"
+        }
+      ],
+      "cwe": [
+        "CWE-134",
+        "CWE-119",
+        "CWE-119",
+        "CWE-134",
+        "CWE-119",
+        "CWE-119",
+        "CWE-134"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2018/000000/CVE-2018-0175",
+      "mitigation": {
+        "patch": "升級至 Cisco IOS Software Checker 所示各版本首個修復版或更新版本（廠商通告 Fixed Software 節）",
+        "workaround": "無（廠商通告明載 No workarounds available）",
+        "detection": "無（廠商未發布 Indicators of Compromise；僅提供 show lldp 查核 LLDP 設定之暴露面檢查）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-03",
+        "kev_due": "2022-03-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "cisco-ios-lldp-0175",
+          "upstream": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-lldp",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "unpatched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.0,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.9,
+          "source": "Primary",
+          "vector": "AV:A/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 8.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "source": "Cisco",
+          "vector": "CVSS:3.0/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

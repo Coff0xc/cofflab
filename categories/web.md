@@ -1,8 +1,8 @@
-# Web / CMS (947)
+# Web / CMS (948)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (947)
+### Web / CMS (948)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -953,3 +953,4 @@
 | [CVE-2021-41773](../entries/2021/040000/CVE-2021-41773) 🔥 📄 | HTTP Server | 3.1 9.8 (Primary); 3.1 7.5 (Secondary); 2.0 4.3 (Primary); 3.1 7.5 (GHSA) | 廠商與 NVD 描述口徑為 Apache HTTP Server 2.4.49，不影響更早版本；NVD CPE 口徑另列 http_server 2.4.49 及 Fedora 34、35 與多項 Oracle、NetApp 產品；GHSA vulnerabilities 為空陣列，未列版本範圍 | 原修復版 Apache HTTP Server 2.4.50（廠商通告 Fixed in 2.4.50，Released 2021-10-04）經證實不完整，完整修復為 2.4.51（見 CVE-2021-42013），兩口徑並列不合併 |
 | [CVE-2021-42013](../entries/2021/040000/CVE-2021-42013) 🔥 📄 | HTTP Server | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA) | 廠商與 NVD 描述口徑為 Apache HTTP Server 2.4.49 與 2.4.50，不影響更早版本；NVD CPE 口徑另列 http_server 2.4.49、2.4.50 及 Fedora 34、35 與多項 Oracle、NetApp 產品；GHSA vulnerabilities 為空陣列，未列版本範圍 | Apache HTTP Server 2.4.51（廠商通告 Fixed in Apache HTTP Server 2.4.51，Released 2021-10-07） |
 | [CVE-2018-8581](../entries/2018/000000/CVE-2018-8581) 🔥 📄 | Exchange Server | 3.1 7.4 (Primary); 3.1 7.4 (Secondary); 3.1 7.4 (GHSA); 2.0 5.8 (Primary) | MSRC affectedProduct 與 NVD CPE 口徑一致為 Microsoft Exchange Server 2010、2013、2016、2019，未列累積更新版本範圍；可利用條件為登錄值 DisableLoopbackCheck 存在、啟用網路 loopback 介面卡上之 NTLM 驗證 | 無單一修復版本號（MSRC 未列 KB 或版本，kbArticles 為空）；移除 DisableLoopbackCheck 登錄值後本漏洞不可利用，未來累積更新安裝時將確保該登錄設定正確 |
+| [CVE-2026-110355](../entries/2026/110000/CVE-2026-110355) 📄 | imperia CMS | 4.0 9.2 (NVD Secondary／cve@mitre.org); 4.0 10.0 (RCE Security 通告自評；與 NVD 口徑衝突並列不合併，差異在 AT 與後續系統影響) | imperia CMS 11.7.2 及以下（研究員通告）；NVD 描述為 before 11.8.0 | 11.8.0（研究員通告：廠商 2026-08-31 回覆已於 11.8.0 修復，內部編號 ICMS-5602） |
