@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（535）
+# 作業系統 / 系統 / DevOps（536）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (535)
+### 作業系統 / 系統 / DevOps (536)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -541,3 +541,4 @@
 | [CVE-2010-4398](../entries/2010/000000/CVE-2010-4398) 🔥 📄 | Microsoft Windows | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary) | Windows XP SP3、Windows XP Professional x64 Edition SP2、Windows Server 2003 SP2、Windows Vista SP1／SP2、Windows Server 2008（Gold 與 SP2）與 2008 R2、Windows 7（win32k.sys；Windows 7 SP1 與 Server 2008 R2 SP1 為未受影響） | MS11-011 更新 KB2393802 |
 | [CVE-2011-2005](../entries/2011/000000/CVE-2011-2005) 🔥 📄 | Microsoft Windows | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 7.2 (Primary) | Windows XP SP3、Windows XP Professional x64 Edition SP2、Windows Server 2003 SP2（含 x64 與 Itanium 版，Ancillary Function Driver afd.sys） | MS11-080 更新 KB2592799 |
 | [CVE-2022-21999](../entries/2022/020000/CVE-2022-21999) 🔥 📄 | Microsoft Windows Print Spooler | 3.1 7.8 (Secondary); 3.1 7.8 (GHSA); 2.0 4.6 (Primary) | Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10（1507、1607、1809、1909、20H2、21H1、21H2）、Windows 11 21H2、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019、2022 與 Server 20H2（Print Spooler 元件，2022 年 2 月更新之前） | 2022 年 2 月安全更新（Windows 10 20H2／21H1／21H2 與 Server 20H2 為 KB5010342、Windows 11 21H2 為 KB5010386、Windows 10 1809 與 Server 2019 為 KB5010351、Windows 10 1607 與 Server 2016 為 KB5010359、Windows 10 1507 為 KB5010358、Windows 10 1909 為 KB5010345、Server 2022 為 KB5010354，較舊版本依 MSRC 受影響產品表之 Monthly Rollup／Security Only KB） |
+| [CVE-2019-15107](../entries/2019/010000/CVE-2019-15107) 🔥 📄 | Webmin | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | Webmin 1.920 及更早版本（NVD 口徑）；廠商口徑為 1.890 預設安裝即受影響，1.900 至 1.920 僅在啟用「允許變更已過期密碼」功能時可利用（非預設） | Webmin 1.930（廠商述 2019-08-17 接獲 0-day 利用已發布之通報後移除利用程式碼並發布 1.930，強烈建議升級） |

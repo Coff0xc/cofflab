@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2026-12-26T08:50:35Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2026-12-26T09:44:14Z</updated>
 <entry><title>CVE-2022-26904 Windows</title><id>urn:cofflab:CVE-2022-26904</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-26904"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-24521 Microsoft Windows Common Log File System Driver</title><id>urn:cofflab:CVE-2022-24521</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-24521"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-22718 Microsoft Windows Print Spooler</title><id>urn:cofflab:CVE-2022-22718</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-22718"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -21,6 +21,7 @@
 <entry><title>CVE-2021-22600 Linux Kernel</title><id>urn:cofflab:CVE-2021-22600</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-22600"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-21551 Dell dbutil Driver</title><id>urn:cofflab:CVE-2021-21551</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-21551"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2020-2509 QNAP QTS and QuTS hero</title><id>urn:cofflab:CVE-2020-2509</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-2509"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2019-15107 Webmin</title><id>urn:cofflab:CVE-2019-15107</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-15107"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-1385 Windows</title><id>urn:cofflab:CVE-2019-1385</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-1385"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-1130 Windows</title><id>urn:cofflab:CVE-2019-1130</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-1130"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-0880 Windows</title><id>urn:cofflab:CVE-2019-0880</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-0880"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2019-7286 Apple iOS, macOS, tvOS and watchOS</title><id>urn:cofflab:CVE-2019-7286</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-7286"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-7193 QTS</title><id>urn:cofflab:CVE-2019-7193</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-7193"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-3010 Oracle Solaris</title><id>urn:cofflab:CVE-2019-3010</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-3010"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2019-1388 Windows Certificate Dialog</title><id>urn:cofflab:CVE-2019-1388</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-1388"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

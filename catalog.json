@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T08:50:35Z",
+  "generated": "2026-12-26T09:44:14Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 3911,
+  "entries": 3923,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 11.0,
-    "kev_disclosed_to_added_n": 1314,
-    "kev_population": 1314,
+    "kev_disclosed_to_added_n": 1326,
+    "kev_population": 1326,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 174,
-    "wild_population": 1277,
-    "wild_missing_dates": 1103
+    "wild_population": 1289,
+    "wild_missing_dates": 1115
   },
   "items": [
     {
@@ -97737,6 +97737,136 @@
       },
       "buildable": true,
       "env_ref": "sitecore-xp"
+    },
+    {
+      "id": "CVE-2020-2506",
+      "product": {
+        "en": "QNAP Helpdesk",
+        "zh-TW": "QNAP Helpdesk"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 7.3 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary)",
+      "affected": "QNAP Helpdesk 3.0.3 之前版本（較舊 QTS 版本所含 Helpdesk；廠商通告 Affected products 僅列 Helpdesk）",
+      "fixed": "Helpdesk 3.0.3 及後續版本",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2020/000000/CVE-2020-2506",
+      "mitigation": {
+        "patch": "更新 Helpdesk 至 3.0.3 或最新版本（QTS 以管理員登入，App Center 搜尋 Helpdesk 後點 Update）",
+        "workaround": "無（廠商通告未發布 workaround，僅強烈建議更新至最新版本）",
+        "detection": "無（廠商未發布專屬偵測方式；可盤點 Helpdesk 版本是否低於 3.0.3）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "qnap-qsa-20-08",
+          "upstream": "https://www.qnap.com/zh-tw/security-advisory/qsa-20-08",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.0.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.3,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "qnap-helpdesk"
     },
     {
       "id": "CVE-2026-40217",
@@ -219692,6 +219822,1273 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2019-12989",
+      "product": {
+        "en": "Citrix SD-WAN and NetScaler SD-WAN",
+        "zh-TW": "Citrix SD-WAN and NetScaler SD-WAN"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary)",
+      "affected": "Citrix SD-WAN 10.2.x（10.2.3 之前）與 NetScaler SD-WAN 10.0.x（10.0.8 之前）；Tenable 另列 NetScaler SD-WAN 9.x 與 Citrix SD-WAN 10.1.x 為受影響產品（未給修復版號）",
+      "fixed": "Citrix SD-WAN 10.2.3、NetScaler SD-WAN 10.0.8（Tenable Solution「Upgrade to 10.0.8 or 10.2.3 for security update.」；廠商通告正文抓取 inconclusive，見 notes）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/010000/CVE-2019-12989",
+      "mitigation": {
+        "patch": "升級至 Citrix SD-WAN 10.2.3 或 NetScaler SD-WAN 10.0.8（Tenable Solution 原文「Upgrade to 10.0.8 or 10.2.3 for security update.」）",
+        "workaround": "無（研究員通告未發布 workaround；廠商通告 CTX251987 正文抓取 inconclusive，見 notes，不以第三方建議冒充）",
+        "detection": "無（研究員與廠商均未發布偵測方式可核；可盤點 SD-WAN 版本是否低於 10.2.3／10.0.8）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "tenable-tra-2019-32",
+          "upstream": "https://www.tenable.com/security/research/tra-2019-32",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.2.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.8"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-12991",
+      "product": {
+        "en": "Citrix SD-WAN and NetScaler SD-WAN",
+        "zh-TW": "Citrix SD-WAN and NetScaler SD-WAN"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.0 8.8 (GHSA); 2.0 9.0 (Primary)",
+      "affected": "Citrix SD-WAN 10.2.x（10.2.3 之前）與 NetScaler SD-WAN 10.0.x（10.0.8 之前）；Tenable 另列 NetScaler SD-WAN 9.x 與 Citrix SD-WAN 10.1.x 為受影響產品（未給修復版號）",
+      "fixed": "Citrix SD-WAN 10.2.3、NetScaler SD-WAN 10.0.8（Tenable Solution「Upgrade to 10.0.8 or 10.2.3 for security update.」；廠商通告正文抓取 inconclusive，見 notes）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/010000/CVE-2019-12991",
+      "mitigation": {
+        "patch": "升級至 Citrix SD-WAN 10.2.3 或 NetScaler SD-WAN 10.0.8（Tenable Solution 原文「Upgrade to 10.0.8 or 10.2.3 for security update.」）",
+        "workaround": "無（研究員通告未發布 workaround；廠商通告 CTX251987 正文抓取 inconclusive，見 notes，不以第三方建議冒充）",
+        "detection": "無（研究員與廠商均未發布偵測方式可核；可盤點 SD-WAN 版本是否低於 10.2.3／10.0.8）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "tenable-tra-2019-32",
+          "upstream": "https://www.tenable.com/security/research/tra-2019-32",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.2.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.8"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-16920",
+      "product": {
+        "en": "D-Link Multiple Routers",
+        "zh-TW": "D-Link Multiple Routers"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary)",
+      "affected": "DAP-1533 Rev. Ax 韌體 1.02B 及以下、DGL-5500 Rev. Ax 1.13b04 及以下、DIR-130 Rev. Ax 1.23b20 及以下、DIR-330 Rev. Ax 1.23b18 及以下、DIR-615 Rev. Ix 9.04NAb02 及以下、DIR-655 Rev. Cx 3.02b05 及以下、DIR-825 Rev. Cx 3.02 及以下、DIR-835 Rev. Ax 104b02Beta01 及以下、DIR-855L Rev. Ax 1.03b01 及以下、DIR-866L Rev. Ax 1.03b04 及以下、DHP-1565 Rev. Ax 1.01 及以下、（非美國）DIR-652 Rev. Bx 2.00B40 及以下、（非美國）DIR-862 Rev. Ax 1.02 及以下",
+      "fixed": "無修復版（全部型號已 End of Life／End of Support，廠商明言不再支援與開發、無法解決裝置或韌體問題；KEV requiredAction 亦要求停用）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/010000/CVE-2019-16920",
+      "mitigation": {
+        "patch": "無修復版，退役並更換裝置（廠商原文「For US consumers, D-Link recommends this product be retired, any further use maybe a risk to devices connected to it and end-users connected to it.」）",
+        "workaround": "退役更換為主；若仍違反廠商建議繼續使用，安裝 legacy 站最新韌體、經常更新 Web 設定介面專屬密碼並啟用 Wi-Fi 加密與專屬密碼（廠商原文「make sure the device has the most recent firmware from https://legacy.us.dlink.com/, installed, make sure you frequently update the device's unique password to access its web-configuration, and always have WiFI encryption enabled with a unique password」）",
+        "detection": "無（廠商未發布偵測方式；可盤點網路中是否仍有 affected 欄所列型號在用）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "d-link-sap10124",
+          "upstream": "https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10124",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.02B"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.13b04"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.23b20"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.23b18"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "9.04NAb02"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.02b05"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.02"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.03b01"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.03b04"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.01"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.00B40"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.02"
+            }
+          ]
+        }
+      ],
+      "fix_status": "wontfix",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2020-1631",
+      "product": {
+        "en": "Juniper Junos OS",
+        "zh-TW": "Juniper Junos OS"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 8.8 (Secondary); 3.1 9.8 (GHSA); 2.0 6.8 (Primary)",
+      "affected": "Juniper Junos OS 12.3、12.3X48、14.1X53、15.1、15.1X49、15.1X53、16.1、17.2、17.3、17.4、18.1、18.2、18.3、18.4、19.1、19.2、19.3、19.4、20.1 各修復版之前版本，且僅限啟用 HTTP/HTTPS 服務（J-Web、Web Authentication、Dynamic-VPN、Firewall Authentication Pass-Through with Web-Redirect、Zero Touch Provisioning）的裝置；HTTP/HTTPS 服務停用者不受影響",
+      "fixed": "12.3R12-S16、12.3X48-D101、12.3X48-D105、14.1X53-D54、15.1R7-S7、15.1X49-D211、15.1X49-D220、15.1X53-D593、16.1R7-S8、17.2R3-S4、17.3R3-S8、17.4R2-S11、17.4R3-S2、18.1R3-S10、18.2R2-S7、18.2R3-S4、18.3R2-S4、18.3R3-S2、18.4R1-S7、18.4R3-S2、19.1R1-S5、19.1R3-S1、19.2R2、19.3R2-S3、19.3R3、19.4R1-S2、19.4R2、20.1R1-S1、20.1R2 及後續版本",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2020/000000/CVE-2020-1631",
+      "mitigation": {
+        "patch": "升級至 fixed 欄所列對應版本線修復版或後續版本（廠商原文「Juniper Networks urges customers to upgrade to the fixed release as soon as possible」）",
+        "workaround": "無可行 workaround（廠商原文「There are no viable workarounds for this issue.」）；廠商強烈建議停用 HTTP/HTTPS 服務與 DVPN（deactivate system services web-management、deactivate security dynamic-vpn），或僅允許受信任主機／網路存取 HTTP 服務",
+        "detection": "檢查 /var/log/httpd.log 及輪替日誌是否含廠商所列 PATH_TRANSLATED 相關字串型態（廠商 Indicators of Compromise 節，含編碼形式）；廠商註明熟練攻擊者可能刪除日誌條目、消除可靠跡象"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "juniper-jsa11021",
+          "upstream": "https://kb.juniper.net/JSA11021",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.3"
+            },
+            {
+              "last_affected": "12.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.3X48"
+            },
+            {
+              "last_affected": "12.3X48"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "14.1X53"
+            },
+            {
+              "last_affected": "14.1X53"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.1"
+            },
+            {
+              "last_affected": "15.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.1X49"
+            },
+            {
+              "last_affected": "15.1X49"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "15.1X53"
+            },
+            {
+              "last_affected": "15.1X53"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "16.1"
+            },
+            {
+              "last_affected": "16.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.2"
+            },
+            {
+              "last_affected": "17.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.3"
+            },
+            {
+              "last_affected": "17.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "17.4"
+            },
+            {
+              "last_affected": "17.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "18.1"
+            },
+            {
+              "last_affected": "18.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "18.2"
+            },
+            {
+              "last_affected": "18.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "18.3"
+            },
+            {
+              "last_affected": "18.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "18.4"
+            },
+            {
+              "last_affected": "18.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.1"
+            },
+            {
+              "last_affected": "19.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.2"
+            },
+            {
+              "last_affected": "19.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.3"
+            },
+            {
+              "last_affected": "19.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "19.4"
+            },
+            {
+              "last_affected": "19.4"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "20.1"
+            },
+            {
+              "last_affected": "20.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2020-2021",
+      "product": {
+        "en": "PAN-OS",
+        "zh-TW": "PAN-OS"
+      },
+      "score": "3.1 10.0 (Primary); 3.1 10.0 (Secondary); 3.1 10.0 (GHSA); 2.0 9.3 (Primary)",
+      "affected": "PAN-OS 9.1.3 之前的 9.1 版、9.0.9 之前的 9.0 版、8.1.15 之前的 8.1 版、全部 8.0 版（EOL）；僅在啟用 SAML 驗證且未勾選 Validate Identity Provider Certificate 時可利用，PAN-OS 7.1 不受影響",
+      "fixed": "PAN-OS 9.1.3、9.0.9、8.1.15 及後續版本（8.0 已 EOL 無修復版；Prisma Access 服務已全數升級、不再受影響）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-347"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2020/000000/CVE-2020-2021",
+      "mitigation": {
+        "patch": "升級 PAN-OS 至 8.1.15／9.0.9／9.1.3 或後續版本（升級前先確保 SAML IdP 簽章憑證已設定為 Identity Provider Certificate，以免升級後無法驗證）",
+        "workaround": "改用其他驗證方式並停用 SAML 驗證可完全緩解；升級前同時做到（a）設定 Identity Provider Certificate、（b）IdP 憑證為 CA 簽發時啟用 Validate Identity Provider Certificate，即可消除暴露所需設定（IdP 自簽憑證無法啟用該選項時需另行取得 CA 簽發憑證）",
+        "detection": "檢查系統日誌中的未授權存取與異常使用者名稱／來源 IP（廠商明言未授權存取依設定記錄於系統日誌，但可能難以區分正常與惡意登入）；並盤點 PAN-OS 版本與 SAML 設定是否符合暴露條件"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "paloaltonetworks-cve-2020-2021",
+          "upstream": "https://security.paloaltonetworks.com/CVE-2020-2021",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.1.3"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.0.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.1.15"
+            }
+          ]
+        }
+      ],
+      "fix_status": "wontfix",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2020-25223",
+      "product": {
+        "en": "Sophos SG UTM",
+        "zh-TW": "Sophos SG UTM"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary)",
+      "affected": "Sophos SG UTM v9.705 MR5 之前、v9.607 MR7 之前、v9.511 MR11 之前的 WebAdmin（廠商通告 Applies to 僅列 Sophos SG UTM，版本上界依 NVD／GHSA 描述與廠商修復版本對照）",
+      "fixed": "SG UTM v9.705 MR5、v9.607 MR7、v9.511 MR11（2020-09-17 納入修復；更舊版本須升級，廠商建議升級至最新可用版本）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2020/020000/CVE-2020-25223",
+      "mitigation": {
+        "patch": "升級 SG UTM 至 v9.705 MR5／v9.607 MR7／v9.511 MR11 或更新版本（廠商建議升級至最新可用版本）",
+        "workaround": "確保 WebAdmin 不對 WAN 開放：Management→WebAdmin Settings→WebAdmin Access Configuration→Allowed Networks 僅保留 Internal (LAN) (Network) 或其他僅內部網路定義",
+        "detection": "無（廠商通告正文未發布專屬偵測方式，僅指向 Knowledge Base Article 說明如何判斷設備是否已遭入侵與修復，該 KB 頁本次抓取回 404、正文 inconclusive；可盤點 SG UTM 版本是否低於 fixed 欄且 WebAdmin 是否對 WAN 開放）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "sophos-sg-utm-webadmin-rce",
+          "upstream": "https://community.sophos.com/b/security-blog/posts/advisory-resolved-rce-in-sg-utm-webadmin-cve-2020-25223",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.705"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2020-7247",
+      "product": {
+        "en": "OpenSMTPD",
+        "zh-TW": "OpenSMTPD"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary)",
+      "affected": "OpenSMTPD 6.6（如 OpenBSD 6.6 所用，含「uncommented」預設設定，即監聽所有介面接受外部郵件；預設僅監聽 loopback 時為本機利用；Qualys 稱自 2018 年 5 月 commit a8e222352f 起可利用）",
+      "fixed": "OpenBSD 6.6 errata 019 SECURITY FIX（2020-01-30，syspatch 二進位更新或原始碼 patch；CERT/CC 引用 OpenSMTPD 6.6.2p1 發行標籤，非 6.6 分支修復版本 inconclusive，不臆測）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2020/000000/CVE-2020-7247",
+      "mitigation": {
+        "patch": "套用 OpenBSD 6.6 errata 019（syspatch 或原始碼 patch）；其他發行版依其安全更新（如 Debian DSA-4611、Ubuntu USN-4268-1，依 NVD 引用）",
+        "workaround": "無（廠商 errata 未發布 workaround；將 smtpd 僅監聽 loopback 可消除遠端面但本機仍可利用，屬設定收斂、未核實為廠商原文，不寫作廠商 workaround）",
+        "detection": "無（廠商未發布專屬偵測方式；可盤點 OpenSMTPD 版本與 OpenBSD 6.6 是否已套用 errata 019，並檢查 smtpd 是否對外部介面開放）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "openbsd-errata-6-6-019",
+          "upstream": "https://www.openbsd.org/errata66.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -328636,6 +330033,278 @@
       "env_ref": "microsoft-word"
     },
     {
+      "id": "CVE-2019-1003030",
+      "product": {
+        "en": "Jenkins Pipeline: Groovy Plugin",
+        "zh-TW": "Jenkins Pipeline: Groovy Plugin"
+      },
+      "score": "3.1 9.9 (Primary); 3.1 9.9 (Secondary); 3.1 9.9 (GHSA); 2.0 6.5 (Primary)",
+      "affected": "Jenkins Pipeline: Groovy Plugin 2.63 及更早版本（workflow-cps）",
+      "fixed": "Pipeline: Groovy Plugin 2.64",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.5,
+          "vector": "AV:N/AC:L/Au:S/C:P/I:P/A:P",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-693"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/1000000/CVE-2019-1003030",
+      "mitigation": {
+        "patch": "將 Pipeline: Groovy Plugin 更新至 2.64（廠商通告 Fix 節「Pipeline: Groovy Plugin should be updated to version 2.64」）",
+        "workaround": "無（廠商未發布 workaround，通告僅給更新版本；不以第三方限制 pipeline 權限建議冒充廠商 workaround）",
+        "detection": "無（廠商未發布偵測方式；可盤點 workflow-cps 外掛版本是否為 2.63 或更早）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "jenkins-advisory-2019-03-06",
+          "upstream": "https://www.jenkins.io/security/advisory/2019-03-06/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.63"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H/E:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:S/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "jenkins-pipeline-groovy-plugin"
+    },
+    {
+      "id": "CVE-2020-5410",
+      "product": {
+        "en": "Spring Cloud Config Server",
+        "zh-TW": "Spring Cloud Config Server"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 3.1 7.5 (GHSA); 2.0 5.0 (Primary)",
+      "affected": "Spring Cloud Config 2.2.0.RELEASE 至 2.2.2.RELEASE、2.1.0.RELEASE 至 2.1.8.RELEASE，及更舊不支援版本（spring-cloud-config-server 模組）",
+      "fixed": "Spring Cloud Config 2.2.3.RELEASE（2.2 分支）、2.1.9.RELEASE（2.1 分支）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2020/000000/CVE-2020-5410",
+      "mitigation": {
+        "patch": "升級 Spring Cloud Config 至 2.2.3.RELEASE／2.1.9.RELEASE（依分支對照 fixed 欄）",
+        "workaround": "無其他緩解步驟（廠商明言「There are no other mitigation steps necessary.」）；廠商另註明 spring-cloud-config-server 應僅供內部網路需要之用戶端存取並以 Spring Security 保護，以限制暴露面",
+        "detection": "無（廠商未發布專屬偵測方式；可盤點 spring-cloud-config-server 版本是否落在 affected 範圍，並檢查是否對不受信任網路開放）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2020-06-05",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "spring-cve-2020-5410",
+          "upstream": "https://tanzu.vmware.com/security/cve-2020-5410",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.0.RELEASE"
+            },
+            {
+              "last_affected": "2.2.2.RELEASE"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.1.0.RELEASE"
+            },
+            {
+              "last_affected": "2.1.8.RELEASE"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:H"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "spring-cloud-config-server"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -336507,6 +338176,170 @@
       },
       "buildable": true,
       "env_ref": "redis"
+    },
+    {
+      "id": "CVE-2020-1956",
+      "product": {
+        "en": "Apache Kylin",
+        "zh-TW": "Apache Kylin"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.0 (Primary)",
+      "affected": "Apache Kylin 2.3.0 至 2.3.2、2.4.0 至 2.4.1、2.5.0 至 2.5.2、2.6.0 至 2.6.5、3.0.0-alpha、3.0.0-alpha2、3.0.0-beta、3.0.0、3.0.1",
+      "fixed": "Apache Kylin 3.0.2（3.0 分支）、2.6.6（2.6 分支）",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2020/000000/CVE-2020-1956",
+      "mitigation": {
+        "patch": "升級 Apache Kylin 至 3.0.2／2.6.6（依分支對照 fixed 欄）",
+        "workaround": "將 kylin.tool.auto-migrate-cube.enabled 設為 false 以停用命令執行（廠商 Mitigation 原文與升級並列）",
+        "detection": "無（廠商未發布專屬偵測方式；可盤點 Kylin 版本是否落在 affected 範圍，並檢查 kylin.tool.auto-migrate-cube.enabled 設定）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2020-07-27",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "apache-kylin-security",
+          "upstream": "https://kylin.apache.org/docs/3.1.3/security/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.0"
+            },
+            {
+              "last_affected": "2.3.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.4.0"
+            },
+            {
+              "last_affected": "2.4.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.5.0"
+            },
+            {
+              "last_affected": "2.5.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.6.0"
+            },
+            {
+              "last_affected": "2.6.5"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-kylin"
     },
     {
       "id": "CVE-2026-74127",
@@ -400738,6 +402571,137 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2019-15107",
+      "product": {
+        "en": "Webmin",
+        "zh-TW": "Webmin"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary)",
+      "affected": "Webmin 1.920 及更早版本（NVD 口徑）；廠商口徑為 1.890 預設安裝即受影響，1.900 至 1.920 僅在啟用「允許變更已過期密碼」功能時可利用（非預設）",
+      "fixed": "Webmin 1.930（廠商述 2019-08-17 接獲 0-day 利用已發布之通報後移除利用程式碼並發布 1.930，強烈建議升級）",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-26",
+      "path": "entries/2019/010000/CVE-2019-15107",
+      "mitigation": {
+        "patch": "升級至 Webmin 1.930（廠商原文「upgrading to version 1.930 is strongly recommended」；1.890 預設安裝即受影響應立即升級）",
+        "workaround": "1.900 至 1.920 若暫不升級，編輯 /etc/webmin/miniserv.conf 移除 passwd_mode= 行後執行 /etc/webmin/restart（廠商原文「Alternately, if running versions 1.900 to 1.920, edit /etc/webmin/miniserv.conf, remove the passwd_mode= line, then run /etc/webmin/restart command.」）",
+        "detection": "無（廠商未發布偵測方式；可盤點 Webmin 版本是否為 1.920 或更早、miniserv.conf 是否含 passwd_mode= 行及是否啟用變更已過期密碼功能）"
+      },
+      "purl": null,
+      "updated": "2026-12-26",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-03-25",
+        "kev_due": "2022-04-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-26"
+      },
+      "sources": [
+        {
+          "id": "webmin-security",
+          "upstream": "https://webmin.com/security/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.900"
+            },
+            {
+              "last_affected": "1.920"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

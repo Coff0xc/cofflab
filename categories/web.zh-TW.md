@@ -1,8 +1,8 @@
-# Web / CMS（931）
+# Web / CMS（932）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (931)
+### Web / CMS (932)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -937,3 +937,4 @@
 | [CVE-2012-0518](../entries/2012/000000/CVE-2012-0518) 🔥 📄 | Oracle Fusion Middleware | 3.1 4.7 (Primary); 3.1 4.7 (Secondary); 3.1 4.7 (GHSA); 2.0 4.3 (Primary) | Oracle Fusion Middleware 10.1.4.3.0 的 Oracle Application Server Single Sign-On 元件（Oracle Identity Management 10g 10.1.4.3） | inconclusive（Oracle Critical Patch Update October 2012 修復，修補程式可用性與安裝資訊僅見 My Oracle Support Note 1477727.1，公開通告未給修復版本或修補編號，不臆測） |
 | [CVE-2021-22941](../entries/2021/020000/CVE-2021-22941) 🔥 📄 | Citrix ShareFile Storage Zones Controller | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | Citrix ShareFile Storage Zones Controller 5.11.20 之前版本 | 5.11.20（依 NVD 描述「before 5.11.20」與 CPE versionEndExcluding 5.11.20 推定修復界限；廠商通告正文抓取 inconclusive，見 notes） |
 | [CVE-2021-42237](../entries/2021/040000/CVE-2021-42237) 🔥 📄 | Sitecore XP | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (Primary) | Sitecore XP 7.5 Initial Release 至 7.5 Update-2、8.0 Initial Release 至 8.0 Update-7、8.1 Initial Release 至 8.1 Update-3、8.2 Initial Release 至 8.2 Update-7（所有伺服器角色與部署模式，含 Managed Cloud） | 無單一修復版號（inconclusive：廠商解法為移除 Report.ashx 檔案，XP 7.5 另可升級至 XP 9.0.0 或更高版本；XP 9.0 Initial Release 及之後不受影響，7.2 Update-6 及更早不受影響） |
+| [CVE-2020-2506](../entries/2020/000000/CVE-2020-2506) 🔥 📄 | QNAP Helpdesk | 3.1 9.8 (Primary); 3.1 7.3 (Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (Primary) | QNAP Helpdesk 3.0.3 之前版本（較舊 QTS 版本所含 Helpdesk；廠商通告 Affected products 僅列 Helpdesk） | Helpdesk 3.0.3 及後續版本 |
