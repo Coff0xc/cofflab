@@ -17,8 +17,14 @@ cvss:
     source: "GHSA"
 demonstrated: [lab-repro]
 public_rce: false
+epss:
+  score: 0.01768
+  percentile: 0.78756
+  date: 2026-12-26
 notes: "無 CVE 編號；通告內含報告者已執行的 PoC（含 marker 檔案正反對照與修復後重測），經解密 codeToExec 的 notifyCode/callback 欄位注入 shell 元字元，以 web 伺服器使用者身分執行命令；需能構造有效加密 payload；通告未列修復版本；報告者 tonghuaroot。"
 collected: '2026-11-26'
+purl:
+- pkg:composer/wwbn/avideo
 sources:
   - id: ghsa-advisory
     path: sources/ghsa-advisory

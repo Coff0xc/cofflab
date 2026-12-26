@@ -5,7 +5,7 @@ product: raster-decode (npm)
 vendor: npm
 cwe:
 - CWE-506
-affected: raster-decode > 0
+affected: "raster-decode > 0（界限：= 1.0.0）"
 fixed: 無修復版
 advisory:
 - name: GHSA-wfxq-5mrh-w462

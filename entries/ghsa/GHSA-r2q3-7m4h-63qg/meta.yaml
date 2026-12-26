@@ -17,8 +17,14 @@ cvss:
     source: "GHSA"
 demonstrated: [trigger]
 public_rce: false
+epss:
+  score: 0.00678
+  percentile: 0.53587
+  date: 2026-12-26
 notes: "無 CVE 編號；通告內含完整 PoC（本地 Budibase v3.44.0 實例、真實 app id、payload `<img src=x onerror=alert(window.xssproof=document.domain)>`）；低權限 BASIC 使用者或未登入訪客經公開表單提交 payload，管理員開啟 Builder 即執行；通告 JSON 未列修復版本，3.50.0 / 4.0.0 採二次來源，見 Vulners。"
 collected: '2026-11-26'
+purl:
+- pkg:npm/%40budibase/server
 sources:
   - id: ghsa-advisory
     path: sources/ghsa-advisory
