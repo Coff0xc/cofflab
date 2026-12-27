@@ -1,0 +1,62 @@
+{
+  "ghsa_id": "GHSA-pc5q-7m3q-782p",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-pc5q-7m3q-782p",
+  "html_url": "https://github.com/advisories/GHSA-pc5q-7m3q-782p",
+  "summary": "Malicious code in heleket-down (PyPI)",
+  "description": "## Source: kam193 (12ba9d374865bf0143b44297a2b9c358e63a3b293cc408f95c95d6e0f878010f)\nPackage is used to phish users to a fake cryptocurrency service. \n\nFirst identified by w0rmsign.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-heleket-alternative\n\n\nReasons (based on the campaign):\n\n\n - crypto-related\n\n\n - exfiltration-crypto\n\n\n - phishing\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ccced9eafe5115b18af4acdaac46932c711bf4df/osv/malicious/pypi/heleket-down/MAL-2026-22368.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-pc5q-7m3q-782p",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/pull/2018",
+    "https://bad-packages.kam193.eu/pypi/package/heleket-down",
+    "https://github.com/ossf/malicious-packages/blob/ccced9eafe5115b18af4acdaac46932c711bf4df/osv/malicious/pypi/heleket-down/MAL-2026-22368.json",
+    "https://github.com/advisories/GHSA-pc5q-7m3q-782p"
+  ],
+  "published_at": "2026-12-27T12:30:25Z",
+  "updated_at": "2026-12-27T12:30:27Z",
+  "github_reviewed_at": "2026-12-27T12:30:25Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "heleket-down"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
