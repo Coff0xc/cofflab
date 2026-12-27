@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4516 entries, 4607 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4535 entries, 4626 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -3720,6 +3720,9 @@ CVE-2023-54424
 CVE-2023-54425
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2023-54425
+CVE-2023-54431
+  sources/spug-deploy-id-command-injection-54431  license unknown
+                                https://www.vulncheck.com/advisories/spug-through-4.1.2-os-command-injection-via-deploy-id-in-deploy-request-upload
 CVE-2023-5631
   sources/roundcube-advisory    license unknown
                                 https://roundcube.net/news/2023/10/16/security-update-1.6.4-released
@@ -8975,12 +8978,24 @@ CVE-2026-160307
 CVE-2026-160308
   sources/easypanel-trpc-getdockercontainers-missing-authorization-160308  license unknown
                                 https://vuldb.com/vuln/465579
+CVE-2026-160309
+  sources/easypanel-servicelogs-command-injection-160309  license unknown
+                                https://vuldb.com/vuln/465580
+CVE-2026-160310
+  sources/easypanel-upload-code-path-traversal-160310  license unknown
+                                https://vuldb.com/vuln/465581
 CVE-2026-160392
   sources/sdcb-chats-default-encryption-password-160392  license unknown
                                 https://www.vulncheck.com/advisories/sdcb-chats-before-1.17.1.811-default-cryptographic-key-via-encryption-password
 CVE-2026-160393
   sources/sdcb-chats-stored-xss-file-content-type-160393  license unknown
                                 https://www.vulncheck.com/advisories/sdcb-chats-before-1.17.1.811-stored-xss-via-uploaded-file-content-type
+CVE-2026-160395
+  sources/cronicle-job-log-symlink-following-160395  license unknown
+                                https://github.com/jhuckaby/Cronicle/security/advisories/GHSA-hccw-8gj9-rqr8
+CVE-2026-160397
+  sources/expr-memory-budget-bypass-160397  license unknown
+                                https://github.com/expr-lang/expr/security/advisories/GHSA-3xjf-xpfw-crr5
 CVE-2026-160414
   sources/opensign-default-password-takeover-160414  license unknown
                                 https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password
@@ -8990,6 +9005,21 @@ CVE-2026-160415
 CVE-2026-160417
   sources/xmlseclibs-empty-hmac-key-signature-forgery-160417  license unknown
                                 https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq
+CVE-2026-160420
+  sources/soapyremote-mtu-integer-underflow-160420  license unknown
+                                https://www.vulncheck.com/advisories/soapyremote-before-0.5.5-integer-underflow-via-client-supplied-stream-mtu
+CVE-2026-160421
+  sources/soapyremote-empty-channels-divide-by-zero-160421  license unknown
+                                https://www.vulncheck.com/advisories/soapyremote-before-0.5.5-divide-by-zero-via-empty-stream-channel-list
+CVE-2026-160445
+  sources/mouthful-oauth-only-password-login-bypass-160445  license unknown
+                                https://www.vulncheck.com/advisories/mouthful-1.1.1-through-1.2.0-authentication-bypass-via-password-login-on-oauth-only-instances
+CVE-2026-160446
+  sources/l-shop-robokassa-callback-forgery-160446  license unknown
+                                https://www.vulncheck.com/advisories/l-shop-1.0.0-beta2-payment-callback-forgery-via-disabled-robokassa-payer
+CVE-2026-160550
+  sources/conquest-dicom-ladle-path-traversal-160550  license unknown
+                                https://www.vulncheck.com/advisories/conquest-dicom-server-before-1.5-0h-path-traversal-via-ladle-webserver-routes
 CVE-2026-160551
   sources/sadfile-islogin-auth-bypass  license unknown
                                 https://www.vulncheck.com/advisories/sadfile-through-2.0-authentication-bypass-via-islogin-execution-after-redirect
@@ -9008,12 +9038,24 @@ CVE-2026-160555
 CVE-2026-160556
   sources/omxremote-remove-path-traversal  license unknown
                                 https://www.vulncheck.com/advisories/omxremote-through-0.2-0-path-traversal-via-file-parameter-in-remove
+CVE-2026-160558
+  sources/oshmi-proxy-file-scheme-bypass-160558  license unknown
+                                https://www.vulncheck.com/advisories/oshmi-through-6.32-local-file-read-via-file-scheme-bypass-in-proxy-php
+CVE-2026-160560
+  sources/iot-master-password-reset-missing-authorization-160560  license unknown
+                                https://www.vulncheck.com/advisories/iot-master-0.7.0-missing-authorization-via-post-api-password-id
 CVE-2026-160567
   sources/opencoop-mcp-missing-auth  license unknown
                                 https://github.com/Pajand/opencoop/security/advisories/GHSA-8627-5r8q-pp5p
 CVE-2026-160569
   sources/espnet-parallelwavegan-yaml-load  license unknown
                                 https://github.com/espnet/espnet/security/advisories/GHSA-rvjf-ppg9-9rwg
+CVE-2026-160574
+  sources/seroval-parseasync-uncontrolled-recursion-160574  license unknown
+                                https://github.com/lxsmnsyc/seroval/security/advisories/GHSA-v7hr-4gv3-67h6
+CVE-2026-160575
+  sources/istanbul-middleware-ts-merge-path-traversal-160575  license unknown
+                                https://www.vulncheck.com/advisories/istanbul-middleware-ts-before-1.1.5-path-traversal-via-merge-coverage-file-paths
 CVE-2026-160577
   sources/lektor-child-slug-path-traversal-template-write  license unknown
                                 https://www.vulncheck.com/advisories/lektor-through-3.3.14-and-3.4-0b15-path-traversal-via-child-slug-artifact-name
@@ -12435,6 +12477,9 @@ GHSA-99w4-fc2m-hxh7
 GHSA-9cc8-9758-9h2g
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-9cc8-9758-9h2g
+GHSA-9fg5-6w64-94mv
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-9fg5-6w64-94mv
 GHSA-9fh4-v369-f2vg
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-9fh4-v369-f2vg
@@ -12552,6 +12597,9 @@ GHSA-cj7j-87g6-9h4w
 GHSA-cp3p-p22x-ghq3
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-cp3p-p22x-ghq3
+GHSA-cqv2-v487-6x6m
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-cqv2-v487-6x6m
 GHSA-crfc-frhg-46rx
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-crfc-frhg-46rx
@@ -12600,6 +12648,9 @@ GHSA-f7h8-ccf5-65gg
 GHSA-f8mw-ch7j-3r8f
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f8mw-ch7j-3r8f
+GHSA-f8v9-c5w5-8f26
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-f8v9-c5w5-8f26
 GHSA-f8wm-jh3r-5jcj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f8wm-jh3r-5jcj
@@ -12654,6 +12705,9 @@ GHSA-frp7-3g4r-794h
 GHSA-fvqx-vpgx-r24r
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fvqx-vpgx-r24r
+GHSA-fw8j-3rq5-xh67
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-fw8j-3rq5-xh67
 GHSA-fx76-vj6p-f95r
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-fx76-vj6p-f95r
@@ -12693,6 +12747,9 @@ GHSA-g7h5-jhg6-xf56
 GHSA-g7ph-x62r-933q
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-g7ph-x62r-933q
+GHSA-g87w-x76r-54vq
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-g87w-x76r-54vq
 GHSA-g8f9-chgx-mx2h
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-g8f9-chgx-mx2h
