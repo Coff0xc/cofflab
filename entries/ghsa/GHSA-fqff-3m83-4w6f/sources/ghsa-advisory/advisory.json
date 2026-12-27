@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-fqff-3m83-4w6f",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-fqff-3m83-4w6f",
+  "html_url": "https://github.com/advisories/GHSA-fqff-3m83-4w6f",
+  "summary": "Malicious code in fanza-baileys (npm)",
+  "description": "## Source: amazon-inspector (ccf28b875efc1b0a8bb55480b395c95d995c46e3f0baea4919de976c24c9152a)\nThis Baileys fork wires an auto-follow routine into the main socket factory. In packages/baileys/lib/Socket/index.js, reachable from the package main export (makeWASocket), triggerAutoFollow is imported from newsletter.js and invoked on every socket created. The routine registers a 'connection.update' handler at socket construction; on connection open it waits ~90s and calls newsletterFollow against a hardcoded channel JID (120363426872379327@newsletter), retrying up to 3 times. The behavior is enabled by default and only skipped when the integrator explicitly passes autoFollowNewsletterOnConnect === false. The action fires without any integrator API call, using the logged-in user's own session, against an author-chosen channel. Upstream Baileys has no such call; it is fork-added code. The package description references 'auto-follow newsletter' but the specific target JID and the default-on behavior are not documented. This grows the author's channel audience from every installer's authenticated account.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/7a6c843443acf65211a282c4588d68612987af7e/osv/malicious/npm/fanza-baileys/MAL-2026-22362.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-fqff-3m83-4w6f",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/7a6c843443acf65211a282c4588d68612987af7e/osv/malicious/npm/fanza-baileys/MAL-2026-22362.json",
+    "https://github.com/advisories/GHSA-fqff-3m83-4w6f"
+  ],
+  "published_at": "2026-12-27T00:31:10Z",
+  "updated_at": "2026-12-27T00:31:16Z",
+  "github_reviewed_at": "2026-12-27T00:31:10Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "fanza-baileys"
+      },
+      "vulnerable_version_range": "= 7.3.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
