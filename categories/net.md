@@ -1,8 +1,8 @@
-# Network & Security (1027)
+# Network & Security (1029)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1027)
+### Network & Security (1029)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1033,3 +1033,5 @@
 | [CVE-2021-22986](../entries/2021/020000/CVE-2021-22986) 🔥 📄 | BIG-IP and BIG-IQ Centralized Management | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | 廠商口徑：BIG-IP 16.0.0–16.0.1、15.1.0–15.1.2、14.1.0–14.1.3、13.1.0–13.1.3、12.1.0–12.1.5；BIG-IQ 7.1.0、7.0.0、6.0.0–6.1.0。 | BIG-IP 16.1.0／16.0.1.1、15.1.2.1、14.1.4、13.1.3.6、12.1.5.3；BIG-IQ 7.1.0.3、7.0.0.2（6.x 分支無修復版，廠商建議升級至有修復分支）。 |
 | [CVE-2021-27561](../entries/2021/020000/CVE-2021-27561) 🔥 📄 | Yealink Device Management | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | 研究員通告口徑：Yealink DM 3.6.0.20 及之前版本。 | inconclusive：廠商只稱 2021 年初發布新版上傳官網、未給修復版本號，無公開資料寫明 fixed 版本。 |
 | [CVE-2021-31755](../entries/2021/030000/CVE-2021-31755) 🔥 📄 | Tenda AC11 | 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary) | Tenda AC11 韌體 02.03.01.104_CN 及以前版本。下界無公開資料。 | inconclusive：核不到 Tenda 廠商通告或修復韌體版本，NVD／GHSA／KEV 均未列修復版，不編造，改以 GHSA 為源。 |
+| [CVE-2021-35211](../entries/2021/030000/CVE-2021-35211) 🔥 📄 | SolarWinds Serv-U | 3.1 9.0 (SolarWinds (NVD Secondary)); 3.1 10.0 (NVD Primary); 3.1 10.0 (GHSA); 2.0 10.0 (NVD Primary) | Serv-U Managed File Transfer 與 Serv-U Secure FTP for Windows 15.2.3 HF1（2021-05-05 發布）及所有先前版本；Linux 版不受 RCE 影響（嘗試利用時僅崩潰）。SSH 啟用為前提。 | Serv-U 15.2.3 HF2（15.2.3 HF1 直接套 HF2；15.2.3 先套 HF1 再 HF2；更舊先升級至 15.2.3 再依序套 HF1、HF2）。 |
+| [CVE-2021-35395](../entries/2021/030000/CVE-2021-35395) 🔥 📄 | Realtek AP-Router SDK | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | 廠商口徑：rtl819x-SDK-v3.2.x、v3.4.x、v3.4T、v3.4T-CT、rtl819x-eCos-v1.5.x 系列；NVD 口徑：Jungle SDK v2.x 至 v3.4.14B。是否未認證依終端廠商如何使用 SDK 而異。 | inconclusive 無單一修復版號：廠商提供 patch 包 20210608_release_v3.2.3／v3.4.11／v3.4T-CT_patch_for_fix_buffer_overflow_of_boa.tar.gz 與 20210701_ecosV1.5.3_patch 包，終端設備須待設備廠商重建韌體。 |

@@ -1,8 +1,8 @@
-# Web / CMS (963)
+# Web / CMS (966)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (963)
+### Web / CMS (966)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -969,3 +969,6 @@
 | [CVE-2021-22502](../entries/2021/020000/CVE-2021-22502) 🔥 📄 | Operations Bridge Reporter | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA); 3.0 10.0 (Micro Focus) | 廠商口徑：Operations Bridge Reporter 10.40。 | inconclusive：廠商未公開修復版本號（緩解文件需支援登入，未能讀到；ZDI 稱廠商已發更新，第三方流傳版本號未經廠商原文證實，不採用）。 |
 | [CVE-2021-26084](../entries/2021/020000/CVE-2021-26084) 🔥 📄 | Confluence Server and Data Center | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | 廠商口徑：Confluence Server/Data Center 6.13.23 之前、6.14.0 至 7.4.11 之前、7.5.0 至 7.11.6 之前、7.12.0 至 7.12.5 之前；Confluence Cloud 不受影響。 | 6.13.23／7.4.11／7.11.6／7.12.5／7.13.0。 |
 | [CVE-2021-31207](../entries/2021/030000/CVE-2021-31207) 🔥 📄 | Microsoft Exchange Server | 3.1 6.6 (Microsoft (NVD Secondary)); 3.1 6.6 (NVD Secondary); 3.1 7.2 (GHSA); 2.0 6.5 (NVD Primary) | 廠商口徑 5 項：Exchange Server 2013 CU23 低於 15.00.1497.018、2016 CU19 低於 15.01.2176.014、2016 CU20 低於 15.01.2242.010、2019 CU8 低於 15.02.0792.015、2019 CU9 低於 15.02.0858.012（均 x64）。 | KB5003435（2021-05 安全更新），修復 build 見影響版本上界。 |
+| [CVE-2021-34473](../entries/2021/030000/CVE-2021-34473) 🔥 📄 | Microsoft Exchange Server | 3.1 9.1 (Microsoft (NVD Secondary)); 3.1 9.8 (NVD Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | Exchange Server 2013 CU23、2016 CU19、2016 CU20、2019 CU8、2019 CU9（廠商口徑）；更高 CU 是否受影響 inconclusive。 | KB5001779（2021-04 安全更新；CVE 當時遺漏未列入 4 月文件，2021-07-13 補登，已裝 4 月更新者無需再動作；裝 2021-05 或 07 更新亦受保護，僅裝 3 月 ProxyLogon 修復不受保護）。 |
+| [CVE-2021-34523](../entries/2021/030000/CVE-2021-34523) 🔥 📄 | Microsoft Exchange Server | 3.1 9.0 (Microsoft (NVD Secondary)); 3.1 9.8 (NVD Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | Exchange Server 2013 CU23、2016 CU19、2016 CU20、2019 CU8、2019 CU9（廠商口徑）；更高 CU 是否受影響 inconclusive。 | KB5001779（2021-04 安全更新；CVE 當時遺漏未列入 4 月文件，2021-07-13 補登；裝 2021-05 或 07 更新亦受保護，僅裝 3 月 ProxyLogon 修復不受保護）。 |
+| [CVE-2021-35464](../entries/2021/030000/CVE-2021-35464) 🔥 📄 | ForgeRock Access Management | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | 次級源口徑（廠商通告需登入未直讀）：ForgeRock AM 6.5.4 以前（NVD CPE）、AM server 7.0 以前（NVD 描述）、OpenAM 9.0.0 至低於 14.6.3；Java 8 或更早環境。 | AM 6.5.4 或 AM 7（次級源引述廠商通告，廠商頁需登入未直讀）；OpenAM 14.6.3（NVD CPE 界限）。 |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4216 entries, 4307 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4228 entries, 4319 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1926,15 +1926,42 @@ CVE-2021-33044
 CVE-2021-33045
   sources/dahua-advisory        license unknown
                                 https://www.dahuasecurity.com/support/cybersecurity/details/957
+CVE-2021-33739
+  sources/microsoft-msrc-dwm-core-library-33739  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-33739
+CVE-2021-33742
+  sources/microsoft-msrc-mshtml-platform-33742  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-33742
+CVE-2021-33771
+  sources/microsoft-msrc-windows-kernel-33771  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-33771
+CVE-2021-34448
+  sources/microsoft-msrc-scripting-engine-34448  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34448
+CVE-2021-34473
+  sources/microsoft-msrc-exchange-autodiscover-34473  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34473
 CVE-2021-34484
   sources/microsoft-cve-2021-34484  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34484
 CVE-2021-34486
   sources/microsoft-cve-2021-34486  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34486
+CVE-2021-34523
+  sources/microsoft-msrc-exchange-powershell-34523  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34523
 CVE-2021-3493
   sources/canonical-usn-4917-1  license unknown
                                 https://ubuntu.com/security/notices/USN-4917-1
+CVE-2021-35211
+  sources/solarwinds-serv-u-35211  license unknown
+                                https://www.solarwinds.com/trust-center/security-advisories/cve-2021-35211
+CVE-2021-35395
+  sources/realtek-ap-router-sdk-35395  license unknown
+                                https://www.realtek.com/images/safe-report/Realtek_APRouter_SDK_Advisory-CVE-2021-35392_35395.pdf
+CVE-2021-35464
+  sources/forgerock-access-management-35464  license unknown
+                                https://backstage.forgerock.com/knowledge/kb/article/a47894244
 CVE-2021-35587
   sources/oracle-cpu-jan2022    license unknown
                                 https://www.oracle.com/security-alerts/cpujan2022.html
@@ -1944,9 +1971,18 @@ CVE-2021-3560
 CVE-2021-36380
   sources/sunhillo-advisory     license unknown
                                 https://www.sunhillo.com/fb011/
+CVE-2021-36741
+  sources/trendmicro-apex-one-36741  license unknown
+                                https://success.trendmicro.com/dcx/s/solution/000287819?language=en_US
+CVE-2021-36742
+  sources/trendmicro-apex-one-36742  license unknown
+                                https://success.trendmicro.com/dcx/s/solution/000287819?language=en_US
 CVE-2021-36934
   sources/microsoft-windows-sam-acl-privilege-escalation-36934  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-36934
+CVE-2021-36942
+  sources/microsoft-windows-lsa-36942  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-36942
 CVE-2021-38163
   sources/sap-security-note-3084487  license unknown
                                 https://launchpad.support.sap.com/#/notes/3084487
