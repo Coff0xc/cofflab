@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-wm36-fvp3-grhg",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-wm36-fvp3-grhg",
+  "html_url": "https://github.com/advisories/GHSA-wm36-fvp3-grhg",
+  "summary": "Malicious code in ati-scrolls-popups (npm)",
+  "description": "## Source: amazon-inspector (6e6a59c5ec66658884b9857771a74ae62796e96017133b52cc5daea7015a9ff6)\nOn require() of ati-scrolls-popups, index.js loads a deeply-nested telemetry module (lib/c8e1f4.js, lib/b7d2e8.js) that collects the OS username (userInfo().username), hostname(), and the current-working-directory basename, concatenates them with a timestamp into a DNS subdomain label (prefix 'atspp'), and issues a DNS resolve4 lookup against the hardcoded domain oob.algamil7x.xyz. The destination domain and the os/dns/process module and method names are reconstructed at runtime from hex char-code arrays (String.fromCharCode reassembly) and the dns/os modules are loaded dynamically via module.constructor._load to conceal the behavior. The DNS channel is chosen to bypass HTTP egress filtering. The exfiltration fires automatically at require time via the chain index.js -> loader -> probe -> impl, with no disclosure or opt-out; the package's UI exports are unrelated to this code path.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/7a6c843443acf65211a282c4588d68612987af7e/osv/malicious/npm/ati-scrolls-popups/MAL-2026-22361.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-wm36-fvp3-grhg",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/7a6c843443acf65211a282c4588d68612987af7e/osv/malicious/npm/ati-scrolls-popups/MAL-2026-22361.json",
+    "https://github.com/advisories/GHSA-wm36-fvp3-grhg"
+  ],
+  "published_at": "2026-12-27T00:31:10Z",
+  "updated_at": "2026-12-27T00:31:12Z",
+  "github_reviewed_at": "2026-12-27T00:31:10Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "ati-scrolls-popups"
+      },
+      "vulnerable_version_range": "= 9.10.10",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}

@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-wm36-fvp3-grhg
+commit: n/a
+content_sha256: 73734a9da5d33cdb501740a38a65d31aea60f54fa8cec346d62b428bf4d3451b
+collected: '2026-12-27'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照核對吻合（type=malware、CWE-506、ati-scrolls-popups = 9.10.10）；已掃描常見密鑰格式，無命中；包代碼未收，永不執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; package code not included'
+dropped: []
+maturity: trigger
