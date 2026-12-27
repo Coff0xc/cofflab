@@ -1,8 +1,8 @@
-# AI / LLM（219）
+# AI / LLM（220）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (219)
+### AI / LLM (220)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -225,3 +225,4 @@
 | [CVE-2026-59093](../entries/2026/050000/CVE-2026-59093) 📄 | Weaviate | 3.1 8.8 (VulnCheck CNA); 4.0 8.7 (VulnCheck CNA) | Weaviate 1.38.0 之前 | 升級 Weaviate 至 1.38.0 或更高版本 |
 | [CVE-2026-8828](../entries/2026/000000/CVE-2026-8828) 📄 | ChromaDB | 4.0 8.8 (HiddenLayer CNA) | ChromaDB Rust 1.0.0 及之後版本（至 1.5.9 仍受影響） | 尚無修復版（CNA 記錄 lessThanOrEqual *） |
 | [GHSA-frc7-44gm-99qq](../entries/ghsa/GHSA-frc7-44gm-99qq) 📄 | Qdrant | 3.1 9.8 (Qdrant GHSA) | Qdrant 1.20.0 之前（僅 cluster 分散式模式） | 升級 Qdrant 至 1.20.0 並設定 api_key（僅升級未配金鑰不算修復） |
+| [CVE-2026-81735](../entries/2026/080000/CVE-2026-81735) 🔥 📄 | UI-TARS-desktop @agent-infra MCP servers | 4.0 10.0 (VulnCheck (CNA)); 3.1 10.0 (VulnCheck (CNA)); 3.1 10.0 (GHSA) | UI-TARS-desktop git 版 0 至低於 commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168（CVE record 口徑）；套件版本修復前後均停在 1.2.4，版號不能判別修復與否。 | 含 commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168 之後的程式碼（PR #1918，2026-07-01 合併，預設 listen 改為 127.0.0.1）；無修復版號公開資料。 |

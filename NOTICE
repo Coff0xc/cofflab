@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4228 entries, 4319 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4241 entries, 4332 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1983,15 +1983,48 @@ CVE-2021-36934
 CVE-2021-36942
   sources/microsoft-windows-lsa-36942  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-36942
+CVE-2021-36948
+  sources/microsoft-msrc-windows-update-medic-36948  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-36948
+CVE-2021-36955
+  sources/microsoft-msrc-clfs-driver-36955  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-36955
+CVE-2021-37973
+  sources/google-chrome-portals-uaf-37973  license unknown
+                                https://chromereleases.googleblog.com/2021/09/stable-channel-update-for-desktop_24.html
+CVE-2021-37975
+  sources/google-chrome-v8-uaf-37975  license unknown
+                                https://chromereleases.googleblog.com/2021/09/stable-channel-update-for-desktop_30.html
+CVE-2021-37976
+  sources/google-chrome-core-memory-infoleak-37976  license unknown
+                                https://chromereleases.googleblog.com/2021/09/stable-channel-update-for-desktop_30.html
+CVE-2021-38000
+  sources/google-chrome-intents-validation-38000  license unknown
+                                https://chromereleases.googleblog.com/2021/10/stable-channel-update-for-desktop_28.html
+CVE-2021-38003
+  sources/google-chrome-v8-38003  license unknown
+                                https://chromereleases.googleblog.com/2021/10/stable-channel-update-for-desktop_28.html
 CVE-2021-38163
   sources/sap-security-note-3084487  license unknown
                                 https://launchpad.support.sap.com/#/notes/3084487
 CVE-2021-38406
   sources/cisa-icsa-21-252-02   license unknown
                                 https://www.cisa.gov/uscert/ics/advisories/icsa-21-252-02
+CVE-2021-38645
+  sources/microsoft-msrc-omi-auth-response-race-38645  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-38645
 CVE-2021-38646
   sources/microsoft-cve-2021-38646  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-38646
+CVE-2021-38647
+  sources/microsoft-msrc-omi-unauth-rce-38647  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-38647
+CVE-2021-38648
+  sources/microsoft-msrc-omi-skip-auth-38648  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-38648
+CVE-2021-38649
+  sources/microsoft-msrc-omi-38649  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-38649
 CVE-2021-39144
   sources/xstream-cve-2021-39144-advisory  license unknown
                                 https://x-stream.github.io/CVE-2021-39144.html
@@ -2010,6 +2043,9 @@ CVE-2021-4034
 CVE-2021-40407
   sources/talos-2021-1424       license unknown
                                 https://talosintelligence.com/vulnerability_reports/TALOS-2021-1424
+CVE-2021-40444
+  sources/microsoft-msrc-mshtml-40444  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-40444
 CVE-2021-40450
   sources/microsoft-cve-2021-40450  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-40450
@@ -9888,6 +9924,9 @@ CVE-2026-81534
 CVE-2026-81578
   sources/papercut-advisory     license unknown
                                 https://www.papercut.com/kb/Main/security-bulletin-27-aug-2026-urgent-security-advisory/
+CVE-2026-81735
+  sources/vulncheck-ui-tars-desktop-mcp-81735  license unknown
+                                https://www.vulncheck.com/advisories/ui-tars-desktop-agent-infra-mcp-servers-bind-every-interface-without-authentication-exposing-arbitrary-command-execution
 CVE-2026-81780
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/hash-form/vulnerability/wordpress-hash-form-plugin-1-4-2-arbitrary-file-upload-vulnerability?_s_id=cve
