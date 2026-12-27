@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4535 entries, 4626 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4537 entries, 4628 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8984,6 +8984,12 @@ CVE-2026-160309
 CVE-2026-160310
   sources/easypanel-upload-code-path-traversal-160310  license unknown
                                 https://vuldb.com/vuln/465581
+CVE-2026-160317
+  sources/tektronix-dpo-setsfpadapterinfo-command-injection-160317  license unknown
+                                https://vuldb.com/vuln/465586
+CVE-2026-160320
+  sources/qiyou-iyouinstaller-jywinring0-access-control-160320  license unknown
+                                https://vuldb.com/vuln/465587
 CVE-2026-160392
   sources/sdcb-chats-default-encryption-password-160392  license unknown
                                 https://www.vulncheck.com/advisories/sdcb-chats-before-1.17.1.811-default-cryptographic-key-via-encryption-password
