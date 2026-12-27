@@ -1,8 +1,8 @@
-# Network & Security (1038)
+# Network & Security (1044)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1038)
+### Network & Security (1044)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1044,3 +1044,9 @@
 | [CVE-2021-36260](../entries/2021/030000/CVE-2021-36260) 🔥 📄 | Hikvision web server | 3.1 9.8 (Hikvision); 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 9.3 (NVD Primary) | 通告 HSRC-202109-01 表列的 Hikvision 產品（IP Kit、Value Express IP、Value IP、Performance IP、PanoVu、PTZ、Thermal、部分 NVR 等），韌體 build time 早於各型號表列門檻者（多為 210625／210628／210702 等 2021 年 6–8 月 build，逐型號不同）。 | 升級至通告表列該型號 Fixed Version 或以上（逐型號韌體，無單一界限；以單一數字表示 inconclusive）。 |
 | [CVE-2021-40870](../entries/2021/040000/CVE-2021-40870) 🔥 📄 | Aviatrix Controller | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | Aviatrix Controller 6.2（低於 6.2.2043）、6.3（低於 6.3.2490）、6.4（低於 6.4.2838）、6.5（低於 6.5.1922）；6.2 之前版本是否受影響 inconclusive。 | UserConnect 6.2-1804.2043／6.3-1804.2490／6.4-1804.2838／6.5-1804.1922 或更高（次級源轉引，廠商原文未直讀）。 |
 | [CVE-2017-6327](../entries/2017/000000/CVE-2017-6327) 🔥 📄 | Symantec Messaging Gateway | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.0 8.8 (GHSA); 2.0 6.5 (NVD Primary) | Symantec Messaging Gateway 10.6.3-267 之前所有版本。 | 10.6.3-267 或更高。 |
+| [CVE-2018-0171](../entries/2018/000000/CVE-2018-0171) 🔥 📄 | Cisco IOS and IOS XE Smart Install | 3.1 9.8 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | 啟用 Smart Install client 的脆弱 IOS/IOS XE（director、IOS XR、NX-OS 不受影響；未打 CSCvd36820 的交換器預設啟用）。廠商未公佈完整版本範圍，NVD CPE 僅列 IOS 15.2(5)e 一筆，不可當全範圍。 | inconclusive，以 Cisco IOS Software Checker 依 release train 查首個修復版（Bug CSCvg76186）。 |
+| [CVE-2018-0296](../entries/2018/000000/CVE-2018-0296) 🔥 📄 | Cisco ASA and Firepower Threat Defense | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 3.1 7.5 (GHSA); 2.0 5.0 (NVD Primary) | ASA 9.1–9.9 各 train 至首個修復版前（<9.1、9.3、9.5 已停止維護須遷移）；FTD 除 6.2.0 外全受影響。須啟用 Web 服務功能（ASDM/AnyConnect/WebVPN/REST API 等）。 | ASA 9.1.7.29/9.2.4.33/9.4.4.18/9.6.4.8/9.7.1.24/9.8.2.28/9.9.2.1（依 train）；FTD 6.1.0 hotfix EI-6.1.0.7-2、6.2.2.3、6.2.3.1（Bug CSCvi16029）。 |
+| [CVE-2018-13379](../entries/2018/010000/CVE-2018-13379) 🔥 📄 | Fortinet FortiOS SSL VPN | 3.1 9.8 (NVD Primary); 3.1 9.1 (psirt@fortinet.com); 3.1 9.8 (GHSA); 2.0 5.0 (NVD Primary) | FortiOS 6.0.0–6.0.4、5.6.3–5.6.7、5.4.6–5.4.12，且僅 SSL VPN service（web-mode 或 tunnel-mode）啟用時（廠商口徑；FortiProxy 範圍 inconclusive）。 | FortiOS 5.4.13 / 5.6.8 / 6.0.5 或 6.2.0 以上。 |
+| [CVE-2018-14558](../entries/2018/010000/CVE-2018-14558) 🔥 📄 | Tenda AC7 AC9 AC10 Routers | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 10.0 (NVD Primary) | AC7 韌體至 V15.03.06.44_CN(AC7)、AC9 至 V15.03.05.19(6318)_CN(AC9)、AC10 至 V15.03.06.23_CN(AC10)。 | 無公開資料（未找到廠商通告或指名修復韌體，是否已默默修復 inconclusive）。 |
+| [CVE-2018-6789](../entries/2018/000000/CVE-2018-6789) 🔥 📄 | Exim | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 7.5 (NVD Primary) | Exim 4.90.1 之前（研究者稱自首個 commit 起所有版本；廠商通告未列版本範圍）。 | 4.90.1 或更高（或發行版 backport）。 |
+| [CVE-2026-160176](../entries/2026/160000/CVE-2026-160176) | D-Link DCS-6501LH | 3.1 10.0 (VulDB CNA (NVD Primary)); 4.0 9.3 (VulDB CNA (NVD Secondary)); 3.1 7.5 (Researcher (dujiaode README)); 2.0 10.0 (VulDB CNA (NVD Secondary)) | D-Link DCS-6501LH 韌體 3.03.02（aoni_ipc production-test service；其他韌體/型號未測）。 | 無公開資料（無廠商通告或修復韌體公開資料）。 |

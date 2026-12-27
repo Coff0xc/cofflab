@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4300 entries, 4391 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4321 entries, 4412 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1038,9 +1038,18 @@ CVE-2017-8570
 CVE-2017-8759
   sources/microsoft-dotnet-framework-rce-8759  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-8759
+CVE-2017-9248
+  sources/progress-telerik-cryptographic-weakness-9248  license unknown
+                                http://www.telerik.com/support/kb/aspnet-ajax/details/cryptographic-weakness
 CVE-2017-9791
   sources/apache-struts1-plugin-actionmessage-rce-9791  license unknown
                                 https://struts.apache.org/docs/s2-048.html
+CVE-2017-9805
+  sources/apache-struts-s2-052-9805  license unknown
+                                https://struts.apache.org/docs/s2-052.html
+CVE-2017-9822
+  sources/dnn-cookie-deserialization-rce-9822  license unknown
+                                https://github.com/advisories/GHSA-x2rg-fmcv-crq5
 CVE-2017-9841
   sources/phpunit-eval-stdin-code-injection-9841  license unknown
                                 https://github.com/advisories/GHSA-r7c9-c69m-rph8
@@ -1074,6 +1083,9 @@ CVE-2018-0161
 CVE-2018-0167
   sources/cisco-ios-lldp-0167   license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-lldp
+CVE-2018-0171
+  sources/cisco-smart-install-rce-0171  license unknown
+                                https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-smi2
 CVE-2018-0172
   sources/cisco-ios-dhcpr1-0172  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-dhcpr1
@@ -1092,6 +1104,15 @@ CVE-2018-0179
 CVE-2018-0180
   sources/cisco-ios-cisco-sa-20180328-slogin  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180328-slogin
+CVE-2018-0296
+  sources/cisco-asa-web-dos-traversal-0296  license unknown
+                                https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20180606-asaftd
+CVE-2018-0798
+  sources/microsoft-office-equation-editor-0798  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2018-0798
+CVE-2018-0802
+  sources/microsoft-office-equation-editor-0802  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2018-0802
 CVE-2018-0824
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-0824
@@ -1116,6 +1137,12 @@ CVE-2018-1273
 CVE-2018-13374
   sources/fortinet-fg-ir-18-157  license unknown
                                 https://www.fortiguard.com/psirt/FG-IR-18-157
+CVE-2018-13379
+  sources/fortinet-fortios-ssl-vpn-traversal-13379  license unknown
+                                https://fortiguard.com/advisory/FG-IR-18-384
+CVE-2018-14558
+  sources/tenda-ac7-ac9-ac10-command-injection-14558  license unknown
+                                https://github.com/advisories/GHSA-jh5j-w2c9-jcff
 CVE-2018-14634
   sources/linux-kernel-cve-2018-14634  license unknown
                                 https://access.redhat.com/errata/RHSA-2018:3540
@@ -1131,6 +1158,12 @@ CVE-2018-14933
 CVE-2018-15133
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2018-15811
+  sources/dnn-weak-encryption-15811  license unknown
+                                https://github.com/advisories/GHSA-h595-8pw6-5q6v
+CVE-2018-15961
+  sources/adobe-coldfusion-upload-rce-15961  license unknown
+                                https://helpx.adobe.com/security/products/coldfusion/apsb18-33.html
 CVE-2018-15982
   sources/adobe-flash-player-use-after-free-15982  license unknown
                                 https://helpx.adobe.com/security/products/flash-player/apsb18-42.html
@@ -1140,6 +1173,9 @@ CVE-2018-17463
 CVE-2018-17480
   sources/google-chrome-releases-201812-04  license unknown
                                 https://chromereleases.googleblog.com/2018/12/stable-channel-update-for-desktop.html
+CVE-2018-18325
+  sources/dnn-weak-encryption-18325  license unknown
+                                https://github.com/advisories/GHSA-j3g9-6fx5-gjv7
 CVE-2018-18809
   sources/tibco-jasperreports-advisory  license unknown
                                 https://www.tibco.com/support/advisories/2019/03/tibco-security-advisory-march-6-2019-tibco-jasperreports-library-2018-18809
@@ -1167,12 +1203,18 @@ CVE-2018-19949
 CVE-2018-19953
   sources/qnap-qsa-20-01        license unknown
                                 https://www.qnap.com/zh-tw/security-advisory/qsa-20-01
+CVE-2018-20062
+  sources/thinkphp-nonecms-rce-20062  license unknown
+                                https://github.com/advisories/GHSA-gf7c-4w4p-7cm5
 CVE-2018-20250
   sources/rarlab-winrar-ace-path-traversal-20250  license unknown
                                 https://research.checkpoint.com/extracting-code-execution-from-winrar/
 CVE-2018-20753
   sources/kaseya-q1-2018-vsa-security-update  license unknown
                                 https://helpdesk.kaseya.com/hc/en-gb/articles/360000333152
+CVE-2018-2380
+  sources/sap-crm-internet-sales-traversal-2380  license unknown
+                                https://blogs.sap.com/2018/02/13/sap-security-patch-day-february-2018/
 CVE-2018-25443
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1185,6 +1227,12 @@ CVE-2018-4063
 CVE-2018-4344
   sources/apple-security-content-cve-2018-4344  license unknown
                                 https://support.apple.com/kb/HT209106
+CVE-2018-4878
+  sources/adobe-flash-player-uaf-4878  license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb18-03.html
+CVE-2018-4939
+  sources/adobe-coldfusion-deserialization-rce-4939  license unknown
+                                https://helpx.adobe.com/security/products/coldfusion/apsb18-14.html
 CVE-2018-4990
   sources/adobe-apsb18-09       license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb18-09.html
@@ -1200,6 +1248,9 @@ CVE-2018-6065
 CVE-2018-6530
   sources/dlink-sap10105        license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10105
+CVE-2018-6789
+  sources/exim-base64d-overflow-rce-6789  license unknown
+                                https://exim.org/static/doc/security/CVE-2018-6789.txt
 CVE-2018-6882
   sources/zimbra-releases-8-8-7  license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Releases/8.8.7
@@ -1209,6 +1260,9 @@ CVE-2018-6961
 CVE-2018-7445
   sources/ghsa-v596-x9hf-63gj   license unknown
                                 https://github.com/advisories/GHSA-v596-x9hf-63gj
+CVE-2018-7600
+  sources/drupal-core-rce-7600  license unknown
+                                https://www.drupal.org/sa-core-2018-002
 CVE-2018-7602
   sources/drupal-sa-core-2018-004  license unknown
                                 https://www.drupal.org/sa-core-2018-004
@@ -1251,9 +1305,15 @@ CVE-2018-8611
 CVE-2018-8639
   sources/microsoft-msrc-cve-2018-8639  license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-8639
+CVE-2018-8653
+  sources/microsoft-ie-jscript-memory-corruption-8653  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2018-8653
 CVE-2018-9276
   sources/paessler-prtg-cve-2018-9276  license unknown
                                 https://www.paessler.com/prtg/history/prtg-18#18.2.39
+CVE-2019-0211
+  sources/apache-httpd-scoreboard-eop-0211  license unknown
+                                https://httpd.apache.org/security/vulnerabilities_24.html
 CVE-2019-0221
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-jjpq-gp5q-8q6w
@@ -8378,6 +8438,9 @@ CVE-2026-15978
 CVE-2026-160131
   sources/github-ghsa-p7wx-h65w-g83r  license unknown
                                 https://github.com/advisories/GHSA-p7wx-h65w-g83r
+CVE-2026-160176
+  sources/dujiaode-d-link-dcs6501lh  license unknown
+                                https://github.com/dujiaode/D-Link
 CVE-2026-160203
   sources/vulncheck-project-zomboid-lua-sandbox-escape  license unknown
                                 https://www.vulncheck.com/advisories/project-zomboid-before-build-42.23-lua-sandbox-escape-via-savespawnpointsfile

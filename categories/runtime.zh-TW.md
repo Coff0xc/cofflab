@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1351）
+# 運行環境 / 框架 / 瀏覽器（1356）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1351)
+### 運行環境 / 框架 / 瀏覽器 (1356)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1357,3 +1357,8 @@
 | [GHSA-pc5q-7m3q-782p](../entries/ghsa/GHSA-pc5q-7m3q-782p) 🦠 📄 | heleket-down (pip) | unknown | heleket-down = 1.0.0 | 無修復版 |
 | [GHSA-q86h-fqmr-rv6f](../entries/ghsa/GHSA-q86h-fqmr-rv6f) 🦠 📄 | usdt-invoice-no-kyc (pip) | unknown | usdt-invoice-no-kyc = 1.0.1；usdt-invoice-no-kyc = 1.1.0；usdt-invoice-no-kyc = 1.2.0；usdt-invoice-no-kyc = 1.2.1；usdt-invoice-no-kyc = 1.3.0；usdt-invoice-no-kyc = 1.3.1；usdt-invoice-no-kyc = 1.3.2 | 無修復版 |
 | [GHSA-x99p-rh9v-g328](../entries/ghsa/GHSA-x99p-rh9v-g328) 🦠 📄 | heleket-payment-statuses (pip) | unknown | heleket-payment-statuses = 1.0.0；heleket-payment-statuses = 1.0.1；heleket-payment-statuses = 1.1.0；heleket-payment-statuses = 1.1.1；heleket-payment-statuses = 1.1.2 | 無修復版 |
+| [CVE-2017-9805](../entries/2017/000000/CVE-2017-9805) 🔥 📄 | Apache Struts REST Plugin | 3.1 8.1 (NVD Primary); 3.1 8.1 (CISA-ADP (NVD Secondary)); 3.0 8.1 (GHSA); 2.0 6.8 (NVD Primary) | 廠商 S2-052 口徑 2.1.6–2.3.33、2.5–2.5.12；CVE 描述 2.1.1 起、NVD CPE 2.1.2 起、GHSA 套件 ≥2.1.1，下限不一致並列。 | 2.3.34 / 2.5.13（依分支）或更高。 |
+| [CVE-2018-0798](../entries/2018/000000/CVE-2018-0798) 🔥 📄 | Microsoft Office Equation Editor | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.0 8.8 (GHSA); 2.0 9.3 (NVD Primary) | Office 2007 SP3、2010 SP2、2013 SP1、2016，對應 Word 版本與 Office Compatibility Pack SP3（清單口徑，無單一版本區間）。 | 2018 年 1 月安全更新移除 Equation Editor 3.0（Office 2016 為 KB4011574；其餘 KB 逐項對照 inconclusive），無新版號。 |
+| [CVE-2018-0802](../entries/2018/000000/CVE-2018-0802) 🔥 📄 | Microsoft Office Equation Editor | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 9.3 (NVD Primary) | Office 2007 SP3、2010 SP2、2013 SP1、2016，對應 Word 與 Office Compatibility Pack SP3；WordPad 是否列入 inconclusive。 | 2018 年 1 月更新移除 Equation Editor（KB4011656/4011610/4011580/4011574/4011607 依產品，逐項廠商核對 inconclusive），無單一修復版號。 |
+| [CVE-2018-4878](../entries/2018/000000/CVE-2018-4878) 🔥 📄 | Adobe Flash Player | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | Flash Player 28.0.0.161 之前（NVD 口徑）；Adobe 通告當時列 28.0.0.137 及更早。 | 28.0.0.161（歷史修復；產品已 EOL）。 |
+| [CVE-2018-8653](../entries/2018/000000/CVE-2018-8653) 🔥 📄 | Microsoft Internet Explorer | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 3.0 7.5 (GHSA); 2.0 7.6 (NVD Primary) | IE 9（Server 2008 SP2）、IE 10（Server 2012）、IE 11（Windows 7 SP1、8.1、RT 8.1、10 1507–1809、Server 2008 R2 SP1/2012 R2/2016/2019）；僅影響使用舊 JScript 引擎（jscript.dll）的站台，預設 Jscript9.dll 不受影響。 | KB4483187（非 Win10 線）/ KB4483228/4483229/4483230/4483232/4483234/4483235（依 Windows 10/Server 版本），無單一 IE 修復版號。 |

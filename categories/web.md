@@ -1,8 +1,8 @@
-# Web / CMS (983)
+# Web / CMS (993)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (983)
+### Web / CMS (993)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -989,3 +989,13 @@
 | [CVE-2017-16651](../entries/2017/010000/CVE-2017-16651) 🔥 📄 | Roundcube Webmail | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 4.6 (NVD Primary) | Roundcube Webmail 1.1.10 之前、1.2.x 中 1.2.7 之前、1.3.x 中 1.3.3 之前（NVD 口徑）；廠商口徑為 1.1.x 起 stable 版本、1.0.x 不受影響，兩口徑並列。 | 1.1.10/1.2.7/1.3.3（依分支）；1.0.12 為 back-port。 |
 | [CVE-2017-5638](../entries/2017/000000/CVE-2017-5638) 🔥 📄 | Apache Struts | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 10.0 (GHSA); 2.0 10.0 (NVD Primary) | Struts 2.3.5–2.3.31 與 2.5–2.5.10（廠商口徑）；GHSA 下界 2.3.0、NVD CPE 下界 2.2.3，口徑並列。 | 2.3.32/2.5.10.1（依分支）或更高。 |
 | [CVE-2017-7269](../entries/2017/000000/CVE-2017-7269) 🔥 📄 | Microsoft IIS 6.0 | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 10.0 (NVD Primary) | Internet Information Services (IIS) 6.0（Microsoft Windows Server 2003 R2，NVD/CVE 口徑）；廠商 Advisory 4025685 supported 平臺均標 Not affected、Windows XP Embedded SP3 x86 有對應更新，無數字版本區間界限。 | KB3197835（廠商 4025685 表原文）或升級至受支援平臺；無固定版本號。 |
+| [CVE-2017-9248](../entries/2017/000000/CVE-2017-9248) 🔥 📄 | Progress Telerik UI for ASP.NET AJAX and Sitefinity | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 7.5 (NVD Primary) | Telerik UI for ASP.NET AJAX R2 2017 SP1（2017.2.621）之前（NVD CPE 至 2017.2.503）、Sitefinity 10.0.6412.0 之前。 | Telerik UI R2 2017 SP1（2017.2.621）/ Sitefinity 10.0.6412.0，或廠商同版 SecurityPatch。 |
+| [CVE-2017-9822](../entries/2017/000000/CVE-2017-9822) 🔥 📄 | DotNetNuke (DNN) | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.1 8.8 (GHSA); 2.0 6.5 (NVD Primary) | DNN 9.1.1 之前（下限無公開資料；GHSA 套件 DotNetNuke.Core <9.1.1）。 | 9.1.1 或更高。 |
+| [CVE-2018-15811](../entries/2018/010000/CVE-2018-15811) 🔥 📄 | DotNetNuke (DNN) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 3.0 7.5 (GHSA); 2.0 5.0 (NVD Primary) | NVD 口徑 9.2–9.2.1；GHSA 套件 DotNetNuke.Core >=9.2.0, <9.2.2，寫法差異並列。 | 9.2.2（GHSA first_patched_version）；惟 CVE-2018-18325 指修復不完整，9.2.2 不足以宣稱完全修復。 |
+| [CVE-2018-15961](../entries/2018/010000/CVE-2018-15961) 🔥 📄 | Adobe ColdFusion | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 10.0 (NVD Primary) | ColdFusion 2018（2018.0.0.310739）、2016 Update 6 及更早、11 Update 14 及更早。 | 2018 Update 1 / 2016 Update 7 / 11 Update 15；2016 需 JDK 8u121+、11 需 JDK 7u131 或 8u121+，否則更新不生效。 |
+| [CVE-2018-18325](../entries/2018/010000/CVE-2018-18325) 🔥 📄 | DotNetNuke (DNN) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 3.0 7.5 (GHSA); 2.0 5.0 (NVD Primary) | 來源不一致並列：NVD/CPE 9.2 至 9.2.2；GHSA 套件 DotNetNuke.Core <9.3.0。此為 CVE-2018-15811 修復不完整所致。 | 9.3.0（GHSA first_patched_version；廠商通告原文未直讀 inconclusive）。 |
+| [CVE-2018-20062](../entries/2018/020000/CVE-2018-20062) 🔥 📄 | ThinkPHP noneCms | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 7.5 (NVD Primary) | 來源不一致並列：NVD 僅列 noneCms V1.3（1.3.0）；第三方引 ThinkPHP 官方安全更新稱 ThinkPHP 5.0.x <5.0.23、5.1.x <5.1.31，框架範圍屬第三方歸因 inconclusive。 | ThinkPHP 5.0.23 / 5.1.31（第三方引廠商更新）；noneCms 固定版無公開資料。 |
+| [CVE-2018-2380](../entries/2018/000000/CVE-2018-2380) 🔥 📄 | SAP Customer Relationship Management Internet Sales | 3.1 6.6 (NVD Primary); 3.1 6.6 (CISA-ADP (NVD Secondary)); 3.0 6.6 (GHSA); 2.0 6.5 (NVD Primary) | SAP CRM 7.01、7.02、7.30、7.31、7.33、7.54。 | inconclusive，以 SAP Security Note 2547431 清單為準（公開固定 Support Package 版本無公開資料）。 |
+| [CVE-2018-4939](../entries/2018/000000/CVE-2018-4939) 🔥 📄 | Adobe ColdFusion | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | ColdFusion 2016 Update 5 及更早、ColdFusion 11 Update 13 及更早。 | 2016 Update 6 / 11 Update 14，且必須搭配 JDK（2016 需 JDK 8u121+；11 需 JDK 7u131 或 8u121+），只套 ColdFusion 更新不算修復。 |
+| [CVE-2018-7600](../entries/2018/000000/CVE-2018-7600) 🔥 📄 | Drupal core | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 7.5 (NVD Primary) | >=7.0 <7.58、>=8.0.0 <8.3.9、>=8.4.0 <8.4.6、>=8.5.0 <8.5.1（廠商通告原文；另影響 8.2.x 及更早、Drupal 6，皆已停止支援）。 | 7.58 / 8.3.9 / 8.4.6 / 8.5.1（依分支）。 |
+| [CVE-2019-0211](../entries/2019/000000/CVE-2019-0211) 🔥 📄 | Apache HTTP Server | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 7.2 (NVD Primary) | 2.4.17–2.4.38，MPM event/worker/prefork，僅 Unix，非 Unix 不受影響（廠商原文）。 | 2.4.39 或更高（或發行版 backport）。 |
