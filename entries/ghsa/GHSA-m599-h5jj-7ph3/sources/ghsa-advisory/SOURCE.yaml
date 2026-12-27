@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-m599-h5jj-7ph3
+commit: n/a
+content_sha256: 62747cd7fdc31ec1b3630207323f24ab1d80933ab5570068fdc5632b80dd0532
+collected: '2026-12-27'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照核對吻合（type=malware、CWE-506、heleket-fixtures = 1.0.0；heleket-fixtures = 1.0.1；heleket-fixtures = 1.1.0；heleket-fixtures = 1.1.1；heleket-fixtures = 1.1.2）；已掃描常見密鑰格式，無命中；包代碼未收，永不執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; package code not included'
+dropped: []
+maturity: trigger
