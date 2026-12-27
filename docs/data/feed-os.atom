@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2026-12-27T11:59:49Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2026-12-27T12:48:43Z</updated>
 <entry><title>CVE-2026-132566 Windows Kerberos</title><id>urn:cofflab:CVE-2026-132566</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-132566"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2022-22587 iOS and macOS</title><id>urn:cofflab:CVE-2022-22587</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-22587"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-21882 Windows Win32k</title><id>urn:cofflab:CVE-2022-21882</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-21882"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -42,6 +42,7 @@
 <entry><title>CVE-2020-0787 Windows</title><id>urn:cofflab:CVE-2020-0787</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-0787"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2017-8464 Windows</title><id>urn:cofflab:CVE-2017-8464</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2017-8464"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2017-0263 Win32k</title><id>urn:cofflab:CVE-2017-0263</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2017-0263"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2016-7255 Microsoft Windows Win32k</title><id>urn:cofflab:CVE-2016-7255</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-7255"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2016-3643 SolarWinds Virtualization Manager</title><id>urn:cofflab:CVE-2016-3643</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-3643"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2016-0185 Microsoft Windows Media Center</title><id>urn:cofflab:CVE-2016-0185</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-0185"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2016-0167 Microsoft Windows Win32k</title><id>urn:cofflab:CVE-2016-0167</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-0167"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2018-8174 Windows</title><id>urn:cofflab:CVE-2018-8174</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-8174"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2018-8120 Microsoft Win32k</title><id>urn:cofflab:CVE-2018-8120</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-8120"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2018-7841 Schneider Electric U.motion Builder</title><id>urn:cofflab:CVE-2018-7841</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-7841"/><summary>KEV=True wild=True repro=Partial priority=P0</summary></entry>
-<entry><title>CVE-2018-20753 Kaseya VSA RMM</title><id>urn:cofflab:CVE-2018-20753</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-20753"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 </feed>

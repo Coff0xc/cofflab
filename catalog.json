@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-27T11:59:49Z",
+  "generated": "2026-12-27T12:48:43Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4279,
+  "entries": 4300,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 4.0,
-    "kev_disclosed_to_added_n": 1668,
-    "kev_population": 1668,
+    "kev_disclosed_to_added_n": 1680,
+    "kev_population": 1680,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 176,
-    "wild_population": 1633,
-    "wild_missing_dates": 1457
+    "wild_population": 1645,
+    "wild_missing_dates": 1469
   },
   "items": [
     {
@@ -106105,6 +106105,679 @@
       },
       "buildable": true,
       "env_ref": "solarwinds-serv-u"
+    },
+    {
+      "id": "CVE-2016-3976",
+      "product": {
+        "en": "SAP NetWeaver AS Java",
+        "zh-TW": "SAP NetWeaver AS Java"
+      },
+      "score": "3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 3.1 7.5 (GHSA); 2.0 5.0 (NVD Primary)",
+      "affected": "SAP NetWeaver AS Java 7.1 至 7.5（NVD CPE 界限 7.10 至 7.50，含端點）。",
+      "fixed": "inconclusive，以 SAP Security Note 2234971 清單為準（公開記錄無單一修復版號）。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2016/000000/CVE-2016-3976",
+      "mitigation": {
+        "patch": "依 SAP Security Note 2234971 套用廠商修正（KEV 原文 Apply updates per vendor instructions；逐 release 修復層級 inconclusive，須以 SAP 帳號查 Note 原文）。",
+        "workaround": "無公開資料（廠商原文未直讀）；推導（非廠商原文）：修復前限制 CrashFileDownloadServlet 對外可達性，僅允許受信網段存取管理介面。",
+        "detection": "無公開資料；推導（非廠商原文）：稽核 Web 存取日誌中 CrashFileDownloadServlet 請求 fileName 參數含穿越序列及異常檔案下載。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-04-30",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "sap-netweaver-crashfiledownloadservlet-traversal-3976",
+          "upstream": "https://github.com/advisories/GHSA-jvxp-2488-w24g",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.1"
+            },
+            {
+              "last_affected": "7.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.10"
+            },
+            {
+              "last_affected": "7.50"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "sap-netweaver-as-java"
+    },
+    {
+      "id": "CVE-2016-9563",
+      "product": {
+        "en": "SAP NetWeaver AS Java",
+        "zh-TW": "SAP NetWeaver AS Java"
+      },
+      "score": "3.1 6.5 (NVD Primary); 3.1 6.5 (CISA-ADP (NVD Secondary)); 3.1 6.5 (GHSA); 2.0 4.0 (NVD Primary)",
+      "affected": "SAP NetWeaver AS Java 7.5（BC-BMT-BPM-DSK 組件；公開記錄僅點名 7.5，無範圍界限）。",
+      "fixed": "inconclusive，以 SAP Security Note 2296909 清單為準。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 4.0,
+          "vector": "AV:N/AC:L/Au:S/C:P/I:N/A:N",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-611"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2016/000000/CVE-2016-9563",
+      "mitigation": {
+        "patch": "依 SAP Security Note 2296909 套用廠商修正（逐 release 層級 inconclusive，須查 Note 原文）。",
+        "workaround": "無公開資料（廠商原文未直讀）；推導（非廠商原文）：修復前限制 bpemuwlconn URI 對外可達性、收緊低權限帳號存取。",
+        "detection": "無公開資料；推導（非廠商原文）：稽核該 URI 請求含 XML 外部實體宣告及伺服器異常對外連線/檔案讀取。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-04-30",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "sap-netweaver-bpem-uwlconn-xxe-9563",
+          "upstream": "https://github.com/advisories/GHSA-pqg2-q88q-5h4p",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 6.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 6.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.0,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:S/C:P/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "sap-netweaver-as-java"
+    },
+    {
+      "id": "CVE-2017-16651",
+      "product": {
+        "en": "Roundcube Webmail",
+        "zh-TW": "Roundcube Webmail"
+      },
+      "score": "3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 4.6 (NVD Primary)",
+      "affected": "Roundcube Webmail 1.1.10 之前、1.2.x 中 1.2.7 之前、1.3.x 中 1.3.3 之前（NVD 口徑）；廠商口徑為 1.1.x 起 stable 版本、1.0.x 不受影響，兩口徑並列。",
+      "fixed": "1.1.10/1.2.7/1.3.3（依分支）；1.0.12 為 back-port。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-552"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/010000/CVE-2017-16651",
+      "mitigation": {
+        "patch": "升級至 1.3.3、1.2.7 或 1.1.10（依分支）；1.0.x 廠商稱不受影響但已 back-port 至 1.0.12。",
+        "workaround": "無公開資料（廠商未給升級前 workaround）；推導（非廠商原文）：升級前限制 Webmail 存取來源、停用非必要帳號。",
+        "detection": "依廠商原文查 access log 中 upload-display 類請求並定位所用帳號；更換外部服務憑證及 config 的 des_key。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "roundcube-webmail-file-disclosure-16651",
+          "upstream": "https://roundcube.net/news/2017/11/08/security-updates-1.3.3-1.2.7-and-1.1.10",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.10"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.2.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.3.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "NVD Primary",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "roundcube-webmail"
+    },
+    {
+      "id": "CVE-2017-5638",
+      "product": {
+        "en": "Apache Struts",
+        "zh-TW": "Apache Struts"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 10.0 (GHSA); 2.0 10.0 (NVD Primary)",
+      "affected": "Struts 2.3.5–2.3.31 與 2.5–2.5.10（廠商口徑）；GHSA 下界 2.3.0、NVD CPE 下界 2.2.3，口徑並列。",
+      "fixed": "2.3.32/2.5.10.1（依分支）或更高。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.0",
+          "score": 10.0,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-755",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-5638",
+      "mitigation": {
+        "patch": "升級至 Struts 2.3.32 或 2.5.10.1；或改用其他 Multipart parser 實作（廠商原文）。",
+        "workaround": "依廠商原文實作 Servlet filter 驗證 Content-Type 丟棄可疑請求；或移除 File Upload Interceptor 自訂 stack（僅適用 2.5.8–2.5.10）。",
+        "detection": "無公開資料；推導（非廠商原文）：監控異常 Content-Type/Content-Disposition/Content-Length 標頭與應用程序異常子程序。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2018-10-18",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "apache-struts-jakarta-multipart-rce-5638",
+          "upstream": "https://struts.apache.org/docs/s2-045.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.3.5"
+            },
+            {
+              "last_affected": "2.3.31"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.5"
+            },
+            {
+              "last_affected": "2.5.10"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 10.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-struts"
+    },
+    {
+      "id": "CVE-2017-7269",
+      "product": {
+        "en": "Microsoft IIS 6.0",
+        "zh-TW": "Microsoft IIS 6.0"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 10.0 (NVD Primary)",
+      "affected": "Internet Information Services (IIS) 6.0（Microsoft Windows Server 2003 R2，NVD/CVE 口徑）；廠商 Advisory 4025685 supported 平臺均標 Not affected、Windows XP Embedded SP3 x86 有對應更新，無數字版本區間界限。",
+      "fixed": "KB3197835（廠商 4025685 表原文）或升級至受支援平臺；無固定版本號。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-120",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-7269",
+      "mitigation": {
+        "patch": "依 Advisory 4025685 安裝對應更新 KB3197835，或升級至受支援平臺（廠商原文）。",
+        "workaround": "無公開資料；推導（非廠商原文）：不需 WebDAV 時停用 IIS 6.0 WebDAV 擴充、限制 PROPFIND 存取來源。",
+        "detection": "無公開資料；推導（非廠商原文）：監控 PROPFIND 請求異常長度 If: 標頭與 IIS 工作程序異常。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-iis-webdav-buffer-overflow-7269",
+          "upstream": "https://support.microsoft.com/en-us/servicing/os/windows-server/2017/06/microsoft-security-advisory-4025685-guidance-for-supported-platforms-june-13-2017",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-iis-6-0"
     },
     {
       "id": "CVE-2026-40217",
@@ -252125,6 +252798,138 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2017-6327",
+      "product": {
+        "en": "Symantec Messaging Gateway",
+        "zh-TW": "Symantec Messaging Gateway"
+      },
+      "score": "3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.0 8.8 (GHSA); 2.0 6.5 (NVD Primary)",
+      "affected": "Symantec Messaging Gateway 10.6.3-267 之前所有版本。",
+      "fixed": "10.6.3-267 或更高。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.5,
+          "vector": "AV:N/AC:L/Au:S/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-6327",
+      "mitigation": {
+        "patch": "升級至 Symantec Messaging Gateway 10.6.3-267（廠商原文）。",
+        "workaround": "依廠商 Best Practices：限制管理系統僅授權特權使用者、遠端存取僅限可信系統、最小權限運行。",
+        "detection": "依廠商 Best Practices 部署網路與主機型入侵偵測監控異常流量；具體 IoC 無公開資料。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "symantec-messaging-gateway-rce-6327",
+          "upstream": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/0/0/SYMSA1411",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.6.3-267"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.5,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:S/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -381591,6 +382396,1392 @@
       "env_ref": "imagemagick"
     },
     {
+      "id": "CVE-2016-4437",
+      "product": {
+        "en": "Apache Shiro",
+        "zh-TW": "Apache Shiro"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 6.8 (NVD Primary)",
+      "affected": "Apache Shiro 1.2.5 之前（轉載通告界限 1.0.0-incubating 至 1.2.4），且未設定 remember me cipher key 者。",
+      "fixed": "1.2.5 或更高。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-321",
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "hardcoded-credentials"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2016/000000/CVE-2016-4437",
+      "mitigation": {
+        "patch": "升級 Apache Shiro 至 1.2.5（廠商原文 upgrade to 1.2.5，經 Apache Jira 轉載通告）。",
+        "workaround": "廠商原文二選一：設定自有 secret cipher key，或停用 remember me（shiro.ini [main] 段加 securityManager.rememberMeManager = null）。",
+        "detection": "無公開資料；推導（非廠商原文）：稽核 rememberMe cookie 異常與反序列化錯誤，盤點未設定自有 cipher key 的部署。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "apache-shiro-rememberme-default-key-rce-4437",
+          "upstream": "https://shiro.apache.org/security-reports.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0-incubating"
+            },
+            {
+              "last_affected": "1.2.4"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-shiro"
+    },
+    {
+      "id": "CVE-2017-0199",
+      "product": {
+        "en": "Microsoft Office and WordPad",
+        "zh-TW": "Microsoft Office and WordPad"
+      },
+      "score": "3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 9.3 (NVD Primary)",
+      "affected": "Microsoft Office 2007 SP3、2010 SP2、2013 SP1、2016，及 Windows Vista SP2、Server 2008 SP2、Server 2008 R2 SP1、Server 2012、Windows 7 SP1（MSRC 21 項清單）；CNA 描述另含 Windows 8.1，兩口徑並列。",
+      "fixed": "MSRC 對應 KB 更新（3141529/3141538/3178703/3178710/4014793/4015546/4015548/4015549/4015551，依產品擇一）或其後累積更新；無單一修復版號。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-0199",
+      "mitigation": {
+        "patch": "依 MSRC affectedProduct 清單套用對應 KB（依產品擇一，見修復版本）；Office 與 Windows 側更新可能需成對套用。",
+        "workaround": "無公開資料（MSRC 未發布 workaround）；推導（非廠商原文）：修復前勿開啟/預覽來源不明文件，郵件閘道攔截可疑附件。",
+        "detection": "無公開資料；推導（非廠商原文）：監控 Office/WordPad 開啟文件後異常子程序與外連，盤點未套用 KB 主機。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-office-wordpad-crafted-file-rce-0199",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0199",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-office-and-wordpad"
+    },
+    {
+      "id": "CVE-2017-11774",
+      "product": {
+        "en": "Microsoft Outlook",
+        "zh-TW": "Microsoft Outlook"
+      },
+      "score": "3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 6.8 (NVD Primary)",
+      "affected": "Microsoft Outlook 2010 SP2、2013 SP1（含 RT SP1）、2016。",
+      "fixed": "KB 4011162/4011178/4011196（依 Outlook 版本擇一）或其後累積更新；無單一修復版號。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/010000/CVE-2017-11774",
+      "mitigation": {
+        "patch": "依 MSRC 清單套用 KB 4011162/4011178/4011196（依 Outlook 版本擇一）或其後累積更新。",
+        "workaround": "無公開資料（MSRC 未發布 workaround）；推導（非廠商原文）：修復前勿開啟來源不明文件、限制檔案共享來源。",
+        "detection": "無公開資料；推導（非廠商原文）：監控 Outlook 開啟文件後執行任意命令之子程序行為，盤點未套用 KB 主機。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-outlook-object-handling-bypass-11774",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-11774",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-outlook"
+    },
+    {
+      "id": "CVE-2017-11882",
+      "product": {
+        "en": "Microsoft Office",
+        "zh-TW": "Microsoft Office"
+      },
+      "score": "3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 9.3 (NVD Primary)",
+      "affected": "Microsoft Office 2007 SP3、Office 2010 SP2、Office 2013 SP1、Office 2016（清單口徑，無數字版本區間界限）。",
+      "fixed": "KB 4011604（Office 2007 SP3）/4011618（2010 SP2）/3162047（2013 SP1）/4011262（2016）或其後累積更新；無單一修復版號。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/010000/CVE-2017-11882",
+      "mitigation": {
+        "patch": "依版本安裝 MSRC 更新：Office 2007 SP3 用 4011604、2010 SP2 用 4011618、2013 SP1 用 3162047、2016 用 4011262；已裝 4011276 或 2553204 者廠商稱無需再行動。",
+        "workaround": "廠商曾新增 KB 文章說明停用 Equation Editor 元件（編號與步驟本輪 inconclusive）；推導（非廠商原文）：修復前勿開啟來源不明文件。",
+        "detection": "無公開資料；推導（非廠商原文）：監控 Office/WordPad 開啟外部文件後異常子程序、外連與 EQNEDT32 異常啟動。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-office-memory-corruption-11882",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-11882",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-office"
+    },
+    {
+      "id": "CVE-2017-8759",
+      "product": {
+        "en": "Microsoft .NET Framework",
+        "zh-TW": "Microsoft .NET Framework"
+      },
+      "score": "3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 9.3 (NVD Primary)",
+      "affected": "Microsoft .NET Framework 2.0、3.5、3.5.1、4.5.2、4.6、4.6.1、4.6.2、4.7（清單口徑，無數字版本區間界限）。",
+      "fixed": "平臺對應父 KB 更新（4041083–4041086/4041090–4041093 系列，或 Windows 10/Server 2016 的 4038781/4038782/4038783/4038788）；無單一修復版號。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-8759",
+      "mitigation": {
+        "patch": "依平臺與 .NET 版本安裝 MSRC 父 KB 更新（見修復版本）。",
+        "workaround": "無公開資料（廠商未給 workaround）；推導（非廠商原文）：不開啟來源不明文件/應用程式、以較少權限帳號運行。",
+        "detection": "無公開資料；推導（非廠商原文）：監控文件/應用開啟後 .NET 程序異常子程序與外連。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-dotnet-framework-rce-8759",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-8759",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.0"
+            },
+            {
+              "last_affected": "2.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.5"
+            },
+            {
+              "last_affected": "3.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.5.1"
+            },
+            {
+              "last_affected": "3.5.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.5.2"
+            },
+            {
+              "last_affected": "4.5.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.6"
+            },
+            {
+              "last_affected": "4.6"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.6.1"
+            },
+            {
+              "last_affected": "4.6.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.6.2"
+            },
+            {
+              "last_affected": "4.6.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.7"
+            },
+            {
+              "last_affected": "4.7"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-net-framework"
+    },
+    {
+      "id": "GHSA-3w2f-83h5-9rc5",
+      "product": {
+        "en": "heleket-invoice-creation (pip)",
+        "zh-TW": "heleket-invoice-creation (pip)"
+      },
+      "score": "unknown",
+      "affected": "heleket-invoice-creation = 1.0.0；heleket-invoice-creation = 1.0.1；heleket-invoice-creation = 1.0.2；heleket-invoice-creation = 1.0.3；heleket-invoice-creation = 1.1.0；heleket-invoice-creation = 1.1.1；heleket-invoice-creation = 1.1.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-3w2f-83h5-9rc5",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/heleket-invoice-creation"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-3w2f-83h5-9rc5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "heleket-invoice-creation-pip"
+    },
+    {
+      "id": "GHSA-72m5-78pp-8cq3",
+      "product": {
+        "en": "heleket-alternative (pip)",
+        "zh-TW": "heleket-alternative (pip)"
+      },
+      "score": "unknown",
+      "affected": "heleket-alternative = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-72m5-78pp-8cq3",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/heleket-alternative"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-72m5-78pp-8cq3",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "heleket-alternative-pip"
+    },
+    {
+      "id": "GHSA-f23q-7p2w-38x2",
+      "product": {
+        "en": "heleket-off (pip)",
+        "zh-TW": "heleket-off (pip)"
+      },
+      "score": "unknown",
+      "affected": "heleket-off = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-f23q-7p2w-38x2",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/heleket-off"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-f23q-7p2w-38x2",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "heleket-off-pip"
+    },
+    {
+      "id": "GHSA-m385-7r2m-78gx",
+      "product": {
+        "en": "heleket-sanctions (pip)",
+        "zh-TW": "heleket-sanctions (pip)"
+      },
+      "score": "unknown",
+      "affected": "heleket-sanctions = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-m385-7r2m-78gx",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/heleket-sanctions"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-m385-7r2m-78gx",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "heleket-sanctions-pip"
+    },
+    {
+      "id": "GHSA-m55x-6p2q-mvq6",
+      "product": {
+        "en": "legacy-heleket-gateway (pip)",
+        "zh-TW": "legacy-heleket-gateway (pip)"
+      },
+      "score": "unknown",
+      "affected": "legacy-heleket-gateway = 1.0.0；legacy-heleket-gateway = 1.0.1；legacy-heleket-gateway = 1.1.0；legacy-heleket-gateway = 1.1.1；legacy-heleket-gateway = 1.1.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-m55x-6p2q-mvq6",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/legacy-heleket-gateway"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-m55x-6p2q-mvq6",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "legacy-heleket-gateway-pip"
+    },
+    {
+      "id": "GHSA-m599-h5jj-7ph3",
+      "product": {
+        "en": "heleket-fixtures (pip)",
+        "zh-TW": "heleket-fixtures (pip)"
+      },
+      "score": "unknown",
+      "affected": "heleket-fixtures = 1.0.0；heleket-fixtures = 1.0.1；heleket-fixtures = 1.1.0；heleket-fixtures = 1.1.1；heleket-fixtures = 1.1.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-m599-h5jj-7ph3",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/heleket-fixtures"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-m599-h5jj-7ph3",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "heleket-fixtures-pip"
+    },
+    {
+      "id": "GHSA-pc5q-7m3q-782p",
+      "product": {
+        "en": "heleket-down (pip)",
+        "zh-TW": "heleket-down (pip)"
+      },
+      "score": "unknown",
+      "affected": "heleket-down = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-pc5q-7m3q-782p",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/heleket-down"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-pc5q-7m3q-782p",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "heleket-down-pip"
+    },
+    {
+      "id": "GHSA-q86h-fqmr-rv6f",
+      "product": {
+        "en": "usdt-invoice-no-kyc (pip)",
+        "zh-TW": "usdt-invoice-no-kyc (pip)"
+      },
+      "score": "unknown",
+      "affected": "usdt-invoice-no-kyc = 1.0.1；usdt-invoice-no-kyc = 1.1.0；usdt-invoice-no-kyc = 1.2.0；usdt-invoice-no-kyc = 1.2.1；usdt-invoice-no-kyc = 1.3.0；usdt-invoice-no-kyc = 1.3.1；usdt-invoice-no-kyc = 1.3.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-q86h-fqmr-rv6f",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/usdt-invoice-no-kyc"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-q86h-fqmr-rv6f",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.1"
+            },
+            {
+              "last_affected": "1.0.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "usdt-invoice-no-kyc-pip"
+    },
+    {
+      "id": "GHSA-x99p-rh9v-g328",
+      "product": {
+        "en": "heleket-payment-statuses (pip)",
+        "zh-TW": "heleket-payment-statuses (pip)"
+      },
+      "score": "unknown",
+      "affected": "heleket-payment-statuses = 1.0.0；heleket-payment-statuses = 1.0.1；heleket-payment-statuses = 1.1.0；heleket-payment-statuses = 1.1.1；heleket-payment-statuses = 1.1.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-x99p-rh9v-g328",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/heleket-payment-statuses"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-x99p-rh9v-g328",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "heleket-payment-statuses-pip"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -476756,6 +478947,124 @@
           "score": 7.8,
           "source": "CISA-ADP (NVD Secondary)",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "NVD Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2016-7255",
+      "product": {
+        "en": "Microsoft Windows Win32k",
+        "zh-TW": "Microsoft Windows Win32k"
+      },
+      "score": "3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 7.2 (NVD Primary)",
+      "affected": "Windows Vista SP2、Server 2008 SP2、Server 2008 R2 SP1、Windows 7 SP1、Windows 8.1/RT 8.1、Server 2012/2012 R2、Windows 10（Gold/1511/1607）、Server 2016（MSRC 27 項產品清單口徑，無單一數字界限）。",
+      "fixed": "MS16-135 對應 KB 更新（3197867/3197868/3197873/3197874/3197876/3197877/3198234/3198585/3198586/3200970，依產品擇一）或其後累積更新；無單一修復版號。",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-264"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2016/000000/CVE-2016-7255",
+      "mitigation": {
+        "patch": "依 MSRC affectedProduct 清單套用對應 KB 安全更新（依產品擇一，見修復版本）或其後累積更新。",
+        "workaround": "無公開資料（MSRC 未發布 workaround）；推導（非廠商原文）：限制低權限帳號登入與任意程式執行。",
+        "detection": "無公開資料；推導（非廠商原文）：監控低權限程序異常提權、核心崩潰與未知驅動載入，盤點未套用 KB 主機。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2021-11-03",
+        "kev_due": "2022-05-03",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-win32k-kernel-eop-7255",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2016-7255",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
         },
         {
           "version": "3.0",

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4279 entries, 4370 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4300 entries, 4391 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -714,12 +714,18 @@ CVE-2016-3715
 CVE-2016-3718
   sources/imagemagick-ssrf-3718  license unknown
                                 https://www.openwall.com/lists/oss-security/2016/05/03/18
+CVE-2016-3976
+  sources/sap-netweaver-crashfiledownloadservlet-traversal-3976  license unknown
+                                https://github.com/advisories/GHSA-jvxp-2488-w24g
 CVE-2016-4117
   sources/adobe-flash-player-type-confusion-4117  license unknown
                                 https://helpx.adobe.com/security/products/flash-player/apsb16-15.html
 CVE-2016-4171
   sources/adobe-flash-player-ghsa-mgfm-9xxf-m8pm  license unknown
                                 https://github.com/advisories/GHSA-mgfm-9xxf-m8pm
+CVE-2016-4437
+  sources/apache-shiro-rememberme-default-key-rce-4437  license unknown
+                                https://shiro.apache.org/security-reports.html
 CVE-2016-4523
   sources/cisa-icsa-16-159-01   license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-16-159-01
@@ -759,6 +765,9 @@ CVE-2016-7200
 CVE-2016-7201
   sources/microsoft-ms16-129    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-129
+CVE-2016-7255
+  sources/microsoft-win32k-kernel-eop-7255  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2016-7255
 CVE-2016-7256
   sources/microsoft-ms16-132    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-132
@@ -783,6 +792,9 @@ CVE-2016-8735
 CVE-2016-9079
   sources/mozilla-mfsa2016-92-advisory  license unknown
                                 https://www.mozilla.org/en-US/security/advisories/mfsa2016-92/
+CVE-2016-9563
+  sources/sap-netweaver-bpem-uwlconn-xxe-9563  license unknown
+                                https://github.com/advisories/GHSA-pqg2-q88q-5h4p
 CVE-2017-0001
   sources/microsoft-windows-gdi-elevation-0001  license unknown
                                 https://msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0001
@@ -822,6 +834,9 @@ CVE-2017-0148
 CVE-2017-0149
   sources/microsoft-ms17-006    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-006
+CVE-2017-0199
+  sources/microsoft-office-wordpad-crafted-file-rce-0199  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0199
 CVE-2017-0210
   sources/microsoft-cve-2017-0210  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0210
@@ -858,9 +873,15 @@ CVE-2017-11317
 CVE-2017-11357
   sources/telerik-radasyncupload-idor-advisory  license unknown
                                 https://docs.telerik.com/devtools/aspnet-ajax/knowledge-base/asyncupload-insecure-direct-object-reference
+CVE-2017-11774
+  sources/microsoft-outlook-object-handling-bypass-11774  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-11774
 CVE-2017-11826
   sources/microsoft-office-rce-11826  license unknown
                                 https://msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-11826
+CVE-2017-11882
+  sources/microsoft-office-memory-corruption-11882  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-11882
 CVE-2017-12231
   sources/cisco-ios-nat-dos-12231  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-nat
@@ -900,6 +921,9 @@ CVE-2017-12637
 CVE-2017-15944
   sources/palo-alto-networks-pan-sa-2017-0027  license unknown
                                 https://security.paloaltonetworks.com/CVE-2017-15944
+CVE-2017-16651
+  sources/roundcube-webmail-file-disclosure-16651  license unknown
+                                https://roundcube.net/news/2017/11/08/security-updates-1.3.3-1.2.7-and-1.1.10
 CVE-2017-18362
   sources/kaseya-connectwise-manageditsync  license unknown
                                 https://helpdesk.kaseya.com/hc/en-gb/articles/360022495572-Connectwise-API-Vulnerability
@@ -930,6 +954,9 @@ CVE-2017-5070
 CVE-2017-5521
   sources/netgear-30632         license unknown
                                 http://kb.netgear.com/30632/Web-GUI-Password-Recovery-and-Exposure-Security-Vulnerability
+CVE-2017-5638
+  sources/apache-struts-jakarta-multipart-rce-5638  license unknown
+                                https://struts.apache.org/docs/s2-045.html
 CVE-2017-5689
   sources/intel-amt-ism-sbt-escalation-of-privilege-5689  license unknown
                                 https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00075.html
@@ -942,6 +969,9 @@ CVE-2017-6077
 CVE-2017-6316
   sources/citrix-netscaler-sd-wan-ghsa-9f8x-323m-6vw4  license unknown
                                 https://github.com/advisories/GHSA-9f8x-323m-6vw4
+CVE-2017-6327
+  sources/symantec-messaging-gateway-rce-6327  license unknown
+                                https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/0/0/SYMSA1411
 CVE-2017-6334
   sources/netgear-dgn2200-psv-2017-0739  license unknown
                                 https://kb.netgear.com/000037343/Security-Advisory-for-Remote-Command-Execution-and-CSRF-Vulnerabilities-on-DGN2200
@@ -981,6 +1011,9 @@ CVE-2017-6862
 CVE-2017-6884
   sources/zyxel-emg2926-advisory  license unknown
                                 https://www.zyxel.com/global/en/support/security-advisories/zyxel-security-advisory-for-command-injection-vulnerability-in-emg2926-q10a-ethernet-cpe
+CVE-2017-7269
+  sources/microsoft-iis-webdav-buffer-overflow-7269  license unknown
+                                https://support.microsoft.com/en-us/servicing/os/windows-server/2017/06/microsoft-security-advisory-4025685-guidance-for-supported-platforms-june-13-2017
 CVE-2017-7494
   sources/samba-cve-2017-7494-advisory  license unknown
                                 https://www.samba.org/samba/security/CVE-2017-7494.html
@@ -1002,6 +1035,9 @@ CVE-2017-8543
 CVE-2017-8570
   sources/microsoft-office-memory-rce-8570  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-8570
+CVE-2017-8759
+  sources/microsoft-dotnet-framework-rce-8759  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-8759
 CVE-2017-9791
   sources/apache-struts1-plugin-actionmessage-rce-9791  license unknown
                                 https://struts.apache.org/docs/s2-048.html
@@ -11085,6 +11121,9 @@ GHSA-3vrg-7qqp-h2cj
 GHSA-3vxg-r4wc-jp5x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3vxg-r4wc-jp5x
+GHSA-3w2f-83h5-9rc5
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-3w2f-83h5-9rc5
 GHSA-3w8x-w9qm-wxh2
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-3w8x-w9qm-wxh2
@@ -11442,6 +11481,9 @@ GHSA-6xq9-4wqj-jc25
 GHSA-6xrh-hj5q-wp9c
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6xrh-hj5q-wp9c
+GHSA-72m5-78pp-8cq3
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-72m5-78pp-8cq3
 GHSA-7342-cxmc-g356
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7342-cxmc-g356
@@ -11880,6 +11922,9 @@ GHSA-cx58-w74r-xjfw
 GHSA-cxq7-g8vg-287x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-cxq7-g8vg-287x
+GHSA-f23q-7p2w-38x2
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-f23q-7p2w-38x2
 GHSA-f43r-7rxj-728v
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-f43r-7rxj-728v
@@ -12303,6 +12348,9 @@ GHSA-m2ch-wxqw-jh4x
 GHSA-m2jp-9pv8-wf6f
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2jp-9pv8-wf6f
+GHSA-m385-7r2m-78gx
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-m385-7r2m-78gx
 GHSA-m3rc-7vxc-rc75
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m3rc-7vxc-rc75
@@ -12315,9 +12363,15 @@ GHSA-m4wm-gm7q-27f5
 GHSA-m548-mrgf-h595
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m548-mrgf-h595
+GHSA-m55x-6p2q-mvq6
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-m55x-6p2q-mvq6
 GHSA-m58r-7hmv-45w7
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m58r-7hmv-45w7
+GHSA-m599-h5jj-7ph3
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-m599-h5jj-7ph3
 GHSA-m6hf-p459-vfxw
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-m6hf-p459-vfxw
@@ -12423,6 +12477,9 @@ GHSA-p8c6-v276-v8x5
 GHSA-p8mc-r577-q897
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-p8mc-r577-q897
+GHSA-pc5q-7m3q-782p
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-pc5q-7m3q-782p
 GHSA-pcff-wg2w-62gj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-pcff-wg2w-62gj
@@ -12522,6 +12579,9 @@ GHSA-q5w2-4p88-fmhx
 GHSA-q72c-ww2g-7f34
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-q72c-ww2g-7f34
+GHSA-q86h-fqmr-rv6f
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-q86h-fqmr-rv6f
 GHSA-q8q2-rx2f-gjcx
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-q8q2-rx2f-gjcx
@@ -12948,6 +13008,9 @@ GHSA-x8h3-hqjj-246x
 GHSA-x945-g36f-vp3v
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x945-g36f-vp3v
+GHSA-x99p-rh9v-g328
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-x99p-rh9v-g328
 GHSA-x9cr-x6xr-hvrp
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-x9cr-x6xr-hvrp

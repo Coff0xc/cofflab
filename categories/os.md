@@ -1,8 +1,8 @@
-# OS / System / DevOps (630)
+# OS / System / DevOps (631)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (630)
+### OS / System / DevOps (631)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -636,3 +636,4 @@
 | [CVE-2016-0167](../entries/2016/000000/CVE-2016-0167) 🔥 📄 | Microsoft Windows Win32k | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 7.2 (NVD Primary) | Windows Vista SP2、Windows Server 2008 SP2、Server 2008 R2 SP1、Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows Server 2012、Server 2012 R2、Windows 10 Gold、Windows 10 1511（廠商產品清單口徑，無數字界限 inconclusive）。 | MS16-039 對應更新（Windows 10 1511 KB3147458、Windows 10 Gold KB3147461、其餘 KB3145739）或其後累積更新；無單一修復版本號。 |
 | [CVE-2016-0185](../entries/2016/000000/CVE-2016-0185) 🔥 📄 | Microsoft Windows Media Center | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 9.3 (NVD Primary) | Windows Vista SP2、Windows 7 SP1、Windows 8.1 之 Media Center（產品清單口徑，數字界限 inconclusive）。 | MS16-059／KB3150220 或其後累積更新。 |
 | [CVE-2016-3643](../entries/2016/000000/CVE-2016-3643) 🔥 📄 | SolarWinds Virtualization Manager | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 7.2 (NVD Primary) | SolarWinds Virtualization Manager 6.3.1 及更早（CVE／NVD 口徑）；研究員口徑低於 6.3.1 且 6.3.1 為測試版，兩口徑並列。 | 廠商 hotfix（2016-06-01 起提供客戶，研究員轉述；hotfix 編號與修復版本無公開資料 inconclusive）。 |
+| [CVE-2016-7255](../entries/2016/000000/CVE-2016-7255) 🔥 📄 | Microsoft Windows Win32k | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 7.2 (NVD Primary) | Windows Vista SP2、Server 2008 SP2、Server 2008 R2 SP1、Windows 7 SP1、Windows 8.1/RT 8.1、Server 2012/2012 R2、Windows 10（Gold/1511/1607）、Server 2016（MSRC 27 項產品清單口徑，無單一數字界限）。 | MS16-135 對應 KB 更新（3197867/3197868/3197873/3197874/3197876/3197877/3198234/3198585/3198586/3200970，依產品擇一）或其後累積更新；無單一修復版號。 |

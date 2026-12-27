@@ -1,8 +1,8 @@
-# Network & Security (1037)
+# Network & Security (1038)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1037)
+### Network & Security (1038)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1043,3 +1043,4 @@
 | [CVE-2021-27860](../entries/2021/020000/CVE-2021-27860) 🔥 📄 | FatPipe WARP/IPVPN/MPVPN | 3.1 9.8 (CERT/CC CNA (NVD Secondary)); 3.1 8.8 (NVD Primary); 3.1 8.8 (GHSA); 2.0 9.3 (NVD Primary) | FatPipe WARP、IPVPN、MPVPN 軟體 version 10：10.1 線低於 10.1.2r60p92（FBI 口徑：低於 10.1.2r60p93）、10.2 線低於 10.2.2r44p1；廠商（轉引）稱 version 9 不受影響，但 NVD CPE 另列 5.2.0／6.1.2／7.1.2／9.1.2 等舊 build 為受影響，兩口徑並列。 | 10.1.2r60p92（或依 FBI 口徑 10.1.2r60p93）／10.2.2r44p1 或以上，建議直接升至廠商最新版以避開 p92/p93 口徑差。 |
 | [CVE-2021-36260](../entries/2021/030000/CVE-2021-36260) 🔥 📄 | Hikvision web server | 3.1 9.8 (Hikvision); 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 9.3 (NVD Primary) | 通告 HSRC-202109-01 表列的 Hikvision 產品（IP Kit、Value Express IP、Value IP、Performance IP、PanoVu、PTZ、Thermal、部分 NVR 等），韌體 build time 早於各型號表列門檻者（多為 210625／210628／210702 等 2021 年 6–8 月 build，逐型號不同）。 | 升級至通告表列該型號 Fixed Version 或以上（逐型號韌體，無單一界限；以單一數字表示 inconclusive）。 |
 | [CVE-2021-40870](../entries/2021/040000/CVE-2021-40870) 🔥 📄 | Aviatrix Controller | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | Aviatrix Controller 6.2（低於 6.2.2043）、6.3（低於 6.3.2490）、6.4（低於 6.4.2838）、6.5（低於 6.5.1922）；6.2 之前版本是否受影響 inconclusive。 | UserConnect 6.2-1804.2043／6.3-1804.2490／6.4-1804.2838／6.5-1804.1922 或更高（次級源轉引，廠商原文未直讀）。 |
+| [CVE-2017-6327](../entries/2017/000000/CVE-2017-6327) 🔥 📄 | Symantec Messaging Gateway | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.0 8.8 (GHSA); 2.0 6.5 (NVD Primary) | Symantec Messaging Gateway 10.6.3-267 之前所有版本。 | 10.6.3-267 或更高。 |

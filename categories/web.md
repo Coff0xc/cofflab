@@ -1,8 +1,8 @@
-# Web / CMS (978)
+# Web / CMS (983)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (978)
+### Web / CMS (983)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -984,3 +984,8 @@
 | [CVE-2021-44515](../entries/2021/040000/CVE-2021-44515) 🔥 📄 | Zoho ManageEngine Desktop Central | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | ManageEngine Desktop Central 與 Desktop Central MSP（Enterprise 與 MSP 兩版）：build 10.1.2127.17 及以下（低於 10.1.2127.18），以及 build 10.1.2128.0 至 10.1.2137.2（低於 10.1.2137.3）；Cloud 版不受影響。 | 前者 10.1.2127.18 或以上；後者 10.1.2137.3 或以上（或最新 build，2021-12-03 發布）。 |
 | [CVE-2021-33766](../entries/2021/030000/CVE-2021-33766) 🔥 📄 | Microsoft Exchange Server | 3.1 7.3 (Microsoft); 3.1 7.5 (NVD Secondary); 3.1 7.3 (GHSA); 2.0 5.0 (NVD Primary) | Microsoft Exchange Server 2013 CU23（低於 15.00.1497.015）、2016 CU19（低於 15.01.2176.012）、2016 CU20（低於 15.01.2242.008）、2019 CU8（低於 15.02.0792.013）、2019 CU9（低於 15.02.0858.010），x64；更早 CU 廠商清單未列 inconclusive。 | KB 5001779 對應建置號或以上（2013 CU23 15.00.1497.015、2016 CU19 15.01.2176.012、2016 CU20 15.01.2242.008、2019 CU8 15.02.0792.013、2019 CU9 15.02.0858.010）。 |
 | [CVE-2021-35247](../entries/2021/030000/CVE-2021-35247) 🔥 📄 | SolarWinds Serv-U | 3.1 5.3 (NVD Primary); 3.1 4.3 (SolarWinds CNA); 3.1 5.3 (GHSA); 2.0 5.0 (NVD Primary) | SolarWinds Serv-U 15.2.5 及以前版本（低於 15.3）。 | Serv-U 15.3 或更高。 |
+| [CVE-2016-3976](../entries/2016/000000/CVE-2016-3976) 🔥 📄 | SAP NetWeaver AS Java | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 3.1 7.5 (GHSA); 2.0 5.0 (NVD Primary) | SAP NetWeaver AS Java 7.1 至 7.5（NVD CPE 界限 7.10 至 7.50，含端點）。 | inconclusive，以 SAP Security Note 2234971 清單為準（公開記錄無單一修復版號）。 |
+| [CVE-2016-9563](../entries/2016/000000/CVE-2016-9563) 🔥 📄 | SAP NetWeaver AS Java | 3.1 6.5 (NVD Primary); 3.1 6.5 (CISA-ADP (NVD Secondary)); 3.1 6.5 (GHSA); 2.0 4.0 (NVD Primary) | SAP NetWeaver AS Java 7.5（BC-BMT-BPM-DSK 組件；公開記錄僅點名 7.5，無範圍界限）。 | inconclusive，以 SAP Security Note 2296909 清單為準。 |
+| [CVE-2017-16651](../entries/2017/010000/CVE-2017-16651) 🔥 📄 | Roundcube Webmail | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 4.6 (NVD Primary) | Roundcube Webmail 1.1.10 之前、1.2.x 中 1.2.7 之前、1.3.x 中 1.3.3 之前（NVD 口徑）；廠商口徑為 1.1.x 起 stable 版本、1.0.x 不受影響，兩口徑並列。 | 1.1.10/1.2.7/1.3.3（依分支）；1.0.12 為 back-port。 |
+| [CVE-2017-5638](../entries/2017/000000/CVE-2017-5638) 🔥 📄 | Apache Struts | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 10.0 (GHSA); 2.0 10.0 (NVD Primary) | Struts 2.3.5–2.3.31 與 2.5–2.5.10（廠商口徑）；GHSA 下界 2.3.0、NVD CPE 下界 2.2.3，口徑並列。 | 2.3.32/2.5.10.1（依分支）或更高。 |
+| [CVE-2017-7269](../entries/2017/000000/CVE-2017-7269) 🔥 📄 | Microsoft IIS 6.0 | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 10.0 (NVD Primary) | Internet Information Services (IIS) 6.0（Microsoft Windows Server 2003 R2，NVD/CVE 口徑）；廠商 Advisory 4025685 supported 平臺均標 Not affected、Windows XP Embedded SP3 x86 有對應更新，無數字版本區間界限。 | KB3197835（廠商 4025685 表原文）或升級至受支援平臺；無固定版本號。 |

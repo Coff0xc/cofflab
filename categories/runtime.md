@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1337)
+# Runtime / Framework / Browser (1351)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1337)
+### Runtime / Framework / Browser (1351)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1343,3 +1343,17 @@
 | [CVE-2016-3235](../entries/2016/000000/CVE-2016-3235) 🔥 📄 | Microsoft Office Visio | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 9.3 (NVD Primary) | Microsoft Visio 2007 SP3、Visio 2010 SP2、Visio 2013 SP1、Visio 2016、Visio Viewer 2007 SP3、Visio Viewer 2010（產品清單口徑）。 | MS16-070 對應更新（Visio 2007 SP3 KB3114740、Visio 2010 SP2 KB3114872、Visio 2013 SP1 KB3115020、Visio 2016 KB3115041、Visio Viewer 2007 SP3 KB2596915、Visio Viewer 2010 KB2999465）或其後累積更新；無單一版本號。 |
 | [CVE-2016-3715](../entries/2016/000000/CVE-2016-3715) 🔥 📄 | ImageMagick | 3.1 5.5 (NVD Primary); 3.1 5.5 (CISA-ADP (NVD Secondary)); 3.0 5.5 (GHSA); 2.0 5.8 (NVD Primary) | ImageMagick 6.x 低於 6.9.3-10、7.x 低於 7.0.1-1。 | 6.9.3-10（6.x）／7.0.1-1（7.x）或更高，或發行版 backport（RHSA-2016:0726、DSA-3580、USN-2990-1 等）。 |
 | [CVE-2016-3718](../entries/2016/000000/CVE-2016-3718) 🔥 📄 | ImageMagick | 3.1 5.5 (NVD Primary); 3.1 5.5 (CISA-ADP (NVD Secondary)); 3.0 6.3 (GHSA); 2.0 4.3 (NVD Primary) | ImageMagick 6.x 低於 6.9.3-10、7.x 低於 7.0.1-1。 | 6.9.3-10（6.x）／7.0.1-1（7.x）或更高，或發行版 backport（RHSA-2016:0726、DSA-3580、USN-2990-1 等）。 |
+| [CVE-2016-4437](../entries/2016/000000/CVE-2016-4437) 🔥 📄 | Apache Shiro | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 6.8 (NVD Primary) | Apache Shiro 1.2.5 之前（轉載通告界限 1.0.0-incubating 至 1.2.4），且未設定 remember me cipher key 者。 | 1.2.5 或更高。 |
+| [CVE-2017-0199](../entries/2017/000000/CVE-2017-0199) 🔥 📄 | Microsoft Office and WordPad | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 9.3 (NVD Primary) | Microsoft Office 2007 SP3、2010 SP2、2013 SP1、2016，及 Windows Vista SP2、Server 2008 SP2、Server 2008 R2 SP1、Server 2012、Windows 7 SP1（MSRC 21 項清單）；CNA 描述另含 Windows 8.1，兩口徑並列。 | MSRC 對應 KB 更新（3141529/3141538/3178703/3178710/4014793/4015546/4015548/4015549/4015551，依產品擇一）或其後累積更新；無單一修復版號。 |
+| [CVE-2017-11774](../entries/2017/010000/CVE-2017-11774) 🔥 📄 | Microsoft Outlook | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 6.8 (NVD Primary) | Microsoft Outlook 2010 SP2、2013 SP1（含 RT SP1）、2016。 | KB 4011162/4011178/4011196（依 Outlook 版本擇一）或其後累積更新；無單一修復版號。 |
+| [CVE-2017-11882](../entries/2017/010000/CVE-2017-11882) 🔥 📄 | Microsoft Office | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 9.3 (NVD Primary) | Microsoft Office 2007 SP3、Office 2010 SP2、Office 2013 SP1、Office 2016（清單口徑，無數字版本區間界限）。 | KB 4011604（Office 2007 SP3）/4011618（2010 SP2）/3162047（2013 SP1）/4011262（2016）或其後累積更新；無單一修復版號。 |
+| [CVE-2017-8759](../entries/2017/000000/CVE-2017-8759) 🔥 📄 | Microsoft .NET Framework | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 9.3 (NVD Primary) | Microsoft .NET Framework 2.0、3.5、3.5.1、4.5.2、4.6、4.6.1、4.6.2、4.7（清單口徑，無數字版本區間界限）。 | 平臺對應父 KB 更新（4041083–4041086/4041090–4041093 系列，或 Windows 10/Server 2016 的 4038781/4038782/4038783/4038788）；無單一修復版號。 |
+| [GHSA-3w2f-83h5-9rc5](../entries/ghsa/GHSA-3w2f-83h5-9rc5) 🦠 📄 | heleket-invoice-creation (pip) | unknown | heleket-invoice-creation = 1.0.0；heleket-invoice-creation = 1.0.1；heleket-invoice-creation = 1.0.2；heleket-invoice-creation = 1.0.3；heleket-invoice-creation = 1.1.0；heleket-invoice-creation = 1.1.1；heleket-invoice-creation = 1.1.2 | 無修復版 |
+| [GHSA-72m5-78pp-8cq3](../entries/ghsa/GHSA-72m5-78pp-8cq3) 🦠 📄 | heleket-alternative (pip) | unknown | heleket-alternative = 1.0.0 | 無修復版 |
+| [GHSA-f23q-7p2w-38x2](../entries/ghsa/GHSA-f23q-7p2w-38x2) 🦠 📄 | heleket-off (pip) | unknown | heleket-off = 1.0.0 | 無修復版 |
+| [GHSA-m385-7r2m-78gx](../entries/ghsa/GHSA-m385-7r2m-78gx) 🦠 📄 | heleket-sanctions (pip) | unknown | heleket-sanctions = 1.0.0 | 無修復版 |
+| [GHSA-m55x-6p2q-mvq6](../entries/ghsa/GHSA-m55x-6p2q-mvq6) 🦠 📄 | legacy-heleket-gateway (pip) | unknown | legacy-heleket-gateway = 1.0.0；legacy-heleket-gateway = 1.0.1；legacy-heleket-gateway = 1.1.0；legacy-heleket-gateway = 1.1.1；legacy-heleket-gateway = 1.1.2 | 無修復版 |
+| [GHSA-m599-h5jj-7ph3](../entries/ghsa/GHSA-m599-h5jj-7ph3) 🦠 📄 | heleket-fixtures (pip) | unknown | heleket-fixtures = 1.0.0；heleket-fixtures = 1.0.1；heleket-fixtures = 1.1.0；heleket-fixtures = 1.1.1；heleket-fixtures = 1.1.2 | 無修復版 |
+| [GHSA-pc5q-7m3q-782p](../entries/ghsa/GHSA-pc5q-7m3q-782p) 🦠 📄 | heleket-down (pip) | unknown | heleket-down = 1.0.0 | 無修復版 |
+| [GHSA-q86h-fqmr-rv6f](../entries/ghsa/GHSA-q86h-fqmr-rv6f) 🦠 📄 | usdt-invoice-no-kyc (pip) | unknown | usdt-invoice-no-kyc = 1.0.1；usdt-invoice-no-kyc = 1.1.0；usdt-invoice-no-kyc = 1.2.0；usdt-invoice-no-kyc = 1.2.1；usdt-invoice-no-kyc = 1.3.0；usdt-invoice-no-kyc = 1.3.1；usdt-invoice-no-kyc = 1.3.2 | 無修復版 |
+| [GHSA-x99p-rh9v-g328](../entries/ghsa/GHSA-x99p-rh9v-g328) 🦠 📄 | heleket-payment-statuses (pip) | unknown | heleket-payment-statuses = 1.0.0；heleket-payment-statuses = 1.0.1；heleket-payment-statuses = 1.1.0；heleket-payment-statuses = 1.1.1；heleket-payment-statuses = 1.1.2 | 無修復版 |
