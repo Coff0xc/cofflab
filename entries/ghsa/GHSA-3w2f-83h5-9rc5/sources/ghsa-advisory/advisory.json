@@ -1,0 +1,116 @@
+{
+  "ghsa_id": "GHSA-3w2f-83h5-9rc5",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-3w2f-83h5-9rc5",
+  "html_url": "https://github.com/advisories/GHSA-3w2f-83h5-9rc5",
+  "summary": "Malicious code in heleket-invoice-creation (PyPI)",
+  "description": "## Source: kam193 (a43e726f287c033eca953dd412a61284d6a9c1dbadcb94d40be63383840ec2a0)\nPackage is used to phish users to a fake cryptocurrency service. \n\nFirst identified by w0rmsign.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-heleket-alternative\n\n\nReasons (based on the campaign):\n\n\n - crypto-related\n\n\n - exfiltration-crypto\n\n\n - phishing\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ccced9eafe5115b18af4acdaac46932c711bf4df/osv/malicious/pypi/heleket-invoice-creation/MAL-2026-22370.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-3w2f-83h5-9rc5",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/pull/2018",
+    "https://bad-packages.kam193.eu/pypi/package/heleket-invoice-creation",
+    "https://github.com/ossf/malicious-packages/blob/ccced9eafe5115b18af4acdaac46932c711bf4df/osv/malicious/pypi/heleket-invoice-creation/MAL-2026-22370.json",
+    "https://github.com/advisories/GHSA-3w2f-83h5-9rc5"
+  ],
+  "published_at": "2026-12-27T12:30:27Z",
+  "updated_at": "2026-12-27T12:30:39Z",
+  "github_reviewed_at": "2026-12-27T12:30:27Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "heleket-invoice-creation"
+      },
+      "vulnerable_version_range": "= 1.0.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "heleket-invoice-creation"
+      },
+      "vulnerable_version_range": "= 1.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "heleket-invoice-creation"
+      },
+      "vulnerable_version_range": "= 1.0.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "heleket-invoice-creation"
+      },
+      "vulnerable_version_range": "= 1.0.3",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "heleket-invoice-creation"
+      },
+      "vulnerable_version_range": "= 1.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "heleket-invoice-creation"
+      },
+      "vulnerable_version_range": "= 1.1.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "heleket-invoice-creation"
+      },
+      "vulnerable_version_range": "= 1.1.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}

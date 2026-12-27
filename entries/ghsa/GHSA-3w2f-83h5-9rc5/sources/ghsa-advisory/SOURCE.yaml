@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-3w2f-83h5-9rc5
+commit: n/a
+content_sha256: 4ad78f300235032962cc94abc724d5772a0295b2b0399798fcbf7f36f7a71b28
+collected: '2026-12-27'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照核對吻合（type=malware、CWE-506、heleket-invoice-creation = 1.0.0；heleket-invoice-creation = 1.0.1；heleket-invoice-creation = 1.0.2；heleket-invoice-creation = 1.0.3；heleket-invoice-creation = 1.1.0；heleket-invoice-creation = 1.1.1；heleket-invoice-creation = 1.1.2）；已掃描常見密鑰格式，無命中；包代碼未收，永不執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; package code not included'
+dropped: []
+maturity: trigger
