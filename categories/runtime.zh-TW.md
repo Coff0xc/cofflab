@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1293）
+# 運行環境 / 框架 / 瀏覽器（1294）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1293)
+### 運行環境 / 框架 / 瀏覽器 (1294)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1299,3 +1299,4 @@
 | [GHSA-fqff-3m83-4w6f](../entries/ghsa/GHSA-fqff-3m83-4w6f) 🦠 📄 | fanza-baileys (npm) | unknown | fanza-baileys = 7.3.2 | 無修復版 |
 | [GHSA-qf6r-r246-gfr3](../entries/ghsa/GHSA-qf6r-r246-gfr3) 🦠 📄 | relax.7 (npm) | unknown | relax.7 = 0.1.15；relax.7 = 0.1.11；relax.7 = 0.1.12；relax.7 = 0.1.10；relax.7 = 0.1.13；relax.7 = 0.1.14；relax.7 = 0.1.9 | 無修復版 |
 | [GHSA-wm36-fvp3-grhg](../entries/ghsa/GHSA-wm36-fvp3-grhg) 🦠 📄 | ati-scrolls-popups (npm) | unknown | ati-scrolls-popups = 9.10.10 | 無修復版 |
+| [CVE-2014-1776](../entries/2014/000000/CVE-2014-1776) 🔥 📄 | Internet Explorer | 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA) | 廠商口徑為 Internet Explorer 6、7、8、9、10、11 於受影響 Windows 用戶端（Critical）與伺服器（Moderate）；NVD 描述口徑為 Internet Explorer 6 至 11，NVD CPE 口徑逐項列 internet_explorer 6/7/8 等與對應 Windows 平臺；GHSA 未列版本範圍（vulnerabilities 為空） | MS14-021 安全更新（2965111，藉修正 Internet Explorer 處理記憶體物件之方式修復，處理先於 Microsoft Security Advisory 2963983 描述之漏洞）；逐產品 KB 以通告受影響軟體表為準 |
