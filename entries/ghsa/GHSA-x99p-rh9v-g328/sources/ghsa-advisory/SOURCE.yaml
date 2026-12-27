@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-x99p-rh9v-g328
+commit: n/a
+content_sha256: 5414367c32c8edaabd802f576ac1572e5e5c31bcc8339ee675a33f7c694a27ae
+collected: '2026-12-27'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照核對吻合（type=malware、CWE-506、heleket-payment-statuses = 1.0.0；heleket-payment-statuses = 1.0.1；heleket-payment-statuses = 1.1.0；heleket-payment-statuses = 1.1.1；heleket-payment-statuses = 1.1.2）；已掃描常見密鑰格式，無命中；包代碼未收，永不執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; package code not included'
+dropped: []
+maturity: trigger
