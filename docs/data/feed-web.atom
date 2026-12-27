@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-27T21:53:49Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-27T23:42:58Z</updated>
 <entry><title>CVE-2026-160581 LimeSurvey</title><id>urn:cofflab:CVE-2026-160581</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160581"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160577 Lektor</title><id>urn:cofflab:CVE-2026-160577</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160577"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160556 omxremote</title><id>urn:cofflab:CVE-2026-160556</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160556"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -10,6 +10,7 @@
 <entry><title>CVE-2026-160446 L-Shop</title><id>urn:cofflab:CVE-2026-160446</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160446"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160445 Mouthful</title><id>urn:cofflab:CVE-2026-160445</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160445"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160414 OpenSign</title><id>urn:cofflab:CVE-2026-160414</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160414"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
+<entry><title>CVE-2026-160325 Easypanel</title><id>urn:cofflab:CVE-2026-160325</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160325"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160310 Easypanel</title><id>urn:cofflab:CVE-2026-160310</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160310"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160309 Easypanel</title><id>urn:cofflab:CVE-2026-160309</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160309"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160308 Easypanel</title><id>urn:cofflab:CVE-2026-160308</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160308"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2022-29464 WSO2 API Manager / Identity Server</title><id>urn:cofflab:CVE-2022-29464</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-29464"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2022-24682 Zimbra Collaboration Suite (ZCS)</title><id>urn:cofflab:CVE-2022-24682</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-24682"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2022-24086 Commerce and Magento Open Source</title><id>urn:cofflab:CVE-2022-24086</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-24086"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2022-23134 Frontend</title><id>urn:cofflab:CVE-2022-23134</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-23134"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

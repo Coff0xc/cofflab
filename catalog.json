@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-27T22:43:23Z",
+  "generated": "2026-12-27T23:42:58Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4537,
+  "entries": 4538,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1867,
@@ -115543,6 +115543,120 @@
       },
       "buildable": true,
       "env_ref": "l-shop"
+    },
+    {
+      "id": "CVE-2026-160325",
+      "product": {
+        "en": "Easypanel",
+        "zh-TW": "Easypanel"
+      },
+      "score": "4.0 8.6 (vuldb.com); 3.1 9.9 (vuldb.com); 2.0 9.0 (vuldb.com)",
+      "affected": "Easypanel up to 2.32.0（NVD 原文），tRPC 程序 services.wordpress.activatePlugin／createUser／optionAdd／installPlugin 之 name／roles／display_name／value 參數。",
+      "fixed": "2.32.2 或以後（NVD 原文稱升級 2.32.2 可處理、affected 清單標 2.32.2 unaffected；實際修補 inconclusive，見 notes）。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "vuldb.com"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "vuldb.com"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C",
+          "source": "vuldb.com"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "rce"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2026/160000/CVE-2026-160325",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "easypanel-wordpress-wpcli-command-injection-160325",
+          "upstream": "https://vuldb.com/vuln/465591",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.32.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "source": "vuldb.com",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "vuldb.com",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.0,
+          "source": "vuldb.com",
+          "vector": "AV:N/AC:L/Au:S/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "easypanel"
     },
     {
       "id": "CVE-2026-40217",

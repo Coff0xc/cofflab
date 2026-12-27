@@ -1,8 +1,8 @@
-# Web / CMS（1051）
+# Web / CMS（1052）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1051)
+### Web / CMS (1052)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1057,3 +1057,4 @@
 | [CVE-2026-160310](../entries/2026/160000/CVE-2026-160310) 📄 | Easypanel | 4.0 8.6 (vuldb.com); 3.1 9.9 (vuldb.com); 2.0 9.0 (vuldb.com); 3.1 9.9 (GHSA) | Easypanel up to 2.32.0（NVD 原文），/api/upload-code 之 serviceName 參數。 | 無修復版（NVD 原文：廠商未回應，無 patch 引用）。 |
 | [CVE-2026-160445](../entries/2026/160000/CVE-2026-160445) 📄 | Mouthful | 4.0 8.8 (vulncheck.com); 3.1 8.2 (vulncheck.com); 3.1 8.2 (GHSA) | Mouthful 1.1.1 至 1.2.0（OAuth-only 部署且 disablePasswordLogin=true、管理員密碼留空或樣本值時）。 | 無修復版（最新 release 仍 1.2.0、2020-09-25，上游 issue 未結案）。 |
 | [CVE-2026-160446](../entries/2026/160000/CVE-2026-160446) 📄 | L-Shop | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | L-Shop 1.0.0-beta2（issue 稱現行 master 亦同，相關檔案位元組一致）。 | 無修復版（最新 release 即 1.0.0-beta2、2019-02-27 prerelease，上游 issue 未結案）。 |
+| [CVE-2026-160325](../entries/2026/160000/CVE-2026-160325) 📄 | Easypanel | 4.0 8.6 (vuldb.com); 3.1 9.9 (vuldb.com); 2.0 9.0 (vuldb.com) | Easypanel up to 2.32.0（NVD 原文），tRPC 程序 services.wordpress.activatePlugin／createUser／optionAdd／installPlugin 之 name／roles／display_name／value 參數。 | 2.32.2 或以後（NVD 原文稱升級 2.32.2 可處理、affected 清單標 2.32.2 unaffected；實際修補 inconclusive，見 notes）。 |
