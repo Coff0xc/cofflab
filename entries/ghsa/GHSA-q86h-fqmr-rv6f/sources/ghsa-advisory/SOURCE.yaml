@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-q86h-fqmr-rv6f
+commit: n/a
+content_sha256: c359d5ded3cff7c80fa650b6b042c6cd369e03b2f468fbbd71ca07b8028917b4
+collected: '2026-12-27'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照核對吻合（type=malware、CWE-506、usdt-invoice-no-kyc = 1.0.1；usdt-invoice-no-kyc = 1.1.0；usdt-invoice-no-kyc = 1.2.0；usdt-invoice-no-kyc = 1.2.1；usdt-invoice-no-kyc = 1.3.0；usdt-invoice-no-kyc = 1.3.1；usdt-invoice-no-kyc = 1.3.2）；已掃描常見密鑰格式，無命中；包代碼未收，永不執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; package code not included'
+dropped: []
+maturity: trigger

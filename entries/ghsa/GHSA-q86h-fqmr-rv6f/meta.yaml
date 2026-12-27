@@ -1,0 +1,23 @@
+id: GHSA-q86h-fqmr-rv6f
+category: runtime
+aliases: []
+product: usdt-invoice-no-kyc (pip)
+vendor: pip
+cwe:
+- CWE-506
+affected: usdt-invoice-no-kyc = 1.0.1；usdt-invoice-no-kyc = 1.1.0；usdt-invoice-no-kyc = 1.2.0；usdt-invoice-no-kyc = 1.2.1；usdt-invoice-no-kyc = 1.3.0；usdt-invoice-no-kyc = 1.3.1；usdt-invoice-no-kyc = 1.3.2
+fixed: 無修復版
+advisory:
+- name: GHSA-q86h-fqmr-rv6f
+  url: https://github.com/advisories/GHSA-q86h-fqmr-rv6f
+  published: '2026-12-27'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware、severity critical、published 2026-12-27T12:30:28Z）：pip 包 usdt-invoice-no-kyc = 1.0.1；usdt-invoice-no-kyc = 1.1.0；usdt-invoice-no-kyc = 1.2.0；usdt-invoice-no-kyc = 1.2.1；usdt-invoice-no-kyc = 1.3.0；usdt-invoice-no-kyc = 1.3.1；usdt-invoice-no-kyc = 1.3.2 為惡意包，通告原文稱 Package is used to phish users to a fake cryptocurrency service（釣魚至假加密貨幣服務），屬 2026-12-heleket-alternative 戰役（crypto-related／exfiltration-crypto／phishing），OpenSSF malicious-packages 來源、w0rmsign 首識別。通告無修復版本。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-27：通告快照核對吻合（type=malware、CWE-506、usdt-invoice-no-kyc = 1.0.1；usdt-invoice-no-kyc = 1.1.0；usdt-invoice-no-kyc = 1.2.0；usdt-invoice-no-kyc = 1.2.1；usdt-invoice-no-kyc = 1.3.0；usdt-invoice-no-kyc = 1.3.1；usdt-invoice-no-kyc = 1.3.2、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-27'
+purl:
+- pkg:pip/usdt-invoice-no-kyc
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
