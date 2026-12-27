@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-27T21:53:49Z",
+  "generated": "2026-12-27T22:43:23Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4535,
+  "entries": 4537,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1867,
@@ -509095,6 +509095,219 @@
       ],
       "priority": "P3",
       "rationale": "CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-160317",
+      "product": {
+        "en": "Tektronix Series DPO",
+        "zh-TW": "Tektronix Series DPO"
+      },
+      "score": "4.0 10.0 (vuldb.com); 3.1 10.0 (vuldb.com); 2.0 10.0 (vuldb.com)",
+      "affected": "Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19（NVD 原文），SetSFPAdapterInfo daemon 元件。",
+      "fixed": "2.30.14（NVD 原文；廠商韌體頁 7 Series DPO non-Windows firmware v2.30.14）。",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "vuldb.com"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "vuldb.com"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "vuldb.com"
+        }
+      ],
+      "cwe": [
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "rce"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2026/160000/CVE-2026-160317",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-26",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "tektronix-dpo-setsfpadapterinfo-command-injection-160317",
+          "upstream": "https://vuldb.com/vuln/465586",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.30.14"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "source": "vuldb.com",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "vuldb.com",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "vuldb.com",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-160320",
+      "product": {
+        "en": "QiYou iYouInstaller",
+        "zh-TW": "QiYou iYouInstaller"
+      },
+      "score": "4.0 9.3 (vuldb.com); 3.1 8.8 (vuldb.com); 2.0 6.8 (vuldb.com)",
+      "affected": "QiYou iYouInstaller 7.2.0.187（NVD 原文），核心模式驅動 JYWinRing0.sys 函式 sub_140001754，參數 PhysicalAddress/AlignNumer/AlignSize。",
+      "fixed": "無修復版（NVD 原文：廠商稱目標於 2026-11-18 前完成修復並公佈修復版，公開材料未見修復版號）。",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "vuldb.com"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "vuldb.com"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:L/AC:L/Au:S/C:C/I:C/A:C",
+          "source": "vuldb.com"
+        }
+      ],
+      "cwe": [
+        "CWE-266"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2026/160000/CVE-2026-160320",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-26",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "qiyou-iyouinstaller-jywinring0-access-control-160320",
+          "upstream": "https://vuldb.com/vuln/465587",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "unpatched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "vuldb.com",
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "vuldb.com",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "vuldb.com",
+          "vector": "AV:L/AC:L/Au:S/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

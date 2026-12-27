@@ -1,8 +1,8 @@
-# OS / System / DevOps (682)
+# OS / System / DevOps (684)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (682)
+### OS / System / DevOps (684)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -688,3 +688,5 @@
 | [CVE-2026-160591](../entries/2026/160000/CVE-2026-160591) 📄 | Vim | 4.0 8.5 (1ac3178b-115c-4b7b-8719-4d2aa83a04a2) | Vim < 9.2.1608（倉庫通告原文，下限未給 inconclusive），前提 Unix-like 終端、modeline 開啟（非 root 預設）、開啟檔案；GUI 版不受影響。 | v9.2.1608 或以後（通告 patched_versions 原文，commit d94aed75ce6b32b93d5f76e8a748ae1fd93ef268；release tag 頁 API 404，tag 存在與否 inconclusive）。 |
 | [CVE-2023-54431](../entries/2023/050000/CVE-2023-54431) 📄 | Spug | 4.0 8.7 (vulncheck.com); 3.1 8.8 (vulncheck.com); 3.1 8.8 (GHSA) | Spug through 4.1.2（VulnCheck 口徑；原始 issue 2023 年回報 ≤3.0，版本口徑差異並列）。 | 無修復版被點名（最新 release v4.1.2、2026-11-04 仍在影響範圍；維護者 2023-08-03 回覆稱需登入、內部系統威脅不大，未修）。 |
 | [CVE-2026-160395](../entries/2026/160000/CVE-2026-160395) 📄 | Cronicle | 4.0 8.6 (vulncheck.com); 3.1 7.2 (vulncheck.com); 3.1 7.2 (GHSA) | 衝突並列：VulnCheck 作 through 0.9.150；廠商 GHSA 作 <= 0.9.149（通告 2026-12-24 稱 0.9.149 為最新版，惟 v0.9.150 已於 2026-12-23 發布，上限口徑不一致）。 | 無修復版被點名（廠商 GHSA patched 為空；最新 release v0.9.150，2026-12-23）。 |
+| [CVE-2026-160317](../entries/2026/160000/CVE-2026-160317) 📄 | Tektronix Series DPO | 4.0 10.0 (vuldb.com); 3.1 10.0 (vuldb.com); 2.0 10.0 (vuldb.com) | Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19（NVD 原文），SetSFPAdapterInfo daemon 元件。 | 2.30.14（NVD 原文；廠商韌體頁 7 Series DPO non-Windows firmware v2.30.14）。 |
+| [CVE-2026-160320](../entries/2026/160000/CVE-2026-160320) 📄 | QiYou iYouInstaller | 4.0 9.3 (vuldb.com); 3.1 8.8 (vuldb.com); 2.0 6.8 (vuldb.com) | QiYou iYouInstaller 7.2.0.187（NVD 原文），核心模式驅動 JYWinRing0.sys 函式 sub_140001754，參數 PhysicalAddress/AlignNumer/AlignSize。 | 無修復版（NVD 原文：廠商稱目標於 2026-11-18 前完成修復並公佈修復版，公開材料未見修復版號）。 |
