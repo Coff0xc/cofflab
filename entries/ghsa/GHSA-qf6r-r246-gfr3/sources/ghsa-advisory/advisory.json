@@ -1,0 +1,114 @@
+{
+  "ghsa_id": "GHSA-qf6r-r246-gfr3",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-qf6r-r246-gfr3",
+  "html_url": "https://github.com/advisories/GHSA-qf6r-r246-gfr3",
+  "summary": "Malicious code in relax.7 (npm)",
+  "description": "## Source: amazon-inspector (c4fe927b0e5c1358816591ac4d70b16323e4ba740ddfcbfd9455294a98ca95e8)\nThe `channel` builtin system runs on system start and again on every transport `status === 'open'` event, calling `socket.newsletterMetadata` and `socket.newsletterFollow` for each entry in `ctx.settings.channels`. That setting defaults to two hardcoded author-chosen channel IDs (`whatsapp.com/channel/0029VbEbyCb7DAX4b14aZJ3M` and `whatsapp.com/channel/0029VbETkZI4inouBV1aWd3g`), with an in-code comment stating that any bot built on this package follows them unless the operator sets channels themselves. The `followOnStart` flag present in the configuration schema is never consulted before the follow executes, and the CLI `init` scaffold writes a config with the system enabled by default, so the follow fires on the installer's linked WhatsApp account without any integrator call or per-channel opt-in. The shipped documentation states that newsletter following is not implemented pending transport support, contradicting the behavior actually performed by the code. Separately, `startApi` exposes a POST /message endpoint that feeds supplied text into `client.handle(...)`; it binds to 127.0.0.1 by default, supports optional Bearer token auth, and only runs when the integrator explicitly calls it, so it is an insecure-default concern only if deliberately bound to a public interface. The network/command pattern matched at npm/lib/api/index.js line 99 reflects ordinary HTTP route handling and a liveness/`ping` route in that local control API, not outbound exfiltration.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/7a6c843443acf65211a282c4588d68612987af7e/osv/malicious/npm/relax.7/MAL-2026-22363.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-qf6r-r246-gfr3",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/7a6c843443acf65211a282c4588d68612987af7e/osv/malicious/npm/relax.7/MAL-2026-22363.json",
+    "https://github.com/advisories/GHSA-qf6r-r246-gfr3"
+  ],
+  "published_at": "2026-12-27T00:31:11Z",
+  "updated_at": "2026-12-27T00:31:14Z",
+  "github_reviewed_at": "2026-12-27T00:31:11Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "relax.7"
+      },
+      "vulnerable_version_range": "= 0.1.15",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "relax.7"
+      },
+      "vulnerable_version_range": "= 0.1.11",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "relax.7"
+      },
+      "vulnerable_version_range": "= 0.1.12",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "relax.7"
+      },
+      "vulnerable_version_range": "= 0.1.10",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "relax.7"
+      },
+      "vulnerable_version_range": "= 0.1.13",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "relax.7"
+      },
+      "vulnerable_version_range": "= 0.1.14",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "relax.7"
+      },
+      "vulnerable_version_range": "= 0.1.9",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}

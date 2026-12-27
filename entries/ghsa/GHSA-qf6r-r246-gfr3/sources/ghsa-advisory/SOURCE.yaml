@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-qf6r-r246-gfr3
+commit: n/a
+content_sha256: 40a0eab955ef6337c7a04398407b2750b537fc222f943aabfb537cc3ffac2f75
+collected: '2026-12-27'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照核對吻合（type=malware、CWE-506、relax.7 = 0.1.15；relax.7 = 0.1.11；relax.7 = 0.1.12；relax.7 = 0.1.10；relax.7 = 0.1.13；relax.7 = 0.1.14；relax.7 = 0.1.9）；已掃描常見密鑰格式，無命中；包代碼未收，永不執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; package code not included'
+dropped: []
+maturity: trigger
