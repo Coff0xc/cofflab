@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4267 entries, 4358 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4279 entries, 4370 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -408,6 +408,9 @@ CVE-2014-1761
 CVE-2014-1776
   sources/microsoft-internet-explorer-memory-corruption-1776  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-021
+CVE-2014-1812
+  sources/microsoft-windows-group-policy-preferences-1812  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-025
 CVE-2014-2120
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-CVE-2014-2120
@@ -501,6 +504,9 @@ CVE-2015-1427
 CVE-2015-1635
   sources/microsoft-http-sys-rce-1635  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-034
+CVE-2015-1641
+  sources/microsoft-office-1641  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-033
 CVE-2015-1642
   sources/microsoft-office-memory-corruption-1642  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-081
@@ -573,6 +579,9 @@ CVE-2015-4068
 CVE-2015-4495
   sources/mozilla-mfsa2015-78   license unknown
                                 http://www.mozilla.org/security/announce/2015/mfsa2015-78.html
+CVE-2015-4852
+  sources/oracle-weblogic-server-4852  license unknown
+                                https://www.oracle.com/security-alerts/alert-cve-2015-4852.html
 CVE-2015-4902
   sources/oracle-java-se-deployment-integrity-4902  license unknown
                                 https://www.oracle.com/security-alerts/cpuoct2015.html
@@ -624,6 +633,12 @@ CVE-2016-0162
 CVE-2016-0165
   sources/microsoft-ms16-039-advisory  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-039
+CVE-2016-0167
+  sources/microsoft-win32k-0167  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2016-0167
+CVE-2016-0185
+  sources/microsoft-media-center-0185  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2016-0185
 CVE-2016-0189
   sources/microsoft-ms16-051    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-051
@@ -669,6 +684,9 @@ CVE-2016-3081
 CVE-2016-3088
   sources/apache-activemq-fileserver-file-upload-3088  license unknown
                                 https://activemq.apache.org/security-advisories.data/CVE-2016-3088-announcement.txt
+CVE-2016-3235
+  sources/microsoft-office-ole-dll-3235  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2016-3235
 CVE-2016-3298
   sources/microsoft-ms16-126    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-126
@@ -684,9 +702,18 @@ CVE-2016-3393
 CVE-2016-3427
   sources/oracle-cpu-apr-2016-advisory  license unknown
                                 https://www.oracle.com/security-alerts/cpuapr2016v3.html
+CVE-2016-3643
+  sources/solarwinds-virtualization-manager-3643  license unknown
+                                https://seclists.org/fulldisclosure/2016/Jun/26
 CVE-2016-3714
   sources/imagemagick-advisory  license unknown
                                 https://www.imagemagick.org/discourse-server/viewtopic.php?f=4&t=29588
+CVE-2016-3715
+  sources/imagemagick-ephemeral-3715  license unknown
+                                https://www.openwall.com/lists/oss-security/2016/05/03/18
+CVE-2016-3718
+  sources/imagemagick-ssrf-3718  license unknown
+                                https://www.openwall.com/lists/oss-security/2016/05/03/18
 CVE-2016-4117
   sources/adobe-flash-player-type-confusion-4117  license unknown
                                 https://helpx.adobe.com/security/products/flash-player/apsb16-15.html
@@ -1959,6 +1986,9 @@ CVE-2021-33739
 CVE-2021-33742
   sources/microsoft-msrc-mshtml-platform-33742  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-33742
+CVE-2021-33766
+  sources/microsoft-exchange-server-33766  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-33766
 CVE-2021-33771
   sources/microsoft-msrc-windows-kernel-33771  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-33771
@@ -1983,6 +2013,9 @@ CVE-2021-3493
 CVE-2021-35211
   sources/solarwinds-serv-u-35211  license unknown
                                 https://www.solarwinds.com/trust-center/security-advisories/cve-2021-35211
+CVE-2021-35247
+  sources/solarwinds-serv-u-35247  license unknown
+                                https://www.solarwinds.com/trust-center/security-advisories/cve-2021-35247
 CVE-2021-35394
   sources/realtek-jungle-sdk-35394  license unknown
                                 https://www.realtek.com/images/safe-report/Realtek_APRouter_SDK_Advisory-CVE-2021-35392_35395.pdf
@@ -2097,6 +2130,9 @@ CVE-2021-40539
 CVE-2021-40655
   sources/dlink-advisory        license unknown
                                 https://legacy.us.dlink.com/pages/product.aspx?id=2b09e95d90ff4cb38830ecc04c89cee5
+CVE-2021-40870
+  sources/aviatrix-controller-40870  license unknown
+                                https://wearetradecraft.com/advisories/tc-2021-0002/
 CVE-2021-4102
   sources/google-chrome-v8-4102  license unknown
                                 https://chromereleases.googleblog.com/2021/12/stable-channel-update-for-desktop_13.html

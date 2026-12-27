@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-27T11:09:34Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-27T11:59:49Z</updated>
 <entry><title>CVE-2021-44168 Fortinet FortiOS</title><id>urn:cofflab:CVE-2021-44168</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-44168"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-42321 Microsoft Exchange Server</title><id>urn:cofflab:CVE-2021-42321</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-42321"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2021-40870 Aviatrix Controller</title><id>urn:cofflab:CVE-2021-40870</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-40870"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-36260 Hikvision web server</title><id>urn:cofflab:CVE-2021-36260</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-36260"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-35395 Realtek AP-Router SDK</title><id>urn:cofflab:CVE-2021-35395</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-35395"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-35394 Realtek Jungle SDK</title><id>urn:cofflab:CVE-2021-35394</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-35394"/><summary>KEV=True wild=True repro=No target priority=P0</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2017-12233 IOS Software</title><id>urn:cofflab:CVE-2017-12233</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2017-12233"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2017-12232 IOS Software</title><id>urn:cofflab:CVE-2017-12232</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2017-12232"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2017-12231 IOS Software</title><id>urn:cofflab:CVE-2017-12231</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2017-12231"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2016-8562 SIMATIC CP</title><id>urn:cofflab:CVE-2016-8562</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-8562"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1332)
+# Runtime / Framework / Browser (1337)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1332)
+### Runtime / Framework / Browser (1337)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1338,3 +1338,8 @@
 | [GHSA-g52w-j2q8-43v6](../entries/ghsa/GHSA-g52w-j2q8-43v6) 🦠 📄 | vega-player-demos (npm) | unknown | vega-player-demos = 4.7.13 | 無修復版 |
 | [CVE-2021-21315](../entries/2021/020000/CVE-2021-21315) 🔥 📄 | systeminformation (npm) | 3.1 7.8 (NVD Primary); 3.1 7.1 (GitHub CNA (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 4.6 (NVD Primary) | systeminformation（npm）低於 5.3.1。 | 5.3.1 或更高。 |
 | [CVE-2021-4102](../entries/2021/000000/CVE-2021-4102) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.1 8.8 (GHSA); 2.0 6.8 (NVD Primary) | Google Chrome 低於 96.0.4664.110 的版本（Windows、Mac、Linux）。 | 96.0.4664.110 或以上（2021-12-13 Stable channel 發布）。 |
+| [CVE-2015-1641](../entries/2015/000000/CVE-2015-1641) 🔥 📄 | Microsoft Office | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 9.3 (NVD Primary) | Word 2007 SP3、Office 2010 SP2、Word 2010 SP2、Word 2013 SP1、Word 2013 RT SP1、Word for Mac 2011、Office Compatibility Pack SP3、SharePoint Word Automation Services 2010 SP2／2013 SP1、Office Web Apps Server 2010 SP2／2013 SP1（廠商列舉清單，數字界限 inconclusive）。 | MS15-033（KB 3048019）各產品更新包，或升級至受支援 Office 版本；無統一修復版本號 inconclusive。 |
+| [CVE-2015-4852](../entries/2015/000000/CVE-2015-4852) 🔥 📄 | Oracle WebLogic Server | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (Oracle) | Oracle WebLogic Server 10.3.6.0、12.1.2.0、12.1.3.0、12.2.1.0；廠商稱更早版本 likely also affected，下界 inconclusive。NVD CPE 另列 Virtual Desktop Infrastructure 3.5.2 及以下、StorageTek Tape Analytics 2.3，與廠商口徑並列。 | Oracle Security Alert CVE-2015-4852 補丁及後續 Critical Patch Update（補丁可用性見 MOS Note 2075927.1，未直讀）；廠商未給數字修復界限 inconclusive。 |
+| [CVE-2016-3235](../entries/2016/000000/CVE-2016-3235) 🔥 📄 | Microsoft Office Visio | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 9.3 (NVD Primary) | Microsoft Visio 2007 SP3、Visio 2010 SP2、Visio 2013 SP1、Visio 2016、Visio Viewer 2007 SP3、Visio Viewer 2010（產品清單口徑）。 | MS16-070 對應更新（Visio 2007 SP3 KB3114740、Visio 2010 SP2 KB3114872、Visio 2013 SP1 KB3115020、Visio 2016 KB3115041、Visio Viewer 2007 SP3 KB2596915、Visio Viewer 2010 KB2999465）或其後累積更新；無單一版本號。 |
+| [CVE-2016-3715](../entries/2016/000000/CVE-2016-3715) 🔥 📄 | ImageMagick | 3.1 5.5 (NVD Primary); 3.1 5.5 (CISA-ADP (NVD Secondary)); 3.0 5.5 (GHSA); 2.0 5.8 (NVD Primary) | ImageMagick 6.x 低於 6.9.3-10、7.x 低於 7.0.1-1。 | 6.9.3-10（6.x）／7.0.1-1（7.x）或更高，或發行版 backport（RHSA-2016:0726、DSA-3580、USN-2990-1 等）。 |
+| [CVE-2016-3718](../entries/2016/000000/CVE-2016-3718) 🔥 📄 | ImageMagick | 3.1 5.5 (NVD Primary); 3.1 5.5 (CISA-ADP (NVD Secondary)); 3.0 6.3 (GHSA); 2.0 4.3 (NVD Primary) | ImageMagick 6.x 低於 6.9.3-10、7.x 低於 7.0.1-1。 | 6.9.3-10（6.x）／7.0.1-1（7.x）或更高，或發行版 backport（RHSA-2016:0726、DSA-3580、USN-2990-1 等）。 |

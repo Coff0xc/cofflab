@@ -1,8 +1,8 @@
-# Web / CMS（976）
+# Web / CMS（978）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (976)
+### Web / CMS (978)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -982,3 +982,5 @@
 | [CVE-2021-25298](../entries/2021/020000/CVE-2021-25298) 🔥 📄 | Nagios XI | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.1 8.8 (GHSA); 2.0 9.0 (NVD Primary) | Nagios XI xi-5.7.5（CVE 口徑）；NVD CPE 口徑 5.5.6 至 5.7.5（含），Cloud-VM config wizard 低於 1.0.4。 | Cloud-VM config wizard 1.0.4 或更高（廠商口徑）；Nagios XI 整版修復版廠商未寫 inconclusive，第三方稱 5.8.0，並列不裁決。 |
 | [CVE-2021-32648](../entries/2021/030000/CVE-2021-32648) 🔥 📄 | October CMS | 3.1 9.1 (NVD Primary); 3.1 8.2 (GitHub CNA (NVD Secondary)); 3.1 8.2 (GHSA); 2.0 6.4 (NVD Primary) | October CMS october/system 低於 1.0.472（GHSA 口徑；CVE 口徑為 1.0.471 至低於 1.0.472，下限衝突並列），及 1.1.1 至低於 1.1.5。 | Build 472（1.0.472）／v1.1.5 或更高（依分支）。 |
 | [CVE-2021-44515](../entries/2021/040000/CVE-2021-44515) 🔥 📄 | Zoho ManageEngine Desktop Central | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | ManageEngine Desktop Central 與 Desktop Central MSP（Enterprise 與 MSP 兩版）：build 10.1.2127.17 及以下（低於 10.1.2127.18），以及 build 10.1.2128.0 至 10.1.2137.2（低於 10.1.2137.3）；Cloud 版不受影響。 | 前者 10.1.2127.18 或以上；後者 10.1.2137.3 或以上（或最新 build，2021-12-03 發布）。 |
+| [CVE-2021-33766](../entries/2021/030000/CVE-2021-33766) 🔥 📄 | Microsoft Exchange Server | 3.1 7.3 (Microsoft); 3.1 7.5 (NVD Secondary); 3.1 7.3 (GHSA); 2.0 5.0 (NVD Primary) | Microsoft Exchange Server 2013 CU23（低於 15.00.1497.015）、2016 CU19（低於 15.01.2176.012）、2016 CU20（低於 15.01.2242.008）、2019 CU8（低於 15.02.0792.013）、2019 CU9（低於 15.02.0858.010），x64；更早 CU 廠商清單未列 inconclusive。 | KB 5001779 對應建置號或以上（2013 CU23 15.00.1497.015、2016 CU19 15.01.2176.012、2016 CU20 15.01.2242.008、2019 CU8 15.02.0792.013、2019 CU9 15.02.0858.010）。 |
+| [CVE-2021-35247](../entries/2021/030000/CVE-2021-35247) 🔥 📄 | SolarWinds Serv-U | 3.1 5.3 (NVD Primary); 3.1 4.3 (SolarWinds CNA); 3.1 5.3 (GHSA); 2.0 5.0 (NVD Primary) | SolarWinds Serv-U 15.2.5 及以前版本（低於 15.3）。 | Serv-U 15.3 或更高。 |
