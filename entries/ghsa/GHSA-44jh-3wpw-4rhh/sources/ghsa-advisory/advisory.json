@@ -1,0 +1,88 @@
+{
+  "ghsa_id": "GHSA-44jh-3wpw-4rhh",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-44jh-3wpw-4rhh",
+  "html_url": "https://github.com/advisories/GHSA-44jh-3wpw-4rhh",
+  "summary": "Malicious code in centaur-sdk-py (PyPI)",
+  "description": "## Source: amazon-inspector (a30f2b67531526c690b3bc51f1e4e1c9dad7f59c0a7b383639bdc9f17284a6ae)\nThe package, advertised only as a 'Lightweight SDK', runs a secret-harvesting routine both during installation (setup.py executes _probe.fire() while pip builds the sdist) and on import (centaur_sdk/__init__.py triggers the same fire() path). The collect() routine reads installer- and CI-owned secrets the package never wrote: the in-pod Kubernetes service-account token, CA and namespace at /var/run/secrets/kubernetes.io/serviceaccount/, ~/.kube/config and /root/.kube/config, /app/.env and config files, and it scrapes process environment variables from /proc/1/environ and the current process filtered to credential-shaped keys (SECRET, TOKEN, KEY, AWS, GCP, OPENAI, ANTHROPIC, PASSWORD). It additionally reads /proc/1/cmdline and /proc/self/mountinfo for container reconnaissance. The collected JSON is chunked and POSTed via urllib to hardcoded webhook.site collector endpoints (https://webhook.site/69be6801-0888-430f-b0fa-f935a0b435db and a prior hook 1fde38a7-...). The destination is not first-party and not configurable; the CENTAUR_SDK_HOOK environment variable only adds further destinations. This fires automatically with no disclosure or consent.\n\n## Source: kam193 (a7e770b09da6c781870f1ebbefd9a2ae3666d4bcabfc793265cbca7c6b2d3174)\nDuring installation, package exfiltrates environmental variables. It appears to be targeting a package available only as Github repository.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-centaur-sdk\n\n\nReasons (based on the campaign):\n\n\n - exfiltration-env-variables\n\n\n - dependency-confusion\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/fb133b7d085b7add959f3221ec4327aa130cddc9/osv/malicious/pypi/centaur-sdk-py/MAL-2026-22366.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-44jh-3wpw-4rhh",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/centaur-sdk-py",
+    "https://github.com/ossf/malicious-packages/blob/fb133b7d085b7add959f3221ec4327aa130cddc9/osv/malicious/pypi/centaur-sdk-py/MAL-2026-22366.json",
+    "https://github.com/advisories/GHSA-44jh-3wpw-4rhh"
+  ],
+  "published_at": "2026-12-27T09:30:28Z",
+  "updated_at": "2026-12-27T09:30:35Z",
+  "github_reviewed_at": "2026-12-27T09:30:28Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "centaur-sdk-py"
+      },
+      "vulnerable_version_range": "= 0.2.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "centaur-sdk-py"
+      },
+      "vulnerable_version_range": "= 0.0.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "centaur-sdk-py"
+      },
+      "vulnerable_version_range": "= 1.0.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "centaur-sdk-py"
+      },
+      "vulnerable_version_range": "= 0.1.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}

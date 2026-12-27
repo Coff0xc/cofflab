@@ -1,0 +1,15 @@
+id: ghsa-advisory
+upstream: https://api.github.com/advisories/GHSA-44jh-3wpw-4rhh
+commit: n/a
+content_sha256: eba0283c62e44515f6a4b76db2d12b45cab29cd4680bec3df3f2db2d94c4ce3e
+collected: '2026-12-27'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：GHSA 惡意包通告快照核對吻合（type=malware、CWE-506、centaur-sdk-py = 0.2.1；centaur-sdk-py = 0.0.2；centaur-sdk-py = 1.0.2；centaur-sdk-py = 0.1.2）；已掃描常見密鑰格式，無命中；包代碼未收，永不執行。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory snapshot only; package code not included'
+dropped: []
+maturity: trigger
