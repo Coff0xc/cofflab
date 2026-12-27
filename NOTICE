@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4471 entries, 4562 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4501 entries, 4592 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -348,6 +348,9 @@ CVE-2013-3896
 CVE-2013-3897
   sources/microsoft-internet-explorer-cve-2013-3897  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-080
+CVE-2013-3900
+  sources/microsoft-windows-winverifytrust-signature-validation-3900  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-098
 CVE-2013-3906
   sources/microsoft-graphics-component-tiff-3906  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-096
@@ -606,6 +609,9 @@ CVE-2015-5477
 CVE-2015-6175
   sources/microsoft-ms15-135    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-135
+CVE-2015-7450
+  sources/ibm-apache-commons-collections-deserialization-7450  license unknown
+                                http://www-01.ibm.com/support/docview.wss?uid=swg21970575
 CVE-2015-7645
   sources/adobe-flash-player-rce-7645  license unknown
                                 https://github.com/advisories/GHSA-67j3-p5pq-jgr7
@@ -861,6 +867,9 @@ CVE-2017-1000253
 CVE-2017-1000353
   sources/jenkins-advisory-cve-2017-1000353  license unknown
                                 https://www.jenkins.io/security/advisory/2017-04-26/
+CVE-2017-1000486
+  sources/primefaces-weak-encryption-el-injection-1000486  license unknown
+                                https://github.com/primefaces/primefaces/issues/1152
 CVE-2017-10271
   sources/oracle-weblogic-wls-security-t3-rce-10271  license unknown
                                 https://www.oracle.com/security-alerts/cpuoct2017.html
@@ -882,6 +891,9 @@ CVE-2017-11826
 CVE-2017-11882
   sources/microsoft-office-memory-corruption-11882  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-11882
+CVE-2017-12149
+  sources/jboss-eap-http-invoker-deserialization-12149  license unknown
+                                https://access.redhat.com/errata/RHSA-2018:1607
 CVE-2017-12231
   sources/cisco-ios-nat-dos-12231  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20170927-nat
@@ -924,6 +936,9 @@ CVE-2017-15944
 CVE-2017-16651
   sources/roundcube-webmail-file-disclosure-16651  license unknown
                                 https://roundcube.net/news/2017/11/08/security-updates-1.3.3-1.2.7-and-1.1.10
+CVE-2017-17562
+  sources/embedthis-goahead-cgi-ld-preload-17562  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2017-17562
 CVE-2017-18362
   sources/kaseya-connectwise-manageditsync  license unknown
                                 https://helpdesk.kaseya.com/hc/en-gb/articles/360022495572-Connectwise-API-Vulnerability
@@ -1140,6 +1155,12 @@ CVE-2018-13374
 CVE-2018-13379
   sources/fortinet-fortios-ssl-vpn-traversal-13379  license unknown
                                 https://fortiguard.com/advisory/FG-IR-18-384
+CVE-2018-13382
+  sources/fortinet-fortios-sslvpn-improper-authorization-password-13382  license unknown
+                                https://fortiguard.com/advisory/FG-IR-18-389
+CVE-2018-13383
+  sources/fortinet-fortios-sslvpn-heap-overflow-13383  license unknown
+                                https://fortiguard.com/advisory/FG-IR-18-388
 CVE-2018-14558
   sources/tenda-ac7-ac9-ac10-command-injection-14558  license unknown
                                 https://github.com/advisories/GHSA-jh5j-w2c9-jcff
@@ -1152,6 +1173,9 @@ CVE-2018-14667
 CVE-2018-14839
   sources/lg-n1a1-nas-ghsa      license unknown
                                 https://github.com/advisories/GHSA-9h95-rv82-cwrc
+CVE-2018-14847
+  sources/mikrotik-routeros-winbox-traversal-14847  license unknown
+                                https://mikrotik.com/supportsec/winbox-vulnerability
 CVE-2018-14933
   sources/exploitdb-45070       license unknown
                                 https://www.exploit-db.com/exploits/45070/
@@ -1311,6 +1335,9 @@ CVE-2018-8653
 CVE-2018-9276
   sources/paessler-prtg-cve-2018-9276  license unknown
                                 https://www.paessler.com/prtg/history/prtg-18#18.2.39
+CVE-2019-0193
+  sources/apache-solr-dataimporthandler-dataconfig-0193  license unknown
+                                https://issues.apache.org/jira/browse/SOLR-13669
 CVE-2019-0211
   sources/apache-httpd-scoreboard-eop-0211  license unknown
                                 https://httpd.apache.org/security/vulnerabilities_24.html
@@ -1374,6 +1401,9 @@ CVE-2019-1003030
 CVE-2019-10068
   sources/kentico-xperience-hotfixes  license unknown
                                 https://devnet.kentico.com/download/hotfixes#securityBugs-v12
+CVE-2019-10149
+  sources/exim-recipient-address-validation-rce-10149  license unknown
+                                https://www.exim.org/static/doc/security/CVE-2019-10149.txt
 CVE-2019-1064
   sources/microsoft-windows-appx-deployment-service-cve-2019-1064  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1064
@@ -1383,6 +1413,9 @@ CVE-2019-1068
 CVE-2019-1069
   sources/microsoft-task-scheduler-cve-2019-1069  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1069
+CVE-2019-10758
+  sources/mongo-express-tobson-rce-10758  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2019-10758
 CVE-2019-11001
   sources/vdoo-reolink-cameras  license unknown
                                 https://www.vdoo.com/blog/working-with-the-community-%E2%80%93-significant-vulnerabilities-in-reolink-cameras/
@@ -1446,6 +1479,9 @@ CVE-2019-1315
 CVE-2019-1322
   sources/microsoft-windows-cve-2019-1322  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1322
+CVE-2019-13272
+  sources/linux-kernel-ptrace-cred-privesc-13272  license unknown
+                                https://cdn.kernel.org/pub/linux/kernel/v5.x/ChangeLog-5.1.17
 CVE-2019-13608
   sources/citrix-storefront-xxe-13608  license unknown
                                 https://support.citrix.com/article/CTX251988
@@ -1467,6 +1503,9 @@ CVE-2019-1405
 CVE-2019-1429
   sources/microsoft-ie-scripting-engine-rce-1429  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-1429
+CVE-2019-1458
+  sources/microsoft-windows-win32k-elevation-of-privilege-1458  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-1458
 CVE-2019-15107
   sources/webmin-security       license unknown
                                 https://webmin.com/security/
@@ -1476,6 +1515,9 @@ CVE-2019-15271
 CVE-2019-15752
   sources/docker-desktop-wincred-privesc-15752  license unknown
                                 https://docs.docker.com/desktop/previous-versions/2.x-windows/
+CVE-2019-1579
+  sources/palo-alto-pan-os-globalprotect-rce-1579  license unknown
+                                https://security.paloaltonetworks.com/CVE-2019-1579
 CVE-2019-15949
   sources/nagios-xi-getprofile-rce-15949  license unknown
                                 https://www.nagios.com/security-disclosures/nagios-xi/
@@ -1551,6 +1593,9 @@ CVE-2019-25782
 CVE-2019-2616
   sources/oracle-bi-publisher-cpuapr2019  license unknown
                                 https://www.oracle.com/security-alerts/cpuapr2019.html
+CVE-2019-2725
+  sources/oracle-weblogic-deserialization-rce-2725  license unknown
+                                https://www.oracle.com/security-alerts/alert-cve-2019-2725.html#AppendixFMW
 CVE-2019-3010
   sources/oracle-solaris-2019-10  license unknown
                                 http://www.oracle.com/technetwork/security-advisory/cpuoct2019-5072832.html
@@ -1605,6 +1650,9 @@ CVE-2019-7194
 CVE-2019-7195
   sources/qnap-nas-201911-25    license unknown
                                 https://www.qnap.com/zh-tw/security-advisory/nas-201911-25
+CVE-2019-7238
+  sources/sonatype-nexus-repository-manager-access-control-rce-7238  license unknown
+                                https://support.sonatype.com/hc/en-us/articles/360017310793-CVE-2019-7238-Nexus-Repository-Manager-3-Missing-Access-Controls-and-Remote-Code-Execution-February-5th-2019
 CVE-2019-7256
   sources/cisa-ics-advisory     license unknown
                                 https://www.cisa.gov/news-events/ics-advisories/icsa-24-065-01
@@ -1620,6 +1668,9 @@ CVE-2019-7481
 CVE-2019-7483
   sources/sonicwall-snwlid-2019-0018  license unknown
                                 https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2019-0018
+CVE-2019-7609
+  sources/elastic-kibana-timelion-code-execution-7609  license unknown
+                                https://discuss.elastic.co/t/elastic-stack-6-6-1-and-5-6-15-security-update/169077
 CVE-2019-8394
   sources/zoho-manageengine-servicedesk-plus-file-upload-8394  license unknown
                                 https://www.manageengine.com/products/service-desk/readme.html
@@ -1640,6 +1691,9 @@ CVE-2019-9082
                                 https://nvd.nist.gov/vuln/detail/CVE-2019-9082
 CVE-2019-9621
   sources/zimbra-advisory       license unknown
+                                https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
+CVE-2019-9670
+  sources/synacor-zimbra-autodiscover-xxe-9670  license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
 CVE-2019-9874
   sources/sitecore-kb0334035    license unknown
@@ -1731,6 +1785,9 @@ CVE-2020-10987
 CVE-2020-11023
   sources/jquery-ghsa-jpcq-cgw6-v4j6  license unknown
                                 https://github.com/jquery/jquery/security/advisories/GHSA-jpcq-cgw6-v4j6
+CVE-2020-11261
+  sources/qualcomm-snapdragon-kgsl-memory-corruption-11261  license unknown
+                                https://www.qualcomm.com/company/product-security/bulletins/january-2021-bulletin
 CVE-2020-1147
   sources/microsoft-dotnet-xml-deserialization-rce-1147  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1147
@@ -1746,6 +1803,9 @@ CVE-2020-11738
 CVE-2020-11899
   sources/treck-tcp-ip-ghsa-6r3w-c7h6-wfhg  license unknown
                                 https://github.com/advisories/GHSA-6r3w-c7h6-wfhg
+CVE-2020-11978
+  sources/apache-airflow-example-dag-command-injection-11978  license unknown
+                                https://lists.apache.org/thread.html/r7255cf0be3566f23a768e2a04b40fb09e52fcd1872695428ba9afe91%40%3Cusers.airflow.apache.org%3E
 CVE-2020-12271
   sources/sophos-xg-sfos-sql-injection-12271  license unknown
                                 https://news.sophos.com/en-us/2020/04/26/asnarok/
@@ -1758,9 +1818,15 @@ CVE-2020-12812
 CVE-2020-1350
   sources/microsoft-windows-dns-server-sigred-1350  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1350
+CVE-2020-13671
+  sources/drupal-core-unrestricted-upload-13671  license unknown
+                                https://www.drupal.org/sa-core-2020-012
 CVE-2020-1380
   sources/microsoft-internet-explorer-scripting-engine-1380  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1380
+CVE-2020-13927
+  sources/apache-airflow-experimental-api-auth-bypass-13927  license unknown
+                                https://lists.apache.org/thread.html/r23a81b247aa346ff193670be565b2b8ea4b17ddbc7a35fc099c1aadd%40%3Cdev.airflow.apache.org%3E
 CVE-2020-13965
   sources/roundcube-advisory    license unknown
                                 https://roundcube.net/news/2020/06/02/security-updates-1.4.5-and-1.3.12
@@ -1776,6 +1842,9 @@ CVE-2020-1472
 CVE-2020-14750
   sources/oracle-weblogic-console-rce-14750  license unknown
                                 https://www.oracle.com/security-alerts/alert-cve-2020-14750.html
+CVE-2020-14864
+  sources/oracle-business-intelligence-path-traversal-14864  license unknown
+                                https://www.oracle.com/security-alerts/cpuoct2020.html
 CVE-2020-14871
   sources/oracle-solaris-pam-takeover-14871  license unknown
                                 https://www.oracle.com/security-alerts/cpuoct2020.html
@@ -1821,6 +1890,9 @@ CVE-2020-17087
 CVE-2020-17144
   sources/microsoft-exchange-rce-17144  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-17144
+CVE-2020-17463
+  sources/fuel-cms-col-parameter-sql-injection-17463  license unknown
+                                https://github.com/daylightstudio/FUEL-CMS/releases/tag/1.4.8
 CVE-2020-17496
   sources/vbulletin-widget-rce-17496  license unknown
                                 https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4445227-vbulletin-5-6-0-5-6-1-5-6-2-security-patch
@@ -1995,6 +2067,9 @@ CVE-2020-6287
 CVE-2020-6418
   sources/google-chrome-v8-type-confusion-6418  license unknown
                                 https://chromereleases.googleblog.com/2020/02/stable-channel-update-for-desktop_24.html
+CVE-2020-6572
+  sources/google-chrome-media-use-after-free-6572  license unknown
+                                https://chromereleases.googleblog.com/2020/04/stable-channel-update-for-desktop_7.html
 CVE-2020-6819
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -2049,6 +2124,9 @@ CVE-2020-8655
 CVE-2020-8657
   sources/eyesofnetwork-hardcoded-api-key-8657  license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2020-8657
+CVE-2020-8816
+  sources/pi-hole-web-dhcp-static-lease-rce-8816  license unknown
+                                https://github.com/pi-hole/AdminLTE/releases/tag/v4.3.3
 CVE-2020-9054
   sources/zyxel-nas-firewall-rce  license unknown
                                 https://www.zyxel.com/support/remote-code-execution-vulnerability-of-NAS-products.shtml
@@ -2304,9 +2382,18 @@ CVE-2021-26829
 CVE-2021-26855
   sources/microsoft-exchange-ssrf-auth-bypass-26855  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-26855
+CVE-2021-26857
+  sources/microsoft-exchange-deserialization-rce-26857  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-26857
+CVE-2021-26858
+  sources/microsoft-exchange-arbitrary-file-write-26858  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-26858
 CVE-2021-27059
   sources/microsoft-msrc-office-27059  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-27059
+CVE-2021-27065
+  sources/microsoft-exchange-path-traversal-file-write-27065  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-27065
 CVE-2021-27085
   sources/microsoft-msrc-ie-27085  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-27085
@@ -2511,6 +2598,9 @@ CVE-2021-34486
 CVE-2021-34523
   sources/microsoft-msrc-exchange-powershell-34523  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34523
+CVE-2021-34527
+  sources/windows-print-spooler-printnightmare-34527  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34527
 CVE-2021-3493
   sources/canonical-usn-4917-1  license unknown
                                 https://ubuntu.com/security/notices/USN-4917-1

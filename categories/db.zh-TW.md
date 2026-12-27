@@ -1,8 +1,8 @@
-# 資料庫（78）
+# 資料庫（80）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (78)
+### 資料庫 (80)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -84,3 +84,5 @@
 | [CVE-2020-1956](../entries/2020/000000/CVE-2020-1956) 🔥 📄 | Apache Kylin | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 3.1 8.8 (GHSA); 2.0 9.0 (Primary) | Apache Kylin 2.3.0 至 2.3.2、2.4.0 至 2.4.1、2.5.0 至 2.5.2、2.6.0 至 2.6.5、3.0.0-alpha、3.0.0-alpha2、3.0.0-beta、3.0.0、3.0.1 | Apache Kylin 3.0.2（3.0 分支）、2.6.6（2.6 分支） |
 | [CVE-2015-1427](../entries/2015/000000/CVE-2015-1427) 🔥 📄 | Elasticsearch | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary) | NVD／GHSA 口徑為 Elasticsearch 1.3.8 之前及 1.4.x 於 1.4.3 之前，GHSA Maven 口徑為 <=1.3.7 與 >=1.4.0、<=1.4.2；NVD CPE 口徑為 elasticsearch <1.3.8、1.4.0–<1.4.3，另列 Red Hat Fuse 1.0.0（衝突並列，不合併） | Elasticsearch 1.3.8（1.3 分支）、1.4.3（1.4 分支）（NVD／GHSA 明載；廠商發布文正文抓不到，未直核） |
 | [CVE-2019-17558](../entries/2019/010000/CVE-2019-17558) 🔥 📄 | Apache Solr | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 4.6 (NVD Primary); 3.1 7.5 (GHSA) | Apache Solr 5.0.0 至 8.3.1（CVE 記錄口徑）；NVD CPE 分段為 5.0.0 至 7.7.3 之前與 8.0.0 至 8.4.0 之前，兩口徑並列。 | Solr 8.4（移除 params resource loader，configset 模板僅限 trusted）；NVD 界限另指 7.x 線 7.7.3，GHSA／OSV 口徑指首個修復版 8.4.0，衝突並列不裁決。 |
+| [CVE-2019-0193](../entries/2019/000000/CVE-2019-0193) 🔥 📄 | Solr (DataImportHandler) | 3.1 7.2 (NVD Primary); 3.1 7.2 (CISA-ADP (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 7.2 (GHSA) | 衝突並列：GHSA vulnerable <8.2.0（org.apache.solr:solr-core）；NVD CPE 為 Solr versionEndExcluding=7.7.3 及 8.1.0–8.1.2，另列 Debian Linux 8.0／9.0。 | 8.2.0 或以後，預設安全（廠商原文直讀）；NVD CPE 界限另暗示 7.7.3，並列不裁決。 |
+| [CVE-2019-10758](../entries/2019/010000/CVE-2019-10758) 🔥 📄 | mongo-express | 3.1 9.9 (NVD Primary); 3.1 9.9 (CISA-ADP (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 9.9 (GHSA) | mongo-express <0.54.0（NVD CPE versionEndExcluding=0.54.0、GHSA <0.54.0 一致）；驗證前提衝突並列：CVSS PR:L（需低權限登入）與旁證一說未驗證可利用。 | 0.54.0 或以後（GHSA first_patched_version；旁證 Snyk 稱升級至 0.54.0 或更高）。 |

@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1375）
+# 運行環境 / 框架 / 瀏覽器（1381）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1375)
+### 運行環境 / 框架 / 瀏覽器 (1381)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1381,3 +1381,9 @@
 | [CVE-2020-2555](../entries/2020/000000/CVE-2020-2555) 🔥 📄 | Coherence (Fusion Middleware) | 3.1 9.8 (NVD Primary); 3.0 9.8 (Oracle (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Coherence 3.7.1.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0（廠商原文與 NVD 一致）；NVD CPE 另列多個內嵌 Coherence 產品，並列。 | inconclusive（無單一修復版號）；套用 2020 年 1 月 Critical Patch Update 修補，修補文件在 My Oracle Support 須登入未直讀。 |
 | [CVE-2020-3950](../entries/2020/000000/CVE-2020-3950) 🔥 📄 | Fusion / VMRC / Horizon Client for Mac | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.1 7.8 (GHSA) | Fusion 11.x、VMRC for Mac 11.x 及更早、Horizon Client for Mac 5.x 及更早（廠商 Response Matrix 直讀）；NVD 界限 Fusion 11.5.2 以前等，並列。 | inconclusive（多產品並列，廠商直讀）：Fusion 11.5.3 完整修復（11.5.2 須另套 KB78294），VMRC for Mac 11.0.1，Horizon Client for Mac 5.4.0；與 NVD 界限口徑衝突並列。 |
 | [CVE-2020-6418](../entries/2020/000000/CVE-2020-6418) 🔥 📄 | Chrome (V8) | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Chrome 80.0.3987.122 以前（NVD CPE）；旁證另列受影響 Chrome 60–80 及 Debian 9／10、Fedora 30／31、RHEL 6 套件，並列。 | 80.0.3987.122 或以後（旁證引廠商原文）。 |
+| [CVE-2015-7450](../entries/2015/000000/CVE-2015-7450) 🔥 📄 | WebSphere Application Server and other IBM products | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 10.0 (NVD Primary); 3.0 9.8 (GHSA) | NVD CPE 列 Sterling B2B Integrator 5.2、Sterling Integrator 5.1、Tivoli Common Reporting 2.1–3.1.2.1、Watson Content Analytics 3.0–3.0.0.6／3.5–3.5.0.3、Watson Explorer 10.0–10.0.0.2／11.0、WebSphere Application Server 7.0.0.0／8.0.0.0／8.5；IBM 原文 WebSphere 範圍 8.5／8.5.5 Traditional 與 Liberty、8.0、7.0，7.0 以前與 IBM HTTP Server 不受影響，並列。 | inconclusive（無單一版號，多產品多分支）：WebSphere 依 IBM 原文升級 jars／Fix Pack 至 17.0.0.4、8.5.5.8、8.0.0.12、7.0.0.41 或以後（或套 Interim Fix PI52103，依分支）；其他 IBM 產品修復版號無公開資料（通告未逐一直讀，不編造）。 |
+| [CVE-2017-1000486](../entries/2017/1000000/CVE-2017-1000486) 🔥 📄 | PrimeFaces | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.0 9.8 (GHSA) | PrimeFaces 4.0–4.0.24、5.0–<5.2.21、5.3–<5.3.8（NVD CPE）；NVD 描述僅稱 5.x，並列。 | inconclusive（無單一版號）：4.0.25、5.2.21、5.3.8（廠商 issue 標籤與 CPE 上界推定；維護者留言另建議移至 6.0 或更高，並列）。 |
+| [CVE-2017-12149](../entries/2017/010000/CVE-2017-12149) 🔥 📄 | JBoss Enterprise Application Platform 5 (HTTP Invoker) | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.0 9.8 (GHSA) | JBoss EAP 5.0.0／5.0.1／5.1.0／5.1.1／5.1.2／5.2.0／5.2.1／5.2.2 及 text-only（NVD CPE）；旁證引 Red Hat CVE 頁稱 EAP 6／7 未出貨 http invoker、不受影響，並列。 | RHSA-2018:1607 更新 jbossas-5.2.0-24.ep5（el5／el6，廠商原文直讀）；RHSA-2018:1608 為 text-only 通告（旁證同日）。 |
+| [CVE-2019-2725](../entries/2019/000000/CVE-2019-2725) 🔥 📄 | WebLogic Server (Web Services) | 3.1 9.8 (NVD Primary); 3.0 7.5 (Oracle (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Oracle WebLogic Server 10.3.6.0、12.1.3.0（廠商原文直讀，版本尾數與 NVD 之 10.3.6.0.0／12.1.3.0.0 並列）；NVD CPE 另列 Agile PLM、Communications Converged Application Server、PeopleSoft PeopleTools、VirtualBox 等 18 筆（疑為同批 CPU 其他條目混入），與廠商 Security Alert 口徑並列不裁決；廠商另稱未受支援之舊版很可能亦受影響。 | inconclusive（無公開資料之單一修復版號，修復經 Security Alert 補丁、Patch Availability Document 於 My Oracle Support）。 |
+| [CVE-2019-7238](../entries/2019/000000/CVE-2019-7238) 🔥 📄 | Nexus Repository Manager 3 | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.0 9.8 (GHSA) | Nexus Repository Manager 3.15.0 以前（NVD 描述；CPE 3.0.0–<3.15.0）；旁證廠商範圍 3.6.2 至 3.14.0（含）OSS／Pro、2.x 不受影響，並列。 | 3.15.0 或以後（NVD 上界；旁證一致）。 |
+| [CVE-2020-6572](../entries/2020/000000/CVE-2020-6572) 🔥 📄 | Chrome (Media) | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.3 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome 81.0.4044.92 以前（NVD 描述與 CPE <81.0.4044.92，下限無公開資料）；旁證稱 Windows／Mac／Linux desktop 版。 | 81.0.4044.92（NVD 描述界限與旁證）。 |

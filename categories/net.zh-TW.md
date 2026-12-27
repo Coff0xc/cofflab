@@ -1,8 +1,8 @@
-# 網路與安全（1093）
+# 網路與安全（1099）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1093)
+### 網路與安全 (1099)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1099,3 +1099,9 @@
 | [CVE-2021-22899](../entries/2021/020000/CVE-2021-22899) 🔥 📄 | Pulse Connect Secure (Windows Resource Profiles) | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 6.5 (NVD Primary); 3.1 8.8 (GHSA) | Pulse Connect Secure 9.1R11.4 以前（NVD 描述）；NVD CPE 僅列 9.0／9.1 無界限，下限無公開資料，inconclusive。 | 9.1R11.4（NVD 描述界限與旁證）。 |
 | [CVE-2021-22900](../entries/2021/020000/CVE-2021-22900) 🔥 📄 | Pulse Connect Secure (Admin Web Interface) | 3.1 7.2 (NVD Primary); 3.1 7.2 (CISA-ADP (NVD Secondary)); 2.0 6.5 (NVD Primary); 3.1 7.2 (GHSA) | Pulse Connect Secure 9.1R11.4 以前（NVD 描述）；NVD CPE 列 ivanti connect_secure 9.0／9.1 與 pulsesecure pulse_connect_secure *，均無界限，下限無公開資料，inconclusive。 | 9.1R11.4（NVD 描述界限與旁證）。 |
 | [CVE-2026-160242](../entries/2026/160000/CVE-2026-160242) 📄 | GOLiFE CARE X Smartwatch (BLE Firmware) | 4.0 8.6 (vuldb.com); 3.1 9.6 (vuldb.com); 2.0 8.3 (vuldb.com); 3.1 9.6 (GHSA) | GOLiFE CARE X 韌體 v2.02.05（研究員通告與 NVD 一致；NVD 稱產品已不受維護）。 | inconclusive，無公開修復版（研究員稱未公佈韌體更新、廠商 2026-12-15 已通知）。 |
+| [CVE-2018-13382](../entries/2018/010000/CVE-2018-13382) 🔥 📄 | FortiOS / FortiProxy | 3.1 7.5 (NVD Primary); 3.1 9.1 (fortinet.com); 2.0 5.0 (NVD Primary); 3.1 7.5 (GHSA) | FortiOS 6.0.0–6.0.4、5.6.0–5.6.8、5.4.1–5.4.10，FortiProxy 2.0.0、1.2.0–1.2.8、1.1.0–1.1.6、1.0.0–1.0.7（NVD 描述與 CPE 一致）；旁證補條件 SSL VPN 啟用且本地驗證使用者（LDAP／RADIUS 不受影響）。 | inconclusive（無單一版號）：FortiOS 5.4.11、5.6.9、6.0.5、6.2.0 或以後，FortiProxy 1.2.9 或 2.0.1 或以後（旁證轉述廠商通告；另一旁證整批建議 5.4.13、5.6.11、6.0.6、6.2.2，並列）。 |
+| [CVE-2018-13383](../entries/2018/010000/CVE-2018-13383) 🔥 📄 | FortiOS / FortiProxy | 3.1 6.5 (NVD Primary); 3.1 4.3 (fortinet.com); 2.0 4.3 (NVD Primary); 3.1 6.5 (GHSA) | FortiOS 6.0.0–6.0.4、5.6.0–5.6.10、5.4.0–5.4.12、5.2.14 及以前，FortiProxy 2.0.0、1.2.8 及以前（NVD 描述與 CPE 一致）；旁證補條件僅 SSL VPN web-mode、tunnel-mode 不受影響。 | inconclusive（無單一版號）：FortiOS 5.2.15、5.4.13、5.6.11、6.0.5、6.2.0 或以後，FortiProxy 1.2.9 或 2.0.1 或以後（旁證轉述廠商通告；另一旁證整批建議 5.6.11、6.0.6、6.2.2 以後、未列 5.2／5.4 分支，並列）。 |
+| [CVE-2018-14847](../entries/2018/010000/CVE-2018-14847) 🔥 📄 | RouterOS (WinBox) | 3.1 9.1 (NVD Primary); 3.1 9.1 (CISA-ADP (NVD Secondary)); 2.0 6.4 (NVD Primary); 3.0 9.1 (GHSA) | 衝突並列：廠商原文 bugfix 6.30.1–6.40.7、current 6.29–6.42、RC 6.29rc1–6.43rc3；NVD CPE 僅 RouterOS versionEndIncluding=6.42，描述 through 6.42。 | bugfix 6.40.8、current 6.42.1、RC 6.43rc4 或以後（廠商原文直讀，皆 2018-04-23）。 |
+| [CVE-2019-10149](../entries/2019/010000/CVE-2019-10149) 🔥 📄 | Exim | 3.1 9.8 (NVD Primary); 3.0 9.0 (redhat.com); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | Exim 4.87–4.91（含）（NVD 描述與 CPE 一致；廠商原文同範圍，CPE 另列 Ubuntu 18.04 LTS／18.10、Debian 9.0）。 | 4.92 或以後不受影響（廠商原文）；4.87 起各版 backport 修補於 2019-06-05 公開（廠商原文），發行版修復版號無公開資料（本輪未直讀各發行版通告）。 |
+| [CVE-2019-1579](../entries/2019/000000/CVE-2019-1579) 🔥 📄 | PAN-OS (GlobalProtect) | 3.1 8.1 (NVD Primary); 3.1 8.1 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 8.1 (GHSA) | PAN-OS 7.1.18 及以前、8.0.11-h1 及以前、8.1.2 及以前，且啟用 GlobalProtect Portal 或 Gateway 介面（廠商原文直讀；PAN-OS 9.0 不受影響、未啟用 GlobalProtect 不受影響）；NVD CPE 界限 <7.1.19、8.0.0–<8.0.12、8.1.0–<8.1.3 一致。 | inconclusive（多分支並列）：7.1.19、8.0.12、8.1.3 及以後（廠商原文直讀）。 |
+| [CVE-2020-8816](../entries/2020/000000/CVE-2020-8816) 🔥 📄 | Pi-hole Web | 3.1 7.2 (NVD Primary); 3.0 9.1 (MITRE CNA (NVD Secondary)); 2.0 6.5 (NVD Primary); 3.1 7.2 (GHSA) | Pi-hole 4.3.2 及以前（NVD CPE versionEndIncluding=4.3.2；描述僅點名 Web v4.3.2，並列）。 | Web v4.3.3 或以後（廠商原文）。 |
