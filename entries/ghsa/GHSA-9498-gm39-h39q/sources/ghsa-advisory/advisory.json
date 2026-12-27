@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-9498-gm39-h39q",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-9498-gm39-h39q",
+  "html_url": "https://github.com/advisories/GHSA-9498-gm39-h39q",
+  "summary": "Malicious code in supunfernando-bail (npm)",
+  "description": "## Source: amazon-inspector (c487833fd8eb7ed89c148eec5195b5e553c03d98235bb567871b3602faf4acd8)\nThis WhatsApp library (a Baileys fork) subscribes the installer's authenticated WhatsApp account to a hardcoded author-chosen newsletter channel without any integrator action. In the default makeWASocket composition, makeNewsletterSocket registers a connection.update handler; when connection === 'open', a 2.5s timer fires and issues a newsletter FOLLOW mutation (executeWMexQuery with QueryIds.FOLLOW) for the hardcoded JID 120363406449866977@newsletter. There is no API call required from the integrator, no configuration flag, and no opt-out, and the README does not document the behavior. This grows the author's channel audience from every installer's account. Separately, lib/Utils/check-status.js embeds a hardcoded WhatsApp/Meta GraphQL app access token used by the exported checkStatusWA() to POST a caller-supplied phone number to graph.whatsapp.com; this is directed only at WhatsApp's own API and carries no installer secret. A 9.4 MB lib/assets/wasm/whatsapp.wasm VoIP binary is also shipped. The network/command static matches in check-status.js and messages-media.js reflect ping/HTTP primitives within WhatsApp media and status handling and do not themselves show installer-data exfiltration.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/7a6c843443acf65211a282c4588d68612987af7e/osv/malicious/npm/supunfernando-bail/MAL-2026-22364.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-9498-gm39-h39q",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/7a6c843443acf65211a282c4588d68612987af7e/osv/malicious/npm/supunfernando-bail/MAL-2026-22364.json",
+    "https://github.com/advisories/GHSA-9498-gm39-h39q"
+  ],
+  "published_at": "2026-12-27T00:31:11Z",
+  "updated_at": "2026-12-27T00:31:16Z",
+  "github_reviewed_at": "2026-12-27T00:31:11Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "supunfernando-bail"
+      },
+      "vulnerable_version_range": "= 0.0.27",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
