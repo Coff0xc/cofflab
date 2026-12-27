@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4192 entries, 4283 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4204 entries, 4295 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1791,18 +1791,54 @@ CVE-2021-27877
 CVE-2021-27878
   sources/veritas-vts21-001-advisory  license unknown
                                 https://www.veritas.com/support/en_US/security/VTS21-001
+CVE-2021-28310
+  sources/microsoft-msrc-win32k-28310  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-28310
 CVE-2021-28550
   sources/adobe-acrobat-reader-apsb21-29  license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb21-29.html
+CVE-2021-28663
+  sources/arm-mali-gpu-28663    license unknown
+                                https://github.com/advisories/GHSA-2rc2-892p-6hc2
+CVE-2021-28664
+  sources/arm-mali-gpu-28664    license unknown
+                                https://github.com/advisories/GHSA-w62f-9gm7-596f
 CVE-2021-28799
   sources/qnap-qsa-21-13        license unknown
                                 https://www.qnap.com/en/security-advisory/QSA-21-13
 CVE-2021-29256
   sources/arm-mali-gpu-advisory  license unknown
                                 https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities
+CVE-2021-30116
+  sources/kaseya-vsa-30116      license unknown
+                                https://helpdesk.kaseya.com/hc/en-gb/articles/4403440684689-Important-Notice-July-2nd-2021
 CVE-2021-30533
   sources/google-chrome-releases-cve-2021-30533  license unknown
                                 https://chromereleases.googleblog.com/2021/05/stable-channel-update-for-desktop_25.html
+CVE-2021-30551
+  sources/google-chrome-v8-30551  license unknown
+                                https://chromereleases.googleblog.com/2021/06/stable-channel-update-for-desktop.html
+CVE-2021-30554
+  sources/google-chrome-webgl-30554  license unknown
+                                https://chromereleases.googleblog.com/2021/06/stable-channel-update-for-desktop_17.html
+CVE-2021-30563
+  sources/google-chrome-v8-30563  license unknown
+                                https://chromereleases.googleblog.com/2021/07/stable-channel-update-for-desktop.html
+CVE-2021-30632
+  sources/google-chrome-v8-30632  license unknown
+                                https://chromereleases.googleblog.com/2021/09/stable-channel-update-for-desktop.html
+CVE-2021-30633
+  sources/google-chrome-indexed-db-api-30633  license unknown
+                                https://chromereleases.googleblog.com/2021/09/stable-channel-update-for-desktop.html
+CVE-2021-30657
+  sources/apple-macos-30657     license unknown
+                                https://support.apple.com/en-us/HT212325
+CVE-2021-30661
+  sources/apple-webkit-30661    license unknown
+                                https://support.apple.com/en-us/HT212317
+CVE-2021-30663
+  sources/apple-webkit-30663    license unknown
+                                https://support.apple.com/en-us/HT212335
 CVE-2021-30762
   sources/apple-webkit-ht212548  license unknown
                                 https://support.apple.com/en-us/HT212548

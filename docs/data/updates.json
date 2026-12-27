@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-27T04:57:47Z",
+  "generated": "2026-12-27T05:50:13Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -10173,9 +10173,94 @@
         "CVE-2021-22005",
         "CVE-2021-23874",
         "CVE-2021-27562",
-        "CVE-2026-132566"
+        "CVE-2026-132566",
+        "CVE-2021-30551",
+        "CVE-2021-30554",
+        "CVE-2021-30563",
+        "CVE-2021-30632",
+        "CVE-2021-30633",
+        "CVE-2021-30661",
+        "CVE-2021-30663",
+        "CVE-2021-28310",
+        "CVE-2021-28663",
+        "CVE-2021-28664",
+        "CVE-2021-30116",
+        "CVE-2021-30657"
       ],
-      "state_flipped": [],
+      "state_flipped": [
+        {
+          "id": "CVE-2021-30551",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-30554",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-30563",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-30632",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-30633",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-30661",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-30663",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-28310",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-28663",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-28664",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-30116",
+          "fields": [
+            "in_the_wild"
+          ]
+        },
+        {
+          "id": "CVE-2021-30657",
+          "fields": [
+            "in_the_wild"
+          ]
+        }
+      ],
       "new_kev": []
     }
   ]

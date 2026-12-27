@@ -1,8 +1,8 @@
-# OS / System / DevOps (601)
+# OS / System / DevOps (606)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (601)
+### OS / System / DevOps (606)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -607,3 +607,8 @@
 | [CVE-2021-23874](../entries/2021/020000/CVE-2021-23874) 🔥 📄 | Total Protection | 3.1 7.8 (NVD Primary); 3.1 8.2 (NVD Secondary); 2.0 4.6 (NVD Primary); 3.1 7.8 (GHSA) | Total Protection 16.0.30 之前版本。 | 16.0.30 或更高版本。 |
 | [CVE-2021-27562](../entries/2021/020000/CVE-2021-27562) 🔥 📄 | Trusted Firmware-M | 3.1 5.5 (NVD Primary); 3.1 5.5 (NVD Secondary); 3.1 5.5 (GHSA) | 廠商口徑：TF-M v1.2 及之前全部版本，限 IPC Model on Armv8-M 組態（Library model 不受影響）。 | 修復 commit e212ea1637a66255b44d0e7c19ebe9786ab56ccb（通告未給修復版本號，版本口徑 inconclusive）。 |
 | [CVE-2026-132566](../entries/2026/130000/CVE-2026-132566) 📄 | Windows Kerberos | 3.1 9.8 (Microsoft (NVD Secondary)) | CNA 口徑：Windows 10 1607／Server 2016 <10.0.14393.9782、1809／Server 2019 <10.0.17763.9623、21H2 <10.0.19044.7940、22H2 <10.0.19045.7940；Windows 11 24H2 <10.0.26100.10248、25H2 <10.0.26200.10248、26H1 <10.0.28000.3779、26H2 <10.0.26300.10248；Server 2022 <10.0.20348.6016、Server 2025（含 Core）<10.0.26100.34029。 | 2026-12 累積更新（各分支修復 build 見影響版本上界，如 Server 2022 10.0.20348.6016）。 |
+| [CVE-2021-28310](../entries/2021/020000/CVE-2021-28310) 🔥 📄 | Windows Win32k | 3.1 7.8 (Microsoft (NVD Secondary)); 3.1 7.8 (NVD Secondary); 2.0 4.6 (NVD Primary); 3.1 7.8 (GHSA) | MSRC 口徑：Windows 10 1803／1809／1909／2004／20H2 與 Windows Server 2019 等（逐產品清單見 MSRC 通告）。 | 2021-04 累積更新（依作業系統分 KB5001330／KB5001337／KB5001339／KB5001342 等）。 |
+| [CVE-2021-28663](../entries/2021/020000/CVE-2021-28663) 🔥 📄 | Arm Mali GPU Kernel Driver | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 9.0 (NVD Primary); 3.1 8.8 (GHSA) | NVD／GHSA 口徑：Mali Bifrost r0p0–r28p0（r29p0 前）、Valhall r19p0–r28p0（r29p0 前）、Midgard r4p0–r30p0。 | Bifrost／Valhall r29p0（Midgard 修復版號無公開資料，inconclusive；廠商通告頁 curl 回 403，引用核實）。 |
+| [CVE-2021-28664](../entries/2021/020000/CVE-2021-28664) 🔥 📄 | Arm Mali GPU Kernel Driver | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 9.0 (NVD Primary); 3.1 8.8 (GHSA) | NVD／GHSA 口徑：Mali Bifrost r0p0–r29p0（r30p0 前）、Valhall r19p0–r29p0（r30p0 前）、Midgard r8p0–r30p0（r31p0 前）。 | Bifrost／Valhall r30p0、Midgard r31p0（廠商通告頁 curl 回 403，引用核實）。 |
+| [CVE-2021-30116](../entries/2021/030000/CVE-2021-30116) 🔥 📄 | Kaseya VSA | 3.1 9.8 (NVD Primary); 3.1 10.0 (MITRE (NVD Secondary)); 3.1 9.8 (GHSA) | NVD 口徑：Kaseya VSA 9.5.7 前（on-premise 預設下載頁 dl.asp 可取得用戶端安裝檔，產生的 KaseyaD.ini 含憑證資訊）。 | 9.5.7（廠商 Important Notice 口徑，廠商頁 curl 核實載 9.5.7）。 |
+| [CVE-2021-30657](../entries/2021/030000/CVE-2021-30657) 🔥 📄 | macOS | 3.1 5.5 (NVD Primary); 3.1 5.5 (NVD Secondary); 2.0 4.3 (NVD Primary); 3.1 5.5 (GHSA) | 廠商口徑：macOS Big Sur 11.3 前、Security Update 2021-002 Catalina 前（受影響下界無公開資料，inconclusive）。 | macOS Big Sur 11.3、Security Update 2021-002 Catalina（廠商 HT212325／HT212326 口徑）。 |

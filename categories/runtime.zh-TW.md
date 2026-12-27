@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1307）
+# 運行環境 / 框架 / 瀏覽器（1314）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1307)
+### 運行環境 / 框架 / 瀏覽器 (1314)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1313,3 +1313,10 @@
 | [CVE-2021-26411](../entries/2021/020000/CVE-2021-26411) 🔥 📄 | Internet Explorer | 3.1 8.8 (Microsoft (NVD Secondary)); 3.1 8.8 (NVD Secondary) | MSRC 口徑：IE 9 on Windows Server 2008 SP2；IE 11 on Windows 7 SP1／Server 2008 R2 SP1／Server 2012／8.1／RT 8.1／Server 2012 R2／Windows 10（1507–20H2）／Server 2016／Server 2019；EdgeHTML 版 Edge on Windows 10（1507–20H2）／Server 2016。 | 2021-03 累積更新（依作業系統分 KB5000844／KB5000841／KB5000847／KB5000848／KB5000800／KB5000803／KB5000807／KB5000809／KB5000822／KB5000808／KB5000802）。 |
 | [CVE-2021-27059](../entries/2021/020000/CVE-2021-27059) 🔥 📄 | Microsoft Office | 3.1 7.6 (Microsoft (NVD Secondary)); 3.1 7.6 (GHSA) | MSRC 口徑：Office 2010 SP2、Office 2013 SP1、Office 2013 RT SP1、Office 2016（32/64 位）。 | KB4504703（Office 2010）、KB4493228（Office 2013）、KB4493225（Office 2016），2021-03 發布。 |
 | [CVE-2021-27085](../entries/2021/020000/CVE-2021-27085) 🔥 📄 | Internet Explorer 11 | 3.1 8.8 (Microsoft (NVD Secondary)); 3.1 8.8 (NVD Secondary); 3.1 8.8 (GHSA) | MSRC 口徑：IE 11 on Windows 10 1803／1809／1909／2004／20H2 及 Windows Server 2019。 | KB5000809（1803）、KB5000822（Server 2019／1809）、KB5000808（1909）、KB5000802（2004／20H2），2021-03 發布。 |
+| [CVE-2021-30551](../entries/2021/030000/CVE-2021-30551) 🔥 📄 | Chrome | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome <91.0.4472.101（CNA lessThan 口徑，NVD 描述一致）。 | 91.0.4472.101（廠商 Stable Channel Update 口徑）。 |
+| [CVE-2021-30554](../entries/2021/030000/CVE-2021-30554) 🔥 📄 | Chrome | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome <91.0.4472.114（CNA lessThan 口徑，NVD 描述一致）。 | 91.0.4472.114（廠商 Stable Channel Update 口徑）。 |
+| [CVE-2021-30563](../entries/2021/030000/CVE-2021-30563) 🔥 📄 | Chrome | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome <91.0.4472.164（CNA lessThan 口徑，NVD 描述一致）。 | 91.0.4472.164（廠商 Stable Channel Update 口徑）。 |
+| [CVE-2021-30632](../entries/2021/030000/CVE-2021-30632) 🔥 📄 | Chrome | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome <93.0.4577.82（CNA lessThan 口徑，NVD 描述一致）。 | 93.0.4577.82（廠商 Stable Channel Update 口徑）。 |
+| [CVE-2021-30633](../entries/2021/030000/CVE-2021-30633) 🔥 📄 | Chrome | 3.1 9.6 (NVD Primary); 3.1 9.6 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 9.6 (GHSA) | Google Chrome <93.0.4577.82（CNA lessThan 口徑，NVD 描述一致）。 | 93.0.4577.82（廠商 Stable Channel Update 口徑）。 |
+| [CVE-2021-30661](../entries/2021/030000/CVE-2021-30661) 🔥 📄 | WebKit | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | 廠商口徑：Safari 14.1 前、iOS 12.5.3／14.5 前、iPadOS 14.5 前、watchOS 7.4 前、tvOS 14.5 前、macOS Big Sur 11.3 前。 | Safari 14.1、iOS 12.5.3、iOS／iPadOS 14.5、watchOS 7.4、tvOS 14.5、macOS Big Sur 11.3（廠商 HT212317 等口徑）。 |
+| [CVE-2021-30663](../entries/2021/030000/CVE-2021-30663) 🔥 📄 | WebKit | 3.1 8.8 (NVD Primary); 3.1 7.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | 廠商口徑：iOS／iPadOS 14.5.1 前、tvOS 14.6 前、iOS 12.5.3 前、Safari 14.1.1 前、macOS Big Sur 11.3.1 前。 | iOS／iPadOS 14.5.1、tvOS 14.6、iOS 12.5.3、Safari 14.1.1、macOS Big Sur 11.3.1（廠商 HT212335 等口徑）。 |
