@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1285）
+# 運行環境 / 框架 / 瀏覽器（1293）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1285)
+### 運行環境 / 框架 / 瀏覽器 (1293)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1291,3 +1291,11 @@
 | [CVE-2019-0752](../entries/2019/000000/CVE-2019-0752) 🔥 📄 | Internet Explorer | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 2.0 7.6 (Primary); 3.0 7.5 (GHSA); 3.0 7.5 (Microsoft); 3.0 6.4 (Microsoft) | 廠商口徑為 Internet Explorer 11（Windows 7 SP1、Windows 8.1、Windows RT 8.1、Windows 10 1507/1607/1703/1709/1803/1809、Windows Server 2008 R2 SP1、2012 R2、2016、2019 平臺）與 Internet Explorer 10（Windows Server 2012 平臺），共 25 項 affectedProduct；NVD 描述未列版本，NVD CPE 口徑為 internet_explorer 11 與 10（vulnerable true），平臺 Windows 逐項列作 vulnerable false；GHSA 未列版本範圍 | 2019 年 4 月安全更新，逐平臺 KB 為 4493472、4493446、4493470、4493475、4493441、4493464、4493474、4493509、4493451，另多項併列 4493435，更新藉修正 scripting engine 處理記憶體物件之方式修復 |
 | [CVE-2022-0609](../entries/2022/000000/CVE-2022-0609) 🔥 📄 | Chrome | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 6.8 (Primary); 3.1 8.8 (GHSA) | 廠商口徑為 Stable channel 更新至 98.0.4758.102 前之 Chrome（Windows、Mac、Linux，Extended stable 同版）；NVD 描述口徑為 Google Chrome prior to 98.0.4758.102，NVD CPE 口徑為 chrome versionEndExcluding 98.0.4758.102；GHSA 口徑為 CefSharp.Common、OffScreen、WinForms、Wpf、Wpf.HwndHost 及各 .NETCore 版 <= 98.1.190 | Google Chrome 98.0.4758.102（Stable 與 Extended stable）；GHSA 口徑 CefSharp first_patched_version 98.1.210 |
 | [CVE-2022-22620](../entries/2022/020000/CVE-2022-22620) 🔥 📄 | WebKit | 3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 6.8 (Primary); 3.1 8.8 (GHSA) | 廠商口徑為 iOS/iPadOS 15.3.1 以前（iPhone 6s 及以後、iPad Pro 全型號、iPad Air 2 及以後、iPad 第 5 代及以後、iPad mini 4 及以後、iPod touch 第 7 代）、macOS Monterey 12.2.1 以前、Safari 15.3 以前（macOS Big Sur 與 Catalina）；NVD 描述口徑為 macOS Monterey 12.2.1、iOS 15.3.1、iPadOS 15.3.1、Safari 15.3 修復，NVD CPE 口徑為 safari versionEndExcluding 15.3、ipados/iphone_os versionEndExcluding 15.3.1、macos 12.0.0 至 12.2.1 以前（versionStartIncluding 12.0.0、versionEndExcluding 12.2.1）；GHSA 未列版本範圍 | iOS 15.3.1、iPadOS 15.3.1、macOS Monterey 12.2.1、Safari 15.3（Big Sur build 16612.4.9.1.8、Catalina build 15612.4.9.1.8），藉改進記憶體管理修復 use after free |
+| [CVE-2017-0262](../entries/2017/000000/CVE-2017-0262) 🔥 📄 | Office | 3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.0 7.8 (GHSA) | NVD 描述與 CPE 口徑為 Microsoft Office 2010 SP2、Office 2013 SP1、Office 2016；GHSA 未列版本範圍（vulnerabilities 為空）；廠商 MSRC 頁面受影響產品表本次核查 inconclusive（見 upstream_name） | 2017 年 5 月安全更新（廠商 releaseNumber 2017-May）；逐產品 KB 清單本次核查 inconclusive |
+| [CVE-2017-10271](../entries/2017/010000/CVE-2017-10271) 🔥 📄 | WebLogic Server | 3.1 7.5 (Primary); 3.1 7.5 (Secondary); 2.0 5.0 (Primary); 3.0 7.5 (GHSA); 3.0 7.5 (Oracle) | 廠商口徑為 Oracle WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.1.0、12.2.1.2.0（Fusion Middleware，WLS Security，協定 T3，Remote Exploit without Auth. 作 Yes）；NVD 描述與 CPE 口徑同上四個版本逐項列；GHSA 未列版本範圍 | 套用 Oracle Critical Patch Update October 2017 之 WebLogic Server 修復（廠商通告未列修復後版號，修復以 CPU patch 形式發布） |
+| [CVE-2017-9791](../entries/2017/000000/CVE-2017-9791) 🔥 📄 | Apache Struts 2 (Struts 1 plugin) | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA) | 廠商口徑為 Struts 2.3.x 且使用 Struts 1 plugin 與 Struts 1 action（Summary 另作 Struts Showcase app 之 Struts 1 plugin 範例）；NVD 描述口徑為 Apache Struts 2.1.x 與 2.3.x 之 Struts 1 plugin，NVD CPE 口徑逐項列 struts 2.3.1 起多個 2.3.x 版本；GHSA 口徑為 org.apache.struts:struts2-struts1-plugin <= 2.3.37 | 無廠商修復版號，S2-048 Solution 僅要求改用 resource keys、切勿將 raw value 直接傳入 ActionMessage，未列修復版本；GHSA first_patched_version 為 null |
+| [GHSA-6mqq-4f2f-54hg](../entries/ghsa/GHSA-6mqq-4f2f-54hg) 🦠 📄 | pkgdiagpygl6ybc (pip) | unknown | pkgdiagpygl6ybc = 0.0.1；pkgdiagpygl6ybc = 0.0.2 | 無修復版 |
+| [GHSA-9498-gm39-h39q](../entries/ghsa/GHSA-9498-gm39-h39q) 🦠 📄 | supunfernando-bail (npm) | unknown | supunfernando-bail = 0.0.27 | 無修復版 |
+| [GHSA-fqff-3m83-4w6f](../entries/ghsa/GHSA-fqff-3m83-4w6f) 🦠 📄 | fanza-baileys (npm) | unknown | fanza-baileys = 7.3.2 | 無修復版 |
+| [GHSA-qf6r-r246-gfr3](../entries/ghsa/GHSA-qf6r-r246-gfr3) 🦠 📄 | relax.7 (npm) | unknown | relax.7 = 0.1.15；relax.7 = 0.1.11；relax.7 = 0.1.12；relax.7 = 0.1.10；relax.7 = 0.1.13；relax.7 = 0.1.14；relax.7 = 0.1.9 | 無修復版 |
+| [GHSA-wm36-fvp3-grhg](../entries/ghsa/GHSA-wm36-fvp3-grhg) 🦠 📄 | ati-scrolls-popups (npm) | unknown | ati-scrolls-popups = 9.10.10 | 無修復版 |

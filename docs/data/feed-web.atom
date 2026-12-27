@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-26T23:54:27Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-27T00:49:42Z</updated>
+<entry><title>CVE-2018-1000861 Jenkins Stapler Web Framework</title><id>urn:cofflab:CVE-2018-1000861</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-1000861"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
+<entry><title>CVE-2016-3088 ActiveMQ</title><id>urn:cofflab:CVE-2016-3088</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-3088"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2026-139968 Movable Type (Listing Framework)</title><id>urn:cofflab:CVE-2026-139968</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-139968"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-110355 imperia CMS</title><id>urn:cofflab:CVE-2026-110355</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-110355"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2022-29464 WSO2 API Manager / Identity Server</title><id>urn:cofflab:CVE-2022-29464</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2022-29464"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-159152 facileManager</title><id>urn:cofflab:CVE-2026-159152</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-159152"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-158987 goshs</title><id>urn:cofflab:CVE-2026-158987</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-158987"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-15748 Forminator Forms</title><id>urn:cofflab:CVE-2026-15748</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-15748"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2026-13001 Podlove Podcast Publisher</title><id>urn:cofflab:CVE-2026-13001</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-13001"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2026-0740 Ninja Forms - File Uploads</title><id>urn:cofflab:CVE-2026-0740</id><updated>2026-12-24T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-0740"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
 </feed>

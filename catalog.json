@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-26T23:54:27Z",
+  "generated": "2026-12-27T00:49:42Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4126,
+  "entries": 4143,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 7.0,
-    "kev_disclosed_to_added_n": 1524,
-    "kev_population": 1524,
+    "kev_disclosed_to_added_n": 1536,
+    "kev_population": 1536,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 175,
-    "wild_population": 1488,
-    "wild_missing_dates": 1313
+    "wild_population": 1500,
+    "wild_missing_dates": 1325
   },
   "items": [
     {
@@ -103202,6 +103202,286 @@
       },
       "buildable": true,
       "env_ref": "commerce-and-magento-open-source"
+    },
+    {
+      "id": "CVE-2016-3088",
+      "product": {
+        "en": "ActiveMQ",
+        "zh-TW": "ActiveMQ"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.0 9.8 (GHSA)",
+      "affected": "廠商口徑為 Apache ActiveMQ 5.0.0 至 5.13.x；NVD 描述口徑為 Apache ActiveMQ 5.x 5.14.0 以前，NVD CPE 口徑為 activemq versionStartIncluding 5.0.0、versionEndExcluding 5.14.0；GHSA 口徑為 maven 套件 org.apache.activemq:activemq-client >= 5.0.0, < 5.14.0",
+      "fixed": "Apache ActiveMQ 5.14.0（Fileserver 功能自 5.14.0 起完全移除；GHSA first_patched_version 5.14.0）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-434",
+        "CWE-434",
+        "CWE-20",
+        "CWE-434",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2016/000000/CVE-2016-3088",
+      "mitigation": {
+        "patch": "升級至 Apache ActiveMQ 5.14.0 或以後版本（Fileserver 功能已完全移除）",
+        "workaround": "有，停用 Fileserver web application（自 5.12.0 起預設停用；舊版自 conf/jetty.xml 移除或註解 /fileserver 之 WebAppContext 設定），廠商明載舊版不應使用 Fileserver",
+        "detection": "盤點啟用 Fileserver 之 ActiveMQ 5.0.0 至 5.13.x 實例，檢查 /fileserver 路徑之 HTTP PUT 後接 HTTP MOVE 請求紀錄與 webapps 目錄異常檔案寫入"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "apache-activemq-fileserver-file-upload-3088",
+          "upstream": "https://activemq.apache.org/security-advisories.data/CVE-2016-3088-announcement.txt",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0.0"
+            },
+            {
+              "last_affected": "5.13.x"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "activemq"
+    },
+    {
+      "id": "CVE-2018-1000861",
+      "product": {
+        "en": "Jenkins Stapler Web Framework",
+        "zh-TW": "Jenkins Stapler Web Framework"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.0 9.8 (GHSA)",
+      "affected": "廠商口徑為 Jenkins weekly 2.153 及更早、Jenkins LTS 2.138.3 及更早（通告 Affected Versions 段）；NVD 描述口徑同上，NVD CPE 口徑為 jenkins LTS versionEndIncluding 2.138.3、jenkins weekly versionEndIncluding 2.153，另列 redhat openshift_container_platform 3.11；GHSA 口徑為 org.jenkins-ci.main:jenkins-core <= 2.138.3 與 >= 2.140, <= 2.153",
+      "fixed": "Jenkins weekly 更新至 2.154、Jenkins LTS 更新至 2.138.4 或 2.150.1（廠商通告 Fix 段）；GHSA first_patched_version 為 2.138.4 與 2.154",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-502",
+        "CWE-502",
+        "CWE-502",
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "deserialization"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2018/1000000/CVE-2018-1000861",
+      "mitigation": {
+        "patch": "Jenkins weekly 更新至 2.154、Jenkins LTS 更新至 2.138.4 或 2.150.1",
+        "workaround": "無，廠商通告未列 workaround；通告明載強烈建議不要停用先前 LTS 2.121.3／2.138 與 LTS 2.138.2／2.146 之安全改進，停用將啟用部分攻擊",
+        "detection": "盤點 Jenkins weekly 2.153 及更早、LTS 2.138.3 及更早之控制器，檢查存取非預期 Stapler 路由之特製 URL 請求、未認證或低權限帳號之異常物件建立與工作列舉紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "jenkins-stapler-crafted-url-code-execution-1000861",
+          "upstream": "https://www.jenkins.io/security/advisory/2018-12-05/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.153"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.138.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "jenkins-stapler-web-framework"
     },
     {
       "id": "CVE-2026-40217",
@@ -245008,6 +245288,536 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2015-2051",
+      "product": {
+        "en": "DIR-645 Router",
+        "zh-TW": "DIR-645 Router"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 10.0 (Primary); 3.1 8.8 (GHSA)",
+      "affected": "廠商 SAP10051 口徑為 DIR-645 Rev. Ax（表格作 HW A1）韌體 v1.04b12 及以前；NVD 描述口徑為 DIR-645 Wired/Wireless Router Rev. Ax 韌體 1.04b12 及以前，NVD CPE 口徑為 dir-645_firmware versionEndExcluding 1.05b01（硬體 dir-645 a1）；GHSA 未列版本範圍（vulnerabilities 為空）；廠商 SAP10282 口徑為 DIR-645 全硬體修訂、產品已 End of Life（End of Support 2018-12-31）",
+      "fixed": "韌體 Patch 1.05b01（廠商 SAP10051，Release Notes 更新於 2015-04-24）；產品已終止支援（end-of-life），KEV 要求仍在使用則應斷開",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-77",
+        "CWE-77",
+        "CWE-77",
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2015/000000/CVE-2015-2051",
+      "mitigation": {
+        "patch": "更新 DIR-645 韌體至 Patch 1.05b01；產品已終止支援，長期處置為退役更換並斷開（KEV requiredAction、廠商 SAP10282 建議）",
+        "workaround": "廠商通告未列 workaround；部署面緩解為限制 HNAP 介面僅內網可達、停用遠端管理",
+        "detection": "盤點韌體 1.04b12 及以前之 DIR-645 Rev. Ax 路由器，檢查 HNAP 介面 GetDeviceSettings 動作之異常請求紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-17",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "d-link-dir-645-hnap-command-injection-2051",
+          "upstream": "http://securityadvisories.dlink.com/security/publication.aspx?name=SAP10051",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.04b12"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2017-0144",
+      "product": {
+        "en": "SMBv1",
+        "zh-TW": "SMBv1"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 9.3 (Primary); 3.0 8.1 (GHSA); 3.1 8.1 (廠商 Microsoft，temporalScore 7.3)",
+      "affected": "廠商口徑為 MS17-010 受影響軟體表所列 Windows 版本（本 CVE 逐產品欄 Critical，通告共涵蓋 CVE-2017-0143/0144/0145/0146/0147/0148）；NVD 描述口徑為 Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold/1511/1607、Windows Server 2016 之 SMBv1 server，NVD CPE 口徑另列 server_message_block 1.0 與多項 Siemens 醫療設備韌體（acuson_p300/p500/sc2000/x700、syngo_sc2000、tissue_preparation_system、versant_kpcr 等）；GHSA 未列版本範圍（vulnerabilities 為空）",
+      "fixed": "MS17-010 安全更新（KB4013389 總號，藉修正 SMBv1 處理特製請求之方式修復），逐產品 KB 例為 Windows Vista SP2/Server 2008 SP2 KB4012598、Windows 7 SP1 Security Only KB4012212 與 Monthly Rollup KB4012215，其餘逐產品 KB 以通告受影響軟體表為準",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 8.1,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "廠商 Microsoft，temporalScore 7.3"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-0144",
+      "mitigation": {
+        "patch": "安裝 MS17-010 對應產品之安全更新（KB 見 fixed 欄）",
+        "workaround": "有，停用 SMBv1（廠商 workaround，見 KB2696547；Windows 8.1/Server 2012 R2 以後可經 Windows 功能或 Server Manager 移除 SMB1.0/CIFS 支援），廠商明載無其他緩解因素",
+        "detection": "盤點仍啟用 SMBv1 且未安裝 MS17-010 更新之主機，檢查 TCP 445 特製 SMBv1 請求與 SMB 服務程序異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-smbv1-remote-code-execution-0144",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 8.1,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "廠商 Microsoft，temporalScore 7.3",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2017-0145",
+      "product": {
+        "en": "SMBv1",
+        "zh-TW": "SMBv1"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 9.3 (Primary); 3.0 8.1 (GHSA); 3.1 8.1 (廠商 Microsoft，temporalScore 7.3)",
+      "affected": "廠商口徑為 MS17-010 受影響軟體表所列 Windows 版本（本 CVE 逐產品欄 Critical，通告共涵蓋 CVE-2017-0143/0144/0145/0146/0147/0148）；NVD 描述口徑為 Windows Vista SP2、Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold/1511/1607、Windows Server 2016 之 SMBv1 server，NVD CPE 口徑另列 server_message_block 1.0 與多項 Siemens 醫療設備韌體（acuson_p300/p500/sc2000/x700、syngo_sc2000、tissue_preparation_system、versant_kpcr 等）；GHSA 未列版本範圍（vulnerabilities 為空）",
+      "fixed": "MS17-010 安全更新（KB4013389 總號，藉修正 SMBv1 處理特製請求之方式修復），逐產品 KB 例為 Windows Vista SP2/Server 2008 SP2 KB4012598、Windows 7 SP1 Security Only KB4012212 與 Monthly Rollup KB4012215，其餘逐產品 KB 以通告受影響軟體表為準",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 8.1,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "廠商 Microsoft，temporalScore 7.3"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-0145",
+      "mitigation": {
+        "patch": "安裝 MS17-010 對應產品之安全更新（KB 見 fixed 欄）",
+        "workaround": "有，停用 SMBv1（廠商 workaround，見 KB2696547；Windows 8.1/Server 2012 R2 以後可經 Windows 功能或 Server Manager 移除 SMB1.0/CIFS 支援），廠商明載無其他緩解因素",
+        "detection": "盤點仍啟用 SMBv1 且未安裝 MS17-010 更新之主機，檢查 TCP 445 特製 SMBv1 請求與 SMB 服務程序異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-14",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-smbv1-remote-code-execution-0145",
+          "upstream": "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 8.1,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "廠商 Microsoft，temporalScore 7.3",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2020-0796",
+      "product": {
+        "en": "Windows SMBv3",
+        "zh-TW": "Windows SMBv3"
+      },
+      "score": "3.1 10.0 (Primary); 3.1 10.0 (Secondary); 2.0 7.5 (Primary); 3.1 10.0 (GHSA); 3.0 10.0 (Microsoft)",
+      "affected": "廠商口徑為 Windows 10 Version 1903、1909（各含 32 位元、x64 與 ARM64）與 Windows Server version 1903、1909（Server Core 安裝），共 8 項 affectedProduct，廠商 FAQ 明載較舊 Windows 不支援 SMBv3.1.1 壓縮、不受影響；NVD CPE 口徑為 windows_10_1903、windows_10_1909（各 x86／x64／arm64）與 windows_server_1903、windows_server_1909（x64）；GHSA 未列版本範圍",
+      "fixed": "2020 年 3 月安全更新 KB4551762（8 項 affectedProduct 同一 KB），更新藉修正 SMBv3 協定處理特製請求之方式修復，廠商明載已裝 2020-03-10 更新者仍須安裝 KB4551762",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 10.0,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-119",
+        "CWE-119",
+        "CWE-20",
+        "CWE-119",
+        "CWE-119"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2020/000000/CVE-2020-0796",
+      "mitigation": {
+        "patch": "安裝 KB4551762，更新藉修正 SMBv3 協定處理特製請求之方式修復",
+        "workaround": "有，廠商明載停用 SMBv3 壓縮可阻擋未認證攻擊者利用 SMBv3 伺服器（DisableCompression 登錄值設 1，不需重開機），但不防用戶端利用；另建議於企業邊界防火牆封鎖 TCP 445 並防止 SMB 橫向連線",
+        "detection": "盤點未安裝 KB4551762 之 Windows 10 1903／1909 與 Windows Server 1903／1909（Server Core）主機，檢查 SMBv3 壓縮是否啟用、TCP 445 對外暴露與異常 SMB 請求、SMB 服務崩潰紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-smbv3-rce-0796",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-0796",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 10.0,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:P/RL:O/RC:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -367763,6 +368573,817 @@
       "env_ref": "webkit"
     },
     {
+      "id": "CVE-2017-0262",
+      "product": {
+        "en": "Office",
+        "zh-TW": "Office"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 9.3 (Primary); 3.0 7.8 (GHSA)",
+      "affected": "NVD 描述與 CPE 口徑為 Microsoft Office 2010 SP2、Office 2013 SP1、Office 2016；GHSA 未列版本範圍（vulnerabilities 為空）；廠商 MSRC 頁面受影響產品表本次核查 inconclusive（見 upstream_name）",
+      "fixed": "2017 年 5 月安全更新（廠商 releaseNumber 2017-May）；逐產品 KB 清單本次核查 inconclusive",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-0262",
+      "mitigation": {
+        "patch": "安裝 2017 年 5 月 Office 安全更新（逐產品 KB inconclusive）",
+        "workaround": "廠商通告未列 workaround；緩解因素為無法經 Web 向量自動利用，須用戶開啟特製檔案或插入畸形圖形影像，部署面緩解為封鎖或隔離含 EPS 圖形影像之 Office 文件與電子郵件附件",
+        "detection": "盤點未安裝 2017 年 5 月安全更新之 Office 2010 SP2/2013 SP1/2016 主機，檢查含畸形 EPS 圖形影像之 Office 檔案開啟紀錄與 Office 程序異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-office-eps-remote-code-execution-0262",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0262",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "office"
+    },
+    {
+      "id": "CVE-2017-10271",
+      "product": {
+        "en": "WebLogic Server",
+        "zh-TW": "WebLogic Server"
+      },
+      "score": "3.1 7.5 (Primary); 3.1 7.5 (Secondary); 2.0 5.0 (Primary); 3.0 7.5 (GHSA); 3.0 7.5 (Oracle)",
+      "affected": "廠商口徑為 Oracle WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.1.0、12.2.1.2.0（Fusion Middleware，WLS Security，協定 T3，Remote Exploit without Auth. 作 Yes）；NVD 描述與 CPE 口徑同上四個版本逐項列；GHSA 未列版本範圍",
+      "fixed": "套用 Oracle Critical Patch Update October 2017 之 WebLogic Server 修復（廠商通告未列修復後版號，修復以 CPU patch 形式發布）",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+          "source": "Oracle"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-306"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/010000/CVE-2017-10271",
+      "mitigation": {
+        "patch": "套用 Oracle Critical Patch Update October 2017 之 Oracle WebLogic Server 修復，廠商強烈建議儘速套用 CPU 修復",
+        "workaround": "有，廠商通告通用 Workarounds 段明載套用 CPU 前可封鎖攻擊所需網路協定（本 CVE 為 T3）或移除不需要用戶之權限／套件存取以降低風險，但可能破壞應用功能、須先於非生產系統測試，且不應視為長期解法",
+        "detection": "盤點 WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.1.0、12.2.1.2.0 且未套用 2017 年 10 月 CPU 之主機，檢查 T3 協定對外暴露、未認證 T3 請求與 WebLogic 程序異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "oracle-weblogic-wls-security-t3-rce-10271",
+          "upstream": "https://www.oracle.com/security-alerts/cpuoct2017.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "10.3.6.0.0"
+            },
+            {
+              "last_affected": "10.3.6.0.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.1.3.0.0"
+            },
+            {
+              "last_affected": "12.1.3.0.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.1.1.0"
+            },
+            {
+              "last_affected": "12.2.1.1.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "12.2.1.2.0"
+            },
+            {
+              "last_affected": "12.2.1.2.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 5.0,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:N/I:N/A:P"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "Oracle",
+          "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "weblogic-server"
+    },
+    {
+      "id": "CVE-2017-9791",
+      "product": {
+        "en": "Apache Struts 2 (Struts 1 plugin)",
+        "zh-TW": "Apache Struts 2 (Struts 1 plugin)"
+      },
+      "score": "3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.1 9.8 (GHSA)",
+      "affected": "廠商口徑為 Struts 2.3.x 且使用 Struts 1 plugin 與 Struts 1 action（Summary 另作 Struts Showcase app 之 Struts 1 plugin 範例）；NVD 描述口徑為 Apache Struts 2.1.x 與 2.3.x 之 Struts 1 plugin，NVD CPE 口徑逐項列 struts 2.3.1 起多個 2.3.x 版本；GHSA 口徑為 org.apache.struts:struts2-struts1-plugin <= 2.3.37",
+      "fixed": "無廠商修復版號，S2-048 Solution 僅要求改用 resource keys、切勿將 raw value 直接傳入 ActionMessage，未列修復版本；GHSA first_patched_version 為 null",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-20",
+        "CWE-20",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-9791",
+      "mitigation": {
+        "patch": "無廠商修復版號可套用（S2-048 未列修復版本、GHSA first_patched_version 為 null），依 S2-048 修正應用程式碼",
+        "workaround": "有，廠商明載永遠使用 resource keys、切勿將 raw message 直接傳入 ActionMessage（即不可將未受信任輸入作為 ActionMessage 錯誤訊息之一部）",
+        "detection": "盤點使用 Struts 1 plugin 與 Struts 1 action 之 Struts 2.3.x（NVD 口徑含 2.1.x）應用，檢查程式碼中將未受信任輸入拼入 ActionMessage raw message 之寫法與異常欄位值請求紀錄"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "apache-struts1-plugin-actionmessage-rce-9791",
+          "upstream": "https://struts.apache.org/docs/s2-048.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.3.37"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-struts-2-struts-1-plugin"
+    },
+    {
+      "id": "GHSA-6mqq-4f2f-54hg",
+      "product": {
+        "en": "pkgdiagpygl6ybc (pip)",
+        "zh-TW": "pkgdiagpygl6ybc (pip)"
+      },
+      "score": "unknown",
+      "affected": "pkgdiagpygl6ybc = 0.0.1；pkgdiagpygl6ybc = 0.0.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-6mqq-4f2f-54hg",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/pkgdiagpygl6ybc"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-6mqq-4f2f-54hg",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.0.1"
+            },
+            {
+              "last_affected": "0.0.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "pkgdiagpygl6ybc-pip"
+    },
+    {
+      "id": "GHSA-9498-gm39-h39q",
+      "product": {
+        "en": "supunfernando-bail (npm)",
+        "zh-TW": "supunfernando-bail (npm)"
+      },
+      "score": "unknown",
+      "affected": "supunfernando-bail = 0.0.27",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-9498-gm39-h39q",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/supunfernando-bail"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-9498-gm39-h39q",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.0.27"
+            },
+            {
+              "last_affected": "0.0.27"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "supunfernando-bail-npm"
+    },
+    {
+      "id": "GHSA-fqff-3m83-4w6f",
+      "product": {
+        "en": "fanza-baileys (npm)",
+        "zh-TW": "fanza-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "fanza-baileys = 7.3.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-fqff-3m83-4w6f",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/fanza-baileys"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-fqff-3m83-4w6f",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.3.2"
+            },
+            {
+              "last_affected": "7.3.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "fanza-baileys-npm"
+    },
+    {
+      "id": "GHSA-qf6r-r246-gfr3",
+      "product": {
+        "en": "relax.7 (npm)",
+        "zh-TW": "relax.7 (npm)"
+      },
+      "score": "unknown",
+      "affected": "relax.7 = 0.1.15；relax.7 = 0.1.11；relax.7 = 0.1.12；relax.7 = 0.1.10；relax.7 = 0.1.13；relax.7 = 0.1.14；relax.7 = 0.1.9",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-qf6r-r246-gfr3",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/relax.7"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-qf6r-r246-gfr3",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.1.15"
+            },
+            {
+              "last_affected": "0.1.15"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "relax-7-npm"
+    },
+    {
+      "id": "GHSA-wm36-fvp3-grhg",
+      "product": {
+        "en": "ati-scrolls-popups (npm)",
+        "zh-TW": "ati-scrolls-popups (npm)"
+      },
+      "score": "unknown",
+      "affected": "ati-scrolls-popups = 9.10.10",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-wm36-fvp3-grhg",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/ati-scrolls-popups"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-wm36-fvp3-grhg",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.10.10"
+            },
+            {
+              "last_affected": "9.10.10"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ati-scrolls-popups-npm"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -455568,6 +457189,375 @@
           "score": 7.5,
           "source": "Microsoft",
           "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2017-0263",
+      "product": {
+        "en": "Win32k",
+        "zh-TW": "Win32k"
+      },
+      "score": "3.1 7.8 (Primary); 3.1 7.8 (Secondary); 2.0 7.2 (Primary); 3.0 7.8 (GHSA)",
+      "affected": "NVD 描述口徑為 Windows Server 2008 SP2 與 R2 SP1、Windows 7 SP1、Windows 8.1、Windows Server 2012 Gold 與 R2、Windows RT 8.1、Windows 10 Gold/1511/1607/1703、Windows Server 2016 之 kernel-mode drivers，NVD CPE 口徑逐項列 windows_10_1507/1511/1607/1703、windows_7 sp1、windows_8.1、windows_rt_8.1、windows_server_2008 sp2 與 r2 sp1、windows_server_2012 與 r2、windows_server_2016，未給版本範圍；GHSA 未列版本範圍（vulnerabilities 為空）；廠商 MSRC 頁面受影響產品表本次核查 inconclusive（見 upstream_name）",
+      "fixed": "2017 年 5 月安全更新（廠商 releaseNumber 2017-May，藉修正 Windows kernel-mode driver 處理記憶體物件之方式修復）；廠商修訂紀錄載 Windows Server 2012 之 Monthly Rollup KB4019214 與 Security Only KB4019216 曾互換標示、已更正，其餘逐產品 KB 清單本次核查 inconclusive",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416",
+        "CWE-416",
+        "CWE-416",
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-0263",
+      "mitigation": {
+        "patch": "安裝 2017 年 5 月安全更新（逐產品 KB 見 fixed 欄，餘 inconclusive）",
+        "workaround": "無，廠商通告未列 workaround；部署面緩解為限制低權限本機登入與特製應用程式執行",
+        "detection": "盤點未安裝 2017 年 5 月安全更新之 Windows 主機，檢查本機低權限帳戶執行異常應用程式與核心模式權限提升跡象"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-win32k-elevation-of-privilege-0263",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0263",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.2,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2017-8464",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 8.8 (Primary); 3.1 8.8 (Secondary); 2.0 9.3 (Primary); 3.0 7.5 (GHSA); 3.0 7.5 (Microsoft)",
+      "affected": "廠商口徑為 Windows 10（Gold／1511／1607／1703）、Windows 8.1、Windows RT 8.1、Windows 7 SP1、Windows Server 2008 SP2 與 R2 SP1、Windows Server 2012 與 R2、Windows Server 2016（含 Server Core 安裝選項），共 25 項 affectedProduct，severity 均 Critical；NVD 描述口徑另列 Windows 8，NVD CPE 口徑逐項列 windows_10_1511／1607／1703、windows_7 sp1、windows_8.1、windows_rt_8.1、windows_server_2008 sp2 與 r2 sp1（itanium／x64）、windows_server_2012 與 r2、windows_server_2016，未給版本範圍；GHSA 未列版本範圍",
+      "fixed": "2017 年 6 月安全更新，逐平臺 KB 為 4022727、4022715、4022726、4022717、4022724、4022718、4022719、4022722、4021903、4022725、4022714，更新藉修正 shortcut LNK 參照之處理方式修復",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "Primary"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2017/000000/CVE-2017-8464",
+      "mitigation": {
+        "patch": "安裝 2017 年 6 月對應平臺安全更新（KB 見 fixed 欄），更新藉修正 shortcut LNK 參照之處理方式修復",
+        "workaround": "無，廠商通告未列 workaround",
+        "detection": "盤點未安裝 2017 年 6 月更新之 Windows 主機，檢查可卸除磁碟機與遠端共享中特製 .LNK 檔開啟紀錄、Windows Explorer 解析捷徑圖示後之異常子程序"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-13",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-08-10",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-shell-lnk-rce-8464",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-8464",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "GHSA",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.0",
+          "score": 7.5,
+          "source": "Microsoft",
+          "vector": "CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-36934",
+      "product": {
+        "en": "Windows",
+        "zh-TW": "Windows"
+      },
+      "score": "3.1 7.8 (Secondary); 2.0 4.6 (Primary); 3.1 7.8 (GHSA); 3.1 7.8 (Microsoft)",
+      "affected": "廠商口徑為 Windows 10 Version 1809、1909、2004、20H2、21H1（各含 32 位元、x64 與 ARM64，共 14 項 affectedProduct）；NVD CPE 口徑為 windows_10_1809 versionEndExcluding 10.0.17763.2114、windows_10_1909 versionEndExcluding 10.0.18363.1734、windows_10_2004 versionEndExcluding 10.0.19041.1165、windows_10_20h2 versionEndExcluding 10.0.19042.1165、windows_10_21h1 versionEndExcluding 10.0.19043.1165；GHSA 未列版本範圍",
+      "fixed": "2021 年 7 月安全更新，逐平臺 KB 為 5005033（2004／20H2／21H1）、5005031（1909）、5005030（1809）；廠商明載安裝更新後仍須手動刪除系統磁碟區全部陰影複本（含 SAM 資料庫，見 KB5005357）才算完整緩解，僅安裝更新不完整",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:T/RC:C",
+          "source": "Microsoft"
+        }
+      ],
+      "cwe": [
+        "CWE-269",
+        "CWE-732",
+        "CWE-1220"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/030000/CVE-2021-36934",
+      "mitigation": {
+        "patch": "安裝 2021 年 7 月對應平臺安全更新（KB 見 fixed 欄），並依 KB5005357 刪除系統磁碟區全部陰影複本",
+        "workaround": "有，廠商明載延後安裝時先限制 %windir%\\system32\\config 內容存取（icacls %windir%\\system32\\config\\*.* /inheritance:e），再刪除限制前既存之系統還原點與陰影磁碟區，兩步缺一不可",
+        "detection": "盤點未安裝 2021 年 7 月更新之 Windows 10 1809–21H1 主機，檢查 %windir%\\system32\\config 下檔案 ACL 是否過於寬鬆、系統磁碟區陰影複本是否存在且一般用戶可讀 SAM 等檔案"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2022-02-10",
+        "kev_due": "2022-02-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-sam-acl-privilege-escalation-36934",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-36934",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "Primary",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Microsoft",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:T/RC:C"
         }
       ],
       "priority": "P1",

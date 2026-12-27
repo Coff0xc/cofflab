@@ -1,8 +1,8 @@
-# Web / CMS (957)
+# Web / CMS (959)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (957)
+### Web / CMS (959)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -963,3 +963,5 @@
 | [CVE-2022-23131](../entries/2022/020000/CVE-2022-23131) 🔥 📄 | Frontend | 3.1 9.8 (Primary); 3.1 9.1 (Secondary); 2.0 5.1 (Primary); 3.1 9.8 (GHSA) | 廠商口徑為 Zabbix 5.4.0–5.4.8 與 6.0.0alpha1，且須啟用 SAML SSO 認證（非預設）；NVD CPE 口徑為 zabbix 5.4.0–5.4.8（versionStartIncluding 5.4.0、versionEndIncluding 5.4.8）與 6.0.0 alpha1；GHSA 未列版本範圍 | 廠商 Jira Fix Version/s 列 5.4.9rc2、6.0.0beta1、6.0 (plan)，Resolution Fixed |
 | [CVE-2022-23134](../entries/2022/020000/CVE-2022-23134) 🔥 📄 | Frontend | 3.1 5.3 (Primary); 3.1 3.7 (Secondary); 2.0 5.0 (Primary); 3.1 5.3 (GHSA) | 廠商口徑為 Zabbix 5.4.0–5.4.8 與 6.0.0–6.0.0beta1（Jira Affects Version/s 欄列 5.4.8、6.0.0beta1，Affected versions 段列上述範圍）；NVD CPE 口徑為 zabbix 5.4.0–5.4.8（versionStartIncluding 5.4.0、versionEndIncluding 5.4.8）與 6.0.0 alpha1–beta1 逐項，另列 fedora 34、35 與 debian_linux 9.0；GHSA 未列版本範圍 | 廠商 Jira Fix Version/s 列 5.4.9rc2、6.0.0beta2、6.0 (plan)，Resolution Fixed |
 | [CVE-2022-24086](../entries/2022/020000/CVE-2022-24086) 🔥 📄 | Commerce and Magento Open Source | 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA); 3.1 9.8 (Adobe) | 廠商口徑為 Adobe Commerce 2.4.3-p1 及更早、2.3.7-p2 及更早，與 Magento Open Source 2.4.3-p1 及更早、2.3.7-p2 及更早（全平臺），並註明 2.3.0–2.3.3 不受影響；NVD 描述口徑為 Adobe Commerce 2.4.3-p1（及更早）與 2.3.7-p2（及更早），NVD CPE 口徑逐項列 commerce 與 magento open_source 之 <2.3.0、2.3.3–2.3.6（magento 作 >2.3.3）、2.4.0–2.4.2、2.3.7-p1/p2、2.4.3 與 2.4.3-p1；GHSA 口徑為 magento/community-edition >=2.3.3-p1, <2.3.7-p3 與 >=2.4.0, <2.4.3-p2 | 廠商 APSB22-12 Solution 列 MDVA-43395 與 MDVA-43443 兩組 patch（依版本區間取對應 COMPOSER 或一般 patch zip，通告未逐 CVE 對應），Cloud Patches package v1.0.16 已修復，建議升級最新 Cloud Patches；GHSA first_patched_version 為 2.3.7-p3 與 2.4.3-p2 |
+| [CVE-2016-3088](../entries/2016/000000/CVE-2016-3088) 🔥 📄 | ActiveMQ | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.0 9.8 (GHSA) | 廠商口徑為 Apache ActiveMQ 5.0.0 至 5.13.x；NVD 描述口徑為 Apache ActiveMQ 5.x 5.14.0 以前，NVD CPE 口徑為 activemq versionStartIncluding 5.0.0、versionEndExcluding 5.14.0；GHSA 口徑為 maven 套件 org.apache.activemq:activemq-client >= 5.0.0, < 5.14.0 | Apache ActiveMQ 5.14.0（Fileserver 功能自 5.14.0 起完全移除；GHSA first_patched_version 5.14.0） |
+| [CVE-2018-1000861](../entries/2018/1000000/CVE-2018-1000861) 🔥 📄 | Jenkins Stapler Web Framework | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.0 9.8 (GHSA) | 廠商口徑為 Jenkins weekly 2.153 及更早、Jenkins LTS 2.138.3 及更早（通告 Affected Versions 段）；NVD 描述口徑同上，NVD CPE 口徑為 jenkins LTS versionEndIncluding 2.138.3、jenkins weekly versionEndIncluding 2.153，另列 redhat openshift_container_platform 3.11；GHSA 口徑為 org.jenkins-ci.main:jenkins-core <= 2.138.3 與 >= 2.140, <= 2.153 | Jenkins weekly 更新至 2.154、Jenkins LTS 更新至 2.138.4 或 2.150.1（廠商通告 Fix 段）；GHSA first_patched_version 為 2.138.4 與 2.154 |

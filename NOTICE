@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-26): 4114 entries, 4205 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4143 entries, 4234 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -348,6 +348,9 @@ CVE-2013-3896
 CVE-2013-3897
   sources/microsoft-internet-explorer-cve-2013-3897  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-080
+CVE-2013-3906
+  sources/microsoft-graphics-component-tiff-3906  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-096
 CVE-2013-3918
   sources/microsoft-windows-cve-2013-3918  license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2013/ms13-090
@@ -399,6 +402,9 @@ CVE-2014-0780
 CVE-2014-100005
   sources/dlink-advisory        license unknown
                                 https://legacy.us.dlink.com/pages/product.aspx?id=4587b63118524aec911191cc81605283
+CVE-2014-1761
+  sources/microsoft-word-rtf-memory-corruption-1761  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2014/ms14-017
 CVE-2014-2120
   sources/cisco-advisory        license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-CVE-2014-2120
@@ -492,6 +498,9 @@ CVE-2015-1769
 CVE-2015-1770
   sources/microsoft-ms15-059    license unknown
                                 https://docs.microsoft.com/en-us/security-updates/securitybulletins/2015/ms15-059
+CVE-2015-2051
+  sources/d-link-dir-645-hnap-command-injection-2051  license unknown
+                                http://securityadvisories.dlink.com/security/publication.aspx?name=SAP10051
 CVE-2015-2291
   sources/intel-sa-00051-advisory  license unknown
                                 https://www.intel.com/content/www/us/en/security-center/advisory/intel-sa-00051.html
@@ -639,6 +648,9 @@ CVE-2016-2388
 CVE-2016-3081
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2016-3081
+CVE-2016-3088
+  sources/apache-activemq-fileserver-file-upload-3088  license unknown
+                                https://activemq.apache.org/security-advisories.data/CVE-2016-3088-announcement.txt
 CVE-2016-3298
   sources/microsoft-ms16-126    license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2016/ms16-126
@@ -747,6 +759,12 @@ CVE-2017-0101
 CVE-2017-0143
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2017-0144
+  sources/microsoft-smbv1-remote-code-execution-0144  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010
+CVE-2017-0145
+  sources/microsoft-smbv1-remote-code-execution-0145  license unknown
+                                https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010
 CVE-2017-0146
   sources/microsoft-windows-ms17-010  license unknown
                                 https://learn.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010
@@ -771,12 +789,21 @@ CVE-2017-0222
 CVE-2017-0261
   sources/microsoft-office-use-after-free-0261  license unknown
                                 https://msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2017-0261
+CVE-2017-0262
+  sources/microsoft-office-eps-remote-code-execution-0262  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0262
+CVE-2017-0263
+  sources/microsoft-win32k-elevation-of-privilege-0263  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-0263
 CVE-2017-1000253
   sources/kernel-commit         license unknown
                                 https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a87938b2e246b81b4fb713edb371a9fa3c5c3c86
 CVE-2017-1000353
   sources/jenkins-advisory-cve-2017-1000353  license unknown
                                 https://www.jenkins.io/security/advisory/2017-04-26/
+CVE-2017-10271
+  sources/oracle-weblogic-wls-security-t3-rce-10271  license unknown
+                                https://www.oracle.com/security-alerts/cpuoct2017.html
 CVE-2017-11292
   sources/adobe-flash-player-type-confusion-11292  license unknown
                                 https://github.com/advisories/GHSA-f6x6-gf9m-8cc3
@@ -915,6 +942,9 @@ CVE-2017-7921
 CVE-2017-8291
   sources/redhat-rhsa-2017-1230  license unknown
                                 https://access.redhat.com/errata/RHSA-2017:1230
+CVE-2017-8464
+  sources/microsoft-windows-shell-lnk-rce-8464  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-8464
 CVE-2017-8540
   sources/ghsa-microsoft-malware-protection-engine-8540  license unknown
                                 https://github.com/advisories/GHSA-342q-x494-83vw
@@ -924,6 +954,12 @@ CVE-2017-8543
 CVE-2017-8570
   sources/microsoft-office-memory-rce-8570  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2017-8570
+CVE-2017-9791
+  sources/apache-struts1-plugin-actionmessage-rce-9791  license unknown
+                                https://struts.apache.org/docs/s2-048.html
+CVE-2017-9841
+  sources/phpunit-eval-stdin-code-injection-9841  license unknown
+                                https://github.com/advisories/GHSA-r7c9-c69m-rph8
 CVE-2018-0125
   sources/cisco-rv132w-rv134w-ghsa-4g9c-v6g6-3jgm  license unknown
                                 https://github.com/advisories/GHSA-4g9c-v6g6-3jgm
@@ -975,6 +1011,9 @@ CVE-2018-0180
 CVE-2018-0824
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/en-US/advisory/CVE-2018-0824
+CVE-2018-1000861
+  sources/jenkins-stapler-crafted-url-code-execution-1000861  license unknown
+                                https://www.jenkins.io/security/advisory/2018-12-05/
 CVE-2018-10561
   sources/vpnmentor-gpon-router  license unknown
                                 https://www.vpnmentor.com/blog/critical-vulnerability-gpon-router/
@@ -1008,6 +1047,9 @@ CVE-2018-14933
 CVE-2018-15133
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2018-15982
+  sources/adobe-flash-player-use-after-free-15982  license unknown
+                                https://helpx.adobe.com/security/products/flash-player/apsb18-42.html
 CVE-2018-17463
   sources/google-chrome-stable-20181016  license unknown
                                 https://chromereleases.googleblog.com/2018/10/stable-channel-update-for-desktop.html
@@ -1041,6 +1083,9 @@ CVE-2018-19949
 CVE-2018-19953
   sources/qnap-qsa-20-01        license unknown
                                 https://www.qnap.com/zh-tw/security-advisory/qsa-20-01
+CVE-2018-20250
+  sources/rarlab-winrar-ace-path-traversal-20250  license unknown
+                                https://research.checkpoint.com/extracting-code-execution-from-winrar/
 CVE-2018-20753
   sources/kaseya-q1-2018-vsa-security-update  license unknown
                                 https://helpdesk.kaseya.com/hc/en-gb/articles/360000333152
@@ -1089,6 +1134,9 @@ CVE-2018-7841
 CVE-2018-8120
   sources/microsoft-win32k-cve-2018-8120  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2018-8120
+CVE-2018-8174
+  sources/microsoft-windows-vbscript-engine-rce-8174  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8174
 CVE-2018-8298
   sources/microsoft-chakracore-cve-2018-8298  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2018-8298
@@ -1137,6 +1185,9 @@ CVE-2019-0676
 CVE-2019-0703
   sources/microsoft-msrc-cve-2019-0703  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0703
+CVE-2019-0752
+  sources/microsoft-internet-explorer-scripting-engine-rce-0752  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0752
 CVE-2019-0841
   sources/microsoft-windows-appx-deployment-service-cve-2019-0841  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-0841
@@ -1338,6 +1389,9 @@ CVE-2020-0618
 CVE-2020-0638
   sources/microsoft-cve-2020-0638  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-0638
+CVE-2020-0796
+  sources/microsoft-smbv3-rce-0796  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-0796
 CVE-2020-1027
   sources/microsoft-cve-2020-1027  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-1027
@@ -1680,6 +1734,9 @@ CVE-2021-3560
 CVE-2021-36380
   sources/sunhillo-advisory     license unknown
                                 https://www.sunhillo.com/fb011/
+CVE-2021-36934
+  sources/microsoft-windows-sam-acl-privilege-escalation-36934  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-36934
 CVE-2021-38163
   sources/sap-security-note-3084487  license unknown
                                 https://launchpad.support.sap.com/#/notes/3084487
@@ -1779,6 +1836,9 @@ CVE-2022-0492
 CVE-2022-0543
   sources/debian-dsa-5081-1     license unknown
                                 https://www.debian.org/security/2022/dsa-5081
+CVE-2022-0609
+  sources/google-chrome-animation-uaf-0609  license unknown
+                                https://chromereleases.googleblog.com/2022/02/stable-channel-update-for-desktop_14.html
 CVE-2022-0847
   sources/linux-cve-2022-0847   license unknown
                                 https://dirtypipe.cm4all.com/
@@ -1845,6 +1905,9 @@ CVE-2022-22265
 CVE-2022-22536
   sources/sap-security-note-3123396  license unknown
                                 https://launchpad.support.sap.com/#/notes/3123396
+CVE-2022-22620
+  sources/apple-webkit-use-after-free-22620  license unknown
+                                https://support.apple.com/en-us/HT213093
 CVE-2022-22674
   sources/apple-ht213220        license unknown
                                 https://support.apple.com/en-us/HT213220
@@ -1878,6 +1941,12 @@ CVE-2022-22963
 CVE-2022-22965
   sources/spring-cve-2022-22965  license unknown
                                 https://spring.io/security/cve-2022-22965
+CVE-2022-23131
+  sources/zabbix-frontend-saml-auth-bypass-23131  license unknown
+                                https://support.zabbix.com/browse/ZBX-20350
+CVE-2022-23134
+  sources/zabbix-frontend-setup-access-control-23134  license unknown
+                                https://support.zabbix.com/browse/ZBX-20384
 CVE-2022-23176
   sources/watchguard-fireware-12-7-2  license unknown
                                 https://www.watchguard.com/support/release-notes/fireware/12/en-US/EN_ReleaseNotes_Fireware_12_7_2/index.html#Fireware/en-US/resolved_issues.html
@@ -1890,6 +1959,9 @@ CVE-2022-23748
 CVE-2022-23944
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6v39-p2xq-g5c3
+CVE-2022-24086
+  sources/adobe-commerce-input-validation-rce-24086  license unknown
+                                https://helpx.adobe.com/security/products/magento/apsb22-12.html
 CVE-2022-24112
   sources/apache-apisix-advisory  license unknown
                                 https://lists.apache.org/thread/lcdqywz8zy94mdysk7p3gfdgn51jmt94
@@ -10917,6 +10989,9 @@ GHSA-6h4f-44fc-hwxw
 GHSA-6jmc-253r-j85w
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-6jmc-253r-j85w
+GHSA-6mqq-4f2f-54hg
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-6mqq-4f2f-54hg
 GHSA-6mrc-6mx7-xj9x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-6mrc-6mx7-xj9x
@@ -11214,6 +11289,9 @@ GHSA-937x-vqpv-723j
 GHSA-944x-43mc-7ww5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-944x-43mc-7ww5
+GHSA-9498-gm39-h39q
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-9498-gm39-h39q
 GHSA-94mp-2mqg-wrmj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-94mp-2mqg-wrmj
@@ -11457,6 +11535,9 @@ GHSA-fpq2-6p78-rcmg
 GHSA-fqf4-qg5p-6rr2
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-fqf4-qg5p-6rr2
+GHSA-fqff-3m83-4w6f
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-fqff-3m83-4w6f
 GHSA-fqh6-2frf-qhqj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fqh6-2frf-qhqj
@@ -12039,6 +12120,9 @@ GHSA-q8q2-rx2f-gjcx
 GHSA-qc8j-q5vc-j52v
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-qc8j-q5vc-j52v
+GHSA-qf6r-r246-gfr3
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-qf6r-r246-gfr3
 GHSA-qf95-46mw-m9xh
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-qf95-46mw-m9xh
@@ -12381,6 +12465,9 @@ GHSA-wjcw-788m-xxwh
 GHSA-wjvp-4xc4-2h5w
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wjvp-4xc4-2h5w
+GHSA-wm36-fvp3-grhg
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-wm36-fvp3-grhg
 GHSA-wmcf-jr6j-m26v
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-wmcf-jr6j-m26v
