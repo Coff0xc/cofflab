@@ -1,8 +1,8 @@
-# Web / CMS (971)
+# Web / CMS (976)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (971)
+### Web / CMS (976)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -977,3 +977,8 @@
 | [CVE-2021-40539](../entries/2021/040000/CVE-2021-40539) 🔥 📄 | Zoho ManageEngine ADSelfService Plus | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | ADSelfService Plus build 6113 及以下（低於 build 6114）。 | build 6114 或以上（發布日期口徑分歧：廠商通告／FAQ 寫 2021-09-07，Security Response Center 與 FBI/CISA AA21-259A 寫 2021-09-06，並列不裁決）。 |
 | [CVE-2021-42258](../entries/2021/040000/CVE-2021-42258) 🔥 📄 | BQE BillQuick Web Suite | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 6.8 (NVD Primary) | BillQuick Web Suite 2018 至 2021、低於 22.0.9.1 的版本（NVD CPE 起點為版本 19）。 | 22.0.9.1 或以上（修復版出自發現者 Huntress 原文；BQE 廠商通告無公開資料，發布日期 2021-10-07 僅二手報道）。 |
 | [CVE-2021-44077](../entries/2021/040000/CVE-2021-44077) 🔥 📄 | Zoho ManageEngine ServiceDesk Plus | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | ServiceDesk Plus（on-premises）11305 及以下；ServiceDesk Plus MSP 10527–10529；SupportCenter Plus 11012–11013（廠商口徑，Cloud 不受影響）。 | ServiceDesk Plus 11306、MSP 10530、SupportCenter Plus 11014 或更高（2021-09-16 已修復，通告 2021-11-23 發布）。 |
+| [CVE-2021-25296](../entries/2021/020000/CVE-2021-25296) 🔥 📄 | Nagios XI | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.1 8.8 (GHSA); 2.0 9.0 (NVD Primary) | Nagios XI xi-5.7.5（CVE 口徑）；NVD CPE 口徑 5.5.6 至 5.7.5（含），Windows WMI config wizard 低於 2.2.3。 | Windows WMI config wizard 2.2.3 或更高（廠商口徑）；Nagios XI 整版修復版廠商未寫 inconclusive，第三方稱 5.8.0，並列不裁決。 |
+| [CVE-2021-25297](../entries/2021/020000/CVE-2021-25297) 🔥 📄 | Nagios XI | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.1 8.8 (GHSA); 2.0 9.0 (NVD Primary) | Nagios XI xi-5.7.5（CVE 口徑）；NVD CPE 口徑 5.5.6 至 5.7.5（含），Switch config wizard 低於 2.5.4。 | Switch config wizard 2.5.4 或更高（廠商口徑）；Nagios XI 整版修復版廠商未寫 inconclusive。 |
+| [CVE-2021-25298](../entries/2021/020000/CVE-2021-25298) 🔥 📄 | Nagios XI | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.1 8.8 (GHSA); 2.0 9.0 (NVD Primary) | Nagios XI xi-5.7.5（CVE 口徑）；NVD CPE 口徑 5.5.6 至 5.7.5（含），Cloud-VM config wizard 低於 1.0.4。 | Cloud-VM config wizard 1.0.4 或更高（廠商口徑）；Nagios XI 整版修復版廠商未寫 inconclusive，第三方稱 5.8.0，並列不裁決。 |
+| [CVE-2021-32648](../entries/2021/030000/CVE-2021-32648) 🔥 📄 | October CMS | 3.1 9.1 (NVD Primary); 3.1 8.2 (GitHub CNA (NVD Secondary)); 3.1 8.2 (GHSA); 2.0 6.4 (NVD Primary) | October CMS october/system 低於 1.0.472（GHSA 口徑；CVE 口徑為 1.0.471 至低於 1.0.472，下限衝突並列），及 1.1.1 至低於 1.1.5。 | Build 472（1.0.472）／v1.1.5 或更高（依分支）。 |
+| [CVE-2021-44515](../entries/2021/040000/CVE-2021-44515) 🔥 📄 | Zoho ManageEngine Desktop Central | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | ManageEngine Desktop Central 與 Desktop Central MSP（Enterprise 與 MSP 兩版）：build 10.1.2127.17 及以下（低於 10.1.2127.18），以及 build 10.1.2128.0 至 10.1.2137.2（低於 10.1.2137.3）；Cloud 版不受影響。 | 前者 10.1.2127.18 或以上；後者 10.1.2137.3 或以上（或最新 build，2021-12-03 發布）。 |

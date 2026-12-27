@@ -1,8 +1,8 @@
-# 網路與安全（1032）
+# 網路與安全（1036）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1032)
+### 網路與安全 (1036)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1038,3 +1038,7 @@
 | [CVE-2021-35394](../entries/2021/030000/CVE-2021-35394) 🔥 📄 | Realtek Jungle SDK | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | Realtek AP-Router SDK rtl819x-SDK-v3.2.x／v3.4.x／v3.4T／v3.4T-CT 與 rtl819x-eCos-v1.5.x 系列（廠商口徑）；CVE 記錄口徑 Jungle SDK v2.x 至 v3.4.14B（含）更寬，並列。 | inconclusive（無修復版本號，僅 SDK 補丁包：20210622_sdk_3.2.3、20210622_sdk_3.4.11E、20210705_sdk-v3.4t_pre5、20210622_sdk-v3.4t_pre7、20210701_ecosV1.5.3 等 wsc／mp_daemon patch 包）。 |
 | [CVE-2021-42321](../entries/2021/040000/CVE-2021-42321) 🔥 📄 | Microsoft Exchange Server | 3.1 8.8 (Microsoft (NVD Secondary)); 3.1 8.8 (GHSA); 2.0 6.5 (NVD Primary) | Exchange Server 2016 CU21 低於 15.01.2308.020、2016 CU22 低於 15.01.2375.017、2019 CU10 低於 15.02.0792.019、2019 CU11 低於 15.02.0986.014；Exchange Server 2013 最終修訂明言不受影響；Exchange Online 不受影響，Hybrid 內部部署伺服器仍須更新。 | 2021-11 安全更新 KB5007409 至各 CU 修復 build 或以上。 |
 | [CVE-2021-44168](../entries/2021/040000/CVE-2021-44168) 🔥 📄 | Fortinet FortiOS | 3.1 3.3 (Fortinet (NVD Secondary)); 3.1 7.8 (NVD Primary); 3.1 7.8 (GHSA); 2.0 4.6 (NVD Primary) | FortiOS 6.0.13 及以下、6.2.9 及以下、6.4.7 及以下、7.0.2 及以下。 | 依分支升 6.0.14／6.2.10／6.4.8／7.0.3 或更高。 |
+| [CVE-2021-22017](../entries/2021/020000/CVE-2021-22017) 🔥 📄 | VMware vCenter Server | 3.1 5.3 (NVD Primary); 3.1 5.3 (CISA-ADP (NVD Secondary)); 3.1 5.3 (GHSA); 2.0 5.0 (NVD Primary) | VMware vCenter Server 6.7（低於 6.7 U3o）與 6.5（低於 6.5 U3q），以及 VMware Cloud Foundation 3.x（低於 3.10.2.2）；vCenter Server 7.0 與 Cloud Foundation 4.x 不受影響。 | 6.7 U3o／6.5 U3q／Cloud Foundation 3.10.2.2（KB85719）或以上（依產品線）。 |
+| [CVE-2021-22991](../entries/2021/020000/CVE-2021-22991) 🔥 📄 | F5 BIG-IP | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 6.8 (NVD Primary) | BIG-IP 16.0.0–16.0.1（低於 16.0.1.1）、15.1.0–15.1.2（低於 15.1.2.1）、14.1.0–14.1.3（低於 14.1.4）、13.1.0–13.1.3（低於 13.1.3.6）、12.1.0–12.1.5（低於 12.1.5.3），且須具備廠商所列受影響組態；11.x 不受影響。 | 16.0.1.1／16.1.0、15.1.2.1、14.1.4、13.1.3.6、12.1.5.3（依分支）或更高。 |
+| [CVE-2021-27860](../entries/2021/020000/CVE-2021-27860) 🔥 📄 | FatPipe WARP/IPVPN/MPVPN | 3.1 9.8 (CERT/CC CNA (NVD Secondary)); 3.1 8.8 (NVD Primary); 3.1 8.8 (GHSA); 2.0 9.3 (NVD Primary) | FatPipe WARP、IPVPN、MPVPN 軟體 version 10：10.1 線低於 10.1.2r60p92（FBI 口徑：低於 10.1.2r60p93）、10.2 線低於 10.2.2r44p1；廠商（轉引）稱 version 9 不受影響，但 NVD CPE 另列 5.2.0／6.1.2／7.1.2／9.1.2 等舊 build 為受影響，兩口徑並列。 | 10.1.2r60p92（或依 FBI 口徑 10.1.2r60p93）／10.2.2r44p1 或以上，建議直接升至廠商最新版以避開 p92/p93 口徑差。 |
+| [CVE-2021-36260](../entries/2021/030000/CVE-2021-36260) 🔥 📄 | Hikvision web server | 3.1 9.8 (Hikvision); 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 9.3 (NVD Primary) | 通告 HSRC-202109-01 表列的 Hikvision 產品（IP Kit、Value Express IP、Value IP、Performance IP、PanoVu、PTZ、Thermal、部分 NVR 等），韌體 build time 早於各型號表列門檻者（多為 210625／210628／210702 等 2021 年 6–8 月 build，逐型號不同）。 | 升級至通告表列該型號 Fixed Version 或以上（逐型號韌體，無單一界限；以單一數字表示 inconclusive）。 |

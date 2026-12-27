@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-27T09:54:18Z",
+  "generated": "2026-12-27T11:09:34Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -10236,7 +10236,19 @@
         "CVE-2021-44228",
         "GHSA-44jh-3wpw-4rhh",
         "GHSA-g52w-j2q8-43v6",
-        "CVE-2021-40449"
+        "CVE-2021-40449",
+        "CVE-2021-25296",
+        "CVE-2021-25297",
+        "CVE-2021-25298",
+        "CVE-2021-32648",
+        "CVE-2021-44515",
+        "CVE-2021-22017",
+        "CVE-2021-22991",
+        "CVE-2021-27860",
+        "CVE-2021-36260",
+        "CVE-2021-21315",
+        "CVE-2021-4102",
+        "CVE-2021-43890"
       ],
       "state_flipped": [
         {

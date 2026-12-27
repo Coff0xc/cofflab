@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4255 entries, 4346 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4267 entries, 4358 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1653,6 +1653,9 @@ CVE-2021-21224
 CVE-2021-21311
   sources/adminer-ghsa-x5r2-hj5c-8jx6  license unknown
                                 https://github.com/vrana/adminer/security/advisories/GHSA-x5r2-hj5c-8jx6
+CVE-2021-21315
+  sources/systeminformation-21315  license unknown
+                                https://github.com/sebhildebrandt/systeminformation/security/advisories/GHSA-2m8v-572m-ff2v
 CVE-2021-21551
   sources/dell-dsa-2021-088     license unknown
                                 https://www.dell.com/support/kbdoc/en-us/000186019/dsa-2021-088-dell-client-platform-security-update-for-dell-driver-insufficient-access-control-vulnerability
@@ -1670,6 +1673,9 @@ CVE-2021-21985
                                 https://www.vmware.com/security/advisories/VMSA-2021-0010.html
 CVE-2021-22005
   sources/vmware-vmsa-2021-0020-22005  license unknown
+                                https://www.vmware.com/security/advisories/VMSA-2021-0020.html
+CVE-2021-22017
+  sources/vmware-vcenter-server-22017  license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2021-0020.html
 CVE-2021-22054
   sources/omnissa-workspace-one-cve-2021-22054  license unknown
@@ -1704,12 +1710,24 @@ CVE-2021-22941
 CVE-2021-22986
   sources/f5-k03009991-22986    license unknown
                                 https://support.f5.com/csp/article/K03009991
+CVE-2021-22991
+  sources/f5-big-ip-22991       license unknown
+                                https://my.f5.com/manage/s/article/K56715231
 CVE-2021-23758
   sources/ghsa-advisory         license unknown
                                 https://github.com/michaelschwarz/Ajax.NET-Professional/security/advisories/GHSA-6r7c-6w96-8pvw
 CVE-2021-23874
   sources/mcafee-ts103114-23874  license unknown
                                 https://github.com/advisories/GHSA-jx9f-q7vh-wf4p
+CVE-2021-25296
+  sources/nagios-xi-25296       license unknown
+                                https://www.nagios.com/security-disclosures/nagios-xi/nagios-xi-5-7/
+CVE-2021-25297
+  sources/nagios-xi-25297       license unknown
+                                https://www.nagios.com/security-disclosures/nagios-xi/
+CVE-2021-25298
+  sources/nagios-xi-25298       license unknown
+                                https://www.nagios.com/security-disclosures/nagios-xi/
 CVE-2021-25337
   sources/samsung-mobile-security-update  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb
@@ -1785,6 +1803,9 @@ CVE-2021-27562
 CVE-2021-27852
   sources/cert-vu-706695        license unknown
                                 https://www.kb.cert.org/vuls/id/706695
+CVE-2021-27860
+  sources/fatpipe-warp-ipvpn-mpvpn-27860  license unknown
+                                https://www.ic3.gov/Media/News/2021/211117-2.pdf
 CVE-2021-27876
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1923,6 +1944,9 @@ CVE-2021-3199
 CVE-2021-32030
   sources/asus-advisory         license unknown
                                 https://www.asus.com/us/supportonly/lyra%20mini/helpdesk_bios/
+CVE-2021-32648
+  sources/october-cms-32648     license unknown
+                                https://github.com/octobercms/october/security/advisories/GHSA-mxr5-mc97-63rc
 CVE-2021-33044
   sources/dahua-advisory        license unknown
                                 https://www.dahuasecurity.com/support/cybersecurity/details/957
@@ -1974,6 +1998,9 @@ CVE-2021-35587
 CVE-2021-3560
   sources/redhat-cve-2021-3560-advisory  license unknown
                                 https://access.redhat.com/security/cve/CVE-2021-3560
+CVE-2021-36260
+  sources/hikvision-web-server-36260  license unknown
+                                https://www.hikvision.com/us-en/support/document-center/special-notices/security-notification-command-injection-vulnerability-in-some-hikvision-products/
 CVE-2021-36380
   sources/sunhillo-advisory     license unknown
                                 https://www.sunhillo.com/fb011/
@@ -2070,6 +2097,9 @@ CVE-2021-40539
 CVE-2021-40655
   sources/dlink-advisory        license unknown
                                 https://legacy.us.dlink.com/pages/product.aspx?id=2b09e95d90ff4cb38830ecc04c89cee5
+CVE-2021-4102
+  sources/google-chrome-v8-4102  license unknown
+                                https://chromereleases.googleblog.com/2021/12/stable-channel-update-for-desktop_13.html
 CVE-2021-41277
   sources/metabase-ghsa         license unknown
                                 https://github.com/metabase/metabase/security/advisories/GHSA-w73v-6p7p-fpfr
@@ -2109,6 +2139,9 @@ CVE-2021-43226
 CVE-2021-43798
   sources/grafana-ghsa-advisory  license unknown
                                 https://github.com/grafana/grafana/security/advisories/GHSA-8pjx-jj86-j47p
+CVE-2021-43890
+  sources/microsoft-windows-appx-installer-43890  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-43890
 CVE-2021-44026
   sources/roundcube-security-updates-1-4-12  license unknown
                                 https://roundcube.net/news/2021/11/12/security-updates-1.4.12-and-1.3.17-released
@@ -2124,6 +2157,9 @@ CVE-2021-44207
 CVE-2021-44228
   sources/apache-log4j2-44228   license unknown
                                 https://logging.apache.org/log4j/2.x/security.html
+CVE-2021-44515
+  sources/zoho-manageengine-desktop-central-44515  license unknown
+                                https://www.manageengine.com/products/desktop-central/cve-2021-44515-authentication-bypass-filter-configuration.html
 CVE-2021-44529
   sources/ivanti-advisory       license unknown
                                 https://forums.ivanti.com/s/article/SA-2021-12-02

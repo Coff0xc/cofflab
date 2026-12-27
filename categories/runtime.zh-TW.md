@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1330）
+# 運行環境 / 框架 / 瀏覽器（1332）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1330)
+### 運行環境 / 框架 / 瀏覽器 (1332)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1336,3 +1336,5 @@
 | [CVE-2021-44228](../entries/2021/040000/CVE-2021-44228) 🔥 📄 | Apache Log4j2 | 3.1 10.0 (Apache); 3.1 10.0 (NVD Primary); 3.1 10.0 (CISA-ADP (NVD Secondary)); 3.1 10.0 (GHSA); 2.0 9.3 (NVD Primary) | log4j-core 2.0-beta9 至低於 2.3.1、2.4 至低於 2.12.2、2.13.0 至低於 2.15.0；僅 log4j-core JAR 受影響，log4j-api 單獨使用不受影響。 | 2.3.1（Java 6）／2.12.2（Java 7）／2.15.0（Java 8+）；2.15.0 修復在特定非預設組態下不完整（CVE-2021-45046），實務升 2.12.3（Java 7）／2.16.0（Java 8+）或更高。 |
 | [GHSA-44jh-3wpw-4rhh](../entries/ghsa/GHSA-44jh-3wpw-4rhh) 🦠 📄 | centaur-sdk-py (pip) | unknown | centaur-sdk-py = 0.2.1；centaur-sdk-py = 0.0.2；centaur-sdk-py = 1.0.2；centaur-sdk-py = 0.1.2 | 無修復版 |
 | [GHSA-g52w-j2q8-43v6](../entries/ghsa/GHSA-g52w-j2q8-43v6) 🦠 📄 | vega-player-demos (npm) | unknown | vega-player-demos = 4.7.13 | 無修復版 |
+| [CVE-2021-21315](../entries/2021/020000/CVE-2021-21315) 🔥 📄 | systeminformation (npm) | 3.1 7.8 (NVD Primary); 3.1 7.1 (GitHub CNA (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 4.6 (NVD Primary) | systeminformation（npm）低於 5.3.1。 | 5.3.1 或更高。 |
+| [CVE-2021-4102](../entries/2021/000000/CVE-2021-4102) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 3.1 8.8 (GHSA); 2.0 6.8 (NVD Primary) | Google Chrome 低於 96.0.4664.110 的版本（Windows、Mac、Linux）。 | 96.0.4664.110 或以上（2021-12-13 Stable channel 發布）。 |
