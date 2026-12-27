@@ -1,8 +1,8 @@
-# Web / CMS (1012)
+# Web / CMS (1019)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1012)
+### Web / CMS (1019)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1018,3 +1018,10 @@
 | [CVE-2019-9978](../entries/2019/000000/CVE-2019-9978) 🔥 📄 | Social Warfare / Social Warfare Pro (WordPress plugin) | 3.1 6.1 (NVD Primary); 3.1 6.1 (CISA-ADP (NVD Secondary)); 2.0 4.3 (NVD Primary); 3.0 6.1 (GHSA) | 3.5.3 以前版本（NVD CPE 與描述口徑，含 Social Warfare 與 Social Warfare Pro）；Sucuri 稱受影響站點逾 70,000 個，未給版本下限。 | 3.5.3（Sucuri 原文，NVD CPE 上界一致）。 |
 | [CVE-2026-160222](../entries/2026/160000/CVE-2026-160222) 📄 | Kotori | 4.0 9.3 (VulnCheck CNA); 3.1 9.8 (VulnCheck CNA) | Kotori 0.29.1 及以前。 | 無已發布修復版；上游修復 commit dc2984d721e7e78d9c374a3ba1006a3016c57dd4 已於 2026-12-26 合入，尚無標籤發布版。 |
 | [CVE-2026-160577](../entries/2026/160000/CVE-2026-160577) 📄 | Lektor | 4.0 8.7 (VulnCheck CNA); 3.1 8.8 (VulnCheck CNA) | Lektor 3.3.14 及以前、3.4.0b1 至 3.4.0b15。 | 無修復版被通告點名。 |
+| [CVE-2020-0688](../entries/2020/000000/CVE-2020-0688) 🔥 📄 | Exchange Server | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 8.8 (GHSA) | Exchange Server 2010 SP3 UR30、2013 CU23、2016 CU14／CU15、2019 CU3／CU4（MSRC 清單 6 項）。 | inconclusive（無單一修復版號）；2020-02 安全更新 KB4536987、KB4536988、KB4536989（依產品分列）。 |
+| [CVE-2020-10189](../entries/2020/010000/CVE-2020-10189) 🔥 📄 | ManageEngine Desktop Central | 3.1 9.8 (NVD Primary); 3.0 9.8 (MITRE CNA (NVD Secondary)); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | Desktop Central 10.0.474 以前（NVD 描述）／10.0.479 以前（NVD CPE）並列；Secure Gateway Server 不受影響（廠商原文）。 | build 10.0.479（2020-03-07，廠商原文）；10.0.474（2020-01-20）為短期修復。 |
+| [CVE-2020-10221](../entries/2020/010000/CVE-2020-10221) 🔥 📄 | rConfig | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 8.8 (GHSA) | rConfig 3.9.4 及以前（NVD CPE versionEndIncluding 3.9.4；描述寫 through 3.94 並列）。 | inconclusive（無公開廠商修復版；第三方線索指 3.9.6，未直讀廠商變更紀錄不寫成定論）。 |
+| [CVE-2020-11738](../entries/2020/010000/CVE-2020-11738) 🔥 📄 | Duplicator WordPress Plugin | 3.1 7.5 (NVD Primary); 3.0 7.5 (MITRE CNA (NVD Secondary)); 2.0 5.0 (NVD Primary); 3.1 7.5 (GHSA) | Duplicator Lite 1.3.28 以前與 Duplicator Pro 3.8.7.1 以前（NVD／GHSA 口徑）；Wordfence 旁證稱受影響為 1.3.26 及以前，並列。 | Duplicator Lite 1.3.28 或後續；Duplicator Pro 3.8.7.1 或後續（兩產品線並列）。 |
+| [CVE-2020-14750](../entries/2020/010000/CVE-2020-14750) 🔥 📄 | WebLogic Server (Console) | 3.1 9.8 (Oracle (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Oracle WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0、14.1.1.0.0（Oracle 原文與 NVD 一致）。 | inconclusive（無單一修復版號）；2020-11-01 Security Alert 按各受影響版本提供修補。 |
+| [CVE-2020-14882](../entries/2020/010000/CVE-2020-14882) 🔥 📄 | WebLogic Server (Console) | 3.1 9.8 (Oracle (NVD Secondary)); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | Oracle WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0、14.1.1.0.0（Oracle 原文與 NVD 一致）。 | inconclusive（無單一修復版號）；2020-10 CPU 按各受影響版本提供修補，其後另有 CVE-2020-14750 Security Alert。 |
+| [CVE-2020-14883](../entries/2020/010000/CVE-2020-14883) 🔥 📄 | WebLogic Server (Console) | 3.1 7.2 (Oracle (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 7.2 (GHSA) | Oracle WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0、14.1.1.0.0（Oracle 原文與 NVD 一致）。 | inconclusive（無單一修復版號）；2020-10 CPU 按各受影響版本提供修補。 |

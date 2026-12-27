@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4381 entries, 4472 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4411 entries, 4502 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1674,42 +1674,132 @@ CVE-2020-0674
 CVE-2020-0683
   sources/microsoft-windows-installer-symlink-eop-0683  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0683
+CVE-2020-0688
+  sources/microsoft-exchange-validation-key-rce-0688  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0688
 CVE-2020-0787
   sources/microsoft-windows-bits-elevation-of-privilege-0787  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-0787
 CVE-2020-0796
   sources/microsoft-smbv3-rce-0796  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-0796
+CVE-2020-0878
+  sources/microsoft-browser-memory-corruption-rce-0878  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0878
+CVE-2020-0938
+  sources/windows-adobe-type-manager-rce-0938  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0938
+CVE-2020-0968
+  sources/ie-scripting-engine-memory-corruption-rce-0968  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0968
+CVE-2020-0986
+  sources/windows-kernel-eop-0986  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0986
+CVE-2020-10148
+  sources/solarwinds-orion-api-auth-bypass-10148  license unknown
+                                https://kb.cert.org/vuls/id/843464
+CVE-2020-10181
+  sources/sumavision-emr-csrf-admin-creation-10181  license unknown
+                                https://github.com/advisories/GHSA-hx2x-p3w3-x6vh
+CVE-2020-10189
+  sources/manageengine-desktop-central-deserialization-rce-10189  license unknown
+                                https://www.manageengine.com/products/desktop-central/remote-code-execution-vulnerability.html
+CVE-2020-10199
+  sources/sonatype-nexus-javael-injection-rce-10199  license unknown
+                                https://support.sonatype.com/hc/en-us/articles/360044882533
+CVE-2020-1020
+  sources/windows-adobe-type-manager-rce-1020  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1020
+CVE-2020-10221
+  sources/rconfig-ajaxaddtemplate-os-command-injection-10221  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2020-10221
 CVE-2020-1027
   sources/microsoft-cve-2020-1027  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-1027
+CVE-2020-1040
+  sources/microsoft-hyperv-remotefx-vgpu-rce-1040  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1040
+CVE-2020-1054
+  sources/microsoft-win32k-elevation-of-privilege-1054  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1054
 CVE-2020-10547
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2x2-97x9-744w
+CVE-2020-10987
+  sources/tenda-ac15-setusbunload-command-execution-10987  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2020-10987
 CVE-2020-11023
   sources/jquery-ghsa-jpcq-cgw6-v4j6  license unknown
                                 https://github.com/jquery/jquery/security/advisories/GHSA-jpcq-cgw6-v4j6
+CVE-2020-1147
+  sources/microsoft-dotnet-xml-deserialization-rce-1147  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1147
+CVE-2020-11651
+  sources/saltstack-salt-clearfuncs-auth-bypass-rce-11651  license unknown
+                                https://github.com/saltstack/salt/blob/v3000.2_docs/doc/topics/releases/3000.2.rst
+CVE-2020-11652
+  sources/saltstack-salt-clearfuncs-directory-access-11652  license unknown
+                                https://github.com/saltstack/salt/blob/v3000.2_docs/doc/topics/releases/3000.2.rst
+CVE-2020-11738
+  sources/wordpress-duplicator-directory-traversal-file-download-11738  license unknown
+                                https://snapcreek.com/duplicator/docs/changelog/?lite
 CVE-2020-11899
   sources/treck-tcp-ip-ghsa-6r3w-c7h6-wfhg  license unknown
                                 https://github.com/advisories/GHSA-6r3w-c7h6-wfhg
+CVE-2020-12271
+  sources/sophos-xg-sfos-sql-injection-12271  license unknown
+                                https://news.sophos.com/en-us/2020/04/26/asnarok/
 CVE-2020-12641
   sources/roundcube-security-updates-1-4-4  license unknown
                                 https://roundcube.net/news/2020/04/29/security-updates-1.4.4-1.3.11-and-1.2.10
+CVE-2020-12812
+  sources/fortinet-fortios-sslvpn-improper-authentication-12812  license unknown
+                                https://www.fortiguard.com/psirt/FG-IR-19-283
+CVE-2020-1350
+  sources/microsoft-windows-dns-server-sigred-1350  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1350
+CVE-2020-1380
+  sources/microsoft-internet-explorer-scripting-engine-1380  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1380
 CVE-2020-13965
   sources/roundcube-advisory    license unknown
                                 https://roundcube.net/news/2020/06/02/security-updates-1.4.5-and-1.3.12
+CVE-2020-1464
+  sources/microsoft-windows-signature-spoofing-1464  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1464
 CVE-2020-14644
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rfrh-3q7r-m8g9
+CVE-2020-1472
+  sources/microsoft-netlogon-zerologon-1472  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-1472
+CVE-2020-14750
+  sources/oracle-weblogic-console-rce-14750  license unknown
+                                https://www.oracle.com/security-alerts/alert-cve-2020-14750.html
+CVE-2020-14871
+  sources/oracle-solaris-pam-takeover-14871  license unknown
+                                https://www.oracle.com/security-alerts/cpuoct2020.html
+CVE-2020-14882
+  sources/oracle-weblogic-console-rce-14882  license unknown
+                                https://www.oracle.com/security-alerts/cpuoct2020.html
+CVE-2020-14883
+  sources/oracle-weblogic-console-takeover-14883  license unknown
+                                https://www.oracle.com/security-alerts/cpuoct2020.html
 CVE-2020-15069
   sources/sophos-xg-cve-2020-15069  license unknown
                                 https://community.sophos.com/b/security-blog/posts/advisory-buffer-overflow-vulnerability-in-user-portal
 CVE-2020-15415
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-65hg-r7rx-55rg
+CVE-2020-15505
+  sources/ivanti-mobileiron-rce-15505  license unknown
+                                https://www.ivanti.com/blog/mobileiron-security-updates-available
 CVE-2020-15999
   sources/google-chrome-freetype-heap-buffer-overflow-15999  license unknown
                                 https://chromereleases.googleblog.com/2020/10/stable-channel-update-for-desktop_20.html
+CVE-2020-16009
+  sources/google-chrome-v8-heap-corruption-16009  license unknown
+                                https://chromereleases.googleblog.com/2020/11/stable-channel-update-for-desktop.html
 CVE-2020-1631
   sources/juniper-jsa11021      license unknown
                                 https://kb.juniper.net/JSA11021

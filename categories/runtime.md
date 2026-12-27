@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1363)
+# Runtime / Framework / Browser (1368)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1363)
+### Runtime / Framework / Browser (1368)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1369,3 +1369,8 @@
 | [CVE-2019-9082](../entries/2019/000000/CVE-2019-9082) 🔥 📄 | ThinkPHP | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.3 (NVD Primary); 3.1 8.8 (GHSA) | NVD 描述：ThinkPHP 3.2.4 之前（如用於 Open Source BMS v1.1.1 等產品）；NVD CPE 另列 Open Source BMS 1.1.1、zzzphp 1.6.1，未找到廠商通告原文，旁證另提及 5.0.23 並列不裁決。 | 3.2.4（NVD 上界口徑；廠商通告未找到，廠商口徑 inconclusive）。 |
 | [CVE-2020-0646](../entries/2020/000000/CVE-2020-0646) 🔥 📄 | Microsoft .NET Framework | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | MSRC 清單 87 項組合：.NET Framework 3.0 SP2、3.5、3.5.1、4.5.2、4.6 至 4.8，橫跨 Windows 8.1／10／Server 2008 SP2–2019 等平臺。 | 2020 年 1 月安全更新，依平臺與 .NET 組合分 KB4532933、KB4532935、KB4532936、KB4532938、KB4534271、KB4534276、KB4534293、KB4534306、KB4535101–KB4535105 等（MSRC 原文），無單一 KB。 |
 | [CVE-2020-0674](../entries/2020/000000/CVE-2020-0674) 🔥 📄 | Internet Explorer (scripting engine / JScript) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 7.6 (NVD Primary); 3.1 7.5 (GHSA) | MSRC 清單 32 項：Internet Explorer 9、10、11，橫跨 Windows 7 SP1–10 1909、Server 2008 SP2–2019；IE9／10／11 預設用 Jscript9.dll 不受影響，僅特定使用舊 jscript 引擎的網站觸發。 | 2020 年 2 月安全更新，依平臺分 KB4532691、KB4532693、KB4537762、KB4537764、KB4537776、KB4537789、KB4537810、KB4537814、KB4537820、KB4537821 及 IE 累積更新 KB4537767 等（MSRC 原文），無單一 KB。 |
+| [CVE-2020-0878](../entries/2020/000000/CVE-2020-0878) 🔥 📄 | Microsoft Browsers (Edge / Internet Explorer / ChakraCore) | 3.1 7.5 (NVD Primary); 3.1 4.2 (Microsoft (NVD Secondary)); 2.0 5.1 (NVD Primary); 3.1 4.2 (GHSA) | ChakraCore、Internet Explorer 9／11、Microsoft Edge（EdgeHTML 版），跨多個 Windows 版本（MSRC 清單 59 項）。 | inconclusive（無單一修復版號）；2020-09 安全更新 KB4570333、4571756、4574727、4577010、4577015、4577032、4577038、4577041、4577049、4577051、4577064、4577066 等。 |
+| [CVE-2020-0968](../entries/2020/000000/CVE-2020-0968) 🔥 📄 | Internet Explorer (Scripting Engine) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 7.6 (NVD Primary); 3.1 7.5 (GHSA) | Internet Explorer 9、11（MSRC 清單 31 項，跨 Windows 7 至 10 1909、Server 2008 至 2019）。 | inconclusive（無單一修復版號）；2020-04 安全更新 KB4549949、4549951、4550905、4550917、4550922、4550927、4550929、4550930、4550951、4550961、4550964 等。 |
+| [CVE-2020-1147](../entries/2020/000000/CVE-2020-1147) 🔥 📄 | .NET Framework / SharePoint / Visual Studio | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 7.8 (GHSA) | .NET Framework 多個版本、.NET Core 2.1 與 3.1、SharePoint Server 與 Visual Studio 相關版本（NVD CPE 88 項；GHSA 套件範圍 Microsoft.NETCore.App 2.1.0 至 2.1.20 以前、Runtime 套件 3.1.0 至 3.1.6 以前）。 | inconclusive（無單一修復版號）；須安裝 2020-10 安全更新全面處理，GHSA 套件層級修復版 2.1.20 與 3.1.6 並列。 |
+| [CVE-2020-1380](../entries/2020/000000/CVE-2020-1380) 🔥 📄 | Internet Explorer (Scripting Engine) | 3.1 8.8 (NVD Primary); 3.1 7.8 (Microsoft (NVD Secondary)); 2.0 7.6 (NVD Primary); 3.1 7.5 (GHSA) | Internet Explorer 11（NVD CPE 僅列 IE 11；MSRC 原文未列版本清單）。 | inconclusive（無單一修復版號）；2020-08 安全更新。 |
+| [CVE-2020-16009](../entries/2020/010000/CVE-2020-16009) 🔥 📄 | Chrome (Chromium V8) | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome 86.0.4240.183 以前（NVD 描述口徑）；NVD CPE 另列 Edge、CefSharp 等 Chromium 衍生產品，並列。 | Google Chrome 86.0.4240.183（2020-11-02 穩定版通道更新，Google 原文）。 |

@@ -1,8 +1,8 @@
-# Network & Security (1060)
+# Network & Security (1068)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1060)
+### Network & Security (1068)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1066,3 +1066,11 @@
 | [CVE-2019-5591](../entries/2019/000000/CVE-2019-5591) 🔥 📄 | FortiOS | 3.1 6.5 (NVD Primary); 3.1 6.5 (CISA-ADP (NVD Secondary)); 2.0 3.3 (NVD Primary); 3.1 6.5 (GHSA) | FortiOS 6.2.0 及以下（廠商原文）。 | 無單一修復版，inconclusive：6.2.1 以上全新安裝預設啟用 server-identity-check，但由 6.0.3–6.2.0 升級時該值保持不變，僅升級不足以消除，必須另外啟用該選項。 |
 | [CVE-2019-7481](../entries/2019/000000/CVE-2019-7481) 🔥 📄 | SMA100 (Secure Mobile Access) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 5.0 (NVD Primary); 3.1 7.5 (GHSA) | NVD 描述：SMA100 9.0.0.3 及更早；旁證稱 SMA1000 不受影響，廠商通告頁直讀僅得空頁，廠商原文未直讀到。 | 9.0.0.4（NVD CPE 上界與旁證一致；廠商原文未直讀，廠商口徑 inconclusive）。 |
 | [CVE-2026-160086](../entries/2026/160000/CVE-2026-160086) 📄 | authentik | 4.0 9.3 (VulnCheck CNA); 3.1 9.1 (VulnCheck CNA) | authentik 2026.5.8 及以前、2026.8.0 至 2026.8.6，且僅限使用 nginx forward-auth 整合的部署。 | 2026.5.9、2026.8.7（2026-11-25 發布）。 |
+| [CVE-2020-10148](../entries/2020/010000/CVE-2020-10148) 🔥 📄 | Orion Platform (Orion API) | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Orion Platform 2019.4 HF 5、2020.2（未裝 hotfix）、2020.2 HF 1（NVD 口徑）；旁證另提 2019.2／2018.4／2018.2 亦有 SUPERNOVA 修補，並列。 | inconclusive（無單一版號，多分支）：2019.4 HF 6、2020.2.1 HF 2 及舊分支 SUPERNOVA Patch（旁證，非廠商頁直讀）；廠商現行頁建議升至較新版。 |
+| [CVE-2020-10181](../entries/2020/010000/CVE-2020-10181) 🔥 📄 | Enhanced Multimedia Router (EMR) | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | EMR 韌體 3.0.4.27（NVD CPE 僅此版，其他版本是否受影響 inconclusive）。 | inconclusive（無公開修復版號，未找到廠商通告）。 |
+| [CVE-2020-10987](../entries/2020/010000/CVE-2020-10987) 🔥 📄 | AC15 AC1900 Router | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | Tenda AC15 AC1900，韌體 15.03.05.19（NVD CPE 僅列此版，其他韌體是否受影響 inconclusive）。 | inconclusive（無公開廠商修復韌體版號，未找到廠商通告）。 |
+| [CVE-2020-12271](../entries/2020/010000/CVE-2020-12271) 🔥 📄 | XG Firewall (SFOS) | 3.1 9.8 (NVD Primary); 3.0 10.0 (MITRE CNA (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Sophos XG Firewall 上 2020-04-25 以前的 SFOS 17.0、17.1、17.5 與 18.0，且管理 HTTPS 服務或使用者入口網站暴露於 WAN 區域者。 | inconclusive（無單一修復版號）；廠商已發布熱修復，未啟用自動更新者應啟用，逐版建置未直讀廠商清單。 |
+| [CVE-2020-12812](../entries/2020/010000/CVE-2020-12812) 🔥 📄 | FortiOS SSL VPN | 3.1 9.8 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | FortiOS 6.4.0、6.2.0 至 6.2.3、6.0.9 及以下版本的 SSL VPN。 | FortiOS 6.4.1 或後續、6.2.4 或後續、6.0.10 或後續（依分支並列，廠商原文）。 |
+| [CVE-2020-1350](../entries/2020/000000/CVE-2020-1350) 🔥 📄 | Windows DNS Server | 3.1 10.0 (NVD Primary); 3.1 10.0 (CISA-ADP (NVD Secondary)); 2.0 10.0 (NVD Primary); 3.1 10.0 (GHSA) | 設定為 DNS Server 的 Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019（NVD CPE 列舉；MSRC 原文只說設定為 DNS Server 的 Windows Server 有風險）。 | inconclusive（無單一修復版號）；2020-07 安全更新按各 Windows Server 版本分別發布。 |
+| [CVE-2020-1472](../entries/2020/000000/CVE-2020-1472) 🔥 📄 | Netlogon (MS-NRPC) | 3.1 10.0 (NVD Primary); 3.1 5.5 (Microsoft (NVD Secondary)); 2.0 9.3 (NVD Primary); 3.1 10.0 (GHSA) | Windows Server 2008 R2 SP1、2012、2012 R2、2016、2019、1903、1909、2004、20H2 的網域控制站（NVD CPE）；NVD 另列 Samba、Synology Directory Server 等第三方實作，並列。 | inconclusive（無單一修復版號）；兩階段推出：2020-08-11 更新先保護帳戶，2021-02-09 起強制模式封鎖不合規裝置的有漏洞連線。 |
+| [CVE-2020-15505](../entries/2020/010000/CVE-2020-15505) 🔥 📄 | MobileIron Core / Connector / Sentry / RDB | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | MobileIron Core 與 Connector 10.3.0.3 及以前、10.4.0.0 至 10.4.0.3、10.5.1.0、10.5.2.0、10.6.0.0；Sentry 9.7.2 及以前與 9.8.0；RDB 2.0.0.1 及以前（廠商原文與 NVD 一致）。 | Core／Connector v10.3.0.4、v10.4.0.4、v10.5.1.1、v10.5.2.1、v10.6.0.1 之一或更新；Sentry v9.7.3、v9.8.1 之一或更新；RDB v2.0.0.2 或更新（廠商原文，依產品線分列）。 |
