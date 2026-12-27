@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-g52w-j2q8-43v6",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-g52w-j2q8-43v6",
+  "html_url": "https://github.com/advisories/GHSA-g52w-j2q8-43v6",
+  "summary": "Malicious code in vega-player-demos (npm)",
+  "description": "## Source: amazon-inspector (f2c5c6e1fccbcc804c6d4c360be969d20f17f718fc1ce7f42257299b9931d37b)\nThis package is a browser-only payload with no library function. The compiled main entry dist/player.compiled.js reads window.location.hash and passes it directly to eval(), executing arbitrary code supplied in the URL fragment within whatever origin loads the script; served from a CDN mirror such as unpkg or jsDelivr this runs attacker-chosen JavaScript in the loading page's session. A second file, player-banner.js, is a browser-only script crafted to run inside an injected iframe srcdoc on the developer.amazon.com origin in a signed-in session, appending an '#xss-poc-banner' element to demonstrate script execution in that origin. Comments reference companion account-takeover payloads (payload-admin-add.js, payload-change-ownership.js) that form an XSS-to-account-takeover chain. The content executes in a visitor's browser, harming whoever opens a page that serves these scripts; the research/PoC framing does not change the behavior.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/ca6924d2b292da5883b94f8e036e9688f190a660/osv/malicious/npm/vega-player-demos/MAL-2026-22365.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-g52w-j2q8-43v6",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/ca6924d2b292da5883b94f8e036e9688f190a660/osv/malicious/npm/vega-player-demos/MAL-2026-22365.json",
+    "https://github.com/advisories/GHSA-g52w-j2q8-43v6"
+  ],
+  "published_at": "2026-12-27T09:30:29Z",
+  "updated_at": "2026-12-27T09:30:35Z",
+  "github_reviewed_at": "2026-12-27T09:30:29Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "vega-player-demos"
+      },
+      "vulnerable_version_range": "= 4.7.13",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
