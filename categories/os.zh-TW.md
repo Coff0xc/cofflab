@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（680）
+# 作業系統 / 系統 / DevOps（682）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (680)
+### 作業系統 / 系統 / DevOps (682)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -686,3 +686,5 @@
 | [CVE-2018-8453](../entries/2018/000000/CVE-2018-8453) 🔥 📄 | Windows Win32k | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.0 7.8 (GHSA) | Windows 7 SP1、8.1、RT 8.1、10（1507／1607／1703／1709／1803／1809）、Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019、Server 1709／1803（MSRC affectedProduct 35 項與 NVD 一致）。 | inconclusive（無單一修復版號，依版本分 KB）：2018-10 安全更新，1809／Server 2019 KB4464330、1803 KB4462919、1709 KB4462918、1703 KB4462937、1607／Server 2016 KB4462917、1507 KB4462922、8.1／2012 R2 KB4462926、2012 KB4462929、Win7／2008 R2 KB4462923、2008 KB4463097 或以後累積更新（MSRC 原文，Important、須重啟）。 |
 | [CVE-2026-160415](../entries/2026/160000/CVE-2026-160415) 📄 | Volumio | 4.0 9.3 (vulncheck.com); 3.1 9.8 (vulncheck.com); 3.1 9.8 (GHSA) | Volumio before 4.264（NVD／VulnCheck 原文），Socket.IO callMethod 事件處理與 setTimezone()／setHostname() 等插件方法（埠 3000、execSync）。 | 4.264 或以後（互證結論：before 4.264 與廠商 release notes 2026-12-11 安全條目、後端修復 PR #368 2026-12-10 合併互證，廠商未點名 CVE，非廠商原文）。 |
 | [CVE-2026-160591](../entries/2026/160000/CVE-2026-160591) 📄 | Vim | 4.0 8.5 (1ac3178b-115c-4b7b-8719-4d2aa83a04a2) | Vim < 9.2.1608（倉庫通告原文，下限未給 inconclusive），前提 Unix-like 終端、modeline 開啟（非 root 預設）、開啟檔案；GUI 版不受影響。 | v9.2.1608 或以後（通告 patched_versions 原文，commit d94aed75ce6b32b93d5f76e8a748ae1fd93ef268；release tag 頁 API 404，tag 存在與否 inconclusive）。 |
+| [CVE-2023-54431](../entries/2023/050000/CVE-2023-54431) 📄 | Spug | 4.0 8.7 (vulncheck.com); 3.1 8.8 (vulncheck.com); 3.1 8.8 (GHSA) | Spug through 4.1.2（VulnCheck 口徑；原始 issue 2023 年回報 ≤3.0，版本口徑差異並列）。 | 無修復版被點名（最新 release v4.1.2、2026-11-04 仍在影響範圍；維護者 2023-08-03 回覆稱需登入、內部系統威脅不大，未修）。 |
+| [CVE-2026-160395](../entries/2026/160000/CVE-2026-160395) 📄 | Cronicle | 4.0 8.6 (vulncheck.com); 3.1 7.2 (vulncheck.com); 3.1 7.2 (GHSA) | 衝突並列：VulnCheck 作 through 0.9.150；廠商 GHSA 作 <= 0.9.149（通告 2026-12-24 稱 0.9.149 為最新版，惟 v0.9.150 已於 2026-12-23 發布，上限口徑不一致）。 | 無修復版被點名（廠商 GHSA patched 為空；最新 release v0.9.150，2026-12-23）。 |

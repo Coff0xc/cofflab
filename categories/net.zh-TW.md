@@ -1,8 +1,8 @@
-# 網路與安全（1101）
+# 網路與安全（1106）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1101)
+### 網路與安全 (1106)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1107,3 +1107,8 @@
 | [CVE-2020-8816](../entries/2020/000000/CVE-2020-8816) 🔥 📄 | Pi-hole Web | 3.1 7.2 (NVD Primary); 3.0 9.1 (MITRE CNA (NVD Secondary)); 2.0 6.5 (NVD Primary); 3.1 7.2 (GHSA) | Pi-hole 4.3.2 及以前（NVD CPE versionEndIncluding=4.3.2；描述僅點名 Web v4.3.2，並列）。 | Web v4.3.3 或以後（廠商原文）。 |
 | [CVE-2026-160578](../entries/2026/160000/CVE-2026-160578) 📄 | CryptoLib | 4.0 8.8 (vulncheck.com); 3.1 8.2 (vulncheck.com); 3.1 8.2 (GHSA) | CryptoLib 0 至 ≤1.5.2（NVD affected；issue 稱 1.5.2 實測、早至 1.3.3 缺同一檢查）。 | 無修復版（無帶標籤修復版，最新 tag v1.5.2；開發分支修復提交 d65a49ab55e31ab68b38ad233fe0563f9a82b704 未發布，issue #582 open）。 |
 | [CVE-2026-160579](../entries/2026/160000/CVE-2026-160579) 📄 | CryptoLib | 4.0 9.1 (vulncheck.com); 3.1 7.4 (vulncheck.com); 3.1 7.4 (GHSA) | CryptoLib 0 至 ≤1.5.2（NVD affected；issue 稱回繞代碼同至 1.4.3、開發分支 2026-12-27 未改）。 | 無修復版（最新 tag v1.5.2，issue #583 open；issue 緩解：計數器到最大值前換鑰、勿自接近最大值起步）。 |
+| [CVE-2026-160420](../entries/2026/160000/CVE-2026-160420) 📄 | SoapyRemote | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | SoapyRemote before 0.5.5。 | 0.5.5 或以後（tag soapy-remote-0.5.5，修補 commit bdae9bf3cb232639ca21ff3bc027986a8d6f0b95）。 |
+| [CVE-2026-160421](../entries/2026/160000/CVE-2026-160421) 📄 | SoapyRemote | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | SoapyRemote before 0.5.5。 | 0.5.5 或以後（tag soapy-remote-0.5.5，修補 commit bdae9bf3cb232639ca21ff3bc027986a8d6f0b95，與 CVE-2026-160420 同一修補）。 |
+| [CVE-2026-160550](../entries/2026/160000/CVE-2026-160550) 📄 | Conquest DICOM Server | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | Conquest DICOM Server before 1.5.0h。 | 1.5.0h 或以後（release v1.5.0h，2026-12-22；修補 commit 545c9344ddacd2f1f3159651c9c5327349ea5535、a1c189faae5c00f4c76a2c1858bb02b6dcdb5f62）。 |
+| [CVE-2026-160558](../entries/2026/160000/CVE-2026-160558) 📄 | OSHMI | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | OSHMI through 6.32（issue 稱現行 master 檔案位元組一致）。 | 無修復版（最新 release V6.32、2024-03-24，上游 issue 未結案）。 |
+| [CVE-2026-160560](../entries/2026/160000/CVE-2026-160560) 📄 | iot-master | 4.0 8.7 (vulncheck.com); 3.1 8.8 (vulncheck.com); 3.1 8.8 (GHSA) | iot-master 0.7.0（issue 稱現行 main 已無此路由、回 404，受影響者為 v0.7.0 部署）。 | 無修復 release（最新 release v0.7.0、2026-04-10；main 已移除路由但未發版）。 |

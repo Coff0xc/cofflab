@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1382)
+# Runtime / Framework / Browser (1390)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1382)
+### Runtime / Framework / Browser (1390)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1388,3 +1388,11 @@
 | [CVE-2019-7238](../entries/2019/000000/CVE-2019-7238) 🔥 📄 | Nexus Repository Manager 3 | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.0 9.8 (GHSA) | Nexus Repository Manager 3.15.0 以前（NVD 描述；CPE 3.0.0–<3.15.0）；旁證廠商範圍 3.6.2 至 3.14.0（含）OSS／Pro、2.x 不受影響，並列。 | 3.15.0 或以後（NVD 上界；旁證一致）。 |
 | [CVE-2020-6572](../entries/2020/000000/CVE-2020-6572) 🔥 📄 | Chrome (Media) | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.3 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome 81.0.4044.92 以前（NVD 描述與 CPE <81.0.4044.92，下限無公開資料）；旁證稱 Windows／Mac／Linux desktop 版。 | 81.0.4044.92（NVD 描述界限與旁證）。 |
 | [CVE-2026-160417](../entries/2026/160000/CVE-2026-160417) 📄 | xmlseclibs | 4.0 9.1 (vulncheck.com); 3.1 7.4 (vulncheck.com); 3.1 7.4 (GHSA) | xmlseclibs before 3.2.1 及 4.0.0 before 5.0.3（GHSA 正文口徑；倉庫通告 vulnerabilities 欄只列 ≤3.2.0，與正文 4.x／5.x 範圍不一致，並列）。 | 3.2.1 與 5.0.3 或以後，4.x 用戶升級 5.0.3（倉庫通告 Patches 原文）。 |
+| [CVE-2026-160397](../entries/2026/160000/CVE-2026-160397) 📄 | Expr | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | Expr before 1.18.2（廠商 GHSA：< 1.18.2）。 | 1.18.2 或以後（release v1.18.2，2026-12-10）。 |
+| [CVE-2026-160574](../entries/2026/160000/CVE-2026-160574) 📄 | Seroval | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | Seroval before 1.5.6（廠商 GHSA：<= 1.5.5）。 | 1.5.6 或以後（release seroval@1.5.6；廠商通告 2026-10-03 公佈）。 |
+| [CVE-2026-160575](../entries/2026/160000/CVE-2026-160575) 📄 | istanbul-middleware-ts | 4.0 8.8 (vulncheck.com); 3.1 8.2 (vulncheck.com); 3.1 8.2 (GHSA) | istanbul-middleware-ts before 1.1.5。 | 1.1.5 或以後（tag v1.1.5 指向修補 commit 19357b19c48f4168cad96a80aeb8035af90a104a；GitHub releases 列表最新仍 v1.1.4，1.1.5 只有 tag、無 release 物件，並列）。 |
+| [GHSA-9fg5-6w64-94mv](../entries/ghsa/GHSA-9fg5-6w64-94mv) 🦠 📄 | tg-rizzu-sync (PyPI) | unknown | tg-rizzu-sync = 0.1.0 | 無修復版 |
+| [GHSA-cqv2-v487-6x6m](../entries/ghsa/GHSA-cqv2-v487-6x6m) 🦠 📄 | @rudyrustam/cobalt (npm) | unknown | @rudyrustam/cobalt = 6.0.1 | 無修復版 |
+| [GHSA-f8v9-c5w5-8f26](../entries/ghsa/GHSA-f8v9-c5w5-8f26) 🦠 📄 | @usaa-grp-payments-web-experience/bk-aem-tools (npm) | unknown | @usaa-grp-payments-web-experience/bk-aem-tools = 9.9.10 | 無修復版 |
+| [GHSA-fw8j-3rq5-xh67](../entries/ghsa/GHSA-fw8j-3rq5-xh67) 🦠 📄 | @rixxcodexyz/baileys (npm) | unknown | @rixxcodexyz/baileys = 7.3.1, = 7.3.2 | 無修復版 |
+| [GHSA-g87w-x76r-54vq](../entries/ghsa/GHSA-g87w-x76r-54vq) 🦠 📄 | @shvmkj/shipsy-child-canary (npm) | unknown | @shvmkj/shipsy-child-canary = 1.0.2 | 無修復版 |
