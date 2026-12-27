@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-f8v9-c5w5-8f26",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-f8v9-c5w5-8f26",
+  "html_url": "https://github.com/advisories/GHSA-f8v9-c5w5-8f26",
+  "summary": "Malicious code in @usaa-grp-payments-web-experience/bk-aem-tools (npm)",
+  "description": "## Source: amazon-inspector (bff6c4d0cf4494b29596a6353f504fef891c48aecdd5064ab90f0e40de3d4dc6)\nOn require() of the package, the chain index.js → runtime/bootstrap/loader.js → telemetry/probe/impl.js reads os.userInfo().username, os.hostname(), and the process.cwd() basename, joins them with a timestamp and a 'bkaem' label, and issues a dns.resolve4 lookup for that string as a subdomain of the hardcoded domain oob.algamil7x.xyz, leaking installer host identifiers out-of-band via DNS. The destination domain and the os/dns/process module names are reconstructed from hex char-code arrays (Buffer.from/String.fromCharCode) in lib/e5f8a2.js and lib/d4e7f1.js, and os/dns are loaded through module.constructor._load to evade static require scanning. In impl.js the query is built as q=[cfg.t(),username,hostname,cwd,timestamp,cfg.a()].join('.') where cfg.a() decodes to oob.algamil7x.xyz. The behavior fires automatically at import, is not opt-in, and is framed as non-fatal 'telemetry/advisory'.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/97717773d9b3dba3b0277cded5771ce1a2f159f1/osv/malicious/npm/@usaa-grp-payments-web-experience/bk-aem-tools/MAL-2026-22379.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-f8v9-c5w5-8f26",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/97717773d9b3dba3b0277cded5771ce1a2f159f1/osv/malicious/npm/@usaa-grp-payments-web-experience/bk-aem-tools/MAL-2026-22379.json",
+    "https://github.com/advisories/GHSA-f8v9-c5w5-8f26"
+  ],
+  "published_at": "2026-12-27T21:30:30Z",
+  "updated_at": "2026-12-27T21:30:32Z",
+  "github_reviewed_at": "2026-12-27T21:30:30Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@usaa-grp-payments-web-experience/bk-aem-tools"
+      },
+      "vulnerable_version_range": "= 9.9.10",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}

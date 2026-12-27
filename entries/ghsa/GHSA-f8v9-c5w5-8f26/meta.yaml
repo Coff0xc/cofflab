@@ -1,0 +1,23 @@
+id: GHSA-f8v9-c5w5-8f26
+category: runtime
+aliases: []
+product: '@usaa-grp-payments-web-experience/bk-aem-tools (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@usaa-grp-payments-web-experience/bk-aem-tools = 9.9.10'
+fixed: 無修復版
+advisory:
+- name: GHSA-f8v9-c5w5-8f26
+  url: https://github.com/advisories/GHSA-f8v9-c5w5-8f26
+  published: '2026-12-27'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware、severity critical、published 2026-12-27T21:30:30Z）：npm 包 @usaa-grp-payments-web-experience/bk-aem-tools = 9.9.10 為惡意包，通告明載已安裝或執行此包之電腦應視為完全遭入侵，須自另一台電腦立即輪換全部秘密與金鑰，移除包不保證清除全部惡意軟體。通告無修復版本（first_patched_version 為空）。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-27：通告快照核對吻合（type=malware、CWE-506、@usaa-grp-payments-web-experience/bk-aem-tools = 9.9.10、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-27'
+purl:
+- pkg:npm/@usaa-grp-payments-web-experience/bk-aem-tools
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
