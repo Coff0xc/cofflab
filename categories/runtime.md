@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1381)
+# Runtime / Framework / Browser (1382)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1381)
+### Runtime / Framework / Browser (1382)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1387,3 +1387,4 @@
 | [CVE-2019-2725](../entries/2019/000000/CVE-2019-2725) 🔥 📄 | WebLogic Server (Web Services) | 3.1 9.8 (NVD Primary); 3.0 7.5 (Oracle (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Oracle WebLogic Server 10.3.6.0、12.1.3.0（廠商原文直讀，版本尾數與 NVD 之 10.3.6.0.0／12.1.3.0.0 並列）；NVD CPE 另列 Agile PLM、Communications Converged Application Server、PeopleSoft PeopleTools、VirtualBox 等 18 筆（疑為同批 CPU 其他條目混入），與廠商 Security Alert 口徑並列不裁決；廠商另稱未受支援之舊版很可能亦受影響。 | inconclusive（無公開資料之單一修復版號，修復經 Security Alert 補丁、Patch Availability Document 於 My Oracle Support）。 |
 | [CVE-2019-7238](../entries/2019/000000/CVE-2019-7238) 🔥 📄 | Nexus Repository Manager 3 | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.0 9.8 (GHSA) | Nexus Repository Manager 3.15.0 以前（NVD 描述；CPE 3.0.0–<3.15.0）；旁證廠商範圍 3.6.2 至 3.14.0（含）OSS／Pro、2.x 不受影響，並列。 | 3.15.0 或以後（NVD 上界；旁證一致）。 |
 | [CVE-2020-6572](../entries/2020/000000/CVE-2020-6572) 🔥 📄 | Chrome (Media) | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.3 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome 81.0.4044.92 以前（NVD 描述與 CPE <81.0.4044.92，下限無公開資料）；旁證稱 Windows／Mac／Linux desktop 版。 | 81.0.4044.92（NVD 描述界限與旁證）。 |
+| [CVE-2026-160417](../entries/2026/160000/CVE-2026-160417) 📄 | xmlseclibs | 4.0 9.1 (vulncheck.com); 3.1 7.4 (vulncheck.com); 3.1 7.4 (GHSA) | xmlseclibs before 3.2.1 及 4.0.0 before 5.0.3（GHSA 正文口徑；倉庫通告 vulnerabilities 欄只列 ≤3.2.0，與正文 4.x／5.x 範圍不一致，並列）。 | 3.2.1 與 5.0.3 或以後，4.x 用戶升級 5.0.3（倉庫通告 Patches 原文）。 |

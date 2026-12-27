@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4501 entries, 4592 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4516 entries, 4607 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1317,6 +1317,9 @@ CVE-2018-8414
 CVE-2018-8440
   sources/microsoft-cve-2018-8440  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8440
+CVE-2018-8453
+  sources/microsoft-win32k-eop-8453  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2018-8453
 CVE-2018-8581
   sources/microsoft-exchange-server-cve-2018-8581  license unknown
                                 https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2018-8581
@@ -8945,6 +8948,15 @@ CVE-2026-160176
 CVE-2026-160180
   sources/linksys-e5600-session-auth-bypass  license unknown
                                 https://github.com/Zimo-666/cves/tree/main/linksys-e5600/01-session-exception-path-auth-bypass
+CVE-2026-160184
+  sources/hestiacp-ssh-key-delete-command-injection-160184  license unknown
+                                https://github.com/hestiacp/hestiacp/security/advisories/GHSA-54r9-vp89-25w2
+CVE-2026-160185
+  sources/hestiacp-ftp-path-command-injection-160185  license unknown
+                                https://github.com/hestiacp/hestiacp/security/advisories/GHSA-jhgf-cvhh-vr4x
+CVE-2026-160196
+  sources/agent-orchestrator-terminal-websocket-authz-160196  license unknown
+                                https://github.com/advisories/GHSA-5c8v-cjm9-p77m
 CVE-2026-160203
   sources/vulncheck-project-zomboid-lua-sandbox-escape  license unknown
                                 https://www.vulncheck.com/advisories/project-zomboid-before-build-42.23-lua-sandbox-escape-via-savespawnpointsfile
@@ -8957,6 +8969,27 @@ CVE-2026-160242
 CVE-2026-1603
   sources/ivanti-epm-2026-02-advisory  license unknown
                                 https://hub.ivanti.com/s/article/Security-Advisory-EPM-February-2026-for-EPM-2024?language=en_US
+CVE-2026-160307
+  sources/easypanel-containershell-missing-authorization-160307  license unknown
+                                https://vuldb.com/vuln/465578
+CVE-2026-160308
+  sources/easypanel-trpc-getdockercontainers-missing-authorization-160308  license unknown
+                                https://vuldb.com/vuln/465579
+CVE-2026-160392
+  sources/sdcb-chats-default-encryption-password-160392  license unknown
+                                https://www.vulncheck.com/advisories/sdcb-chats-before-1.17.1.811-default-cryptographic-key-via-encryption-password
+CVE-2026-160393
+  sources/sdcb-chats-stored-xss-file-content-type-160393  license unknown
+                                https://www.vulncheck.com/advisories/sdcb-chats-before-1.17.1.811-stored-xss-via-uploaded-file-content-type
+CVE-2026-160414
+  sources/opensign-default-password-takeover-160414  license unknown
+                                https://www.vulncheck.com/advisories/opensign-through-3.3.3-account-takeover-via-email-address-default-password
+CVE-2026-160415
+  sources/volumio-socketio-callmethod-command-injection-160415  license unknown
+                                https://www.vulncheck.com/advisories/volumio-before-4.264-unauthenticated-os-command-injection-via-socket-io-callmethod
+CVE-2026-160417
+  sources/xmlseclibs-empty-hmac-key-signature-forgery-160417  license unknown
+                                https://github.com/robrichards/xmlseclibs/security/advisories/GHSA-mwcm-wf7h-hmgq
 CVE-2026-160551
   sources/sadfile-islogin-auth-bypass  license unknown
                                 https://www.vulncheck.com/advisories/sadfile-through-2.0-authentication-bypass-via-islogin-execution-after-redirect
@@ -8984,9 +9017,18 @@ CVE-2026-160569
 CVE-2026-160577
   sources/lektor-child-slug-path-traversal-template-write  license unknown
                                 https://www.vulncheck.com/advisories/lektor-through-3.3.14-and-3.4-0b15-path-traversal-via-child-slug-artifact-name
+CVE-2026-160578
+  sources/nasa-cryptolib-tc-oob-read-160578  license unknown
+                                https://github.com/nasa/CryptoLib/issues/582
+CVE-2026-160579
+  sources/nasa-cryptolib-aes-gcm-nonce-reuse-160579  license unknown
+                                https://github.com/nasa/CryptoLib/issues/583
 CVE-2026-160581
   sources/limesurvey-survey-group-priv-esc  license unknown
                                 https://www.vulncheck.com/advisories/limesurvey-4-4-0-before-7-16-0-privilege-escalation-via-survey-group-reassignment
+CVE-2026-160591
+  sources/vim-modeline-key-code-command-execution-160591  license unknown
+                                https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
@@ -9788,6 +9830,9 @@ CVE-2026-55508
 CVE-2026-55681
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-55802
+  sources/minio-aistor-jwt-iss-sts-privilege-escalation-55802  license unknown
+                                https://dl.min.io/security/advisories/MSA-2026-003
 CVE-2026-56155
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56155

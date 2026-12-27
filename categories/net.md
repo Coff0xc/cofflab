@@ -1,8 +1,8 @@
-# Network & Security (1099)
+# Network & Security (1101)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1099)
+### Network & Security (1101)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1105,3 +1105,5 @@
 | [CVE-2019-10149](../entries/2019/010000/CVE-2019-10149) 🔥 📄 | Exim | 3.1 9.8 (NVD Primary); 3.0 9.0 (redhat.com); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | Exim 4.87–4.91（含）（NVD 描述與 CPE 一致；廠商原文同範圍，CPE 另列 Ubuntu 18.04 LTS／18.10、Debian 9.0）。 | 4.92 或以後不受影響（廠商原文）；4.87 起各版 backport 修補於 2019-06-05 公開（廠商原文），發行版修復版號無公開資料（本輪未直讀各發行版通告）。 |
 | [CVE-2019-1579](../entries/2019/000000/CVE-2019-1579) 🔥 📄 | PAN-OS (GlobalProtect) | 3.1 8.1 (NVD Primary); 3.1 8.1 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 8.1 (GHSA) | PAN-OS 7.1.18 及以前、8.0.11-h1 及以前、8.1.2 及以前，且啟用 GlobalProtect Portal 或 Gateway 介面（廠商原文直讀；PAN-OS 9.0 不受影響、未啟用 GlobalProtect 不受影響）；NVD CPE 界限 <7.1.19、8.0.0–<8.0.12、8.1.0–<8.1.3 一致。 | inconclusive（多分支並列）：7.1.19、8.0.12、8.1.3 及以後（廠商原文直讀）。 |
 | [CVE-2020-8816](../entries/2020/000000/CVE-2020-8816) 🔥 📄 | Pi-hole Web | 3.1 7.2 (NVD Primary); 3.0 9.1 (MITRE CNA (NVD Secondary)); 2.0 6.5 (NVD Primary); 3.1 7.2 (GHSA) | Pi-hole 4.3.2 及以前（NVD CPE versionEndIncluding=4.3.2；描述僅點名 Web v4.3.2，並列）。 | Web v4.3.3 或以後（廠商原文）。 |
+| [CVE-2026-160578](../entries/2026/160000/CVE-2026-160578) 📄 | CryptoLib | 4.0 8.8 (vulncheck.com); 3.1 8.2 (vulncheck.com); 3.1 8.2 (GHSA) | CryptoLib 0 至 ≤1.5.2（NVD affected；issue 稱 1.5.2 實測、早至 1.3.3 缺同一檢查）。 | 無修復版（無帶標籤修復版，最新 tag v1.5.2；開發分支修復提交 d65a49ab55e31ab68b38ad233fe0563f9a82b704 未發布，issue #582 open）。 |
+| [CVE-2026-160579](../entries/2026/160000/CVE-2026-160579) 📄 | CryptoLib | 4.0 9.1 (vulncheck.com); 3.1 7.4 (vulncheck.com); 3.1 7.4 (GHSA) | CryptoLib 0 至 ≤1.5.2（NVD affected；issue 稱回繞代碼同至 1.4.3、開發分支 2026-12-27 未改）。 | 無修復版（最新 tag v1.5.2，issue #583 open；issue 緩解：計數器到最大值前換鑰、勿自接近最大值起步）。 |

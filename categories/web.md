@@ -1,8 +1,8 @@
-# Web / CMS (1042)
+# Web / CMS (1047)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1042)
+### Web / CMS (1047)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1048,3 +1048,8 @@
 | [CVE-2021-26857](../entries/2021/020000/CVE-2021-26857) 🔥 📄 | Exchange Server | 3.1 7.8 (NVD Primary); 3.1 7.8 (Microsoft (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 7.8 (GHSA) | Exchange Server 2010 SP3；2013 SP1、CU21–CU23；2016 CU8–CU19；2019 RTM、CU1–CU8（NVD CPE）；廠商 FAQ 稱攻擊目標為可接收外部不受信任連線之 Exchange 2013／2016／2019（未提 2010，並列）。 | 2021-03-02 安全更新 KB5000871（2013／2016／2019 受支援 CU，旁證）；2010 SP3 為 KB5000978（旁證）；較舊 CU 另有僅修四 CVE 之臨時 SU（廠商原文 FAQ 提及，旁證列 2016 CU14–16、2019 CU4–6 等）。 |
 | [CVE-2021-26858](../entries/2021/020000/CVE-2021-26858) 🔥 📄 | Exchange Server | 3.1 7.8 (NVD Primary); 3.1 7.8 (Microsoft (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 7.8 (GHSA) | Exchange Server 2013 CU21–CU23（無 SP1、無 2010）；2016 CU8–CU19；2019 RTM、CU1–CU8（NVD CPE）。 | KB5000871 安全更新（旁證，同 CVE-2021-26857 受支援 CU 清單）；較舊 CU 臨時 SU 僅修四 CVE（旁證）。 |
 | [CVE-2021-27065](../entries/2021/020000/CVE-2021-27065) 🔥 📄 | Exchange Server | 3.1 7.8 (NVD Primary); 3.1 7.8 (Microsoft (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 7.8 (GHSA) | Exchange Server 2013 SP1、CU21–CU23；2016 CU8、CU10–CU19（NVD CPE 未列 CU9，與 CVE-2021-26857／26858 不同，並列）；2019 RTM、CU1–CU8；無 2010（NVD CPE）。 | KB5000871 安全更新（旁證）；較舊 CU 臨時 SU 僅修四 CVE（旁證）。 |
+| [CVE-2026-160184](../entries/2026/160000/CVE-2026-160184) 📄 | HestiaCP | 4.0 7.4 (vuldb.com); 3.1 8.8 (vuldb.com); 2.0 9.0 (vuldb.com); 3.1 8.8 (GHSA) | 衝突並列：NVD 稱 HestiaCP up to 1.10.5（/bin/v-delete-user-ssh-key 之 keyid 參數）；廠商倉庫通告 vulnerable_version_range 原文為 < 1.10.5，差一版照錄。 | 1.10.6 或以後（NVD 與倉庫通告一致，PR #5743、commit e351af96c90fb489a790263ead3a045779cae0fe）。 |
+| [CVE-2026-160185](../entries/2026/160000/CVE-2026-160185) 📄 | HestiaCP | 4.0 8.6 (vuldb.com); 3.1 9.9 (vuldb.com); 2.0 9.0 (vuldb.com); 3.1 9.9 (GHSA) | 衝突並列：NVD 稱 HestiaCP up to 1.10.5（/bin/v-change-web-domain-ftp-path 之 ftp_path 參數）；廠商倉庫通告 vulnerable_version_range 原文為 < 1.10.5，差一版照錄。 | 1.10.6 或以後（NVD 與倉庫通告一致，PR #5777、commit cd8970d37cf1d12584071ee057a186f68e42ee5f）。 |
+| [CVE-2026-160307](../entries/2026/160000/CVE-2026-160307) 📄 | Easypanel | 4.0 8.6 (vuldb.com); 3.1 9.9 (vuldb.com); 2.0 9.0 (vuldb.com) | Easypanel up to 2.30.0（NVD 原文），Container Shell 之 /ws/containerShell WebSocket 端點。 | 無修復版（NVD 原文：廠商早期已聯繫但未回應，無 patch 引用）。 |
+| [CVE-2026-160308](../entries/2026/160000/CVE-2026-160308) 📄 | Easypanel | 4.0 8.6 (vuldb.com); 3.1 9.9 (vuldb.com); 2.0 9.0 (vuldb.com) | Easypanel up to 2.32.0（NVD 原文），tRPC 端點 projects.getDockerContainers 函數。 | 無修復版（NVD 原文：廠商未回應，無 patch 引用）。 |
+| [CVE-2026-160414](../entries/2026/160000/CVE-2026-160414) 📄 | OpenSign | 4.0 9.3 (vulncheck.com); 3.1 9.1 (vulncheck.com); 3.1 9.1 (GHSA) | OpenSign through 3.3.3（VulnCheck／NVD／GHSA 一致，NVD affected 0 至 ≤3.3.3）。 | 無修復版（VulnCheck、NVD、GHSA 均未列 fixed version，旁證 2026-12-27 main 仍未修）。 |

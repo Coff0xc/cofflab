@@ -1,8 +1,8 @@
-# AI / LLM（222）
+# AI / LLM（225）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (222)
+### AI / LLM (225)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -228,3 +228,6 @@
 | [CVE-2026-81735](../entries/2026/080000/CVE-2026-81735) 🔥 📄 | UI-TARS-desktop @agent-infra MCP servers | 4.0 10.0 (VulnCheck (CNA)); 3.1 10.0 (VulnCheck (CNA)); 3.1 10.0 (GHSA) | UI-TARS-desktop git 版 0 至低於 commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168（CVE record 口徑）；套件版本修復前後均停在 1.2.4，版號不能判別修復與否。 | 含 commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168 之後的程式碼（PR #1918，2026-07-01 合併，預設 listen 改為 127.0.0.1）；無修復版號公開資料。 |
 | [CVE-2026-160567](../entries/2026/160000/CVE-2026-160567) 📄 | OpenCOOP opencode-plugin | 4.0 9.3 (VulnCheck CNA); 3.1 9.1 (VulnCheck CNA) | opencode-plugin 1.15.0 之前版本（host mode，npm @opencoop/opencode-plugin）。 | 1.15.0（release v1.15.0 Security: authenticated remote access，2026-10-04 發布；修復 commit 938f03844dec）。 |
 | [CVE-2026-160569](../entries/2026/160000/CVE-2026-160569) 📄 | ESPnet | 4.0 8.7 (VulnCheck CNA); 3.1 8.8 (VulnCheck CNA) | ESPnet 202609.post2 之前版本（GHSA 口徑 202609.post1 及更早，pip espnet）。 | 202609.post2（GHSA patched 口徑；git tag 作 v.202609-patch2，無對應 GitHub release，命名並列；修復 commit c037527bdaf1 改 yaml.safe_load）。 |
+| [CVE-2026-160196](../entries/2026/160000/CVE-2026-160196) 📄 | agent-orchestrator | 4.0 8.6 (vuldb.com); 3.1 9.6 (vuldb.com); 2.0 10.0 (vuldb.com); 3.1 9.6 (GHSA) | agent-orchestrator 0.14.0–0.14.5（NVD affected 明列五版；GHSA 稱 up to 0.14.5）。 | 0.14.6 或以後（GHSA 原文，patch commit b087ce794d2eb21d4868cb07a9e57feb24887454）。 |
+| [CVE-2026-160392](../entries/2026/160000/CVE-2026-160392) 📄 | Sdcb Chats | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | Sdcb Chats before 1.17.1.811（NVD／GHSA／VulnCheck 一致，下限版本未給 inconclusive）。 | 1.17.1.811 或以後（release 2026-12-25）。 |
+| [CVE-2026-160393](../entries/2026/160000/CVE-2026-160393) 📄 | Sdcb Chats | 4.0 8.5 (vulncheck.com); 3.1 7.3 (vulncheck.com); 3.1 7.3 (GHSA) | Sdcb Chats before 1.17.1.811（NVD／GHSA／VulnCheck 一致，下限 inconclusive）。 | 1.17.1.811 或以後（release 2026-12-25）。 |

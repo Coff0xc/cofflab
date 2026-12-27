@@ -1,8 +1,8 @@
-# OS / System / DevOps (677)
+# OS / System / DevOps (680)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (677)
+### OS / System / DevOps (680)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -683,3 +683,6 @@
 | [CVE-2019-1458](../entries/2019/000000/CVE-2019-1458) 🔥 📄 | Windows (Win32k) | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.1 7.8 (GHSA) | Windows 7 SP1、8.1、RT 8.1、10 1507／1607、Windows Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016（NVD CPE 共 13 筆、無版本界限）；旁證稱較新 Windows 10 build 不受影響，與 CPE 清單口徑並列。 | inconclusive（無公開資料之單一修復 build）；旁證稱 2019-12 安全更新（或後續累積更新）修復。 |
 | [CVE-2020-11261](../entries/2020/010000/CVE-2020-11261) 🔥 📄 | Snapdragon (Graphics / kgsl) | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.1 7.8 (GHSA) | NVD CPE 399 項 Qualcomm 晶片韌體（無版本範圍）；NVD 描述列 Snapdragon Auto／Compute／Connectivity／Consumer IOT／Industrial IOT／Mobile／Voice & Music／Wearables 八家族。 | inconclusive（無單一修復版號，Qualcomm 晶片修復版號未直讀）；旁證：Android 安全修補等級 2021-01-05 或以後含修復，裝置廠商更新為準。 |
 | [CVE-2021-34527](../entries/2021/030000/CVE-2021-34527) 🔥 📄 | Windows Print Spooler | 3.1 8.8 (NVD Primary); 3.1 8.8 (Microsoft (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 8.8 (GHSA) | 所有 Windows 版本皆受影響，網域控制站於 Print Spooler 啟用時受影響（廠商原文直讀）；NVD CPE 17 項含 Windows 10 1507／1607／1809／20H2／21H2／22H2、Windows 11 21H2／22H2、RT 8.1、Server 2008／2008 R2 SP1／2012／2012 R2／2016／2019／2022／20H2，並列。 | 2021-07-06／07 緊急（OOB）安全更新，2021-07-13 累積更新含同一修復可跳過 OOB（廠商原文直讀）；NVD CPE 修復 build 界限如 Windows 10 20H2 <10.0.19042.1083、Server 2019 <10.0.17763.2029、Server 2022 <10.0.20348.230；另須確認 PointAndPrint 登錄 NoWarningNoElevationOnInstall／UpdatePromptSettings 為 0 或未定義，設 1 為設計上可被利用（廠商原文）。 |
+| [CVE-2018-8453](../entries/2018/000000/CVE-2018-8453) 🔥 📄 | Windows Win32k | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.0 7.8 (GHSA) | Windows 7 SP1、8.1、RT 8.1、10（1507／1607／1703／1709／1803／1809）、Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、2019、Server 1709／1803（MSRC affectedProduct 35 項與 NVD 一致）。 | inconclusive（無單一修復版號，依版本分 KB）：2018-10 安全更新，1809／Server 2019 KB4464330、1803 KB4462919、1709 KB4462918、1703 KB4462937、1607／Server 2016 KB4462917、1507 KB4462922、8.1／2012 R2 KB4462926、2012 KB4462929、Win7／2008 R2 KB4462923、2008 KB4463097 或以後累積更新（MSRC 原文，Important、須重啟）。 |
+| [CVE-2026-160415](../entries/2026/160000/CVE-2026-160415) 📄 | Volumio | 4.0 9.3 (vulncheck.com); 3.1 9.8 (vulncheck.com); 3.1 9.8 (GHSA) | Volumio before 4.264（NVD／VulnCheck 原文），Socket.IO callMethod 事件處理與 setTimezone()／setHostname() 等插件方法（埠 3000、execSync）。 | 4.264 或以後（互證結論：before 4.264 與廠商 release notes 2026-12-11 安全條目、後端修復 PR #368 2026-12-10 合併互證，廠商未點名 CVE，非廠商原文）。 |
+| [CVE-2026-160591](../entries/2026/160000/CVE-2026-160591) 📄 | Vim | 4.0 8.5 (1ac3178b-115c-4b7b-8719-4d2aa83a04a2) | Vim < 9.2.1608（倉庫通告原文，下限未給 inconclusive），前提 Unix-like 終端、modeline 開啟（非 root 預設）、開啟檔案；GUI 版不受影響。 | v9.2.1608 或以後（通告 patched_versions 原文，commit d94aed75ce6b32b93d5f76e8a748ae1fd93ef268；release tag 頁 API 404，tag 存在與否 inconclusive）。 |
