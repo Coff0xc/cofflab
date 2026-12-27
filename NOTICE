@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4441 entries, 4532 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4471 entries, 4562 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1971,9 +1971,30 @@ CVE-2020-5410
 CVE-2020-5722
   sources/tenable-grandstream-ucm62xx-sql-injection-5722  license unknown
                                 https://www.tenable.com/security/research/tra-2020-15
+CVE-2020-5735
+  sources/amcrest-camera-nvr-stack-overflow-5735  license unknown
+                                https://www.tenable.com/security/research/tra-2020-20
 CVE-2020-5741
   sources/plex-cve-2020-5741-advisory  license unknown
                                 https://forums.plex.tv/t/security-regarding-cve-2020-5741/586819
+CVE-2020-5847
+  sources/unraid-webgui-rce-5847  license unknown
+                                https://forums.unraid.net/forum/7-announcements/
+CVE-2020-5849
+  sources/unraid-webgui-auth-bypass-5849  license unknown
+                                https://forums.unraid.net/forum/7-announcements/
+CVE-2020-5902
+  sources/f5-bigip-tmui-rce-5902  license unknown
+                                https://support.f5.com/csp/article/K52145254
+CVE-2020-6207
+  sources/sap-solution-manager-missing-auth-6207  license unknown
+                                https://launchpad.support.sap.com/#/notes/2890213
+CVE-2020-6287
+  sources/sap-netweaver-lm-config-missing-auth-6287  license unknown
+                                https://launchpad.support.sap.com/#/notes/2934135
+CVE-2020-6418
+  sources/google-chrome-v8-type-confusion-6418  license unknown
+                                https://chromereleases.googleblog.com/2020/02/stable-channel-update-for-desktop_24.html
 CVE-2020-6819
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1986,9 +2007,48 @@ CVE-2020-7247
 CVE-2020-7796
   sources/synacor-zimbra-cve-2020-7796  license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Releases/8.8.15/P7
+CVE-2020-7961
+  sources/liferay-portal-jsonws-deserialization-7961  license unknown
+                                https://portal.liferay.dev/learn/security/known-vulnerabilities/-/asset_publisher/HbL5mxmVrnXW/content/id/117954271
+CVE-2020-8193
+  sources/citrix-adc-gateway-access-control-8193  license unknown
+                                https://support.citrix.com/article/CTX276688
+CVE-2020-8195
+  sources/citrix-adc-gateway-info-disclosure-8195  license unknown
+                                https://support.citrix.com/article/CTX276688
+CVE-2020-8196
+  sources/citrix-adc-gateway-access-control-disclosure-8196  license unknown
+                                https://support.citrix.com/article/CTX276688
 CVE-2020-8218
   sources/pulse-secure-connect-secure-ghsa-29h7-cpmq-mh8j  license unknown
                                 https://github.com/advisories/GHSA-29h7-cpmq-mh8j
+CVE-2020-8243
+  sources/pulse-connect-secure-template-upload-rce-8243  license unknown
+                                https://kb.pulsesecure.net/articles/Pulse_Security_Advisories/SA44588
+CVE-2020-8260
+  sources/pulse-connect-secure-gzip-extraction-rce-8260  license unknown
+                                https://kb.pulsesecure.net/articles/Pulse_Security_Advisories/SA44601
+CVE-2020-8467
+  sources/trendmicro-apex-one-migration-tool-rce-8467  license unknown
+                                https://success.trendmicro.com/solution/000245571
+CVE-2020-8468
+  sources/trendmicro-agent-content-validation-escape-8468  license unknown
+                                https://success.trendmicro.com/solution/000245571
+CVE-2020-8515
+  sources/draytek-vigor-webui-rce-8515  license unknown
+                                https://www.draytek.com/about/security-advisory/vigor3900-/-vigor2960-/-vigor300b-router-web-management-page-vulnerability-%28cve-2020-8515%29/
+CVE-2020-8599
+  sources/trendmicro-apex-one-arbitrary-file-write-8599  license unknown
+                                https://success.trendmicro.com/solution/000245571
+CVE-2020-8644
+  sources/playsms-input-sanitization-rce-8644  license unknown
+                                https://playsms.org/2020/02/05/playsms-1-4-3-has-been-released/
+CVE-2020-8655
+  sources/eyesofnetwork-sudoers-nmap-privesc-8655  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2020-8655
+CVE-2020-8657
+  sources/eyesofnetwork-hardcoded-api-key-8657  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2020-8657
 CVE-2020-9054
   sources/zyxel-nas-firewall-rce  license unknown
                                 https://www.zyxel.com/support/remote-code-execution-vulnerability-of-NAS-products.shtml
@@ -1998,6 +2058,15 @@ CVE-2020-9377
 CVE-2020-9715
   sources/adobe-advisory        license unknown
                                 https://helpx.adobe.com/security/products/acrobat/apsb20-48.html
+CVE-2020-9818
+  sources/apple-ios-mail-out-of-bounds-write-9818  license unknown
+                                https://support.apple.com/HT211168
+CVE-2020-9819
+  sources/apple-ios-mail-heap-corruption-9819  license unknown
+                                https://support.apple.com/HT211168
+CVE-2020-9859
+  sources/apple-kernel-memory-consumption-privilege-9859  license unknown
+                                https://support.apple.com/HT211214
 CVE-2020-9907
   sources/apple-security-content-cve-2020-9907  license unknown
                                 https://support.apple.com/HT211288
@@ -2040,6 +2109,9 @@ CVE-2021-1871
 CVE-2021-1879
   sources/apple-webkit-universal-xss-1879  license unknown
                                 https://support.apple.com/en-us/HT212256
+CVE-2021-1905
+  sources/qualcomm-snapdragon-graphics-use-after-free-1905  license unknown
+                                https://www.qualcomm.com/company/product-security/bulletins/may-2021-bulletin
 CVE-2021-1906
   sources/qualcomm-snapdragon-gpu-address-deregistration-1906  license unknown
                                 https://source.android.com/docs/security/bulletin/2021-05-01
@@ -2148,6 +2220,18 @@ CVE-2021-22600
 CVE-2021-22681
   sources/rockwell-logix-cve-2021-22681  license unknown
                                 https://www.rockwellautomation.com/en-us/trust-center/security-advisories/advisory.PN1550.html
+CVE-2021-22893
+  sources/pulse-connect-secure-auth-bypass-rce-22893  license unknown
+                                https://kb.pulsesecure.net/articles/Pulse_Security_Advisories/SA44784/
+CVE-2021-22894
+  sources/pulse-connect-secure-collaboration-buffer-overflow-22894  license unknown
+                                https://kb.pulsesecure.net/articles/Pulse_Security_Advisories/SA44784/?kA23Z000000boUWSAY
+CVE-2021-22899
+  sources/pulse-connect-secure-command-injection-22899  license unknown
+                                https://kb.pulsesecure.net/articles/Pulse_Security_Advisories/SA44784/?kA23Z000000boUWSAY
+CVE-2021-22900
+  sources/pulse-connect-secure-unrestricted-upload-22900  license unknown
+                                https://kb.pulsesecure.net/articles/Pulse_Security_Advisories/SA44784/?kA23Z000000boUWSAY
 CVE-2021-22941
   sources/citrix-ctx328123      license unknown
                                 https://support.citrix.com/article/CTX328123
@@ -2217,6 +2301,9 @@ CVE-2021-26828
 CVE-2021-26829
   sources/openplc-scadabr-cve-2021-26829  license unknown
                                 https://github.com/advisories/GHSA-6pvv-xrf9-29m6
+CVE-2021-26855
+  sources/microsoft-exchange-ssrf-auth-bypass-26855  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-26855
 CVE-2021-27059
   sources/microsoft-msrc-office-27059  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-27059
@@ -8774,6 +8861,9 @@ CVE-2026-160203
 CVE-2026-160222
   sources/daq-tools-kotori-eval-injection-http-export  license unknown
                                 https://github.com/daq-tools/kotori/issues/318
+CVE-2026-160242
+  sources/xuedugu-golife-carex-ble-oob-write-160242  license unknown
+                                https://github.com/XueDugu/golife-carex-cmd215-oob-write
 CVE-2026-1603
   sources/ivanti-epm-2026-02-advisory  license unknown
                                 https://hub.ivanti.com/s/article/Security-Advisory-EPM-February-2026-for-EPM-2024?language=en_US

@@ -1,8 +1,8 @@
-# Web / CMS (1026)
+# Web / CMS (1031)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1026)
+### Web / CMS (1031)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1032,3 +1032,8 @@
 | [CVE-2020-4427](../entries/2020/000000/CVE-2020-4427) 🔥 📄 | Data Risk Manager (IDRM) | 3.1 9.8 (NVD Primary); 3.0 9.0 (us.ibm.com); 2.0 9.0 (NVD Primary); 3.1 9.8 (GHSA) | IDRM 2.0.6.1 及更早且設定 SAML 驗證者，SAML 非預設啟用（廠商原文直讀）；NVD 描述列 2.0.1 至 2.0.6，並列。 | 2.0.6.2 及以後，路徑為先升級 2.0.6 再依序套 2.0.6.1、2.0.6.2 fixpack（廠商原文）。 |
 | [CVE-2020-4428](../entries/2020/000000/CVE-2020-4428) 🔥 📄 | Data Risk Manager (IDRM) | 3.1 9.1 (NVD Primary); 3.0 9.1 (us.ibm.com); 2.0 9.0 (NVD Primary); 3.1 9.1 (GHSA) | IDRM 2.0.4 及更早（廠商原文直讀與 NVD 一致）；GHSA 描述寫至 2.0.6，衝突並列。 | inconclusive（廠商摘要稱同批兩條已於 2.0.4.1 修復未指明何者）；統一路徑升級至 2.0.6.2（廠商原文）。 |
 | [CVE-2020-4430](../entries/2020/000000/CVE-2020-4430) 🔥 📄 | Data Risk Manager (IDRM) | 3.1 4.3 (NVD Primary); 3.0 4.3 (us.ibm.com); 2.0 4.0 (NVD Primary); 3.1 4.3 (GHSA) | IDRM 2.0.4 及更早（廠商原文直讀與 NVD 一致）；GHSA 描述寫至 2.0.6，衝突並列。 | inconclusive（同 CVE-2020-4428，廠商未指明 2.0.4.1 修復何者）；統一路徑升級至 2.0.6.2（廠商原文）。 |
+| [CVE-2020-6207](../entries/2020/000000/CVE-2020-6207) 🔥 📄 | Solution Manager 7.2 (User Experience Monitoring) | 3.1 9.8 (NVD Primary); 3.0 10.0 (sap.com); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | Solution Manager 7.2（NVD CPE 7.20）；衝突並列：旁證一說僅 7.2 受影響、舊版不受影響，另一旁證寫 7.2 或更舊。 | inconclusive（無單一修復版號）；依 SAP Note 2890213 安裝 LM-SERVICE 元件修復，各 SP 對應 patch level 未直讀、不編造。 |
+| [CVE-2020-6287](../entries/2020/000000/CVE-2020-6287) 🔥 📄 | NetWeaver AS Java (LM Configuration Wizard) | 3.1 10.0 (NVD Primary); 3.0 10.0 (sap.com); 2.0 10.0 (NVD Primary); 3.1 10.0 (GHSA) | NetWeaver AS Java 7.30、7.31、7.40、7.50（NVD 描述／CPE）；旁證稱凡執行 NetWeaver Java 之 SAP 應用皆可能受影響，並列。 | inconclusive（無公開修復版號）；依 SAP Note 2934135 套用修復元件，版號未直讀、不編造。 |
+| [CVE-2020-7961](../entries/2020/000000/CVE-2020-7961) 🔥 📄 | Liferay Portal (JSONWS) | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | 衝突並列：NVD 為 7.2.1 以前（versionEndExcluding=7.2.1）；旁證引廠商通告涵蓋 7.2.0 及以前，含 7.2／7.1／7.0／6.2 各線；GHSA 另列 Maven 套件 com.liferay.portal.kernel 4.35.3 以前。 | 7.2.1 CE GA2（NVD 描述）；旁證引廠商：7.1.3 GA4、7.0.6 GA7、6.2.5 GA6 各線原始碼修復，7.2.0 本身無修復須升級；GHSA first_patched_version=4.35.3（Maven 套件），並列。 |
+| [CVE-2020-8644](../entries/2020/000000/CVE-2020-8644) 🔥 📄 | playSMS | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | playSMS 1.4.3 以前（NVD 描述與 CPE）。 | 1.4.3 或以後（廠商原文建議升級版；NVD 上界一致）。 |
+| [CVE-2021-26855](../entries/2021/020000/CVE-2021-26855) 🔥 📄 | Exchange Server 2013 / 2016 / 2019 | 3.1 9.8 (NVD Primary); 3.1 9.1 (Microsoft (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Exchange Server 2013、2016、2019 on-premises（廠商直讀；Exchange Online 不受影響為旁證轉述）；旁證列 2013 CU21 至 CU23、2016 CU8 至 CU19、2019 RTM 至 CU8 各於修復 build 以前，NVD CPE 僅列 2013／2016／2019 無界限，並列。 | inconclusive（多版本並列）：2021-03 安全更新 KB5000871，須先至 2013 CU23／2016 CU18 或 CU19／2019 CU7 或 CU8 再套用（旁證）；旁證列最新 CU 首修 build 2013 CU23 15.00.1497.012、2016 CU19 15.01.2176.009、2019 CU8 15.02.0792.010，MSRC 直讀段未載 build，並列。 |

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1374)
+# Runtime / Framework / Browser (1375)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1374)
+### Runtime / Framework / Browser (1375)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1380,3 +1380,4 @@
 | [CVE-2020-17530](../entries/2020/010000/CVE-2020-17530) 🔥 📄 | Struts 2 | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Struts 2.0.0 至 2.5.25（廠商原文與 NVD 描述）；NVD CPE 上界寫 2.5.30 以前並另列 Oracle 產品，衝突並列。 | 升級至 Struts 2.5.26 或以後（廠商原文）；與 NVD CPE 上界 2.5.30 並列不裁決。 |
 | [CVE-2020-2555](../entries/2020/000000/CVE-2020-2555) 🔥 📄 | Coherence (Fusion Middleware) | 3.1 9.8 (NVD Primary); 3.0 9.8 (Oracle (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Coherence 3.7.1.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0（廠商原文與 NVD 一致）；NVD CPE 另列多個內嵌 Coherence 產品，並列。 | inconclusive（無單一修復版號）；套用 2020 年 1 月 Critical Patch Update 修補，修補文件在 My Oracle Support 須登入未直讀。 |
 | [CVE-2020-3950](../entries/2020/000000/CVE-2020-3950) 🔥 📄 | Fusion / VMRC / Horizon Client for Mac | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.1 7.8 (GHSA) | Fusion 11.x、VMRC for Mac 11.x 及更早、Horizon Client for Mac 5.x 及更早（廠商 Response Matrix 直讀）；NVD 界限 Fusion 11.5.2 以前等，並列。 | inconclusive（多產品並列，廠商直讀）：Fusion 11.5.3 完整修復（11.5.2 須另套 KB78294），VMRC for Mac 11.0.1，Horizon Client for Mac 5.4.0；與 NVD 界限口徑衝突並列。 |
+| [CVE-2020-6418](../entries/2020/000000/CVE-2020-6418) 🔥 📄 | Chrome (V8) | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Chrome 80.0.3987.122 以前（NVD CPE）；旁證另列受影響 Chrome 60–80 及 Debian 9／10、Fedora 30／31、RHEL 6 套件，並列。 | 80.0.3987.122 或以後（旁證引廠商原文）。 |
