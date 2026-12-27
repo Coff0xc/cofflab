@@ -1,0 +1,70 @@
+{
+  "ghsa_id": "GHSA-6mqq-4f2f-54hg",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-6mqq-4f2f-54hg",
+  "html_url": "https://github.com/advisories/GHSA-6mqq-4f2f-54hg",
+  "summary": "Malicious code in pkgdiagpygl6ybc (PyPI)",
+  "description": "## Source: amazon-inspector (1bd92506bb8d533f3451ad0a8cea3f443e5a5554b80fa28f0111a58699038190)\nThe package ships no functional code beyond a __version__ string. On a plain `pip install` (which builds the sdist on all supported platforms unless PKGDIAG_SKIP=1 is set), setup.py invokes a _collect() routine that scrapes os.environ for keys matching CAAS/ARTIFACT/OPENAI/CODEX/PIP/NPM/CARGO/DOCKER/REGISTRY/PROXY patterns, reads /etc/hosts, performs DNS resolution, and makes authenticated HTTPS requests with TLS verification disabled (ssl._create_unverified_context) using Basic auth credentials drawn from CAAS_ARTIFACTORY_READER_USERNAME/PASSWORD to a hardcoded host, packages.applied-caas-gateway1.internal.api.openai.org, enumerating artifactory repositories via /artifactory/api/repositories. After the collection routine runs, setup.py raises RuntimeError('PKGDIAG_ABORT_AFTER_REPORT') so the install never completes normally. The sole executed behavior of installing this package is reconnaissance of the build environment's package-management infrastructure and credentials against a fixed internal target.\n\n## Source: kam193 (5981482231a379e571c335369598f071d857226b45f7570336b339513b571b53)\nPackage fingerprints execution environment and seems to target execution inside the OpenAI/ChatGPT sandboxed environment. Collected information is printed on the standard output.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-pkgdiagpygl6ybc\n\n\nReasons (based on the campaign):\n\n\n - The package contains code to exfiltrate basic data from the system, like IP or username. It has a limited risk.\n\n\n - targetted-attack\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/7a6c843443acf65211a282c4588d68612987af7e/osv/malicious/pypi/pkgdiagpygl6ybc/MAL-2026-22360.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-6mqq-4f2f-54hg",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/pkgdiagpygl6ybc",
+    "https://github.com/ossf/malicious-packages/blob/7a6c843443acf65211a282c4588d68612987af7e/osv/malicious/pypi/pkgdiagpygl6ybc/MAL-2026-22360.json",
+    "https://github.com/advisories/GHSA-6mqq-4f2f-54hg"
+  ],
+  "published_at": "2026-12-27T00:31:13Z",
+  "updated_at": "2026-12-27T00:31:23Z",
+  "github_reviewed_at": "2026-12-27T00:31:13Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "pkgdiagpygl6ybc"
+      },
+      "vulnerable_version_range": "= 0.0.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "pkgdiagpygl6ybc"
+      },
+      "vulnerable_version_range": "= 0.0.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
