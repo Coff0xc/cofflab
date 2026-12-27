@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-27T09:01:46Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-27T14:59:41Z</updated>
 <entry><title>CVE-2026-81735 UI-TARS-desktop @agent-infra MCP servers</title><id>urn:cofflab:CVE-2026-81735</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-81735"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
+<entry><title>CVE-2026-160569 ESPnet</title><id>urn:cofflab:CVE-2026-160569</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160569"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-160567 OpenCOOP opencode-plugin</title><id>urn:cofflab:CVE-2026-160567</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160567"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>GHSA-frc7-44gm-99qq Qdrant</title><id>urn:cofflab:GHSA-frc7-44gm-99qq</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-frc7-44gm-99qq"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-8828 ChromaDB</title><id>urn:cofflab:CVE-2026-8828</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-8828"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-59093 Weaviate</title><id>urn:cofflab:CVE-2026-59093</id><updated>2026-12-25T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-59093"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-147579 AIO Sandbox</title><id>urn:cofflab:CVE-2026-147579</id><updated>2026-12-08T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-147579"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-77245 MCP Atlassian</title><id>urn:cofflab:CVE-2026-77245</id><updated>2026-12-07T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-77245"/><summary>KEV=False wild=False repro=No target priority=P3</summary></entry>
 <entry><title>CVE-2026-62970 Nextcloud MCP Server</title><id>urn:cofflab:CVE-2026-62970</id><updated>2026-12-07T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-62970"/><summary>KEV=False wild=False repro=Full priority=P3</summary></entry>
-<entry><title>CVE-2026-146607 SkillHub</title><id>urn:cofflab:CVE-2026-146607</id><updated>2026-12-07T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-146607"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-145805 FiftyOne</title><id>urn:cofflab:CVE-2026-145805</id><updated>2026-12-07T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-145805"/><summary>KEV=False wild=False repro=Full priority=P3</summary></entry>
 </feed>

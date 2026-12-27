@@ -1,26 +1,26 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-27T14:00:49Z",
+  "generated": "2026-12-27T14:59:41Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4321,
-  "kev": 1700,
-  "in_the_wild": 1665,
+  "entries": 4351,
+  "kev": 1720,
+  "in_the_wild": 1685,
   "malware": 711,
   "code_available": 637,
   "public_rce": 22,
   "repro": {
     "Full": 193,
-    "Partial": 2934,
-    "No target": 1194,
+    "Partial": 2944,
+    "No target": 1214,
     "Pending": 0
   },
   "category": {
-    "web": 993,
-    "ai": 220,
-    "net": 1044,
-    "runtime": 1356,
+    "web": 1003,
+    "ai": 222,
+    "net": 1051,
+    "runtime": 1359,
     "db": 77,
-    "os": 631
+    "os": 639
   },
   "p0": 3,
   "p0_calibers": {
@@ -32,20 +32,20 @@
   },
   "purl": {
     "entries_with_purl": 862,
-    "entries": 4321,
-    "coverage_pct": 19.95
+    "entries": 4351,
+    "coverage_pct": 19.81
   },
   "priority": {
     "P0": 85,
-    "P1": 1694,
-    "P2": 1114,
-    "P3": 1428
+    "P1": 1714,
+    "P2": 1119,
+    "P3": 1433
   },
   "fix_status": {
-    "patched": 3151,
-    "unpatched": 865,
+    "patched": 3174,
+    "unpatched": 868,
     "wontfix": 57,
-    "unknown": 248
+    "unknown": 252
   },
   "repro_by_kind": {
     "malware": {
@@ -56,15 +56,15 @@
     },
     "vulnerability": {
       "Full": 193,
-      "Partial": 2229,
-      "No target": 1188,
+      "Partial": 2239,
+      "No target": 1208,
       "Pending": 0
     }
   },
   "ranges": {
-    "entries_with_ranges": 4074,
-    "entries": 4321,
-    "coverage_pct": 94.28
+    "entries_with_ranges": 4089,
+    "entries": 4351,
+    "coverage_pct": 93.98
   },
   "evidence_high_value": {
     "p0_kev_caliber": 3,
@@ -74,16 +74,16 @@
     "unique_entries": 41
   },
   "remediation": {
-    "unique_entries": 1976,
-    "kev": 1700,
-    "in_the_wild": 1665,
-    "p1": 1694,
-    "ai": 220,
+    "unique_entries": 1998,
+    "kev": 1720,
+    "in_the_wild": 1685,
+    "p1": 1714,
+    "ai": 222,
     "ai_subcategories": {
       "agent-framework": 48,
       "ai-security": 3,
       "chat-app": 12,
-      "coding-assistant": 8,
+      "coding-assistant": 9,
       "image-gen": 4,
       "inference": 20,
       "llm-framework": 27,
@@ -91,7 +91,7 @@
       "mcp": 43,
       "ml-platform": 16,
       "observability": 3,
-      "other-ai": 2,
+      "other-ai": 3,
       "rag": 6,
       "speech": 3,
       "vector-db": 14
@@ -102,17 +102,17 @@
     "p0_wild_caliber": 3,
     "wild_with_code": 34,
     "benign_poc_kinds": {
-      "benign_probe": 325,
-      "config_check": 398,
-      "inventory_check": 387,
-      "version_fingerprint": 866
+      "benign_probe": 329,
+      "config_check": 400,
+      "inventory_check": 390,
+      "version_fingerprint": 879
     },
-    "with_workaround": 1976,
-    "with_detection": 1976,
-    "with_fixed_version": 1962,
+    "with_workaround": 1998,
+    "with_detection": 1998,
+    "with_fixed_version": 1984,
     "gaps": {
       "no_fixed_version_recorded": 14,
-      "ranges_missing": 185
+      "ranges_missing": 199
     },
     "head_static_consistency": {
       "consistent": 16,
@@ -125,16 +125,16 @@
     "executed": 0
   },
   "remediation_pilot": {
-    "unique_entries": 1976,
-    "kev": 1700,
-    "in_the_wild": 1665,
-    "p1": 1694,
-    "ai": 220,
+    "unique_entries": 1998,
+    "kev": 1720,
+    "in_the_wild": 1685,
+    "p1": 1714,
+    "ai": 222,
     "ai_subcategories": {
       "agent-framework": 48,
       "ai-security": 3,
       "chat-app": 12,
-      "coding-assistant": 8,
+      "coding-assistant": 9,
       "image-gen": 4,
       "inference": 20,
       "llm-framework": 27,
@@ -142,7 +142,7 @@
       "mcp": 43,
       "ml-platform": 16,
       "observability": 3,
-      "other-ai": 2,
+      "other-ai": 3,
       "rag": 6,
       "speech": 3,
       "vector-db": 14
@@ -153,17 +153,17 @@
     "p0_wild_caliber": 3,
     "wild_with_code": 34,
     "benign_poc_kinds": {
-      "benign_probe": 325,
-      "config_check": 398,
-      "inventory_check": 387,
-      "version_fingerprint": 866
+      "benign_probe": 329,
+      "config_check": 400,
+      "inventory_check": 390,
+      "version_fingerprint": 879
     },
-    "with_workaround": 1976,
-    "with_detection": 1976,
-    "with_fixed_version": 1962,
+    "with_workaround": 1998,
+    "with_detection": 1998,
+    "with_fixed_version": 1984,
     "gaps": {
       "no_fixed_version_recorded": 14,
-      "ranges_missing": 185
+      "ranges_missing": 199
     },
     "head_static_consistency": {
       "consistent": 16,

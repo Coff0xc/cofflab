@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1356)
+# Runtime / Framework / Browser (1359)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1356)
+### Runtime / Framework / Browser (1359)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1362,3 +1362,6 @@
 | [CVE-2018-0802](../entries/2018/000000/CVE-2018-0802) 🔥 📄 | Microsoft Office Equation Editor | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 9.3 (NVD Primary) | Office 2007 SP3、2010 SP2、2013 SP1、2016，對應 Word 與 Office Compatibility Pack SP3；WordPad 是否列入 inconclusive。 | 2018 年 1 月更新移除 Equation Editor（KB4011656/4011610/4011580/4011574/4011607 依產品，逐項廠商核對 inconclusive），無單一修復版號。 |
 | [CVE-2018-4878](../entries/2018/000000/CVE-2018-4878) 🔥 📄 | Adobe Flash Player | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | Flash Player 28.0.0.161 之前（NVD 口徑）；Adobe 通告當時列 28.0.0.137 及更早。 | 28.0.0.161（歷史修復；產品已 EOL）。 |
 | [CVE-2018-8653](../entries/2018/000000/CVE-2018-8653) 🔥 📄 | Microsoft Internet Explorer | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 3.0 7.5 (GHSA); 2.0 7.6 (NVD Primary) | IE 9（Server 2008 SP2）、IE 10（Server 2012）、IE 11（Windows 7 SP1、8.1、RT 8.1、10 1507–1809、Server 2008 R2 SP1/2012 R2/2016/2019）；僅影響使用舊 JScript 引擎（jscript.dll）的站台，預設 Jscript9.dll 不受影響。 | KB4483187（非 Win10 線）/ KB4483228/4483229/4483230/4483232/4483234/4483235（依 Windows 10/Server 版本），無單一 IE 修復版號。 |
+| [CVE-2019-0541](../entries/2019/000000/CVE-2019-0541) 🔥 📄 | Microsoft MSHTML Engine | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.3 (NVD Primary); 3.0 8.8 (GHSA) | Office 2010 SP2／2013 RT SP1／2013 SP1／2016／2019、Word／Excel Viewer、Office 365 ProPlus；IE 9（Server 2008 SP2）、IE 10（Server 2012）、IE 11（Windows 7 SP1、8.1、10 1507–1809、Server 2008 R2 SP1／2012 R2／2016 等，CVE 記錄清單）。 | 2019-01 安全更新；SUG API 未給 KB／單一修復版，inconclusive，須按產品查 MSRC 表。 |
+| [CVE-2019-1367](../entries/2019/000000/CVE-2019-1367) 🔥 📄 | Internet Explorer (Microsoft Scripting Engine) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 7.6 (NVD Primary); 3.1 7.5 (GHSA) | Internet Explorer 9／10／11 於 Windows 7 SP1 至 Windows 10 1903、Server 2008 SP2 至 2019 等平臺（MSRC affectedProduct 31 項為準）；與 CVE-2019-1221 不同。 | 安裝 2019 年 9 月 IE 更新，依平臺 KB 4517389、4519338、4519974、4519976、4519998、4520002、4520004、4520005、4520007、4520008、4520010、4520011；無單一 KB。 |
+| [CVE-2019-1429](../entries/2019/000000/CVE-2019-1429) 🔥 📄 | Internet Explorer (Microsoft Scripting Engine) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 7.6 (NVD Primary); 3.1 7.5 (GHSA) | Internet Explorer 9／10／11 於 Windows 7 SP1 至 Windows 10 1903（無 1703，與 1367 並列）、Server 2008 R2 SP1 至 2019 等平臺（MSRC 29 項為準）；與 CVE-2019-1426／1427／1428 不同。 | 安裝 2019 年 11 月 IE 更新，依平臺 KB 4523205、4524570、4525106、4525232、4525234、4525235、4525236、4525237、4525241、4525243、4525246；無單一 KB。 |

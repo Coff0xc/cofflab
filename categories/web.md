@@ -1,8 +1,8 @@
-# Web / CMS (993)
+# Web / CMS (1003)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (993)
+### Web / CMS (1003)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -999,3 +999,13 @@
 | [CVE-2018-4939](../entries/2018/000000/CVE-2018-4939) 🔥 📄 | Adobe ColdFusion | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | ColdFusion 2016 Update 5 及更早、ColdFusion 11 Update 13 及更早。 | 2016 Update 6 / 11 Update 14，且必須搭配 JDK（2016 需 JDK 8u121+；11 需 JDK 7u131 或 8u121+），只套 ColdFusion 更新不算修復。 |
 | [CVE-2018-7600](../entries/2018/000000/CVE-2018-7600) 🔥 📄 | Drupal core | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 7.5 (NVD Primary) | >=7.0 <7.58、>=8.0.0 <8.3.9、>=8.4.0 <8.4.6、>=8.5.0 <8.5.1（廠商通告原文；另影響 8.2.x 及更早、Drupal 6，皆已停止支援）。 | 7.58 / 8.3.9 / 8.4.6 / 8.5.1（依分支）。 |
 | [CVE-2019-0211](../entries/2019/000000/CVE-2019-0211) 🔥 📄 | Apache HTTP Server | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 7.2 (NVD Primary) | 2.4.17–2.4.38，MPM event/worker/prefork，僅 Unix，非 Unix 不受影響（廠商原文）。 | 2.4.39 或更高（或發行版 backport）。 |
+| [CVE-2019-0604](../entries/2019/000000/CVE-2019-0604) 🔥 📄 | Microsoft SharePoint Server | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | SharePoint Server 2010 SP2、Foundation 2013 SP1、Enterprise Server 2016、Server 2019；2019-04-25 修訂另加 Server 2013 SP1、Foundation 2010 SP2（與 CNA 清單口徑不同，並列）。 | 依版本 KB 4462199（Server 2019）、4462211（Enterprise 2016）、4462202（Foundation 2013 SP1）、4462184＋4461630（Server 2010 SP2，須全裝）；無單一修復版號。 |
+| [CVE-2019-11580](../entries/2019/010000/CVE-2019-11580) 🔥 📄 | Crowd and Crowd Data Center | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Crowd 與 Crowd Data Center 2.1.0 至 3.0.4、3.1.0 至 3.1.5、3.2.0 至 3.2.7、3.3.0 至 3.3.4、3.4.0 至 3.4.3（廠商通告原文）。 | 依分支升級至 3.0.5／3.1.6／3.2.8／3.3.5／3.4.4 或更高；通告另建議低於 3.3.0 者升 3.2.8、3.3.0 以上升最新版。 |
+| [CVE-2019-13608](../entries/2019/010000/CVE-2019-13608) 🔥 📄 | Citrix StoreFront Server | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 5.0 (NVD Primary); 3.0 7.5 (GHSA) | StoreFront Server 1903 以前、7.15 LTSR CU4（3.12.4000）以前、7.6 LTSR CU8（3.0.8000）以前；NVD CPE 另給 1811 下界（通告摘要未見，並列）。 | 升級至 StoreFront 1903、7.15 LTSR CU4（3.12.4000）或 7.6 LTSR CU8（3.0.8000）或更新版。 |
+| [CVE-2019-15949](../entries/2019/010000/CVE-2019-15949) 🔥 📄 | Nagios XI | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 8.8 (GHSA) | Nagios XI 5.6.6 以前版本（需 nagios 使用者存取或具外掛修改權限之管理員帳號）。 | 升級至 Nagios XI 5.6.6 或更新版（廠商索引摘要原文 Update to Nagios XI 5.6.6 or above）。 |
+| [CVE-2026-160551](../entries/2026/160000/CVE-2026-160551) 📄 | SadFile | 4.0 9.3 (VulnCheck CNA); 3.1 9.8 (VulnCheck CNA) | SadFile 2.0 及更早版本。 | 無修復版（release 2.0 為受影響版，倉未見修復版／commit）。 |
+| [CVE-2026-160552](../entries/2026/160000/CVE-2026-160552) 📄 | canSnippet | 4.0 8.7 (VulnCheck CNA); 3.1 7.5 (VulnCheck CNA) | canSnippet 2.0.0 及更早版本。 | 無公開修復版資料（本輪未核到修復版／commit，inconclusive）。 |
+| [CVE-2026-160553](../entries/2026/160000/CVE-2026-160553) 📄 | Gossa | 4.0 8.8 (VulnCheck CNA); 3.1 8.2 (VulnCheck CNA) | Gossa 1.1.2 及更早版本。 | 無公開修復版資料（release v1.1.2 為受影響版，inconclusive）。 |
+| [CVE-2026-160554](../entries/2026/160000/CVE-2026-160554) 📄 | ZanborPanel | 4.0 8.7 (VulnCheck CNA); 3.1 7.5 (VulnCheck CNA) | ZanborPanel 2.5 及更早版本。 | 無公開修復版資料（release 2.5 為受影響版，inconclusive）。 |
+| [CVE-2026-160556](../entries/2026/160000/CVE-2026-160556) 📄 | omxremote | 4.0 8.8 (VulnCheck CNA); 3.1 9.1 (VulnCheck CNA) | omxremote 0.2.0 及更早版本。 | 無修復版（release v0.2.0 為受影響版）。 |
+| [CVE-2026-160581](../entries/2026/160000/CVE-2026-160581) 📄 | LimeSurvey | 4.0 8.7 (VulnCheck CNA); 3.1 8.8 (VulnCheck CNA); 3.1 7.2 (LimeSurvey PR #5750) | LimeSurvey 4.4.0 至 7.16.0 之前版本。 | 7.16.0（VulnCheck／CNA 口徑，修復 commit 3b6d05c84ce6 已合併，7.16.0 tag／release 本輪未核到，最新 tag 7.15.1+261217，發布 inconclusive）。 |

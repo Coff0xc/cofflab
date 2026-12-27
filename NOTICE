@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4321 entries, 4412 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4351 entries, 4442 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1320,21 +1320,45 @@ CVE-2019-0221
 CVE-2019-0344
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-75jg-chc9-wv8p
+CVE-2019-0541
+  sources/microsoft-mshtml-engine-rce-0541  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-0541
 CVE-2019-0543
   sources/microsoft-windows-cve-2019-0543  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-0543
+CVE-2019-0604
+  sources/microsoft-sharepoint-rce-0604  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-0604
 CVE-2019-0676
   sources/microsoft-msrc-cve-2019-0676  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0676
 CVE-2019-0703
   sources/microsoft-msrc-cve-2019-0703  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0703
+CVE-2019-0708
+  sources/microsoft-rds-bluekeep-rce-0708  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-0708
 CVE-2019-0752
   sources/microsoft-internet-explorer-scripting-engine-rce-0752  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0752
+CVE-2019-0797
+  sources/microsoft-win32k-privesc-0797  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-0797
+CVE-2019-0803
+  sources/microsoft-win32k-privesc-0803  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-0803
+CVE-2019-0808
+  sources/microsoft-win32k-privesc-0808  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-0808
 CVE-2019-0841
   sources/microsoft-windows-appx-deployment-service-cve-2019-0841  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-0841
+CVE-2019-0859
+  sources/microsoft-win32k-privesc-0859  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-0859
+CVE-2019-0863
+  sources/microsoft-windows-error-reporting-privesc-0863  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-0863
 CVE-2019-0880
   sources/microsoft-msrc-cve-2019-0880  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2019-0880
@@ -1377,15 +1401,33 @@ CVE-2019-1132
 CVE-2019-11409
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gfg4-38v6-p8x8
+CVE-2019-11510
+  sources/ivanti-pulse-connect-secure-file-read-11510  license unknown
+                                https://kb.pulsesecure.net/articles/Pulse_Security_Advisories/SA44101/
+CVE-2019-11539
+  sources/ivanti-pulse-connect-policy-secure-command-injection-11539  license unknown
+                                https://kb.pulsesecure.net/articles/Pulse_Security_Advisories/SA44101
+CVE-2019-11580
+  sources/atlassian-crowd-pdkinstall-rce-11580  license unknown
+                                https://confluence.atlassian.com/crowd/crowd-security-advisory-2019-05-22-970260700.html
 CVE-2019-11581
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2019-11634
+  sources/citrix-workspace-receiver-rce-11634  license unknown
+                                https://support.citrix.com/article/CTX251986
 CVE-2019-11707
   sources/mozilla-mfsa2019-18   license unknown
                                 https://www.mozilla.org/security/advisories/mfsa2019-18/
 CVE-2019-11708
   sources/mozilla-mfsa2019-19   license unknown
                                 https://www.mozilla.org/security/advisories/mfsa2019-19/
+CVE-2019-1214
+  sources/microsoft-windows-clfs-privesc-1214  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-1214
+CVE-2019-1215
+  sources/microsoft-windows-ws2ifsl-privesc-1215  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-1215
 CVE-2019-1253
   sources/microsoft-windows-appx-deployment-server-cve-2019-1253  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1253
@@ -1404,6 +1446,12 @@ CVE-2019-1315
 CVE-2019-1322
   sources/microsoft-windows-cve-2019-1322  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1322
+CVE-2019-13608
+  sources/citrix-storefront-xxe-13608  license unknown
+                                https://support.citrix.com/article/CTX251988
+CVE-2019-1367
+  sources/microsoft-ie-scripting-engine-rce-1367  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-1367
 CVE-2019-13720
   sources/google-cve-2019-13720  license unknown
                                 https://chromereleases.googleblog.com/2019/10/stable-channel-update-for-desktop_31.html
@@ -1416,15 +1464,27 @@ CVE-2019-1388
 CVE-2019-1405
   sources/microsoft-windows-cve-2019-1405  license unknown
                                 https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability/CVE-2019-1405
+CVE-2019-1429
+  sources/microsoft-ie-scripting-engine-rce-1429  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2019-1429
 CVE-2019-15107
   sources/webmin-security       license unknown
                                 https://webmin.com/security/
 CVE-2019-15271
   sources/cisco-sa-20191106-sbrv-cmd-x  license unknown
                                 https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20191106-sbrv-cmd-x
+CVE-2019-15752
+  sources/docker-desktop-wincred-privesc-15752  license unknown
+                                https://docs.docker.com/desktop/previous-versions/2.x-windows/
+CVE-2019-15949
+  sources/nagios-xi-getprofile-rce-15949  license unknown
+                                https://www.nagios.com/security-disclosures/nagios-xi/
 CVE-2019-16057
   sources/d-link-dns-320-firmware-2-06b01  license unknown
                                 http://legacyfiles.us.dlink.com/DNS-320/REVA/FIRMWARE/DNS-320_REVA_RELEASE_NOTES_v2.06B01.pdf
+CVE-2019-16256
+  sources/simalliance-sat-browser-simjacker-16256  license unknown
+                                https://www.adaptivemobile.com/blog/simjacker-next-generation-spying-over-mobile
 CVE-2019-16278
   sources/nostromo-advisory     license unknown
                                 https://www.nazgul.ch/dev/nostromo_cl.txt
@@ -8441,12 +8501,42 @@ CVE-2026-160131
 CVE-2026-160176
   sources/dujiaode-d-link-dcs6501lh  license unknown
                                 https://github.com/dujiaode/D-Link
+CVE-2026-160180
+  sources/linksys-e5600-session-auth-bypass  license unknown
+                                https://github.com/Zimo-666/cves/tree/main/linksys-e5600/01-session-exception-path-auth-bypass
 CVE-2026-160203
   sources/vulncheck-project-zomboid-lua-sandbox-escape  license unknown
                                 https://www.vulncheck.com/advisories/project-zomboid-before-build-42.23-lua-sandbox-escape-via-savespawnpointsfile
 CVE-2026-1603
   sources/ivanti-epm-2026-02-advisory  license unknown
                                 https://hub.ivanti.com/s/article/Security-Advisory-EPM-February-2026-for-EPM-2024?language=en_US
+CVE-2026-160551
+  sources/sadfile-islogin-auth-bypass  license unknown
+                                https://www.vulncheck.com/advisories/sadfile-through-2.0-authentication-bypass-via-islogin-execution-after-redirect
+CVE-2026-160552
+  sources/cansnippet-tags-sql-injection  license unknown
+                                https://www.vulncheck.com/advisories/cansnippet-through-2.0.0-sql-injection-via-tag-parameter-in-tags-php
+CVE-2026-160553
+  sources/gossa-rpc-hidden-file-bypass  license unknown
+                                https://www.vulncheck.com/advisories/gossa-through-1.1-2-hidden-file-protection-bypass-via-rpc-path
+CVE-2026-160554
+  sources/zanborpanel-callback-sql-injection  license unknown
+                                https://www.vulncheck.com/advisories/zanborpanel-through-2-5-sql-injection-via-code-parameter-in-callback-zarinpal-php
+CVE-2026-160555
+  sources/brook-web-addport-command-injection  license unknown
+                                https://www.vulncheck.com/advisories/brook-web-through-1.1-unauthenticated-os-command-injection-via-api-addport
+CVE-2026-160556
+  sources/omxremote-remove-path-traversal  license unknown
+                                https://www.vulncheck.com/advisories/omxremote-through-0.2-0-path-traversal-via-file-parameter-in-remove
+CVE-2026-160567
+  sources/opencoop-mcp-missing-auth  license unknown
+                                https://github.com/Pajand/opencoop/security/advisories/GHSA-8627-5r8q-pp5p
+CVE-2026-160569
+  sources/espnet-parallelwavegan-yaml-load  license unknown
+                                https://github.com/espnet/espnet/security/advisories/GHSA-rvjf-ppg9-9rwg
+CVE-2026-160581
+  sources/limesurvey-survey-group-priv-esc  license unknown
+                                https://www.vulncheck.com/advisories/limesurvey-4-4-0-before-7-16-0-privilege-escalation-via-survey-group-reassignment
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v

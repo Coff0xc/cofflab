@@ -1,8 +1,8 @@
-# Network & Security (1044)
+# Network & Security (1051)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1044)
+### Network & Security (1051)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1050,3 +1050,10 @@
 | [CVE-2018-14558](../entries/2018/010000/CVE-2018-14558) 🔥 📄 | Tenda AC7 AC9 AC10 Routers | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 10.0 (NVD Primary) | AC7 韌體至 V15.03.06.44_CN(AC7)、AC9 至 V15.03.05.19(6318)_CN(AC9)、AC10 至 V15.03.06.23_CN(AC10)。 | 無公開資料（未找到廠商通告或指名修復韌體，是否已默默修復 inconclusive）。 |
 | [CVE-2018-6789](../entries/2018/000000/CVE-2018-6789) 🔥 📄 | Exim | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.0 9.8 (GHSA); 2.0 7.5 (NVD Primary) | Exim 4.90.1 之前（研究者稱自首個 commit 起所有版本；廠商通告未列版本範圍）。 | 4.90.1 或更高（或發行版 backport）。 |
 | [CVE-2026-160176](../entries/2026/160000/CVE-2026-160176) | D-Link DCS-6501LH | 3.1 10.0 (VulDB CNA (NVD Primary)); 4.0 9.3 (VulDB CNA (NVD Secondary)); 3.1 7.5 (Researcher (dujiaode README)); 2.0 10.0 (VulDB CNA (NVD Secondary)) | D-Link DCS-6501LH 韌體 3.03.02（aoni_ipc production-test service；其他韌體/型號未測）。 | 無公開資料（無廠商通告或修復韌體公開資料）。 |
+| [CVE-2019-0708](../entries/2019/000000/CVE-2019-0708) 🔥 📄 | Windows Remote Desktop Services | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | Windows 7 SP1、Server 2008 SP2、2008 R2 SP1（含 Core、Itanium，CVE 記錄清單）；NSA 2019-06 指引旁證另列 XP、Server 2003、Vista（非廠商原文）。 | 2019-05 安全更新，SUG API 未給 KB 廠商原文 inconclusive；NSA 旁證 KB4499175／4499164（Win7／2008 R2）、KB4499180／4499149（Vista／2008）、KB4500331（XP／2003）。 |
+| [CVE-2019-11510](../entries/2019/010000/CVE-2019-11510) 🔥 📄 | Pulse Connect Secure (PCS) | 3.1 10.0 (NVD Primary); 3.0 9.9 (MITRE CNA (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 10.0 (GHSA) | 口徑並列：NVD／CNA 作 PCS 8.2 <8.2R12.1、8.3 <8.3R7.1、9.0 <9.0R3.4（未列 8.1）；GHSA summary 另含 before 8.1R15.1；Tenable 旁證稱 8.1RX 及以下不直接受影響。GHSA description 與 summary 不符（疑他條文字）並列不裁決。 | PCS 9.0R3.4（旁證另列 9.0R4）、8.3R7.1、8.2R12.1；8.1R15.1 是否屬本條修復 inconclusive。無單一修復版。 |
+| [CVE-2019-11539](../entries/2019/010000/CVE-2019-11539) 🔥 📄 | Pulse Connect Secure (PCS) and Pulse Policy Secure (PPS) | 3.1 7.2 (NVD Primary); 3.0 8.0 (MITRE CNA (NVD Secondary)); 2.0 6.5 (NVD Primary); 3.1 7.2 (GHSA) | PCS 9.0RX <9.0R3.4、8.3RX <8.3R7.1、8.2RX <8.2R12.1、8.1RX <8.1R15.1；PPS 9.0RX <9.0R3.2、5.4RX <5.4R7.1、5.3RX <5.3R12.1、5.2RX <5.2R12.1、5.1RX <5.1R15.1。 | PCS 9.0R3.4（旁證另列 9.0R4）、8.3R7.1、8.2R12.1、8.1R15.1；PPS 9.0R3.2（旁證另列 9.0R4）、5.4R7.1、5.3R12.1、5.2R12.1、5.1R15.1。無單一修復版。 |
+| [CVE-2019-11634](../entries/2019/010000/CVE-2019-11634) 🔥 📄 | Citrix Workspace app and Receiver for Windows | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.0 9.8 (GHSA) | Windows 版 Citrix Workspace app 1904 以前，及 Receiver for Windows LTSR 4.9 CU6 早於 4.9.6001 之版本；其他平臺不受影響（廠商通告原文）。NVD 描述僅提 Workspace，CPE 另列 receiver，口徑並列。 | Workspace app 1904 或更新版；Receiver LTSR 4.9 CU6 4.9.6001（廠商通告原文）。 |
+| [CVE-2019-16256](../entries/2019/010000/CVE-2019-16256) 🔥 📄 | SIMalliance Toolbox Browser (S@T Browser) | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | UICC 上含 SIMalliance Toolbox Browser（S@T Browser）之 SIM 卡／裝置（CVE 描述提及部分 Samsung 裝置，研究旁證稱與手持裝置廠牌無關，並列；無版本界限）。 | 無公開單一修復版本，依電信業者／SIM 發行方指引處理，inconclusive。 |
+| [CVE-2026-160180](../entries/2026/160000/CVE-2026-160180) 📄 | Linksys E5600 | 4.0 9.3 (VulDB CNA); 3.1 10.0 (VulDB CNA); 2.0 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA (CVE record)) | Linksys E5600 韌體 1.1.0.26（mod_session）。 | 無公開修復版資料（references 僅 linksys.com 首頁，inconclusive）。 |
+| [CVE-2026-160555](../entries/2026/160000/CVE-2026-160555) 📄 | brook-web | 4.0 9.3 (VulnCheck CNA); 3.1 9.8 (VulnCheck CNA) | brook-web 1.1 及更早版本。 | 無修復版（release v1.1 為受影響版）。 |

@@ -1,8 +1,8 @@
-# OS / System / DevOps (631)
+# OS / System / DevOps (639)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (631)
+### OS / System / DevOps (639)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -637,3 +637,11 @@
 | [CVE-2016-0185](../entries/2016/000000/CVE-2016-0185) 🔥 📄 | Microsoft Windows Media Center | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 9.3 (NVD Primary) | Windows Vista SP2、Windows 7 SP1、Windows 8.1 之 Media Center（產品清單口徑，數字界限 inconclusive）。 | MS16-059／KB3150220 或其後累積更新。 |
 | [CVE-2016-3643](../entries/2016/000000/CVE-2016-3643) 🔥 📄 | SolarWinds Virtualization Manager | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 7.2 (NVD Primary) | SolarWinds Virtualization Manager 6.3.1 及更早（CVE／NVD 口徑）；研究員口徑低於 6.3.1 且 6.3.1 為測試版，兩口徑並列。 | 廠商 hotfix（2016-06-01 起提供客戶，研究員轉述；hotfix 編號與修復版本無公開資料 inconclusive）。 |
 | [CVE-2016-7255](../entries/2016/000000/CVE-2016-7255) 🔥 📄 | Microsoft Windows Win32k | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 3.0 7.8 (GHSA); 2.0 7.2 (NVD Primary) | Windows Vista SP2、Server 2008 SP2、Server 2008 R2 SP1、Windows 7 SP1、Windows 8.1/RT 8.1、Server 2012/2012 R2、Windows 10（Gold/1511/1607）、Server 2016（MSRC 27 項產品清單口徑，無單一數字界限）。 | MS16-135 對應 KB 更新（3197867/3197868/3197873/3197874/3197876/3197877/3198234/3198585/3198586/3200970，依產品擇一）或其後累積更新；無單一修復版號。 |
+| [CVE-2019-0797](../entries/2019/000000/CVE-2019-0797) 🔥 📄 | Windows Win32k | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.0 7.8 (GHSA) | Windows 8.1、RT 8.1、10 1507–1809（含 ARM64）；Server 2012、2012 R2、2016、1709、1803、2019（含 Core）；不含 Windows 7／Server 2008（與 0803／0859 口徑不同）。 | 2019-03 安全更新，SUG API 未給 KB／單一修復版，inconclusive。 |
+| [CVE-2019-0803](../entries/2019/000000/CVE-2019-0803) 🔥 📄 | Windows Win32k | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.0 7.8 (GHSA) | Windows 7 SP1、8.1、RT 8.1、10 1507–1809；Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、1709、1803、2019（含 Core／Itanium）。 | 2019-04 安全更新，SUG API 未給 KB／單一修復版，inconclusive。 |
+| [CVE-2019-0808](../entries/2019/000000/CVE-2019-0808) 🔥 📄 | Windows Win32k | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.0 7.8 (GHSA) | 僅 Windows 7 SP1、Server 2008 SP2、2008 R2 SP1（含 Core／Itanium），範圍窄於 0797／0803／0859。 | 2019-03 安全更新，SUG API 未給 KB／單一修復版，inconclusive。 |
+| [CVE-2019-0859](../entries/2019/000000/CVE-2019-0859) 🔥 📄 | Windows Win32k | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.0 7.8 (GHSA) | Windows 7 SP1、8.1、RT 8.1、10 1507–1809；Server 2008 SP2、2008 R2 SP1、2012、2012 R2、2016、1709、1803、2019（含 Core／Itanium），與 0803 同口徑。 | 2019-04 安全更新，SUG API 未給 KB／單一修復版，inconclusive。 |
+| [CVE-2019-0863](../entries/2019/000000/CVE-2019-0863) 🔥 📄 | Windows Error Reporting (WER) | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.1 7.8 (GHSA) | Windows 7 SP1、8.1、RT 8.1、10 1507–1809 及 1903；Server 2008 R2 SP1、2012、2012 R2、2016、1803、1903、2019（含 Core，CVE 記錄清單）。 | 2019-05 安全更新，KB／單一修復版 inconclusive（SUG API 未給）。 |
+| [CVE-2019-1214](../entries/2019/000000/CVE-2019-1214) 🔥 📄 | Windows | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.1 7.8 (GHSA) | Windows 7 SP1 至 Windows 10 1903、Windows Server 2008 SP2 至 Server 2019 等多平臺（MSRC affectedProduct 41 項為準）。 | 安裝 2019 年 9 月安全更新，依平臺 KB 4512578、4515384、4516026、4516033、4516044、4516051、4516055、4516058、4516062、4516064、4516065、4516066、4516067、4516068、4516070；無單一修復版。 |
+| [CVE-2019-1215](../entries/2019/000000/CVE-2019-1215) 🔥 📄 | Windows | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.1 7.8 (GHSA) | Windows 7 SP1 至 Windows 10 1903、Windows Server 2008 SP2 至 Server 2019 等多平臺（MSRC affectedProduct 41 項為準）。 | 安裝 2019 年 9 月安全更新，依平臺 KB 4512578、4515384、4516026、4516033、4516044、4516051、4516055、4516058、4516062、4516064、4516065、4516066、4516067、4516068、4516070；無單一修復版。 |
+| [CVE-2019-15752](../entries/2019/010000/CVE-2019-15752) 🔥 📄 | Docker Desktop Community Edition | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 9.3 (NVD Primary); 3.1 7.8 (GHSA) | Windows 版 Docker Desktop Community Edition 2.1.0.1 以前版本（CVE／NVD CPE 界限；NVD configurations 另含 windows 與 apache:geode 條目，並列不裁決）。 | 升級至 2.1.0.1 或更新版（修復界限依 CVE 描述，廠商通告原文 inconclusive）。 |

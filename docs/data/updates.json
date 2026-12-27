@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-27T14:00:49Z",
+  "generated": "2026-12-27T14:59:41Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -10302,7 +10302,37 @@
         "CVE-2018-0798",
         "CVE-2018-0802",
         "CVE-2018-4878",
-        "CVE-2018-8653"
+        "CVE-2018-8653",
+        "CVE-2019-0604",
+        "CVE-2019-11580",
+        "CVE-2019-13608",
+        "CVE-2019-15949",
+        "CVE-2026-160551",
+        "CVE-2026-160552",
+        "CVE-2026-160553",
+        "CVE-2026-160554",
+        "CVE-2026-160556",
+        "CVE-2026-160581",
+        "CVE-2026-160567",
+        "CVE-2026-160569",
+        "CVE-2019-0708",
+        "CVE-2019-11510",
+        "CVE-2019-11539",
+        "CVE-2019-11634",
+        "CVE-2019-16256",
+        "CVE-2026-160180",
+        "CVE-2026-160555",
+        "CVE-2019-0541",
+        "CVE-2019-1367",
+        "CVE-2019-1429",
+        "CVE-2019-0797",
+        "CVE-2019-0803",
+        "CVE-2019-0808",
+        "CVE-2019-0859",
+        "CVE-2019-0863",
+        "CVE-2019-1214",
+        "CVE-2019-1215",
+        "CVE-2019-15752"
       ],
       "state_flipped": [
         {
