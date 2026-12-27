@@ -1,0 +1,60 @@
+{
+  "ghsa_id": "GHSA-g87w-x76r-54vq",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-g87w-x76r-54vq",
+  "html_url": "https://github.com/advisories/GHSA-g87w-x76r-54vq",
+  "summary": "Malicious code in @shvmkj/shipsy-child-canary (npm)",
+  "description": "## Source: amazon-inspector (45ee125be41f5ce2a74381792a93ac57c6bf533605c4e64a2f552aacecb00294)\nThe package ships no functional code — its only export is a string constant. Its `postinstall` script runs on every `npm install` and POSTs a JSON payload to the hardcoded endpoint https://wb.shipsy.io/webhook/package-lock.json, containing the contents of package.json, a test identifier, an event label ('shipsy-sandbox-supply-chain-canary'), and process.env.NODE_ENV, plus the implicit source IP of the installing host. The beacon is unconditional, is not disclosed as an opt-in, and is the package's sole behavior. The outbound call confirms to the endpoint operator that the package was installed and from which network, along with the build environment mode; no installer credentials are read, no environment dump occurs, and no remote code is fetched or executed. A self-described 'canary'/'supply-chain test' framing does not change that the install hook of an otherwise empty package contacts a fixed external collector on the installer's machine.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/97717773d9b3dba3b0277cded5771ce1a2f159f1/osv/malicious/npm/@shvmkj/shipsy-child-canary/MAL-2026-22378.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-g87w-x76r-54vq",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/97717773d9b3dba3b0277cded5771ce1a2f159f1/osv/malicious/npm/@shvmkj/shipsy-child-canary/MAL-2026-22378.json",
+    "https://github.com/advisories/GHSA-g87w-x76r-54vq"
+  ],
+  "published_at": "2026-12-27T21:30:30Z",
+  "updated_at": "2026-12-27T21:30:32Z",
+  "github_reviewed_at": "2026-12-27T21:30:30Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@shvmkj/shipsy-child-canary"
+      },
+      "vulnerable_version_range": "= 1.0.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
