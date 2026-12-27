@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-27T02:51:22Z",
+  "generated": "2026-12-27T03:47:38Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4167,
+  "entries": 4179,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 6.0,
-    "kev_disclosed_to_added_n": 1560,
-    "kev_population": 1560,
+    "kev_disclosed_to_added_n": 1572,
+    "kev_population": 1572,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16,
     "wild_reported_to_ingested_n": 175,
-    "wild_population": 1524,
-    "wild_missing_dates": 1349
+    "wild_population": 1536,
+    "wild_missing_dates": 1361
   },
   "items": [
     {
@@ -246842,6 +246842,529 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2021-20021",
+      "product": {
+        "en": "Email Security",
+        "zh-TW": "Email Security"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA)",
+      "affected": "CNA 口徑：Email Security 10.0.9 及更早版本。NVD CPE 口徑：email_security <10.0.9.6103，Email Security Appliance 3300／4300／5000／5050／7000／8300／9000 firmware <10.0.9.6105。GHSA 口徑：未列受影響版本範圍（inconclusive）。",
+      "fixed": "10.0.9.6103（軟體）／10.0.9.6105（appliance firmware）（NVD CPE 上界口徑；廠商通告 SNWLID-2021-0007 正文為 JavaScript 渲染、curl 無法核實，修復版號以 CPE 上界為準並標 inconclusive 於廠商原文層）。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-269"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-20021",
+      "mitigation": {
+        "patch": "升級 Email Security 至 10.0.9.6103（軟體）／10.0.9.6105（appliance firmware）或更高版本（NVD CPE 上界口徑，廠商通告 SNWLID-2021-0007）。",
+        "workaround": "無公開資料（廠商通告正文無法以 curl 核實、GHSA／NVD 未列 workaround）；未升級前限制管理介面僅可由可信網路存取屬一般性處置，非廠商原文。",
+        "detection": "無公開資料（廠商／GHSA／NVD 均未列具體偵測指標或 IoC）；可稽核管理員帳號清單有無不明新增帳號，屬一般性處置。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "sonicwall-email-security-admin-account-20021",
+          "upstream": "https://github.com/advisories/GHSA-qwrf-wf47-mf5j",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "10.0.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-20022",
+      "product": {
+        "en": "Email Security",
+        "zh-TW": "Email Security"
+      },
+      "score": "3.1 7.2 (NVD Primary); 3.1 7.2 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 7.2 (GHSA)",
+      "affected": "CNA 口徑：Email Security 10.0.9 及更早版本。NVD CPE 口徑：email_security <10.0.9.6103，Email Security Appliance 3300／4300／5000／5050／7000／8300／9000 firmware <10.0.9.6105。GHSA 口徑：未列受影響版本範圍（inconclusive）。",
+      "fixed": "10.0.9.6103（軟體）／10.0.9.6105（appliance firmware）（NVD CPE 上界口徑；廠商通告 SNWLID-2021-0008 正文為 JavaScript 渲染、curl 無法核實）。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "file-upload"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-20022",
+      "mitigation": {
+        "patch": "升級 Email Security 至 10.0.9.6103（軟體）／10.0.9.6105（appliance firmware）或更高版本（NVD CPE 上界口徑，廠商通告 SNWLID-2021-0008）。",
+        "workaround": "無公開資料（廠商通告正文無法以 curl 核實、GHSA／NVD 未列 workaround）；未升級前限制管理介面存取範圍屬一般性處置，非廠商原文。",
+        "detection": "無公開資料（廠商／GHSA／NVD 均未列具體偵測指標或 IoC）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "sonicwall-email-security-file-upload-20022",
+          "upstream": "https://github.com/advisories/GHSA-5f56-r8q7-xv26",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "10.0.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-20023",
+      "product": {
+        "en": "Email Security",
+        "zh-TW": "Email Security"
+      },
+      "score": "3.1 4.9 (NVD Primary); 3.1 4.9 (NVD Secondary); 2.0 4.0 (NVD Primary); 3.1 4.9 (GHSA)",
+      "affected": "CNA 口徑：Email Security 10.0.9 及更早版本。NVD CPE 口徑：email_security <10.0.9.6173，Email Security Appliance 3300／4300／5000／5050／7000／8300／9000 firmware <10.0.9.6177。GHSA 口徑：未列受影響版本範圍（inconclusive）。",
+      "fixed": "10.0.9.6173（軟體）／10.0.9.6177（appliance firmware）（NVD CPE 上界口徑；廠商通告 SNWLID-2021-0010 正文為 JavaScript 渲染、curl 無法核實）。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 4.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 4.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 4.0,
+          "vector": "AV:N/AC:L/Au:S/C:P/I:N/A:N",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 4.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-20023",
+      "mitigation": {
+        "patch": "升級 Email Security 至 10.0.9.6173（軟體）／10.0.9.6177（appliance firmware）或更高版本（NVD CPE 上界口徑，廠商通告 SNWLID-2021-0010）。",
+        "workaround": "無公開資料（廠商通告正文無法以 curl 核實、GHSA／NVD 未列 workaround）；未升級前限制管理介面存取範圍屬一般性處置，非廠商原文。",
+        "detection": "無公開資料（廠商／GHSA／NVD 均未列具體偵測指標或 IoC）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "sonicwall-email-security-path-traversal-20023",
+          "upstream": "https://github.com/advisories/GHSA-86qp-448h-m269",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "10.0.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 4.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 4.9,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 4.9,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+        },
+        {
+          "version": "2.0",
+          "score": 4.0,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:S/C:P/I:N/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 4.9,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-20090",
+      "product": {
+        "en": "Buffalo WSR-2533DHPL2 / WSR-2533DHP3 (Arcadyan firmware)",
+        "zh-TW": "Buffalo WSR-2533DHPL2 / WSR-2533DHP3 (Arcadyan firmware)"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA)",
+      "affected": "CNA／NVD 口徑：Buffalo WSR-2533DHPL2 firmware <=1.02、WSR-2533DHP3 firmware <=1.24（Arcadyan 韌體）；Tenable TRA-2021-13 指根因在 Arcadyan 韌體、受影響裝置更多，完整清單以其研究為準（本條 affected 只列 CNA 明列兩型）。",
+      "fixed": "inconclusive（CNA／NVD 未列修復版號，僅列受影響上界 <=1.02／<=1.24；CERT VU#914124 與 Tenable 研究未給統一修復版）。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-20090",
+      "mitigation": {
+        "patch": "向 Buffalo 取得高於受影響上界的韌體更新（WSR-2533DHPL2 >1.02、WSR-2533DHP3 >1.24）；修復版號 inconclusive，以廠商發布為準。",
+        "workaround": "無公開資料（CERT／Tenable 未列 workaround）；未更新前勿將路由器管理介面暴露於網際網路，屬一般性處置，非通告原文。",
+        "detection": "無公開資料（CERT／Tenable／GHSA 未列具體 IoC）；SecPod 報告標題稱 Arcadyan 路由器遭 active exploitation，正文 curl 未核到本 CVE（inconclusive）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "arcadyan-buffalo-path-traversal-20090",
+          "upstream": "https://www.tenable.com/security/research/tra-2021-13",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.02"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -371136,6 +371659,786 @@
       "env_ref": "ios-ipados-and-watchos-webkit"
     },
     {
+      "id": "CVE-2021-21148",
+      "product": {
+        "en": "Chrome",
+        "zh-TW": "Chrome"
+      },
+      "score": "3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA)",
+      "affected": "Google Chrome <88.0.4324.150（CNA lessThan 口徑，NVD CPE 上界一致）；NVD 另列 Fedora／Debian 發行版受影響列舉。",
+      "fixed": "88.0.4324.150（廠商 Stable Channel Update 口徑）。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-21148",
+      "mitigation": {
+        "patch": "升級 Google Chrome 至 88.0.4324.150 或更高版本（廠商 Stable Channel Update）。",
+        "workaround": "無公開資料（廠商未列 workaround）；未升級前避免開啟不可信網頁屬一般性處置，非廠商原文。",
+        "detection": "無公開資料（廠商／GHSA／NVD 未列具體 IoC）；廠商明言已知在野利用報告（見 notes）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-v8-21148",
+          "upstream": "https://chromereleases.googleblog.com/2021/02/stable-channel-update-for-desktop_4.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "88.0.4324.150"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome"
+    },
+    {
+      "id": "CVE-2021-21166",
+      "product": {
+        "en": "Chrome",
+        "zh-TW": "Chrome"
+      },
+      "score": "3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA)",
+      "affected": "Google Chrome <89.0.4389.72（CNA lessThan 口徑，NVD CPE 上界一致）；NVD 另列 Fedora／Debian 發行版受影響列舉。",
+      "fixed": "89.0.4389.72（廠商 Stable Channel Update 口徑）。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-362"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-21166",
+      "mitigation": {
+        "patch": "升級 Google Chrome 至 89.0.4389.72 或更高版本（廠商 Stable Channel Update）。",
+        "workaround": "無公開資料（廠商未列 workaround）；未升級前避免開啟不可信網頁屬一般性處置，非廠商原文。",
+        "detection": "無公開資料（廠商／GHSA／NVD 未列具體 IoC）；廠商明言已知在野利用報告（見 notes）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-audio-21166",
+          "upstream": "https://chromereleases.googleblog.com/2021/03/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "89.0.4389.72"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome"
+    },
+    {
+      "id": "CVE-2021-21193",
+      "product": {
+        "en": "Chrome",
+        "zh-TW": "Chrome"
+      },
+      "score": "3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA)",
+      "affected": "Google Chrome <89.0.4389.90（CNA lessThan 口徑，NVD CPE 上界一致）；NVD 另列 Fedora／Debian 發行版受影響列舉。",
+      "fixed": "89.0.4389.90（廠商 Stable Channel Update 口徑）。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-21193",
+      "mitigation": {
+        "patch": "升級 Google Chrome 至 89.0.4389.90 或更高版本（廠商 Stable Channel Update）。",
+        "workaround": "無公開資料（廠商未列 workaround）；未升級前避免開啟不可信網頁屬一般性處置，非廠商原文。",
+        "detection": "無公開資料（廠商／GHSA／NVD 未列具體 IoC）；廠商明言已知在野利用報告（見 notes）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-blink-21193",
+          "upstream": "https://chromereleases.googleblog.com/2021/03/stable-channel-update-for-desktop_12.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "89.0.4389.90"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome"
+    },
+    {
+      "id": "CVE-2021-21206",
+      "product": {
+        "en": "Chrome",
+        "zh-TW": "Chrome"
+      },
+      "score": "3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA)",
+      "affected": "Google Chrome <89.0.4389.128（CNA lessThan 口徑，NVD CPE 上界一致）；NVD 另列 Fedora／Debian 發行版受影響列舉。",
+      "fixed": "89.0.4389.128（廠商 Stable Channel Update 口徑）。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-21206",
+      "mitigation": {
+        "patch": "升級 Google Chrome 至 89.0.4389.128 或更高版本（廠商 Stable Channel Update）。",
+        "workaround": "無公開資料（廠商未列 workaround）；未升級前避免開啟不可信網頁屬一般性處置，非廠商原文。",
+        "detection": "無公開資料（廠商／GHSA／NVD 未列具體 IoC）；廠商明言已知在野利用報告（見 notes）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-blink-21206",
+          "upstream": "https://chromereleases.googleblog.com/2021/04/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "89.0.4389.128"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome"
+    },
+    {
+      "id": "CVE-2021-21220",
+      "product": {
+        "en": "Chrome",
+        "zh-TW": "Chrome"
+      },
+      "score": "3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA)",
+      "affected": "Google Chrome <89.0.4389.128（CNA lessThan 口徑，NVD CPE 上界一致）；NVD 另列 Fedora／Debian 發行版受影響列舉。",
+      "fixed": "89.0.4389.128（廠商 Stable Channel Update 口徑）。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-787"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-21220",
+      "mitigation": {
+        "patch": "升級 Google Chrome 至 89.0.4389.128 或更高版本（廠商 Stable Channel Update）。",
+        "workaround": "無公開資料（廠商未列 workaround）；未升級前避免開啟不可信網頁屬一般性處置，非廠商原文。",
+        "detection": "無公開資料（廠商／GHSA／NVD 未列具體 IoC）；廠商明言已知在野利用報告（見 notes）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-v8-21220",
+          "upstream": "https://chromereleases.googleblog.com/2021/04/stable-channel-update-for-desktop.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "89.0.4389.128"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome"
+    },
+    {
+      "id": "CVE-2021-21224",
+      "product": {
+        "en": "Chrome",
+        "zh-TW": "Chrome"
+      },
+      "score": "3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA)",
+      "affected": "Google Chrome <90.0.4430.85（CNA lessThan 口徑，NVD CPE 上界一致）；NVD 另列 Fedora／Debian 發行版受影響列舉。",
+      "fixed": "90.0.4430.85（廠商 Stable Channel Update 口徑）。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-843"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-21224",
+      "mitigation": {
+        "patch": "升級 Google Chrome 至 90.0.4430.85 或更高版本（廠商 Stable Channel Update）。",
+        "workaround": "無公開資料（廠商未列 workaround）；未升級前避免開啟不可信網頁屬一般性處置，非廠商原文。",
+        "detection": "無公開資料（廠商／GHSA／NVD 未列具體 IoC）；廠商明言已知在野利用報告（見 notes）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "google-chrome-v8-21224",
+          "upstream": "https://chromereleases.googleblog.com/2021/04/stable-channel-update-for-desktop_20.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "90.0.4430.85"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "chrome"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -460940,6 +462243,357 @@
       ],
       "priority": "P1",
       "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-21972",
+      "product": {
+        "en": "vCenter Server and Cloud Foundation",
+        "zh-TW": "vCenter Server and Cloud Foundation"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA)",
+      "affected": "CNA 口徑：vCenter Server 7.x <7.0 U1c、6.7 <6.7 U3l、6.5 <6.5 U3n；Cloud Foundation 4.x <4.2、3.x <3.10.1.2（NVD CPE 上界一致）。",
+      "fixed": "vCenter Server 7.0 U1c／6.7 U3l／6.5 U3n；Cloud Foundation 4.2／3.10.1.2（廠商 VMSA-2021-0002 Response Matrix 口徑）。",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-21972",
+      "mitigation": {
+        "patch": "依 VMSA-2021-0002 Response Matrix 升級至修復版（vCenter 7.0 U1c／6.7 U3l／6.5 U3n，Cloud Foundation 4.2／3.10.1.2）。",
+        "workaround": "廠商通告列有 Workarounds 欄（停用 vROps 外掛端點，細節見 VMSA-2021-0002 所引 KB）；未升級前限制 443 埠僅可由可信網路存取。",
+        "detection": "無公開資料（廠商通告未列具體 IoC）；可稽核 vCenter 主機不明程序與檔案變更，屬一般性處置。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "vmware-vcenter-rce-21972",
+          "upstream": "https://www.vmware.com/security/advisories/VMSA-2021-0002.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.10.1.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-21985",
+      "product": {
+        "en": "vCenter Server and Cloud Foundation",
+        "zh-TW": "vCenter Server and Cloud Foundation"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA)",
+      "affected": "CNA 口徑：vCenter Server 7.x <7.0 U2b、6.7 <6.7 U3n、6.5 <6.5 U3p；Cloud Foundation 4.x <4.2.1、3.x <3.10.2.1。",
+      "fixed": "vCenter Server 7.0 U2b／6.7 U3n／6.5 U3p；Cloud Foundation 4.2.1／3.10.2.1（廠商 VMSA-2021-0010 Response Matrix 口徑）。",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Secondary"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-918",
+        "CWE-20"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-21985",
+      "mitigation": {
+        "patch": "依 VMSA-2021-0010 Response Matrix 升級至修復版（vCenter 7.0 U2b／6.7 U3n／6.5 U3p，Cloud Foundation 4.2.1／3.10.2.1）。",
+        "workaround": "廠商通告列有 Workarounds 欄（停用 Virtual SAN Health Check 外掛，細節見 VMSA-2021-0010）；未升級前限制 443 埠僅可由可信網路存取。",
+        "detection": "無公開資料（廠商通告未列具體 IoC）；可稽核 vCenter 主機不明程序與檔案變更，屬一般性處置。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "vmware-vcenter-vsan-rce-21985",
+          "upstream": "https://www.vmware.com/security/advisories/VMSA-2021-0010.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.5"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.10.2.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

@@ -1,8 +1,8 @@
-# OS / System / DevOps (595)
+# OS / System / DevOps (597)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (595)
+### OS / System / DevOps (597)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -601,3 +601,5 @@
 | [CVE-2021-1732](../entries/2021/000000/CVE-2021-1732) 🔥 📄 | Windows Win32k | 3.1 7.8 (Secondary secure@microsoft.com); 3.1 7.8 (Secondary nvd@nist.gov); 2.0 4.6 (Primary nvd@nist.gov); 3.1 7.8 (GHSA); 3.1 7.8 (Microsoft MSRC baseScore／vectorString，含 temporal 指標) | 廠商口徑 Windows 10 1803／1809／1909／2004／20H2、Windows Server 2019、Server 1909／2004／20H2（MSRC affectedProduct 19 列）；NVD 描述只寫「Windows Win32k Elevation of Privilege Vulnerability」，CPE 口徑同上九項；GHSA 無 vulnerabilities 版本範圍（空陣列）、summary 註明與 CVE-2021-1698 不同 | 2021-02 安全更新 KB4601315（1909）、KB4601319（2004／20H2）、KB4601345（1809／Server 2019）、KB4601354（1803）（MSRC kbArticles 彙總，各版對應以 MSRC 表為準） |
 | [CVE-2021-1782](../entries/2021/000000/CVE-2021-1782) 🔥 📄 | iOS, iPadOS, macOS, watchOS, and tvOS Kernel | 3.1 7.0 (NVD Primary); 3.1 7.0 (NVD Secondary); 3.1 7.0 (GHSA); 2.0 6.9 (NVD Primary) | 廠商口徑（HT212146）iPhone 6s 及後續、iPad Pro（全型號）、iPad Air 2 及後續、iPad 第 5 代及後續、iPad mini 4 及後續、iPod touch 第 7 代（iOS／iPadOS 14.4 修復前）；（HT212147）macOS Big Sur 11.0.1、Catalina 10.15.7、Mojave 10.14.6；（HT212148）Apple Watch Series 3 及後續；（HT212149）Apple TV 4K 與 Apple TV HD。NVD 描述口徑：macOS Big Sur 11.2、Security Update 2021-001 Catalina／Mojave、watchOS 7.3、tvOS 14.4、iOS 14.4、iPadOS 14.4 修復。NVD CPE 口徑：ipados／iphone_os <14.4；mac_os_x 10.14–<10.14.6、10.15–<10.15.7 及 10.14.6 多個 security_update 列舉（共 23 條 CPE，未含 watchOS／tvOS，與廠商口徑不一致，並列）。GHSA 口徑：未列受影響版本範圍（inconclusive）。 | iOS 14.4／iPadOS 14.4、macOS Big Sur 11.2、Security Update 2021-001 Catalina、Security Update 2021-001 Mojave、watchOS 7.3、tvOS 14.4（廠商／NVD 一致）。 |
 | [CVE-2021-1906](../entries/2021/000000/CVE-2021-1906) 🔥 📄 | Snapdragon Multiple Chipsets | 3.1 5.5 (NVD Primary); 3.1 6.2 (Qualcomm Secondary); 3.1 5.5 (GHSA); 2.0 2.1 (NVD Primary) | 廠商口徑（NVD 描述轉載 Qualcomm CNA 記錄）：Snapdragon Auto、Compute、Connectivity、Consumer IOT、Industrial IOT、Mobile、Voice & Music、Wearables 多款晶片，晶片清單含 APQ8009、APQ8009W、APQ8017、APQ8053、APQ8064AU、APQ8096AU、AQT1000、AR8031 等（清單長且被截斷，完整清單以 NVD CPE 為準）。NVD CPE 口徑：802 條 CPE（晶片硬體與 firmware 成對列舉，如 apq8009／apq8009_firmware），均無版本範圍。GHSA 口徑：未列受影響版本範圍（inconclusive）。 | 廠商未給單一修復版本號（inconclusive）；Qualcomm 2021 年 5 月安全公告所含修復，經裝置廠商韌體／Android 安全修補等級 2021-05-05 或更高版本交付（Android Security Bulletin May 2021 口徑，第三方轉述核對，廠商頁本身未能靜態核實）。 |
+| [CVE-2021-21972](../entries/2021/020000/CVE-2021-21972) 🔥 📄 | vCenter Server and Cloud Foundation | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | CNA 口徑：vCenter Server 7.x <7.0 U1c、6.7 <6.7 U3l、6.5 <6.5 U3n；Cloud Foundation 4.x <4.2、3.x <3.10.1.2（NVD CPE 上界一致）。 | vCenter Server 7.0 U1c／6.7 U3l／6.5 U3n；Cloud Foundation 4.2／3.10.1.2（廠商 VMSA-2021-0002 Response Matrix 口徑）。 |
+| [CVE-2021-21985](../entries/2021/020000/CVE-2021-21985) 🔥 📄 | vCenter Server and Cloud Foundation | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | CNA 口徑：vCenter Server 7.x <7.0 U2b、6.7 <6.7 U3n、6.5 <6.5 U3p；Cloud Foundation 4.x <4.2.1、3.x <3.10.2.1。 | vCenter Server 7.0 U2b／6.7 U3n／6.5 U3p；Cloud Foundation 4.2.1／3.10.2.1（廠商 VMSA-2021-0010 Response Matrix 口徑）。 |
