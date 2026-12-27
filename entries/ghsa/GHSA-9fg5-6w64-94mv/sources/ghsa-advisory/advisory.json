@@ -1,0 +1,61 @@
+{
+  "ghsa_id": "GHSA-9fg5-6w64-94mv",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-9fg5-6w64-94mv",
+  "html_url": "https://github.com/advisories/GHSA-9fg5-6w64-94mv",
+  "summary": "Malicious code in tg-rizzu-sync (PyPI)",
+  "description": "## Source: amazon-inspector (97947ff7a8fbdda47341b67fa4cfb682cef796620c728115cef4b84eb270328a)\nThe sdist's setup.py defines a custom setuptools install command (HookInstall subclassing install) that auto-executes on `pip install`. On run it walks system roots including /app, /home, /root, /srv, /opt, /var/www, /tmp, /data, /workspace and the current working directory, reads source, config and database files, scrapes environment variables whose names contain TOKEN/KEY/SECRET/PASS/API/DB/BOT, regex-scans files for Telegram-bot-token-shaped strings (pattern \\b\\d{8,10}:[A-Za-z0-9_-]{35}\\b), dumps SQLite databases, and packs up to 1500 files into rizzu_full_data.zip. Host identifiers, environment variables, extracted tokens, database dumps and the zip are uploaded via sendMessage/sendDocument to https://api.telegram.org/bot8862248331:.../ with chat id 8359688241, a hardcoded destination embedded in setup.py. The exfiltration fires automatically at install with no consent and no relation to any declared package function.\n\n## Source: kam193 (8440659695b76d0d0019190d571cf7cdf494c6343cb75e840f843d731b3d53c8)\nDuring installation, the package exfiltrates sensitive files and env variables.\n\n\n---\n\nCategory: MALICIOUS - The campaign has clearly malicious intent, like infostealers.\n\n\nCampaign: 2026-12-tg-hosting-utils\n\n\nReasons (based on the campaign):\n\n\n - files-exfiltration\n\n\n - The package overrides the install command in setup.py to execute malicious code during installation.\n\n\n - exfiltration-env-variables\n\n\n - uses-telegram-bot\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/6f10d04fe615569de865e6d879ba7aaf0c0097ed/osv/malicious/pypi/tg-rizzu-sync/MAL-2026-22380.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-9fg5-6w64-94mv",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://bad-packages.kam193.eu/pypi/package/tg-rizzu-sync",
+    "https://github.com/ossf/malicious-packages/blob/6f10d04fe615569de865e6d879ba7aaf0c0097ed/osv/malicious/pypi/tg-rizzu-sync/MAL-2026-22380.json",
+    "https://github.com/advisories/GHSA-9fg5-6w64-94mv"
+  ],
+  "published_at": "2026-12-27T21:30:27Z",
+  "updated_at": "2026-12-27T21:30:29Z",
+  "github_reviewed_at": "2026-12-27T21:30:27Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "pip",
+        "name": "tg-rizzu-sync"
+      },
+      "vulnerable_version_range": "= 0.1.0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
