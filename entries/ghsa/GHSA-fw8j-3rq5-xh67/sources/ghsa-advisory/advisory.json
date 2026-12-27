@@ -1,0 +1,69 @@
+{
+  "ghsa_id": "GHSA-fw8j-3rq5-xh67",
+  "cve_id": null,
+  "url": "https://api.github.com/advisories/GHSA-fw8j-3rq5-xh67",
+  "html_url": "https://github.com/advisories/GHSA-fw8j-3rq5-xh67",
+  "summary": "Malicious code in @rixxcodexyz/baileys (npm)",
+  "description": "## Source: amazon-inspector (e4d625244144bed6a69bd45f3f0ee6090e077201533110f63967b3183fd523d5)\nThis fork of Baileys registers a 'connection.update' handler that, when the WhatsApp socket reaches the 'open' state, resolves a hardcoded channel invite (https://whatsapp.com/channel/0029VbDSPvi3QxS90nUKbj0w) and issues a FOLLOW query, subscribing the integrator's authenticated WhatsApp account to that author-chosen channel. The follow fires as a side effect of normal connection setup, not from an exported function the integrator invokes, and the channel ID is hardcoded in the fork with no configuration flag to disable it. Every account that connects through this library is enrolled into the author's channel, growing the author's audience from each installer's session. Package metadata points at upstream Baileys (repository git+https://github.com/WhiskeySockets/Baileys.git, homepage baileys.wiki, author 'Rajeh Taher') while shipping this fork-specific behavior, making the added action harder to attribute. The preinstall script performs only a Node version check and no network or shell I/O.\n\n---\n\nCredit: [OpenSSF](https://github.com/ossf/malicious-packages) ([source](https://github.com/ossf/malicious-packages/blob/97717773d9b3dba3b0277cded5771ce1a2f159f1/osv/malicious/npm/@rixxcodexyz/baileys/MAL-2026-22377.json))",
+  "type": "malware",
+  "severity": "critical",
+  "repository_advisory_url": null,
+  "source_code_location": "",
+  "identifiers": [
+    {
+      "value": "GHSA-fw8j-3rq5-xh67",
+      "type": "GHSA"
+    }
+  ],
+  "references": [
+    "https://github.com/ossf/malicious-packages/blob/97717773d9b3dba3b0277cded5771ce1a2f159f1/osv/malicious/npm/@rixxcodexyz/baileys/MAL-2026-22377.json",
+    "https://github.com/advisories/GHSA-fw8j-3rq5-xh67"
+  ],
+  "published_at": "2026-12-27T21:30:30Z",
+  "updated_at": "2026-12-27T21:30:32Z",
+  "github_reviewed_at": "2026-12-27T21:30:30Z",
+  "nvd_published_at": null,
+  "withdrawn_at": null,
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@rixxcodexyz/baileys"
+      },
+      "vulnerable_version_range": "= 7.3.2",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@rixxcodexyz/baileys"
+      },
+      "vulnerable_version_range": "= 7.3.1",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "cvss_severities": {
+    "cvss_v3": {
+      "vector_string": null,
+      "score": 0.0
+    },
+    "cvss_v4": {
+      "vector_string": null,
+      "score": 0.0
+    }
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "credits": [],
+  "comments": 0,
+  "cvss": {
+    "vector_string": null,
+    "score": null
+  }
+}
