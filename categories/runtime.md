@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1325)
+# Runtime / Framework / Browser (1330)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1325)
+### Runtime / Framework / Browser (1330)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1331,3 +1331,8 @@
 | [CVE-2021-38000](../entries/2021/030000/CVE-2021-38000) 🔥 📄 | Google Chrome Intents | 3.1 6.1 (NVD Primary); 3.1 6.1 (GHSA); 2.0 5.8 (NVD Primary) | NVD 描述界限為 Android 版 Chrome 低於 95.0.4638.69；桌面版通告同批列此 CVE，桌面版是否同受影響 inconclusive，不斷言僅 Android 或全平臺。KEV 稱含 Edge、Opera，下游修復版無公開資料。 | Chrome 95.0.4638.69（2021-10-28 發布）。 |
 | [CVE-2021-38003](../entries/2021/030000/CVE-2021-38003) 🔥 📄 | Google Chrome V8 | 3.1 8.8 (NVD Primary); 3.1 8.8 (GHSA); 2.0 6.8 (NVD Primary) | Google Chrome 低於 95.0.4638.69；KEV 稱其他 Chromium 瀏覽器（含 Edge、Opera）亦可能受影響，各該修復版無一手通告核實 inconclusive。 | Chrome 95.0.4638.69（2021-10-28 發布）。 |
 | [CVE-2021-40444](../entries/2021/040000/CVE-2021-40444) 🔥 📄 | Microsoft MSHTML | 3.1 8.8 (Microsoft (NVD Secondary)); 3.1 7.8 (NVD Secondary); 3.1 7.8 (GHSA); 2.0 6.8 (NVD Primary) | 廠商口徑低於修復 build 者受影響：Windows 10 1507 低於 10.0.10240.19060、1607／Server 2016 低於 10.0.14393.4651、1809／Server 2019 低於 10.0.17763.2183、1909 低於 10.0.18363.1801、2004／20H2／21H1 低於 10.0.19041.1237 等、Server 2022 低於 10.0.20348.230，及 Win7 SP1／Server 2008 R2 SP1、Server 2008 SP2、Win8.1／Server 2012 R2／RT 8.1、Server 2012。 | 2021-09 安全更新：KB5005569（1507）、KB5005573（1607／Server 2016）、KB5005568（1809／Server 2019）、KB5005566（1909）、KB5005565（2004／20H2／21H1）、KB5005575（Server 2022）、KB5005633（Win7／2008 R2 Monthly Rollup）、KB5005606（Server 2008 SP2）、KB5005613（Win8.1／2012 R2／RT 8.1 Monthly Rollup，8.1 另有 Security Only KB5005627）、KB5005623（Server 2012）；舊平臺 IE Cumulative KB5005563，僅裝 Security Only 者須另裝（FAQ 口徑）。 |
+| [CVE-2021-22204](../entries/2021/020000/CVE-2021-22204) 🔥 📄 | ExifTool | 3.1 7.8 (NVD Primary); 3.1 6.8 (GitLab CNA (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 6.8 (NVD Primary) | ExifTool 7.44 至 12.23（即 >=7.44 且低於 12.24）。 | 12.24 或以上（2021-04-13 發布）。 |
+| [CVE-2021-42292](../entries/2021/040000/CVE-2021-42292) 🔥 📄 | Microsoft Excel | 3.1 7.8 (Microsoft (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 6.8 (NVD Primary) | Excel 2013 SP1／Office 2013 SP1 低於 15.0.5397.1001、Excel 2016／Office 2016 低於 16.0.5239.1001、Office 2019 for Mac／Office LTSC for Mac 2021 低於 16.55.21111400；Microsoft 365 Apps、Office 2019（Windows）、Office LTSC 2021（Windows）為 Click-to-Run，MSRC 無數字 build 界限、無公開資料。 | 2021-11 安全更新：KB5002072+KB5002035（Excel 2013）、KB5002035（Office 2013）、KB5002056+KB4486670（Excel 2016）、KB4486670（Office 2016）；Mac 版 2021-11-16 修訂釋出；Click-to-Run 更新至 2021-11 安全版本或以上。 |
+| [CVE-2021-44228](../entries/2021/040000/CVE-2021-44228) 🔥 📄 | Apache Log4j2 | 3.1 10.0 (Apache); 3.1 10.0 (NVD Primary); 3.1 10.0 (CISA-ADP (NVD Secondary)); 3.1 10.0 (GHSA); 2.0 9.3 (NVD Primary) | log4j-core 2.0-beta9 至低於 2.3.1、2.4 至低於 2.12.2、2.13.0 至低於 2.15.0；僅 log4j-core JAR 受影響，log4j-api 單獨使用不受影響。 | 2.3.1（Java 6）／2.12.2（Java 7）／2.15.0（Java 8+）；2.15.0 修復在特定非預設組態下不完整（CVE-2021-45046），實務升 2.12.3（Java 7）／2.16.0（Java 8+）或更高。 |
+| [GHSA-44jh-3wpw-4rhh](../entries/ghsa/GHSA-44jh-3wpw-4rhh) 🦠 📄 | centaur-sdk-py (pip) | unknown | centaur-sdk-py = 0.2.1；centaur-sdk-py = 0.0.2；centaur-sdk-py = 1.0.2；centaur-sdk-py = 0.1.2 | 無修復版 |
+| [GHSA-g52w-j2q8-43v6](../entries/ghsa/GHSA-g52w-j2q8-43v6) 🦠 📄 | vega-player-demos (npm) | unknown | vega-player-demos = 4.7.13 | 無修復版 |

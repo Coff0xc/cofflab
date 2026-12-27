@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-27T09:01:46Z",
+  "generated": "2026-12-27T09:54:18Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4241,
+  "entries": 4255,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 5.0,
-    "kev_disclosed_to_added_n": 1632,
-    "kev_population": 1632,
+    "kev_disclosed_to_added_n": 1644,
+    "kev_population": 1644,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
     "wild_reported_to_ingested_n": 176,
-    "wild_population": 1597,
-    "wild_missing_dates": 1421
+    "wild_population": 1609,
+    "wild_missing_dates": 1433
   },
   "items": [
     {
@@ -104476,6 +104476,664 @@
       },
       "buildable": true,
       "env_ref": "forgerock-access-management"
+    },
+    {
+      "id": "CVE-2021-37415",
+      "product": {
+        "en": "Zoho ManageEngine ServiceDesk Plus",
+        "zh-TW": "Zoho ManageEngine ServiceDesk Plus"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary)",
+      "affected": "ServiceDesk Plus（on-premises，全版本）11005 至 11301（廠商口徑；CVE 記錄簡化為低於 11302、未寫下限）。",
+      "fixed": "主線 11302；分支修復 11012（11005–11011）、11145（11100–11144）、11208（11200–11207）；廠商表前兩行區間重疊、按分支取對應修復版。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/030000/CVE-2021-37415",
+      "mitigation": {
+        "patch": "升級至所屬分支修復版（11012／11145／11208／11302 或更高）。",
+        "workaround": "無公開資料（廠商未提供）；推導：升級前限制僅內網可達。",
+        "detection": "無公開資料（廠商未提供 IoC）；推導：稽核未認證存取 requests／assets 模組 REST API 的異常字元集路徑請求。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-12-01",
+        "kev_due": "2021-12-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "zoho-servicedesk-plus-37415",
+          "upstream": "https://pitstop.manageengine.com/portal/en/community/topic/security-advisory-vulnerability-in-servicedesk-plus-versions-11005-and-above",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "11302"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "zoho-manageengine-servicedesk-plus"
+    },
+    {
+      "id": "CVE-2021-40438",
+      "product": {
+        "en": "Apache HTTP Server mod_proxy",
+        "zh-TW": "Apache HTTP Server mod_proxy"
+      },
+      "score": "3.1 9.0 (NVD Primary); 3.1 9.0 (CISA-ADP (NVD Secondary)); 3.1 9.0 (GHSA); 2.0 6.8 (NVD Primary)",
+      "affected": "Apache HTTP Server 2.4.48 及更早（低於 2.4.49；下限廠商未寫 inconclusive）。",
+      "fixed": "2.4.49（2021-09-16）；但 2.4.49 引入 CVE-2021-41773、2.4.50 修復不完整（CVE-2021-42013），實務直接升 2.4.51 或更高。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-918"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "ssrf"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/040000/CVE-2021-40438",
+      "mitigation": {
+        "patch": "直接升級至 2.4.51 或更高，勿停留在 2.4.49／2.4.50（迴歸關係見修復版本）。",
+        "workaround": "無公開資料（廠商未提供）；推導：未升級前停用或限制 mod_proxy 反向代理規則。",
+        "detection": "無公開資料（廠商未提供 IoC）；推導：稽核 uri-path 異常、被轉發至非預期 origin 的請求。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-12-01",
+        "kev_due": "2021-12-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "apache-httpd-mod-proxy-40438",
+          "upstream": "https://httpd.apache.org/security/vulnerabilities_24.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2.4.48"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-http-server-mod-proxy"
+    },
+    {
+      "id": "CVE-2021-40539",
+      "product": {
+        "en": "Zoho ManageEngine ADSelfService Plus",
+        "zh-TW": "Zoho ManageEngine ADSelfService Plus"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary)",
+      "affected": "ADSelfService Plus build 6113 及以下（低於 build 6114）。",
+      "fixed": "build 6114 或以上（發布日期口徑分歧：廠商通告／FAQ 寫 2021-09-07，Security Response Center 與 FBI/CISA AA21-259A 寫 2021-09-06，並列不裁決）。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-706",
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/040000/CVE-2021-40539",
+      "mitigation": {
+        "patch": "升級至 ADSelfService Plus build 6114 或以上。",
+        "workaround": "廠商 FAQ 原文：目前無 workaround；FBI/CISA AA21-259A 建議升級前避免直接暴露於網際網路（非廠商 workaround 原文）。",
+        "detection": "依廠商通告查 access log 是否含 /../RestAPI、/./RestAPI 字串，及安裝目錄 service.cer、ReportGenerate.jsp、adap.jsp 與 C:\\Users\\Public\\ 下 custom.bat／custom.txt；廠商另提供 exploit detection tool。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "zoho-manageengine-adselfservice-plus-40539",
+          "upstream": "https://www.manageengine.com/products/self-service-password/advisory/CVE-2021-40539.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "6113"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "zoho-manageengine-adselfservice-plus"
+    },
+    {
+      "id": "CVE-2021-42258",
+      "product": {
+        "en": "BQE BillQuick Web Suite",
+        "zh-TW": "BQE BillQuick Web Suite"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 6.8 (NVD Primary)",
+      "affected": "BillQuick Web Suite 2018 至 2021、低於 22.0.9.1 的版本（NVD CPE 起點為版本 19）。",
+      "fixed": "22.0.9.1 或以上（修復版出自發現者 Huntress 原文；BQE 廠商通告無公開資料，發布日期 2021-10-07 僅二手報道）。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "sqli"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/040000/CVE-2021-42258",
+      "mitigation": {
+        "patch": "升級至 BillQuick Web Suite 22.0.9.1 或以上。",
+        "workaround": "依 Huntress 原文封鎖 xp_cmdshell 並改用最小權限 SQL 帳號（勿用 sa），可阻斷此路徑 RCE，SQL 注入本身仍在。",
+        "detection": "依 Huntress 原文查 C:\\BillQuickData\\AppLog 異常／失敗 SQL 紀錄；其原文警告成功注入不留錯誤、部分路徑不寫 log，非可靠唯一偵測手段。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-03",
+        "kev_due": "2021-11-17",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "bqe-billquick-web-suite-42258",
+          "upstream": "https://www.huntress.com/blog/threat-advisory-hackers-are-exploiting-a-vulnerability-in-popular-billing-software-to-deploy-ransomware",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "22.0.9.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "bqe-billquick-web-suite"
+    },
+    {
+      "id": "CVE-2021-44077",
+      "product": {
+        "en": "Zoho ManageEngine ServiceDesk Plus",
+        "zh-TW": "Zoho ManageEngine ServiceDesk Plus"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary)",
+      "affected": "ServiceDesk Plus（on-premises）11305 及以下；ServiceDesk Plus MSP 10527–10529；SupportCenter Plus 11012–11013（廠商口徑，Cloud 不受影響）。",
+      "fixed": "ServiceDesk Plus 11306、MSP 10530、SupportCenter Plus 11014 或更高（2021-09-16 已修復，通告 2021-11-23 發布）。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/040000/CVE-2021-44077",
+      "mitigation": {
+        "patch": "ServiceDesk Plus 升 11306、MSP 升 10530、SupportCenter Plus 升 11014 或更高。",
+        "workaround": "無公開資料（廠商僅敦促立即升級）；推導：升級前限制僅內網可達。",
+        "detection": "無公開資料（廠商未提供 IoC）；推導：稽核未認證存取 /RestAPI 相關 URL 與異常程序執行。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2021-11-30",
+        "kev_added": "2021-12-01",
+        "kev_due": "2021-12-15",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "zoho-servicedesk-plus-44077",
+          "upstream": "https://pitstop.manageengine.com/portal/en/community/topic/security-advisory-for-cve-2021-44077-unauthenticated-rce-vulnerability-in-servicedesk-plus-versions-up-to-11305-22-11-2021",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "11305"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 7.5,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "zoho-manageengine-servicedesk-plus"
     },
     {
       "id": "CVE-2026-40217",
@@ -249294,6 +249952,450 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2021-35394",
+      "product": {
+        "en": "Realtek Jungle SDK",
+        "zh-TW": "Realtek Jungle SDK"
+      },
+      "score": "3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary)",
+      "affected": "Realtek AP-Router SDK rtl819x-SDK-v3.2.x／v3.4.x／v3.4T／v3.4T-CT 與 rtl819x-eCos-v1.5.x 系列（廠商口徑）；CVE 記錄口徑 Jungle SDK v2.x 至 v3.4.14B（含）更寬，並列。",
+      "fixed": "inconclusive（無修復版本號，僅 SDK 補丁包：20210622_sdk_3.2.3、20210622_sdk_3.4.11E、20210705_sdk-v3.4t_pre5、20210622_sdk-v3.4t_pre7、20210701_ecosV1.5.3 等 wsc／mp_daemon patch 包）。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-78",
+        "CWE-77"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/030000/CVE-2021-35394",
+      "mitigation": {
+        "patch": "無修復版本號 inconclusive；套用廠商 SDK 補丁包重建韌體，終端裝置待裝置廠商韌體更新（後半為推導）。",
+        "workaround": "無公開資料（廠商未提供）；推導：防火牆封鎖對 MP Daemon（UDPServer）的未信任網路存取、生產韌體移除診斷工具。",
+        "detection": "無公開資料（廠商未提供 IoC）；推導：監控指向 UDPServer 的異常命令封包與裝置異常外連。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-12-10",
+        "kev_due": "2021-12-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "realtek-jungle-sdk-35394",
+          "upstream": "https://www.realtek.com/images/safe-report/Realtek_APRouter_SDK_Advisory-CVE-2021-35392_35395.pdf",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.x"
+            },
+            {
+              "last_affected": "3.4.14B"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unknown",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 10.0,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-42321",
+      "product": {
+        "en": "Microsoft Exchange Server",
+        "zh-TW": "Microsoft Exchange Server"
+      },
+      "score": "3.1 8.8 (Microsoft (NVD Secondary)); 3.1 8.8 (GHSA); 2.0 6.5 (NVD Primary)",
+      "affected": "Exchange Server 2016 CU21 低於 15.01.2308.020、2016 CU22 低於 15.01.2375.017、2019 CU10 低於 15.02.0792.019、2019 CU11 低於 15.02.0986.014；Exchange Server 2013 最終修訂明言不受影響；Exchange Online 不受影響，Hybrid 內部部署伺服器仍須更新。",
+      "fixed": "2021-11 安全更新 KB5007409 至各 CU 修復 build 或以上。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.5,
+          "vector": "AV:N/AC:L/Au:S/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/040000/CVE-2021-42321",
+      "mitigation": {
+        "patch": "套用 KB5007409 至修復 build（廠商原文建議立即安裝）。",
+        "workaround": "廠商原文：未發布 mitigation，須更新伺服器。",
+        "detection": "依廠商部落格查 Application log 中 ProviderName=MSExchange Common、Level=2 且訊息含 BinaryFormatter.Deserialize 的事件（Get-WinEvent 查詢），命中交資安應變分析。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-17",
+        "kev_due": "2021-12-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-exchange-server-42321",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-42321",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "15.01.2308.020"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "15.01.2375.017"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "15.02.0792.019"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "15.02.0986.014"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Microsoft (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.5,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:L/Au:S/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-44168",
+      "product": {
+        "en": "Fortinet FortiOS",
+        "zh-TW": "Fortinet FortiOS"
+      },
+      "score": "3.1 3.3 (Fortinet (NVD Secondary)); 3.1 7.8 (NVD Primary); 3.1 7.8 (GHSA); 2.0 4.6 (NVD Primary)",
+      "affected": "FortiOS 6.0.13 及以下、6.2.9 及以下、6.4.7 及以下、7.0.2 及以下。",
+      "fixed": "依分支升 6.0.14／6.2.10／6.4.8／7.0.3 或更高。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 3.3,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N",
+          "source": "Fortinet (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-494"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/040000/CVE-2021-44168",
+      "mitigation": {
+        "patch": "依分支升級至 6.0.14／6.2.10／6.4.8／7.0.3 或更高。",
+        "workaround": "無公開資料（廠商未提供）；推導：限制管理存取與可執行 restore 命令的帳號。",
+        "detection": "依廠商 IoC 以 fnsysctl ls 查 /data2/ 異常檔案（virc.dat、vire、vird、gettd、smartctll、ftar、reportnd、llpdtd、flcfgt、viree/、/bin/lldptd、/data/lib/libipsx.so、ld.so.preload）、fnsysctl ps 查異常程序，監控至 192.46.213.244 與 172.105.181.67 的 7443 埠明文 HTTP 流量。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-01-05",
+        "kev_added": "2021-12-10",
+        "kev_due": "2021-12-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "fortinet-fortios-44168",
+          "upstream": "https://fortiguard.com/psirt/FG-IR-21-201",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "6.0.13"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "6.2.9"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "6.4.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "7.0.2"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 3.3,
+          "source": "Fortinet (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "NVD Primary",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -377249,6 +378351,602 @@
       "env_ref": "microsoft-mshtml"
     },
     {
+      "id": "CVE-2021-22204",
+      "product": {
+        "en": "ExifTool",
+        "zh-TW": "ExifTool"
+      },
+      "score": "3.1 7.8 (NVD Primary); 3.1 6.8 (GitLab CNA (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 6.8 (NVD Primary)",
+      "affected": "ExifTool 7.44 至 12.23（即 >=7.44 且低於 12.24）。",
+      "fixed": "12.24 或以上（2021-04-13 發布）。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 6.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L",
+          "source": "GitLab CNA (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-94",
+        "CWE-74"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/020000/CVE-2021-22204",
+      "mitigation": {
+        "patch": "升級至 ExifTool 12.24 或以上，或套用發行版 backport。",
+        "workaround": "無公開資料（維護者未發布）；推導（非廠商原文）：升級前勿以受影響版本解析不可信來源檔案。",
+        "detection": "無公開資料（無廠商 IoC）；推導：盤點內嵌／呼叫 ExifTool 且低於 12.24 的服務。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-17",
+        "kev_due": "2021-12-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "exiftool-djvu-22204",
+          "upstream": "http://www.openwall.com/lists/oss-security/2021/05/09/1",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.44"
+            },
+            {
+              "last_affected": "12.23"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 6.8,
+          "source": "GitLab CNA (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:L"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "exiftool"
+    },
+    {
+      "id": "CVE-2021-42292",
+      "product": {
+        "en": "Microsoft Excel",
+        "zh-TW": "Microsoft Excel"
+      },
+      "score": "3.1 7.8 (Microsoft (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 6.8 (NVD Primary)",
+      "affected": "Excel 2013 SP1／Office 2013 SP1 低於 15.0.5397.1001、Excel 2016／Office 2016 低於 16.0.5239.1001、Office 2019 for Mac／Office LTSC for Mac 2021 低於 16.55.21111400；Microsoft 365 Apps、Office 2019（Windows）、Office LTSC 2021（Windows）為 Click-to-Run，MSRC 無數字 build 界限、無公開資料。",
+      "fixed": "2021-11 安全更新：KB5002072+KB5002035（Excel 2013）、KB5002035（Office 2013）、KB5002056+KB4486670（Excel 2016）、KB4486670（Office 2016）；Mac 版 2021-11-16 修訂釋出；Click-to-Run 更新至 2021-11 安全版本或以上。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "Microsoft (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/040000/CVE-2021-42292",
+      "mitigation": {
+        "patch": "套用 2021-11 Office／Excel 安全更新（KB／build 見修復版本）。",
+        "workaround": "無公開資料（MSRC 未提供）；推導：升級前勿開啟不可信來源 Excel 檔案。",
+        "detection": "無公開資料（廠商未發布 IoC，僅能以 build 版本核查）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-17",
+        "kev_due": "2021-12-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-excel-42292",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-42292",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "15.0.5397.1001"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "16.0.5239.1001"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "16.55.21111400"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Microsoft (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 6.8,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "microsoft-excel"
+    },
+    {
+      "id": "CVE-2021-44228",
+      "product": {
+        "en": "Apache Log4j2",
+        "zh-TW": "Apache Log4j2"
+      },
+      "score": "3.1 10.0 (Apache); 3.1 10.0 (NVD Primary); 3.1 10.0 (CISA-ADP (NVD Secondary)); 3.1 10.0 (GHSA); 2.0 9.3 (NVD Primary)",
+      "affected": "log4j-core 2.0-beta9 至低於 2.3.1、2.4 至低於 2.12.2、2.13.0 至低於 2.15.0；僅 log4j-core JAR 受影響，log4j-api 單獨使用不受影響。",
+      "fixed": "2.3.1（Java 6）／2.12.2（Java 7）／2.15.0（Java 8+）；2.15.0 修復在特定非預設組態下不完整（CVE-2021-45046），實務升 2.12.3（Java 7）／2.16.0（Java 8+）或更高。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "Apache"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "NVD Primary"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "CISA-ADP (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-502",
+        "CWE-400",
+        "CWE-20",
+        "CWE-917"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "kev",
+        "in-the-wild",
+        "deserialization",
+        "dos"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/040000/CVE-2021-44228",
+      "mitigation": {
+        "patch": "升級 log4j-core 至 2.3.1（Java 6）、2.12.3（Java 7）或 2.16.0（Java 8+）或更高，勿停留在 2.15.0。",
+        "workaround": "歷史廠商措施（現行通告頁已移除、formatMsgNoLookups 後被聲明不可靠，僅作歷史記錄）：2.10–2.14.1 設 log4j2.formatMsgNoLookups=true；2.0-beta9–2.10.0 自 JAR 移除 JndiLookup.class；2.7–2.14.1 PatternLayout 改 %m{nolookups}。",
+        "detection": "無公開資料（廠商未提供 IoC）；推導：稽核 ${jndi:…} 樣式字串及應用對外 LDAP／RMI／DNS 連線。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2021-12-10",
+        "kev_added": "2021-12-10",
+        "kev_due": "2021-12-24",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "apache-log4j2-44228",
+          "upstream": "https://logging.apache.org/log4j/2.x/security.html",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.3.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.12.2"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.15.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "Apache",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "NVD Primary",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "CISA-ADP (NVD Secondary)",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 10.0,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H/E:H"
+        },
+        {
+          "version": "2.0",
+          "score": 9.3,
+          "source": "NVD Primary",
+          "vector": "AV:N/AC:M/Au:N/C:C/I:C/A:C"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-log4j2"
+    },
+    {
+      "id": "GHSA-44jh-3wpw-4rhh",
+      "product": {
+        "en": "centaur-sdk-py (pip)",
+        "zh-TW": "centaur-sdk-py (pip)"
+      },
+      "score": "unknown",
+      "affected": "centaur-sdk-py = 0.2.1；centaur-sdk-py = 0.0.2；centaur-sdk-py = 1.0.2；centaur-sdk-py = 0.1.2",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-44jh-3wpw-4rhh",
+      "mitigation": null,
+      "purl": [
+        "pkg:pip/centaur-sdk-py"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-44jh-3wpw-4rhh",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.2.1"
+            },
+            {
+              "last_affected": "0.2.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "centaur-sdk-py-pip"
+    },
+    {
+      "id": "GHSA-g52w-j2q8-43v6",
+      "product": {
+        "en": "vega-player-demos (npm)",
+        "zh-TW": "vega-player-demos (npm)"
+      },
+      "score": "unknown",
+      "affected": "vega-player-demos = 4.7.13",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/ghsa/GHSA-g52w-j2q8-43v6",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/vega-player-demos"
+      ],
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://api.github.com/advisories/GHSA-g52w-j2q8-43v6",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.7.13"
+            },
+            {
+              "last_affected": "4.7.13"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "vega-player-demos-npm"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -471560,6 +473258,245 @@
           "version": "3.1",
           "score": 7.8,
           "source": "NVD Secondary",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "source": "NVD Primary",
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2021-40449",
+      "product": {
+        "en": "Windows Win32k",
+        "zh-TW": "Windows Win32k"
+      },
+      "score": "3.1 7.8 (Microsoft (NVD Secondary)); 3.1 7.8 (GHSA); 2.0 4.6 (NVD Primary)",
+      "affected": "低於修復 build 者受影響：Win7 SP1／Server 2008 R2 SP1 低於 6.1.7601.25740、Win8.1／RT 8.1／Server 2012 R2 低於 6.3.9600.20144、Server 2012 低於 6.2.9200.23490、Server 2008 SP2 低於 6.0.6003.21251、Win10 1507 低於 10.0.10240.19086、1607／Server 2016 低於 10.0.14393.4704、1809／Server 2019 低於 10.0.17763.2237、1909 低於 10.0.18363.1854、2004／20H2／21H1 低於 10.0.19041.1288（Server 20H2 低於 10.0.19042.1288）、Win11 21H2 低於 10.0.22000.258、Server 2022 低於 10.0.20348.288。",
+      "fixed": "2021-10 安全更新至修復 build：KB5006743／KB5006728（Win7／2008 R2）、KB5006714／KB5006729（8.1／2012 R2）、KB5006739／KB5006732（Server 2012）、KB5006736／KB5006715（Server 2008 SP2）、KB5006675（1507）、KB5006669（1607）、KB5006672（1809）、KB5006667（1909）、KB5006670（2004／20H2／21H1）、KB5006674（Win11）、KB5006699（Server 2022）。",
+      "category": "os",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Microsoft (NVD Secondary)"
+        },
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        },
+        {
+          "version": "2.0",
+          "score": 4.6,
+          "vector": "AV:L/AC:L/Au:N/C:P/I:P/A:P",
+          "source": "NVD Primary"
+        }
+      ],
+      "cwe": [
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "No target",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "os",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-27",
+      "path": "entries/2021/040000/CVE-2021-40449",
+      "mitigation": {
+        "patch": "套用 2021-10 安全更新至修復 build（KB 見修復版本）。",
+        "workaround": "無公開資料（MSRC 未提供）。",
+        "detection": "無公開資料（廠商未發布 IoC，僅能以 build 版本核查；MysterySnail 指標屬研究員資料）。"
+      },
+      "purl": null,
+      "updated": "2026-12-27",
+      "timeline": {
+        "disclosed": "2022-05-24",
+        "kev_added": "2021-11-17",
+        "kev_due": "2021-12-01",
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-27"
+      },
+      "sources": [
+        {
+          "id": "microsoft-windows-win32k-40449",
+          "upstream": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-40449",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.1.7601.25740"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.3.9600.20144"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.2.9200.23490"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.0.6003.21251"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.10240.19086"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.14393.4704"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.17763.2237"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.18363.1854"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.19041.1288"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.19042.1288"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.22000.258"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "10.0.20348.288"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 7.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.8,
+          "source": "Microsoft (NVD Secondary)",
           "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
         },
         {

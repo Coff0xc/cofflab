@@ -1,8 +1,8 @@
-# 網路與安全（1029）
+# 網路與安全（1032）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1029)
+### 網路與安全 (1032)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1035,3 +1035,6 @@
 | [CVE-2021-31755](../entries/2021/030000/CVE-2021-31755) 🔥 📄 | Tenda AC11 | 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary) | Tenda AC11 韌體 02.03.01.104_CN 及以前版本。下界無公開資料。 | inconclusive：核不到 Tenda 廠商通告或修復韌體版本，NVD／GHSA／KEV 均未列修復版，不編造，改以 GHSA 為源。 |
 | [CVE-2021-35211](../entries/2021/030000/CVE-2021-35211) 🔥 📄 | SolarWinds Serv-U | 3.1 9.0 (SolarWinds (NVD Secondary)); 3.1 10.0 (NVD Primary); 3.1 10.0 (GHSA); 2.0 10.0 (NVD Primary) | Serv-U Managed File Transfer 與 Serv-U Secure FTP for Windows 15.2.3 HF1（2021-05-05 發布）及所有先前版本；Linux 版不受 RCE 影響（嘗試利用時僅崩潰）。SSH 啟用為前提。 | Serv-U 15.2.3 HF2（15.2.3 HF1 直接套 HF2；15.2.3 先套 HF1 再 HF2；更舊先升級至 15.2.3 再依序套 HF1、HF2）。 |
 | [CVE-2021-35395](../entries/2021/030000/CVE-2021-35395) 🔥 📄 | Realtek AP-Router SDK | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | 廠商口徑：rtl819x-SDK-v3.2.x、v3.4.x、v3.4T、v3.4T-CT、rtl819x-eCos-v1.5.x 系列；NVD 口徑：Jungle SDK v2.x 至 v3.4.14B。是否未認證依終端廠商如何使用 SDK 而異。 | inconclusive 無單一修復版號：廠商提供 patch 包 20210608_release_v3.2.3／v3.4.11／v3.4T-CT_patch_for_fix_buffer_overflow_of_boa.tar.gz 與 20210701_ecosV1.5.3_patch 包，終端設備須待設備廠商重建韌體。 |
+| [CVE-2021-35394](../entries/2021/030000/CVE-2021-35394) 🔥 📄 | Realtek Jungle SDK | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | Realtek AP-Router SDK rtl819x-SDK-v3.2.x／v3.4.x／v3.4T／v3.4T-CT 與 rtl819x-eCos-v1.5.x 系列（廠商口徑）；CVE 記錄口徑 Jungle SDK v2.x 至 v3.4.14B（含）更寬，並列。 | inconclusive（無修復版本號，僅 SDK 補丁包：20210622_sdk_3.2.3、20210622_sdk_3.4.11E、20210705_sdk-v3.4t_pre5、20210622_sdk-v3.4t_pre7、20210701_ecosV1.5.3 等 wsc／mp_daemon patch 包）。 |
+| [CVE-2021-42321](../entries/2021/040000/CVE-2021-42321) 🔥 📄 | Microsoft Exchange Server | 3.1 8.8 (Microsoft (NVD Secondary)); 3.1 8.8 (GHSA); 2.0 6.5 (NVD Primary) | Exchange Server 2016 CU21 低於 15.01.2308.020、2016 CU22 低於 15.01.2375.017、2019 CU10 低於 15.02.0792.019、2019 CU11 低於 15.02.0986.014；Exchange Server 2013 最終修訂明言不受影響；Exchange Online 不受影響，Hybrid 內部部署伺服器仍須更新。 | 2021-11 安全更新 KB5007409 至各 CU 修復 build 或以上。 |
+| [CVE-2021-44168](../entries/2021/040000/CVE-2021-44168) 🔥 📄 | Fortinet FortiOS | 3.1 3.3 (Fortinet (NVD Secondary)); 3.1 7.8 (NVD Primary); 3.1 7.8 (GHSA); 2.0 4.6 (NVD Primary) | FortiOS 6.0.13 及以下、6.2.9 及以下、6.4.7 及以下、7.0.2 及以下。 | 依分支升 6.0.14／6.2.10／6.4.8／7.0.3 或更高。 |

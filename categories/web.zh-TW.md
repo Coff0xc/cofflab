@@ -1,8 +1,8 @@
-# Web / CMS（966）
+# Web / CMS（971）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (966)
+### Web / CMS (971)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -972,3 +972,8 @@
 | [CVE-2021-34473](../entries/2021/030000/CVE-2021-34473) 🔥 📄 | Microsoft Exchange Server | 3.1 9.1 (Microsoft (NVD Secondary)); 3.1 9.8 (NVD Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | Exchange Server 2013 CU23、2016 CU19、2016 CU20、2019 CU8、2019 CU9（廠商口徑）；更高 CU 是否受影響 inconclusive。 | KB5001779（2021-04 安全更新；CVE 當時遺漏未列入 4 月文件，2021-07-13 補登，已裝 4 月更新者無需再動作；裝 2021-05 或 07 更新亦受保護，僅裝 3 月 ProxyLogon 修復不受保護）。 |
 | [CVE-2021-34523](../entries/2021/030000/CVE-2021-34523) 🔥 📄 | Microsoft Exchange Server | 3.1 9.0 (Microsoft (NVD Secondary)); 3.1 9.8 (NVD Secondary); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | Exchange Server 2013 CU23、2016 CU19、2016 CU20、2019 CU8、2019 CU9（廠商口徑）；更高 CU 是否受影響 inconclusive。 | KB5001779（2021-04 安全更新；CVE 當時遺漏未列入 4 月文件，2021-07-13 補登；裝 2021-05 或 07 更新亦受保護，僅裝 3 月 ProxyLogon 修復不受保護）。 |
 | [CVE-2021-35464](../entries/2021/030000/CVE-2021-35464) 🔥 📄 | ForgeRock Access Management | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 3.1 9.8 (GHSA); 2.0 10.0 (NVD Primary) | 次級源口徑（廠商通告需登入未直讀）：ForgeRock AM 6.5.4 以前（NVD CPE）、AM server 7.0 以前（NVD 描述）、OpenAM 9.0.0 至低於 14.6.3；Java 8 或更早環境。 | AM 6.5.4 或 AM 7（次級源引述廠商通告，廠商頁需登入未直讀）；OpenAM 14.6.3（NVD CPE 界限）。 |
+| [CVE-2021-37415](../entries/2021/030000/CVE-2021-37415) 🔥 📄 | Zoho ManageEngine ServiceDesk Plus | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | ServiceDesk Plus（on-premises，全版本）11005 至 11301（廠商口徑；CVE 記錄簡化為低於 11302、未寫下限）。 | 主線 11302；分支修復 11012（11005–11011）、11145（11100–11144）、11208（11200–11207）；廠商表前兩行區間重疊、按分支取對應修復版。 |
+| [CVE-2021-40438](../entries/2021/040000/CVE-2021-40438) 🔥 📄 | Apache HTTP Server mod_proxy | 3.1 9.0 (NVD Primary); 3.1 9.0 (CISA-ADP (NVD Secondary)); 3.1 9.0 (GHSA); 2.0 6.8 (NVD Primary) | Apache HTTP Server 2.4.48 及更早（低於 2.4.49；下限廠商未寫 inconclusive）。 | 2.4.49（2021-09-16）；但 2.4.49 引入 CVE-2021-41773、2.4.50 修復不完整（CVE-2021-42013），實務直接升 2.4.51 或更高。 |
+| [CVE-2021-40539](../entries/2021/040000/CVE-2021-40539) 🔥 📄 | Zoho ManageEngine ADSelfService Plus | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | ADSelfService Plus build 6113 及以下（低於 build 6114）。 | build 6114 或以上（發布日期口徑分歧：廠商通告／FAQ 寫 2021-09-07，Security Response Center 與 FBI/CISA AA21-259A 寫 2021-09-06，並列不裁決）。 |
+| [CVE-2021-42258](../entries/2021/040000/CVE-2021-42258) 🔥 📄 | BQE BillQuick Web Suite | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 6.8 (NVD Primary) | BillQuick Web Suite 2018 至 2021、低於 22.0.9.1 的版本（NVD CPE 起點為版本 19）。 | 22.0.9.1 或以上（修復版出自發現者 Huntress 原文；BQE 廠商通告無公開資料，發布日期 2021-10-07 僅二手報道）。 |
+| [CVE-2021-44077](../entries/2021/040000/CVE-2021-44077) 🔥 📄 | Zoho ManageEngine ServiceDesk Plus | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 3.1 9.8 (GHSA); 2.0 7.5 (NVD Primary) | ServiceDesk Plus（on-premises）11305 及以下；ServiceDesk Plus MSP 10527–10529；SupportCenter Plus 11012–11013（廠商口徑，Cloud 不受影響）。 | ServiceDesk Plus 11306、MSP 10530、SupportCenter Plus 11014 或更高（2021-09-16 已修復，通告 2021-11-23 發布）。 |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4241 entries, 4332 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4255 entries, 4346 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1677,6 +1677,9 @@ CVE-2021-22054
 CVE-2021-22175
   sources/gitlab-ce-ee-cve-2021-22175  license unknown
                                 https://gitlab.com/gitlab-org/cves/-/blob/master/2021/CVE-2021-22175.json
+CVE-2021-22204
+  sources/exiftool-djvu-22204   license unknown
+                                http://www.openwall.com/lists/oss-security/2021/05/09/1
 CVE-2021-22205
   sources/gitlab-cve-record-22205  license unknown
                                 https://gitlab.com/gitlab-org/cves/-/blob/master/2021/CVE-2021-22205.json
@@ -1956,6 +1959,9 @@ CVE-2021-3493
 CVE-2021-35211
   sources/solarwinds-serv-u-35211  license unknown
                                 https://www.solarwinds.com/trust-center/security-advisories/cve-2021-35211
+CVE-2021-35394
+  sources/realtek-jungle-sdk-35394  license unknown
+                                https://www.realtek.com/images/safe-report/Realtek_APRouter_SDK_Advisory-CVE-2021-35392_35395.pdf
 CVE-2021-35395
   sources/realtek-ap-router-sdk-35395  license unknown
                                 https://www.realtek.com/images/safe-report/Realtek_APRouter_SDK_Advisory-CVE-2021-35392_35395.pdf
@@ -1989,6 +1995,9 @@ CVE-2021-36948
 CVE-2021-36955
   sources/microsoft-msrc-clfs-driver-36955  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-36955
+CVE-2021-37415
+  sources/zoho-servicedesk-plus-37415  license unknown
+                                https://pitstop.manageengine.com/portal/en/community/topic/security-advisory-vulnerability-in-servicedesk-plus-versions-11005-and-above
 CVE-2021-37973
   sources/google-chrome-portals-uaf-37973  license unknown
                                 https://chromereleases.googleblog.com/2021/09/stable-channel-update-for-desktop_24.html
@@ -2043,12 +2052,21 @@ CVE-2021-4034
 CVE-2021-40407
   sources/talos-2021-1424       license unknown
                                 https://talosintelligence.com/vulnerability_reports/TALOS-2021-1424
+CVE-2021-40438
+  sources/apache-httpd-mod-proxy-40438  license unknown
+                                https://httpd.apache.org/security/vulnerabilities_24.html
 CVE-2021-40444
   sources/microsoft-msrc-mshtml-40444  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-40444
+CVE-2021-40449
+  sources/microsoft-windows-win32k-40449  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-40449
 CVE-2021-40450
   sources/microsoft-cve-2021-40450  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-40450
+CVE-2021-40539
+  sources/zoho-manageengine-adselfservice-plus-40539  license unknown
+                                https://www.manageengine.com/products/self-service-password/advisory/CVE-2021-40539.html
 CVE-2021-40655
   sources/dlink-advisory        license unknown
                                 https://legacy.us.dlink.com/pages/product.aspx?id=2b09e95d90ff4cb38830ecc04c89cee5
@@ -2070,12 +2088,21 @@ CVE-2021-42013
 CVE-2021-42237
   sources/sitecore-kb1000776    license unknown
                                 https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB1000776
+CVE-2021-42258
+  sources/bqe-billquick-web-suite-42258  license unknown
+                                https://www.huntress.com/blog/threat-advisory-hackers-are-exploiting-a-vulnerability-in-popular-billing-software-to-deploy-ransomware
 CVE-2021-42278
   sources/microsoft-cve-2021-42278  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-42278
 CVE-2021-42287
   sources/microsoft-cve-2021-42287  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-42287
+CVE-2021-42292
+  sources/microsoft-excel-42292  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-42292
+CVE-2021-42321
+  sources/microsoft-exchange-server-42321  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-42321
 CVE-2021-43226
   sources/microsoft-windows-clfs-cve-2021-43226  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-43226
@@ -2085,9 +2112,18 @@ CVE-2021-43798
 CVE-2021-44026
   sources/roundcube-security-updates-1-4-12  license unknown
                                 https://roundcube.net/news/2021/11/12/security-updates-1.4.12-and-1.3.17-released
+CVE-2021-44077
+  sources/zoho-servicedesk-plus-44077  license unknown
+                                https://pitstop.manageengine.com/portal/en/community/topic/security-advisory-for-cve-2021-44077-unauthenticated-rce-vulnerability-in-servicedesk-plus-versions-up-to-11305-22-11-2021
+CVE-2021-44168
+  sources/fortinet-fortios-44168  license unknown
+                                https://fortiguard.com/psirt/FG-IR-21-201
 CVE-2021-44207
   sources/mandiant-mndt-2021-0012  license unknown
                                 https://github.com/mandiant/Vulnerability-Disclosures/blob/master/MNDT-2021-0012/MNDT-2021-0012.md
+CVE-2021-44228
+  sources/apache-log4j2-44228   license unknown
+                                https://logging.apache.org/log4j/2.x/security.html
 CVE-2021-44529
   sources/ivanti-advisory       license unknown
                                 https://forums.ivanti.com/s/article/SA-2021-12-02
@@ -11004,6 +11040,9 @@ GHSA-43wm-q9mp-xc73
 GHSA-449p-jjgr-h25m
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-449p-jjgr-h25m
+GHSA-44jh-3wpw-4rhh
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-44jh-3wpw-4rhh
 GHSA-44r2-5f68-wv22
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-44r2-5f68-wv22
@@ -11871,6 +11910,9 @@ GHSA-g3vp-842p-q43j
 GHSA-g3x6-2fcp-g2wv
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-g3x6-2fcp-g2wv
+GHSA-g52w-j2q8-43v6
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-g52w-j2q8-43v6
 GHSA-g59f-wrhj-gxg9
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-g59f-wrhj-gxg9
