@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1368)
+# Runtime / Framework / Browser (1374)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1368)
+### Runtime / Framework / Browser (1374)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1374,3 +1374,9 @@
 | [CVE-2020-1147](../entries/2020/000000/CVE-2020-1147) 🔥 📄 | .NET Framework / SharePoint / Visual Studio | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 7.8 (GHSA) | .NET Framework 多個版本、.NET Core 2.1 與 3.1、SharePoint Server 與 Visual Studio 相關版本（NVD CPE 88 項；GHSA 套件範圍 Microsoft.NETCore.App 2.1.0 至 2.1.20 以前、Runtime 套件 3.1.0 至 3.1.6 以前）。 | inconclusive（無單一修復版號）；須安裝 2020-10 安全更新全面處理，GHSA 套件層級修復版 2.1.20 與 3.1.6 並列。 |
 | [CVE-2020-1380](../entries/2020/000000/CVE-2020-1380) 🔥 📄 | Internet Explorer (Scripting Engine) | 3.1 8.8 (NVD Primary); 3.1 7.8 (Microsoft (NVD Secondary)); 2.0 7.6 (NVD Primary); 3.1 7.5 (GHSA) | Internet Explorer 11（NVD CPE 僅列 IE 11；MSRC 原文未列版本清單）。 | inconclusive（無單一修復版號）；2020-08 安全更新。 |
 | [CVE-2020-16009](../entries/2020/010000/CVE-2020-16009) 🔥 📄 | Chrome (Chromium V8) | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome 86.0.4240.183 以前（NVD 描述口徑）；NVD CPE 另列 Edge、CefSharp 等 Chromium 衍生產品，並列。 | Google Chrome 86.0.4240.183（2020-11-02 穩定版通道更新，Google 原文）。 |
+| [CVE-2020-16010](../entries/2020/010000/CVE-2020-16010) 🔥 📄 | Chrome for Android (UI) | 3.1 9.6 (NVD Primary); 3.1 9.6 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Chrome for Android 86.0.4240.185 以前（NVD CPE）。 | Chrome for Android 86.0.4240.185 或以後（旁證引廠商原文）。 |
+| [CVE-2020-16013](../entries/2020/010000/CVE-2020-16013) 🔥 📄 | Chrome (V8) | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary) | Chrome 86.0.4240.198 以前（NVD CPE）；GHSA 另列下游 CefSharp 86.0.241 以前，並列。 | Chrome 86.0.4240.198 或以後（旁證引廠商原文）；CefSharp 86.0.241（GHSA）。 |
+| [CVE-2020-16017](../entries/2020/010000/CVE-2020-16017) 🔥 📄 | Chrome (site isolation) | 3.1 9.6 (NVD Primary); 3.1 9.6 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary) | Chrome 86.0.4240.198 以前（NVD CPE）；GHSA 另列下游 CefSharp 86.0.241 以前，並列。 | Chrome 86.0.4240.198 或以後（旁證引廠商原文）；CefSharp 86.0.241（GHSA）。 |
+| [CVE-2020-17530](../entries/2020/010000/CVE-2020-17530) 🔥 📄 | Struts 2 | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Struts 2.0.0 至 2.5.25（廠商原文與 NVD 描述）；NVD CPE 上界寫 2.5.30 以前並另列 Oracle 產品，衝突並列。 | 升級至 Struts 2.5.26 或以後（廠商原文）；與 NVD CPE 上界 2.5.30 並列不裁決。 |
+| [CVE-2020-2555](../entries/2020/000000/CVE-2020-2555) 🔥 📄 | Coherence (Fusion Middleware) | 3.1 9.8 (NVD Primary); 3.0 9.8 (Oracle (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Coherence 3.7.1.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0（廠商原文與 NVD 一致）；NVD CPE 另列多個內嵌 Coherence 產品，並列。 | inconclusive（無單一修復版號）；套用 2020 年 1 月 Critical Patch Update 修補，修補文件在 My Oracle Support 須登入未直讀。 |
+| [CVE-2020-3950](../entries/2020/000000/CVE-2020-3950) 🔥 📄 | Fusion / VMRC / Horizon Client for Mac | 3.1 7.8 (NVD Primary); 3.1 7.8 (CISA-ADP (NVD Secondary)); 2.0 7.2 (NVD Primary); 3.1 7.8 (GHSA) | Fusion 11.x、VMRC for Mac 11.x 及更早、Horizon Client for Mac 5.x 及更早（廠商 Response Matrix 直讀）；NVD 界限 Fusion 11.5.2 以前等，並列。 | inconclusive（多產品並列，廠商直讀）：Fusion 11.5.3 完整修復（11.5.2 須另套 KB78294），VMRC for Mac 11.0.1，Horizon Client for Mac 5.4.0；與 NVD 界限口徑衝突並列。 |

@@ -1,8 +1,8 @@
-# Web / CMS（1019）
+# Web / CMS（1026）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1019)
+### Web / CMS (1026)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1025,3 +1025,10 @@
 | [CVE-2020-14750](../entries/2020/010000/CVE-2020-14750) 🔥 📄 | WebLogic Server (Console) | 3.1 9.8 (Oracle (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Oracle WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0、14.1.1.0.0（Oracle 原文與 NVD 一致）。 | inconclusive（無單一修復版號）；2020-11-01 Security Alert 按各受影響版本提供修補。 |
 | [CVE-2020-14882](../entries/2020/010000/CVE-2020-14882) 🔥 📄 | WebLogic Server (Console) | 3.1 9.8 (Oracle (NVD Secondary)); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | Oracle WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0、14.1.1.0.0（Oracle 原文與 NVD 一致）。 | inconclusive（無單一修復版號）；2020-10 CPU 按各受影響版本提供修補，其後另有 CVE-2020-14750 Security Alert。 |
 | [CVE-2020-14883](../entries/2020/010000/CVE-2020-14883) 🔥 📄 | WebLogic Server (Console) | 3.1 7.2 (Oracle (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 7.2 (GHSA) | Oracle WebLogic Server 10.3.6.0.0、12.1.3.0.0、12.2.1.3.0、12.2.1.4.0、14.1.1.0.0（Oracle 原文與 NVD 一致）。 | inconclusive（無單一修復版號）；2020-10 CPU 按各受影響版本提供修補。 |
+| [CVE-2020-17144](../entries/2020/010000/CVE-2020-17144) 🔥 📄 | Exchange Server 2010 | 3.1 8.8 (NVD Primary); 3.1 8.4 (Microsoft (NVD Secondary)); 2.0 6.0 (NVD Primary); 3.1 8.4 (GHSA) | Exchange Server 2010 SP3 Update Rollup 31（MSRC 清單僅 1 項）。 | inconclusive（無單一修復版號）；安全更新 KB4593467。 |
+| [CVE-2020-17496](../entries/2020/010000/CVE-2020-17496) 🔥 📄 | vBulletin 5 | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | vBulletin 5.5.4 至 5.6.2（NVD CPE）；旁證引廠商稱更舊版亦應視為受影響、vBulletin Cloud 不受影響，並列。 | inconclusive（無單一修復版號）；5.6.0／5.6.1／5.6.2 各自安全 patch，5.6.3 build 含 patch（廠商原文）；更舊版升級至 5.6.2 再打 patch（旁證）。 |
+| [CVE-2020-25213](../entries/2020/020000/CVE-2020-25213) 🔥 📄 | WordPress File Manager Plugin | 3.1 9.8 (NVD Primary); 3.1 10.0 (MITRE CNA (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | 衝突並列：Wordfence 旁證 6.0 至 6.8；NVD 描述與 CPE 為 6.9 以前。 | 6.9（Wordfence 旁證，patch 移除 lib/php/connector.minimal.php）。 |
+| [CVE-2020-4006](../entries/2020/000000/CVE-2020-4006) 🔥 📄 | Workspace ONE Access / Identity Manager (configurator) | 3.1 9.1 (NVD Primary); 3.1 9.1 (CISA-ADP (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 9.1 (GHSA) | Access 20.10／20.01、vIDM 3.3.3／3.3.2／3.3.1、vIDM Connector 19.03 與 3.3.x 等（廠商 Response Matrix 直讀）；Access Connector 不受影響；Cloud Foundation 與 vRealize 所部署元件受影響。 | inconclusive（無單一修復版號）；套用 KB81754 修補各受影響元件（廠商直讀）。 |
+| [CVE-2020-4427](../entries/2020/000000/CVE-2020-4427) 🔥 📄 | Data Risk Manager (IDRM) | 3.1 9.8 (NVD Primary); 3.0 9.0 (us.ibm.com); 2.0 9.0 (NVD Primary); 3.1 9.8 (GHSA) | IDRM 2.0.6.1 及更早且設定 SAML 驗證者，SAML 非預設啟用（廠商原文直讀）；NVD 描述列 2.0.1 至 2.0.6，並列。 | 2.0.6.2 及以後，路徑為先升級 2.0.6 再依序套 2.0.6.1、2.0.6.2 fixpack（廠商原文）。 |
+| [CVE-2020-4428](../entries/2020/000000/CVE-2020-4428) 🔥 📄 | Data Risk Manager (IDRM) | 3.1 9.1 (NVD Primary); 3.0 9.1 (us.ibm.com); 2.0 9.0 (NVD Primary); 3.1 9.1 (GHSA) | IDRM 2.0.4 及更早（廠商原文直讀與 NVD 一致）；GHSA 描述寫至 2.0.6，衝突並列。 | inconclusive（廠商摘要稱同批兩條已於 2.0.4.1 修復未指明何者）；統一路徑升級至 2.0.6.2（廠商原文）。 |
+| [CVE-2020-4430](../entries/2020/000000/CVE-2020-4430) 🔥 📄 | Data Risk Manager (IDRM) | 3.1 4.3 (NVD Primary); 3.0 4.3 (us.ibm.com); 2.0 4.0 (NVD Primary); 3.1 4.3 (GHSA) | IDRM 2.0.4 及更早（廠商原文直讀與 NVD 一致）；GHSA 描述寫至 2.0.6，衝突並列。 | inconclusive（同 CVE-2020-4428，廠商未指明 2.0.4.1 修復何者）；統一路徑升級至 2.0.6.2（廠商原文）。 |
