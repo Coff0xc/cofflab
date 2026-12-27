@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-27T04:57:47Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-27T07:09:57Z</updated>
+<entry><title>CVE-2021-31755 Tenda AC11</title><id>urn:cofflab:CVE-2021-31755</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-31755"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-27561 Yealink Device Management</title><id>urn:cofflab:CVE-2021-27561</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-27561"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2021-22986 BIG-IP and BIG-IQ Centralized Management</title><id>urn:cofflab:CVE-2021-22986</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-22986"/><summary>KEV=True wild=True repro=No target priority=P0</summary></entry>
 <entry><title>CVE-2021-22506 Access Manager</title><id>urn:cofflab:CVE-2021-22506</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2021-22506"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2015-0666 Cisco Prime Data Center Network Manager (DCNM)</title><id>urn:cofflab:CVE-2015-0666</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2015-0666"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2014-0160 OpenSSL</title><id>urn:cofflab:CVE-2014-0160</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2014-0160"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2013-5223 DSL-2760U Gateway</title><id>urn:cofflab:CVE-2013-5223</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2013-5223"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
-<entry><title>CVE-2013-4810 ProCurve Manager (PCM), PCM+, Identity Driven Manager (IDM), and Application Lifecycle Management</title><id>urn:cofflab:CVE-2013-4810</id><updated>2026-12-26T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2013-4810"/><summary>KEV=True wild=True repro=Partial priority=P1</summary></entry>
 </feed>

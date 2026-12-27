@@ -1,8 +1,8 @@
-# Web / CMS（962）
+# Web / CMS（963）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (962)
+### Web / CMS (963)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -968,3 +968,4 @@
 | [CVE-2021-22205](../entries/2021/020000/CVE-2021-22205) 🔥 📄 | GitLab Community Edition and Enterprise Edition | 3.1 10.0 (NVD Primary); 3.1 10.0 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 10.0 (GHSA) | 廠商口徑：GitLab CE/EE >=11.9, <13.8.8；>=13.9, <13.9.6；>=13.10, <13.10.3。 | 13.8.8／13.9.6／13.10.3。 |
 | [CVE-2021-22502](../entries/2021/020000/CVE-2021-22502) 🔥 📄 | Operations Bridge Reporter | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA); 3.0 10.0 (Micro Focus) | 廠商口徑：Operations Bridge Reporter 10.40。 | inconclusive：廠商未公開修復版本號（緩解文件需支援登入，未能讀到；ZDI 稱廠商已發更新，第三方流傳版本號未經廠商原文證實，不採用）。 |
 | [CVE-2021-26084](../entries/2021/020000/CVE-2021-26084) 🔥 📄 | Confluence Server and Data Center | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | 廠商口徑：Confluence Server/Data Center 6.13.23 之前、6.14.0 至 7.4.11 之前、7.5.0 至 7.11.6 之前、7.12.0 至 7.12.5 之前；Confluence Cloud 不受影響。 | 6.13.23／7.4.11／7.11.6／7.12.5／7.13.0。 |
+| [CVE-2021-31207](../entries/2021/030000/CVE-2021-31207) 🔥 📄 | Microsoft Exchange Server | 3.1 6.6 (Microsoft (NVD Secondary)); 3.1 6.6 (NVD Secondary); 3.1 7.2 (GHSA); 2.0 6.5 (NVD Primary) | 廠商口徑 5 項：Exchange Server 2013 CU23 低於 15.00.1497.018、2016 CU19 低於 15.01.2176.014、2016 CU20 低於 15.01.2242.010、2019 CU8 低於 15.02.0792.015、2019 CU9 低於 15.02.0858.012（均 x64）。 | KB5003435（2021-05 安全更新），修復 build 見影響版本上界。 |

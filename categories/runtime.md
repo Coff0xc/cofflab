@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1314)
+# Runtime / Framework / Browser (1317)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1314)
+### Runtime / Framework / Browser (1317)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1320,3 +1320,6 @@
 | [CVE-2021-30633](../entries/2021/030000/CVE-2021-30633) 🔥 📄 | Chrome | 3.1 9.6 (NVD Primary); 3.1 9.6 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 9.6 (GHSA) | Google Chrome <93.0.4577.82（CNA lessThan 口徑，NVD 描述一致）。 | 93.0.4577.82（廠商 Stable Channel Update 口徑）。 |
 | [CVE-2021-30661](../entries/2021/030000/CVE-2021-30661) 🔥 📄 | WebKit | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | 廠商口徑：Safari 14.1 前、iOS 12.5.3／14.5 前、iPadOS 14.5 前、watchOS 7.4 前、tvOS 14.5 前、macOS Big Sur 11.3 前。 | Safari 14.1、iOS 12.5.3、iOS／iPadOS 14.5、watchOS 7.4、tvOS 14.5、macOS Big Sur 11.3（廠商 HT212317 等口徑）。 |
 | [CVE-2021-30663](../entries/2021/030000/CVE-2021-30663) 🔥 📄 | WebKit | 3.1 8.8 (NVD Primary); 3.1 7.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | 廠商口徑：iOS／iPadOS 14.5.1 前、tvOS 14.6 前、iOS 12.5.3 前、Safari 14.1.1 前、macOS Big Sur 11.3.1 前。 | iOS／iPadOS 14.5.1、tvOS 14.6、iOS 12.5.3、Safari 14.1.1、macOS Big Sur 11.3.1（廠商 HT212335 等口徑）。 |
+| [CVE-2021-30665](../entries/2021/030000/CVE-2021-30665) 🔥 📄 | Apple WebKit | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 3.1 8.8 (GHSA); 2.0 6.8 (NVD Primary) | 低於修復版者受影響：iOS／iPadOS 低於 14.5.1（NVD CPE 另列 iPhone OS 13.0 至低於 14.5.1，及低於 12.5.3 舊分支）、macOS Big Sur 低於 11.3.1、tvOS 低於 14.6、watchOS 低於 7.4.1、iOS 低於 12.5.3。下界除 NVD 13.0 外 inconclusive。Apple CNA lessThan 與通告修復版衝突，以通告與 NVD CPE 為準。 | watchOS 7.4.1、iOS／iPadOS 14.5.1、tvOS 14.6、iOS 12.5.3、macOS Big Sur 11.3.1。 |
+| [CVE-2021-30666](../entries/2021/030000/CVE-2021-30666) 🔥 📄 | Apple WebKit | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 3.1 8.8 (GHSA); 2.0 6.8 (NVD Primary) | iOS 低於 12.5.3（舊裝置分支：iPhone 5s、iPhone 6／6 Plus、iPad Air、iPad mini 2／3、iPod touch 第 6 代）。下界 inconclusive。僅見於 iOS 12.5.3 通告，不可擴寫為全平臺；Apple CNA lessThan 12.5 與通告衝突，以通告與 NVD CPE 為準。 | iOS 12.5.3。 |
+| [CVE-2021-30761](../entries/2021/030000/CVE-2021-30761) 🔥 📄 | Apple WebKit | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 3.1 8.8 (GHSA); 2.0 6.8 (NVD Primary) | iOS 低於 12.5.4（舊裝置分支：iPhone 5s、iPhone 6／6 Plus、iPad Air、iPad mini 2／3、iPod touch 第 6 代）。下界 inconclusive。僅見於 iOS 12.5.4 通告，不可擴寫為全平臺；Apple CNA lessThan 12.5 與通告衝突，以通告與 NVD CPE 為準。 | iOS 12.5.4。 |

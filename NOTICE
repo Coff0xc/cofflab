@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4204 entries, 4295 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4216 entries, 4307 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1839,6 +1839,18 @@ CVE-2021-30661
 CVE-2021-30663
   sources/apple-webkit-30663    license unknown
                                 https://support.apple.com/en-us/HT212335
+CVE-2021-30665
+  sources/apple-webkit-30665    license unknown
+                                https://support.apple.com/en-us/HT212335
+CVE-2021-30666
+  sources/apple-webkit-30666    license unknown
+                                https://support.apple.com/en-us/HT212341
+CVE-2021-30713
+  sources/apple-macos-tcc-30713  license unknown
+                                https://support.apple.com/en-us/HT212529
+CVE-2021-30761
+  sources/apple-webkit-30761    license unknown
+                                https://support.apple.com/en-us/HT212548
 CVE-2021-30762
   sources/apple-webkit-ht212548  license unknown
                                 https://support.apple.com/en-us/HT212548
@@ -1851,6 +1863,9 @@ CVE-2021-30858
 CVE-2021-30860
   sources/apple-coregraphics-ht212807  license unknown
                                 https://support.apple.com/en-us/HT212807
+CVE-2021-30869
+  sources/apple-xnu-30869       license unknown
+                                https://support.apple.com/en-us/HT212824
 CVE-2021-30883
   sources/apple-ht212846        license unknown
                                 https://support.apple.com/en-us/HT212846
@@ -1872,12 +1887,33 @@ CVE-2021-31166
 CVE-2021-31196
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-31196
+CVE-2021-31199
+  sources/microsoft-msrc-31199  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2021-31199
+CVE-2021-31201
+  sources/microsoft-msrc-cryptographic-provider-31201  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2021-31201
+CVE-2021-31207
+  sources/microsoft-msrc-exchange-31207  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2021-31207
 CVE-2021-3129
   sources/facade-ignition-release  license unknown
                                 https://github.com/facade/ignition/releases/tag/2.5.2
 CVE-2021-3156
   sources/sudo-unescape-overflow  license unknown
                                 https://www.sudo.ws/security/advisories/unescape_overflow/
+CVE-2021-31755
+  sources/tenda-ac11-31755      license unknown
+                                https://github.com/advisories/GHSA-539c-2w6v-9rwx
+CVE-2021-31955
+  sources/microsoft-msrc-windows-kernel-31955  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2021-31955
+CVE-2021-31956
+  sources/microsoft-msrc-windows-ntfs-31956  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2021-31956
+CVE-2021-31979
+  sources/microsoft-msrc-windows-kernel-31979  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-31979
 CVE-2021-3199
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2021-3199

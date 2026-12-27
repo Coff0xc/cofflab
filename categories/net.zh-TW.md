@@ -1,8 +1,8 @@
-# 網路與安全（1026）
+# 網路與安全（1027）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1026)
+### 網路與安全 (1027)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1032,3 +1032,4 @@
 | [CVE-2021-22506](../entries/2021/020000/CVE-2021-22506) 🔥 📄 | Access Manager | 3.1 7.5 (NVD Primary); 3.1 7.5 (NVD Secondary); 2.0 5.0 (NVD Primary); 3.1 7.5 (GHSA) | Access Manager 5.0 之前全部版本（NVD 描述原文口徑）。 | 5.0（廠商 5.0 Release Notes 安全修復節明列本條）。 |
 | [CVE-2021-22986](../entries/2021/020000/CVE-2021-22986) 🔥 📄 | BIG-IP and BIG-IQ Centralized Management | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | 廠商口徑：BIG-IP 16.0.0–16.0.1、15.1.0–15.1.2、14.1.0–14.1.3、13.1.0–13.1.3、12.1.0–12.1.5；BIG-IQ 7.1.0、7.0.0、6.0.0–6.1.0。 | BIG-IP 16.1.0／16.0.1.1、15.1.2.1、14.1.4、13.1.3.6、12.1.5.3；BIG-IQ 7.1.0.3、7.0.0.2（6.x 分支無修復版，廠商建議升級至有修復分支）。 |
 | [CVE-2021-27561](../entries/2021/020000/CVE-2021-27561) 🔥 📄 | Yealink Device Management | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | 研究員通告口徑：Yealink DM 3.6.0.20 及之前版本。 | inconclusive：廠商只稱 2021 年初發布新版上傳官網、未給修復版本號，無公開資料寫明 fixed 版本。 |
+| [CVE-2021-31755](../entries/2021/030000/CVE-2021-31755) 🔥 📄 | Tenda AC11 | 3.1 9.8 (NVD Primary); 3.1 9.8 (GHSA); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary) | Tenda AC11 韌體 02.03.01.104_CN 及以前版本。下界無公開資料。 | inconclusive：核不到 Tenda 廠商通告或修復韌體版本，NVD／GHSA／KEV 均未列修復版，不編造，改以 GHSA 為源。 |
