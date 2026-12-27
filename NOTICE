@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4351 entries, 4442 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4381 entries, 4472 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1491,27 +1491,60 @@ CVE-2019-16278
 CVE-2019-1652
   sources/cisco-rv-series-cisco-sa-20190123-rv-inject  license unknown
                                 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20190123-rv-inject
+CVE-2019-1653
+  sources/cisco-rv320-rv325-info-disclosure-1653  license unknown
+                                https://tools.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-20190123-rv-info
+CVE-2019-16759
+  sources/vbulletin-widget-php-rce-16759  license unknown
+                                https://www.tenable.com/blog/critical-zero-day-pre-authentication-remote-code-exploit-published-for-5-x-versions
 CVE-2019-16920
   sources/d-link-sap10124       license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10124
 CVE-2019-16928
   sources/exim-mailer-cve-2019-16928  license unknown
                                 https://www.exim.org/static/doc/security/CVE-2019-16928.txt
+CVE-2019-17026
+  sources/mozilla-firefox-ionmonkey-type-confusion-17026  license unknown
+                                https://www.mozilla.org/security/advisories/mfsa2020-03/
+CVE-2019-17558
+  sources/apache-solr-velocity-rce-17558  license unknown
+                                https://issues.apache.org/jira/browse/SOLR-13971
 CVE-2019-17621
   sources/dlink-sap10147-advisory  license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10147
+CVE-2019-18187
+  sources/trendmicro-officescan-zip-traversal-rce-18187  license unknown
+                                https://success.trendmicro.com/en-US/solution/KA-0010000
 CVE-2019-18426
   sources/facebook-cve-2019-18426  license unknown
                                 https://www.facebook.com/security/advisories/cve-2019-18426
+CVE-2019-18935
+  sources/progress-telerik-radasyncupload-deserialization-rce-18935  license unknown
+                                https://www.telerik.com/support/kb/aspnet-ajax/details/allows-javascriptserializer-deserialization
+CVE-2019-18988
+  sources/teamviewer-shared-aes-key-bypass-18988  license unknown
+                                https://community.teamviewer.com/English/discussion/82264/specification-on-cve-2019-18988
 CVE-2019-19006
   sources/sangoma-freepbx-cve-2019-19006  license unknown
                                 https://community.freepbx.org/t/freepbx-security-vulnerability-sec-2019-001/62772
 CVE-2019-19207
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c9mw-j2hr-q3qj
+CVE-2019-19356
+  sources/netis-wf2419-tracert-command-injection-19356  license unknown
+                                https://www.digital.security/en/blog/netis-routers-remote-code-execution-cve-2019-19356
+CVE-2019-19781
+  sources/citrix-adc-gateway-path-traversal-rce-19781  license unknown
+                                https://support.citrix.com/article/CTX267027
+CVE-2019-20085
+  sources/tvt-nvms-1000-directory-traversal-20085  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2019-20085
 CVE-2019-20500
   sources/dlink-sap10113-advisory  license unknown
                                 https://supportannouncement.us.dlink.com/announcement/publication.aspx?name=SAP10113
+CVE-2019-2215
+  sources/google-android-binder-uaf-2215  license unknown
+                                https://source.android.com/security/bulletin/2019-10-01
 CVE-2019-25782
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -1521,21 +1554,39 @@ CVE-2019-2616
 CVE-2019-3010
   sources/oracle-solaris-2019-10  license unknown
                                 http://www.oracle.com/technetwork/security-advisory/cpuoct2019-5072832.html
+CVE-2019-3396
+  sources/atlassian-confluence-ssti-3396  license unknown
+                                https://confluence.atlassian.com/doc/confluence-security-advisory-2019-03-20-966660264.html
+CVE-2019-3398
+  sources/atlassian-confluence-path-traversal-3398  license unknown
+                                https://confluence.atlassian.com/doc/confluence-security-advisory-2019-04-10-968660855.html
 CVE-2019-3568
   sources/facebook-cve-2019-3568  license unknown
                                 https://www.facebook.com/security/advisories/cve-2019-3568
 CVE-2019-3929
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2019-4716
+  sources/ibm-planning-analytics-config-overwrite-4716  license unknown
+                                https://www.ibm.com/support/pages/node/1127781
 CVE-2019-5418
   sources/rails-advisory        license unknown
                                 https://github.com/advisories/GHSA-86g5-2wh3-gc9j
+CVE-2019-5544
+  sources/vmware-esxi-openslp-heap-overwrite-5544  license unknown
+                                http://www.vmware.com/security/advisories/VMSA-2019-0022.html
+CVE-2019-5591
+  sources/fortinet-fortios-ldap-identity-check-5591  license unknown
+                                https://www.fortiguard.com/psirt/FG-IR-19-037
 CVE-2019-5786
   sources/google-chrome-72-0-3626-121  license unknown
                                 https://chromereleases.googleblog.com/2019/03/stable-channel-update-for-desktop.html
 CVE-2019-5825
   sources/google-chrome-releases-201904-30  license unknown
                                 https://chromereleases.googleblog.com/2019/04/stable-channel-update-for-desktop_30.html
+CVE-2019-6223
+  sources/apple-facetime-group-call-answer-6223  license unknown
+                                https://support.apple.com/HT209520
 CVE-2019-6340
   sources/drupal-core-sa-core-2019-003  license unknown
                                 https://www.drupal.org/sa-core-2019-003
@@ -1563,9 +1614,15 @@ CVE-2019-7286
 CVE-2019-7287
   sources/apple-ht209520        license unknown
                                 https://support.apple.com/HT209520
+CVE-2019-7481
+  sources/sonicwall-sma100-sqli-7481  license unknown
+                                https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2019-0016
 CVE-2019-7483
   sources/sonicwall-snwlid-2019-0018  license unknown
                                 https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2019-0018
+CVE-2019-8394
+  sources/zoho-manageengine-servicedesk-plus-file-upload-8394  license unknown
+                                https://www.manageengine.com/products/service-desk/readme.html
 CVE-2019-8506
   sources/apple-ht209599        license unknown
                                 https://support.apple.com/en-us/HT209599
@@ -1578,6 +1635,9 @@ CVE-2019-8605
 CVE-2019-8720
   sources/webkitgtk-wsa-2019-0005  license unknown
                                 https://webkitgtk.org/security/WSA-2019-0005.html
+CVE-2019-9082
+  sources/thinkphp-framework-rce-9082  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2019-9082
 CVE-2019-9621
   sources/zimbra-advisory       license unknown
                                 https://wiki.zimbra.com/wiki/Zimbra_Security_Advisories
@@ -1587,12 +1647,33 @@ CVE-2019-9874
 CVE-2019-9875
   sources/sitecore-kb0038556    license unknown
                                 https://support.sitecore.com/kb?id=kb_article_view&sysparm_article=KB0038556
+CVE-2019-9978
+  sources/warfareplugins-social-warfare-stored-xss-9978  license unknown
+                                https://blog.sucuri.net/2019/03/zero-day-stored-xss-in-social-warfare.html
+CVE-2020-0041
+  sources/google-android-kernel-binder-oob-write-0041  license unknown
+                                https://source.android.com/security/bulletin/2020-03-01
+CVE-2020-0069
+  sources/mediatek-command-queue-driver-oob-write-0069  license unknown
+                                https://source.android.com/security/bulletin/2020-03-01
+CVE-2020-0601
+  sources/microsoft-windows-cryptoapi-ecc-spoofing-0601  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0601
 CVE-2020-0618
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-jcvj-vhj2-vgmw
 CVE-2020-0638
   sources/microsoft-cve-2020-0638  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-0638
+CVE-2020-0646
+  sources/microsoft-dotnet-framework-input-validation-rce-0646  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0646
+CVE-2020-0674
+  sources/microsoft-internet-explorer-scripting-engine-uaf-0674  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0674
+CVE-2020-0683
+  sources/microsoft-windows-installer-symlink-eop-0683  license unknown
+                                https://portal.msrc.microsoft.com/en-US/security-guidance/advisory/CVE-2020-0683
 CVE-2020-0787
   sources/microsoft-windows-bits-elevation-of-privilege-0787  license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2020-0787
@@ -8495,6 +8576,9 @@ CVE-2026-15976
 CVE-2026-15978
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-cpqq-22v3-2wfm
+CVE-2026-160086
+  sources/authentik-nginx-forward-auth-path-normalization-bypass  license unknown
+                                https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p
 CVE-2026-160131
   sources/github-ghsa-p7wx-h65w-g83r  license unknown
                                 https://github.com/advisories/GHSA-p7wx-h65w-g83r
@@ -8507,6 +8591,9 @@ CVE-2026-160180
 CVE-2026-160203
   sources/vulncheck-project-zomboid-lua-sandbox-escape  license unknown
                                 https://www.vulncheck.com/advisories/project-zomboid-before-build-42.23-lua-sandbox-escape-via-savespawnpointsfile
+CVE-2026-160222
+  sources/daq-tools-kotori-eval-injection-http-export  license unknown
+                                https://github.com/daq-tools/kotori/issues/318
 CVE-2026-1603
   sources/ivanti-epm-2026-02-advisory  license unknown
                                 https://hub.ivanti.com/s/article/Security-Advisory-EPM-February-2026-for-EPM-2024?language=en_US
@@ -8534,6 +8621,9 @@ CVE-2026-160567
 CVE-2026-160569
   sources/espnet-parallelwavegan-yaml-load  license unknown
                                 https://github.com/espnet/espnet/security/advisories/GHSA-rvjf-ppg9-9rwg
+CVE-2026-160577
+  sources/lektor-child-slug-path-traversal-template-write  license unknown
+                                https://www.vulncheck.com/advisories/lektor-through-3.3.14-and-3.4-0b15-path-traversal-via-child-slug-artifact-name
 CVE-2026-160581
   sources/limesurvey-survey-group-priv-esc  license unknown
                                 https://www.vulncheck.com/advisories/limesurvey-4-4-0-before-7-16-0-privilege-escalation-via-survey-group-reassignment

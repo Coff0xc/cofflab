@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1359)
+# Runtime / Framework / Browser (1363)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1359)
+### Runtime / Framework / Browser (1363)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1365,3 +1365,7 @@
 | [CVE-2019-0541](../entries/2019/000000/CVE-2019-0541) 🔥 📄 | Microsoft MSHTML Engine | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.3 (NVD Primary); 3.0 8.8 (GHSA) | Office 2010 SP2／2013 RT SP1／2013 SP1／2016／2019、Word／Excel Viewer、Office 365 ProPlus；IE 9（Server 2008 SP2）、IE 10（Server 2012）、IE 11（Windows 7 SP1、8.1、10 1507–1809、Server 2008 R2 SP1／2012 R2／2016 等，CVE 記錄清單）。 | 2019-01 安全更新；SUG API 未給 KB／單一修復版，inconclusive，須按產品查 MSRC 表。 |
 | [CVE-2019-1367](../entries/2019/000000/CVE-2019-1367) 🔥 📄 | Internet Explorer (Microsoft Scripting Engine) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 7.6 (NVD Primary); 3.1 7.5 (GHSA) | Internet Explorer 9／10／11 於 Windows 7 SP1 至 Windows 10 1903、Server 2008 SP2 至 2019 等平臺（MSRC affectedProduct 31 項為準）；與 CVE-2019-1221 不同。 | 安裝 2019 年 9 月 IE 更新，依平臺 KB 4517389、4519338、4519974、4519976、4519998、4520002、4520004、4520005、4520007、4520008、4520010、4520011；無單一 KB。 |
 | [CVE-2019-1429](../entries/2019/000000/CVE-2019-1429) 🔥 📄 | Internet Explorer (Microsoft Scripting Engine) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 7.6 (NVD Primary); 3.1 7.5 (GHSA) | Internet Explorer 9／10／11 於 Windows 7 SP1 至 Windows 10 1903（無 1703，與 1367 並列）、Server 2008 R2 SP1 至 2019 等平臺（MSRC 29 項為準）；與 CVE-2019-1426／1427／1428 不同。 | 安裝 2019 年 11 月 IE 更新，依平臺 KB 4523205、4524570、4525106、4525232、4525234、4525235、4525236、4525237、4525241、4525243、4525246；無單一 KB。 |
+| [CVE-2019-17026](../entries/2019/010000/CVE-2019-17026) 🔥 📄 | Firefox / Firefox ESR / Thunderbird | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Firefox 72.0.1 之前、Firefox ESR 68.4.1 之前、Thunderbird 68.4.1 之前（廠商原文）。 | Firefox 72.0.1、Firefox ESR 68.4.1、Thunderbird 68.4.1。 |
+| [CVE-2019-9082](../entries/2019/000000/CVE-2019-9082) 🔥 📄 | ThinkPHP | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.3 (NVD Primary); 3.1 8.8 (GHSA) | NVD 描述：ThinkPHP 3.2.4 之前（如用於 Open Source BMS v1.1.1 等產品）；NVD CPE 另列 Open Source BMS 1.1.1、zzzphp 1.6.1，未找到廠商通告原文，旁證另提及 5.0.23 並列不裁決。 | 3.2.4（NVD 上界口徑；廠商通告未找到，廠商口徑 inconclusive）。 |
+| [CVE-2020-0646](../entries/2020/000000/CVE-2020-0646) 🔥 📄 | Microsoft .NET Framework | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | MSRC 清單 87 項組合：.NET Framework 3.0 SP2、3.5、3.5.1、4.5.2、4.6 至 4.8，橫跨 Windows 8.1／10／Server 2008 SP2–2019 等平臺。 | 2020 年 1 月安全更新，依平臺與 .NET 組合分 KB4532933、KB4532935、KB4532936、KB4532938、KB4534271、KB4534276、KB4534293、KB4534306、KB4535101–KB4535105 等（MSRC 原文），無單一 KB。 |
+| [CVE-2020-0674](../entries/2020/000000/CVE-2020-0674) 🔥 📄 | Internet Explorer (scripting engine / JScript) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 7.6 (NVD Primary); 3.1 7.5 (GHSA) | MSRC 清單 32 項：Internet Explorer 9、10、11，橫跨 Windows 7 SP1–10 1909、Server 2008 SP2–2019；IE9／10／11 預設用 Jscript9.dll 不受影響，僅特定使用舊 jscript 引擎的網站觸發。 | 2020 年 2 月安全更新，依平臺分 KB4532691、KB4532693、KB4537762、KB4537764、KB4537776、KB4537789、KB4537810、KB4537814、KB4537820、KB4537821 及 IE 累積更新 KB4537767 等（MSRC 原文），無單一 KB。 |

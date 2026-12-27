@@ -1,8 +1,8 @@
-# Web / CMS (1003)
+# Web / CMS (1012)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1003)
+### Web / CMS (1012)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1009,3 +1009,12 @@
 | [CVE-2026-160554](../entries/2026/160000/CVE-2026-160554) 📄 | ZanborPanel | 4.0 8.7 (VulnCheck CNA); 3.1 7.5 (VulnCheck CNA) | ZanborPanel 2.5 及更早版本。 | 無公開修復版資料（release 2.5 為受影響版，inconclusive）。 |
 | [CVE-2026-160556](../entries/2026/160000/CVE-2026-160556) 📄 | omxremote | 4.0 8.8 (VulnCheck CNA); 3.1 9.1 (VulnCheck CNA) | omxremote 0.2.0 及更早版本。 | 無修復版（release v0.2.0 為受影響版）。 |
 | [CVE-2026-160581](../entries/2026/160000/CVE-2026-160581) 📄 | LimeSurvey | 4.0 8.7 (VulnCheck CNA); 3.1 8.8 (VulnCheck CNA); 3.1 7.2 (LimeSurvey PR #5750) | LimeSurvey 4.4.0 至 7.16.0 之前版本。 | 7.16.0（VulnCheck／CNA 口徑，修復 commit 3b6d05c84ce6 已合併，7.16.0 tag／release 本輪未核到，最新 tag 7.15.1+261217，發布 inconclusive）。 |
+| [CVE-2019-16759](../entries/2019/010000/CVE-2019-16759) 🔥 📄 | vBulletin | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | vBulletin 5.x 至 5.5.4（NVD CPE 為 5.0.0 至 5.5.4 含）。 | 5.5.2／5.5.3／5.5.4 的 Patch Level 1 安全修補（2019-09-25 發布，旁證）；5.5.2 以前版本須先升級至受支援版本再套修補，無單一修復版號。 |
+| [CVE-2019-18935](../entries/2019/010000/CVE-2019-18935) 🔥 📄 | Telerik UI for ASP.NET AJAX | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | Telerik UI for ASP.NET AJAX 至 2019.3.1023（NVD 描述口徑）；NVD CPE 為 2011.1.315 至 2020.1.114 含，兩口徑並列；廠商分段表為 2011.1.315 起各段條件不同。 | R1 2020（2020.1.114）及以後（型別白名單預設啟用，廠商原文直讀）；2019.3.1023 可手動啟用白名單緩解。 |
+| [CVE-2019-3396](../entries/2019/000000/CVE-2019-3396) 🔥 📄 | Confluence Server and Data Center | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | 廠商原文：所有 1.x–5.x、6.0.x–6.5.x、6.6.x 早於 6.6.12、6.7.x–6.11.x、6.12.x 早於 6.12.3、6.13.x 早於 6.13.3、6.14.x 早於 6.14.2；Confluence Cloud 不受影響。 | 6.6.12、6.12.3、6.13.3、6.14.2 以上（依分支）；廠商建議升級至當時最新版 6.15.1，無單一修復版。 |
+| [CVE-2019-3398](../entries/2019/000000/CVE-2019-3398) 🔥 📄 | Confluence Server and Data Center | 3.1 8.8 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 8.8 (GHSA) | 廠商原文：2.0.0 起至 6.6.13 之前、6.7.0 至 6.12.4 之前、6.13.0 至 6.13.4 之前、6.14.0 至 6.14.3 之前、6.15.0 至 6.15.2 之前；Atlassian Cloud 不受影響。 | 6.6.13、6.12.4、6.13.4、6.14.3、6.15.2（依分支），無單一修復版。 |
+| [CVE-2019-4716](../entries/2019/000000/CVE-2019-4716) 🔥 📄 | IBM Planning Analytics (TM1) | 3.1 9.8 (NVD Primary); 3.0 10.0 (us.ibm.com); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | IBM Planning Analytics 2.0.0–2.0.8（廠商原文）。 | IBM Planning Analytics 2.0.9（廠商原文）。 |
+| [CVE-2019-8394](../entries/2019/000000/CVE-2019-8394) 🔥 📄 | ManageEngine ServiceDesk Plus | 3.1 6.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 4.0 (NVD Primary); 3.0 6.5 (GHSA) | NVD 描述：10.0 build 10012 之前；廠商現行 ReadMe 已不顯示 2019 年 build，廠商原文範圍未直讀到；旁證另稱 MSP 9.4 build 9419 修復同一 CVE（描述口徑不同，並列不裁決）。 | 10.0 build 10012（NVD 口徑）；MSP 版旁證為 9.4 build 9419，無單一修復版，廠商原文未直讀確認。 |
+| [CVE-2019-9978](../entries/2019/000000/CVE-2019-9978) 🔥 📄 | Social Warfare / Social Warfare Pro (WordPress plugin) | 3.1 6.1 (NVD Primary); 3.1 6.1 (CISA-ADP (NVD Secondary)); 2.0 4.3 (NVD Primary); 3.0 6.1 (GHSA) | 3.5.3 以前版本（NVD CPE 與描述口徑，含 Social Warfare 與 Social Warfare Pro）；Sucuri 稱受影響站點逾 70,000 個，未給版本下限。 | 3.5.3（Sucuri 原文，NVD CPE 上界一致）。 |
+| [CVE-2026-160222](../entries/2026/160000/CVE-2026-160222) 📄 | Kotori | 4.0 9.3 (VulnCheck CNA); 3.1 9.8 (VulnCheck CNA) | Kotori 0.29.1 及以前。 | 無已發布修復版；上游修復 commit dc2984d721e7e78d9c374a3ba1006a3016c57dd4 已於 2026-12-26 合入，尚無標籤發布版。 |
+| [CVE-2026-160577](../entries/2026/160000/CVE-2026-160577) 📄 | Lektor | 4.0 8.7 (VulnCheck CNA); 3.1 8.8 (VulnCheck CNA) | Lektor 3.3.14 及以前、3.4.0b1 至 3.4.0b15。 | 無修復版被通告點名。 |

@@ -1,8 +1,8 @@
-# Network & Security (1051)
+# Network & Security (1060)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1051)
+### Network & Security (1060)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1057,3 +1057,12 @@
 | [CVE-2019-16256](../entries/2019/010000/CVE-2019-16256) 🔥 📄 | SIMalliance Toolbox Browser (S@T Browser) | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | UICC 上含 SIMalliance Toolbox Browser（S@T Browser）之 SIM 卡／裝置（CVE 描述提及部分 Samsung 裝置，研究旁證稱與手持裝置廠牌無關，並列；無版本界限）。 | 無公開單一修復版本，依電信業者／SIM 發行方指引處理，inconclusive。 |
 | [CVE-2026-160180](../entries/2026/160000/CVE-2026-160180) 📄 | Linksys E5600 | 4.0 9.3 (VulDB CNA); 3.1 10.0 (VulDB CNA); 2.0 10.0 (VulDB CNA); 4.0 10.0 (VulDB CNA (CVE record)) | Linksys E5600 韌體 1.1.0.26（mod_session）。 | 無公開修復版資料（references 僅 linksys.com 首頁，inconclusive）。 |
 | [CVE-2026-160555](../entries/2026/160000/CVE-2026-160555) 📄 | brook-web | 4.0 9.3 (VulnCheck CNA); 3.1 9.8 (VulnCheck CNA) | brook-web 1.1 及更早版本。 | 無修復版（release v1.1 為受影響版）。 |
+| [CVE-2019-1653](../entries/2019/000000/CVE-2019-1653) 🔥 📄 | Small Business RV320 and RV325 Dual Gigabit WAN VPN Routers | 3.1 7.5 (NVD Primary); 3.0 7.5 (cisco.com); 2.0 5.0 (NVD Primary); 3.1 7.5 (GHSA) | 韌體 1.4.2.15 至 1.4.2.20（Cisco 通告口徑）；NVD CPE 只列 1.4.2.15 與 1.4.2.17，兩口徑並列。 | 韌體 1.4.2.22 及以後（初版修復不完整，2019-04-04 完整修復）。 |
+| [CVE-2019-18187](../entries/2019/010000/CVE-2019-18187) 🔥 📄 | OfficeScan | 3.1 7.5 (NVD Primary); 3.1 8.8 (CISA-ADP (NVD Secondary)); 2.0 5.0 (NVD Primary); 3.1 7.5 (GHSA) | OfficeScan XG SP1、XG（Non-SP GM build）、11.0 SP1（Windows 英文版，廠商原文直讀）；Apex One 不受影響。 | XG SP1 CP 5427、XG CP 1962、11.0 SP1 CP 6638（最低修補版本，廠商原文直讀；無單一修復版號）。 |
+| [CVE-2019-18988](../entries/2019/010000/CVE-2019-18988) 🔥 📄 | TeamViewer Desktop | 3.1 7.0 (NVD Primary); 3.1 7.0 (CISA-ADP (NVD Secondary)); 2.0 4.4 (NVD Primary); 3.1 7.0 (GHSA) | TeamViewer Desktop 至 14.7.1965（NVD 口徑）；共用 AES 金鑰至少自 v7.0.43148 起存在，v9.x 以前可解密無人值守存取密碼。 | inconclusive：廠商說明文稱正改善本機加密、未給單一修復版號，NVD 亦未列修復界限。 |
+| [CVE-2019-19356](../entries/2019/010000/CVE-2019-19356) 🔥 📄 | WF2419 | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 8.5 (NVD Primary); 3.1 7.5 (GHSA) | 韌體 V1.2.31805 與 V2.2.36123（NVD 口徑）。 | inconclusive：NVD、CVE 記錄與 KEV 均未指名修復韌體，未找到廠商通告。 |
+| [CVE-2019-19781](../entries/2019/010000/CVE-2019-19781) 🔥 📄 | Application Delivery Controller (ADC) and Gateway / SD-WAN WANOP | 3.1 9.8 (NVD Primary); 3.1 9.8 (CISA-ADP (NVD Secondary)); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | ADC／Gateway 13.0 早於 13.0.47.24、12.1 早於 12.1.55.18、12.0 早於 12.0.63.13、11.1 早於 11.1.63.15、10.5 早於 10.5.70.12，及 SD-WAN WANOP 10.2.6／11.0.3 以前建置（廠商通告摘錄與 CISA 通告旁證，CTX267027 原文直讀失敗）。 | 13.0.47.24、12.1.55.18、12.0.63.13、11.1.63.15、10.5.70.12（2020-01-19 至 2020-01-24 分批發布）；SD-WAN WANOP 10.2.6b／11.0.3b。 |
+| [CVE-2019-20085](../entries/2019/020000/CVE-2019-20085) 🔥 📄 | NVMS-1000 | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 5.0 (NVD Primary); 3.1 7.5 (GHSA) | TVT NVMS-1000 設備，版本範圍 inconclusive：NVD CPE 無版本號、CVE 記錄未給範圍。 | inconclusive：NVD、CVE 記錄與 KEV 均未指名修復韌體，未找到廠商通告。 |
+| [CVE-2019-5591](../entries/2019/000000/CVE-2019-5591) 🔥 📄 | FortiOS | 3.1 6.5 (NVD Primary); 3.1 6.5 (CISA-ADP (NVD Secondary)); 2.0 3.3 (NVD Primary); 3.1 6.5 (GHSA) | FortiOS 6.2.0 及以下（廠商原文）。 | 無單一修復版，inconclusive：6.2.1 以上全新安裝預設啟用 server-identity-check，但由 6.0.3–6.2.0 升級時該值保持不變，僅升級不足以消除，必須另外啟用該選項。 |
+| [CVE-2019-7481](../entries/2019/000000/CVE-2019-7481) 🔥 📄 | SMA100 (Secure Mobile Access) | 3.1 7.5 (NVD Primary); 3.1 7.5 (CISA-ADP (NVD Secondary)); 2.0 5.0 (NVD Primary); 3.1 7.5 (GHSA) | NVD 描述：SMA100 9.0.0.3 及更早；旁證稱 SMA1000 不受影響，廠商通告頁直讀僅得空頁，廠商原文未直讀到。 | 9.0.0.4（NVD CPE 上界與旁證一致；廠商原文未直讀，廠商口徑 inconclusive）。 |
+| [CVE-2026-160086](../entries/2026/160000/CVE-2026-160086) 📄 | authentik | 4.0 9.3 (VulnCheck CNA); 3.1 9.1 (VulnCheck CNA) | authentik 2026.5.8 及以前、2026.8.0 至 2026.8.6，且僅限使用 nginx forward-auth 整合的部署。 | 2026.5.9、2026.8.7（2026-11-25 發布）。 |
