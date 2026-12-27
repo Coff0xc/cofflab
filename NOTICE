@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4179 entries, 4270 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4192 entries, 4283 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -1668,12 +1668,24 @@ CVE-2021-21975
 CVE-2021-21985
   sources/vmware-vcenter-vsan-rce-21985  license unknown
                                 https://www.vmware.com/security/advisories/VMSA-2021-0010.html
+CVE-2021-22005
+  sources/vmware-vmsa-2021-0020-22005  license unknown
+                                https://www.vmware.com/security/advisories/VMSA-2021-0020.html
 CVE-2021-22054
   sources/omnissa-workspace-one-cve-2021-22054  license unknown
                                 https://web.archive.org/web/20211222154335/https://www.vmware.com/security/advisories/VMSA-2021-0029.html
 CVE-2021-22175
   sources/gitlab-ce-ee-cve-2021-22175  license unknown
                                 https://gitlab.com/gitlab-org/cves/-/blob/master/2021/CVE-2021-22175.json
+CVE-2021-22205
+  sources/gitlab-cve-record-22205  license unknown
+                                https://gitlab.com/gitlab-org/cves/-/blob/master/2021/CVE-2021-22205.json
+CVE-2021-22502
+  sources/microfocus-km03775947-22502  license unknown
+                                https://softwaresupport.softwaregrp.com/doc/KM03775947
+CVE-2021-22506
+  sources/microfocus-access-manager-22506  license unknown
+                                https://www.microfocus.com/documentation/access-manager/5.0/accessmanager50-release-notes/accessmanager50-release-notes.html
 CVE-2021-22555
   sources/ghsa-advisory         license unknown
                                 https://github.com/google/security-research/security/advisories/GHSA-xxx5-8mvq-3528
@@ -1686,9 +1698,15 @@ CVE-2021-22681
 CVE-2021-22941
   sources/citrix-ctx328123      license unknown
                                 https://support.citrix.com/article/CTX328123
+CVE-2021-22986
+  sources/f5-k03009991-22986    license unknown
+                                https://support.f5.com/csp/article/K03009991
 CVE-2021-23758
   sources/ghsa-advisory         license unknown
                                 https://github.com/michaelschwarz/Ajax.NET-Professional/security/advisories/GHSA-6r7c-6w96-8pvw
+CVE-2021-23874
+  sources/mcafee-ts103114-23874  license unknown
+                                https://github.com/advisories/GHSA-jx9f-q7vh-wf4p
 CVE-2021-25337
   sources/samsung-mobile-security-update  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb
@@ -1716,18 +1734,30 @@ CVE-2021-25487
 CVE-2021-25489
   sources/samsung-smr-oct-2021-advisory  license unknown
                                 https://security.samsungmobile.com/securityUpdate.smsb?year=2021&month=10
+CVE-2021-26084
+  sources/atlassian-confluence-ognl-26084  license unknown
+                                https://confluence.atlassian.com/doc/confluence-security-advisory-2021-08-25-1077906215.html
 CVE-2021-26085
   sources/atlassian-confserver-67893  license unknown
                                 https://jira.atlassian.com/browse/CONFSERVER-67893
 CVE-2021-26086
   sources/atlassian-jraserver-72695  license unknown
                                 https://jira.atlassian.com/browse/JRASERVER-72695
+CVE-2021-26411
+  sources/microsoft-msrc-ie-26411  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-26411
 CVE-2021-26828
   sources/openplc-scadabr-cve-2021-26828  license unknown
                                 https://github.com/advisories/GHSA-j87g-5g8x-jjxc
 CVE-2021-26829
   sources/openplc-scadabr-cve-2021-26829  license unknown
                                 https://github.com/advisories/GHSA-6pvv-xrf9-29m6
+CVE-2021-27059
+  sources/microsoft-msrc-office-27059  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-27059
+CVE-2021-27085
+  sources/microsoft-msrc-ie-27085  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-27085
 CVE-2021-27101
   sources/accellion-fta-ghsa-gc74-7wpx-43ch  license unknown
                                 https://github.com/advisories/GHSA-gc74-7wpx-43ch
@@ -1743,6 +1773,12 @@ CVE-2021-27104
 CVE-2021-27137
   sources/vendor-advisory       license unknown
                                 https://svn.dd-wrt.com/changeset/45724
+CVE-2021-27561
+  sources/ssd-yealink-dm-27561  license unknown
+                                https://ssd-disclosure.com/?p=4688
+CVE-2021-27562
+  sources/trustedfirmware-tfm-27562  license unknown
+                                https://git.trustedfirmware.org/TF-M/trusted-firmware-m.git/tree/docs/security/security_advisories/svc_caller_sp_fetching_vulnerability.rst
 CVE-2021-27852
   sources/cert-vu-706695        license unknown
                                 https://www.kb.cert.org/vuls/id/706695
@@ -5729,6 +5765,9 @@ CVE-2026-132234
 CVE-2026-13249
   sources/murrez-poc            MIT  Copyright (c) 2026 yoyo <#
                                 https://github.com/murrez/CVE-2026-13249
+CVE-2026-132566
+  sources/microsoft-msrc-kerberos-132566  license unknown
+                                https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-132566
 CVE-2026-132622
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc

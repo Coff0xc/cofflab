@@ -1,8 +1,8 @@
-# Network & Security (1023)
+# Network & Security (1026)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1023)
+### Network & Security (1026)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1029,3 +1029,6 @@
 | [CVE-2021-20022](../entries/2021/020000/CVE-2021-20022) 🔥 📄 | Email Security | 3.1 7.2 (NVD Primary); 3.1 7.2 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 7.2 (GHSA) | CNA 口徑：Email Security 10.0.9 及更早版本。NVD CPE 口徑：email_security <10.0.9.6103，Email Security Appliance 3300／4300／5000／5050／7000／8300／9000 firmware <10.0.9.6105。GHSA 口徑：未列受影響版本範圍（inconclusive）。 | 10.0.9.6103（軟體）／10.0.9.6105（appliance firmware）（NVD CPE 上界口徑；廠商通告 SNWLID-2021-0008 正文為 JavaScript 渲染、curl 無法核實）。 |
 | [CVE-2021-20023](../entries/2021/020000/CVE-2021-20023) 🔥 📄 | Email Security | 3.1 4.9 (NVD Primary); 3.1 4.9 (NVD Secondary); 2.0 4.0 (NVD Primary); 3.1 4.9 (GHSA) | CNA 口徑：Email Security 10.0.9 及更早版本。NVD CPE 口徑：email_security <10.0.9.6173，Email Security Appliance 3300／4300／5000／5050／7000／8300／9000 firmware <10.0.9.6177。GHSA 口徑：未列受影響版本範圍（inconclusive）。 | 10.0.9.6173（軟體）／10.0.9.6177（appliance firmware）（NVD CPE 上界口徑；廠商通告 SNWLID-2021-0010 正文為 JavaScript 渲染、curl 無法核實）。 |
 | [CVE-2021-20090](../entries/2021/020000/CVE-2021-20090) 🔥 📄 | Buffalo WSR-2533DHPL2 / WSR-2533DHP3 (Arcadyan firmware) | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | CNA／NVD 口徑：Buffalo WSR-2533DHPL2 firmware <=1.02、WSR-2533DHP3 firmware <=1.24（Arcadyan 韌體）；Tenable TRA-2021-13 指根因在 Arcadyan 韌體、受影響裝置更多，完整清單以其研究為準（本條 affected 只列 CNA 明列兩型）。 | inconclusive（CNA／NVD 未列修復版號，僅列受影響上界 <=1.02／<=1.24；CERT VU#914124 與 Tenable 研究未給統一修復版）。 |
+| [CVE-2021-22506](../entries/2021/020000/CVE-2021-22506) 🔥 📄 | Access Manager | 3.1 7.5 (NVD Primary); 3.1 7.5 (NVD Secondary); 2.0 5.0 (NVD Primary); 3.1 7.5 (GHSA) | Access Manager 5.0 之前全部版本（NVD 描述原文口徑）。 | 5.0（廠商 5.0 Release Notes 安全修復節明列本條）。 |
+| [CVE-2021-22986](../entries/2021/020000/CVE-2021-22986) 🔥 📄 | BIG-IP and BIG-IQ Centralized Management | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | 廠商口徑：BIG-IP 16.0.0–16.0.1、15.1.0–15.1.2、14.1.0–14.1.3、13.1.0–13.1.3、12.1.0–12.1.5；BIG-IQ 7.1.0、7.0.0、6.0.0–6.1.0。 | BIG-IP 16.1.0／16.0.1.1、15.1.2.1、14.1.4、13.1.3.6、12.1.5.3；BIG-IQ 7.1.0.3、7.0.0.2（6.x 分支無修復版，廠商建議升級至有修復分支）。 |
+| [CVE-2021-27561](../entries/2021/020000/CVE-2021-27561) 🔥 📄 | Yealink Device Management | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | 研究員通告口徑：Yealink DM 3.6.0.20 及之前版本。 | inconclusive：廠商只稱 2021 年初發布新版上傳官網、未給修復版本號，無公開資料寫明 fixed 版本。 |

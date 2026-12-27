@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1304)
+# Runtime / Framework / Browser (1307)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1304)
+### Runtime / Framework / Browser (1307)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1310,3 +1310,6 @@
 | [CVE-2021-21206](../entries/2021/020000/CVE-2021-21206) 🔥 📄 | Chrome | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome <89.0.4389.128（CNA lessThan 口徑，NVD CPE 上界一致）；NVD 另列 Fedora／Debian 發行版受影響列舉。 | 89.0.4389.128（廠商 Stable Channel Update 口徑）。 |
 | [CVE-2021-21220](../entries/2021/020000/CVE-2021-21220) 🔥 📄 | Chrome | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome <89.0.4389.128（CNA lessThan 口徑，NVD CPE 上界一致）；NVD 另列 Fedora／Debian 發行版受影響列舉。 | 89.0.4389.128（廠商 Stable Channel Update 口徑）。 |
 | [CVE-2021-21224](../entries/2021/020000/CVE-2021-21224) 🔥 📄 | Chrome | 3.1 8.8 (NVD Primary); 3.1 8.8 (NVD Secondary); 2.0 6.8 (NVD Primary); 3.1 8.8 (GHSA) | Google Chrome <90.0.4430.85（CNA lessThan 口徑，NVD CPE 上界一致）；NVD 另列 Fedora／Debian 發行版受影響列舉。 | 90.0.4430.85（廠商 Stable Channel Update 口徑）。 |
+| [CVE-2021-26411](../entries/2021/020000/CVE-2021-26411) 🔥 📄 | Internet Explorer | 3.1 8.8 (Microsoft (NVD Secondary)); 3.1 8.8 (NVD Secondary) | MSRC 口徑：IE 9 on Windows Server 2008 SP2；IE 11 on Windows 7 SP1／Server 2008 R2 SP1／Server 2012／8.1／RT 8.1／Server 2012 R2／Windows 10（1507–20H2）／Server 2016／Server 2019；EdgeHTML 版 Edge on Windows 10（1507–20H2）／Server 2016。 | 2021-03 累積更新（依作業系統分 KB5000844／KB5000841／KB5000847／KB5000848／KB5000800／KB5000803／KB5000807／KB5000809／KB5000822／KB5000808／KB5000802）。 |
+| [CVE-2021-27059](../entries/2021/020000/CVE-2021-27059) 🔥 📄 | Microsoft Office | 3.1 7.6 (Microsoft (NVD Secondary)); 3.1 7.6 (GHSA) | MSRC 口徑：Office 2010 SP2、Office 2013 SP1、Office 2013 RT SP1、Office 2016（32/64 位）。 | KB4504703（Office 2010）、KB4493228（Office 2013）、KB4493225（Office 2016），2021-03 發布。 |
+| [CVE-2021-27085](../entries/2021/020000/CVE-2021-27085) 🔥 📄 | Internet Explorer 11 | 3.1 8.8 (Microsoft (NVD Secondary)); 3.1 8.8 (NVD Secondary); 3.1 8.8 (GHSA) | MSRC 口徑：IE 11 on Windows 10 1803／1809／1909／2004／20H2 及 Windows Server 2019。 | KB5000809（1803）、KB5000822（Server 2019／1809）、KB5000808（1909）、KB5000802（2004／20H2），2021-03 發布。 |

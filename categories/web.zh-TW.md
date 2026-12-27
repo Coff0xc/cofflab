@@ -1,8 +1,8 @@
-# Web / CMS（959）
+# Web / CMS（962）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (959)
+### Web / CMS (962)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -965,3 +965,6 @@
 | [CVE-2022-24086](../entries/2022/020000/CVE-2022-24086) 🔥 📄 | Commerce and Magento Open Source | 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.1 9.8 (GHSA); 3.1 9.8 (Adobe) | 廠商口徑為 Adobe Commerce 2.4.3-p1 及更早、2.3.7-p2 及更早，與 Magento Open Source 2.4.3-p1 及更早、2.3.7-p2 及更早（全平臺），並註明 2.3.0–2.3.3 不受影響；NVD 描述口徑為 Adobe Commerce 2.4.3-p1（及更早）與 2.3.7-p2（及更早），NVD CPE 口徑逐項列 commerce 與 magento open_source 之 <2.3.0、2.3.3–2.3.6（magento 作 >2.3.3）、2.4.0–2.4.2、2.3.7-p1/p2、2.4.3 與 2.4.3-p1；GHSA 口徑為 magento/community-edition >=2.3.3-p1, <2.3.7-p3 與 >=2.4.0, <2.4.3-p2 | 廠商 APSB22-12 Solution 列 MDVA-43395 與 MDVA-43443 兩組 patch（依版本區間取對應 COMPOSER 或一般 patch zip，通告未逐 CVE 對應），Cloud Patches package v1.0.16 已修復，建議升級最新 Cloud Patches；GHSA first_patched_version 為 2.3.7-p3 與 2.4.3-p2 |
 | [CVE-2016-3088](../entries/2016/000000/CVE-2016-3088) 🔥 📄 | ActiveMQ | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 7.5 (Primary); 3.0 9.8 (GHSA) | 廠商口徑為 Apache ActiveMQ 5.0.0 至 5.13.x；NVD 描述口徑為 Apache ActiveMQ 5.x 5.14.0 以前，NVD CPE 口徑為 activemq versionStartIncluding 5.0.0、versionEndExcluding 5.14.0；GHSA 口徑為 maven 套件 org.apache.activemq:activemq-client >= 5.0.0, < 5.14.0 | Apache ActiveMQ 5.14.0（Fileserver 功能自 5.14.0 起完全移除；GHSA first_patched_version 5.14.0） |
 | [CVE-2018-1000861](../entries/2018/1000000/CVE-2018-1000861) 🔥 📄 | Jenkins Stapler Web Framework | 3.1 9.8 (Primary); 3.1 9.8 (Secondary); 2.0 10.0 (Primary); 3.0 9.8 (GHSA) | 廠商口徑為 Jenkins weekly 2.153 及更早、Jenkins LTS 2.138.3 及更早（通告 Affected Versions 段）；NVD 描述口徑同上，NVD CPE 口徑為 jenkins LTS versionEndIncluding 2.138.3、jenkins weekly versionEndIncluding 2.153，另列 redhat openshift_container_platform 3.11；GHSA 口徑為 org.jenkins-ci.main:jenkins-core <= 2.138.3 與 >= 2.140, <= 2.153 | Jenkins weekly 更新至 2.154、Jenkins LTS 更新至 2.138.4 或 2.150.1（廠商通告 Fix 段）；GHSA first_patched_version 為 2.138.4 與 2.154 |
+| [CVE-2021-22205](../entries/2021/020000/CVE-2021-22205) 🔥 📄 | GitLab Community Edition and Enterprise Edition | 3.1 10.0 (NVD Primary); 3.1 10.0 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 10.0 (GHSA) | 廠商口徑：GitLab CE/EE >=11.9, <13.8.8；>=13.9, <13.9.6；>=13.10, <13.10.3。 | 13.8.8／13.9.6／13.10.3。 |
+| [CVE-2021-22502](../entries/2021/020000/CVE-2021-22502) 🔥 📄 | Operations Bridge Reporter | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA); 3.0 10.0 (Micro Focus) | 廠商口徑：Operations Bridge Reporter 10.40。 | inconclusive：廠商未公開修復版本號（緩解文件需支援登入，未能讀到；ZDI 稱廠商已發更新，第三方流傳版本號未經廠商原文證實，不採用）。 |
+| [CVE-2021-26084](../entries/2021/020000/CVE-2021-26084) 🔥 📄 | Confluence Server and Data Center | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | 廠商口徑：Confluence Server/Data Center 6.13.23 之前、6.14.0 至 7.4.11 之前、7.5.0 至 7.11.6 之前、7.12.0 至 7.12.5 之前；Confluence Cloud 不受影響。 | 6.13.23／7.4.11／7.11.6／7.12.5／7.13.0。 |

@@ -1,8 +1,8 @@
-# OS / System / DevOps (597)
+# OS / System / DevOps (601)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (597)
+### OS / System / DevOps (601)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -603,3 +603,7 @@
 | [CVE-2021-1906](../entries/2021/000000/CVE-2021-1906) 🔥 📄 | Snapdragon Multiple Chipsets | 3.1 5.5 (NVD Primary); 3.1 6.2 (Qualcomm Secondary); 3.1 5.5 (GHSA); 2.0 2.1 (NVD Primary) | 廠商口徑（NVD 描述轉載 Qualcomm CNA 記錄）：Snapdragon Auto、Compute、Connectivity、Consumer IOT、Industrial IOT、Mobile、Voice & Music、Wearables 多款晶片，晶片清單含 APQ8009、APQ8009W、APQ8017、APQ8053、APQ8064AU、APQ8096AU、AQT1000、AR8031 等（清單長且被截斷，完整清單以 NVD CPE 為準）。NVD CPE 口徑：802 條 CPE（晶片硬體與 firmware 成對列舉，如 apq8009／apq8009_firmware），均無版本範圍。GHSA 口徑：未列受影響版本範圍（inconclusive）。 | 廠商未給單一修復版本號（inconclusive）；Qualcomm 2021 年 5 月安全公告所含修復，經裝置廠商韌體／Android 安全修補等級 2021-05-05 或更高版本交付（Android Security Bulletin May 2021 口徑，第三方轉述核對，廠商頁本身未能靜態核實）。 |
 | [CVE-2021-21972](../entries/2021/020000/CVE-2021-21972) 🔥 📄 | vCenter Server and Cloud Foundation | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | CNA 口徑：vCenter Server 7.x <7.0 U1c、6.7 <6.7 U3l、6.5 <6.5 U3n；Cloud Foundation 4.x <4.2、3.x <3.10.1.2（NVD CPE 上界一致）。 | vCenter Server 7.0 U1c／6.7 U3l／6.5 U3n；Cloud Foundation 4.2／3.10.1.2（廠商 VMSA-2021-0002 Response Matrix 口徑）。 |
 | [CVE-2021-21985](../entries/2021/020000/CVE-2021-21985) 🔥 📄 | vCenter Server and Cloud Foundation | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 10.0 (NVD Primary); 3.1 9.8 (GHSA) | CNA 口徑：vCenter Server 7.x <7.0 U2b、6.7 <6.7 U3n、6.5 <6.5 U3p；Cloud Foundation 4.x <4.2.1、3.x <3.10.2.1。 | vCenter Server 7.0 U2b／6.7 U3n／6.5 U3p；Cloud Foundation 4.2.1／3.10.2.1（廠商 VMSA-2021-0010 Response Matrix 口徑）。 |
+| [CVE-2021-22005](../entries/2021/020000/CVE-2021-22005) 🔥 📄 | vCenter Server and Cloud Foundation | 3.1 9.8 (NVD Primary); 3.1 9.8 (NVD Secondary); 2.0 7.5 (NVD Primary); 3.1 9.8 (GHSA) | 廠商口徑：vCenter Server 7.0（Any）、6.7 Virtual Appliance；Cloud Foundation 4.x、3.x。廠商明言 6.5 不受影響、6.7 Windows 版 Unaffected（NVD CPE 列 6.5 為 vulnerable，與廠商原文衝突，以廠商為準）。 | vCenter Server 7.0 U2c／6.7 U3o；Cloud Foundation 4.x 依 KB85718（4.3）、3.x 依 KB85719（3.10.2.2）。 |
+| [CVE-2021-23874](../entries/2021/020000/CVE-2021-23874) 🔥 📄 | Total Protection | 3.1 7.8 (NVD Primary); 3.1 8.2 (NVD Secondary); 2.0 4.6 (NVD Primary); 3.1 7.8 (GHSA) | Total Protection 16.0.30 之前版本。 | 16.0.30 或更高版本。 |
+| [CVE-2021-27562](../entries/2021/020000/CVE-2021-27562) 🔥 📄 | Trusted Firmware-M | 3.1 5.5 (NVD Primary); 3.1 5.5 (NVD Secondary); 3.1 5.5 (GHSA) | 廠商口徑：TF-M v1.2 及之前全部版本，限 IPC Model on Armv8-M 組態（Library model 不受影響）。 | 修復 commit e212ea1637a66255b44d0e7c19ebe9786ab56ccb（通告未給修復版本號，版本口徑 inconclusive）。 |
+| [CVE-2026-132566](../entries/2026/130000/CVE-2026-132566) 📄 | Windows Kerberos | 3.1 9.8 (Microsoft (NVD Secondary)) | CNA 口徑：Windows 10 1607／Server 2016 <10.0.14393.9782、1809／Server 2019 <10.0.17763.9623、21H2 <10.0.19044.7940、22H2 <10.0.19045.7940；Windows 11 24H2 <10.0.26100.10248、25H2 <10.0.26200.10248、26H1 <10.0.28000.3779、26H2 <10.0.26300.10248；Server 2022 <10.0.20348.6016、Server 2025（含 Core）<10.0.26100.34029。 | 2026-12 累積更新（各分支修復 build 見影響版本上界，如 Server 2022 10.0.20348.6016）。 |
