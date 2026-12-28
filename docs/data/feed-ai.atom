@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-27T20:51:36Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-28T00:44:23Z</updated>
+<entry><title>CVE-2026-160625 Aegra-cli</title><id>urn:cofflab:CVE-2026-160625</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160625"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-81735 UI-TARS-desktop @agent-infra MCP servers</title><id>urn:cofflab:CVE-2026-81735</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-81735"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
 <entry><title>CVE-2026-160569 ESPnet</title><id>urn:cofflab:CVE-2026-160569</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160569"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160567 OpenCOOP opencode-plugin</title><id>urn:cofflab:CVE-2026-160567</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160567"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-129817 Apache Submarine</title><id>urn:cofflab:CVE-2026-129817</id><updated>2026-12-09T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-129817"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-119706 InternLM LMDeploy</title><id>urn:cofflab:CVE-2026-119706</id><updated>2026-12-09T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-119706"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-88062 OmniRoute</title><id>urn:cofflab:CVE-2026-88062</id><updated>2026-12-08T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-88062"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-77631 SQLite MCP Server</title><id>urn:cofflab:CVE-2026-77631</id><updated>2026-12-08T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-77631"/><summary>KEV=False wild=False repro=Full priority=P2</summary></entry>
 </feed>

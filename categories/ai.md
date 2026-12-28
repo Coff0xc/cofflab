@@ -1,8 +1,8 @@
-# AI / LLM (225)
+# AI / LLM (226)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (225)
+### AI / LLM (226)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -231,3 +231,4 @@
 | [CVE-2026-160196](../entries/2026/160000/CVE-2026-160196) 📄 | agent-orchestrator | 4.0 8.6 (vuldb.com); 3.1 9.6 (vuldb.com); 2.0 10.0 (vuldb.com); 3.1 9.6 (GHSA) | agent-orchestrator 0.14.0–0.14.5（NVD affected 明列五版；GHSA 稱 up to 0.14.5）。 | 0.14.6 或以後（GHSA 原文，patch commit b087ce794d2eb21d4868cb07a9e57feb24887454）。 |
 | [CVE-2026-160392](../entries/2026/160000/CVE-2026-160392) 📄 | Sdcb Chats | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | Sdcb Chats before 1.17.1.811（NVD／GHSA／VulnCheck 一致，下限版本未給 inconclusive）。 | 1.17.1.811 或以後（release 2026-12-25）。 |
 | [CVE-2026-160393](../entries/2026/160000/CVE-2026-160393) 📄 | Sdcb Chats | 4.0 8.5 (vulncheck.com); 3.1 7.3 (vulncheck.com); 3.1 7.3 (GHSA) | Sdcb Chats before 1.17.1.811（NVD／GHSA／VulnCheck 一致，下限 inconclusive）。 | 1.17.1.811 或以後（release 2026-12-25）。 |
+| [CVE-2026-160625](../entries/2026/160000/CVE-2026-160625) 📄 | Aegra-cli | 4.0 8.7 (vulncheck.com); 3.1 8.3 (vulncheck.com) | Aegra-cli 0.14.1 以前，aegra dev 命令（NVD 原文）。 | 0.14.1 或以後（release v0.14.1，修補 commit 3f9128e417bd22ddbd5f19aec1b7f39b741bd586）。 |

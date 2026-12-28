@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（684）
+# 作業系統 / 系統 / DevOps（685）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (684)
+### 作業系統 / 系統 / DevOps (685)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -690,3 +690,4 @@
 | [CVE-2026-160395](../entries/2026/160000/CVE-2026-160395) 📄 | Cronicle | 4.0 8.6 (vulncheck.com); 3.1 7.2 (vulncheck.com); 3.1 7.2 (GHSA) | 衝突並列：VulnCheck 作 through 0.9.150；廠商 GHSA 作 <= 0.9.149（通告 2026-12-24 稱 0.9.149 為最新版，惟 v0.9.150 已於 2026-12-23 發布，上限口徑不一致）。 | 無修復版被點名（廠商 GHSA patched 為空；最新 release v0.9.150，2026-12-23）。 |
 | [CVE-2026-160317](../entries/2026/160000/CVE-2026-160317) 📄 | Tektronix Series DPO | 4.0 10.0 (vuldb.com); 3.1 10.0 (vuldb.com); 2.0 10.0 (vuldb.com) | Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19（NVD 原文），SetSFPAdapterInfo daemon 元件。 | 2.30.14（NVD 原文；廠商韌體頁 7 Series DPO non-Windows firmware v2.30.14）。 |
 | [CVE-2026-160320](../entries/2026/160000/CVE-2026-160320) 📄 | QiYou iYouInstaller | 4.0 9.3 (vuldb.com); 3.1 8.8 (vuldb.com); 2.0 6.8 (vuldb.com) | QiYou iYouInstaller 7.2.0.187（NVD 原文），核心模式驅動 JYWinRing0.sys 函式 sub_140001754，參數 PhysicalAddress/AlignNumer/AlignSize。 | 無修復版（NVD 原文：廠商稱目標於 2026-11-18 前完成修復並公佈修復版，公開材料未見修復版號）。 |
+| [CVE-2026-160639](../entries/2026/160000/CVE-2026-160639) 📄 | Radar | 4.0 9.4 (vulncheck.com); 3.1 9.0 (vulncheck.com) | Radar 1.4.4 至 1.21.5 以前，handleCAPIClusterConnect()（NVD 原文）。 | 1.21.5 或以後（release v1.21.5，修補 commit a45e34f8fcf4d3ab724ea99d5f70a59d88cb4ca8）。 |

@@ -1,8 +1,8 @@
-# 網路與安全（1106）
+# 網路與安全（1108）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1106)
+### 網路與安全 (1108)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1112,3 +1112,5 @@
 | [CVE-2026-160550](../entries/2026/160000/CVE-2026-160550) 📄 | Conquest DICOM Server | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | Conquest DICOM Server before 1.5.0h。 | 1.5.0h 或以後（release v1.5.0h，2026-12-22；修補 commit 545c9344ddacd2f1f3159651c9c5327349ea5535、a1c189faae5c00f4c76a2c1858bb02b6dcdb5f62）。 |
 | [CVE-2026-160558](../entries/2026/160000/CVE-2026-160558) 📄 | OSHMI | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | OSHMI through 6.32（issue 稱現行 master 檔案位元組一致）。 | 無修復版（最新 release V6.32、2024-03-24，上游 issue 未結案）。 |
 | [CVE-2026-160560](../entries/2026/160000/CVE-2026-160560) 📄 | iot-master | 4.0 8.7 (vulncheck.com); 3.1 8.8 (vulncheck.com); 3.1 8.8 (GHSA) | iot-master 0.7.0（issue 稱現行 main 已無此路由、回 404，受影響者為 v0.7.0 部署）。 | 無修復 release（最新 release v0.7.0、2026-04-10；main 已移除路由但未發版）。 |
+| [CVE-2026-160464](../entries/2026/160000/CVE-2026-160464) 📄 | GL.iNet AR150/SF1200/S1300/USB150 | 4.0 8.6 (vuldb.com); 3.1 9.9 (vuldb.com); 2.0 9.0 (vuldb.com) | GL.iNet AR150、SF1200、S1300、USB150 3.216/3.218，/api/internet/ping 之 ping_addr/trace_addr 參數（NVD 原文）。 | 無修復版資訊（NVD 未載修復版，僅稱廠商已於披露前接獲通知）。 |
+| [CVE-2026-160465](../entries/2026/160000/CVE-2026-160465) 📄 | GL.iNet GL-AR150/GL-S1300/GL-SF1200/GL-USB150 | 4.0 8.5 (vuldb.com); 3.1 9.1 (vuldb.com); 2.0 8.3 (vuldb.com) | GL.iNet GL-AR150、GL-S1300、GL-SF1200、GL-USB150 3.216/3.218，/www/api DNS Set Handler 之 nextdns_id 參數（NVD 原文）。 | 無修復版資訊（NVD 未載修復版，僅稱廠商已於披露前接獲通知）。 |

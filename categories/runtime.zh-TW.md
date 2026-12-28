@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1390）
+# 運行環境 / 框架 / 瀏覽器（1391）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1390)
+### 運行環境 / 框架 / 瀏覽器 (1391)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1396,3 +1396,4 @@
 | [GHSA-f8v9-c5w5-8f26](../entries/ghsa/GHSA-f8v9-c5w5-8f26) 🦠 📄 | @usaa-grp-payments-web-experience/bk-aem-tools (npm) | unknown | @usaa-grp-payments-web-experience/bk-aem-tools = 9.9.10 | 無修復版 |
 | [GHSA-fw8j-3rq5-xh67](../entries/ghsa/GHSA-fw8j-3rq5-xh67) 🦠 📄 | @rixxcodexyz/baileys (npm) | unknown | @rixxcodexyz/baileys = 7.3.1, = 7.3.2 | 無修復版 |
 | [GHSA-g87w-x76r-54vq](../entries/ghsa/GHSA-g87w-x76r-54vq) 🦠 📄 | @shvmkj/shipsy-child-canary (npm) | unknown | @shvmkj/shipsy-child-canary = 1.0.2 | 無修復版 |
+| [GHSA-gp39-w24w-j327](../entries/ghsa/GHSA-gp39-w24w-j327) 🦠 📄 | magpie-privacy-jp (npm) | unknown | magpie-privacy-jp = 0.1.0 | 無修復版 |

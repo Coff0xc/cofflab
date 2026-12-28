@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-27T21:53:49Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab runtime entries</title><id>urn:cofflab:feed:cofflab runtime entries</id><updated>2026-12-28T00:44:23Z</updated>
+<entry><title>GHSA-gp39-w24w-j327 magpie-privacy-jp (npm)</title><id>urn:cofflab:GHSA-gp39-w24w-j327</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-gp39-w24w-j327"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-x99p-rh9v-g328 heleket-payment-statuses (pip)</title><id>urn:cofflab:GHSA-x99p-rh9v-g328</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-x99p-rh9v-g328"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-wm36-fvp3-grhg ati-scrolls-popups (npm)</title><id>urn:cofflab:GHSA-wm36-fvp3-grhg</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-wm36-fvp3-grhg"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>GHSA-qf6r-r246-gfr3 relax.7 (npm)</title><id>urn:cofflab:GHSA-qf6r-r246-gfr3</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-qf6r-r246-gfr3"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2017-0199 Microsoft Office and WordPad</title><id>urn:cofflab:CVE-2017-0199</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2017-0199"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2016-4437 Apache Shiro</title><id>urn:cofflab:CVE-2016-4437</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-4437"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2016-3718 ImageMagick</title><id>urn:cofflab:CVE-2016-3718</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-3718"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2016-3715 ImageMagick</title><id>urn:cofflab:CVE-2016-3715</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2016-3715"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

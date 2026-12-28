@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-27): 4538 entries, 4629 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4545 entries, 4636 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9026,6 +9026,12 @@ CVE-2026-160445
 CVE-2026-160446
   sources/l-shop-robokassa-callback-forgery-160446  license unknown
                                 https://www.vulncheck.com/advisories/l-shop-1.0.0-beta2-payment-callback-forgery-via-disabled-robokassa-payer
+CVE-2026-160464
+  sources/glinet-ping-traceroute-command-injection-160464  license unknown
+                                https://vuldb.com/vuln/465790
+CVE-2026-160465
+  sources/glinet-dns-sethandler-command-injection-160465  license unknown
+                                https://vuldb.com/vuln/465791
 CVE-2026-160550
   sources/conquest-dicom-ladle-path-traversal-160550  license unknown
                                 https://www.vulncheck.com/advisories/conquest-dicom-server-before-1.5-0h-path-traversal-via-ladle-webserver-routes
@@ -9080,6 +9086,18 @@ CVE-2026-160581
 CVE-2026-160591
   sources/vim-modeline-key-code-command-execution-160591  license unknown
                                 https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh
+CVE-2026-160625
+  sources/aegra-cli-dev-unauthenticated-api-160625  license unknown
+                                https://www.vulncheck.com/advisories/aegra-cli-before-0.14.1-unauthenticated-api-exposure-via-aegra-dev-defaults
+CVE-2026-160628
+  sources/ph7builder-twofactor-auth-bypass-160628  license unknown
+                                https://www.vulncheck.com/advisories/ph7builder-1.4.0-before-18.5.0-authentication-bypass-via-two-factor-verification
+CVE-2026-160635
+  sources/facilemanager-profile-usergroup-privesc-160635  license unknown
+                                https://www.vulncheck.com/advisories/facilemanager-before-6.0.11-privilege-escalation-via-profile-update-user-group-field
+CVE-2026-160639
+  sources/radar-kubeconfig-exec-plugin-rce-160639  license unknown
+                                https://www.vulncheck.com/advisories/radar-1.4.4-before-1.21.5-code-execution-via-cluster-api-kubeconfig-exec-plugin
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
@@ -12801,6 +12819,9 @@ GHSA-gjrm-264j-m64x
 GHSA-gmqg-mvmh-m6j3
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gmqg-mvmh-m6j3
+GHSA-gp39-w24w-j327
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-gp39-w24w-j327
 GHSA-gp84-6q97-55xm
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gp84-6q97-55xm
