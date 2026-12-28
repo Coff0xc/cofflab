@@ -1,8 +1,8 @@
-# Network & Security (1108)
+# Network & Security (1112)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1108)
+### Network & Security (1112)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1114,3 +1114,7 @@
 | [CVE-2026-160560](../entries/2026/160000/CVE-2026-160560) 📄 | iot-master | 4.0 8.7 (vulncheck.com); 3.1 8.8 (vulncheck.com); 3.1 8.8 (GHSA) | iot-master 0.7.0（issue 稱現行 main 已無此路由、回 404，受影響者為 v0.7.0 部署）。 | 無修復 release（最新 release v0.7.0、2026-04-10；main 已移除路由但未發版）。 |
 | [CVE-2026-160464](../entries/2026/160000/CVE-2026-160464) 📄 | GL.iNet AR150/SF1200/S1300/USB150 | 4.0 8.6 (vuldb.com); 3.1 9.9 (vuldb.com); 2.0 9.0 (vuldb.com) | GL.iNet AR150、SF1200、S1300、USB150 3.216/3.218，/api/internet/ping 之 ping_addr/trace_addr 參數（NVD 原文）。 | 無修復版資訊（NVD 未載修復版，僅稱廠商已於披露前接獲通知）。 |
 | [CVE-2026-160465](../entries/2026/160000/CVE-2026-160465) 📄 | GL.iNet GL-AR150/GL-S1300/GL-SF1200/GL-USB150 | 4.0 8.5 (vuldb.com); 3.1 9.1 (vuldb.com); 2.0 8.3 (vuldb.com) | GL.iNet GL-AR150、GL-S1300、GL-SF1200、GL-USB150 3.216/3.218，/www/api DNS Set Handler 之 nextdns_id 參數（NVD 原文）。 | 無修復版資訊（NVD 未載修復版，僅稱廠商已於披露前接獲通知）。 |
+| [CVE-2026-138599](../entries/2026/130000/CVE-2026-138599) 📄 | Pexip Infinity | 3.1 9.8 (mitre.org) | Pexip Infinity 41.2 以前及 42.0（NVD 原文）。 | 41.2 或以後（廠商安全公告頁）。 |
+| [CVE-2026-160651](../entries/2026/160000/CVE-2026-160651) 📄 | sshpiper | 4.0 10.0 (vulncheck.com); 3.1 10.0 (vulncheck.com) | sshpiper 1.6.4 以前，kubernetes 與 yaml 外掛（NVD 原文）。 | 1.6.4 或以後（release v1.6.4，修補 commit e23b80e0001d7cba031dbb84030812e10b845c5f）。 |
+| [CVE-2026-160653](../entries/2026/160000/CVE-2026-160653) 📄 | go-libp2p | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | go-libp2p 0.42.0 至 0.54.0 以前，WebTransport listener httpHandler（NVD 原文）。 | 0.54.0 或以後（release v0.54.0）。 |
+| [CVE-2026-160657](../entries/2026/160000/CVE-2026-160657) 📄 | Papercut SMTP | 4.0 9.3 (vulncheck.com); 3.1 9.8 (vulncheck.com) | Papercut SMTP 8.0.0 至 8.1.1 以前，PUT /api/rules 處理器（NVD 原文）。 | 8.1.1 或以後（release 8.1.1，修補 commit d5436cc09368276dbc7a0ee1edb2af97179bbf9a）。 |

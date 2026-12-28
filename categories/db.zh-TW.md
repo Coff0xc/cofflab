@@ -1,8 +1,8 @@
-# 資料庫（81）
+# 資料庫（82）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (81)
+### 資料庫 (82)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -87,3 +87,4 @@
 | [CVE-2019-0193](../entries/2019/000000/CVE-2019-0193) 🔥 📄 | Solr (DataImportHandler) | 3.1 7.2 (NVD Primary); 3.1 7.2 (CISA-ADP (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 7.2 (GHSA) | 衝突並列：GHSA vulnerable <8.2.0（org.apache.solr:solr-core）；NVD CPE 為 Solr versionEndExcluding=7.7.3 及 8.1.0–8.1.2，另列 Debian Linux 8.0／9.0。 | 8.2.0 或以後，預設安全（廠商原文直讀）；NVD CPE 界限另暗示 7.7.3，並列不裁決。 |
 | [CVE-2019-10758](../entries/2019/010000/CVE-2019-10758) 🔥 📄 | mongo-express | 3.1 9.9 (NVD Primary); 3.1 9.9 (CISA-ADP (NVD Secondary)); 2.0 9.0 (NVD Primary); 3.1 9.9 (GHSA) | mongo-express <0.54.0（NVD CPE versionEndExcluding=0.54.0、GHSA <0.54.0 一致）；驗證前提衝突並列：CVSS PR:L（需低權限登入）與旁證一說未驗證可利用。 | 0.54.0 或以後（GHSA first_patched_version；旁證 Snyk 稱升級至 0.54.0 或更高）。 |
 | [CVE-2026-55802](../entries/2026/050000/CVE-2026-55802) 📄 | MinIO AIStor | 4.0 8.7 (MITRE CNA (NVD Secondary)) | MinIO AIStor >= RELEASE.2022-04-29T01-27-09Z, < RELEASE.2026-05-28T20-50-32Z（MSA 原文），前提為設定多於一個 OIDC provider；已封存開源 minio/minio 同受影響。 | RELEASE.2026-05-28T20-50-32Z 或以後（AIStor）；開源 minio/minio 無修復版（MSA 原文 will not receive a fix）。 |
+| [CVE-2026-160659](../entries/2026/160000/CVE-2026-160659) 📄 | RustFS | 4.0 8.7 (vulncheck.com); 3.1 7.7 (vulncheck.com) | RustFS 1.0.5 至 1.1.0-preview.1 以前，Console PDF 預覽（NVD 原文）。 | 1.1.0-preview.1 或以後（console 修 0.1.48）。 |

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1391)
+# Runtime / Framework / Browser (1406)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1391)
+### Runtime / Framework / Browser (1406)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1397,3 +1397,18 @@
 | [GHSA-fw8j-3rq5-xh67](../entries/ghsa/GHSA-fw8j-3rq5-xh67) 🦠 📄 | @rixxcodexyz/baileys (npm) | unknown | @rixxcodexyz/baileys = 7.3.1, = 7.3.2 | 無修復版 |
 | [GHSA-g87w-x76r-54vq](../entries/ghsa/GHSA-g87w-x76r-54vq) 🦠 📄 | @shvmkj/shipsy-child-canary (npm) | unknown | @shvmkj/shipsy-child-canary = 1.0.2 | 無修復版 |
 | [GHSA-gp39-w24w-j327](../entries/ghsa/GHSA-gp39-w24w-j327) 🦠 📄 | magpie-privacy-jp (npm) | unknown | magpie-privacy-jp = 0.1.0 | 無修復版 |
+| [CVE-2026-160656](../entries/2026/160000/CVE-2026-160656) 📄 | Dromara Warm-Flow | 4.0 8.6 (vulncheck.com); 3.1 8.0 (vulncheck.com) | Dromara Warm-Flow 1.8.6 至 2.1.2 以前，SpelHelper.parseExpression()（NVD 原文）。 | 2.1.2 或以後（release 2.1.2）。 |
+| [CVE-2026-160663](../entries/2026/160000/CVE-2026-160663) 📄 | Magic | 4.0 8.6 (vulncheck.com); 3.1 8.1 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160665](../entries/2026/160000/CVE-2026-160665) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160666](../entries/2026/160000/CVE-2026-160666) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 8.8 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160668](../entries/2026/160000/CVE-2026-160668) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160669](../entries/2026/160000/CVE-2026-160669) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160672](../entries/2026/160000/CVE-2026-160672) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 8.8 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160675](../entries/2026/160000/CVE-2026-160675) 📄 | Magic | 4.0 9.3 (vulncheck.com); 3.1 9.8 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160677](../entries/2026/160000/CVE-2026-160677) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160678](../entries/2026/160000/CVE-2026-160678) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160679](../entries/2026/160000/CVE-2026-160679) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160680](../entries/2026/160000/CVE-2026-160680) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160681](../entries/2026/160000/CVE-2026-160681) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160682](../entries/2026/160000/CVE-2026-160682) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-160684](../entries/2026/160000/CVE-2026-160684) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |

@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-28T01:43:52Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-28T02:45:35Z</updated>
+<entry><title>CVE-2026-160676 Magic Cloud MCP module</title><id>urn:cofflab:CVE-2026-160676</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160676"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-160654 Semantic Notes Vault MCP (obsidian-mcp-plugin)</title><id>urn:cofflab:CVE-2026-160654</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160654"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160625 Aegra-cli</title><id>urn:cofflab:CVE-2026-160625</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160625"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160207 Jarvis Registry</title><id>urn:cofflab:CVE-2026-160207</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160207"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-81735 UI-TARS-desktop @agent-infra MCP servers</title><id>urn:cofflab:CVE-2026-81735</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-81735"/><summary>KEV=False wild=True repro=Partial priority=P1</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2026-33309 Langflow</title><id>urn:cofflab:CVE-2026-33309</id><updated>2026-12-09T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-33309"/><summary>KEV=False wild=False repro=Full priority=P2</summary></entry>
 <entry><title>CVE-2026-22812 OpenCode</title><id>urn:cofflab:CVE-2026-22812</id><updated>2026-12-09T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-22812"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-144435 F5 AI Guardrails and F5 AI Red Team</title><id>urn:cofflab:CVE-2026-144435</id><updated>2026-12-09T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-144435"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2026-129817 Apache Submarine</title><id>urn:cofflab:CVE-2026-129817</id><updated>2026-12-09T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-129817"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
-<entry><title>CVE-2026-119706 InternLM LMDeploy</title><id>urn:cofflab:CVE-2026-119706</id><updated>2026-12-09T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-119706"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 </feed>

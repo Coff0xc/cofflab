@@ -1,8 +1,8 @@
-# AI / LLM（227）
+# AI / LLM（229）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (227)
+### AI / LLM (229)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -233,3 +233,5 @@
 | [CVE-2026-160393](../entries/2026/160000/CVE-2026-160393) 📄 | Sdcb Chats | 4.0 8.5 (vulncheck.com); 3.1 7.3 (vulncheck.com); 3.1 7.3 (GHSA) | Sdcb Chats before 1.17.1.811（NVD／GHSA／VulnCheck 一致，下限 inconclusive）。 | 1.17.1.811 或以後（release 2026-12-25）。 |
 | [CVE-2026-160625](../entries/2026/160000/CVE-2026-160625) 📄 | Aegra-cli | 4.0 8.7 (vulncheck.com); 3.1 8.3 (vulncheck.com) | Aegra-cli 0.14.1 以前，aegra dev 命令（NVD 原文）。 | 0.14.1 或以後（release v0.14.1，修補 commit 3f9128e417bd22ddbd5f19aec1b7f39b741bd586）。 |
 | [CVE-2026-160207](../entries/2026/160000/CVE-2026-160207) 📄 | Jarvis Registry | 4.0 8.4 (vulncheck.com); 3.1 8.5 (vulncheck.com) | Jarvis Registry asc0.3.0 至 asc0.6.0 以前，http_json_proxy()（NVD 原文）。 | asc0.6.0 或以後（release asc0.6.0，修補 commit 544e3b0b22b7340baba551120d77276df748de29）。 |
+| [CVE-2026-160654](../entries/2026/160000/CVE-2026-160654) 📄 | Semantic Notes Vault MCP (obsidian-mcp-plugin) | 4.0 8.5 (vulncheck.com); 3.1 7.8 (vulncheck.com) | Semantic Notes Vault MCP（obsidian-mcp-plugin）0.13.4 以前，ExpressionEvaluator.evaluate()（NVD 原文）。 | 0.13.4 或以後（release 0.13.4，修補 commit f0eefd87d7480e0410bd28f0b2e57b6cc3cdc81d）。 |
+| [CVE-2026-160676](../entries/2026/160000/CVE-2026-160676) 📄 | Magic Cloud MCP module | 4.0 8.6 (vulncheck.com); 3.1 8.1 (vulncheck.com) | Magic Cloud MCP module 1.0.1 以前，tools.hl（NVD 原文）。 | 1.0.1 或以後（修補 commit 182566ed38f636f085d61d168771dbc56a3239db，PR #6；NVD 未列 release 連結）。 |

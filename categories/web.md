@@ -1,8 +1,8 @@
-# Web / CMS (1054)
+# Web / CMS (1057)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1054)
+### Web / CMS (1057)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1060,3 +1060,6 @@
 | [CVE-2026-160325](../entries/2026/160000/CVE-2026-160325) 📄 | Easypanel | 4.0 8.6 (vuldb.com); 3.1 9.9 (vuldb.com); 2.0 9.0 (vuldb.com) | Easypanel up to 2.32.0（NVD 原文），tRPC 程序 services.wordpress.activatePlugin／createUser／optionAdd／installPlugin 之 name／roles／display_name／value 參數。 | 2.32.2 或以後（NVD 原文稱升級 2.32.2 可處理、affected 清單標 2.32.2 unaffected；實際修補 inconclusive，見 notes）。 |
 | [CVE-2026-160628](../entries/2026/160000/CVE-2026-160628) 📄 | pH7Builder | 4.0 8.6 (vulncheck.com); 3.1 8.1 (vulncheck.com) | pH7Builder 1.4.0 至 18.5.0 以前，VerificationCodeFormProcess（NVD 原文）。 | 18.5.0 或以後（release v18.5.0，修補 commit 61b3ff7cb623e7072d45de2103c54ea9811cd902 與 e80c009557409761b150c11749ad8dc639033b4c）。 |
 | [CVE-2026-160635](../entries/2026/160000/CVE-2026-160635) 📄 | facileManager | 4.0 8.7 (vulncheck.com); 3.1 8.8 (vulncheck.com) | facileManager 6.0.11 以前，fm_users::editUser()（NVD 原文）。 | 6.0.11 或以後（release v6.0.11-complete，修補 commit a60b9a7c381f928c02c4f9641f599a4a470ad7f5）。 |
+| [CVE-2026-160660](../entries/2026/160000/CVE-2026-160660) 📄 | Etherpad | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Etherpad 3.3.22 以前（Windows），sanitizeRoot()（NVD 原文）。 | 3.3.22 或以後（release v3.3.22，修補 commit 992200e370e71f69fe83cb17616688babf5a1633）。 |
+| [CVE-2026-160661](../entries/2026/160000/CVE-2026-160661) 📄 | TREK | 4.0 8.5 (vulncheck.com); 3.1 7.3 (vulncheck.com) | TREK 5.0.0 至 5.2.0 以前，email_self_asserted 回填遷移（NVD 原文）。 | 5.2.0 或以後（release v5.2.0，修補 commit 8fc9fe7945b7e3b8bf8d991893777d16ee21da60）。 |
+| [halo-halopsa-2026-halo2shell-unauthenticated-rce](../entries/misc/halo-halopsa-2026-halo2shell-unauthenticated-rce) 📄 | HaloPSA | unknown | HaloPSA 2.250.112（研究員測試版）；完整影響範圍廠商未公開（Huntress 原文）。 | 廠商 2026-12-28 00:03 UTC 稱原漏洞已修並驗證，其餘研究員發現仍在修補；未公開修復版號，託管實例維持下線。 |

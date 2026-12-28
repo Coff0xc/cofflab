@@ -1,8 +1,8 @@
-# OS / System / DevOps (685)
+# OS / System / DevOps (687)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (685)
+### OS / System / DevOps (687)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -691,3 +691,5 @@
 | [CVE-2026-160317](../entries/2026/160000/CVE-2026-160317) 📄 | Tektronix Series DPO | 4.0 10.0 (vuldb.com); 3.1 10.0 (vuldb.com); 2.0 10.0 (vuldb.com) | Tektronix Series DPO up to 2.24.4/2.26.13/2.28.19（NVD 原文），SetSFPAdapterInfo daemon 元件。 | 2.30.14（NVD 原文；廠商韌體頁 7 Series DPO non-Windows firmware v2.30.14）。 |
 | [CVE-2026-160320](../entries/2026/160000/CVE-2026-160320) 📄 | QiYou iYouInstaller | 4.0 9.3 (vuldb.com); 3.1 8.8 (vuldb.com); 2.0 6.8 (vuldb.com) | QiYou iYouInstaller 7.2.0.187（NVD 原文），核心模式驅動 JYWinRing0.sys 函式 sub_140001754，參數 PhysicalAddress/AlignNumer/AlignSize。 | 無修復版（NVD 原文：廠商稱目標於 2026-11-18 前完成修復並公佈修復版，公開材料未見修復版號）。 |
 | [CVE-2026-160639](../entries/2026/160000/CVE-2026-160639) 📄 | Radar | 4.0 9.4 (vulncheck.com); 3.1 9.0 (vulncheck.com) | Radar 1.4.4 至 1.21.5 以前，handleCAPIClusterConnect()（NVD 原文）。 | 1.21.5 或以後（release v1.21.5，修補 commit a45e34f8fcf4d3ab724ea99d5f70a59d88cb4ca8）。 |
+| [CVE-2026-160658](../entries/2026/160000/CVE-2026-160658) 📄 | PegaProx | 4.0 8.6 (vulncheck.com); 3.1 8.1 (vulncheck.com) | PegaProx 1.6.0 以前，update_vm_config_api() 與 cdrom 路由（NVD 原文）。 | 1.6.0 或以後（release v1.6.0，修補 commit 6c37b0cfc320c1d6ef52eb5ee6c5bb8f2abc4a3d）。 |
+| [CVE-2026-160662](../entries/2026/160000/CVE-2026-160662) 📄 | Atlantis | 4.0 8.6 (vulncheck.com); 3.1 7.2 (vulncheck.com) | Atlantis 0.30.0 至 0.50.0 以前，buildCommandString()（NVD 原文）。 | 0.50.0 或以後（release v0.50.0，修補 commit 1a3138a9611718d02a319909dbe0b7515ecc123a）。 |
