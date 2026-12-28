@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-rwvq-23wg-8q8j",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "assets-sync (npm)",
+  "affected": "assets-sync >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-rwvq-23wg-8q8j"
+  ],
+  "summary": "Malware in assets-sync (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
