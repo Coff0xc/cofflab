@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-v4qv-m699-hxxr",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "aster-img-bin (npm)",
+  "affected": "aster-img-bin >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-v4qv-m699-hxxr"
+  ],
+  "summary": "Malware in aster-img-bin (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
