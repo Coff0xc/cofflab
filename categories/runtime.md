@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1448)
+# Runtime / Framework / Browser (1475)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1448)
+### Runtime / Framework / Browser (1475)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1454,3 +1454,30 @@
 | [GHSA-v4qv-m699-hxxr](../entries/ghsa/GHSA-v4qv-m699-hxxr) 🦠 📄 | aster-img-bin (npm) | unknown | aster-img-bin >= 0 | 無修復版 |
 | [GHSA-v8r7-j9cp-3395](../entries/ghsa/GHSA-v8r7-j9cp-3395) 🦠 📄 | jsondbparser-v (npm) | unknown | jsondbparser-v >= 0 | 無修復版 |
 | [GHSA-w5gf-qpjj-f7v5](../entries/ghsa/GHSA-w5gf-qpjj-f7v5) 🦠 📄 | @ask123/idam-baileys (npm) | unknown | @ask123/idam-baileys >= 0 | 無修復版 |
+| [GHSA-36g4-jgvw-mpqh](../entries/ghsa/GHSA-36g4-jgvw-mpqh) 🦠 📄 | habibi-cloud-baileys (npm) | unknown | habibi-cloud-baileys >= 0 | 無修復版 |
+| [GHSA-4w6r-jfmq-59wv](../entries/ghsa/GHSA-4w6r-jfmq-59wv) 🦠 📄 | whatsvamd (npm) | unknown | whatsvamd >= 0 | 無修復版 |
+| [GHSA-62hv-qq32-633r](../entries/ghsa/GHSA-62hv-qq32-633r) 🦠 📄 | passport-platform (npm) | unknown | passport-platform >= 0 | 無修復版 |
+| [GHSA-63p2-2c5f-m4f5](../entries/ghsa/GHSA-63p2-2c5f-m4f5) 🦠 📄 | mywava (npm) | unknown | mywava >= 0 | 無修復版 |
+| [GHSA-76f4-c792-9wg7](../entries/ghsa/GHSA-76f4-c792-9wg7) 🦠 📄 | waapico (npm) | unknown | waapico >= 0 | 無修復版 |
+| [GHSA-7p5w-wx8g-cgwv](../entries/ghsa/GHSA-7p5w-wx8g-cgwv) 🦠 📄 | @id-verne/bb-browser (npm) | unknown | @id-verne/bb-browser = 2026.1225.122415 | 無修復版 |
+| [GHSA-8pmh-q86f-2qff](../entries/ghsa/GHSA-8pmh-q86f-2qff) 🦠 📄 | online-array (npm) | unknown | online-array >= 0 | 無修復版 |
+| [GHSA-8qq4-3wq8-fmhc](../entries/ghsa/GHSA-8qq4-3wq8-fmhc) 🦠 📄 | types_test (npm) | unknown | types_test >= 0 | 無修復版 |
+| [GHSA-9hj5-4c6h-ghcj](../entries/ghsa/GHSA-9hj5-4c6h-ghcj) 🦠 📄 | log-input (npm) | unknown | log-input >= 0 | 無修復版 |
+| [GHSA-c98c-766f-7wc3](../entries/ghsa/GHSA-c98c-766f-7wc3) 🦠 📄 | baileys-clean (npm) | unknown | baileys-clean >= 0 | 無修復版 |
+| [GHSA-cjw4-8x6v-rh38](../entries/ghsa/GHSA-cjw4-8x6v-rh38) 🦠 📄 | waapico_multidevice (npm) | unknown | waapico_multidevice >= 0 | 無修復版 |
+| [GHSA-cv92-x29h-v8cw](../entries/ghsa/GHSA-cv92-x29h-v8cw) 🦠 📄 | @habibicox10/zapo-id (npm) | unknown | @habibicox10/zapo-id >= 0 | 無修復版 |
+| [GHSA-cwx9-w44q-24rc](../entries/ghsa/GHSA-cwx9-w44q-24rc) 🦠 📄 | research-service-setup (npm) | unknown | research-service-setup >= 0 | 無修復版 |
+| [GHSA-f6vv-254j-7r22](../entries/ghsa/GHSA-f6vv-254j-7r22) 🦠 📄 | sonic-trading-lab (npm) | unknown | sonic-trading-lab >= 0 | 無修復版 |
+| [GHSA-fp7j-mr23-vqcm](../entries/ghsa/GHSA-fp7j-mr23-vqcm) 🦠 📄 | whatsvi (npm) | unknown | whatsvi >= 0 | 無修復版 |
+| [GHSA-g2xg-2h9w-hq98](../entries/ghsa/GHSA-g2xg-2h9w-hq98) 🦠 📄 | whatsva (npm) | unknown | whatsva >= 0 | 無修復版 |
+| [GHSA-g9jr-3vqc-78gf](../entries/ghsa/GHSA-g9jr-3vqc-78gf) 🦠 📄 | @sudotoptesting/bc-gist-ba4377 (npm) | unknown | @sudotoptesting/bc-gist-ba4377 >= 0 | 無修復版 |
+| [GHSA-gjp4-8c5q-9qcr](../entries/ghsa/GHSA-gjp4-8c5q-9qcr) 🦠 📄 | sandbox_mywava (npm) | unknown | sandbox_mywava >= 0 | 無修復版 |
+| [GHSA-h52g-gjr9-c8xq](../entries/ghsa/GHSA-h52g-gjr9-c8xq) 🦠 📄 | @rizzkezi/baileys (npm) | unknown | @rizzkezi/baileys >= 0 | 無修復版 |
+| [GHSA-hv48-m2p6-67w3](../entries/ghsa/GHSA-hv48-m2p6-67w3) 🦠 📄 | whatshay (npm) | unknown | whatshay >= 0 | 無修復版 |
+| [GHSA-r6h2-8jqq-6w24](../entries/ghsa/GHSA-r6h2-8jqq-6w24) 🦠 📄 | @whatsva/baileys-interactive-message (npm) | unknown | @whatsva/baileys-interactive-message >= 0 | 無修復版 |
+| [GHSA-r9h4-wjw8-phv5](../entries/ghsa/GHSA-r9h4-wjw8-phv5) 🦠 📄 | mywa_server (npm) | unknown | mywa_server >= 0 | 無修復版 |
+| [GHSA-vwx4-6v73-4c88](../entries/ghsa/GHSA-vwx4-6v73-4c88) 🦠 📄 | databse-json (npm) | unknown | databse-json >= 0 | 無修復版 |
+| [GHSA-vxhr-95mh-5pg8](../entries/ghsa/GHSA-vxhr-95mh-5pg8) 🦠 📄 | @mnemon-dev/mneko (npm) | unknown | @mnemon-dev/mneko = 1.0.0-win32-x64 | 無修復版 |
+| [GHSA-wqw9-49h8-vphv](../entries/ghsa/GHSA-wqw9-49h8-vphv) 🦠 📄 | habibih-bailys (npm) | unknown | habibih-bailys >= 0 | 無修復版 |
+| [GHSA-x33c-cgxh-95c6](../entries/ghsa/GHSA-x33c-cgxh-95c6) 🦠 📄 | health-check-nodejs (npm) | unknown | health-check-nodejs >= 0 | 無修復版 |
+| [GHSA-x3h9-jhp8-8wx3](../entries/ghsa/GHSA-x3h9-jhp8-8wx3) 🦠 📄 | habibi-codex-baileys (npm) | unknown | habibi-codex-baileys >= 0 | 無修復版 |

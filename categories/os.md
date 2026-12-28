@@ -1,8 +1,8 @@
-# OS / System / DevOps (694)
+# OS / System / DevOps (696)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (694)
+### OS / System / DevOps (696)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -700,3 +700,5 @@
 | [CVE-2026-160873](../entries/2026/160000/CVE-2026-160873) 📄 | PCLink | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | PCLink 5.2.1 之前版本。 | 5.2.1。 |
 | [CVE-2026-161178](../entries/2026/160000/CVE-2026-161178) 📄 | Arkeep | 3.1 9.9 (GHSA) | Arkeep 0.6.0 之前版本。 | 0.6.0（伺服器與全部 agent 均須升級）。 |
 | [CVE-2026-161180](../entries/2026/160000/CVE-2026-161180) 📄 | Borg Backup Server | 3.1 9.9 (GHSA) | Borg Backup Server 2.94.1 之前版本。 | 2.94.1。 |
+| [CVE-2026-120029](../entries/2026/120000/CVE-2026-120029) 📄 | Zephyr RTOS | 3.1 8.8 (Zephyr Project) | Zephyr v4.5.0 起 header-only ring buffer（未啟用 CONFIG_RING_BUFFER_LARGE 時索引為 16 位元）、CONFIG_USERSPACE 系統。 | 修復提交 587cf2d64f666b55da5a2f1a714c8183d85e55e9（verifier 拒絕超過 RING_BUFFER_MAX_SIZE 之 buffer_size），修復版本 NVD 記錄未載。 |
+| [CVE-2026-160357](../entries/2026/160000/CVE-2026-160357) 📄 | Hitachi Content Platform (HCP) | 4.0 9.3 (Hitachi Vantara) | Hitachi Content Platform（HCP）metadata query（MQE Search）介面，NVD 記錄未載受影響版本範圍。 | NVD 記錄未載修復版本，依廠商通告為準。 |
