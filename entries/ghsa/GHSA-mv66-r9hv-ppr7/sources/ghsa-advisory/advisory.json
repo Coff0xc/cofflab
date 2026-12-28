@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-mv66-r9hv-ppr7",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "refreshlibse (npm)",
+  "affected": "refreshlibse >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-mv66-r9hv-ppr7"
+  ],
+  "summary": "Malware in refreshlibse (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
