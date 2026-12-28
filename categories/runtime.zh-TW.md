@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1475）
+# 運行環境 / 框架 / 瀏覽器（1478）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1475)
+### 運行環境 / 框架 / 瀏覽器 (1478)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1481,3 +1481,6 @@
 | [GHSA-wqw9-49h8-vphv](../entries/ghsa/GHSA-wqw9-49h8-vphv) 🦠 📄 | habibih-bailys (npm) | unknown | habibih-bailys >= 0 | 無修復版 |
 | [GHSA-x33c-cgxh-95c6](../entries/ghsa/GHSA-x33c-cgxh-95c6) 🦠 📄 | health-check-nodejs (npm) | unknown | health-check-nodejs >= 0 | 無修復版 |
 | [GHSA-x3h9-jhp8-8wx3](../entries/ghsa/GHSA-x3h9-jhp8-8wx3) 🦠 📄 | habibi-codex-baileys (npm) | unknown | habibi-codex-baileys >= 0 | 無修復版 |
+| [GHSA-75j8-c65p-5pv2](../entries/ghsa/GHSA-75j8-c65p-5pv2) 🦠 📄 | ebay-order-management-python-sdk (PyPI) | unknown | ebay-order-management-python-sdk = 0.0.1 | 無修復版 |
+| [GHSA-c3gg-r7hp-8r7x](../entries/ghsa/GHSA-c3gg-r7hp-8r7x) 🦠 📄 | fast-http-proxy (npm) | unknown | fast-http-proxy >= 0 | 無修復版 |
+| [GHSA-rwvq-23wg-8q8j](../entries/ghsa/GHSA-rwvq-23wg-8q8j) 🦠 📄 | assets-sync (npm) | unknown | assets-sync >= 0 | 無修復版 |
