@@ -1,16 +1,16 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T22:46:12Z",
+  "generated": "2026-12-28T23:47:00Z",
   "kev_catalog_version": "2026.12.28",
-  "entries": 4721,
+  "entries": 4723,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1870,
     "kev_population": 1870,
     "kev_missing_dates": 0,
-    "wild_reported_to_ingested_median_days": 16.0,
-    "wild_reported_to_ingested_n": 180,
-    "wild_population": 1837,
+    "wild_reported_to_ingested_median_days": 16,
+    "wild_reported_to_ingested_n": 181,
+    "wild_population": 1838,
     "wild_missing_dates": 1657
   },
   "items": [
@@ -279147,6 +279147,201 @@
       ],
       "priority": "P3",
       "rationale": "CVSS 8.5 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-158422",
+      "product": {
+        "en": "Deco W8100",
+        "zh-TW": "Deco W8100"
+      },
+      "score": "4.0 8.5 (TP-Link（CNA）)",
+      "affected": "Deco W8100 V1.6，1.8.5 Build 26101513 之前版本",
+      "fixed": "升級至 1.8.5 Build 26101513 或更新韌體（TP-Link FAQ 5453）。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H",
+          "source": "TP-Link（CNA）"
+        }
+      ],
+      "cwe": [
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/150000/CVE-2026-158422",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "tp-link-deco-w8100-ipv6-firewall-command-injection-158422",
+          "upstream": "https://www.tp-link.com/us/support/faq/5453/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.8.5"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.5,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "source": "TP-Link（CNA）",
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.5 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-160790",
+      "product": {
+        "en": "MikoPBX",
+        "zh-TW": "MikoPBX"
+      },
+      "score": "4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck)",
+      "affected": "MikoPBX 2026.11.1 及之前版本",
+      "fixed": "含上游修復提交 8ff1d52a（2026-12-23）之版本；NVD 未載發行版號。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild",
+        "path-traversal"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-160790",
+      "mitigation": {
+        "patch": "升級至含上游修復提交 8ff1d52a1d2933dcf8b398dde0bebe9899b910fe（2026-12-23）之 MikoPBX 版本；NVD 與 VulnCheck 通告未載含修復之發行版號，升級前向廠商確認版號，勿停留在 2026.11.1 及之前版本。",
+        "workaround": "未升級前將 MikoPBX 管理與 API 介面（尤其 /pbxcore/api/cdr/v2/playback）限制為僅可信內網／VPN 存取，封鎖網際網路入站；無法限制時以反向代理／WAF 封鎖該端點的未認證請求。",
+        "detection": "Web／nginx 日誌查未認證請求 /pbxcore/api/cdr/v2/playback 且 view 參數含 ../、編碼穿越序列或指向 /etc/passwd、mikopbx.db 等非媒體檔案；查 mikopbx.db 與 SIP 憑證是否遭異常讀取，發現跡象自乾淨機器輪換全部 SIP 中繼與分機憑證及管理員密碼。VulnCheck Canary 2026-12-19 起觀測到利用證據（NVD 原文），無公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-19",
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-advisory-160790",
+          "upstream": "https://www.vulncheck.com/advisories/mikopbx-2026.11.1-unauthenticated-path-traversal-via-cdr-v2-playback-endpoint",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "2026.11.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.7,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N"
+        },
+        {
+          "version": "3.1",
+          "score": 7.5,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 8.7 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

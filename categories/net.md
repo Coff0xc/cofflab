@@ -1,8 +1,8 @@
-# Network & Security (1132)
+# Network & Security (1134)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1132)
+### Network & Security (1134)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1138,3 +1138,5 @@
 | [CVE-2026-155261](../entries/2026/150000/CVE-2026-155261) 🔥 📄 | Rocket Terminal Emulator (RTE Web) | 3.1 7.2 (NVD); 4.0 6.9 (NVD) | Rocket Terminal Emulator Web Edition（RTE Web）全部 10.* 版本；經 WDM 管理的 RTE Desktop 部署亦受影響（廠商口徑）。 | RTE Web 10.3.1.5；WDM 同步升級 10.3.1.5，RTE Desktop 無需升級（廠商 2026-12-22 更新）。 |
 | [CVE-2026-160785](../entries/2026/160000/CVE-2026-160785) 📄 | DStarRepeater | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | DStarRepeater 提交 0a6760d 之前版本。 | 提交 0a6760d 起。 |
 | [CVE-2026-158185](../entries/2026/150000/CVE-2026-158185) 📄 | Deco X50-5G | 4.0 8.5 (TP-Link（CNA）) | Deco X50-5G v1.0（ISP profile 升級功能） | NVD 記錄未載修復韌體版號，依 TP-Link 韌體下載頁與 FAQ 5452 為準。 |
+| [CVE-2026-158422](../entries/2026/150000/CVE-2026-158422) 📄 | Deco W8100 | 4.0 8.5 (TP-Link（CNA）) | Deco W8100 V1.6，1.8.5 Build 26101513 之前版本 | 升級至 1.8.5 Build 26101513 或更新韌體（TP-Link FAQ 5453）。 |
+| [CVE-2026-160790](../entries/2026/160000/CVE-2026-160790) 🔥 📄 | MikoPBX | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | MikoPBX 2026.11.1 及之前版本 | 含上游修復提交 8ff1d52a（2026-12-23）之版本；NVD 未載發行版號。 |
