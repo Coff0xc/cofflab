@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-xw96-j9w7-3592",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@shvmkj/shipsy-parent-canary (npm)",
+  "affected": "@shvmkj/shipsy-parent-canary >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-xw96-j9w7-3592"
+  ],
+  "summary": "Malware in @shvmkj/shipsy-parent-canary (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
