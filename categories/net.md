@@ -1,8 +1,8 @@
-# Network & Security (1112)
+# Network & Security (1113)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1112)
+### Network & Security (1113)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1118,3 +1118,4 @@
 | [CVE-2026-160651](../entries/2026/160000/CVE-2026-160651) 📄 | sshpiper | 4.0 10.0 (vulncheck.com); 3.1 10.0 (vulncheck.com) | sshpiper 1.6.4 以前，kubernetes 與 yaml 外掛（NVD 原文）。 | 1.6.4 或以後（release v1.6.4，修補 commit e23b80e0001d7cba031dbb84030812e10b845c5f）。 |
 | [CVE-2026-160653](../entries/2026/160000/CVE-2026-160653) 📄 | go-libp2p | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | go-libp2p 0.42.0 至 0.54.0 以前，WebTransport listener httpHandler（NVD 原文）。 | 0.54.0 或以後（release v0.54.0）。 |
 | [CVE-2026-160657](../entries/2026/160000/CVE-2026-160657) 📄 | Papercut SMTP | 4.0 9.3 (vulncheck.com); 3.1 9.8 (vulncheck.com) | Papercut SMTP 8.0.0 至 8.1.1 以前，PUT /api/rules 處理器（NVD 原文）。 | 8.1.1 或以後（release 8.1.1，修補 commit d5436cc09368276dbc7a0ee1edb2af97179bbf9a）。 |
+| [CVE-2026-160487](../entries/2026/160000/CVE-2026-160487) 📄 | TRENDnet TEW-632BRP | 3.1 10.0 (vuldb.com); 4.0 9.3 (vuldb.com); 2.0 10.0 (vuldb.com) | TRENDnet TEW-632BRP 1.10B32，/sbin/httpd httpd_main 之 HNAP Handler（NVD 原文）。 | 無修復版：廠商確認產品自 2012 年起終止支援、不計劃修復（NVD 原文）。 |

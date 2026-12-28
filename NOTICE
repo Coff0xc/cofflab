@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4573 entries, 4664 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4574 entries, 4665 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9038,6 +9038,9 @@ CVE-2026-160464
 CVE-2026-160465
   sources/glinet-dns-sethandler-command-injection-160465  license unknown
                                 https://vuldb.com/vuln/465791
+CVE-2026-160487
+  sources/trendnet-tew632brp-hnap-missing-auth-160487  license unknown
+                                https://vuldb.com/vuln/465801
 CVE-2026-160550
   sources/conquest-dicom-ladle-path-traversal-160550  license unknown
                                 https://www.vulncheck.com/advisories/conquest-dicom-server-before-1.5-0h-path-traversal-via-ladle-webserver-routes
