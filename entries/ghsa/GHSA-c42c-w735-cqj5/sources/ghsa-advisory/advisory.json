@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-c42c-w735-cqj5",
+  "published": "2026-12-28",
+  "vendor": "PyPI",
+  "product": "ya-dlsc0rd (PyPI)",
+  "affected": "ya-dlsc0rd = 0.1.0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-c42c-w735-cqj5"
+  ],
+  "summary": "Malware in ya-dlsc0rd (PyPI), = 0.1.0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
