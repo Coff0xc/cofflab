@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-g2xg-2h9w-hq98",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "whatsva (npm)",
+  "affected": "whatsva >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-g2xg-2h9w-hq98"
+  ],
+  "summary": "Malware in whatsva (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
