@@ -1,8 +1,8 @@
-# 網路與安全（1113）
+# 網路與安全（1114）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1113)
+### 網路與安全 (1114)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1119,3 +1119,4 @@
 | [CVE-2026-160653](../entries/2026/160000/CVE-2026-160653) 📄 | go-libp2p | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | go-libp2p 0.42.0 至 0.54.0 以前，WebTransport listener httpHandler（NVD 原文）。 | 0.54.0 或以後（release v0.54.0）。 |
 | [CVE-2026-160657](../entries/2026/160000/CVE-2026-160657) 📄 | Papercut SMTP | 4.0 9.3 (vulncheck.com); 3.1 9.8 (vulncheck.com) | Papercut SMTP 8.0.0 至 8.1.1 以前，PUT /api/rules 處理器（NVD 原文）。 | 8.1.1 或以後（release 8.1.1，修補 commit d5436cc09368276dbc7a0ee1edb2af97179bbf9a）。 |
 | [CVE-2026-160487](../entries/2026/160000/CVE-2026-160487) 📄 | TRENDnet TEW-632BRP | 3.1 10.0 (vuldb.com); 4.0 9.3 (vuldb.com); 2.0 10.0 (vuldb.com) | TRENDnet TEW-632BRP 1.10B32，/sbin/httpd httpd_main 之 HNAP Handler（NVD 原文）。 | 無修復版：廠商確認產品自 2012 年起終止支援、不計劃修復（NVD 原文）。 |
+| [CVE-2026-86559](../entries/2026/080000/CVE-2026-86559) 📄 | ZTE ZXSCP | 3.1 8.8 (psirt@zte.com.cn) | ZTE ZXSCP 1.0（NVD 原文）。 | 公開材料未載明修復版本（NVD 記錄未給，廠商公告頁面無可擷取文字，未編造）。 |

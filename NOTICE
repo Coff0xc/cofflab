@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4574 entries, 4665 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4580 entries, 4671 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8921,6 +8921,9 @@ CVE-2026-158545
 CVE-2026-158813
   sources/advisory              license unknown
                                 https://github.com/milvus-io/milvus/security/advisories/GHSA-v48h-wg8v-4qxq
+CVE-2026-158844
+  sources/jvn-growi-missing-authorization-158844  license unknown
+                                https://jvn.jp/en/vu/JVNVU91629745/
 CVE-2026-158987
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-qrmm-8c25-5x6w
@@ -9182,6 +9185,18 @@ CVE-2026-160682
 CVE-2026-160684
   sources/magic-yield-infinite-loop-160684  license unknown
                                 https://www.vulncheck.com/advisories/magic-before-24.5.19-denial-of-service-via-self-referencing-yield-expression
+CVE-2026-160687
+  sources/ggodpl-geode-poll-throttling-160687  license unknown
+                                https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/07-ineffective-poll-throttling.md
+CVE-2026-160690
+  sources/ggodpl-geode-token-audience-160690  license unknown
+                                https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/01-github-token-audience.md
+CVE-2026-160691
+  sources/ggodpl-geode-repo-token-owner-160691  license unknown
+                                https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/02-repo-token-owner-fallback.md
+CVE-2026-160692
+  sources/ggodpl-geode-ip-login-attempt-160692  license unknown
+                                https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/03-ip-bound-login-attempts.md
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
@@ -11090,6 +11105,9 @@ CVE-2026-86378
 CVE-2026-86400
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-86400
+CVE-2026-86559
+  sources/zte-zxscp-unauthenticated-interface-86559  license unknown
+                                https://support.zte.com.cn/zte-iccp-isupport-webui/bulletin/detail/253061713738878987
 CVE-2026-86567
   sources/nvd-record            license unknown
                                 https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2026-86567
