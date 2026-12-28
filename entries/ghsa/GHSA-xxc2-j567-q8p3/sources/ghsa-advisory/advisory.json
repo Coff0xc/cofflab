@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-xxc2-j567-q8p3",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@ahmedsamir1zzx/ffmpeg-installer (npm)",
+  "affected": "@ahmedsamir1zzx/ffmpeg-installer >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-xxc2-j567-q8p3"
+  ],
+  "summary": "Malware in @ahmedsamir1zzx/ffmpeg-installer (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
