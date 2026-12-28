@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1435）
+# 運行環境 / 框架 / 瀏覽器（1448）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1435)
+### 運行環境 / 框架 / 瀏覽器 (1448)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1441,3 +1441,16 @@
 | [GHSA-jfc4-j2x7-vh65](../entries/ghsa/GHSA-jfc4-j2x7-vh65) 🦠 📄 | ai-persona-sdk (npm) | unknown | ai-persona-sdk >= 0 | 無修復版 |
 | [GHSA-mx68-qr6f-jqf5](../entries/ghsa/GHSA-mx68-qr6f-jqf5) 🦠 📄 | @xyora/baileys (npm) | unknown | @xyora/baileys = 3.4.1 | 無修復版 |
 | [GHSA-x832-rjvw-chvj](../entries/ghsa/GHSA-x832-rjvw-chvj) 🦠 📄 | apmixbot (npm) | unknown | apmixbot = 1.0.1 | 無修復版 |
+| [CVE-2026-161201](../entries/2026/160000/CVE-2026-161201) 📄 | SmallVec | 4.0 8.6 (GHSA) | SmallVec 2.0.0-beta.5。 | 2.0.0-rc.1。 |
+| [GHSA-6957-87p5-73c7](../entries/ghsa/GHSA-6957-87p5-73c7) 🦠 📄 | @ask123/idam-probe-j17 (npm) | unknown | @ask123/idam-probe-j17 >= 0 | 無修復版 |
+| [GHSA-6rg2-p972-fw95](../entries/ghsa/GHSA-6rg2-p972-fw95) 🦠 📄 | refreshlibset (npm) | unknown | refreshlibset >= 0 | 無修復版 |
+| [GHSA-94rq-wwwq-q73q](../entries/ghsa/GHSA-94rq-wwwq-q73q) 🦠 📄 | aster-img-config (npm) | unknown | aster-img-config >= 0 | 無修復版 |
+| [GHSA-94w5-93f9-6jg5](../entries/ghsa/GHSA-94w5-93f9-6jg5) 🦠 📄 | asset-sync-rules (npm) | unknown | asset-sync-rules >= 0 | 無修復版 |
+| [GHSA-986q-2346-4qjv](../entries/ghsa/GHSA-986q-2346-4qjv) 🦠 📄 | aster-img (npm) | unknown | aster-img >= 0 | 無修復版 |
+| [GHSA-g32p-gv34-r6vc](../entries/ghsa/GHSA-g32p-gv34-r6vc) 🦠 📄 | jsondatabase-v (npm) | unknown | jsondatabase-v >= 0 | 無修復版 |
+| [GHSA-mv66-r9hv-ppr7](../entries/ghsa/GHSA-mv66-r9hv-ppr7) 🦠 📄 | refreshlibse (npm) | unknown | refreshlibse >= 0 | 無修復版 |
+| [GHSA-pr37-37x8-76xv](../entries/ghsa/GHSA-pr37-37x8-76xv) 🦠 📄 | jsondb-v (npm) | unknown | jsondb-v >= 0 | 無修復版 |
+| [GHSA-q4rr-2493-3g75](../entries/ghsa/GHSA-q4rr-2493-3g75) 🦠 📄 | @zervonexdev/baileys (npm) | unknown | @zervonexdev/baileys >= 0 | 無修復版 |
+| [GHSA-v4qv-m699-hxxr](../entries/ghsa/GHSA-v4qv-m699-hxxr) 🦠 📄 | aster-img-bin (npm) | unknown | aster-img-bin >= 0 | 無修復版 |
+| [GHSA-v8r7-j9cp-3395](../entries/ghsa/GHSA-v8r7-j9cp-3395) 🦠 📄 | jsondbparser-v (npm) | unknown | jsondbparser-v >= 0 | 無修復版 |
+| [GHSA-w5gf-qpjj-f7v5](../entries/ghsa/GHSA-w5gf-qpjj-f7v5) 🦠 📄 | @ask123/idam-baileys (npm) | unknown | @ask123/idam-baileys >= 0 | 無修復版 |

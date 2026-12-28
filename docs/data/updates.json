@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T18:48:01Z",
+  "generated": "2026-12-28T19:52:54Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -10718,7 +10718,23 @@
         "GHSA-x832-rjvw-chvj",
         "CVE-2026-161175",
         "CVE-2026-161178",
-        "CVE-2026-161180"
+        "CVE-2026-161180",
+        "CVE-2026-161201",
+        "GHSA-6957-87p5-73c7",
+        "GHSA-6rg2-p972-fw95",
+        "GHSA-94rq-wwwq-q73q",
+        "GHSA-94w5-93f9-6jg5",
+        "GHSA-986q-2346-4qjv",
+        "GHSA-g32p-gv34-r6vc",
+        "GHSA-mv66-r9hv-ppr7",
+        "GHSA-pr37-37x8-76xv",
+        "GHSA-q4rr-2493-3g75",
+        "GHSA-v4qv-m699-hxxr",
+        "GHSA-v8r7-j9cp-3395",
+        "GHSA-w5gf-qpjj-f7v5",
+        "CVE-2026-161190",
+        "CVE-2026-152654",
+        "CVE-2026-155261"
       ],
       "state_flipped": [
         {
@@ -10726,9 +10742,19 @@
           "fields": [
             "in_the_wild"
           ]
+        },
+        {
+          "id": "CVE-2026-139968",
+          "fields": [
+            "kev"
+          ]
         }
       ],
-      "new_kev": []
+      "new_kev": [
+        "CVE-2026-139968",
+        "CVE-2026-152654",
+        "CVE-2026-155261"
+      ]
     }
   ]
 }

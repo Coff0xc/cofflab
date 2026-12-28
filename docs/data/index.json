@@ -1,28 +1,28 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T18:48:01Z",
-  "kev_catalog_version": "2026.12.23",
+  "generated": "2026-12-28T19:52:54Z",
+  "kev_catalog_version": "2026.12.28",
   "base_url": "https://coff0xc.github.io/cofflab/data/",
   "slices": {
     "catalog.slim.json": {
       "url": "https://coff0xc.github.io/cofflab/data/catalog.slim.json",
-      "entries": 4665,
-      "bytes": 1851175
+      "entries": 4681,
+      "bytes": 1857807
     },
     "kev.json": {
       "url": "https://coff0xc.github.io/cofflab/data/kev.json",
-      "entries": 1867,
-      "bytes": 5540565
+      "entries": 1870,
+      "bytes": 5549256
     },
     "wild.json": {
       "url": "https://coff0xc.github.io/cofflab/data/wild.json",
-      "entries": 1835,
-      "bytes": 5440569
+      "entries": 1837,
+      "bytes": 5445872
     },
     "category-web.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-web.json",
       "entries": 1089,
-      "bytes": 427329
+      "bytes": 427328
     },
     "category-ai.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-ai.json",
@@ -31,18 +31,18 @@
     },
     "category-net.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-net.json",
-      "entries": 1128,
-      "bytes": 430434
+      "entries": 1130,
+      "bytes": 431210
     },
     "category-runtime.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-runtime.json",
-      "entries": 1435,
-      "bytes": 608448
+      "entries": 1448,
+      "bytes": 613924
     },
     "category-db.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-db.json",
-      "entries": 85,
-      "bytes": 33117
+      "entries": 86,
+      "bytes": 33498
     },
     "category-os.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-os.json",
@@ -62,17 +62,17 @@
     "updates.json": {
       "url": "https://coff0xc.github.io/cofflab/data/updates.json",
       "entries": null,
-      "bytes": 236318
+      "bytes": 236993
     },
     "osv.json": {
       "url": "https://coff0xc.github.io/cofflab/data/osv.json",
-      "entries": 890,
-      "bytes": 550691
+      "entries": 902,
+      "bytes": 555950
     },
     "feed.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed.atom",
       "entries": null,
-      "bytes": 27175
+      "bytes": 27442
     },
     "feed-web.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-web.atom",
@@ -87,17 +87,17 @@
     "feed-net.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-net.atom",
       "entries": null,
-      "bytes": 27168
+      "bytes": 27135
     },
     "feed-runtime.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-runtime.atom",
       "entries": null,
-      "bytes": 27546
+      "bytes": 27854
     },
     "feed-db.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-db.atom",
       "entries": null,
-      "bytes": 22789
+      "bytes": 23054
     },
     "feed-os.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-os.atom",
@@ -106,7 +106,7 @@
     },
     "stats.json": {
       "url": "https://coff0xc.github.io/cofflab/data/stats.json",
-      "entries": 4665,
+      "entries": 4681,
       "bytes": 3741
     },
     "badge-entries.json": {
@@ -134,16 +134,16 @@
     },
     "evidence-high-value.json": {
       "url": "https://coff0xc.github.io/cofflab/data/evidence-high-value.json",
-      "entries": 41,
-      "bytes": 35249,
+      "entries": 44,
+      "bytes": 37970,
       "status": "experimental",
       "data_revision": "evidence-high-value-r1-2026-12-24",
       "note": "Experimental pilot slice; not a basis for automatic determination."
     },
     "remediation-pilot.json": {
       "url": "https://coff0xc.github.io/cofflab/data/remediation-pilot.json",
-      "entries": 2160,
-      "bytes": 5051537,
+      "entries": 2162,
+      "bytes": 5056504,
       "status": "experimental",
       "data_revision": "remediation-r4-2026-12-25",
       "note": "Experimental pilot slice; not a basis for automatic determination."

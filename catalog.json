@@ -1,17 +1,17 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T18:48:01Z",
-  "kev_catalog_version": "2026.12.23",
-  "entries": 4665,
+  "generated": "2026-12-28T19:52:54Z",
+  "kev_catalog_version": "2026.12.28",
+  "entries": 4681,
   "timeline_metrics": {
-    "kev_disclosed_to_added_median_days": 2,
-    "kev_disclosed_to_added_n": 1867,
-    "kev_population": 1867,
+    "kev_disclosed_to_added_median_days": 2.0,
+    "kev_disclosed_to_added_n": 1870,
+    "kev_population": 1870,
     "kev_missing_dates": 0,
-    "wild_reported_to_ingested_median_days": 16,
-    "wild_reported_to_ingested_n": 179,
-    "wild_population": 1835,
-    "wild_missing_dates": 1656
+    "wild_reported_to_ingested_median_days": 16.0,
+    "wild_reported_to_ingested_n": 180,
+    "wild_population": 1837,
+    "wild_missing_dates": 1657
   },
   "items": [
     {
@@ -102698,7 +102698,7 @@
       "review_executed": false,
       "repro": "Partial",
       "verified": false,
-      "kev": false,
+      "kev": true,
       "in_the_wild": true,
       "malware": false,
       "code_available": false,
@@ -102709,6 +102709,7 @@
       },
       "tags": [
         "web",
+        "kev",
         "in-the-wild",
         "rce"
       ],
@@ -102723,8 +102724,8 @@
       "updated": "2026-12-28",
       "timeline": {
         "disclosed": "2026-12-23",
-        "kev_added": null,
-        "kev_due": null,
+        "kev_added": "2026-12-28",
+        "kev_due": "2026-12-31",
         "wild_first_reported": "2026-12-24",
         "patch_available": null,
         "ingested": "2026-12-26"
@@ -102765,8 +102766,8 @@
           "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
         }
       ],
-      "priority": "P1",
-      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "priority": "P0",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -278647,6 +278648,184 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2026-152654",
+      "product": {
+        "en": "SonicWall SMA1000 Appliances",
+        "zh-TW": "SonicWall SMA1000 Appliances"
+      },
+      "score": "3.1 9.8 (NVD)",
+      "affected": "SonicWall SMA 1000 Series 韌體 12.4.x（含 12.4.3-03670 platform-hotfix 與更早 12.4.*）；廠商明載 6210／7210／8200v 的 12.5.0-03082（platform-hotfix）與更早 12.5.* 不受影響。",
+      "fixed": "廠商通告 SNWLID-2026-0024 所載修復韌體（通告擷取文字未載確切版號，缺口保留未猜）。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-288"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/150000/CVE-2026-152654",
+      "mitigation": {
+        "patch": "依 SonicWall 通告 SNWLID-2026-0024 立即升級至通告所載修復韌體（12.4.3-03670 與更早 12.4.* 均須升級）；CISA KEV 整改期限 2026-12-31。",
+        "workaround": "未升級前以上游防火牆／ACL 僅允許信任管理網路連管理介面 TCP 8443、管理介面不得自網際網路可達；上游封鎖入站 SSH TCP 22 或僅允許特定管理員位址，不依賴設備自身 SSH 設定（攻擊者可改）。",
+        "detection": "查設備與集中日誌：管理網路外位址的管理 API 請求（尤其無對應管理員登入卻成功）、非預期設定匯出、非管理員所為 SSH 設定／允許清單變更、SSH authorized keys 未知項目、陌生位址 SSH 登入（尤其 root）、新增或變更帳號／排程／啟動腳本（廠商 IOC 原文）。"
+      },
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": "2026-12-28",
+        "kev_due": "2026-12-31",
+        "wild_first_reported": "2026-12-17",
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "sonicwall-sma1000-management-api-auth-bypass-152654",
+          "upstream": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-155261",
+      "product": {
+        "en": "Rocket Terminal Emulator (RTE Web)",
+        "zh-TW": "Rocket Terminal Emulator (RTE Web)"
+      },
+      "score": "3.1 7.2 (NVD); 4.0 6.9 (NVD)",
+      "affected": "Rocket Terminal Emulator Web Edition（RTE Web）全部 10.* 版本；經 WDM 管理的 RTE Desktop 部署亦受影響（廠商口徑）。",
+      "fixed": "RTE Web 10.3.1.5；WDM 同步升級 10.3.1.5，RTE Desktop 無需升級（廠商 2026-12-22 更新）。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+          "source": "NVD"
+        },
+        {
+          "version": "4.0",
+          "score": 6.9,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "NVD"
+        }
+      ],
+      "cwe": [
+        "CWE-306",
+        "CWE-441"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": true,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "kev",
+        "in-the-wild",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/150000/CVE-2026-155261",
+      "mitigation": {
+        "patch": "升級 RTE Web 至 10.3.1.5（WDM 管理者同步升級 WDM 10.3.1.5，RTE Desktop 無需升級）；CISA KEV 整改期限 2026-12-31。",
+        "workaround": "未升級前依廠商知識庫緩解步驟處置（原文在 my.rocketsoftware.com 登入後知識庫，本輪未直讀、缺口保留）；無論是否已升級，更換 RTE Web／WDM 工作階段內儲存的大型主機憑證。",
+        "detection": "查存取與網路日誌異常活動（廠商明載）；盤點仍在 10.3.1.5 之前且可自不可信網路觸及的 RTE Web／WDM 實例，未見廠商公開 IOC。"
+      },
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": "2026-12-28",
+        "kev_due": "2026-12-31",
+        "wild_first_reported": null,
+        "patch_available": "2026-12-22",
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "rocket-rte-web-websocket-tcp-proxy-155261",
+          "upstream": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 7.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.2,
+          "source": "NVD",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+        },
+        {
+          "version": "4.0",
+          "score": 6.9,
+          "source": "NVD",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "CISA KEV listed; confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -418861,6 +419040,971 @@
       "env_ref": "apmixbot-npm"
     },
     {
+      "id": "CVE-2026-161201",
+      "product": {
+        "en": "SmallVec",
+        "zh-TW": "SmallVec"
+      },
+      "score": "4.0 8.6 (GHSA)",
+      "affected": "SmallVec 2.0.0-beta.5。",
+      "fixed": "2.0.0-rc.1。",
+      "category": "runtime",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-415",
+        "CWE-416"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-161201",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "smallvec-cow-owned-double-free-161201",
+          "upstream": "https://github.com/smallvec/smallvec/security/advisories/GHSA-q7pr-3hx6-cgc4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "source": "GHSA",
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "smallvec"
+    },
+    {
+      "id": "GHSA-6957-87p5-73c7",
+      "product": {
+        "en": "@ask123/idam-probe-j17 (npm)",
+        "zh-TW": "@ask123/idam-probe-j17 (npm)"
+      },
+      "score": "unknown",
+      "affected": "@ask123/idam-probe-j17 >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-6957-87p5-73c7",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@ask123/idam-probe-j17"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-6957-87p5-73c7",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ask123-idam-probe-j17-npm"
+    },
+    {
+      "id": "GHSA-6rg2-p972-fw95",
+      "product": {
+        "en": "refreshlibset (npm)",
+        "zh-TW": "refreshlibset (npm)"
+      },
+      "score": "unknown",
+      "affected": "refreshlibset >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-6rg2-p972-fw95",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/refreshlibset"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-6rg2-p972-fw95",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "refreshlibset-npm"
+    },
+    {
+      "id": "GHSA-94rq-wwwq-q73q",
+      "product": {
+        "en": "aster-img-config (npm)",
+        "zh-TW": "aster-img-config (npm)"
+      },
+      "score": "unknown",
+      "affected": "aster-img-config >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-94rq-wwwq-q73q",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/aster-img-config"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-94rq-wwwq-q73q",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "aster-img-config-npm"
+    },
+    {
+      "id": "GHSA-94w5-93f9-6jg5",
+      "product": {
+        "en": "asset-sync-rules (npm)",
+        "zh-TW": "asset-sync-rules (npm)"
+      },
+      "score": "unknown",
+      "affected": "asset-sync-rules >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-94w5-93f9-6jg5",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/asset-sync-rules"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-94w5-93f9-6jg5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "asset-sync-rules-npm"
+    },
+    {
+      "id": "GHSA-986q-2346-4qjv",
+      "product": {
+        "en": "aster-img (npm)",
+        "zh-TW": "aster-img (npm)"
+      },
+      "score": "unknown",
+      "affected": "aster-img >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-986q-2346-4qjv",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/aster-img"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-986q-2346-4qjv",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "aster-img-npm"
+    },
+    {
+      "id": "GHSA-g32p-gv34-r6vc",
+      "product": {
+        "en": "jsondatabase-v (npm)",
+        "zh-TW": "jsondatabase-v (npm)"
+      },
+      "score": "unknown",
+      "affected": "jsondatabase-v >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-g32p-gv34-r6vc",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/jsondatabase-v"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-g32p-gv34-r6vc",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "jsondatabase-v-npm"
+    },
+    {
+      "id": "GHSA-mv66-r9hv-ppr7",
+      "product": {
+        "en": "refreshlibse (npm)",
+        "zh-TW": "refreshlibse (npm)"
+      },
+      "score": "unknown",
+      "affected": "refreshlibse >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-mv66-r9hv-ppr7",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/refreshlibse"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-mv66-r9hv-ppr7",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "refreshlibse-npm"
+    },
+    {
+      "id": "GHSA-pr37-37x8-76xv",
+      "product": {
+        "en": "jsondb-v (npm)",
+        "zh-TW": "jsondb-v (npm)"
+      },
+      "score": "unknown",
+      "affected": "jsondb-v >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-pr37-37x8-76xv",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/jsondb-v"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-pr37-37x8-76xv",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "jsondb-v-npm"
+    },
+    {
+      "id": "GHSA-q4rr-2493-3g75",
+      "product": {
+        "en": "@zervonexdev/baileys (npm)",
+        "zh-TW": "@zervonexdev/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@zervonexdev/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-q4rr-2493-3g75",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@zervonexdev/baileys"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-q4rr-2493-3g75",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "zervonexdev-baileys-npm"
+    },
+    {
+      "id": "GHSA-v4qv-m699-hxxr",
+      "product": {
+        "en": "aster-img-bin (npm)",
+        "zh-TW": "aster-img-bin (npm)"
+      },
+      "score": "unknown",
+      "affected": "aster-img-bin >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-v4qv-m699-hxxr",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/aster-img-bin"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-v4qv-m699-hxxr",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "aster-img-bin-npm"
+    },
+    {
+      "id": "GHSA-v8r7-j9cp-3395",
+      "product": {
+        "en": "jsondbparser-v (npm)",
+        "zh-TW": "jsondbparser-v (npm)"
+      },
+      "score": "unknown",
+      "affected": "jsondbparser-v >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-v8r7-j9cp-3395",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/jsondbparser-v"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-v8r7-j9cp-3395",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "jsondbparser-v-npm"
+    },
+    {
+      "id": "GHSA-w5gf-qpjj-f7v5",
+      "product": {
+        "en": "@ask123/idam-baileys (npm)",
+        "zh-TW": "@ask123/idam-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@ask123/idam-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-w5gf-qpjj-f7v5",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@ask123/idam-baileys"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-w5gf-qpjj-f7v5",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ask123-idam-baileys-npm"
+    },
+    {
       "id": "CVE-2026-118383",
       "product": {
         "en": "MongoDB Server replication",
@@ -428256,6 +429400,94 @@
       },
       "buildable": true,
       "env_ref": "python-arango-async"
+    },
+    {
+      "id": "CVE-2026-161190",
+      "product": {
+        "en": "python-arango",
+        "zh-TW": "python-arango"
+      },
+      "score": "3.1 8.8 (GHSA)",
+      "affected": "python-arango 7.6.1 至 8.3.4 之前版本。",
+      "fixed": "8.3.4。",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-943"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-161190",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "python-arango-aql-filter-key-injection-161190",
+          "upstream": "https://github.com/arangodb/python-arango/security/advisories/GHSA-p3g4-mcgr-866r",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.1"
+            },
+            {
+              "fixed": "8.3.4"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "python-arango"
     },
     {
       "id": "CVE-2026-74127",
