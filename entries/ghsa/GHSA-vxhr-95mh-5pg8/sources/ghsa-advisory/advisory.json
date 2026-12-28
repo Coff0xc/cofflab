@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-vxhr-95mh-5pg8",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@mnemon-dev/mneko (npm)",
+  "affected": "@mnemon-dev/mneko = 1.0.0-win32-x64",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-vxhr-95mh-5pg8"
+  ],
+  "summary": "Malware in @mnemon-dev/mneko (npm), = 1.0.0-win32-x64. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
