@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1406）
+# 運行環境 / 框架 / 瀏覽器（1407）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1406)
+### 運行環境 / 框架 / 瀏覽器 (1407)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1412,3 +1412,4 @@
 | [CVE-2026-160681](../entries/2026/160000/CVE-2026-160681) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
 | [CVE-2026-160682](../entries/2026/160000/CVE-2026-160682) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
 | [CVE-2026-160684](../entries/2026/160000/CVE-2026-160684) 📄 | Magic | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Magic 24.5.19 以前（NVD 原文）。 | 24.5.19 或以後（release v24.5.19，修補 commit 85710650c7559d4ed9277deb07c8d2e3f339462a，PR #520）。 |
+| [CVE-2026-149118](../entries/2026/140000/CVE-2026-149118) 📄 | Apache ActiveMQ | unknown | Apache ActiveMQ、ActiveMQ HTTP、ActiveMQ OSGi 與 ActiveMQ All 5.14.0 至 5.19.13 之前、6.0.0 至 6.4.1 之前（Apache 通告原文）；須啟用且可連通 WebSocket（WS 或 WSS）連接器才可利用，標準 broker 設定預設停用 WebSocket 傳輸。 | 5.19.13 或 6.4.1（Apache 通告原文，建議升級至此二版之一）。 |

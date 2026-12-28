@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T07:44:06Z",
+  "generated": "2026-12-28T09:56:17Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4588,
+  "entries": 4589,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1867,
@@ -411610,6 +411610,91 @@
       },
       "buildable": true,
       "env_ref": "magic"
+    },
+    {
+      "id": "CVE-2026-149118",
+      "product": {
+        "en": "Apache ActiveMQ",
+        "zh-TW": "Apache ActiveMQ"
+      },
+      "score": "unknown",
+      "affected": "Apache ActiveMQ、ActiveMQ HTTP、ActiveMQ OSGi 與 ActiveMQ All 5.14.0 至 5.19.13 之前、6.0.0 至 6.4.1 之前（Apache 通告原文）；須啟用且可連通 WebSocket（WS 或 WSS）連接器才可利用，標準 broker 設定預設停用 WebSocket 傳輸。",
+      "fixed": "5.19.13 或 6.4.1（Apache 通告原文，建議升級至此二版之一）。",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-470"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/140000/CVE-2026-149118",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-26",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "apache-activemq-websocket-rce-149118",
+          "upstream": "https://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.14.0"
+            },
+            {
+              "fixed": "5.19.13"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.0.0"
+            },
+            {
+              "fixed": "6.4.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "curated public PoC/advisory meeting intake threshold",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "apache-activemq"
     },
     {
       "id": "CVE-2026-118383",

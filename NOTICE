@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4587 entries, 4678 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4589 entries, 4680 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8184,6 +8184,9 @@ CVE-2026-149091
 CVE-2026-149098
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/butterbase-through-0.2.0-cross-tenant-integration-access-via-control-api-routes
+CVE-2026-149118
+  sources/apache-activemq-websocket-rce-149118  license unknown
+                                https://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq
 CVE-2026-149132
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/omniroute-before-3.8.52-command-injection-via-tokenizer-backslash-folding
@@ -9110,6 +9113,9 @@ CVE-2026-160581
 CVE-2026-160591
   sources/vim-modeline-key-code-command-execution-160591  license unknown
                                 https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh
+CVE-2026-160603
+  sources/xiaobai718-ab-mercury-max1500g-command-injection-160603  license unknown
+                                https://github.com/xiaobai718-ab/CVE-2026-160603
 CVE-2026-160625
   sources/aegra-cli-dev-unauthenticated-api-160625  license unknown
                                 https://www.vulncheck.com/advisories/aegra-cli-before-0.14.1-unauthenticated-api-exposure-via-aegra-dev-defaults
