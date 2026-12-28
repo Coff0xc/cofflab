@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T17:45:18Z",
+  "generated": "2026-12-28T18:48:01Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -10705,9 +10705,29 @@
         "GHSA-fxpc-7w22-826x",
         "GHSA-m9r6-5gj5-m83f",
         "GHSA-xxc2-j567-q8p3",
-        "CVE-2026-160952"
+        "CVE-2026-160952",
+        "CVE-2026-161174",
+        "GHSA-4496-58mx-458c",
+        "GHSA-7f5p-wmhf-2r5h",
+        "GHSA-8g2x-xm6f-wjp5",
+        "GHSA-9984-g5pj-p633",
+        "GHSA-c42c-w735-cqj5",
+        "GHSA-g3p6-qfw3-jfpj",
+        "GHSA-jfc4-j2x7-vh65",
+        "GHSA-mx68-qr6f-jqf5",
+        "GHSA-x832-rjvw-chvj",
+        "CVE-2026-161175",
+        "CVE-2026-161178",
+        "CVE-2026-161180"
       ],
-      "state_flipped": [],
+      "state_flipped": [
+        {
+          "id": "halo-halopsa-2026-halo2shell-unauthenticated-rce",
+          "fields": [
+            "in_the_wild"
+          ]
+        }
+      ],
       "new_kev": []
     }
   ]

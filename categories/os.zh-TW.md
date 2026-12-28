@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（692）
+# 作業系統 / 系統 / DevOps（694）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (692)
+### 作業系統 / 系統 / DevOps (694)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -698,3 +698,5 @@
 | [CVE-2026-160861](../entries/2026/160000/CVE-2026-160861) 📄 | Baihu Panel | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Baihu Panel 1.1.17 至 1.8.2 之前版本。 | 1.8.2。 |
 | [CVE-2026-160872](../entries/2026/160000/CVE-2026-160872) 📄 | Little Backup Box | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Little Backup Box 1.0.0 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復提交）。 |
 | [CVE-2026-160873](../entries/2026/160000/CVE-2026-160873) 📄 | PCLink | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | PCLink 5.2.1 之前版本。 | 5.2.1。 |
+| [CVE-2026-161178](../entries/2026/160000/CVE-2026-161178) 📄 | Arkeep | 3.1 9.9 (GHSA) | Arkeep 0.6.0 之前版本。 | 0.6.0（伺服器與全部 agent 均須升級）。 |
+| [CVE-2026-161180](../entries/2026/160000/CVE-2026-161180) 📄 | Borg Backup Server | 3.1 9.9 (GHSA) | Borg Backup Server 2.94.1 之前版本。 | 2.94.1。 |

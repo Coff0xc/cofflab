@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2026-12-28T16:45:37Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab os entries</title><id>urn:cofflab:feed:cofflab os entries</id><updated>2026-12-28T18:48:01Z</updated>
+<entry><title>CVE-2026-161180 Borg Backup Server</title><id>urn:cofflab:CVE-2026-161180</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161180"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
+<entry><title>CVE-2026-161178 Arkeep</title><id>urn:cofflab:CVE-2026-161178</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161178"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160873 PCLink</title><id>urn:cofflab:CVE-2026-160873</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160873"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160872 Little Backup Box</title><id>urn:cofflab:CVE-2026-160872</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160872"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160861 Baihu Panel</title><id>urn:cofflab:CVE-2026-160861</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160861"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2019-0859 Windows Win32k</title><id>urn:cofflab:CVE-2019-0859</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-0859"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-0808 Windows Win32k</title><id>urn:cofflab:CVE-2019-0808</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-0808"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2019-0803 Windows Win32k</title><id>urn:cofflab:CVE-2019-0803</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-0803"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2019-0797 Windows Win32k</title><id>urn:cofflab:CVE-2019-0797</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2019-0797"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2018-8453 Windows Win32k</title><id>urn:cofflab:CVE-2018-8453</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-8453"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

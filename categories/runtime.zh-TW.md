@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1426）
+# 運行環境 / 框架 / 瀏覽器（1435）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1426)
+### 運行環境 / 框架 / 瀏覽器 (1435)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1432,3 +1432,12 @@
 | [GHSA-fxpc-7w22-826x](../entries/ghsa/GHSA-fxpc-7w22-826x) 🦠 📄 | @gwnshop/baileys (npm) | unknown | @gwnshop/baileys >= 0 | 無修復版 |
 | [GHSA-m9r6-5gj5-m83f](../entries/ghsa/GHSA-m9r6-5gj5-m83f) 🦠 📄 | @ahmedsamir1zzx/file-type (npm) | unknown | @ahmedsamir1zzx/file-type >= 0 | 無修復版 |
 | [GHSA-xxc2-j567-q8p3](../entries/ghsa/GHSA-xxc2-j567-q8p3) 🦠 📄 | @ahmedsamir1zzx/ffmpeg-installer (npm) | unknown | @ahmedsamir1zzx/ffmpeg-installer >= 0 | 無修復版 |
+| [GHSA-4496-58mx-458c](../entries/ghsa/GHSA-4496-58mx-458c) 🦠 📄 | hbhelper (PyPI) | unknown | hbhelper = 0.3.3、= 0.3.1、= 0.3.2、= 0.3.0、= 0.3.4、= 0.2.0、= 0.3.5 | 無修復版 |
+| [GHSA-7f5p-wmhf-2r5h](../entries/ghsa/GHSA-7f5p-wmhf-2r5h) 🦠 📄 | cintaa-baileys (npm) | unknown | cintaa-baileys = 2.0.2、= 2.0.1、= 1.0.7、= 2.0.0、= 1.0.8 | 無修復版 |
+| [GHSA-8g2x-xm6f-wjp5](../entries/ghsa/GHSA-8g2x-xm6f-wjp5) 🦠 📄 | @apmixbot/dsh-api-gateway (npm) | unknown | @apmixbot/dsh-api-gateway = 0.2.1-rc.2 | 無修復版 |
+| [GHSA-9984-g5pj-p633](../entries/ghsa/GHSA-9984-g5pj-p633) 🦠 📄 | @xsat34/baileys (npm) | unknown | @xsat34/baileys = 7.0.2 | 無修復版 |
+| [GHSA-c42c-w735-cqj5](../entries/ghsa/GHSA-c42c-w735-cqj5) 🦠 📄 | ya-dlsc0rd (PyPI) | unknown | ya-dlsc0rd = 0.1.0 | 無修復版 |
+| [GHSA-g3p6-qfw3-jfpj](../entries/ghsa/GHSA-g3p6-qfw3-jfpj) 🦠 📄 | gxinztech-baileys (npm) | unknown | gxinztech-baileys = 2.1.2 | 無修復版 |
+| [GHSA-jfc4-j2x7-vh65](../entries/ghsa/GHSA-jfc4-j2x7-vh65) 🦠 📄 | ai-persona-sdk (npm) | unknown | ai-persona-sdk >= 0 | 無修復版 |
+| [GHSA-mx68-qr6f-jqf5](../entries/ghsa/GHSA-mx68-qr6f-jqf5) 🦠 📄 | @xyora/baileys (npm) | unknown | @xyora/baileys = 3.4.1 | 無修復版 |
+| [GHSA-x832-rjvw-chvj](../entries/ghsa/GHSA-x832-rjvw-chvj) 🦠 📄 | apmixbot (npm) | unknown | apmixbot = 1.0.1 | 無修復版 |

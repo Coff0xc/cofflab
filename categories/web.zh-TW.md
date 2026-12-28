@@ -1,8 +1,8 @@
-# Web / CMS（1088）
+# Web / CMS（1089）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1088)
+### Web / CMS (1089)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1062,7 +1062,7 @@
 | [CVE-2026-160635](../entries/2026/160000/CVE-2026-160635) 📄 | facileManager | 4.0 8.7 (vulncheck.com); 3.1 8.8 (vulncheck.com) | facileManager 6.0.11 以前，fm_users::editUser()（NVD 原文）。 | 6.0.11 或以後（release v6.0.11-complete，修補 commit a60b9a7c381f928c02c4f9641f599a4a470ad7f5）。 |
 | [CVE-2026-160660](../entries/2026/160000/CVE-2026-160660) 📄 | Etherpad | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Etherpad 3.3.22 以前（Windows），sanitizeRoot()（NVD 原文）。 | 3.3.22 或以後（release v3.3.22，修補 commit 992200e370e71f69fe83cb17616688babf5a1633）。 |
 | [CVE-2026-160661](../entries/2026/160000/CVE-2026-160661) 📄 | TREK | 4.0 8.5 (vulncheck.com); 3.1 7.3 (vulncheck.com) | TREK 5.0.0 至 5.2.0 以前，email_self_asserted 回填遷移（NVD 原文）。 | 5.2.0 或以後（release v5.2.0，修補 commit 8fc9fe7945b7e3b8bf8d991893777d16ee21da60）。 |
-| [halo-halopsa-2026-halo2shell-unauthenticated-rce](../entries/misc/halo-halopsa-2026-halo2shell-unauthenticated-rce) 📄 | HaloPSA | unknown | HaloPSA 2.250.112（研究員測試版）；完整影響範圍廠商未公開（Huntress 原文）。 | 廠商 2026-12-28 00:03 UTC 稱原漏洞已修並驗證，其餘研究員發現仍在修補；未公開修復版號，託管實例維持下線。 |
+| [halo-halopsa-2026-halo2shell-unauthenticated-rce](../entries/misc/halo-halopsa-2026-halo2shell-unauthenticated-rce) 🔥 📄 | HaloPSA | unknown | HaloPSA 2.250.112（研究員測試版）；完整影響範圍廠商未公開（Huntress 原文）。 | Stable 2.250.115 與 Beta 2.264.9（廠商 2026-12-28 上傳自託管修復檔，託管實例已修復並恢復上線；Huntress 原文 Update #1）。 |
 | [CVE-2026-158844](../entries/2026/150000/CVE-2026-158844) 📄 | GROWI | 4.0 8.6 (vultures@jpcert.or.jp); 3.1 8.1 (vultures@jpcert.or.jp) | GROWI v1.0.0 至 v8.0.11（JVN JVNVU#91629745 原文）。 | GROWI v8.0.12（JVN 原文）；無法更新時封鎖受邀使用者啟用 API 存取（JVN 暫時方案）。 |
 | [CVE-2026-160687](../entries/2026/160000/CVE-2026-160687) 📄 | Geode Server | 4.0 8.7 (cve@mitre.org); 3.1 7.5 (cve@mitre.org) | Geode Server（geode-sdk/server）0.1.0 至 0.61.4 之前（NVD 原文）。 | 0.61.4（NVD 原文 before 0.61.4；上游 release v0.61.4 於 2026-12-05 發布）。 |
 | [CVE-2026-160690](../entries/2026/160000/CVE-2026-160690) 📄 | Geode Server | 4.0 9.4 (cve@mitre.org); 3.1 9.6 (cve@mitre.org) | Geode Server（geode-sdk/server）0.36.0 至 0.61.2 之前（NVD 原文）。 | 0.61.2（NVD 原文 before 0.61.2；上游 release v0.61.2 於 2026-11-28 發布）。 |
@@ -1094,3 +1094,4 @@
 | [CVE-2026-160954](../entries/2026/160000/CVE-2026-160954) 📄 | SOGo | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | SOGo 2.0.0 至 5.12.13 之前版本。 | 5.12.13。 |
 | [CVE-2026-160955](../entries/2026/160000/CVE-2026-160955) 📄 | SOGo | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | SOGo 2.0.1 至 5.12.13 之前版本。 | 5.12.13。 |
 | [CVE-2026-160967](../entries/2026/160000/CVE-2026-160967) 📄 | TestLink | 4.0 9.3 (VulnCheck) | TestLink 1.9.20 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復提交）。 |
+| [CVE-2026-161174](../entries/2026/160000/CVE-2026-161174) 📄 | InvenTree | 4.0 8.6 (GHSA) | InvenTree 1.5.3 之前版本。 | 1.5.3 與 1.6.0。 |
