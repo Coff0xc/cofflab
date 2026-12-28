@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T21:43:18Z",
+  "generated": "2026-12-28T22:46:12Z",
   "kev_catalog_version": "2026.12.28",
-  "entries": 4714,
+  "entries": 4721,
   "kev": 1870,
   "in_the_wild": 1837,
   "malware": 781,
@@ -10,16 +10,16 @@
   "public_rce": 22,
   "repro": {
     "Full": 193,
-    "Partial": 3160,
+    "Partial": 3167,
     "No target": 1361,
     "Pending": 0
   },
   "category": {
-    "web": 1089,
+    "web": 1090,
     "ai": 234,
-    "net": 1131,
+    "net": 1132,
     "runtime": 1478,
-    "db": 86,
+    "db": 91,
     "os": 696
   },
   "p0": 3,
@@ -32,17 +32,17 @@
   },
   "purl": {
     "entries_with_purl": 932,
-    "entries": 4714,
-    "coverage_pct": 19.77
+    "entries": 4721,
+    "coverage_pct": 19.74
   },
   "priority": {
     "P0": 93,
     "P1": 1858,
-    "P2": 1176,
-    "P3": 1587
+    "P2": 1182,
+    "P3": 1588
   },
   "fix_status": {
-    "patched": 3426,
+    "patched": 3433,
     "unpatched": 963,
     "wontfix": 57,
     "unknown": 268
@@ -56,15 +56,15 @@
     },
     "vulnerability": {
       "Full": 193,
-      "Partial": 2385,
+      "Partial": 2392,
       "No target": 1355,
       "Pending": 0
     }
   },
   "ranges": {
-    "entries_with_ranges": 4381,
-    "entries": 4714,
-    "coverage_pct": 92.94
+    "entries_with_ranges": 4388,
+    "entries": 4721,
+    "coverage_pct": 92.95
   },
   "evidence_high_value": {
     "p0_kev_caliber": 3,
@@ -102,8 +102,8 @@
     "p0_wild_caliber": 3,
     "wild_with_code": 34,
     "benign_poc_kinds": {
-      "benign_probe": 362,
-      "config_check": 429,
+      "benign_probe": 361,
+      "config_check": 430,
       "inventory_check": 412,
       "version_fingerprint": 959
     },
@@ -112,7 +112,7 @@
     "with_fixed_version": 2148,
     "gaps": {
       "no_fixed_version_recorded": 14,
-      "ranges_missing": 246
+      "ranges_missing": 245
     },
     "head_static_consistency": {
       "consistent": 16,
@@ -153,8 +153,8 @@
     "p0_wild_caliber": 3,
     "wild_with_code": 34,
     "benign_poc_kinds": {
-      "benign_probe": 362,
-      "config_check": 429,
+      "benign_probe": 361,
+      "config_check": 430,
       "inventory_check": 412,
       "version_fingerprint": 959
     },
@@ -163,7 +163,7 @@
     "with_fixed_version": 2148,
     "gaps": {
       "no_fixed_version_recorded": 14,
-      "ranges_missing": 246
+      "ranges_missing": 245
     },
     "head_static_consistency": {
       "consistent": 16,

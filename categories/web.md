@@ -1,8 +1,8 @@
-# Web / CMS (1089)
+# Web / CMS (1090)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1089)
+### Web / CMS (1090)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -771,7 +771,6 @@
 | [CVE-2026-102738](../entries/2026/100000/CVE-2026-102738) 📄 | NPMplus | 3.1 10.0 (security-advisories@github.com（CVE 記錄 CNA 口徑）) | NPMplus 2025-12-29-b1 起至 2026-07-23-r1 之前版本（界限：= >= 2025-12-29-b1, < 2026-07-23-r1） | 升級至 NPMplus 2026-07-23-r1 或更新版本 |
 | [CVE-2023-2533](../entries/2023/000000/CVE-2023-2533) 🔥 📄 | PaperCut NG/MF | 3.1 8.8 (nvd@nist.gov（NVD Primary）); 3.1 8.4 (help@fluidattacks.com（NVD Secondary；GHSA 同口徑，PR／S 口徑與 NVD 不同，並列不合併；廠商自評 7.9 含時間與環境指標，僅記 notes）) | PaperCut NG／MF 22.1.1 之前版本（修復版 20.1.8、21.2.12 除外），Application Servers；次要伺服器、Hive、Pocket、Mobility Print 不受影響（廠商通告原文） | 升級至 22.1.1 或更新版本；回溯修復 21.2.12、20.1.8 |
 | [CVE-2025-49706](../entries/2025/040000/CVE-2025-49706) 🔥 📄 | Microsoft SharePoint Server | 3.1 6.5 (secure@microsoft.com（NVD Secondary，NVD 無 Primary 評分）); 3.1 6.3 (GHSA（向量與廠商實質不同，並列不合併）) | SharePoint Enterprise Server 2016、SharePoint Server 2019、SharePoint Server Subscription Edition 低於 16.0.18526.20424（NVD CPE 口徑；2016／2019 修復版號本輪 inconclusive） | 套用 MSRC 更新，Subscription Edition 16.0.18526.20424 起；另套 CVE-2025-53771 繞過更新（含更強保護，KEV 原文） |
-| [GHSA-h42g-x9f9-rgvr](../entries/ghsa/GHSA-h42g-x9f9-rgvr) 🔥 📄 | Nu HTML Checker (vnu) | 3.1 9.8 (GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）) | Nu HTML Checker 26.12.22 之前版本（Web 服務部署：servlet、vnu.war、Docker 映像；maven nu.validator:validator 與 npm vnu-jar 皆 <26.12.22）；命令列檢查器本身不受影響 | 升級至 26.12.22（服務僅使用啟動時預載 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建） |
 | [CVE-2019-9621](../entries/2019/000000/CVE-2019-9621) 🔥 📄 | Zimbra Collaboration Suite (ZCS) | 3.1 7.5 (nvd@nist.gov（NVD Primary；CISA ADP Secondary 同分；廠商 wiki 自評 4.0 僅記 notes）); 3.0 7.5 (GHSA（版本口徑 3.0，並列照錄）); 2.0 5.0 (nvd@nist.gov（NVD Primary）) | ZCS 8.6 patch 13 之前、8.7.x 8.7.11 patch 10 之前、8.8.x 8.8.10 patch 7／8.8.11 patch 3 之前（NVD 口徑，經 ProxyServlet 元件） | 8.6 patch 13、8.7.11 patch 10、8.8.10 patch 7、8.8.11 patch 3（NVD／廠商部落格口徑）；廠商 wiki 現行列 8.7.11 Patch11、8.8.9 Patch10、8.8.10 Patch8、8.8.11 Patch4、8.8.12，兩口徑並列 |
 | [CVE-2025-2775](../entries/2025/000000/CVE-2025-2775) 🔥 📄 | SysAid On-Prem | 3.1 7.5 (nvd@nist.gov（NVD Primary）); 3.1 9.3 (disclosure@vulncheck.com（NVD Secondary；GHSA 同口徑，S 口徑與 NVD Primary 不同，並列不合併）) | SysAid On-Prem 23.3.40 及更舊版本（Checkin 處理功能，入口 /mdm/checkin，未認證） | 升級至 24.4.60 或更新版本（watchTowr 文章引 SysAid changelog；廠商文件頁現 404，未能直核） |
 | [CVE-2025-2776](../entries/2025/000000/CVE-2025-2776) 🔥 📄 | SysAid On-Prem | 3.1 9.8 (nvd@nist.gov（NVD Primary）); 3.1 9.3 (disclosure@vulncheck.com（NVD Secondary；GHSA 同口徑，S 口徑與 NVD Primary 不同，並列不合併）) | SysAid On-Prem 23.3.40 及更舊版本（Server URL 處理功能，未認證） | 升級至 24.4.60 或更新版本（watchTowr 文章引 SysAid changelog；廠商文件頁現 404，未能直核） |
@@ -1062,7 +1061,6 @@
 | [CVE-2026-160635](../entries/2026/160000/CVE-2026-160635) 📄 | facileManager | 4.0 8.7 (vulncheck.com); 3.1 8.8 (vulncheck.com) | facileManager 6.0.11 以前，fm_users::editUser()（NVD 原文）。 | 6.0.11 或以後（release v6.0.11-complete，修補 commit a60b9a7c381f928c02c4f9641f599a4a470ad7f5）。 |
 | [CVE-2026-160660](../entries/2026/160000/CVE-2026-160660) 📄 | Etherpad | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com) | Etherpad 3.3.22 以前（Windows），sanitizeRoot()（NVD 原文）。 | 3.3.22 或以後（release v3.3.22，修補 commit 992200e370e71f69fe83cb17616688babf5a1633）。 |
 | [CVE-2026-160661](../entries/2026/160000/CVE-2026-160661) 📄 | TREK | 4.0 8.5 (vulncheck.com); 3.1 7.3 (vulncheck.com) | TREK 5.0.0 至 5.2.0 以前，email_self_asserted 回填遷移（NVD 原文）。 | 5.2.0 或以後（release v5.2.0，修補 commit 8fc9fe7945b7e3b8bf8d991893777d16ee21da60）。 |
-| [halo-halopsa-2026-halo2shell-unauthenticated-rce](../entries/misc/halo-halopsa-2026-halo2shell-unauthenticated-rce) 🔥 📄 | HaloPSA | unknown | HaloPSA 2.250.112（研究員測試版）；完整影響範圍廠商未公開（Huntress 原文）。 | Stable 2.250.115 與 Beta 2.264.9（廠商 2026-12-28 上傳自託管修復檔，託管實例已修復並恢復上線；Huntress 原文 Update #1）。 |
 | [CVE-2026-158844](../entries/2026/150000/CVE-2026-158844) 📄 | GROWI | 4.0 8.6 (vultures@jpcert.or.jp); 3.1 8.1 (vultures@jpcert.or.jp) | GROWI v1.0.0 至 v8.0.11（JVN JVNVU#91629745 原文）。 | GROWI v8.0.12（JVN 原文）；無法更新時封鎖受邀使用者啟用 API 存取（JVN 暫時方案）。 |
 | [CVE-2026-160687](../entries/2026/160000/CVE-2026-160687) 📄 | Geode Server | 4.0 8.7 (cve@mitre.org); 3.1 7.5 (cve@mitre.org) | Geode Server（geode-sdk/server）0.1.0 至 0.61.4 之前（NVD 原文）。 | 0.61.4（NVD 原文 before 0.61.4；上游 release v0.61.4 於 2026-12-05 發布）。 |
 | [CVE-2026-160690](../entries/2026/160000/CVE-2026-160690) 📄 | Geode Server | 4.0 9.4 (cve@mitre.org); 3.1 9.6 (cve@mitre.org) | Geode Server（geode-sdk/server）0.36.0 至 0.61.2 之前（NVD 原文）。 | 0.61.2（NVD 原文 before 0.61.2；上游 release v0.61.2 於 2026-11-28 發布）。 |
@@ -1095,3 +1093,6 @@
 | [CVE-2026-160955](../entries/2026/160000/CVE-2026-160955) 📄 | SOGo | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | SOGo 2.0.1 至 5.12.13 之前版本。 | 5.12.13。 |
 | [CVE-2026-160967](../entries/2026/160000/CVE-2026-160967) 📄 | TestLink | 4.0 9.3 (VulnCheck) | TestLink 1.9.20 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復提交）。 |
 | [CVE-2026-161174](../entries/2026/160000/CVE-2026-161174) 📄 | InvenTree | 4.0 8.6 (GHSA) | InvenTree 1.5.3 之前版本。 | 1.5.3 與 1.6.0。 |
+| [CVE-2026-161211](../entries/2026/160000/CVE-2026-161211) 🔥 📄 | Nu HTML Checker (vnu) | 3.1 9.8 (GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）) | Nu HTML Checker 26.12.22 之前版本（Web 服務部署：servlet、vnu.war、Docker 映像；maven nu.validator:validator 與 npm vnu-jar 皆 <26.12.22）；命令列檢查器本身不受影響 | 升級至 26.12.22（服務僅使用啟動時預載 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建） |
+| [CVE-2026-160777](../entries/2026/160000/CVE-2026-160777) 🔥 📄 | HaloPSA | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | HaloPSA 2.250.115 之前版本與 Beta 2.264.9 之前版本（研究員測試版 2.250.112） | Stable 2.250.115 與 Beta 2.264.9（廠商 2026-12-28 上傳自託管修復檔，託管實例已修復並恢復上線；Huntress 原文 Update #1）。 |
+| [CVE-2026-160778](../entries/2026/160000/CVE-2026-160778) 📄 | HaloPSA | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | HaloPSA 2.250.115 之前版本與 Beta 2.264.9 之前版本 | 升級至 Stable 2.250.115 或 Beta 2.264.9。 |

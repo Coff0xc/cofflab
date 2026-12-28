@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T21:43:18Z",
+  "generated": "2026-12-28T22:46:12Z",
   "kev_catalog_version": "2026.12.28",
-  "entries": 4714,
+  "entries": 4721,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1870,
@@ -79254,104 +79254,6 @@
       "env_ref": "microsoft-sharepoint-server"
     },
     {
-      "id": "GHSA-h42g-x9f9-rgvr",
-      "product": {
-        "en": "Nu HTML Checker (vnu)",
-        "zh-TW": "Nu HTML Checker (vnu)"
-      },
-      "score": "3.1 9.8 (GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）)",
-      "affected": "Nu HTML Checker 26.12.22 之前版本（Web 服務部署：servlet、vnu.war、Docker 映像；maven nu.validator:validator 與 npm vnu-jar 皆 <26.12.22）；命令列檢查器本身不受影響",
-      "fixed": "升級至 26.12.22（服務僅使用啟動時預載 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建）",
-      "category": "web",
-      "cvss": [
-        {
-          "version": "3.1",
-          "score": 9.8,
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-          "source": "GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）"
-        }
-      ],
-      "cwe": [
-        "CWE-73",
-        "CWE-94"
-      ],
-      "demonstrated": [],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "Partial",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": true,
-      "malware": false,
-      "code_available": false,
-      "epss": null,
-      "tags": [
-        "web",
-        "in-the-wild",
-        "rce"
-      ],
-      "collected": "2026-12-22",
-      "path": "entries/ghsa/GHSA-h42g-x9f9-rgvr",
-      "mitigation": {
-        "patch": "升級至 26.12.22（通告原文：服務僅使用啟動時預載的 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建或列為相依）。",
-        "workaround": "通告原文：無法立即升級時，不對不可信用戶端開放檢查服務，或於反向代理拒絕 schema／preset 參數非空且不在 presets 檔案內的請求，須涵蓋 POST 主體（multipart/form-data）與查詢字串。",
-        "detection": "通告原文：檢查存取日誌中不屬於 presets 檔案的 schema／preset 值（POST 主體多半不進存取日誌）；公開實例按可能已失陷處理，輪換檢查器執行帳號可讀的全部憑證，檢查器不應能連通內部服務。"
-      },
-      "purl": [
-        "pkg:maven/nu.validator/validator",
-        "pkg:npm/vnu-jar"
-      ],
-      "updated": "2026-12-26",
-      "timeline": {
-        "disclosed": "2026-12-22",
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": "2026-12-19",
-        "patch_available": null,
-        "ingested": "2026-12-22"
-      },
-      "sources": [
-        {
-          "id": "ghsa-advisory",
-          "upstream": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
-          "license": "unknown"
-        }
-      ],
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "0"
-            },
-            {
-              "fixed": "26.12.22"
-            }
-          ]
-        }
-      ],
-      "fix_status": "patched",
-      "normalized_score": 9.8,
-      "scores": [
-        {
-          "version": "3.1",
-          "score": 9.8,
-          "source": "GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）",
-          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
-        }
-      ],
-      "priority": "P1",
-      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
-      "lifecycle": {
-        "state": "repro_queued",
-        "last_recon": null,
-        "last_source_check": null,
-        "epss_refreshed": null
-      },
-      "buildable": true,
-      "env_ref": "nu-html-checker-vnu"
-    },
-    {
       "id": "CVE-2019-9621",
       "product": {
         "en": "Zimbra Collaboration Suite (ZCS)",
@@ -116407,78 +116309,6 @@
       "env_ref": "trek"
     },
     {
-      "id": "halo-halopsa-2026-halo2shell-unauthenticated-rce",
-      "product": {
-        "en": "HaloPSA",
-        "zh-TW": "HaloPSA"
-      },
-      "score": "unknown",
-      "affected": "HaloPSA 2.250.112（研究員測試版）；完整影響範圍廠商未公開（Huntress 原文）。",
-      "fixed": "Stable 2.250.115 與 Beta 2.264.9（廠商 2026-12-28 上傳自託管修復檔，託管實例已修復並恢復上線；Huntress 原文 Update #1）。",
-      "category": "web",
-      "cvss": [],
-      "cwe": [
-        "CWE-89",
-        "CWE-862",
-        "CWE-78"
-      ],
-      "demonstrated": [],
-      "public_rce": false,
-      "review_executed": false,
-      "repro": "Partial",
-      "verified": false,
-      "kev": false,
-      "in_the_wild": true,
-      "malware": false,
-      "code_available": false,
-      "epss": null,
-      "tags": [
-        "web",
-        "in-the-wild",
-        "sqli",
-        "auth-bypass",
-        "rce"
-      ],
-      "collected": "2026-12-28",
-      "path": "entries/misc/halo-halopsa-2026-halo2shell-unauthenticated-rce",
-      "mitigation": {
-        "patch": "升級 HaloPSA 至 Stable 2.250.115 或 Beta 2.264.9（廠商 2026-12-28 修復版，Huntress 原文）；託管實例廠商已修復，自託管須套用上傳之修復檔後再上線。",
-        "workaround": "未升級前將自託管 HaloPSA 下線（停站與服務、封鎖網際網路與內網存取，含測試與 UAT 實例）；無法下線時套用廠商 WAF 規則封鎖帶 _importtype=slack、extra_actions 或 sqllookup 的 POST /api/tickets 與 /api/kbarticle/vote，並停用匿名與未認證功能、啟用自助入口與知識庫登入要求（廠商指引，Huntress 原文轉載）。",
-        "detection": "IIS 日誌查同一 IP 先 POST /api/Tickets、數秒內 POST /api/Tickets?includeallwarnings=true 且回應 201（Huntress 偵測型態），及 User-Agent Halo2Shell/1.0、Halo2Shell-probe/1.0；查 API 應用清單有無未自行建立的 HALOPSA-OP-* 管理員 API 金鑰、管理員密碼異常變更、POST /api/EmailTemplate/preview 異常請求與 w3wp.exe > wkhtmltoimage.exe > cmd.exe > powershell.exe 程序樹；2026-12-28 觀測來源 IP 103.77.192.145、69.8.133.250、213.218.161.200。發現跡象先隔離並自乾淨機器輪換 HaloPSA 內全部密碼、API 金鑰與整合秘密。"
-      },
-      "purl": null,
-      "updated": "2026-12-28",
-      "timeline": {
-        "disclosed": "2026-12-28",
-        "kev_added": null,
-        "kev_due": null,
-        "wild_first_reported": "2026-12-28",
-        "patch_available": "2026-12-28",
-        "ingested": "2026-12-28"
-      },
-      "sources": [
-        {
-          "id": "halo2shell-huntress-advisory",
-          "upstream": "https://www.huntress.com/blog/halo2shell-halopsa",
-          "license": "unknown"
-        }
-      ],
-      "ranges": [],
-      "fix_status": "patched",
-      "normalized_score": null,
-      "scores": [],
-      "priority": "P1",
-      "rationale": "confirmed in-the-wild exploitation",
-      "lifecycle": {
-        "state": "repro_queued",
-        "last_recon": null,
-        "last_source_check": null,
-        "epss_refreshed": null
-      },
-      "buildable": true,
-      "env_ref": "halopsa"
-    },
-    {
       "id": "CVE-2026-158844",
       "product": {
         "en": "GROWI",
@@ -119359,6 +119189,342 @@
       },
       "buildable": true,
       "env_ref": "inventree"
+    },
+    {
+      "id": "CVE-2026-161211",
+      "product": {
+        "en": "Nu HTML Checker (vnu)",
+        "zh-TW": "Nu HTML Checker (vnu)"
+      },
+      "score": "3.1 9.8 (GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）)",
+      "affected": "Nu HTML Checker 26.12.22 之前版本（Web 服務部署：servlet、vnu.war、Docker 映像；maven nu.validator:validator 與 npm vnu-jar 皆 <26.12.22）；命令列檢查器本身不受影響",
+      "fixed": "升級至 26.12.22（服務僅使用啟動時預載 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）"
+        }
+      ],
+      "cwe": [
+        "CWE-73",
+        "CWE-94"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "rce"
+      ],
+      "collected": "2026-12-22",
+      "path": "entries/2026/160000/CVE-2026-161211",
+      "mitigation": {
+        "patch": "升級至 26.12.22（通告原文：服務僅使用啟動時預載的 schema，內建 jing 移除 Schematron 支援，Saxon 不再內建或列為相依）。",
+        "workaround": "通告原文：無法立即升級時，不對不可信用戶端開放檢查服務，或於反向代理拒絕 schema／preset 參數非空且不在 presets 檔案內的請求，須涵蓋 POST 主體（multipart/form-data）與查詢字串。",
+        "detection": "通告原文：檢查存取日誌中不屬於 presets 檔案的 schema／preset 值（POST 主體多半不進存取日誌）；公開實例按可能已失陷處理，輪換檢查器執行帳號可讀的全部憑證，檢查器不應能連通內部服務。"
+      },
+      "purl": [
+        "pkg:maven/nu.validator/validator",
+        "pkg:npm/vnu-jar"
+      ],
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-21",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-19",
+        "patch_available": null,
+        "ingested": "2026-12-22"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "26.12.22"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA-h42g-x9f9-rgvr（倉庫級通告，全域 Advisory API 查為 404）",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "nu-html-checker-vnu"
+    },
+    {
+      "id": "CVE-2026-160777",
+      "product": {
+        "en": "HaloPSA",
+        "zh-TW": "HaloPSA"
+      },
+      "score": "3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck)",
+      "affected": "HaloPSA 2.250.115 之前版本與 Beta 2.264.9 之前版本（研究員測試版 2.250.112）",
+      "fixed": "Stable 2.250.115 與 Beta 2.264.9（廠商 2026-12-28 上傳自託管修復檔，託管實例已修復並恢復上線；Huntress 原文 Update #1）。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-288",
+        "CWE-89",
+        "CWE-862",
+        "CWE-78"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "in-the-wild",
+        "sqli",
+        "auth-bypass",
+        "rce"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-160777",
+      "mitigation": {
+        "patch": "升級 HaloPSA 至 Stable 2.250.115 或 Beta 2.264.9（廠商 2026-12-28 修復版，Huntress 原文）；託管實例廠商已修復，自託管須套用上傳之修復檔後再上線。",
+        "workaround": "未升級前將自託管 HaloPSA 下線（停站與服務、封鎖網際網路與內網存取，含測試與 UAT 實例）；無法下線時套用廠商 WAF 規則封鎖帶 _importtype=slack、extra_actions 或 sqllookup 的 POST /api/tickets 與 /api/kbarticle/vote，並停用匿名與未認證功能、啟用自助入口與知識庫登入要求（廠商指引，Huntress 原文轉載）。",
+        "detection": "IIS 日誌查同一 IP 先 POST /api/Tickets、數秒內 POST /api/Tickets?includeallwarnings=true 且回應 201（Huntress 偵測型態），及 User-Agent Halo2Shell/1.0、Halo2Shell-probe/1.0；查 API 應用清單有無未自行建立的 HALOPSA-OP-* 管理員 API 金鑰、管理員密碼異常變更、POST /api/EmailTemplate/preview 異常請求與 w3wp.exe > wkhtmltoimage.exe > cmd.exe > powershell.exe 程序樹；2026-12-28 觀測來源 IP 103.77.192.145、69.8.133.250、213.218.161.200。發現跡象先隔離並自乾淨機器輪換 HaloPSA 內全部密碼、API 金鑰與整合秘密。"
+      },
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-28",
+        "patch_available": "2026-12-28",
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "halo2shell-huntress-advisory",
+          "upstream": "https://www.huntress.com/blog/halo2shell-halopsa",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.250.115"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.264.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.3,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "halopsa"
+    },
+    {
+      "id": "CVE-2026-160778",
+      "product": {
+        "en": "HaloPSA",
+        "zh-TW": "HaloPSA"
+      },
+      "score": "3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck)",
+      "affected": "HaloPSA 2.250.115 之前版本與 Beta 2.264.9 之前版本",
+      "fixed": "升級至 Stable 2.250.115 或 Beta 2.264.9。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "VulnCheck"
+        },
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "VulnCheck"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-160778",
+      "mitigation": {
+        "patch": "升級 HaloPSA 至 Stable 2.250.115 或 Beta 2.264.9（VulnCheck 通告所載修復版）。",
+        "workaround": "未升級前停用知識庫文章負面回饋自動建單的相關設定，或將自託管 HaloPSA 下線／以 WAF 封鎖匿名 POST /api/kbarticle/vote 並啟用知識庫登入要求（廠商 Halo2Shell 指引同口徑）。",
+        "detection": "IIS 日誌查匿名 POST /api/kbarticle/vote 帶額外 actions 的請求，及未自行建立的 HALOPSA-OP-* 管理員 API 應用、管理員密碼異常變更（Huntress Halo2Shell 偵測型態）。"
+      },
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "vulncheck-halopsa-kbarticle-vote-160778",
+          "upstream": "https://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-missing-authorization-via-knowledge-base-article-vote-in-api-kbarticle-vote",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.250.115"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.264.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.2,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.1,
+          "source": "VulnCheck",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        },
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "source": "VulnCheck",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.2 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "halopsa"
     },
     {
       "id": "CVE-2026-40217",
@@ -278914,6 +279080,83 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2026-158185",
+      "product": {
+        "en": "Deco X50-5G",
+        "zh-TW": "Deco X50-5G"
+      },
+      "score": "4.0 8.5 (TP-Link（CNA）)",
+      "affected": "Deco X50-5G v1.0（ISP profile 升級功能）",
+      "fixed": "NVD 記錄未載修復韌體版號，依 TP-Link 韌體下載頁與 FAQ 5452 為準。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "TP-Link（CNA）"
+        }
+      ],
+      "cwe": [
+        "CWE-22"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "path-traversal"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/150000/CVE-2026-158185",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "tp-link-deco-x50-5g-isp-profile-path-traversal-158185",
+          "upstream": "https://www.tp-link.com/us/support/faq/5452/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.5,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "source": "TP-Link（CNA）",
+          "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.5 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -431805,6 +432048,447 @@
       },
       "buildable": true,
       "env_ref": "python-arango"
+    },
+    {
+      "id": "CVE-2026-161262",
+      "product": {
+        "en": "ArangoDB",
+        "zh-TW": "ArangoDB"
+      },
+      "score": "3.1 9.9 (GHSA-4xhx-8cv5-wh62)",
+      "affected": "ArangoDB 3.12.0 至 3.12.10 之前版本；已終止支援的 3.10／3.11 線亦受影響（確切範圍通告未載）",
+      "fixed": "3.12 線升級至 3.12.10；3.10／3.11 不再提供修復，須升級至受支援版本。",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA-4xhx-8cv5-wh62"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-161262",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161262",
+          "upstream": "https://github.com/arangodb/arangodb/security/advisories/GHSA-4xhx-8cv5-wh62",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.12.0"
+            },
+            {
+              "fixed": "3.12.10"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "GHSA-4xhx-8cv5-wh62",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "arangodb"
+    },
+    {
+      "id": "CVE-2026-161268",
+      "product": {
+        "en": "ArangoDB",
+        "zh-TW": "ArangoDB"
+      },
+      "score": "3.1 9.9 (GHSA-7qxq-9hwh-278c)",
+      "affected": "ArangoDB 3.12.12 之前版本",
+      "fixed": "升級至 3.12.12。",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA-7qxq-9hwh-278c"
+        }
+      ],
+      "cwe": [
+        "CWE-250"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-161268",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161268",
+          "upstream": "https://github.com/arangodb/arangodb/security/advisories/GHSA-7qxq-9hwh-278c",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.12.12"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "GHSA-7qxq-9hwh-278c",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "arangodb"
+    },
+    {
+      "id": "CVE-2026-161269",
+      "product": {
+        "en": "ArangoDB",
+        "zh-TW": "ArangoDB"
+      },
+      "score": "3.1 9.8 (GHSA-8v35-895w-232p)",
+      "affected": "ArangoDB 3.12.8 至 3.12.11 之前版本（ES256 JWT folder 模式；開發與 4.0 分支亦含受影響實作，3.12.7.2 與更早不支援此路徑）",
+      "fixed": "升級至 3.12.11。",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA-8v35-895w-232p"
+        }
+      ],
+      "cwe": [
+        "CWE-327"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-161269",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161269",
+          "upstream": "https://github.com/arangodb/arangodb/security/advisories/GHSA-8v35-895w-232p",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.12.8"
+            },
+            {
+              "fixed": "3.12.11"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA-8v35-895w-232p",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "arangodb"
+    },
+    {
+      "id": "CVE-2026-161273",
+      "product": {
+        "en": "ArangoDB",
+        "zh-TW": "ArangoDB"
+      },
+      "score": "3.1 9.9 (GHSA-j27p-6j6w-7fm4)",
+      "affected": "ArangoDB 3.12.9 之前版本（自託管且未明確設定 JavaScript 安全允許清單；託管 AMP 不受影響）",
+      "fixed": "升級至 3.12.9。",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA-j27p-6j6w-7fm4"
+        }
+      ],
+      "cwe": [
+        "CWE-552"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-161273",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161273",
+          "upstream": "https://github.com/arangodb/arangodb/security/advisories/GHSA-j27p-6j6w-7fm4",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.12.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "GHSA-j27p-6j6w-7fm4",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "arangodb"
+    },
+    {
+      "id": "CVE-2026-161281",
+      "product": {
+        "en": "ArangoDB",
+        "zh-TW": "ArangoDB"
+      },
+      "score": "3.1 9.9 (GHSA-rvhw-4hpw-9vrx)",
+      "affected": "ArangoDB 3.12.11 之前版本",
+      "fixed": "升級至 3.12.11。",
+      "category": "db",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+          "source": "GHSA-rvhw-4hpw-9vrx"
+        }
+      ],
+      "cwe": [
+        "CWE-250"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "db"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-161281",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory-161281",
+          "upstream": "https://github.com/arangodb/arangodb/security/advisories/GHSA-rvhw-4hpw-9vrx",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.12.11"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.9,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.9,
+          "source": "GHSA-rvhw-4hpw-9vrx",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.9 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "arangodb"
     },
     {
       "id": "CVE-2026-74127",

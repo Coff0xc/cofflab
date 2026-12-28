@@ -1,8 +1,8 @@
-# 網路與安全（1131）
+# 網路與安全（1132）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1131)
+### 網路與安全 (1132)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1137,3 +1137,4 @@
 | [CVE-2026-152654](../entries/2026/150000/CVE-2026-152654) 🔥 📄 | SonicWall SMA1000 Appliances | 3.1 9.8 (NVD) | SonicWall SMA 1000 Series 韌體 12.4.x（含 12.4.3-03670 platform-hotfix 與更早 12.4.*）；廠商明載 6210／7210／8200v 的 12.5.0-03082（platform-hotfix）與更早 12.5.* 不受影響。 | 廠商通告 SNWLID-2026-0024 所載修復韌體（通告擷取文字未載確切版號，缺口保留未猜）。 |
 | [CVE-2026-155261](../entries/2026/150000/CVE-2026-155261) 🔥 📄 | Rocket Terminal Emulator (RTE Web) | 3.1 7.2 (NVD); 4.0 6.9 (NVD) | Rocket Terminal Emulator Web Edition（RTE Web）全部 10.* 版本；經 WDM 管理的 RTE Desktop 部署亦受影響（廠商口徑）。 | RTE Web 10.3.1.5；WDM 同步升級 10.3.1.5，RTE Desktop 無需升級（廠商 2026-12-22 更新）。 |
 | [CVE-2026-160785](../entries/2026/160000/CVE-2026-160785) 📄 | DStarRepeater | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | DStarRepeater 提交 0a6760d 之前版本。 | 提交 0a6760d 起。 |
+| [CVE-2026-158185](../entries/2026/150000/CVE-2026-158185) 📄 | Deco X50-5G | 4.0 8.5 (TP-Link（CNA）) | Deco X50-5G v1.0（ISP profile 升級功能） | NVD 記錄未載修復韌體版號，依 TP-Link 韌體下載頁與 FAQ 5452 為準。 |
