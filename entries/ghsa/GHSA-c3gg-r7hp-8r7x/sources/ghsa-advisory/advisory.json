@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-c3gg-r7hp-8r7x",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "fast-http-proxy (npm)",
+  "affected": "fast-http-proxy >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-c3gg-r7hp-8r7x"
+  ],
+  "summary": "Malware in fast-http-proxy (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
