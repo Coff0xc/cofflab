@@ -1,28 +1,28 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T11:42:38Z",
+  "generated": "2026-12-28T13:43:50Z",
   "kev_catalog_version": "2026.12.23",
   "base_url": "https://coff0xc.github.io/cofflab/data/",
   "slices": {
     "catalog.slim.json": {
       "url": "https://coff0xc.github.io/cofflab/data/catalog.slim.json",
-      "entries": 4591,
-      "bytes": 1821762
+      "entries": 4593,
+      "bytes": 1822542
     },
     "kev.json": {
       "url": "https://coff0xc.github.io/cofflab/data/kev.json",
       "entries": 1867,
-      "bytes": 5537349
+      "bytes": 5540565
     },
     "wild.json": {
       "url": "https://coff0xc.github.io/cofflab/data/wild.json",
       "entries": 1832,
-      "bytes": 5429314
+      "bytes": 5432548
     },
     "category-web.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-web.json",
-      "entries": 1066,
-      "bytes": 418438
+      "entries": 1068,
+      "bytes": 419218
     },
     "category-ai.json": {
       "url": "https://coff0xc.github.io/cofflab/data/category-ai.json",
@@ -62,7 +62,7 @@
     "updates.json": {
       "url": "https://coff0xc.github.io/cofflab/data/updates.json",
       "entries": null,
-      "bytes": 234077
+      "bytes": 234131
     },
     "osv.json": {
       "url": "https://coff0xc.github.io/cofflab/data/osv.json",
@@ -72,12 +72,12 @@
     "feed.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed.atom",
       "entries": null,
-      "bytes": 27178
+      "bytes": 27195
     },
     "feed-web.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-web.atom",
       "entries": null,
-      "bytes": 27230
+      "bytes": 27219
     },
     "feed-ai.atom": {
       "url": "https://coff0xc.github.io/cofflab/data/feed-ai.atom",
@@ -106,8 +106,8 @@
     },
     "stats.json": {
       "url": "https://coff0xc.github.io/cofflab/data/stats.json",
-      "entries": 4591,
-      "bytes": 3739
+      "entries": 4593,
+      "bytes": 3738
     },
     "badge-entries.json": {
       "url": "https://coff0xc.github.io/cofflab/data/badge-entries.json",
