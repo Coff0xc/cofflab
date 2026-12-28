@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-x832-rjvw-chvj",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "apmixbot (npm)",
+  "affected": "apmixbot = 1.0.1",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-x832-rjvw-chvj"
+  ],
+  "summary": "Malware in apmixbot (npm), = 1.0.1. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
