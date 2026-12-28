@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-6957-87p5-73c7",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@ask123/idam-probe-j17 (npm)",
+  "affected": "@ask123/idam-probe-j17 >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-6957-87p5-73c7"
+  ],
+  "summary": "Malware in @ask123/idam-probe-j17 (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
