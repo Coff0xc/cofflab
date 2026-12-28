@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-4w6r-jfmq-59wv",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "whatsvamd (npm)",
+  "affected": "whatsvamd >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-4w6r-jfmq-59wv"
+  ],
+  "summary": "Malware in whatsvamd (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
