@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-257q-98f2-r6x6",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "zwplayervue3 (npm)",
+  "affected": "zwplayervue3 = 1.0.19–1.0.36、= 1.1.0–1.1.13",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-257q-98f2-r6x6"
+  ],
+  "summary": "Malware in zwplayervue3 (npm), = 1.0.19–1.0.36、= 1.1.0–1.1.13. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
