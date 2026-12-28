@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-7f5p-wmhf-2r5h",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "cintaa-baileys (npm)",
+  "affected": "cintaa-baileys = 2.0.2、= 2.0.1、= 1.0.7、= 2.0.0、= 1.0.8",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-7f5p-wmhf-2r5h"
+  ],
+  "summary": "Malware in cintaa-baileys (npm), = 2.0.2、= 2.0.1、= 1.0.7、= 2.0.0、= 1.0.8. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
