@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T00:44:23Z",
+  "generated": "2026-12-28T01:43:52Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4545,
+  "entries": 4546,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1867,
@@ -139026,6 +139026,108 @@
       },
       "buildable": true,
       "env_ref": "aegra-cli"
+    },
+    {
+      "id": "CVE-2026-160207",
+      "product": {
+        "en": "Jarvis Registry",
+        "zh-TW": "Jarvis Registry"
+      },
+      "score": "4.0 8.4 (vulncheck.com); 3.1 8.5 (vulncheck.com)",
+      "affected": "Jarvis Registry asc0.3.0 至 asc0.6.0 以前，http_json_proxy()（NVD 原文）。",
+      "fixed": "asc0.6.0 或以後（release asc0.6.0，修補 commit 544e3b0b22b7340baba551120d77276df748de29）。",
+      "category": "ai",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "vulncheck.com"
+        },
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N",
+          "source": "vulncheck.com"
+        }
+      ],
+      "cwe": [
+        "CWE-22",
+        "CWE-441"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "ai",
+        "path-traversal"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-160207",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "jarvis-registry-a2a-proxy-path-traversal-160207",
+          "upstream": "https://www.vulncheck.com/advisories/jarvis-registry-asc0-3.0-before-asc0-6.0-path-traversal-via-a2a-http-json-proxy",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.5,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.4,
+          "source": "vulncheck.com",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:N/SC:H/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        },
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "source": "vulncheck.com",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:L/A:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.5 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "jarvis-registry"
     },
     {
       "id": "CVE-2026-95645",

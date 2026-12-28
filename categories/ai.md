@@ -1,8 +1,8 @@
-# AI / LLM (226)
+# AI / LLM (227)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (226)
+### AI / LLM (227)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -232,3 +232,4 @@
 | [CVE-2026-160392](../entries/2026/160000/CVE-2026-160392) 📄 | Sdcb Chats | 4.0 8.7 (vulncheck.com); 3.1 7.5 (vulncheck.com); 3.1 7.5 (GHSA) | Sdcb Chats before 1.17.1.811（NVD／GHSA／VulnCheck 一致，下限版本未給 inconclusive）。 | 1.17.1.811 或以後（release 2026-12-25）。 |
 | [CVE-2026-160393](../entries/2026/160000/CVE-2026-160393) 📄 | Sdcb Chats | 4.0 8.5 (vulncheck.com); 3.1 7.3 (vulncheck.com); 3.1 7.3 (GHSA) | Sdcb Chats before 1.17.1.811（NVD／GHSA／VulnCheck 一致，下限 inconclusive）。 | 1.17.1.811 或以後（release 2026-12-25）。 |
 | [CVE-2026-160625](../entries/2026/160000/CVE-2026-160625) 📄 | Aegra-cli | 4.0 8.7 (vulncheck.com); 3.1 8.3 (vulncheck.com) | Aegra-cli 0.14.1 以前，aegra dev 命令（NVD 原文）。 | 0.14.1 或以後（release v0.14.1，修補 commit 3f9128e417bd22ddbd5f19aec1b7f39b741bd586）。 |
+| [CVE-2026-160207](../entries/2026/160000/CVE-2026-160207) 📄 | Jarvis Registry | 4.0 8.4 (vulncheck.com); 3.1 8.5 (vulncheck.com) | Jarvis Registry asc0.3.0 至 asc0.6.0 以前，http_json_proxy()（NVD 原文）。 | asc0.6.0 或以後（release asc0.6.0，修補 commit 544e3b0b22b7340baba551120d77276df748de29）。 |

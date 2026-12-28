@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4545 entries, 4636 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4546 entries, 4637 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8963,6 +8963,9 @@ CVE-2026-160196
 CVE-2026-160203
   sources/vulncheck-project-zomboid-lua-sandbox-escape  license unknown
                                 https://www.vulncheck.com/advisories/project-zomboid-before-build-42.23-lua-sandbox-escape-via-savespawnpointsfile
+CVE-2026-160207
+  sources/jarvis-registry-a2a-proxy-path-traversal-160207  license unknown
+                                https://www.vulncheck.com/advisories/jarvis-registry-asc0-3.0-before-asc0-6.0-path-traversal-via-a2a-http-json-proxy
 CVE-2026-160222
   sources/daq-tools-kotori-eval-injection-http-export  license unknown
                                 https://github.com/daq-tools/kotori/issues/318
