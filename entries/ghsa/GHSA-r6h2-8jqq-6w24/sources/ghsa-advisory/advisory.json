@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-r6h2-8jqq-6w24",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@whatsva/baileys-interactive-message (npm)",
+  "affected": "@whatsva/baileys-interactive-message >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-r6h2-8jqq-6w24"
+  ],
+  "summary": "Malware in @whatsva/baileys-interactive-message (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
