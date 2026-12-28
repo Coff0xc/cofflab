@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-4496-58mx-458c",
+  "published": "2026-12-28",
+  "vendor": "PyPI",
+  "product": "hbhelper (PyPI)",
+  "affected": "hbhelper = 0.3.3、= 0.3.1、= 0.3.2、= 0.3.0、= 0.3.4、= 0.2.0、= 0.3.5",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-4496-58mx-458c"
+  ],
+  "summary": "Malware in hbhelper (PyPI), = 0.3.3、= 0.3.1、= 0.3.2、= 0.3.0、= 0.3.4、= 0.2.0、= 0.3.5. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
