@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4593 entries, 4684 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4600 entries, 4691 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8594,6 +8594,9 @@ CVE-2026-155818
 CVE-2026-155820
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/studerp-17.1.1-unrestricted-file-upload-via-teacher-profile-photo
+CVE-2026-155828
+  sources/proxmenux-monitor-borg-command-injection-155828  license unknown
+                                https://github.com/MacRimi/ProxMenux/security/advisories/GHSA-2hp8-qgrr-6c7f
 CVE-2026-155911
   sources/quarkslab-linkpi-enc1  license unknown
                                 https://blog.quarkslab.com/linkpi-enc1-youre-live-as-root.html
@@ -8897,6 +8900,15 @@ CVE-2026-157914
 CVE-2026-157915
   sources/ghsa-advisory         license unknown
                                 https://github.com/ikaros-dev/ikaros/security/advisories/GHSA-3r9c-8pcx-4j9m
+CVE-2026-157923
+  sources/joomla-tz-portfolio-plus-sqli-157923  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-157923
+CVE-2026-157926
+  sources/joomla-tz-portfolio-plus-install-157926  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-157926
+CVE-2026-157948
+  sources/joomla-tz-portfolio-sqli-157948  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-157948
 CVE-2026-157999
   sources/ghsa-advisory         license unknown
                                 https://github.com/fabric-testbed/AMHandlers/security/advisories/GHSA-29qx-3cjq-jm47
@@ -9233,6 +9245,9 @@ CVE-2026-160695
 CVE-2026-160697
   sources/taejun1-leed-plugin-install-rce-160697  license unknown
                                 https://github.com/taejun1/CVE-Advisories/blob/main/LeedRSS-Leed/Leed-v1.16.0-Unauthenticated-Plugin-Install-RCE.md
+CVE-2026-160819
+  sources/xwiki-platform-wikimanager-rce-160819  license unknown
+                                https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-4q5f-cqm8-gc83
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
@@ -12180,6 +12195,9 @@ GHSA-5g7v-wmcp-7cx9
 GHSA-5hcg-vc96-fxcf
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5hcg-vc96-fxcf
+GHSA-5j42-64jv-rpvw
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-5j42-64jv-rpvw
 GHSA-5p28-24m3-2v4w
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5p28-24m3-2v4w
@@ -13677,6 +13695,9 @@ GHSA-v8mf-67wq-xq49
 GHSA-v8v7-hj9p-p5vr
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v8v7-hj9p-p5vr
+GHSA-vcgj-j2wm-q6x7
+  sources/ghsa-advisory         license unknown
+                                https://api.github.com/advisories/GHSA-vcgj-j2wm-q6x7
 GHSA-vg6f-4w53-vjq6
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vg6f-4w53-vjq6

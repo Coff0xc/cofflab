@@ -1,8 +1,8 @@
-# 作業系統 / 系統 / DevOps（687）
+# 作業系統 / 系統 / DevOps（688）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 作業系統 / 系統 / DevOps (687)
+### 作業系統 / 系統 / DevOps (688)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -693,3 +693,4 @@
 | [CVE-2026-160639](../entries/2026/160000/CVE-2026-160639) 📄 | Radar | 4.0 9.4 (vulncheck.com); 3.1 9.0 (vulncheck.com) | Radar 1.4.4 至 1.21.5 以前，handleCAPIClusterConnect()（NVD 原文）。 | 1.21.5 或以後（release v1.21.5，修補 commit a45e34f8fcf4d3ab724ea99d5f70a59d88cb4ca8）。 |
 | [CVE-2026-160658](../entries/2026/160000/CVE-2026-160658) 📄 | PegaProx | 4.0 8.6 (vulncheck.com); 3.1 8.1 (vulncheck.com) | PegaProx 1.6.0 以前，update_vm_config_api() 與 cdrom 路由（NVD 原文）。 | 1.6.0 或以後（release v1.6.0，修補 commit 6c37b0cfc320c1d6ef52eb5ee6c5bb8f2abc4a3d）。 |
 | [CVE-2026-160662](../entries/2026/160000/CVE-2026-160662) 📄 | Atlantis | 4.0 8.6 (vulncheck.com); 3.1 7.2 (vulncheck.com) | Atlantis 0.30.0 至 0.50.0 以前，buildCommandString()（NVD 原文）。 | 0.50.0 或以後（release v0.50.0，修補 commit 1a3138a9611718d02a319909dbe0b7515ecc123a）。 |
+| [CVE-2026-155828](../entries/2026/150000/CVE-2026-155828) 📄 | ProxMenux Monitor | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | ProxMenux Monitor 1.2.9 至 1.3.1 之前版本（NVD 記錄原文，CNA disclosure@vulncheck.com）。 | ProxMenux Monitor 1.3.1（NVD 原文，GHSA-2hp8-qgrr-6c7f）。 |

@@ -1,8 +1,8 @@
-# Web / CMS（1068）
+# Web / CMS（1072）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1068)
+### Web / CMS (1072)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1074,3 +1074,7 @@
 | [GHSA-qpc4-4j9q-wc9g](../entries/ghsa/GHSA-qpc4-4j9q-wc9g) 📄 | Cacti | 3.1 9.8 (GHSA) | Cacti 1.2.0 至 1.2.31 與 develop 分支（GHSA 通告原文）；須部署於 nginx 加 PHP-FPM 且 nginx 未檢查 PHP 檔案是否存在。 | 無公開修復版（GHSA 通告 patched_versions 為空）；緩解為 nginx PHP location 加檔案存在檢查，或 PHP-FPM 設 cgi.fix_pathinfo=0。 |
 | [CVE-2026-158930](../entries/2026/150000/CVE-2026-158930) 📄 | ContentBuilder NG | 4.0 8.7 (security@joomla.org) | Joomla 擴充套件 ContentBuilder NG 6.1.3 至 6.1.22.5（NVD 記錄原文，CNA security@joomla.org）。 | 尚無穩定修復版；修復已包含在 6.1.23 預發行版（NVD 原文；上游 releases 頁最新預發行版為 6.1.23-RC5，2026-12-27 發布）。 |
 | [CVE-2026-158931](../entries/2026/150000/CVE-2026-158931) 📄 | ContentBuilder NG | 4.0 8.8 (security@joomla.org) | Joomla 擴充套件 ContentBuilder NG 6.1.8 至 6.1.22.5（NVD 記錄原文，CNA security@joomla.org）。 | 尚無穩定修復版；修復已包含在 6.1.23 預發行版（NVD 原文；上游 releases 頁最新預發行版為 6.1.23-RC5，2026-12-27 發布）。 |
+| [CVE-2026-157923](../entries/2026/150000/CVE-2026-157923) 📄 | TZ Portfolio+ | 4.0 9.3 (security@joomla.org) | Joomla 擴充套件 TZ Portfolio+ 1.0.0 至 2.7.5（NVD 記錄原文，CNA security@joomla.org）。 | TZ Portfolio+ 2.7.6（NVD 原文）。 |
+| [CVE-2026-157926](../entries/2026/150000/CVE-2026-157926) 📄 | TZ Portfolio+ | 4.0 8.6 (security@joomla.org) | Joomla 擴充套件 TZ Portfolio+ 1.0.0 至 2.7.5（NVD 記錄原文，CNA security@joomla.org）。 | TZ Portfolio+ 2.7.6（NVD 原文）。 |
+| [CVE-2026-157948](../entries/2026/150000/CVE-2026-157948) 📄 | TZ Portfolio | 4.0 9.3 (security@joomla.org) | Joomla 擴充套件 TZ Portfolio 4.0.0 至 5.0.1（NVD 記錄原文，CNA security@joomla.org）。 | TZ Portfolio 5.1.0（NVD 原文）。 |
+| [CVE-2026-160819](../entries/2026/160000/CVE-2026-160819) 📄 | XWiki Platform | 4.0 9.3 (GHSA) | XWiki Platform 16.10.18、17.10.9 與 18.4.0-rc-1 之前版本（NVD 記錄原文；記錄未載更細的版本下限）。 | XWiki 16.10.18、17.10.9 與 18.4.0-rc-1（NVD 原文）；無須建立 wiki 的實例可刪除 WikiManager.CreateWiki 頁面作臨時緩解。 |
