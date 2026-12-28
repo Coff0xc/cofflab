@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-jfc4-j2x7-vh65",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "ai-persona-sdk (npm)",
+  "affected": "ai-persona-sdk >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-jfc4-j2x7-vh65"
+  ],
+  "summary": "Malware in ai-persona-sdk (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
