@@ -1,8 +1,8 @@
-# Network & Security (1117)
+# Network & Security (1118)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1117)
+### Network & Security (1118)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1123,3 +1123,4 @@
 | [CVE-2026-137692](../entries/2026/130000/CVE-2026-137692) 📄 | TTSSH2 | 4.0 8.7 (vultures@jpcert.or.jp); 3.0 8.8 (vultures@jpcert.or.jp) | TTSSH2 2.45 至 3.7.1（JVN#95360045 原文；開發者通告稱 TTSSH2 2.45（TeraTerm Pro 4.57）至 3.7.1（Tera Term 5.7.1））。 | TTSSH2 3.7.2（隨 Tera Term 5.7.2，JVN 原文）。 |
 | [CVE-2026-137693](../entries/2026/130000/CVE-2026-137693) 📄 | Tera Term | 4.0 8.7 (vultures@jpcert.or.jp); 3.0 8.8 (vultures@jpcert.or.jp) | Tera Term 5.7.1 及更早、UTF-8 TeraTerm Pro（JVN#95360045 原文：CVE-2026-137693 影響 Tera Term 5.7.1 and earlier；開發者通告稱 Tera Term Pro 2.3 至 Tera Term 5.7.1、更早版本可能亦受影響）。 | Tera Term 5.7.2（JVN 原文）；Tera Term 4.x 系列無修復計畫（開發者通告原文）。 |
 | [CVE-2026-160694](../entries/2026/160000/CVE-2026-160694) 📄 | ITfoxtec.Identity.Saml2 | 3.1 9.1 (cve@mitre.org) | ITfoxtec.Identity.Saml2 4.23.1 之前，ASP.NET Core（MvcCore）與 .NET Framework（Mvc）套件（NVD 原文）。 | 4.23.1（NVD 原文 before 4.23.1；上游 release 4.23.1 於 2026-12-08 發布，稱含 SAML 參數解析安全修復、建議升級）。 |
+| [CVE-2026-160603](../entries/2026/160000/CVE-2026-160603) 📄 | MAX1500G | 4.0 10.0 (cna@vuldb.com); 3.1 10.0 (cna@vuldb.com); 3.1 8.4 (xiaobai718-ab advisory) | Mercury MAX1500G 韌體 1.0_1.0.3_Build_20240624_Rel.41062（NVD 原文；研究員通告稱測試韌體 V1.0_1.0.3_Build_20240624_Rel.41062，其他韌體版本未證實受影響）。 | 無公開修復版（NVD 原文：廠商早期接獲通知但未回應；研究員通告稱廠商修復未確認）。 |
