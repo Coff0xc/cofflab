@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T09:56:17Z",
+  "generated": "2026-12-28T10:42:41Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4589,
+  "entries": 4590,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1867,
@@ -116893,6 +116893,98 @@
       },
       "buildable": true,
       "env_ref": "leed"
+    },
+    {
+      "id": "GHSA-qpc4-4j9q-wc9g",
+      "product": {
+        "en": "Cacti",
+        "zh-TW": "Cacti"
+      },
+      "score": "3.1 9.8 (GHSA)",
+      "affected": "Cacti 1.2.0 至 1.2.31 與 develop 分支（GHSA 通告原文）；須部署於 nginx 加 PHP-FPM 且 nginx 未檢查 PHP 檔案是否存在。",
+      "fixed": "無公開修復版（GHSA 通告 patched_versions 為空）；緩解為 nginx PHP location 加檔案存在檢查，或 PHP-FPM 設 cgi.fix_pathinfo=0。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-20",
+        "CWE-288",
+        "CWE-424"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/ghsa/GHSA-qpc4-4j9q-wc9g",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "cacti-ghsa-qpc4-4j9q-wc9g",
+          "upstream": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.0"
+            },
+            {
+              "last_affected": "1.2.31"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unknown",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "GHSA",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "cacti"
     },
     {
       "id": "CVE-2026-40217",

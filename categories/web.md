@@ -1,8 +1,8 @@
-# Web / CMS (1065)
+# Web / CMS (1066)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1065)
+### Web / CMS (1066)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1071,3 +1071,4 @@
 | [CVE-2026-157205](../entries/2026/150000/CVE-2026-157205) 📄 | MiAPS Hybrid | 4.0 8.7 (09832df1-09c1-45b4-8a85-16c601d30feb) | thinkm MiAPS Hybrid：MiAPS Enterprise Server 5.0.0 至 5.1.0 之前（NVD 原文）。 | MiAPS Enterprise Server 5.1.0（NVD 原文 before 5.1.0）。 |
 | [CVE-2026-157206](../entries/2026/150000/CVE-2026-157206) 📄 | MiAPS Hybrid | 4.0 9.3 (09832df1-09c1-45b4-8a85-16c601d30feb) | thinkm MiAPS Hybrid：MiAPS Enterprise Server 5.0.0 至 5.1.0 之前（NVD 原文）。 | MiAPS Enterprise Server 5.1.0（NVD 原文 before 5.1.0）。 |
 | [CVE-2026-160697](../entries/2026/160000/CVE-2026-160697) 📄 | Leed | 4.0 9.3 (cve@mitre.org) | LeedRSS Leed 1.16.1 之前（NVD 原文；研究員通告標題 <= 1.16.0）。 | 1.16.1（NVD 原文 before 1.16.1；上游 release v1.16.1 於 2026-12-09 發布，另有 v1.16.2）。 |
+| [GHSA-qpc4-4j9q-wc9g](../entries/ghsa/GHSA-qpc4-4j9q-wc9g) 📄 | Cacti | 3.1 9.8 (GHSA) | Cacti 1.2.0 至 1.2.31 與 develop 分支（GHSA 通告原文）；須部署於 nginx 加 PHP-FPM 且 nginx 未檢查 PHP 檔案是否存在。 | 無公開修復版（GHSA 通告 patched_versions 為空）；緩解為 nginx PHP location 加檔案存在檢查，或 PHP-FPM 設 cgi.fix_pathinfo=0。 |

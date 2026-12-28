@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-28T05:49:17Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-28T10:42:41Z</updated>
 <entry><title>halo-halopsa-2026-halo2shell-unauthenticated-rce HaloPSA</title><id>urn:cofflab:halo-halopsa-2026-halo2shell-unauthenticated-rce</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#halo-halopsa-2026-halo2shell-unauthenticated-rce"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>GHSA-qpc4-4j9q-wc9g Cacti</title><id>urn:cofflab:GHSA-qpc4-4j9q-wc9g</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-qpc4-4j9q-wc9g"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160697 Leed</title><id>urn:cofflab:CVE-2026-160697</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160697"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160692 Geode Server</title><id>urn:cofflab:CVE-2026-160692</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160692"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160691 Geode Server</title><id>urn:cofflab:CVE-2026-160691</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160691"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2018-15961 Adobe ColdFusion</title><id>urn:cofflab:CVE-2018-15961</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-15961"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2018-15811 DotNetNuke (DNN)</title><id>urn:cofflab:CVE-2018-15811</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-15811"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2018-1000861 Jenkins Stapler Web Framework</title><id>urn:cofflab:CVE-2018-1000861</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2018-1000861"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2017-9822 DotNetNuke (DNN)</title><id>urn:cofflab:CVE-2017-9822</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2017-9822"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>
