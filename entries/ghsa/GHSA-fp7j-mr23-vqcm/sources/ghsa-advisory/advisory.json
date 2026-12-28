@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-fp7j-mr23-vqcm",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "whatsvi (npm)",
+  "affected": "whatsvi >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-fp7j-mr23-vqcm"
+  ],
+  "summary": "Malware in whatsvi (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
