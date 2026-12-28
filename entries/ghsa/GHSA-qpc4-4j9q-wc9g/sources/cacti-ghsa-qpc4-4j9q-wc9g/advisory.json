@@ -1,0 +1,47 @@
+{
+  "ghsa_id": "GHSA-qpc4-4j9q-wc9g",
+  "cve_id": null,
+  "html_url": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+  "summary": "Cacti 1.2.31 and develop: a stranger without a login creates an administrator account (nginx without a file check)",
+  "severity": "critical",
+  "state": "published",
+  "published_at": "2026-12-27T21:40:40Z",
+  "updated_at": "2026-12-27T21:40:40Z",
+  "cvss": {
+    "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "score": 9.8
+  },
+  "cwes": [
+    {
+      "cwe_id": "CWE-20",
+      "name": "Improper Input Validation"
+    },
+    {
+      "cwe_id": "CWE-288",
+      "name": "Authentication Bypass Using an Alternate Path or Channel"
+    },
+    {
+      "cwe_id": "CWE-424",
+      "name": "Improper Protection of Alternate Path"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "",
+        "name": "cacti"
+      },
+      "vulnerable_version_range": ">= 1.2.0, <= 1.2.31",
+      "patched_versions": "",
+      "vulnerable_functions": []
+    }
+  ],
+  "credits": [
+    {
+      "login": "musicurgy",
+      "type": "reporter"
+    }
+  ],
+  "description_excerpt": "### Summary\n\nWhen Cacti 1.2.31 or develop runs behind nginx with PHP-FPM and nginx does not check that the PHP file exists, a stranger without a login can open any page and create a permanent administrator account. This is the case in the packaged default server of Rocky 9 (its php.conf; the php packages of Fedora, CentOS Stream and Alma ship the same text), with nginx's own published PHP example, and on a server set up by your nginx guide for Rocky 9/10, because the packaged default server stays active on the same web root.\r\n\r\n**Severity: 9.8 (Critical)**, CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H, CWE-288. If you count the nginx condition as AC:H, it is 8.1. A:H is read from the code: an administrator can delete devices and users.\r\n\r\n**CVE request: please request a CVE through this advisory when you publish it.** Please credit \"musicurgy\" (https://github.com/musicurgy).\r\n\n\n### Details\n\n`include/auth.php` line 58 skips the login check by page name (develop: line 67):\r\n```php\r\nif (get_current_page() == 'logout.php' || get_current_page() == 'auth_changepassword.php') {\r\n```\r\n`lib/functions.php` line 4083 takes that name from `basename($_SERVER['SCRIPT_NAME'])`. For `/cacti/user_admin.php/logout.php/` PHP finds no such file, goes back to `user_admin.php` and runs it, but `SCRIPT_NAME` still ends in `logout.php`. The repair of CVE-2018-10059 moved this function from PHP_SELF to SCRIPT_NAME against XSS; it left open that SCRIPT_NAME can carry text from the URL too.\r\n\r\n**Suggested fix.** Decide by the file that really runs:\r\n```diff\r\ndiff --git a/lib/functions.php b/lib/functions.php\r\nindex 662f2be..932f7d9 100644\r\n--- a/lib/functions.php\r\n+++ b/lib/functions.php\r\n@@ -4078,6 +4078,10 @@ function get_browser_query_string() {\r\n  * @return string\tThe basename of the current script file\r\n  */\r\n function get_current_page($basename = true) {\r\n+\tif ($basename && !empty($_SERVER['SCRIPT_FILENAME'])) {\r\n+\t\treturn basename($_SERVER['SCRIPT_FILENAME']);\r\n+\t}\r\n+\r\n \tif (isset($_SERVER['SCRIPT_NAME']) && $_SERVER['SCRIPT_NAME'] != '') {\r\n \t\tif ($basename) {\r\n \t\t\treturn basename($_SERVER['SCRIPT_NAME']);\r\n```\r\nTested with 1.2.31: the attack creates no account; login, logout and the forced password change work. Not run on develop or with plugins.\r\nPlease also advise this check in the nginx PHP location, and in the guide the removal of the packaged default server:\r\n```nginx\r\nif (!-f $document_root$fastcgi_script_name) { return 404; }\r\n```\r\n\r\nAI assistance: I used Claude (Anthropic, Opus 5.6) to review the source, write the reproducer and draft this report. The reproducer and its control run were executed against Cacti 1.2.31 in a private lab.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary/details excerpt only; PoC section and PoC code not included."
+}

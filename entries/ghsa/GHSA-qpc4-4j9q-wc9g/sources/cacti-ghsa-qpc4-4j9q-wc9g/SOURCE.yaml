@@ -1,0 +1,15 @@
+id: cacti-ghsa-qpc4-4j9q-wc9g
+upstream: https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g
+commit: n/a
+content_sha256: c1b4850f1839437fb6161bf7bf63d03bb03c07565166641d8119500d470cb6d8
+collected: '2026-12-28'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：通告／記錄快照（LF）載明影響版本與修復資訊，公開材料已靜態核實（見 meta.yaml notes）；已掃描常見密鑰格式，無命中；PoC 程式碼未收，未執行任何程式碼。 deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; PoC code not included'
+dropped: []
+maturity: exploit-unverified
