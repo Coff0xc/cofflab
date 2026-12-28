@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4580 entries, 4671 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4587 entries, 4678 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -7284,6 +7284,12 @@ CVE-2026-137585
 CVE-2026-13768
   sources/j4ck-poc              license unknown
                                 https://github.com/J4ck3LSyN-Gen2/CVE-2026-13768
+CVE-2026-137692
+  sources/jvn-ttssh2-integer-underflow-137692  license unknown
+                                https://jvn.jp/en/jp/JVN95360045/
+CVE-2026-137693
+  sources/jvn-teraterm-oob-write-137693  license unknown
+                                https://jvn.jp/en/jp/JVN95360045/
 CVE-2026-137721
   sources/mitel-misa-2026-0013  license unknown
                                 https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0013
@@ -8834,6 +8840,12 @@ CVE-2026-157027
 CVE-2026-157031
   sources/ghsa-advisory         license unknown
                                 https://github.com/joeferner/redis-commander/security/advisories/GHSA-ffqj-cp2f-gx9w
+CVE-2026-157205
+  sources/thinkm-miaps-directory-listing-157205  license unknown
+                                https://www.thinkm.co.kr/solutions
+CVE-2026-157206
+  sources/thinkm-miaps-path-traversal-sqli-157206  license unknown
+                                https://www.thinkm.co.kr/solutions
 CVE-2026-157268
   sources/ghsa-advisory         license unknown
                                 https://github.com/rconfig/rconfig/security/advisories/GHSA-97fw-9hq8-gp54
@@ -9197,6 +9209,15 @@ CVE-2026-160691
 CVE-2026-160692
   sources/ggodpl-geode-ip-login-attempt-160692  license unknown
                                 https://github.com/ggodpl/geode-server-security-advisory/blob/main/advisories/03-ip-bound-login-attempts.md
+CVE-2026-160694
+  sources/itfoxtec-saml2-signature-parser-160694  license unknown
+                                https://github.com/ITfoxtec/ITfoxtec.Identity.Saml2/releases/tag/4.23.1
+CVE-2026-160695
+  sources/bloopai-vibe-kanban-dns-rebinding-160695  license unknown
+                                https://github.com/BloopAI/vibe-kanban/security/advisories/GHSA-6x2m-grfc-8m6f
+CVE-2026-160697
+  sources/taejun1-leed-plugin-install-rce-160697  license unknown
+                                https://github.com/taejun1/CVE-Advisories/blob/main/LeedRSS-Leed/Leed-v1.16.0-Unauthenticated-Plugin-Install-RCE.md
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v

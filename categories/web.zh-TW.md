@@ -1,8 +1,8 @@
-# Web / CMS（1062）
+# Web / CMS（1065）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1062)
+### Web / CMS (1065)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1068,3 +1068,6 @@
 | [CVE-2026-160690](../entries/2026/160000/CVE-2026-160690) 📄 | Geode Server | 4.0 9.4 (cve@mitre.org); 3.1 9.6 (cve@mitre.org) | Geode Server（geode-sdk/server）0.36.0 至 0.61.2 之前（NVD 原文）。 | 0.61.2（NVD 原文 before 0.61.2；上游 release v0.61.2 於 2026-11-28 發布）。 |
 | [CVE-2026-160691](../entries/2026/160000/CVE-2026-160691) 📄 | Geode Server | 4.0 9.5 (cve@mitre.org); 3.1 9.0 (cve@mitre.org) | Geode Server（geode-sdk/server）0.39.2 至 0.61.2 之前（NVD 原文）。 | 0.61.2（NVD 原文 before 0.61.2；上游 release v0.61.2 於 2026-11-28 發布）。 |
 | [CVE-2026-160692](../entries/2026/160000/CVE-2026-160692) 📄 | Geode Server | 4.0 9.0 (cve@mitre.org); 3.1 8.3 (cve@mitre.org) | Geode Server（geode-sdk/server）0.1.0 至 0.61.3 之前（NVD 原文）。 | 0.61.3（NVD 原文 before 0.61.3）。 |
+| [CVE-2026-157205](../entries/2026/150000/CVE-2026-157205) 📄 | MiAPS Hybrid | 4.0 8.7 (09832df1-09c1-45b4-8a85-16c601d30feb) | thinkm MiAPS Hybrid：MiAPS Enterprise Server 5.0.0 至 5.1.0 之前（NVD 原文）。 | MiAPS Enterprise Server 5.1.0（NVD 原文 before 5.1.0）。 |
+| [CVE-2026-157206](../entries/2026/150000/CVE-2026-157206) 📄 | MiAPS Hybrid | 4.0 9.3 (09832df1-09c1-45b4-8a85-16c601d30feb) | thinkm MiAPS Hybrid：MiAPS Enterprise Server 5.0.0 至 5.1.0 之前（NVD 原文）。 | MiAPS Enterprise Server 5.1.0（NVD 原文 before 5.1.0）。 |
+| [CVE-2026-160697](../entries/2026/160000/CVE-2026-160697) 📄 | Leed | 4.0 9.3 (cve@mitre.org) | LeedRSS Leed 1.16.1 之前（NVD 原文；研究員通告標題 <= 1.16.0）。 | 1.16.1（NVD 原文 before 1.16.1；上游 release v1.16.1 於 2026-12-09 發布，另有 v1.16.2）。 |

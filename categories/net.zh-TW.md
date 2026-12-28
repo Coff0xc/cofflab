@@ -1,8 +1,8 @@
-# 網路與安全（1114）
+# 網路與安全（1117）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1114)
+### 網路與安全 (1117)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1120,3 +1120,6 @@
 | [CVE-2026-160657](../entries/2026/160000/CVE-2026-160657) 📄 | Papercut SMTP | 4.0 9.3 (vulncheck.com); 3.1 9.8 (vulncheck.com) | Papercut SMTP 8.0.0 至 8.1.1 以前，PUT /api/rules 處理器（NVD 原文）。 | 8.1.1 或以後（release 8.1.1，修補 commit d5436cc09368276dbc7a0ee1edb2af97179bbf9a）。 |
 | [CVE-2026-160487](../entries/2026/160000/CVE-2026-160487) 📄 | TRENDnet TEW-632BRP | 3.1 10.0 (vuldb.com); 4.0 9.3 (vuldb.com); 2.0 10.0 (vuldb.com) | TRENDnet TEW-632BRP 1.10B32，/sbin/httpd httpd_main 之 HNAP Handler（NVD 原文）。 | 無修復版：廠商確認產品自 2012 年起終止支援、不計劃修復（NVD 原文）。 |
 | [CVE-2026-86559](../entries/2026/080000/CVE-2026-86559) 📄 | ZTE ZXSCP | 3.1 8.8 (psirt@zte.com.cn) | ZTE ZXSCP 1.0（NVD 原文）。 | 公開材料未載明修復版本（NVD 記錄未給，廠商公告頁面無可擷取文字，未編造）。 |
+| [CVE-2026-137692](../entries/2026/130000/CVE-2026-137692) 📄 | TTSSH2 | 4.0 8.7 (vultures@jpcert.or.jp); 3.0 8.8 (vultures@jpcert.or.jp) | TTSSH2 2.45 至 3.7.1（JVN#95360045 原文；開發者通告稱 TTSSH2 2.45（TeraTerm Pro 4.57）至 3.7.1（Tera Term 5.7.1））。 | TTSSH2 3.7.2（隨 Tera Term 5.7.2，JVN 原文）。 |
+| [CVE-2026-137693](../entries/2026/130000/CVE-2026-137693) 📄 | Tera Term | 4.0 8.7 (vultures@jpcert.or.jp); 3.0 8.8 (vultures@jpcert.or.jp) | Tera Term 5.7.1 及更早、UTF-8 TeraTerm Pro（JVN#95360045 原文：CVE-2026-137693 影響 Tera Term 5.7.1 and earlier；開發者通告稱 Tera Term Pro 2.3 至 Tera Term 5.7.1、更早版本可能亦受影響）。 | Tera Term 5.7.2（JVN 原文）；Tera Term 4.x 系列無修復計畫（開發者通告原文）。 |
+| [CVE-2026-160694](../entries/2026/160000/CVE-2026-160694) 📄 | ITfoxtec.Identity.Saml2 | 3.1 9.1 (cve@mitre.org) | ITfoxtec.Identity.Saml2 4.23.1 之前，ASP.NET Core（MvcCore）與 .NET Framework（Mvc）套件（NVD 原文）。 | 4.23.1（NVD 原文 before 4.23.1；上游 release 4.23.1 於 2026-12-08 發布，稱含 SAML 參數解析安全修復、建議升級）。 |
