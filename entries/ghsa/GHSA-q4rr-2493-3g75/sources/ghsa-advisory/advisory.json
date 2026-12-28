@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-q4rr-2493-3g75",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@zervonexdev/baileys (npm)",
+  "affected": "@zervonexdev/baileys >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-q4rr-2493-3g75"
+  ],
+  "summary": "Malware in @zervonexdev/baileys (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
