@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-9984-g5pj-p633",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@xsat34/baileys (npm)",
+  "affected": "@xsat34/baileys = 7.0.2",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-9984-g5pj-p633"
+  ],
+  "summary": "Malware in @xsat34/baileys (npm), = 7.0.2. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
