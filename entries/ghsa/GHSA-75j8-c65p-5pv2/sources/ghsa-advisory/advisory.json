@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-75j8-c65p-5pv2",
+  "published": "2026-12-28",
+  "vendor": "PyPI",
+  "product": "ebay-order-management-python-sdk (PyPI)",
+  "affected": "ebay-order-management-python-sdk = 0.0.1",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-75j8-c65p-5pv2"
+  ],
+  "summary": "Malware in ebay-order-management-python-sdk (PyPI), = 0.0.1. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
