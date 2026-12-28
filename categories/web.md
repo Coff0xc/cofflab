@@ -1,8 +1,8 @@
-# Web / CMS (1072)
+# Web / CMS (1076)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1072)
+### Web / CMS (1076)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1078,3 +1078,7 @@
 | [CVE-2026-157926](../entries/2026/150000/CVE-2026-157926) 📄 | TZ Portfolio+ | 4.0 8.6 (security@joomla.org) | Joomla 擴充套件 TZ Portfolio+ 1.0.0 至 2.7.5（NVD 記錄原文，CNA security@joomla.org）。 | TZ Portfolio+ 2.7.6（NVD 原文）。 |
 | [CVE-2026-157948](../entries/2026/150000/CVE-2026-157948) 📄 | TZ Portfolio | 4.0 9.3 (security@joomla.org) | Joomla 擴充套件 TZ Portfolio 4.0.0 至 5.0.1（NVD 記錄原文，CNA security@joomla.org）。 | TZ Portfolio 5.1.0（NVD 原文）。 |
 | [CVE-2026-160819](../entries/2026/160000/CVE-2026-160819) 📄 | XWiki Platform | 4.0 9.3 (GHSA) | XWiki Platform 16.10.18、17.10.9 與 18.4.0-rc-1 之前版本（NVD 記錄原文；記錄未載更細的版本下限）。 | XWiki 16.10.18、17.10.9 與 18.4.0-rc-1（NVD 原文）；無須建立 wiki 的實例可刪除 WikiManager.CreateWiki 頁面作臨時緩解。 |
+| [CVE-2026-140888](../entries/2026/140000/CVE-2026-140888) 📄 | HCL Digital Experience Compose | 3.1 9.0 (psirt@hcl.com) | HCL Digital Experience Compose（NVD 記錄原文未載受影響版本範圍；廠商通告 KB0136116）。 | 依廠商安全公告 KB0136116 套用修復（NVD 記錄未載修復版本號）。 |
+| [CVE-2026-140889](../entries/2026/140000/CVE-2026-140889) 📄 | HCL Digital Experience / Digital Experience Compose | 3.1 9.3 (psirt@hcl.com) | HCL Digital Experience 與 HCL Digital Experience Compose（NVD 記錄原文未載受影響版本範圍；廠商通告 KB0136116）。 | 依廠商安全公告 KB0136116 套用修復（NVD 記錄未載修復版本號）。 |
+| [CVE-2026-153758](../entries/2026/150000/CVE-2026-153758) 📄 | Invoice Ninja | 4.0 8.6 (cvd@cert.pl) | Invoice Ninja 5.13.43 經研究員驗證受影響，其他版本可能亦受影響；廠商未確認亦未否認、未提供受影響版本範圍（NVD 記錄原文，CNA cvd@cert.pl）。 | 無公開修復版資訊（廠商對漏洞判定與歸屬有爭議，未確認安全影響、受影響版本與修復狀態，NVD 原文）。 |
+| [CVE-2026-160912](../entries/2026/160000/CVE-2026-160912) 📄 | XWiki Platform | 4.0 8.7 (GHSA) | 僅 Windows 上以 XWiki 提供的 Jetty 套件（XJetty）並以 start_xwiki.bat 或 start_xwiki_debug.bat 啟動的實例（NVD 記錄原文）。 | XWiki 16.10.18 與 17.8.0-rc-1 起不可利用（17.x 升級 Jetty 12.1）；啟動腳本本身修復於 17.10.10、18.4.2 與 18.5.0（NVD 原文）。臨時緩解：改啟動腳本使用 JETTY_BASE 絕對路徑。 |

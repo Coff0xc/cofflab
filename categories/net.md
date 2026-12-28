@@ -1,8 +1,8 @@
-# Network & Security (1119)
+# Network & Security (1121)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1119)
+### Network & Security (1121)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1125,3 +1125,5 @@
 | [CVE-2026-160694](../entries/2026/160000/CVE-2026-160694) 📄 | ITfoxtec.Identity.Saml2 | 3.1 9.1 (cve@mitre.org) | ITfoxtec.Identity.Saml2 4.23.1 之前，ASP.NET Core（MvcCore）與 .NET Framework（Mvc）套件（NVD 原文）。 | 4.23.1（NVD 原文 before 4.23.1；上游 release 4.23.1 於 2026-12-08 發布，稱含 SAML 參數解析安全修復、建議升級）。 |
 | [CVE-2026-160603](../entries/2026/160000/CVE-2026-160603) 📄 | MAX1500G | 4.0 10.0 (cna@vuldb.com); 3.1 10.0 (cna@vuldb.com); 3.1 8.4 (xiaobai718-ab advisory) | Mercury MAX1500G 韌體 1.0_1.0.3_Build_20240624_Rel.41062（NVD 原文；研究員通告稱測試韌體 V1.0_1.0.3_Build_20240624_Rel.41062，其他韌體版本未證實受影響）。 | 無公開修復版（NVD 原文：廠商早期接獲通知但未回應；研究員通告稱廠商修復未確認）。 |
 | [CVE-2026-149663](../entries/2026/140000/CVE-2026-149663) 📄 | Wing FTP Server | 4.0 9.4 (cvd@cert.pl) | Wing FTP Server 8.2.7 以前版本（CERT Polska 通告原文）。 | 8.2.7 或以後（CERT Polska 通告原文）。 |
+| [CVE-2026-145722](../entries/2026/140000/CVE-2026-145722) 🔥 📄 | Systancia CyberElements Gate / CyberElements Cleanroom | 4.0 10.0 (GHSA) | CyberElements Gate（前身 IPdiva）8.9.1 及之前版本、CyberElements Cleanroom 4.6.1 及之前版本（NVD 記錄與廠商通告原文）。 | 廠商補丁已於 Systancia 客戶空間提供，廠商通告未載修復版本號（通告原文 2026-12-28）；須立即套用。 |
+| [CVE-2026-145723](../entries/2026/140000/CVE-2026-145723) 🔥 📄 | Systancia CyberElements Gate / CyberElements Cleanroom | 4.0 8.5 (GHSA) | CyberElements Gate（前身 IPdiva）8.9.1 及之前版本、CyberElements Cleanroom 4.6.1 及之前版本（NVD 記錄與廠商通告原文）。 | 廠商補丁已於 Systancia 客戶空間提供，廠商通告未載修復版本號（通告原文 2026-12-28）；須立即套用。 |

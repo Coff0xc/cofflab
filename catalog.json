@@ -1,16 +1,16 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T14:43:25Z",
+  "generated": "2026-12-28T15:45:12Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4600,
+  "entries": 4606,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1867,
     "kev_population": 1867,
     "kev_missing_dates": 0,
     "wild_reported_to_ingested_median_days": 16.0,
-    "wild_reported_to_ingested_n": 176,
-    "wild_population": 1832,
+    "wild_reported_to_ingested_n": 178,
+    "wild_population": 1834,
     "wild_missing_dates": 1656
   },
   "items": [
@@ -117859,6 +117859,306 @@
       ],
       "priority": "P2",
       "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "xwiki-platform"
+    },
+    {
+      "id": "CVE-2026-140888",
+      "product": {
+        "en": "HCL Digital Experience Compose",
+        "zh-TW": "HCL Digital Experience Compose"
+      },
+      "score": "3.1 9.0 (psirt@hcl.com)",
+      "affected": "HCL Digital Experience Compose（NVD 記錄原文未載受影響版本範圍；廠商通告 KB0136116）。",
+      "fixed": "依廠商安全公告 KB0136116 套用修復（NVD 記錄未載修復版本號）。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "source": "psirt@hcl.com"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/140000/CVE-2026-140888",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "hcl-digital-experience-compose-impersonation-140888",
+          "upstream": "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0136116",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.0,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.0,
+          "source": "psirt@hcl.com",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "hcl-digital-experience-compose"
+    },
+    {
+      "id": "CVE-2026-140889",
+      "product": {
+        "en": "HCL Digital Experience / Digital Experience Compose",
+        "zh-TW": "HCL Digital Experience / Digital Experience Compose"
+      },
+      "score": "3.1 9.3 (psirt@hcl.com)",
+      "affected": "HCL Digital Experience 與 HCL Digital Experience Compose（NVD 記錄原文未載受影響版本範圍；廠商通告 KB0136116）。",
+      "fixed": "依廠商安全公告 KB0136116 套用修復（NVD 記錄未載修復版本號）。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
+          "source": "psirt@hcl.com"
+        }
+      ],
+      "cwe": [],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/140000/CVE-2026-140889",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "hcl-digital-experience-wcm-stored-xss-140889",
+          "upstream": "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0136116",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 9.3,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.3,
+          "source": "psirt@hcl.com",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.3 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "hcl-digital-experience-digital-experience-compose"
+    },
+    {
+      "id": "CVE-2026-153758",
+      "product": {
+        "en": "Invoice Ninja",
+        "zh-TW": "Invoice Ninja"
+      },
+      "score": "4.0 8.6 (cvd@cert.pl)",
+      "affected": "Invoice Ninja 5.13.43 經研究員驗證受影響，其他版本可能亦受影響；廠商未確認亦未否認、未提供受影響版本範圍（NVD 記錄原文，CNA cvd@cert.pl）。",
+      "fixed": "無公開修復版資訊（廠商對漏洞判定與歸屬有爭議，未確認安全影響、受影響版本與修復狀態，NVD 原文）。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "cvd@cert.pl"
+        }
+      ],
+      "cwe": [
+        "CWE-266"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/150000/CVE-2026-153758",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "invoice-ninja-company-user-owner-priv-esc-153758",
+          "upstream": "https://cert.pl/posts/2026/12/CVE-2026-153756",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "unknown",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.6,
+          "source": "cvd@cert.pl",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "invoice-ninja"
+    },
+    {
+      "id": "CVE-2026-160912",
+      "product": {
+        "en": "XWiki Platform",
+        "zh-TW": "XWiki Platform"
+      },
+      "score": "4.0 8.7 (GHSA)",
+      "affected": "僅 Windows 上以 XWiki 提供的 Jetty 套件（XJetty）並以 start_xwiki.bat 或 start_xwiki_debug.bat 啟動的實例（NVD 記錄原文）。",
+      "fixed": "XWiki 16.10.18 與 17.8.0-rc-1 起不可利用（17.x 升級 Jetty 12.1）；啟動腳本本身修復於 17.10.10、18.4.2 與 18.5.0（NVD 原文）。臨時緩解：改啟動腳本使用 JETTY_BASE 絕對路徑。",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-284"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/160000/CVE-2026-160912",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "xwiki-platform-xjetty-webapps-disclosure-160912",
+          "upstream": "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-5fjq-35cx-2cj3",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "patched",
+      "normalized_score": 8.7,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.7,
+          "source": "GHSA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.7 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
@@ -275820,6 +276120,214 @@
       ],
       "priority": "P2",
       "rationale": "CVSS 9.4 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-145722",
+      "product": {
+        "en": "Systancia CyberElements Gate / CyberElements Cleanroom",
+        "zh-TW": "Systancia CyberElements Gate / CyberElements Cleanroom"
+      },
+      "score": "4.0 10.0 (GHSA)",
+      "affected": "CyberElements Gate（前身 IPdiva）8.9.1 及之前版本、CyberElements Cleanroom 4.6.1 及之前版本（NVD 記錄與廠商通告原文）。",
+      "fixed": "廠商補丁已於 Systancia 客戶空間提供，廠商通告未載修復版本號（通告原文 2026-12-28）；須立即套用。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-829"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/140000/CVE-2026-145722",
+      "mitigation": {
+        "patch": "立即自 Systancia 客戶空間取得並套用廠商補丁（廠商通告 2026-12-28，通告未載修復版本號；受影響為 Gate 8.9.1 及之前、Cleanroom 4.6.1 及之前）。",
+        "workaround": "廠商通告未提供官方緩解步驟；保守處境為補丁套用前收緊中介伺服器的網路暴露面（僅允許必要來源連入），並優先排程維護窗口套用補丁。",
+        "detection": "通告未提供 IOC；盤點 Gate／Cleanroom 版本是否在受影響範圍，檢查 zope 帳號的異常程序與命令執行痕跡，並與 CVE-2026-145723 的 root 提權跡象一併排查。"
+      },
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-28",
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "systancia-cyberelements-gate-lfi-rce-145722",
+          "upstream": "https://advisories.orangecyberdefense.com/advisories/171",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "8.9.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "4.6.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 10.0,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 10.0,
+          "source": "GHSA",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-145723",
+      "product": {
+        "en": "Systancia CyberElements Gate / CyberElements Cleanroom",
+        "zh-TW": "Systancia CyberElements Gate / CyberElements Cleanroom"
+      },
+      "score": "4.0 8.5 (GHSA)",
+      "affected": "CyberElements Gate（前身 IPdiva）8.9.1 及之前版本、CyberElements Cleanroom 4.6.1 及之前版本（NVD 記錄與廠商通告原文）。",
+      "fixed": "廠商補丁已於 Systancia 客戶空間提供，廠商通告未載修復版本號（通告原文 2026-12-28）；須立即套用。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "GHSA"
+        }
+      ],
+      "cwe": [
+        "CWE-250"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/140000/CVE-2026-145723",
+      "mitigation": {
+        "patch": "立即自 Systancia 客戶空間取得並套用廠商補丁（廠商通告 2026-12-28，通告未載修復版本號；受影響為 Gate 8.9.1 及之前、Cleanroom 4.6.1 及之前）。",
+        "workaround": "廠商通告未提供官方緩解步驟；保守處境為補丁套用前嚴格限制 zope 帳號的登入與寫入權限，並收緊中介伺服器的網路暴露面，切斷與 CVE-2026-145722 的串聯入口。",
+        "detection": "通告未提供 IOC；檢查由 zope 擁有且被 systemd 以 root 執行的腳本是否遭修改（內容與修改時間），並排查 zope 帳號異常登入與 root 程序來源。"
+      },
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-28",
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "systancia-cyberelements-gate-priv-esc-145723",
+          "upstream": "https://advisories.orangecyberdefense.com/advisories/172",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "8.9.1"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "4.6.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.5,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 8.5,
+          "source": "GHSA",
+          "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation; CVSS 8.5 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,

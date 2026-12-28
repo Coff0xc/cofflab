@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4600 entries, 4691 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4606 entries, 4697 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -7565,6 +7565,12 @@ CVE-2026-140385
 CVE-2026-140389
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/thorsten/phpMyFAQ/security-advisories/GHSA-c6jj-w8jm-w235
+CVE-2026-140888
+  sources/hcl-digital-experience-compose-impersonation-140888  license unknown
+                                https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0136116
+CVE-2026-140889
+  sources/hcl-digital-experience-wcm-stored-xss-140889  license unknown
+                                https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0136116
 CVE-2026-141110
   sources/dinosn-report         license unknown
                                 https://github.com/dinosn/CVE-2026-141110
@@ -7930,6 +7936,12 @@ CVE-2026-145705
 CVE-2026-145717
   sources/f5-k000163963         license unknown
                                 https://my.f5.com/manage/s/article/K000163963
+CVE-2026-145722
+  sources/systancia-cyberelements-gate-lfi-rce-145722  license unknown
+                                https://advisories.orangecyberdefense.com/advisories/171
+CVE-2026-145723
+  sources/systancia-cyberelements-gate-priv-esc-145723  license unknown
+                                https://advisories.orangecyberdefense.com/advisories/172
 CVE-2026-145767
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-2x3f-f6f8-84mh
@@ -8510,6 +8522,9 @@ CVE-2026-153348
 CVE-2026-153349
   sources/nvd-record            license unknown
                                 https://nvd.nist.gov/vuln/detail/CVE-2026-153349
+CVE-2026-153758
+  sources/invoice-ninja-company-user-owner-priv-esc-153758  license unknown
+                                https://cert.pl/posts/2026/12/CVE-2026-153756
 CVE-2026-15409
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -9248,6 +9263,9 @@ CVE-2026-160697
 CVE-2026-160819
   sources/xwiki-platform-wikimanager-rce-160819  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-4q5f-cqm8-gc83
+CVE-2026-160912
+  sources/xwiki-platform-xjetty-webapps-disclosure-160912  license unknown
+                                https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-5fjq-35cx-2cj3
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
