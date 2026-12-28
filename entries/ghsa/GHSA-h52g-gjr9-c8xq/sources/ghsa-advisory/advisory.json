@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-h52g-gjr9-c8xq",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@rizzkezi/baileys (npm)",
+  "affected": "@rizzkezi/baileys >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-h52g-gjr9-c8xq"
+  ],
+  "summary": "Malware in @rizzkezi/baileys (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
