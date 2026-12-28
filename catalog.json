@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T10:42:41Z",
+  "generated": "2026-12-28T11:42:38Z",
   "kev_catalog_version": "2026.12.23",
-  "entries": 4590,
+  "entries": 4591,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2,
     "kev_disclosed_to_added_n": 1867,
@@ -274399,6 +274399,97 @@
       ],
       "priority": "P2",
       "rationale": "CVSS 10.0 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
+      "id": "CVE-2026-149663",
+      "product": {
+        "en": "Wing FTP Server",
+        "zh-TW": "Wing FTP Server"
+      },
+      "score": "4.0 9.4 (cvd@cert.pl)",
+      "affected": "Wing FTP Server 8.2.7 以前版本（CERT Polska 通告原文）。",
+      "fixed": "8.2.7 或以後（CERT Polska 通告原文）。",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+          "source": "cvd@cert.pl"
+        }
+      ],
+      "cwe": [
+        "CWE-94"
+      ],
+      "demonstrated": [
+        "priv-esc"
+      ],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "rce"
+      ],
+      "collected": "2026-12-28",
+      "path": "entries/2026/140000/CVE-2026-149663",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-28",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-28"
+      },
+      "sources": [
+        {
+          "id": "cert-pl-wing-ftp-149663",
+          "upstream": "https://cert.pl/posts/2026/12/CVE-2026-149663",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "8.2.7"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.4,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.4,
+          "source": "cvd@cert.pl",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.4 >= 8.5",
       "lifecycle": {
         "state": "repro_queued",
         "last_recon": null,
