@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-cv92-x29h-v8cw",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@habibicox10/zapo-id (npm)",
+  "affected": "@habibicox10/zapo-id >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-cv92-x29h-v8cw"
+  ],
+  "summary": "Malware in @habibicox10/zapo-id (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
