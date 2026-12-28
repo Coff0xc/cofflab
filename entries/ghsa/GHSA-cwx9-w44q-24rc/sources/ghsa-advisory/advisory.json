@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-cwx9-w44q-24rc",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "research-service-setup (npm)",
+  "affected": "research-service-setup >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-cwx9-w44q-24rc"
+  ],
+  "summary": "Malware in research-service-setup (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
