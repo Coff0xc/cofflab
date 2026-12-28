@@ -1,8 +1,8 @@
-# 網路與安全（1121）
+# 網路與安全（1128）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1121)
+### 網路與安全 (1128)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1127,3 +1127,10 @@
 | [CVE-2026-149663](../entries/2026/140000/CVE-2026-149663) 📄 | Wing FTP Server | 4.0 9.4 (cvd@cert.pl) | Wing FTP Server 8.2.7 以前版本（CERT Polska 通告原文）。 | 8.2.7 或以後（CERT Polska 通告原文）。 |
 | [CVE-2026-145722](../entries/2026/140000/CVE-2026-145722) 🔥 📄 | Systancia CyberElements Gate / CyberElements Cleanroom | 4.0 10.0 (GHSA) | CyberElements Gate（前身 IPdiva）8.9.1 及之前版本、CyberElements Cleanroom 4.6.1 及之前版本（NVD 記錄與廠商通告原文）。 | 廠商補丁已於 Systancia 客戶空間提供，廠商通告未載修復版本號（通告原文 2026-12-28）；須立即套用。 |
 | [CVE-2026-145723](../entries/2026/140000/CVE-2026-145723) 🔥 📄 | Systancia CyberElements Gate / CyberElements Cleanroom | 4.0 8.5 (GHSA) | CyberElements Gate（前身 IPdiva）8.9.1 及之前版本、CyberElements Cleanroom 4.6.1 及之前版本（NVD 記錄與廠商通告原文）。 | 廠商補丁已於 Systancia 客戶空間提供，廠商通告未載修復版本號（通告原文 2026-12-28）；須立即套用。 |
+| [CVE-2026-160829](../entries/2026/160000/CVE-2026-160829) 📄 | LuCI luci-app-firewall | 4.0 9.4 (VulnCheck); 3.1 8.8 (VulnCheck) | LuCI luci-app-firewall 25.12.7 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復提交）。 |
+| [CVE-2026-160877](../entries/2026/160000/CVE-2026-160877) 📄 | bird-lg-go | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | bird-lg-go 1.5.0 之前版本。 | 1.5.0。 |
+| [CVE-2026-160887](../entries/2026/160000/CVE-2026-160887) 📄 | Pangolin | 4.0 9.3 (VulnCheck); 3.1 9.6 (VulnCheck) | Pangolin 1.0.0-beta.9 至 1.26.0 之前版本。 | 1.26.0。 |
+| [CVE-2026-160889](../entries/2026/160000/CVE-2026-160889) 📄 | Gately | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Gately 0.7.7 之前版本。 | 0.7.7。 |
+| [CVE-2026-160890](../entries/2026/160000/CVE-2026-160890) 📄 | dumbproxy | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | dumbproxy 1.52.5 之前版本。 | 1.52.5。 |
+| [CVE-2026-160891](../entries/2026/160000/CVE-2026-160891) 📄 | RouteDNS | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | RouteDNS 1.0.6 之前版本。 | 1.0.6。 |
+| [CVE-2026-160897](../entries/2026/160000/CVE-2026-160897) 📄 | Authorizer | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Authorizer 2.0.0-rc.1 至 2.5.4 之前版本。 | 2.5.4。 |

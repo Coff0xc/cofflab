@@ -1,8 +1,8 @@
-# OS / System / DevOps (688)
+# OS / System / DevOps (692)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### OS / System / DevOps (688)
+### OS / System / DevOps (692)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -694,3 +694,7 @@
 | [CVE-2026-160658](../entries/2026/160000/CVE-2026-160658) 📄 | PegaProx | 4.0 8.6 (vulncheck.com); 3.1 8.1 (vulncheck.com) | PegaProx 1.6.0 以前，update_vm_config_api() 與 cdrom 路由（NVD 原文）。 | 1.6.0 或以後（release v1.6.0，修補 commit 6c37b0cfc320c1d6ef52eb5ee6c5bb8f2abc4a3d）。 |
 | [CVE-2026-160662](../entries/2026/160000/CVE-2026-160662) 📄 | Atlantis | 4.0 8.6 (vulncheck.com); 3.1 7.2 (vulncheck.com) | Atlantis 0.30.0 至 0.50.0 以前，buildCommandString()（NVD 原文）。 | 0.50.0 或以後（release v0.50.0，修補 commit 1a3138a9611718d02a319909dbe0b7515ecc123a）。 |
 | [CVE-2026-155828](../entries/2026/150000/CVE-2026-155828) 📄 | ProxMenux Monitor | 3.1 8.8 (disclosure@vulncheck.com); 4.0 8.7 (disclosure@vulncheck.com) | ProxMenux Monitor 1.2.9 至 1.3.1 之前版本（NVD 記錄原文，CNA disclosure@vulncheck.com）。 | ProxMenux Monitor 1.3.1（NVD 原文，GHSA-2hp8-qgrr-6c7f）。 |
+| [CVE-2026-160847](../entries/2026/160000/CVE-2026-160847) 📄 | NASA CryptoLib | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | NASA CryptoLib 1.5.2 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復 PR）。 |
+| [CVE-2026-160861](../entries/2026/160000/CVE-2026-160861) 📄 | Baihu Panel | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Baihu Panel 1.1.17 至 1.8.2 之前版本。 | 1.8.2。 |
+| [CVE-2026-160872](../entries/2026/160000/CVE-2026-160872) 📄 | Little Backup Box | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Little Backup Box 1.0.0 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復提交）。 |
+| [CVE-2026-160873](../entries/2026/160000/CVE-2026-160873) 📄 | PCLink | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | PCLink 5.2.1 之前版本。 | 5.2.1。 |

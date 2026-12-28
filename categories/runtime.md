@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1409)
+# Runtime / Framework / Browser (1416)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1409)
+### Runtime / Framework / Browser (1416)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1415,3 +1415,10 @@
 | [CVE-2026-149118](../entries/2026/140000/CVE-2026-149118) 📄 | Apache ActiveMQ | unknown | Apache ActiveMQ、ActiveMQ HTTP、ActiveMQ OSGi 與 ActiveMQ All 5.14.0 至 5.19.13 之前、6.0.0 至 6.4.1 之前（Apache 通告原文）；須啟用且可連通 WebSocket（WS 或 WSS）連接器才可利用，標準 broker 設定預設停用 WebSocket 傳輸。 | 5.19.13 或 6.4.1（Apache 通告原文，建議升級至此二版之一）。 |
 | [GHSA-5j42-64jv-rpvw](../entries/ghsa/GHSA-5j42-64jv-rpvw) 🦠 📄 | @lekzyoung/baileys (npm) | unknown | @lekzyoung/baileys = 0.0.0-stage、= 1.0.0 | 無修復版 |
 | [GHSA-vcgj-j2wm-q6x7](../entries/ghsa/GHSA-vcgj-j2wm-q6x7) 🦠 📄 | streak-core-lib (npm) | unknown | streak-core-lib = 1.0.0 | 無修復版 |
+| [CVE-2026-160825](../entries/2026/160000/CVE-2026-160825) 📄 | pdf-reader | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | pdf-reader 2.17.0 之前版本。 | 2.17.0。 |
+| [CVE-2026-160845](../entries/2026/160000/CVE-2026-160845) 📄 | kafe2 | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | kafe2 2.11.0 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復提交）。 |
+| [CVE-2026-160846](../entries/2026/160000/CVE-2026-160846) 📄 | CellProfiler | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | CellProfiler 4.2.9 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本）。 |
+| [CVE-2026-160850](../entries/2026/160000/CVE-2026-160850) 📄 | phpxmlrpc | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | phpxmlrpc 4.11.8 之前版本。 | 4.11.8。 |
+| [CVE-2026-160859](../entries/2026/160000/CVE-2026-160859) 📄 | NoteGen | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | NoteGen 0.42.0 之前版本。 | 0.42.0。 |
+| [GHSA-fv58-4mp3-p32f](../entries/ghsa/GHSA-fv58-4mp3-p32f) 🦠 📄 | shipsy-helper (npm) | unknown | shipsy-helper >= 0 | 無修復版 |
+| [GHSA-xw96-j9w7-3592](../entries/ghsa/GHSA-xw96-j9w7-3592) 🦠 📄 | @shvmkj/shipsy-parent-canary (npm) | unknown | @shvmkj/shipsy-parent-canary >= 0 | 無修復版 |

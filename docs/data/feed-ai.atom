@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-28T05:49:17Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-28T16:45:37Z</updated>
+<entry><title>CVE-2026-160888 Jarvis Registry</title><id>urn:cofflab:CVE-2026-160888</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160888"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-160881 NanoClaw</title><id>urn:cofflab:CVE-2026-160881</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160881"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-160880 MCP TypeScript SDK</title><id>urn:cofflab:CVE-2026-160880</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160880"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160695 Vibe Kanban</title><id>urn:cofflab:CVE-2026-160695</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160695"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160676 Magic Cloud MCP module</title><id>urn:cofflab:CVE-2026-160676</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160676"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160654 Semantic Notes Vault MCP (obsidian-mcp-plugin)</title><id>urn:cofflab:CVE-2026-160654</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160654"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -97,7 +100,4 @@
 <entry><title>CVE-2026-149027 Cursor</title><id>urn:cofflab:CVE-2026-149027</id><updated>2026-12-10T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-149027"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-133995 LM Studio</title><id>urn:cofflab:CVE-2026-133995</id><updated>2026-12-10T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-133995"/><summary>KEV=False wild=False repro=No target priority=P2</summary></entry>
 <entry><title>CVE-2026-133994 LM Studio</title><id>urn:cofflab:CVE-2026-133994</id><updated>2026-12-10T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-133994"/><summary>KEV=False wild=False repro=No target priority=P2</summary></entry>
-<entry><title>CVE-2026-88899 Knowns</title><id>urn:cofflab:CVE-2026-88899</id><updated>2026-12-09T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-88899"/><summary>KEV=False wild=False repro=Full priority=P2</summary></entry>
-<entry><title>CVE-2026-33309 Langflow</title><id>urn:cofflab:CVE-2026-33309</id><updated>2026-12-09T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-33309"/><summary>KEV=False wild=False repro=Full priority=P2</summary></entry>
-<entry><title>CVE-2026-22812 OpenCode</title><id>urn:cofflab:CVE-2026-22812</id><updated>2026-12-09T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-22812"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 </feed>

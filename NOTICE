@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4606 entries, 4697 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4636 entries, 4727 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9263,9 +9263,93 @@ CVE-2026-160697
 CVE-2026-160819
   sources/xwiki-platform-wikimanager-rce-160819  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-4q5f-cqm8-gc83
+CVE-2026-160825
+  sources/pdf-reader-lzw-decompression-dos-160825  license unknown
+                                https://www.vulncheck.com/advisories/pdf-reader-before-2.17.0-denial-of-service-via-lzwdecode-decompression-bomb
+CVE-2026-160826
+  sources/wondercms-login-brute-force-160826  license unknown
+                                https://github.com/WonderCMS/wondercms/security/advisories/GHSA-3ff8-68q8-x7hp
+CVE-2026-160829
+  sources/luci-app-firewall-dhcp-hostname-stored-xss-160829  license unknown
+                                https://www.vulncheck.com/advisories/luci-luci-app-firewall-through-25.12.7-stored-xss-via-dhcp-host-name-tooltip
+CVE-2026-160836
+  sources/pgwire-oidc-claims-improper-auth-160836  license unknown
+                                https://www.vulncheck.com/advisories/pgwire-0.37.0-through-0.44.0-improper-authentication-via-simpleoidcvalidator-claims
+CVE-2026-160839
+  sources/madong-admin-config-missing-authz-160839  license unknown
+                                https://www.vulncheck.com/advisories/madong-admin-through-5.1.6-missing-authorization-via-system-config-group-group-code
+CVE-2026-160845
+  sources/kafe2-unsafe-yaml-deserialization-160845  license unknown
+                                https://www.vulncheck.com/advisories/kafe2-through-2.11.0-code-execution-via-unsafe-yaml-loading-of-kafe2-yml
+CVE-2026-160846
+  sources/cellprofiler-classifier-joblib-deserialization-160846  license unknown
+                                https://www.vulncheck.com/advisories/cellprofiler-through-4.2.9-code-execution-via-filterobjects-classifier-model-file
+CVE-2026-160847
+  sources/nasa-cryptolib-otar-oob-write-160847  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-160847
+CVE-2026-160850
+  sources/phpxmlrpc-wrapper-code-injection-160850  license unknown
+                                https://www.vulncheck.com/advisories/phpxmlrpc-before-4.11.8-php-code-injection-via-wrapper-buildwrapmethodsource
+CVE-2026-160859
+  sources/notegen-mermaid-xss-file-access-160859  license unknown
+                                https://www.vulncheck.com/advisories/notegen-before-0.42.0-xss-code-execution-via-mermaid-click-directive
+CVE-2026-160861
+  sources/baihu-panel-travel-proxy-missing-auth-160861  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-160861
+CVE-2026-160863
+  sources/bookorbit-restricted-api-key-priv-esc-160863  license unknown
+                                https://www.vulncheck.com/advisories/bookorbit-3.8.0-before-3.14.0-privilege-escalation-via-post-users
+CVE-2026-160870
+  sources/fusio-identity-open-redirect-token-leak-160870  license unknown
+                                https://github.com/apioo/fusio/security/advisories/GHSA-2cfr-r55x-65c8
+CVE-2026-160872
+  sources/little-backup-box-cmd-php-command-injection-160872  license unknown
+                                https://github.com/outdoorbits/little-backup-box/security/advisories/GHSA-xvxv-mqgx-55xq
+CVE-2026-160873
+  sources/pclink-pairing-missing-auth-160873  license unknown
+                                https://www.vulncheck.com/advisories/pclink-before-5.2.1-missing-authentication-via-ui-pairing-approve-leading-to-rce
+CVE-2026-160877
+  sources/bird-lg-go-command-restriction-dos-160877  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-160877
+CVE-2026-160880
+  sources/mcp-typescript-sdk-body-size-dos-160880  license unknown
+                                https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-f897-62hf-6gxq
+CVE-2026-160881
+  sources/nanoclaw-attachment-path-traversal-160881  license unknown
+                                https://www.vulncheck.com/advisories/nanoclaw-2.0.0-before-2.0.15-path-traversal-via-inbound-attachment-filename
+CVE-2026-160887
+  sources/pangolin-verify-resource-session-auth-bypass-160887  license unknown
+                                https://www.vulncheck.com/advisories/pangolin-1.0.0-beta.9-before-1.26.0-authentication-bypass-via-verifyresourcesession-cache
+CVE-2026-160888
+  sources/jarvis-registry-ssrf-probe-160888  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-160888
+CVE-2026-160889
+  sources/gately-stun-udp-resource-exhaustion-160889  license unknown
+                                https://www.vulncheck.com/advisories/gately-before-0.7.7-denial-of-service-via-unbounded-stun-udp-forwarding-sessions
+CVE-2026-160890
+  sources/dumbproxy-utls-cert-validation-160890  license unknown
+                                https://github.com/SenseUnit/dumbproxy/security/advisories/GHSA-678q-mq3q-jm96
+CVE-2026-160891
+  sources/routedns-dtls-hostname-verification-160891  license unknown
+                                https://www.vulncheck.com/advisories/routedns-before-1.0.6-improper-hostname-verification-in-dtls-client
+CVE-2026-160897
+  sources/authorizer-resend-otp-mfa-bypass-160897  license unknown
+                                https://github.com/authorizerdev/authorizer/security/advisories/GHSA-97j3-rmgg-rq56
+CVE-2026-160898
+  sources/teable-link-field-authz-bypass-160898  license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-160898
 CVE-2026-160912
   sources/xwiki-platform-xjetty-webapps-disclosure-160912  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-5fjq-35cx-2cj3
+CVE-2026-160920
+  sources/xwiki-oidc-consent-delete-idor-160920  license unknown
+                                https://github.com/xwiki-contrib/oidc/security/advisories/GHSA-68p4-rrp5-fx55
+CVE-2026-160932
+  sources/xwiki-mail-sort-hql-injection-160932  license unknown
+                                https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-vgqp-2mr5-2hhw
+CVE-2026-160938
+  sources/xwiki-oidc-id-token-signature-bypass-160938  license unknown
+                                https://github.com/xwiki-contrib/oidc/security/advisories/GHSA-89rh-j7g3-3hrm
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
@@ -12903,6 +12987,9 @@ GHSA-frc7-44gm-99qq
 GHSA-frp7-3g4r-794h
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-frp7-3g4r-794h
+GHSA-fv58-4mp3-p32f
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-fv58-4mp3-p32f
 GHSA-fvqx-vpgx-r24r
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fvqx-vpgx-r24r
@@ -13971,6 +14058,9 @@ GHSA-xvpp-4q24-p64r
 GHSA-xvv8-g2x3-322h
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-xvv8-g2x3-322h
+GHSA-xw96-j9w7-3592
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-xw96-j9w7-3592
 GHSA-xx4x-jfg7-8xpf
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-xx4x-jfg7-8xpf

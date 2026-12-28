@@ -1,8 +1,8 @@
-# AI / LLM (230)
+# AI / LLM (233)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (230)
+### AI / LLM (233)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -236,3 +236,6 @@
 | [CVE-2026-160654](../entries/2026/160000/CVE-2026-160654) 📄 | Semantic Notes Vault MCP (obsidian-mcp-plugin) | 4.0 8.5 (vulncheck.com); 3.1 7.8 (vulncheck.com) | Semantic Notes Vault MCP（obsidian-mcp-plugin）0.13.4 以前，ExpressionEvaluator.evaluate()（NVD 原文）。 | 0.13.4 或以後（release 0.13.4，修補 commit f0eefd87d7480e0410bd28f0b2e57b6cc3cdc81d）。 |
 | [CVE-2026-160676](../entries/2026/160000/CVE-2026-160676) 📄 | Magic Cloud MCP module | 4.0 8.6 (vulncheck.com); 3.1 8.1 (vulncheck.com) | Magic Cloud MCP module 1.0.1 以前，tools.hl（NVD 原文）。 | 1.0.1 或以後（修補 commit 182566ed38f636f085d61d168771dbc56a3239db，PR #6；NVD 未列 release 連結）。 |
 | [CVE-2026-160695](../entries/2026/160000/CVE-2026-160695) 📄 | Vibe Kanban | 3.1 8.8 (cve@mitre.org) | BloopAI Vibe Kanban（npm 套件 vibe-kanban）0.1.47 之前（NVD 原文）。 | 0.1.47（NVD 原文 before 0.1.47；修復 commit f1e0219 檢查本機伺服器 Host 標頭，PR #3513）。 |
+| [CVE-2026-160880](../entries/2026/160000/CVE-2026-160880) 📄 | MCP TypeScript SDK | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | MCP TypeScript SDK 1.10.0 至 1.30.1 之前、2.0.0 至 2.1.0 之前版本。 | 1.30.1 與 2.1.0。 |
+| [CVE-2026-160881](../entries/2026/160000/CVE-2026-160881) 📄 | NanoClaw | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | NanoClaw 2.0.0 至 2.0.15 之前版本。 | 2.0.15。 |
+| [CVE-2026-160888](../entries/2026/160000/CVE-2026-160888) 📄 | Jarvis Registry | 4.0 8.4 (VulnCheck); 3.1 8.5 (VulnCheck) | Jarvis Registry asc0.6.0 之前版本。 | asc0.6.0。 |

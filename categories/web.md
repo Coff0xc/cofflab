@@ -1,8 +1,8 @@
-# Web / CMS (1076)
+# Web / CMS (1084)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1076)
+### Web / CMS (1084)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1082,3 +1082,11 @@
 | [CVE-2026-140889](../entries/2026/140000/CVE-2026-140889) 📄 | HCL Digital Experience / Digital Experience Compose | 3.1 9.3 (psirt@hcl.com) | HCL Digital Experience 與 HCL Digital Experience Compose（NVD 記錄原文未載受影響版本範圍；廠商通告 KB0136116）。 | 依廠商安全公告 KB0136116 套用修復（NVD 記錄未載修復版本號）。 |
 | [CVE-2026-153758](../entries/2026/150000/CVE-2026-153758) 📄 | Invoice Ninja | 4.0 8.6 (cvd@cert.pl) | Invoice Ninja 5.13.43 經研究員驗證受影響，其他版本可能亦受影響；廠商未確認亦未否認、未提供受影響版本範圍（NVD 記錄原文，CNA cvd@cert.pl）。 | 無公開修復版資訊（廠商對漏洞判定與歸屬有爭議，未確認安全影響、受影響版本與修復狀態，NVD 原文）。 |
 | [CVE-2026-160912](../entries/2026/160000/CVE-2026-160912) 📄 | XWiki Platform | 4.0 8.7 (GHSA) | 僅 Windows 上以 XWiki 提供的 Jetty 套件（XJetty）並以 start_xwiki.bat 或 start_xwiki_debug.bat 啟動的實例（NVD 記錄原文）。 | XWiki 16.10.18 與 17.8.0-rc-1 起不可利用（17.x 升級 Jetty 12.1）；啟動腳本本身修復於 17.10.10、18.4.2 與 18.5.0（NVD 原文）。臨時緩解：改啟動腳本使用 JETTY_BASE 絕對路徑。 |
+| [CVE-2026-160826](../entries/2026/160000/CVE-2026-160826) 📄 | WonderCMS | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | WonderCMS 3.7.2 之前版本。 | 3.7.2。 |
+| [CVE-2026-160839](../entries/2026/160000/CVE-2026-160839) 📄 | madong-admin | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | madong-admin 5.1.6 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本）。 |
+| [CVE-2026-160863](../entries/2026/160000/CVE-2026-160863) 📄 | BookOrbit | 4.0 8.5 (VulnCheck); 3.1 6.5 (VulnCheck) | BookOrbit 3.8.0 至 3.14.0 之前版本。 | 3.14.0。 |
+| [CVE-2026-160870](../entries/2026/160000/CVE-2026-160870) 📄 | Fusio (fusio/impl) | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | fusio/impl 8.10.8 之前版本。 | 8.10.8。 |
+| [CVE-2026-160898](../entries/2026/160000/CVE-2026-160898) 📄 | Teable | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Teable 2026-12-27T12-44-51Z.4511 之前版本。 | 2026-12-27T12-44-51Z.4511。 |
+| [CVE-2026-160920](../entries/2026/160000/CVE-2026-160920) 📄 | XWiki OpenID Connect extension | 4.0 8.7 (GHSA) | 手動安裝 OpenID Connect Provider 或 Consent 的 XWiki 實例（非 XWiki Standard 預設綁定）。 | OpenID Connect 2.25.3；無其他緩解，須升級。 |
+| [CVE-2026-160932](../entries/2026/160000/CVE-2026-160932) 📄 | XWiki Platform | 4.0 8.6 (GHSA) | XWiki Platform（修復版之前版本）。 | XWiki 16.10.18、17.10.8 與 18.3.0-rc-1；無其他緩解，須升級。 |
+| [CVE-2026-160938](../entries/2026/160000/CVE-2026-160938) 📄 | XWiki OpenID Connect extension | 4.0 9.3 (GHSA) | 手動安裝 OpenID Connect Authenticator 的 XWiki 實例（非 XWiki Standard 預設綁定）。 | OpenID Connect 2.26.0（2.25.3 僅部分修復）；無其他緩解，須升級。 |
