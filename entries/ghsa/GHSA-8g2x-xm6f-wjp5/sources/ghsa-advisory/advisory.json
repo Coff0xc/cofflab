@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-8g2x-xm6f-wjp5",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@apmixbot/dsh-api-gateway (npm)",
+  "affected": "@apmixbot/dsh-api-gateway = 0.2.1-rc.2",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-8g2x-xm6f-wjp5"
+  ],
+  "summary": "Malware in @apmixbot/dsh-api-gateway (npm), = 0.2.1-rc.2. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
