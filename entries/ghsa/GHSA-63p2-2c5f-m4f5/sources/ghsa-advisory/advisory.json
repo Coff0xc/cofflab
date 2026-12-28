@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-63p2-2c5f-m4f5",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "mywava (npm)",
+  "affected": "mywava >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-63p2-2c5f-m4f5"
+  ],
+  "summary": "Malware in mywava (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
