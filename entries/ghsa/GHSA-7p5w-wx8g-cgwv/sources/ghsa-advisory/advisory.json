@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-7p5w-wx8g-cgwv",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@id-verne/bb-browser (npm)",
+  "affected": "@id-verne/bb-browser = 2026.1225.122415",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-7p5w-wx8g-cgwv"
+  ],
+  "summary": "Malware in @id-verne/bb-browser (npm), = 2026.1225.122415. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
