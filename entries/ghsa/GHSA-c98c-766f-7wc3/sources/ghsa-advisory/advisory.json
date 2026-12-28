@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-c98c-766f-7wc3",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "baileys-clean (npm)",
+  "affected": "baileys-clean >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-c98c-766f-7wc3"
+  ],
+  "summary": "Malware in baileys-clean (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
