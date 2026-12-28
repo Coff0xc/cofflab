@@ -1,8 +1,8 @@
-# Web / CMS (1084)
+# Web / CMS (1088)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1084)
+### Web / CMS (1088)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1090,3 +1090,7 @@
 | [CVE-2026-160920](../entries/2026/160000/CVE-2026-160920) 📄 | XWiki OpenID Connect extension | 4.0 8.7 (GHSA) | 手動安裝 OpenID Connect Provider 或 Consent 的 XWiki 實例（非 XWiki Standard 預設綁定）。 | OpenID Connect 2.25.3；無其他緩解，須升級。 |
 | [CVE-2026-160932](../entries/2026/160000/CVE-2026-160932) 📄 | XWiki Platform | 4.0 8.6 (GHSA) | XWiki Platform（修復版之前版本）。 | XWiki 16.10.18、17.10.8 與 18.3.0-rc-1；無其他緩解，須升級。 |
 | [CVE-2026-160938](../entries/2026/160000/CVE-2026-160938) 📄 | XWiki OpenID Connect extension | 4.0 9.3 (GHSA) | 手動安裝 OpenID Connect Authenticator 的 XWiki 實例（非 XWiki Standard 預設綁定）。 | OpenID Connect 2.26.0（2.25.3 僅部分修復）；無其他緩解，須升級。 |
+| [CVE-2026-160913](../entries/2026/160000/CVE-2026-160913) 📄 | rdiffweb | 3.1 9.9 (GitLab) | rdiffweb 2.4.0 至 7.2.2 版本。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復提交）。 |
+| [CVE-2026-160954](../entries/2026/160000/CVE-2026-160954) 📄 | SOGo | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | SOGo 2.0.0 至 5.12.13 之前版本。 | 5.12.13。 |
+| [CVE-2026-160955](../entries/2026/160000/CVE-2026-160955) 📄 | SOGo | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | SOGo 2.0.1 至 5.12.13 之前版本。 | 5.12.13。 |
+| [CVE-2026-160967](../entries/2026/160000/CVE-2026-160967) 📄 | TestLink | 4.0 9.3 (VulnCheck) | TestLink 1.9.20 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復提交）。 |

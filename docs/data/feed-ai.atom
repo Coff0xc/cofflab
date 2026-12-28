@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-28T16:45:37Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab ai entries</title><id>urn:cofflab:feed:cofflab ai entries</id><updated>2026-12-28T17:45:18Z</updated>
+<entry><title>CVE-2026-160960 TranslateBooksWithLLMs</title><id>urn:cofflab:CVE-2026-160960</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160960"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-160888 Jarvis Registry</title><id>urn:cofflab:CVE-2026-160888</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160888"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160881 NanoClaw</title><id>urn:cofflab:CVE-2026-160881</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160881"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160880 MCP TypeScript SDK</title><id>urn:cofflab:CVE-2026-160880</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160880"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2026-149091 Witsy</title><id>urn:cofflab:CVE-2026-149091</id><updated>2026-12-10T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-149091"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-149027 Cursor</title><id>urn:cofflab:CVE-2026-149027</id><updated>2026-12-10T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-149027"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-133995 LM Studio</title><id>urn:cofflab:CVE-2026-133995</id><updated>2026-12-10T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-133995"/><summary>KEV=False wild=False repro=No target priority=P2</summary></entry>
-<entry><title>CVE-2026-133994 LM Studio</title><id>urn:cofflab:CVE-2026-133994</id><updated>2026-12-10T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-133994"/><summary>KEV=False wild=False repro=No target priority=P2</summary></entry>
 </feed>

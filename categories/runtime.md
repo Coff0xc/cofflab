@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1416)
+# Runtime / Framework / Browser (1426)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1416)
+### Runtime / Framework / Browser (1426)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1422,3 +1422,13 @@
 | [CVE-2026-160859](../entries/2026/160000/CVE-2026-160859) 📄 | NoteGen | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | NoteGen 0.42.0 之前版本。 | 0.42.0。 |
 | [GHSA-fv58-4mp3-p32f](../entries/ghsa/GHSA-fv58-4mp3-p32f) 🦠 📄 | shipsy-helper (npm) | unknown | shipsy-helper >= 0 | 無修復版 |
 | [GHSA-xw96-j9w7-3592](../entries/ghsa/GHSA-xw96-j9w7-3592) 🦠 📄 | @shvmkj/shipsy-parent-canary (npm) | unknown | @shvmkj/shipsy-parent-canary >= 0 | 無修復版 |
+| [CVE-2026-160946](../entries/2026/160000/CVE-2026-160946) 📄 | msgpack-java jackson-dataformat-msgpack | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | msgpack-java jackson-dataformat-msgpack 0.9.14 之前版本。 | 0.9.14。 |
+| [GHSA-257q-98f2-r6x6](../entries/ghsa/GHSA-257q-98f2-r6x6) 🦠 📄 | zwplayervue3 (npm) | unknown | zwplayervue3 = 1.0.19–1.0.36、= 1.1.0–1.1.13 | 無修復版 |
+| [GHSA-3462-63r9-x7hq](../entries/ghsa/GHSA-3462-63r9-x7hq) 🦠 📄 | @ahmedsamir1zzx/baileys-pro (npm) | unknown | @ahmedsamir1zzx/baileys-pro >= 0 | 無修復版 |
+| [GHSA-4j46-cgjf-j48g](../entries/ghsa/GHSA-4j46-cgjf-j48g) 🦠 📄 | @lendkxa/baileys (npm) | unknown | @lendkxa/baileys >= 0 | 無修復版 |
+| [GHSA-59xj-5rmv-p856](../entries/ghsa/GHSA-59xj-5rmv-p856) 🦠 📄 | @ahmedsamir1zzx/baileys (npm) | unknown | @ahmedsamir1zzx/baileys >= 0 | 無修復版 |
+| [GHSA-94fq-gf29-7chv](../entries/ghsa/GHSA-94fq-gf29-7chv) 🦠 📄 | @gwnshop/zapo (npm) | unknown | @gwnshop/zapo >= 0 | 無修復版 |
+| [GHSA-ch85-3f4w-x4r6](../entries/ghsa/GHSA-ch85-3f4w-x4r6) 🦠 📄 | bitget-wallet-skill (npm) | unknown | bitget-wallet-skill >= 0 | 無修復版 |
+| [GHSA-fxpc-7w22-826x](../entries/ghsa/GHSA-fxpc-7w22-826x) 🦠 📄 | @gwnshop/baileys (npm) | unknown | @gwnshop/baileys >= 0 | 無修復版 |
+| [GHSA-m9r6-5gj5-m83f](../entries/ghsa/GHSA-m9r6-5gj5-m83f) 🦠 📄 | @ahmedsamir1zzx/file-type (npm) | unknown | @ahmedsamir1zzx/file-type >= 0 | 無修復版 |
+| [GHSA-xxc2-j567-q8p3](../entries/ghsa/GHSA-xxc2-j567-q8p3) 🦠 📄 | @ahmedsamir1zzx/ffmpeg-installer (npm) | unknown | @ahmedsamir1zzx/ffmpeg-installer >= 0 | 無修復版 |

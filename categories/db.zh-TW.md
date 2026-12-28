@@ -1,8 +1,8 @@
-# 資料庫（83）
+# 資料庫（84）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 資料庫 (83)
+### 資料庫 (84)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -89,3 +89,4 @@
 | [CVE-2026-55802](../entries/2026/050000/CVE-2026-55802) 📄 | MinIO AIStor | 4.0 8.7 (MITRE CNA (NVD Secondary)) | MinIO AIStor >= RELEASE.2022-04-29T01-27-09Z, < RELEASE.2026-05-28T20-50-32Z（MSA 原文），前提為設定多於一個 OIDC provider；已封存開源 minio/minio 同受影響。 | RELEASE.2026-05-28T20-50-32Z 或以後（AIStor）；開源 minio/minio 無修復版（MSA 原文 will not receive a fix）。 |
 | [CVE-2026-160659](../entries/2026/160000/CVE-2026-160659) 📄 | RustFS | 4.0 8.7 (vulncheck.com); 3.1 7.7 (vulncheck.com) | RustFS 1.0.5 至 1.1.0-preview.1 以前，Console PDF 預覽（NVD 原文）。 | 1.1.0-preview.1 或以後（console 修 0.1.48）。 |
 | [CVE-2026-160836](../entries/2026/160000/CVE-2026-160836) 📄 | pgwire | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | pgwire 0.37.0 至 0.44.0。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復提交）。 |
+| [CVE-2026-160952](../entries/2026/160000/CVE-2026-160952) 📄 | APSW | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | APSW 3.55.0.0 及之前版本。 | 無公開修復版資訊（NVD 記錄未載修復版本；上游已有修復提交）。 |

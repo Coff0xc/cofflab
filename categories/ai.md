@@ -1,8 +1,8 @@
-# AI / LLM (233)
+# AI / LLM (234)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (233)
+### AI / LLM (234)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -239,3 +239,4 @@
 | [CVE-2026-160880](../entries/2026/160000/CVE-2026-160880) 📄 | MCP TypeScript SDK | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | MCP TypeScript SDK 1.10.0 至 1.30.1 之前、2.0.0 至 2.1.0 之前版本。 | 1.30.1 與 2.1.0。 |
 | [CVE-2026-160881](../entries/2026/160000/CVE-2026-160881) 📄 | NanoClaw | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | NanoClaw 2.0.0 至 2.0.15 之前版本。 | 2.0.15。 |
 | [CVE-2026-160888](../entries/2026/160000/CVE-2026-160888) 📄 | Jarvis Registry | 4.0 8.4 (VulnCheck); 3.1 8.5 (VulnCheck) | Jarvis Registry asc0.6.0 之前版本。 | asc0.6.0。 |
+| [CVE-2026-160960](../entries/2026/160000/CVE-2026-160960) 📄 | TranslateBooksWithLLMs | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | TranslateBooksWithLLMs 1.8.2 之前版本。 | 1.8.2。 |
