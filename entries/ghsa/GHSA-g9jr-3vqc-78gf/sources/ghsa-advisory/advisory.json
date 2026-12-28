@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-g9jr-3vqc-78gf",
+  "published": "2026-12-28",
+  "vendor": "npm",
+  "product": "@sudotoptesting/bc-gist-ba4377 (npm)",
+  "affected": "@sudotoptesting/bc-gist-ba4377 >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-g9jr-3vqc-78gf"
+  ],
+  "summary": "Malware in @sudotoptesting/bc-gist-ba4377 (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
