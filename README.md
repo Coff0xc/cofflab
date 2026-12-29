@@ -64,9 +64,9 @@ they are not repeated here by hand.
 <!-- categories:start -->
 ## Browse by category
 
-- [Web / CMS (1148)](categories/web.md)
+- [Web / CMS (1149)](categories/web.md)
 - [AI / LLM (249)](categories/ai.md)
-- [Network & Security (1151)](categories/net.md)
+- [Network & Security (1158)](categories/net.md)
 - [Runtime / Framework / Browser (1528)](categories/runtime.md)
 - [Database (92)](categories/db.md)
 - [OS / System / DevOps (696)](categories/os.md)

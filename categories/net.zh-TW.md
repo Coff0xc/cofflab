@@ -1,8 +1,8 @@
-# 網路與安全（1151）
+# 網路與安全（1158）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1151)
+### 網路與安全 (1158)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1157,3 +1157,10 @@
 | [CVE-2026-161499](../entries/2026/160000/CVE-2026-161499) 📄 | Netis WF2419E | 3.1 9.9 (VulDB); 4.0 8.6 (VulDB) | Netis WF2419E 2.2.40982／3.2.40537 | 修復版未載明（廠商經聯繫未回應，VulDB／NVD 口徑） |
 | [CVE-2026-160795](../entries/2026/160000/CVE-2026-160795) 🔥 📄 | SOPE (SOGo) / mailcow | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | SOPE 5.12.14 及之前（SOGo 應用伺服器框架）；啟用 SOGo（預設）的 mailcow 2026-12b 之前版本（含 2026-12／2026-12a） | mailcow 升級至 2026-12b（sogo 映像 5.12.14-2、2026-12-28 發布）；SOPE 修復 commit 3f9f2e9 已有，上游 SOGo 含修復發行版未載明 |
 | [CVE-2026-162061](../entries/2026/160000/CVE-2026-162061) 📄 | S3Proxy | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | S3Proxy 4.2.0 至 4.4.0 之前 | 升級至 S3Proxy 4.4.0 |
+| [CVE-2026-126502](../entries/2026/120000/CVE-2026-126502) 📄 | Omada Controller | 4.0 9.3 (NVD) | Omada Controller（影響版本未載明，NVD 口徑） | 修復版未載明（NVD 口徑；廠商下載頁與 FAQ 5454 見 advisory 連結） |
+| [CVE-2026-126504](../entries/2026/120000/CVE-2026-126504) 📄 | Omada Controller | 4.0 8.8 (NVD) | Omada Controller（影響版本未載明，NVD 口徑） | 修復版未載明（NVD 口徑；廠商下載頁與 FAQ 5454 見 advisory 連結） |
+| [CVE-2026-161295](../entries/2026/160000/CVE-2026-161295) 📄 | Rocket Terminal Emulator Web Edition / Rocket Web Deployment Manager | 4.0 9.2 (NVD); 3.1 8.1 (NVD) | Rocket Terminal Emulator Web Edition（RTE Web）與 Rocket Web Deployment Manager（WDM）10.3.1.5 之前 | 升級至 10.3.1.5 |
+| [CVE-2026-54392](../entries/2026/050000/CVE-2026-54392) 📄 | FirstWave NMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | FirstWave NMIS 9.7.0 之前 | 升級至 FirstWave NMIS 9.7.0 |
+| [CVE-2026-56108](../entries/2026/050000/CVE-2026-56108) 📄 | FirstWave NMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | FirstWave NMIS 9.7.0 之前 | 升級至 FirstWave NMIS 9.7.0 |
+| [CVE-2026-56110](../entries/2026/050000/CVE-2026-56110) 📄 | FirstWave NMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | FirstWave NMIS 9.7.0 之前 | 升級至 FirstWave NMIS 9.7.0 |
+| [CVE-2026-58117](../entries/2026/050000/CVE-2026-58117) 📄 | FirstWave NMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | FirstWave NMIS 9.7.0 之前 | 升級至 FirstWave NMIS 9.7.0 |

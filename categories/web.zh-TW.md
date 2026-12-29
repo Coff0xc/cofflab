@@ -1,8 +1,8 @@
-# Web / CMS（1148）
+# Web / CMS（1149）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1148)
+### Web / CMS (1149)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1154,3 +1154,4 @@
 | [CVE-2026-162058](../entries/2026/160000/CVE-2026-162058) 📄 | Nebulynk | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Nebulynk 0.8.6 之前 | 升級至 Nebulynk 0.8.6 |
 | [CVE-2026-162062](../entries/2026/160000/CVE-2026-162062) 📄 | Krayin CRM | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Krayin CRM 2.2.9 之前 | 升級至 Krayin CRM 2.2.9 |
 | [CVE-2026-162078](../entries/2026/160000/CVE-2026-162078) 📄 | UVdesk core-framework | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | UVdesk core-framework 1.1.7 及之前 | 修復 commit 37ecb62 已有、修復版號未載明（NVD 口徑） |
+| [CVE-2026-160797](../entries/2026/160000/CVE-2026-160797) 📄 | Simple Client Dashboard (WordPress plugin webmaster-user-role) | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Simple Client Dashboard（WordPress 外掛 webmaster-user-role）2.1.7.30 及之前 | 無修復版（外掛已於 2026-11-03 自 WordPress.org 外掛目錄關閉） |

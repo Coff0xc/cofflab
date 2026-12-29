@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4864 entries, 4955 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4872 entries, 4963 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -6159,6 +6159,12 @@ CVE-2026-126443
 CVE-2026-126473
   sources/googlesky-poc         MIT  Copyright (c) 2026 Lê Hiếu
                                 https://github.com/googlesky/CVE-2026-126473
+CVE-2026-126502
+  sources/tp-link-advisory-126502  license unknown
+                                https://www.tp-link.com/us/support/faq/5454/
+CVE-2026-126504
+  sources/tp-link-advisory-126504  license unknown
+                                https://www.tp-link.com/us/support/faq/5454/
 CVE-2026-126714
   sources/tani2shell-phpaftershell-lab  MIT  Copyright (c) 2026 tani2shell
                                 https://github.com/tani2shell/phpaftershell-lab
@@ -9392,6 +9398,9 @@ CVE-2026-160794
 CVE-2026-160795
   sources/vulncheck-advisory-160795  license unknown
                                 https://www.vulncheck.com/advisories/sope-through-5.12.14-unauthenticated-path-traversal-file-read-via-woresourcerequesthandler
+CVE-2026-160797
+  sources/vulncheck-advisory-160797  license unknown
+                                https://www.vulncheck.com/advisories/simple-client-dashboard-2.1.7.30-privilege-escalation-via-settings-rest-api
 CVE-2026-160819
   sources/xwiki-platform-wikimanager-rce-160819  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-4q5f-cqm8-gc83
@@ -9539,6 +9548,9 @@ CVE-2026-161273
 CVE-2026-161281
   sources/ghsa-advisory-161281  license unknown
                                 https://github.com/arangodb/arangodb/security/advisories/GHSA-rvhw-4hpw-9vrx
+CVE-2026-161295
+  sources/rocket-advisory-161295  license unknown
+                                https://community.rocketsoftware.com/rocket-host-access-24/cve-2026-155261-rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerabilities-update-36712
 CVE-2026-161321
   sources/ghsa-advisory-161321  license unknown
                                 https://github.com/eProsima/Fast-DDS/security/advisories/GHSA-6m2p-wjv5-386v
@@ -10523,6 +10535,9 @@ CVE-2026-5430
 CVE-2026-54384
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-gx2r-4x57-mvww
+CVE-2026-54392
+  sources/vulncheck-advisory-54392  license unknown
+                                https://www.vulncheck.com/advisories/firstwave-nmis-before-9.7.0-os-command-injection-via-sms-notification-contact-mobile-number
 CVE-2026-54420
   sources/litespeed-advisory    license unknown
                                 https://blog.litespeedtech.com/2026/06/01/security-update-for-litespeed-cpanel-plugin-2/
@@ -10550,6 +10565,12 @@ CVE-2026-55681
 CVE-2026-55802
   sources/minio-aistor-jwt-iss-sts-privilege-escalation-55802  license unknown
                                 https://dl.min.io/security/advisories/MSA-2026-003
+CVE-2026-56108
+  sources/vulncheck-advisory-56108  license unknown
+                                https://www.vulncheck.com/advisories/firstwave-nmis-before-9.7.0-os-command-injection-via-node-host-in-fping-availability-monitoring
+CVE-2026-56110
+  sources/vulncheck-advisory-56110  license unknown
+                                https://www.vulncheck.com/advisories/firstwave-nmis-before-9.7.0-os-command-injection-via-netsend-escalation-policy-target
 CVE-2026-56155
   sources/microsoft-advisory    license unknown
                                 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56155
@@ -10590,6 +10611,9 @@ CVE-2026-58073
                                 https://www.cyber.gc.ca/en/alerts-advisories/veeam-security-advisory-av26-777
   sources/veeam-kb4893          license unknown
                                 https://www.veeam.com/kb4893
+CVE-2026-58117
+  sources/vulncheck-advisory-58117  license unknown
+                                https://www.vulncheck.com/advisories/firstwave-nmis-before-9.7.0-os-command-injection-via-node-host-in-port-service-checks
 CVE-2026-58150
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
