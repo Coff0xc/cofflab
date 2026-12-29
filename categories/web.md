@@ -1,8 +1,8 @@
-# Web / CMS (1127)
+# Web / CMS (1130)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1127)
+### Web / CMS (1130)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1133,3 +1133,6 @@
 | [CVE-2026-161903](../entries/2026/160000/CVE-2026-161903) 📄 | XWiki Platform | 4.0 9.3 (XWiki CNA (NVD)) | XWiki Standard 3.0-milestone-1 起全部版本 | 升級至 XWiki 16.10.18／17.10.9／18.4.0 |
 | [CVE-2026-161905](../entries/2026/160000/CVE-2026-161905) 📄 | XWiki Platform | 4.0 8.6 (XWiki CNA (NVD)) | XWiki 2.4-milestone-2 起全部版本 | 升級至 XWiki 16.10.18／17.10.9／18.4.0 |
 | [CVE-2026-161908](../entries/2026/160000/CVE-2026-161908) 📄 | XWiki Platform | 4.0 9.3 (XWiki CNA (NVD)) | XWiki 13.2-rc-1 起全部版本 | 升級至 XWiki 16.10.18／17.10.9／18.4.0 |
+| [CVE-2026-160368](../entries/2026/160000/CVE-2026-160368) 📄 | JoomVideos | 4.0 9.3 (Joomla (NVD)) | JoomVideos 1.0.0 至 6.1.7 | 升級至 JoomVideos 6.1.8 |
+| [CVE-2026-160370](../entries/2026/160000/CVE-2026-160370) 📄 | JoomVideos | 4.0 9.0 (Joomla (NVD)) | JoomVideos 1.0.0 至 6.1.8 | 升級至 JoomVideos 6.1.9 |
+| [CVE-2026-161909](../entries/2026/160000/CVE-2026-161909) 📄 | XWiki Blog Application | 4.0 8.7 (XWiki CNA (NVD)) | XWiki Blog Application 6.2-milestone-2 至 9.15.11 之前（僅已手動安裝該擴充套件的實例） | 升級至 XWiki Blog Application 9.15.11 |

@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4802 entries, 4893 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4805 entries, 4896 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9128,6 +9128,12 @@ CVE-2026-160357
 CVE-2026-160366
   sources/joomla-advisory-160366  license unknown
                                 https://www.phoca.cz/news/1573-phoca-restaurant-menu-version-6-1-1-has-been-released
+CVE-2026-160368
+  sources/ghsa-advisory-160368  license unknown
+                                https://github.com/advisories/GHSA-j5g8-73wm-m9f2
+CVE-2026-160370
+  sources/ghsa-advisory-160370  license unknown
+                                https://github.com/advisories/GHSA-4mxx-4gc9-cmhj
 CVE-2026-160392
   sources/sdcb-chats-default-encryption-password-160392  license unknown
                                 https://www.vulncheck.com/advisories/sdcb-chats-before-1.17.1.811-default-cryptographic-key-via-encryption-password
@@ -9623,6 +9629,9 @@ CVE-2026-161905
 CVE-2026-161908
   sources/ghsa-advisory-161908  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rjhx-rfp9-55j5
+CVE-2026-161909
+  sources/ghsa-advisory-161909  license unknown
+                                https://github.com/xwiki-contrib/application-blog/security/advisories/GHSA-mm89-76gq-r6r4
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
