@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-29T22:42:15Z",
+  "generated": "2026-12-29T23:40:42Z",
   "note": "Daily delta: added by collected date, new_kev by timeline.kev_added, state_flipped vs previous published slim (kev/in_the_wild/repro/code_available). Query: filter days by date >= since.",
   "days": [
     {
@@ -10998,7 +10998,8 @@
         "GHSA-pxrx-qr5c-4836",
         "GHSA-rrp4-294j-5pgv",
         "GHSA-w4g6-7m9h-4hgg",
-        "GHSA-xppj-93g8-9vp5"
+        "GHSA-xppj-93g8-9vp5",
+        "CVE-2026-161531"
       ],
       "state_flipped": [
         {
