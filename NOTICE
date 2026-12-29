@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-28): 4711 entries, 4802 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4729 entries, 4820 sources, 526 with a known license, 122 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -8148,6 +8148,9 @@ CVE-2026-147801
 CVE-2026-147802
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/karanhudia/borg-ui/security-advisories/GHSA-5gq9-m24g-rxw5
+CVE-2026-147839
+  sources/velociraptor-advisory-147839  license unknown
+                                https://www.velociraptor-docs.org/announcements/advisories/v0.77/cve-2026-147839/
 CVE-2026-148488
   sources/launchpad-repro       license unknown
                                 https://launchpadlibrarian.net/883729339/F-135-repro.sh
@@ -8939,12 +8942,18 @@ CVE-2026-157999
 CVE-2026-158145
   sources/nenghun-writeup       license unknown
                                 https://github.com/nenghun/IoT/blob/main/Panabit/WRITE/Panabit_ajax_terminal_runcmd_rce.md
+CVE-2026-158185
+  sources/tp-link-deco-x50-5g-isp-profile-path-traversal-158185  license unknown
+                                https://www.tp-link.com/us/support/faq/5452/
 CVE-2026-15826
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
 CVE-2026-158271
   sources/ghsa-advisory         license unknown
                                 https://github.com/rconfig/rconfig/security/advisories/GHSA-57fp-gf7r-fv4m
+CVE-2026-158422
+  sources/tp-link-deco-w8100-ipv6-firewall-command-injection-158422  license unknown
+                                https://www.tp-link.com/us/support/faq/5453/
 CVE-2026-158533
   sources/vuldb-cve-2026-158533  license unknown
                                 https://vuldb.com/cve/CVE-2026-158533
@@ -9164,6 +9173,12 @@ CVE-2026-160591
 CVE-2026-160603
   sources/xiaobai718-ab-mercury-max1500g-command-injection-160603  license unknown
                                 https://github.com/xiaobai718-ab/CVE-2026-160603
+CVE-2026-160619
+  sources/papercut-bulletin-160619  license unknown
+                                https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/
+CVE-2026-160620
+  sources/papercut-bulletin-160620  license unknown
+                                https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/
 CVE-2026-160625
   sources/aegra-cli-dev-unauthenticated-api-160625  license unknown
                                 https://www.vulncheck.com/advisories/aegra-cli-before-0.14.1-unauthenticated-api-exposure-via-aegra-dev-defaults
@@ -9272,9 +9287,18 @@ CVE-2026-160695
 CVE-2026-160697
   sources/taejun1-leed-plugin-install-rce-160697  license unknown
                                 https://github.com/taejun1/CVE-Advisories/blob/main/LeedRSS-Leed/Leed-v1.16.0-Unauthenticated-Plugin-Install-RCE.md
+CVE-2026-160777
+  sources/halo2shell-huntress-advisory  license unknown
+                                https://www.huntress.com/blog/halo2shell-halopsa
+CVE-2026-160778
+  sources/vulncheck-halopsa-kbarticle-vote-160778  license unknown
+                                https://www.vulncheck.com/advisories/halopsa-2.250.115-and-beta-2.264.9-missing-authorization-via-knowledge-base-article-vote-in-api-kbarticle-vote
 CVE-2026-160785
   sources/dstarrepeater-voice-frame-infinite-loop-160785  license unknown
                                 https://github.com/g4klx/DStarRepeater/commit/0a6760d7f07699632dd7349804e053e28af0934f
+CVE-2026-160790
+  sources/vulncheck-advisory-160790  license unknown
+                                https://www.vulncheck.com/advisories/mikopbx-2026.11.1-unauthenticated-path-traversal-via-cdr-v2-playback-endpoint
 CVE-2026-160819
   sources/xwiki-platform-wikimanager-rce-160819  license unknown
                                 https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-4q5f-cqm8-gc83
@@ -9404,6 +9428,24 @@ CVE-2026-161190
 CVE-2026-161201
   sources/smallvec-cow-owned-double-free-161201  license unknown
                                 https://github.com/smallvec/smallvec/security/advisories/GHSA-q7pr-3hx6-cgc4
+CVE-2026-161211
+  sources/ghsa-advisory         license unknown
+                                https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr
+CVE-2026-161262
+  sources/ghsa-advisory-161262  license unknown
+                                https://github.com/arangodb/arangodb/security/advisories/GHSA-4xhx-8cv5-wh62
+CVE-2026-161268
+  sources/ghsa-advisory-161268  license unknown
+                                https://github.com/arangodb/arangodb/security/advisories/GHSA-7qxq-9hwh-278c
+CVE-2026-161269
+  sources/ghsa-advisory-161269  license unknown
+                                https://github.com/arangodb/arangodb/security/advisories/GHSA-8v35-895w-232p
+CVE-2026-161273
+  sources/ghsa-advisory-161273  license unknown
+                                https://github.com/arangodb/arangodb/security/advisories/GHSA-j27p-6j6w-7fm4
+CVE-2026-161281
+  sources/ghsa-advisory-161281  license unknown
+                                https://github.com/arangodb/arangodb/security/advisories/GHSA-rvhw-4hpw-9vrx
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
@@ -12564,6 +12606,9 @@ GHSA-74rj-pf8x-frv3
 GHSA-7574-8w8q-54q2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-7574-8w8q-54q2
+GHSA-75j8-c65p-5pv2
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-75j8-c65p-5pv2
 GHSA-76f4-c792-9wg7
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-76f4-c792-9wg7
@@ -12804,6 +12849,9 @@ GHSA-8wp7-3hx8-hh95
 GHSA-8wp8-ff42-r3rh
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8wp8-ff42-r3rh
+GHSA-8xq7-v57h-45x8
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-8xq7-v57h-45x8
 GHSA-92v7-9cq7-pjcw
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-92v7-9cq7-pjcw
@@ -12957,6 +13005,9 @@ GHSA-c2wq-582m-v2q5
 GHSA-c3gc-3j29-2fc6
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c3gc-3j29-2fc6
+GHSA-c3gg-r7hp-8r7x
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-c3gg-r7hp-8r7x
 GHSA-c42c-w735-cqj5
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-c42c-w735-cqj5
@@ -13290,9 +13341,6 @@ GHSA-h2p8-q934-vx7h
 GHSA-h3qc-qw2c-23r9
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-h3qc-qw2c-23r9
-GHSA-h42g-x9f9-rgvr
-  sources/ghsa-advisory         license unknown
-                                https://github.com/validator/validator/security/advisories/GHSA-h42g-x9f9-rgvr
 GHSA-h4wg-7598-h92j
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-h4wg-7598-h92j
@@ -13512,6 +13560,9 @@ GHSA-jx4h-jr5x-5736
 GHSA-jx74-4gwh-3gw5
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-jx74-4gwh-3gw5
+GHSA-jxg7-r9gv-v33w
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-jxg7-r9gv-v33w
 GHSA-m2ch-wxqw-jh4x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2ch-wxqw-jh4x
@@ -13947,6 +13998,9 @@ GHSA-rwhm-h537-hmq6
 GHSA-rwjg-p9hw-fpm3
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rwjg-p9hw-fpm3
+GHSA-rwvq-23wg-8q8j
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rwvq-23wg-8q8j
 GHSA-rwvx-m6pq-9hhq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rwvx-m6pq-9hhq
@@ -14007,6 +14061,9 @@ GHSA-vcgj-j2wm-q6x7
 GHSA-vg6f-4w53-vjq6
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vg6f-4w53-vjq6
+GHSA-vh8q-43cr-rq68
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-vh8q-43cr-rq68
 GHSA-vhgg-jx5j-29f2
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-vhgg-jx5j-29f2
@@ -14303,9 +14360,6 @@ d-link-dap-1350-2026-unauth-root-rce
 discourse-mcp-2026-dns-rebinding
   sources/hackerone-report      license unknown
                                 https://bugbounty.wiki/r/discourse-dns-rebinding-in-discourse-mcp-allows-use-of-server-held-discourse-api
-halo-halopsa-2026-halo2shell-unauthenticated-rce
-  sources/halo2shell-huntress-advisory  license unknown
-                                https://www.huntress.com/blog/halo2shell-halopsa
 microsoft-power-bi-report-server-2026-viewstate-rce
   sources/zscaler-threatlabz    license unknown
                                 https://www.zscaler.com/blogs/security-research/china-nexus-threat-actor-weaponizes-cairn-large-scale-ai-assisted-attack

@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-28T22:46:12Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab web entries</title><id>urn:cofflab:feed:cofflab web entries</id><updated>2026-12-29T00:44:57Z</updated>
+<entry><title>CVE-2026-160620 PaperCut MF/NG</title><id>urn:cofflab:CVE-2026-160620</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160620"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
+<entry><title>CVE-2026-160619 PaperCut MF</title><id>urn:cofflab:CVE-2026-160619</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160619"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>GHSA-qpc4-4j9q-wc9g Cacti</title><id>urn:cofflab:GHSA-qpc4-4j9q-wc9g</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#GHSA-qpc4-4j9q-wc9g"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-161174 InvenTree</title><id>urn:cofflab:CVE-2026-161174</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161174"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-160967 TestLink</title><id>urn:cofflab:CVE-2026-160967</id><updated>2026-12-28T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-160967"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -98,6 +100,4 @@
 <entry><title>CVE-2020-13927 Airflow (Experimental API)</title><id>urn:cofflab:CVE-2020-13927</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-13927"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2020-13671 Drupal core (file upload)</title><id>urn:cofflab:CVE-2020-13671</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-13671"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2020-11978 Airflow (example DAG)</title><id>urn:cofflab:CVE-2020-11978</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-11978"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2020-11738 Duplicator WordPress Plugin</title><id>urn:cofflab:CVE-2020-11738</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-11738"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
-<entry><title>CVE-2020-10221 rConfig</title><id>urn:cofflab:CVE-2020-10221</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-10221"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>

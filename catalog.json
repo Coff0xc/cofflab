@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-28T23:47:00Z",
+  "generated": "2026-12-29T00:44:57Z",
   "kev_catalog_version": "2026.12.28",
-  "entries": 4723,
+  "entries": 4729,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1870,
@@ -91075,7 +91075,7 @@
       },
       "score": "unknown",
       "affected": "PaperCut NG/MF 可由網際網路連及之伺服器（含現行 26.0.7 與 25.0.14，廠商明載兩者皆未含即將發布之全部修復、仍須升級）；精確影響範圍廠商未公開；24 版及更早無法回補（廠商原文 not technically feasible），建議先升級至 26 再套用安全更新；未使用某功能不構成保護；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響（廠商原文）",
-      "fixed": "26.0.8／25.0.15，定 2026-12-29 10:00 AEDT（2026-12-28T23:00Z）發布，尚未發布（廠商預告原文）；經產品內 check for upgrades 提供，安全公告將於發布時連結於同一頁",
+      "fixed": "26.0.8／25.0.15 已於 2026-12-28T23:00Z 發布（廠商公告 2026-12-29）；24 版及更早無修復版，須升級至 26.0.8；經產品內 check for updates 或安裝檔提供",
       "category": "web",
       "cvss": [],
       "cwe": [],
@@ -91096,7 +91096,7 @@
       "collected": "2026-12-24",
       "path": "entries/misc/papercut-ng-mf-2026-ai-exploit-chain",
       "mitigation": {
-        "patch": "於 2026-12-28T23:00Z 安全更新發布後儘速升級至 26.0.8／25.0.15（尚未發布，先預留維護窗口）；24 版及更早先升級至 26 再套用更新（廠商原文）",
+        "patch": "儘速升級至 26.0.8（26.x）或 25.0.15（25.x），Application Server 與全部 Site Server 一併升級並核對版號；24.x 及更早先升級至 26.0.8（廠商公告原文）",
         "workaround": "修復發布前將可由網際網路連及之 NG/MF 伺服器下線或封堵全部網際網路入站存取，含經反向代理之存取（廠商原文：反向代理本身不構成保護）；遠端管理改走 VPN，隱藏位址或更改埠號不構成保護（廠商原文）",
         "detection": "依廠商 IoC 清單核查：不認識之 PaperCut 管理員／用戶帳號、帳號建立後刪除或管理權限異常變更之 app-log、團隊未執行之掃描動作／Site Servers／設定變更、[install dir]/server/lib-ext/ 內非團隊安裝之 plugin 檔案、缺失／截斷／遭編輯之 server.log、無法解釋之服務重啟、至陌生位址之外連、涉及 Application Server 之 EDR／WAF／SIEM／IDS-IPS 告警（廠商原文）；疑似入侵時保全備份、抹除重建 Application Server、還原事件前乾淨備份並啟動事件應變程序（廠商原文）"
       },
@@ -91118,7 +91118,7 @@
         }
       ],
       "ranges": [],
-      "fix_status": "patched",
+      "fix_status": "unpatched",
       "normalized_score": null,
       "scores": [],
       "priority": "P1",
@@ -119525,6 +119525,213 @@
       },
       "buildable": true,
       "env_ref": "halopsa"
+    },
+    {
+      "id": "CVE-2026-160619",
+      "product": {
+        "en": "PaperCut MF",
+        "zh-TW": "PaperCut MF"
+      },
+      "score": "4.0 9.2 (PaperCut)",
+      "affected": "PaperCut NG/MF 全部版本（Windows、Linux、macOS）：26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早（廠商公告原文）；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響",
+      "fixed": "升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須先升級至 26.0.8（廠商公告原文，2026-12-29 發布）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "PaperCut"
+        }
+      ],
+      "cwe": [
+        "CWE-502"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "deserialization"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-160619",
+      "mitigation": {
+        "patch": "儘速升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x），Application Server 與全部 Site Server 一併升級並於 About 頁核對版號；24.x 及更早無修復版，須升級至 26.0.8（廠商公告原文）。",
+        "workaround": "未升級前封鎖全部網際網路入站存取（含經反向代理之存取），內部存取限可信用戶與裝置，核查 Options > Advanced > Security 與 Allowed release station IP addresses 的 IP 限制（廠商公告原文）。",
+        "detection": "依廠商 IoC 核查：不認識或仿冒管理員名稱之帳號、帳號建立後迅速刪除或管理權限異常變更、團隊未新增之掃描動作／Site Servers／設定、[install dir]/server/lib-ext/ 內非團隊安裝之 plugin jar、缺失／截斷／遭編輯之 server.log、無法解釋之服務重啟、至陌生位址之外連（廠商列舉 89.124.117.240）、日誌出現 created a new scan action: \"Scan to Archive\"、server \"pcsite\" (pcsite.local)、New internal user account created via card self-registration（廠商公告原文）；疑似入侵時保全備份、抹除重建 Application Server、還原事件前乾淨備份。"
+      },
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "papercut-bulletin-160619",
+          "upstream": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "26.x"
+            },
+            {
+              "last_affected": "26.0.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "25.x"
+            },
+            {
+              "last_affected": "25.0.14"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": 9.2,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "source": "PaperCut",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.2 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "papercut-mf"
+    },
+    {
+      "id": "CVE-2026-160620",
+      "product": {
+        "en": "PaperCut MF/NG",
+        "zh-TW": "PaperCut MF/NG"
+      },
+      "score": "4.0 9.2 (PaperCut)",
+      "affected": "PaperCut NG/MF 全部版本（Windows、Linux、macOS）：26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早（廠商公告原文）；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響",
+      "fixed": "升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須先升級至 26.0.8（廠商公告原文，2026-12-29 發布）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+          "source": "PaperCut"
+        }
+      ],
+      "cwe": [
+        "CWE-176"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/160000/CVE-2026-160620",
+      "mitigation": {
+        "patch": "儘速升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x），Application Server 與全部 Site Server 一併升級並於 About 頁核對版號；24.x 及更早無修復版，須升級至 26.0.8（廠商公告原文）。",
+        "workaround": "未升級前封鎖全部網際網路入站存取（含經反向代理之存取），內部存取限可信用戶與裝置，核查 Options > Advanced > Security 與 Allowed release station IP addresses 的 IP 限制（廠商公告原文）。",
+        "detection": "依廠商 IoC 核查：不認識或仿冒管理員名稱之帳號、帳號建立後迅速刪除或管理權限異常變更、團隊未新增之掃描動作／Site Servers／設定、[install dir]/server/lib-ext/ 內非團隊安裝之 plugin jar、缺失／截斷／遭編輯之 server.log、無法解釋之服務重啟、至陌生位址之外連（廠商列舉 89.124.117.240）、日誌出現 created a new scan action: \"Scan to Archive\"、server \"pcsite\" (pcsite.local)、New internal user account created via card self-registration（廠商公告原文）；疑似入侵時保全備份、抹除重建 Application Server、還原事件前乾淨備份。"
+      },
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "papercut-bulletin-160620",
+          "upstream": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "26.x"
+            },
+            {
+              "last_affected": "26.0.7"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "25.x"
+            },
+            {
+              "last_affected": "25.0.14"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": 9.2,
+      "scores": [
+        {
+          "version": "4.0",
+          "score": 9.2,
+          "source": "PaperCut",
+          "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.2 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "papercut-mf-ng"
     },
     {
       "id": "CVE-2026-40217",
@@ -279352,6 +279559,95 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2026-147839",
+      "product": {
+        "en": "Velociraptor",
+        "zh-TW": "Velociraptor"
+      },
+      "score": "3.1 8.8 (Rapid7)",
+      "affected": "Rapid7 Velociraptor（Linux）0.77.6 之前版本，且使用 certs 認證器（預設不受影響，通告原文）",
+      "fixed": "升級至 Velociraptor 0.77.6 或更新版本（通告載影響 0.77.6 之前；修復提交 3c47ef8d）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+          "source": "Rapid7"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/140000/CVE-2026-147839",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-25",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "velociraptor-advisory-147839",
+          "upstream": "https://www.velociraptor-docs.org/announcements/advisories/v0.77/cve-2026-147839/",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.77.6"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "Rapid7",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -422758,6 +423054,228 @@
       },
       "buildable": true,
       "env_ref": "assets-sync-npm"
+    },
+    {
+      "id": "GHSA-8xq7-v57h-45x8",
+      "product": {
+        "en": "awan-baileys (npm)",
+        "zh-TW": "awan-baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "awan-baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/ghsa/GHSA-8xq7-v57h-45x8",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/awan-baileys"
+      ],
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-8xq7-v57h-45x8",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "awan-baileys-npm"
+    },
+    {
+      "id": "GHSA-jxg7-r9gv-v33w",
+      "product": {
+        "en": "mzazibaileys (npm)",
+        "zh-TW": "mzazibaileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "mzazibaileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/ghsa/GHSA-jxg7-r9gv-v33w",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/mzazibaileys"
+      ],
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-jxg7-r9gv-v33w",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "mzazibaileys-npm"
+    },
+    {
+      "id": "GHSA-vh8q-43cr-rq68",
+      "product": {
+        "en": "@vinzzstarid/baileys (npm)",
+        "zh-TW": "@vinzzstarid/baileys (npm)"
+      },
+      "score": "unknown",
+      "affected": "@vinzzstarid/baileys >= 0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/ghsa/GHSA-vh8q-43cr-rq68",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/@vinzzstarid/baileys"
+      ],
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-vh8q-43cr-rq68",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "vinzzstarid-baileys-npm"
     },
     {
       "id": "CVE-2026-118383",

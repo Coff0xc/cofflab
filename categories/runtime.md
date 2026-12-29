@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1478)
+# Runtime / Framework / Browser (1481)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1478)
+### Runtime / Framework / Browser (1481)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1484,3 +1484,6 @@
 | [GHSA-75j8-c65p-5pv2](../entries/ghsa/GHSA-75j8-c65p-5pv2) 🦠 📄 | ebay-order-management-python-sdk (PyPI) | unknown | ebay-order-management-python-sdk = 0.0.1 | 無修復版 |
 | [GHSA-c3gg-r7hp-8r7x](../entries/ghsa/GHSA-c3gg-r7hp-8r7x) 🦠 📄 | fast-http-proxy (npm) | unknown | fast-http-proxy >= 0 | 無修復版 |
 | [GHSA-rwvq-23wg-8q8j](../entries/ghsa/GHSA-rwvq-23wg-8q8j) 🦠 📄 | assets-sync (npm) | unknown | assets-sync >= 0 | 無修復版 |
+| [GHSA-8xq7-v57h-45x8](../entries/ghsa/GHSA-8xq7-v57h-45x8) 🦠 📄 | awan-baileys (npm) | unknown | awan-baileys >= 0 | 無修復版 |
+| [GHSA-jxg7-r9gv-v33w](../entries/ghsa/GHSA-jxg7-r9gv-v33w) 🦠 📄 | mzazibaileys (npm) | unknown | mzazibaileys >= 0 | 無修復版 |
+| [GHSA-vh8q-43cr-rq68](../entries/ghsa/GHSA-vh8q-43cr-rq68) 🦠 📄 | @vinzzstarid/baileys (npm) | unknown | @vinzzstarid/baileys >= 0 | 無修復版 |
