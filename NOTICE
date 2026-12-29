@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4749 entries, 4840 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4758 entries, 4849 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -5567,6 +5567,9 @@ CVE-2026-116449
 CVE-2026-11645
   sources/chrome-releases-advisory  license unknown
                                 https://chromereleases.googleblog.com/2026/06/stable-channel-update-for-desktop_0153744567.html
+CVE-2026-116495
+  sources/nvd-record-116495     license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-116495
 CVE-2026-116499
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -6000,6 +6003,12 @@ CVE-2026-124552
 CVE-2026-124626
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-124821
+  sources/nvd-record-124821     license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-124821
+CVE-2026-124824
+  sources/nvd-record-124824     license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-124824
 CVE-2026-124827
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-fh3p-824r-m74q
@@ -6066,6 +6075,9 @@ CVE-2026-125812
 CVE-2026-125855
   sources/patchstack-advisory   license unknown
                                 https://patchstack.com/database/wordpress/plugin/elex-helpdesk-customer-support-ticket-system/vulnerability/wordpress-elex-wordpress-helpdesk-customer-ticketing-system-plugin-3-3-9-php-object-injection-vulnerability?_s_id=cve
+CVE-2026-125869
+  sources/nvd-record-125869     license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-125869
 CVE-2026-12591
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-v53h-q7r3-wr4w
@@ -6177,6 +6189,9 @@ CVE-2026-126978
 CVE-2026-126979
   sources/llcforge-poc          license unknown
                                 https://github.com/LLCForge/CVE-2026-126978
+CVE-2026-126983
+  sources/nvd-record-126983     license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-126983
 CVE-2026-126984
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -9026,6 +9041,9 @@ CVE-2026-15976
 CVE-2026-15978
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/sgl-project/sglang/security-advisories/GHSA-cpqq-22v3-2wfm
+CVE-2026-159840
+  sources/nvd-record-159840     license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-159840
 CVE-2026-160086
   sources/authentik-nginx-forward-auth-path-normalization-bypass  license unknown
                                 https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p
@@ -11294,6 +11312,9 @@ CVE-2026-8398
 CVE-2026-84236
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-84255
+  sources/nvd-record-84255      license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-84255
 CVE-2026-84273
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -11516,6 +11537,9 @@ CVE-2026-88779
 CVE-2026-88899
   sources/ghsa-advisory         license unknown
                                 https://github.com/knowns-dev/knowns/security/advisories/GHSA-9h2q-r9fh-f98w
+CVE-2026-88906
+  sources/nvd-record-88906      license unknown
+                                https://nvd.nist.gov/vuln/detail/CVE-2026-88906
 CVE-2026-88991
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8f3c-h6mw-83ch
@@ -13500,6 +13524,9 @@ GHSA-hxc3-mcmh-p72p
 GHSA-hxp5-g87g-gww9
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-hxp5-g87g-gww9
+GHSA-j246-q6mf-3m2m
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-j246-q6mf-3m2m
 GHSA-j2mh-f68w-mjv4
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-j2mh-f68w-mjv4

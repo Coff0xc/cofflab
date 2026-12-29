@@ -1,8 +1,8 @@
-# Web / CMS (1108)
+# Web / CMS (1109)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1108)
+### Web / CMS (1109)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1114,3 +1114,4 @@
 | [CVE-2026-125869](../entries/2026/120000/CVE-2026-125869) 📄 | Connector for VozCaster (WordPress plugin) | 3.1 8.8 (WPScan) | Connector for VozCaster 1.19.1 之前版本 | 升級至 Connector for VozCaster 1.19.1 |
 | [CVE-2026-84255](../entries/2026/080000/CVE-2026-84255) 📄 | PrivateContent / Private Content (WordPress plugin) | 3.1 9.8 (WPScan) | PrivateContent Free 1.6.0 之前、Private Content 9.11.0 之前版本 | 升級至 PrivateContent Free 1.6.0 或 Private Content 9.11.0 |
 | [CVE-2026-88906](../entries/2026/080000/CVE-2026-88906) 📄 | File Manager for Google Drive (WordPress plugin) | 3.1 8.6 (WPScan) | File Manager for Google Drive 1.6.8 之前版本 | 升級至 File Manager for Google Drive 1.6.8 |
+| [CVE-2026-159840](../entries/2026/150000/CVE-2026-159840) 📄 | 12 Step Meeting List (WordPress plugin) | 3.1 8.5 (Patchstack) | 12 Step Meeting List 3.19.23 之前版本 | 升級至 12 Step Meeting List 3.19.23 |

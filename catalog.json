@@ -1,8 +1,8 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-29T06:53:21Z",
+  "generated": "2026-12-29T08:45:31Z",
   "kev_catalog_version": "2026.12.28",
-  "entries": 4757,
+  "entries": 4758,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1870,
@@ -121261,6 +121261,95 @@
       },
       "buildable": true,
       "env_ref": "file-manager-for-google-drive-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-159840",
+      "product": {
+        "en": "12 Step Meeting List (WordPress plugin)",
+        "zh-TW": "12 Step Meeting List (WordPress plugin)"
+      },
+      "score": "3.1 8.5 (Patchstack)",
+      "affected": "12 Step Meeting List 3.19.23 之前版本",
+      "fixed": "升級至 12 Step Meeting List 3.19.23",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:L",
+          "source": "Patchstack"
+        }
+      ],
+      "cwe": [
+        "CWE-89"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "sqli"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/150000/CVE-2026-159840",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "nvd-record-159840",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-159840",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.19.23"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.5,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.5,
+          "source": "Patchstack",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:N/A:L"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.5 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "12-step-meeting-list-wordpress-plugin"
     },
     {
       "id": "CVE-2026-40217",
