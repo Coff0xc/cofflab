@@ -1,8 +1,8 @@
-# Web / CMS（1092）
+# Web / CMS（1093）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1092)
+### Web / CMS (1093)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1098,3 +1098,4 @@
 | [CVE-2026-160778](../entries/2026/160000/CVE-2026-160778) 📄 | HaloPSA | 3.1 8.1 (VulnCheck); 4.0 9.2 (VulnCheck) | HaloPSA 2.250.115 之前版本與 Beta 2.264.9 之前版本 | 升級至 Stable 2.250.115 或 Beta 2.264.9。 |
 | [CVE-2026-160619](../entries/2026/160000/CVE-2026-160619) 📄 | PaperCut MF | 4.0 9.2 (PaperCut) | PaperCut NG/MF 全部版本（Windows、Linux、macOS）：26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早（廠商公告原文）；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響 | 升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須先升級至 26.0.8（廠商公告原文，2026-12-29 發布） |
 | [CVE-2026-160620](../entries/2026/160000/CVE-2026-160620) 📄 | PaperCut MF/NG | 4.0 9.2 (PaperCut) | PaperCut NG/MF 全部版本（Windows、Linux、macOS）：26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早（廠商公告原文）；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響 | 升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須先升級至 26.0.8（廠商公告原文，2026-12-29 發布） |
+| [CVE-2026-154827](../entries/2026/150000/CVE-2026-154827) | Monoscope | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Monoscope 0.6.32 以前版本（NVD／VulnCheck 記錄原文） | 升級至 Monoscope 0.6.32（移除未認證路由，瀏覽器 SQL 改為範圍限制的簽名查詢；修復提交 ec85b3987040dddfac8d48bed1dcbc630e4dc299、fff5b429d4019f886125c3f21fb2cf098cbfa2a1） |
