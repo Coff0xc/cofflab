@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1540)
+# Runtime / Framework / Browser (1559)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1540)
+### Runtime / Framework / Browser (1559)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1546,3 +1546,22 @@
 | [GHSA-v59f-5cxh-5chw](../entries/ghsa/GHSA-v59f-5cxh-5chw) 🦠 📄 | 7bitsoft (npm) | unknown | 7bitsoft >= 0 | 無修復版 |
 | [GHSA-vjw6-hhg8-c584](../entries/ghsa/GHSA-vjw6-hhg8-c584) 🦠 📄 | jsonc-scanner (npm) | unknown | jsonc-scanner >= 0 | 無修復版 |
 | [GHSA-vrhh-h739-637r](../entries/ghsa/GHSA-vrhh-h739-637r) 🦠 📄 | betspace-core-ui (npm) | unknown | betspace-core-ui >= 0 | 無修復版 |
+| [CVE-2026-162146](../entries/2026/160000/CVE-2026-162146) 📄 | Needle | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Needle 2.9.2 之前、3.0.0 至 3.5.3 之前與 4.0.0 至 4.0.1 之前 | 升級至 Needle 2.9.2／3.5.3／4.0.1 |
+| [CVE-2026-162147](../entries/2026/160000/CVE-2026-162147) 📄 | Needle | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Needle 2.9.2 之前、3.0.0 至 3.5.3 之前與 4.0.0 至 4.0.1 之前 | 升級至 Needle 2.9.2／3.5.3／4.0.1 |
+| [CVE-2026-162148](../entries/2026/160000/CVE-2026-162148) 📄 | Needle | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Needle 3.1.0 至 3.5.3 之前與 4.0.0 至 4.0.1 之前 | 升級至 Needle 3.5.3／4.0.1 |
+| [CVE-2026-162149](../entries/2026/160000/CVE-2026-162149) 📄 | adm-zip | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | adm-zip 0.5.15 至 0.6.2 之前 | 升級至 adm-zip 0.6.2 |
+| [CVE-2026-162163](../entries/2026/160000/CVE-2026-162163) 📄 | Meteor | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Meteor 3.3.4 之前、3.4 系列 3.4.3 之前與 3.5 系列 3.5.4 之前 | 升級至 Meteor 3.3.4／3.4.3／3.5.4 |
+| [CVE-2026-162164](../entries/2026/160000/CVE-2026-162164) 📄 | Meteor | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Meteor 3.4.4 之前與 3.5 系列 3.5.5 之前 | 升級至 Meteor 3.4.4／3.5.5 |
+| [CVE-2026-162279](../entries/2026/160000/CVE-2026-162279) 📄 | debug (Ruby) | 4.0 9.2 (GitHub) | debug 1.11.2 之前 | 升級至 debug 1.11.2 |
+| [CVE-2026-162280](../entries/2026/160000/CVE-2026-162280) 📄 | debug (Ruby) | 4.0 9.2 (GitHub) | debug 1.6.0 至 1.11.2 之前 | 升級至 debug 1.11.2 |
+| [GHSA-28c3-qp96-gv6x](../entries/ghsa/GHSA-28c3-qp96-gv6x) 🦠 📄 | prowly-rubocop-rspec (RubyGems) | unknown | prowly-rubocop-rspec = 9.4.0 | 無修復版 |
+| [GHSA-35c3-qcwc-cr59](../entries/ghsa/GHSA-35c3-qcwc-cr59) 🦠 📄 | @itsliam/cielle (npm) | unknown | @itsliam/cielle >= 0 | 無修復版 |
+| [GHSA-4c86-526q-qmf2](../entries/ghsa/GHSA-4c86-526q-qmf2) 🦠 📄 | real-useragent (PyPI) | unknown | real-useragent = 1.1.7 | 無修復版 |
+| [GHSA-65hh-xr4w-6242](../entries/ghsa/GHSA-65hh-xr4w-6242) 🦠 📄 | @semi-bot/semi-theme-vtest1798559758 (npm) | unknown | @semi-bot/semi-theme-vtest1798559758 = 1.0.1 | 無修復版 |
+| [GHSA-f898-wmj8-8mf4](../entries/ghsa/GHSA-f898-wmj8-8mf4) 🦠 📄 | @pasqua-dev/baileys (npm) | unknown | @pasqua-dev/baileys = 2.1.1 | 無修復版 |
+| [GHSA-g98x-38wc-cr7r](../entries/ghsa/GHSA-g98x-38wc-cr7r) 🦠 📄 | jsonc-parser-int (npm) | unknown | jsonc-parser-int >= 0 | 無修復版 |
+| [GHSA-j2qv-49ph-6983](../entries/ghsa/GHSA-j2qv-49ph-6983) 🦠 📄 | jsonc-edit (npm) | unknown | jsonc-edit >= 0 | 無修復版 |
+| [GHSA-pxrx-qr5c-4836](../entries/ghsa/GHSA-pxrx-qr5c-4836) 🦠 📄 | @lendofficial/baileys (npm) | unknown | @lendofficial/baileys = 0.1.1 | 無修復版 |
+| [GHSA-rrp4-294j-5pgv](../entries/ghsa/GHSA-rrp4-294j-5pgv) 🦠 📄 | @itsliam/ciellevip01 (npm) | unknown | @itsliam/ciellevip01 >= 0 | 無修復版 |
+| [GHSA-w4g6-7m9h-4hgg](../entries/ghsa/GHSA-w4g6-7m9h-4hgg) 🦠 📄 | @lendtod/baileys (npm) | unknown | @lendtod/baileys = 0.1.5 | 無修復版 |
+| [GHSA-xppj-93g8-9vp5](../entries/ghsa/GHSA-xppj-93g8-9vp5) 🦠 📄 | @minatotechx/minato-baileys (npm) | unknown | @minatotechx/minato-baileys = 0.1.0、= 0.1.1 | 無修復版 |

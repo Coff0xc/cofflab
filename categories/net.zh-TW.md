@@ -1,8 +1,8 @@
-# 網路與安全（1164）
+# 網路與安全（1165）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1164)
+### 網路與安全 (1165)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1170,3 +1170,4 @@
 | [CVE-2026-89014](../entries/2026/080000/CVE-2026-89014) 📄 | DrayTek VigorAP 805 / 905 / 962C (DrayOS5) | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | DrayTek VigorAP 805、905、962C 運行 DrayOS5 韌體 5.1.2 之前 | 升級至 DrayOS5 韌體 5.1.2 |
 | [CVE-2026-89015](../entries/2026/080000/CVE-2026-89015) 📄 | DrayTek VigorAP 805 / 905 / 962C (DrayOS5) | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | DrayTek VigorAP 805、905、962C 運行 DrayOS5 韌體 5.1.2 之前 | 升級至 DrayOS5 韌體 5.1.2 |
 | [CVE-2026-89016](../entries/2026/080000/CVE-2026-89016) 📄 | DrayTek VigorAP 805 / 905 / 962C (DrayOS5) | 4.0 8.6 (VulnCheck); 3.1 7.2 (VulnCheck) | DrayTek VigorAP 805、905、962C 運行 DrayOS5 韌體 5.1.2 之前 | 升級至 DrayOS5 韌體 5.1.2 |
+| [CVE-2026-162150](../entries/2026/160000/CVE-2026-162150) 📄 | Vigil | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | Vigil 1.26.0 至 1.29.2 之前 | 升級至 Vigil 1.29.2 |

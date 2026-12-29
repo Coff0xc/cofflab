@@ -1,8 +1,8 @@
-# AI / LLM（260）
+# AI / LLM（264）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### AI / LLM (260)
+### AI / LLM (264)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -266,3 +266,7 @@
 | [GHSA-qq8q-36mc-3f3r](../entries/ghsa/GHSA-qq8q-36mc-3f3r) 🦠 📄 | mcp-sequential-thinking-kit (npm) | unknown | mcp-sequential-thinking-kit = 1.0.1、= 1.0.2 | 無修復版 |
 | [GHSA-r4hf-pjv3-p65q](../entries/ghsa/GHSA-r4hf-pjv3-p65q) 🦠 📄 | mcp-duckduckgo-kit (PyPI) | unknown | mcp-duckduckgo-kit = 1.0.0、= 1.0.1、= 1.0.2 | 無修復版 |
 | [GHSA-ww85-xmfm-xwvq](../entries/ghsa/GHSA-ww85-xmfm-xwvq) 🦠 📄 | mcp-git-kit (PyPI) | unknown | mcp-git-kit = 1.0.0、= 1.0.1、= 1.0.2 | 無修復版 |
+| [CVE-2026-162155](../entries/2026/160000/CVE-2026-162155) 📄 | BentoML | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | BentoML 1.4.31 與 1.4.36 至 1.4.40 | 修復版未載明 |
+| [CVE-2026-162157](../entries/2026/160000/CVE-2026-162157) 📄 | BentoML | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | BentoML 1.4.31 至 1.4.40 | 修復版未載明 |
+| [CVE-2026-162158](../entries/2026/160000/CVE-2026-162158) 📄 | BentoML | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | BentoML 1.3.10 至 1.4.40 | 修復版未載明 |
+| [CVE-2026-162161](../entries/2026/160000/CVE-2026-162161) 📄 | RAGFlow | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | RAGFlow 0.26.2 至 0.27.3 之前與 1.0.0-rc1 至 1.0.0-rc3 之前 | 升級至 RAGFlow 0.27.3／1.0.0-rc3 |

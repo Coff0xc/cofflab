@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-29T21:43:37Z</updated>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>cofflab net entries</title><id>urn:cofflab:feed:cofflab net entries</id><updated>2026-12-29T22:42:15Z</updated>
 <entry><title>CVE-2026-89016 DrayTek VigorAP 805 / 905 / 962C (DrayOS5)</title><id>urn:cofflab:CVE-2026-89016</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-89016"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-89015 DrayTek VigorAP 805 / 905 / 962C (DrayOS5)</title><id>urn:cofflab:CVE-2026-89015</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-89015"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
 <entry><title>CVE-2026-89014 DrayTek VigorAP 805 / 905 / 962C (DrayOS5)</title><id>urn:cofflab:CVE-2026-89014</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-89014"/><summary>KEV=False wild=False repro=Partial priority=P2</summary></entry>
@@ -12,6 +12,7 @@
 <entry><title>CVE-2026-56108 FirstWave NMIS</title><id>urn:cofflab:CVE-2026-56108</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-56108"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-54392 FirstWave NMIS</title><id>urn:cofflab:CVE-2026-54392</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-54392"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-34418 MikoPBX Core</title><id>urn:cofflab:CVE-2026-34418</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-34418"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
+<entry><title>CVE-2026-162150 Vigil</title><id>urn:cofflab:CVE-2026-162150</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162150"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-162061 S3Proxy</title><id>urn:cofflab:CVE-2026-162061</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-162061"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-161566 MQTT.js</title><id>urn:cofflab:CVE-2026-161566</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161566"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
 <entry><title>CVE-2026-161552 Aralez</title><id>urn:cofflab:CVE-2026-161552</id><updated>2026-12-29T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2026-161552"/><summary>KEV=False wild=False repro=Partial priority=P3</summary></entry>
@@ -99,5 +100,4 @@
 <entry><title>CVE-2020-8816 Pi-hole Web</title><id>urn:cofflab:CVE-2020-8816</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-8816"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 <entry><title>CVE-2020-8657 EyesOfNetwork 5.3</title><id>urn:cofflab:CVE-2020-8657</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-8657"/><summary>KEV=True wild=True repro=No target priority=P0</summary></entry>
 <entry><title>CVE-2020-8655 EyesOfNetwork 5.3</title><id>urn:cofflab:CVE-2020-8655</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-8655"/><summary>KEV=True wild=True repro=No target priority=P0</summary></entry>
-<entry><title>CVE-2020-8515 Vigor2960 / Vigor3900 / Vigor300B</title><id>urn:cofflab:CVE-2020-8515</id><updated>2026-12-27T00:00:00Z</updated><link href="https://coff0xc.github.io/cofflab/#CVE-2020-8515"/><summary>KEV=True wild=True repro=No target priority=P1</summary></entry>
 </feed>
