@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4730 entries, 4821 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4743 entries, 4834 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -9449,6 +9449,45 @@ CVE-2026-161273
 CVE-2026-161281
   sources/ghsa-advisory-161281  license unknown
                                 https://github.com/arangodb/arangodb/security/advisories/GHSA-rvhw-4hpw-9vrx
+CVE-2026-161331
+  sources/vulncheck-advisory-161331  license unknown
+                                https://www.vulncheck.com/advisories/slidev-through-53.5.2-cross-site-request-forgery-via-slide-save-api
+CVE-2026-161340
+  sources/vulncheck-advisory-161340  license unknown
+                                https://www.vulncheck.com/advisories/twenty-before-2.38.0-privilege-escalation-via-api-key-role-assignment
+CVE-2026-161346
+  sources/vulncheck-advisory-161346  license unknown
+                                https://www.vulncheck.com/advisories/namingo-registrar-before-1.2.12-denial-of-service-via-whois-connection-leak
+CVE-2026-161347
+  sources/vulncheck-advisory-161347  license unknown
+                                https://www.vulncheck.com/advisories/unmark-before-2026.2-unauthenticated-sql-injection-via-user-token
+CVE-2026-161349
+  sources/vulncheck-advisory-161349  license unknown
+                                https://www.vulncheck.com/advisories/cua-before-0.36.3-command-injection-via-oci-tar-entry-paths-in-debugfs-script
+CVE-2026-161353
+  sources/vulncheck-advisory-161353  license unknown
+                                https://www.vulncheck.com/advisories/langchain4j-aideepin-before-3.34.0-ssrf-via-workflow-http-request-node
+CVE-2026-161354
+  sources/vulncheck-advisory-161354  license unknown
+                                https://www.vulncheck.com/advisories/newsblur-before-commit-d11247a-authorization-bypass-via-secret-token-in-rss-feeds
+CVE-2026-161355
+  sources/vulncheck-advisory-161355  license unknown
+                                https://www.vulncheck.com/advisories/tunarr-before-2026.12.1-credential-exposure-via-media-source-uri-rebinding
+CVE-2026-161356
+  sources/vulncheck-advisory-161356  license unknown
+                                https://www.vulncheck.com/advisories/drytrix-timetracker-5.20.0-before-5.23.0-authentication-bypass-via-saml-login
+CVE-2026-161359
+  sources/vulncheck-advisory-161359  license unknown
+                                https://www.vulncheck.com/advisories/papercut-smtp-8.0.0-before-8.1.2-information-disclosure-via-unauthenticated-api-logs
+CVE-2026-161360
+  sources/vulncheck-advisory-161360  license unknown
+                                https://www.vulncheck.com/advisories/2fauth-9.0.1-before-9.0.2-incorrect-authorization-via-passport-token-refresh-route
+CVE-2026-161361
+  sources/vulncheck-advisory-161361  license unknown
+                                https://www.vulncheck.com/advisories/getid3-before-1.9.29-memory-exhaustion-via-asf-and-flv-parsers
+CVE-2026-161362
+  sources/vulncheck-advisory-161362  license unknown
+                                https://www.vulncheck.com/advisories/langroid-0.65.7-before-0.70.6-incorrect-authorization-via-tasktool-sub-agent-tool-enablement
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v

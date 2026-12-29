@@ -1,8 +1,8 @@
-# AI / LLM (234)
+# AI / LLM (237)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (234)
+### AI / LLM (237)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -240,3 +240,6 @@
 | [CVE-2026-160881](../entries/2026/160000/CVE-2026-160881) 📄 | NanoClaw | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | NanoClaw 2.0.0 至 2.0.15 之前版本。 | 2.0.15。 |
 | [CVE-2026-160888](../entries/2026/160000/CVE-2026-160888) 📄 | Jarvis Registry | 4.0 8.4 (VulnCheck); 3.1 8.5 (VulnCheck) | Jarvis Registry asc0.6.0 之前版本。 | asc0.6.0。 |
 | [CVE-2026-160960](../entries/2026/160000/CVE-2026-160960) 📄 | TranslateBooksWithLLMs | 4.0 8.8 (VulnCheck); 3.1 9.1 (VulnCheck) | TranslateBooksWithLLMs 1.8.2 之前版本。 | 1.8.2。 |
+| [CVE-2026-161349](../entries/2026/160000/CVE-2026-161349) 📄 | Cua | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Cua 0.36.3 之前版本（cua-sdk，NVD／VulnCheck 記錄原文） | 升級至 cua-sdk-v0.36.3（修復提交 1f3b11d1d7bd6b2bcf597d598f26e94477f16390） |
+| [CVE-2026-161353](../entries/2026/160000/CVE-2026-161353) 📄 | langchain4j-aideepin | 3.1 8.5 (VulnCheck); 4.0 8.4 (VulnCheck) | langchain4j-aideepin 3.34.0 之前版本（NVD／VulnCheck 記錄原文） | 升級至 langchain4j-aideepin 3.34.0（修復提交 14eb513c0652859e8ae7d4e03c17a54df50bda7d） |
+| [CVE-2026-161362](../entries/2026/160000/CVE-2026-161362) 📄 | Langroid | 3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck) | Langroid 0.65.7 至 0.70.6 之前版本（NVD／VulnCheck 記錄原文） | 升級至 Langroid 0.70.6（修復提交 cb997c14c2f8398c59259dd2d66ae7ff49d4d123） |

@@ -1,8 +1,8 @@
-# Web / CMS (1093)
+# Web / CMS (1101)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1093)
+### Web / CMS (1101)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1099,3 +1099,11 @@
 | [CVE-2026-160619](../entries/2026/160000/CVE-2026-160619) 📄 | PaperCut MF | 4.0 9.2 (PaperCut) | PaperCut NG/MF 全部版本（Windows、Linux、macOS）：26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早（廠商公告原文）；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響 | 升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須先升級至 26.0.8（廠商公告原文，2026-12-29 發布） |
 | [CVE-2026-160620](../entries/2026/160000/CVE-2026-160620) 📄 | PaperCut MF/NG | 4.0 9.2 (PaperCut) | PaperCut NG/MF 全部版本（Windows、Linux、macOS）：26.x 至 26.0.7、25.x 至 25.0.14、24.x 及更早（廠商公告原文）；PaperCut Hive、Pocket、Mobility Print、Print Deploy 不受影響 | 升級至 PaperCut NG/MF 26.0.8（26.x）或 25.0.15（25.x）；24.x 及更早無修復版，須先升級至 26.0.8（廠商公告原文，2026-12-29 發布） |
 | [CVE-2026-154827](../entries/2026/150000/CVE-2026-154827) | Monoscope | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | Monoscope 0.6.32 以前版本（NVD／VulnCheck 記錄原文） | 升級至 Monoscope 0.6.32（移除未認證路由，瀏覽器 SQL 改為範圍限制的簽名查詢；修復提交 ec85b3987040dddfac8d48bed1dcbc630e4dc299、fff5b429d4019f886125c3f21fb2cf098cbfa2a1） |
+| [CVE-2026-161331](../entries/2026/160000/CVE-2026-161331) 📄 | Slidev | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Slidev 53.5.2 及以前版本（NVD／VulnCheck 記錄原文） | 修復版本未載；修復以 slidevjs/slidev PR #3031 處理（NVD 引用） |
+| [CVE-2026-161340](../entries/2026/160000/CVE-2026-161340) 📄 | Twenty | 3.1 8.8 (VulnCheck); 4.0 8.7 (VulnCheck) | Twenty 2.38.0 之前版本（NVD／VulnCheck 記錄原文） | 升級至 Twenty 2.38.0（修復提交 ae576a77aed23d825535fdee8ebd1fef90f524f9） |
+| [CVE-2026-161346](../entries/2026/160000/CVE-2026-161346) 📄 | Namingo Registrar | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | Namingo Registrar 1.2.12 之前版本（NVD／VulnCheck 記錄原文） | 升級至 Namingo Registrar 1.2.12（修復提交 d87ef18bf0c806dbc0b2ce35128c771a80b870ad） |
+| [CVE-2026-161347](../entries/2026/160000/CVE-2026-161347) 📄 | Unmark | 3.1 9.1 (VulnCheck); 4.0 9.3 (VulnCheck) | Unmark 2026.2 之前版本（NVD／VulnCheck 記錄原文） | 升級至 Unmark 2026.2（修復提交 ab3b5943500a26ac1a8cbb78f5942341ed5fbd7e） |
+| [CVE-2026-161354](../entries/2026/160000/CVE-2026-161354) 📄 | NewsBlur | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | NewsBlur 修復提交 d11247aad9bdb1c5cf07ce0ddf1ed76863e66537 之前版本（NVD／VulnCheck 記錄原文） | 更新至含修復提交 d11247aad9bdb1c5cf07ce0ddf1ed76863e66537 之版本（發行版號未載） |
+| [CVE-2026-161355](../entries/2026/160000/CVE-2026-161355) 📄 | Tunarr | 3.1 8.6 (VulnCheck); 4.0 9.2 (VulnCheck) | Tunarr 2026.12.1 之前版本（NVD／VulnCheck 記錄原文） | 升級至 Tunarr 2026.12.1（修復提交 5abe0e6c9b56e894330b494988e5f613b402a378） |
+| [CVE-2026-161356](../entries/2026/160000/CVE-2026-161356) 📄 | DRYTRIX TimeTracker | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | DRYTRIX TimeTracker 5.20.0 至 5.23.0 之前版本，且 AUTH_METHOD 為 saml（NVD／VulnCheck 記錄原文） | 升級至 DRYTRIX TimeTracker 5.23.0（修復提交 c5ff0eba3b770070373bc4e57034aa13863e65b2） |
+| [CVE-2026-161360](../entries/2026/160000/CVE-2026-161360) 📄 | 2FAuth | 3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck) | 2FAuth 9.0.1 至 9.0.2 之前版本（NVD／VulnCheck 記錄原文） | 升級至 2FAuth 9.0.2（修復提交 7b2f59fabcb7f0daa14a4bbab0a5f8de9268d6ab） |

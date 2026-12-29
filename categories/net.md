@@ -1,8 +1,8 @@
-# Network & Security (1135)
+# Network & Security (1136)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Network & Security (1135)
+### Network & Security (1136)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1141,3 +1141,4 @@
 | [CVE-2026-158422](../entries/2026/150000/CVE-2026-158422) 📄 | Deco W8100 | 4.0 8.5 (TP-Link（CNA）) | Deco W8100 V1.6，1.8.5 Build 26101513 之前版本 | 升級至 1.8.5 Build 26101513 或更新韌體（TP-Link FAQ 5453）。 |
 | [CVE-2026-160790](../entries/2026/160000/CVE-2026-160790) 🔥 📄 | MikoPBX | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | MikoPBX 2026.11.1 及之前版本 | 含上游修復提交 8ff1d52a（2026-12-23）之版本；NVD 未載發行版號。 |
 | [CVE-2026-147839](../entries/2026/140000/CVE-2026-147839) 📄 | Velociraptor | 3.1 8.8 (Rapid7) | Rapid7 Velociraptor（Linux）0.77.6 之前版本，且使用 certs 認證器（預設不受影響，通告原文） | 升級至 Velociraptor 0.77.6 或更新版本（通告載影響 0.77.6 之前；修復提交 3c47ef8d） |
+| [CVE-2026-161359](../entries/2026/160000/CVE-2026-161359) 📄 | Papercut SMTP | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | Papercut SMTP 8.0.0 至 8.1.2 之前版本（NVD／VulnCheck 記錄原文；與 PaperCut NG/MF 列印產品無關） | 升級至 Papercut SMTP 8.1.2（修復提交 af6282290056a00f076a8df33ebd6d6b3f7ebdb0） |

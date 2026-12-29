@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1481）
+# 運行環境 / 框架 / 瀏覽器（1482）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1481)
+### 運行環境 / 框架 / 瀏覽器 (1482)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1487,3 +1487,4 @@
 | [GHSA-8xq7-v57h-45x8](../entries/ghsa/GHSA-8xq7-v57h-45x8) 🦠 📄 | awan-baileys (npm) | unknown | awan-baileys >= 0 | 無修復版 |
 | [GHSA-jxg7-r9gv-v33w](../entries/ghsa/GHSA-jxg7-r9gv-v33w) 🦠 📄 | mzazibaileys (npm) | unknown | mzazibaileys >= 0 | 無修復版 |
 | [GHSA-vh8q-43cr-rq68](../entries/ghsa/GHSA-vh8q-43cr-rq68) 🦠 📄 | @vinzzstarid/baileys (npm) | unknown | @vinzzstarid/baileys >= 0 | 無修復版 |
+| [CVE-2026-161361](../entries/2026/160000/CVE-2026-161361) 📄 | getID3 | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | getID3 1.9.29 之前版本（NVD／VulnCheck 記錄原文） | 升級至 getID3 1.9.29（修復提交 aab6d721addf4f1f067a0e1e89fe45f953adf91d） |
