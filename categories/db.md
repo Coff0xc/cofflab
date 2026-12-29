@@ -1,8 +1,8 @@
-# Database (91)
+# Database (92)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Database (91)
+### Database (92)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -97,3 +97,4 @@
 | [CVE-2026-161269](../entries/2026/160000/CVE-2026-161269) 📄 | ArangoDB | 3.1 9.8 (GHSA-8v35-895w-232p) | ArangoDB 3.12.8 至 3.12.11 之前版本（ES256 JWT folder 模式；開發與 4.0 分支亦含受影響實作，3.12.7.2 與更早不支援此路徑） | 升級至 3.12.11。 |
 | [CVE-2026-161273](../entries/2026/160000/CVE-2026-161273) 📄 | ArangoDB | 3.1 9.9 (GHSA-j27p-6j6w-7fm4) | ArangoDB 3.12.9 之前版本（自託管且未明確設定 JavaScript 安全允許清單；託管 AMP 不受影響） | 升級至 3.12.9。 |
 | [CVE-2026-161281](../entries/2026/160000/CVE-2026-161281) 📄 | ArangoDB | 3.1 9.9 (GHSA-rvhw-4hpw-9vrx) | ArangoDB 3.12.11 之前版本 | 升級至 3.12.11。 |
+| [CVE-2026-158640](../entries/2026/150000/CVE-2026-158640) 📄 | psycopg2 | 4.0 8.8 (NVD CNA) | psycopg2 2.9.12 及之前版本（十六進位 bytea 解碼路徑） | 升級至 psycopg2 2.9.13 |
