@@ -1,6 +1,6 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-29T10:42:04Z",
+  "generated": "2026-12-29T10:46:23Z",
   "kev_catalog_version": "2026.12.28",
   "entries": 4764,
   "timeline_metrics": {
@@ -282269,7 +282269,7 @@
       "mitigation": {
         "patch": "在 mailcow-dockerized 目錄執行 ./update.sh 升級至 2026-12b（唯一含修復版本）；若 mailcow.conf 手動設定 DOVECOT_MASTER_PASS，升級後須更換該密碼並 docker compose up -d 套用（mailcow 2026-12b 發行說明，2026-12-28）。",
         "workaround": "無法立即升級時二選一後 docker compose restart：在 mailcow.conf 設 SKIP_SOGO=y 並 docker compose up -d（停用 webmail、CalDAV/CardDAV 與 ActiveSync）；或建立 data/conf/nginx/site.sogo-workaround.custom 寫入廠商三條 nginx 規則（阻擋反斜線、路徑穿越與編碼斜線的 request_uri，規則原文見發行說明）。",
-        "detection": "廠商未公布 IOC 與受害規模，無公開資料；查 nginx 存取日誌中未認證且 request_uri 含 %5c、%252f、%252e 等編碼穿越特徵的 SOGo 請求，並稽核 Dovecot master 登入是否來自 localhost／SOGo 容器以外來源（識別方向依廠商 workaround 規則整理，非廠商 IOC 原文）。"
+        "detection": "廠商未公佈 IOC 與受害規模，無公開資料；查 nginx 存取日誌中未認證且 request_uri 含 %5c、%252f、%252e 等編碼穿越特徵的 SOGo 請求，並稽核 Dovecot master 登入是否來自 localhost／SOGo 容器以外來源（識別方向依廠商 workaround 規則整理，非廠商 IOC 原文）。"
       },
       "purl": null,
       "updated": "2026-12-29",
