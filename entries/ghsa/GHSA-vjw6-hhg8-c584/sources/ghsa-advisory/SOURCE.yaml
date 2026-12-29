@@ -1,0 +1,16 @@
+id: ghsa-advisory
+upstream: https://github.com/advisories/GHSA-vjw6-hhg8-c584
+commit: n/a
+content_sha256: 562d8a2146537d54d61c147e1404286e618d6a16fa37c886ea878ff328aed82b
+collected: '2026-12-29'
+license: unknown
+review:
+  executed: false
+  static: true
+  notes: '只讀檢查：通告／記錄快照載明影響版本與修復狀態，公開材料已靜態核實（見 meta.yaml notes）；已掃描常見密鑰格式，無命中；PoC 程式碼未收，未執行任何程式碼。
+    deps checked: 0 — no dependency files'
+issues:
+- 'license: unknown'
+- 'partial-snapshot: advisory/record snapshot only; PoC code not included'
+dropped: []
+maturity: exploit-unverified
