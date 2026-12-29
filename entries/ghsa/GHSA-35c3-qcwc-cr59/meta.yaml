@@ -1,0 +1,26 @@
+id: GHSA-35c3-qcwc-cr59
+category: runtime
+aliases: []
+product: '@itsliam/cielle (npm)'
+vendor: npm
+cwe:
+- CWE-506
+affected: '@itsliam/cielle >= 0'
+fixed: 無修復版
+advisory:
+- name: GHSA-35c3-qcwc-cr59
+  url: https://github.com/advisories/GHSA-35c3-qcwc-cr59
+  published: '2026-12-29'
+cvss: []
+demonstrated: []
+public_rce: false
+notes: 惡意包條目，無 CVE 編號、無 CVSS 分數，依惡意包先例入庫，PoC 程式碼不收。GHSA 通告（type=malware、published
+  2026-12-29T21:23:06Z）：npm 包 @itsliam/cielle >= 0 為惡意包，通告稱已安裝或執行該包的電腦應視為完全入侵，須在另一台電腦立即輪換全部秘密與金鑰並移除該包，且移除該包不保證清除其造成的全部惡意軟體。通告無修復版本（first_patched_version
+  為空）。本倉未執行任何包代碼，僅收 GHSA 通告快照。 Repro 2026-12-29：通告快照核對吻合（type=malware、CWE-506、@itsliam/cielle
+  >= 0、無修復版），判 Partial；惡意包未執行。
+collected: '2026-12-29'
+purl:
+- pkg:npm/@itsliam/cielle
+sources:
+- id: ghsa-advisory
+  path: sources/ghsa-advisory
