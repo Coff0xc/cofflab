@@ -1,0 +1,26 @@
+{
+  "ghsa_id": "GHSA-v59f-5cxh-5chw",
+  "published": "2026-12-29T21:17:51Z",
+  "summary": "Malware in 7bitsoft",
+  "description": "Any computer that has this package installed or running should be considered fully compromised. All secrets and keys stored on that computer should be rotated immediately from a different computer. The package should be removed, but as full control of the computer may have been given to an outside entity, there is no guarantee that removing the package will remove all malicious software resulting from installing it.",
+  "severity": "critical",
+  "cwes": [
+    {
+      "cwe_id": "CWE-506",
+      "name": "Embedded Malicious Code"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "7bitsoft"
+      },
+      "vulnerable_version_range": ">= 0",
+      "first_patched_version": null,
+      "vulnerable_functions": []
+    }
+  ],
+  "html_url": "https://github.com/advisories/GHSA-v59f-5cxh-5chw",
+  "snapshot_note": "Curated snapshot: advisory metadata only; malicious package code not included."
+}
