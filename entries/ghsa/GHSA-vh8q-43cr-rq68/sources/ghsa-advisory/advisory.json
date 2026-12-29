@@ -1,0 +1,17 @@
+{
+  "cve_id": "GHSA-vh8q-43cr-rq68",
+  "published": "2026-12-29",
+  "vendor": "npm",
+  "product": "@vinzzstarid/baileys (npm)",
+  "affected": "@vinzzstarid/baileys >= 0",
+  "fixed": "無修復版",
+  "cwe": [
+    "CWE-506"
+  ],
+  "cvss": [],
+  "references": [
+    "https://github.com/advisories/GHSA-vh8q-43cr-rq68"
+  ],
+  "summary": "Malware in @vinzzstarid/baileys (npm), >= 0. No patched version; remove the package and rotate all secrets from a separate computer.",
+  "snapshot_note": "Curated snapshot: advisory metadata and summary only; no PoC code included."
+}
