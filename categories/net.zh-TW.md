@@ -1,8 +1,8 @@
-# 網路與安全（1158）
+# 網路與安全（1164）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1158)
+### 網路與安全 (1164)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1164,3 +1164,9 @@
 | [CVE-2026-56108](../entries/2026/050000/CVE-2026-56108) 📄 | FirstWave NMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | FirstWave NMIS 9.7.0 之前 | 升級至 FirstWave NMIS 9.7.0 |
 | [CVE-2026-56110](../entries/2026/050000/CVE-2026-56110) 📄 | FirstWave NMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | FirstWave NMIS 9.7.0 之前 | 升級至 FirstWave NMIS 9.7.0 |
 | [CVE-2026-58117](../entries/2026/050000/CVE-2026-58117) 📄 | FirstWave NMIS | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | FirstWave NMIS 9.7.0 之前 | 升級至 FirstWave NMIS 9.7.0 |
+| [CVE-2026-161302](../entries/2026/160000/CVE-2026-161302) 📄 | Rocket Terminal Emulator Web Edition / Rocket Web Deployment Manager | 4.0 8.8 (NVD); 3.1 9.1 (NVD) | Rocket Terminal Emulator Web Edition（RTE Web）與 Rocket Web Deployment Manager（WDM）10.3.1.5 之前 | 升級至 10.3.1.5 |
+| [CVE-2026-34418](../entries/2026/030000/CVE-2026-34418) 📄 | MikoPBX Core | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | MikoPBX Core 2026.1.223 至 2026.6.34 之前 | 升級至 MikoPBX Core 2026.6.34 |
+| [CVE-2026-66726](../entries/2026/060000/CVE-2026-66726) 📄 | Shuffle | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Shuffle 2.3.0 及之前 | 修復提交 1808e36 已有，正式修復版未載明（2.3.1-nightly 已發布） |
+| [CVE-2026-89014](../entries/2026/080000/CVE-2026-89014) 📄 | DrayTek VigorAP 805 / 905 / 962C (DrayOS5) | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | DrayTek VigorAP 805、905、962C 運行 DrayOS5 韌體 5.1.2 之前 | 升級至 DrayOS5 韌體 5.1.2 |
+| [CVE-2026-89015](../entries/2026/080000/CVE-2026-89015) 📄 | DrayTek VigorAP 805 / 905 / 962C (DrayOS5) | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | DrayTek VigorAP 805、905、962C 運行 DrayOS5 韌體 5.1.2 之前 | 升級至 DrayOS5 韌體 5.1.2 |
+| [CVE-2026-89016](../entries/2026/080000/CVE-2026-89016) 📄 | DrayTek VigorAP 805 / 905 / 962C (DrayOS5) | 4.0 8.6 (VulnCheck); 3.1 7.2 (VulnCheck) | DrayTek VigorAP 805、905、962C 運行 DrayOS5 韌體 5.1.2 之前 | 升級至 DrayOS5 韌體 5.1.2 |

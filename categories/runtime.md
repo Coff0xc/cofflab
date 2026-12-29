@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1528)
+# Runtime / Framework / Browser (1540)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1528)
+### Runtime / Framework / Browser (1540)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1534,3 +1534,15 @@
 | [CVE-2026-162050](../entries/2026/160000/CVE-2026-162050) 📄 | dj-rest-auth | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | dj-rest-auth 7.2.0 至 7.3.2 之前 | 升級至 dj-rest-auth 7.3.2 |
 | [CVE-2026-162052](../entries/2026/160000/CVE-2026-162052) 📄 | Logseq | 4.0 8.5 (VulnCheck); 3.1 7.8 (VulnCheck) | Logseq 2.0.4 及之前 | 修復版未載明（NVD／VulnCheck 口徑，issue #13777） |
 | [CVE-2026-162082](../entries/2026/160000/CVE-2026-162082) 📄 | gh-dash | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | gh-dash 4.28.1 及之前 | 修復版未載明（NVD／VulnCheck 口徑，issue #968） |
+| [GHSA-297q-ffm7-4mfw](../entries/ghsa/GHSA-297q-ffm7-4mfw) 🦠 📄 | jsonc-format (npm) | unknown | jsonc-format >= 0 | 無修復版 |
+| [GHSA-4hgc-v7xc-cm24](../entries/ghsa/GHSA-4hgc-v7xc-cm24) 🦠 📄 | softswiss (npm) | unknown | softswiss >= 0 | 無修復版 |
+| [GHSA-4xcc-hwf8-9q48](../entries/ghsa/GHSA-4xcc-hwf8-9q48) 🦠 📄 | forge-gas-diff (npm) | unknown | forge-gas-diff >= 0 | 無修復版 |
+| [GHSA-5pcq-j6gr-55ph](../entries/ghsa/GHSA-5pcq-j6gr-55ph) 🦠 📄 | betspace (npm) | unknown | betspace >= 0 | 無修復版 |
+| [GHSA-7x9j-4c9p-hxg7](../entries/ghsa/GHSA-7x9j-4c9p-hxg7) 🦠 📄 | sofort (npm) | unknown | sofort >= 0 | 無修復版 |
+| [GHSA-8q2h-cf6j-7xw7](../entries/ghsa/GHSA-8q2h-cf6j-7xw7) 🦠 📄 | today-init (npm) | unknown | today-init >= 0 | 無修復版 |
+| [GHSA-9jxx-mpmp-2g89](../entries/ghsa/GHSA-9jxx-mpmp-2g89) 🦠 📄 | softswiss-core-ui (npm) | unknown | softswiss-core-ui >= 0 | 無修復版 |
+| [GHSA-gp39-hjcf-r72h](../entries/ghsa/GHSA-gp39-hjcf-r72h) 🦠 📄 | bootstrapper-takata (npm) | unknown | bootstrapper-takata >= 0 | 無修復版 |
+| [GHSA-rwcr-mmxw-w5p9](../entries/ghsa/GHSA-rwcr-mmxw-w5p9) 🦠 📄 | gas-diff-core (npm) | unknown | gas-diff-core >= 0 | 無修復版 |
+| [GHSA-v59f-5cxh-5chw](../entries/ghsa/GHSA-v59f-5cxh-5chw) 🦠 📄 | 7bitsoft (npm) | unknown | 7bitsoft >= 0 | 無修復版 |
+| [GHSA-vjw6-hhg8-c584](../entries/ghsa/GHSA-vjw6-hhg8-c584) 🦠 📄 | jsonc-scanner (npm) | unknown | jsonc-scanner >= 0 | 無修復版 |
+| [GHSA-vrhh-h739-637r](../entries/ghsa/GHSA-vrhh-h739-637r) 🦠 📄 | betspace-core-ui (npm) | unknown | betspace-core-ui >= 0 | 無修復版 |

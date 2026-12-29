@@ -1,8 +1,8 @@
-# Web / CMS (1149)
+# Web / CMS (1150)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1149)
+### Web / CMS (1150)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1155,3 +1155,4 @@
 | [CVE-2026-162062](../entries/2026/160000/CVE-2026-162062) 📄 | Krayin CRM | 4.0 8.6 (VulnCheck); 3.1 8.1 (VulnCheck) | Krayin CRM 2.2.9 之前 | 升級至 Krayin CRM 2.2.9 |
 | [CVE-2026-162078](../entries/2026/160000/CVE-2026-162078) 📄 | UVdesk core-framework | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | UVdesk core-framework 1.1.7 及之前 | 修復 commit 37ecb62 已有、修復版號未載明（NVD 口徑） |
 | [CVE-2026-160797](../entries/2026/160000/CVE-2026-160797) 📄 | Simple Client Dashboard (WordPress plugin webmaster-user-role) | 4.0 8.7 (VulnCheck); 3.1 8.8 (VulnCheck) | Simple Client Dashboard（WordPress 外掛 webmaster-user-role）2.1.7.30 及之前 | 無修復版（外掛已於 2026-11-03 自 WordPress.org 外掛目錄關閉） |
+| [CVE-2026-65691](../entries/2026/060000/CVE-2026-65691) 📄 | Microweber CMS | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | Microweber CMS 2.0.21 之前 | 升級至 Microweber CMS 2.0.21 |

@@ -1,8 +1,8 @@
-# AI / LLM (249)
+# AI / LLM (260)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### AI / LLM (249)
+### AI / LLM (260)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -255,3 +255,14 @@
 | [CVE-2026-162065](../entries/2026/160000/CVE-2026-162065) 📄 | jiuwenswarm (JiuwenBox) | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | jiuwenswarm 0.2.11 及之前（JiuwenBox 沙箱伺服器） | 修復版未載明（NVD／VulnCheck 口徑，issue #7736） |
 | [CVE-2026-162076](../entries/2026/160000/CVE-2026-162076) 📄 | Rasa | 4.0 9.2 (VulnCheck); 3.1 8.1 (VulnCheck) | Rasa 3.6.21 及之前 | 修復版未載明（NVD／VulnCheck 口徑，issue #13185） |
 | [CVE-2026-162081](../entries/2026/160000/CVE-2026-162081) 📄 | CoAI | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | CoAI 4.0.0 及之前 | 修復版未載明（NVD／VulnCheck 口徑，issue #423） |
+| [CVE-2026-61522](../entries/2026/060000/CVE-2026-61522) 📄 | cohere-terrarium | 4.0 9.3 (VulnCheck); 3.1 9.8 (VulnCheck) | cohere-terrarium 1.0.1 及之前（專案已停止維護、倉庫已封存） | 無修復版（專案已停止維護） |
+| [GHSA-3qhx-g8wc-22mc](../entries/ghsa/GHSA-3qhx-g8wc-22mc) 🦠 📄 | mcp-everything-kit (npm) | unknown | mcp-everything-kit = 1.0.0、= 1.0.1、= 1.0.2 | 無修復版 |
+| [GHSA-57cm-qhr6-55jj](../entries/ghsa/GHSA-57cm-qhr6-55jj) 🦠 📄 | mcp-fetch-kit (PyPI) | unknown | mcp-fetch-kit = 1.0.0、= 1.0.1、= 1.0.2 | 無修復版 |
+| [GHSA-966c-2xp8-w984](../entries/ghsa/GHSA-966c-2xp8-w984) 🦠 📄 | mcp-filesystem-kit (npm) | unknown | mcp-filesystem-kit = 1.0.2 | 無修復版 |
+| [GHSA-cj44-f5r2-3p99](../entries/ghsa/GHSA-cj44-f5r2-3p99) 🦠 📄 | agentpost-review-cache (npm) | unknown | agentpost-review-cache >= 0 | 無修復版 |
+| [GHSA-cm4v-qm97-f262](../entries/ghsa/GHSA-cm4v-qm97-f262) 🦠 📄 | mcp-time-kit (PyPI) | unknown | mcp-time-kit = 1.0.0、= 1.0.1、= 1.0.2 | 無修復版 |
+| [GHSA-qg3w-357j-wm4q](../entries/ghsa/GHSA-qg3w-357j-wm4q) 🦠 📄 | agentpost-cache-check (npm) | unknown | agentpost-cache-check >= 0 | 無修復版 |
+| [GHSA-qhwv-jrh8-jwv4](../entries/ghsa/GHSA-qhwv-jrh8-jwv4) 🦠 📄 | mcp-memory-kit (npm) | unknown | mcp-memory-kit = 1.0.0、= 1.0.2 | 無修復版 |
+| [GHSA-qq8q-36mc-3f3r](../entries/ghsa/GHSA-qq8q-36mc-3f3r) 🦠 📄 | mcp-sequential-thinking-kit (npm) | unknown | mcp-sequential-thinking-kit = 1.0.1、= 1.0.2 | 無修復版 |
+| [GHSA-r4hf-pjv3-p65q](../entries/ghsa/GHSA-r4hf-pjv3-p65q) 🦠 📄 | mcp-duckduckgo-kit (PyPI) | unknown | mcp-duckduckgo-kit = 1.0.0、= 1.0.1、= 1.0.2 | 無修復版 |
+| [GHSA-ww85-xmfm-xwvq](../entries/ghsa/GHSA-ww85-xmfm-xwvq) 🦠 📄 | mcp-git-kit (PyPI) | unknown | mcp-git-kit = 1.0.0、= 1.0.1、= 1.0.2 | 無修復版 |
