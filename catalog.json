@@ -1,16 +1,16 @@
 {
   "schema_version": "1.5",
-  "generated": "2026-12-29T05:47:13Z",
+  "generated": "2026-12-29T06:53:21Z",
   "kev_catalog_version": "2026.12.28",
-  "entries": 4749,
+  "entries": 4757,
   "timeline_metrics": {
     "kev_disclosed_to_added_median_days": 2.0,
     "kev_disclosed_to_added_n": 1870,
     "kev_population": 1870,
     "kev_missing_dates": 0,
-    "wild_reported_to_ingested_median_days": 16,
-    "wild_reported_to_ingested_n": 181,
-    "wild_population": 1839,
+    "wild_reported_to_ingested_median_days": 16.0,
+    "wild_reported_to_ingested_n": 182,
+    "wild_population": 1840,
     "wild_missing_dates": 1658
   },
   "items": [
@@ -120716,6 +120716,551 @@
       },
       "buildable": true,
       "env_ref": "koillection"
+    },
+    {
+      "id": "CVE-2026-116495",
+      "product": {
+        "en": "Real Cookie Banner (WordPress plugin)",
+        "zh-TW": "Real Cookie Banner (WordPress plugin)"
+      },
+      "score": "3.1 8.8 (WPScan)",
+      "affected": "Real Cookie Banner: GDPR & ePrivacy Cookie Consent 5.4.3 之前版本",
+      "fixed": "升級至 Real Cookie Banner 5.4.3",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "WPScan"
+        }
+      ],
+      "cwe": [
+        "CWE-79"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "xss"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/110000/CVE-2026-116495",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "nvd-record-116495",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-116495",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "5.4.3"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "WPScan",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "real-cookie-banner-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-124821",
+      "product": {
+        "en": "Ultimate Addons for Elementor Forms (WordPress plugin)",
+        "zh-TW": "Ultimate Addons for Elementor Forms (WordPress plugin)"
+      },
+      "score": "3.1 9.8 (WPScan)",
+      "affected": "Ultimate Addons for Elementor Forms 1.0.9 及之前版本",
+      "fixed": "unknown（NVD 記錄未載修復版本）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "WPScan"
+        }
+      ],
+      "cwe": [
+        "CWE-863"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/120000/CVE-2026-124821",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "nvd-record-124821",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-124821",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.0.9"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "WPScan",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "ultimate-addons-for-elementor-forms-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-124824",
+      "product": {
+        "en": "IndyPress (WordPress plugin)",
+        "zh-TW": "IndyPress (WordPress plugin)"
+      },
+      "score": "3.1 9.8 (WPScan)",
+      "affected": "IndyPress 1.1.0 及之前版本（PHP 8.0 以下站點可達 RCE）",
+      "fixed": "unknown（NVD 記錄未載修復版本）",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "WPScan"
+        }
+      ],
+      "cwe": [
+        "CWE-434"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "file-upload"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/120000/CVE-2026-124824",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "nvd-record-124824",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-124824",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.1.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "WPScan",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "indypress-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-125869",
+      "product": {
+        "en": "Connector for VozCaster (WordPress plugin)",
+        "zh-TW": "Connector for VozCaster (WordPress plugin)"
+      },
+      "score": "3.1 8.8 (WPScan)",
+      "affected": "Connector for VozCaster 1.19.1 之前版本",
+      "fixed": "升級至 Connector for VozCaster 1.19.1",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+          "source": "WPScan"
+        }
+      ],
+      "cwe": [
+        "CWE-352"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "csrf"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/120000/CVE-2026-125869",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-27",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "nvd-record-125869",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-125869",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.19.1"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.8,
+          "source": "WPScan",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "connector-for-vozcaster-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-84255",
+      "product": {
+        "en": "PrivateContent / Private Content (WordPress plugin)",
+        "zh-TW": "PrivateContent / Private Content (WordPress plugin)"
+      },
+      "score": "3.1 9.8 (WPScan)",
+      "affected": "PrivateContent Free 1.6.0 之前、Private Content 9.11.0 之前版本",
+      "fixed": "升級至 PrivateContent Free 1.6.0 或 Private Content 9.11.0",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+          "source": "WPScan"
+        }
+      ],
+      "cwe": [
+        "CWE-287"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/080000/CVE-2026-84255",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "nvd-record-84255",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-84255",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.6.0"
+            }
+          ]
+        },
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.11.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 9.8,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 9.8,
+          "source": "WPScan",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+        }
+      ],
+      "priority": "P2",
+      "rationale": "CVSS 9.8 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "privatecontent-private-content-wordpress-plugin"
+    },
+    {
+      "id": "CVE-2026-88906",
+      "product": {
+        "en": "File Manager for Google Drive (WordPress plugin)",
+        "zh-TW": "File Manager for Google Drive (WordPress plugin)"
+      },
+      "score": "3.1 8.6 (WPScan)",
+      "affected": "File Manager for Google Drive 1.6.8 之前版本",
+      "fixed": "升級至 File Manager for Google Drive 1.6.8",
+      "category": "web",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+          "source": "WPScan"
+        }
+      ],
+      "cwe": [
+        "CWE-862"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "web",
+        "auth-bypass"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/080000/CVE-2026-88906",
+      "mitigation": null,
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-28",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "nvd-record-88906",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-88906",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.6.8"
+            }
+          ]
+        }
+      ],
+      "fix_status": "patched",
+      "normalized_score": 8.6,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 8.6,
+          "source": "WPScan",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N"
+        }
+      ],
+      "priority": "P3",
+      "rationale": "CVSS 8.6 >= 8.5",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "file-manager-for-google-drive-wordpress-plugin"
     },
     {
       "id": "CVE-2026-40217",
@@ -281291,6 +281836,87 @@
       "env_ref": null
     },
     {
+      "id": "CVE-2026-126983",
+      "product": {
+        "en": "Windows SMB 3.1.1 / Samba",
+        "zh-TW": "Windows SMB 3.1.1 / Samba"
+      },
+      "score": "3.1 7.4 (Red Hat)",
+      "affected": "Windows 11 23H2 至 26H2、Windows Server 2022 與 2025（含 Server Core）；Samba 4.15.0 起未修復版本（僅協商 AES-GMAC 簽名之工作階段受影響）",
+      "fixed": "Samba 升級至 4.23.14、4.24.10 或 4.25.3；Windows 尚無修復更新（Microsoft ADV260003，2026-12-23，更新開發中）",
+      "category": "net",
+      "cvss": [
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+          "source": "Red Hat"
+        }
+      ],
+      "cwe": [
+        "CWE-323"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": true,
+      "malware": false,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "net",
+        "in-the-wild"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/2026/120000/CVE-2026-126983",
+      "mitigation": {
+        "patch": "Samba 升級至 4.23.14、4.24.10 或 4.25.3（移除 AES-128-GMAC）；Windows 尚無修復更新，待 Microsoft 發布後立即安裝（ADV260003，2026-12-23）。",
+        "workaround": "Windows 無補丁期間三選一（Microsoft 通告）：強制 SMB 加密（伺服器 Set-SmbServerConfiguration -EncryptData $true，RDMA 系統僅此法可用，套用後重啟並確認既有工作階段已加密）；或自簽名演算法移除 AES-GMAC 回退 AES-CMAC（RDMA 系統勿用，會觸發 bug check 0x27）；或停用 SMB Multichannel（Set-SmbServerConfiguration -EnableMultiChannel $false，Samba 無效）。Samba 未升級者於 smb.conf [global] 移除 AES-128-GMAC 簽名演算法。",
+        "detection": "官方未公布 IOC；偽造簽名可通過驗證、不留簽名失敗事件。盤點以 AES-GMAC 簽名且未加密之 SMB 工作階段（伺服器 Get-SmbSession、用戶端 Get-SmbConnection 查 dialect、簽名與加密狀態），優先處理 Multichannel 檔案伺服器，並監看異常 SMB 寫入與檔案變更。"
+      },
+      "purl": null,
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-11",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": "2026-12-26",
+        "patch_available": "2026-12-23",
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "nvd-record-126983",
+          "upstream": "https://nvd.nist.gov/vuln/detail/CVE-2026-126983",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [],
+      "fix_status": "unpatched",
+      "normalized_score": 7.4,
+      "scores": [
+        {
+          "version": "3.1",
+          "score": 7.4,
+          "source": "Red Hat",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+        }
+      ],
+      "priority": "P1",
+      "rationale": "confirmed in-the-wild exploitation",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": false,
+      "env_ref": null
+    },
+    {
       "id": "CVE-2026-57898",
       "product": {
         "en": "Eclipse BaSyx Java Server SDK",
@@ -425221,6 +425847,83 @@
       },
       "buildable": true,
       "env_ref": "convex-auth"
+    },
+    {
+      "id": "GHSA-j246-q6mf-3m2m",
+      "product": {
+        "en": "pixel-shell-assets-c5ee22 (npm)",
+        "zh-TW": "pixel-shell-assets-c5ee22 (npm)"
+      },
+      "score": "unknown",
+      "affected": "pixel-shell-assets-c5ee22 = 1.0.0",
+      "fixed": "無修復版",
+      "category": "runtime",
+      "cvss": [],
+      "cwe": [
+        "CWE-506"
+      ],
+      "demonstrated": [],
+      "public_rce": false,
+      "review_executed": false,
+      "repro": "Partial",
+      "verified": false,
+      "kev": false,
+      "in_the_wild": false,
+      "malware": true,
+      "code_available": false,
+      "epss": null,
+      "tags": [
+        "runtime",
+        "malware"
+      ],
+      "collected": "2026-12-29",
+      "path": "entries/ghsa/GHSA-j246-q6mf-3m2m",
+      "mitigation": null,
+      "purl": [
+        "pkg:npm/pixel-shell-assets-c5ee22"
+      ],
+      "updated": "2026-12-29",
+      "timeline": {
+        "disclosed": "2026-12-29",
+        "kev_added": null,
+        "kev_due": null,
+        "wild_first_reported": null,
+        "patch_available": null,
+        "ingested": "2026-12-29"
+      },
+      "sources": [
+        {
+          "id": "ghsa-advisory",
+          "upstream": "https://github.com/advisories/GHSA-j246-q6mf-3m2m",
+          "license": "unknown"
+        }
+      ],
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0.0"
+            },
+            {
+              "last_affected": "1.0.0"
+            }
+          ]
+        }
+      ],
+      "fix_status": "unpatched",
+      "normalized_score": null,
+      "scores": [],
+      "priority": "P3",
+      "rationale": "malicious package",
+      "lifecycle": {
+        "state": "repro_queued",
+        "last_recon": null,
+        "last_source_check": null,
+        "epss_refreshed": null
+      },
+      "buildable": true,
+      "env_ref": "pixel-shell-assets-c5ee22-npm"
     },
     {
       "id": "CVE-2026-118383",

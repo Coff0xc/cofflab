@@ -1,8 +1,8 @@
-# 運行環境 / 框架 / 瀏覽器（1484）
+# 運行環境 / 框架 / 瀏覽器（1485）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 運行環境 / 框架 / 瀏覽器 (1484)
+### 運行環境 / 框架 / 瀏覽器 (1485)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1490,3 +1490,4 @@
 | [CVE-2026-161361](../entries/2026/160000/CVE-2026-161361) 📄 | getID3 | 3.1 7.5 (VulnCheck); 4.0 8.7 (VulnCheck) | getID3 1.9.29 之前版本（NVD／VulnCheck 記錄原文） | 升級至 getID3 1.9.29（修復提交 aab6d721addf4f1f067a0e1e89fe45f953adf91d） |
 | [CVE-2026-159417](../entries/2026/150000/CVE-2026-159417) 📄 | Convex Auth | 4.0 9.3 (VulnCheck); 3.1 9.1 (VulnCheck) | Convex Auth 0.0.99 之前版本（NVD 記錄原文） | 升級至 Convex Auth 0.0.99（修復提交 a0474d3b8fa2757fb2c24915603e65aaea94c88a） |
 | [CVE-2026-159421](../entries/2026/150000/CVE-2026-159421) 📄 | Convex Auth | 4.0 9.1 (VulnCheck); 3.1 7.4 (VulnCheck) | Convex Auth 0.0.25 至 0.0.98 之前版本（NVD 記錄原文） | 升級至 Convex Auth 0.0.98（修復提交 5a14a6df2ef68bf6eead2a00d1df76c957af13ad） |
+| [GHSA-j246-q6mf-3m2m](../entries/ghsa/GHSA-j246-q6mf-3m2m) 🦠 📄 | pixel-shell-assets-c5ee22 (npm) | unknown | pixel-shell-assets-c5ee22 = 1.0.0 | 無修復版 |

@@ -1,8 +1,8 @@
-# Web / CMS（1102）
+# Web / CMS（1108）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### Web / CMS (1102)
+### Web / CMS (1108)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1108,3 +1108,9 @@
 | [CVE-2026-161356](../entries/2026/160000/CVE-2026-161356) 📄 | DRYTRIX TimeTracker | 3.1 9.8 (VulnCheck); 4.0 9.3 (VulnCheck) | DRYTRIX TimeTracker 5.20.0 至 5.23.0 之前版本，且 AUTH_METHOD 為 saml（NVD／VulnCheck 記錄原文） | 升級至 DRYTRIX TimeTracker 5.23.0（修復提交 c5ff0eba3b770070373bc4e57034aa13863e65b2） |
 | [CVE-2026-161360](../entries/2026/160000/CVE-2026-161360) 📄 | 2FAuth | 3.1 8.1 (VulnCheck); 4.0 8.6 (VulnCheck) | 2FAuth 9.0.1 至 9.0.2 之前版本（NVD／VulnCheck 記錄原文） | 升級至 2FAuth 9.0.2（修復提交 7b2f59fabcb7f0daa14a4bbab0a5f8de9268d6ab） |
 | [CVE-2026-161408](../entries/2026/160000/CVE-2026-161408) 📄 | Koillection | 3.1 8.7 (MITRE) | Koillection 1.9.0 之前版本（NVD 記錄原文） | 升級至 Koillection 1.9.0（修復提交 8b9dc96a306860b1dc51220c64db8545aa89c63b） |
+| [CVE-2026-116495](../entries/2026/110000/CVE-2026-116495) 📄 | Real Cookie Banner (WordPress plugin) | 3.1 8.8 (WPScan) | Real Cookie Banner: GDPR & ePrivacy Cookie Consent 5.4.3 之前版本 | 升級至 Real Cookie Banner 5.4.3 |
+| [CVE-2026-124821](../entries/2026/120000/CVE-2026-124821) 📄 | Ultimate Addons for Elementor Forms (WordPress plugin) | 3.1 9.8 (WPScan) | Ultimate Addons for Elementor Forms 1.0.9 及之前版本 | unknown（NVD 記錄未載修復版本） |
+| [CVE-2026-124824](../entries/2026/120000/CVE-2026-124824) 📄 | IndyPress (WordPress plugin) | 3.1 9.8 (WPScan) | IndyPress 1.1.0 及之前版本（PHP 8.0 以下站點可達 RCE） | unknown（NVD 記錄未載修復版本） |
+| [CVE-2026-125869](../entries/2026/120000/CVE-2026-125869) 📄 | Connector for VozCaster (WordPress plugin) | 3.1 8.8 (WPScan) | Connector for VozCaster 1.19.1 之前版本 | 升級至 Connector for VozCaster 1.19.1 |
+| [CVE-2026-84255](../entries/2026/080000/CVE-2026-84255) 📄 | PrivateContent / Private Content (WordPress plugin) | 3.1 9.8 (WPScan) | PrivateContent Free 1.6.0 之前、Private Content 9.11.0 之前版本 | 升級至 PrivateContent Free 1.6.0 或 Private Content 9.11.0 |
+| [CVE-2026-88906](../entries/2026/080000/CVE-2026-88906) 📄 | File Manager for Google Drive (WordPress plugin) | 3.1 8.6 (WPScan) | File Manager for Google Drive 1.6.8 之前版本 | 升級至 File Manager for Google Drive 1.6.8 |
