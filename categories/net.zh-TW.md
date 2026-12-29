@@ -1,8 +1,8 @@
-# 網路與安全（1145）
+# 網路與安全（1148）
 
 [回到 cofflab 首頁](../README.zh-TW.md) · [所有分類](README.zh-TW.md)
 
-### 網路與安全 (1145)
+### 網路與安全 (1148)
 
 | ID | 產品 | 評分 | 影響版本 | 修復版本 |
 | --- | --- | --- | --- | --- |
@@ -1151,3 +1151,6 @@
 | [CVE-2026-161552](../entries/2026/160000/CVE-2026-161552) 📄 | Aralez | 4.0 8.8 (VulnCheck); 3.1 8.2 (VulnCheck) | Aralez 0.96.2 之前版本 | 升級至 Aralez 0.96.2 |
 | [CVE-2026-161566](../entries/2026/160000/CVE-2026-161566) 📄 | MQTT.js | 4.0 8.7 (VulnCheck); 3.1 7.5 (VulnCheck) | MQTT.js 5.6.0 至 5.18.0 之前版本 | 升級至 MQTT.js 5.18.0 |
 | [CVE-2026-161321](../entries/2026/160000/CVE-2026-161321) 📄 | eProsima Fast DDS | 4.0 9.2 (GHSA (NVD)) | eProsima Fast DDS 2.6.13、2.14.8、3.2.6、3.6.3 之前版本 | 升級至 eProsima Fast DDS 2.6.13、2.14.8、3.2.6 或 3.6.3 |
+| [CVE-2026-73684](../entries/2026/070000/CVE-2026-73684) 📄 | Xorcom CompletePBX | 3.1 8.8 (VulnCheck (NVD)); 4.0 8.7 (VulnCheck (NVD)) | Xorcom CompletePBX 5.4.1 之前 | 升級至 Xorcom CompletePBX 5.4.1 |
+| [CVE-2026-73685](../entries/2026/070000/CVE-2026-73685) 📄 | Xorcom CompletePBX | 4.0 8.6 (VulnCheck (NVD)); 3.1 7.2 (VulnCheck (NVD)) | Xorcom CompletePBX 5.4.1 之前 | 升級至 Xorcom CompletePBX 5.4.1 |
+| [CVE-2026-73687](../entries/2026/070000/CVE-2026-73687) 📄 | Xorcom CompletePBX | 4.0 8.7 (VulnCheck (NVD)); 3.1 7.5 (VulnCheck (NVD)) | Xorcom CompletePBX 5.4.1 之前 | 升級至 Xorcom CompletePBX 5.4.1 |

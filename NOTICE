@@ -1,6 +1,6 @@
 Third-party snapshots in this repository keep their original licenses.
 
-Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4818 entries, 4909 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
+Generated from every SOURCE.yaml in the repo (tools/gen_notice.py, 2026-12-29): 4844 entries, 4935 sources, 527 with a known license, 123 with a copyright line from a LICENSE file.
 License and upstream URL come from SOURCE.yaml (the authority);
 the copyright line, when present, is the first copyright line
 of the source's LICENSE file. Sources with no license on file
@@ -7634,6 +7634,9 @@ CVE-2026-141591
 CVE-2026-141599
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-j85r-4rcf-cx83
+CVE-2026-141967
+  sources/joomla-advisory-141967  license unknown
+                                https://fabrikar.com/kunena/important-announcements/62-security-annoucement-fabrik-v4-7-11-v5-6-1
 CVE-2026-142005
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
@@ -8642,6 +8645,15 @@ CVE-2026-155390
 CVE-2026-155441
   sources/mit-krb5-advisory     license unknown
                                 https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.5.html
+CVE-2026-155580
+  sources/joomla-advisory-155580  license unknown
+                                https://fabrikar.com/kunena/important-announcements/62-security-annoucement-fabrik-v4-7-11-v5-6-1
+CVE-2026-155583
+  sources/joomla-advisory-155583  license unknown
+                                https://fabrikar.com/kunena/important-announcements/62-security-annoucement-fabrik-v4-7-11-v5-6-1
+CVE-2026-155619
+  sources/ghsa-advisory-155619  license unknown
+                                https://github.com/cpan-authors/Template2/security/advisories/GHSA-whhm-pm88-c24p
 CVE-2026-155815
   sources/teycir-mcp-python-interpreter-cve  license unknown
                                 https://github.com/yzfly/mcp-python-interpreter
@@ -8840,6 +8852,9 @@ CVE-2026-156669
 CVE-2026-156670
   sources/ghsa-2p5p-r4r9-f9jm   license unknown
                                 https://github.com/elysiajs/elysia/security/advisories/GHSA-2p5p-r4r9-f9jm
+CVE-2026-156698
+  sources/joomla-advisory-156698  license unknown
+                                https://fabrikar.com/kunena/important-announcements/62-security-annoucement-fabrik-v4-7-11-v5-6-1
 CVE-2026-156777
   sources/yiisoft-db-pgsql-ghsa-vg8m-wx3q-gxx9  license unknown
                                 https://github.com/yiisoft/db-pgsql
@@ -9653,6 +9668,21 @@ CVE-2026-161956
 CVE-2026-161960
   sources/ghsa-advisory-161960  license unknown
                                 https://github.com/xwiki-contrib/application-feedback-form/security/advisories/GHSA-r39q-cmjp-fjvj
+CVE-2026-161965
+  sources/ghsa-advisory-161965  license unknown
+                                https://github.com/RapidNative/reactnative-run/security/advisories/GHSA-g8j9-wcpg-fwqf
+CVE-2026-161995
+  sources/ghsa-advisory-161995  license unknown
+                                https://github.com/Taskosaur/Taskosaur/security/advisories/GHSA-3983-p99j-wwv2
+CVE-2026-162000
+  sources/vulncheck-advisory-162000  license unknown
+                                https://www.vulncheck.com/advisories/upload-server-1-through-3.0.0-missing-authentication-via-command-executor-and-log-watcher-apis
+CVE-2026-162003
+  sources/vulncheck-advisory-162003  license unknown
+                                https://www.vulncheck.com/advisories/hentaipark-0.14.5-before-0.17.3-authentication-bypass-via-percent-encoded-api-path
+CVE-2026-162005
+  sources/vulncheck-advisory-162005  license unknown
+                                https://www.vulncheck.com/advisories/pygeoapi-before-0.25.0-sql-injection-via-property-filter-name-in-ogrprovider
 CVE-2026-16232
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-m2xx-23gx-734v
@@ -11009,6 +11039,15 @@ CVE-2026-73678
 CVE-2026-73680
   sources/fankh-poc             Apache-2.0
                                 https://github.com/fankh/vulnerability-poc
+CVE-2026-73684
+  sources/vulncheck-advisory-73684  license unknown
+                                https://www.vulncheck.com/advisories/xorcom-completepbx-before-5.4.1-os-command-injection-via-click-to-dial-number
+CVE-2026-73685
+  sources/vulncheck-advisory-73685  license unknown
+                                https://www.vulncheck.com/advisories/xorcom-completepbx-before-5.4.1-authenticated-os-command-injection-via-timezone-setting
+CVE-2026-73687
+  sources/vulncheck-advisory-73687  license unknown
+                                https://www.vulncheck.com/advisories/xorcom-completepbx-before-5.4.1-unauthenticated-cross-tenant-phonebook-disclosure-via-hardcoded-token-key
 CVE-2026-7369
   sources/vulncheck-advisory    license unknown
                                 https://www.vulncheck.com/advisories/php-hr-13.7.9-unrestricted-file-upload-via-profile-picture
@@ -12201,6 +12240,9 @@ CVE-2026-99491
 GHSA-22v3-c7vq-hxhc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-22v3-c7vq-hxhc
+GHSA-22vp-mjc3-6ggf
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-22vp-mjc3-6ggf
 GHSA-23p7-qhqw-5v6x
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-23p7-qhqw-5v6x
@@ -12273,6 +12315,9 @@ GHSA-2h6m-rrhg-cvvf
 GHSA-2m9q-g76m-4457
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-2m9q-g76m-4457
+GHSA-2mcc-87x4-rc29
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-2mcc-87x4-rc29
 GHSA-2p54-4f9j-mqj5
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-2p54-4f9j-mqj5
@@ -12405,6 +12450,9 @@ GHSA-3qrx-gggc-6rv4
 GHSA-3r6q-99q5-gx6g
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3r6q-99q5-gx6g
+GHSA-3rr6-w6jr-5mvp
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-3rr6-w6jr-5mvp
 GHSA-3rx2-6f79-8xgr
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-3rx2-6f79-8xgr
@@ -12504,6 +12552,9 @@ GHSA-4j77-w8g7-rcmh
 GHSA-4jfx-7h3v-m2v4
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4jfx-7h3v-m2v4
+GHSA-4m2x-mfxc-9j52
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-4m2x-mfxc-9j52
 GHSA-4mgc-wjxw-v5ph
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-4mgc-wjxw-v5ph
@@ -12591,6 +12642,9 @@ GHSA-56rw-qf43-3h6j
 GHSA-56vq-rj2j-6xfp
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-56vq-rj2j-6xfp
+GHSA-57q7-65wg-wfxc
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-57q7-65wg-wfxc
 GHSA-57w8-mw9h-3hgw
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-57w8-mw9h-3hgw
@@ -12657,6 +12711,9 @@ GHSA-5pvj-qmjg-9287
 GHSA-5q3g-c39w-753g
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-5q3g-c39w-753g
+GHSA-5qpq-ff82-qqcj
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-5qpq-ff82-qqcj
 GHSA-5qr2-hj8m-j639
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-5qr2-hj8m-j639
@@ -13056,6 +13113,9 @@ GHSA-8rvr-83wp-c889
 GHSA-8rxw-rjj5-9gff
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8rxw-rjj5-9gff
+GHSA-8v7g-4f4r-rq3q
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-8v7g-4f4r-rq3q
 GHSA-8vcc-8h3w-hhwm
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-8vcc-8h3w-hhwm
@@ -13251,6 +13311,9 @@ GHSA-c78v-2mw2-9f9j
 GHSA-c868-r8q9-g695
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-c868-r8q9-g695
+GHSA-c879-4j2v-gfp6
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-c879-4j2v-gfp6
 GHSA-c98c-766f-7wc3
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-c98c-766f-7wc3
@@ -13572,6 +13635,9 @@ GHSA-gx23-hfcw-wwgf
 GHSA-gxqj-7m3v-r3wj
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-gxqj-7m3v-r3wj
+GHSA-h2j9-pvv8-c7h7
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-h2j9-pvv8-c7h7
 GHSA-h2p8-q934-vx7h
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-h2p8-q934-vx7h
@@ -13632,6 +13698,9 @@ GHSA-h9xr-qghh-whm8
 GHSA-hc35-pcqw-5xjq
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/repos/gogs/gogs/security-advisories/GHSA-hc35-pcqw-5xjq
+GHSA-hcqm-9f5v-h27p
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-hcqm-9f5v-h27p
 GHSA-hcv6-4mww-7p6r
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-hcv6-4mww-7p6r
@@ -13671,6 +13740,9 @@ GHSA-hv57-3w85-366q
 GHSA-hv67-f55f-3332
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-hv67-f55f-3332
+GHSA-hvf4-44wr-hpj5
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-hvf4-44wr-hpj5
 GHSA-hw4m-vcr5-w3c7
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-hw4m-vcr5-w3c7
@@ -14232,6 +14304,9 @@ GHSA-rjxw-9grg-5jqr
 GHSA-rmfj-8v3r-h2fc
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-rmfj-8v3r-h2fc
+GHSA-rq5m-q5cc-99w4
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-rq5m-q5cc-99w4
 GHSA-rq64-rj34-7hc2
   sources/ghsa-advisory         license unknown
                                 https://github.com/advisories/GHSA-rq64-rj34-7hc2
@@ -14571,6 +14646,9 @@ GHSA-xj4w-7jw7-pc6r
 GHSA-xm5p-vw85-m5j5
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-xm5p-vw85-m5j5
+GHSA-xm8v-6chf-8r4v
+  sources/ghsa-advisory         license unknown
+                                https://github.com/advisories/GHSA-xm8v-6chf-8r4v
 GHSA-xmrh-94gc-c422
   sources/ghsa-advisory         license unknown
                                 https://api.github.com/advisories/GHSA-xmrh-94gc-c422

@@ -1,8 +1,8 @@
-# Runtime / Framework / Browser (1507)
+# Runtime / Framework / Browser (1522)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Runtime / Framework / Browser (1507)
+### Runtime / Framework / Browser (1522)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1513,3 +1513,18 @@
 | [GHSA-cj62-77f8-5j8p](../entries/ghsa/GHSA-cj62-77f8-5j8p) 📄 | Laravel Livewire | unknown | Laravel Livewire 4.3.2 至 4.4.13（應用程式須有攻擊者可達、且使用 WithPagination 的元件；3.x 與 4.0.0 至 4.3.1 不受影響） | 升級至 Laravel Livewire 4.4.14 或更新版本 |
 | [GHSA-j7h4-rfc4-gp6p](../entries/ghsa/GHSA-j7h4-rfc4-gp6p) 🦠 📄 | @xsat34/libsignal (npm) | unknown | @xsat34/libsignal >= 0 | 無修復版 |
 | [GHSA-mf5x-q2vr-q7v8](../entries/ghsa/GHSA-mf5x-q2vr-q7v8) 🦠 📄 | @xsat34/telekaf (npm) | unknown | @xsat34/telekaf >= 0 | 無修復版 |
+| [CVE-2026-155619](../entries/2026/150000/CVE-2026-155619) 📄 | Template Toolkit (Template::Parser) | 3.1 9.8 (CNA (NVD)) | Template::Parser 3.107 之前（Perl） | 升級至 Template Toolkit 3.107 |
+| [CVE-2026-161965](../entries/2026/160000/CVE-2026-161965) 📄 | ReactNative Run (reactnative-esm) | 3.1 8.6 (GHSA (NVD)) | ReactNative Run 0.4.0 之前（reactnative-esm 自架） | 升級至 ReactNative Run 0.4.0 |
+| [GHSA-22vp-mjc3-6ggf](../entries/ghsa/GHSA-22vp-mjc3-6ggf) 🦠 📄 | billd-cli (npm) | unknown | billd-cli >= 0 | 無修復版 |
+| [GHSA-2mcc-87x4-rc29](../entries/ghsa/GHSA-2mcc-87x4-rc29) 🦠 📄 | @huangshuisheng/hooks (npm) | unknown | @huangshuisheng/hooks >= 0 | 無修復版 |
+| [GHSA-3rr6-w6jr-5mvp](../entries/ghsa/GHSA-3rr6-w6jr-5mvp) 🦠 📄 | ldcloud-deploy (npm) | unknown | ldcloud-deploy >= 0 | 無修復版 |
+| [GHSA-4m2x-mfxc-9j52](../entries/ghsa/GHSA-4m2x-mfxc-9j52) 🦠 📄 | @huangshuisheng/icons-vue (npm) | unknown | @huangshuisheng/icons-vue >= 0 | 無修復版 |
+| [GHSA-57q7-65wg-wfxc](../entries/ghsa/GHSA-57q7-65wg-wfxc) 🦠 📄 | billd-scss (npm) | unknown | billd-scss >= 0 | 無修復版 |
+| [GHSA-5qpq-ff82-qqcj](../entries/ghsa/GHSA-5qpq-ff82-qqcj) 🦠 📄 | billd-deploy (npm) | unknown | billd-deploy >= 0 | 無修復版 |
+| [GHSA-8v7g-4f4r-rq3q](../entries/ghsa/GHSA-8v7g-4f4r-rq3q) 🦠 📄 | billd-utils (npm) | unknown | billd-utils >= 0 | 無修復版 |
+| [GHSA-c879-4j2v-gfp6](../entries/ghsa/GHSA-c879-4j2v-gfp6) 🦠 📄 | @huangshuisheng/icons-svg (npm) | unknown | @huangshuisheng/icons-svg >= 0 | 無修復版 |
+| [GHSA-h2j9-pvv8-c7h7](../entries/ghsa/GHSA-h2j9-pvv8-c7h7) 🦠 📄 | billd-ui (npm) | unknown | billd-ui >= 0 | 無修復版 |
+| [GHSA-hcqm-9f5v-h27p](../entries/ghsa/GHSA-hcqm-9f5v-h27p) 🦠 📄 | @huangshuisheng/components (npm) | unknown | @huangshuisheng/components >= 0 | 無修復版 |
+| [GHSA-hvf4-44wr-hpj5](../entries/ghsa/GHSA-hvf4-44wr-hpj5) 🦠 📄 | babel-plugin-import-billd (npm) | unknown | babel-plugin-import-billd >= 0 | 無修復版 |
+| [GHSA-rq5m-q5cc-99w4](../entries/ghsa/GHSA-rq5m-q5cc-99w4) 🦠 📄 | sanka-baileyss (npm) | unknown | sanka-baileyss >= 0 | 無修復版 |
+| [GHSA-xm8v-6chf-8r4v](../entries/ghsa/GHSA-xm8v-6chf-8r4v) 🦠 📄 | billd-html-webpack-plugin (npm) | unknown | billd-html-webpack-plugin >= 0 | 無修復版 |

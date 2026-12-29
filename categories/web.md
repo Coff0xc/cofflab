@@ -1,8 +1,8 @@
-# Web / CMS (1134)
+# Web / CMS (1142)
 
 [Back to cofflab](../README.md) · [All categories](README.md)
 
-### Web / CMS (1134)
+### Web / CMS (1142)
 
 | ID | Product | Score | Affected | Fixed |
 | --- | --- | --- | --- | --- |
@@ -1140,3 +1140,11 @@
 | [CVE-2026-161950](../entries/2026/160000/CVE-2026-161950) 📄 | Twenty | 4.0 9.1 (VulnCheck (NVD)); 3.1 7.4 (VulnCheck (NVD)) | Twenty 2.36.0 之前版本 | 升級至 Twenty 2.36.0 |
 | [CVE-2026-161952](../entries/2026/160000/CVE-2026-161952) 📄 | Nebulynk | 4.0 8.6 (VulnCheck (NVD)); 3.1 7.2 (VulnCheck (NVD)) | Nebulynk 0.8.6 之前版本 | 升級至 Nebulynk 0.8.6 |
 | [CVE-2026-161960](../entries/2026/160000/CVE-2026-161960) 📄 | XWiki Feedback Form Application | 4.0 8.7 (XWiki CNA (NVD)) | XWiki Feedback Form Application 2.1.0 之前版本（僅已手動安裝該擴充套件的實例） | 升級至 XWiki Feedback Form Application 2.1.0 |
+| [CVE-2026-141967](../entries/2026/140000/CVE-2026-141967) 📄 | Fabrik | 4.0 8.6 (Joomla (NVD)) | Fabrik 1.0.0 至 4.7.10、5.0.0 至 5.6.0（Joomla 擴充套件） | 升級至 Fabrik 4.7.11 或 5.6.1 |
+| [CVE-2026-155580](../entries/2026/150000/CVE-2026-155580) 📄 | Fabrik | 4.0 9.3 (Joomla (NVD)) | Fabrik 1.0.0 至 4.7.10、5.0.0 至 5.6.0（Joomla 擴充套件） | 升級至 Fabrik 4.7.11 或 5.6.1 |
+| [CVE-2026-155583](../entries/2026/150000/CVE-2026-155583) 📄 | Fabrik | 4.0 9.3 (Joomla (NVD)) | Fabrik 1.0.0 至 4.7.10、5.0.0 至 5.6.0（Joomla 擴充套件） | 升級至 Fabrik 4.7.11 或 5.6.1 |
+| [CVE-2026-156698](../entries/2026/150000/CVE-2026-156698) 📄 | Fabrik | 4.0 8.8 (Joomla (NVD)) | Fabrik 1.0.0 至 4.7.10（Joomla 擴充套件） | 升級至 Fabrik 4.7.11 |
+| [CVE-2026-161995](../entries/2026/160000/CVE-2026-161995) 📄 | Taskosaur | 3.1 8.8 (VulnCheck (NVD)); 4.0 8.7 (VulnCheck (NVD)) | Taskosaur 0.1.5 之前 | 升級至 Taskosaur 0.1.5 |
+| [CVE-2026-162000](../entries/2026/160000/CVE-2026-162000) 📄 | upload-server-1 | 3.1 9.8 (VulnCheck (NVD)); 4.0 9.3 (VulnCheck (NVD)) | upload-server-1 3.0.0 及之前 | 修復版未載明 |
+| [CVE-2026-162003](../entries/2026/160000/CVE-2026-162003) 📄 | HentaiPark | 4.0 9.3 (VulnCheck (NVD)); 3.1 9.1 (VulnCheck (NVD)) | HentaiPark 0.14.5 至 0.17.3 之前（Web 建置 API 伺服器） | 升級至 HentaiPark 0.17.3 |
+| [CVE-2026-162005](../entries/2026/160000/CVE-2026-162005) 📄 | pygeoapi | 4.0 8.7 (VulnCheck (NVD)); 3.1 7.5 (VulnCheck (NVD)) | pygeoapi 0.25.0 之前 | 升級至 pygeoapi 0.25.0 |
